@@ -1,4 +1,4 @@
-import WitnessedDifference.DyadicPresentation
+import Aleph.«1.1.0.0.13.DyadicPresentation»
 
 /-!
 # Dyadic dual threads

@@ -1,5 +1,5 @@
 import WitnessedDifference.CechContextCohomology
-import WitnessedDifference.LocalGlobalObstructionSchema
+import Aleph.«1.1.0.0.114.LocalGlobalObstructionSchema»
 
 /-!
 # ClassicalZeroClassRetract: Contextuality as nonzero H1Z2 class and the classical sector as idempotent Z/2-linear zero-class retraction (DER-14603)

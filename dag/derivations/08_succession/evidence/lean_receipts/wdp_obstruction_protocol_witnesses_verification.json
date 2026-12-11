@@ -1,17 +1,17 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean",
-  "source_sha256": "435e09b93c63e7005fef2705e371748196d8a7394a124ba45940f7d42e56f631",
+  "source": "fm/lean/Aleph/1.1.0.0.123.ObstructionProtocolWitnesses.lean",
+  "source_sha256": "1ad6fc36dac961aa643b4ddd0d64c6695242bcdbdb92666fbe366905d2cf6ca7",
   "direct_imports": {
-    "fm/lean/WitnessedDifference/ObstructionReadings.lean": "38f1b37b11be948736e9204ca43793f08713a7feb332eef1fa0c0b2491a0716d",
-    "fm/lean/WitnessedDifference/PairExcessCost.lean": "ac1531c7cb6bbf07284f46272ecce74b73c58132debe065280f152ff00d4c0b6"
+    "fm/lean/Aleph/1.1.0.0.124.ObstructionReadings.lean": "9bb3a2e3eb294cdfb1225c0b2c2215351e648555f74cf278e4a9bb20cc700f32",
+    "fm/lean/Aleph/1.1.0.0.134.PairExcessCost.lean": "87cb0200b3671a44e1967b62099d05cd4e1e43d696304d514cb847e8946427b7"
   },
   "import_closure": {
-    "fm/lean/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
-    "fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean": "36b5ce3e579fbfee2c6b1975f53d085ca853de57278d70d7ff17dee9661e5a13",
-    "fm/lean/WitnessedDifference/ObstructionReadings.lean": "38f1b37b11be948736e9204ca43793f08713a7feb332eef1fa0c0b2491a0716d",
-    "fm/lean/WitnessedDifference/PairExcessCost.lean": "ac1531c7cb6bbf07284f46272ecce74b73c58132debe065280f152ff00d4c0b6",
-    "fm/lean/WitnessedDifference/WdpBatch4.lean": "0ea0236176019259069f1031856180801992c014f04671c668f2c8f8519a0380"
+    "fm/lean/Aleph/1.1.0.0.124.ObstructionReadings.lean": "9bb3a2e3eb294cdfb1225c0b2c2215351e648555f74cf278e4a9bb20cc700f32",
+    "fm/lean/Aleph/1.1.0.0.134.PairExcessCost.lean": "87cb0200b3671a44e1967b62099d05cd4e1e43d696304d514cb847e8946427b7",
+    "fm/lean/Aleph/1.1.0.0.183.WdpBatch4.lean": "de81c1208c9c754abb8b73806434e3eea17def7060608725e1cdf581b541978f",
+    "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean": "36e37dc59bf0c0e635a7cd1ca4a2fa654d02685865541602535c9acbd605f4bd",
+    "fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean": "36b5ce3e579fbfee2c6b1975f53d085ca853de57278d70d7ff17dee9661e5a13"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

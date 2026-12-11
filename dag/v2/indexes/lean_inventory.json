@@ -24,7 +24,7 @@
     ],
     "module": "MirrorNonIdentification",
     "receipt": "dag/derivations/01_pregenesis/lean_receipts/mirror_non_identification_verification.json",
-    "source": "fm/lean/AnomalonCosmos/loose_files/MirrorNonIdentification.lean",
+    "source": "fm/lean/AnomalonCosmos/MirrorNonIdentification.lean",
     "theorems_checked": 19
   },
   {
@@ -43,7 +43,7 @@
     ],
     "module": "TorsorAndOperations",
     "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json",
-    "source": "fm/lean/AnomalonCosmos/loose_files/TorsorAndOperations.lean",
+    "source": "fm/lean/AnomalonCosmos/TorsorAndOperations.lean",
     "theorems_checked": 42
   },
   {
@@ -64,7 +64,7 @@
     ],
     "module": "RetentionAndRefusal",
     "receipt": "dag/derivations/integration/evidence/lean_receipts/retention_and_refusal_verification.json",
-    "source": "fm/lean/AnomalonCosmos/loose_files/RetentionAndRefusal.lean",
+    "source": "fm/lean/AnomalonCosmos/RetentionAndRefusal.lean",
     "theorems_checked": 29
   },
   {
@@ -313,7 +313,7 @@
     ],
     "module": "WitnessedDifference.LocalCompatibility",
     "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_compatibility_verification.json",
-    "source": "fm/lean/AnomalonCosmos/loose_files/LocalCompatibility.lean",
+    "source": "fm/lean/AnomalonCosmos/LocalCompatibility.lean",
     "theorems_checked": 15
   },
   {
@@ -553,7 +553,7 @@
     ],
     "module": "WitnessedDifference.CountingCost",
     "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_cost_verification.json",
-    "source": "fm/lean/AnomalonCosmos/loose_files/CountingCost.lean",
+    "source": "fm/lean/AnomalonCosmos/CountingCost.lean",
     "theorems_checked": 12
   },
   {
@@ -1167,7 +1167,7 @@
     ],
     "module": "WitnessedDifference.EmpiricalModel",
     "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_empirical_model_verification.json",
-    "source": "fm/lean/AnomalonCosmos/loose_files/EmpiricalModel.lean",
+    "source": "fm/lean/AnomalonCosmos/EmpiricalModel.lean",
     "theorems_checked": 23
   },
   {
@@ -1177,7 +1177,7 @@
     ],
     "module": "WitnessedDifference.EmpiricalRepair",
     "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_empirical_repair_verification.json",
-    "source": "fm/lean/AnomalonCosmos/loose_files/EmpiricalRepair.lean",
+    "source": "fm/lean/AnomalonCosmos/EmpiricalRepair.lean",
     "theorems_checked": 10
   },
   {
@@ -1635,7 +1635,7 @@
     ],
     "module": "WitnessedDifference.LocalToGlobalConfluence",
     "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json",
-    "source": "fm/lean/AnomalonCosmos/loose_files/LocalToGlobalConfluence.lean",
+    "source": "fm/lean/AnomalonCosmos/LocalToGlobalConfluence.lean",
     "theorems_checked": 17
   },
   {
@@ -1653,7 +1653,7 @@
     ],
     "module": "WitnessedDifference.GeneralBoundaryCancellation",
     "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_general_boundary_cancellation_verification.json",
-    "source": "fm/lean/AnomalonCosmos/loose_files/GeneralBoundaryCancellation.lean",
+    "source": "fm/lean/AnomalonCosmos/GeneralBoundaryCancellation.lean",
     "theorems_checked": 27
   },
   {
@@ -1743,7 +1743,7 @@
     ],
     "module": "LocalStrategyCapacity",
     "receipt": "dag/derivations/09_information/evidence/lean_receipts/local_strategy_capacity_verification.json",
-    "source": "fm/lean/AnomalonCosmos/loose_files/LocalStrategyCapacity.lean",
+    "source": "fm/lean/AnomalonCosmos/LocalStrategyCapacity.lean",
     "theorems_checked": 45
   },
   {
@@ -1753,7 +1753,7 @@
     ],
     "module": "WitnessedDifference.FamilyKnowledge",
     "receipt": "dag/derivations/09_information/evidence/lean_receipts/wdp_family_knowledge_verification.json",
-    "source": "fm/lean/AnomalonCosmos/loose_files/FamilyKnowledge.lean",
+    "source": "fm/lean/AnomalonCosmos/FamilyKnowledge.lean",
     "theorems_checked": 60
   },
   {
@@ -1931,7 +1931,7 @@
     ],
     "module": "WitnessedDifference.ContextParityCertificates",
     "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_context_parity_certificates_verification.json",
-    "source": "fm/lean/AnomalonCosmos/loose_files/ContextParityCertificates.lean",
+    "source": "fm/lean/AnomalonCosmos/ContextParityCertificates.lean",
     "theorems_checked": 25
   },
   {
@@ -2071,7 +2071,7 @@
     ],
     "module": "WitnessedDifference.FamilyClosureNaturality",
     "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_family_closure_naturality_verification.json",
-    "source": "fm/lean/AnomalonCosmos/loose_files/FamilyClosureNaturality.lean",
+    "source": "fm/lean/AnomalonCosmos/FamilyClosureNaturality.lean",
     "theorems_checked": 28
   },
   {
@@ -3861,7 +3861,7 @@
     ],
     "module": "IncidenceIdentity",
     "receipt": "dag/derivations/integration/evidence/lean_receipts/incidence_identity_verification.json",
-    "source": "fm/lean/AnomalonCosmos/loose_files/IncidenceIdentity.lean",
+    "source": "fm/lean/AnomalonCosmos/IncidenceIdentity.lean",
     "theorems_checked": 17
   },
   {
@@ -4044,7 +4044,7 @@
     "allowed_axioms": [],
     "module": "WitnessedDifference.BoundaryReceipt",
     "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/boundary_receipt_verification.json",
-    "source": "fm/lean/AnomalonCosmos/loose_files/BoundaryReceipt.lean",
+    "source": "fm/lean/AnomalonCosmos/BoundaryReceipt.lean",
     "theorems_checked": 4
   },
   {
@@ -5964,7 +5964,7 @@
     ],
     "module": "WitnessedDifference.RulerTransport",
     "receipt": "dag/derivations/03_finite_obstruction/gravity/evidence/ruler_transport_lean.json",
-    "source": "fm/lean/AnomalonCosmos/loose_files/RulerTransport.lean",
+    "source": "fm/lean/AnomalonCosmos/RulerTransport.lean",
     "theorems_checked": 6
   },
   {
@@ -6064,7 +6064,7 @@
     ],
     "module": "Reasoning.ReportDescent",
     "receipt": "dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_report_descent_verification.json",
-    "source": "fm/lean/AnomalonCosmos/loose_files/ReportDescent.lean",
+    "source": "fm/lean/AnomalonCosmos/ReportDescent.lean",
     "theorems_checked": 16
   },
   {
@@ -6294,7 +6294,7 @@
     ],
     "module": "Reasoning.SummarySufficiency",
     "receipt": "dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_summary_sufficiency_verification.json",
-    "source": "fm/lean/AnomalonCosmos/loose_files/SummarySufficiency.lean",
+    "source": "fm/lean/AnomalonCosmos/SummarySufficiency.lean",
     "theorems_checked": 8
   },
   {
@@ -6554,7 +6554,7 @@
     ],
     "module": "WitnessedDifference.DyadicThreadTopologyPrices",
     "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_dyadic_thread_topology_prices_verification.json",
-    "source": "fm/lean/AnomalonCosmos/loose_files/DyadicThreadTopologyPrices.lean",
+    "source": "fm/lean/AnomalonCosmos/DyadicThreadTopologyPrices.lean",
     "theorems_checked": 27
   },
   {
@@ -9540,7 +9540,7 @@
     "module": "WitnessedDifference.EdgeWithoutNodes",
     "receipt": "dag/derivations/owe_05_occurrence_license/edge_without_nodes/lean.json",
     "scoped_project": true,
-    "source": "fm/lean/AnomalonCosmos/loose_files/EdgeWithoutNodes.lean",
+    "source": "fm/lean/AnomalonCosmos/EdgeWithoutNodes.lean",
     "theorems_checked": 7
   },
   {

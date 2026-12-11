@@ -7905,7 +7905,6 @@ atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/theory_
 atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/theory_of_finite_fsp.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/theory_of_finite_fsp_audit.jsonl	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/README.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/claim_ledger.yaml	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/__init__.py	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/adjacency.py	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/airy_lefschetz_demo.py	atlas-archive		no-direct-reference		
@@ -8504,14 +8503,12 @@ atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/docs/finite_qc_repai
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/docs/majorana_play_qc_bridge_20260801.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/docs/majorana_problem_overview.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/docs/microsoft_bridge_note.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/finite_readout_program.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/README.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/majorana_consolidation_and_math_audit.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/majorana_files_inventory.yaml	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/majorana_research_dag.json	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/majorana_research_dag.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/microsoft_majorana_problem.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/qm_212_microsoft_majorana_problem_change_log.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/qm_212_microsoft_majorana_problem_claim_ledger.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/the_majorana_problem.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/the_majorana_problem_claim_ledger.md	atlas-archive		no-direct-reference		
@@ -75795,192 +75792,6 @@ experiments/product_paper_ripper/threads_simulation_and_consciousness/8_checks.p
 experiments/product_paper_ripper/threads_simulation_and_consciousness/8_proofs.lean	experiments		no-direct-reference		
 experiments/product_paper_ripper/threads_simulation_and_consciousness/9_pictures.cjs	experiments		no-direct-reference		
 experiments/product_paper_ripper/threads_simulation_and_consciousness/go.pl	experiments		no-direct-reference		
-experiments/projection_obstruction/README.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/A000_proj_math_ideas.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/A001_freeze_source_revisions.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/A002_reconcile_manifests.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/A003_root_lean_builds.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/A004_bind_axiom_receipts.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/A005_deduplicate_mirrors.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/A006_theorem_status_taxonomy.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/A007_assumption_import_ledger.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/A008_repair_claim_identifiers.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/A009_repair_namespaces_anchors.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/A010_freeze_falsifier_suite.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/A011_authority_firewall.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/A012_publishable_claim_ceiling.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/A013_fable_frontier_transport.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/B001_raw_distinction.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/B002_indexed_presentation_observer.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/B003_raw_zero_relation.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/B004_functionalization_debt.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/B005_zero_law_independence.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/B006_equivalence_closure.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/B007_zero_relation_exactness.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/B008_quotient_universal_property.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/B009_difference_descent.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/B010_observable_descent_lggr.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/B011_finite_window_import.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/B012_presentation_map_naturality.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/B013_positive_apartness_witness.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/B014_relation_polarity_firewall.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/B015_apartness_observer_bridge.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/B016_no_quotient_from_apartness_alone.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/C001_orientation_no_go.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/C002_oriented_generators.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/C003_free_path_category.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/C004_groupoid_completion_option.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/C005_free_abelian_completion.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/C006_graded_cells.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/C007_face_incidence_data.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/C008_face_identities.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/C009_chain_groups.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/C010_boundary_linearity.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/C011_boundary_squared_zero.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/C012_cochain_dualization.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/D001_cocycles_coboundaries.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/D002_cohomology_quotient.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/D003_cochain_to_primitive_difference.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/D004_finite_coordinatization.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/D005_coefficient_specialization.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/D006_closed_exact_partition.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/D007_gauge_action.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/D008_quotient_projection.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/D009_section_retraction_debt.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/D010_weighted_l1_gauge.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/D011_phi1_existence.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/D012_phi1_descent_separation.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/D013_gamma_closure.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/D014_split_projection_obstruction_claims.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/D015_d1_on_gauge_quotient.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/D016_h1_as_kernel_on_q1.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E001_equality_primitive_difference.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E002_additive_primitive_difference.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E003_projection_fiber_primitive_difference.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E004_split_retraction.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E005_fiber_quotient_equivalence.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E006_induced_idempotent.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E007_ambient_dynamics.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E008_projection_escape_residual.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E009_literal_invariance.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E010_observational_invariance.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E011_fiber_dynamics_congruence.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E012_unique_descended_dynamics.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E013_selected_projected_map.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E014_descent_agreement.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E015_ambient_monoid_action.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E016_semigroup_defect.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E017_escape_with_exact_descent.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E018_descent_failure_without_escape.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E019_motion_without_escape.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E020_hidden_state_semigroup_defect.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E021_projection_nonconflation.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E022_descend_ambient_action.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E023_descent_forces_zero_defect.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E024_canonical_quotient_presentation.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/E025_idempotent_fixed_point_split.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/F001_finite_poset_cover.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/F002_banach_fibers_restrictions.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/F003_section_and_edge_spaces.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/F004_covering_edge_d0.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/F005_d0_boundedness.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/F006_raw_defect_tally.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/F007_residual_to_cochain_adapter.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/F008_repair_differential.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/F009_repair_quotient.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/F010_distance_to_image_boundary.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/F011_higher_differential_import.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/F012_strict_completion.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/F013_curvature_cochain.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/F014_payload_curvature_lggr.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G001_observer_family.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G002_watcher_sets_joint_kernels.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G003_observer_passivity.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G004_all_green_kernel.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G005_coverage_sufficiency.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G006_three_patch_visibility_gap.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G007_observer_necessity_boundary.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G008_observer_phi_positive_witness.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G009_replica_diagnostic_family.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G010_replica_additivity_decomposition.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G011_calibration_unweighted_sum.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G012_weighted_l1_representation.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G013_orbit_weight_invariance.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G014_l1_axiom_countermodels.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G015_primal_dual_certificate.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G016_sparse_parallel_solver_plan.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G017_observer_tallies_and_verdicts.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G018_edgewise_visibility_loss.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G019_full_edge_coverage.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G020_observed_gauge_nonfaithfulness.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G021_three_patch_scaling_no_modulus.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G022_detector_adequacy.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G024_replica_axiom_consequences.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G025_replica_re1_precalibration.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G026_replica_re2_countermodel.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G027_replica_re4_countermodel.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G028_repairable_mass_fence.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G029_certificate_to_isphi1_binding.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/G030_graph_matching_lower_bound.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H001_seminormed_host.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H002_metric_projection_residual.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H003_lipschitz_transfer.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H004_product_marginal_constant.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H005_banach_manifold_host.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H006_ambient_retracted_vector_field.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H007_affine_chart_criterion.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H008_curvature_to_coordinate_bridge.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H009_taylor_regularities_router.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H010_affine_countermodel_suite.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H011_differential_endpoint_ceiling.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H012_c0_semigroup_generator.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H013_c2_retraction_manifold_chart.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H014_continuous_projected_family.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H015_continuous_composition_defect.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H016_projected_identity_noninvariance.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H017_taylor_c1_first_order.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H018_taylor_domain_a2_second_order.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H019_taylor_bounded_a_c3.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H020_flat_affine_parallel_tensor.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H021_semigroup_defect_cubic_coefficient.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/H022_no_mori_zwanzig_identification.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J001_implement_set_theoretic_spine.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J002_reverse_dependency_cleanup.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J003_quarantine_false_shells.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J004_repair_matching_claim.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J005_cross_mirror_golden_fixtures.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J006_mutation_gate.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J007_source_claim_bijection.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J008_paper_branch_rewrite.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J009_literature_novelty_boundary.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J010_release_receipt.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J011_mini_spine.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J011_minimal_publication.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J011_receipt.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J011_vs_estate_paper.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J012_branch_admission_protocol.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J013_branch_independence_matrix.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J014_claim_assembly_a1_h7_s1_s15.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J015_beyond_scalar_sharp_bound.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J016_beyond_fake_pinsker_mi.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J017_beyond_klocal_positivity.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J018_beyond_l1_uniqueness_definition.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/J019_beyond_bridge_shells.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/WALK_INDEX.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/_build_walk_index.py	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/_master_list.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/_source_inventory.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/a003_admitted_closure.json	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/a003_admitted_modules.txt	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/a003_audit.py	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/code/derivation_spine.py	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/code/tests/test_derivation_spine.py	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/lean4/WalkDerivation.lean	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/lean4/lean-toolchain	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/paper.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/paper_change_log.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/paper_claim_ledger.md	experiments		no-direct-reference		
-experiments/projection_obstruction/projection_obstruction_primitive_difference_walk/test_a003_audit.py	experiments		no-direct-reference		
 experiments/qm_reasoner/code/README.md	experiments		no-direct-reference		
 experiments/qm_reasoner/code/qr_finite.py	experiments		no-direct-reference		
 experiments/qm_reasoner/code/tests/README.md	experiments		no-direct-reference		
@@ -76214,8 +76025,8 @@ fm/lean/AnomalonCosmos/CognitiveWarfare/TestCiv/WitnessIndependence.lean	lean	pa
 fm/lean/AnomalonCosmos/CosmosSpineChecks.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/Demo3ProtocolInvariants.lean	lean	pascal-case	direct-reference	DER-16560,DER-16561,DER-16562,OWE-4345,OWE-4346,OWE-4347	elementary-number-theory,enumeration,finite-state-behavior,order-theory,relational-structures
 fm/lean/AnomalonCosmos/Expressivity.lean	lean	pascal-case	direct-reference	DER-16569,OWE-4354	elementary-number-theory,functional-analysis
-fm/lean/AnomalonCosmos/ExternalHosts/ActivationReal.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/ExternalHosts/FixedInterpreter.lean	lean	pascal-case	no-direct-reference		
+fm/lean/AnomalonCosmos/ActivationReal.lean	lean	pascal-case	no-direct-reference		
+fm/lean/AnomalonCosmos/FixedInterpreter.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/Family.lean	lean	pascal-case	direct-reference	DER-24355,DER-24356,OWE-4355,OWE-4356	elementary-number-theory,inequalities
 fm/lean/AnomalonCosmos/FiniteConsequences.lean	lean	pascal-case	direct-reference	DER-24358,OWE-4358	formal-verification,type-theory
 fm/lean/AnomalonCosmos/GenesisCompTM.lean	lean	pascal-case	no-direct-reference		
@@ -76223,9 +76034,9 @@ fm/lean/AnomalonCosmos/GenesisCompUniv.lean	lean	pascal-case	no-direct-reference
 fm/lean/AnomalonCosmos/GenesisComputation.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/GenesisContextDecision.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/GrammarCeiling.lean	lean	pascal-case	direct-reference	DER-24359,OWE-4359	elementary-number-theory,inequalities
-fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/LGGR.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/LggrNonFactorization.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/ShadowBoundary.lean	lean	pascal-case	direct-reference	DER-24385,DER-24386,DER-24387,DER-24388,DER-24389,OWE-3336,OWE-3337,OWE-4385,OWE-4386,OWE-4387,OWE-4388,OWE-4389	category-theory,information-theory,sets-and-relations
+fm/lean/AnomalonCosmos/LGGR.lean	lean	pascal-case	no-direct-reference		
+fm/lean/AnomalonCosmos/LggrNonFactorization.lean	lean	pascal-case	no-direct-reference		
+fm/lean/AnomalonCosmos/ShadowBoundary.lean	lean	pascal-case	direct-reference	DER-24385,DER-24386,DER-24387,DER-24388,DER-24389,OWE-3336,OWE-3337,OWE-4385,OWE-4386,OWE-4387,OWE-4388,OWE-4389	category-theory,information-theory,sets-and-relations
 fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean	lean	pascal-case	direct-reference	OWE-3271,OWE-3272,OWE-3273,OWE-3274,OWE-3275,OWE-4098,OWE-4099,OWE-4100,OWE-4101,OWE-4102,OWE-4103,OWE-4104,OWE-4105,OWE-4106,OWE-4107,OWE-4108,OWE-4109,OWE-4110,OWE-4111,OWE-4112,OWE-4113,OWE-4114,OWE-4115,OWE-4116,OWE-4117,OWE-4118,OWE-4119,OWE-4120,OWE-4121,OWE-4122,OWE-4123,OWE-4124,OWE-4125,OWE-4126,OWE-4127,OWE-4128,OWE-4129,OWE-4130,OWE-4131,OWE-4132,OWE-4133,OWE-4134,OWE-4135,OWE-4136,OWE-4137,OWE-4138,OWE-4139,OWE-4140,OWE-4141,OWE-4142,OWE-4143,OWE-4144,OWE-4145,OWE-4146,OWE-4147,OWE-4148,OWE-4149,OWE-4150,OWE-4151,OWE-4152,OWE-4153,OWE-4154,OWE-4155,OWE-4156,OWE-4157,OWE-4158,OWE-4159,OWE-4160,OWE-4161,OWE-4162,OWE-4163,OWE-4164,OWE-4165,OWE-4166,OWE-4167,OWE-4168,OWE-4169,OWE-4170,OWE-4171,OWE-4172,OWE-4173,OWE-4174,OWE-4175,OWE-4176,OWE-4177,OWE-4178,OWE-4179,OWE-4180,OWE-4181,OWE-4182	algebraic-topology,automata-and-languages,category-theory,chain-complexes,contextuality,differential-geometry,discrete-optimization,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,game-theory,graph-theory,group-theory,inequalities,information-theory,linear-algebra,optimization,order-theory,ordered-fields,probability,quantum-channels,relational-structures,scheduling,sets-and-relations,topology
 fm/lean/AnomalonCosmos/LGGR/WorldLGGRWitness.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/LGGR/lakefile.lean	lean	mixed-or-other	no-direct-reference		
@@ -76781,61 +76592,61 @@ fm/lean/AnomalonCosmos/WitnessedDifference/WolandSuccessorRecheck.lean	lean	pasc
 fm/lean/AnomalonCosmos/WitnessedDifference/ZeroObstructionWithoutFidelity.lean	lean	pascal-case	direct-reference	DER-215	chain-complexes,discrete-optimization,formal-verification
 fm/lean/AnomalonCosmos/WorldLGGRWitness.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/WorldObserverDirectedColimitNoGo.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/AcceptanceLawCollision.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/AttestationControls.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/AutonomousStepping.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/BinaryChannel.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/BinaryCoordinates.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/BinaryLawDistinction.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/BinaryVariation.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/BoundaryReceipt.lean	lean	mixed-or-other	direct-reference	DER-9148	finite-state-behavior,formal-verification
-fm/lean/AnomalonCosmos/loose_files/CarrierDependentInterpretation.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/Checkpoint.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/CoherentPreparations.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/ComplexDimensionAndRungSymmetry.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/ContextParityCertificates.lean	lean	mixed-or-other	direct-reference	DER-116	chain-complexes,contextuality,enumeration
-fm/lean/AnomalonCosmos/loose_files/CorrectionCensus.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/CorrectionOrigins.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/CountingCost.lean	lean	mixed-or-other	direct-reference	DER-76	functional-analysis,inequalities
-fm/lean/AnomalonCosmos/loose_files/CoupledRelationalProjectors.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/DiagonalErasure.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/DiagonalTrace.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/DyadicThreadTopologyPrices.lean	lean	mixed-or-other	direct-reference	DER-14703	group-theory,pontryagin-duality,topology
-fm/lean/AnomalonCosmos/loose_files/EdgeWithoutNodes.lean	lean	mixed-or-other	direct-reference	DER-9167	graph-theory,relational-structures
-fm/lean/AnomalonCosmos/loose_files/EmpiricalModel.lean	lean	mixed-or-other	direct-reference	TFQ-0690	contextuality,probability
-fm/lean/AnomalonCosmos/loose_files/EmpiricalRepair.lean	lean	mixed-or-other	direct-reference	TFQ-0667	linear-algebra,optimization
-fm/lean/AnomalonCosmos/loose_files/EncounterAttestation.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/EncounterPerformance.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/FClassDistinctness.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/FamilyClosureNaturality.lean	lean	mixed-or-other	direct-reference	DER-130	category-theory,relational-structures
-fm/lean/AnomalonCosmos/loose_files/FamilyKnowledge.lean	lean	mixed-or-other	direct-reference	DER-101,DER-167	enumeration,information-theory,relational-structures,sets-and-relations
-fm/lean/AnomalonCosmos/loose_files/FixedReader.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/GeneralBoundaryCancellation.lean	lean	mixed-or-other	direct-reference	DER-91	algebraic-topology,chain-complexes
-fm/lean/AnomalonCosmos/loose_files/Ignition.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/IncidenceIdentity.lean	lean	mixed-or-other	direct-reference	DER-9140	graph-theory,relational-structures,sets-and-relations
-fm/lean/AnomalonCosmos/loose_files/LocalCompatibility.lean	lean	mixed-or-other	direct-reference	DER-52,TFQ-0588	chain-complexes,graph-theory,relational-structures,sets-and-relations
-fm/lean/AnomalonCosmos/loose_files/LocalReuse.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/LocalStrategyCapacity.lean	lean	mixed-or-other	direct-reference	DER-100	enumeration,finite-state-behavior,graph-theory,information-theory
-fm/lean/AnomalonCosmos/loose_files/LocalToGlobalConfluence.lean	lean	mixed-or-other	direct-reference	DER-89	proof-theory,rewriting
-fm/lean/AnomalonCosmos/loose_files/MirrorNonIdentification.lean	lean	mixed-or-other	direct-reference	DER-04	group-theory,relational-structures
-fm/lean/AnomalonCosmos/loose_files/OccasionNameBinding.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/OccasionNameVerdict.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/PartnerNameWarrant.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/PartnerOrbitCoverage.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/ReaderCorpusReuse.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/RegimeAndColon.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/ReportDescent.lean	lean	mixed-or-other	direct-reference	DER-13002	enumeration,information-theory,sets-and-relations
-fm/lean/AnomalonCosmos/loose_files/ReportReader.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/RetentionAndRefusal.lean	lean	mixed-or-other	direct-reference	DER-09,DER-10,DER-11,DER-12,TFQ-0539	enumeration,finite-state-behavior,formal-verification,relational-structures,sets-and-relations
-fm/lean/AnomalonCosmos/loose_files/RulerTransport.lean	lean	mixed-or-other	direct-reference	DER-12703	gauge-field-theory,group-theory,linear-algebra
-fm/lean/AnomalonCosmos/loose_files/SituatedInquiry.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/SummarySufficiency.lean	lean	mixed-or-other	direct-reference	DER-13010	formal-verification,information-theory,sets-and-relations
-fm/lean/AnomalonCosmos/loose_files/TorsorAndOperations.lean	lean	mixed-or-other	direct-reference	DER-02,DER-03,DER-29,OWE-02	enumeration,group-theory,relational-structures,sets-and-relations
-fm/lean/AnomalonCosmos/loose_files/TwoSidedCorrection.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/TwoSidedCorrectionControls.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/VerdictMinimum.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/WarrantHistories.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/WitnessedComparison.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/AcceptanceLawCollision.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/AttestationControls.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/AutonomousStepping.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/BinaryChannel.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/BinaryCoordinates.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/BinaryLawDistinction.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/BinaryVariation.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/BoundaryReceipt.lean	lean	mixed-or-other	direct-reference	DER-9148	finite-state-behavior,formal-verification
+fm/lean/AnomalonCosmos/CarrierDependentInterpretation.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/Checkpoint.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/CoherentPreparations.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/ComplexDimensionAndRungSymmetry.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/ContextParityCertificates.lean	lean	mixed-or-other	direct-reference	DER-116	chain-complexes,contextuality,enumeration
+fm/lean/AnomalonCosmos/CorrectionCensus.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/CorrectionOrigins.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/CountingCost.lean	lean	mixed-or-other	direct-reference	DER-76	functional-analysis,inequalities
+fm/lean/AnomalonCosmos/CoupledRelationalProjectors.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/DiagonalErasure.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/DiagonalTrace.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/DyadicThreadTopologyPrices.lean	lean	mixed-or-other	direct-reference	DER-14703	group-theory,pontryagin-duality,topology
+fm/lean/AnomalonCosmos/EdgeWithoutNodes.lean	lean	mixed-or-other	direct-reference	DER-9167	graph-theory,relational-structures
+fm/lean/AnomalonCosmos/EmpiricalModel.lean	lean	mixed-or-other	direct-reference	TFQ-0690	contextuality,probability
+fm/lean/AnomalonCosmos/EmpiricalRepair.lean	lean	mixed-or-other	direct-reference	TFQ-0667	linear-algebra,optimization
+fm/lean/AnomalonCosmos/EncounterAttestation.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/EncounterPerformance.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/FClassDistinctness.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/FamilyClosureNaturality.lean	lean	mixed-or-other	direct-reference	DER-130	category-theory,relational-structures
+fm/lean/AnomalonCosmos/FamilyKnowledge.lean	lean	mixed-or-other	direct-reference	DER-101,DER-167	enumeration,information-theory,relational-structures,sets-and-relations
+fm/lean/AnomalonCosmos/FixedReader.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/GeneralBoundaryCancellation.lean	lean	mixed-or-other	direct-reference	DER-91	algebraic-topology,chain-complexes
+fm/lean/AnomalonCosmos/Ignition.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/IncidenceIdentity.lean	lean	mixed-or-other	direct-reference	DER-9140	graph-theory,relational-structures,sets-and-relations
+fm/lean/AnomalonCosmos/LocalCompatibility.lean	lean	mixed-or-other	direct-reference	DER-52,TFQ-0588	chain-complexes,graph-theory,relational-structures,sets-and-relations
+fm/lean/AnomalonCosmos/LocalReuse.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/LocalStrategyCapacity.lean	lean	mixed-or-other	direct-reference	DER-100	enumeration,finite-state-behavior,graph-theory,information-theory
+fm/lean/AnomalonCosmos/LocalToGlobalConfluence.lean	lean	mixed-or-other	direct-reference	DER-89	proof-theory,rewriting
+fm/lean/AnomalonCosmos/MirrorNonIdentification.lean	lean	mixed-or-other	direct-reference	DER-04	group-theory,relational-structures
+fm/lean/AnomalonCosmos/OccasionNameBinding.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/OccasionNameVerdict.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/PartnerNameWarrant.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/PartnerOrbitCoverage.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/ReaderCorpusReuse.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/RegimeAndColon.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/ReportDescent.lean	lean	mixed-or-other	direct-reference	DER-13002	enumeration,information-theory,sets-and-relations
+fm/lean/AnomalonCosmos/ReportReader.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/RetentionAndRefusal.lean	lean	mixed-or-other	direct-reference	DER-09,DER-10,DER-11,DER-12,TFQ-0539	enumeration,finite-state-behavior,formal-verification,relational-structures,sets-and-relations
+fm/lean/AnomalonCosmos/RulerTransport.lean	lean	mixed-or-other	direct-reference	DER-12703	gauge-field-theory,group-theory,linear-algebra
+fm/lean/AnomalonCosmos/SituatedInquiry.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/SummarySufficiency.lean	lean	mixed-or-other	direct-reference	DER-13010	formal-verification,information-theory,sets-and-relations
+fm/lean/AnomalonCosmos/TorsorAndOperations.lean	lean	mixed-or-other	direct-reference	DER-02,DER-03,DER-29,OWE-02	enumeration,group-theory,relational-structures,sets-and-relations
+fm/lean/AnomalonCosmos/TwoSidedCorrection.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/TwoSidedCorrectionControls.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/VerdictMinimum.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/WarrantHistories.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/WitnessedComparison.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Archive/Action.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Archive/AdditiveTensorCompletion.lean	lean	pascal-case	direct-reference	DER-60,TFQ-0648	category-theory,universal-algebra
 fm/lean/Archive/AllDegreeCurvature.lean	lean	pascal-case	direct-reference	DER-24618,DER-24619,OWE-3042,OWE-3043,OWE-3422,OWE-3423,OWE-4618,OWE-4619	chain-complexes,rings-and-algebras,universal-algebra
@@ -169108,6 +168919,20 @@ fm/lean/Math/EvenBarker.lean	lean	pascal-case	no-direct-reference
 fm/lean/Math/ExactFourier.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/ExactInfiniteness.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/ExactQuantumFactoring.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/External/13.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Math/External/23.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Math/External/35.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Math/External/4.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Math/External/Complexity.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/External/Measurement.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/External/P450GroundEnergy.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/External/PartialDensityOperator.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/External/PvsNP.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/External/ResourceCounting.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/External/RiemannHypothesis.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/External/Semantics.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/External/external_research_review__formal_quantum_computation__QuantumComputation__Algorithms__Grover__Verification.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Math/External/external_research_review__formal_quantum_computation__QuantumComputation__Algorithms__QFT__Verification.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Math/ExternalHosts/KleeneEvaluation.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/FKCRT.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean	lean	pascal-case	no-direct-reference		
@@ -269072,20 +268897,6 @@ fm/lean/Tfqm/WorldGateVacuity.lean	lean	pascal-case	no-direct-reference
 fm/lean/Tfqm/WorldLiftExhaustion.lean	lean	pascal-case	direct-reference	DER-17107	finite-state-behavior,optimization
 fm/lean/Tfqm/WorldObserverFunctoriality.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Tfqm/WorldPresentation.lean	lean	pascal-case	no-direct-reference		
-fm/lean/_external/13.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/23.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/35.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/4.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/Complexity.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/Measurement.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/P450GroundEnergy.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/PartialDensityOperator.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/PvsNP.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/ResourceCounting.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/RiemannHypothesis.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/Semantics.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/external_research_review__formal_quantum_computation__QuantumComputation__Algorithms__Grover__Verification.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/external_research_review__formal_quantum_computation__QuantumComputation__Algorithms__QFT__Verification.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/_licenses/README.md	lean		no-direct-reference		
 fm/lean/_licenses/absorption-cutoff/NOTICE	lean		no-direct-reference		
 fm/lean/_licenses/absorption-cutoff/README.md	lean		no-direct-reference		

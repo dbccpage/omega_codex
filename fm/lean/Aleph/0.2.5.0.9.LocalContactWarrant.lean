@@ -1,4 +1,4 @@
-import EncounterPerformance
+import Aleph.«1.2.0.0.22.EncounterPerformance»
 import Aleph.«0.2.5.0.10.PartialObservation»
 
 /-!

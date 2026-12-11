@@ -19,7 +19,7 @@ use input::{Entry, Inventory, Parser, Worker, SCANNER};
 use report::Report;
 
 const MATH: &str = "fm/lean/Math";
-const PLACEMENTS: &str = include_str!("../../../../../fm/audit_math_placements.py");
+const PLACEMENTS: &str = include_str!("../../../../../fm/code/audit_math_placements.py");
 
 fn owners_at(revision: &str, inventory: &Inventory, dir: &Path) -> Result<BTreeMap<String, Value>> {
     if !inventory

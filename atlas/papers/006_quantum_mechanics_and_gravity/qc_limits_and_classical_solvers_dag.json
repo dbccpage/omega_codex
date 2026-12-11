@@ -281,7 +281,7 @@
       ],
       "evidence_paths": [
         "code/rust/sciences/physics/quantum_physics/majorana/majorana_fock_algebra.rs",
-        "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/finite_readout_program.md"
+        "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/README.md"
       ]
     },
     {

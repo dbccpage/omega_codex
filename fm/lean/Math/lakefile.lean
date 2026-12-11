@@ -181,16 +181,22 @@ lean_lib OmegaCodexMathImports where
     `WitnessedDifference.WitnessedIdentityGroupoid, `WitnessedDifference.WitnessedUnivalencePrice
   ]
 
+lean_lib AlephBehavioralQuotientImports where
+  srcDir := "../Archive"
+  roots := #[`BehavioralQuotient]
+
 lean_lib AlephRelationImports where
   srcDir := ".."
   leanOptions := #[⟨`autoImplicit, true⟩]
   roots := #[
+    `Aleph.«1.1.0.0.28.FiniteHermitianization»,
+    `Aleph.«1.1.0.0.161.ShadowPhaseBlindDescent»,
     `Aleph.«0.0.0.0.0.Mark», `Aleph.«0.0.0.0.1.Relation», `Aleph.«0.0.0.0.2.Reports»,
     `Aleph.«0.0.0.0.3.Obstruction», `Aleph.«0.0.1.0.0.PointedRelations»,
     `Aleph.«0.0.1.1.0.BooleanDifference», `Aleph.«0.0.2.0.0.PointedInitiality»,
     `Aleph.«0.0.2.0.1.OccurrenceSupport», `Aleph.«0.0.2.1.0.PrimitiveDifference»,
     `Aleph.«0.0.2.1.1.ZeroEquivalence», `Aleph.«0.0.2.1.2.ApartnessSchemaPrices»,
-    `Aleph.«0.2.1.0.0.Collision», `AnomalonCosmos.PrimitiveDifference_sharedkernel_c90fbc22,
+    `Aleph.«0.2.1.0.0.Collision», `AnomalonCosmos.LGGRPrimitiveDifference,
     `Aleph.«0.2.4.0.6.Observation», `Aleph.«0.2.4.0.12.PrimitiveWitness»,
     `Aleph.«0.4.4.0.23.Core»
   ]
@@ -206,7 +212,7 @@ lean_lib AnomalonPointingImports where
   ]
 
 lean_lib AnomalonLooseImports where
-  srcDir := "../AnomalonCosmos/loose_files"
+  srcDir := "../AnomalonCosmos"
   leanOptions := #[⟨`autoImplicit, true⟩]
   roots := #[
     `BoundaryReceipt, `LocalCompatibility, `ContextParityCertificates, `EmpiricalModel, `EmpiricalRepair, `LocalToGlobalConfluence,
@@ -226,6 +232,7 @@ lean_lib WitnessedRelationMathImports where
   roots := #[
     `BookedPhase.Kernel, `Contextuality.ContextualModels, `OmegaCodex.Presentation,
     `OmegaCodex.ReadoutDescent, `OmegaCodex.Recovery, `WitnessedDifference.ActivationScore,
+    `WitnessedDifference.SingleCrossing,
     `WitnessedDifference.ChoicePrinciplePrices, `WitnessedDifference.ChshRepairFloor,
     `WitnessedDifference.ClassicalCorner, `WitnessedDifference.ComponentReports,
     `WitnessedDifference.DaggerObserverPairing, `WitnessedDifference.DropOneImports,
@@ -288,6 +295,22 @@ lean_lib phase_kernels where
   leanOptions := #[⟨`autoImplicit, true⟩]
   roots := #[`PhaseKernels.CayleyStep, `PhaseKernels.QiMatrixCayley]
 lean_lib fqcd where globs := #[`FQCD.+]
+lean_lib CoordinateWiseAdditivityImports where
+  roots := #[
+    `Imported.CoordinateWiseAdditivity.Gs003CoordinateL1,
+    `Imported.CoordinateWiseAdditivity.PrimitiveDifference
+  ]
+
+lean_lib ProjectionPaperDepositSources where
+  leanOptions := #[⟨`autoImplicit, true⟩]
+  srcDir := "../../../atlas/papers/003_projection_obstruction/010_projection_obstruction/lean4"
+  roots := #[
+    `ProjectionBounds,
+    `po000_l001_projection_transfer,
+    `po000_l001_replica_hierarchy,
+    `po000_l002_affine_obstruction
+  ]
+
 lean_lib projection_obstruction where globs := #[`ProjectionObstruction.+]
 lean_lib tensor where globs := #[`Tensor.+]
 

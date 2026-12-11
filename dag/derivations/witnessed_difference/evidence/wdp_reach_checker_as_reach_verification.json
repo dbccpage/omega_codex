@@ -1,17 +1,17 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/ReachCheckerAsReach.lean",
-  "source_sha256": "e01b18ba15934eeb722599dabbdec354d8d9794f9167d37b8ebef1768f4b5c38",
+  "source": "fm/lean/Aleph/1.1.0.0.142.ReachCheckerAsReach.lean",
+  "source_sha256": "10e8b163b675cbbccf0c34a1b52d0680003072499630cf82f4be4b8f87f4eb59",
   "direct_imports": {
-    "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
-    "lean4/Computation/ReachCertificate.lean": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f"
+    "fm/lean/Math/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+    "fm/lean/Math/Computation/ReachCertificate.lean": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f"
   },
   "import_closure": {
-    "lean4/Computation/ReachCertificate.lean": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",
-    "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
+    "fm/lean/Math/Computation/ReachCertificate.lean": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",
+    "fm/lean/Math/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 156,
   "allowed_axioms": [
     "Quot.sound",

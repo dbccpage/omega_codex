@@ -1,4 +1,4 @@
-import WorldLiftExhaustion
+import Aleph.«1.0.0.0.37.WorldLiftExhaustion»
 import Aleph.«0.8.2.1.2.ReportedBoundaries»
 
 namespace AgentFour.ArchivedReadouts

@@ -1,5 +1,5 @@
-import LocalStrategyCapacity
-import WitnessedDifference.PairExcessCost
+import Aleph.«1.2.0.0.32.LocalStrategyCapacity»
+import Aleph.«1.1.0.0.134.PairExcessCost»
 
 /-! Construct de Bruijn words by reserving the zero-symbol exit at every vertex.
 The proof of the walk algorithm applies to any finite edge list with specified last exits. -/

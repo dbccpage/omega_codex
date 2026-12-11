@@ -19,7 +19,7 @@ roots = [
   "Aleph.«0.0.2.1.2.ApartnessSchemaPrices»",
   "Aleph.«0.1.4.0.0.SeparationProgress»",
   "Aleph.«0.2.1.0.0.Collision»",
-  "AnomalonCosmos.PrimitiveDifference_sharedkernel_c90fbc22",
+  "AnomalonCosmos.LGGRPrimitiveDifference",
   "AnomalonCosmos.U1.«19L57G1».Core",
 ]
 
@@ -54,7 +54,7 @@ roots = [
 
 [[lean_lib]]
 name = "PrimitiveRequirements"
-srcDir = "fm/lean/AnomalonCosmos/loose_files"
+srcDir = "fm/lean/AnomalonCosmos"
 roots = [
   "ContextParityCertificates",
   "EmpiricalModel",

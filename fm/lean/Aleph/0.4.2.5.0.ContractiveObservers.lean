@@ -41,6 +41,44 @@ theorem tally_le_raw (raw observed : List Nat) (hlen : observed.length = raw.len
     sumList observed ≤ sumList raw :=
   sum_le hcontr hlen
 
+/-- Both edges carry the same pair. The two observers see complementary coordinates. -/
+def coupledRaw (v : Int × Int) : Nat :=
+  2 * (v.1.natAbs + v.2.natAbs)
+
+def coupledReading (edge : Bool) (v : Int × Int) : Int :=
+  if edge then v.1 else v.2
+
+theorem coupled_local_kernel_nontrivial (edge : Bool) :
+    ∃ v : Int × Int, v ≠ (0, 0) ∧ coupledReading edge v = 0 := by
+  cases edge
+  · exact ⟨(1, 0), by decide, rfl⟩
+  · exact ⟨(0, 1), by decide, rfl⟩
+
+theorem coupled_all_green_forces_zero (v : Int × Int)
+    (green : ∀ e, coupledReading e v = 0) : coupledRaw v = 0 := by
+  have h₁ : v.1 = 0 := green true
+  have h₂ : v.2 = 0 := green false
+  simp [coupledRaw, h₁, h₂]
+
+/-- The counting step in a density estimate, for supplied nonnegative raw
+edge tallies. Repeated entries contribute independently to the sum. -/
+theorem tally_lower_of_active_edges {E : Type} (edges : List E) (active : E → Bool)
+    (raw : E → Nat) (floor : Nat)
+    (bound : ∀ e ∈ edges, active e = true → floor ≤ raw e) :
+    (edges.filter active).length * floor ≤ sumList (edges.map raw) := by
+  induction edges with
+  | nil => simp [sumList]
+  | cons e edges ih =>
+    have tail := ih (fun a ha => bound a (List.mem_cons_of_mem _ ha))
+    have head := bound e (List.mem_cons_self)
+    cases h : active e
+    · simp [h, sumList]
+      omega
+    · have hfloor : floor ≤ raw e := head h
+      simp only [List.filter_cons, h, ↓reduceIte, List.length_cons,
+        List.map_cons, sumList, Nat.succ_mul]
+      omega
+
 #print axioms tally_le_raw
 
 end Aleph.ContractiveObservers

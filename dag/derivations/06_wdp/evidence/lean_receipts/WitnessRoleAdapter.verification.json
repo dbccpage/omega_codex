@@ -1,11 +1,11 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/WitnessRoleAdapter.lean",
-  "source_sha256": "986f83414c433102f076703c565d6281625aed75bec70ed0d4a0098aa4a40a87",
+  "source": "fm/lean/Aleph/1.1.0.0.190.WitnessRoleAdapter.lean",
+  "source_sha256": "66257a4eb76fa45b9f59d97ce6f73e70498b8ddf1686205489b22e5f95c0f739",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 3,
   "allowed_axioms": [
     "propext"

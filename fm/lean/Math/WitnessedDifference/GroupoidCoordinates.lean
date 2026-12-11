@@ -1,4 +1,4 @@
-import TorsorAndOperations
+import Aleph.«1.2.0.0.47.TorsorAndOperations»
 
 /-!
 # Finite groupoid coordinates: Hom(x, y) is in bijection with Aut(root)

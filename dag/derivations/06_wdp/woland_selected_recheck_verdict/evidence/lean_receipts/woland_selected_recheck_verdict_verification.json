@@ -1,21 +1,21 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/WolandSelectedRecheckVerdict.lean",
-  "source_sha256": "2d3a6ec96528b2035aefa4d5916ba6ab41d5e35e197c37e0e2682e7c2ba80b0e",
+  "source": "fm/lean/Aleph/1.1.0.0.195.WolandSelectedRecheckVerdict.lean",
+  "source_sha256": "0c72f354a74e2990908308a6f3f987201a0167619f518681419bbe2b428d572e",
   "direct_imports": {
-    "fm/lean/WitnessedDifference/WolandNewestRecheck.lean": "7aab5a46d74189c20ac8debb3a01f54a650fc19ddeff201bcac7f70f92379150",
-    "fm/lean/WitnessedDifference/WolandSuccessorRecheck.lean": "65f46fded45c32ed611a4f89816346d88632979b92240d7c7bcc81294ccc3397"
+    "fm/lean/Aleph/1.1.0.0.194.WolandNewestRecheck.lean": "b08bf87b99608bedb03fcf09fca5e344ca1c88384b4808443ecd35962fbe35e6",
+    "fm/lean/Aleph/1.1.0.0.196.WolandSuccessorRecheck.lean": "9853d85aea2eb2ce69cd576a2f730d282762ebc718cce37fa1bed02f445a7079"
   },
   "import_closure": {
+    "fm/lean/Aleph/1.1.0.0.191.WolandAcceptanceSuccessor.lean": "cb97dd2c4e87671df111665de306fe17165cfe16f8e399a726ae1160fedd6fd5",
+    "fm/lean/Aleph/1.1.0.0.192.WolandFinalCandidate.lean": "4b5df651a84a87dcc82c5f10852f34ae158d119d9e2c9d8040d4fb5dbfe0243b",
+    "fm/lean/Aleph/1.1.0.0.194.WolandNewestRecheck.lean": "b08bf87b99608bedb03fcf09fca5e344ca1c88384b4808443ecd35962fbe35e6",
+    "fm/lean/Aleph/1.1.0.0.196.WolandSuccessorRecheck.lean": "9853d85aea2eb2ce69cd576a2f730d282762ebc718cce37fa1bed02f445a7079",
     "fm/lean/Math/WitnessedDifference/ComponentReports.lean": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
-    "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b",
-    "fm/lean/WitnessedDifference/WolandAcceptanceSuccessor.lean": "f62c299310fe600f077f1b541e18841c865423e277a2a86fc84bbdc80785c34c",
-    "fm/lean/WitnessedDifference/WolandFinalCandidate.lean": "d614bc3e24a6ce413b0285f25ad2c7bba100862cf4012c50a98c9de7701a93ce",
-    "fm/lean/WitnessedDifference/WolandNewestRecheck.lean": "7aab5a46d74189c20ac8debb3a01f54a650fc19ddeff201bcac7f70f92379150",
-    "fm/lean/WitnessedDifference/WolandSuccessorRecheck.lean": "65f46fded45c32ed611a4f89816346d88632979b92240d7c7bcc81294ccc3397"
+    "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 7,
   "allowed_axioms": [
     "propext"

@@ -1,6 +1,6 @@
 import Init.Data.Rat
 import WitnessedDifference.LggrIFiveTraceSource
-import WitnessedDifference.EvaluatorGluingDefect
+import Aleph.«1.1.0.0.21.EvaluatorGluingDefect»
 
 /-!
 LGGR Volume I, B2 only. Source: LGGR 5a132051a6ca5f44eed0d3e72c964d524b04208f,

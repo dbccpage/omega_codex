@@ -1,4 +1,4 @@
-import WitnessedDifference.WdpBatch10
+import Aleph.«1.1.0.0.178.WdpBatch10»
 
 /-!
 # Local tomography and tensor composition

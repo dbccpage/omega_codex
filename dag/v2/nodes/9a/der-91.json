@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/loose_files/GeneralBoundaryCancellation.lean",
+      "file": "fm/lean/AnomalonCosmos/GeneralBoundaryCancellation.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.GeneralBoundaryCancellation",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_general_boundary_cancellation_verification.json",

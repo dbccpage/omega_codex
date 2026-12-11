@@ -4,7 +4,7 @@
 
 AuthorityEffect: None.
 
-This note records four executable machines from `experiments/projection_obstruction` sources `022` and `023` and its computation paper. They realize both fiber collisions of the binary stopping observation on one concrete carrier. They are not theorems of papers `010`, `060`, `070`, `080`, or `110`, and this note leaves the undecidability transport obligations of `PO-023` open.
+This note records four executable machines from sources `022` and `023` and the computation paper in [`experiments/projection_obstruction`](https://github.com/dbccpage/omega_codex/tree/13f5b5b248095eb2c63ad176ac8c1c916311d074/experiments/projection_obstruction) at `13f5b5b248095eb2c63ad176ac8c1c916311d074`. That directory is not in this working tree. They realize both fiber collisions of the binary stopping observation on one concrete carrier. They are not theorems of papers `010`, `060`, `070`, `080`, or `110`, and this note leaves the undecidability transport obligations of `PO-023` open.
 
 ## Statement
 

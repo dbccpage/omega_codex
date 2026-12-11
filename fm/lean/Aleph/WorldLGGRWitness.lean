@@ -1,4 +1,4 @@
-import AnomalonCosmos.PrimitiveDifference_sharedkernel_c90fbc22
+import AnomalonCosmos.LGGRPrimitiveDifference
 
 /-!
 # Reusable Local-Green / Global-Red witnesses

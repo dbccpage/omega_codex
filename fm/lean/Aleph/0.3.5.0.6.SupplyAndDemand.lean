@@ -1,7 +1,7 @@
 import Derivation.Erasure
 import Derivation.Ext
-import Ignition
-import AutonomousStepping
+import Aleph.«1.2.0.0.28.Ignition»
+import Aleph.«1.2.0.0.5.AutonomousStepping»
 
 /-!
 # Aleph.«0.3.5.0.6.SupplyAndDemand»

@@ -1,4 +1,4 @@
-import WitnessedDifference.DyadicPresentation
+import Aleph.«1.1.0.0.13.DyadicPresentation»
 
 /-! Signed dyadic actions. Quantizing individual steps incurs less than one coarse tick
 per step, independently of sign and of the chosen path. -/

@@ -68,7 +68,6 @@ defaultTargets = [
   "VarietyGraph",
   "ClassicalActionWave",
   "RaveraDfmTree",
-  "AlphaEngineFormal",
   "CompositionalAssurance"
 ]
 
@@ -129,7 +128,7 @@ srcDir = "fm/lean/AutoP"
 [[lean_lib]]
 name = "MirrorNonIdentification"
 roots = ["MirrorNonIdentification"]
-srcDir = "fm/lean/AnomalonCosmos/loose_files"
+srcDir = "fm/lean/AnomalonCosmos"
 
 [[lean_lib]]
 name = "IncidenceIdentity"
@@ -163,7 +162,7 @@ srcDir = "fm/lean"
 [[lean_lib]]
 name = "TorsorAndOperations"
 roots = ["TorsorAndOperations"]
-srcDir = "fm/lean/AnomalonCosmos/loose_files"
+srcDir = "fm/lean/AnomalonCosmos"
 
 [[lean_lib]]
 name = "MinimalSeparation"
@@ -173,7 +172,7 @@ roots = ["Aleph.«0.1.4.0.0.SeparationProgress»"]
 [[lean_lib]]
 name = "RetentionAndRefusal"
 roots = ["RetentionAndRefusal"]
-srcDir = "fm/lean/AnomalonCosmos/loose_files"
+srcDir = "fm/lean/AnomalonCosmos"
 
 [[lean_lib]]
 name = "LocalGlobalObstruction"
@@ -273,7 +272,6 @@ roots = [
   "WitnessedDifference.WdpBatch9",
   "WitnessedDifference.Obstruction",
   "WitnessedDifference.DiscreteGaussBonnet",
-  "WitnessedDifference.FiniteWindowObstruction",
   "WitnessedDifference.HigherSimplicialCohomology",
   "WitnessedDifference.BridgeObligationReductions",
   "WitnessedDifference.GuardedScheduleTopology",
@@ -681,7 +679,6 @@ roots = [
   "WitnessedDifference.ToricCodeSmallSurfaces",
   "WitnessedDifference.Z2Associator",
   "WitnessedDifference.ForwardDifferenceCertificates",
-  "WitnessedDifference.PrefixEndpointAdmissibility",
   "WitnessedDifference.MinkowskiRepair",
   "WitnessedDifference.AdjointProbing",
   "WitnessedDifference.DetectorCarrierCollapse",
@@ -694,7 +691,6 @@ roots = [
   "WitnessedDifference.SinkTotalisedDynamics",
   "WitnessedDifference.SignatureCensus",
   "WitnessedDifference.SmithCertificate",
-  "WitnessedDifference.F2WitnessTrichotomy",
   "WitnessedDifference.IncrementalF2Repair",
   "WitnessedDifference.GammaReconciliation",
   "WitnessedDifference.GroupoidCoordinates",
@@ -1111,14 +1107,8 @@ roots = [
 # Simplex normal forms retirement m9: boundary-quotient slice and the external BQNF port; core only.
 [[lean_lib]]
 name = "SnfRetirement"
-srcDir = "fm/lean/nf"
+srcDir = "fm/lean/NormalForms"
 roots = ["SnfRetirement.BqnfSlice", "SnfRetirement.ExternalBqnf", "SnfRetirement.SixNf", "SnfRetirement.SixNfDomains"]
-
-# Milestone 10.1 (DER-13000): engine claims checked by the DAG terms rules; core only.
-[[lean_lib]]
-name = "ArchivedReasoningSources"
-srcDir = "fm/lean/Archive"
-globs = ["Reasoning.AgentFour.Legacy.+"]
 
 [[lean_lib]]
 name = "Reasoning"
@@ -1398,18 +1388,6 @@ srcDir = "fm/lean/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027Th
 roots = ["ResidualNonCreation"]
 
 [[lean_lib]]
-name = "AlphaEngineFormal"
-srcDir = "lean4"
-roots = [
-  "AlphaEngine.Kernel",
-  "AlphaEngine.Grades",
-  "AlphaEngine.Phases",
-  "AlphaEngine.Branch",
-  "AlphaEngine.Lift",
-  "AlphaEngineAxioms"
-]
-
-[[lean_lib]]
 name = "CompositionalAssuranceMath"
 srcDir = "fm/lean/Math"
 roots = [
@@ -1685,8 +1663,6 @@ roots = [
   "OccurrenceLadder",
   "ProfilePreorderAndGenerator",
   "StagingRecovery",
-  "PrimitiveWitnessCompat",
-  "PrimitiveCats",
   "WitnessedDifference.GaussianIntQuantumReadout",
   "WitnessedDifference.OneWayReading",
   "WitnessedDifference.LeftTailMinimality",
@@ -1780,7 +1756,7 @@ roots = [
 
 [[lean_lib]]
 name = "AnomalonCosmosLoose"
-srcDir = "fm/lean/AnomalonCosmos/loose_files"
+srcDir = "fm/lean/AnomalonCosmos"
 roots = [
   "WitnessedComparison",
   "EmpiricalModel",
@@ -1857,6 +1833,9 @@ roots = [
   "WitnessedDifference.ActivationScore",
   "WitnessedDifference.ClassicalCorner",
   "WitnessedDifference.ComponentReports",
+  "WitnessedDifference.F2WitnessTrichotomy",
+  "WitnessedDifference.FiniteWindowObstruction",
+  "WitnessedDifference.PrefixEndpointAdmissibility",
   "WitnessedDifference.DaggerObserverPairing",
   "WitnessedDifference.DropOneImports",
   "WitnessedDifference.F2.IntervalDomain",
@@ -1892,7 +1871,7 @@ roots = ["WitnessedDifference.Core"]
 name = "AnomalonCosmosRelationSources"
 srcDir = "fm/lean"
 roots = [
-  "AnomalonCosmos.PrimitiveDifference_sharedkernel_c90fbc22",
+  "AnomalonCosmos.LGGRPrimitiveDifference",
   "Aleph.«0.2.4.0.23.BoundaryWeights»",
   "Aleph.«0.4.4.0.23.Core»",
 ]
@@ -1938,8 +1917,12 @@ roots = [
 
 [[lean_lib]]
 name = "PassageClassifierReadouts"
-srcDir = "fm/lean/Tfqm"
-roots = ["PointedObstructionClassifier", "WorldPresentation", "WorldLiftExhaustion"]
+srcDir = "fm/lean"
+roots = [
+  "Aleph.«1.0.0.0.19.PointedObstructionClassifier»",
+  "Aleph.«1.0.0.0.39.WorldPresentation»",
+  "Aleph.«1.0.0.0.37.WorldLiftExhaustion»",
+]
 
 [[lean_lib]]
 name = "PassageClassifierSource"

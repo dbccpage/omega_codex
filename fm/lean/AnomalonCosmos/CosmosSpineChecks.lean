@@ -1,5 +1,5 @@
 import Aleph.«0.0.2.1.1.ZeroEquivalence»
-import ObsDescent
+import Aleph.«1.2.0.0.8.ObsDescent»
 import Aleph.«0.1.3.1.0.GrammarMinimum»
 import Aleph.«0.1.4.0.0.SeparationProgress»
 import Aleph.«0.0.2.1.0.PrimitiveDifference»
@@ -9,12 +9,12 @@ import Aleph.«0.3.5.0.3.KeepEndorsement»
 import Aleph.«0.2.4.0.20.ThreePointMapInvalidation»
 import Aleph.«0.2.5.0.0.BypassContact»
 import Aleph.«0.2.5.0.3.ContextProgram»
-import WitnessedDifference.FirstThings
-import WitnessedDifference.OccurrenceChartGluing
-import WitnessedDifference.ReceiptAdmission
+import Aleph.«1.1.0.0.29.FirstThings»
+import Aleph.«1.1.0.0.125.OccurrenceChartGluing»
+import Aleph.«1.1.0.0.143.ReceiptAdmission»
 import WitnessedDifference.Descent
 import WitnessedDifference.CechContextCohomology
-import WdpReasoning.ExecutableReasoning
+import Aleph.«1.1.3.0.1.ExecutableReasoning»
 
 /-!
 # Anomalon Cosmos Spine Verification & Cross-Language Parity Checks

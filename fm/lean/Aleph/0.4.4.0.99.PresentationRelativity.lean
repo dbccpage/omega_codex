@@ -1,5 +1,5 @@
 import Aleph.«0.4.4.0.17.Compression»
-import NoOutside
+import Aleph.«1.2.0.0.6.NoOutside»
 import Aleph.«0.4.4.0.56.Generator»
 
 /-!
