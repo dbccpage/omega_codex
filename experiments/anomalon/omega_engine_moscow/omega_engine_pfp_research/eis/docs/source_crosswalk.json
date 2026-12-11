@@ -1,0 +1,120 @@
+{
+  "schema": "pfp.eis.finite-rule-maintenance-crosswalk.v1",
+  "authority_effect": "None",
+  "genesis_effect": "None",
+  "source_repository": "https://github.com/dbccpage/proposal_fidelity_protocol_pfp",
+  "source_revision": "23af7a1bce7c45ff40931be7a227fbcfcce420d7",
+  "destination_base_revision": "35edeff58136b1f9ec29797c020443b10e668858",
+  "source_artifacts": [
+    {
+      "path": "pfp/domain/immune/clonal_selection.py",
+      "git_blob_oid": "167d7a68aff6120cf66dce6b6a92c770632f7e87",
+      "sha256": "ec8392a7894b2fddd84fbb9c8f5264b28ce6484d25df41b6b784a82d3f7f107f"
+    },
+    {
+      "path": "pfp/domain/immune/thymus.py",
+      "git_blob_oid": "db34b3a2829dfb5df06f9a55dc1e29154c8e2531",
+      "sha256": "3e31c4893979725e24e2b9ae666c946fc662b316514becfa3db13b662f5dfc54"
+    },
+    {
+      "path": "tests/test_w3_w1_shard_d.py",
+      "git_blob_oid": "e042af76bb6c448f3176fc8fa7b527dc04e0581a",
+      "sha256": "e14a0dea5728e0fce85931763ffd2b03c94c3ee8c731a6a9dd130182a18d7301"
+    },
+    {
+      "path": "atlas/atlas_claim_ledger.json",
+      "git_blob_oid": "1896799c0b190627d1678f673b405bb29c7879ae",
+      "sha256": "5e3a33dbc5047df306ae16e5dca989f9a387fdebdeb71eb5deb54d80f96c7dc5"
+    },
+    {
+      "path": "atlas/atlas_claim_matches.json",
+      "git_blob_oid": "e2755ae2259eb6436dbb0caedbb766742cb21ba1",
+      "sha256": "49400d6b17232e7f2fb41c4122bae4c1ed49b8281ad121dd1cb3ea025bd9b372"
+    },
+    {
+      "path": "dag/derivations/native_eis_001.md",
+      "git_blob_oid": "e5b1e0fe2beca871e20bea288b1e1b358e541589",
+      "sha256": "e473ac72c9bda2cb4c08d4fa2dc92681bacc3aacdcd8275be747afdd3230a45b"
+    },
+    {
+      "path": "atlas/archive/pfp/006_pfp_epistemic_immune_system_and_cemetery_dag_mining/paper_claim_ledger.md",
+      "git_blob_oid": "ac8769480d066a06fa869c0173d61cb849318d2c",
+      "sha256": "9d5b329f6244e0397e6a4bc2b46f20ad10bc6a3018175b2d11c1f1870cc31263"
+    },
+    {
+      "path": "code/rust/core_epistemic_immune_system/src/thymus.rs",
+      "git_blob_oid": "37a90270f1817664c800e7a567a1bf31964b17c3",
+      "sha256": "a687cdfd028d8c345a66f21f1da97e1d0f17d576842282e95e0c7249ec18884e"
+    }
+  ],
+  "evidence_relations": [
+    {
+      "from": "AUDIT-P006-009",
+      "to": "ATL-P006-009",
+      "relation": "states_same_claim_as",
+      "scope": "Original Python finite rule-maintenance audit; preserved as source evidence."
+    },
+    {
+      "from": "NATIVE-EIS-001",
+      "to": "ATL-P006-009",
+      "relation": "narrows",
+      "scope": "Original Rust ThymusGate::screen boundary; separate implementation, no new native replay or equivalence claim."
+    }
+  ],
+  "ledger_resolution": {
+    "path": "atlas/atlas_claim_ledger.json",
+    "atlas_id": "ATL-P006-009",
+    "local_id": "P6-09",
+    "source_claim_ledger": "atlas/archive/pfp/006_pfp_epistemic_immune_system_and_cemetery_dag_mining/paper_claim_ledger.md",
+    "source_line": 25
+  },
+  "target_mapping": [
+    {
+      "source": "pfp/domain/immune/clonal_selection.py::ClonalSelectionEngine.check_kill_condition",
+      "target": "code/pfp_eis/clonal_selection.py::check_kill_condition"
+    },
+    {
+      "source": "pfp/domain/immune/thymus.py::SelfPanel.from_strings",
+      "target": "code/pfp_eis/self_panel.py::SelfPanel.from_strings"
+    },
+    {
+      "source": "tests/test_w3_w1_shard_d.py::TestDetectorRegexRefusalAndKillCondition",
+      "target": "code/tests/test_clonal_selection.py::TestFiniteRuleMaintenance"
+    }
+  ],
+  "stale_locator": {
+    "from": "dag/derivations/native_eis_001.md",
+    "original_link": "atl_p006_009.md",
+    "resolved_path": "dag/derivations/atl_p006_009.md",
+    "exists_at_source_pin": false,
+    "resolution": "Resolve ATL-P006-009 through the pinned atlas ledger. Preserve the stale historical note unchanged."
+  },
+  "differences": [
+    "Project candidate fields to rule_id, target_epitope, match_pattern and parent_id; no affinity/generation/decay methods.",
+    "Require exact typed candidates, matching parent IDs and a nonempty checked SelfPanel, instead of accepting arbitrary entry sequences.",
+    "Validate actual entry/panel/receipt digests and reject duplicate panel entry IDs.",
+    "Bind receipts to full projected clone and parent bytes and the entire panel; add genesis_effect=None. Target receipt bytes intentionally differ from source receipts.",
+    "Retain PURGED_SELF_REACTIVE as historical record vocabulary; neither candidate is mutated or retired.",
+    "Expose a standalone function; do not copy the full clonal engine or canonical self-panel loader.",
+    "Reconstruct finite Python cases only. Omit the source test that checks Rust strings as a substitute for native execution.",
+    "Extend the typed-refusal boundary to re.compile ValueError and OverflowError rejections (incompatible flags and oversized repetitions). The pinned source propagates those exceptions; this corrects the target contract rather than claiming full source equivalence.",
+    "Reject non-UTF-8-encodable candidate text before canonical hashing, including surrogate pairs represented as two Python code points. Valid Unicode scalar strings retain their original digests."
+  ],
+  "holds_on": [
+    "caller-supplied finite controlled fixtures",
+    "Python 3.12 re.IGNORECASE matcher semantics",
+    "exact source revision and artifact identities"
+  ],
+  "excluded": [
+    "general false-positive guarantees",
+    "bounded or untrusted regex service",
+    "authenticated authority",
+    "actual repertoire retirement",
+    "Rust parity",
+    "Lean theorem correspondence",
+    "operads/EIS port",
+    "four-camp integration",
+    "swarm performance"
+  ],
+  "canonical_dag_registration": null
+}

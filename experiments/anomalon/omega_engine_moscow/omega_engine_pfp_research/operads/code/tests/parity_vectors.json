@@ -1,0 +1,920 @@
+{
+  "anti_ops": [
+    {
+      "anti_op_id": "anti_hype_lint",
+      "graft_site": "VERTEX",
+      "inspects": "Code",
+      "refusal_code": "POLARITY_BLOCKED",
+      "slot": 0,
+      "target_op_id": "lint_code"
+    }
+  ],
+  "authority_effect": "None",
+  "canonical_colours": [
+    "Audit",
+    "Code",
+    "Contract",
+    "Diagram",
+    "Ledger",
+    "Paper",
+    "Post",
+    "Proof",
+    "Receipt",
+    "State"
+  ],
+  "canonical_json_edge_cases": {
+    "control_and_unicode": {
+      "canonical_json": "{\"text\":\"a\\u0000b\\u001fc\\u007fd\\u00e9\"}",
+      "sha256": "c0e934da28e5a6e3c77aab1509e1a64944772a88a00caeb1baefe5409bfd6739"
+    },
+    "del_u007f": {
+      "canonical_json": "{\"text\":\"\\u007f\"}",
+      "sha256": "184974d3c8a62e7135d9a5e29522efd28a17e96dbe2668629f01d6291458e351"
+    }
+  },
+  "composition": {
+    "composed_tree_canonical": "{\"children\":[{\"children\":[{\"colour\":\"Code\",\"kind\":\"leaf\"}],\"inputs\":[\"Code\"],\"is_identity\":false,\"kind\":\"node\",\"op_id\":\"lint_code\",\"output\":\"Audit\"},{\"colour\":\"State\",\"kind\":\"leaf\"}],\"inputs\":[\"Audit\",\"State\"],\"is_identity\":false,\"kind\":\"node\",\"op_id\":\"compile_receipt\",\"output\":\"Receipt\"}",
+    "composed_tree_sha256": "3f86f60bf98a64820925d41b8bb0a66c92a077c60fa7e5d85667f7ddcc213ade",
+    "leaf_colours": [
+      "Code",
+      "State"
+    ],
+    "output": "Receipt",
+    "total_cost": 2
+  },
+  "cost_overflow_boundary": {
+    "expected_refusal": "INVALID_RATIONAL",
+    "first_cost": 9223372036854775807,
+    "goal": "Proof",
+    "inputs": [
+      "State"
+    ],
+    "max_op_cost": 9223372036854775807,
+    "ops": [
+      {
+        "capability_slice": "TECHNE",
+        "cost": 9223372036854775807,
+        "inputs": [
+          "State"
+        ],
+        "is_identity": false,
+        "op_id": "max_cost_step",
+        "output": "Code",
+        "polarity": "PLUS",
+        "residual_effect": "neutral",
+        "terms": {
+          "authority_effect": "None",
+          "holds_on": [
+            "bounded_cost"
+          ]
+        }
+      },
+      {
+        "capability_slice": "TECHNE",
+        "cost": 1,
+        "inputs": [
+          "Code"
+        ],
+        "is_identity": false,
+        "op_id": "one_cost_step",
+        "output": "Proof",
+        "polarity": "PLUS",
+        "residual_effect": "neutral",
+        "terms": {
+          "authority_effect": "None",
+          "holds_on": [
+            "bounded_cost"
+          ]
+        }
+      }
+    ],
+    "second_cost": 1
+  },
+  "ops": [
+    {
+      "capability_slice": "TECHNE",
+      "cost": 1,
+      "inputs": [
+        "Audit",
+        "State"
+      ],
+      "is_identity": false,
+      "op_id": "compile_receipt",
+      "output": "Receipt",
+      "polarity": "PLUS",
+      "residual_effect": "neutral",
+      "terms": {
+        "authority_effect": "None",
+        "holds_on": [
+          "closed_c10",
+          "non_authority"
+        ]
+      }
+    },
+    {
+      "capability_slice": "OOUTWIRE",
+      "cost": 1,
+      "inputs": [
+        "Receipt"
+      ],
+      "is_identity": false,
+      "op_id": "draft_post",
+      "output": "Post",
+      "polarity": "PLUS",
+      "residual_effect": "unknown",
+      "terms": {
+        "authority_effect": "None",
+        "holds_on": [
+          "closed_c10",
+          "claim_hygiene"
+        ]
+      }
+    },
+    {
+      "capability_slice": "TECHNE",
+      "cost": 1,
+      "inputs": [
+        "Code"
+      ],
+      "is_identity": false,
+      "op_id": "lint_code",
+      "output": "Audit",
+      "polarity": "PLUS",
+      "residual_effect": "contractive",
+      "terms": {
+        "authority_effect": "None",
+        "holds_on": [
+          "closed_c10",
+          "planar_order"
+        ]
+      }
+    },
+    {
+      "capability_slice": "TECHNE",
+      "cost": 1,
+      "inputs": [
+        "Code"
+      ],
+      "is_identity": false,
+      "op_id": "lint_code_b",
+      "output": "Audit",
+      "polarity": "PLUS",
+      "residual_effect": "unknown",
+      "terms": {
+        "authority_effect": "None",
+        "holds_on": [
+          "closed_c10"
+        ]
+      }
+    },
+    {
+      "capability_slice": "PANEPISTIMION",
+      "cost": 2,
+      "inputs": [
+        "Proof"
+      ],
+      "is_identity": false,
+      "op_id": "verify_proof",
+      "output": "Audit",
+      "polarity": "PLUS",
+      "residual_effect": "neutral",
+      "terms": {
+        "authority_effect": "None",
+        "holds_on": [
+          "closed_c10",
+          "lean_core"
+        ]
+      }
+    }
+  ],
+  "receipts": {
+    "ok_receipt": {
+      "canonical_payload": "{\"authority_effect\":\"None\",\"input_colours\":[\"Code\",\"State\"],\"input_digest\":\"b0c8c3fbae9c9b13fdddd5cf13354116b1522a6e4e28528e374f40c3b1ed9d5d\",\"inventory_digest\":\"88dbe51be892c5f100a77929a4469f8f35604d9d79675865c6ea173835e9808f\",\"op_ids\":[\"compile_receipt\",\"lint_code\"],\"outcome\":\"OK\",\"output_colour\":\"Receipt\",\"receipt_id\":\"rcpt-parity-001\",\"refusal_code\":null,\"terms\":[\"closed_c10\",\"non_authority\",\"planar_order\"],\"tree_digest\":\"3f86f60bf98a64820925d41b8bb0a66c92a077c60fa7e5d85667f7ddcc213ade\"}",
+      "digest_sha256": "7652534130a70a576ae0843621f00e757ceb913f3831beef8a2d4628a0d3ae9e",
+      "fields": {
+        "authority_effect": "None",
+        "digest_sha256": "7652534130a70a576ae0843621f00e757ceb913f3831beef8a2d4628a0d3ae9e",
+        "input_colours": [
+          "Code",
+          "State"
+        ],
+        "input_digest": "b0c8c3fbae9c9b13fdddd5cf13354116b1522a6e4e28528e374f40c3b1ed9d5d",
+        "inventory_digest": "88dbe51be892c5f100a77929a4469f8f35604d9d79675865c6ea173835e9808f",
+        "op_ids": [
+          "compile_receipt",
+          "lint_code"
+        ],
+        "outcome": "OK",
+        "output_colour": "Receipt",
+        "receipt_id": "rcpt-parity-001",
+        "refusal_code": null,
+        "terms": [
+          "closed_c10",
+          "non_authority",
+          "planar_order"
+        ],
+        "tree_digest": "3f86f60bf98a64820925d41b8bb0a66c92a077c60fa7e5d85667f7ddcc213ade"
+      }
+    },
+    "refused_receipt": {
+      "canonical_payload": "{\"authority_effect\":\"None\",\"input_colours\":[\"Code\"],\"input_digest\":\"b0c8c3fbae9c9b13fdddd5cf13354116b1522a6e4e28528e374f40c3b1ed9d5d\",\"inventory_digest\":\"88dbe51be892c5f100a77929a4469f8f35604d9d79675865c6ea173835e9808f\",\"op_ids\":[\"lint_code\"],\"outcome\":\"REFUSED\",\"output_colour\":\"Audit\",\"receipt_id\":\"rcpt-parity-002\",\"refusal_code\":\"POLARITY_BLOCKED\",\"terms\":[\"closed_c10\",\"fail_closed\"],\"tree_digest\":\"90a96438d022e6bba5c0288484a48dfe01a24d9e785c7fb0c17f90825b273067\"}",
+      "digest_sha256": "7ad2c90fe5a437b160f3c4f01965f9ba26392cdc4042d66d854b20c1cad33e98",
+      "fields": {
+        "authority_effect": "None",
+        "digest_sha256": "7ad2c90fe5a437b160f3c4f01965f9ba26392cdc4042d66d854b20c1cad33e98",
+        "input_colours": [
+          "Code"
+        ],
+        "input_digest": "b0c8c3fbae9c9b13fdddd5cf13354116b1522a6e4e28528e374f40c3b1ed9d5d",
+        "inventory_digest": "88dbe51be892c5f100a77929a4469f8f35604d9d79675865c6ea173835e9808f",
+        "op_ids": [
+          "lint_code"
+        ],
+        "outcome": "REFUSED",
+        "output_colour": "Audit",
+        "receipt_id": "rcpt-parity-002",
+        "refusal_code": "POLARITY_BLOCKED",
+        "terms": [
+          "closed_c10",
+          "fail_closed"
+        ],
+        "tree_digest": "90a96438d022e6bba5c0288484a48dfe01a24d9e785c7fb0c17f90825b273067"
+      }
+    }
+  },
+  "residual_cases": [
+    {
+      "expected_status": "PROVISIONAL",
+      "observations": [
+        {
+          "after": [
+            2,
+            1
+          ],
+          "before": [
+            5,
+            2
+          ]
+        },
+        {
+          "after": [
+            3,
+            2
+          ],
+          "before": [
+            2,
+            1
+          ]
+        }
+      ],
+      "op_id": "op_prov"
+    },
+    {
+      "expected_status": "CONTRACTIVE_OBSERVED",
+      "observations": [
+        {
+          "after": [
+            3,
+            1
+          ],
+          "before": [
+            4,
+            1
+          ]
+        },
+        {
+          "after": [
+            3,
+            1
+          ],
+          "before": [
+            3,
+            1
+          ]
+        },
+        {
+          "after": [
+            5,
+            2
+          ],
+          "before": [
+            3,
+            1
+          ]
+        }
+      ],
+      "op_id": "op_contractive"
+    },
+    {
+      "expected_status": "NON_CONTRACTIVE",
+      "observations": [
+        {
+          "after": [
+            1,
+            1
+          ],
+          "before": [
+            2,
+            1
+          ]
+        },
+        {
+          "after": [
+            1,
+            1
+          ],
+          "before": [
+            1,
+            1
+          ]
+        },
+        {
+          "after": [
+            3,
+            2
+          ],
+          "before": [
+            1,
+            1
+          ]
+        }
+      ],
+      "op_id": "op_dilative"
+    }
+  ],
+  "resolver_cases": [
+    {
+      "case_id": "identity_code_to_code",
+      "expected_outcome": "OK",
+      "expected_tree_canonical": "{\"children\":[{\"colour\":\"Code\",\"kind\":\"leaf\"}],\"inputs\":[\"Code\"],\"is_identity\":true,\"kind\":\"node\",\"op_id\":\"id_Code\",\"output\":\"Code\"}",
+      "expected_tree_sha256": "76acfb02717cabd73c2350c7c35d4e35ce4ae24faa9dd0995ac321a752d5d50f",
+      "goal": "Code",
+      "inputs": [
+        "Code"
+      ],
+      "max_ops": 4
+    },
+    {
+      "case_id": "tie_break_code_to_audit",
+      "expected_outcome": "OK",
+      "expected_tree_canonical": "{\"children\":[{\"colour\":\"Code\",\"kind\":\"leaf\"}],\"inputs\":[\"Code\"],\"is_identity\":false,\"kind\":\"node\",\"op_id\":\"lint_code\",\"output\":\"Audit\"}",
+      "expected_tree_sha256": "90a96438d022e6bba5c0288484a48dfe01a24d9e785c7fb0c17f90825b273067",
+      "goal": "Audit",
+      "inputs": [
+        "Code"
+      ],
+      "max_ops": 4
+    },
+    {
+      "case_id": "multi_step_code_state_to_receipt",
+      "expected_outcome": "OK",
+      "expected_tree_canonical": "{\"children\":[{\"children\":[{\"colour\":\"Code\",\"kind\":\"leaf\"}],\"inputs\":[\"Code\"],\"is_identity\":false,\"kind\":\"node\",\"op_id\":\"lint_code\",\"output\":\"Audit\"},{\"colour\":\"State\",\"kind\":\"leaf\"}],\"inputs\":[\"Audit\",\"State\"],\"is_identity\":false,\"kind\":\"node\",\"op_id\":\"compile_receipt\",\"output\":\"Receipt\"}",
+      "expected_tree_sha256": "3f86f60bf98a64820925d41b8bb0a66c92a077c60fa7e5d85667f7ddcc213ade",
+      "goal": "Receipt",
+      "inputs": [
+        "Code",
+        "State"
+      ],
+      "max_ops": 4
+    },
+    {
+      "case_id": "planar_order_refusal_state_code_to_receipt",
+      "expected_outcome": "REFUSED",
+      "expected_refusal": "NO_ADMISSIBLE_PATH",
+      "goal": "Receipt",
+      "inputs": [
+        "State",
+        "Code"
+      ],
+      "max_ops": 4
+    },
+    {
+      "case_id": "polarity_blocked_anti_hype",
+      "expected_outcome": "REFUSED",
+      "expected_refusal": "POLARITY_BLOCKED",
+      "fire_anti_ops": [
+        "anti_hype_lint"
+      ],
+      "goal": "Receipt",
+      "inputs": [
+        "Code",
+        "State"
+      ],
+      "max_ops": 4
+    },
+    {
+      "case_id": "slice_violation_panep_code_to_audit",
+      "expected_outcome": "REFUSED",
+      "expected_refusal": "SLICE_VIOLATION",
+      "goal": "Audit",
+      "inputs": [
+        "Code"
+      ],
+      "max_ops": 4,
+      "slice": {
+        "agent_id": "panep_reviewer",
+        "allowed_inputs": [
+          "Proof"
+        ],
+        "allowed_outputs": [
+          "Audit"
+        ],
+        "licensed_operations": [
+          "verify_proof"
+        ],
+        "wing": "PANEPISTIMION"
+      }
+    }
+  ],
+  "schema_version": "pfp.operads.parity_vectors.v0",
+  "somatic_decay": {
+    "decay_den": 2,
+    "decay_num": 1,
+    "expected_weight": "3/32",
+    "initial_weight": "3/4",
+    "steps": 3
+  },
+  "subcolours_op18": {
+    "authority_effect": "None",
+    "cases": [
+      {
+        "actual": "Audit.verdict",
+        "case_id": "op18-refine-ok",
+        "erased_base": "Audit",
+        "expected_base": "Audit",
+        "expected_outcome": "OK",
+        "expected_refusal": null,
+        "kind": "port_base"
+      },
+      {
+        "actual": "Code.purged",
+        "case_id": "op18-refine-ok-code",
+        "erased_base": "Code",
+        "expected_base": "Code",
+        "expected_outcome": "OK",
+        "expected_refusal": null,
+        "kind": "port_base"
+      },
+      {
+        "actual": "Audit",
+        "case_id": "op18-port-base-only-ok",
+        "erased_base": "Audit",
+        "expected_base": "Audit",
+        "expected_outcome": "OK",
+        "expected_refusal": null,
+        "kind": "port_base"
+      },
+      {
+        "actual": "Audit.hype_hits",
+        "case_id": "op18-swap-falsifier",
+        "expected_outcome": "REFUSED",
+        "expected_refusal": "COLOUR_MISMATCH",
+        "expected_sub": "Audit.verdict",
+        "kind": "exact_sub"
+      },
+      {
+        "actual": "Audit.verdict",
+        "case_id": "op18-wrong-base",
+        "erased_base": null,
+        "expected_base": "Ledger",
+        "expected_outcome": "REFUSED",
+        "expected_refusal": "COLOUR_MISMATCH",
+        "kind": "port_base"
+      },
+      {
+        "actual": "Audit.unknown",
+        "case_id": "op18-unlisted-sub",
+        "erased_base": null,
+        "expected_base": "Audit",
+        "expected_outcome": "REFUSED",
+        "expected_refusal": "OI2_PORT",
+        "kind": "port_base"
+      },
+      {
+        "actual": "Audit",
+        "case_id": "op18-strict-base-only",
+        "expected_outcome": "REFUSED",
+        "expected_refusal": "OI2_PORT",
+        "kind": "strict_sub"
+      },
+      {
+        "actual": "Audit.verdict.extra",
+        "case_id": "op18-malformed",
+        "erased_base": null,
+        "expected_base": "Audit",
+        "expected_outcome": "REFUSED",
+        "expected_refusal": "OI2_PORT",
+        "kind": "port_base"
+      },
+      {
+        "actual": 42,
+        "case_id": "op18-non-string",
+        "erased_base": null,
+        "expected_base": "Audit",
+        "expected_outcome": "REFUSED",
+        "expected_refusal": "OI2_PORT",
+        "kind": "port_base"
+      },
+      {
+        "case_id": "op18-coarse-to-fine-ok",
+        "coarse_inputs": [
+          "Audit",
+          "Code"
+        ],
+        "coarse_output": "Ledger",
+        "expected_outcome": "OK",
+        "expected_refusal": null,
+        "fine_leaves": [
+          "Audit.verdict",
+          "Code.purged"
+        ],
+        "fine_root": "Ledger.source_hashes",
+        "kind": "tree_refines"
+      },
+      {
+        "case_id": "op18-coarse-to-fine-leaf-swap",
+        "coarse_inputs": [
+          "Audit",
+          "Code"
+        ],
+        "coarse_output": "Ledger",
+        "expected_outcome": "REFUSED",
+        "expected_refusal": "OI5_REFINES",
+        "fine_leaves": [
+          "Code.purged",
+          "Audit.verdict"
+        ],
+        "fine_root": "Ledger.source_hashes",
+        "kind": "tree_refines"
+      },
+      {
+        "case_id": "op18-facets-complete",
+        "expected_outcome": "OK",
+        "expected_refusal": null,
+        "facets": [
+          "Declaration",
+          "SchemaBinding",
+          "ExecutorBinding",
+          "Validation",
+          "Terms"
+        ],
+        "kind": "facet_names"
+      },
+      {
+        "case_id": "op18-facets-missing",
+        "expected_outcome": "REFUSED",
+        "expected_refusal": "FACET_MISSING",
+        "facets": [
+          "Declaration",
+          "Terms"
+        ],
+        "kind": "facet_names"
+      },
+      {
+        "case_id": "op18-facets-duplicate",
+        "expected_outcome": "REFUSED",
+        "expected_refusal": "FACET_DUPLICATE",
+        "facets": [
+          "Declaration",
+          "Declaration",
+          "Terms",
+          "Validation",
+          "SchemaBinding",
+          "ExecutorBinding"
+        ],
+        "kind": "facet_names"
+      },
+      {
+        "case_id": "op18-facets-unknown",
+        "expected_outcome": "REFUSED",
+        "expected_refusal": "FACET_UNKNOWN",
+        "facets": [
+          "Declaration",
+          "SchemaBinding",
+          "ExecutorBinding",
+          "Validation",
+          "LegacyAdmission"
+        ],
+        "kind": "facet_names"
+      },
+      {
+        "case_id": "op18-lifecycle-executable",
+        "expected_executable": true,
+        "expected_outcome": "OK",
+        "expected_refusal": null,
+        "kind": "lifecycle",
+        "mapping": {
+          "Declaration": "Declared",
+          "ExecutorBinding": "Bound",
+          "SchemaBinding": "Bound",
+          "Terms": "Held",
+          "Validation": "Validated"
+        }
+      },
+      {
+        "case_id": "op18-lifecycle-unheld",
+        "expected_executable": false,
+        "expected_outcome": "OK",
+        "expected_refusal": null,
+        "kind": "lifecycle",
+        "mapping": {
+          "Declaration": "Declared",
+          "ExecutorBinding": "Bound",
+          "SchemaBinding": "Bound",
+          "Terms": "Unheld",
+          "Validation": "Validated"
+        }
+      }
+    ],
+    "facet_names": [
+      "Declaration",
+      "SchemaBinding",
+      "ExecutorBinding",
+      "Validation",
+      "Terms"
+    ],
+    "settled_subcolours": [
+      "Audit.hype_hits",
+      "Audit.layout_findings",
+      "Audit.lint_diff",
+      "Audit.sfh_findings",
+      "Audit.shadow_violations",
+      "Audit.verdict",
+      "Code.purged",
+      "Ledger.source_hashes"
+    ]
+  },
+  "treg_cases": {
+    "n2_all_fp": {
+      "authority_level": "BLOCKING_GATE",
+      "downgraded": false,
+      "false_positive_count": 2,
+      "operation_name": "anti_learned_a",
+      "receipt_hash": null,
+      "sample_count": 2,
+      "steps": [
+        {
+          "danger_confirmed": false,
+          "evidence_sha256": "b801070f45e10883ee94a430193f64029c0251a01e795088a4593cf4c7adea47",
+          "subject_sha256": "a37446a5bbfe38fd41514ce0a53a5e2999f11500a0bfb68a74b583eff0a93742",
+          "suppressed": true
+        },
+        {
+          "danger_confirmed": false,
+          "evidence_sha256": "74fb85824873ae0ecc2fa0ccb92ced101da29ac59d740a613c4e98aa84070bcd",
+          "subject_sha256": "3f8a086c7383429b60c66e16716649f6d25d66d6f9d3cec5e972cb20a0a69070",
+          "suppressed": true
+        }
+      ],
+      "toxicity": "1/1"
+    },
+    "n3_one_fp": {
+      "authority_level": "BLOCKING_GATE",
+      "downgraded": false,
+      "false_positive_count": 1,
+      "operation_name": "anti_learned_b",
+      "receipt_hash": null,
+      "sample_count": 3,
+      "steps": [
+        {
+          "danger_confirmed": true,
+          "evidence_sha256": null,
+          "subject_sha256": null,
+          "suppressed": true
+        },
+        {
+          "danger_confirmed": true,
+          "evidence_sha256": null,
+          "subject_sha256": null,
+          "suppressed": true
+        },
+        {
+          "danger_confirmed": false,
+          "evidence_sha256": "5090f84f271a8806ae1fabd956471a399386ba5a7d463717bcb547fa1c72caa2",
+          "subject_sha256": "9a6bb92ce64cb7819151d9cd9258dbe70d6a5fe576805c8c63a502463e8bc048",
+          "suppressed": true
+        }
+      ],
+      "toxicity": "1/3"
+    },
+    "n3_two_fp": {
+      "authority_level": "DIAGNOSTIC_ONLY",
+      "downgraded": true,
+      "false_positive_count": 2,
+      "operation_name": "anti_learned_e",
+      "receipt_hash": "07e9fc1dfbbc9cbb2805e7b4d64069c18ee1dc5df95b6e7325945211824a825e",
+      "sample_count": 3,
+      "steps": [
+        {
+          "danger_confirmed": true,
+          "evidence_sha256": null,
+          "subject_sha256": null,
+          "suppressed": true
+        },
+        {
+          "danger_confirmed": false,
+          "evidence_sha256": "172ceefcd80be9e7245b276a61e4e09362fd7a87dd05b3240b4afd5ec1cde21a",
+          "subject_sha256": "52eaa0979573329ffd2a1e387acadf3e57bd642dc1e75484d7722d98ff1a6d0c",
+          "suppressed": true
+        },
+        {
+          "danger_confirmed": false,
+          "evidence_sha256": "35b9bf10f42bce097d4485c10f9a16b1ddde706dbf10341454f9e4f19d1d18a2",
+          "subject_sha256": "fa39a9a738c460bd4743c084f0cc98e5346a89fcbc75d846b9d7becbd40f7ed9",
+          "suppressed": true
+        }
+      ],
+      "toxicity": "2/3"
+    },
+    "n5_exact_boundary": {
+      "authority_level": "BLOCKING_GATE",
+      "downgraded": false,
+      "false_positive_count": 2,
+      "operation_name": "anti_learned_c",
+      "receipt_hash": null,
+      "sample_count": 5,
+      "steps": [
+        {
+          "danger_confirmed": true,
+          "evidence_sha256": null,
+          "subject_sha256": null,
+          "suppressed": true
+        },
+        {
+          "danger_confirmed": true,
+          "evidence_sha256": null,
+          "subject_sha256": null,
+          "suppressed": true
+        },
+        {
+          "danger_confirmed": true,
+          "evidence_sha256": null,
+          "subject_sha256": null,
+          "suppressed": true
+        },
+        {
+          "danger_confirmed": false,
+          "evidence_sha256": "1ad5e092e9f2e40ffa19cdce4a7419e081a0785becda0f7efc1bbef935cb3753",
+          "subject_sha256": "c92f845149479a64ee1bbd251928f6038a2b2738b3d0696fb38357cb831ecca3",
+          "suppressed": true
+        },
+        {
+          "danger_confirmed": false,
+          "evidence_sha256": "76f1ddebd0d917b35e464a897d2db135a3220e4bce3d08dbd2ca952bff653028",
+          "subject_sha256": "7986b44836166c98e1ff8c792f232273e992cac3a65654b9d81005698489e1ed",
+          "suppressed": true
+        }
+      ],
+      "toxicity": "2/5"
+    },
+    "n5_over_boundary": {
+      "authority_level": "DIAGNOSTIC_ONLY",
+      "downgraded": true,
+      "false_positive_count": 3,
+      "operation_name": "anti_learned_d",
+      "receipt_hash": "efd312d6acfbaaa1a152b0caf24a5dda91596f13c85c7b7333880aa18c0839e5",
+      "sample_count": 5,
+      "steps": [
+        {
+          "danger_confirmed": true,
+          "evidence_sha256": null,
+          "subject_sha256": null,
+          "suppressed": true
+        },
+        {
+          "danger_confirmed": true,
+          "evidence_sha256": null,
+          "subject_sha256": null,
+          "suppressed": true
+        },
+        {
+          "danger_confirmed": false,
+          "evidence_sha256": "5090f84f271a8806ae1fabd956471a399386ba5a7d463717bcb547fa1c72caa2",
+          "subject_sha256": "9a6bb92ce64cb7819151d9cd9258dbe70d6a5fe576805c8c63a502463e8bc048",
+          "suppressed": true
+        },
+        {
+          "danger_confirmed": false,
+          "evidence_sha256": "acc1800cfbdc53e5b550ab25343ad51c3902ef7e60ed137e0ea77084e0397e48",
+          "subject_sha256": "ca7b4c7fdf9b010c41bba46379fe9b69ec6e801a3e07e8d7fa1f72c7bf8b8e66",
+          "suppressed": true
+        },
+        {
+          "danger_confirmed": false,
+          "evidence_sha256": "a5c4b66226e1f799080ae1a83bffcf94a6447a22131570f9cd7a5a67e3bc3a68",
+          "subject_sha256": "a18134217726a92cd626f6b5d25e07230a2d0d421aad976fe345a38f3c69188e",
+          "suppressed": true
+        }
+      ],
+      "toxicity": "3/5"
+    }
+  },
+  "treg_transition_sequences": {
+    "consistent_downgrade_2_of_3": {
+      "final_authority_level": "DIAGNOSTIC_ONLY",
+      "final_downgraded": true,
+      "operation_name": "anti_seq_ok",
+      "receipt_hash": "d6e634434c41a07b391c275dcae69074b90c9329065120848158f79d6da82ac1",
+      "step_results": [
+        {
+          "authority_level": "BLOCKING_GATE",
+          "downgraded_now": false,
+          "false_positive_count": 1,
+          "outcome": "OK",
+          "sample_count": 1,
+          "toxicity": "1/1"
+        },
+        {
+          "authority_level": "BLOCKING_GATE",
+          "downgraded_now": false,
+          "false_positive_count": 2,
+          "outcome": "OK",
+          "sample_count": 2,
+          "toxicity": "1/1"
+        },
+        {
+          "authority_level": "DIAGNOSTIC_ONLY",
+          "downgraded_now": true,
+          "false_positive_count": 2,
+          "outcome": "OK",
+          "sample_count": 3,
+          "toxicity": "2/3"
+        }
+      ],
+      "steps": [
+        {
+          "danger_confirmed": false,
+          "evidence_sha256": "3749a1b902bd9300fbdfe4480015af1b68c620a933311b37b00804cd559fecc9",
+          "learned_detector": true,
+          "subject_sha256": "d7c232df9d8ef4d5f7dfe1bfc6ca64cadc24372bd78d7edcc56131363de11d0b",
+          "suppressed": true
+        },
+        {
+          "danger_confirmed": false,
+          "evidence_sha256": "f6cf82e95cf7e983040607c9e78df120c2870e40cb695e92c2f8eb9ecfcfd32a",
+          "learned_detector": true,
+          "subject_sha256": "dcbd7856e6f40b867374fdb27a9235e63962163d07097e245071992f70705c8e",
+          "suppressed": true
+        },
+        {
+          "danger_confirmed": true,
+          "evidence_sha256": null,
+          "learned_detector": true,
+          "subject_sha256": null,
+          "suppressed": true
+        }
+      ]
+    },
+    "inconsistent_learned_flag_refused": {
+      "final_authority_level": "BLOCKING_GATE",
+      "final_downgraded": false,
+      "operation_name": "anti_seq_bad",
+      "receipt_hash": null,
+      "step_results": [
+        {
+          "authority_level": "BLOCKING_GATE",
+          "downgraded_now": false,
+          "false_positive_count": 1,
+          "outcome": "OK",
+          "sample_count": 1,
+          "toxicity": "1/1"
+        },
+        {
+          "authority_level": "BLOCKING_GATE",
+          "downgraded_now": false,
+          "false_positive_count": 2,
+          "outcome": "OK",
+          "sample_count": 2,
+          "toxicity": "1/1"
+        },
+        {
+          "outcome": "REFUSED",
+          "refusal_code": "INVALID_FALSE_POSITIVE"
+        }
+      ],
+      "steps": [
+        {
+          "danger_confirmed": false,
+          "evidence_sha256": "63cf2dbf50384c492250dc74127c12bc80316909580e283150b91cb1bac39748",
+          "learned_detector": true,
+          "subject_sha256": "a26bccd1385ccf5c70c12fedc22c0cd6f5940695dbd20f5ce2ea5d76baafac04",
+          "suppressed": true
+        },
+        {
+          "danger_confirmed": false,
+          "evidence_sha256": "866b4c154b7849b95d5fe97e209349182bb66c84b5c909beca7e9b17aa185d80",
+          "learned_detector": true,
+          "subject_sha256": "f5116e447fd4eb091b0974df39fc730a46af780bc33a9028d54c8086a4d43d21",
+          "suppressed": true
+        },
+        {
+          "danger_confirmed": true,
+          "evidence_sha256": null,
+          "learned_detector": false,
+          "subject_sha256": null,
+          "suppressed": true
+        }
+      ]
+    }
+  }
+}
