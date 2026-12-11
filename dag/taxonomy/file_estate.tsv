@@ -168919,6 +168919,20 @@ fm/lean/Math/EvenBarker.lean	lean	pascal-case	no-direct-reference
 fm/lean/Math/ExactFourier.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/ExactInfiniteness.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/ExactQuantumFactoring.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/External/13.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Math/External/23.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Math/External/35.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Math/External/4.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Math/External/Complexity.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/External/Measurement.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/External/P450GroundEnergy.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/External/PartialDensityOperator.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/External/PvsNP.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/External/ResourceCounting.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/External/RiemannHypothesis.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/External/Semantics.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/External/external_research_review__formal_quantum_computation__QuantumComputation__Algorithms__Grover__Verification.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Math/External/external_research_review__formal_quantum_computation__QuantumComputation__Algorithms__QFT__Verification.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Math/ExternalHosts/KleeneEvaluation.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/FKCRT.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean	lean	pascal-case	no-direct-reference		
@@ -268883,20 +268897,6 @@ fm/lean/Tfqm/WorldGateVacuity.lean	lean	pascal-case	no-direct-reference
 fm/lean/Tfqm/WorldLiftExhaustion.lean	lean	pascal-case	direct-reference	DER-17107	finite-state-behavior,optimization
 fm/lean/Tfqm/WorldObserverFunctoriality.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Tfqm/WorldPresentation.lean	lean	pascal-case	no-direct-reference		
-fm/lean/_external/13.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/23.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/35.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/4.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/Complexity.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/Measurement.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/P450GroundEnergy.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/PartialDensityOperator.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/PvsNP.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/ResourceCounting.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/RiemannHypothesis.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/Semantics.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/external_research_review__formal_quantum_computation__QuantumComputation__Algorithms__Grover__Verification.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/_external/external_research_review__formal_quantum_computation__QuantumComputation__Algorithms__QFT__Verification.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/_licenses/README.md	lean		no-direct-reference		
 fm/lean/_licenses/absorption-cutoff/NOTICE	lean		no-direct-reference		
 fm/lean/_licenses/absorption-cutoff/README.md	lean		no-direct-reference		
