@@ -14,7 +14,7 @@ import tomllib
 from audit_lean_sources import lake_sources
 
 
-FM = Path(__file__).resolve().parent / "lean"
+FM = Path(__file__).resolve().parents[1] / "lean"
 REPO = FM.parent.parent
 REPAIR_MODULES = {
     "InverseMaps", "PresentationDescent", "PrimitiveCore", "DifferenceVocabulary",

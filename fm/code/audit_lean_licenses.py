@@ -7,12 +7,12 @@ from pathlib import Path
 import subprocess
 import sys
 
-LEAN = Path(__file__).resolve().parent / "lean"
+LEAN = Path(__file__).resolve().parents[1] / "lean"
 LICENSES = LEAN / "_licenses"
 
 
 # These fingerprints cover the reviewed provider assignments, locator/blob pairs,
-# scope and row membership. See lean/_licenses/README.md for their source evidence.
+# scope and row membership. See fm/lean/_licenses/README.md for their source evidence.
 REVIEWED_TABLES = {
     "source_notices.tsv": "e41f5d3a914fe7d0f19fe71910f4b3cfa635e9f520cff2e02eef28d4acf66034",
     "upstream_notices.tsv": "e69d312742e3b74eaf1ee35a4ba83a00d21c003bba38bf1b437a5f5c67fcb804",
