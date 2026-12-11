@@ -1,0 +1,411 @@
+(* Combined grammar. Profiles are prefixed. Atlas sources were copied into this file;
+   the atlas trees were not changed. AuthorityEffect: None. *)
+
+(* source: pfp.ebnf; prefix: pfp_ *)
+(* Proposal Fidelity Protocol (PFP) & Packet Envelope Grammar, Version 1.
+   AuthorityEffect: None. GenesisEffect: None.
+   Conforms to check_grammars.py EBNF subset. All productions defined here.
+   Encodes raw recursive packets, typed constructor packets, 6-slot frozen
+   envelopes, stealth cochain receipts (Phi1, Gamma2, Xi), and typed refusals. *)
+
+(* Master start profile *)
+pfp_pfp_statement = pfp_packet | pfp_envelope | pfp_receipt | pfp_refusal ;
+
+(* 1. Raw Recursive Wire Grammar (PKT-00) *)
+pfp_packet = pfp_ground | pfp_atom | pfp_application ;
+pfp_ground = "<>" ;
+pfp_atom = "<", pfp_word, ">" ;
+pfp_application = "op<", { pfp_packet }, ">" ;
+
+(* 2. Typed Constructor Application (Constructor Tags) *)
+pfp_typed_packet = "op<<", pfp_constructor_tag, ">", { pfp_packet }, ">" ;
+pfp_constructor_tag = "0" | "1" | "10" | "11" | "100" | "101" | "110" | "111" | "1010" | "1100" ;
+
+(* 3. PFP 6-Slot Frozen Envelope (PFP Core Specification Section 2) *)
+pfp_envelope = "pfp_envelope<", pfp_schema_id, ";", pfp_task_data, ";", pfp_protected_boundary, ";", pfp_budget, ";", pfp_candidate_payload, ";", pfp_witness_data, ">" ;
+pfp_schema_id = "schema:", pfp_word ;
+pfp_task_data = "task:", pfp_packet ;
+pfp_protected_boundary = "boundary:", pfp_packet ;
+pfp_budget = "pfp_budget:", pfp_digits ;
+pfp_candidate_payload = "candidate:", pfp_packet ;
+pfp_witness_data = "witness:", pfp_packet ;
+
+(* 4. Stealth Cochain Defect Receipt (Phi1, Gamma2, Xi) *)
+pfp_receipt = "pfp_receipt<", "phi1:", pfp_digits, ",", "gamma2:", pfp_digits, ",", "xi:", pfp_digits, ",", pfp_verification_status, ">" ;
+pfp_verification_status = "ACCEPTED" | "REFUSED" ;
+
+(* 5. Typed Refusal Codes *)
+pfp_refusal = "pfp_refusal<", pfp_refusal_code, ">" ;
+pfp_refusal_code = "ERR_UNDECLARED_CARRIER" | "ERR_COCHAIN_DEFECT" | "ERR_BUDGET_EXHAUSTED" | "NON_DESCENT" ;
+
+(* 6. Terminals and Character Sets over Sigma36 *)
+pfp_word = pfp_glyph, { pfp_glyph } ;
+pfp_glyph = pfp_lower_latin | pfp_digit ;
+pfp_digits = pfp_digit, { pfp_digit } ;
+pfp_digit = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" ;
+
+pfp_lower_latin = "a" | "b" | "c" | "d" | "e" | "f" | "g" | "h" | "i" | "j"
+            | "k" | "l" | "m" | "n" | "o" | "p" | "q" | "r" | "s" | "t"
+            | "u" | "v" | "w" | "x" | "y" | "z" ;
+
+(* source: historical_packet.ebnf; prefix: hist_ *)
+(* historical-packet-v1: raw syntax owned by domain/tower/grammar.py.
+   Start: hist_packet. Consume one complete input; no whitespace or comments.
+   An app may be empty or have a non-binary first hist_atom. Opcode, arity,
+   numeric codecs and level activation are separate typed checks.
+   AuthorityEffect: None. *)
+hist_packet = hist_ground | hist_atom | hist_application ;
+hist_ground = "<>" ;
+hist_atom = "<", hist_word, ">" ;
+hist_application = "op<", { hist_packet }, ">" ;
+hist_word = hist_glyph, { hist_glyph } ;
+hist_glyph = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9"
+      | "a" | "b" | "c" | "d" | "e" | "f" | "g" | "h" | "i" | "j"
+      | "k" | "l" | "m" | "n" | "o" | "p" | "q" | "r" | "s" | "t"
+      | "u" | "v" | "w" | "x" | "y" | "z" ;
+
+(* source: cycle_repair.ebnf; prefix: k0_ *)
+(* pkt00-k0-v1: serialized K0 cycle-repair candidates.
+   Start: k0_cycle_repair. Layout is allowed only at the written k0_ws sites.
+   Strip # line comments ONLY for declared .mssn source fixtures.
+   The runtime transcoder accepts additional source layout; this grammar
+   describes its rendered form, not every spelling its adapter accepts.
+   Fixed incidence, vector lengths, k0_edge alphabet and field order belong
+   to this profile. Edge uniqueness, i64 range and diagnostic overflow
+   are runtime checks. Equations and qed are candidate claims.
+   AuthorityEffect: None. *)
+k0_cycle_repair = k0_ws, "k0_cycle_repair<", k0_ws,
+  "carrier<", k0_identifier, ";", k0_ws, "V<4>;", k0_ws, "E<5>;", k0_ws, "B<1>>;", k0_ws,
+  "d1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;", k0_ws,
+  "d2<[1],[1],[0],[0],[-1]>;", k0_ws,
+  "obstruct<z<", k0_vector_five, ">>;", k0_ws,
+  "attach<", k0_identifier, ";", k0_ws,
+    "edges<", k0_edge_list, ">;", k0_ws, "boundary<", k0_vector_five, ">>;", k0_ws,
+  "nilpotent<d1*b=0>;", k0_ws,
+  "preimage<c<", k0_vector_two, ">;", k0_ws, "d2_ext*c=z>;", k0_ws,
+  "terminal<qed<", k0_claimed_terminal, ">>", k0_ws, ">", k0_ws ;
+k0_identifier = k0_glyph, { k0_glyph } ;
+k0_glyph = k0_lower_latin | k0_upper_latin | k0_digit | "_" ;
+k0_edge_list = k0_edge, { ",", k0_edge } ;
+k0_edge = "e0" | "e1" | "e2" | "e3" | "e4" ;
+k0_vector_five = k0_integer, ",", k0_integer, ",", k0_integer, ",", k0_integer, ",", k0_integer ;
+k0_vector_two = k0_integer, ",", k0_integer ;
+k0_integer = "0" | [ "-" ], k0_nonzero_digit, { k0_digit } ;
+k0_claimed_terminal = "exact" | "refused" | "open" | "survivor" ;
+k0_ws = { " " | "\t" | "\r" | "\n" } ;
+k0_digit = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" ;
+k0_nonzero_digit = "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" ;
+k0_lower_latin = "a" | "b" | "c" | "d" | "e" | "f" | "g" | "h" | "i" | "j" | "k" | "l" | "m" | "n" | "o" | "p" | "q" | "r" | "s" | "t" | "u" | "v" | "w" | "x" | "y" | "z" ;
+k0_upper_latin = "A" | "B" | "C" | "D" | "E" | "F" | "G" | "H" | "I" | "J" | "K" | "L" | "M" | "N" | "O" | "P" | "Q" | "R" | "S" | "T" | "U" | "V" | "W" | "X" | "Y" | "Z" ;
+
+(* source: quiz_packet.ebnf; prefix: quiz_ *)
+(* quiz-packet-v1: educational ask/ans/ref surface; AuthorityEffect: None.
+   One message; lowercase ASCII words (underscores allowed), commas,
+   brackets. No whitespace, graph arrows, infix inequalities or raw prose.
+   Packet structure does not verify field meanings or a claimed answer. *)
+quiz_quiz_message = "ask<", quiz_items, ">" | "ans<", quiz_items, ">" | quiz_refusal ;
+quiz_refusal = "ref<", quiz_refusal_code, ">" ;
+quiz_refusal_code = "1" | "2" | "3" | "4" | "5" | "6" ;
+quiz_items = quiz_item, { ",", quiz_item } ;
+quiz_item = quiz_word | quiz_packet ;
+quiz_packet = "<>" | "<", quiz_items, ">" | quiz_word, "<", [ quiz_items ], ">" ;
+quiz_word = quiz_glyph, { quiz_glyph } ;
+quiz_glyph = quiz_lower_latin | quiz_digit | "_" ;
+quiz_digit = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" ;
+quiz_lower_latin = "a" | "b" | "c" | "d" | "e" | "f" | "g" | "h" | "i" | "j" | "k" | "l" | "m" | "n" | "o" | "p" | "q" | "r" | "s" | "t" | "u" | "v" | "w" | "x" | "y" | "z" ;
+
+(* source: glyph_graph.ebnf; prefix: glyph_ *)
+(* glyph-graph-v1: Quiz 11/13 single-glyph graph surface.
+   AuthorityEffect: None. > and < are directions; <> is a separator,
+   NOT a ground packet here. No implied filling without a carrier policy.
+   The longer Quiz 14 notation is a different, unformalized dialect.
+   One glyph_vertex or glyph_edge per item; no empty items, spaces or implicit paths. *)
+glyph_glyph_graph = glyph_graph_item, { "<>", glyph_graph_item } ;
+glyph_graph_item = glyph_vertex | glyph_edge ;
+glyph_edge = glyph_vertex, glyph_direction, glyph_vertex, [ glyph_weight_suffix ] ;
+glyph_vertex = glyph_digit | glyph_lower_latin ;
+glyph_direction = ">" | "<" ;
+glyph_weight_suffix = glyph_lower_latin, glyph_digit ;
+glyph_digit = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" ;
+glyph_lower_latin = "a" | "b" | "c" | "d" | "e" | "f" | "g" | "h" | "i" | "j" | "k" | "l" | "m" | "n" | "o" | "p" | "q" | "r" | "s" | "t" | "u" | "v" | "w" | "x" | "y" | "z" ;
+
+(* source: ddc_trace.ebnf; prefix: ddc_ *)
+(* ddc-tape-shape-v1: structural language of Quiz 09's list checker.
+   AuthorityEffect: None. Encodes C first, T last, M immediately before T.
+   Repeated C is admitted by that checker. Full DDC step preconditions,
+   state stationarity, descent and lift authorization are separate checks. *)
+ddc_ddc_trace = "tape<c,", { ddc_ordinary_event, "," }, [ "m," ], "t>" ;
+ddc_ordinary_event = "c" | "r" | "e" | "i" | "lift" | "d" ;
+
+(* source copy: atlas/papers/000_anomalon_cosmos/ANA-001-SN/education/grammar/sn.ebnf; prefix: sn_ *)
+(* S(n) Presentation Grammar and Wire Token Definitions, Version 1.
+   AuthorityEffect: None. GenesisEffect: None.
+   Conforms to check_grammars.py EBNF subset. All productions defined here. *)
+
+(* Master presentation surface covering the later flat S(n) wire forms *)
+sn_sn_presentation = sn_ground_token | sn_supplied_token | sn_relation_token | sn_section_lift | sn_retraction_map | sn_non_descent ;
+
+(* Stage S(0): Ground token; one opaque token, two ASCII bytes; no datum admission *)
+sn_ground_token = "<>" ;
+
+(* Stage S(1): Supplied mark syntax; no admission is performed *)
+sn_supplied_token = "<", sn_glyph, ">" ;
+
+(* Stage S(2) and S(3): Retained pairs, directed cuts, and simplicial cuts *)
+sn_relation_token = sn_retained_pair | sn_directed_cut | sn_simplex_cut ;
+sn_retained_pair = "<", sn_glyph, sn_glyph, ">" ;
+sn_directed_cut = "<", sn_glyph, "->", sn_glyph, ">" ;
+sn_simplex_cut = "[", sn_glyph, ",", sn_glyph, "]" ;
+
+(* Stage S(6): Section lift and retraction down-map *)
+sn_section_lift = "u_", sn_digits, "<", sn_inner_body, ">" ;
+sn_retraction_map = "r_", sn_digits, "<", sn_inner_body, ">" ;
+sn_non_descent = "NON_DESCENT" ;
+
+(* Inner body inside lift or retraction enclosure *)
+sn_inner_body = ( sn_glyph, "->", sn_glyph ) | ( sn_glyph, ",", sn_glyph ) | sn_glyphs ;
+
+(* Terminals and character sets over Sigma36 *)
+sn_glyph = sn_lower_latin | sn_digit ;
+sn_glyphs = { sn_glyph } ;
+
+sn_digits = sn_digit, { sn_digit } ;
+sn_digit = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" ;
+
+sn_lower_latin = "a" | "b" | "c" | "d" | "e" | "f" | "g" | "h" | "i" | "j" | "k" | "l" | "m" | "n" | "o" | "p" | "q" | "r" | "s" | "t" | "u" | "v" | "w" | "x" | "y" | "z" ;
+
+(* source copy: atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/grammar/mssn.ebnf; prefix: mssn_ *)
+(* MSS-N primitive glyph family, version 1.
+   AuthorityEffect: None. GenesisEffect: None.
+   Each conformance case names its public start (code/check_mssn.py); there is
+   no guessed union/default start. No implicit layout, normalization, semantic binding,
+   bytecode execution, or required outer enclosure.
+   EBNF convention: grammar/README.md. All productions are defined here.
+   Numbers below are lexical annotations until a separate decoder is bound.
+   Existing boundary/historical/DDC languages retain their canonical owners. *)
+
+(* 01: Raw finite inscriptions over Gamma38, INCLUDING the empty word.
+   Here < and > are ordinary marks. Balanced pairing is not an axiom. *)
+mssn_raw_glyphs = { mssn_glyph | "<" | ">" } ;
+
+(* 02: Nonempty words over Sigma36. No inferred token or entity boundaries. *)
+mssn_word = mssn_glyph, { mssn_glyph } ;
+
+(* 03-05: Three distinct tokenization contracts for unwrapped paths.
+   mssn_glyph_path: a0 is two adjacent vertices with a missing mssn_direction: reject.
+   mssn_label_path: a0 is one identifier.
+   mssn_suffix_path: a0 is label a and annotation token 0.
+   Repeated labels identify vertices ONLY under a declared identity policy. *)
+mssn_glyph_path = mssn_glyph, { mssn_direction, mssn_glyph } ;
+mssn_label_path = mssn_word, { mssn_direction, mssn_word } ;
+mssn_suffix_path = mssn_suffix_vertex, { mssn_direction, mssn_suffix_vertex } ;
+mssn_suffix_vertex = mssn_lower_latin, mssn_digits ;
+mssn_direction = ">" | "<" ;
+
+(* 06-07: Multiple paths; semicolon is an explicitly added separator.
+   Order, repeated edges and isolated vertices are retained in the syntax. *)
+mssn_path_list = mssn_glyph_path, { ";", mssn_glyph_path } ;
+mssn_suffix_list = mssn_suffix_path, { ";", mssn_suffix_path } ;
+
+(* 08-09: Explicit scalar/vector annotations. Literal spelling is retained.
+   a:1/0 parses; division-by-zero is a later numeric-domain refusal.
+   a[1,2] does not imply a metric space or a physical quantity. *)
+mssn_scalar_path = mssn_scalar_vertex, { mssn_direction, mssn_scalar_vertex } ;
+mssn_scalar_vertex = mssn_lower_latin, ":", mssn_scalar ;
+mssn_vector_path = mssn_vector_vertex, { mssn_direction, mssn_vector_vertex } ;
+mssn_vector_vertex = mssn_lower_latin, "[", mssn_scalar, { ",", mssn_scalar }, "]" ;
+mssn_scalar = [ "+" | "-" ], mssn_digits, [ ".", mssn_digits | "/", mssn_digits ] ;
+
+(* 10: Edge-position annotations: a>2>b has one annotated directed step.
+   Both marks on each step must agree; a>2<b is outside this profile. *)
+mssn_edge_weight_path = mssn_lower_latin, { mssn_weighted_link, mssn_lower_latin } ;
+mssn_weighted_link = ">", mssn_scalar, ">" | "<", mssn_scalar, "<" ;
+
+(* 11: Named relation marks; r is a label, not a built-in relation. *)
+mssn_labelled_path = mssn_lower_latin, { "-", mssn_word, ">", mssn_lower_latin } ;
+
+(* 12-13: Binary prefix/postfix trees over the same glyph/operator inventory.
+   Postfix uses a consuming right-recursive form, not left recursion.
+   These encode binary trees; they do not silently flatten into graph walks. *)
+mssn_prefix_tree = mssn_glyph | mssn_direction, mssn_prefix_tree, mssn_prefix_tree ;
+mssn_postfix_tree = mssn_glyph, { mssn_postfix_tree, mssn_direction } ;
+
+(* 14-16: Delimited sequence, nested grouping, and named application shape.
+   Parentheses/grouping do not assert sethood or function evaluation. *)
+mssn_sequence = mssn_glyph, { ",", mssn_glyph } ;
+mssn_nested_tree = mssn_glyph | "(", [ mssn_nested_tree, { ",", mssn_nested_tree } ], ")" ;
+mssn_head_term = mssn_word, [ "(", [ mssn_head_term, { ",", mssn_head_term } ], ")" ] ;
+
+(* 17: Ordered source/target incidence lists, including multiplicities.
+   Hypergraph/set semantics need a declared decoder and equality policy. *)
+mssn_incidence = mssn_incidence_item, { ";", mssn_incidence_item } ;
+mssn_incidence_item = mssn_glyph_group, ">", mssn_glyph_group ;
+mssn_glyph_group = "[", mssn_glyph, { ",", mssn_glyph }, "]" ;
+
+(* 18-19: Concrete finite Unicode presentations; these are examples, not a
+   universal Unicode alphabet. Exact literal sequences, including the ZWJ in
+   the technologist token, are significant. No normalization is implicit. *)
+mssn_unicode_path = mssn_unicode_glyph, { mssn_unicode_direction, mssn_unicode_glyph } ;
+mssn_arrow_path = mssn_glyph, { mssn_unicode_direction, mssn_glyph } ;
+mssn_unicode_direction = "→" | "←" ;
+mssn_unicode_glyph = "α" | "β" | "γ" | "□" | "●" | "𓀀" | "𓂀" | "👩‍💻" ;
+
+(* 20-21: Downstream serialization surfaces. Bit strings have no implicit
+   mssn_word size; mssn_octets is a LOWERCASE HEX TEXT view of one or more bytes.
+   Neither is executable bytecode without a separate codebook/machine. *)
+mssn_bitstream = mssn_bit, { mssn_bit } ;
+mssn_bit = "0" | "1" ;
+mssn_octets = mssn_hex_digit, mssn_hex_digit, { mssn_hex_digit, mssn_hex_digit } ;
+mssn_hex_digit = mssn_digit | "a" | "b" | "c" | "d" | "e" | "f" ;
+
+(* 22: Directed string-rewrite rule shape over Sigma36, with optional empty
+   sides. =>a denotes an insertion rule only after its action is declared.
+   A rule inscription does not apply itself. *)
+mssn_rewrite_rule = { mssn_glyph }, "=>", { mssn_glyph } ;
+
+mssn_digits = mssn_digit, { mssn_digit } ;
+mssn_glyph = mssn_lower_latin | mssn_digit ;
+mssn_digit = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" ;
+mssn_lower_latin = "a" | "b" | "c" | "d" | "e" | "f" | "g" | "h" | "i" | "j"
+            | "k" | "l" | "m" | "n" | "o" | "p" | "q" | "r" | "s" | "t"
+            | "u" | "v" | "w" | "x" | "y" | "z" ;
+
+(* source copy: atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/grammar/genesis.ebnf; prefix: gen_ *)
+(* Genesis / 19L57G1 Presentation & Event Grammar, Version 1.
+   AuthorityEffect: None. GenesisEffect: None.
+   Conforms to check_grammars.py EBNF subset. All productions defined here.
+   Encodes the object language, primitive admission events, candidate response
+   items (Delta), reading profiles (L and F), and regime state snapshots. *)
+
+(* Master start profile *)
+gen_genesis_statement = gen_genesis_event | gen_delta_candidate | gen_regime_snapshot | gen_token ;
+
+(* 1. Object Language Presentation Tokens *)
+gen_token = gen_ground_token | gen_supplied_token | gen_pair_token | gen_cut_token ;
+gen_ground_token = "<>" ;
+gen_supplied_token = "<", gen_glyph, ">" ;
+gen_pair_token = "<", gen_glyph, gen_glyph, ">" ;
+gen_cut_token = "<", gen_glyph, "->", gen_glyph, ">" ;
+
+(* 2. Primitive Admission & Metatheoretic Events *)
+gen_genesis_event = gen_supply_event
+              | gen_admit_datum_event
+              | gen_admit_form_event
+              | gen_admit_inst_event
+              | gen_admit_rule_all_event
+              | gen_impose_event ;
+
+gen_supply_event = "supply(", gen_token, ")" ;
+gen_admit_datum_event = "admit_datum(", gen_token, ")" ;
+gen_admit_form_event = "admit_form(", gen_digits, ")" ;
+gen_admit_inst_event = "admit_inst(", gen_digits, ",", "[", [ gen_digits, { ",", gen_digits } ], "]", ")" ;
+gen_admit_rule_all_event = "admit_rule_all(", gen_digits, ")" ;
+gen_impose_event = "impose(", gen_digits, ",", gen_digits, ")" ;
+
+(* 3. Candidate Response Items (Delta), after 19L57G1 lean4/Derivation/Basic.lean
+   (NewDatum, NewForm, NewInst, NewRuleAll). Note: gen_pair_token and gen_cut_token
+   below are presentation conveniences. In 19L57G1 an inscription such as <ab>
+   is one opaque whole with no internal pair, and the cut <a->b> is the S(n)
+   stage-3 convention, not a 19L57G1 notion. gen_regime_snapshot omits the
+   requirement list Q of the Lean Regime. *)
+gen_delta_candidate = "delta<", [ gen_candidate_item, { ";", gen_candidate_item } ], ">" ;
+gen_candidate_item = gen_new_datum | gen_new_form | gen_new_inst | gen_new_rule_all ;
+
+gen_new_datum = "NewDatum" ;
+gen_new_form = "NewForm(", gen_digits, ")" ;
+gen_new_inst = "NewInst(", gen_digits, ",", "[", [ gen_digits, { ",", gen_digits } ], "]", ")" ;
+gen_new_rule_all = "NewRuleAll(", gen_digits, ")" ;
+
+(* 4. Regime State Snapshot *)
+gen_regime_snapshot = "regime<", "data:", gen_digits, ",", "forms:", gen_digits, ",", "insts:", gen_digits, ",", "rules:", gen_digits, ">" ;
+
+(* 5. Terminals and Character Sets over Sigma36 *)
+gen_glyph = gen_lower_latin | gen_digit ;
+gen_digits = gen_digit, { gen_digit } ;
+gen_digit = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" ;
+
+gen_lower_latin = "a" | "b" | "c" | "d" | "e" | "f" | "g" | "h" | "i" | "j"
+            | "k" | "l" | "m" | "n" | "o" | "p" | "q" | "r" | "s" | "t"
+            | "u" | "v" | "w" | "x" | "y" | "z" ;
+
+(* source copy: atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/grammar/pre_genesis.ebnf; prefix: pre_ *)
+(* Pre-Genesis Inscription Grammar, Version 1.
+   AuthorityEffect: None. GenesisEffect: None.
+   Conforms to check_grammars.py EBNF subset. All productions defined here.
+
+   Scope. A later host notation for selected inscriptions discussed in the
+   source transcripts. This grammar was not tested by those model trials.
+   The pre_inscription alphabet is
+   pre_Sigma_pre = { "<", ">", "a", "b" }: two boundary delimiters and two opaque
+   pre_payload glyphs. The regime notation additionally uses braces and commas.
+   The Sigma36 glyphs, the
+   directed cut "<a->b>" and the admission events of genesis.ebnf and sn.ebnf
+   arrive only with Genesis.
+
+   Four states this grammar keeps apart (010 paper, CLAIM-MSSN-001):
+     absent input    no document at all; not a word, matched by no start
+     empty word      the empty string; refused by every public start
+     "<>"            the literal token parsed by this declared host grammar
+     ground carrier  the stage object S(0) adopts; not a string at all
+
+   Public starts, in order of growth:
+     pre_ground_token        exactly "<>"
+     pre_inscription         one balanced, non-nested bracketed pre_inscription
+     pre_pre_genesis_regime  zero or more inscriptions between braces; "{}" is the
+                         empty host list notation and is not the empty word
+
+   There are no event productions. The first event, supply("<>"), is the
+   Genesis boundary and lives in ../../000_eschaton/001_genesis/grammar/genesis.ebnf.
+   Parsing a word admits no carrier, transition, or observational operation. *)
+
+pre_pre_genesis_regime = "{", [ pre_inscription, { ",", pre_inscription } ], "}" ;
+
+pre_inscription = pre_ground_token | pre_occupied_token ;
+pre_ground_token = "<>" ;
+pre_occupied_token = "<", pre_payload, ">" ;
+
+pre_payload = pre_payload_glyph, { pre_payload_glyph } ;
+pre_payload_glyph = "a" | "b" ;
+
+(* source copy: atlas/papers/000_anomalon_cosmos/ANA-004-WDP/education/grammar/wdp.ebnf; prefix: wdp_ *)
+(* Witnessed Difference Programme (WDP) Grammar, Version 1.
+   AuthorityEffect: None. GenesisEffect: None.
+   Conforms to check_grammars.py EBNF subset. All productions defined here.
+   Encodes witnessed differences, transport events, quotient forms,
+   primal/dual balance projections, and typed obstruction refusals. *)
+
+(* Master start profile *)
+wdp_wdp_statement = wdp_difference_item | wdp_transport_event | wdp_quotient_witness | wdp_balance_matrix | wdp_refusal ;
+
+(* 1. Witnessed Difference Tokens *)
+wdp_difference_item = wdp_distinct_cut | wdp_simplex_pair | wdp_marked_quotient ;
+wdp_distinct_cut = "<", wdp_glyph, "!=", wdp_glyph, ">" ;
+wdp_simplex_pair = "<", wdp_glyph, ",", wdp_glyph, ">" ;
+wdp_marked_quotient = "quot<", wdp_glyph, "/", wdp_word, ">" ;
+
+(* 2. Transport & Homotopy Events *)
+wdp_transport_event = wdp_d0_map | wdp_d1_map | wdp_h_homotopy ;
+wdp_d0_map = "d0(", wdp_glyph, ")" ;
+wdp_d1_map = "d1(", wdp_glyph, ",", wdp_glyph, ")" ;
+wdp_h_homotopy = "H(", wdp_glyph, ",", wdp_glyph, ")" ;
+
+(* 3. Quotient Witness & Obstruction Profile *)
+wdp_quotient_witness = "witness<", "fiber:", wdp_word, ",", "status:", wdp_witness_status, ">" ;
+wdp_witness_status = "EXACT_REPAIR" | "HOMOTOPIC_ZERO" | "CLOSED_CLASS" | "OPEN_OBSTRUCTION" ;
+
+(* 4. Balance Matrix & Complex Composite *)
+wdp_balance_matrix = "balance<", "sites:", wdp_digits, ",", "trace:", wdp_digits, ">" ;
+
+(* 5. Typed Refusal Codes *)
+wdp_refusal = "wdp_refusal<", wdp_refusal_code, ">" ;
+wdp_refusal_code = "ERR_FIBER_NON_CONSTANT" | "ERR_MALFORMED_FILLER" | "ERR_CAPACITY_EXHAUSTED" | "ERR_DUAL_IMBALANCE" ;
+
+(* 6. Terminals and Character Sets over Sigma36 *)
+wdp_word = wdp_glyph, { wdp_glyph } ;
+wdp_glyph = wdp_lower_latin | wdp_digit ;
+wdp_digits = wdp_digit, { wdp_digit } ;
+wdp_digit = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" ;
+
+wdp_lower_latin = "a" | "b" | "c" | "d" | "e" | "f" | "g" | "h" | "i" | "j"
+            | "k" | "l" | "m" | "n" | "o" | "p" | "q" | "r" | "s" | "t"
+            | "u" | "v" | "w" | "x" | "y" | "z" ;

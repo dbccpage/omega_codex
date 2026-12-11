@@ -1,0 +1,2454 @@
+{
+  "schema_id": "core.pfp.grammar_bundle.v2",
+  "authority_effect": null,
+  "note": "Atlas grammar trees were copied into this bundle and left unchanged on disk.",
+  "copied_from": [
+    "ANA-001-SN/education/grammar/sn.ebnf",
+    "ANA-002-MSSN/education/grammar/mssn.ebnf",
+    "ANA-003-GEN/education/primitives/grammar/genesis.ebnf",
+    "ANA-000-PREGEN/grammar/pre_genesis.ebnf",
+    "ANA-004-WDP/education/grammar/wdp.ebnf"
+  ],
+  "inventory": {
+    "schema_id": "core.pfp.grammar_types.v1",
+    "authority_effect": "None",
+    "governing_standard": "ISO/IEC 14977 EBNF, Fail-Closed Byte-Exact Parsing",
+    "alphabets": {
+      "sigma36": "abcdefghijklmnopqrstuvwxyz0123456789",
+      "gamma38": "abcdefghijklmnopqrstuvwxyz0123456789<>"
+    },
+    "conformance_verdicts": [
+      "accept",
+      "reject"
+    ],
+    "profiles": [
+      {
+        "grammar_file": "pfp.ebnf",
+        "profile_id": "pfp-v0.2",
+        "start_symbol": "pfp_packet",
+        "scope": "Proposal Fidelity Protocol wire envelope, 6 frozen slots, and 8 canonical PFP terminals.",
+        "authority_effect": "None"
+      },
+      {
+        "grammar_file": "cycle_repair.ebnf",
+        "profile_id": "pkt00-k0-v1",
+        "start_symbol": "cycle_repair",
+        "scope": "K0 simplicial cycle repair candidate wire expressions with fixed incidence matrices.",
+        "authority_effect": "None"
+      },
+      {
+        "grammar_file": "ddc_trace.ebnf",
+        "profile_id": "ddc-tape-shape-v1",
+        "start_symbol": "ddc_trace",
+        "scope": "Discrete Deformation Calculus 8-letter operational alphabet trace tapes.",
+        "authority_effect": "None"
+      },
+      {
+        "grammar_file": "glyph_graph.ebnf",
+        "profile_id": "glyph-graph-v1",
+        "start_symbol": "glyph_graph",
+        "scope": "Single-glyph vertices, directed edges, and simplicial 1-complex graphs.",
+        "authority_effect": "None"
+      },
+      {
+        "grammar_file": "historical_packet.ebnf",
+        "profile_id": "historical-packet-v1",
+        "start_symbol": "packet",
+        "scope": "Postnikov tower historical packets: ground, atom, or op application.",
+        "authority_effect": "None"
+      },
+      {
+        "grammar_file": "quiz_packet.ebnf",
+        "profile_id": "quiz-packet-v1",
+        "start_symbol": "quiz_message",
+        "scope": "Educational ask, ans, and ref quiz packets.",
+        "authority_effect": "None"
+      },
+      {
+        "grammar_file": "ANA-001-SN/education/grammar/sn.ebnf",
+        "profile_id": "sn-v1",
+        "start_symbol": "sn_presentation",
+        "scope": "S(n) presentation wire tokens.",
+        "authority_effect": null,
+        "copied_from": "atlas/papers/000_anomalon_cosmos/ANA-001-SN/education/grammar"
+      },
+      {
+        "grammar_file": "ANA-002-MSSN/education/grammar/mssn.ebnf",
+        "profile_id": "mssn-v1",
+        "start_symbol": null,
+        "scope": "MSS-N glyph family. Each case names its start.",
+        "authority_effect": null,
+        "copied_from": "atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/grammar"
+      },
+      {
+        "grammar_file": "ANA-003-GEN/education/primitives/grammar/genesis.ebnf",
+        "profile_id": "genesis-v1",
+        "start_symbol": "genesis_statement",
+        "scope": "Genesis presentation and admission-event grammar.",
+        "authority_effect": null,
+        "copied_from": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/grammar"
+      },
+      {
+        "grammar_file": "ANA-000-PREGEN/grammar/pre_genesis.ebnf",
+        "profile_id": "pre-genesis-v1",
+        "start_symbol": "pre_genesis_regime",
+        "scope": "Pre-Genesis host notation for inscriptions and lists of them. Each case names its start.",
+        "authority_effect": null,
+        "copied_from": "atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/grammar"
+      },
+      {
+        "grammar_file": "ANA-004-WDP/education/grammar/wdp.ebnf",
+        "profile_id": "wdp-v1",
+        "start_symbol": "wdp_statement",
+        "scope": "Witnessed differences, transport events, quotient forms, balance projections, and typed refusals.",
+        "authority_effect": null,
+        "copied_from": "atlas/papers/000_anomalon_cosmos/ANA-004-WDP/education/grammar"
+      }
+    ],
+    "conformance_case_files": {
+      "pfp_conformance_cases.json": {
+        "model": "PfpConformanceCase",
+        "fields": [
+          "id",
+          "start",
+          "text",
+          "accept"
+        ]
+      },
+      "conformance_cases.json": {
+        "model": "ProfileConformanceCase",
+        "fields": [
+          "id",
+          "profile",
+          "text",
+          "accept"
+        ],
+        "optional_fields": [
+          "note",
+          "runtime_accept"
+        ]
+      }
+    }
+  },
+  "prefixed_productions": {
+    "pfp.ebnf": [
+      "pfp_application",
+      "pfp_atom",
+      "pfp_budget",
+      "pfp_candidate_payload",
+      "pfp_constructor_tag",
+      "pfp_digit",
+      "pfp_digits",
+      "pfp_envelope",
+      "pfp_glyph",
+      "pfp_ground",
+      "pfp_lower_latin",
+      "pfp_packet",
+      "pfp_pfp_statement",
+      "pfp_protected_boundary",
+      "pfp_receipt",
+      "pfp_refusal",
+      "pfp_refusal_code",
+      "pfp_schema_id",
+      "pfp_task_data",
+      "pfp_typed_packet",
+      "pfp_verification_status",
+      "pfp_witness_data",
+      "pfp_word"
+    ],
+    "historical_packet.ebnf": [
+      "hist_application",
+      "hist_atom",
+      "hist_glyph",
+      "hist_ground",
+      "hist_packet",
+      "hist_word"
+    ],
+    "cycle_repair.ebnf": [
+      "k0_claimed_terminal",
+      "k0_cycle_repair",
+      "k0_digit",
+      "k0_edge",
+      "k0_edge_list",
+      "k0_glyph",
+      "k0_identifier",
+      "k0_integer",
+      "k0_lower_latin",
+      "k0_nonzero_digit",
+      "k0_upper_latin",
+      "k0_vector_five",
+      "k0_vector_two",
+      "k0_ws"
+    ],
+    "quiz_packet.ebnf": [
+      "quiz_digit",
+      "quiz_glyph",
+      "quiz_item",
+      "quiz_items",
+      "quiz_lower_latin",
+      "quiz_packet",
+      "quiz_quiz_message",
+      "quiz_refusal",
+      "quiz_refusal_code",
+      "quiz_word"
+    ],
+    "glyph_graph.ebnf": [
+      "glyph_digit",
+      "glyph_direction",
+      "glyph_edge",
+      "glyph_glyph_graph",
+      "glyph_graph_item",
+      "glyph_lower_latin",
+      "glyph_vertex",
+      "glyph_weight_suffix"
+    ],
+    "ddc_trace.ebnf": [
+      "ddc_ddc_trace",
+      "ddc_ordinary_event"
+    ],
+    "ANA-001-SN/education/grammar/sn.ebnf": [
+      "sn_digit",
+      "sn_digits",
+      "sn_directed_cut",
+      "sn_glyph",
+      "sn_glyphs",
+      "sn_ground_token",
+      "sn_inner_body",
+      "sn_lower_latin",
+      "sn_non_descent",
+      "sn_relation_token",
+      "sn_retained_pair",
+      "sn_retraction_map",
+      "sn_section_lift",
+      "sn_simplex_cut",
+      "sn_sn_presentation",
+      "sn_supplied_token"
+    ],
+    "ANA-002-MSSN/education/grammar/mssn.ebnf": [
+      "mssn_arrow_path",
+      "mssn_bit",
+      "mssn_bitstream",
+      "mssn_digit",
+      "mssn_digits",
+      "mssn_direction",
+      "mssn_edge_weight_path",
+      "mssn_glyph",
+      "mssn_glyph_group",
+      "mssn_glyph_path",
+      "mssn_head_term",
+      "mssn_hex_digit",
+      "mssn_incidence",
+      "mssn_incidence_item",
+      "mssn_label_path",
+      "mssn_labelled_path",
+      "mssn_lower_latin",
+      "mssn_nested_tree",
+      "mssn_octets",
+      "mssn_path_list",
+      "mssn_postfix_tree",
+      "mssn_prefix_tree",
+      "mssn_raw_glyphs",
+      "mssn_rewrite_rule",
+      "mssn_scalar",
+      "mssn_scalar_path",
+      "mssn_scalar_vertex",
+      "mssn_sequence",
+      "mssn_suffix_list",
+      "mssn_suffix_path",
+      "mssn_suffix_vertex",
+      "mssn_unicode_direction",
+      "mssn_unicode_glyph",
+      "mssn_unicode_path",
+      "mssn_vector_path",
+      "mssn_vector_vertex",
+      "mssn_weighted_link",
+      "mssn_word"
+    ],
+    "ANA-003-GEN/education/primitives/grammar/genesis.ebnf": [
+      "gen_admit_datum_event",
+      "gen_admit_form_event",
+      "gen_admit_inst_event",
+      "gen_admit_rule_all_event",
+      "gen_candidate_item",
+      "gen_cut_token",
+      "gen_delta_candidate",
+      "gen_digit",
+      "gen_digits",
+      "gen_genesis_event",
+      "gen_genesis_statement",
+      "gen_glyph",
+      "gen_ground_token",
+      "gen_impose_event",
+      "gen_lower_latin",
+      "gen_new_datum",
+      "gen_new_form",
+      "gen_new_inst",
+      "gen_new_rule_all",
+      "gen_pair_token",
+      "gen_regime_snapshot",
+      "gen_supplied_token",
+      "gen_supply_event",
+      "gen_token"
+    ],
+    "ANA-000-PREGEN/grammar/pre_genesis.ebnf": [
+      "pre_Sigma_pre",
+      "pre_ground_token",
+      "pre_inscription",
+      "pre_occupied_token",
+      "pre_payload",
+      "pre_payload_glyph",
+      "pre_pre_genesis_regime"
+    ],
+    "ANA-004-WDP/education/grammar/wdp.ebnf": [
+      "wdp_balance_matrix",
+      "wdp_d0_map",
+      "wdp_d1_map",
+      "wdp_difference_item",
+      "wdp_digit",
+      "wdp_digits",
+      "wdp_distinct_cut",
+      "wdp_glyph",
+      "wdp_h_homotopy",
+      "wdp_lower_latin",
+      "wdp_marked_quotient",
+      "wdp_quotient_witness",
+      "wdp_refusal",
+      "wdp_refusal_code",
+      "wdp_simplex_pair",
+      "wdp_transport_event",
+      "wdp_wdp_statement",
+      "wdp_witness_status",
+      "wdp_word"
+    ]
+  },
+  "pfp_conformance_cases": [
+    {
+      "id": "PFP_001",
+      "start": "packet",
+      "text": "<>",
+      "accept": true
+    },
+    {
+      "id": "PFP_002",
+      "start": "packet",
+      "text": "<0>",
+      "accept": true
+    },
+    {
+      "id": "PFP_003",
+      "start": "packet",
+      "text": "<alpha>",
+      "accept": true
+    },
+    {
+      "id": "PFP_004",
+      "start": "packet",
+      "text": "op<>",
+      "accept": true
+    },
+    {
+      "id": "PFP_005",
+      "start": "packet",
+      "text": "op<<>>",
+      "accept": true
+    },
+    {
+      "id": "PFP_006",
+      "start": "packet",
+      "text": "op<<0><1>>",
+      "accept": true
+    },
+    {
+      "id": "PFP_007",
+      "start": "packet",
+      "text": "op<<10><1><2>>",
+      "accept": true
+    },
+    {
+      "id": "PFP_008",
+      "start": "packet",
+      "text": "<A>",
+      "accept": false
+    },
+    {
+      "id": "PFP_009",
+      "start": "packet",
+      "text": "op<",
+      "accept": false
+    },
+    {
+      "id": "PFP_010",
+      "start": "typed_packet",
+      "text": "op<<0>>",
+      "accept": true
+    },
+    {
+      "id": "PFP_011",
+      "start": "typed_packet",
+      "text": "op<<1><1>>",
+      "accept": true
+    },
+    {
+      "id": "PFP_012",
+      "start": "typed_packet",
+      "text": "op<<10><0><1>>",
+      "accept": true
+    },
+    {
+      "id": "PFP_013",
+      "start": "typed_packet",
+      "text": "op<<11>>",
+      "accept": true
+    },
+    {
+      "id": "PFP_014",
+      "start": "typed_packet",
+      "text": "op<<100><1><2><3><4>>",
+      "accept": true
+    },
+    {
+      "id": "PFP_015",
+      "start": "typed_packet",
+      "text": "op<<999>>",
+      "accept": false
+    },
+    {
+      "id": "PFP_016",
+      "start": "envelope",
+      "text": "envelope<schema:pfpv1;task:<>;boundary:<>;budget:10;candidate:<0>;witness:<1>>",
+      "accept": true
+    },
+    {
+      "id": "PFP_017",
+      "start": "envelope",
+      "text": "envelope<invalid>",
+      "accept": false
+    },
+    {
+      "id": "PFP_018",
+      "start": "receipt",
+      "text": "receipt<phi1:0,gamma2:0,xi:0,ACCEPTED>",
+      "accept": true
+    },
+    {
+      "id": "PFP_019",
+      "start": "receipt",
+      "text": "receipt<phi1:1,gamma2:0,xi:1,REFUSED>",
+      "accept": true
+    },
+    {
+      "id": "PFP_020",
+      "start": "receipt",
+      "text": "receipt<phi1:a,gamma2:0,xi:0,ACCEPTED>",
+      "accept": false
+    },
+    {
+      "id": "PFP_021",
+      "start": "refusal",
+      "text": "refusal<ERR_UNDECLARED_CARRIER>",
+      "accept": true
+    },
+    {
+      "id": "PFP_022",
+      "start": "refusal",
+      "text": "refusal<ERR_COCHAIN_DEFECT>",
+      "accept": true
+    },
+    {
+      "id": "PFP_023",
+      "start": "refusal",
+      "text": "refusal<NON_DESCENT>",
+      "accept": true
+    },
+    {
+      "id": "PFP_024",
+      "start": "refusal",
+      "text": "refusal<UNKNOWN_CODE>",
+      "accept": false
+    },
+    {
+      "id": "PFP_025",
+      "start": "pfp_statement",
+      "text": "<>",
+      "accept": true
+    },
+    {
+      "id": "PFP_026",
+      "start": "pfp_statement",
+      "text": "op<<0>>",
+      "accept": true
+    },
+    {
+      "id": "PFP_027",
+      "start": "pfp_statement",
+      "text": "receipt<phi1:0,gamma2:0,xi:0,ACCEPTED>",
+      "accept": true
+    },
+    {
+      "id": "PFP_028",
+      "start": "pfp_statement",
+      "text": "refusal<NON_DESCENT>",
+      "accept": true
+    }
+  ],
+  "conformance_cases": [
+    {
+      "id": "G001",
+      "profile": "mss-boundary-v1",
+      "text": "<>",
+      "accept": true
+    },
+    {
+      "id": "G002",
+      "profile": "mss-boundary-v1",
+      "text": "<a>",
+      "accept": true
+    },
+    {
+      "id": "G003",
+      "profile": "mss-boundary-v1",
+      "text": "<ab>",
+      "accept": true
+    },
+    {
+      "id": "G004",
+      "profile": "mss-boundary-v1",
+      "text": "<<a><b>>",
+      "accept": true
+    },
+    {
+      "id": "G005",
+      "profile": "mss-boundary-v1",
+      "text": "<<<a>><><12>>",
+      "accept": true
+    },
+    {
+      "id": "G006",
+      "profile": "mss-boundary-v1",
+      "text": "",
+      "accept": false
+    },
+    {
+      "id": "G007",
+      "profile": "mss-boundary-v1",
+      "text": "< >",
+      "accept": false
+    },
+    {
+      "id": "G008",
+      "profile": "mss-boundary-v1",
+      "text": "<a b>",
+      "accept": false
+    },
+    {
+      "id": "G009",
+      "profile": "mss-boundary-v1",
+      "text": "<a><b>",
+      "accept": false
+    },
+    {
+      "id": "G010",
+      "profile": "mss-boundary-v1",
+      "text": "<<a>b>",
+      "accept": false
+    },
+    {
+      "id": "G011",
+      "profile": "mss-boundary-v1",
+      "text": "<a<b>>",
+      "accept": false
+    },
+    {
+      "id": "G012",
+      "profile": "mss-boundary-v1",
+      "text": "op<<1><a>>",
+      "accept": false
+    },
+    {
+      "id": "G013",
+      "profile": "mss-boundary-v1",
+      "text": "<1/2>",
+      "accept": false
+    },
+    {
+      "id": "G014",
+      "profile": "mss-boundary-v1",
+      "text": "<ERR_EMPTY_CARRIER>",
+      "accept": false
+    },
+    {
+      "id": "G015",
+      "profile": "mss-boundary-v1",
+      "text": " <a>",
+      "accept": false
+    },
+    {
+      "id": "G016",
+      "profile": "mss-boundary-v1",
+      "text": "<a>\n",
+      "accept": false
+    },
+    {
+      "id": "G017",
+      "profile": "mss-boundary-v1",
+      "text": "<a",
+      "accept": false
+    },
+    {
+      "id": "G022",
+      "profile": "historical-packet-v1",
+      "text": "<>",
+      "accept": true
+    },
+    {
+      "id": "G023",
+      "profile": "historical-packet-v1",
+      "text": "<ab>",
+      "accept": true
+    },
+    {
+      "id": "G024",
+      "profile": "historical-packet-v1",
+      "text": "op<>",
+      "accept": true
+    },
+    {
+      "id": "G025",
+      "profile": "historical-packet-v1",
+      "text": "op<<1><a>>",
+      "accept": true
+    },
+    {
+      "id": "G026",
+      "profile": "historical-packet-v1",
+      "text": "op<<10><ab><c>>",
+      "accept": true
+    },
+    {
+      "id": "G027",
+      "profile": "historical-packet-v1",
+      "text": "<<a><b>>",
+      "accept": false
+    },
+    {
+      "id": "G028",
+      "profile": "historical-packet-v1",
+      "text": "op<a>",
+      "accept": false
+    },
+    {
+      "id": "G029",
+      "profile": "historical-packet-v1",
+      "text": "op<<1><a>>>",
+      "accept": false
+    },
+    {
+      "id": "G059",
+      "profile": "quiz-packet-v1",
+      "text": "ask<pd>",
+      "accept": true
+    },
+    {
+      "id": "G060",
+      "profile": "quiz-packet-v1",
+      "text": "ans<pd<>>",
+      "accept": true
+    },
+    {
+      "id": "G061",
+      "profile": "quiz-packet-v1",
+      "text": "ref<2>",
+      "accept": true
+    },
+    {
+      "id": "G062",
+      "profile": "quiz-packet-v1",
+      "text": "ans<primal<rat<1,2>,rat<3,2>>,dual<1,0,0>,gap<0>,ae0>",
+      "accept": true
+    },
+    {
+      "id": "G063",
+      "profile": "quiz-packet-v1",
+      "text": "ans<face<<a,b,c,0>>>",
+      "accept": true
+    },
+    {
+      "id": "G064",
+      "profile": "quiz-packet-v1",
+      "text": "<>",
+      "accept": false
+    },
+    {
+      "id": "G065",
+      "profile": "quiz-packet-v1",
+      "text": "ans<a b>",
+      "accept": false
+    },
+    {
+      "id": "G066",
+      "profile": "quiz-packet-v1",
+      "text": "ans<a,,b>",
+      "accept": false
+    },
+    {
+      "id": "G067",
+      "profile": "quiz-packet-v1",
+      "text": "ans<a><b>",
+      "accept": false
+    },
+    {
+      "id": "G068",
+      "profile": "quiz-packet-v1",
+      "text": "ref<7>",
+      "accept": false
+    },
+    {
+      "id": "G069",
+      "profile": "quiz-packet-v1",
+      "text": "ask<eval<x<=2>>",
+      "accept": false
+    },
+    {
+      "id": "G070",
+      "profile": "quiz-packet-v1",
+      "text": "ans<OK>",
+      "accept": false
+    },
+    {
+      "id": "G071",
+      "profile": "glyph-graph-v1",
+      "text": "0",
+      "accept": true
+    },
+    {
+      "id": "G072",
+      "profile": "glyph-graph-v1",
+      "text": "a>b",
+      "accept": true
+    },
+    {
+      "id": "G073",
+      "profile": "glyph-graph-v1",
+      "text": "a<b",
+      "accept": true
+    },
+    {
+      "id": "G074",
+      "profile": "glyph-graph-v1",
+      "text": "0>1<>0>2<>1>2",
+      "accept": true
+    },
+    {
+      "id": "G075",
+      "profile": "glyph-graph-v1",
+      "text": "0>1a8<>0>2b1",
+      "accept": true
+    },
+    {
+      "id": "G076",
+      "profile": "glyph-graph-v1",
+      "text": "",
+      "accept": false
+    },
+    {
+      "id": "G077",
+      "profile": "glyph-graph-v1",
+      "text": "<>",
+      "accept": false
+    },
+    {
+      "id": "G078",
+      "profile": "glyph-graph-v1",
+      "text": "a>b<>",
+      "accept": false
+    },
+    {
+      "id": "G079",
+      "profile": "glyph-graph-v1",
+      "text": "<>a>b",
+      "accept": false
+    },
+    {
+      "id": "G080",
+      "profile": "glyph-graph-v1",
+      "text": "a>b<><>b>c",
+      "accept": false
+    },
+    {
+      "id": "G081",
+      "profile": "glyph-graph-v1",
+      "text": "ab>c",
+      "accept": false
+    },
+    {
+      "id": "G082",
+      "profile": "glyph-graph-v1",
+      "text": "a>b>c",
+      "accept": false
+    },
+    {
+      "id": "G083",
+      "profile": "glyph-graph-v1",
+      "text": "a>bA8",
+      "accept": false
+    },
+    {
+      "id": "G084",
+      "profile": "glyph-graph-v1",
+      "text": "a>bα8",
+      "accept": false
+    },
+    {
+      "id": "G085",
+      "profile": "glyph-graph-v1",
+      "text": "a>b\n",
+      "accept": false
+    },
+    {
+      "id": "G086",
+      "profile": "ddc-tape-shape-v1",
+      "text": "tape<c,t>",
+      "accept": true
+    },
+    {
+      "id": "G087",
+      "profile": "ddc-tape-shape-v1",
+      "text": "tape<c,r,m,t>",
+      "accept": true
+    },
+    {
+      "id": "G088",
+      "profile": "ddc-tape-shape-v1",
+      "text": "tape<c,r,lift,e,i,t>",
+      "accept": true
+    },
+    {
+      "id": "G089",
+      "profile": "ddc-tape-shape-v1",
+      "text": "tape<c,c,t>",
+      "accept": true
+    },
+    {
+      "id": "G090",
+      "profile": "ddc-tape-shape-v1",
+      "text": "tape<c,r,m,e,t>",
+      "accept": false
+    },
+    {
+      "id": "G091",
+      "profile": "ddc-tape-shape-v1",
+      "text": "tape<c,t,t>",
+      "accept": false
+    },
+    {
+      "id": "G092",
+      "profile": "ddc-tape-shape-v1",
+      "text": "tape<e,c,t>",
+      "accept": false
+    },
+    {
+      "id": "G093",
+      "profile": "ddc-tape-shape-v1",
+      "text": "tape<c,r>",
+      "accept": false
+    },
+    {
+      "id": "G094",
+      "profile": "ddc-tape-shape-v1",
+      "text": "tape<c,r,x,t>",
+      "accept": false
+    },
+    {
+      "id": "G095",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,1>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": true
+    },
+    {
+      "id": "G096",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=1>;\npreimage<c<0,1>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": false
+    },
+    {
+      "id": "G097",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,1>; d2_ext*c=q>;\nterminal<qed<exact>>\n>",
+      "accept": false
+    },
+    {
+      "id": "G098",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,1>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": false
+    },
+    {
+      "id": "G099",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<04>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,1>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": false
+    },
+    {
+      "id": "B001",
+      "profile": "mss-boundary-v1",
+      "text": "<é>",
+      "accept": false
+    },
+    {
+      "id": "B002",
+      "profile": "mss-boundary-v1",
+      "text": "<а>",
+      "accept": false
+    },
+    {
+      "id": "B003",
+      "profile": "mss-boundary-v1",
+      "text": "<a>\u0000",
+      "accept": false
+    },
+    {
+      "id": "B004",
+      "profile": "mss-boundary-v1",
+      "text": "```<a>```",
+      "accept": false
+    },
+    {
+      "id": "B005",
+      "profile": "mss-boundary-v1",
+      "text": "# comment\n<a>",
+      "accept": false
+    },
+    {
+      "id": "B006",
+      "profile": "mss-boundary-v1",
+      "text": "<a>>",
+      "accept": false
+    },
+    {
+      "id": "B007",
+      "profile": "mss-boundary-v1",
+      "text": "<rel<<a><b>>>",
+      "accept": false
+    },
+    {
+      "id": "B008",
+      "profile": "mss-boundary-v1",
+      "text": "<a_b>",
+      "accept": false
+    },
+    {
+      "id": "H001",
+      "profile": "historical-packet-v1",
+      "text": "op<op<><><abc>>",
+      "accept": true
+    },
+    {
+      "id": "H002",
+      "profile": "historical-packet-v1",
+      "text": "op<<foo><abc>>",
+      "accept": true
+    },
+    {
+      "id": "H003",
+      "profile": "historical-packet-v1",
+      "text": "op<<10010><1><11><10>>",
+      "accept": true
+    },
+    {
+      "id": "H004",
+      "profile": "historical-packet-v1",
+      "text": "op<<10010><0><1><0>>",
+      "accept": true
+    },
+    {
+      "id": "H005",
+      "profile": "historical-packet-v1",
+      "text": "op<<101><2><0><1><10>>",
+      "accept": true
+    },
+    {
+      "id": "H006",
+      "profile": "historical-packet-v1",
+      "text": "",
+      "accept": false
+    },
+    {
+      "id": "H007",
+      "profile": "historical-packet-v1",
+      "text": "op<>op<>",
+      "accept": false
+    },
+    {
+      "id": "H008",
+      "profile": "historical-packet-v1",
+      "text": " op<>",
+      "accept": false
+    },
+    {
+      "id": "H009",
+      "profile": "historical-packet-v1",
+      "text": "op<>\n",
+      "accept": false
+    },
+    {
+      "id": "H010",
+      "profile": "historical-packet-v1",
+      "text": "op<",
+      "accept": false
+    },
+    {
+      "id": "H011",
+      "profile": "historical-packet-v1",
+      "text": "op<<a,b>>",
+      "accept": false
+    },
+    {
+      "id": "H012",
+      "profile": "historical-packet-v1",
+      "text": "op<<A>>",
+      "accept": false
+    },
+    {
+      "id": "H013",
+      "profile": "historical-packet-v1",
+      "text": "op<<é>>",
+      "accept": false
+    },
+    {
+      "id": "H014",
+      "profile": "historical-packet-v1",
+      "text": "op<><a>",
+      "accept": false
+    },
+    {
+      "id": "H015",
+      "profile": "historical-packet-v1",
+      "text": "op<op<<0>>>",
+      "accept": true
+    },
+    {
+      "id": "K001",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<3>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,1>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": false,
+      "runtime_accept": false,
+      "note": "unsupported dimensions"
+    },
+    {
+      "id": "K002",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,1>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": false,
+      "runtime_accept": false,
+      "note": "unsupported d1"
+    },
+    {
+      "id": "K003",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[0],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,1>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": false,
+      "runtime_accept": false,
+      "note": "unsupported d2"
+    },
+    {
+      "id": "K004",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<1>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": false,
+      "runtime_accept": false,
+      "note": "preimage length"
+    },
+    {
+      "id": "K005",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1,0>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,1>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": false,
+      "runtime_accept": false,
+      "note": "obstruction length"
+    },
+    {
+      "id": "K006",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e5>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,1>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": false,
+      "runtime_accept": false,
+      "note": "unknown edge"
+    },
+    {
+      "id": "K007",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e3>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,1>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": true,
+      "runtime_accept": false,
+      "note": "duplicate edge needs runtime check"
+    },
+    {
+      "id": "K008",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,9223372036854775808>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": true,
+      "runtime_accept": false,
+      "note": "above i64"
+    },
+    {
+      "id": "K009",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,9223372036854775807>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": true,
+      "runtime_accept": true,
+      "note": "maximum i64"
+    },
+    {
+      "id": "K010",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,-9223372036854775808>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": true,
+      "runtime_accept": true,
+      "note": "minimum i64"
+    },
+    {
+      "id": "K011",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,-9223372036854775809>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": true,
+      "runtime_accept": false,
+      "note": "below i64"
+    },
+    {
+      "id": "K012",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<-0,1>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": false,
+      "runtime_accept": false,
+      "note": "negative zero"
+    },
+    {
+      "id": "K013",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,01>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": false,
+      "runtime_accept": false,
+      "note": "leading zero"
+    },
+    {
+      "id": "K014",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,,1>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": false,
+      "runtime_accept": false,
+      "note": "empty numeric field"
+    },
+    {
+      "id": "K015",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,0>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": true,
+      "runtime_accept": true,
+      "note": "unchecked preimage remains a claim"
+    },
+    {
+      "id": "K016",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<-9223372036854775808,0,0,0,0>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,1>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": true,
+      "runtime_accept": false,
+      "note": "diagnostic multiplication overflow"
+    },
+    {
+      "id": "K017",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;nilpotent<d1*b=0>;\npreimage<c<0,1>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": false,
+      "runtime_accept": false,
+      "note": "duplicate clause"
+    },
+    {
+      "id": "K018",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; E<5>; V<4>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,1>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": false,
+      "runtime_accept": false,
+      "note": "field order"
+    },
+    {
+      "id": "K019",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,1>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": false,
+      "runtime_accept": false,
+      "note": "repair length"
+    },
+    {
+      "id": "K020",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,1>; d2_ext*c=z>;\nterminal<qed<verified>>\n>",
+      "accept": false,
+      "runtime_accept": false,
+      "note": "unsupported claim"
+    },
+    {
+      "id": "K021",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<Other_K0_Label; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,1>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": true,
+      "runtime_accept": true,
+      "note": "identifier names do not change pinned incidence"
+    },
+    {
+      "id": "K022",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0, 1>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": false,
+      "runtime_accept": true,
+      "note": "runtime source layout renders to specified form"
+    },
+    {
+      "id": "K-open",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,1>; d2_ext*c=z>;\nterminal<qed<open>>\n>",
+      "accept": true
+    },
+    {
+      "id": "K-refused",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,1>; d2_ext*c=z>;\nterminal<qed<refused>>\n>",
+      "accept": true
+    },
+    {
+      "id": "K-survivor",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,1>; d2_ext*c=z>;\nterminal<qed<survivor>>\n>",
+      "accept": true
+    },
+    {
+      "id": "K-trailing",
+      "profile": "pkt00-k0-v1",
+      "text": "cycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,1>; d2_ext*c=z>;\nterminal<qed<exact>>\n>junk",
+      "accept": false
+    },
+    {
+      "id": "K-comment",
+      "profile": "pkt00-k0-v1",
+      "text": "# source comment\ncycle_repair<\ncarrier<K0_CHORD_SQUARE; V<4>; E<5>; B<1>>;\nd1<[-1,0,0,1,-1],[1,-1,0,0,0],[0,1,-1,0,1],[0,0,1,-1,0]>;\nd2<[1],[1],[0],[0],[-1]>;\nobstruct<z<0,0,1,1,1>>;\nattach<f1; edges<e2,e3,e4>; boundary<0,0,1,1,1>>;\nnilpotent<d1*b=0>;\npreimage<c<0,1>; d2_ext*c=z>;\nterminal<qed<exact>>\n>",
+      "accept": false,
+      "runtime_accept": true,
+      "note": "comments belong to the runtime source adapter"
+    }
+  ],
+  "sn_conformance_cases": [
+    {
+      "id": "SN_001",
+      "start": "sn_presentation",
+      "text": "<>",
+      "accept": true
+    },
+    {
+      "id": "SN_002",
+      "start": "sn_presentation",
+      "text": "<a>",
+      "accept": true
+    },
+    {
+      "id": "SN_003",
+      "start": "sn_presentation",
+      "text": "<ab>",
+      "accept": true
+    },
+    {
+      "id": "SN_004",
+      "start": "sn_presentation",
+      "text": "<a->b>",
+      "accept": true
+    },
+    {
+      "id": "SN_005",
+      "start": "sn_presentation",
+      "text": "[a,b]",
+      "accept": true
+    },
+    {
+      "id": "SN_006",
+      "start": "sn_presentation",
+      "text": "u_0<>",
+      "accept": true
+    },
+    {
+      "id": "SN_007",
+      "start": "sn_presentation",
+      "text": "u_1<a>",
+      "accept": true
+    },
+    {
+      "id": "SN_008",
+      "start": "sn_presentation",
+      "text": "u_2<ab>",
+      "accept": true
+    },
+    {
+      "id": "SN_009",
+      "start": "sn_presentation",
+      "text": "u_6<a->b>",
+      "accept": true
+    },
+    {
+      "id": "SN_010",
+      "start": "sn_presentation",
+      "text": "r_0<>",
+      "accept": true
+    },
+    {
+      "id": "SN_011",
+      "start": "sn_presentation",
+      "text": "r_1<a>",
+      "accept": true
+    },
+    {
+      "id": "SN_012",
+      "start": "sn_presentation",
+      "text": "r_6<ab>",
+      "accept": true
+    },
+    {
+      "id": "SN_013",
+      "start": "sn_presentation",
+      "text": "r_6<a->b>",
+      "accept": true
+    },
+    {
+      "id": "SN_014",
+      "start": "sn_presentation",
+      "text": "NON_DESCENT",
+      "accept": true
+    },
+    {
+      "id": "SN_015",
+      "start": "sn_presentation",
+      "text": "",
+      "accept": false
+    },
+    {
+      "id": "SN_016",
+      "start": "sn_presentation",
+      "text": "a",
+      "accept": false
+    },
+    {
+      "id": "SN_017",
+      "start": "sn_presentation",
+      "text": "<a,b>",
+      "accept": false
+    },
+    {
+      "id": "SN_018",
+      "start": "sn_presentation",
+      "text": "u_1",
+      "accept": false
+    },
+    {
+      "id": "SN_019",
+      "start": "sn_presentation",
+      "text": "r_<ab>",
+      "accept": false
+    },
+    {
+      "id": "SN_020",
+      "start": "ground_token",
+      "text": "<>",
+      "accept": true
+    },
+    {
+      "id": "SN_021",
+      "start": "ground_token",
+      "text": "< >",
+      "accept": false
+    },
+    {
+      "id": "SN_022",
+      "start": "ground_token",
+      "text": "<0>",
+      "accept": false
+    },
+    {
+      "id": "SN_023",
+      "start": "ground_token",
+      "text": "",
+      "accept": false
+    },
+    {
+      "id": "SN_024",
+      "start": "supplied_token",
+      "text": "<a>",
+      "accept": true
+    },
+    {
+      "id": "SN_025",
+      "start": "supplied_token",
+      "text": "<0>",
+      "accept": true
+    },
+    {
+      "id": "SN_026",
+      "start": "supplied_token",
+      "text": "<z>",
+      "accept": true
+    },
+    {
+      "id": "SN_027",
+      "start": "supplied_token",
+      "text": "<ab>",
+      "accept": false
+    },
+    {
+      "id": "SN_028",
+      "start": "supplied_token",
+      "text": "<>",
+      "accept": false
+    },
+    {
+      "id": "SN_029",
+      "start": "supplied_token",
+      "text": "<A>",
+      "accept": false
+    },
+    {
+      "id": "SN_030",
+      "start": "retained_pair",
+      "text": "<ab>",
+      "accept": true
+    },
+    {
+      "id": "SN_031",
+      "start": "retained_pair",
+      "text": "<a0>",
+      "accept": true
+    },
+    {
+      "id": "SN_032",
+      "start": "retained_pair",
+      "text": "<01>",
+      "accept": true
+    },
+    {
+      "id": "SN_033",
+      "start": "retained_pair",
+      "text": "<a>",
+      "accept": false
+    },
+    {
+      "id": "SN_034",
+      "start": "retained_pair",
+      "text": "<abc>",
+      "accept": false
+    },
+    {
+      "id": "SN_035",
+      "start": "directed_cut",
+      "text": "<a->b>",
+      "accept": true
+    },
+    {
+      "id": "SN_036",
+      "start": "directed_cut",
+      "text": "<0->1>",
+      "accept": true
+    },
+    {
+      "id": "SN_037",
+      "start": "directed_cut",
+      "text": "<x->y>",
+      "accept": true
+    },
+    {
+      "id": "SN_038",
+      "start": "directed_cut",
+      "text": "<a-b>",
+      "accept": false
+    },
+    {
+      "id": "SN_039",
+      "start": "directed_cut",
+      "text": "<a=>b>",
+      "accept": false
+    },
+    {
+      "id": "SN_040",
+      "start": "simplex_cut",
+      "text": "[a,b]",
+      "accept": true
+    },
+    {
+      "id": "SN_041",
+      "start": "simplex_cut",
+      "text": "[0,1]",
+      "accept": true
+    },
+    {
+      "id": "SN_042",
+      "start": "simplex_cut",
+      "text": "[a;b]",
+      "accept": false
+    },
+    {
+      "id": "SN_043",
+      "start": "simplex_cut",
+      "text": "[ab]",
+      "accept": false
+    },
+    {
+      "id": "SN_044",
+      "start": "relation_token",
+      "text": "<ab>",
+      "accept": true
+    },
+    {
+      "id": "SN_045",
+      "start": "relation_token",
+      "text": "<a->b>",
+      "accept": true
+    },
+    {
+      "id": "SN_046",
+      "start": "relation_token",
+      "text": "[a,b]",
+      "accept": true
+    },
+    {
+      "id": "SN_047",
+      "start": "relation_token",
+      "text": "<a>",
+      "accept": false
+    },
+    {
+      "id": "SN_048",
+      "start": "section_lift",
+      "text": "u_0<>",
+      "accept": true
+    },
+    {
+      "id": "SN_049",
+      "start": "section_lift",
+      "text": "u_1<a>",
+      "accept": true
+    },
+    {
+      "id": "SN_050",
+      "start": "section_lift",
+      "text": "u_2<ab>",
+      "accept": true
+    },
+    {
+      "id": "SN_051",
+      "start": "section_lift",
+      "text": "u_6<a->b>",
+      "accept": true
+    },
+    {
+      "id": "SN_052",
+      "start": "section_lift",
+      "text": "u_12<x,y>",
+      "accept": true
+    },
+    {
+      "id": "SN_053",
+      "start": "section_lift",
+      "text": "u_<>",
+      "accept": false
+    },
+    {
+      "id": "SN_054",
+      "start": "section_lift",
+      "text": "u_a<>",
+      "accept": false
+    },
+    {
+      "id": "SN_055",
+      "start": "retraction_map",
+      "text": "r_0<>",
+      "accept": true
+    },
+    {
+      "id": "SN_056",
+      "start": "retraction_map",
+      "text": "r_1<a>",
+      "accept": true
+    },
+    {
+      "id": "SN_057",
+      "start": "retraction_map",
+      "text": "r_6<ab>",
+      "accept": true
+    },
+    {
+      "id": "SN_058",
+      "start": "retraction_map",
+      "text": "r_6<a->b>",
+      "accept": true
+    },
+    {
+      "id": "SN_059",
+      "start": "retraction_map",
+      "text": "r_<>",
+      "accept": false
+    },
+    {
+      "id": "SN_060",
+      "start": "non_descent",
+      "text": "NON_DESCENT",
+      "accept": true
+    },
+    {
+      "id": "SN_061",
+      "start": "non_descent",
+      "text": "non_descent",
+      "accept": false
+    },
+    {
+      "id": "SN_062",
+      "start": "non_descent",
+      "text": "REFUSAL",
+      "accept": false
+    },
+    {
+      "id": "SN_063",
+      "start": "digits",
+      "text": "0",
+      "accept": true
+    },
+    {
+      "id": "SN_064",
+      "start": "digits",
+      "text": "123",
+      "accept": true
+    },
+    {
+      "id": "SN_065",
+      "start": "digits",
+      "text": "",
+      "accept": false
+    },
+    {
+      "id": "SN_066",
+      "start": "glyph",
+      "text": "a",
+      "accept": true
+    },
+    {
+      "id": "SN_067",
+      "start": "glyph",
+      "text": "9",
+      "accept": true
+    },
+    {
+      "id": "SN_068",
+      "start": "glyph",
+      "text": "ab",
+      "accept": false
+    },
+    {
+      "id": "SN_069",
+      "start": "sn_presentation",
+      "text": "u_10<a>",
+      "accept": true
+    },
+    {
+      "id": "SN_070",
+      "start": "sn_presentation",
+      "text": "u_11<a->b>",
+      "accept": true
+    },
+    {
+      "id": "SN_071",
+      "start": "sn_presentation",
+      "text": "r_12<a->b>",
+      "accept": true
+    },
+    {
+      "id": "SN_072",
+      "start": "sn_presentation",
+      "text": "u_13<ab>",
+      "accept": true
+    },
+    {
+      "id": "SN_073",
+      "start": "sn_presentation",
+      "text": "r_14<a,b>",
+      "accept": true
+    },
+    {
+      "id": "SN_074",
+      "start": "sn_presentation",
+      "text": "u_15<a->b>",
+      "accept": true
+    },
+    {
+      "id": "SN_075",
+      "start": "sn_presentation",
+      "text": "r_16<ab>",
+      "accept": true
+    },
+    {
+      "id": "SN_076",
+      "start": "sn_presentation",
+      "text": "u_17<a->b>",
+      "accept": true
+    },
+    {
+      "id": "SN_077",
+      "start": "sn_presentation",
+      "text": "u_18<a,b>",
+      "accept": true
+    },
+    {
+      "id": "SN_078",
+      "start": "sn_presentation",
+      "text": "r_19<a->b>",
+      "accept": true
+    },
+    {
+      "id": "SN_079",
+      "start": "sn_presentation",
+      "text": "u_20<a,b>",
+      "accept": true
+    },
+    {
+      "id": "SN_080",
+      "start": "sn_presentation",
+      "text": "u_21<a->b>",
+      "accept": true
+    },
+    {
+      "id": "SN_081",
+      "start": "section_lift",
+      "text": "u_18<a,b>",
+      "accept": true
+    },
+    {
+      "id": "SN_082",
+      "start": "retraction_map",
+      "text": "r_20<a->b>",
+      "accept": true
+    },
+    {
+      "id": "SN_083",
+      "start": "section_lift",
+      "text": "u_21<a,b>",
+      "accept": true
+    },
+    {
+      "id": "SN_084",
+      "start": "section_lift",
+      "text": "u_bad",
+      "accept": false
+    },
+    {
+      "id": "SN_085",
+      "start": "retraction_map",
+      "text": "r_bad",
+      "accept": false
+    }
+  ],
+  "mssn_conformance_cases": [
+    {
+      "id": "MSSN_001",
+      "start": "raw_glyphs",
+      "text": "",
+      "accept": true
+    },
+    {
+      "id": "MSSN_002",
+      "start": "raw_glyphs",
+      "text": "a><b0<<",
+      "accept": true
+    },
+    {
+      "id": "MSSN_003",
+      "start": "raw_glyphs",
+      "text": "a>b>c>a",
+      "accept": true
+    },
+    {
+      "id": "MSSN_004",
+      "start": "raw_glyphs",
+      "text": "a0>b2>c1>a0",
+      "accept": true
+    },
+    {
+      "id": "MSSN_005",
+      "start": "word",
+      "text": "alpha",
+      "accept": true
+    },
+    {
+      "id": "MSSN_006",
+      "start": "word",
+      "text": "",
+      "accept": false
+    },
+    {
+      "id": "MSSN_007",
+      "start": "glyph_path",
+      "text": "a>b>c>a",
+      "accept": true
+    },
+    {
+      "id": "MSSN_008",
+      "start": "glyph_path",
+      "text": "a0>b2>c1>a0",
+      "accept": false
+    },
+    {
+      "id": "MSSN_009",
+      "start": "glyph_path",
+      "text": "a>b<c",
+      "accept": true
+    },
+    {
+      "id": "MSSN_010",
+      "start": "glyph_path",
+      "text": "a>>b",
+      "accept": false
+    },
+    {
+      "id": "MSSN_011",
+      "start": "label_path",
+      "text": "a0>b2>c1>a0",
+      "accept": true
+    },
+    {
+      "id": "MSSN_012",
+      "start": "label_path",
+      "text": "alpha>beta<gamma",
+      "accept": true
+    },
+    {
+      "id": "MSSN_013",
+      "start": "suffix_path",
+      "text": "a0>b2>c1>a0",
+      "accept": true
+    },
+    {
+      "id": "MSSN_014",
+      "start": "suffix_path",
+      "text": "a0>b12<c3",
+      "accept": true
+    },
+    {
+      "id": "MSSN_015",
+      "start": "suffix_path",
+      "text": "a>b",
+      "accept": false
+    },
+    {
+      "id": "MSSN_016",
+      "start": "path_list",
+      "text": "a>b;c<d",
+      "accept": true
+    },
+    {
+      "id": "MSSN_017",
+      "start": "path_list",
+      "text": "a>b,c<d",
+      "accept": false
+    },
+    {
+      "id": "MSSN_018",
+      "start": "suffix_list",
+      "text": "a0>b1;c2<d3",
+      "accept": true
+    },
+    {
+      "id": "MSSN_019",
+      "start": "scalar_path",
+      "text": "a:1.5>b:-2/3",
+      "accept": true
+    },
+    {
+      "id": "MSSN_020",
+      "start": "scalar_path",
+      "text": "a:1/0>b:2",
+      "accept": true
+    },
+    {
+      "id": "MSSN_021",
+      "start": "vector_path",
+      "text": "a[1,2]>b[3,4]",
+      "accept": true
+    },
+    {
+      "id": "MSSN_022",
+      "start": "edge_weight_path",
+      "text": "a>2.5>b<1<c",
+      "accept": true
+    },
+    {
+      "id": "MSSN_023",
+      "start": "edge_weight_path",
+      "text": "a>2<b",
+      "accept": false
+    },
+    {
+      "id": "MSSN_024",
+      "start": "labelled_path",
+      "text": "a-step>b-jump>c",
+      "accept": true
+    },
+    {
+      "id": "MSSN_025",
+      "start": "prefix_tree",
+      "text": ">ab",
+      "accept": true
+    },
+    {
+      "id": "MSSN_026",
+      "start": "prefix_tree",
+      "text": "><ab>cd",
+      "accept": true
+    },
+    {
+      "id": "MSSN_027",
+      "start": "postfix_tree",
+      "text": "ab>",
+      "accept": true
+    },
+    {
+      "id": "MSSN_028",
+      "start": "sequence",
+      "text": "a,b,c",
+      "accept": true
+    },
+    {
+      "id": "MSSN_029",
+      "start": "nested_tree",
+      "text": "(a,(b,c))",
+      "accept": true
+    },
+    {
+      "id": "MSSN_030",
+      "start": "head_term",
+      "text": "f(x,g(y))",
+      "accept": true
+    },
+    {
+      "id": "MSSN_031",
+      "start": "incidence",
+      "text": "[a,b]>[c,d]",
+      "accept": true
+    },
+    {
+      "id": "MSSN_032",
+      "start": "unicode_path",
+      "text": "α→β←γ",
+      "accept": true
+    },
+    {
+      "id": "MSSN_033",
+      "start": "arrow_path",
+      "text": "a→b←c",
+      "accept": true
+    },
+    {
+      "id": "MSSN_034",
+      "start": "bitstream",
+      "text": "10011010",
+      "accept": true
+    },
+    {
+      "id": "MSSN_035",
+      "start": "bitstream",
+      "text": "102",
+      "accept": false
+    },
+    {
+      "id": "MSSN_036",
+      "start": "octets",
+      "text": "deadbeef",
+      "accept": true
+    },
+    {
+      "id": "MSSN_037",
+      "start": "octets",
+      "text": "4",
+      "accept": false
+    },
+    {
+      "id": "MSSN_038",
+      "start": "rewrite_rule",
+      "text": "a=>b",
+      "accept": true
+    },
+    {
+      "id": "MSSN_039",
+      "start": "rewrite_rule",
+      "text": "=>a",
+      "accept": true
+    }
+  ],
+  "genesis_conformance_cases": [
+    {
+      "id": "GEN_001",
+      "start": "token",
+      "text": "<>",
+      "accept": true
+    },
+    {
+      "id": "GEN_002",
+      "start": "token",
+      "text": "<a>",
+      "accept": true
+    },
+    {
+      "id": "GEN_003",
+      "start": "token",
+      "text": "<ab>",
+      "accept": true
+    },
+    {
+      "id": "GEN_004",
+      "start": "token",
+      "text": "<a->b>",
+      "accept": true
+    },
+    {
+      "id": "GEN_005",
+      "start": "token",
+      "text": "<abc>",
+      "accept": false
+    },
+    {
+      "id": "GEN_006",
+      "start": "token",
+      "text": "[a,b]",
+      "accept": false
+    },
+    {
+      "id": "GEN_007",
+      "start": "supply_event",
+      "text": "supply(<>)",
+      "accept": true
+    },
+    {
+      "id": "GEN_008",
+      "start": "supply_event",
+      "text": "supply(<a>)",
+      "accept": true
+    },
+    {
+      "id": "GEN_009",
+      "start": "supply_event",
+      "text": "supply()",
+      "accept": false
+    },
+    {
+      "id": "GEN_010",
+      "start": "admit_datum_event",
+      "text": "admit_datum(<a>)",
+      "accept": true
+    },
+    {
+      "id": "GEN_011",
+      "start": "admit_datum_event",
+      "text": "admit_datum(<ab>)",
+      "accept": true
+    },
+    {
+      "id": "GEN_012",
+      "start": "admit_form_event",
+      "text": "admit_form(1)",
+      "accept": true
+    },
+    {
+      "id": "GEN_013",
+      "start": "admit_form_event",
+      "text": "admit_form(2)",
+      "accept": true
+    },
+    {
+      "id": "GEN_014",
+      "start": "admit_inst_event",
+      "text": "admit_inst(0,[])",
+      "accept": true
+    },
+    {
+      "id": "GEN_015",
+      "start": "admit_inst_event",
+      "text": "admit_inst(0,[0])",
+      "accept": true
+    },
+    {
+      "id": "GEN_016",
+      "start": "admit_inst_event",
+      "text": "admit_inst(1,[0,1])",
+      "accept": true
+    },
+    {
+      "id": "GEN_017",
+      "start": "admit_rule_all_event",
+      "text": "admit_rule_all(0)",
+      "accept": true
+    },
+    {
+      "id": "GEN_018",
+      "start": "impose_event",
+      "text": "impose(0,1)",
+      "accept": true
+    },
+    {
+      "id": "GEN_019",
+      "start": "delta_candidate",
+      "text": "delta<>",
+      "accept": true
+    },
+    {
+      "id": "GEN_020",
+      "start": "delta_candidate",
+      "text": "delta<NewDatum>",
+      "accept": true
+    },
+    {
+      "id": "GEN_021",
+      "start": "delta_candidate",
+      "text": "delta<NewDatum;NewForm(1)>",
+      "accept": true
+    },
+    {
+      "id": "GEN_022",
+      "start": "delta_candidate",
+      "text": "delta<NewInst(0,[0]);NewRuleAll(0)>",
+      "accept": true
+    },
+    {
+      "id": "GEN_023",
+      "start": "delta_candidate",
+      "text": "delta<InvalidItem>",
+      "accept": false
+    },
+    {
+      "id": "GEN_024",
+      "start": "regime_snapshot",
+      "text": "regime<data:2,forms:1,insts:1,rules:0>",
+      "accept": true
+    },
+    {
+      "id": "GEN_025",
+      "start": "regime_snapshot",
+      "text": "regime<data:a>",
+      "accept": false
+    },
+    {
+      "id": "GEN_026",
+      "start": "genesis_statement",
+      "text": "supply(<>)",
+      "accept": true
+    },
+    {
+      "id": "GEN_027",
+      "start": "genesis_statement",
+      "text": "delta<NewDatum>",
+      "accept": true
+    },
+    {
+      "id": "GEN_028",
+      "start": "genesis_statement",
+      "text": "regime<data:0,forms:0,insts:0,rules:0>",
+      "accept": true
+    },
+    {
+      "id": "GEN_029",
+      "start": "genesis_statement",
+      "text": "<>",
+      "accept": true
+    }
+  ],
+  "pre_genesis_conformance_cases": [
+    {
+      "id": "PG_001",
+      "start": "ground_token",
+      "text": "<>",
+      "accept": true
+    },
+    {
+      "id": "PG_002",
+      "start": "ground_token",
+      "text": "",
+      "accept": false
+    },
+    {
+      "id": "PG_003",
+      "start": "ground_token",
+      "text": "<a>",
+      "accept": false
+    },
+    {
+      "id": "PG_004",
+      "start": "ground_token",
+      "text": "<><>",
+      "accept": false
+    },
+    {
+      "id": "PG_005",
+      "start": "inscription",
+      "text": "<>",
+      "accept": true
+    },
+    {
+      "id": "PG_006",
+      "start": "inscription",
+      "text": "<a>",
+      "accept": true
+    },
+    {
+      "id": "PG_007",
+      "start": "inscription",
+      "text": "<b>",
+      "accept": true
+    },
+    {
+      "id": "PG_008",
+      "start": "inscription",
+      "text": "<ab>",
+      "accept": true
+    },
+    {
+      "id": "PG_009",
+      "start": "inscription",
+      "text": "<ba>",
+      "accept": true
+    },
+    {
+      "id": "PG_010",
+      "start": "inscription",
+      "text": "<aab>",
+      "accept": true
+    },
+    {
+      "id": "PG_011",
+      "start": "inscription",
+      "text": "",
+      "accept": false
+    },
+    {
+      "id": "PG_012",
+      "start": "inscription",
+      "text": "<",
+      "accept": false
+    },
+    {
+      "id": "PG_013",
+      "start": "inscription",
+      "text": ">",
+      "accept": false
+    },
+    {
+      "id": "PG_014",
+      "start": "inscription",
+      "text": "a",
+      "accept": false
+    },
+    {
+      "id": "PG_015",
+      "start": "inscription",
+      "text": "<c>",
+      "accept": false
+    },
+    {
+      "id": "PG_016",
+      "start": "inscription",
+      "text": "<<>>",
+      "accept": false
+    },
+    {
+      "id": "PG_017",
+      "start": "inscription",
+      "text": "<a><b>",
+      "accept": false
+    },
+    {
+      "id": "PG_018",
+      "start": "inscription",
+      "text": "< >",
+      "accept": false
+    },
+    {
+      "id": "PG_019",
+      "start": "inscription",
+      "text": "[]",
+      "accept": false
+    },
+    {
+      "id": "PG_020",
+      "start": "inscription",
+      "text": "<a->b>",
+      "accept": false
+    },
+    {
+      "id": "PG_021",
+      "start": "pre_genesis_regime",
+      "text": "{}",
+      "accept": true
+    },
+    {
+      "id": "PG_022",
+      "start": "pre_genesis_regime",
+      "text": "{<>}",
+      "accept": true
+    },
+    {
+      "id": "PG_023",
+      "start": "pre_genesis_regime",
+      "text": "{<>,<a>}",
+      "accept": true
+    },
+    {
+      "id": "PG_024",
+      "start": "pre_genesis_regime",
+      "text": "{<a>,<ab>,<>}",
+      "accept": true
+    },
+    {
+      "id": "PG_025",
+      "start": "pre_genesis_regime",
+      "text": "",
+      "accept": false
+    },
+    {
+      "id": "PG_026",
+      "start": "pre_genesis_regime",
+      "text": "<>",
+      "accept": false
+    },
+    {
+      "id": "PG_027",
+      "start": "pre_genesis_regime",
+      "text": "{<>,}",
+      "accept": false
+    },
+    {
+      "id": "PG_028",
+      "start": "pre_genesis_regime",
+      "text": "{",
+      "accept": false
+    },
+    {
+      "id": "PG_029",
+      "start": "pre_genesis_regime",
+      "text": "{ <> }",
+      "accept": false
+    },
+    {
+      "id": "PG_030",
+      "start": "pre_genesis_regime",
+      "text": "{supply(<>)}",
+      "accept": false
+    }
+  ],
+  "wdp_conformance_cases": [
+    {
+      "id": "WDP_001_MASTER_DIFF_CUT",
+      "start": "wdp_statement",
+      "text": "<a!=b>",
+      "accept": true
+    },
+    {
+      "id": "WDP_002_MASTER_SIMPLEX_PAIR",
+      "start": "wdp_statement",
+      "text": "<x,y>",
+      "accept": true
+    },
+    {
+      "id": "WDP_003_MASTER_QUOTIENT",
+      "start": "wdp_statement",
+      "text": "quot<a/fiber1>",
+      "accept": true
+    },
+    {
+      "id": "WDP_004_MASTER_D0_TRANSPORT",
+      "start": "wdp_statement",
+      "text": "d0(t)",
+      "accept": true
+    },
+    {
+      "id": "WDP_005_MASTER_D1_TRANSPORT",
+      "start": "wdp_statement",
+      "text": "d1(a,b)",
+      "accept": true
+    },
+    {
+      "id": "WDP_006_MASTER_HOMOTOPY",
+      "start": "wdp_statement",
+      "text": "H(a,b)",
+      "accept": true
+    },
+    {
+      "id": "WDP_007_MASTER_WITNESS_EXACT",
+      "start": "wdp_statement",
+      "text": "witness<fiber:w1,status:EXACT_REPAIR>",
+      "accept": true
+    },
+    {
+      "id": "WDP_008_MASTER_WITNESS_HOMOTOPIC",
+      "start": "wdp_statement",
+      "text": "witness<fiber:w2,status:HOMOTOPIC_ZERO>",
+      "accept": true
+    },
+    {
+      "id": "WDP_009_MASTER_WITNESS_CLOSED",
+      "start": "wdp_statement",
+      "text": "witness<fiber:w3,status:CLOSED_CLASS>",
+      "accept": true
+    },
+    {
+      "id": "WDP_010_MASTER_BALANCE_MATRIX",
+      "start": "wdp_statement",
+      "text": "balance<sites:2,trace:1>",
+      "accept": true
+    },
+    {
+      "id": "WDP_011_MASTER_REFUSAL_NON_CONSTANT",
+      "start": "wdp_statement",
+      "text": "refusal<ERR_FIBER_NON_CONSTANT>",
+      "accept": true
+    },
+    {
+      "id": "WDP_012_MASTER_REFUSAL_MALFORMED",
+      "start": "wdp_statement",
+      "text": "refusal<ERR_MALFORMED_FILLER>",
+      "accept": true
+    },
+    {
+      "id": "WDP_013_DIFF_CUT_ACCEPT",
+      "start": "distinct_cut",
+      "text": "<u!=v>",
+      "accept": true
+    },
+    {
+      "id": "WDP_014_DIFF_CUT_REJECT_NO_BANG",
+      "start": "distinct_cut",
+      "text": "<u=v>",
+      "accept": false
+    },
+    {
+      "id": "WDP_015_TRANSPORT_D0_ACCEPT",
+      "start": "d0_map",
+      "text": "d0(x)",
+      "accept": true
+    },
+    {
+      "id": "WDP_016_TRANSPORT_D0_REJECT_EMPTY",
+      "start": "d0_map",
+      "text": "d0()",
+      "accept": false
+    },
+    {
+      "id": "WDP_017_WITNESS_REJECT_INVALID_STATUS",
+      "start": "quotient_witness",
+      "text": "witness<fiber:w,status:INVALID_STATUS>",
+      "accept": false
+    },
+    {
+      "id": "WDP_018_REFUSAL_REJECT_UNKNOWN_CODE",
+      "start": "refusal",
+      "text": "refusal<UNKNOWN_ERROR>",
+      "accept": false
+    }
+  ]
+}
