@@ -1,8 +1,0 @@
-{
-  "id": "c022_ex11_css_4qubit",
-  "num_qubits": 4,
-  "generators": [
-    "+XXXX",
-    "+ZZZZ"
-  ]
-}

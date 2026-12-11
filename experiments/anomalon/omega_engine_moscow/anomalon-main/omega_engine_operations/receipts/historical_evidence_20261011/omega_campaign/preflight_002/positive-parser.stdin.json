@@ -1,1 +1,0 @@
-{"schema_version": "omega.symbol-game.runtime-request.v1", "action": "parse_unified_diff", "payload": "--- a/src/lib.rs\n+++ b/src/lib.rs\n@@ -1,1 +1,1 @@\n-old\n+new\n"}
