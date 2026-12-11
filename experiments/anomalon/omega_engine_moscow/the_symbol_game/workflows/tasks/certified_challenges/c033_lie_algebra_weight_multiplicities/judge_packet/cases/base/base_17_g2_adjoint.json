@@ -1,9 +1,0 @@
-{
-  "case_id": "base_17_g2_adjoint",
-  "algebra": "G2",
-  "query": "character",
-  "weight": [
-    0,
-    1
-  ]
-}

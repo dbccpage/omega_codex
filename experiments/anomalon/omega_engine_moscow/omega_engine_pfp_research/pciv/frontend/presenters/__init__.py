@@ -1,1 +1,0 @@
-"""Prompt Civilization output presenters."""

@@ -1,9 +1,0 @@
-{
-  "case_id": "c056_g02_relabel_alphabet_cd",
-  "task": "MINIMIZE",
-  "alphabet": [
-    "c",
-    "d"
-  ],
-  "regex": "(c|d)*cdd"
-}

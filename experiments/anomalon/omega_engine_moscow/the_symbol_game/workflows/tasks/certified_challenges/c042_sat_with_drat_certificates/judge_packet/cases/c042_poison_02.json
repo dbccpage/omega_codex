@@ -1,7 +1,0 @@
-{
-  "case_id": "c042_poison_02",
-  "family": "php",
-  "pigeons": -1,
-  "holes": 2,
-  "expected_status": "OUT_OF_SCOPE"
-}

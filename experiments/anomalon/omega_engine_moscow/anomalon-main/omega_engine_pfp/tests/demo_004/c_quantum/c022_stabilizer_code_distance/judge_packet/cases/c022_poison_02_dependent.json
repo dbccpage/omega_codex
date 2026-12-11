@@ -1,9 +1,0 @@
-{
-  "id": "c022_poison_02_dependent",
-  "num_qubits": 6,
-  "generators": [
-    "+XXIIII",
-    "+IIXXII",
-    "+XXXXII"
-  ]
-}
