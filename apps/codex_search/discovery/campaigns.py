@@ -220,8 +220,9 @@ def build_paper_lean_aleph_connections() -> dict[str, Any]:
             "Live omega_library vector packets were skipped because local postgresql-x64-19 is Stopped; "
             "connections below cite standing triage registry and primary manuscripts read directly on disk."
             if pg_probe["pg_library_status"] != "PASS"
-            else "Live omega_library packets included."
+            else "Live omega_library read-only packets retrieved and included."
         ),
+        "pg_library_packets": pg_probe["packets"],
         "math_estate_campaign1_topic_counts": _math_topic_counts(),
         "connections": connections,
     }

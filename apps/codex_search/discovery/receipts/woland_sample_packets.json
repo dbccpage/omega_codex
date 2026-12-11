@@ -1,7 +1,7 @@
 {
   "schema": "aleph_woland_sample_packets/v2",
   "authority_effect": "None",
-  "generated_at_utc": "2026-12-11T20:03:34.619931+00:00",
+  "generated_at_utc": "2026-12-11T20:19:34.477830+00:00",
   "packets": [
     {
       "schema": "woland_discovery_packet/v1",
@@ -200,12 +200,12 @@
     {
       "schema": "aleph_host_verification_receipt/v1",
       "issued_by": "host_lean_verifier",
-      "issued_at_utc": "2026-12-11T20:03:33.163526+00:00",
+      "issued_at_utc": "2026-12-11T20:19:32.848757+00:00",
       "goal_id": "GOAL-OBS-ADEQ-001",
       "frozen_statement_hash": "ddb905f2358a7713b6c6ea130b03828459e7442a4124946b9458c579ce42c215",
-      "repository_revision": "997ce931de1db823f76ac73c91e00a14f98778b1",
+      "repository_revision": "f37415b31739326d9a1617c5c2289d6a75284572",
       "target_path": "fm/lean/Aleph/Discovery/ObservationalAdequacy.lean",
-      "source_blob_hash": "64112f6ffb6c7c97b0a803d0d5d88a57bb20a190",
+      "source_blob_hash": "8db382b57b3f942c1e435ab6b873fdf5ddde4f45",
       "proof_artifact_hash": "b7f5d6c99a5cacda9cd4f0cb1546d27b18d27d417038e472fe5a01bf00bb5d44",
       "lean_toolchain": "leanprover/lean4:v4.33.0",
       "dependency_environment_hash": "5fb70d0bd903c364df54122c34ed4db2886efd9ebe593e044225857abc201ae5",
@@ -246,17 +246,17 @@
         "missing_expected_theorems": []
       },
       "verification_disposition": "VERIFIED_BY_HOST",
-      "receipt_id": "VER-f53e16f3233bb21b"
+      "receipt_id": "VER-a673bb91ed079a4f"
     },
     {
       "schema": "aleph_host_verification_receipt/v1",
       "issued_by": "host_lean_verifier",
-      "issued_at_utc": "2026-12-11T20:03:33.951521+00:00",
+      "issued_at_utc": "2026-12-11T20:19:33.784843+00:00",
       "goal_id": "GOAL-LLR-APPEND-002",
       "frozen_statement_hash": "2db84a12da4c85b1ce26262d840eec8618e48131ef1d5a06b122234e41b73a41",
-      "repository_revision": "997ce931de1db823f76ac73c91e00a14f98778b1",
+      "repository_revision": "f37415b31739326d9a1617c5c2289d6a75284572",
       "target_path": "fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean",
-      "source_blob_hash": "9044d0460a1f722906bc616cc4742e43993831d7",
+      "source_blob_hash": "996830570cd61a798f66227d81b394734cf80b01",
       "proof_artifact_hash": "54addf5197c9ba9189190beed190cb2c467a08cf1ca377d4dd43b764a2b3cb8f",
       "lean_toolchain": "leanprover/lean4:v4.33.0",
       "dependency_environment_hash": "5fb70d0bd903c364df54122c34ed4db2886efd9ebe593e044225857abc201ae5",
@@ -286,17 +286,17 @@
         "missing_expected_theorems": []
       },
       "verification_disposition": "VERIFIED_BY_HOST",
-      "receipt_id": "VER-390c1614fe0f57d2"
+      "receipt_id": "VER-d90022a9552045bf"
     },
     {
       "schema": "aleph_host_verification_receipt/v1",
       "issued_by": "host_lean_verifier",
-      "issued_at_utc": "2026-12-11T20:03:34.619931+00:00",
+      "issued_at_utc": "2026-12-11T20:19:34.477830+00:00",
       "goal_id": "GOAL-TRANS-DESC-003",
       "frozen_statement_hash": "80cc8b561ccbc6b51fe45d5387499cc58ec801046cc37933274dff021769d8cc",
-      "repository_revision": "997ce931de1db823f76ac73c91e00a14f98778b1",
+      "repository_revision": "f37415b31739326d9a1617c5c2289d6a75284572",
       "target_path": "fm/lean/Aleph/Discovery/TransformationDescent.lean",
-      "source_blob_hash": "untracked",
+      "source_blob_hash": "fc14081b85db89756d297d9422cc43a09f2e11af",
       "proof_artifact_hash": "f9d935d6afccc6ee8247ba76e499f35e701358d791b90911ef6f3228e8c6798d",
       "lean_toolchain": "leanprover/lean4:v4.33.0",
       "dependency_environment_hash": "5fb70d0bd903c364df54122c34ed4db2886efd9ebe593e044225857abc201ae5",
@@ -327,18 +327,18 @@
         "missing_expected_theorems": []
       },
       "verification_disposition": "VERIFIED_BY_HOST",
-      "receipt_id": "VER-9d52f957e2d35945"
+      "receipt_id": "VER-8d042f9109988ffd"
     }
   ],
   "recorded_verifier_outcomes": [
     {
       "schema": "woland_verifier_outcome/v2",
-      "recorded_at_utc": "2026-12-11T20:03:34.619931+00:00",
+      "recorded_at_utc": "2026-12-11T20:19:34.477830+00:00",
       "goal_id": "GOAL-OBS-ADEQ-001",
-      "receipt_id": "VER-f53e16f3233bb21b",
+      "receipt_id": "VER-a673bb91ed079a4f",
       "proof_artifact_hash": "b7f5d6c99a5cacda9cd4f0cb1546d27b18d27d417038e472fe5a01bf00bb5d44",
-      "repository_revision": "997ce931de1db823f76ac73c91e00a14f98778b1",
-      "source_blob_hash": "64112f6ffb6c7c97b0a803d0d5d88a57bb20a190",
+      "repository_revision": "f37415b31739326d9a1617c5c2289d6a75284572",
+      "source_blob_hash": "8db382b57b3f942c1e435ab6b873fdf5ddde4f45",
       "actual_verifier_command": "lake env lean Aleph/Discovery/ObservationalAdequacy.lean",
       "actual_exit_code": 0,
       "disposition": "VERIFIED_BY_HOST",
@@ -377,12 +377,12 @@
     },
     {
       "schema": "woland_verifier_outcome/v2",
-      "recorded_at_utc": "2026-12-11T20:03:34.619931+00:00",
+      "recorded_at_utc": "2026-12-11T20:19:34.477830+00:00",
       "goal_id": "GOAL-LLR-APPEND-002",
-      "receipt_id": "VER-390c1614fe0f57d2",
+      "receipt_id": "VER-d90022a9552045bf",
       "proof_artifact_hash": "54addf5197c9ba9189190beed190cb2c467a08cf1ca377d4dd43b764a2b3cb8f",
-      "repository_revision": "997ce931de1db823f76ac73c91e00a14f98778b1",
-      "source_blob_hash": "9044d0460a1f722906bc616cc4742e43993831d7",
+      "repository_revision": "f37415b31739326d9a1617c5c2289d6a75284572",
+      "source_blob_hash": "996830570cd61a798f66227d81b394734cf80b01",
       "actual_verifier_command": "lake env lean Aleph/Discovery/PartitionAppendObstruction.lean",
       "actual_exit_code": 0,
       "disposition": "VERIFIED_BY_HOST",
@@ -410,12 +410,12 @@
     },
     {
       "schema": "woland_verifier_outcome/v2",
-      "recorded_at_utc": "2026-12-11T20:03:34.619931+00:00",
+      "recorded_at_utc": "2026-12-11T20:19:34.477830+00:00",
       "goal_id": "GOAL-TRANS-DESC-003",
-      "receipt_id": "VER-9d52f957e2d35945",
+      "receipt_id": "VER-8d042f9109988ffd",
       "proof_artifact_hash": "f9d935d6afccc6ee8247ba76e499f35e701358d791b90911ef6f3228e8c6798d",
-      "repository_revision": "997ce931de1db823f76ac73c91e00a14f98778b1",
-      "source_blob_hash": "untracked",
+      "repository_revision": "f37415b31739326d9a1617c5c2289d6a75284572",
+      "source_blob_hash": "fc14081b85db89756d297d9422cc43a09f2e11af",
       "actual_verifier_command": "lake env lean Aleph/Discovery/TransformationDescent.lean",
       "actual_exit_code": 0,
       "disposition": "VERIFIED_BY_HOST",
