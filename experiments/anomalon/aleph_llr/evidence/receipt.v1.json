@@ -54,13 +54,13 @@
   "started_at": "2026-12-11T10:57:48.5789142-05:00",
   "completed_at": "2026-12-11T10:57:58.3026360-05:00",
   "exit_status": 0,
-  "stdout_path": "experiments/anomalon/aleph_llr/evidence/lake-build.log",
-  "stderr_path": "experiments/anomalon/aleph_llr/evidence/lake-build.log",
+  "stdout_path": "experiments/anomalon/aleph_llr/evidence/lake-build.txt",
+  "stderr_path": "experiments/anomalon/aleph_llr/evidence/lake-build.txt",
   "stderr_note": "PowerShell redirection merged stdout and stderr into one log.",
   "log_hashes": {
-    "experiments/anomalon/aleph_llr/evidence/lake-build.log": "12f1555ab743438e46d4c59d1d2e0b6f452a30714d13c1bc43b36b6e4026c387",
-    "experiments/anomalon/aleph_llr/evidence/reference-sweep.log": "b9935328234086b77bd3f7a6648d636be882c1f1e33b9b64a1b9b60bc474affd",
-    "experiments/anomalon/aleph_llr/evidence/import-audit.log": "6d34c21fcee506372dd5048319d9f051ba7ebd57d74d350ccd54d15a6364511c"
+    "experiments/anomalon/aleph_llr/evidence/lake-build.txt": "12f1555ab743438e46d4c59d1d2e0b6f452a30714d13c1bc43b36b6e4026c387",
+    "experiments/anomalon/aleph_llr/evidence/reference-sweep.txt": "b9935328234086b77bd3f7a6648d636be882c1f1e33b9b64a1b9b60bc474affd",
+    "experiments/anomalon/aleph_llr/evidence/import-audit.txt": "6d34c21fcee506372dd5048319d9f051ba7ebd57d74d350ccd54d15a6364511c"
   },
   "inspected_types": [
     "Aleph.FiniteReport.IR.LLR",
@@ -509,7 +509,7 @@
   "superseded_run_ids": [
     {
       "id": "llr-laws2",
-      "path": "experiments/anomalon/aleph_llr/evidence/superseded/llr-laws2-contains-sorryAx.log",
+      "path": "experiments/anomalon/aleph_llr/evidence/superseded/llr-laws2-contains-sorryAx.txt",
       "reason": "Earlier failed elaboration of an intermediate Laws file. Contains sorryAx. Not acceptance evidence."
     }
   ]
