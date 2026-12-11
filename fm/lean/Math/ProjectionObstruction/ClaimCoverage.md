@@ -146,7 +146,7 @@ for `existsUnique_directed_orbit_weights`, `orbit_tally_faithful_of_positive`,
 | V6914-CENTER | Written | The general extension-purity ceiling and marginal-distance inequality still need a Lean proof. The paper includes a finite attainment fixture. |
 | V6924-SCALED-CLIFFORD-LGGR | Written and numerical | Observation order and noisy equal-star minimax. The stochastic simulation runs remain finite evidence records. |
 | V6925-COSINE-TAYLOR-WINDOW, V6925-CUT-ENTROPY | Written and exact replay | The continuous error bound, its crossing, and the cut-entropy coefficients use rational certificates in the paper package. |
-| V6926-SIGNED-CYCLE-ONSET | Partial | `agreementBelowShortestChangedCycle` checks a supplied decomposition. Math's `ising_expansion` and `ising_partition_bond_sum` expand classical Gibbs factors. The phase contraction, cut-graph parity argument, existence of a decomposition and the analytic coefficient require separate proofs. [SignedCutProducts][signs] · [Classical bond expansion][bondexpansion] |
+| V6926-SIGNED-CYCLE-ONSET | Partial | Lean checks odd-vertex cancellation and reduction to the odd-edge sign product, then compares integer moment numerators with supplied cycle partitions. Constructing those partitions and identifying the moments and leading coefficient of the quantum purity remain open in Lean. [Signed-cut derivation](#v6926-signed-cycle-onset) |
 | V6926-EXACT-RING-CONTROLS | Lean at the square and hexagon endpoint, partial for the full time law | `square_endpoint` and `hexagon_endpoint` verify the required phase divisibility and compute the Gaussian integer reduced-matrix contractions, including the vertex switches. The endpoint gaps equal the rational prefactors. The all-time identity on arbitrary alternating even rings remains written. [IsingRingPurity][ringpurity] · [AlternatingRing][ring] · [Mathlib bridge][mathbridge] |
 | PO-000, P001-G1, P001-L1, P001-D1, P001-R1, P001-DP1, P001-S1 | Terms | Packaging label and aliases for C1, C2, D1–D5, E4, E5 and C3 respectively. [PO-000 ledger][po] |
 | R1 | Partial | `duhamel_observable_bound` is a discrete sum bound. Continuous locality weights and control of the integrated residual remain written. [CAQD Duhamel][duhamel] |
@@ -181,6 +181,47 @@ for `existsUnique_directed_orbit_weights`, `orbit_tally_faithful_of_positive`,
 | GS-000 | Terms | Paper identifier used for packaging. |
 | §3.1 and Remark 3.2 | Partial | `weighted_coarea` proves the natural-valued threshold sum with natural weights and counting multiplicity. The existing `finite_coarea` extracts an unweighted real-potential cut with small boundary-to-cardinality ratio. The real layer-cake identity, constrained binary-minimizer conclusion, graph-flow duality and coordinatewise real corollary remain separate. [WeightedDiscreteCoarea][coarea] · [FiniteCoarea][realcoarea] |
 | §§3.2–3.6 additional interpretations | Terms and written results | Finite counting-measure $L^1$ identification, Kakutani analogy, max-flow/min-cut background and the $SO(k)$ route carry the paper's distinct analytic or imported premises. |
+
+### V6926-SIGNED-CYCLE-ONSET
+
+**Statement** — Signs squaring to one have the same product on an edge tuple
+as on its odd-multiplicity support. Removing pairs preserves parity at each
+endpoint. With the paper’s independent spin differences, an odd vertex
+multiplicity gives zero. The summed integer moment numerators agree through
+any order on which the signs agree on all supplied cycles.
+
+**Holds On (Terms)** — Edge and vertex indices, supplied endpoint maps, fixed
+integer magnitudes, and the local difference law with multiplicities
+`1, 2, 1` at `−2, 0, 2`. The vertex list specifies the product of local
+moments. Each tuple either has an odd vertex on that list or comes with a
+cycle partition of its odd edges.
+
+**Discharges / Extends** — Extends the sign-product lemma in
+`SignedCutProducts` and the deposited `SignedCutCycle.lean` to lists with
+repeated occurrences and to sums of the surviving terms. The endpoints at
+`π/8` are separate checks in `IsingRingPurity`. [PO-000 §6.6.1][paper] ·
+[Earlier sign lemma][signs] · [Exact ring endpoints][ringpurity]
+
+**Counterexamples / Excluded Scope**
+
+countermodel: The all-positive square and the square with one sign flipped
+have equal quadratic moments and a quartic moment difference of 768.
+
+obstructs: A decoder from the quadratic report to the quartic moment would
+give the same fourth moment for both signings.
+
+The next dependency is the
+decomposition of an even-degree subgraph of a finite simple cut graph into
+edge-disjoint simple cycles. To reach the full theorem, the quantum
+phase contraction must then identify the moment expansion and its
+leading real Taylor coefficient. The classical Gibbs expansion supplies
+related parity bookkeeping under its own terms. [Classical bond expansion][bondexpansion]
+
+**Lean / Rust / Receipt Pointers** — The targeted Lean 4.33.0 build checks
+`expandedMomentNumerator_eq_of_cycle_agreement` with `propext` and
+`Quot.sound`. It also checks `Square.quadratic_report_blocks_quartic`.
+A direct enumeration of the four spin differences matched all 341 edge
+tuples of length at most four on the square. AuthorityEffect: None. [SignedCutMomentParity][momentparity]
 
 [po]: ../../../../atlas/papers/003_projection_obstruction/010_projection_obstruction/projection_obstruction_claim_ledger.md
 [pomanuscript]: ../../../../atlas/papers/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md#710-related-foundational-frameworks-protected-histories-and-bell-extensions
@@ -233,3 +274,6 @@ for `existsUnique_directed_orbit_weights`, `orbit_tally_faithful_of_positive`,
 [jordandeposit]: ../../../../atlas/papers/003_projection_obstruction/010_projection_obstruction/lean4/Po000JordanLie.lean
 [tracedeposit]: ../../../../atlas/papers/003_projection_obstruction/010_projection_obstruction/lean4/Po000JordanTrace.lean
 [boundsdeposit]: ../../../../atlas/papers/003_projection_obstruction/010_projection_obstruction/lean4/ProjectionBounds.lean
+
+[paper]: ../../../../atlas/papers/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md#661-shortest-cycle-that-changes-sign
+[momentparity]: ../../Aleph/0.4.2.3.1.SignedCutMomentParity.lean

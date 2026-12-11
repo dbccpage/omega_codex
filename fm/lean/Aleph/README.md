@@ -138,6 +138,7 @@ and imports Mathlib, so Aleph does not import it. The Init bridge is
 | `Aleph.«0.4.1.8.0.AlternatingRing»` | The square has no 3-cycle. Face signs are `±1`. The rational prefactors are `1/8` and `-1/32`. |
 | `Aleph.«0.4.1.9.0.QuotientDistance»` | The quotient distance of `(1, -1)` is 2. |
 | `Aleph.«0.4.2.3.0.SignedCutProducts»` | Agreement of integer sign products on the supplied pieces gives agreement on their concatenation. |
+| [SignedCutMomentParity](0.4.2.3.1.SignedCutMomentParity.lean) | Repeated edge pairs cancel from the sign and preserve vertex parity. Odd vertex multiplicity gives a zero local moment. Supplied cycle partitions give agreement of the summed moment numerators below the first changed cycle. |
 | `Aleph.«0.4.2.4.0.LipschitzDefect»` | A 2-Lipschitz map transfers its defect with constant 3. |
 | `Aleph.«0.4.2.5.0.ContractiveObservers»` | A contractive reading is at most the raw sum. |
 | `Aleph.«0.4.2.6.0.ChartAffine»` | A nonzero second difference blocks an affine chart sample. |
