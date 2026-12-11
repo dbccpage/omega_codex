@@ -8,7 +8,7 @@ No default literal is substituted.
 
 Acceptance is exactly consistency of the rows together with equality to the
 last-literal certificate. An accepted certificate reconstructs the stored
-literals, uses each dictionary slot once, and is the only accepted certificate
+literals, uses every dictionary slot at least once, and is the only accepted certificate
 for those rows.
 
 `normalizedRows` can make a conflicting table consistent. Acceptance of that
