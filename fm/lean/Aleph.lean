@@ -410,6 +410,7 @@ import Aleph.«1.2.0.0.51.WarrantHistories»
 import Aleph.«1.2.0.0.52.WitnessedComparison»
 import Aleph.«1.2.0.0.53.ProfilePreorderBridge»
 import Aleph.«1.2.0.1.0.LooseFileAxioms»
+import Aleph.«1.1.0.0.198.FiniteDistinction»
 
 /-!
 # Aleph
