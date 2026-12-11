@@ -1,11 +1,11 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/RejectionReuse.lean",
-  "source_sha256": "6652680e0dc51c74e83355e8c04a6e5553812251debc30554b35cae287e92a87",
+  "source": "fm/lean/Aleph/1.1.0.0.147.RejectionReuse.lean",
+  "source_sha256": "08be05138352a14e53b3f647cce507a01b65564d21d7fd45212105102091e76b",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 30,
   "allowed_axioms": [
     "Quot.sound",

@@ -1,4 +1,4 @@
-import WitnessedDifference.WdpBatch4
+import Aleph.«1.1.0.0.183.WdpBatch4»
 
 #print axioms WitnessedDifference.WdpBatch4.nat_two_mul_sq_ne_sq
 #print axioms WitnessedDifference.WdpBatch4.int_two_mul_sq_ne_sq

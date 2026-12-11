@@ -464,7 +464,7 @@ fn main() -> ExitCode {
         "mub_interface=source_reference atlas/papers/006_quantum_mechanics_and_gravity/006_mub classification_not_minted"
     );
     println!(
-        "lean_interface=source_reference fm/lean/AnomalonCosmos/WitnessedDifference/SwarmClaimLedgerContract.lean fm/lean/AnomalonCosmos/WitnessedDifference/SelfUpdateAdoptionGate.lean not_executed"
+        "lean_interface=source_reference fm/lean/Aleph/1.1.0.0.170.SwarmClaimLedgerContract.lean fm/lean/Aleph/1.1.0.0.159.SelfUpdateAdoptionGate.lean not_executed"
     );
     println!(
         "swarm_interface=source_reference experiments/anomalon/swarm/README.md claim_handling=existing"

@@ -1625,8 +1625,9 @@ It remains bound to source commit `117435fd0a0c12acfe6f846ca8bfd501403c7710`.
 | WDP-RSN-07 | All-word indistinguishability under total deterministic dynamics | history_collision | one-step swap counterexample; not a universal policy enumeration |
 | WDP-RSN-08 | Conditional original-world interpretation soundness | interpreted_claim_sound | graph instance; no empirical adequacy inference |
 
-All bindings name declarations in `lean4/research_programs/wdp_reasoning/`
-at repository root. Fresh targeted elaboration uses Lean 4.34.1; it is not a
+Current declarations live in `fm/lean/Aleph/1.1.3.0.0.WitnessedReasoning.lean`.
+The dated bindings named `lean4/research_programs/wdp_reasoning/` at repository
+root. Fresh targeted elaboration of that edition used Lean 4.34.1; it is not a
 build of the historical Mathlib package. Among the fifteen previous abstract
 declarations, fourteen use no axioms;
 `history_collision` uses standard `Quot.sound`, with no custom axioms or admitted
@@ -1651,8 +1652,8 @@ formal sources, exporters and replay outcomes.
 | WDP-RSN-11 | Finite edge-rule derivability equals independently defined graph reachability; accepted certificates transport both verdicts. **LEAN_PROVED.** | Executable.graph_derivable_iff_reachable; checked_graph_proof; checked_graph_countermodel | 64 graph kernel instances; Python original-question exporter. The old Python path decoder's source semantics remains separate. |
 | WDP-RSN-12 | Concrete foreign certificates can be replayed as closed Lean theorems about explicit input literals. **SCOPED_KERNEL_REPLAY.** | Per-instance result uses Executable.checkProof_sound or checkCountermodel_sound with `by decide` | Python corpus and eleven freshly emitted native cases, including seven refusals. Serializer correspondence and compiler/process trust remain explicit. |
 
-The 17 new declarations are in `ExecutableReasoning.lean`; their audit is
-`RefinementAxioms.lean`. Dependencies are confined to `propext` and `Quot.sound`.
+The 17 new declarations are in `fm/lean/Aleph/1.1.3.0.1.ExecutableReasoning.lean`; their audit is
+`fm/lean/Aleph/1.1.3.0.3.RefinementAxioms.lean` and adds no theorems. Dependencies are confined to `propext` and `Quot.sound`.
 These are a targeted root-library build on installed Lean 4.34.1, preserving
 the repository's 4.34.0 pin. The prior 15 declarations are audited separately.
 
@@ -1669,7 +1670,7 @@ All 154 canonical `WDP-*` rows above, the `REPRODUCTION-TABLE`, `WDP-R12/R13`, t
 | `AC-04-04` | `WDP-CH10-P02`, `WDP-CH10-P03`, `WDP-CH11-D01`, `WDP-CH11-O01` | `WitnessedDifference.{ObserverResolution, ObserverDescent}` · `engine_wdp::{observer, presheaf}` |
 | `AC-04-05` | `WDP-CH14-P01`, `WDP-CH16-P01`, `WDP-CH16-P02`, `GEN-WDP-74` | `WitnessedDifference.{Observer, Descent}` · `engine_wdp::{question_preserving_encoding, genesis_report_runtime}` |
 | `AC-04-06` | `WDP-CH18-P02`..`WDP-CH18-P08`, `WDP-CH19-P02`..`WDP-CH19-P14` | `WitnessedDifference.{ClassicalCorner, PacketAdapter, InstrumentAdapter}` · `engine_wdp::{stochastic_package, empirical_adapter, instrument_adapter}` |
-| `AC-04-07` | `WDP-RSN-01`..`WDP-RSN-12` | `fm/lean/AnomalonCosmos/WdpReasoning/{WitnessedReasoning, ExecutableReasoning}` · `engine_wdp::{witnessed_reasoning, witnessed_reasoning_replay}` |
+| `AC-04-07` | `WDP-RSN-01`..`WDP-RSN-12` | `fm/lean/Aleph/1.1.3.0.0.WitnessedReasoning.lean`, `fm/lean/Aleph/1.1.3.0.1.ExecutableReasoning.lean` · `engine_wdp::{witnessed_reasoning, witnessed_reasoning_replay}` |
 | `AC-04-08` | `DER-9163` (reconstruction certificate) | `code/rust/reconstruction_certificate.rs::check` · `engine_wdp --test reconstruction_certificate_guard` (accepts nondegenerate indefinite symmetric forms) |
 | `AC-04-09` | Comparison propagation & LGGR recovery | `code/rust/comparison_propagation.rs::psd_factor` · `code/rust/lggr_recovery.rs` → `lggr/recovery/batch01/` |
 | `AC-04-10` | `WDP-CH15-N01`, `GEN-WDP-51`, `GEN-WDP-O05` | `WitnessedDifference.FaithfulRepresentation` · `engine_wdp::coda::{pipeline, layer8_fda}` · `engine_wdp::authority_gap` |

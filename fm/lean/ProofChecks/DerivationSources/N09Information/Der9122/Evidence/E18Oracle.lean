@@ -1,5 +1,5 @@
-import WitnessedDifference.LggrIGlobalFailure
-import WitnessedDifference.LggrIZeroGate
+import Aleph.«1.1.0.0.103.LggrIGlobalFailure»
+import Aleph.«1.1.0.0.112.LggrIZeroGate»
 open WitnessedDifference LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrICountGap.Source LggrIZeroGate.Source LggrIGlobalFailure.Source
 
 def sample (n code : Nat) : List EvalTriple :=

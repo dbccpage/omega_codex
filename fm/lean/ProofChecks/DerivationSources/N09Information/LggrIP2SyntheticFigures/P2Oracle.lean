@@ -1,12 +1,12 @@
 import WitnessedDifference.LggrIFiveTrace
 import WitnessedDifference.LggrIKernelComposition
-import WitnessedDifference.LggrIEvaluatorResidual
-import WitnessedDifference.LggrIFullResidual
+import Aleph.«1.1.0.0.101.LggrIEvaluatorResidual»
+import Aleph.«1.1.0.0.102.LggrIFullResidual»
 import WitnessedDifference.LggrICancellation
-import WitnessedDifference.LggrIMetricDefinitions
-import WitnessedDifference.LggrICountGap
-import WitnessedDifference.LggrILocalDashboard
-import WitnessedDifference.EvaluatorGluingDefect
+import Aleph.«1.1.0.0.106.LggrIMetricDefinitions»
+import Aleph.«1.1.0.0.96.LggrICountGap»
+import Aleph.«1.1.0.0.104.LggrILocalDashboard»
+import Aleph.«1.1.0.0.21.EvaluatorGluingDefect»
 import WitnessedDifference.ProductOfExperts
 
 -- Reuse existing proofs; this executable view does not assert real exp/pow facts.

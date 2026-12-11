@@ -1,4 +1,4 @@
-import WitnessedDifference.GaussianIntQuantumReadout
+import Aleph.«1.1.0.0.34.GaussianIntQuantumReadout»
 
 /-!
 # Reversal-invariant readouts separate at most `N / 2 + 1` values

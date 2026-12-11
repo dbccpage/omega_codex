@@ -1,4 +1,4 @@
-import IncidenceIdentity
+import Aleph.«1.2.0.0.29.IncidenceIdentity»
 
 /-! Occupant budgets for the locally distinct incidences of IncidenceIdentity. -/
 set_option autoImplicit false

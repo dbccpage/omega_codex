@@ -1,11 +1,11 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/H3AccountTwentyfourth.lean",
-  "source_sha256": "25ddd4cdece7f821b61a622d832c41b3ad0137367318bad5b81179cbd9928471",
+  "source": "fm/lean/Aleph/1.1.0.0.51.H3AccountTwentyfourth.lean",
+  "source_sha256": "65f4ad4e71326782f10f26b4a1d0250d482e66a6bcc0d417266eeed66ba64d02",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 4,
   "allowed_axioms": [
     "Quot.sound",

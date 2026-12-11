@@ -1,4 +1,4 @@
-import WitnessedDifference.LggrIDefectKindNormalForm
+import Aleph.«1.1.0.0.98.LggrIDefectKindNormalForm»
 open WitnessedDifference LggrIDefectKindNormalForm LggrIDefectKindNormalForm.Source
 open LggrIDiagnosticQuotient LggrIDiagnosticQuotient.Source LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrICountGap.Source
 

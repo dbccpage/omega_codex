@@ -1,11 +1,11 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/DyadicPresentation.lean",
-  "source_sha256": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55",
+  "source": "fm/lean/Aleph/1.1.0.0.13.DyadicPresentation.lean",
+  "source_sha256": "223c41543745b28c94249eabadd2b307cee4b1287a2504d051ab8e261c20921c",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 15,
   "allowed_axioms": [
     "Quot.sound",

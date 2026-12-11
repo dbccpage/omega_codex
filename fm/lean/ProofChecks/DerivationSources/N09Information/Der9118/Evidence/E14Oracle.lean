@@ -1,4 +1,4 @@
-import WitnessedDifference.LggrIOneBitReconstruction
+import Aleph.«1.1.0.0.109.LggrIOneBitReconstruction»
 open WitnessedDifference LggrIOneBitReconstruction LggrIOneBitReconstruction.Source
 open LggrIDiagnosticQuotient LggrIDiagnosticQuotient.Source LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrICountGap.Source
 

@@ -1,4 +1,4 @@
-import PartnerOrbitCoverage
+import Aleph.«1.2.0.0.38.PartnerOrbitCoverage»
 
 /-!
 # Aleph.«0.2.5.0.11.PartnerWalkObservation»

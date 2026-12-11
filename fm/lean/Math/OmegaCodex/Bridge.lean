@@ -1,5 +1,5 @@
 import OmegaCodex.Recovery
-import WitnessedDifference.GaussianIntQuantumReadout
+import Aleph.«1.1.0.0.34.GaussianIntQuantumReadout»
 import WitnessedDifference.DaggerObserverPairing
 
 /-!

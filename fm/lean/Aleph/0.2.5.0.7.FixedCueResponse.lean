@@ -1,5 +1,5 @@
 import Aleph.«0.2.5.0.2.ContactHandoff»
-import CorrectionOrigins
+import Aleph.«1.2.0.0.14.CorrectionOrigins»
 
 /-!
 # Aleph.«0.2.5.0.7.FixedCueResponse»

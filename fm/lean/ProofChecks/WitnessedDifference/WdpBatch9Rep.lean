@@ -3,7 +3,7 @@
 
   Representative-theorem companion module for `WitnessedDifference.WdpBatch9`.
 -/
-import WitnessedDifference.WdpBatch9
+import Aleph.«1.1.0.0.189.WdpBatch9»
 
 namespace WitnessedDifference.WdpBatch9Rep
 

@@ -1,5 +1,5 @@
 import Init.Data.Rat
-import WitnessedDifference.LggrIFullResidual
+import Aleph.«1.1.0.0.102.LggrIFullResidual»
 -- Independent exact rational pointwise expansion over every verdict and weight triple.
 def values : List Rat := [-3/2,-1,0,1,3/2]
 def active (mask i : Nat) : Bool := (mask / 2^i) % 2 == 1

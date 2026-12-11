@@ -1,6 +1,6 @@
-import ProfilePreorderAndGenerator
+import Aleph.«1.2.0.0.53.ProfilePreorderBridge»
 import Computation.BinaryCoding
-import RetentionAndRefusal
+import Aleph.«1.2.0.0.43.RetentionAndRefusal»
 
 /-!
 # Side-record minimum and the task-sufficient code-count minimum

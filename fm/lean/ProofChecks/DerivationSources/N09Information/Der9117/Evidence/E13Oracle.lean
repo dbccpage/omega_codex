@@ -1,4 +1,4 @@
-import WitnessedDifference.LggrIPacketInsufficiency
+import Aleph.«1.1.0.0.110.LggrIPacketInsufficiency»
 open WitnessedDifference LggrIPacketInsufficiency LggrIPacketInsufficiency.Source
 open LggrIDiagnosticQuotient LggrIDiagnosticQuotient.Source
 open LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrICountGap.Source

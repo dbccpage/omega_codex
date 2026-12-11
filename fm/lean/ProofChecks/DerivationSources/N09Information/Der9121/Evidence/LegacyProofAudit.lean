@@ -1,4 +1,4 @@
-import WitnessedDifference.LggrILocalQuotient
+import Aleph.«1.1.0.0.105.LggrILocalQuotient»
 namespace WitnessedDifference.LggrICarrierKernel
 open WitnessedDifference.LggrILocalQuotient
 universe u v w

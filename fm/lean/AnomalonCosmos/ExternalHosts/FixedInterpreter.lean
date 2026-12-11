@@ -1,9 +1,12 @@
 import GenesisCompUniv
 import ExternalHosts.KleeneEvaluation
 import Computation.CanonicalStartWord
+import Aleph.«0.8.4.0.0.BoundedMachineEvaluation»
 
 /-! The fixed TM0 on its finite set of supported states. The configuration
-map forgets only the two finite representatives of blank-padded tape halves. -/
+map forgets only the two finite representatives of blank-padded tape halves.
+`bounded_evaluation_agrees` sends that halting law to the Aleph bounded
+evaluator. A finite fuel cutoff still leaves later halting open. -/
 namespace ExternalHosts.FixedInterpreter
 
 open Turing GenesisComputation.Universal
@@ -175,6 +178,15 @@ theorem no_mathlib_decider :
         DiagonalHalting.Decides (DiagonalHalting.NFReach (TuringRewriting.Rules machine)) d := by
   rintro ⟨d,p,h,dec⟩
   exact undecidable ⟨d,(computes_iff_mathlib _ _).mpr ⟨p,h⟩,dec⟩
+
+/-- The fixed machine's halting law is the premise of the Aleph evaluator.
+Some finite step budget returns a word exactly when this input evaluates. -/
+theorem bounded_evaluation_agrees (e : Code) (n : Nat) :
+    (∃ fuel w, Aleph.BoundedMachine.normalAt machine
+        (canonical entry bottom (digit false) (digit true) (pair (encode e) n)) fuel = some w)
+      ↔ ∃ v, Eval e n v :=
+  Aleph.BoundedMachine.interpreter_accepts_iff machine entry bottom (digit false) (digit true)
+    machine_law e n
 
 end
 end ExternalHosts.FixedInterpreter

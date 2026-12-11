@@ -1,5 +1,5 @@
-import WitnessedDifference.LggrINgdExposure
-import WitnessedDifference.LggrILocalQuotient
+import Aleph.«1.1.0.0.107.LggrINgdExposure»
+import Aleph.«1.1.0.0.105.LggrILocalQuotient»
 namespace E13LegacyProofAudit
 open WitnessedDifference LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrICountGap.Source LggrIZeroGate.Source PaperAE004
 namespace OmegaCore

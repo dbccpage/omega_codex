@@ -1,5 +1,5 @@
 import FermionSignCore
-import GenesisFspBridge
+import Aleph.«1.0.0.0.7.GenesisFspBridge»
 import FermionGinCore
 import HaltingQuotient
 import MeronClusterInvolution

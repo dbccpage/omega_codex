@@ -124,7 +124,7 @@ experiments/anomalon/omega_engine_moscow/woland_v0001/90_decomposition_and_recom
 experiments/anomalon/omega_engine_moscow/woland_v0001/V001_REVIEW_PACKET.md	5331	.md	03_team_woland_v0001.md
 experiments/anomalon/omega_engine_moscow/woland_v0001/contracts.py	31353	.py	03_team_woland_v0001.md
 experiments/anomalon/omega_engine_moscow/woland_v0001/decomposition_manifest.yaml	9389	.yaml	03_team_woland_v0001.md
-experiments/anomalon/omega_engine_moscow/woland_v0001/design.md	23672	.md	03_team_woland_v0001.md
+experiments/anomalon/omega_engine_moscow/woland_v0001/design.md	25096	.md	03_team_woland_v0001.md
 experiments/anomalon/omega_engine_moscow/woland_v0001/design/00_design_index.md	38240	.md	03_team_woland_v0001.md
 experiments/anomalon/omega_engine_moscow/woland_v0001/design/01_modern_symbol_game_pfp.md	58914	.md	03_team_woland_v0001.md
 experiments/anomalon/omega_engine_moscow/woland_v0001/design/02_exact_operads_and_reuse.md	61574	.md	03_team_woland_v0001.md

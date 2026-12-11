@@ -1,5 +1,5 @@
-import EmpiricalModel
-import EmpiricalRepair
+import Aleph.«1.2.0.0.19.EmpiricalModel»
+import Aleph.«1.2.0.0.20.EmpiricalRepair»
 
 /-!
 # CHSH repair floor over the sixteen local assignments (core Int)

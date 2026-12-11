@@ -1,4 +1,4 @@
-import WitnessedDifference.WdpBatch6
+import Aleph.«1.1.0.0.185.WdpBatch6»
 
 #print axioms WitnessedDifference.WdpBatch6.thickened_affine_cell_soundness
 #print axioms WitnessedDifference.WdpBatch6.thickened_affine_boundary_abstains

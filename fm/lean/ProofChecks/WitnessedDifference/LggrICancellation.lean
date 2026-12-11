@@ -1,5 +1,5 @@
 import WitnessedDifference.LggrIFiveTraceSource
-import WitnessedDifference.EvaluatorGluingDefect
+import Aleph.«1.1.0.0.21.EvaluatorGluingDefect»
 
 /-! D4 correspondence: reuse Omega's existing cancellation proof for the exact
 published two-trace claim. Original arithmetic definitions come from the

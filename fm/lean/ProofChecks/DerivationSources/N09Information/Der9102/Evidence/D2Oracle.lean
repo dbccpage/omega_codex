@@ -1,5 +1,5 @@
 import Init.Data.Rat
-import WitnessedDifference.LggrIEvaluatorResidual
+import Aleph.«1.1.0.0.101.LggrIEvaluatorResidual»
 
 open WitnessedDifference.PathSum WitnessedDifference.LggrIEvaluatorResidual
 -- Independent explicit rows, in a different order from the Rust records.

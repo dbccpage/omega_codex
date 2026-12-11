@@ -1,4 +1,4 @@
-import WitnessedDifference.LggrIDecomposition
+import Aleph.«1.1.0.0.97.LggrIDecomposition»
 namespace E8LegacyProofAudit
 open WitnessedDifference WitnessedDifference.LggrIMetricDefinitions.Source WitnessedDifference.LggrICountGap.Source WitnessedDifference.LggrIZeroGate.Source PaperAE004
 theorem deltaSum_cons (x : EvalTriple) (xs : List EvalTriple) :
