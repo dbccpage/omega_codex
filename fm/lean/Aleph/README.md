@@ -103,6 +103,13 @@ The list example stays in `fm/lean/nf/NormalFormsCore.lean`.
 
 ## Projection obstruction and coordinate-wise gauges
 
+The [PO-000 and GS-000 claim coverage](../Math/ProjectionObstruction/ClaimCoverage.md)
+links the papers' registered claims to Lean declarations and records the
+remaining proof obligations. The Math bridge package also builds selected
+deposited proofs and the real coordinate and derivative results.
+The [Ising ring proof](0.4.1.8.1.IsingRingPurity.lean) checks the square and
+hexagon purity contractions at `θ = π/8`.
+
 These modules restate finite cores from
 `atlas/papers/003_projection_obstruction/010_projection_obstruction` and
 `atlas/papers/003_projection_obstruction/020_coordinate_wise_additivity`.
@@ -129,6 +136,31 @@ and imports Mathlib, so Aleph does not import it. The Init bridge is
 | `Aleph.«0.4.2.7.0.SpectralSchatten»` | The singular-value 1-norm adds on orthogonal concatenation. The square sum of `(3)` and `(4)` is 25. |
 | `Aleph.«0.4.2.8.0.ShortTimeFactors»` | The factors `2kg` and `4k(k+1)g²` specialise to `2g`, `4g`, `8g²`, and `24g²`. The product-rule sum is 48. |
 | `Aleph.«0.4.2.9.0.JordanQuaternion»` | On integer quaternions, `ij ≠ ji`, and the commutator loop has curvature defect 2. |
+
+## M-compatible and SO(k) gauge classification (papers 030 and 040)
+
+Papers `030_m_compatible_gauge_classification` and
+`040_so_k_invariant_gauge_classification` keep their deposited Lean under
+`atlas/papers/.../lean4`. Those files import Mathlib. The finite cores below
+build with Init. `0.4.1.3.0.CoordinateWiseGauge` already supplies weighted
+coordinate sums, orbit collapse, and finite arithmetic counterexamples. Real normed spaces,
+Hahn–Banach, and the cofinal density step stay in
+`fm/lean/Math/ProjectionObstruction/GaugeClassificationMathlib.lean`.
+The Init bridge is `fm/lean/Math/ProjectionObstruction/AlephBridge.lean`.
+The integer-to-real cycle comparison lives in
+[`GaugeCycleBridge.lean`](../Math/ProjectionObstruction/GaugeCycleBridge.lean)
+and builds with the `GaugeClassificationMathlib` Lake target.
+
+| Module | Statement |
+| --- | --- |
+| `Aleph.«0.4.1.11.0.MaximalGaugeEndpoint»` | A supplied norming contraction equates gauge values on units. A radial split then gives `j x = j u0 * norm x`. One orbit and invariance give one weight. `(0, 1)` is not a scale of the only unit of `p.1 + 2 p.2`. |
+| `Aleph.«0.4.1.11.1.GaugeIndependenceWitnesses»` | `max` fails additivity, the zero diagnostic fails faithfulness, and `x + 2y` separates the two square-sum units. The single-weight failure is `ce2`. |
+| `Aleph.«0.4.1.12.0.TriangleSeparation»` | The separable cost is 2, its square is 4, and the squared Euclidean cost is 2. |
+| `Aleph.«0.4.1.12.1.PlanarRotationGauge»` | Invariance under a unit-joining relation is constancy. An integer matrix with `a² + b² = 1` acts on the integer circle and preserves the square sum. |
+| `Aleph.«0.4.1.12.2.CycleQuotient»` | Absolute mass is at least the absolute circulation, and one edge attains it. The weighted bound is the minimum weight times that value. The real `IsGLB` companion is `GaugeClassificationMathlib.normalized_cycle_quotient`. |
+| `Aleph.«0.4.1.12.3.EdgeDecomposition»` | Prefix splitting sums the diagnostic into singleton edges. |
+| `Aleph.«0.4.1.12.4.ClosureDualBound»` | `d1 ∘ d0 = 0` leaves `d1` fixed under an exact repair. A divergence-free witness is fixed under that repair. A minimizer passes a lower bound to the primal value. |
+| `Aleph.«0.4.1.12.5.AnchoredCycle»` | Circulation zero is an anchored tail. Equal circulation is an anchored difference. |
 
 ## Conditional density and dual-witness alignment (paper 080)
 

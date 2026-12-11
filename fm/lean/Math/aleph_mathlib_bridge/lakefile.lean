@@ -161,6 +161,10 @@ def projectionSources : Array Lean.Name :=
     `Probability.CriticalPercolation.Nilpotent.LowerCentralFG,
     `Probability.CriticalPercolation.Nilpotent.NilpotentSubgroupFG,
     `ProjectionObstruction.AlephMathlibBridge,
+    `ProjectionObstruction.Factorization.LocalDifferentiableRetraction,
+    `ProjectionObstruction.GaugeRigidity.DirectedCoordinateAdditivity,
+    `ProjectionObstruction.GaugeRigidity.PowerGauge,
+    `ProjectionObstruction.GaugeRigidity.RealCoordinateAdditivity,
   ]
 
 @[default_target]
@@ -169,13 +173,34 @@ lean_lib AlephMathlibBridge where
   roots := projectionSources
   globs := projectionSources.map Lake.Glob.one
 
+lean_lib GaugeClassificationMathlib where
+  srcDir := ".."
+  roots := #[
+    `ProjectionObstruction.GaugeClassificationMathlib,
+    `ProjectionObstruction.GaugeCycleBridge
+  ]
+
 lean_lib AlephInitSources where
   srcDir := "../.."
   roots := #[`Aleph]
   globs := #[
     .one `Aleph.«0.4.1.6.0.SignedCoordinateGauge»,
     .one `Aleph.«0.4.1.8.0.AlternatingRing»,
+    .one `Aleph.«0.4.1.12.2.CycleQuotient»,
     .one `Aleph.«0.4.2.4.0.LipschitzDefect»,
     .one `Aleph.«0.4.2.7.0.SpectralSchatten»,
     .one `Aleph.«0.4.2.9.0.JordanQuaternion»
   ]
+
+lean_lib ProjectionPaperDepositSources where
+  srcDir := "../../../../atlas/papers/003_projection_obstruction/010_projection_obstruction/lean4"
+  roots := #[
+    `ProjectionBounds,
+    `po000_l001_projection_transfer,
+    `po000_l001_replica_hierarchy,
+    `po000_l002_affine_obstruction
+  ]
+
+lean_lib ProjectionPaperCore where
+  srcDir := ".."
+  roots := #[`ProjectionObstruction.PaperCore]

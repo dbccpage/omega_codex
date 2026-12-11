@@ -11,6 +11,7 @@ import GroupTheory.PolycyclicRecognition.Geometry.RealLieJordanDecomposition
 import Imported.CoordinateWiseAdditivity.Gs003CoordinateL1
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Basic.Real.Basic
+import ProjectionObstruction.GaugeCycleBridge
 
 /-!
 # Mathlib bridge from the Init Aleph cores
@@ -36,6 +37,14 @@ The purity-gap equation also needs a physical model and its contraction proof.
 The double-angle step `sin(2t) cos(2t) = sin(4t) / 2` is the identity used
 inside `Probability.ParisiFinite.PhysicalGate`.
 
+`GaugeClassificationMathlib.norming_functional_from_hahn_banach` is the
+real norming-functional step from paper 030. The natural-number comparison is
+`Aleph.MaximalGaugeEndpoint.direction_independence`.
+
+`GaugeCycleBridge` compares `Aleph.CycleQuotient` with the normalized and
+weighted real cost sets. An integer cochain supported on a single minimal
+edge attains the corresponding real greatest lower bound after casting.
+
 AuthorityEffect: None.
 -/
 
@@ -50,11 +59,13 @@ open Aleph.JordanQuaternion
 open PaperGS003
 open scoped Manifold ContDiff Topology
 
+export GaugeCycleBridge
+  (cast_natAbs hahn_banach_supplies_the_norming_functional finSum_cast finSumNat_cast
+    circulation_of_integer_cochain singleEdge_cast l1Cost_eq_normalizedCycleCost weightedCost_eq_real
+    integer_attainment_matches_real_glb integer_weighted_attainment_matches_real_glb)
+
 def realL1 {k : Nat} (x : Fin k → ℝ) : ℝ :=
   ∑ i : Fin k, |x i|
-
-theorem cast_natAbs (z : Int) : (z.natAbs : ℝ) = |(z : ℝ)| := by
-  rw [← Int.cast_natCast, Int.natCast_natAbs, Int.cast_abs]
 
 theorem realBasis_norm {k : Nat} (i : Fin k) : realL1 (realBasis i) = 1 := by
   unfold realL1 realBasis

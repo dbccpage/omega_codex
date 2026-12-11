@@ -89,11 +89,22 @@ import Aleph.«0.4.1.4.0.ReplicaAdditivity»
 import Aleph.«0.4.1.5.0.ProjectionVisibility»
 import Aleph.«0.4.1.6.0.SignedCoordinateGauge»
 import Aleph.«0.4.1.7.0.GraphAutomorphisms»
+import Aleph.«0.4.1.7.1.OrbitWeights»
 import Aleph.«0.4.1.8.0.AlternatingRing»
+import Aleph.«0.4.1.8.1.IsingRingPurity»
 import Aleph.«0.4.1.9.0.QuotientDistance»
 import Aleph.«0.4.1.10.0.XiArithmetic»
 import Aleph.«0.4.1.10.1.ConditionalDensityLift»
 import Aleph.«0.4.1.10.2.DualWitnessXi»
+import Aleph.«0.4.1.11.0.MaximalGaugeEndpoint»
+import Aleph.«0.4.1.11.1.GaugeIndependenceWitnesses»
+import Aleph.«0.4.1.11.2.WeightedDiscreteCoarea»
+import Aleph.«0.4.1.12.0.TriangleSeparation»
+import Aleph.«0.4.1.12.1.PlanarRotationGauge»
+import Aleph.«0.4.1.12.2.CycleQuotient»
+import Aleph.«0.4.1.12.3.EdgeDecomposition»
+import Aleph.«0.4.1.12.4.ClosureDualBound»
+import Aleph.«0.4.1.12.5.AnchoredCycle»
 import Aleph.«0.4.2.0.0.FiniteGenesisExamples»
 import Aleph.«0.4.2.1.0.LicensedFrames»
 import Aleph.«0.4.2.1.1.FiniteLadderReadings»
@@ -106,6 +117,7 @@ import Aleph.«0.4.2.6.0.ChartAffine»
 import Aleph.«0.4.2.7.0.SpectralSchatten»
 import Aleph.«0.4.2.8.0.ShortTimeFactors»
 import Aleph.«0.4.2.9.0.JordanQuaternion»
+import Aleph.«0.4.2.10.0.ProjectedEvolution»
 import Aleph.«0.4.3.0.0.PresentationTransport»
 import Aleph.«0.5.0.0.0.QubitReadout»
 import Aleph.«0.5.1.0.0.TorusReadoutCost»
@@ -409,8 +421,16 @@ edge weights from the path flip. `Aleph.LipschitzDefect.transfer_K_three` is the
 constant 3. `Aleph.QuotientDistance.phi_eq_two` is the quotient distance.
 `Aleph.SpectralSchatten`, `Aleph.ShortTimeFactors`, and `Aleph.JordanQuaternion`
 are the integer spectral, jet-coefficient, and quaternion-plaquette cores.
-The completion `ℝ`, Banach manifolds, and operator algebras are outside this
-Init target.
+`Aleph.MaximalGaugeEndpoint` and `Aleph.GaugeIndependenceWitnesses` are the
+natural-number reading of paper 030: unit comparison under a supplied norming
+endomorphism, proportionality after a radial split, one orbit weight, and the
+witnesses that drop additivity, faithfulness, or unit constancy.
+`Aleph.TriangleSeparation`, `Aleph.PlanarRotationGauge`, `Aleph.CycleQuotient`,
+`Aleph.EdgeDecomposition`, `Aleph.ClosureDualBound`, and `Aleph.AnchoredCycle`
+are the integer reading of paper 040: the squared costs `4` and `2`, integer
+circle transport, the circulation quotient, prefix splitting, repair
+invariance, and anchored exactness. Hahn–Banach, real density, and `SO(k)` as
+a Lie group stay outside this Init target.
 -/
 
 /-!

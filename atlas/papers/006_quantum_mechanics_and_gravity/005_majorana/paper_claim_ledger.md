@@ -104,7 +104,7 @@ The deposited [research DAG](majorana_research_dag.json) records dependencies. T
 
 ## Historical DAG reconciliation
 
-The audit of 21 October recorded 46 new records and three aliases, with 29 unchanged dispositions, 13 lowered, one raised, and three reclassified among the new records. The source and audited columns below are the recorded labels for that date. The [machine-readable ledger](claim_ledger.yaml) preserves the source record and errata.
+The audit of 21 October recorded 46 new records and three aliases, with 29 unchanged dispositions, 13 lowered, one raised, and three reclassified among the new records. The source and audited columns below are the recorded labels for that date. The YAML register was removed on 2026-12-11. The table below is the remaining copy of that 21 October audit. The three errata from that register are at the end of this file.
 
 | Source id | Kind | TFQ record | DAG node | Source claimed | Audited | Reconciliation |
 |---|---|---|---|---|---|---|
@@ -157,3 +157,11 @@ The audit of 21 October recorded 46 new records and three aliases, with 29 uncha
 | `MAJ-PARITY-SECTOR-EXACT` | NEW | TFQ-1174 | `MAJ-PARITY-SECTOR-SPLIT-EXACT` | COMPUTATIONALLY_CHECKED | **COMPUTATIONALLY_CHECKED** | same |
 | `MAJ-THM-SYNDROME-RECOVERY` | NEW | TFQ-1147 | `MAJ-SYNDROME-RECOVERY-CRITERION` | PROVED_PROSE | **PROVED_PROSE** | same |
 | `MAJ-THM-TRICHOTOMY-EXHAUSTIVE` | NEW | TFQ-1142 | `MAJ-TRICHOTOMY-EXHAUSTIVE` | PROVED_LEAN | **PROVED_PROSE** | lowered |
+
+## Errata kept from the removed YAML register
+
+The file `claim_ledger.yaml` was removed on 2026-12-11. These three notes are the errata it carried.
+
+- **MAJ-ISING-BRAID-CHECK** (TFQ-1171, 2026-10-21). Monograph section 7.2 and ledger row MAJ-C7 present the Q(zeta_16) Ising braid identities as exact. The paper's Python check is floating point: `verify_yang_baxter_braid` builds complex numpy arrays with 1/sqrt 2 and tests `np.allclose(..., atol=1e-12)`, and `verify_quantum_dimensions` compares a float sqrt(2). F^2 = I and the hexagon are not checked in the paper code. Audited status OPEN for the exactness claim; the exact Majorana braid Yang-Baxter check is the crate twin MAJ-MAJORANA-BRAID-YB (TFQ-1172).
+- **README-CLAIM-RANGE** (2026-10-21). The README described the claim ledger as MAJ-C1 through MAJ-C17. The ledger runs MAJ-C1 through MAJ-C20. Corrected in the README.
+- **MAJ-LEAN-COVERAGE** (TFQ-1146/1154/1158/1161/1177-1179, 2026-10-21). Ledger rows MAJ-C11, C13, C15, C17, C18, C19 and C20 carry [VERIFIED] but their Lean declarations are definitional restatements, `rfl`, or Nat positivity facts (for C20 `multiterminal_crosstalk_channels_pos` gives M(M-1)/2 > 0 for M >= 4, not >= 6). The original labels are kept; the audited statuses are in the table.

@@ -109,6 +109,28 @@ def resetEnv (v : Int × Int × Int × Int) : Int × Int × Int × Int :=
   let (a00, a01, a10, a11) := v
   (a00 + a01, 0, a10 + a11, 0)
 
+/-- Cleared populations after the rotation with rows `(3, -4)` and `(4, 3)` on `(3, ±4)`.
+    Both the matrix and the vector are integers, so the products are numerators over 25
+    and the squares are numerators over 625. No section, field, or positivity hypothesis. -/
+theorem rotation_population_split :
+    ((3 : Int) * 3 + (-4) * 4) = -7 ∧
+    ((4 : Int) * 3 + 3 * 4) = 24 ∧
+    (-7) * (-7) = 49 ∧
+    (24 : Int) * 24 = 576 ∧
+    49 + 576 = 625 ∧
+    ((3 : Int) * 3 + (-4) * (-4)) = 25 ∧
+    ((4 : Int) * 3 + 3 * (-4)) = 0 ∧
+    (25 : Int) * 25 + 0 = 625 ∧
+    (3 : Int) * 3 = 9 ∧
+    (4 : Int) * 4 = 16 ∧
+    9 + 16 = 25 ∧
+    (2 : Int) * 3 * (-4) * 3 * 4 = -288 ∧
+    (2 : Int) * 3 * (-4) * 3 * (-4) = 288 ∧
+    (3 : Int) * 3 * 3 * 3 + 4 * 4 * 4 * 4 = 337 ∧
+    337 + -288 = 49 ∧
+    337 + 288 = 625 := by
+  decide
+
 theorem coherent_reversal_restores_offdiag :
     recordOffdiag (3, 0, 4, 0) = 12 ∧
     recordOffdiag (cnotRecord (3, 0, 4, 0)) = 0 ∧

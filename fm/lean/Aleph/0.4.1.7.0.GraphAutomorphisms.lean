@@ -3,9 +3,9 @@ import Aleph.«0.4.1.6.0.SignedCoordinateGauge»
 /-!
 # An explicit path and its edge-flip automorphism
 
-Source: GS-000 Theorems 2 and 3. The graph has vertices `Fin 3` and directed
-edges `0 → 1` and `1 → 2`. The vertex flip `0 ↔ 2` preserves the edge set and
-swaps the two edges. That map is the nontrivial element of this graph's
+Source: GS-000 Theorems 2 and 3. The graph has vertices `Fin 3` and undirected
+edges with ordered endpoints `0 → 1` and `1 → 2`. The vertex flip `0 ↔ 2`
+swaps the edges and reverses their endpoint orders. That map is the nontrivial element of this graph's
 automorphism action on edges.
 
 If an integer edge gauge is invariant under the flip, the two basis weights
