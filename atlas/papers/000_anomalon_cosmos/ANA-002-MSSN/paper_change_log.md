@@ -14,6 +14,8 @@
 - Checked the Aleph aggregate and the two new modules with the pinned Lean
   toolchain. These results do not discharge `TFQ-0514`, the atlas verifier
   specifications, a sheaf-theoretic ascent, or arithmetic/physical claims.
+- Retained `D = 0` and the separation of MSS-2 from S(2).
+
 
 ## 2026-12-07 — Initial Folder Skeleton
 

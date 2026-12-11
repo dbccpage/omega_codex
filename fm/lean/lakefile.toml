@@ -911,6 +911,22 @@ srcDir = "."
 roots = ["Aleph"]
 
 [[lean_lib]]
+name = "ProjectionObstructionInit"
+srcDir = "Math"
+roots = [
+  "ProjectionObstruction.Curvature.SU2Curvature",
+  "ProjectionObstruction.Factorization.ShortTimeJets",
+  "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1",
+  "ProjectionObstruction.OperatorNorm.SchattenOrthogonal",
+]
+
+[[lean_lib]]
+name = "AlephProjectionBridge"
+srcDir = "Math"
+roots = ["ProjectionObstruction.AlephBridge"]
+needs = ["ProjectionObstructionInit", "Aleph"]
+
+[[lean_lib]]
 name = "EschatonRelativeCompression"
 srcDir = "Math"
 roots = ["InformationTheory.RelativeCompression"]

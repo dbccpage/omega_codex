@@ -6,6 +6,8 @@
 
 This folder houses the Anomalon Cosmos reconstruction from Pre-Genesis (`<>`) through the Witnessed Difference Programme (`ANA-004-WDP`), the Local Green, Global Red series (`ANA-005-LGGR`), and Cognitive Operations & Institutional Inquiry (`ANA-006-COGOPS`), plus the relocated genesis provenance studies inside their matching level `docs/` folders. All claims and transitions hold strictly **on terms** (`Terms`, `holds_on`, `supplies_terms`) and record what was checked in a typed `Receipt`. Nothing here assigns final standing off the declared terms, and every result keeps four layers separate: **(1) formal distinction**, **(2) structural obstruction**, **(3) operational specification**, and **(4) performed witnessing**.
 
+Reusable mathematics for ANA-000 through ANA-003 is `fm/lean/Aleph`. The papers explain that library. Reading order is not a proof dependency. The alignment register is [`CANONICAL_ALEPH_ALIGNMENT.md`](CANONICAL_ALEPH_ALIGNMENT.md). The mark does not generate a later paper's carriers.
+
 The `ANA-001` arithmetic appendix (§7) studies what a signed prime sum can detect about the zeros of zeta and where the independent cancellation argument stops: [Signed prime sums at modulus one](ANA-001-SN/docs/signed_sum_audit.md).
 
 ---
@@ -22,7 +24,7 @@ Starting from the raw two-byte mark `<>` (`[0x3C, 0x3E]`), **what must parties s
 3. **What parties can derive on those `Terms`:**
    - Constructive isomorphism from `Licensed` offers to `beginningBill` (`oneOcc` / `d2`), separating `x = ("<>", Bool, id)` from `y = ("<>", Unit, const false)`.
    - Exact report-factorization criteria (`q` descends through `p` iff `q` is constant on every `p`-fiber), finite pigeonhole and `S(n)` stage bounds (`ANA-001-SN`), grammar/horizon/one-copy bounds (`ANA-002-MSSN`), multi-observer gluing and authorization boundaries (`ANA-003-GEN`), and dual-certified `l^1` cochain / presheaf / source-bound replay checks (`ANA-004-WDP`).
-4. **One owner per concept:**
+4. **Where each paper explains a concept** (`fm/lean/Aleph` owns the reusable mathematics):
    - Pre-Genesis `<>` <-> `oneOcc` bridge and `(X, D, Z)` ground: [`ANA-000-PREGEN`](ANA-000-PREGEN/paper.md).
    - `S(n)` reporting towers, `LawfulLift`, `HasCapacity`, arithmetic completions (`Tally`, `BalInt`, `SnGauss`, `SnGaussRat`), and `SubsetSchedule`: [`ANA-001-SN`](ANA-001-SN/paper.md).
    - `MSS-N` 101-row specification atlas, Ascent Triad, EBNF alphabets/starts, `MssnObstructionDetector`, finite horizon (`SameReportTree`), and endogenous limits: [`ANA-002-MSSN`](ANA-002-MSSN/paper.md).
