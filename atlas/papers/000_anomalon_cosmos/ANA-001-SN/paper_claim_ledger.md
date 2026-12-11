@@ -4,6 +4,8 @@
 - **Status:** `ARCHIVE RECEIPT RECORDED / LEAN4 INTEGRATED` ([`lean4/`](lean4/lakefile.lean) integrates the 5 `SnPresentation` modules from former `education/lean4/` and `SnArithmetic.lean`; archived suite modules remain in [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip); cross-linked to [`../CLAIM_LEDGER.md`](../CLAIM_LEDGER.md))
 - **AuthorityEffect:** None.
 
+Active mathematical owners are the Aleph rows in [`../canonical_aleph_claim_crosswalk.tsv`](../canonical_aleph_claim_crosswalk.tsv). The zip and `SnPresentation` entries below are historical. `Q-01` through `Q-07` stay `OPEN`. `MSS-2 = S(2)` stays refuted. Reading order is not a proof dependency.
+
 ---
 
 ## 1. Module & Claim Inventory (`Anomalon/ANA001/`)

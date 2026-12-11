@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-11 — Aleph ownership
+
+- Active arithmetic and grammar minima point at `fm/lean/Aleph`.
+- The suite zip stays historical. `Q-01` through `Q-07` stay open.
+- The `SnArithmetic.lean` header no longer defers the `S(n)` assignment. Proofs were not changed.
+- Repair is not identified with minimality. The bounded three-and-five class count was not replayed.
+
+
+
 ## 2026-12-07 — Suite Ingestion & Paper Scaffold (`ANA-001-SN`)
 
 - **Created folder structure:** `atlas/papers/000_anomalon_cosmos/ANA-001-SN/` with [`lean4/`](lean4/lakefile.lean), [`code/`](code/.gitkeep), [`code/test/`](code/test/.gitkeep), and `docs/`.

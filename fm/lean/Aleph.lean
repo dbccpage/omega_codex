@@ -3,6 +3,7 @@ import Aleph.«0.0.0.0.1.Relation»
 import Aleph.«0.0.0.0.2.Reports»
 import Aleph.«0.0.0.0.3.Obstruction»
 import Aleph.«0.0.0.0.4.Refinement»
+import Aleph.«0.0.0.0.6.TeachingInterface»
 import Aleph.«0.0.1.0.0.PointedRelations»
 import Aleph.«0.0.1.1.0.BooleanDifference»
 import Aleph.«0.0.1.2.0.Apartness»
@@ -129,6 +130,7 @@ import Aleph.«0.8.4.0.0.BoundedMachineEvaluation»
 import Aleph.«0.8.4.0.1.KleeneEvaluationCertificates»
 import Aleph.«0.8.4.1.0.UnaryGrammarWords»
 import Aleph.«0.9.0.0.0.AxiomReport»
+import Aleph.«0.9.1.0.0.AnaPaperAdapters»
 
 /-!
 # Aleph
@@ -147,6 +149,8 @@ The original section identifiers below point into the Cosmos DAG.
 | `Aleph.«0.0.0.0.2.Reports»` | `Report`, `Demand`, one-valued occasion report |
 | `Aleph.«0.0.0.0.3.Obstruction»` | `O`, `Factors`, `Cert`, empty-source counterexample |
 | `Aleph.«0.0.0.0.4.Refinement»` | `Joint` pairs the report with the demanded answer |
+| `Aleph.«0.0.0.0.6.TeachingInterface»` | single-comparison specialization of `O`; not a replacement for separate codomains |
+| `Aleph.«0.9.1.0.0.AnaPaperAdapters»` | paper-facing applications of canonical declarations |
 | `Aleph.«0.0.1.0.0.PointedRelations»` | `aleph:sec_0A` Pre-Genesis core |
 | `Aleph.«0.1.2.0.0.TwoPointIndexObstruction»` | PreGen carrier; inner product, completeness, bounded operators, ℓ², and closed subspaces are not supplied |
 | `Aleph.«0.1.0.0.0.ExtensionLabels»` | `aleph:sec_1` transition pair on the S(n) rung, not a counting theorem |

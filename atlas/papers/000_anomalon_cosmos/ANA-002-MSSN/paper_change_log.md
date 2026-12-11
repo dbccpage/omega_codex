@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-11 — Aleph ownership
+
+- `D = 0` stays. `MSS-2` stays distinct from `S(2)`.
+- The three-edge cycle theorems are the Aleph obstruction named here. `SameReportTree`, `MSS-8`, and `MSS-18` stay unported.
+- A passing grammar parse is not a decoder.
+
+
+
 ## 2026-12-07 — Initial Folder Skeleton
 
 - Created `atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/` with `lean4/`, `code/`, `code/test/`, and `docs/` placeholders.

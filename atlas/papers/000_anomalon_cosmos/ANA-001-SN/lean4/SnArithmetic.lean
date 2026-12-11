@@ -8,7 +8,7 @@ Standalone Lean 4.35.0 (`Init` only, zero Mathlib, zero `sorry`, zero `admit`, z
 matching `lean-toolchain` (`leanprover/lean4:v4.35.0`).
 `AuthorityEffect: None`.
 
-Working note on Anomalon structure (`ANA-000 = Pre-Genesis`; `ANA-001` assigns `S(n)`):
+ANA-000 is Pre-Genesis. Reusable arithmetic lives in `fm/lean/Aleph`.
 Three separate ledgers are kept explicit throughout:
 - **Ledger 1 (Host metatheory):** Lean 4.35.0 dependent type theory (inductive types, structural recursion,
   `Eq`, `Setoid`, `Quotient`, `Quot.sound`, `propext`).
