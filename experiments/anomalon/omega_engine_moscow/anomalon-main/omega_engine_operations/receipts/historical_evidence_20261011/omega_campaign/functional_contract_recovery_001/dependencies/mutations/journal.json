@@ -1,0 +1,7 @@
+{
+  "schema": "omega.projection-generation.mutation-journal.v1",
+  "authority_effect": "None",
+  "source_commit": "36b362c8207070e3f02ddeecfd3cec5b5b3b5465",
+  "state": "BYTE_IDENTICAL_RESTORATION_PASSED",
+  "cases": ["pending-population", "source-digest"]
+}

@@ -1,0 +1,89 @@
+{
+  "schema": "omega.finite-lp-diagnostics.migration.v1",
+  "authority_effect": "None",
+  "source_commit_before_changes": "0c61514db90091cd3b8fe53a6cd2315352d01432",
+  "source": "omega_engine/crates_rs/omega_functional/src/norms.rs",
+  "file_contract": "omega_engine_governance/contracts/contracts_omega_engine_crates/functional/finite_lp_diagnostics.contract.yaml",
+  "mathematical_declaration": {
+    "source": "omega_engine_governance/contracts/contracts_omega_engine_crates/mathematics/linear_algebra/norms.contract.yaml",
+    "projection": "omega_engine/crates_rs/omega_contracts/src/contract_canonical_definitions/math/norms.contract.yaml",
+    "sha256": "579edd6db0c8b111cbe1da02578c1daef4f2b24c327b5d3f0a394cea2e330b63",
+    "disposition": "UNCHANGED_REVIEWED_DECLARATION; not exact numerical evidence"
+  },
+  "legacy": {
+    "path": "omega_engine/crates/functional/norms.py",
+    "literal_absolute_importers": [
+      "omega_engine/_tests_unit/test_functional_doc2.py",
+      "omega_engine/crates/functional/quantum_gaps.py"
+    ],
+    "literal_relative_importers": [
+      "omega_engine/crates/functional/__init__.py"
+    ],
+    "disposition": "RETAIN_UNCHANGED_PENDING_COMPLETE_CALLER_AND_MODULE_MIGRATION",
+    "unported_functions": [
+      "l1 re-export",
+      "lp_subadditivity",
+      "normalize",
+      "verify_inequality"
+    ],
+    "limitations": "Literal imports only; no full reflection/entrypoint census or NumPy shape/API parity."
+  },
+  "semantics": {
+    "value": "Finite approximate Lp magnitude; zero for an empty vector.",
+    "order": "p > 0, with positive infinity interpreted as the max magnitude.",
+    "classification": "Norm for p >= 1, QuasiNorm for 0 < p < 1; no triangle-inequality status for quasi-norms.",
+    "result": "Private LpMagnitude; no deserializer, exact-certificate or quantum-state interpretation.",
+    "range_policy": "Nonfinite inputs and unrepresentable numerical results have typed refusals.",
+    "infinity_compatibility": "The native max-norm interpretation is intentional. The old raw power formula can return 1 for p=+infinity and is not treated as a correct oracle."
+  },
+  "decimal_oracles": [
+    {
+      "values": [
+        1,
+        2,
+        2
+      ],
+      "p": 3,
+      "native_expected_literal": "2.5712815906582354",
+      "relative_tolerance": "1e-14"
+    },
+    {
+      "values": [
+        1e-300,
+        1e-300
+      ],
+      "p": 0.0005,
+      "native_expected_literal": "1.1481306952742546e302",
+      "relative_tolerance": "5e-12"
+    },
+    {
+      "values": [
+        1e+200,
+        1e-200
+      ],
+      "p": 0.01,
+      "native_expected_literal": "1.0100496620928765e200",
+      "relative_tolerance": "5e-12"
+    }
+  ],
+  "population_delta": {
+    "rust_files": 1,
+    "source_bindings": 1,
+    "native_unit_tests": 9,
+    "compile_time_documentation_witnesses": 1
+  },
+  "nonclaims": [
+    "exact or quotient-distance certification",
+    "global floating rounding-error envelope",
+    "complete legacy module parity",
+    "quantum state normalization",
+    "actor licensing",
+    "Linux portability",
+    "live providers"
+  ],
+  "open_obligations": [
+    "seven other native declarations",
+    "complete legacy norm module and caller migration",
+    "full M1-M5 acceptance"
+  ]
+}

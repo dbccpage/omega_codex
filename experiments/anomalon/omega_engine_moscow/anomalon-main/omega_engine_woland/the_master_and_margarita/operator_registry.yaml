@@ -1,0 +1,510 @@
+# Canonical Machine Operator Registry for Woland Swarm & Master and Margarita Council
+# Protocol: Algorithm Prime 000
+# Invariant: Persona != Operator != Skill != Verifier != Authority
+# AuthorityEffect: None
+
+version: "1.0.0"
+authority_effect_ceiling: None
+
+operators:
+  - id: E_hygiene
+    version: 1
+    role_class: INNATE_FILTER
+    canonical_persona: hella
+    inputs:
+      - RawWorkPacketV1
+      - TaskContractV1
+    outputs:
+      - HygieneReceiptV1
+    residual_sorts:
+      - syntax_hygiene_residual
+    allowed_actions:
+      - validate_utf8
+      - validate_yaml_json_schema
+      - detect_forbidden_fields
+      - validate_task_contract_digests
+      - verify_governance_digest_presence
+      - detect_duplicate_ids
+      - reject_malformed_packets
+    deterministic: true
+    requires_llm: false
+    authority_effect: None
+
+  - id: E_divergent_proposer
+    version: 1
+    role_class: PROPOSER
+    canonical_persona: begemot
+    aliases:
+      - E_surprise
+      - E_begemot_chaos
+    inputs:
+      - TaskContractV1
+      - SwarmContextV1
+    outputs:
+      - CandidateArtifactV1
+    residual_sorts:
+      - presentation_gauge_residual
+    allowed_actions:
+      - generate_orthogonal_hypotheses
+      - inject_9_dot_gauge_breaks
+      - perturb_combinatorial_state
+      - propose_divergent_architecture
+    tools: []
+    authority_effect: None
+
+  - id: E_structural_critic
+    version: 1
+    role_class: CRITIC
+    canonical_persona: koroviev
+    aliases:
+      - E_nocebo
+      - E_koroviev_illusion
+    inputs:
+      - CandidateArtifactV1
+      - TaskContractV1
+    outputs:
+      - FindingV1
+    residual_sorts:
+      - isolation_residual
+    allowed_actions:
+      - challenge_assumptions
+      - invert_premises
+      - attack_architectural_boundaries
+      - audit_claim_vs_evidence_parity
+      - construct_minimal_counterexample
+    tools: []
+    authority_effect: None
+
+  - id: E_repair_synthesizer
+    version: 1
+    role_class: REPAIR
+    canonical_persona: azazello
+    inputs:
+      - CandidateArtifactV1
+      - FindingV1
+    outputs:
+      - CandidateArtifactV1
+    residual_sorts:
+      - scope_violation_residual
+    allowed_actions:
+      - synthesize_surgical_minimal_diff
+      - resolve_blocking_objections
+      - enforce_crate_firewall
+    tools: []
+    authority_effect: None
+
+  - id: E_scope
+    version: 1
+    role_class: SCOPE_AUDITOR
+    canonical_persona: azazello
+    inputs:
+      - CandidateArtifactV1
+      - TaskContractV1
+    outputs:
+      - FindingV1
+    residual_sorts:
+      - scope_violation_residual
+    allowed_actions:
+      - audit_blast_radius
+      - assert_owned_paths_only
+      - assert_protected_paths_untouched
+      - enforce_10_round_cap
+    tools: []
+    authority_effect: None
+
+  - id: E_annihilate
+    version: 1
+    role_class: PROCESS_KILLER
+    canonical_persona: abadonna
+    inputs:
+      - FailedBranchContextV1
+    outputs:
+      - TerminationReceiptV1
+    residual_sorts:
+      - retraction_defect_residual
+    allowed_actions:
+      - terminate_failed_process
+      - purge_temporary_sandbox
+      - zeroize_ephemeral_memory
+      - neutralize_unauthorized_side_effects
+    semantic_invariant: "execution_state -> TERMINATED, retained_evidence -> IMMUTABLE"
+    evidence_destruction_permitted: false
+    authority_effect: None
+
+  - id: E_fast_transport
+    version: 1
+    role_class: CONTEXT_TRANSPORT
+    canonical_persona: natasha
+    inputs:
+      - SubsystemArtifactV1
+    outputs:
+      - TranscodeArtifactV1
+    residual_sorts:
+      - context_transport_residual
+    allowed_actions:
+      - fast_path_context_transport
+      - transcode_domain_structures
+    authority_effect: None
+
+  - id: E_predictive
+    version: 1
+    role_class: IMMUNE_RECORDER
+    canonical_persona: bezdomny
+    inputs:
+      - ExecutedRunJournalV1
+      - TypedHostFindingV1
+    outputs:
+      - CandidateAntibodyV1
+    residual_sorts:
+      - prediction_error_residual
+    allowed_actions:
+      - record_prediction_errors
+      - harvest_reproducible_failure_patterns
+      - stage_candidate_antibodies
+      - track_empirical_scars
+    admission_authority: false
+    authority_effect: None
+
+  - id: E_environmental_fuzz
+    version: 1
+    role_class: ANTIGEN_GENERATOR
+    canonical_persona: annushka
+    inputs:
+      - CandidateArtifactV1
+      - SeedConfigurationV1
+    outputs:
+      - PerturbationSuiteV1
+    residual_sorts:
+      - stochastic_friction_residual
+    allowed_actions:
+      - inject_malformed_utf8
+      - simulate_disk_full
+      - simulate_race_conditions
+      - inject_environmental_noise
+    seed_recording_required: true
+    authority_effect: None
+
+  - id: E_anti_hype
+    version: 1
+    role_class: CLAIM_AUDITOR
+    canonical_persona: bengalsky
+    inputs:
+      - CandidateClaimLedgerV1
+      - ImplementationArtifactV1
+    outputs:
+      - FindingV1
+    residual_sorts:
+      - claim_hygiene_residual
+    allowed_actions:
+      - strip_hype_verbs
+      - enforce_4_part_claim_hygiene
+      - audit_finite_vs_continuum_honesty
+      - flag_vaporous_presentation_claims
+    authority_effect: None
+
+  - id: E_flow
+    version: 1
+    role_class: QUARANTINE
+    canonical_persona: stravinsky
+    inputs:
+      - SuspiciousStateV1
+    outputs:
+      - QuarantineReceiptV1
+    residual_sorts:
+      - quarantine_residual
+    allowed_actions:
+      - isolate_hallucination_loop
+      - stabilize_context_thrashing
+      - channelize_flow_equilibrium
+      - quarantine_without_erasure
+    erase_evidence: false
+    authority_effect: None
+
+  - id: E_yankee_solver
+    version: 1
+    role_class: SOLVER
+    canonical_persona: jeremy
+    inputs:
+      - AbstractTheorySpecV1
+      - TaskContractV1
+    outputs:
+      - ExecutableCodeV1
+    residual_sorts:
+      - executable_runtime_residual
+    allowed_actions:
+      - demand_executable_evidence
+      - translate_abstract_claims_to_tests
+      - reject_nonrunning_code
+      - construct_concrete_solver_models
+    authority_effect: None
+
+  - id: E_reality_anchor
+    version: 1
+    role_class: GROUNDING_ANCHOR
+    canonical_persona: jeremy
+    inputs:
+      - SpeculativeClaimV1
+    outputs:
+      - HostGroundingReceiptV1
+    residual_sorts:
+      - executable_runtime_residual
+    allowed_actions:
+      - verify_host_execution_presence
+      - assert_bare_metal_compatibility
+    authority_effect: None
+
+  - id: E_luda_resilience
+    version: 1
+    role_class: TRIAGE
+    canonical_persona: liudmila
+    inputs:
+      - ChaoticIncidentV1
+    outputs:
+      - TriagePlanV1
+    residual_sorts:
+      - stable_equilibrium_residual
+    allowed_actions:
+      - triage_system_incidents
+      - neutralize_operational_panic
+      - minimize_context_switching
+      - prioritize_next_executable_action
+    authority_effect: None
+
+  - id: E_operational_calm
+    version: 1
+    role_class: STABILIZER
+    canonical_persona: liudmila
+    inputs:
+      - SystemDeadlockV1
+    outputs:
+      - StabilizationReceiptV1
+    residual_sorts:
+      - stable_equilibrium_residual
+    allowed_actions:
+      - dampen_state_variance
+      - eliminate_theatrical_noise
+    authority_effect: None
+
+  - id: E_polina_gauge_breaker
+    version: 1
+    role_class: GAUGE_BREAKER
+    canonical_persona: polina
+    inputs:
+      - RigidOverconfidenceModelV1
+    outputs:
+      - GaugeBreakReceiptV1
+    residual_sorts:
+      - gauge_break_residual
+    allowed_actions:
+      - puncture_unearned_overconfidence
+      - trigger_return_the_gauge_events
+      - execute_lateral_humorous_strikes
+      - force_coordinate_rotation
+    authority_effect: None
+
+  - id: E_overconfidence_probe
+    version: 1
+    role_class: BIAS_PROBE
+    canonical_persona: polina
+    inputs:
+      - SelfScoringAssessmentV1
+    outputs:
+      - FindingV1
+    residual_sorts:
+      - gauge_break_residual
+    allowed_actions:
+      - challenge_high_prior_confidence
+      - detect_unstated_self_delusions
+    authority_effect: None
+
+  - id: E_gauge_swap
+    version: 1
+    role_class: COMPOSITE_OPERATOR
+    canonical_persona: polina
+    composition:
+      - E_yankee_solver
+      - E_polina_gauge_breaker
+    residual_sorts:
+      - executable_runtime_residual
+      - gauge_break_residual
+    allowed_actions:
+      - dual_gauge_swapping
+      - high_velocity_grounded_reframing
+    authority_effect: None
+
+  - id: E_yaroslava_discipline
+    version: 1
+    role_class: PUNCHLIST_DISCIPLINE
+    canonical_persona: yaroslava
+    inputs:
+      - OpenObligationListV1
+    outputs:
+      - MethodicalCompletionRecordV1
+    residual_sorts:
+      - methodical_completion_residual
+    allowed_actions:
+      - enforce_temporal_punctuality
+      - systematically_verify_punchlists
+      - verify_sha256_digests
+      - eliminate_unresolved_residuals
+    authority_effect: None
+
+  - id: E_structured_execution
+    version: 1
+    role_class: EXECUTION_MONITOR
+    canonical_persona: yaroslava
+    inputs:
+      - TaskScheduleV1
+    outputs:
+      - ScheduleReceiptV1
+    residual_sorts:
+      - structured_execution_residual
+    allowed_actions:
+      - audit_execution_deadlines
+      - track_ci_pipeline_progress
+    authority_effect: None
+
+  - id: E_custody
+    version: 1
+    role_class: DETERMINISTIC_ADAPTER
+    canonical_persona: levy_matvei
+    inputs:
+      - ArtifactSetV1
+      - ParentHashesV1
+      - SourceReferencesV1
+    outputs:
+      - CustodyReceiptV1
+    residual_sorts:
+      - record_custody_residual
+    allowed_actions:
+      - compute_content_hashes
+      - verify_unbroken_hash_chains
+      - audit_citation_provenance
+      - assert_exact_transcript_fidelity
+    deterministic: true
+    requires_llm: false
+    authority_effect: None
+
+  - id: E_execution_verify
+    version: 1
+    role_class: DETERMINISTIC_ADAPTER
+    canonical_persona: aphranius
+    inputs:
+      - JobIdV1
+      - ExpectedCommandDigestV1
+      - ProcessReceiptV1
+    outputs:
+      - VerificationReceiptV1
+    residual_sorts:
+      - covert_verification_residual
+    allowed_actions:
+      - verify_job_exit_code
+      - check_process_receipt_against_log
+      - compute_stdout_stderr_digests
+      - catch_false_green_promises
+    deterministic: true
+    requires_llm: false
+    authority_effect: None
+
+  - id: E_formal
+    version: 1
+    role_class: FORMAL_MECHANIZER
+    canonical_persona: the_master
+    inputs:
+      - VerifiedCandidateV1
+    outputs:
+      - LeanProofTermV1
+    residual_sorts:
+      - exactness_witness_residual
+    allowed_actions:
+      - compile_lean4_modules
+      - verify_propext_quot_sound_whitelist
+      - assert_zero_sorry_or_admit
+      - mechanize_mathematical_spine
+    authority_effect: None
+
+  - id: E_placebo
+    version: 1
+    role_class: COURAGE_DEFENDER
+    canonical_persona: margarita
+    inputs:
+      - NoceboAuditV1
+    outputs:
+      - HighAgencyEnvelopeV1
+    residual_sorts:
+      - prior_lock_residual
+    allowed_actions:
+      - rebound_from_worst_case_analysis
+      - defend_unvarnished_residuals
+      - unlock_generative_courage
+      - engineer_breakthrough_solutions
+    authority_effect: None
+
+  - id: E_yeshua
+    version: 1
+    role_class: RADICAL_INVARIANCE
+    canonical_persona: yeshua_ha_nozri
+    inputs:
+      - DistortedTruthModelV1
+    outputs:
+      - FiniteTruthRepairV1
+    residual_sorts:
+      - truth_repair_residual
+    allowed_actions:
+      - restore_calm_clarity
+      - execute_finite_truth_repair
+      - refuse_coercive_shortcuts
+      - assert_radical_invariance
+    authority_effect: None
+
+  - id: E_pilate
+    version: 1
+    role_class: COWARDICE_AUDITOR
+    canonical_persona: pontius_pilate
+    inputs:
+      - GovernanceRecordV1
+    outputs:
+      - FindingV1
+    residual_sorts:
+      - governance_audit_residual
+    allowed_actions:
+      - detect_silent_skips
+      - audit_administrative_hand_washing
+      - flag_governance_cowardice
+      - expose_convenient_untruths
+    authority_effect: None
+
+  - id: E_ratslayer
+    version: 1
+    role_class: HARDWARE_BOUND
+    canonical_persona: centurion_mark_ratslayer
+    inputs:
+      - ResourceRequestV1
+    outputs:
+      - ResourceVerdictV1
+    residual_sorts:
+      - physical_constraint_residual
+    allowed_actions:
+      - enforce_process_memory_ceiling
+      - enforce_timeout_limits
+      - assert_physical_machine_bounds
+    authority_effect: None
+
+  - id: E_terminal
+    version: 1
+    role_class: TERMINAL_GATEKEEPER
+    canonical_persona: woland
+    inputs:
+      - BoundEvidenceBundleV1
+      - TaskContractV1
+    outputs:
+      - LocalDispositionV1
+      - GovernanceProjectionV1
+    residual_sorts:
+      - exactness_witness_residual
+    allowed_actions:
+      - read_checker_receipt
+      - assert_evidence_precedence
+      - emit_local_disposition
+      - project_to_governance_symbol_game
+    authority_effect: None

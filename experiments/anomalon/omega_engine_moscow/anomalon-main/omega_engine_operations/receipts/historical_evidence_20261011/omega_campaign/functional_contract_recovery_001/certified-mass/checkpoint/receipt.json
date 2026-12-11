@@ -1,0 +1,481 @@
+{
+  "authority_effect": "None",
+  "build_environment": {
+    "CARGO_PROFILE_DEV_DEBUG": "0",
+    "CARGO_PROFILE_TEST_DEBUG": "0",
+    "CARGO_TARGET_DIR": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build",
+    "RUSTUP_TOOLCHAIN": "stable-x86_64-pc-windows-msvc"
+  },
+  "commands": [
+    {
+      "argv": [
+        "rustc",
+        "-vV"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T06:31:40.050980+00:00",
+      "name": "rustc-version",
+      "started_utc": "2026-09-05T06:31:39.989067+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "1fb10dcd2dd67ff767f95bad0b2d205e34c03d0a346f60593f2cbc35abf4bf52"
+    },
+    {
+      "argv": [
+        "cargo",
+        "--version"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T06:31:40.206683+00:00",
+      "name": "cargo-version",
+      "started_utc": "2026-09-05T06:31:40.051028+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "fb3f25aefd6d5441842d285f5a9b125b3f0f0b0bf2013d9a32677f9e99c6c854"
+    },
+    {
+      "argv": [
+        "cargo",
+        "metadata",
+        "--offline",
+        "--locked",
+        "--no-deps",
+        "--format-version",
+        "1"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T06:31:40.303668+00:00",
+      "name": "cargo-metadata",
+      "started_utc": "2026-09-05T06:31:40.206732+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "7dc8e7e808fbc95e92f9a4360cf7a0a9cb26c2356989a2e8fdacb24a0e7d5f4b"
+    },
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_functional",
+        "--lib"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T06:31:40.686725+00:00",
+      "name": "library",
+      "started_utc": "2026-09-05T06:31:40.305296+00:00",
+      "stderr_sha256": "42ed4d5ec619325802333bcacebc14e558bf092882877c1bad90b2c65da518a9",
+      "stdin_sha256": null,
+      "stdout_sha256": "ffb1c6102d8f4cc7398dabc48bceecb6ca14da2852a31cfc5a9636ac9cebef36"
+    },
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_functional",
+        "--test",
+        "conformance_gamma2_trichotomy"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905\\omega_engine\\crates_rs",
+      "exit_code": 101,
+      "failure": null,
+      "finished_utc": "2026-09-05T06:31:42.520538+00:00",
+      "name": "conformance_gamma2_trichotomy",
+      "started_utc": "2026-09-05T06:31:40.691011+00:00",
+      "stderr_sha256": "cf4193364e1dc2ccaa0a0004f066aa0f7ba531fba99bd5edbeb9e0e80755d22c",
+      "stdin_sha256": null,
+      "stdout_sha256": "c52558fd42702152a0eb433ee1e6461799d8945843e2f6938a2b4e2935af3535"
+    },
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_functional",
+        "--test",
+        "conformance_pl012_descent_dsl"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T06:31:43.814681+00:00",
+      "name": "conformance_pl012_descent_dsl",
+      "started_utc": "2026-09-05T06:31:42.522788+00:00",
+      "stderr_sha256": "a8d556632a11bcf3f0440ee1aed8d2f9c2b3bd44a770fc4d587d23f8d51567e1",
+      "stdin_sha256": null,
+      "stdout_sha256": "83b98af43e8c979e605e8aba255e74e2d3917c54bccad5b6f3d064f15e8e2c76"
+    },
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_functional",
+        "--test",
+        "functional_boundary"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905\\omega_engine\\crates_rs",
+      "exit_code": 101,
+      "failure": null,
+      "finished_utc": "2026-09-05T06:31:46.101036+00:00",
+      "name": "functional_boundary",
+      "started_utc": "2026-09-05T06:31:43.815798+00:00",
+      "stderr_sha256": "45f23469009d38e5907f6f796468fa3918506a1895895ee8222874e4ce58c261",
+      "stdin_sha256": null,
+      "stdout_sha256": "5d0806ddf16ea4e3c9c7b1d5e47b9bd653fec0d88fa5c741e06f44c11dc73182"
+    },
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_functional",
+        "--test",
+        "mub_feasibility_wall_evidence_api"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T06:31:47.644595+00:00",
+      "name": "mub_feasibility_wall_evidence_api",
+      "started_utc": "2026-09-05T06:31:46.102724+00:00",
+      "stderr_sha256": "1f842c1be150df24e4fd42f6f2948f132b05cd3889569e2cd7f384cab4ae53fd",
+      "stdin_sha256": null,
+      "stdout_sha256": "45176269fd77484f7a3f0d38ac44eaa85518dbc4d4bde3df15ac3c9cd582e16e"
+    },
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_functional",
+        "--doc"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T06:31:48.217690+00:00",
+      "name": "documentation",
+      "started_utc": "2026-09-05T06:31:47.645521+00:00",
+      "stderr_sha256": "a540a5425c97075925fb55ca37bc1d02c5274f3d820624b3949bac56a73a4472",
+      "stdin_sha256": null,
+      "stdout_sha256": "3c555d5b92c50f8ef7f46f8a1920773a22f174410f0f98c0c20c0b5059751cf8"
+    },
+    {
+      "argv": [
+        "cargo",
+        "clippy",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_functional",
+        "--all-targets",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905\\omega_engine\\crates_rs",
+      "exit_code": 101,
+      "failure": null,
+      "finished_utc": "2026-09-05T06:31:50.795015+00:00",
+      "name": "all-target-clippy",
+      "started_utc": "2026-09-05T06:31:48.217933+00:00",
+      "stderr_sha256": "c4d935d45bb54dc565307cdf252d3a2515c9aa05045ac548b50890b6bb0aa84d",
+      "stdin_sha256": null,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "declared_targets": [
+    [
+      "omega_functional",
+      [
+        "lib"
+      ]
+    ],
+    [
+      "conformance_gamma2_trichotomy",
+      [
+        "test"
+      ]
+    ],
+    [
+      "conformance_pl012_descent_dsl",
+      [
+        "test"
+      ]
+    ],
+    [
+      "functional_boundary",
+      [
+        "test"
+      ]
+    ],
+    [
+      "mub_feasibility_wall_evidence_api",
+      [
+        "test"
+      ]
+    ]
+  ],
+  "findings": [
+    {
+      "details": {
+        "binary": {
+          "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\deps\\conformance_gamma2_trichotomy-c3f771c8b5b50e85.exe",
+          "sha256": "6ff73cebed86ca92c959a39e3bf194f6d1029ffddbb339d823ed950312c87803"
+        },
+        "collected": 2,
+        "executed": 2,
+        "failed": 2,
+        "failing_tests": [
+          "gamma2_cochain_refusal",
+          "trichotomy_exact_classification"
+        ],
+        "filtered_out": 0,
+        "ignored": 0,
+        "kind": "native executable tests",
+        "measured": 0,
+        "name": "conformance_gamma2_trichotomy",
+        "passed": 0,
+        "selection": [
+          "--test",
+          "conformance_gamma2_trichotomy"
+        ]
+      },
+      "kind": "TEST_POPULATION_FAILED",
+      "name": "conformance_gamma2_trichotomy"
+    },
+    {
+      "details": {
+        "binary": {
+          "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\deps\\functional_boundary-e7a0f061ddee9f4d.exe",
+          "sha256": "af216333c4b8b92ae4b5c5be37ffc815f61420664d176ef9d0c5039098e3c962"
+        },
+        "collected": 16,
+        "executed": 16,
+        "failed": 12,
+        "failing_tests": [
+          "functional_boundary_contract_preserves_registry_dependency_order",
+          "every_canonical_omega_functional_contract_is_registered",
+          "functional_contract_registry_matches_canonical_yaml_bindings",
+          "contract_descriptors_contract_declares_registry_invariants",
+          "functional_boundary_contract_depends_on_primitive_and_functional_contracts",
+          "functional_contract_bindings_are_topologically_ordered_by_functional_dependency",
+          "functional_boundary_contract_names_the_same_forbidden_dependencies",
+          "functional_contract_dependencies_include_production_module_imports",
+          "primitive_descriptor_table_has_matching_canonical_contract_files",
+          "contract_descriptors_contract_binds_descriptor_tables_and_lookup_functions",
+          "observer_comparison_contract_declares_laundering_refusal",
+          "functional_contract_dependencies_resolve_to_registered_math_contracts"
+        ],
+        "filtered_out": 0,
+        "ignored": 0,
+        "kind": "native executable tests",
+        "measured": 0,
+        "name": "functional_boundary",
+        "passed": 4,
+        "selection": [
+          "--test",
+          "functional_boundary"
+        ]
+      },
+      "kind": "TEST_POPULATION_FAILED",
+      "name": "functional_boundary"
+    },
+    {
+      "kind": "LINT_FAILED",
+      "name": "all-target-clippy"
+    }
+  ],
+  "finished_utc": "2026-09-05T06:31:50.924122+00:00",
+  "host": "Windows-11-10.0.26200-SP0",
+  "lockfiles": {
+    "omega_engine/crates_rs/Cargo.lock": "55a7405dfc5efda554e19b198f85e68fc025778c776b524d6538ce8a1a02f676"
+  },
+  "nonclaims": [
+    "M1-M5 completion",
+    "whole-workspace acceptance",
+    "carrier identity authentication",
+    "actor licensing",
+    "native workload completion",
+    "Linux",
+    "live providers"
+  ],
+  "populations": [
+    {
+      "binary": {
+        "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\deps\\omega_functional-1b819533c9d52b4e.exe",
+        "sha256": "a3def8b6e544a209c4ec395182ea7e3a3a9dcdba09339d5f3ee34ba1ae5cb7cb"
+      },
+      "collected": 180,
+      "executed": 180,
+      "failed": 0,
+      "failing_tests": [],
+      "filtered_out": 0,
+      "ignored": 0,
+      "kind": "native executable tests",
+      "measured": 0,
+      "name": "library",
+      "passed": 180,
+      "selection": [
+        "--lib"
+      ]
+    },
+    {
+      "binary": {
+        "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\deps\\conformance_gamma2_trichotomy-c3f771c8b5b50e85.exe",
+        "sha256": "6ff73cebed86ca92c959a39e3bf194f6d1029ffddbb339d823ed950312c87803"
+      },
+      "collected": 2,
+      "executed": 2,
+      "failed": 2,
+      "failing_tests": [
+        "gamma2_cochain_refusal",
+        "trichotomy_exact_classification"
+      ],
+      "filtered_out": 0,
+      "ignored": 0,
+      "kind": "native executable tests",
+      "measured": 0,
+      "name": "conformance_gamma2_trichotomy",
+      "passed": 0,
+      "selection": [
+        "--test",
+        "conformance_gamma2_trichotomy"
+      ]
+    },
+    {
+      "binary": {
+        "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\deps\\conformance_pl012_descent_dsl-91fd01c8585a71b4.exe",
+        "sha256": "591e49e9ec4b5f2731fc54136aa4c1f02baa346620b96d8c540a553262c71d37"
+      },
+      "collected": 14,
+      "executed": 14,
+      "failed": 0,
+      "failing_tests": [],
+      "filtered_out": 0,
+      "ignored": 0,
+      "kind": "native executable tests",
+      "measured": 0,
+      "name": "conformance_pl012_descent_dsl",
+      "passed": 14,
+      "selection": [
+        "--test",
+        "conformance_pl012_descent_dsl"
+      ]
+    },
+    {
+      "binary": {
+        "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\deps\\functional_boundary-e7a0f061ddee9f4d.exe",
+        "sha256": "af216333c4b8b92ae4b5c5be37ffc815f61420664d176ef9d0c5039098e3c962"
+      },
+      "collected": 16,
+      "executed": 16,
+      "failed": 12,
+      "failing_tests": [
+        "functional_boundary_contract_preserves_registry_dependency_order",
+        "every_canonical_omega_functional_contract_is_registered",
+        "functional_contract_registry_matches_canonical_yaml_bindings",
+        "contract_descriptors_contract_declares_registry_invariants",
+        "functional_boundary_contract_depends_on_primitive_and_functional_contracts",
+        "functional_contract_bindings_are_topologically_ordered_by_functional_dependency",
+        "functional_boundary_contract_names_the_same_forbidden_dependencies",
+        "functional_contract_dependencies_include_production_module_imports",
+        "primitive_descriptor_table_has_matching_canonical_contract_files",
+        "contract_descriptors_contract_binds_descriptor_tables_and_lookup_functions",
+        "observer_comparison_contract_declares_laundering_refusal",
+        "functional_contract_dependencies_resolve_to_registered_math_contracts"
+      ],
+      "filtered_out": 0,
+      "ignored": 0,
+      "kind": "native executable tests",
+      "measured": 0,
+      "name": "functional_boundary",
+      "passed": 4,
+      "selection": [
+        "--test",
+        "functional_boundary"
+      ]
+    },
+    {
+      "binary": {
+        "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\deps\\mub_feasibility_wall_evidence_api-53b94fea40ec620c.exe",
+        "sha256": "831f8f8dd0449462636ae472522843887537ffc4bc0de80f50909089dbf42745"
+      },
+      "collected": 3,
+      "executed": 3,
+      "failed": 0,
+      "failing_tests": [],
+      "filtered_out": 0,
+      "ignored": 0,
+      "kind": "native executable tests",
+      "measured": 0,
+      "name": "mub_feasibility_wall_evidence_api",
+      "passed": 3,
+      "selection": [
+        "--test",
+        "mub_feasibility_wall_evidence_api"
+      ]
+    },
+    {
+      "collected": 1,
+      "executed": 1,
+      "failed": 0,
+      "failing_tests": [],
+      "filtered_out": 0,
+      "ignored": 0,
+      "kind": "compile-time documentation witness",
+      "measured": 0,
+      "name": "documentation",
+      "passed": 1,
+      "selection": [
+        "--doc"
+      ]
+    }
+  ],
+  "python": "3.14.2 (main, Jan 27 2026, 23:46:05) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\a343o\\source\\repos\\anomalonpy\\.codex_test_envs\\anomalonpy-pr248\\Scripts\\python.exe",
+  "runner_sha256": "e31858e8a44b9c938f3bc94daf347c66513d747c0569e2fe7aa35593b2577f17",
+  "schema_version": "omega.native-functional.checkpoint.v1",
+  "source_commit": "1441bad82bd310965a33c1328c7e68b606db5c79",
+  "source_tree": "5b14d37fc237b85045efbea9ff30465d7bb68d76",
+  "source_unchanged_after": true,
+  "started_utc": "2026-09-05T06:31:39.988890+00:00",
+  "status": "CHECKPOINT_EXECUTED_WITH_OPEN_GATES",
+  "tracked_dirty": false,
+  "untracked_paths": []
+}

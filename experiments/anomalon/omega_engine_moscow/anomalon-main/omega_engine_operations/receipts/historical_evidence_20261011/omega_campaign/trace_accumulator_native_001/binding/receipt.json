@@ -1,0 +1,125 @@
+{
+  "audit": {
+    "finding_counts": {
+      "DUPLICATE_CONTRACT_IDENTITY": 6,
+      "INVALID_DOCUMENT": 1,
+      "INVALID_OBLIGATION": 1,
+      "INVALID_OWNER": 129,
+      "INVALID_PATH": 5,
+      "UNBOUND_DOCUMENT": 99,
+      "UNBOUND_SOURCE": 1394,
+      "UNSUPPORTED_SCHEMA": 45
+    },
+    "receipt_sha256": "d89d428d3179ff1f33ce9d70959cf9d4daee58b3ca24b2f75fbf9f01c81a2f57",
+    "status": "STATIC_INCOMPLETE"
+  },
+  "authority_effect": "None",
+  "binary": {
+    "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\omega_contract_binding_audit.exe",
+    "sha256": "e5a0d8e55df6f839301e5c363f53857daf23625d2be9ce98b2b631bb944b20bc"
+  },
+  "build_environment": {
+    "CARGO_PROFILE_DEV_DEBUG": "0",
+    "CARGO_PROFILE_TEST_DEBUG": "0",
+    "CARGO_TARGET_DIR": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build",
+    "RUSTUP_TOOLCHAIN": "stable-x86_64-pc-windows-msvc"
+  },
+  "commands": [
+    {
+      "argv": [
+        "rustc",
+        "-vV"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T16:31:25.531184+00:00",
+      "name": "rustc-version",
+      "started_utc": "2026-09-05T16:31:25.438225+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "1fb10dcd2dd67ff767f95bad0b2d205e34c03d0a346f60593f2cbc35abf4bf52"
+    },
+    {
+      "argv": [
+        "cargo",
+        "--version"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T16:31:25.709654+00:00",
+      "name": "cargo-version",
+      "started_utc": "2026-09-05T16:31:25.531236+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "fb3f25aefd6d5441842d285f5a9b125b3f0f0b0bf2013d9a32677f9e99c6c854"
+    },
+    {
+      "argv": [
+        "cargo",
+        "build",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_contracts",
+        "--bin",
+        "omega_contract_binding_audit"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T16:31:43.422790+00:00",
+      "name": "build-auditor",
+      "started_utc": "2026-09-05T16:31:25.709805+00:00",
+      "stderr_sha256": "8a9d46c14674ce3ca33bbba84d25503866cf102e2bc11615e8eb5b601226b55c",
+      "stdin_sha256": null,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\anomalonpy\\.codex_test_envs\\anomalonpy-pr248\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "omega_engine_operations.use_cases.verification.omega_rust_binding_audit",
+        "--root",
+        "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905",
+        "--commit",
+        "4ff77c231d3b98987e39717a4f224cf883d2e3e9",
+        "--native",
+        "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\omega_contract_binding_audit.exe",
+        "--native-sha256",
+        "e5a0d8e55df6f839301e5c363f53857daf23625d2be9ce98b2b631bb944b20bc",
+        "--output",
+        "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-evidence\\state-accumulator-4ff77c-binding-001\\audit"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905",
+      "exit_code": 1,
+      "failure": null,
+      "finished_utc": "2026-09-05T16:31:56.160275+00:00",
+      "name": "complete-input-audit",
+      "started_utc": "2026-09-05T16:31:43.424935+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "af683f5864097e17f19ad0b81e215ca8c14bad0256b637ef198ae610c19361c0"
+    }
+  ],
+  "finished_utc": "2026-09-05T16:31:56.394080+00:00",
+  "host": "Windows-11-10.0.26200-SP0",
+  "lockfiles": {
+    "omega_engine/crates_rs/Cargo.lock": "55a7405dfc5efda554e19b198f85e68fc025778c776b524d6538ce8a1a02f676"
+  },
+  "python": "3.14.2 (main, Jan 27 2026, 23:46:05) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\a343o\\source\\repos\\anomalonpy\\.codex_test_envs\\anomalonpy-pr248\\Scripts\\python.exe",
+  "runner_sha256": "cf67bb3010d3c54e52ae24bafae05f0cc5b24ed098680688344c96e7fdf34348",
+  "schema": "omega.binding-checkpoint.v1",
+  "source_commit": "4ff77c231d3b98987e39717a4f224cf883d2e3e9",
+  "source_tree": "88c3a711c22d7d86236be2dedc0aeeb19e62d2d1",
+  "source_unchanged_after": true,
+  "started_utc": "2026-09-05T16:31:25.384700+00:00",
+  "status": "CHECKPOINT_EXECUTED_WITH_OPEN_GATES",
+  "tracked_dirty": false,
+  "untracked_paths": []
+}

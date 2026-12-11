@@ -1,0 +1,10 @@
+{
+  "status": "CLEAN_EXTRACTION_REPLAYED",
+  "archive_sha256": "9ada3302a7a3810a440cc26d489741f6e74add8f950cf7511c7b475b4bd089ec",
+  "report_receipt_digest": "4e0939f07334f16538fb9d38110ef8c98a609cdbd340460c718349e722a00b3e",
+  "recorded_candidates": 27,
+  "converged_candidates": 0,
+  "new_backend_evaluations": 0,
+  "new_paid_api_calls": 0,
+  "extracted_sources_used": true
+}

@@ -1,0 +1,34 @@
+ar_001: stories=5; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=2; mentions_099=False; subject_commits=4
+  29e4378fe6 ar_001: record the fast gate run on the wiring commit
+  8dc65bfe74 ar_001: one local test lane you can trust (#1688)
+  9525952056 ar_001: record the red-on-base lane and execution notes
+  b71cc85453 ar_001: one trusted local test lane
+ar_002: stories=4; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=0; mentions_099=False; subject_commits=0
+ar_003: stories=4; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=4; mentions_099=False; subject_commits=0
+ar_004: stories=4; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=0; mentions_099=False; subject_commits=0
+ar_005: stories=5; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=2; mentions_099=False; subject_commits=0
+ar_006: stories=4; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=1; mentions_099=False; subject_commits=0
+ar_007: stories=5; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=4; mentions_099=False; subject_commits=0
+ar_008: stories=3; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=0; mentions_099=False; subject_commits=2
+  ee6783e312 ar_008: every provider POST through the verified client is a PFP turn (#1689)
+  148c54bb53 ar_008: every provider POST through the verified client is a PFP turn
+ar_009: stories=4; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=3; mentions_099=False; subject_commits=0
+ar_010: stories=4; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=4; mentions_099=False; subject_commits=0
+ar_011: stories=5; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=5; mentions_099=False; subject_commits=0
+ar_012: stories=5; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=1; mentions_099=False; subject_commits=0
+ar_013: stories=3; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=2; mentions_099=True; subject_commits=0
+ar_014: stories=6; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=3; mentions_099=True; subject_commits=0
+ar_015: stories=5; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=1; mentions_099=False; subject_commits=0
+wo_001: stories=3; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=1; mentions_099=False; subject_commits=0
+wo_002: stories=4; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=0; mentions_099=False; subject_commits=0
+wo_003: stories=3; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=4; mentions_099=False; subject_commits=0
+wo_004: stories=4; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=0; mentions_099=False; subject_commits=3
+  2409fa5aee wo_004: the Anthropic host sends only a PFP turn; census of Python provider channels (#1691)
+  4eb934cb50 wo_004: name the provider channel census as a host-string checker
+  c72a896d28 wo_004: the Anthropic host sends only a PFP turn; Python provider channels census
+wo_005: stories=5; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=4; mentions_099=False; subject_commits=0
+wo_006: stories=4; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=3; mentions_099=False; subject_commits=0
+wo_007: stories=5; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=0; mentions_099=False; subject_commits=0
+wo_008: stories=5; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=0; mentions_099=False; subject_commits=0
+wo_009: stories=5; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=0; mentions_099=False; subject_commits=0
+wo_010: stories=4; missing=review.md,completion.md,retrospective.md,1_sprint_impl_documents; decision_markers=2; mentions_099=False; subject_commits=0

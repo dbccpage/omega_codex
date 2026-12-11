@@ -1,0 +1,10 @@
+id: mind-auth
+estate_paths:
+  - omega_engine/research/published/011_mind_and_consciousness
+  - omega_engine/research/published/014_authorization
+extra_obligation_kinds:
+  - prose_proof
+  - nonclaim_fence
+default_lanes: [prose, py]
+authority_effect: "None"
+notes: Mind & authorization host profile (skill rip-program-mind-auth).

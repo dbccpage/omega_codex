@@ -1,0 +1,58 @@
+{
+  "v4": {
+    "manifest_sha256": "50c41af2ff4dc4e751903cdae81308195c899c81439918bfef17a2fb6fcee5f5",
+    "files": 30,
+    "calls": 360,
+    "reported_cost_usd": 0.08921839399999996,
+    "task_majorities": {
+      "id": {
+        "A": 35,
+        "B": 35
+      },
+      "ood": {
+        "A": 15,
+        "B": 0
+      },
+      "all": {
+        "A": 50,
+        "B": 35
+      }
+    },
+    "accounting": {
+      "calls": 360,
+      "settled_attempts": 360,
+      "reported_usd": "0.089218394",
+      "ledger_charged_microusd": 89408,
+      "total_allowance_microusd": 300000,
+      "scope": "Host ledger and provider-reported usage; not an independent provider billing audit or hard provider spend cap."
+    }
+  },
+  "v5": {
+    "manifest_sha256": "e28ab57d6e8df4b5348d2bd2bcea7bb112b3c92857ad38012082009867eb4d90",
+    "files": 32,
+    "calls": 360,
+    "reported_cost_usd": 0.09312571599999991,
+    "task_majorities": {
+      "id": {
+        "A": 26,
+        "B": 25
+      },
+      "ood": {
+        "A": 25,
+        "B": 23
+      },
+      "all": {
+        "A": 51,
+        "B": 48
+      }
+    },
+    "accounting": {
+      "calls": 360,
+      "settled_attempts": 360,
+      "reported_usd": "0.093125716",
+      "ledger_charged_microusd": 93312,
+      "total_allowance_microusd": 300000,
+      "scope": "Host ledger and provider-reported usage; not an independent provider billing audit or hard provider spend cap."
+    }
+  }
+}

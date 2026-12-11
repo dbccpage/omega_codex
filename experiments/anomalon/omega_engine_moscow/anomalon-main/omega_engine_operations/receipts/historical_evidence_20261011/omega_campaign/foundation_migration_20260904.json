@@ -1,0 +1,97 @@
+{
+  "schema": "omega.campaign.foundation-migration.v1",
+  "AuthorityEffect": "None",
+  "source_commit": "4040250609cc88fe693d9979e658c3ae59f41256",
+  "scope": "Five foundational Python modules only; not bulk legacy retirement or Rust parity.",
+  "owner": "omega_engine_governance.contracts",
+  "moves": [
+    {
+      "source_path": "omega_engine/crates/contract_core/schema.py",
+      "source_blob": "6fe0f302455b5360adec7ae27a04d4c9f81317ab",
+      "source_sha256": "648a562d3ca34ef2dd97e2de92616dd74bc96801d5f65d6a9065b3cd82c30035",
+      "source_bytes": 8979,
+      "destination_path": "omega_engine_governance/contracts/schema.py",
+      "disposition": "RELOCATED_IMPLEMENTATION_WITH_CANONICAL_IMPORTS"
+    },
+    {
+      "source_path": "omega_engine/crates/contract_core/kinds.py",
+      "source_blob": "71ed481d9ead71b0948850e53ac90fc4b2774408",
+      "source_sha256": "291916ded43f743e575e637249b84532becb534c4316718d74e1610e2efee424",
+      "source_bytes": 7730,
+      "destination_path": "omega_engine_governance/contracts/kinds.py",
+      "disposition": "RELOCATED_IMPLEMENTATION_WITH_CANONICAL_IMPORTS"
+    },
+    {
+      "source_path": "omega_engine/crates/contract_core/sealed.py",
+      "source_blob": "5a12ca6f908972b9d13d526accf8a3cd23608240",
+      "source_sha256": "b7e16bec2708c903219f82edca9e4e86aea97defab5a2843951e1ad4b1d5b01d",
+      "source_bytes": 82,
+      "destination_path": "omega_engine_governance/contracts/sealed.py",
+      "disposition": "RELOCATED_IMPLEMENTATION_WITH_CANONICAL_IMPORTS"
+    },
+    {
+      "source_path": "omega_engine/crates/contract_core/validate.py",
+      "source_blob": "f72e6b33b0c63fae8b56768622d766b9a637c4b2",
+      "source_sha256": "8ccf3f39a827d688f203ede9478c426d2b30d92687592a35ad5c769eefaac49f",
+      "source_bytes": 29389,
+      "destination_path": "omega_engine_governance/contracts/descriptor_validation.py",
+      "disposition": "RELOCATED_IMPLEMENTATION_WITH_CANONICAL_IMPORTS"
+    },
+    {
+      "source_path": "omega_engine/crates/type/evidence.py",
+      "source_blob": "09eab0384b40ed2b50c0eafa51f710ad6e2873e2",
+      "source_sha256": "9167579e037cb0efec33d02a88aefd90f55602161e2484cd9dcd5b3a40b7f021",
+      "source_bytes": 7091,
+      "destination_path": "omega_engine_governance/contracts/evidence.py",
+      "disposition": "RELOCATED_IMPLEMENTATION_WITH_CANONICAL_IMPORTS"
+    }
+  ],
+  "migrated_direct_callers": [
+    "omega_engine/_tests_unit/test_atlas_reconciliation_python.py",
+    "omega_engine/_tests_unit/test_contract_core.py",
+    "omega_engine/_tests_unit/test_evidence_fail_closed.py",
+    "omega_engine/_tests_unit/test_omega_py.py",
+    "omega_engine/_tests_unit/test_replay_authority_firewall.py",
+    "omega_engine/_tests_unit/test_validate.py",
+    "omega_engine/crates/applications/omega_paper_hygiene.py",
+    "omega_engine/crates/contract_core/atlas_reconciliation/row.py",
+    "omega_engine/crates/contract_core/atlas_reconciliation/validator.py",
+    "omega_engine/crates/contract_core/registry/v1_loader.py",
+    "omega_engine/crates/contract_core/registry/v1_types.py",
+    "omega_engine/crates/contract_core/registry/v1_validate.py",
+    "omega_engine/crates/evaluated_path_kernels_local_green_global_red/research_ledger.py",
+    "omega_engine/crates/packet/base/pkt_base.py",
+    "omega_engine/crates/packet/packet.py",
+    "omega_engine/crates/runtime/rt_universal_obstruction.py",
+    "omega_engine_woland/infrastructure/live_run_probe.py",
+    "omega_engine_woland/tests/test_live_run_probe.py",
+    "omega_engine_symbol_game/domain/entities/research_packets.py"
+  ],
+  "shared_type_owner": "omega_engine_governance/contracts/__init__.py",
+  "shared_types": [
+    "AuthorityEffect",
+    "ComponentRole",
+    "ContractCategory",
+    "ContractStatus",
+    "SchemaHash"
+  ],
+  "other_updated_consumers": [
+    "omega_engine_governance/contracts/binding.py",
+    "omega_engine_governance/contracts/no_authority.py"
+  ],
+  "retired_exports": [
+    "omega_engine/crates/contract_core/__init__.py",
+    "omega_engine/crates/type/__init__.py"
+  ],
+  "retained_legacy_tools": [
+    "omega_engine/crates/contract_core/registry",
+    "omega_engine/crates/contract_core/atlas_reconciliation",
+    "omega_engine/crates/contract_core/nomos_urn.py"
+  ],
+  "nonclaims": [
+    "No complete legacy migration",
+    "No Rust parity proof",
+    "No runtime actor licensing proof",
+    "No complete operational contract enforcement"
+  ]
+}

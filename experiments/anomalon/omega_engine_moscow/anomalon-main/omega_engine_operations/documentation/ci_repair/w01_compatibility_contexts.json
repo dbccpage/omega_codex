@@ -1,0 +1,85 @@
+{
+  "decision": "APPROVED_BY_REPOSITORY_OWNER",
+  "scope": "Existing compatibility names and exact refusal expectations at the identified lines.",
+  "raw_count": 44,
+  "sources": [
+    {
+      "path": "omega_engine/crates_rs/omega_symbol_game/src/context/admission.rs",
+      "sha256": "95bd2572e159b01ad60605fbe173cd74ff34bcc175ae7f4af0f9296d63d77d14",
+      "count": 1,
+      "purpose": "Published encoding-profile constant",
+      "lines": [
+        18
+      ]
+    },
+    {
+      "path": "omega_engine/crates_rs/omega_woland/src/abstention_receipt.rs",
+      "sha256": "fe76cabcbf87f4c957d8bf6c99a9dd4bcc306feed59cffed74d573dcda408c39",
+      "count": 24,
+      "purpose": "Published limits, their uses, refusal values and test expectations",
+      "lines": [
+        51,
+        52,
+        53,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        232,
+        299,
+        319,
+        1784,
+        1790,
+        1796,
+        1802
+      ]
+    },
+    {
+      "path": "omega_engine_woland/domain/debate/hella.py",
+      "sha256": "42c564ff28b415bac73f01994efc40fcba0a320cfe354f97111680b47183d335",
+      "count": 17,
+      "purpose": "Existing Python refusal messages",
+      "lines": [
+        79,
+        90,
+        92,
+        94,
+        101,
+        108,
+        121,
+        125,
+        133,
+        141,
+        147,
+        150,
+        155,
+        215,
+        228,
+        240,
+        242
+      ]
+    },
+    {
+      "path": "omega_engine_woland/tests/test_test4_descent_gate.py",
+      "sha256": "38b465591a7a625e72a13d5fce571131a3813f8d46f23fb057b1d22a611e64e2",
+      "count": 2,
+      "purpose": "Exact cross-language syntax-refusal expectations",
+      "lines": [
+        134,
+        143
+      ]
+    }
+  ],
+  "decision_date": "2026-11-21",
+  "owner_instruction": "Approve the 44 exact contexts"
+}

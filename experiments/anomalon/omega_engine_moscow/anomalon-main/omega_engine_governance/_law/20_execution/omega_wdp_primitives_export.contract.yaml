@@ -1,0 +1,31 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_wdp:primitives_export:v1.0.0
+title: 'Primitive — **export**: deterministic serialisation, and full replay of an
+  exported run.  Crate boundary: coda-audit....'
+kind: rust_file_contract
+status: active
+crate: omega_wdp
+file: crates_rs/omega_wdp/src/primitives/export.rs
+module: primitives::export
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_wdp
+  module: primitives::export
+  file: crates_rs/omega_wdp/src/primitives/export.rs
+symbols:
+- regime_text
+- event_text
+- history_text
+- verify_full_replay
+owns:
+- regime_text
+- event_text
+- history_text
+- verify_full_replay
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

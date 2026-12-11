@@ -1,0 +1,18 @@
+{
+  "authority_effect": "None",
+  "baseline_commit": "47384592e5039935d4de1e764cc45d26d4a42335",
+  "baseline_source_sha256": "5881260328f288044291f7c1a6ac0831129bc1613d60d1d055ac29d3d9e944fa",
+  "input_rename": [
+    "difference.eigenvalues()",
+    "values"
+  ],
+  "new_dispatch": "        let (contributions, sum) = checked_trace_contributions(difference.eigenvalues())?;\n",
+  "nonclaim": "Textual extraction scope, not complete semantic verification or relabelling of earlier mutation receipts.",
+  "normalized_arithmetic_body_sha256": "f3bdb126cea4fa19ca2dc6640154da80da3238a539a97ee93aa590fbec30475f",
+  "path": "omega_engine/crates_rs/omega_functional/src/distinguishability.rs",
+  "schema": "omega.trace-accumulator.extraction-scope.v1",
+  "source_commit": "4ff77c231d3b98987e39717a4f224cf883d2e3e9",
+  "source_sha256": "f2792378dcdc9027f3b8f9263ec21ec6358c9d805d755357f7c81615e65d9453",
+  "unchanged_admission_prefix_sha256": "63efa13d94f49132f9a0535e9e9107411b26c9791ce86878944e6098c59e084d",
+  "unchanged_result_construction_sha256": "5fac8e858f027094b55b79a70f89edfbcc14e73c7ba5cfc715bafaa34527e4e6"
+}

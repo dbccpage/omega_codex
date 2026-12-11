@@ -1,0 +1,41 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_wdp:primitives_certificate:v1.0.0
+title: 'Sort 10 — **Certificate**: evidence of a specific kind, never of another.  Crate
+  boundary: coda-cert.  Source: crosst...'
+kind: rust_file_contract
+status: active
+crate: omega_wdp
+file: crates_rs/omega_wdp/src/primitives/certificate.rs
+module: primitives::certificate
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_wdp
+  module: primitives::certificate
+  file: crates_rs/omega_wdp/src/primitives/certificate.rs
+symbols:
+- SpaceId
+- Bound
+- ObjectId
+- CheckId
+- ProofId
+- Certificate
+- CertKind
+- kind
+- glyph
+- TestResult
+owns:
+- space_id
+- bound
+- object_id
+- check_id
+- proof_id
+- certificate
+- cert_kind
+- kind
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

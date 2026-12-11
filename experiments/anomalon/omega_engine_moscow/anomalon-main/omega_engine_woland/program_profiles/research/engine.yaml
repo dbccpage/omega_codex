@@ -1,0 +1,9 @@
+id: engine
+estate_paths:
+  - omega_engine/research/published/008_engine_runtime
+extra_obligation_kinds:
+  - prose_proof
+  - package_build
+default_lanes: [prose, py]
+authority_effect: "None"
+notes: Engine runtime programme host profile (skill rip-program-engine).
