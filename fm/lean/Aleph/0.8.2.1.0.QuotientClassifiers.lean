@@ -1,4 +1,4 @@
-import PointedObstructionClassifier
+import Aleph.«1.0.0.0.19.PointedObstructionClassifier»
 
 /-!
 # Congruent raw residuals on pointed quotients

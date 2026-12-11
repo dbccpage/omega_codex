@@ -1,18 +1,5 @@
-import WitnessedDifference.NineReadings
-
-/-!
-# Aleph.«0.4.4.0.144.WirPrimitiveChecks»
-
-AuthorityEffect: None.
-
-Restates `fm/lean/AnomalonCosmos/U1/19L57G1/WirPrimitiveChecks.lean`.
-Each declaration keeps that source statement and that source name.
-Terms are the hypotheses of each declaration.
-This module does not support an inference the source does not prove.
-One example in the source stays one example.
-The reading address is a filing address. It is not a parent, not a value of S(n), and not a dimension.
-`import WitnessedDifference.PointedInitiality` does not resolve in this package. The declarations that needed it are not a proof of that missing target.
--/
+import Aleph.«1.1.0.0.119.NineReadings»
+import Aleph.«0.0.2.0.0.PointedInitiality»
 
 /-!
 # WirPrimitiveChecks: what is primitive in the pointed witnessed irreflexive relation
@@ -47,7 +34,7 @@ namespace WirPrimitiveChecks
 
 open WitnessedDifference.ApartnessSchemaPrices (Cotrans Located located_of_decidable)
 open WitnessedDifference.NineReadings
-open WitnessedDifference.PointedInitiality (PtdRel Hom Initial d2 s2 D2 S2 d2_initial
+open Aleph.PointedRelations (PtdRel Hom Initial d2 s2 D2 S2 d2_initial
   swap_preserves_s2)
 
 /-! ## A. The price of `Bl` -/

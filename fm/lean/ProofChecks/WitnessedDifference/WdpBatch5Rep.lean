@@ -1,4 +1,4 @@
-import WitnessedDifference.WdpBatch5
+import Aleph.«1.1.0.0.184.WdpBatch5»
 
 #print axioms WitnessedDifference.WdpBatch5.gaussian_int_one_plus_i_not_invertible
 #print axioms WitnessedDifference.WdpBatch5.gaussian_rat_one_plus_i_inverse

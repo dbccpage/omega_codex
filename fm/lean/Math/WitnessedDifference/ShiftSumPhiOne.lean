@@ -1,4 +1,4 @@
-import WitnessedDifference.GaugeCostDistance
+import Aleph.«1.1.0.0.33.GaugeCostDistance»
 
 /-!
 # The least shift sum and `Phi_1`: the carrier translation (OWE-37)

@@ -1,4 +1,4 @@
-import WitnessedDifference.LggrILocalQuotient
+import Aleph.«1.1.0.0.105.LggrILocalQuotient»
 open WitnessedDifference LggrILocalQuotient LggrILocalQuotient.Source
 open LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrICountGap.Source
 

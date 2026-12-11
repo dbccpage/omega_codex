@@ -1,4 +1,4 @@
-import WitnessedDifference.LggrIBoolKeyMinimality
+import Aleph.«1.1.0.0.94.LggrIBoolKeyMinimality»
 open WitnessedDifference LggrIBoolKeyMinimality LggrIDiagnosticQuotient LggrIDiagnosticQuotient.Source LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrICountGap.Source
 def point (i : Nat) : EvalTriple := ⟨i/4%2 == 1,i/2%2 == 1,i%2 == 1⟩
 def b (v : Bool) : Nat := if v then 1 else 0

@@ -1,4 +1,4 @@
-import WitnessedDifference.LggrIDefectMoments
+import Aleph.«1.1.0.0.99.LggrIDefectMoments»
 namespace E11ProofPreview
 open WitnessedDifference LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrICountGap.Source LggrIZeroGate.Source LggrIDecomposition.Source LggrISignedBalance.Source PaperAE004
 def isLocalAndGlobalGreenTriple (t : EvalTriple) : Bool :=

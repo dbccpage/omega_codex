@@ -1,4 +1,4 @@
-import WitnessedDifference.LggrINormalForms
+import Aleph.«1.1.0.0.108.LggrINormalForms»
 open WitnessedDifference LggrINormalForms LggrIMetricDefinitions LggrIMetricDefinitions.Source
 open PaperAE004
 

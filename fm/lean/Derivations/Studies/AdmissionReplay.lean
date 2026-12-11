@@ -1,5 +1,5 @@
 import Aleph.«0.1.4.0.0.SeparationProgress»
-import WitnessedDifference.GenesisConstruction
+import Aleph.«1.1.0.0.35.GenesisConstruction»
 
 /-!
 # Omega admission moves in the existing WDP history construction

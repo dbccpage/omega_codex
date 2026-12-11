@@ -1,4 +1,4 @@
-import WitnessedDifference.EvaluatorGluingDefect
+import Aleph.«1.1.0.0.21.EvaluatorGluingDefect»
 
 /- Type-checked uses of existing proofs, in Omega's declared types. These are
    explicit reusable interfaces, not a transport of the legacy quotient types. -/

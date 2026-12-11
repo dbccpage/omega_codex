@@ -1,16 +1,16 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/TranscriptEvaluatorConverse.lean",
-  "source_sha256": "2fd354bdf43b6ac222de1cc733b706b63e0c8f6ad4e3fee0d60aebbac5275503",
+  "source": "fm/lean/Aleph/1.1.0.0.172.TranscriptEvaluatorConverse.lean",
+  "source_sha256": "3216d595df9fa3615c1fbdbbf59578d9e200c22b4486272d4a5b35f39ebb74cc",
   "direct_imports": {
-    "fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7"
+    "fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean": "790501cc9ca37f9b7bb116c624795d3d0be01bc7b2bdd134bcdd5401d63a609c"
   },
   "import_closure": {
-    "fm/lean/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
-    "fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7"
+    "fm/lean/AnomalonCosmos/loose_files/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
+    "fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean": "790501cc9ca37f9b7bb116c624795d3d0be01bc7b2bdd134bcdd5401d63a609c"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 22,
   "allowed_axioms": [
     "Quot.sound",

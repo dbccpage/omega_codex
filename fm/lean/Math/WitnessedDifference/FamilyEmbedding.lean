@@ -1,4 +1,4 @@
-import WitnessedDifference.FamilyClosureNaturality
+import FamilyClosureNaturality
 
 /-!
 # Embedding a flat family into a heterogeneous family

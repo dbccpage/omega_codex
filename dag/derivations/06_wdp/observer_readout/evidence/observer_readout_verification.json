@@ -1,15 +1,15 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/ObserverReadout.lean",
-  "source_sha256": "c0bf3575af4b5c5e254638d76ecd09213ea2034d665466921c4fe09d08ca713b",
+  "source": "fm/lean/Aleph/1.1.0.0.122.ObserverReadout.lean",
+  "source_sha256": "6ff03b41392592b1da1fba33e2b9d937f97e78897b4374bda0d2e4054694c281",
   "direct_imports": {
-    "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean": "9a2a7e4fd7483ce93d2d42fecae768a9c83cc38fc28e76be959fe66f7bf302f0"
+    "fm/lean/Aleph/1.1.0.0.141.ProposalAdmissionBridge.lean": "9c401ee8e410dea80131094650654219719319126b39a40bdf2dd1192cb49a0a"
   },
   "import_closure": {
-    "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean": "9a2a7e4fd7483ce93d2d42fecae768a9c83cc38fc28e76be959fe66f7bf302f0"
+    "fm/lean/Aleph/1.1.0.0.141.ProposalAdmissionBridge.lean": "9c401ee8e410dea80131094650654219719319126b39a40bdf2dd1192cb49a0a"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 4,
   "allowed_axioms": [
     "propext"

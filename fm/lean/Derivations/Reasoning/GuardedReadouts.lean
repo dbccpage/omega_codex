@@ -3,7 +3,7 @@ import Derivation.Initiality
 import Derivation.IsoCanon
 import FidelityAdequacy
 import NormalFormsCore
-import WitnessedDifference.LggrIGlobalFailure
+import Aleph.«1.1.0.0.103.LggrIGlobalFailure»
 
 namespace Reasoning.GuardedReadouts
 

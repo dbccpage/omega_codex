@@ -1,4 +1,4 @@
-import WitnessedDifference.WdpBatch8
+import Aleph.«1.1.0.0.187.WdpBatch8»
 
 /-!
 # Axiom Report for WDP Batch 8 (`WdpBatch8.lean`)

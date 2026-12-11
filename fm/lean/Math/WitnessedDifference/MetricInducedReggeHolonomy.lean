@@ -1,5 +1,5 @@
-import WitnessedDifference.FiniteHermitianization
-import WitnessedDifference.CayleyMengerSchlafli
+import Aleph.«1.1.0.0.28.FiniteHermitianization»
+import Geometry.CayleyMengerSchlafli
 import WitnessedDifference.FiniteGravityObstructions
 import WitnessedDifference.NonabelianCurvatureShadow
 

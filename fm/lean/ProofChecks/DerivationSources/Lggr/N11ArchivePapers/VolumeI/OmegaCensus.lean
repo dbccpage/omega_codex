@@ -1,4 +1,4 @@
-import WitnessedDifference.EvaluatorGluingDefect
+import Aleph.«1.1.0.0.21.EvaluatorGluingDefect»
 import Aleph.«0.0.2.1.1.ZeroEquivalence»
 import RetentionAndRefusal
 import WitnessedDifference.FiberMinimaxAcceptor

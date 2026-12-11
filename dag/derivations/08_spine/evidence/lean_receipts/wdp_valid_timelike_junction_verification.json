@@ -1,16 +1,17 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/ValidTimelikeJunction.lean",
-  "source_sha256": "7806055a884259a1da57205ce9ba231fec6925ba8085ec017516ee848dfedeac",
+  "source": "fm/lean/Aleph/1.1.0.0.177.ValidTimelikeJunction.lean",
+  "source_sha256": "1d86056de4ec84ec0e0b99ca1bd393f051be7ff32ba0922b478ea4b452d1ac68",
   "direct_imports": {
     "fm/lean/Math/Reasoning/EncounterClocks.lean": "27c6a2ad529ec932354f83e4f5a181aa9da68c3986e973225d44d4d194f1a23a"
   },
   "import_closure": {
-    "fm/lean/Math/Reasoning/EncounterClocks.lean": "27c6a2ad529ec932354f83e4f5a181aa9da68c3986e973225d44d4d194f1a23a",
-    "fm/lean/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9"
+    "fm/lean/Derivations/Reasoning/WalkHolonomy.lean": "a5212ad03b43151cb0667ea88c07d3bf0f971459567ec8ed3f9fd554a7e3d64a",
+    "fm/lean/Math/Probability/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9",
+    "fm/lean/Math/Reasoning/EncounterClocks.lean": "27c6a2ad529ec932354f83e4f5a181aa9da68c3986e973225d44d4d194f1a23a"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 25,
   "allowed_axioms": [
     "Quot.sound",

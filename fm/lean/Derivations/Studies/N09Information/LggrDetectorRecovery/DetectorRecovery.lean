@@ -1,5 +1,5 @@
 import «22_detector_adequacy»
-import WitnessedDifference.EvaluatorGluingDefect
+import Aleph.«1.1.0.0.21.EvaluatorGluingDefect»
 namespace LggrDetectorRecovery
 open PaperAE004
 

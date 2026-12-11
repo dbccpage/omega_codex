@@ -1,7 +1,7 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/ZeroObstructionWithoutFidelity.lean",
-  "source_sha256": "dcede026364b0ff09f7e376bbcc564b0ea45275cd7e1a9bdf82338c64de806c3",
+  "source": "fm/lean/Aleph/1.1.0.0.197.ZeroObstructionWithoutFidelity.lean",
+  "source_sha256": "833405536bfe14339c91cb4b74328ec74ac38b842563649ba8c89c26f92ea418",
   "direct_imports": {
     "fm/lean/Math/WitnessedDifference/BalancePreservingEdits.lean": "58422bbdf911c97cac614117d023cdf1f03148fbadf1faef7bc671debbd2c205",
     "fm/lean/Math/WitnessedDifference/Obstruction.lean": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346",

@@ -1,4 +1,4 @@
-import WitnessedDifference.EvaluatorGluingDefect
+import Aleph.«1.1.0.0.21.EvaluatorGluingDefect»
 
 /- Executable cross-check only. This evaluates Omega's existing definitions;
    it introduces no theorem and does not certify real-valued kernels. -/
