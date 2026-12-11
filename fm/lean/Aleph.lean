@@ -79,6 +79,9 @@ import Aleph.«0.4.1.0.0.IntegerCochains»
 import Aleph.«0.4.1.0.1.ObjectiveGap»
 import Aleph.«0.4.1.1.0.CirculationBounds»
 import Aleph.«0.4.1.2.0.RelativeClocks»
+import Aleph.«0.4.1.6.0.XiArithmetic»
+import Aleph.«0.4.1.6.1.ConditionalDensityLift»
+import Aleph.«0.4.1.6.2.DualWitnessXi»
 import Aleph.«0.4.2.0.0.FiniteGenesisExamples»
 import Aleph.«0.4.2.1.0.LicensedFrames»
 import Aleph.«0.4.2.1.1.FiniteLadderReadings»

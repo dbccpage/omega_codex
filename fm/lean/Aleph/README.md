@@ -39,3 +39,41 @@ The list example stays in `fm/lean/nf/NormalFormsCore.lean`.
 - `two_deletion_misses_one_deletion_pair`: on `[10, 9]` and `[10, 2]`, `twoDeletionDemand` agrees and `maxL` after one `eraseMax` does not.
 
 `O` is `Aleph.Obstruction.O`. `Joint` is `Aleph.Refinement.Joint`.
+
+## Conditional density and dual-witness alignment (paper 080)
+
+The [paper's v2.0.5 Lean source](https://github.com/dbccpage/omega_codex/blob/44746988644ef01f2de7b4817b543d75a67b66e5/atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean)
+is the source for this port (blob `c08951ebefb27495c382d4e45f97074bbfa03b5a`). The deposited package is unchanged.
+
+| Module | Scope |
+| --- | --- |
+| [`0.4.1.6.0.XiArithmetic`](0.4.1.6.0.XiArithmetic.lean) | Namespaced port of the integer and rational normalization, Cauchy gap, slackness, and staged acceptance-policy proofs. |
+| [`0.4.1.6.1.ConditionalDensityLift`](0.4.1.6.1.ConditionalDensityLift.lean) | Exact signed-radical coordinates and projector entries for nonzero integer vectors; symmetric entries, diagonal weights, and normalized trace. Zero mass is refused. |
+| [`0.4.1.6.2.DualWitnessXi`](0.4.1.6.2.DualWitnessXi.lean) | Finite saturation receipt, coordinatewise signs, witness-mass bounds, symbolic squared Xi, and a squared ray-distance evaluator for supplied integer amplitudes. |
+| [`0.4.1.6.3.ConditionalDensityChecks`](0.4.1.6.3.ConditionalDensityChecks.lean) | Exact regression controls and a separate axiom census; not imported into the public aggregate. |
+
+For the saturated integer pair the terms are matching lengths, `linfOk` for the
+witness, and exact equality of the witness–residual pairing with residual mass.
+Positive residual mass is a separate term for the radical expression.
+Saturation forces agreement on every nonzero residual coordinate, so the
+overlap uses only nonnegative terms. Squaring the overlap contributes `1/N`
+from its diagonal and two copies of each cross term, where `N` is witness mass.
+The strict squared upper bound is proved for a supplied nonnegative root
+interpretation. No square root is approximated.
+
+The receipt does not check membership of a residual in an affine class or
+annihilation of an operator image. The real PSD, rank, and idempotence claims,
+the analytic trace-norm identity, the general real Xi bound and zero-distance
+characterization, and compactness and coordinate-order selection are not claimed
+as Lean results here. A supplied zero-mass scalar convention is not a lift.
+
+From `fm/lean`:
+
+```sh
+lake build Aleph
+lake env lean Aleph/0.4.1.6.3.ConditionalDensityChecks.lean
+```
+
+The census reports only Lean's standard `propext`, `Quot.sound`, and
+`Classical.choice` where used. [Woland](Woland/README.md) is reserved for future
+swarm Lean files and is not part of this port.
