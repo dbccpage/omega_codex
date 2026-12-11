@@ -1,4 +1,4 @@
-import AnomalonCosmos.U0.PrimitiveWitness
+import Aleph.«0.2.4.0.12.PrimitiveWitness»
 import Aleph.«0.0.2.1.3.PositiveApartness»
 
 set_option autoImplicit false

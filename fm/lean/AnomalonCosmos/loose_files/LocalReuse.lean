@@ -1,8 +1,8 @@
-import Erasure
-import Inertia
-import Progress
-import Rounds
-import TraceAlgebra
+import Aleph.«0.4.4.0.42.Erasure»
+import Aleph.«0.4.4.0.64.Inertia»
+import Aleph.«0.4.4.0.102.Progress»
+import Aleph.«0.4.4.0.116.Rounds»
+import Aleph.«0.4.4.0.136.TraceAlgebra»
 
 /-!
 Finite reuse over the existing admission and response definitions.

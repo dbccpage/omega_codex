@@ -1,4 +1,4 @@
-import DerivationBasic
+import Aleph.«0.0.2.3.3.DerivationBasic»
 
 namespace SpineBridgeWitness
 open Derivation

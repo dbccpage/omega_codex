@@ -4,11 +4,11 @@ import Aleph.«0.1.3.1.0.GrammarMinimum»
 import Aleph.«0.1.4.0.0.SeparationProgress»
 import Aleph.«0.0.2.1.0.PrimitiveDifference»
 import Aleph.«0.0.2.1.3.PositiveApartness»
-import U0Beginning
-import KeepEndorsement
-import ThreePointMapInvalidation
-import BypassContact
-import ContextProgram
+import Aleph.«0.2.4.0.22.U0Beginning»
+import Aleph.«0.3.5.0.3.KeepEndorsement»
+import Aleph.«0.2.4.0.20.ThreePointMapInvalidation»
+import Aleph.«0.2.5.0.0.BypassContact»
+import Aleph.«0.2.5.0.3.ContextProgram»
 import WitnessedDifference.FirstThings
 import WitnessedDifference.OccurrenceChartGluing
 import WitnessedDifference.ReceiptAdmission

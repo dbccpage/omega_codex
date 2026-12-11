@@ -36,6 +36,14 @@ at depth `T + 1` distinguishes the pair. These finite statements do not by
 themselves supply a sheaf, a repair-cost law, or an arithmetic or physical
 implementation. See the [MSSN crosswalk](../../../atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/paper.md#aleph-crosswalk-and-limits).
 
+## U0, U1 and authorization sources
+
+The numbered Aleph modules retain the migrated U0, U1 and AuthIncompleteness sources.
+The Init aggregate imports the buildable core modules. The `Finite` module at
+`0.4.4.0.48` and its downstream GenesisOngoing files require Mathlib's `Finset`
+and remain available as separate sources. The earlier files and their verification
+records are available at the [pre-migration revision](https://github.com/dbccpage/omega_codex/tree/c7464b282badec2a864e24a96971114639ff4371/fm/lean/AnomalonCosmos).
+
 ## Cosmos provenance
 
 Lean 4.33.0 checked all 130 public theorem signatures of the former `Anomalon.lean` against the six modules below. Each proof uses a subset of the axioms used by its original. Import `Aleph` to use the `Anomalon` names. Shared report and stage contracts use the existing Aleph types.

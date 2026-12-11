@@ -1,5 +1,5 @@
 import FixedReader
-import EncounterAlignment
+import Aleph.«0.2.5.0.5.EncounterAlignment»
 
 /-!
 # Two opposite pressure changes at the two ends of a pencil

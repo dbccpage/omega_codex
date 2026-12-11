@@ -1,5 +1,5 @@
-import PrimDiff
-import PrimitiveCore
+import Aleph.«0.0.2.3.0.PrimDiff»
+import Aleph.«0.0.2.3.1.PrimitiveCore»
 
 /-!
 # The passage through Primitive Difference

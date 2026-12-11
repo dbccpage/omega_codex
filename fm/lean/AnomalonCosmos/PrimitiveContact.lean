@@ -1,6 +1,6 @@
-import PrimitiveCore
+import Aleph.«0.0.2.3.1.PrimitiveCore»
 import PrimitiveCats
-import ContactBridge
+import Aleph.«0.4.4.0.19.ContactBridge»
 
 /-!
 # Primitive contact: the collision protocol and its input status

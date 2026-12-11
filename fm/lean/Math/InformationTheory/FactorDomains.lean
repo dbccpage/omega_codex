@@ -1,4 +1,4 @@
-import AnomalonCosmos.U0.Observation
+import Aleph.«0.2.4.0.6.Observation»
 import OmegaCodex.ReadoutDescent
 import RetentionAndRefusal
 

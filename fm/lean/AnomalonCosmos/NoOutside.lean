@@ -1,4 +1,4 @@
-import Represented
+import Aleph.«0.4.4.0.114.Represented»
 
 /-!
 # Ultra closure, Stage IV: the strongest form of Rule 2

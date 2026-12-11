@@ -1,7 +1,7 @@
-import DerivationBasic
-import Inertia
-import Mention
-import TransitionTransport
+import Aleph.«0.0.2.3.3.DerivationBasic»
+import Aleph.«0.4.4.0.64.Inertia»
+import Aleph.«0.4.4.0.76.Mention»
+import Aleph.«0.4.4.0.138.TransitionTransport»
 import Aleph.«0.1.3.0.0.ExtensionMinimum»
 
 /-!
