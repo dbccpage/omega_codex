@@ -1,8 +1,7 @@
-import TheAleph.aleph
-import TheLibraryOfBabel.DistinctionKernel
+import Aleph.«0.0.0.0.3.Obstruction»
 
 /-!
-# RSA-Break & Finite-Stage ISP Tower Kernel (`RsabreakTower`)
+# Finite Gaussian sums, report collisions and stage bounds (`RsabreakTower`)
 
 AuthorityEffect: None. GenesisEffect: None.
 
@@ -32,8 +31,8 @@ enumeration checks, and the choice-free finite-stage core of
 ## Scope and `Terms` ledger
 
 * **Supplied, not derived:** Lean 4.33.0 core arithmetic (`Nat`, `Int`, `Bool`,
-  `Fin`, `List`, `DecidableEq`, `decide`), `TheAleph.Collision`,
-  `DistinctionKernel.no_decoder`, finite factoring inputs `(p, q, r)`, and
+  `Fin`, `List`, `DecidableEq`, `decide`), `Aleph.Obstruction.O`,
+  `Aleph.Obstruction.O_blocks_factors`, finite factoring inputs `(p, q, r)`, and
   the abstract tower fields inside `DiscreteIspTower`.
 * **Excluded scope (`OWE-51` / `RSB-10`):** No uniform polynomial-time
   classical factoring algorithm and no uniform `P ≠ NP` separation are claimed
@@ -56,10 +55,9 @@ enumeration checks, and the choice-free finite-stage core of
    and extend `AlephZero.unified_cosmos_full_bundle`.
 -/
 
-namespace AnomalonCosmos.TheLibraryOfBabel.RsabreakTower
+namespace Aleph.FiniteArithmeticReadouts
 
-open AnomalonCosmos.TheAleph
-open AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel
+open Aleph.Obstruction
 
 /-! ## 1. Containerless factoring kernel (`RSB-07`..`RSB-10`) -/
 
@@ -735,12 +733,12 @@ theorem rsb01_counts :
 
 /-- Countermodel `(0,1,0)` vs `(0,0,1)`: same erased report, opposite named-pair verdict. -/
 theorem rsb01_erasure_collision :
-    Collision erasedMixed namedPair (false, true, false) (false, false, true) :=
+    O erasedMixed namedPair (false, true, false) (false, false, true) :=
   ⟨rfl, by decide⟩
 
 theorem rsb01_blocks_decoder :
     ¬ ∃ decode : Bool → Bool, ∀ t, decode (erasedMixed t) = namedPair t :=
-  DistinctionKernel.no_decoder erasedMixed namedPair rsb01_erasure_collision.1 rsb01_erasure_collision.2
+  O_blocks_factors erasedMixed namedPair rsb01_erasure_collision
 
 theorem rsb01_one_bit_tag_recovers :
     ∃ decode : (Bool × Bool) → Bool,
@@ -787,13 +785,12 @@ def smallerFactor (n : Nat) : Nat :=
 smaller prime factors (`5` and `3`). -/
 theorem rsb05_bitlen_collision :
     bitLen 35 = 6 ∧ bitLen 39 = 6 ∧ smallerFactor 35 = 5 ∧ smallerFactor 39 = 3 ∧
-    Collision bitLen smallerFactor 35 39 :=
+    O bitLen smallerFactor 35 39 :=
   ⟨rfl, rfl, rfl, rfl, ⟨rfl, by decide⟩⟩
 
 theorem rsb05_blocks_length_decoder :
     ¬ ∃ decode : Nat → Nat, ∀ n, decode (bitLen n) = smallerFactor n :=
-  DistinctionKernel.no_decoder bitLen smallerFactor
-    rsb05_bitlen_collision.2.2.2.2.1 rsb05_bitlen_collision.2.2.2.2.2
+  O_blocks_factors bitLen smallerFactor rsb05_bitlen_collision.2.2.2.2
 
 /-- Edge bit `k` in an 8-bit `2×2` torus configuration `e < 256` (matching `torus_readout.py`). -/
 def torusBit (e k : Nat) : Bool := ((e >>> k) &&& 1) == 1
@@ -853,14 +850,13 @@ have identical all-zero face syndromes while carrying distinct loop parities `(0
 loop parity `1 ⊕ 0 = 1`.) -/
 theorem rsb06_syndrome_collision :
     torusZeroSyndrome 0 = true ∧ torusZeroSyndrome 5 = true ∧
-    Collision torusSyndrome torusLoops 0 5 :=
+    O torusSyndrome torusLoops 0 5 :=
   ⟨rfl, rfl, ⟨rfl, by decide⟩⟩
 
 theorem rsb06_syndrome_blocks_loop_decoder :
     ¬ ∃ decode : (Bool × Bool × Bool × Bool) → Bool × Bool,
       ∀ e, decode (torusSyndrome e) = torusLoops e :=
-  DistinctionKernel.no_decoder torusSyndrome torusLoops
-    rsb06_syndrome_collision.2.2.1 rsb06_syndrome_collision.2.2.2
+  O_blocks_factors torusSyndrome torusLoops rsb06_syndrome_collision.2.2
 
 end FiniteDescentAndTorus
 
@@ -1318,134 +1314,134 @@ theorem isp_fibers_averaging_bound (k mu D : Nat) (hD : 0 < D)
 
 end IspFiniteStageCore
 
-end AnomalonCosmos.TheLibraryOfBabel.RsabreakTower
+end Aleph.FiniteArithmeticReadouts
 
 /-! ## 4. Exhaustive `#print axioms` ledger (verified 0 `sorryAx`, 0 `Classical.choice`) -/
 
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.GI
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.GI.zero
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.GI.one
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.GI.add
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.GI.mul
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.GI.conj
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.GI.scale
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.GI.normSq
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.GI.add_assoc
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.GI.add_comm
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.GI.zero_add
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.GI.add_zero
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.GI.scale_zero
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.GI.scale_one
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.GI.scale_add
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.GI.scale_mul
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.GI.cancel_witness
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.GI.normSq_zero
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.iPow
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.negIpow
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.iPow_mod_four
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.negIpow_add_two
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.conj_iPow_mul_iPow
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.sumRange
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.sumRange_add
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.sumRange_split
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.sumRange_const
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.sumRange_congr
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.chiTerm
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.chiOverlapNum
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.gNum
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.openai_279_lemma32_exact
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.control_279_half_period_negation
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.goodOut
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.badOut
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.openai_279_exact_quarter_amplification
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.openai_279_non_quarter_residual
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.control_279_p_third_residual
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.openai_279_lemma51_dyadic_completion
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.nat_zero_sum_free_no_cancel
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.bool_or_zero_sum_free
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.ring_lifting_nontrivial_sqrt_splits
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.control_142_composite_and_primes
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.openai_142_even_degree_orientation_obstruction
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.openai_142_odd_degree_orientation_divisible
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.c378
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.Pu378
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.openai_378_remark44_separation
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.control_378_remark44_zeta
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.h378
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.p2_378
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.trunc2_378
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.openai_378_lemma51_p2_mod4
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.openai_378_lemma52_trunc2_mod4
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.control_378_mod8_truncation_fails
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.control_fsp_schur_identity
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.foldPow2
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.allPow2
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.isProperCycle
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.control_fsp_9cycle_vs_8cycle
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.namedPair
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.erasedMixed
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.allBoolTriples
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.rsb01_counts
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.rsb01_erasure_collision
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.rsb01_blocks_decoder
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.rsb01_one_bit_tag_recovers
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.monoEdgeMask5
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.isBip5Mask
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.bipartiteCountK5
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.rsb02_five_vertex_bipartite_census
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.bitLen
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.smallerFactor
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.rsb05_bitlen_collision
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.rsb05_blocks_length_decoder
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.torusBit
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.torusHorizIdx
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.torusVertIdx
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.torusFace
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.torusSyndrome
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.torusZeroSyndrome
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.torusLoops
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.torusCoboundary
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.rsb06_torus_counts
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.rsb06_loops_coboundary_invariant
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.rsb06_syndrome_collision
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.rsb06_syndrome_blocks_loop_decoder
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.SlotVec
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.finSum
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.finSum_single_le
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.finSum_pair_le
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.slotNormSq
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.slotEmbed
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.slotVm
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.slotVp
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.slot_zero_ne_last
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.slot_retract_minus
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.slot_retract_plus
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.slot_pyth_bound
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.DiscreteIspTower
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.DiscreteIspTower.up
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.DiscreteIspTower.W
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.DiscreteIspTower.W_V
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.DiscreteIspTower.pathTail
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.DiscreteIspTower.pathCons
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.DiscreteIspTower.pathCons_zero
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.DiscreteIspTower.pathTail_cons
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.DiscreteIspTower.Vs
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.DiscreteIspTower.Vs_up
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.sumSigns
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.sumSigns_const
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.sumSigns_add
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.sumSigns_le
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.DiscreteIspTower.sum_normSq_Vs_le
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.concretePairSpace
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.concretePairNormSq
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.concretePairTower
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.rhoNat
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.isp_splitting_telescope
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.isp_splitting_cost_bound
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.sumSignsInt
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.sumSignsInt_ofNat
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.sumSignsInt_le
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.sumSignsInt_sub
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.sumSignsInt_const
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.sumSignsInt_mul_left
-#print axioms AnomalonCosmos.TheLibraryOfBabel.RsabreakTower.isp_fibers_averaging_bound
+#print axioms Aleph.FiniteArithmeticReadouts.GI
+#print axioms Aleph.FiniteArithmeticReadouts.GI.zero
+#print axioms Aleph.FiniteArithmeticReadouts.GI.one
+#print axioms Aleph.FiniteArithmeticReadouts.GI.add
+#print axioms Aleph.FiniteArithmeticReadouts.GI.mul
+#print axioms Aleph.FiniteArithmeticReadouts.GI.conj
+#print axioms Aleph.FiniteArithmeticReadouts.GI.scale
+#print axioms Aleph.FiniteArithmeticReadouts.GI.normSq
+#print axioms Aleph.FiniteArithmeticReadouts.GI.add_assoc
+#print axioms Aleph.FiniteArithmeticReadouts.GI.add_comm
+#print axioms Aleph.FiniteArithmeticReadouts.GI.zero_add
+#print axioms Aleph.FiniteArithmeticReadouts.GI.add_zero
+#print axioms Aleph.FiniteArithmeticReadouts.GI.scale_zero
+#print axioms Aleph.FiniteArithmeticReadouts.GI.scale_one
+#print axioms Aleph.FiniteArithmeticReadouts.GI.scale_add
+#print axioms Aleph.FiniteArithmeticReadouts.GI.scale_mul
+#print axioms Aleph.FiniteArithmeticReadouts.GI.cancel_witness
+#print axioms Aleph.FiniteArithmeticReadouts.GI.normSq_zero
+#print axioms Aleph.FiniteArithmeticReadouts.iPow
+#print axioms Aleph.FiniteArithmeticReadouts.negIpow
+#print axioms Aleph.FiniteArithmeticReadouts.iPow_mod_four
+#print axioms Aleph.FiniteArithmeticReadouts.negIpow_add_two
+#print axioms Aleph.FiniteArithmeticReadouts.conj_iPow_mul_iPow
+#print axioms Aleph.FiniteArithmeticReadouts.sumRange
+#print axioms Aleph.FiniteArithmeticReadouts.sumRange_add
+#print axioms Aleph.FiniteArithmeticReadouts.sumRange_split
+#print axioms Aleph.FiniteArithmeticReadouts.sumRange_const
+#print axioms Aleph.FiniteArithmeticReadouts.sumRange_congr
+#print axioms Aleph.FiniteArithmeticReadouts.chiTerm
+#print axioms Aleph.FiniteArithmeticReadouts.chiOverlapNum
+#print axioms Aleph.FiniteArithmeticReadouts.gNum
+#print axioms Aleph.FiniteArithmeticReadouts.openai_279_lemma32_exact
+#print axioms Aleph.FiniteArithmeticReadouts.control_279_half_period_negation
+#print axioms Aleph.FiniteArithmeticReadouts.goodOut
+#print axioms Aleph.FiniteArithmeticReadouts.badOut
+#print axioms Aleph.FiniteArithmeticReadouts.openai_279_exact_quarter_amplification
+#print axioms Aleph.FiniteArithmeticReadouts.openai_279_non_quarter_residual
+#print axioms Aleph.FiniteArithmeticReadouts.control_279_p_third_residual
+#print axioms Aleph.FiniteArithmeticReadouts.openai_279_lemma51_dyadic_completion
+#print axioms Aleph.FiniteArithmeticReadouts.nat_zero_sum_free_no_cancel
+#print axioms Aleph.FiniteArithmeticReadouts.bool_or_zero_sum_free
+#print axioms Aleph.FiniteArithmeticReadouts.ring_lifting_nontrivial_sqrt_splits
+#print axioms Aleph.FiniteArithmeticReadouts.control_142_composite_and_primes
+#print axioms Aleph.FiniteArithmeticReadouts.openai_142_even_degree_orientation_obstruction
+#print axioms Aleph.FiniteArithmeticReadouts.openai_142_odd_degree_orientation_divisible
+#print axioms Aleph.FiniteArithmeticReadouts.c378
+#print axioms Aleph.FiniteArithmeticReadouts.Pu378
+#print axioms Aleph.FiniteArithmeticReadouts.openai_378_remark44_separation
+#print axioms Aleph.FiniteArithmeticReadouts.control_378_remark44_zeta
+#print axioms Aleph.FiniteArithmeticReadouts.h378
+#print axioms Aleph.FiniteArithmeticReadouts.p2_378
+#print axioms Aleph.FiniteArithmeticReadouts.trunc2_378
+#print axioms Aleph.FiniteArithmeticReadouts.openai_378_lemma51_p2_mod4
+#print axioms Aleph.FiniteArithmeticReadouts.openai_378_lemma52_trunc2_mod4
+#print axioms Aleph.FiniteArithmeticReadouts.control_378_mod8_truncation_fails
+#print axioms Aleph.FiniteArithmeticReadouts.control_fsp_schur_identity
+#print axioms Aleph.FiniteArithmeticReadouts.foldPow2
+#print axioms Aleph.FiniteArithmeticReadouts.allPow2
+#print axioms Aleph.FiniteArithmeticReadouts.isProperCycle
+#print axioms Aleph.FiniteArithmeticReadouts.control_fsp_9cycle_vs_8cycle
+#print axioms Aleph.FiniteArithmeticReadouts.namedPair
+#print axioms Aleph.FiniteArithmeticReadouts.erasedMixed
+#print axioms Aleph.FiniteArithmeticReadouts.allBoolTriples
+#print axioms Aleph.FiniteArithmeticReadouts.rsb01_counts
+#print axioms Aleph.FiniteArithmeticReadouts.rsb01_erasure_collision
+#print axioms Aleph.FiniteArithmeticReadouts.rsb01_blocks_decoder
+#print axioms Aleph.FiniteArithmeticReadouts.rsb01_one_bit_tag_recovers
+#print axioms Aleph.FiniteArithmeticReadouts.monoEdgeMask5
+#print axioms Aleph.FiniteArithmeticReadouts.isBip5Mask
+#print axioms Aleph.FiniteArithmeticReadouts.bipartiteCountK5
+#print axioms Aleph.FiniteArithmeticReadouts.rsb02_five_vertex_bipartite_census
+#print axioms Aleph.FiniteArithmeticReadouts.bitLen
+#print axioms Aleph.FiniteArithmeticReadouts.smallerFactor
+#print axioms Aleph.FiniteArithmeticReadouts.rsb05_bitlen_collision
+#print axioms Aleph.FiniteArithmeticReadouts.rsb05_blocks_length_decoder
+#print axioms Aleph.FiniteArithmeticReadouts.torusBit
+#print axioms Aleph.FiniteArithmeticReadouts.torusHorizIdx
+#print axioms Aleph.FiniteArithmeticReadouts.torusVertIdx
+#print axioms Aleph.FiniteArithmeticReadouts.torusFace
+#print axioms Aleph.FiniteArithmeticReadouts.torusSyndrome
+#print axioms Aleph.FiniteArithmeticReadouts.torusZeroSyndrome
+#print axioms Aleph.FiniteArithmeticReadouts.torusLoops
+#print axioms Aleph.FiniteArithmeticReadouts.torusCoboundary
+#print axioms Aleph.FiniteArithmeticReadouts.rsb06_torus_counts
+#print axioms Aleph.FiniteArithmeticReadouts.rsb06_loops_coboundary_invariant
+#print axioms Aleph.FiniteArithmeticReadouts.rsb06_syndrome_collision
+#print axioms Aleph.FiniteArithmeticReadouts.rsb06_syndrome_blocks_loop_decoder
+#print axioms Aleph.FiniteArithmeticReadouts.SlotVec
+#print axioms Aleph.FiniteArithmeticReadouts.finSum
+#print axioms Aleph.FiniteArithmeticReadouts.finSum_single_le
+#print axioms Aleph.FiniteArithmeticReadouts.finSum_pair_le
+#print axioms Aleph.FiniteArithmeticReadouts.slotNormSq
+#print axioms Aleph.FiniteArithmeticReadouts.slotEmbed
+#print axioms Aleph.FiniteArithmeticReadouts.slotVm
+#print axioms Aleph.FiniteArithmeticReadouts.slotVp
+#print axioms Aleph.FiniteArithmeticReadouts.slot_zero_ne_last
+#print axioms Aleph.FiniteArithmeticReadouts.slot_retract_minus
+#print axioms Aleph.FiniteArithmeticReadouts.slot_retract_plus
+#print axioms Aleph.FiniteArithmeticReadouts.slot_pyth_bound
+#print axioms Aleph.FiniteArithmeticReadouts.DiscreteIspTower
+#print axioms Aleph.FiniteArithmeticReadouts.DiscreteIspTower.up
+#print axioms Aleph.FiniteArithmeticReadouts.DiscreteIspTower.W
+#print axioms Aleph.FiniteArithmeticReadouts.DiscreteIspTower.W_V
+#print axioms Aleph.FiniteArithmeticReadouts.DiscreteIspTower.pathTail
+#print axioms Aleph.FiniteArithmeticReadouts.DiscreteIspTower.pathCons
+#print axioms Aleph.FiniteArithmeticReadouts.DiscreteIspTower.pathCons_zero
+#print axioms Aleph.FiniteArithmeticReadouts.DiscreteIspTower.pathTail_cons
+#print axioms Aleph.FiniteArithmeticReadouts.DiscreteIspTower.Vs
+#print axioms Aleph.FiniteArithmeticReadouts.DiscreteIspTower.Vs_up
+#print axioms Aleph.FiniteArithmeticReadouts.sumSigns
+#print axioms Aleph.FiniteArithmeticReadouts.sumSigns_const
+#print axioms Aleph.FiniteArithmeticReadouts.sumSigns_add
+#print axioms Aleph.FiniteArithmeticReadouts.sumSigns_le
+#print axioms Aleph.FiniteArithmeticReadouts.DiscreteIspTower.sum_normSq_Vs_le
+#print axioms Aleph.FiniteArithmeticReadouts.concretePairSpace
+#print axioms Aleph.FiniteArithmeticReadouts.concretePairNormSq
+#print axioms Aleph.FiniteArithmeticReadouts.concretePairTower
+#print axioms Aleph.FiniteArithmeticReadouts.rhoNat
+#print axioms Aleph.FiniteArithmeticReadouts.isp_splitting_telescope
+#print axioms Aleph.FiniteArithmeticReadouts.isp_splitting_cost_bound
+#print axioms Aleph.FiniteArithmeticReadouts.sumSignsInt
+#print axioms Aleph.FiniteArithmeticReadouts.sumSignsInt_ofNat
+#print axioms Aleph.FiniteArithmeticReadouts.sumSignsInt_le
+#print axioms Aleph.FiniteArithmeticReadouts.sumSignsInt_sub
+#print axioms Aleph.FiniteArithmeticReadouts.sumSignsInt_const
+#print axioms Aleph.FiniteArithmeticReadouts.sumSignsInt_mul_left
+#print axioms Aleph.FiniteArithmeticReadouts.isp_fibers_averaging_bound

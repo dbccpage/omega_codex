@@ -1,8 +1,7 @@
-import TheAleph.aleph
-import TheLibraryOfBabel.DistinctionKernel
+import Aleph.«0.0.0.0.3.Obstruction»
 
 /-!
-# Cosmos Assembly Gate (`TheLibraryOfBabel.CosmosAssemblyGate`)
+# Cosmos Assembly Gate (`Aleph.CosmosAssemblyGate`)
 
 AuthorityEffect: None. GenesisEffect: None.
 
@@ -17,7 +16,7 @@ custom axioms. Every non-private declaration is audited by `#print axioms` at
 the bottom of this file.
 -/
 
-namespace AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate
+namespace Aleph.CosmosAssemblyGate
 
 /-! ## §1. Four-Layer Separation & `OWE-05` One-Way Barrier -/
 
@@ -92,9 +91,9 @@ def markOfferUnique : MarkCarrierOffer := ⟨markFrameBytes, true⟩
 def markOfferCollapsed : MarkCarrierOffer := ⟨markFrameBytes, false⟩
 
 /-- Raw `[0x3C, 0x3E]` bytes underdetermine whether `UniqueFibers` holds,
-witnessed directly as a `TheAleph.Collision`. -/
+witnessed directly as a `Aleph.Obstruction.O`. -/
 theorem raw_bytes_mark_underdetermines_unique_fibers :
-    AnomalonCosmos.TheAleph.Collision
+    Aleph.Obstruction.O
       MarkCarrierOffer.frame MarkCarrierOffer.uniqueFibers
       markOfferUnique markOfferCollapsed :=
   ⟨rfl, by decide⟩
@@ -485,73 +484,73 @@ theorem cosmosAssemblyLiveSummary_sound :
     cosmosAssemblyLiveSummary.openWdpObligations = 5 :=
   ⟨rfl, rfl, rfl, rfl, rfl, rfl, rfl, rfl, rfl⟩
 
-end AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate
+end Aleph.CosmosAssemblyGate
 
 /-! ## §6. Axiom Report (Exhaustive, One Entry per Non-Private Declaration) -/
 
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.CosmosLayer
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.cosmosLayer_pairwise_distinct
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.Owe05Status
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.AuthorityEffect
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.OperationalCheckResult
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.operationalGate
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.operationalGate_never_closes_owe05
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.operationalGate_not_performed_witnessing
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.operationalGate_authority_none
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.markFrameBytes
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.MarkCarrierOffer
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.markOfferUnique
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.markOfferCollapsed
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.raw_bytes_mark_underdetermines_unique_fibers
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.StarScale
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.StarLinkKind
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.StarLinkStatus
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.AssemblyLinkLabel
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.StarLink
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.wellFormedLink
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.wellFormedLink_citation_not_derivation
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.implementation_join_ne_mathDerivation
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.openBridge_ne_mathDerivation
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.cosmosAssemblyStarLinks
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.cosmosAssemblyStarLinks_wellFormed
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.DdcLetter
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.CoeffRing
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.DdcRoute
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.isActiveF2Letter
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.DdcPacket
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.DdcGateVerdict
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.evaluateDdcPacket
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.ddc_authority_always_none
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.ddc_non_f2_refused
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.ddc_carrier_changing_routes_oracle
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.ddc_inactive_letter_refused
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.ddc_assembly_f2_packet_accepted
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.ddc_assembly_c_packet_refused
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.FirewallDecision
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.GrantRefusalCode
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.Layer8Receipt
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.evaluateLayer8
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.layer8_never_mints_token
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.layer8_never_permits_without_verifier
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.layer8_zero_defect_no_grant_closed_residual
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.layer8_supplied_grant_refused_unavailable
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.PrimeReceipt
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.evaluatePrime
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.prime_never_passes_laws
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.prime_authority_none
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.prime_grant_refused
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.NoSameness
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.Sameness
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.Nothingness
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.sameness_does_not_entail_eq
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.DemandRecordKind
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.demand_record_kinds_distinct
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.WireCrateId
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.OoutwireEvent
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.WireEvent
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.convertOoutwireEventIfBound
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.ooutwire_implicit_bridge_refused
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.ooutwire_and_wire_types_distinct
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.AssemblyRouteSummary
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.cosmosAssemblyLiveSummary
-#print axioms AnomalonCosmos.TheLibraryOfBabel.CosmosAssemblyGate.cosmosAssemblyLiveSummary_sound
+#print axioms Aleph.CosmosAssemblyGate.CosmosLayer
+#print axioms Aleph.CosmosAssemblyGate.cosmosLayer_pairwise_distinct
+#print axioms Aleph.CosmosAssemblyGate.Owe05Status
+#print axioms Aleph.CosmosAssemblyGate.AuthorityEffect
+#print axioms Aleph.CosmosAssemblyGate.OperationalCheckResult
+#print axioms Aleph.CosmosAssemblyGate.operationalGate
+#print axioms Aleph.CosmosAssemblyGate.operationalGate_never_closes_owe05
+#print axioms Aleph.CosmosAssemblyGate.operationalGate_not_performed_witnessing
+#print axioms Aleph.CosmosAssemblyGate.operationalGate_authority_none
+#print axioms Aleph.CosmosAssemblyGate.markFrameBytes
+#print axioms Aleph.CosmosAssemblyGate.MarkCarrierOffer
+#print axioms Aleph.CosmosAssemblyGate.markOfferUnique
+#print axioms Aleph.CosmosAssemblyGate.markOfferCollapsed
+#print axioms Aleph.CosmosAssemblyGate.raw_bytes_mark_underdetermines_unique_fibers
+#print axioms Aleph.CosmosAssemblyGate.StarScale
+#print axioms Aleph.CosmosAssemblyGate.StarLinkKind
+#print axioms Aleph.CosmosAssemblyGate.StarLinkStatus
+#print axioms Aleph.CosmosAssemblyGate.AssemblyLinkLabel
+#print axioms Aleph.CosmosAssemblyGate.StarLink
+#print axioms Aleph.CosmosAssemblyGate.wellFormedLink
+#print axioms Aleph.CosmosAssemblyGate.wellFormedLink_citation_not_derivation
+#print axioms Aleph.CosmosAssemblyGate.implementation_join_ne_mathDerivation
+#print axioms Aleph.CosmosAssemblyGate.openBridge_ne_mathDerivation
+#print axioms Aleph.CosmosAssemblyGate.cosmosAssemblyStarLinks
+#print axioms Aleph.CosmosAssemblyGate.cosmosAssemblyStarLinks_wellFormed
+#print axioms Aleph.CosmosAssemblyGate.DdcLetter
+#print axioms Aleph.CosmosAssemblyGate.CoeffRing
+#print axioms Aleph.CosmosAssemblyGate.DdcRoute
+#print axioms Aleph.CosmosAssemblyGate.isActiveF2Letter
+#print axioms Aleph.CosmosAssemblyGate.DdcPacket
+#print axioms Aleph.CosmosAssemblyGate.DdcGateVerdict
+#print axioms Aleph.CosmosAssemblyGate.evaluateDdcPacket
+#print axioms Aleph.CosmosAssemblyGate.ddc_authority_always_none
+#print axioms Aleph.CosmosAssemblyGate.ddc_non_f2_refused
+#print axioms Aleph.CosmosAssemblyGate.ddc_carrier_changing_routes_oracle
+#print axioms Aleph.CosmosAssemblyGate.ddc_inactive_letter_refused
+#print axioms Aleph.CosmosAssemblyGate.ddc_assembly_f2_packet_accepted
+#print axioms Aleph.CosmosAssemblyGate.ddc_assembly_c_packet_refused
+#print axioms Aleph.CosmosAssemblyGate.FirewallDecision
+#print axioms Aleph.CosmosAssemblyGate.GrantRefusalCode
+#print axioms Aleph.CosmosAssemblyGate.Layer8Receipt
+#print axioms Aleph.CosmosAssemblyGate.evaluateLayer8
+#print axioms Aleph.CosmosAssemblyGate.layer8_never_mints_token
+#print axioms Aleph.CosmosAssemblyGate.layer8_never_permits_without_verifier
+#print axioms Aleph.CosmosAssemblyGate.layer8_zero_defect_no_grant_closed_residual
+#print axioms Aleph.CosmosAssemblyGate.layer8_supplied_grant_refused_unavailable
+#print axioms Aleph.CosmosAssemblyGate.PrimeReceipt
+#print axioms Aleph.CosmosAssemblyGate.evaluatePrime
+#print axioms Aleph.CosmosAssemblyGate.prime_never_passes_laws
+#print axioms Aleph.CosmosAssemblyGate.prime_authority_none
+#print axioms Aleph.CosmosAssemblyGate.prime_grant_refused
+#print axioms Aleph.CosmosAssemblyGate.NoSameness
+#print axioms Aleph.CosmosAssemblyGate.Sameness
+#print axioms Aleph.CosmosAssemblyGate.Nothingness
+#print axioms Aleph.CosmosAssemblyGate.sameness_does_not_entail_eq
+#print axioms Aleph.CosmosAssemblyGate.DemandRecordKind
+#print axioms Aleph.CosmosAssemblyGate.demand_record_kinds_distinct
+#print axioms Aleph.CosmosAssemblyGate.WireCrateId
+#print axioms Aleph.CosmosAssemblyGate.OoutwireEvent
+#print axioms Aleph.CosmosAssemblyGate.WireEvent
+#print axioms Aleph.CosmosAssemblyGate.convertOoutwireEventIfBound
+#print axioms Aleph.CosmosAssemblyGate.ooutwire_implicit_bridge_refused
+#print axioms Aleph.CosmosAssemblyGate.ooutwire_and_wire_types_distinct
+#print axioms Aleph.CosmosAssemblyGate.AssemblyRouteSummary
+#print axioms Aleph.CosmosAssemblyGate.cosmosAssemblyLiveSummary
+#print axioms Aleph.CosmosAssemblyGate.cosmosAssemblyLiveSummary_sound

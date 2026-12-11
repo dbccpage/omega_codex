@@ -708,11 +708,7 @@ roots = [
   "WdpReasoning.ExecutableReasoning",
   "WdpReasoning.ReasoningAxioms",
   "WdpReasoning.RefinementAxioms",
-  "TheLibraryOfBabel.DistinctionKernel",
-  "TheLibraryOfBabel.RsabreakTower",
-  "TheLibraryOfBabel.CosmosAssemblyGate",
-  "TheLibraryOfBabel.GenesisDiscoveries",
-  "TheLibraryOfBabel.aleph_001",
+
   "WitnessedDifference.OmegaOneHandoff",
   "Regime4Renaming",
   "RuleCoverageBlindness",

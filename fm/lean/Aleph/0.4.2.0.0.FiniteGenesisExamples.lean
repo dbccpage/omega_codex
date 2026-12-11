@@ -1,9 +1,7 @@
-import TheAleph.aleph
-import TheLibraryOfBabel.DistinctionKernel
-import TheLibraryOfBabel.CosmosAssemblyGate
+import Aleph.«0.0.0.0.3.Obstruction»
 
 /-!
-# Experimental Genesis Discoveries (`TheLibraryOfBabel.GenesisDiscoveries`)
+# Experimental Genesis Discoveries (`Aleph.FiniteGenesisExamples`)
 
 AuthorityEffect: None. GenesisEffect: None.
 
@@ -15,10 +13,7 @@ countermodels, censuses, and stop boundaries recorded in:
 * `experiments/0_u0_u1_genesis_results/reading_path/` (`00_who_is_in_scope.md`
   through `06_what_the_model_supplies.md` and `check_slices.py`)
 
-This module extends `TheLibraryOfBabel` without duplicating theorems already
-housed in `TheAleph.aleph`, `TheLibraryOfBabel.DistinctionKernel`,
-`TheLibraryOfBabel.CosmosAssemblyGate`, or `TheLibraryOfBabel.aleph_001`
-(`PreGenesis`, `CosmosLadder`, `SN`, `CochainGluing`).
+The finite examples use the report and demand of Aleph.Obstruction.O.
 
 ## Terms and scope
 
@@ -30,9 +25,9 @@ Every non-private declaration is audited by `#print axioms` at the end of this
 file.
 -/
 
-namespace AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries
+namespace Aleph.FiniteGenesisExamples
 
-open AnomalonCosmos.TheAleph
+open Aleph.Obstruction
 
 /-! ## §1. Stage 01 & Reading Path Ch. 00 (`01_mark-and-reader`, `00_who_is_in_scope`) -/
 
@@ -118,12 +113,12 @@ def recordB : ScopedRecord := ⟨false, true, true, false⟩
 share indexed `(p, q)` readout while differing on total `false`-fiber count
 (`1 ≠ 2`), obstructing any total decoder from indexed observations alone. -/
 theorem indexed_report_collides_on_false_fiber_count :
-    Collision indexedObservation falseFiberCount recordA recordB ∧
+    O indexedObservation falseFiberCount recordA recordB ∧
       falseFiberCount recordA = 1 ∧
       falseFiberCount recordB = 2 ∧
       ¬ ∃ dec : (Bool × Bool) → Nat, ∀ r, dec (indexedObservation r) = falseFiberCount r := by
-  have hcol : Collision indexedObservation falseFiberCount recordA recordB := ⟨rfl, by decide⟩
-  exact ⟨hcol, rfl, rfl, collision_blocks_decoder hcol⟩
+  have hcol : O indexedObservation falseFiberCount recordA recordB := ⟨rfl, by decide⟩
+  exact ⟨hcol, rfl, rfl, O_blocks_factors _ _ hcol⟩
 
 /-- Nine-bit uplift gate checklist from `owe05_woland_run.py`. -/
 structure NineBitUplift where
@@ -239,10 +234,10 @@ def applyRuleAll (_ : Fin 2 → Bool) : Fin 2 → Bool :=
   fun _ => true
 
 /-- Applying `TFQ-0385` `ruleAll` collapses `{true, false}` distinctions down to
-a single uniform readout, producing an explicit `Collision` on `Fin 2`. -/
+a single uniform readout, producing an explicit `O` on `Fin 2`. -/
 theorem tfq0385_rule_all_erases_separation :
     preRuleProfile ⟨0, by decide⟩ ≠ preRuleProfile ⟨1, by decide⟩ ∧
-      Collision (fun i : Fin 2 => applyRuleAll preRuleProfile i)
+      O (fun i : Fin 2 => applyRuleAll preRuleProfile i)
         preRuleProfile ⟨0, by decide⟩ ⟨1, by decide⟩ :=
   ⟨by decide, ⟨rfl, by decide⟩⟩
 
@@ -327,7 +322,7 @@ theorem complete_word_zero_fresh_glyphs :
 /-- Erasing word boundaries merges `([()], [(), ()])` and `([(), ()], [()])`
 into the same three-glyph stream `[(), (), ()]`. -/
 theorem erasing_word_boundaries_collides :
-    Collision (fun p : List Unit × List Unit => p.1 ++ p.2) Prod.fst
+    O (fun p : List Unit × List Unit => p.1 ++ p.2) Prod.fst
       ([()], [(), ()]) ([(), ()], [()]) :=
   ⟨rfl, by decide⟩
 
@@ -375,16 +370,16 @@ def cardTom0Liv1 : FilingCard := ⟨2, some 1, some 0⟩
 /-- `cardLiv0Tom1` and `cardTom0Liv1` agree on `StanceSummary` while `withdrawLivId 0`
 produces opposite `bothStand` outcomes (`false` vs `true`), blocking every summary decoder. -/
 theorem stance_bits_lose_citation_collision :
-    Collision toStanceSummary (fun c => (withdrawLivId 0 c).bothStand)
+    O toStanceSummary (fun c => (withdrawLivId 0 c).bothStand)
         cardLiv0Tom1 cardTom0Liv1 ∧
       withdrawLivId 0 cardLiv0Tom1 = ⟨3, none, some 1⟩ ∧
       withdrawLivId 0 cardTom0Liv1 = ⟨2, some 1, some 0⟩ ∧
       ¬ ∃ dec : StanceSummary → Bool,
           ∀ c, dec (toStanceSummary c) = (withdrawLivId 0 c).bothStand := by
   have hcol :
-      Collision toStanceSummary (fun c => (withdrawLivId 0 c).bothStand)
+      O toStanceSummary (fun c => (withdrawLivId 0 c).bothStand)
         cardLiv0Tom1 cardTom0Liv1 := ⟨rfl, by decide⟩
-  exact ⟨hcol, rfl, rfl, collision_blocks_decoder hcol⟩
+  exact ⟨hcol, rfl, rfl, O_blocks_factors _ _ hcol⟩
 
 /-- Embedding `Bool → Fin 3` onto `{0, 1}` leaving index `2` off-image (`NON_DESCENT`). -/
 def embedCard : Bool → Fin 3
@@ -657,10 +652,10 @@ theorem woland_16_history_census :
 
 /-- `current` and `wrongReference` collide under `wolandVerdict` vs `writesAppliedRecord`. -/
 theorem woland_verified_collides_with_write :
-    Collision wolandVerdict writesAppliedRecord .current .wrongReference ∧
+    O wolandVerdict writesAppliedRecord .current .wrongReference ∧
       ¬ ∃ dec : ReplayVerdict → Bool, ∀ h, dec (wolandVerdict h) = writesAppliedRecord h := by
-  have hcol : Collision wolandVerdict writesAppliedRecord .current .wrongReference := ⟨rfl, by decide⟩
-  exact ⟨hcol, collision_blocks_decoder hcol⟩
+  have hcol : O wolandVerdict writesAppliedRecord .current .wrongReference := ⟨rfl, by decide⟩
+  exact ⟨hcol, O_blocks_factors _ _ hcol⟩
 
 /-- Execution-gate decision matching Stage 06 ref/grant/keeps/target/revision/budget rules. -/
 def evalExecGate (refMatchesBytes grantLive bothEndorse targetMatches revisionGrant : Bool)
@@ -750,7 +745,7 @@ theorem b2312_projection_mask_iff_keeps_b3 (mask : Bit4) :
 
 /-- Every coordinate mask dropping `b3` merges `0000` (`false`) and `0010` (`true`). -/
 theorem b2312_dropping_b3_collides_0000_0010 (mask : Bit4) (hdrop : mask.2.2.1 = false) :
-    Collision (projectBit4 mask) b2312Verdict
+    O (projectBit4 mask) b2312Verdict
       (false, false, false, false) (false, false, true, false) := by
   refine ⟨?_, by decide⟩
   rcases mask with ⟨m1, m2, m3, m4⟩
@@ -761,15 +756,15 @@ theorem b2312_dropping_b3_collides_0000_0010 (mask : Bit4) (hdrop : mask.2.2.1 =
 /-- `0010` (`4` `CLASSIFIED`) and `0011` (`1` `CLASSIFIED`) share `b2312Verdict = true`
 while differing on `CLASSIFIED` multiplicity (`4 ≠ 1`), blocking count recovery from verdicts. -/
 theorem b2312_multiplicity_collision_0010_0011 :
-    Collision b2312Verdict b2312ClassifiedCount
+    O b2312Verdict b2312ClassifiedCount
       (false, false, true, false) (false, false, true, true) ∧
       b2312ClassifiedCount (false, false, true, false) = 4 ∧
       b2312ClassifiedCount (false, false, true, true) = 1 ∧
       ¬ ∃ dec : Bool → Nat, ∀ a, dec (b2312Verdict a) = b2312ClassifiedCount a := by
   have hcol :
-      Collision b2312Verdict b2312ClassifiedCount
+      O b2312Verdict b2312ClassifiedCount
         (false, false, true, false) (false, false, true, true) := ⟨rfl, by decide⟩
-  exact ⟨hcol, rfl, rfl, collision_blocks_decoder hcol⟩
+  exact ⟨hcol, rfl, rfl, O_blocks_factors _ _ hcol⟩
 
 /-- Closed-cell enclosure control (`h = R - r > 0` and `h^2 > dSq`) against shared leaf address. -/
 structure ClosedCellRecord where
@@ -791,7 +786,7 @@ theorem b2312_enclosure_control_defeated :
     cellContained cGood = true ∧
       cellContained cHalved = false ∧
       cellContained cEqual = false ∧
-      Collision ClosedCellRecord.addr cellContained cGood cHalved :=
+      O ClosedCellRecord.addr cellContained cGood cHalved :=
   ⟨by decide, by decide, by decide, ⟨rfl, by decide⟩⟩
 
 /-! ## §8. Stage 08 (`08_frozen-genesis`: `DER-9304` Concrete Carrier vs Open General Converse) -/
@@ -920,11 +915,11 @@ def anchoredReport (c : C0Tri) : Int × C0Tri :=
 /-- `[0, 0, 0]` and `[1, 1, 1]` share `[0, 0, 0]` unanchored edge differences while
 differing on `valueAtZero` (`0 ≠ 1`), resolved once anchored. -/
 theorem unanchored_c1_collides_on_value_at_zero :
-    Collision unanchoredDiff valueAtZero (0, 0, 0) (1, 1, 1) ∧
+    O unanchoredDiff valueAtZero (0, 0, 0) (1, 1, 1) ∧
       anchoredReport (0, 0, 0) ≠ anchoredReport (1, 1, 1) ∧
       ¬ ∃ dec : C0Tri → Int, ∀ c, dec (unanchoredDiff c) = valueAtZero c := by
-  have hcol : Collision unanchoredDiff valueAtZero (0, 0, 0) (1, 1, 1) := ⟨rfl, by decide⟩
-  exact ⟨hcol, by decide, collision_blocks_decoder hcol⟩
+  have hcol : O unanchoredDiff valueAtZero (0, 0, 0) (1, 1, 1) := ⟨rfl, by decide⟩
+  exact ⟨hcol, by decide, O_blocks_factors _ _ hcol⟩
 
 /-- Reading Path Ch. 04 (`check_slices.py` Test 3): three pairwise-overlapping team rows
 `{0, 1}`, `{1, 2}`, `{0, 2}` with empty triple intersection resolved by 1 tag bit. -/
@@ -1086,163 +1081,163 @@ theorem genesis_discoveries_master_summary :
   · exact ⟨woland_16_history_census.1, woland_16_history_census.2.1,
       woland_16_history_census.2.2.2.1⟩
 
-end AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries
+end Aleph.FiniteGenesisExamples
 
 /-! ## §10. Axiom Report (Exhaustive, One Entry per Non-Private Declaration) -/
 
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.BoolRel4
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.BoolRel4.isIrrefl
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.BoolRel4.offDiagInhabited
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.allBoolRels16
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.relD2
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.relD2Rev
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.relS2Bool
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.bool_rel_census_exact
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.singleton_cannot_be_irrefl_and_inhabited
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.ScopedRecord
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.indexedObservation
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.falseFiberCount
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.recordA
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.recordB
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.indexed_report_collides_on_false_fiber_count
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.NineBitUplift
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.NineBitUplift.bits
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.NineBitUplift.passCount
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.NineBitUplift.failCount
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.UpliftVerdict
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.evalNineBitUplift
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.Owe05DdcLetter
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.owe05CandidateUplift
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.owe05DdcWord
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.owe05_nine_bit_gate_refuses_lift
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.absInt
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.wirResidual2
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.wir_constant_decoder_lower_bound
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.wir_dual_witness_sound
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.FiniteCompletionState
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.freshCollapsedPairs
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.r2lInitial
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.r2l_fresh_target_exhaustion_is_not_separation
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.preRuleProfile
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.applyRuleAll
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.tfq0385_rule_all_erases_separation
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.boolClassCount
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.rt09Before
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.rt09After
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.rt09_recollapse_witness
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.single_glyph_two_types_collide
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.single_glyph_three_types_separate
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.complete_word_zero_fresh_glyphs
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.erasing_word_boundaries_collides
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.rt01Weight
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.rt01Cost
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.rt01_zero_weight_separates_at_cost_zero
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.FilingCard
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.StanceSummary
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.FilingCard.bothStand
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.toStanceSummary
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.withdrawLivId
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.cardLiv0Tom1
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.cardTom0Liv1
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.stance_bits_lose_citation_collision
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.embedCard
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.retractCard
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.extDefaultFalse
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.extDefaultTrue
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.off_image_non_descent_underdetermined
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.BypassHistory
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.BypassAnswered
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.termCovered
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.termBypassReported
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.termNamed
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.termCurrent
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.termReleasedByChoice
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.BypassTermsAll
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.LooksLive
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.bypass_quiet_sound
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.liveHist
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.servoHist
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.unaccountedPathHist
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.replayHist
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.tappedHist
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.earlierStrokeHist
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.cueStrokeHist
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.idleHist
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.livePlusBypassMotorHist
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.bypass_live_vs_servo_collision
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.bypass_five_term_independence
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.bypass_flag_alone_fails
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.bypass_raised_flag_is_ambiguous
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.partnerStep
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.orbitReport
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.orbitIter
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.partner_orbit_misses_second_component
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.WolandHistoryId
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.allWolandHistories
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.ReplayVerdict
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.ExecutionOutcome
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.wolandVerdict
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.writesAppliedRecord
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.woland_16_history_census
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.woland_verified_collides_with_write
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.evalExecGate
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.AckReconcileStatus
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.reconcilePayload
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.woland_execution_gate_controls
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.Bit4
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.allBit4
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.b2312ClassifiedCount
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.b2312Verdict
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.projectBit4
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.maskFiberConstant
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.b2312_total_classified_and_census
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.b2312_projection_mask_iff_keeps_b3
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.b2312_dropping_b3_collides_0000_0010
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.b2312_multiplicity_collision_0010_0011
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.ClosedCellRecord
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.cellContained
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.b2312_enclosure_control_defeated
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.swap01
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.arbEdge
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.der9304_one_rename_does_not_return
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.der9304_two_renames_return
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.der9304_size_unchanged_under_swap
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.der9304_concrete_size_gap
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.Der9304Obligation
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.FrontierObligationStatus
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.der9304ObligationStatus
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.der9304_open_obligations_stay_open
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.GluingShape
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.gluingVertices
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.gluingEdges
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.gluingDistinctFilling
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.gluingTwoColorable
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.gluingFreePartner
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.gluing_three_axes_separated
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.C0Tri
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.unanchoredDiff
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.valueAtZero
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.anchoredReport
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.unanchored_c1_collides_on_value_at_zero
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.teamAllowed
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.tagDecoder
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.three_teams_pairwise_nonempty_triple_empty
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.one_bit_tag_resolves_three_teams
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.sInt
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.sign_frame_change_preserves_loop_holonomy
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.allMasks3
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.applyNegTriEdit
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.editCost
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.successfulNegTriEdits
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.priced_negative_triangle_repairs
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.freeH2
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.springH2
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.centeredVel4
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.hamiltonian_shared_point_velocity_split
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.unit_tetrahedron_dihedral_cosine_exact
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.chebThirdNum
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.unit_tetrahedron_dihedral_multiples_exact
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.WdpExternalSupplyObligation
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.wdpExternalSupplyStatus
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.wdp_stop_boundary_stays_open
-#print axioms AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries.genesis_discoveries_master_summary
+#print axioms Aleph.FiniteGenesisExamples.BoolRel4
+#print axioms Aleph.FiniteGenesisExamples.BoolRel4.isIrrefl
+#print axioms Aleph.FiniteGenesisExamples.BoolRel4.offDiagInhabited
+#print axioms Aleph.FiniteGenesisExamples.allBoolRels16
+#print axioms Aleph.FiniteGenesisExamples.relD2
+#print axioms Aleph.FiniteGenesisExamples.relD2Rev
+#print axioms Aleph.FiniteGenesisExamples.relS2Bool
+#print axioms Aleph.FiniteGenesisExamples.bool_rel_census_exact
+#print axioms Aleph.FiniteGenesisExamples.singleton_cannot_be_irrefl_and_inhabited
+#print axioms Aleph.FiniteGenesisExamples.ScopedRecord
+#print axioms Aleph.FiniteGenesisExamples.indexedObservation
+#print axioms Aleph.FiniteGenesisExamples.falseFiberCount
+#print axioms Aleph.FiniteGenesisExamples.recordA
+#print axioms Aleph.FiniteGenesisExamples.recordB
+#print axioms Aleph.FiniteGenesisExamples.indexed_report_collides_on_false_fiber_count
+#print axioms Aleph.FiniteGenesisExamples.NineBitUplift
+#print axioms Aleph.FiniteGenesisExamples.NineBitUplift.bits
+#print axioms Aleph.FiniteGenesisExamples.NineBitUplift.passCount
+#print axioms Aleph.FiniteGenesisExamples.NineBitUplift.failCount
+#print axioms Aleph.FiniteGenesisExamples.UpliftVerdict
+#print axioms Aleph.FiniteGenesisExamples.evalNineBitUplift
+#print axioms Aleph.FiniteGenesisExamples.Owe05DdcLetter
+#print axioms Aleph.FiniteGenesisExamples.owe05CandidateUplift
+#print axioms Aleph.FiniteGenesisExamples.owe05DdcWord
+#print axioms Aleph.FiniteGenesisExamples.owe05_nine_bit_gate_refuses_lift
+#print axioms Aleph.FiniteGenesisExamples.absInt
+#print axioms Aleph.FiniteGenesisExamples.wirResidual2
+#print axioms Aleph.FiniteGenesisExamples.wir_constant_decoder_lower_bound
+#print axioms Aleph.FiniteGenesisExamples.wir_dual_witness_sound
+#print axioms Aleph.FiniteGenesisExamples.FiniteCompletionState
+#print axioms Aleph.FiniteGenesisExamples.freshCollapsedPairs
+#print axioms Aleph.FiniteGenesisExamples.r2lInitial
+#print axioms Aleph.FiniteGenesisExamples.r2l_fresh_target_exhaustion_is_not_separation
+#print axioms Aleph.FiniteGenesisExamples.preRuleProfile
+#print axioms Aleph.FiniteGenesisExamples.applyRuleAll
+#print axioms Aleph.FiniteGenesisExamples.tfq0385_rule_all_erases_separation
+#print axioms Aleph.FiniteGenesisExamples.boolClassCount
+#print axioms Aleph.FiniteGenesisExamples.rt09Before
+#print axioms Aleph.FiniteGenesisExamples.rt09After
+#print axioms Aleph.FiniteGenesisExamples.rt09_recollapse_witness
+#print axioms Aleph.FiniteGenesisExamples.single_glyph_two_types_collide
+#print axioms Aleph.FiniteGenesisExamples.single_glyph_three_types_separate
+#print axioms Aleph.FiniteGenesisExamples.complete_word_zero_fresh_glyphs
+#print axioms Aleph.FiniteGenesisExamples.erasing_word_boundaries_collides
+#print axioms Aleph.FiniteGenesisExamples.rt01Weight
+#print axioms Aleph.FiniteGenesisExamples.rt01Cost
+#print axioms Aleph.FiniteGenesisExamples.rt01_zero_weight_separates_at_cost_zero
+#print axioms Aleph.FiniteGenesisExamples.FilingCard
+#print axioms Aleph.FiniteGenesisExamples.StanceSummary
+#print axioms Aleph.FiniteGenesisExamples.FilingCard.bothStand
+#print axioms Aleph.FiniteGenesisExamples.toStanceSummary
+#print axioms Aleph.FiniteGenesisExamples.withdrawLivId
+#print axioms Aleph.FiniteGenesisExamples.cardLiv0Tom1
+#print axioms Aleph.FiniteGenesisExamples.cardTom0Liv1
+#print axioms Aleph.FiniteGenesisExamples.stance_bits_lose_citation_collision
+#print axioms Aleph.FiniteGenesisExamples.embedCard
+#print axioms Aleph.FiniteGenesisExamples.retractCard
+#print axioms Aleph.FiniteGenesisExamples.extDefaultFalse
+#print axioms Aleph.FiniteGenesisExamples.extDefaultTrue
+#print axioms Aleph.FiniteGenesisExamples.off_image_non_descent_underdetermined
+#print axioms Aleph.FiniteGenesisExamples.BypassHistory
+#print axioms Aleph.FiniteGenesisExamples.BypassAnswered
+#print axioms Aleph.FiniteGenesisExamples.termCovered
+#print axioms Aleph.FiniteGenesisExamples.termBypassReported
+#print axioms Aleph.FiniteGenesisExamples.termNamed
+#print axioms Aleph.FiniteGenesisExamples.termCurrent
+#print axioms Aleph.FiniteGenesisExamples.termReleasedByChoice
+#print axioms Aleph.FiniteGenesisExamples.BypassTermsAll
+#print axioms Aleph.FiniteGenesisExamples.LooksLive
+#print axioms Aleph.FiniteGenesisExamples.bypass_quiet_sound
+#print axioms Aleph.FiniteGenesisExamples.liveHist
+#print axioms Aleph.FiniteGenesisExamples.servoHist
+#print axioms Aleph.FiniteGenesisExamples.unaccountedPathHist
+#print axioms Aleph.FiniteGenesisExamples.replayHist
+#print axioms Aleph.FiniteGenesisExamples.tappedHist
+#print axioms Aleph.FiniteGenesisExamples.earlierStrokeHist
+#print axioms Aleph.FiniteGenesisExamples.cueStrokeHist
+#print axioms Aleph.FiniteGenesisExamples.idleHist
+#print axioms Aleph.FiniteGenesisExamples.livePlusBypassMotorHist
+#print axioms Aleph.FiniteGenesisExamples.bypass_live_vs_servo_collision
+#print axioms Aleph.FiniteGenesisExamples.bypass_five_term_independence
+#print axioms Aleph.FiniteGenesisExamples.bypass_flag_alone_fails
+#print axioms Aleph.FiniteGenesisExamples.bypass_raised_flag_is_ambiguous
+#print axioms Aleph.FiniteGenesisExamples.partnerStep
+#print axioms Aleph.FiniteGenesisExamples.orbitReport
+#print axioms Aleph.FiniteGenesisExamples.orbitIter
+#print axioms Aleph.FiniteGenesisExamples.partner_orbit_misses_second_component
+#print axioms Aleph.FiniteGenesisExamples.WolandHistoryId
+#print axioms Aleph.FiniteGenesisExamples.allWolandHistories
+#print axioms Aleph.FiniteGenesisExamples.ReplayVerdict
+#print axioms Aleph.FiniteGenesisExamples.ExecutionOutcome
+#print axioms Aleph.FiniteGenesisExamples.wolandVerdict
+#print axioms Aleph.FiniteGenesisExamples.writesAppliedRecord
+#print axioms Aleph.FiniteGenesisExamples.woland_16_history_census
+#print axioms Aleph.FiniteGenesisExamples.woland_verified_collides_with_write
+#print axioms Aleph.FiniteGenesisExamples.evalExecGate
+#print axioms Aleph.FiniteGenesisExamples.AckReconcileStatus
+#print axioms Aleph.FiniteGenesisExamples.reconcilePayload
+#print axioms Aleph.FiniteGenesisExamples.woland_execution_gate_controls
+#print axioms Aleph.FiniteGenesisExamples.Bit4
+#print axioms Aleph.FiniteGenesisExamples.allBit4
+#print axioms Aleph.FiniteGenesisExamples.b2312ClassifiedCount
+#print axioms Aleph.FiniteGenesisExamples.b2312Verdict
+#print axioms Aleph.FiniteGenesisExamples.projectBit4
+#print axioms Aleph.FiniteGenesisExamples.maskFiberConstant
+#print axioms Aleph.FiniteGenesisExamples.b2312_total_classified_and_census
+#print axioms Aleph.FiniteGenesisExamples.b2312_projection_mask_iff_keeps_b3
+#print axioms Aleph.FiniteGenesisExamples.b2312_dropping_b3_collides_0000_0010
+#print axioms Aleph.FiniteGenesisExamples.b2312_multiplicity_collision_0010_0011
+#print axioms Aleph.FiniteGenesisExamples.ClosedCellRecord
+#print axioms Aleph.FiniteGenesisExamples.cellContained
+#print axioms Aleph.FiniteGenesisExamples.b2312_enclosure_control_defeated
+#print axioms Aleph.FiniteGenesisExamples.swap01
+#print axioms Aleph.FiniteGenesisExamples.arbEdge
+#print axioms Aleph.FiniteGenesisExamples.der9304_one_rename_does_not_return
+#print axioms Aleph.FiniteGenesisExamples.der9304_two_renames_return
+#print axioms Aleph.FiniteGenesisExamples.der9304_size_unchanged_under_swap
+#print axioms Aleph.FiniteGenesisExamples.der9304_concrete_size_gap
+#print axioms Aleph.FiniteGenesisExamples.Der9304Obligation
+#print axioms Aleph.FiniteGenesisExamples.FrontierObligationStatus
+#print axioms Aleph.FiniteGenesisExamples.der9304ObligationStatus
+#print axioms Aleph.FiniteGenesisExamples.der9304_open_obligations_stay_open
+#print axioms Aleph.FiniteGenesisExamples.GluingShape
+#print axioms Aleph.FiniteGenesisExamples.gluingVertices
+#print axioms Aleph.FiniteGenesisExamples.gluingEdges
+#print axioms Aleph.FiniteGenesisExamples.gluingDistinctFilling
+#print axioms Aleph.FiniteGenesisExamples.gluingTwoColorable
+#print axioms Aleph.FiniteGenesisExamples.gluingFreePartner
+#print axioms Aleph.FiniteGenesisExamples.gluing_three_axes_separated
+#print axioms Aleph.FiniteGenesisExamples.C0Tri
+#print axioms Aleph.FiniteGenesisExamples.unanchoredDiff
+#print axioms Aleph.FiniteGenesisExamples.valueAtZero
+#print axioms Aleph.FiniteGenesisExamples.anchoredReport
+#print axioms Aleph.FiniteGenesisExamples.unanchored_c1_collides_on_value_at_zero
+#print axioms Aleph.FiniteGenesisExamples.teamAllowed
+#print axioms Aleph.FiniteGenesisExamples.tagDecoder
+#print axioms Aleph.FiniteGenesisExamples.three_teams_pairwise_nonempty_triple_empty
+#print axioms Aleph.FiniteGenesisExamples.one_bit_tag_resolves_three_teams
+#print axioms Aleph.FiniteGenesisExamples.sInt
+#print axioms Aleph.FiniteGenesisExamples.sign_frame_change_preserves_loop_holonomy
+#print axioms Aleph.FiniteGenesisExamples.allMasks3
+#print axioms Aleph.FiniteGenesisExamples.applyNegTriEdit
+#print axioms Aleph.FiniteGenesisExamples.editCost
+#print axioms Aleph.FiniteGenesisExamples.successfulNegTriEdits
+#print axioms Aleph.FiniteGenesisExamples.priced_negative_triangle_repairs
+#print axioms Aleph.FiniteGenesisExamples.freeH2
+#print axioms Aleph.FiniteGenesisExamples.springH2
+#print axioms Aleph.FiniteGenesisExamples.centeredVel4
+#print axioms Aleph.FiniteGenesisExamples.hamiltonian_shared_point_velocity_split
+#print axioms Aleph.FiniteGenesisExamples.unit_tetrahedron_dihedral_cosine_exact
+#print axioms Aleph.FiniteGenesisExamples.chebThirdNum
+#print axioms Aleph.FiniteGenesisExamples.unit_tetrahedron_dihedral_multiples_exact
+#print axioms Aleph.FiniteGenesisExamples.WdpExternalSupplyObligation
+#print axioms Aleph.FiniteGenesisExamples.wdpExternalSupplyStatus
+#print axioms Aleph.FiniteGenesisExamples.wdp_stop_boundary_stays_open
+#print axioms Aleph.FiniteGenesisExamples.genesis_discoveries_master_summary
