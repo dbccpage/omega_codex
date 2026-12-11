@@ -538,7 +538,7 @@ needs = ["EschatonRelativeCompression"]
 roots = [
   "AutonomousStepping",
   "Aleph.«0.4.4.0.7.BoundaryCancellation»",
-  "Aleph.«0.2.4.0.0.BoundaryWeights»",
+  "Aleph.«0.2.4.0.23.BoundaryWeights»",
   "Aleph.«0.4.4.0.8.Breaking»",
   "Aleph.«0.4.4.0.11.CapacityBound»",
   "ChordSquareRepairPrice",
@@ -599,7 +599,7 @@ roots = [
   "Aleph.«0.2.4.0.11.PointedOccurrenceCompat»",
   "Aleph.«0.2.4.0.13.PrimitiveWitnessCompat»",
   "AnomalonCosmos.PrimitiveDifference_sharedkernel_c90fbc22",
-  "Aleph.«0.2.4.0.0.BoundaryWeights»",
+  "Aleph.«0.2.4.0.23.BoundaryWeights»",
   "Aleph.«0.4.4.0.23.Core»",
   "OmegaCodex.HistogramDescent",
   "Aleph.«0.2.4.0.6.Observation»",
@@ -659,22 +659,12 @@ roots = ["AlgebraicTopology.Cohomology.Singular.Coefficients", "Probability.Enta
 name = "AnomalonCosmos"
 srcDir = "AnomalonCosmos"
 roots = [
-  "Research.Yardstick",
-  "Research.Presentations",
-  "Research.ApartFirst",
-  "Research.ApartnessFibres",
-  "Research.LocalDifference",
-  "Research.QuantumFork",
-  "Research.HalfExchangeExtension",
-  "Research.Reflective",
-  "Research.ReflectionBridges",
-  "Research.Rebuild",
-  "Research.OrientationPrice",
   "OccurrenceLadder",
   "ProfilePreorderAndGenerator",
   "StagingRecovery",
   "PrimitiveWitnessCompat",
   "PrimitiveCats",
+  "WitnessedDifference.GaussianIntQuantumReadout",
   "WitnessedDifference.OneWayReading",
   "WitnessedDifference.LeftTailMinimality",
   "WitnessedDifference.LggrILocalQuotient",
@@ -703,7 +693,6 @@ roots = [
   "WitnessedDifference.EngineReasoningGates",
   "WitnessedDifference.SwarmClaimLedgerContract",
   "WitnessedDifference.SelfUpdateAdoptionGate",
-  "Research.UnnamedStructure",
   "WdpReasoning.WitnessedReasoning",
   "WdpReasoning.ExecutableReasoning",
   "WdpReasoning.ReasoningAxioms",
@@ -863,6 +852,7 @@ roots = [
   "Computation.WitnessedDifferenceErasure",
   "Logic.HornSoundnessTransfer",
   "OmegaCodex.Recovery",
+  "OmegaCodex.Bridge",
   "WitnessedDifference.ActivationScore",
   "WitnessedDifference.ClassicalCorner",
   "WitnessedDifference.ComponentReports",
@@ -919,6 +909,23 @@ roots = [
 name = "Aleph"
 srcDir = "."
 roots = ["Aleph"]
+
+[[lean_lib]]
+name = "ProjectionObstructionInit"
+srcDir = "Math"
+roots = [
+  "ProjectionObstruction.Curvature.SU2Curvature",
+  "ProjectionObstruction.Factorization.ShortTimeJets",
+  "ProjectionObstruction.Factorization.ProjectionFactor.Fibers.Core",
+  "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1",
+  "ProjectionObstruction.OperatorNorm.SchattenOrthogonal",
+]
+
+[[lean_lib]]
+name = "AlephProjectionBridge"
+srcDir = "Math"
+roots = ["ProjectionObstruction.AlephBridge"]
+needs = ["ProjectionObstructionInit", "Aleph"]
 
 [[lean_lib]]
 name = "EschatonRelativeCompression"
@@ -1034,3 +1041,8 @@ roots = ["BoxReggeAction"]
 name = "EmbeddedLimitsSource"
 srcDir = "../../atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4"
 roots = ["EmbeddedLimits"]
+
+[[lean_lib]]
+name = "GenesisAtlasMssnCrosswalk"
+srcDir = "../../atlas/papers/000_anomalon_cosmos/ANA-003-GEN/lean4"
+roots = ["GenesisAtlas.Ch01_GroundAndDiff", "GenesisAtlas.Ch02_FibersAndU1", "GenesisAtlas.Ch03_SnMssnCapacity", "GenesisAtlas.Ch04_HorizonAndEndogenous"]

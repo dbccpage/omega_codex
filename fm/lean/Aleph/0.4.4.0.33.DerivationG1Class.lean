@@ -15,4 +15,3 @@ This module does not support an inference the source does not prove.
 * `theorem G1Class.g1_class_exclusion`
 * `theorem G1Class.clears_does_not_imply_not_fires`
 -/
-

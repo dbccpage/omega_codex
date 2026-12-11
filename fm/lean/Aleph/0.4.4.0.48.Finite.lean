@@ -1,4 +1,7 @@
 import Aleph.«0.4.5.0.25.H3V7N5QFBasic»
+import Mathlib.Data.Finset.Card
+import Mathlib.Data.Finset.Image
+import Mathlib.Tactic
 
 /-!
 # Aleph.«0.4.4.0.48.Finite»

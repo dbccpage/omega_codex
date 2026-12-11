@@ -16,4 +16,3 @@ This module does not support an inference the source does not prove.
 * `def Derivation.collapseRel`
 * `theorem Derivation.barrier_R2L`
 -/
-

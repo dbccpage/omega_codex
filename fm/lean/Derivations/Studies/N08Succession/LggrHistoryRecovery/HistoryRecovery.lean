@@ -1,6 +1,6 @@
 import WitnessedDifference.PrefixEndpointAdmissibility
 import LggrVII
-import LggrVIII
+import Aleph.LggrVIII
 
 /-! Exact source correspondence for C06-C10. Finite-history mathematics is
 recovered by applying DER-208; the published source modules are unchanged. -/

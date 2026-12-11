@@ -67,4 +67,3 @@ This module does not support an inference the source does not prove.
 * `theorem PrimDiff.irred_antitone`
 * `theorem PrimDiff.merger_erases`
 -/
-

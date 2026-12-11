@@ -173,4 +173,3 @@ This module does not support an inference the source does not prove.
 * `def PrimitiveCore.matrixCells`
 * `theorem PrimitiveCore.matrixCells_length`
 -/
-

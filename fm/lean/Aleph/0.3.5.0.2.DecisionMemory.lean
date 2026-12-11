@@ -1,6 +1,6 @@
 import Aleph.«0.3.5.0.3.KeepEndorsement»
 import EmbeddedLimits
-import LGGR.LggrVIII
+import Aleph.LggrVIII
 
 /-!
 # Aleph.«0.3.5.0.2.DecisionMemory»

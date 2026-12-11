@@ -1,4 +1,16 @@
-# Change Log — Omega Codex Cosmos Atlas (`atlas/papers/000_genesis/`)
+# Change Log — ANA-003-GEN
+
+`atlas/papers/000_genesis/` is the historical name of this directory.
+
+## 2026-12-11 — Aleph ownership
+
+- The 255 theorems and 48 claim rows stay historical. They are not automatic Aleph owners.
+- Chapters 1-3 remain the historical active core. Chapters 4-8 remain deferred.
+- The WDP frontier stays open. Refutations were not withdrawn.
+
+---
+
+# Earlier log (`atlas/papers/000_genesis/`)
 
 **AuthorityEffect:** None.
 **Pinned Lean Toolchain:** `leanprover/lean4:v4.33.0` (`lean-toolchain`).

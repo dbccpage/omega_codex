@@ -4,6 +4,8 @@
 - **Status:** `CONSOLIDATED FROM SOURCE ESTATE` (sourced from `dag/derivations/05_mssn_sn/tfq_0528..0535`, `ANA-002-MSSN/education/`, and `ANA-003-GEN/lean4/GenesisAtlas/Ch03..Ch04`; cross-linked to [`../CLAIM_LEDGER.md`](../CLAIM_LEDGER.md))
 - **AuthorityEffect:** None.
 
+`D = 0` stays. `MSS-2` is not `S(2)`. `SameReportTree`, `MSS-8`, and `MSS-18` are `NOT_PORTED`. The cycle theorems in Aleph are a three-edge specialization, not a row license. See [`../canonical_aleph_claim_crosswalk.tsv`](../canonical_aleph_claim_crosswalk.tsv). Reading order is not a proof dependency.
+
 ---
 
 ## 1. Populated `MSS-N` Claim Bands (`ANA002-*`)
@@ -15,6 +17,20 @@
 | `ANA002-HOR` | `AC-02-05` | Finite-horizon tree/Moore stabilization (`SameReportTree ↔ obsTrajectory`), `strict_horizon_separation` on `horizonSys T` | `GenesisAtlas.Ch04.{no_static_next_predictor, sameReportTree_blinds_strategy, sameReportTree_iff_obsTrajectory, strict_horizon_separation}` | `engine_wdp::retention::{tree_behavior_equivalent, compute_exact_behavioral_quotient}` | `CONSOLIDATED` | Bounded finite-depth policy separation; **Task:** separate `(false,0)` vs `(true,0)`, **Class:** `AdaptiveStrategy d`, **Cost:** depth `d`. |
 | `ANA002-ENDO` | `AC-02-06`, `AC-02-07` | One-copy complementary disturbance (`disturb_no_xor_recovery`), endogenous self-revision (`targetA` unlocked vs `targetB` blind), mirror handedness (`echoRep` vs `asymRep`) | `GenesisAtlas.Ch04.{no_adaptive_strategy_recovers_both_complementary_bits, disturb_no_xor_recovery, endogenous_self_improvement_unlocks_A, structural_limit_B_survives_all_self_improvement, mirror_pooling_cannot_recover_handedness, mirror_transverse_channel_resolves}` | `MISSING: Python finite controls in ANA-003-GEN/code/tests/test_chunk2_sn_endogenous.py (0/128 at depth 2 with erasure)` | `CONSOLIDATED` | Separates build/calibrate upgrades from invariant obstructions surviving all legal internal moves. |
 | `ANA002-BRIDGE` | `AC-01-02`, `AC-02-02` | `TFQ-0514` (`Item`-cost `(2, 1)` to EBNF glyph-count $g(m)$ spelling bridge) & multi-stage assembly | `NONE_BOUND` (`OPEN`) | `MISSING: Requires formal reader + spelling map quantifying over rival encoders` | `OPEN` | Tracks `ANA-001-SN` Questions `Q-03` and `Q-04`; no automatic promotion from `Item` count to fresh glyph types. |
+
+---
+
+## Aleph crosswalk
+
+| Band | Aleph evidence | Remaining boundary |
+| --- | --- | --- |
+| `ANA002-GRAM` | [Obstruction](../../../../fm/lean/Aleph/0.0.0.0.3.Obstruction.lean) and [Refinement](../../../../fm/lean/Aleph/0.0.0.0.4.Refinement.lean) give conditional report/demand and refinement laws. | No grammar-specific `O` pair or licensed ascent follows without additional data and proof. |
+| `ANA002-CIRC` | [CyclePeriod](../../../../fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean) proves zero period for `d0` and non-exactness of `(1,0,0)` in its `Fin 3 → Int` representation. | The original tuple-based detector remains the owner of its four-gate theorem. No gate-to-decoder equivalence is proved. MSS-8 and MSS-18 remain specified targets here. |
+| `ANA002-HOR` | [HorizonCertificates](../../../../fm/lean/Aleph/0.3.6.0.0.HorizonCertificates.lean) constructs `horizonCert` for every `d ≤ T`, blocks a decoder of bounded unit-action trajectories, and imports Ch04's separating strategy at `T + 1`. | This is not a theorem for an arbitrary reply system. |
+| `ANA002-ENDO` | [Obstruction](../../../../fm/lean/Aleph/0.0.0.0.3.Obstruction.lean) blocks any decoder once a particular equal-report, unequal-demand pair has been established. | Ch04 supplies the actual disturbance and mirror results; their generic `Cert` instantiation is not claimed here. |
+| `ANA002-BRIDGE` | [Refinement](../../../../fm/lean/Aleph/0.0.0.0.4.Refinement.lean) retains supplied data. | It does not prove the `TFQ-0514` item-to-glyph bridge or a minimal cost. |
+
+[RestrictionTransport](../../../../fm/lean/Aleph/0.2.3.3.0.RestrictionTransport.lean) checks preservation on the image of a compatible restriction, and gives a counterexample to lifting every lower obstruction. It does not establish sheaf, higher-cochain, light-cone, or shtuka claims. The original proof owners and receipt pointers above are retained.
 
 ---
 

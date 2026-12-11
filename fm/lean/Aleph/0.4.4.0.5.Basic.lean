@@ -38,4 +38,3 @@ This module does not support an inference the source does not prove.
 * `theorem Derivation.R2L_wf`
 * `theorem Derivation.R2F_wf`
 -/
-

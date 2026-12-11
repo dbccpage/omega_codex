@@ -1,4 +1,4 @@
-import Research.Rebuild
+import Aleph.ResearchRebuild
 
 namespace Unnamed.Rebuild.C6Mutants
 

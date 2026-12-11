@@ -1,5 +1,5 @@
 import LggrVII
-import LggrVIII
+import Aleph.LggrVIII
 import WitnessedDifference.FiberMinimaxAcceptor
 namespace LggrCollisionRecovery
 

@@ -88,4 +88,3 @@ This module does not support an inference the source does not prove.
 * `def DiffInterface.repetitionStage`
 * `theorem DiffInterface.cm_repetition`
 -/
-
