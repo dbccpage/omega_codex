@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-11 — Aleph ownership
+
+- Active mathematics is `fm/lean/Aleph`. The bridge file stays historical.
+- The paper now starts from `Aleph.Mark.Presentation`, separates Requirement A from `UniqueFibers`, and explains `Denotes` as spelling plus uniqueness.
+- `OWE-05` stays `OPEN`. Three collision witnesses stay distinct. Transcripts were not rewritten.
+
+
+
 ## 2026-12-07 — Initial Folder Skeleton
 
 - Created `atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/` with `lean4/`, `code/`, `code/test/`, and `docs/` placeholders.

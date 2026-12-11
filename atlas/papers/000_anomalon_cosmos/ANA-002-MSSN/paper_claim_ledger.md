@@ -4,6 +4,8 @@
 - **Status:** `CONSOLIDATED FROM SOURCE ESTATE` (sourced from `dag/derivations/05_mssn_sn/tfq_0528..0535`, `ANA-002-MSSN/education/`, and `ANA-003-GEN/lean4/GenesisAtlas/Ch03..Ch04`; cross-linked to [`../CLAIM_LEDGER.md`](../CLAIM_LEDGER.md))
 - **AuthorityEffect:** None.
 
+`D = 0` stays. `MSS-2` is not `S(2)`. `SameReportTree`, `MSS-8`, and `MSS-18` are `NOT_PORTED`. The cycle theorems in Aleph are a three-edge specialization, not a row license. See [`../canonical_aleph_claim_crosswalk.tsv`](../canonical_aleph_claim_crosswalk.tsv). Reading order is not a proof dependency.
+
 ---
 
 ## 1. Populated `MSS-N` Claim Bands (`ANA002-*`)

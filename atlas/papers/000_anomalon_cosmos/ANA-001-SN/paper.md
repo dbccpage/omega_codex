@@ -2,7 +2,7 @@
 
 - **Level ID:** `ANA-001`
 - **Status:** `DRAFT / SUITE DOCS & LEAN4 INTEGRATED` ([`lean4/`](lean4/lakefile.lean) houses the integrated 6-module `SnPresentation` Lake package built from former `education/lean4/` + [`SnArithmetic.lean`](lean4/SnArithmetic.lean) under `leanprover/lean4:v4.35.0`, `Init`-only; archived suite modules remain in [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) with `code/` unpacking still pending)
-- **Depends On:** [`ANA-000-PREGEN`](../ANA-000-PREGEN/paper.md) (interface boundary currently supplied externally via explicit `Terms` rather than derived from emptiness; `OWE-05` external semantic license stays `OPEN`)
+- **Depends On:** None as a proof. The previous paper is [`ANA-000-PREGEN`](../ANA-000-PREGEN/paper.md). Reading order is not a proof dependency. `OWE-05` stays `OPEN`. Reusable arithmetic lives in `fm/lean/Aleph`, not in the suite zip.
 - **Canonical Reading Path:** [Cosmos Index](../README.md) · Previous: [`ANA-000-PREGEN`](../ANA-000-PREGEN/paper.md) · Next: [`ANA-002-MSSN`](../ANA-002-MSSN/paper.md) · Ledger: [`paper_claim_ledger.md`](paper_claim_ledger.md)
 - **Holds On (Terms):** Lean `v4.33.0` / `v4.35.0` dependent type theory (`Init`-only for §§1–6; `propext` and `Quot.sound` where noted), explicitly declared value/expression representations (`Tally`, `BalInt`, `SnGauss`, `SnGaussRat`), and explicitly declared `(task, allowed reports, comparison class, cost measure)` policies (Section 7's classical analytic appendix separately uses Lean `4.35.0` + Mathlib `56a005855e`)
 - **Source Suite Artifacts:** [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) · [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md) · [`docs/sn_definition_and_review_notes.md`](docs/sn_definition_and_review_notes.md) · [`docs/signed_sum_audit.md`](docs/signed_sum_audit.md)
@@ -27,7 +27,7 @@ More broadly, **`S(n)` is an obstruction-guided development of presentations** r
 
 - Separate the stage presentation $P_n$ (its grammar, operations, readout, and retained commitments), its glyph stock $g_n$, and the extension increment $\delta_n$ (so $g_{n+1} = g_n + \delta_n$ under retention; if a convention writes $S(n) = g(P_n)$ for stock, $P_n$ keeps its own symbol).
 - For a fixed starting presentation $P$, demand $\nu : X \to Y$, permitted response class $\mathcal A$, and cost $c$, define the local minimum $m_{\mathcal A, c}(P, \nu) = \inf \{ c(L) : L : P \rightsquigarrow P',\; L \in \mathcal A,\; P' \text{ resolves } \nu \} \in \mathbb N \cup \{\infty\}$. Fixing $P$ avoids replacing an obstructed report with an unobstructed one of the same budget (`a, b, c` 3-case control in [`docs/sn_definition_and_review_notes.md`](docs/sn_definition_and_review_notes.md#c-minimization-must-fix-the-actual-starting-presentation)), and separating glyph, word-length, observation, and tool costs reflects `one_glyph_words_exceed_identity_capacity` and `zeroCost_can_gain_report_information` in [`Anomalon.lean`](../provenance/cosmos/Anomalon.lean).
-- **Source-version and analytic boundary notes:** Integrated [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean) (lines 5–7) retains an older header deferring `ANA-001` assignment alongside unsplit declarations, whereas [`paper.md`](paper.md) assigns `ANA-001` to `S(n)` and [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md) documents the repaired archived suite. Separately, [`lean4/MirrorWitnessTransport.lean`](lean4/MirrorWitnessTransport.lean) makes no analytic GRH claim; §7's classical analytic appendix invokes an imported critical-line result outside the `Init`-only `S(n)` suite.
+- **Source-version and analytic boundary notes:** [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean) is a historical presentation whose header now points at `ANA-001` and `fm/lean/Aleph`. The zip [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) is historical. It is not the canonical owner. [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md) documents that archive. Separately, [`lean4/MirrorWitnessTransport.lean`](lean4/MirrorWitnessTransport.lean) makes no analytic GRH claim; §7's classical analytic appendix invokes an imported critical-line result outside the `Init`-only `S(n)` suite.
 
 Across `ANA-001` §§1–6, every construction separates four layers:
 1. **Formal distinction:** `IsApart`, `Tally`, `BalInt`, `SnGauss`, `SnGaussRat`, `HasCapacity`, and `LawfulLift`.
@@ -159,6 +159,20 @@ Inside [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip), `verification/r
 
 ---
 
+## 6.1 Canonical scope for the arithmetic and the grammar
+
+`S(n)` in this paper is the stage presentation: how many distinctions the task demands, how many glyph types the alphabet allows, and how many glyph occurrences a word uses. It is not `MSS-N`. A local minimum fixes the starting presentation, the permitted responses, the comparison, and the cost. An encoder that leaves the need unchanged is not a repair, and a repair is not thereby minimal.
+
+`empty_expr_no_lawful_lift_to_unit` says an `Empty` expression stage has no `LawfulLift` onto a stage whose expression type is `Unit`, because `forget` would have to send `()` into `Empty`. That is the first-admission boundary of this contract. It is not a glyph-cost lower bound.
+
+`ch03_counting_forces_minimal_lift` takes one `n` and one `repS : Fin (n + 2) → Fin (n + 1)` and, under `HasCapacity id`, exhibits one `EvolutionStep.minimalLift` with `k = 1`. It does not say that every policy has added glyph cost 1.
+
+On the declared grammar, `L_item_minimum` and `F_item_minimum` attain item count 2, and `L_lex_minimum` and `F_lex_minimum` attain lex cost `(2, 1)`. `L_tied_minimum` attains item count 2 at every positive form arity, and those regimes are not one isomorphism class. The sealed count of three `L` classes and five `F` classes is a bounded executable result under `max_items = 2` and `max_arity = 2`. It was not replayed in this session. It is not an unrestricted Lean enumeration, and it is not a consequence of the S(n) arithmetic ladder.
+
+`neg_one_not_in_tally_image` says this tally embedding misses minus one. It is not a lower bound over all encoders. `heron_step_residual` is an identity in the constructed `Q(i)`. The source comment denies contraction and convergence. Questions `Q-01` through `Q-07` stay `OPEN`. The signed-prime-sum appendix below is external to the ladder. Its cited replay files are not in this checkout.
+
+The running obstruction pattern is equal report and unequal need. The counting lift above is a different contract. It is not the Pre-Genesis indexed pair.
+
 ## 7. A signed prime sum at modulus one
 
 *(Separate classical analytic appendix; does not alter the `0 Classical.choice` scope of §§1–6.)*
@@ -195,7 +209,7 @@ obstructs: Agreement on finitely many probes cannot identify the genuine weights
 
 ## 8. Claim-Hygiene Summary
 
-1. **What it supports:** The repaired `S(n)` reporting, counting, stage-capacity, `ReportBoundary`, and arithmetic ladder (`Tally -> BalInt -> SnGauss -> SnGaussRat`) packaged in [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) and [`lean4/`](lean4/lakefile.lean), cleanly separated from `MSS-N` (`ANA-002-MSSN`), with explicit `(task, allowed reports, comparison class, cost measure)` quadruples, bounded `SubsetSchedule`, Heron `x = 1/10` counterexample, the `(x, y)` collision witness, and the separate §7 signed-prime-sum appendix in [`docs/signed_sum_audit.md`](docs/signed_sum_audit.md).
+1. **What it supports:** The Aleph statements named in [`../canonical_aleph_claim_crosswalk.tsv`](../canonical_aleph_claim_crosswalk.tsv) for empty-expression refusal, one counting lift under `HasCapacity id`, the declared grammar minima, the tally-image gap, and the Heron identity. `MSS-N` stays a different track. §7 stays an external appendix.
 2. **What it does not support:** Derivation of `ANA-000` carriers from emptiness, general positive-glyph lower bounds across unrestricted encodings, `SubsetSchedule` bounds outside its subset-naming family, convergence of Heron iteration, constructive `0 Classical.choice` status for §7, or local unpacked execution inside [`code/`](code/.gitkeep).
-3. **Narrowest defensible claim:** Under the declared host, representation, and policy terms in [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md), the `ANA-001` suite establishes the `416` Lean `4.33.0` theorems (`0` custom/`sorryAx`/`Classical.choice`) in `docs/ANA-001_Sn_Suite.zip` plus the 6-module `Init`-only `SnPresentation` Lake build in [`lean4/`](lean4/lakefile.lean), while keeping `Q-01..Q-07` and `MSS-N` (`ANA-002-MSSN`) strictly separate.
+3. **Narrowest defensible claim:** The active statements are the Aleph declarations in the crosswalk, on their printed axioms (`propext` for the counting lift; `propext` and `Quot.sound` for the grammar minima, where those modules were printed). The `416` zip theorems and the `SnPresentation` package are historical. `Q-01` through `Q-07` stay `OPEN`. `MSS-2 = S(2)` stays refuted.
 4. **Next test needed:** Unpack [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) into `code/`, run `verify.py --lean <lean>` locally, and address `Q-01` (initial admission without unchanged total forgetting) and `Q-02` (stage-to-canonical repair transport).
