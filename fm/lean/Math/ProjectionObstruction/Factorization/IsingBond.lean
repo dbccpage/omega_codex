@@ -45,9 +45,9 @@ theorem marginals_zero (coupling : Int) :
 /-- The adjoint of this real skew commutator is its negative. -/
 theorem gram_eq (coupling : Int) :
     Mat4x4.mul (Mat4x4.neg (bondCommutator coupling)) (bondCommutator coupling) =
-      ⟨diagonal (coupling * coupling) 0, Mat2x2.zero, Mat2x2.zero,
-        diagonal 0 (coupling * coupling)⟩ := by
-  simp [bondCommutator, diagonal, Mat4x4.mul, Mat4x4.neg, Mat2x2.mul,
+      ⟨⟨coupling * coupling, 0, 0, 0⟩, Mat2x2.zero, Mat2x2.zero,
+        ⟨0, 0, 0, coupling * coupling⟩⟩ := by
+  simp [bondCommutator, Mat4x4.mul, Mat4x4.neg, Mat2x2.mul,
     Mat2x2.add, Mat2x2.neg, Mat2x2.zero, Int.neg_mul_neg]
 
 end ProjectionObstruction.Factorization.IsingBond

@@ -161,6 +161,9 @@ def projectionSources : Array Lean.Name :=
     `Probability.CriticalPercolation.Nilpotent.LowerCentralFG,
     `Probability.CriticalPercolation.Nilpotent.NilpotentSubgroupFG,
     `ProjectionObstruction.AlephMathlibBridge,
+    `ProjectionObstruction.Factorization.LocalDifferentiableRetraction,
+    `ProjectionObstruction.GaugeRigidity.PowerGauge,
+    `ProjectionObstruction.GaugeRigidity.RealCoordinateAdditivity,
   ]
 
 @[default_target]
@@ -179,3 +182,16 @@ lean_lib AlephInitSources where
     .one `Aleph.«0.4.2.7.0.SpectralSchatten»,
     .one `Aleph.«0.4.2.9.0.JordanQuaternion»
   ]
+
+lean_lib ProjectionPaperDepositSources where
+  srcDir := "../../../../atlas/papers/003_projection_obstruction/010_projection_obstruction/lean4"
+  roots := #[
+    `ProjectionBounds,
+    `po000_l001_projection_transfer,
+    `po000_l001_replica_hierarchy,
+    `po000_l002_affine_obstruction
+  ]
+
+lean_lib ProjectionPaperCore where
+  srcDir := ".."
+  roots := #[`ProjectionObstruction.PaperCore]
