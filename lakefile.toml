@@ -272,7 +272,6 @@ roots = [
   "WitnessedDifference.WdpBatch9",
   "WitnessedDifference.Obstruction",
   "WitnessedDifference.DiscreteGaussBonnet",
-  "WitnessedDifference.FiniteWindowObstruction",
   "WitnessedDifference.HigherSimplicialCohomology",
   "WitnessedDifference.BridgeObligationReductions",
   "WitnessedDifference.GuardedScheduleTopology",
@@ -680,7 +679,6 @@ roots = [
   "WitnessedDifference.ToricCodeSmallSurfaces",
   "WitnessedDifference.Z2Associator",
   "WitnessedDifference.ForwardDifferenceCertificates",
-  "WitnessedDifference.PrefixEndpointAdmissibility",
   "WitnessedDifference.MinkowskiRepair",
   "WitnessedDifference.AdjointProbing",
   "WitnessedDifference.DetectorCarrierCollapse",
@@ -693,7 +691,6 @@ roots = [
   "WitnessedDifference.SinkTotalisedDynamics",
   "WitnessedDifference.SignatureCensus",
   "WitnessedDifference.SmithCertificate",
-  "WitnessedDifference.F2WitnessTrichotomy",
   "WitnessedDifference.IncrementalF2Repair",
   "WitnessedDifference.GammaReconciliation",
   "WitnessedDifference.GroupoidCoordinates",
@@ -1844,6 +1841,9 @@ roots = [
   "WitnessedDifference.ActivationScore",
   "WitnessedDifference.ClassicalCorner",
   "WitnessedDifference.ComponentReports",
+  "WitnessedDifference.F2WitnessTrichotomy",
+  "WitnessedDifference.FiniteWindowObstruction",
+  "WitnessedDifference.PrefixEndpointAdmissibility",
   "WitnessedDifference.DaggerObserverPairing",
   "WitnessedDifference.DropOneImports",
   "WitnessedDifference.F2.IntervalDomain",
@@ -1925,8 +1925,12 @@ roots = [
 
 [[lean_lib]]
 name = "PassageClassifierReadouts"
-srcDir = "fm/lean/Tfqm"
-roots = ["PointedObstructionClassifier", "WorldPresentation", "WorldLiftExhaustion"]
+srcDir = "fm/lean"
+roots = [
+  "Aleph.«1.0.0.0.19.PointedObstructionClassifier»",
+  "Aleph.«1.0.0.0.39.WorldPresentation»",
+  "Aleph.«1.0.0.0.37.WorldLiftExhaustion»",
+]
 
 [[lean_lib]]
 name = "PassageClassifierSource"
