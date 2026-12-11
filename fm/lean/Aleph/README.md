@@ -130,6 +130,28 @@ and imports Mathlib, so Aleph does not import it. The Init bridge is
 | `Aleph.«0.4.2.8.0.ShortTimeFactors»` | The factors `2kg` and `4k(k+1)g²` specialise to `2g`, `4g`, `8g²`, and `24g²`. The product-rule sum is 48. |
 | `Aleph.«0.4.2.9.0.JordanQuaternion»` | On integer quaternions, `ij ≠ ji`, and the commutator loop has curvature defect 2. |
 
+## M-compatible and SO(k) gauge classification (papers 030 and 040)
+
+Papers `030_m_compatible_gauge_classification` and
+`040_so_k_invariant_gauge_classification` keep their deposited Lean under
+`atlas/papers/.../lean4`. Those files import Mathlib. The finite cores below
+are the Init reading. Weighted coordinate sums, orbit collapse, and CE1–CE5
+were already in `0.4.1.3.0.CoordinateWiseGauge`. Real normed spaces,
+Hahn–Banach, and the cofinal density step stay in
+`fm/lean/Math/ProjectionObstruction/GaugeClassificationMathlib.lean`.
+The Init bridge is `fm/lean/Math/ProjectionObstruction/AlephBridge.lean`.
+
+| Module | Statement |
+| --- | --- |
+| `Aleph.«0.4.1.11.0.MaximalGaugeEndpoint»` | A supplied norming contraction equates gauge values on units. A radial split then gives `j x = j u0 * norm x`. One orbit and invariance give one weight. `(0, 1)` is not a scale of the only unit of `p.1 + 2 p.2`. |
+| `Aleph.«0.4.1.11.1.GaugeIndependenceWitnesses»` | `max` fails additivity, the zero diagnostic fails faithfulness, and `x + 2y` separates the two square-sum units. The single-weight failure is `ce2`. |
+| `Aleph.«0.4.1.12.0.TriangleSeparation»` | The separable cost is 2, its square is 4, and the squared Euclidean cost is 2. |
+| `Aleph.«0.4.1.12.1.PlanarRotationGauge»` | Invariance under a unit-joining relation is constancy. An integer matrix with `a² + b² = 1` acts on the integer circle and preserves the square sum. |
+| `Aleph.«0.4.1.12.2.CycleQuotient»` | Absolute mass is at least the absolute circulation, and one edge attains it. The weighted bound is the minimum weight times that value. |
+| `Aleph.«0.4.1.12.3.EdgeDecomposition»` | Prefix splitting sums the diagnostic into singleton edges. |
+| `Aleph.«0.4.1.12.4.ClosureDualBound»` | `d1 ∘ d0 = 0` leaves `d1` fixed under an exact repair. A divergence-free witness is fixed under that repair. A minimizer passes a lower bound to the primal value. |
+| `Aleph.«0.4.1.12.5.AnchoredCycle»` | Circulation zero is an anchored tail. Equal circulation is an anchored difference. |
+
 ## Conditional density and dual-witness alignment (paper 080)
 
 The [paper's v2.0.5 Lean source](https://github.com/dbccpage/omega_codex/blob/44746988644ef01f2de7b4817b543d75a67b66e5/atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean)

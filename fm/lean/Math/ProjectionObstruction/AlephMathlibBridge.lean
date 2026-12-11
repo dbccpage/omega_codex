@@ -11,6 +11,7 @@ import GroupTheory.PolycyclicRecognition.Geometry.RealLieJordanDecomposition
 import Imported.CoordinateWiseAdditivity.Gs003CoordinateL1
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Basic.Real.Basic
+import ProjectionObstruction.GaugeClassificationMathlib
 
 /-!
 # Mathlib bridge from the Init Aleph cores
@@ -35,6 +36,10 @@ coefficient identities transport the square and hexagon prefactors into ℝ.
 The purity-gap equation also needs a physical model and its contraction proof.
 The double-angle step `sin(2t) cos(2t) = sin(4t) / 2` is the identity used
 inside `Probability.ParisiFinite.PhysicalGate`.
+
+`GaugeClassificationMathlib.norming_functional_from_hahn_banach` is the
+Hahn–Banach step for papers 030 and 040. The natural-number comparison is
+`Aleph.MaximalGaugeEndpoint.direction_independence`.
 
 AuthorityEffect: None.
 -/
@@ -203,7 +208,14 @@ theorem nat_transfer_uses_constant_three {E : Type} (D : Aleph.LipschitzDefect.D
       Aleph.LipschitzDefect.defect D P ρ + 3 * D.dist ρ σ :=
   Aleph.LipschitzDefect.transfer_K_three D P ρ σ hLip
 
+theorem hahn_banach_supplies_the_norming_functional
+    {V : Type} [NormedAddCommGroup V] [NormedSpace ℝ V]
+    (u : V) (hu : ‖u‖ = 1) :
+    ∃ f : V →L[ℝ] ℝ, ‖f‖ = 1 ∧ f u = 1 :=
+  GaugeClassificationMathlib.norming_functional_from_hahn_banach u hu
+
 #print axioms real_l1_is_weighted
+#print axioms hahn_banach_supplies_the_norming_functional
 #print axioms absSum_eq_realL1
 #print axioms quaternion_anticommutes_and_jordan_map_splits
 #print axioms schatten_two_def

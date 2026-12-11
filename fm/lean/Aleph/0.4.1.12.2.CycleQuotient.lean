@@ -1,0 +1,231 @@
+/-!
+# Cycle circulation and the weighted quotient
+
+Source: `atlas/papers/003_projection_obstruction/040_so_k_invariant_gauge_classification`,
+Lemmas S5–S6 and `gs002_l003_03_weighted_cycle_quotient`. The paper states an
+`IsGLB` for a real norm on a finite edge set. This module states the integer
+reading: the greatest lower bound of the absolute-mass cost is the absolute
+value of the total circulation, and a single nonzero edge attains it. With
+positive weights the bound is the minimum weight times that absolute value.
+
+AuthorityEffect: None.
+
+Terms: the edge index is `Fin n`, the cochain takes values in `Int`, and the
+weights are natural numbers.
+-/
+
+namespace Aleph.CycleQuotient
+
+def finSum : {n : Nat} → (Fin n → Int) → Int
+  | 0, _ => 0
+  | _ + 1, f => f 0 + finSum (fun i => f i.succ)
+
+def finSumNat : {n : Nat} → (Fin n → Nat) → Nat
+  | 0, _ => 0
+  | _ + 1, f => f 0 + finSumNat (fun i => f i.succ)
+
+theorem finSum_zero {n : Nat} : finSum (fun _ : Fin n => (0 : Int)) = 0 := by
+  induction n with
+  | zero => rfl
+  | succ n ih =>
+    rw [finSum, ih]
+    rfl
+
+theorem finSum_sub {n : Nat} (f g : Fin n → Int) :
+    finSum (fun i => f i - g i) = finSum f - finSum g := by
+  induction n with
+  | zero => rfl
+  | succ n ih =>
+    simp only [finSum]
+    rw [ih]
+    omega
+
+def singleEdge {n : Nat} (e0 : Fin n) (S : Int) : Fin n → Int :=
+  fun e => if e = e0 then S else 0
+
+theorem finSum_singleEdge {n : Nat} (e0 : Fin n) (S : Int) :
+    finSum (singleEdge e0 S) = S := by
+  induction n with
+  | zero => exact e0.elim0
+  | succ n ih =>
+    cases e0 using Fin.cases with
+    | zero =>
+      have h0 : singleEdge (0 : Fin (n + 1)) S 0 = S := by simp [singleEdge]
+      have htail : finSum (fun i : Fin n => singleEdge (0 : Fin (n + 1)) S i.succ) = 0 := by
+        have hz : (fun i : Fin n => singleEdge (0 : Fin (n + 1)) S i.succ) = fun _ => 0 := by
+          funext i
+          simp [singleEdge, Fin.succ_ne_zero]
+        rw [hz, finSum_zero]
+      rw [finSum, h0, htail]
+      omega
+    | succ e =>
+      have h0 : singleEdge e.succ S (0 : Fin (n + 1)) = 0 := by
+        simp [singleEdge, Ne.symm (Fin.succ_ne_zero e)]
+      have htail : (fun i : Fin n => singleEdge e.succ S i.succ) = singleEdge e S := by
+        funext i
+        by_cases hi : i = e
+        · subst hi
+          simp [singleEdge]
+        · have hne : i.succ ≠ e.succ := by
+            intro h
+            apply hi
+            exact Fin.ext (by
+              have hv := congrArg Fin.val h
+              simp [Fin.val_succ] at hv
+              omega)
+          simp [singleEdge, hi, hne]
+      rw [finSum, h0, htail, ih]
+      omega
+
+def singleNat {n : Nat} (e0 : Fin n) (c : Nat) : Fin n → Nat :=
+  fun e => if e = e0 then c else 0
+
+theorem finSumNat_zero {n : Nat} : finSumNat (fun _ : Fin n => 0) = 0 := by
+  induction n with
+  | zero => rfl
+  | succ n ih =>
+    rw [finSumNat, ih]
+
+theorem finSumNat_singleEdge {n : Nat} (e0 : Fin n) (c : Nat) :
+    finSumNat (singleNat e0 c) = c := by
+  induction n with
+  | zero => exact e0.elim0
+  | succ n ih =>
+    cases e0 using Fin.cases with
+    | zero =>
+      have h0 : singleNat (0 : Fin (n + 1)) c 0 = c := by simp [singleNat]
+      have htail : finSumNat (fun i : Fin n => singleNat (0 : Fin (n + 1)) c i.succ) = 0 := by
+        have hz : (fun i : Fin n => singleNat (0 : Fin (n + 1)) c i.succ) = fun _ => 0 := by
+          funext i
+          simp [singleNat, Fin.succ_ne_zero]
+        rw [hz, finSumNat_zero]
+      rw [finSumNat, h0, htail]
+      exact Nat.add_zero c
+    | succ e =>
+      have h0 : singleNat e.succ c (0 : Fin (n + 1)) = 0 := by
+        simp [singleNat, Ne.symm (Fin.succ_ne_zero e)]
+      have htail : (fun i : Fin n => singleNat e.succ c i.succ) = singleNat e c := by
+        funext i
+        by_cases hi : i = e
+        · subst hi
+          simp [singleNat]
+        · have hne : i.succ ≠ e.succ := by
+            intro h
+            apply hi
+            exact Fin.ext (by
+              have hv := congrArg Fin.val h
+              simp [Fin.val_succ] at hv
+              omega)
+          simp [singleNat, hi, hne]
+      rw [finSumNat, h0, htail, ih]
+      exact Nat.zero_add c
+
+theorem same_cycle_circulation_iff_zero_difference {n : Nat} (η θ : Fin n → Int) :
+    finSum η = finSum θ ↔ finSum (fun e => η e - θ e) = 0 := by
+  rw [finSum_sub]
+  constructor
+  · intro h
+    omega
+  · intro h
+    omega
+
+theorem natAbs_finSum_le {n : Nat} (f : Fin n → Int) :
+    (finSum f).natAbs ≤ finSumNat (fun i => (f i).natAbs) := by
+  induction n with
+  | zero =>
+    simp [finSum, finSumNat]
+  | succ n ih =>
+    simp only [finSum, finSumNat]
+    exact Nat.le_trans (Int.natAbs_add_le _ _)
+      (Nat.add_le_add (Nat.le_refl _) (ih (fun i => f i.succ)))
+
+def l1Cost {n : Nat} (η : Fin n → Int) : Nat :=
+  finSumNat (fun e => (η e).natAbs)
+
+theorem l1Cost_singleEdge {n : Nat} (e0 : Fin n) (S : Int) :
+    l1Cost (singleEdge e0 S) = S.natAbs := by
+  rw [l1Cost]
+  have hsum : finSumNat (fun e => (singleEdge e0 S e).natAbs) =
+      finSumNat (singleNat e0 S.natAbs) := by
+    apply congrArg
+    funext e
+    by_cases h : e = e0
+    · subst h
+      simp [singleEdge, singleNat]
+    · simp [singleEdge, singleNat, h]
+  rw [hsum]
+  exact finSumNat_singleEdge e0 S.natAbs
+
+theorem normalized_cycle_quotient {n : Nat} (e0 : Fin n) (S : Int) :
+    (∀ η : Fin n → Int, finSum η = S → S.natAbs ≤ l1Cost η) ∧
+      finSum (singleEdge e0 S) = S ∧
+      l1Cost (singleEdge e0 S) = S.natAbs := by
+  refine ⟨?_, finSum_singleEdge e0 S, l1Cost_singleEdge e0 S⟩
+  intro η hη
+  rw [← hη]
+  exact natAbs_finSum_le η
+
+def weightedCost {n : Nat} (w : Fin n → Nat) (η : Fin n → Int) : Nat :=
+  finSumNat (fun e => w e * (η e).natAbs)
+
+theorem finSumNat_mul (c : Nat) {n : Nat} (f : Fin n → Nat) :
+    c * finSumNat f = finSumNat (fun i => c * f i) := by
+  induction n with
+  | zero => rfl
+  | succ n ih =>
+    simp only [finSumNat]
+    rw [Nat.mul_add, ih]
+
+theorem finSumNat_le {n : Nat} {f g : Fin n → Nat} (h : ∀ i, f i ≤ g i) :
+    finSumNat f ≤ finSumNat g := by
+  induction n with
+  | zero => exact Nat.le_refl _
+  | succ n ih =>
+    simp only [finSumNat]
+    exact Nat.add_le_add (h 0) (ih (fun i => h i.succ))
+
+theorem weighted_cycle_lower_bound {n : Nat}
+    (w : Fin n → Nat) (eMin : Fin n) (η : Fin n → Int)
+    (hmin : ∀ e, w eMin ≤ w e) :
+    w eMin * (finSum η).natAbs ≤ weightedCost w η := by
+  have h1 : w eMin * (finSum η).natAbs ≤ w eMin * l1Cost η :=
+    Nat.mul_le_mul_left _ (natAbs_finSum_le η)
+  have h2 : w eMin * l1Cost η = finSumNat (fun e => w eMin * (η e).natAbs) := by
+    simp [l1Cost, finSumNat_mul]
+  have h3 : finSumNat (fun e => w eMin * (η e).natAbs) ≤ weightedCost w η := by
+    refine finSumNat_le ?_
+    intro e
+    exact Nat.mul_le_mul_right _ (hmin e)
+  omega
+
+theorem weightedCost_singleEdge {n : Nat} (w : Fin n → Nat) (e0 : Fin n) (S : Int) :
+    weightedCost w (singleEdge e0 S) = w e0 * S.natAbs := by
+  rw [weightedCost]
+  have hsum : finSumNat (fun e => w e * (singleEdge e0 S e).natAbs) =
+      finSumNat (singleNat e0 (w e0 * S.natAbs)) := by
+    apply congrArg
+    funext e
+    by_cases h : e = e0
+    · subst h
+      simp [singleEdge, singleNat]
+    · simp [singleEdge, singleNat, h]
+  rw [hsum]
+  exact finSumNat_singleEdge e0 (w e0 * S.natAbs)
+
+theorem weighted_cycle_quotient {n : Nat}
+    (w : Fin n → Nat) (eMin : Fin n) (S : Int)
+    (hmin : ∀ e, w eMin ≤ w e) :
+    (∀ η : Fin n → Int, finSum η = S → w eMin * S.natAbs ≤ weightedCost w η) ∧
+      finSum (singleEdge eMin S) = S ∧
+      weightedCost w (singleEdge eMin S) = w eMin * S.natAbs := by
+  refine ⟨?_, finSum_singleEdge eMin S, weightedCost_singleEdge w eMin S⟩
+  intro η hη
+  rw [← hη]
+  exact weighted_cycle_lower_bound w eMin η hmin
+
+#print axioms finSum_singleEdge
+#print axioms same_cycle_circulation_iff_zero_difference
+#print axioms normalized_cycle_quotient
+#print axioms weighted_cycle_quotient
+
+end Aleph.CycleQuotient
