@@ -125,15 +125,33 @@ def populations(vector: tuple[Fraction, Fraction]) -> tuple[Fraction, Fraction]:
     return (vector[0] * vector[0], vector[1] * vector[1])
 
 
+def first_component_parts(
+    rotation: tuple[tuple[Fraction, Fraction], tuple[Fraction, Fraction]],
+    vector: tuple[Fraction, Fraction],
+) -> tuple[Fraction, Fraction, Fraction]:
+    """Split the first output population into diagonal mass plus the cross term.
+
+    The first row is ``(r00, r01)``. For amplitudes ``(a, b)`` the identity is
+    ``(r00 a + r01 b)^2 = r00^2 a^2 + r01^2 b^2 + 2 r00 r01 a b``.
+    The cross term uses ``r01 = rotation[0][1]``, not the other row.
+    """
+    r00 = rotation[0][0]
+    r01 = rotation[0][1]
+    amplitude, partner = vector
+    diagonal = r00 * r00 * amplitude * amplitude + r01 * r01 * partner * partner
+    cross = Fraction(2) * r00 * r01 * amplitude * partner
+    return diagonal, cross, diagonal + cross
+
+
 def rotation_population_witness() -> dict[str, object]:
     """Paper-110 fiber-descent instance: shared report, split rotated populations.
 
     The states ``psi± = (3, ±4)/5`` share the population report ``(9/25, 16/25)``.
-    The same rational rotation ``R`` with rows ``(3/5, -4/5)`` and ``(4/5, 3/5)``
-    sends ``psi-`` to ``(1, 0)`` — a deterministic next measurement in the rotated
-    basis — and ``psi+`` to ``(-7/25, 24/25)`` with populations ``(49/625, 576/625)``.
-    The decomposition of the first output population carries the interference term
-    ``±288/625 = 2·(3/5)(4/5)·(12/25)``, whose sign the population report loses.
+    The rotation ``R`` has rows ``(3/5, -4/5)`` and ``(4/5, 3/5)``. It sends
+    ``psi+`` to ``(-7/25, 24/25)`` with populations ``(49/625, 576/625)`` and
+    ``psi-`` to ``(1, 0)``. A section that stores only the plus state predicts
+    the first of those populations and misses the second. The population report
+    has lost the relative sign that the next measurement uses.
     """
     rotation = (
         (Fraction(3, 5), Fraction(-4, 5)),
@@ -141,29 +159,30 @@ def rotation_population_witness() -> dict[str, object]:
     )
     psi_plus = (Fraction(3, 5), Fraction(4, 5))
     psi_minus = (Fraction(3, 5), Fraction(-4, 5))
-    shared_report = populations(psi_plus)
+    populations_input_plus = populations(psi_plus)
+    populations_input_minus = populations(psi_minus)
     rotated_plus = apply_rotation(rotation, psi_plus)
     rotated_minus = apply_rotation(rotation, psi_minus)
     populations_plus = populations(rotated_plus)
     populations_minus = populations(rotated_minus)
-    interference = (
-        Fraction(2) * rotation[0][0] * rotation[1][0] * psi_plus[0] * psi_plus[1]
-    )
-    diagonal_mass = (
-        populations(psi_plus)[0] * rotation[0][0] * rotation[0][0]
-        + populations(psi_plus)[1] * rotation[1][0] * rotation[1][0]
-    )
+    diagonal_plus, interference_plus, plus_decomposition = first_component_parts(rotation, psi_plus)
+    diagonal_minus, interference_minus, minus_decomposition = first_component_parts(rotation, psi_minus)
     return {
-        "shared_report": shared_report,
+        "shared_report": populations_input_plus,
+        "populations_input_minus": populations_input_minus,
+        "input_populations_agree": populations_input_plus == populations_input_minus,
         "rotated_plus": rotated_plus,
         "rotated_minus": rotated_minus,
         "populations_plus": populations_plus,
         "populations_minus": populations_minus,
-        "interference_term": interference,
-        "diagonal_mass": diagonal_mass,
-        "plus_decomposition": diagonal_mass - interference,
-        "minus_decomposition": diagonal_mass + interference,
+        "diagonal_plus": diagonal_plus,
+        "diagonal_minus": diagonal_minus,
+        "interference_plus": interference_plus,
+        "interference_minus": interference_minus,
+        "plus_decomposition": plus_decomposition,
+        "minus_decomposition": minus_decomposition,
         "section_prediction": populations_plus,
+        "section_misses_other": populations_plus != populations_minus,
     }
 
 
@@ -193,17 +212,25 @@ def evaluate_wdp_crosswalk() -> dict[str, object]:
         failures.append("sparsity")
     if rotation["shared_report"] != (Fraction(9, 25), Fraction(16, 25)):
         failures.append("shared report")
+    if rotation["populations_input_minus"] != rotation["shared_report"] or not rotation["input_populations_agree"]:
+        failures.append("shared populations")
+    if rotation["rotated_plus"] != (Fraction(-7, 25), Fraction(24, 25)):
+        failures.append("rotated plus")
+    if rotation["rotated_minus"] != (Fraction(1), Fraction(0)):
+        failures.append("rotated minus")
     if rotation["populations_minus"] != (Fraction(1), Fraction(0)):
         failures.append("deterministic branch")
     if rotation["populations_plus"] != (Fraction(49, 625), Fraction(576, 625)):
         failures.append("mixed branch")
-    if rotation["interference_term"] != Fraction(288, 625):
-        failures.append("interference term")
+    if rotation["interference_plus"] != Fraction(-288, 625):
+        failures.append("plus interference")
+    if rotation["interference_minus"] != Fraction(288, 625):
+        failures.append("minus interference")
     if rotation["plus_decomposition"] != Fraction(49, 625):
         failures.append("plus decomposition")
     if rotation["minus_decomposition"] != Fraction(1):
         failures.append("minus decomposition")
-    if rotation["section_prediction"] != rotation["populations_plus"]:
+    if rotation["section_prediction"] != rotation["populations_plus"] or not rotation["section_misses_other"]:
         failures.append("section map")
     return {
         "receipt": "wdp_generator_crosswalk",
