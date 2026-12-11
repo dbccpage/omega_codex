@@ -1,7 +1,7 @@
 /- Review companion, 2026-11-12. These are elementary conditional results,
 not a foundation without admissions or a discovery algorithm. InstitutionsCore is the
 Paper 002 module (its Image is now a quotient, omega_codex 2026-11-17), compiled by replay_inquiry_boundary. -/
-import CognitiveWarfare.Source.InstitutionsCore
+import Aleph.«0.2.4.9.0.InstitutionRecovery»
 
 set_option autoImplicit false
 namespace InquiryBoundary

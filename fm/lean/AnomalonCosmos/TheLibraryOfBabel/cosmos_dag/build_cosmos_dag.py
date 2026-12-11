@@ -2,7 +2,7 @@
 """Unified Cosmos DAG & Compression Atlas Builder (schema v2).
 
 Maps ALL Lean 4 files across:
-  - atlas/papers/000_anomalon_cosmos (ANA-000-PREGEN .. ANA-007-COSMOS-LADDER + provenance)
+  - atlas/papers/000_anomalon_cosmos (ANA-000-PREGEN .. ANA-007-COSMOS-LADDER)
   - fm/lean/AnomalonCosmos/U0
   - fm/lean/AnomalonCosmos/U1 (root, 19L57G1, Archive)
   - fm/lean/Aleph (flat reading addresses and their actual import edges)
@@ -119,7 +119,6 @@ U1_ROOT_RUNG_MAP: dict[str, str] = {
 
 ATLAS_RUNG_MAP: dict[str, str] = {
     "ANA-000-PREGEN": "R0",
-    "provenance": "R0",
     "ANA-001-SN": "R1",
     "ANA-002-MSSN": "R2",
     "ANA-003-GEN": "R3",
@@ -357,6 +356,11 @@ def build_dag() -> dict[str, Any]:
     aleph_sections = []
     section_by_module = {}
     for f in sorted(ALEPH_DIR.glob("*.lean")):
+        if "." not in f.stem:
+            # The research and LGGR owners have module names without reading addresses.
+            rung = "R5" if f.stem in {"LggrVIII", "WorldLGGRWitness"} else "R0"
+            add_file(f, "Aleph", "Named modules", rung, f"Aleph.{f.stem}")
+            continue
         address, title = f.stem.rsplit(".", 1)
         branch = address.split(".")[1]
         rung = ALEPH_BRANCH_RUNG[branch]
@@ -592,6 +596,17 @@ def build_dag() -> dict[str, Any]:
             for rid, rname, _, _ in RUNGS
         ],
     }
+
+    for branch in tree["children"]:
+        named = [n for n in file_nodes if n["subgroup"] == "Named modules" and n["rung"] == branch["rung"]]
+        if named:
+            branch["children"].append({
+                "name": f"Aleph named modules ({len(named)} files)",
+                "children": [
+                    {"name": n["label"], "id": n["id"], "lines": n["lines"], "theorems": n["theorem_count"],
+                     "lifecycle": n["lifecycle"], "path": n["path"]} for n in named
+                ],
+            })
 
     return {
         "schema": "anomalon_cosmos_dag_v2",
@@ -1053,7 +1068,7 @@ function renderTree() {{
   const rf = document.getElementById('rungFilter').value;
   const lf = document.getElementById('lifeFilter').value;
   const items = [];
-  DAG.file_nodes.forEach(n => {{ if (n.pillar !== 'Aleph') items.push(n); }});
+  DAG.file_nodes.forEach(n => {{ if (n.pillar !== 'Aleph' || n.subgroup === 'Named modules') items.push(n); }});
   DAG.aleph_sections.forEach(s => items.push({{...s, label: `§${{s.section_no}} ${{s.title}}`, subgroup: 'Aleph', lifecycle: 'active', path: s.file}}));
 
   const filtered = items.filter(n => {{

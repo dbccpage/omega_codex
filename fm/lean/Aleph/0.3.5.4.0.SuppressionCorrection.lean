@@ -1,4 +1,4 @@
-import CognitiveWarfare.Papers009to014
+import Aleph.«0.3.5.3.0.Papers009to014»
 
 /-!
 The distinct-voice terms of Paper 011 edition 0.2 require a corrector and a

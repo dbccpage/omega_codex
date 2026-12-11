@@ -5,6 +5,8 @@
 
 ---
 
+The counts below describe the historical checkout. The early Cosmos proofs and checks now live in [Aleph](../../../fm/lean/Aleph/README.md#cosmos-provenance). The [eight original files](https://github.com/dbccpage/omega_codex/tree/4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4/atlas/papers/000_anomalon_cosmos/provenance/cosmos) remain available at the cited revision.
+
 ## 1. Pinned Revisions & Clean Branch Baseline
 
 All paths and counts below were measured on `feat/anomalon-cosmos-wdp-reconstruction`, rooted at `0f84e12180488bcec74f097e903b8b11d2851739`:

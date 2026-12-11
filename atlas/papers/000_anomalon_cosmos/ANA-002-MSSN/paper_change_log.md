@@ -4,12 +4,17 @@
 
 ---
 
-## 2026-12-11 — Aleph ownership
+## 2026-12-11 — Aleph crosswalk and bounded horizon certificate
 
-- `D = 0` stays. `MSS-2` stays distinct from `S(2)`.
-- The three-edge cycle theorems are the Aleph obstruction named here. `SameReportTree`, `MSS-8`, and `MSS-18` stay unported.
-- A passing grammar parse is not a decoder.
-
+- Added a crosswalk that keeps the tuple-based circulation and four-gate owners,
+  and distinguishes conditional report collisions from grammar acceptance.
+- Added the Aleph `horizonCert` for the Ch04 unit-action system at `d ≤ T`,
+  a decoder refusal, and the existing `T + 1` strategy result. Added compatible
+  restriction and joint-report controls, including a non-surjective counterexample.
+- Checked the Aleph aggregate and the two new modules with the pinned Lean
+  toolchain. These results do not discharge `TFQ-0514`, the atlas verifier
+  specifications, a sheaf-theoretic ascent, or arithmetic/physical claims.
+- Retained `D = 0` and the separation of MSS-2 from S(2).
 
 
 ## 2026-12-07 — Initial Folder Skeleton

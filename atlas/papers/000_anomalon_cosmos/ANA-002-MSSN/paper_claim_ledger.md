@@ -20,6 +20,20 @@
 
 ---
 
+## Aleph crosswalk
+
+| Band | Aleph evidence | Remaining boundary |
+| --- | --- | --- |
+| `ANA002-GRAM` | [Obstruction](../../../../fm/lean/Aleph/0.0.0.0.3.Obstruction.lean) and [Refinement](../../../../fm/lean/Aleph/0.0.0.0.4.Refinement.lean) give conditional report/demand and refinement laws. | No grammar-specific `O` pair or licensed ascent follows without additional data and proof. |
+| `ANA002-CIRC` | [CyclePeriod](../../../../fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean) proves zero period for `d0` and non-exactness of `(1,0,0)` in its `Fin 3 → Int` representation. | The original tuple-based detector remains the owner of its four-gate theorem. No gate-to-decoder equivalence is proved. MSS-8 and MSS-18 remain specified targets here. |
+| `ANA002-HOR` | [HorizonCertificates](../../../../fm/lean/Aleph/0.3.6.0.0.HorizonCertificates.lean) constructs `horizonCert` for every `d ≤ T`, blocks a decoder of bounded unit-action trajectories, and imports Ch04's separating strategy at `T + 1`. | This is not a theorem for an arbitrary reply system. |
+| `ANA002-ENDO` | [Obstruction](../../../../fm/lean/Aleph/0.0.0.0.3.Obstruction.lean) blocks any decoder once a particular equal-report, unequal-demand pair has been established. | Ch04 supplies the actual disturbance and mirror results; their generic `Cert` instantiation is not claimed here. |
+| `ANA002-BRIDGE` | [Refinement](../../../../fm/lean/Aleph/0.0.0.0.4.Refinement.lean) retains supplied data. | It does not prove the `TFQ-0514` item-to-glyph bridge or a minimal cost. |
+
+[RestrictionTransport](../../../../fm/lean/Aleph/0.2.3.3.0.RestrictionTransport.lean) checks preservation on the image of a compatible restriction, and gives a counterexample to lifting every lower obstruction. It does not establish sheaf, higher-cochain, light-cone, or shtuka claims. The original proof owners and receipt pointers above are retained.
+
+---
+
 ## 2. Source Crosswalk (`dag/derivations/05_mssn_sn/`)
 
 - `tfq_0528_mssn_atlas_not_derivation.md`: `C(N)` coverage vs. `D(k) = 0` licensed depth (`MSS-2 ≠ S(2)`).

@@ -1,4 +1,4 @@
-import Research.OrientationPrice
+import Aleph.ResearchOrientationPrice
 
 /-!
 # ChoicePrinciplePrices: choice, decidability, and logic prices on U0 and Z/2-models (DER-14102)

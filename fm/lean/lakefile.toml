@@ -659,22 +659,12 @@ roots = ["AlgebraicTopology.Cohomology.Singular.Coefficients", "Probability.Enta
 name = "AnomalonCosmos"
 srcDir = "AnomalonCosmos"
 roots = [
-  "Research.Yardstick",
-  "Research.Presentations",
-  "Research.ApartFirst",
-  "Research.ApartnessFibres",
-  "Research.LocalDifference",
-  "Research.QuantumFork",
-  "Research.HalfExchangeExtension",
-  "Research.Reflective",
-  "Research.ReflectionBridges",
-  "Research.Rebuild",
-  "Research.OrientationPrice",
   "OccurrenceLadder",
   "ProfilePreorderAndGenerator",
   "StagingRecovery",
   "PrimitiveWitnessCompat",
   "PrimitiveCats",
+  "WitnessedDifference.GaussianIntQuantumReadout",
   "WitnessedDifference.OneWayReading",
   "WitnessedDifference.LeftTailMinimality",
   "WitnessedDifference.LggrILocalQuotient",
@@ -703,7 +693,6 @@ roots = [
   "WitnessedDifference.EngineReasoningGates",
   "WitnessedDifference.SwarmClaimLedgerContract",
   "WitnessedDifference.SelfUpdateAdoptionGate",
-  "Research.UnnamedStructure",
   "WdpReasoning.WitnessedReasoning",
   "WdpReasoning.ExecutableReasoning",
   "WdpReasoning.ReasoningAxioms",
@@ -863,6 +852,7 @@ roots = [
   "Computation.WitnessedDifferenceErasure",
   "Logic.HornSoundnessTransfer",
   "OmegaCodex.Recovery",
+  "OmegaCodex.Bridge",
   "WitnessedDifference.ActivationScore",
   "WitnessedDifference.ClassicalCorner",
   "WitnessedDifference.ComponentReports",
@@ -1045,3 +1035,8 @@ roots = ["FiniteQM"]
 name = "AlephReggeSource"
 srcDir = "Sciences/Physics/Relativity"
 roots = ["BoxReggeAction"]
+
+[[lean_lib]]
+name = "GenesisAtlasMssnCrosswalk"
+srcDir = "../../atlas/papers/000_anomalon_cosmos/ANA-003-GEN/lean4"
+roots = ["GenesisAtlas.Ch01_GroundAndDiff", "GenesisAtlas.Ch02_FibersAndU1", "GenesisAtlas.Ch03_SnMssnCapacity", "GenesisAtlas.Ch04_HorizonAndEndogenous"]

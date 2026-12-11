@@ -1,6 +1,6 @@
 import KeepEndorsement
 import EmbeddedLimits
-import LGGR.LggrVIII
+import Aleph.LggrVIII
 
 namespace U0.DecisionMemory
 

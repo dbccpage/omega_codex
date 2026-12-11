@@ -26,13 +26,13 @@
   },
   "estate_by_registration": {
     "atlas-archive/direct-reference": 103,
-    "atlas-archive/no-direct-reference": 25096,
+    "atlas-archive/no-direct-reference": 25088,
     "derivations/direct-reference": 2227,
     "derivations/no-direct-reference": 9199,
     "experiments/direct-reference": 1,
     "experiments/no-direct-reference": 30666,
     "lean/direct-reference": 1232,
-    "lean/no-direct-reference": 191843,
+    "lean/no-direct-reference": 191850,
     "normal-forms/no-direct-reference": 396,
     "rust/direct-reference": 1158,
     "rust/no-direct-reference": 7644
