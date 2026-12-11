@@ -8,7 +8,7 @@ The [Majorana monograph](the_majorana_problem.md) and its [claim ledger](the_maj
 
 The Lean symbols for the finite readout are the paper copies in [lean4/](lean4/README.md): `kitaev_ring_parity_product_separates_all_L`, `kitaev_ring_3_gap_closing_pfaffian_zero`, `torus_syndrome_detector_inadequate`, `torus_no_syndrome_only_decoder`, `torus_one_bit_insufficient`, `torus_closed_count`, `torus_coboundary_count`, `four_loop_classes_inhabited`, `nontrivial_closed_min_weight_two`, `repair_radius_zero`, `weight_one_records_are_open`, and `f2_weight_l1_l2_coincide`. The integer census for $L = 2$ through $12$ and the $2\times 2$ carrier is [code/python/readout_replay.py](code/python/readout_replay.py) and [code/rust/readout_replay.rs](code/rust/readout_replay.rs). The standalone Rust census compiles directly with `rustc`. The separate paper crate carries seven byte-copied modules from `engine_majorana` and the tetron scaling fixture. [Rust evidence guide](code/rust/README.md)
 
-`MajoranaCliffordParity.lean`, `EvaluatorControls.lean`, and `TetronHomology.lean` import Mathlib. The estate copies stay in `fm/lean`. This folder also keeps them under `lean4/mathlib`. The braid and code files that do not compute the ring Pfaffian stay in the estate crate.
+`MajoranaCliffordParity.lean`, `EvaluatorControls.lean`, and `TetronHomology.lean` import Mathlib. The estate copies stay in `fm/lean`. This folder also keeps them in `lean4/`, and `lean4/mathlib` remains the Lean v4.36.0 package that builds them. The braid and code files that do not compute the ring Pfaffian stay in the estate crate.
 
 **M-R6** is open. Three terms are empty.
 

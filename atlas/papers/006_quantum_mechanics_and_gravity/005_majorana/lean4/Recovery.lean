@@ -1,4 +1,4 @@
-import Majorana.Core
+import Core
 
 /-!
 Residual classification and recovery on a specified set of errors (TFQ-1142, TFQ-1147).

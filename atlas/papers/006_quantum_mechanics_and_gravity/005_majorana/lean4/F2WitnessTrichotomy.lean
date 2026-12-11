@@ -1,4 +1,4 @@
-import WitnessedDifference.FiniteWindowObstruction
+import FiniteWindowObstruction
 
 /-!
 # F2 witness trichotomy: syndrome, gauge, or separator

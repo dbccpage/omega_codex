@@ -1,5 +1,5 @@
-import WitnessedDifference.PauliStrings
-import WitnessedDifference.ClassicalCorner
+import PauliStrings
+import ClassicalCorner
 
 /-!
 # CAR and Jordan-Wigner parity on Pauli strings, for every number of modes

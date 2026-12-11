@@ -1,4 +1,4 @@
-import WitnessedDifference.AmplitudeBridge
+import AmplitudeBridge
 
 /-!
 # ClassicalCorner: Nonnegative reversible stochastic updates and Gaussian-integer unitaries

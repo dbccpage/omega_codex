@@ -1,4 +1,7 @@
-# Majorana-related Lean 4 and Rust File Inventory (pre-consolidation scan -> canonical target map)
+# Majorana-related Lean 4 and Rust file inventory.
+# The lean4 rows record the flat paper copies on disk.
+# EvaluatorControls, TetronHomology, and MajoranaCliffordParity are roots of lean4/mathlib, not of lean4/lakefile.toml.
+# Rows under fm/lean and code/rust remain the pre-consolidation scan and were not re-measured.
 # AuthorityEffect: None
 schema_version: '1.0'
 authority_effect: None
@@ -27,64 +30,328 @@ naming_schema:
   paper_rust_pointer: atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/README.md
 
 summary_counts:
-  lean_files_discovered: 34
+  lean_files_discovered: 58
   rust_files_discovered: 77
 
 lean_files:
-  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/MajoranaCore.lean'
-    name: 'MajoranaCore.lean'
-    bytes: 15596
-    lines: 391
-    theorems: 34
-    sha256_lf: '10e0d2ffb73e63771564891d2ced8c72798f1c36c9adb82afdd574d86ad0d071'
-    registered_in_root_lakefile: false
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/AmplitudeBridge.lean'
+    name: 'AmplitudeBridge.lean'
+    bytes: 27275
+    lines: 659
+    theorems: 48
+    sha256_lf: 'ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936'
+    registered_in_root_lakefile: true
+    imports: []
+    group: 'witnessed_difference'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/AmplitudeBridge.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/CarJordanWigner.lean'
+    name: 'CarJordanWigner.lean'
+    bytes: 51381
+    lines: 1084
+    theorems: 66
+    sha256_lf: 'ff6d0813fccbce79e4bdeb5f7a684c61de58fadf4a3b17965525fe0386550033'
+    registered_in_root_lakefile: true
+    imports: ['PauliStrings', 'ClassicalCorner']
+    group: 'witnessed_difference'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/Math/WitnessedDifference/CarJordanWigner.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/ClassicalCorner.lean'
+    name: 'ClassicalCorner.lean'
+    bytes: 9602
+    lines: 257
+    theorems: 29
+    sha256_lf: '3525a54fb4cc11496510f526696686d399299fe04ac9a55222f2368f46c6cf37'
+    registered_in_root_lakefile: true
+    imports: ['AmplitudeBridge']
+    group: 'witnessed_difference'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/Math/WitnessedDifference/ClassicalCorner.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/ContainerlessSignPushforward.lean'
+    name: 'ContainerlessSignPushforward.lean'
+    bytes: 6664
+    lines: 147
+    theorems: 6
+    sha256_lf: 'f755ba0a07e3dd88a287cc961f8f49dc48cd9fcf3f179ae131f50cbfda1c528a'
+    registered_in_root_lakefile: true
+    imports: []
+    group: 'paper_local_lean'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/ContainerlessSignPushforward.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/Core.lean'
+    name: 'Core.lean'
+    bytes: 13157
+    lines: 373
+    theorems: 39
+    sha256_lf: '298fada2fe8ac8586a28babb801cee02d07ed6c0fa0783f09671fddc9adb869d'
+    registered_in_root_lakefile: true
     imports: []
     group: 'canonical_gf2_core'
-    disposition: 'DELETE_STALE_DUPLICATE'
+    disposition: 'KEEP_PAPER_COPY'
     canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/Core.lean'
-  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/MajoranaExactWitnesses.lean'
-    name: 'MajoranaExactWitnesses.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/DerivationDagQMClosure.lean'
+    name: 'DerivationDagQMClosure.lean'
+    bytes: 106184
+    lines: 2078
+    theorems: 122
+    sha256_lf: 'c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154'
+    registered_in_root_lakefile: true
+    imports: []
+    group: 'derivation_dag'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/DsQm212MajoranaProblem.lean'
+    name: 'DsQm212MajoranaProblem.lean'
+    bytes: 3992
+    lines: 58
+    theorems: 2
+    sha256_lf: '40f6c8829916cfc017b44d383317fe28c55334d237cd514102d11b7caa52e0b4'
+    registered_in_root_lakefile: true
+    imports: ['DerivationDagQMClosure']
+    group: 'proof_check_contract'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/ProofChecks/Tfqm/Contract/Solution/DsQm212MajoranaProblem.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/EvaluatorControls.lean'
+    name: 'EvaluatorControls.lean'
+    bytes: 12657
+    lines: 242
+    theorems: 10
+    sha256_lf: '86aa7b2f12dc9d350f03de915cc862b20fb28576e12565e93a02d94f663c9115'
+    registered_in_root_lakefile: false
+    imports: ['Mathlib.Data.Rat.Defs', 'Mathlib.Tactic.Ring', 'Mathlib.Tactic.Linarith', 'Mathlib.Tactic.NormNum']
+    group: 'mathlib_companions'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/EvaluatorControls.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/ExactWitnesses.lean'
+    name: 'ExactWitnesses.lean'
     bytes: 11636
     lines: 308
     theorems: 8
     sha256_lf: '3aaad4d225b9c535b0e8bc2857a61c908299f17642146de3c42b698aa1b1363b'
-    registered_in_root_lakefile: false
+    registered_in_root_lakefile: true
     imports: []
     group: 'exact_witnesses'
-    disposition: 'RELOCATE_TO_CANONICAL'
+    disposition: 'KEEP_PAPER_COPY'
     canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/ExactWitnesses.lean'
-  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/MajoranaGinCore.lean'
-    name: 'MajoranaGinCore.lean'
-    bytes: 4042
-    lines: 107
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/F2WitnessTrichotomy.lean'
+    name: 'F2WitnessTrichotomy.lean'
+    bytes: 46390
+    lines: 1026
+    theorems: 64
+    sha256_lf: '6b0bfc1fcc48ebbce9700625ce3462d99e62eac1b90a5a51658c5528409b718d'
+    registered_in_root_lakefile: true
+    imports: ['FiniteWindowObstruction']
+    group: 'witnessed_difference'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/Math/WitnessedDifference/F2WitnessTrichotomy.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/FermionGinCore.lean'
+    name: 'FermionGinCore.lean'
+    bytes: 2208
+    lines: 82
     theorems: 6
-    sha256_lf: '33ca2d4ec9a96398a74c96207caf0aa46d91b15ff4f10d245f394440a5102102'
-    registered_in_root_lakefile: false
+    sha256_lf: 'a22e78972bdb653ecd446326c2f1f51dd94e744e54147fb8c1c4a54ad6fce1d1'
+    registered_in_root_lakefile: true
     imports: []
     group: 'gin_and_kitaev'
-    disposition: 'DELETE_STALE_DUPLICATE'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/FermionGinCore.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/FiniteWindowObstruction.lean'
+    name: 'FiniteWindowObstruction.lean'
+    bytes: 15911
+    lines: 433
+    theorems: 24
+    sha256_lf: '0f64cbcb0ef2b7a73a9952340d1997916dd6bcc0fcc4f3aaa0b5fa6b169cdf20'
+    registered_in_root_lakefile: true
+    imports: []
+    group: 'witnessed_difference'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/GinAndKitaev.lean'
+    name: 'GinAndKitaev.lean'
+    bytes: 7857
+    lines: 221
+    theorems: 19
+    sha256_lf: '4a9633bbe7d5a5c4e79d0d7c3fcacb988d445bc72ba8625c56df452cdeb93c60'
+    registered_in_root_lakefile: true
+    imports: []
+    group: 'gin_and_kitaev'
+    disposition: 'KEEP_PAPER_COPY'
     canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/GinAndKitaev.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/IsingMajoranaBraiding.lean'
+    name: 'IsingMajoranaBraiding.lean'
+    bytes: 1890
+    lines: 64
+    theorems: 7
+    sha256_lf: '2e3d89024f4dfdde655d380e8c79e147226a0bfd1a7aa78fe306770620bb9511'
+    registered_in_root_lakefile: true
+    imports: []
+    group: 'math_foundation'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/KitaevChainImport.lean'
+    name: 'KitaevChainImport.lean'
+    bytes: 938
+    lines: 29
+    theorems: 4
+    sha256_lf: '1a3b19e68a5eabbcc2e289a60aaa9f0ca22d0bf5ce93d4800d69a5813998b36f'
+    registered_in_root_lakefile: true
+    imports: []
+    group: 'proof_check_contract'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/ProofChecks/KitaevChainImport.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/KitaevSectorBlock.lean'
+    name: 'KitaevSectorBlock.lean'
+    bytes: 1572
+    lines: 37
+    theorems: 7
+    sha256_lf: '5de45b17a7ae6cf93a2455172086d10e846b1f2ea0ed9d69ea973f79daa6abcf'
+    registered_in_root_lakefile: true
+    imports: ['Std']
+    group: 'fermion_sign_domain'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/MajEnvelopeNatArithmetic.lean'
+    name: 'MajEnvelopeNatArithmetic.lean'
+    bytes: 2885
+    lines: 55
+    theorems: 11
+    sha256_lf: '291884654365d727421bff21ca0697a679e620a3f62364fba072835af92ce241'
+    registered_in_root_lakefile: true
+    imports: ['Core']
+    group: 'proof_check_contract'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/ProofChecks/Tfqm/Contract/Solution/MajEnvelopeNatArithmetic.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/MajGinInvolutionPairCancel.lean'
+    name: 'MajGinInvolutionPairCancel.lean'
+    bytes: 552
+    lines: 10
+    theorems: 1
+    sha256_lf: '99d588f1d9e84c872aac119906a790cd16699679c5f0223d9efeb6ce3adfb1bf'
+    registered_in_root_lakefile: true
+    imports: ['FermionGinCore']
+    group: 'proof_check_contract'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/ProofChecks/Tfqm/Contract/Solution/MajGinInvolutionPairCancel.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/MajKitaevEdgeIndexDisjoint.lean'
+    name: 'MajKitaevEdgeIndexDisjoint.lean'
+    bytes: 799
+    lines: 14
+    theorems: 2
+    sha256_lf: '8013e3c518cea4368f760e09f3186b882f6a3480a050e0396751deb0d030a0ed'
+    registered_in_root_lakefile: true
+    imports: ['FermionGinCore']
+    group: 'proof_check_contract'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/ProofChecks/Tfqm/Contract/Solution/MajKitaevEdgeIndexDisjoint.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/MajTrichotomyPairwiseExclusion.lean'
+    name: 'MajTrichotomyPairwiseExclusion.lean'
+    bytes: 1637
+    lines: 31
+    theorems: 5
+    sha256_lf: 'c4fb486a96f57d98c8b7e9c0c961d67c1fa57b72617abf4798bd54471297543d'
+    registered_in_root_lakefile: true
+    imports: ['Core']
+    group: 'proof_check_contract'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/ProofChecks/Tfqm/Contract/Solution/MajTrichotomyPairwiseExclusion.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/MajTrivialH1NoClosed.lean'
+    name: 'MajTrivialH1NoClosed.lean'
+    bytes: 583
+    lines: 11
+    theorems: 1
+    sha256_lf: '1e2470ca94c5259861dd32c74d9400488998ede597fa6571d0d8ac476ccd2997'
+    registered_in_root_lakefile: true
+    imports: ['Core']
+    group: 'proof_check_contract'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/ProofChecks/Tfqm/Contract/Solution/MajTrivialH1NoClosed.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/MajoranaCliffordParity.lean'
+    name: 'MajoranaCliffordParity.lean'
+    bytes: 12385
+    lines: 306
+    theorems: 31
+    sha256_lf: 'fc18f654b974824154b0f93102d48073b0c6a2b2e2141b94280a4b05b0a69f04'
+    registered_in_root_lakefile: false
+    imports: []
+    group: 'fermion_sign_domain'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean'
   - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/MajoranaReadoutObstructions.lean'
     name: 'MajoranaReadoutObstructions.lean'
     bytes: 26787
     lines: 643
     theorems: 19
     sha256_lf: 'fb4aba5d88deb3934adc8a04f9d30169a93756f59911be150f6e38a78eefacd8'
-    registered_in_root_lakefile: false
+    registered_in_root_lakefile: true
     imports: []
     group: 'readout_obstructions'
-    disposition: 'RELOCATE_TO_CANONICAL'
+    disposition: 'KEEP_PAPER_COPY'
     canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutObstructions.lean'
-  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/MajoranaTorusDistance.lean'
-    name: 'MajoranaTorusDistance.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/PauliStrings.lean'
+    name: 'PauliStrings.lean'
+    bytes: 19058
+    lines: 429
+    theorems: 38
+    sha256_lf: '56689fff1e8c7d312c19ae93ed12bd0f336cd978129a756c281eb9c69ff6c75c'
+    registered_in_root_lakefile: true
+    imports: []
+    group: 'witnessed_difference'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/Math/QuantumInfo/PauliStrings.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/QcLimitsSchedules.lean'
+    name: 'QcLimitsSchedules.lean'
+    bytes: 8266
+    lines: 273
+    theorems: 33
+    sha256_lf: '1fe9c3390aa23f89524c5ef5d15c5c5360ef377089aecb93068977834bc02d89'
+    registered_in_root_lakefile: true
+    imports: []
+    group: 'qc_limits'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/QcLimitsSchedules.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/ReadoutControls.lean'
+    name: 'ReadoutControls.lean'
+    bytes: 4945
+    lines: 117
+    theorems: 28
+    sha256_lf: 'af1859d15b693f8f1479637599c9d101a630aad98e529a4c595831531b4e2024'
+    registered_in_root_lakefile: true
+    imports: []
+    group: 'readout_controls'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutControls.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/Recovery.lean'
+    name: 'Recovery.lean'
+    bytes: 3503
+    lines: 84
+    theorems: 4
+    sha256_lf: '4726a3754745fdb48bc3ba8def7a37276fb421c02915e773e451ddb2153f504d'
+    registered_in_root_lakefile: true
+    imports: ['Core']
+    group: 'canonical_gf2_core'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/Recovery.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/TetronHomology.lean'
+    name: 'TetronHomology.lean'
+    bytes: 11526
+    lines: 224
+    theorems: 10
+    sha256_lf: '200aee4d3cf749f9808c9f46ace9e507c21d228b813545526a3f2e38c5dd3450'
+    registered_in_root_lakefile: false
+    imports: ['Mathlib.Data.Rat.Defs', 'Mathlib.Tactic.Ring', 'Mathlib.Tactic.Linarith', 'Mathlib.Tactic.NormNum']
+    group: 'mathlib_companions'
+    disposition: 'KEEP_PAPER_COPY'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/TetronHomology.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/TorusDistance.lean'
+    name: 'TorusDistance.lean'
     bytes: 3579
     lines: 111
     theorems: 8
     sha256_lf: '3ca2e54b5937f99a9c840d9a7e1024c2851acf72ef21cbd5d34ebafe314134cb'
-    registered_in_root_lakefile: false
+    registered_in_root_lakefile: true
     imports: []
     group: 'torus_distance'
-    disposition: 'RELOCATE_TO_CANONICAL'
+    disposition: 'KEEP_PAPER_COPY'
     canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/TorusDistance.lean'
   - path: 'fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean'
     name: 'IsingMajoranaBraiding.lean'
