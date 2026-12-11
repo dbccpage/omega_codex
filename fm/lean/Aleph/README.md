@@ -218,3 +218,47 @@ mean-value theorem stays in the Mathlib host
 `Aleph.«0.8.4.0.0.BoundedMachineEvaluation»` remains the bounded evaluator.
 `fm/lean/AnomalonCosmos/ExternalHosts/FixedInterpreter.lean` keeps the Mathlib
 machine and states `bounded_evaluation_agrees` from `interpreter_accepts_iff`.
+
+## Loose top-level AnomalonCosmos files
+
+The modules below absorb Init-only material that was still a loose file directly under `fm/lean/AnomalonCosmos/`. Source files stay in place. The aggregate imports them through `1.9.0.0.0.AbsorbedInit`. None of these modules imports Mathlib. Checked theorems use only `propext` and `Quot.sound`, or no axioms.
+
+| Module | Source | Headline |
+| --- | --- | --- |
+| [`1.2.0.0.0.AntimorphicInvolution`](1.2.0.0.0.AntimorphicInvolution.lean) | `AntimorphicInvolution.lean` | `edge_involution_law`, `path_concatenation_contravariant_nil` |
+| [`1.2.0.0.1.Demo3Protocol`](1.2.0.0.1.Demo3Protocol.lean) | `Demo3ProtocolInvariants.lean` | `fuel_strictly_decreases`, `execution_bounded_by_fuel`, `toy_hash_has_collision` |
+| [`1.2.0.0.2.SymbolGrammarCeiling`](1.2.0.0.2.SymbolGrammarCeiling.lean) | `Expressivity.lean`, `Family.lean`, `GrammarCeiling.lean` | `expressivity_norm_le_grammar_ceiling` |
+| [`1.2.0.0.3.TokenFrontier`](1.2.0.0.3.TokenFrontier.lean) | `TokenFrontier.lean` | `support_partition_conservation` |
+| [`1.2.0.0.4.OntologyBasic`](1.2.0.0.4.OntologyBasic.lean) | `OntologyBasic.lean` | `no_authority_without_descent` |
+| [`1.2.0.0.5.OntologyPrimitiveBridge`](1.2.0.0.5.OntologyPrimitiveBridge.lean) | `OntologyPrimitiveBridge.lean` | `primitive_claim_no_authority_without_descent` |
+| [`1.2.0.0.6.NoOutside`](1.2.0.0.6.NoOutside.lean) | `NoOutside.lean` | `effectual_outside_dichotomy` |
+| [`1.2.0.0.8.ObsDescent`](1.2.0.0.8.ObsDescent.lean) | `ObsDescent.lean` | `obsQuotient_exact`, `collapseAllObs_no_view_descend` |
+| [`1.2.0.0.9.PrimitiveCats`](1.2.0.0.9.PrimitiveCats.lean) | `PrimitiveCats.lean` | `d2_initial`, `initials_iso` |
+| [`1.2.0.0.10.PrimitiveContact`](1.2.0.0.10.PrimitiveContact.lean) | `PrimitiveContact.lean` | `native_kernel_initial`. `native_interface_not_representable` stays in the source because `ContactBridge` does not elaborate. |
+| [`1.2.0.0.11.RuleCoverageBlindness`](1.2.0.0.11.RuleCoverageBlindness.lean) | `RuleCoverageBlindness.lean` | `full_coverage_no_rule_separation` |
+| [`1.2.0.0.12.Regime4Renaming`](1.2.0.0.12.Regime4Renaming.lean) | `Regime4Renaming.lean` | `collapsed4_iso4` |
+| [`1.2.0.0.13.ObservationIdentity`](1.2.0.0.13.ObservationIdentity.lean) | `ObservationIdentity.lean` | `count_le_bound` |
+| [`1.2.0.0.14.TerminalizerPolicy`](1.2.0.0.14.TerminalizerPolicy.lean) | `TerminalizerPolicy.lean` | `terminalizer_total`, `certificate_implies_every_gate` |
+| [`1.2.0.0.15.TriangleSpineChecks`](1.2.0.0.15.TriangleSpineChecks.lean) | `CosmosSpineChecks.lean` | `d1_comp_d0_eq_zero`, `u1_bypass_running_pair` |
+
+`Demo3Protocol` drops the source `import Std.Tactic`. `TerminalizerPolicy` drops the Mathlib `Fintype` instances; finiteness is `validator_report_exhaustive`. `SymbolGrammarCeiling` carries the norm and the ceiling bound. `Lib.lean` only imports those sources and declares nothing. `TriangleSpineChecks` keeps the integer triangle and the U1 bypass pair. The source receipt, Čech, and `#eval` lines call `WitnessedDifference` and stay in the source file.
+
+`NoOutsideFidelity.lean` is not in the aggregate. Its names `TranslationAttempt` and `FaithfulCommonDescent` live in `0.4.4.0.97.PresentationDescent`, whose import chain reaches `0.4.4.0.19.ContactBridge`. That module does not elaborate: the header records unresolved `ObsDescent`, `Apartness`, and `PrimitivePassage` imports, and the body still uses those names. `loose_files/ReaderCorpusReuse.lean` imports `1.2.0.0.8.ObsDescent` so the aggregate does not also load the loose `ObsDescent.lean`.
+
+Left in place, and not copied into Aleph:
+
+- Mathlib: `GenesisComputation.lean`, `GenesisCompTM.lean`, `GenesisCompUniv.lean`, `GenesisContextDecision.lean`, `LpWeakDuality_legacy.lean`, `ExternalHosts/ActivationReal.lean`. `LpWeakDuality_legacy.lean` repeats `Archive/LpWeakDuality.lean`. No Init core was split out of the Turing files or out of the real square-root and mean-value proofs. `ActivationReal.lean` stays the Mathlib host and imports `0.6.3.0.2.SingleCrossing`.
+- Broken or excluded imports: `FiniteConsequences.lean`, `LiftPatchSemantics.lean`, `OperationTreeFold.lean`, `RuntimeLimits.lean`, `Sweeper.lean`, `TriggerNotLicense.lean`, `TypedPacketShadow.lean` (`SLevel` or `Imported/LegacyTopLevel`), `OccurrenceLadder.lean`, `ProfilePreorderAndGenerator.lean`, `PencilReleaseTest.lean`, `RungSuccessionAndReachability.lean` (`loose_files`), `ExternalHosts/FixedInterpreter.lean` (Mathlib universal machine; it also imports `GenesisCompUniv` and `ExternalHosts.KleeneEvaluation`, so it stays out of this aggregate). `bounded_evaluation_agrees` calls `0.8.4.0.0.BoundedMachineEvaluation`. `WorldObserverDirectedColimitNoGo.lean` (`import PrimitiveDifference` does not resolve).
+- Historical copies: `PrimitiveDifference_legacy_8b0bfec5.lean`, `PrimitiveDifference_sharedkernel_c90fbc22.lean`, `PrimitiveDifference_tfqm_c10d4792.lean`, `LGGRPrimitiveDifference.lean`. Aleph already has `0.0.2.1.0.PrimitiveDifference` and `WorldLGGRWitness`. A second copy of that kernel in the aggregate would repeat `ZeroRel` and the quotient. `1.0.0.0.24`, `1.0.0.0.36`, and `1.0.0.0.38` still import the tfqm file by its loose name and are outside `AbsorbedInit`. `WdpReasoning/` is no longer in the tree; its Init modules are `1.1.3.0.0` through `1.1.3.0.3`.
+
+Already covered, so not copied again:
+
+| Source | Owner |
+| --- | --- |
+| `PrimitiveWitnessCompat.lean` | `0.2.4.0.13.PrimitiveWitnessCompat` |
+| `WorldLGGRWitness.lean` | `WorldLGGRWitness.lean` |
+| `RungRegimesAndSectorWeights.lean` | `1.1.0.0.189.WdpBatch9` |
+| `StagingRecovery.lean` | `fm/lean/Math/OmegaCodex/Recovery.lean` |
+| `StagingBridge.lean` | `fm/lean/Math/OmegaCodex/Bridge.lean` |
+
+`Expressivity.lean`'s norm is also in `fm/lean/Math/Tfqm/Expressivity.lean`, which adds append and negation. The grammar ceiling was not there.

@@ -1,4 +1,4 @@
-import Regime4Renaming
+import Aleph.«1.2.0.0.12.Regime4Renaming»
 
 /-!
 Absorbed from `fm/lean/AnomalonCosmos/WitnessedDifference/Regime4Uncollapse.lean` at `4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4`.
