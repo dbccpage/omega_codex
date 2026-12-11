@@ -1,4 +1,4 @@
-import RetentionAndRefusal
+import Aleph.«1.2.0.0.43.RetentionAndRefusal»
 namespace LggrFiniteDecoderRecovery
 open OmegaCodex.RetentionAndRefusal
  def CollisionOn {X A B : Type} (H : List X) (p : X → A) (q : X → B) : Prop :=

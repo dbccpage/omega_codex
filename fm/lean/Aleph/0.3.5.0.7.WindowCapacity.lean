@@ -1,4 +1,4 @@
-import LocalStrategyCapacity
+import Aleph.«1.2.0.0.32.LocalStrategyCapacity»
 import Aleph.«0.4.4.0.103.19L57G1Quot»
 import Derivation.Counting
 import Derivation.TransitionTransport

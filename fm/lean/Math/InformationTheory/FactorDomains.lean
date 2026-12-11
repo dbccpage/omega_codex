@@ -1,6 +1,6 @@
 import Aleph.«0.2.4.0.6.Observation»
 import OmegaCodex.ReadoutDescent
-import RetentionAndRefusal
+import Aleph.«1.2.0.0.43.RetentionAndRefusal»
 
 /-! The domain of a decoder determines where agreement with a readout fixes it. -/
 set_option autoImplicit false

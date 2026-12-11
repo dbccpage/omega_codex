@@ -1,6 +1,6 @@
 import Reasoning.ReportClosure
 import Reasoning.ReportDescent
-import SummarySufficiency
+import Aleph.«1.2.0.0.46.SummarySufficiency»
 import Aleph.«1.1.0.0.28.FiniteHermitianization»
 
 /-!

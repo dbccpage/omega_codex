@@ -13,7 +13,7 @@ from itertools import combinations
 from pathlib import Path
 from urllib.parse import unquote
 
-PACKAGE = Path(__file__).resolve().parent / "lean"
+PACKAGE = Path(__file__).resolve().parents[1] / "lean"
 IMPORT = re.compile(r"^\s*(?:(?:public|private|protected|meta|all)\s+)*import\s+(.+)$")
 STAMP = re.compile(r"^(?:import |namespace |section$|end(?: |$)|open |#)")
 WINDOW = 8
@@ -907,8 +907,8 @@ def check_declaration_view(package: Path, manifest: dict) -> None:
     raw = gzip.decompress(compressed)
     if len(raw) != record["uncompressed_bytes"] or hashlib.sha256(raw).hexdigest() != record["uncompressed_sha256"]:
         raise ValueError("Uncompressed declaration export differs from its receipt")
-    exporter = package.parent / "export_spine_declarations.py"
-    if (record["source_exporter"] != "../" + exporter.name
+    exporter = package.parent / "code" / "export_spine_declarations.py"
+    if (record["source_exporter"] != "../code/" + exporter.name
             or hashlib.sha256(exporter.read_bytes()).hexdigest() != record["source_exporter_sha256"]):
         raise ValueError("Declaration exporter differs from its recorded source")
     data = json.loads(raw)

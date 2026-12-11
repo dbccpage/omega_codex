@@ -1,5 +1,5 @@
 import Aleph.«0.0.2.0.1.OccurrenceSupport»
-import EdgeWithoutNodes
+import Aleph.«1.2.0.0.18.EdgeWithoutNodes»
 import WitnessedDifference.ExternalWitness
 import Aleph.«1.1.0.0.126.OccurrenceCoverage»
 

@@ -100,7 +100,7 @@ The Markdown monograph, TeX and PDF editions, Genesis condensation, toolchain pi
 
 ## Maximum under deletion
 
-The list example stays in `fm/lean/nf/NormalFormsCore.lean`.
+The list example stays in `fm/lean/NormalForms/NormalFormsCore.lean`.
 
 - `scalar_max_fails_quotient_descent_witness_is_O`: `[10, 9]` and `[10, 2]` are an `O` witness for `maxL` and one deletion.
 - `extremum2Cochain_is_joint`: `extremum2Cochain` is `Joint` of `maxL` and that one-deletion demand.
@@ -208,9 +208,28 @@ The census reports only Lean's standard `propext`, `Quot.sound`, and
 `Classical.choice` where used. [Woland](Woland/README.md) is reserved for future
 swarm Lean files and is not part of this port.
 
+## Supplied-field local calculus
+
+These three modules keep the native epsilon-delta development. A decidably
+linearly ordered field is supplied. `MeanValueOn` is a hypothesis. The real
+mean-value theorem stays in the Mathlib host
+`fm/lean/AnomalonCosmos/ExternalHosts/ActivationReal.lean`. The Math paths
+`fm/lean/Math/WitnessedDifference/LocalCalculus.lean`,
+`ActivationScore.lean`, and `SingleCrossing.lean` re-export these modules.
+
+| Module | Statement |
+| --- | --- |
+| `Aleph.«0.6.3.0.0.LocalCalculus»` | Punctured limits and difference quotients on a supplied ordered field, including the product rule and the interior maximum condition. |
+| `Aleph.«0.6.3.0.1.ActivationScore»` | The product score `C (1 - D)` differentiates by the product rule. The rational peak, bowl, and cusp separate a maximum, a non-maximum, and a maximum with no derivative. |
+| `Aleph.«0.6.3.0.2.SingleCrossing»` | A supplied mean-value witness and a strict sign change give a strict interior maximum. The rational peak meets the hypotheses. An endpoint spike does not. |
+
+`Aleph.«0.8.4.0.0.BoundedMachineEvaluation»` remains the bounded evaluator.
+`fm/lean/AnomalonCosmos/ExternalHosts/FixedInterpreter.lean` keeps the Mathlib
+machine and states `bounded_evaluation_agrees` from `interpreter_accepts_iff`.
+
 ## Loose top-level AnomalonCosmos files
 
-The modules below absorb Init-only material that was still a loose file directly under `fm/lean/AnomalonCosmos/`. Source files stay in place. The aggregate imports them through `1.9.0.0.0.AbsorbedInit`. None of these modules imports Mathlib. Checked theorems use only `propext` and `Quot.sound`, or no axioms.
+These modules absorb `fm/lean/AnomalonCosmos/Imported/LegacyTopLevel` and `fm/lean/AnomalonCosmos/loose_files` into the Init aggregate. The source files stay on disk. `fm/lean/Math/FiniteToContinuum/DyadicDualThreads.lean` now imports `Aleph.«1.1.0.0.13.DyadicPresentation»`, which is the current owner of `WitnessedDifference.DyadicPresentation`.
 
 | Module | Source | Headline |
 | --- | --- | --- |
@@ -236,8 +255,8 @@ The modules below absorb Init-only material that was still a loose file directly
 
 Left in place, and not copied into Aleph:
 
-- Mathlib: `GenesisComputation.lean`, `GenesisCompTM.lean`, `GenesisCompUniv.lean`, `GenesisContextDecision.lean`, `LpWeakDuality_legacy.lean`, `ExternalHosts/ActivationReal.lean`. `LpWeakDuality_legacy.lean` repeats `Archive/LpWeakDuality.lean`. No Init core was split out of the Turing or mean-value files.
-- Broken or excluded imports: `FiniteConsequences.lean`, `LiftPatchSemantics.lean`, `OperationTreeFold.lean`, `RuntimeLimits.lean`, `Sweeper.lean`, `TriggerNotLicense.lean`, `TypedPacketShadow.lean` (`SLevel` or `Imported/LegacyTopLevel`), `OccurrenceLadder.lean`, `ProfilePreorderAndGenerator.lean`, `PencilReleaseTest.lean`, `RungSuccessionAndReachability.lean` (`loose_files`), `ExternalHosts/FixedInterpreter.lean` (Mathlib universal machine plus missing `KleeneEvaluation` and `CanonicalStartWord`), `WorldObserverDirectedColimitNoGo.lean` (`import PrimitiveDifference` does not resolve).
+- Mathlib: `GenesisComputation.lean`, `GenesisCompTM.lean`, `GenesisCompUniv.lean`, `GenesisContextDecision.lean`, `LpWeakDuality_legacy.lean`, `ExternalHosts/ActivationReal.lean`. `LpWeakDuality_legacy.lean` repeats `Archive/LpWeakDuality.lean`. No Init core was split out of the Turing files or out of the real square-root and mean-value proofs. `ActivationReal.lean` stays the Mathlib host and imports `0.6.3.0.2.SingleCrossing`.
+- Broken or excluded imports: `FiniteConsequences.lean`, `LiftPatchSemantics.lean`, `OperationTreeFold.lean`, `RuntimeLimits.lean`, `Sweeper.lean`, `TriggerNotLicense.lean`, `TypedPacketShadow.lean` (`SLevel` or `Imported/LegacyTopLevel`), `OccurrenceLadder.lean`, `ProfilePreorderAndGenerator.lean`, `PencilReleaseTest.lean`, `RungSuccessionAndReachability.lean` (`loose_files`), `ExternalHosts/FixedInterpreter.lean` (Mathlib universal machine; it also imports `GenesisCompUniv` and `ExternalHosts.KleeneEvaluation`, so it stays out of this aggregate). `bounded_evaluation_agrees` calls `0.8.4.0.0.BoundedMachineEvaluation`. `WorldObserverDirectedColimitNoGo.lean` (`import PrimitiveDifference` does not resolve).
 - Historical copies: `PrimitiveDifference_legacy_8b0bfec5.lean`, `PrimitiveDifference_sharedkernel_c90fbc22.lean`, `PrimitiveDifference_tfqm_c10d4792.lean`, `LGGRPrimitiveDifference.lean`. Aleph already has `0.0.2.1.0.PrimitiveDifference` and `WorldLGGRWitness`. A second copy of that kernel in the aggregate would repeat `ZeroRel` and the quotient. `1.0.0.0.24`, `1.0.0.0.36`, and `1.0.0.0.38` still import the tfqm file by its loose name and are outside `AbsorbedInit`. `WdpReasoning/` is no longer in the tree; its Init modules are `1.1.3.0.0` through `1.1.3.0.3`.
 
 Already covered, so not copied again:
@@ -250,4 +269,3 @@ Already covered, so not copied again:
 | `StagingRecovery.lean` | `fm/lean/Math/OmegaCodex/Recovery.lean` |
 | `StagingBridge.lean` | `fm/lean/Math/OmegaCodex/Bridge.lean` |
 
-`Expressivity.lean`'s norm is also in `fm/lean/Math/Tfqm/Expressivity.lean`, which adds append and negation. The grammar ceiling was not there.

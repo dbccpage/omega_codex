@@ -1,5 +1,5 @@
 import Aleph.«0.0.2.1.0.PrimitiveDifference»
-import TorsorAndOperations
+import Aleph.«1.2.0.0.47.TorsorAndOperations»
 
 /-!
 # Occurrence ladder: possible, occurred, witnessed, retained

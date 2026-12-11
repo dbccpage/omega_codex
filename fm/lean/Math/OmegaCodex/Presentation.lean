@@ -1,5 +1,5 @@
 import BehavioralQuotient
-import LocalToGlobalConfluence
+import Aleph.«1.2.0.0.33.LocalToGlobalConfluence»
 import FiniteDistinction
 
 /-!

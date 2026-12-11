@@ -1,4 +1,4 @@
-import BoundaryReceipt
+import Aleph.«1.2.0.0.10.BoundaryReceipt»
 import Aleph.«1.1.0.0.29.FirstThings»
 
 /-!

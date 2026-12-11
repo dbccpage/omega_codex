@@ -1,4 +1,4 @@
-import IncidenceIdentity
+import Aleph.«1.2.0.0.29.IncidenceIdentity»
 
 /-!
 # Satisfiability is invariant under exchange of end labels

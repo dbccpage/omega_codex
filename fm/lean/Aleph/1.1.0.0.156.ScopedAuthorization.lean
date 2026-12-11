@@ -1,4 +1,4 @@
-import FamilyKnowledge
+import Aleph.«1.2.0.0.25.FamilyKnowledge»
 
 /-!
 Absorbed from `fm/lean/AnomalonCosmos/WitnessedDifference/ScopedAuthorization.lean` at `4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4`.

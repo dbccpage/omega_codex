@@ -1,5 +1,5 @@
 import Aleph.«1.1.0.0.143.ReceiptAdmission»
-import IncidenceIdentity
+import Aleph.«1.2.0.0.29.IncidenceIdentity»
 
 /-!
 Absorbed from `fm/lean/AnomalonCosmos/WitnessedDifference/ReceiptPartnerIncidence.lean` at `4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4`.
