@@ -1,4 +1,4 @@
-import ZeroEquivalence
+import Aleph.«0.0.2.1.1.ZeroEquivalence»
 
 /-!
 # Authorization boundary: report factorization, terminal verdicts, finite extensions

@@ -1,0 +1,10 @@
+name = "AlephConsumerReceipts1"
+version = "0.1.0"
+buildDir = ".lake/aleph_consumer_receipts1"
+
+[[lean_lib]]
+name = "ConsumerSources1"
+srcDir = "fm/lean"
+roots = [
+  "Aleph.«0.2.2.0.0.ObserverResolution»",
+]

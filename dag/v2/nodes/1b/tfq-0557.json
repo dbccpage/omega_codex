@@ -8,9 +8,9 @@
       "file": "fm/lean/Derivations/Studies/AdmissionReplay.lean",
       "kind": "lean_decl",
       "module": "AdmissionReplay",
-      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/admission_replay_verification.json",
+      "receipt_path": "dag/derivations/integration/verification/aleph_wave2/admission_replay.json",
       "role": "primary_lean_proof",
-      "source_sha256": "f3e967ab5dc07316853f2dc7b2dc05fe8003a279e2e6c4a2e76e5124d7d53010",
+      "source_sha256": "998618ed79ae8ae67bd50799014adfe58a82f6346361294df99406b1c19f2ae7",
       "theorems": [
         "replay_eq_applyDelta",
         "accepted_iff_history",
@@ -132,7 +132,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The tripartite architecture achieves synthesis closure under rooted accepted history replay across all 22 chapters.",
   "statement_sha256": "a7f6d946ad61a86c936eb90644346d7f63f887a5c6c4d0e051e2a893d0560bdb",

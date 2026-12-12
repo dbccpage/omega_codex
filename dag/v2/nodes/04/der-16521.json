@@ -29,9 +29,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+      "content_sha256": "ccb04159351e1bf5debcd6d94ce21303bce6288abcbceec1f30ece029acfd4b3",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+      "path": "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
       "role": "document_reference"
     }
   ],
@@ -54,7 +54,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For integer weights w₁ and w₂, subtracting their sum from w₁+w₂+d gives d. A nonzero d gives a nonzero residual.",
   "statement_sha256": "d9bd06a23ee7ecc2ad92afaf116656c6c8a07b1f8ef32861aa6eae3408c31ae3",

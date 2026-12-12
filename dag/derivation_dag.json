@@ -458,7 +458,7 @@
     },
     {
       "module": "MirrorNonIdentification",
-      "source": "fm/lean/AnomalonCosmos/loose_files/MirrorNonIdentification.lean",
+      "source": "fm/lean/AnomalonCosmos/MirrorNonIdentification.lean",
       "receipt": "dag/derivations/01_pregenesis/lean_receipts/mirror_non_identification_verification.json",
       "theorems_checked": 19,
       "allowed_axioms": [
@@ -477,7 +477,7 @@
     },
     {
       "module": "TorsorAndOperations",
-      "source": "fm/lean/AnomalonCosmos/loose_files/TorsorAndOperations.lean",
+      "source": "fm/lean/AnomalonCosmos/TorsorAndOperations.lean",
       "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json",
       "theorems_checked": 42,
       "allowed_axioms": [
@@ -485,18 +485,19 @@
       ]
     },
     {
-      "module": "MinimalSeparation",
-      "source": "fm/lean/AnomalonCosmos/MinimalSeparation.lean",
-      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json",
-      "theorems_checked": 65,
+      "module": "Aleph.«0.1.4.0.0.SeparationProgress»",
+      "source": "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean",
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/separation_progress.json",
+      "theorems_checked": 72,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
-      ]
+      ],
+      "scoped_project": true
     },
     {
       "module": "RetentionAndRefusal",
-      "source": "fm/lean/AnomalonCosmos/loose_files/RetentionAndRefusal.lean",
+      "source": "fm/lean/AnomalonCosmos/RetentionAndRefusal.lean",
       "receipt": "dag/derivations/integration/evidence/lean_receipts/retention_and_refusal_verification.json",
       "theorems_checked": 29,
       "allowed_axioms": [
@@ -517,12 +518,13 @@
     {
       "module": "InternalMetatheory",
       "source": "fm/lean/Derivations/Studies/InternalMetatheory.lean",
-      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json",
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/internal_metatheory.json",
       "theorems_checked": 35,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
-      ]
+      ],
+      "scoped_project": true
     },
     {
       "module": "ProfilePreorderAndGenerator",
@@ -556,12 +558,16 @@
     {
       "module": "AdmissionReplay",
       "source": "fm/lean/Derivations/Studies/AdmissionReplay.lean",
-      "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/admission_replay_verification.json",
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/admission_replay.json",
       "theorems_checked": 51,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
-      ]
+      ],
+      "scoped_project": true,
+      "scoped_import_sources": {
+        "GenerativeHistoryCompression": "fm/lean/Archive/GenerativeHistoryCompression.lean"
+      }
     },
     {
       "module": "WitnessedDifference.FiniteDistinction",
@@ -740,7 +746,7 @@
     },
     {
       "module": "WitnessedDifference.LocalCompatibility",
-      "source": "fm/lean/AnomalonCosmos/loose_files/LocalCompatibility.lean",
+      "source": "fm/lean/AnomalonCosmos/LocalCompatibility.lean",
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_compatibility_verification.json",
       "theorems_checked": 15,
       "allowed_axioms": [
@@ -980,7 +986,7 @@
     },
     {
       "module": "WitnessedDifference.CountingCost",
-      "source": "fm/lean/AnomalonCosmos/loose_files/CountingCost.lean",
+      "source": "fm/lean/AnomalonCosmos/CountingCost.lean",
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_cost_verification.json",
       "theorems_checked": 12,
       "allowed_axioms": [
@@ -1594,7 +1600,7 @@
     },
     {
       "module": "WitnessedDifference.EmpiricalModel",
-      "source": "fm/lean/AnomalonCosmos/loose_files/EmpiricalModel.lean",
+      "source": "fm/lean/AnomalonCosmos/EmpiricalModel.lean",
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_empirical_model_verification.json",
       "theorems_checked": 23,
       "allowed_axioms": [
@@ -1604,7 +1610,7 @@
     },
     {
       "module": "WitnessedDifference.EmpiricalRepair",
-      "source": "fm/lean/AnomalonCosmos/loose_files/EmpiricalRepair.lean",
+      "source": "fm/lean/AnomalonCosmos/EmpiricalRepair.lean",
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_empirical_repair_verification.json",
       "theorems_checked": 10,
       "allowed_axioms": [
@@ -2063,7 +2069,7 @@
     },
     {
       "module": "WitnessedDifference.LocalToGlobalConfluence",
-      "source": "fm/lean/AnomalonCosmos/loose_files/LocalToGlobalConfluence.lean",
+      "source": "fm/lean/AnomalonCosmos/LocalToGlobalConfluence.lean",
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json",
       "theorems_checked": 17,
       "allowed_axioms": [
@@ -2081,7 +2087,7 @@
     },
     {
       "module": "WitnessedDifference.GeneralBoundaryCancellation",
-      "source": "fm/lean/AnomalonCosmos/loose_files/GeneralBoundaryCancellation.lean",
+      "source": "fm/lean/AnomalonCosmos/GeneralBoundaryCancellation.lean",
       "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_general_boundary_cancellation_verification.json",
       "theorems_checked": 27,
       "allowed_axioms": [
@@ -2101,12 +2107,13 @@
     {
       "module": "AdmissionAcyclicity",
       "source": "fm/lean/Derivations/Studies/AdmissionAcyclicity.lean",
-      "receipt": "dag/derivations/08_succession/evidence/lean_receipts/admission_acyclicity_verification.json",
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/admission_acyclicity.json",
       "theorems_checked": 12,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
-      ]
+      ],
+      "scoped_project": true
     },
     {
       "module": "WitnessedDifference.CabelloParity",
@@ -2169,7 +2176,7 @@
     },
     {
       "module": "LocalStrategyCapacity",
-      "source": "fm/lean/AnomalonCosmos/loose_files/LocalStrategyCapacity.lean",
+      "source": "fm/lean/AnomalonCosmos/LocalStrategyCapacity.lean",
       "receipt": "dag/derivations/09_information/evidence/lean_receipts/local_strategy_capacity_verification.json",
       "theorems_checked": 45,
       "allowed_axioms": [
@@ -2179,7 +2186,7 @@
     },
     {
       "module": "WitnessedDifference.FamilyKnowledge",
-      "source": "fm/lean/AnomalonCosmos/loose_files/FamilyKnowledge.lean",
+      "source": "fm/lean/AnomalonCosmos/FamilyKnowledge.lean",
       "receipt": "dag/derivations/09_information/evidence/lean_receipts/wdp_family_knowledge_verification.json",
       "theorems_checked": 60,
       "allowed_axioms": [
@@ -2237,22 +2244,24 @@
     {
       "module": "RuleCoverageBlindness",
       "source": "fm/lean/AnomalonCosmos/RuleCoverageBlindness.lean",
-      "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/rule_coverage_blindness_verification.json",
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/rule_coverage_blindness.json",
       "theorems_checked": 19,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
-      ]
+      ],
+      "scoped_project": true
     },
     {
       "module": "Regime4Renaming",
       "source": "fm/lean/AnomalonCosmos/Regime4Renaming.lean",
-      "receipt": "dag/derivations/integration/evidence/lean_receipts/regime4_renaming_verification.json",
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/regime4_renaming.json",
       "theorems_checked": 63,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
-      ]
+      ],
+      "scoped_project": true
     },
     {
       "module": "WitnessedDifference.RungIso",
@@ -2355,7 +2364,7 @@
     },
     {
       "module": "WitnessedDifference.ContextParityCertificates",
-      "source": "fm/lean/AnomalonCosmos/loose_files/ContextParityCertificates.lean",
+      "source": "fm/lean/AnomalonCosmos/ContextParityCertificates.lean",
       "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_context_parity_certificates_verification.json",
       "theorems_checked": 25,
       "allowed_axioms": [
@@ -2495,7 +2504,7 @@
     },
     {
       "module": "WitnessedDifference.FamilyClosureNaturality",
-      "source": "fm/lean/AnomalonCosmos/loose_files/FamilyClosureNaturality.lean",
+      "source": "fm/lean/AnomalonCosmos/FamilyClosureNaturality.lean",
       "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_family_closure_naturality_verification.json",
       "theorems_checked": 28,
       "allowed_axioms": [
@@ -4285,7 +4294,7 @@
     },
     {
       "module": "IncidenceIdentity",
-      "source": "fm/lean/AnomalonCosmos/loose_files/IncidenceIdentity.lean",
+      "source": "fm/lean/AnomalonCosmos/IncidenceIdentity.lean",
       "receipt": "dag/derivations/integration/evidence/lean_receipts/incidence_identity_verification.json",
       "theorems_checked": 17,
       "allowed_axioms": [
@@ -4471,7 +4480,7 @@
     },
     {
       "module": "WitnessedDifference.BoundaryReceipt",
-      "source": "fm/lean/AnomalonCosmos/loose_files/BoundaryReceipt.lean",
+      "source": "fm/lean/AnomalonCosmos/BoundaryReceipt.lean",
       "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/boundary_receipt_verification.json",
       "theorems_checked": 4,
       "allowed_axioms": []
@@ -6388,7 +6397,7 @@
     },
     {
       "module": "WitnessedDifference.RulerTransport",
-      "source": "fm/lean/AnomalonCosmos/loose_files/RulerTransport.lean",
+      "source": "fm/lean/AnomalonCosmos/RulerTransport.lean",
       "receipt": "dag/derivations/03_finite_obstruction/gravity/evidence/ruler_transport_lean.json",
       "theorems_checked": 6,
       "allowed_axioms": [
@@ -6488,7 +6497,7 @@
     },
     {
       "module": "Reasoning.ReportDescent",
-      "source": "fm/lean/AnomalonCosmos/loose_files/ReportDescent.lean",
+      "source": "fm/lean/AnomalonCosmos/ReportDescent.lean",
       "receipt": "dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_report_descent_verification.json",
       "theorems_checked": 16,
       "allowed_axioms": [
@@ -6718,7 +6727,7 @@
     },
     {
       "module": "Reasoning.SummarySufficiency",
-      "source": "fm/lean/AnomalonCosmos/loose_files/SummarySufficiency.lean",
+      "source": "fm/lean/AnomalonCosmos/SummarySufficiency.lean",
       "receipt": "dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_summary_sufficiency_verification.json",
       "theorems_checked": 8,
       "allowed_axioms": [
@@ -6978,7 +6987,7 @@
     },
     {
       "module": "WitnessedDifference.DyadicThreadTopologyPrices",
-      "source": "fm/lean/AnomalonCosmos/loose_files/DyadicThreadTopologyPrices.lean",
+      "source": "fm/lean/AnomalonCosmos/DyadicThreadTopologyPrices.lean",
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_dyadic_thread_topology_prices_verification.json",
       "theorems_checked": 27,
       "allowed_axioms": [
@@ -9054,13 +9063,17 @@
     {
       "module": "Reasoning.RegimeControls",
       "source": "fm/lean/Derivations/Reasoning/RegimeControls.lean",
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/RegimeControls.replay-2026-11-24.json",
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/regime_controls.json",
       "theorems_checked": 8,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
-      "scoped_project": true
+      "scoped_project": true,
+      "scoped_import_sources": {
+        "GenerativeHistoryCompression": "fm/lean/Archive/GenerativeHistoryCompression.lean",
+        "WitnessedDifference.Core": "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
+      }
     },
     {
       "module": "Reasoning.OperationalCensus",
@@ -9107,15 +9120,15 @@
       "standalone": true
     },
     {
-      "module": "Reasoning.ObserverResolution",
-      "source": "fm/lean/AnomalonCosmos/ObserverResolution.lean",
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ObserverResolution.json",
+      "module": "Aleph.«0.2.2.0.0.ObserverResolution»",
+      "source": "fm/lean/Aleph/0.2.2.0.0.ObserverResolution.lean",
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/observer_resolution/reasoning_observer_resolution.json",
       "theorems_checked": 55,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
-      "standalone": true
+      "scoped_project": true
     },
     {
       "module": "Reasoning.TriggerAndGuard",
@@ -9959,7 +9972,7 @@
     },
     {
       "module": "WitnessedDifference.EdgeWithoutNodes",
-      "source": "fm/lean/AnomalonCosmos/loose_files/EdgeWithoutNodes.lean",
+      "source": "fm/lean/AnomalonCosmos/EdgeWithoutNodes.lean",
       "receipt": "dag/derivations/owe_05_occurrence_license/edge_without_nodes/lean.json",
       "theorems_checked": 7,
       "allowed_axioms": [
@@ -10274,7 +10287,7 @@
         "M1_carrier_multiplicity"
       ],
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/LocalCompatibility.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/LocalCompatibility.lean",
         "lean_module": "WitnessedDifference.LocalCompatibility",
         "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_compatibility_verification.json",
         "lean_theorems": [
@@ -10629,7 +10642,7 @@
       ],
       "statement": "The original oriented construction from the inscription '<>' supplies a type alpha, a relation R and an off-diagonal related witness (a, b) with a != b. An empty or singleton carrier admits no such witness. The oriented comparison applies after selection in the U0 route (OWE-203, DER-802).",
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/TorsorAndOperations.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/TorsorAndOperations.lean",
         "lean_module": "TorsorAndOperations",
         "lean_theorems": [
           "offdiag_nonempty_iff"
@@ -10817,7 +10830,7 @@
       ],
       "statement": "Among the 16 binary relations on Bool, 4 are irreflexive (empty, D2, D2rev, S2Bool); D2 has trivial automorphism group while S2Bool has automorphism group C2 = {id, flip} acting freely and transitively as a C2-torsor; idempotent closure and diagonal merger collapse difference.",
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/TorsorAndOperations.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/TorsorAndOperations.lean",
         "lean_theorems": [
           "offdiag_nonempty_iff",
           "D2_initial_pointed",
@@ -10890,7 +10903,7 @@
       ],
       "statement": "No subsingleton image admits an irreflexive witness; indexed pair admission requires distinct indices i != j; any list-expansion step [t] ++ next with [t].length = 1 requires next != [] to reach length >= 2 (OQ-01 / RT-03); under swap-equivariance on Bool, any non-empty irreflexive relation equals S2Bool, no single off-diagonal pair is swap-fixed, and on Fin 3 deterministic equivariant choice collapses to the fixed point 0 whereas invariant multi-element offers retain the 2-orbit {1, 2} (N16).",
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/TorsorAndOperations.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/TorsorAndOperations.lean",
         "lean_theorems": [
           "subsingleton_image_no_irrefl_witness",
           "indexed_admission_requires_index_ne",
@@ -10941,7 +10954,7 @@
       ],
       "statement": "The one-referent and two-referent assignments to the same two Bool presentations have the same accessible relation table and different referent-identity answers. No deterministic decoder of that table answers both correctly. Given decidable equality on the extra observation type, the enhanced report permits a correct decoder exactly when the added observation distinguishes those two assignments.",
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/MirrorNonIdentification.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/MirrorNonIdentification.lean",
         "lean_theorems": [
           "one_referent_assignment",
           "two_referent_assignment",
@@ -11141,7 +11154,7 @@
       ],
       "statement": "Separability in the 6-tuple WDP regime is independent of rule lists and mention tags, reducing faithfully to the 4-tuple Regime4 = (items, forms, insts, eval); collapsed4 coincides with the joint ZeroEquivalence.Kernel over all instantiated forms; Delta-extensions preserve prior separability and are invariant under item/form bijections.",
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/MinimalSeparation.lean",
+        "lean_file": "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean",
         "lean_theorems": [
           "separable4_not_collapsed4",
           "separableWithRules_implies_separable4",
@@ -11156,7 +11169,7 @@
           "collapsed4_fresh_form_iff",
           "separable4_perm_invariant"
         ],
-        "receipt_json": "dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json",
+        "receipt_json": "dag/derivations/integration/verification/aleph_wave2/separation_progress.json",
         "rust_checks": [
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
@@ -11168,7 +11181,7 @@
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_06_wdp_ch01_minimal_separation_regime4.md"
         ],
-        "lean_module": "MinimalSeparation"
+        "lean_module": "Aleph.«0.1.4.0.0.SeparationProgress»"
       },
       "holds_on": [
         "S0_lean_core_host",
@@ -11190,7 +11203,7 @@
       ],
       "statement": "For any arity weight phi : Nat -> Nat with phi(1) >= 1 and phi(1) < phi(k) for all k >= 2, no response list of total cost <= 1 separates (0, 1) from R2L4, and among 2-item responses [a, b] (mu1 = 2) with phiSum4 phi [a, b] <= phi(1), the unary separator U0_4 (and U0F_4) is unique up to regime isomorphism (OQ-04); if phi(1) = 0 is allowed without fixing response length to 2, the 3-item response [newForm 1, newForm 1, newInst 0 [0]] separates (0, 1) on R2L4 at phiSum4 = 0 with 2 forms instead of 1 (RT-01).",
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/MinimalSeparation.lean",
+        "lean_file": "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean",
         "lean_theorems": [
           "cost1_insufficient_general",
           "genesis_mark_not_separable4",
@@ -11203,7 +11216,7 @@
           "phiMultiHole4_strict",
           "rt01_zero_unary_weight_three_item_countermodel"
         ],
-        "receipt_json": "dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json",
+        "receipt_json": "dag/derivations/integration/verification/aleph_wave2/separation_progress.json",
         "rust_checks": [],
         "legacy_audit_scripts": [
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py"
@@ -11213,7 +11226,7 @@
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_07_oq_04_rt_01_arity_cost_uniqueness.md"
         ],
-        "lean_module": "MinimalSeparation"
+        "lean_module": "Aleph.«0.1.4.0.0.SeparationProgress»"
       },
       "holds_on": [
         "S0_lean_core_host",
@@ -11235,7 +11248,7 @@
       ],
       "statement": "On a fixed finite carrier of size n (r.data = n fixed), any QuotRefRun sequence whose transitions satisfy per-step class-count growth c + 1 <= c' satisfies c0 + m <= n and m <= n - 1 when 1 <= c0 (quotient_refinement_bound, quotient_refinement_from_one), strictly below the explicit pair-demand bound n*(n - 1)/2 for n >= 3 (explicit_pair_round_bound, strict_gap_for_n_ge_3). Includes an n = 3 fresh-form existence witness (rt09_fresh_form_strictly_refines_all_pairs) and preserves the existing-form re-collapse counterexample (rt09_unrequested_pair_recollapse_witness) where appending an instance of an existing form can re-collapse an unrequested pair; connected to general Regime4 transitions by DER-24.",
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/MinimalSeparation.lean",
+        "lean_file": "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean",
         "lean_theorems": [
           "explicit_pair_round_bound",
           "quotient_refinement_bound",
@@ -11245,7 +11258,7 @@
           "rt09_unrequested_pair_recollapse_witness",
           "rt09_fresh_form_strictly_refines_all_pairs"
         ],
-        "receipt_json": "dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json",
+        "receipt_json": "dag/derivations/integration/verification/aleph_wave2/separation_progress.json",
         "rust_checks": [],
         "legacy_audit_scripts": [
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py"
@@ -11255,7 +11268,7 @@
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_08_oq_05_rt_09_multi_round_closure.md"
         ],
-        "lean_module": "MinimalSeparation"
+        "lean_module": "Aleph.«0.1.4.0.0.SeparationProgress»"
       },
       "holds_on": [
         "S0_lean_core_host",
@@ -11277,7 +11290,7 @@
       ],
       "statement": "On duplicate inputs, silent refusal and external meta-markers leave data state unchanged; fact-bit recording mutates state without growing the item carrier; untagged and tagged reification grow the carrier by 1 while the tag bit separates their outputs.",
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/RetentionAndRefusal.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/RetentionAndRefusal.lean",
         "lean_theorems": [
           "silent_eq_metaMarker",
           "nonreify_data_preserved_on_dup",
@@ -11320,7 +11333,7 @@
       ],
       "statement": "Over the 1024 packets (16 updates x 4 readouts x 16 comparison relations, each a bit mask) enumerated in RetentionAndRefusal, exactly 16 retain the distinction over two steps (oq03_retaining_count_eq_16), the same 16 as the four-condition characterization (oq03_char_four_count_eq_16, oq03_retains_iff_four_conditions), and exactly 4 are idle drift-free and slot symmetric (oq03_drift_free_symmetric_count_eq_4), each of which retains (oq03_drift_free_implies_retains). The retaining packet (9, 2, 9) reads differently after one and after two idle steps (rt02_idle_drift_flips_on_two_steps), while an idle-identity update keeps m for any number of idle steps (rt02_drift_free_all_idle_steps). The packets are not all Boolean maps F : Bool^3 -> Bool^2 (there are 4^8 = 65536 of those); no encoding of such maps as packets is stated.",
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/RetentionAndRefusal.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/RetentionAndRefusal.lean",
         "lean_theorems": [
           "oq03_retaining_count_eq_16",
           "oq03_char_four_count_eq_16",
@@ -11373,7 +11386,7 @@
       ],
       "statement": "Over any finite history list H : List Hist with DecidableEq V, state factors through report on H iff state is constant on report-fibers, realized constructively by first-match lookup decodeFin without Classical.choice (OQ-06); on the report image of H, decodeFin is invariant under list reordering/duplication and fallback default changes, while off-image queries return defaultS (RT-10); global UnaryCongruent S phi is equivalent to fiber constancy across all finite lists D : List alpha, whereas fiber constancy on a single fixed list D = [false] is strictly weaker (RT-05).",
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/RetentionAndRefusal.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/RetentionAndRefusal.lean",
         "lean_theorems": [
           "decode_implies_fiber_const",
           "fiber_const_implies_decodeFin_exact",
@@ -11429,7 +11442,7 @@
       ],
       "statement": "In a simplified horizon model (WDPWorld / HWorld) that omits Represented.World guard conditions, guarded refinement steps commute with projection at c_adm = c_ret = 0 (rt12_guarded_refinement_commutes_at_zero_adm_ret_cost); DER-19 and DER-28 establish the 4 concrete guard-discrepancy regressions, adapted 5-gate FullWDPWorld single-step and multi-step replay commutation, and exact singleton-view HWorld-to-Represented guard equivalence (embedHWorld_addView_accepted_iff), while non-singleton multi-locus prose WDP-CH01-D03 alignment remains OWED (OWE-12).",
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/RetentionAndRefusal.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/RetentionAndRefusal.lean",
         "lean_theorems": [
           "transpose_self_left",
           "transpose_involutive",
@@ -11625,7 +11638,7 @@
           "guard_independence_six_countermodels",
           "extension_retract_to_U0"
         ],
-        "receipt_json": "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json",
+        "receipt_json": "dag/derivations/integration/verification/aleph_wave2/internal_metatheory.json",
         "rust_checks": [
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
@@ -11672,7 +11685,7 @@
           "tower_persists",
           "evalOpt_typed_refusal_and_embedding"
         ],
-        "receipt_json": "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json",
+        "receipt_json": "dag/derivations/integration/verification/aleph_wave2/internal_metatheory.json",
         "rust_checks": [
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
@@ -11718,7 +11731,7 @@
           "regime4Measure_newDatum_lt",
           "regime4Measure_newForm_lt"
         ],
-        "receipt_json": "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json",
+        "receipt_json": "dag/derivations/integration/verification/aleph_wave2/internal_metatheory.json",
         "rust_checks": [
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "code/rust/tests/spine/succession.rs"
@@ -11795,7 +11808,7 @@
         ],
         "lean_file": "fm/lean/Derivations/Studies/InternalMetatheory.lean",
         "lean_module": "InternalMetatheory",
-        "receipt_json": "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json",
+        "receipt_json": "dag/derivations/integration/verification/aleph_wave2/internal_metatheory.json",
         "lean_theorems": [
           "oq08_singleton_discrepancy_regression",
           "oq08_duplicate_view_regression",
@@ -12042,9 +12055,9 @@
         "M3_step_history_dynamics"
       ],
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/MinimalSeparation.lean",
-        "lean_module": "MinimalSeparation",
-        "receipt_json": "dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json",
+        "lean_file": "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean",
+        "lean_module": "Aleph.«0.1.4.0.0.SeparationProgress»",
+        "receipt_json": "dag/derivations/integration/verification/aleph_wave2/separation_progress.json",
         "lean_theorems": [
           "mem_foldr_append_iff",
           "mem_allSlotOptions4_iff",
@@ -12081,7 +12094,14 @@
           "stepFreshUnary4_class_count_growth",
           "regimeRefinementRun4_to_quotRefRun",
           "regimeRefinementRun4_round_bound",
-          "rt09_class_count_comparison"
+          "rt09_class_count_comparison",
+          "collapsed_single_unary_form",
+          "Run.append",
+          "Run.preserves",
+          "Run.class_growth",
+          "Run.round_bound",
+          "Run.replay",
+          "fresh_stage"
         ],
         "rust_checks": [],
         "legacy_audit_scripts": [
@@ -12260,7 +12280,7 @@
       "artifacts": {
         "lean_file": "fm/lean/Derivations/Studies/InternalMetatheory.lean",
         "lean_module": "InternalMetatheory",
-        "receipt_json": "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json",
+        "receipt_json": "dag/derivations/integration/verification/aleph_wave2/internal_metatheory.json",
         "lean_theorems": [
           "oq08_full_guard_trace_commutes_at_zero_adm_ret_cost",
           "singleton_view_bounded_eq",
@@ -12304,7 +12324,7 @@
         "S2_symmetric_closure"
       ],
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/TorsorAndOperations.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/TorsorAndOperations.lean",
         "lean_module": "TorsorAndOperations",
         "receipt_json": "dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json",
         "lean_theorems": [
@@ -12513,7 +12533,7 @@
       "artifacts": {
         "lean_file": "fm/lean/Derivations/Studies/AdmissionReplay.lean",
         "lean_module": "AdmissionReplay",
-        "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/admission_replay_verification.json",
+        "receipt_json": "dag/derivations/integration/verification/aleph_wave2/admission_replay.json",
         "lean_theorems": [
           "replay_eq_applyDelta",
           "accepted_iff_history",
@@ -15744,7 +15764,7 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/CountingCost.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/CountingCost.lean",
         "lean_module": "WitnessedDifference.CountingCost",
         "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_cost_verification.json",
         "lean_theorems": [
@@ -16237,7 +16257,7 @@
       ],
       "rust_module": "code/rust/src/wdp/chapters/ch02_residuals_witness.rs",
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/RetentionAndRefusal.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/RetentionAndRefusal.lean",
         "lean_module": "RetentionAndRefusal",
         "receipt_json": "dag/derivations/integration/evidence/lean_receipts/retention_and_refusal_verification.json",
         "lean_theorems": [
@@ -17210,7 +17230,7 @@
       ],
       "rust_module": "code/rust/src/wdp/chapters/ch11_intersubjective_descent.rs",
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/LocalCompatibility.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/LocalCompatibility.lean",
         "lean_module": "WitnessedDifference.LocalCompatibility",
         "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_compatibility_verification.json",
         "lean_theorems": [
@@ -17988,7 +18008,7 @@
       "artifacts": {
         "lean_file": "fm/lean/Derivations/Studies/AdmissionReplay.lean",
         "lean_module": "AdmissionReplay",
-        "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/admission_replay_verification.json",
+        "receipt_json": "dag/derivations/integration/verification/aleph_wave2/admission_replay.json",
         "lean_theorems": [
           "replay_eq_applyDelta",
           "accepted_iff_history",
@@ -27565,7 +27585,7 @@
       ],
       "rust_module": "code/rust/src/wdp_standalone_calculi/calculi.rs",
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/EmpiricalRepair.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/EmpiricalRepair.lean",
         "lean_module": "WitnessedDifference.EmpiricalRepair",
         "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_empirical_repair_verification.json",
         "lean_theorems": [
@@ -29142,7 +29162,7 @@
       ],
       "rust_module": "code/rust/src/wdp/chapters/ch19_unpaid_interfaces.rs",
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/EmpiricalModel.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/EmpiricalModel.lean",
         "lean_module": "WitnessedDifference.EmpiricalModel",
         "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_empirical_model_verification.json",
         "lean_theorems": [
@@ -30387,7 +30407,7 @@
         "M3_step_history_dynamics"
       ],
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/LocalToGlobalConfluence.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/LocalToGlobalConfluence.lean",
         "lean_module": "WitnessedDifference.LocalToGlobalConfluence",
         "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json",
         "lean_theorems": [
@@ -30484,7 +30504,7 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/GeneralBoundaryCancellation.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/GeneralBoundaryCancellation.lean",
         "lean_module": "WitnessedDifference.GeneralBoundaryCancellation",
         "receipt_json": "dag/derivations/integration/evidence/lean_receipts/wdp_general_boundary_cancellation_verification.json",
         "lean_theorems": [
@@ -30592,7 +30612,7 @@
       "artifacts": {
         "lean_file": "fm/lean/Derivations/Studies/AdmissionAcyclicity.lean",
         "lean_module": "AdmissionAcyclicity",
-        "receipt_json": "dag/derivations/08_succession/evidence/lean_receipts/admission_acyclicity_verification.json",
+        "receipt_json": "dag/derivations/integration/verification/aleph_wave2/admission_acyclicity.json",
         "lean_theorems": [
           "applyItem4_keep_or_grow",
           "applyDelta4_keep_or_grow",
@@ -31225,7 +31245,7 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/LocalStrategyCapacity.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/LocalStrategyCapacity.lean",
         "lean_module": "LocalStrategyCapacity",
         "receipt_json": "dag/derivations/09_information/evidence/lean_receipts/local_strategy_capacity_verification.json",
         "lean_theorems": [
@@ -31306,7 +31326,7 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/FamilyKnowledge.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/FamilyKnowledge.lean",
         "lean_module": "WitnessedDifference.FamilyKnowledge",
         "receipt_json": "dag/derivations/09_information/evidence/lean_receipts/wdp_family_knowledge_verification.json",
         "lean_theorems": [
@@ -31652,7 +31672,7 @@
       "artifacts": {
         "lean_file": "fm/lean/AnomalonCosmos/RuleCoverageBlindness.lean",
         "lean_module": "RuleCoverageBlindness",
-        "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/rule_coverage_blindness_verification.json",
+        "receipt_json": "dag/derivations/integration/verification/aleph_wave2/rule_coverage_blindness.json",
         "lean_theorems": [
           "covered_context_identifies",
           "full_coverage_no_rule_separation",
@@ -31706,7 +31726,7 @@
       "artifacts": {
         "lean_file": "fm/lean/AnomalonCosmos/Regime4Renaming.lean",
         "lean_module": "Regime4Renaming",
-        "receipt_json": "dag/derivations/integration/evidence/lean_receipts/regime4_renaming_verification.json",
+        "receipt_json": "dag/derivations/integration/verification/aleph_wave2/regime4_renaming.json",
         "lean_theorems": [
           "sortPair4_ordered",
           "sortPair4_swap",
@@ -32517,7 +32537,7 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/ContextParityCertificates.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/ContextParityCertificates.lean",
         "lean_module": "WitnessedDifference.ContextParityCertificates",
         "receipt_json": "dag/derivations/integration/evidence/lean_receipts/wdp_context_parity_certificates_verification.json",
         "lean_theorems": [
@@ -33455,7 +33475,7 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/FamilyClosureNaturality.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/FamilyClosureNaturality.lean",
         "lean_module": "WitnessedDifference.FamilyClosureNaturality",
         "receipt_json": "dag/derivations/integration/evidence/lean_receipts/wdp_family_closure_naturality_verification.json",
         "lean_theorems": [
@@ -36032,7 +36052,7 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/FamilyKnowledge.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/FamilyKnowledge.lean",
         "lean_module": "WitnessedDifference.FamilyKnowledge",
         "receipt_json": "dag/derivations/09_information/evidence/lean_receipts/wdp_family_knowledge_verification.json",
         "lean_theorems": [
@@ -48658,7 +48678,7 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/IncidenceIdentity.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/IncidenceIdentity.lean",
         "lean_module": "IncidenceIdentity",
         "receipt_json": "dag/derivations/integration/evidence/lean_receipts/incidence_identity_verification.json",
         "lean_theorems": [
@@ -49276,7 +49296,7 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/BoundaryReceipt.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/BoundaryReceipt.lean",
         "lean_module": "WitnessedDifference.BoundaryReceipt",
         "receipt_json": "dag/derivations/01_pregenesis/evidence/lean_receipts/boundary_receipt_verification.json",
         "lean_theorems": [
@@ -61431,7 +61451,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/shortlist_44/README.md"
         ]
       }
@@ -61457,7 +61477,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/shortlist_44/README.md"
         ]
       }
@@ -61483,7 +61503,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/shortlist_44/README.md"
         ]
       }
@@ -61509,7 +61529,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/shortlist_44/README.md"
         ]
       }
@@ -61535,7 +61555,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
@@ -61899,7 +61919,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/ShadowBoundary.lean",
+          "fm/lean/AnomalonCosmos/ShadowBoundary.lean",
           "dag/derivations/integration/grade_one_agent_1/README.md"
         ]
       }
@@ -61925,7 +61945,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/ShadowBoundary.lean",
+          "fm/lean/AnomalonCosmos/ShadowBoundary.lean",
           "dag/derivations/integration/grade_one_agent_1/README.md"
         ]
       }
@@ -61951,7 +61971,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/ShadowFactorization.lean",
+          "fm/lean/Aleph/0.2.3.0.0.ObserverBridge.lean",
           "dag/derivations/integration/grade_one_agent_1/README.md"
         ]
       }
@@ -64855,7 +64875,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_after_3391/results.md"
         ]
       }
@@ -64881,7 +64901,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_after_3391/results.md"
         ]
       }
@@ -64907,7 +64927,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_after_3391/results.md"
         ]
       }
@@ -64933,7 +64953,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_after_3391/results.md"
         ]
       }
@@ -64959,7 +64979,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_after_3391/results.md"
         ]
       }
@@ -64985,7 +65005,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_after_3391/results.md"
         ]
       }
@@ -65011,7 +65031,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_after_3391/results.md"
         ]
       }
@@ -65037,7 +65057,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_after_3391/results.md"
         ]
       }
@@ -65089,7 +65109,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_after_3391/results.md"
         ]
       }
@@ -65115,7 +65135,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_after_3391/results.md"
         ]
       }
@@ -86154,7 +86174,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md"
         ]
       }
@@ -86180,7 +86200,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md"
         ]
       }
@@ -86206,7 +86226,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md"
         ]
       }
@@ -86232,7 +86252,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md"
         ]
       }
@@ -86596,7 +86616,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
@@ -86622,7 +86642,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
@@ -86648,7 +86668,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
@@ -86674,7 +86694,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
@@ -86700,7 +86720,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
@@ -86726,7 +86746,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
@@ -86752,7 +86772,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
@@ -86778,7 +86798,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
@@ -86804,7 +86824,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
@@ -86830,7 +86850,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
@@ -86856,7 +86876,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
@@ -86882,7 +86902,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
@@ -86908,7 +86928,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
@@ -86934,7 +86954,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
@@ -88026,7 +88046,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/GrammarDepthCeiling.lean",
+          "fm/lean/Archive/GrammarDepthCeiling.lean",
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md"
         ]
       }
@@ -88078,7 +88098,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/Level17HodgeDecomposition.lean",
+          "fm/lean/Aleph/0.4.1.0.0.IntegerCochains.lean",
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md"
         ]
       }
@@ -88104,7 +88124,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/Level17HodgeDecomposition.lean",
+          "fm/lean/Aleph/0.4.1.0.0.IntegerCochains.lean",
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md"
         ]
       }
@@ -88130,7 +88150,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/Level18ZeroFloatLaw.lean",
+          "fm/lean/Aleph/0.4.1.0.1.ObjectiveGap.lean",
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md"
         ]
       }
@@ -88156,7 +88176,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/Level18ZeroFloatLaw.lean",
+          "fm/lean/Aleph/0.4.1.0.1.ObjectiveGap.lean",
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md"
         ]
       }
@@ -88676,7 +88696,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/ShadowBoundary.lean",
+          "fm/lean/AnomalonCosmos/ShadowBoundary.lean",
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md"
         ]
       }
@@ -88702,7 +88722,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/ShadowBoundary.lean",
+          "fm/lean/AnomalonCosmos/ShadowBoundary.lean",
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md"
         ]
       }
@@ -88728,7 +88748,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/ShadowBoundary.lean",
+          "fm/lean/AnomalonCosmos/ShadowBoundary.lean",
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md"
         ]
       }
@@ -88754,7 +88774,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/ShadowBoundary.lean",
+          "fm/lean/AnomalonCosmos/ShadowBoundary.lean",
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md"
         ]
       }
@@ -88780,7 +88800,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/ShadowBoundary.lean",
+          "fm/lean/AnomalonCosmos/ShadowBoundary.lean",
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md"
         ]
       }
@@ -96324,7 +96344,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md"
         ]
       }
@@ -96350,7 +96370,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md"
         ]
       }
@@ -96376,7 +96396,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md"
         ]
       }
@@ -129508,7 +129528,7 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/RulerTransport.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/RulerTransport.lean",
         "lean_module": "WitnessedDifference.RulerTransport",
         "receipt_json": "dag/derivations/03_finite_obstruction/gravity/evidence/ruler_transport_lean.json",
         "lean_theorems": [
@@ -130427,7 +130447,7 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/ReportDescent.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/ReportDescent.lean",
         "lean_module": "Reasoning.ReportDescent",
         "receipt_json": "dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_report_descent_verification.json",
         "lean_theorems": [
@@ -132298,7 +132318,7 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/SummarySufficiency.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/SummarySufficiency.lean",
         "lean_module": "Reasoning.SummarySufficiency",
         "receipt_json": "dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_summary_sufficiency_verification.json",
         "lean_theorems": [
@@ -134012,7 +134032,7 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/DyadicThreadTopologyPrices.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/DyadicThreadTopologyPrices.lean",
         "lean_module": "WitnessedDifference.DyadicThreadTopologyPrices",
         "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_dyadic_thread_topology_prices_verification.json",
         "lean_theorems": [
@@ -150866,7 +150886,7 @@
         "doc_refs": [
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
           "fm/lean/ProofChecks/DerivationSources/Integration/Parallel5043054354/Statements.lean",
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean"
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean"
         ]
       }
     },
@@ -150897,7 +150917,7 @@
         "doc_refs": [
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
           "fm/lean/ProofChecks/DerivationSources/Integration/Parallel5043054354/Statements.lean",
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean"
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean"
         ]
       }
     },
@@ -150927,7 +150947,7 @@
         "doc_refs": [
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
           "fm/lean/ProofChecks/DerivationSources/Integration/Parallel5043054354/Statements.lean",
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean"
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean"
         ]
       }
     },
@@ -150957,7 +150977,7 @@
         "doc_refs": [
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
           "fm/lean/ProofChecks/DerivationSources/Integration/Parallel5043054354/Statements.lean",
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean"
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean"
         ]
       }
     },
@@ -150987,7 +151007,7 @@
         "doc_refs": [
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
           "fm/lean/ProofChecks/DerivationSources/Integration/Parallel5043054354/Statements.lean",
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean"
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean"
         ]
       }
     },
@@ -151017,7 +151037,7 @@
         "doc_refs": [
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
           "fm/lean/ProofChecks/DerivationSources/Integration/Parallel5043054354/Statements.lean",
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean"
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean"
         ]
       }
     },
@@ -151047,7 +151067,7 @@
         "doc_refs": [
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
           "fm/lean/ProofChecks/DerivationSources/Integration/Parallel5043054354/Statements.lean",
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean"
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean"
         ]
       }
     },
@@ -151077,7 +151097,7 @@
         "doc_refs": [
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
           "fm/lean/ProofChecks/DerivationSources/Integration/Parallel5043054354/Statements.lean",
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean"
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean"
         ]
       }
     },
@@ -151107,7 +151127,7 @@
         "doc_refs": [
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
           "fm/lean/ProofChecks/DerivationSources/Integration/Parallel5043054354/Statements.lean",
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean"
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean"
         ]
       }
     },
@@ -151138,7 +151158,7 @@
         "doc_refs": [
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
           "fm/lean/ProofChecks/DerivationSources/Integration/Parallel5043054354/Statements.lean",
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean"
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean"
         ]
       }
     },
@@ -151170,7 +151190,7 @@
         "doc_refs": [
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
           "fm/lean/ProofChecks/DerivationSources/Integration/Parallel5043054354/Statements.lean",
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean"
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean"
         ]
       }
     },
@@ -151203,7 +151223,7 @@
         "doc_refs": [
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
           "fm/lean/ProofChecks/DerivationSources/Integration/Parallel5043054354/Statements.lean",
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean"
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean"
         ]
       }
     },
@@ -151234,7 +151254,7 @@
         "doc_refs": [
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
           "fm/lean/ProofChecks/DerivationSources/Integration/Parallel5043054354/Statements.lean",
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean"
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean"
         ]
       }
     },
@@ -155301,7 +155321,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
-          "fm/lean/AnomalonCosmos/Level17HodgeDecomposition.lean"
+          "fm/lean/Aleph/0.4.1.0.0.IntegerCochains.lean"
         ]
       }
     },
@@ -155330,7 +155350,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
-          "fm/lean/AnomalonCosmos/Level18ZeroFloatLaw.lean"
+          "fm/lean/Aleph/0.4.1.0.1.ObjectiveGap.lean"
         ]
       }
     },
@@ -155359,7 +155379,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
-          "fm/lean/AnomalonCosmos/Level18ZeroFloatLaw.lean"
+          "fm/lean/Aleph/0.4.1.0.1.ObjectiveGap.lean"
         ]
       }
     },
@@ -155388,7 +155408,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
-          "fm/lean/AnomalonCosmos/Level17HodgeDecomposition.lean"
+          "fm/lean/Aleph/0.4.1.0.0.IntegerCochains.lean"
         ]
       }
     },
@@ -158056,7 +158076,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
-          "fm/lean/AnomalonCosmos/GrammarDepthCeiling.lean"
+          "fm/lean/Archive/GrammarDepthCeiling.lean"
         ]
       }
     },
@@ -158955,7 +158975,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "fm/lean/AnomalonCosmos/LGGRPrimitiveDifference.lean"
         ]
       }
@@ -158985,7 +159005,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "fm/lean/AnomalonCosmos/LGGRPrimitiveDifference.lean"
         ]
       }
@@ -159015,7 +159035,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean"
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean"
         ]
       }
     },
@@ -159393,7 +159413,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "fm/lean/AnomalonCosmos/LGGRPrimitiveDifference.lean"
         ]
       }
@@ -159423,7 +159443,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "fm/lean/AnomalonCosmos/LGGRPrimitiveDifference.lean"
         ]
       }
@@ -159453,7 +159473,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "fm/lean/AnomalonCosmos/LGGRPrimitiveDifference.lean"
         ]
       }
@@ -159483,7 +159503,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
-          "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+          "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
           "fm/lean/AnomalonCosmos/LGGRPrimitiveDifference.lean"
         ]
       }
@@ -159948,7 +159968,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
-          "fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/ShadowBoundary.lean"
+          "fm/lean/AnomalonCosmos/ShadowBoundary.lean"
         ]
       }
     },
@@ -159977,7 +159997,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
-          "fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/ShadowBoundary.lean"
+          "fm/lean/AnomalonCosmos/ShadowBoundary.lean"
         ]
       }
     },
@@ -160006,7 +160026,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
-          "fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/ShadowBoundary.lean"
+          "fm/lean/AnomalonCosmos/ShadowBoundary.lean"
         ]
       }
     },
@@ -160035,7 +160055,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
-          "fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/ShadowBoundary.lean"
+          "fm/lean/AnomalonCosmos/ShadowBoundary.lean"
         ]
       }
     },
@@ -160064,7 +160084,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
-          "fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/ShadowBoundary.lean"
+          "fm/lean/AnomalonCosmos/ShadowBoundary.lean"
         ]
       }
     },
@@ -162217,7 +162237,7 @@
       "artifacts": {
         "lean_file": "fm/lean/Derivations/Reasoning/RegimeControls.lean",
         "lean_module": "Reasoning.RegimeControls",
-        "receipt_json": "dag/derivations/integration/agent2_grade_one_remaining/RegimeControls.replay-2026-11-24.json",
+        "receipt_json": "dag/derivations/integration/verification/aleph_wave2/regime_controls.json",
         "lean_theorems": [
           "linear_price",
           "multi_hole_price",
@@ -162377,9 +162397,9 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/ObserverResolution.lean",
-        "lean_module": "Reasoning.ObserverResolution",
-        "receipt_json": "dag/derivations/integration/agent2_grade_one_remaining/ObserverResolution.json",
+        "lean_file": "fm/lean/Aleph/0.2.2.0.0.ObserverResolution.lean",
+        "lean_module": "Aleph.«0.2.2.0.0.ObserverResolution»",
+        "receipt_json": "dag/derivations/integration/verification/aleph_wave2/observer_resolution/reasoning_observer_resolution.json",
         "lean_theorems": [
           "bool_eq_of_iff",
           "sigEq_iff_sigList",
@@ -162979,7 +162999,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_source_readouts/results.tsv",
           "dag/derivations/integration/agent4_source_readouts/README.md",
-          "fm/lean/AnomalonCosmos/PrimitiveRepairBoundary.lean",
+          "fm/lean/Aleph/0.8.2.1.2.ReportedBoundaries.lean",
           "fm/lean/ProofChecks/DerivationSources/Integration/Agent4SourceReadouts/Legacy/SourceChecks.lean"
         ]
       }
@@ -163010,7 +163030,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_source_readouts/results.tsv",
           "dag/derivations/integration/agent4_source_readouts/README.md",
-          "fm/lean/AnomalonCosmos/PrimitiveTerminalPacket.lean",
+          "fm/lean/Aleph/0.8.2.1.2.ReportedBoundaries.lean",
           "fm/lean/ProofChecks/DerivationSources/Integration/Agent4SourceReadouts/Legacy/SourceChecks.lean"
         ]
       }
@@ -172615,7 +172635,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
           "dag/derivations/integration/agent4_grade_two_genesis/README.md",
-          "fm/lean/AnomalonCosmos/Apartness.lean"
+          "fm/lean/Aleph/0.0.2.1.3.PositiveApartness.lean"
         ]
       }
     },
@@ -174112,7 +174132,7 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": "fm/lean/AnomalonCosmos/loose_files/EdgeWithoutNodes.lean",
+        "lean_file": "fm/lean/AnomalonCosmos/EdgeWithoutNodes.lean",
         "lean_module": "WitnessedDifference.EdgeWithoutNodes",
         "receipt_json": "dag/derivations/owe_05_occurrence_license/edge_without_nodes/lean.json",
         "lean_theorems": [
@@ -243864,7 +243884,7 @@
   "claim_hygiene_scope": {
     "supports": "A machine-readable, acyclicity-checked dependency graph that records 2096 derived results, 2696 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions. The registered Lean inventory records 23661 theorem checks across 969 modules. Rust checks are recorded on their associated nodes.",
     "does_not_support": "Any claim that the 1352 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "The DAG types the 4802 nodes as DERIVED (2096), OWED (2696), or IMAGINED (10). The Lean inventory records 23661 theorem checks across 969 modules. Each node's statement, terms, and linked receipts determine what the evidence supports.",
+    "narrowest_defensible_claim": "The DAG types the 4802 nodes as DERIVED (2096), OWED (2696), or IMAGINED (10). The Lean inventory records 23668 theorem checks across 969 modules. Each node's statement, terms, and linked receipts determine what the evidence supports.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {

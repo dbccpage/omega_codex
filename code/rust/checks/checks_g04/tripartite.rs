@@ -63,9 +63,11 @@ pub const PERFECTED_DOES_NOT_CERTIFY: [&str; 2] = [
     "an independent replay of a gated suite: a receipt is self-reported (attestation SELF_REPORTED_RECEIPT); gated_execution replay (crate checks_g07) re-runs one",
 ];
 
-pub const RUST_MECHANIZED_LEAN_MODULES: [&str; 18] = [
+pub const RUST_MECHANIZED_LEAN_MODULES: [&str; 20] = [
     "PrimitiveDifference",
+    "Aleph.«0.0.2.1.0.PrimitiveDifference»",
     "MinimalSeparation",
+    "Aleph.«0.1.4.0.0.SeparationProgress»",
     "RetentionAndRefusal",
     "LocalGlobalObstruction",
     "AdmissionReplay",
@@ -169,7 +171,7 @@ pub fn verify_rust_mechanization(root: &Path, opts: &Options) -> Result<RustInfo
     let mut errors: Vec<String> = Vec::new();
     let mut computed: Vec<(String, J)> = Vec::new();
     for rel in REQUIRED_RUST_FILES {
-        let fpath = rust_root.join(rel.strip_prefix("code/rust").unwrap_or(rel));
+        let fpath = rust_root.join(rel.strip_prefix("code/rust/").unwrap_or(rel));
         if !nonempty_file(&fpath) {
             errors.push(format!("Missing or empty Rust file: {rel}"));
         } else {

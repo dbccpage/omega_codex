@@ -36,10 +36,10 @@ example : GradeTwo.AgentTwo.EpkLiftCandidate := by
   exact GradeTwo.AgentTwo.fullEpkLiftCandidate
 
 open ObstructionCore PrimitiveRepairBoundary in
-example : repairBoundaryDecision ⟨true,true,true,true⟩ = .repaired ∧
-    repairBoundaryDecision ⟨false,true,true,true⟩ = .noRule ∧
-    repairBoundaryDecision ⟨true,false,true,true⟩ = .budgetUnknown ∧
-    repairBoundaryDecision ⟨true,true,false,true⟩ = .refused ∧
-    repairBoundaryDecision ⟨true,true,true,false⟩ = .noRule := by decide
+example : reportedDecision ⟨true,true,true,true⟩ = .repaired ∧
+    reportedDecision ⟨false,true,true,true⟩ = .noRule ∧
+    reportedDecision ⟨true,false,true,true⟩ = .budgetUnknown ∧
+    reportedDecision ⟨true,true,false,true⟩ = .refused ∧
+    reportedDecision ⟨true,true,true,false⟩ = .noRule := by decide
 
 end GradeTwo.JsonReplay

@@ -1,106 +1,105 @@
-# ANA-000: Pre-Genesis — Containerless Ground, `OWE-05` <-> `Beginning.lean` Bridge, and First-Admission Boundary
+# ANA-000: Pre-Genesis — The Admitted Mark, a Witnessed Relation, and an Open Semantic License
 
 - **Level ID:** `ANA-000`
-- **Status:** `MILESTONE 1 ACTIVE (OWE-05 <-> Beginning.lean BRIDGE POPULATED; DK / G3 / U1 PENDING)`
-- **Depends On:** None (`Terms` and host supplies declared explicitly)
-- **Holds On (Terms):** Explicit frame recognition (`markBytes = [0x3C, 0x3E]`), scope equality (`receiptScope = reportScope`), supplied carrier `X : Type`, total readout `report : X → Bool` with `UniqueFibers report`; difference kernel `(X, D, Z)` and `U0`/`U1` slices remain queued in `ANA000-DK`..`ANA000-U1`
-- **Education & Encyclopedia Strands:** [`levels/`](levels/README.md) *(original-system encyclopedia, `6` files)* · [`docs/pre_genesis_sources_and_listed_history.md`](docs/pre_genesis_sources_and_listed_history.md) *(composed primary sources and listed-history note)* · [`grammar/`](grammar/README.md) *(`pre_genesis.ebnf` and conformance cases, `3` files)* · [`rewriting/`](rewriting/rewriting_strategies_pregen_wire.md) *(wire rewriting strategies)* · [`education/`](education/README.md) *(retaining `sources/`, `audio_transcripts/`, `code/`, `lean4/`, and chapters `01..05`, `20` files)*
+- **Status:** Active exposition of `fm/lean/Aleph`. `OWE-05` stays `OPEN`. `DK` / `G3` quotient / `U1` intake stay unresolved.
+- **Reading order:** [`ANA-001-SN`](../ANA-001-SN/paper.md) is the next paper. Reading order is not a proof dependency.
+- **Canonical owner:** [`fm/lean/Aleph`](../../../../fm/lean/Aleph/README.md). This paper explains. It does not own a second engine.
+- **Historical mirror:** [`lean4/PreGenesisOwe05Bridge.lean`](lean4/PreGenesisOwe05Bridge.lean) remains a historical Init-only reconstruction. Its proofs are not the active contract.
+- **Holds On (Terms):** Host Lean (`Unit`, `Empty`, `List UInt8`, equality). Further terms are named where they are used.
 - **AuthorityEffect:** None.
 
----
-
-## 1. Core Question & Target Scope
-
-`ANA-000` remains **Pre-Genesis**. Its first slice answers the shortest question before arithmetic or `U0` begins: starting from the two-byte frame `<>` (`[0x3C, 0x3E]`), what must the parties supply—and what can they derive from those `Terms`—before handing over a checkable witness of one occurrence with two comparable, unglued ends?
-
-Across `ANA-000`, every construction separates four layers:
-1. **Formal distinction:** `PtdRel`, `Hom`, `Initial`, `oneOcc`, `d2`, and `beginningBill` (`Irrefl P.r`) in Lean core (`Init`-only).
-2. **Structural obstruction:** `inscription_underdetermines_floor`, `bytes_underdetermine_occurrence`, and `dropping_unique_fibers_collapses_relation`.
-3. **Operational specification:** `receive`, `acceptsIndexed`, and `Licensed` checking frame bytes, scope equality, and `UniqueFibers`.
-4. **Performed witnessing:** executing `evaluate_pregenesis_offer` on a concrete `PreGenesisOffer` to emit an `OccurrenceWitness` or a typed `BridgeRefusal`.
-
-Remaining `ANA-000` intake bands (`ANA000-DK` difference kernel `(X, D, Z)`, `ANA000-G3` 3-point indiscernibility, and `ANA000-U1` `U0`/`U1` cut) are preserved as queued targets in §3 and [paper_claim_ledger.md](paper_claim_ledger.md).
+The register is [`../CANONICAL_ALEPH_ALIGNMENT.md`](../CANONICAL_ALEPH_ALIGNMENT.md) and [`../canonical_aleph_claim_crosswalk.tsv`](../canonical_aleph_claim_crosswalk.tsv).
 
 ---
 
-## 2. Worked Pre-Genesis Bridge: `<>` -> `OWE-05` <-> `Beginning.lean`
+## 1. The mark, then a relation
 
-### 2.1 Transition Table (`<>` Report to Conditional `oneOcc` / `d2` Model)
+The admitted mark is the canonical presentation:
 
-| Transition Field | Specification in This Slice |
-| --- | --- |
-| **Old report** | Raw byte frame `markBytes := [0x3C, 0x3E]` (`inscription := "<>"`) recognized by `receive frame = some .mark`. |
-| **Failed demand** | Distinguish two endpoints (`P.a ≠ P.b`) and inhabit an irreflexive occurrence (`beginningBill P := Irrefl P.r`, `P.w : P.r P.a P.b`), supporting an initial pointed witnessed relation isomorphic to `oneOcc` and `d2`. |
-| **Counterexample exposing failure** | `y = ("<>", Unit, fun _ => false)` returns the identical frame receipt `receive markBytes = some .mark`, yet no `PtdRel` on `Unit` satisfies `beginningBill` (`bytes_underdetermine_occurrence`), and `inscription_underdetermines_floor` blocks any classifier `String → Bool` from separating `Bool` from `Unit`. Dropping `UniqueFibers` on `Bool` (`fun _ => false`) collapses `inducedRel` to everywhere-false (`dropping_unique_fibers_collapses_relation`), and adding a third occupant (`[false, true, false]`) breaks fiber uniqueness. |
-| **Proposed change (`Terms`)** | Require explicit caller `Terms`: matched scope (`receiptScope = reportScope`), supplied carrier `X : Type`, total readout `report : X → Bool`, and `UniqueFibers report` (exactly one `false`-occupant and one `true`-occupant). |
-| **Argument that the change works** | Under `Licensed frame receiptScope reportScope report`, `UniqueFibers` supplies distinct witnesses `(a, b)` with `report a = false`, `report b = true`, covering every `x : X`. Setting `inducedRel report x y := report x = false ∧ report y = true` yields `inducedPtdRel report a b ha hb`, which satisfies `Irrefl` (`beginningBill`) and `Initial` via `x ↦ cond (report x) T.b T.a` (requiring neither `DecidableEq X` nor `Classical.choice`), inducing explicit inverse `PtdRel` morphisms to `oneOcc` and `d2` (`licensed_models_beginning_and_iso_oneOcc`) and a unique `UnorderedOccurrence X` (`licensed_has_unique_occurrence`). |
-| **Open boundary (`OWE-05`)** | **External semantic license remains `OPEN`:** nothing in `receive`, `Licensed`, or `Beginning` constructs `(X, report, UniqueFibers report)` from the raw bytes `<>` alone without an external supplier. |
+```lean
+abbrev Presentation : Type := Unit
+```
 
-### 2.2 Five-Field Claim Cards (`ANA000-GND-01` .. `ANA000-GND-04`)
+That declaration is `Aleph.Mark.Presentation`. The one element is `token`. `token_unique` says any two elements are equal. `no_two_cases` says the mark does not supply two distinct cases.
 
-#### OWE-05: Exact Frame Recognition vs. Malformed Bytes (`ANA000-GND-01`)
+`Aleph.EmptyCarrier.Presentation` is `Empty`. It has no inhabitants. `presentation_not_empty_carrier` says the two types differ. Neither is derived from the other. This paper does not postulate an empty world before the mark. Lean's types, propositions, and equality are host commitments. The mark does not generate them.
 
-- **Statement** `receive frame` returns `some .mark` if and only if `frame = [0x3C, 0x3E]` (`markBytes`), and returns `none` for every other byte list, including `[0x3C, 0x3F]` (`"<?"`), `[]`, and `[0x3C, 0x3E, 0x00]`.
-- **Holds On (Terms)** Byte-list input `frame : List UInt8` (`&[u8]` in Rust) and fixed literal frame `[0x3C, 0x3E]`. No carrier `X` or occurrence sort is supplied at this stage.
-- **Discharges / Extends** Faithfully mirrors `WitnessedDifference.BoundaryReceipt` (`fm/lean/AnomalonCosmos/loose_files/BoundaryReceipt.lean`, lines 8–53) and feeds `Licensed` (`ANA000-GND-03`); does not settle `OWE-05` semantic occurrence supply.
-- **Counterexamples / Excluded Scope** `receive` inspects bytes only; `receive_accepts_mark_bytes_and_refuses_malformed_frames` refuses `"<?"` (`[0x3C, 0x3F]`), while passing `[0x3C, 0x3E]` carries zero carrier endpoints.
-- **Lean / Rust / Receipt Pointers** [PreGenesisOwe05Bridge.lean](lean4/PreGenesisOwe05Bridge.lean) (`receive_exact`, `malformed_bytes_refused`; `#print axioms`: none); [pregenesis_owe05_slice.rs](../../../../code/rust/wdp/tests/derivation_controls/pregenesis_owe05_slice.rs) (`receive_accepts_mark_bytes_and_refuses_malformed_frames`).
+A bare relation is `Aleph.Relation.On`. The trivial relation on the mark holds and does not witness two cases (`mark_no_witnessed`).
 
-countermodel: Supplying `frame = [0x3C, 0x3F]` (`"<?"`) fails `receive` (`none` / `InvalidFrame`), whereas supplying `frame = [0x3C, 0x3E]` returns `some .mark` on both a `Bool` carrier and a `Unit` carrier.
-obstructs: Reading `receive frame = some .mark` as an occurrence witness or carrier separation.
+Comparison `C : X → X → R` and sameness `S : R → Prop` come after that. The teaching specialization `Aleph.Teaching.related` is `S(C(x, y))`. It does not replace `Aleph.Obstruction.O`, which still allows a report codomain and a need codomain in independent universes, or `Aleph.Obstruction.RelWitness`, which still takes one relation on each.
 
-#### OWE-05: Raw Inscription and `Unit` Carrier Underdetermine Occurrence (`ANA000-GND-02`)
+Sameness is not equality. `Aleph.Teaching.sameness_does_not_yield_equality` relates `false` and `true` through a constant comparison while `false ≠ true`. A quotient still needs the equivalence laws supplied to it. `ZeroEquivalence` is a separate module.
 
-- **Statement** No total classifier `String → Bool` separates `Bool` (`Nonempty (Ends Bool)`) from `Unit` (`Nonempty (Ends Unit)`) on `"<>"`, and no binary relation on `Unit` is simultaneously irreflexive (`beginningBill`) and inhabited (`P.w : P.r P.a P.b`). Dropping `UniqueFibers` (e.g., constant `fun _ : Bool => false`) collapses `inducedRel` to everywhere-false even when `frame = markBytes` and `receiptScope = reportScope`.
-- **Holds On (Terms)** Host types `Unit`, `Bool`, `String`, and `PtdRel` (`fm/lean/AnomalonCosmos/loose_files/PointedInitiality.lean`, lines 99–157).
-- **Discharges / Extends** Mirrors `FirstThings.inscription_underdetermines_floor` (`fm/lean/AnomalonCosmos/WitnessedDifference/FirstThings.lean`, lines 56–62) and `BridgeObligationReductions.indexed_unit_relation_and_profile_irrefl_obstruction` (`fm/lean/AnomalonCosmos/WitnessedDifference/BridgeObligationReductions.lean`, lines 915–929).
-- **Counterexamples / Excluded Scope** Finite adversarial checks cover `[false]`, `[true]`, `[false, false]`, `[true, true]`, `[false, true, false]`, self-loops on `2` vertices, and symmetric `s2` (`edges = [[false, true], [true, false]]`), which satisfies `beginningBill` (`Irrefl`) yet admits no `Hom` to `d2`.
-- **Lean / Rust / Receipt Pointers** [PreGenesisOwe05Bridge.lean](lean4/PreGenesisOwe05Bridge.lean) (`inscription_underdetermines_floor`, `bytes_underdetermine_occurrence`, `dropping_unique_fibers_collapses_relation`, `s2_no_hom_to_d2`; `#print axioms`: none / `[propext, Quot.sound]`); [pregenesis_owe05_slice.rs](../../../../code/rust/wdp/tests/derivation_controls/pregenesis_owe05_slice.rs) (`adversarial_refusals_catch_scope_empty_singleton_constant_duplicate_loop_and_s2`).
+## 2. Requirement A and Requirement B
 
-countermodel: A constant Boolean report `fun _ : Bool => false` passes `receive markBytes = some .mark` and scope equality `0 = 0`, yet `inducedRel` has zero edges; a symmetric relation `s2` satisfies `Irrefl` yet has no morphism to `d2`.
-obstructs: Deriving `beginningBill` or `oneOcc` initiality from frame bytes, scope equality, or `Irrefl` alone without `UniqueFibers` and orientation.
+**Requirement A.** A witnessed irreflexive relation: `R(a, b)` and `∀ x, ¬ R(x, x)`, hence `a ≠ b`. That does not give symmetry, transitivity, or an equivalence. `Anomalon.ANA000.boolDirectedWitness` is the directed pair on `Bool`. The endpoints differ. That fact is not a field called `UniqueFibers`.
 
-#### OWE-05: Conditional Bridge from `Licensed` to `beginningBill` and `oneOcc` / `d2` (`ANA000-GND-03`)
+**Requirement B.** `UniqueFibers` is a statement about a Boolean report:
 
-- **Statement** Whenever `Licensed frame rScope repScope report` holds on supplied `Terms`, there exist distinct endpoints `a, b : X` (`report a = false`, `report b = true`) such that `inducedPtdRel report a b ha hb` models `beginningBill`, satisfies `Initial`, and carries explicit inverse `PtdRel` morphisms to both `oneOcc` (`Beginning.lean`) and `d2` (`PointedInitiality.lean`), while denoting a unique `UnorderedOccurrence X`. Complementing `report` preserves `Licensed`.
-- **Holds On (Terms)** Supplied `frame : List UInt8` (`= markBytes`), matching `receiptScope = reportScope : Nat`, carrier `X : Type`, readout `report : X → Bool`, and `UniqueFibers report`.
-- **Discharges / Extends** Bridges `ReceiptAdmission` (`fm/lean/AnomalonCosmos/WitnessedDifference/ReceiptAdmission.lean`, lines 8–73) to `Beginning` (`fm/lean/AnomalonCosmos/Beginning.lean`, lines 229–392) and `PointedInitiality`; keeps `OWE-05`'s external license to supply `(X, report, UniqueFibers report)` from raw bytes explicitly `OPEN`.
-- **Counterexamples / Excluded Scope** Does not produce `(X, report)` from `"<>"` alone; swapping `false`/`true` reverses orientation (`flip_preserves_license`) while preserving `UnorderedOccurrence X`.
-- **Lean / Rust / Receipt Pointers** [PreGenesisOwe05Bridge.lean](lean4/PreGenesisOwe05Bridge.lean) (`licensed_induced_initial`, `licensed_induced_iso_oneOcc_and_d2`, `licensed_models_beginning_and_iso_oneOcc`, `acceptsIndexed_models_beginning`; `#print axioms`: `[Quot.sound]` / `[propext, Quot.sound]`); [pregenesis_owe05_slice.rs](../../../../code/rust/wdp/tests/derivation_controls/pregenesis_owe05_slice.rs) (`licensed_bool_id_and_flipped_induce_beginning_model_iso_to_d2`).
+```lean
+def UniqueFibers {X : Type} (report : X → Bool) : Prop :=
+  ∀ bit, ∃ endPoint, report endPoint = bit ∧ ∀ x, report x = bit → x = endPoint
+```
 
-countermodel: Dropping `receiptScope = reportScope` (`receipt_scope = 0, report_scope = 1`) or replacing `[false, true]` by `[false, true, false]` causes refusal (`ScopeMismatch` / `DuplicateFiber`), breaking the unique isomorphism to `oneOcc` and `d2`.
-obstructs: Claiming the conditional bridge holds without matched scope or fiber uniqueness, or claiming the bridge closes `OWE-05` unconditionally.
+It says each Boolean value has exactly one occupant. That is two-point completeness of a report. It is stronger than Requirement A, and it is not inevitable from Requirement A. `directed_witness_and_constant_report_are_different_contracts` records one directed witness whose endpoints differ, and, separately, that the constant-false report on `Bool` fails `UniqueFibers`. It does not say that every witnessed relation fails `UniqueFibers`.
 
-#### Pre-Genesis Running Discriminating Pair `(x, y)` (`ANA000-GND-04`)
+The conditional bridge to `oneOcc` and `d2` is Requirement B under `Licensed`. `licensed_models_beginning_and_iso_oneOcc` takes `(hLic : Licensed frame rScope repScope report)`. `Licensed` is `receive frame = some .mark`, equal scopes, and `UniqueFibers`. The mark bytes do not generate that hypothesis.
 
-- **Statement** The two offers `x = (markBytes, 0, 0, Bool, id)` and `y = (markBytes, 0, 0, Unit, fun _ => false)` produce identical raw mark receipts `R(x) = R(y) = some .mark` (`[0x3C, 0x3E]`), while `x` satisfies `Licensed` and induces a `beginningBill` model isomorphic to `oneOcc` (`A(x) = true`), and `y` fails `Licensed` and admits no `beginningBill` model on `Unit` (`A(y) = false`).
-- **Holds On (Terms)** Raw frame comparison `receive : List UInt8 → Option Receipt` as the old report `R`, and `Licensed` + `beginningBill` existence as the target question `A`.
-- **Discharges / Extends** Anchors the Milestone 1 end of the single transported `(x, y)` discriminating example carried forward into `U0`/`U1`, `S(n)`, `MSS-N`, `Genesis`, and `WDP`.
-- **Counterexamples / Excluded Scope** `(x, y)` shows that `R(x) = R(y)` with `A(x) ≠ A(y)` already occurs at `<>` before arithmetic; no lower bound over arbitrary encodings is claimed without fixing the interface `R`.
-- **Lean / Rust / Receipt Pointers** [PreGenesisOwe05Bridge.lean](lean4/PreGenesisOwe05Bridge.lean) (`pregenesis_running_pair`; `#print axioms`: `[Quot.sound]`); [pregenesis_owe05_slice.rs](../../../../code/rust/wdp/tests/derivation_controls/pregenesis_owe05_slice.rs) (`pregenesis_running_pair_x_vs_y_shares_report_but_splits_answer`).
+## 3. Obstruction, decoder, compression, repair
 
-countermodel: `x` (`bits = [false, true]`) and `y` (`bits = [false]`) share identical frame bytes `[0x3C, 0x3E]` and equal `receive` output (`Ok(Receipt::Mark)`), yet `evaluate_pregenesis_offer` accepts `x` and returns `Err(BridgeRefusal::SingletonCarrier)` on `y`.
-obstructs: Any decoder or verifier that decides occurrence licensing solely from `receive(frame)`.
+For reports and needs into a common codomain, `Aleph.Obstruction.O` is:
 
----
+```lean
+pi a = pi b ∧ need a ≠ need b
+```
 
-## 3. Typed Handoff to `ANA-001-SN` and Queued `ANA-000` Bands
+`O_blocks_factors` says such a pair blocks a factor `d` with `d (pi x) = need x` for every `x`. Absence of an `O` pair does not build that factor. `empty_source_no_pair` and `empty_source_no_factors` hold together on the empty source.
 
-Pending `ANA-000` bands (`ANA000-DK`, `ANA000-G3`, `ANA000-U1`) remain scheduled for intake from:
-- [`ANA-003-GEN/`](../ANA-003-GEN/README.md) (`Ch01_GroundAndDiff.lean`, `Ch02_FibersAndU1.lean`),
-- [`fm/lean/AnomalonCosmos/`](../../../../fm/lean/SourceTaxonomy.md) (`ZeroEquivalence`, `MinimalSeparation`, `PrimitiveDifference`, `U0/`, `U1/`),
-- [`dag/derivations/01_pregenesis/`](../../../../dag/derivations/01_pregenesis/) and [`02_genesis/`](../../../../dag/derivations/02_genesis/README.md),
-- [`experiments/0_u0_u1_genesis_results/`](../../../../experiments/0_u0_u1_genesis_results/GENESIS.md).
+An encoder of the old report preserves an equality obstruction: `Aleph.removal_needs_structure`, and the teaching form `equality_postprocess_is_removal`. Postprocessing the report while the need stays put is not a repair. A repair changes the obligations, the structure, or the permitted report. One repaired pair, a preserved distinction, adequacy for a finite task, an executed repair, and a minimum are different contracts.
 
-Handoff invariants preserved for [`ANA-001-SN`](../ANA-001-SN/paper.md):
-- Must define an initial-admission transition moving from an empty expression carrier to an inhabited expression stage without reusing an unchanged total forgetting map (`empty_expr_no_lawful_lift_to_unit` in `ANA-001-SN`).
-- Preserves `OWE-05` (semantic occurrence supply from `<>` alone) and host univalence obstruction (`OWE-350`) explicitly `OPEN`.
+The teaching pattern and the concrete pairs below are not the same objects.
 
----
+## 4. What the bytes do, and what they do not
 
-## 4. Claim-Hygiene Summary
+`Aleph.PointedRelations.receive_exact` says, for every `frame : List UInt8`,
 
-1. **What it supports:** A self-contained, Init-only Lean `v4.33.0` proof (`PreGenesisOwe05Bridge.lean`, `0 sorry`, `0 Classical.choice`, `0` custom axioms) and matching Rust executable check (`pregenesis_owe05_slice.rs`) constructing the conditional bridge from `OWE-05`'s supplied `Licensed` terms to `Beginning.oneOcc` / `PointedInitiality.d2` / `beginningBill`, together with negative witnesses (`Unit`, constant `Bool`, 3-point duplicate fiber, self-loop, `s2`, malformed `"<?"`) and the Pre-Genesis running pair `(x, y)`.
-2. **What it does not support:** Unconditional derivation of `(X, report, UniqueFibers report)` from the raw bytes `<>`, or completed intake of `ANA000-DK`, `ANA000-G3`, and `ANA000-U1` (`PAPER` bands `DK`/`G3`/`U1` remain `PENDING`).
-3. **Narrowest defensible claim:** Given explicit `Terms` `(frame = [0x3C, 0x3E], receiptScope = reportScope, report : X → Bool, UniqueFibers report)`, the induced oriented two-point relation on `X` models `beginningBill` and is isomorphic in `PtdRel` to `oneOcc` and `d2`, whereas raw bytes `<>` alone underdetermine both `Ends` and `beginningBill`.
-4. **Next test needed:** Ingest `ANA000-DK`, `ANA000-G3`, and `ANA000-U1` into `ANA-000` / `fm/lean/AnomalonCosmos/` (`D`/`Z` quotient descent, 3-point transitivity obstruction, and `U0`/`U1` renewal) and verify the full `AnomalonCosmos` `Init`-only Spine build under Lean `4.33.0` (`-DwarningAsError=true`).
+```lean
+receive frame = some .mark ↔ frame = markBytes
+```
+
+with `markBytes = [0x3C, 0x3E]`. `#print axioms` on this build reported that the theorem does not depend on any axioms. The receipt is not an occurrence.
+
+`Denotes` in `Aleph.LicensedFrames` is
+
+```lean
+text = inscription ∧ ∀ other : Occurrence, other = occurrence
+```
+
+That is the spelling `inscription` together with uniqueness inside the supplied occurrence type. It is not a semantic interpretation of the raw bytes. A genuine interpretation would be a further supplied structure.
+
+`bytes_underdetermine_occurrence` says `receive markBytes = some .mark` and `inscription = "<>"` while no classifier of that spelling decides `Ends`, no irreflexive relation on `Unit` holds of a pair, and no `PtdRel` with carrier `Unit` satisfies `beginningBill`. `#print axioms` reported no axioms for that theorem.
+
+`OWE-05` stays `OPEN`. `receive`, `Licensed`, `oneOcc_initial`, and `d2_initial` do not construct `(X, report, UniqueFibers report)` from `[0x3C, 0x3E]`. The mark does not generate a second mark, a relation, arithmetic, or a higher system.
+
+## 5. Three pairs, three types
+
+These are not one object.
+
+1. **Running offers** (`pregenesis_running_pair`). `preGenesisHistoryX` is `Bool` with the identity report. `preGenesisHistoryY` is `Unit` with the constant-false report. Both frames are `markBytes`. `x` is `Licensed` and induces a `beginningBill` model. `y` is not `Licensed`. This is a `Type`-valued `PreGenesisOffer`.
+2. **Indexed collision** (`pregenesis_indexed_is_collision`). `indexedX` and `indexedY` are `IndexedOffer` values. The frame components agree and `acceptsIndexed` does not. That pair is `Aleph.Obstruction.O`, hence `Collision`. It blocks a decoder of the frame report onto that need (`O_blocks_factors`). This session did not rebuild `ConstructionReceipts`.
+3. **Carrier inequality** (`pregenesis_pair_is_collision`). The history frames agree and `preGenesisHistoryX.X ≠ preGenesisHistoryY.X` (`Unit ≠ Bool`). That is not an `IndexedOffer` obstruction.
+
+The Rust control `pregenesis_owe05_slice.rs` uses finite bit lists and `BridgeRefusal::SingletonCarrier`. A passing Rust test is not equivalence with these Lean types.
+
+## 6. Handoff
+
+`ANA000-DK` is `NOT_PORTED`. `ANA000-G3` in Aleph, `g3_not_transitive`, is purchased nearness on `10`, `11`, and `12`: neighbors agree and the endpoints do not. It is not the historical quotient block. `ANA000-U1` stays `OPEN`. `L_lex_minimum` attains lex cost `(2, 1)` on the declared `R2L` task. That attainment does not close the intake band.
+
+[`ANA-001-SN`](../ANA-001-SN/paper.md) supplies its own terms, including the empty-expression lift boundary. Reading order is not a proof dependency. The mark does not generate that boundary.
+
+## 7. Claim hygiene
+
+1. **Supports:** The mark presentation; Requirement A on one directed witness; Requirement B only under `Licensed`; `receive_exact`; `Denotes` as spelling plus uniqueness; `bytes_underdetermine_occurrence`; the three distinguished pairs.
+2. **Does not support:** Generating a carrier from `<>`; closing `OWE-05`; identifying Requirement A with `UniqueFibers`; treating the historical bridge or the Rust slice as the active owner.
+3. **Narrowest claim:** On the stated terms, `fm/lean/Aleph` is the owner. The bridge file is historical evidence.
+4. **Next test:** A theorem that builds `(X, report, UniqueFibers)` from the bytes alone would be required to close `OWE-05`. None is in Aleph.

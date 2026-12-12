@@ -1,4 +1,4 @@
-import WitnessedDifference.ResidueRefinement
+import Aleph.«1.1.0.0.148.ResidueRefinement»
 
 namespace Reasoning.EncounterTestimony
 

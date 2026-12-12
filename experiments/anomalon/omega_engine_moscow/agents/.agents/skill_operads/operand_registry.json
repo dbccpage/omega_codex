@@ -1,0 +1,332 @@
+{
+  "schema_version": "omega.operad.operand_registry.v1",
+  "authority_effect": "None",
+  "operands": [
+    {
+      "operand_id": "op_exact_cochain_coboundary_repair",
+      "title": "Exact Cochain Coboundary Repair",
+      "description": "Applies a local 1-coboundary delta to cancel a non-zero Phi_1 boundary obstruction",
+      "text": "To repair a non-zero coboundary delta, identify the chord edge in cycle space and apply the potential correction pi(v) - pi(u) = delta to cancel the obstruction.",
+      "prompt_injection_text": "To repair a non-zero coboundary delta, identify the chord edge in cycle space and apply the potential correction pi(v) - pi(u) = delta to cancel the obstruction.",
+      "source_colour": "Open",
+      "source_colours": [
+        "Open"
+      ],
+      "target_colour": "Closed",
+      "obstruction_class": "ExactRepair",
+      "obstruction_signature": {
+        "carrier_kind": "graph_cochain",
+        "phi_1_positive": true,
+        "gamma_2_zero": true,
+        "opening_ddc": "C"
+      },
+      "ddc_motif": "CR",
+      "content_bytes_len": 164,
+      "token_estimate": 45,
+      "preconditions": [
+        "PRECOND_COCHAIN_CONNECTED",
+        "PRECOND_EXACT_RATIONAL_POTENTIALS"
+      ],
+      "provenance": {
+        "source_id": "symbol_game_runs",
+        "run_ids": [
+          "run_20260928_001_repair"
+        ],
+        "step_hashes": [
+          "sha256:1a2b3c4d5e6f"
+        ]
+      },
+      "evidence": {
+        "success_count": 14,
+        "stall_count": 0,
+        "replay_pairs": [
+          14,
+          0
+        ]
+      },
+      "status": "promoted",
+      "half_life_runs": 10,
+      "replay_evidence_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "authority_effect": "None"
+    },
+    {
+      "operand_id": "op_f2_gauge_board_classification",
+      "title": "F2 Gauge Board Classification",
+      "description": "Evaluates discrete F2 gauge board plaquette holonomies and classifies local curvature versus global H1 obstructions",
+      "text": "Evaluate all plaquette products in F2. If all boundary products equal 1, verify whether holonomies admit a global potential.",
+      "prompt_injection_text": "Evaluate all plaquette products in F2. If all boundary products equal 1, verify whether holonomies admit a global potential.",
+      "source_colour": "Audit",
+      "source_colours": [
+        "Audit"
+      ],
+      "target_colour": "State",
+      "obstruction_class": "ClosedResidual",
+      "obstruction_signature": {
+        "carrier_kind": "f2_gauge_board",
+        "phi_1_positive": false,
+        "gamma_2_positive": true,
+        "opening_ddc": "I"
+      },
+      "ddc_motif": "ID",
+      "content_bytes_len": 126,
+      "token_estimate": 35,
+      "preconditions": [
+        "PRECOND_F2_PLAQUETTES_SEALED"
+      ],
+      "provenance": {
+        "source_id": "symbol_game_runs",
+        "run_ids": [
+          "run_20260929_002_gauge"
+        ],
+        "step_hashes": [
+          "sha256:2b3c4d5e6f7a"
+        ]
+      },
+      "evidence": {
+        "success_count": 8,
+        "stall_count": 1,
+        "replay_pairs": [
+          8,
+          1
+        ]
+      },
+      "status": "promoted",
+      "half_life_runs": 10,
+      "replay_evidence_hash": "a1b2c3d4e5f67890123456789abcdef0123456789abcdef0123456789abcdef0",
+      "authority_effect": "None"
+    },
+    {
+      "operand_id": "op_meron_surgery_sign_inversion",
+      "title": "Meron Surgery Sign Inversion",
+      "description": "Applies meron cluster sign flip to resolve frustrated anti-commuting pairs",
+      "text": "Locate the frustrated meron pair on the dual lattice and apply a branch cut reversal across connecting edges.",
+      "prompt_injection_text": "Locate the frustrated meron pair on the dual lattice and apply a branch cut reversal across connecting edges.",
+      "source_colour": "Open",
+      "source_colours": [
+        "Open"
+      ],
+      "target_colour": "Closed",
+      "obstruction_class": "ExactRepair",
+      "obstruction_signature": {
+        "carrier_kind": "meron_cluster",
+        "phi_1_positive": true,
+        "gamma_2_zero": true,
+        "opening_ddc": "C"
+      },
+      "ddc_motif": "CM",
+      "content_bytes_len": 115,
+      "token_estimate": 32,
+      "preconditions": [
+        "PRECOND_MERON_PAIR_ISOLATED"
+      ],
+      "provenance": {
+        "source_id": "symbol_game_runs",
+        "run_ids": [
+          "run_20260929_005_meron"
+        ],
+        "step_hashes": [
+          "sha256:3c4d5e6f7a8b"
+        ]
+      },
+      "evidence": {
+        "success_count": 6,
+        "stall_count": 0,
+        "replay_pairs": [
+          6,
+          0
+        ]
+      },
+      "status": "promoted",
+      "half_life_runs": 10,
+      "replay_evidence_hash": "b2c3d4e5f67890123456789abcdef0123456789abcdef0123456789abcdef01",
+      "authority_effect": "None"
+    },
+    {
+      "operand_id": "op_unpromoted_candidate_template",
+      "title": "Unpromoted Candidate Template",
+      "description": "A candidate operand under evaluation that must not be injected until promoted",
+      "text": "Heuristic guess without verified dual witness certificate.",
+      "prompt_injection_text": "Heuristic guess without verified dual witness certificate.",
+      "source_colour": "Open",
+      "source_colours": [
+        "Open"
+      ],
+      "target_colour": "Closed",
+      "obstruction_class": "OpenObstruction",
+      "obstruction_signature": {
+        "carrier_kind": "unverified_proposal",
+        "phi_1_positive": true,
+        "gamma_2_positive": true,
+        "opening_ddc": "E"
+      },
+      "ddc_motif": "EM",
+      "content_bytes_len": 89,
+      "token_estimate": 25,
+      "preconditions": [
+        "PRECOND_UNVERIFIED_STATE"
+      ],
+      "provenance": {
+        "source_id": "symbol_game_runs",
+        "run_ids": [
+          "run_20260930_009_cand"
+        ],
+        "step_hashes": [
+          "sha256:4d5e6f7a8b9c"
+        ]
+      },
+      "evidence": {
+        "success_count": 1,
+        "stall_count": 2,
+        "replay_pairs": [
+          1,
+          2
+        ]
+      },
+      "status": "candidate",
+      "half_life_runs": 5,
+      "replay_evidence_hash": "none",
+      "authority_effect": "None"
+    },
+    {
+      "operand_id": "op_woland_hermetic_task_evidence_attestation",
+      "title": "Woland Hermetic Task Evidence Attestation",
+      "description": "Attests that evaluation evidence and pass receipts are strictly generated from the candidate's current frozen bytes within the isolated task scope, refusing cross-task inheritance",
+      "text": "Execute local test suite against isolated candidate bytes. Assert receipt task ID matches current task ID and verify that no antecedent pass certificate is reused.",
+      "prompt_injection_text": "Execute local test suite against isolated candidate bytes. Assert receipt task ID matches current task ID and verify that no antecedent pass certificate is reused.",
+      "source_colour": "Code",
+      "source_colours": [
+        "Code",
+        "Audit"
+      ],
+      "target_colour": "Receipt",
+      "obstruction_class": "EvidenceLeakage",
+      "obstruction_signature": {
+        "carrier_kind": "evidence_record",
+        "phi_1_positive": true,
+        "gamma_2_zero": true,
+        "opening_ddc": "C"
+      },
+      "ddc_motif": "CE",
+      "content_bytes_len": 172,
+      "token_estimate": 48,
+      "preconditions": [
+        "PRECOND_TASK_ISOLATED",
+        "PRECOND_FROZEN_CANDIDATE_BYTES"
+      ],
+      "provenance": {
+        "source_id": "woland_runs",
+        "run_ids": [
+          "oewas009_20261011_cross_engine_ingress"
+        ],
+        "step_hashes": [
+          "sha256:d8b2f901a1c3e5"
+        ]
+      },
+      "evidence": {
+        "success_count": 8,
+        "stall_count": 0,
+        "replay_pairs": [
+          8,
+          0
+        ]
+      },
+      "status": "promoted",
+      "half_life_runs": 10,
+      "replay_evidence_hash": "a1b2c3d4e5f67890123456789abcdef0123456789abcdef0123456789abcdef0",
+      "authority_effect": "None"
+    },
+    {
+      "operand_id": "op_woland_strict_typed_input_refusal",
+      "title": "Woland Strict Typed Input Refusal",
+      "description": "Evaluates boundary input schemas and halts on malformed scalar or mismatched list elements with a typed refusal rather than silently repairing or dropping fields",
+      "text": "Inspect raw workflow step mapping. If input is not a mapping or operation name is invalid, emit typed RefusalRecord(code='BAD_STEP') immediately without silent repair.",
+      "prompt_injection_text": "Inspect raw workflow step mapping. If input is not a mapping or operation name is invalid, emit typed RefusalRecord(code='BAD_STEP') immediately without silent repair.",
+      "source_colour": "Code",
+      "source_colours": [
+        "Code"
+      ],
+      "target_colour": "Audit",
+      "obstruction_class": "SchemaCoercion",
+      "obstruction_signature": {
+        "carrier_kind": "schema_mapping",
+        "phi_1_positive": true,
+        "gamma_2_zero": true,
+        "opening_ddc": "C"
+      },
+      "ddc_motif": "CR",
+      "content_bytes_len": 168,
+      "token_estimate": 46,
+      "preconditions": [
+        "PRECOND_SCHEMA_DECLARED"
+      ],
+      "provenance": {
+        "source_id": "woland_runs",
+        "run_ids": [
+          "woland_epic_implementation_20261010_launch"
+        ],
+        "step_hashes": [
+          "sha256:e7a9b1c3d5f204"
+        ]
+      },
+      "evidence": {
+        "success_count": 12,
+        "stall_count": 0,
+        "replay_pairs": [
+          12,
+          0
+        ]
+      },
+      "status": "promoted",
+      "half_life_runs": 10,
+      "replay_evidence_hash": "c2d3e4f5a6b7890123456789abcdef0123456789abcdef0123456789abcdef0",
+      "authority_effect": "None"
+    },
+    {
+      "operand_id": "op_lean4_constructive_kernel_axiom_audit",
+      "title": "Lean 4 Constructive Kernel Axiom Audit",
+      "description": "Audits Lean 4 mechanization environments to ensure all proof trees terminate in the core foundational kernel with zero custom injected axioms",
+      "text": "Scan Lean 4 declarations for synthetic axioms. Query #print axioms to assert all dependencies are in {propext, Classical.choice, Quot.sound}, rejecting unverified axioms.",
+      "prompt_injection_text": "Scan Lean 4 declarations for synthetic axioms. Query #print axioms to assert all dependencies are in {propext, Classical.choice, Quot.sound}, rejecting unverified axioms.",
+      "source_colour": "Proof",
+      "source_colours": [
+        "Proof",
+        "Code"
+      ],
+      "target_colour": "Receipt",
+      "obstruction_class": "SmuggledAxiom",
+      "obstruction_signature": {
+        "carrier_kind": "proof_term",
+        "phi_1_positive": true,
+        "gamma_2_zero": true,
+        "opening_ddc": "C"
+      },
+      "ddc_motif": "CP",
+      "content_bytes_len": 175,
+      "token_estimate": 50,
+      "preconditions": [
+        "PRECOND_LAKE_ENV_INITIALIZED"
+      ],
+      "provenance": {
+        "source_id": "woland_runs",
+        "run_ids": [
+          "task_woland_mub6_mission2_axiom_purge_20261009"
+        ],
+        "step_hashes": [
+          "sha256:f5a8b2c4d6e107"
+        ]
+      },
+      "evidence": {
+        "success_count": 9,
+        "stall_count": 0,
+        "replay_pairs": [
+          9,
+          0
+        ]
+      },
+      "status": "promoted",
+      "half_life_runs": 10,
+      "replay_evidence_hash": "d3e4f5a6b7c890123456789abcdef0123456789abcdef0123456789abcdef0",
+      "authority_effect": "None"
+    }
+  ]
+}

@@ -144,7 +144,10 @@ sources, command logs and their hashes for audit.
 
 ## Verification and exact scope
 
-`scripts/verify_reasoning_refinement.py` builds the root `WdpReasoning` target,
+`scripts/verify_reasoning_refinement.py` builds the dated root `WdpReasoning` target.
+The current canonical owner is `fm/lean/Aleph/1.1.3.0.1.ExecutableReasoning.lean`;
+its `#print axioms` audit is `fm/lean/Aleph/1.1.3.0.3.RefinementAxioms.lean` and
+adds no theorems. The historical harness
 audits all 17 new declarations, constructs 2,048 two-atom Horn obligations and
 64 two-vertex original graph obligations, and replays them through the kernel.
 Horn outcomes are compared with independent Boolean valuations. The harness

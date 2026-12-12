@@ -28,6 +28,8 @@ const SCOPE: &str = "Lean core module and theorem dependency census; no legacy p
 #[derive(Clone, Debug, PartialEq)]
 pub struct ModuleConfig {
     pub module: String,
+    /// Former command-line names for this active source owner.
+    pub aliases: Vec<String>,
     /// Historical module-table field, retained for compatibility; Lean resolves theorem names.
     pub namespace: String,
     pub allowed_axioms: BTreeSet<String>,
@@ -39,6 +41,8 @@ pub struct ModuleConfig {
     pub standalone: bool,
     /// Optional Lake configuration next to the receipt, for proofs with archived imports.
     pub scoped_lakefile: Option<String>,
+    /// Explicit physical imports when a scoped project and an older edition use the same module name.
+    pub scoped_import_sources: BTreeMap<String, String>,
 }
 
 /// Parse a module table (the JSON text of `docs/lean_receipt_modules.json`).
@@ -53,6 +57,7 @@ pub fn parse_modules(table: &Value) -> Result<Vec<ModuleConfig>, String> {
     };
     let mut out = Vec::with_capacity(entries.len());
     let mut seen = BTreeSet::new();
+    let mut used_aliases = BTreeSet::new();
     for e in entries {
         let text = |key: &str| -> Result<String, String> {
             e[key].as_str().map(str::to_string).ok_or_else(|| format!("module table: missing string `{key}`"))
@@ -60,6 +65,12 @@ pub fn parse_modules(table: &Value) -> Result<Vec<ModuleConfig>, String> {
         let module = text("module")?;
         if !seen.insert(module.clone()) {
             return Err(format!("module table: duplicate module {module}"));
+        }
+        let aliases = e.get("aliases").map(|a| strings(a, "aliases")).transpose()?.unwrap_or_default();
+        for name in &aliases {
+            if codex_check_common::lean_module_components(name).is_none() || !used_aliases.insert(name.clone()) {
+                return Err(format!("module table: invalid or ambiguous alias {name}"));
+            }
         }
         let axioms = strings(&e["allowed_axioms"], "allowed_axioms")?;
         let allowed_axioms: BTreeSet<String> = axioms.iter().cloned().collect();
@@ -79,14 +90,29 @@ pub fn parse_modules(table: &Value) -> Result<Vec<ModuleConfig>, String> {
             }
             _ => return Err(format!("module table: {module} expects a Boolean scoped_project on a Lake module")),
         };
+        let scoped_import_sources = match e.get("scoped_import_sources") {
+            None => BTreeMap::new(),
+            Some(Value::Object(paths)) if scoped_lakefile.is_some() => {
+                let mut sources = BTreeMap::new();
+                for (name, path) in paths {
+                    let source = path.as_str().ok_or("scoped import source path must be a string")?;
+                    codex_check_common::validate_scoped_import(name, source)?;
+                    sources.insert(name.clone(), source.to_owned());
+                }
+                sources
+            }
+            _ => return Err(format!("module table: {module} expects scoped import sources on a scoped project")),
+        };
         out.push(ModuleConfig {
             module,
+            aliases,
             namespace: text("namespace")?,
             allowed_axioms,
             imports: strings(&e["imports"], "imports")?,
             receipt,
             standalone,
             scoped_lakefile,
+            scoped_import_sources,
         });
     }
     Ok(out)
@@ -97,9 +123,14 @@ pub fn modules() -> Result<Vec<ModuleConfig>, String> {
     parse_modules(&codex_check_common::read_json(MODULE_TABLE)?)
 }
 
-/// The table entry of one module.
+/// Resolve exact registered names first so old tables retain their source identity.
+pub fn resolve_module<'a>(table: &'a [ModuleConfig], name: &str) -> Option<&'a ModuleConfig> {
+    table.iter().find(|m| m.module == name).or_else(|| table.iter().find(|m| m.aliases.iter().any(|a| a == name)))
+}
+
+/// The table entry of one module or its previous command-line name.
 pub fn module_config(module: &str) -> Result<ModuleConfig, String> {
-    modules()?.into_iter().find(|m| m.module == module).ok_or_else(|| format!("unknown module {module}"))
+    resolve_module(&modules()?, module).cloned().ok_or_else(|| format!("unknown module {module}"))
 }
 
 /// Source identity used by reviewed receipts. Resolve it with recorded_lean_path before reading.
@@ -139,6 +170,12 @@ pub fn module_source_rel(module: &str) -> String {
         return format!("fm/lean/Math/MUB/{flat}.lean");
     }
     codex_check_common::lean_module_source(module)
+}
+
+impl ModuleConfig {
+    fn import_source(&self, module: &str) -> String {
+        self.scoped_import_sources.get(module).cloned().unwrap_or_else(|| module_source_rel(module))
+    }
 }
 
 /// Theorem name -> set of axioms, from a receipt's `dependencies`; checks the inventory shape
@@ -235,7 +272,7 @@ fn is_word(c: char) -> bool {
     c.is_alphanumeric() || c == '_'
 }
 
-pub use checks_g03::textscan::lean_imported_names as lean_imported_modules;
+pub use codex_check_common::lean_imported_names as lean_imported_modules;
 
 /// SHA-256 of every repository Lean source in the transitive import closure of `module`
 /// (the module itself excluded), keyed by repository-relative path.
@@ -243,11 +280,15 @@ pub use checks_g03::textscan::lean_imported_names as lean_imported_modules;
 /// Imports that do not resolve to a file under `lean4/` (Init, Std, Lean) belong to the
 /// pinned toolchain and are bound by the receipt's toolchain and lean_version fields.
 pub fn import_closure(root: &Path, module: &str) -> BTreeMap<String, String> {
+    import_closure_using(root, module, module_source_rel)
+}
+
+fn import_closure_using(root: &Path, module: &str, source: impl Fn(&str) -> String) -> BTreeMap<String, String> {
     let mut seen: BTreeSet<String> = BTreeSet::new();
     let mut stack = vec![module.to_string()];
     let mut out = BTreeMap::new();
     while let Some(m) = stack.pop() {
-        let rel = module_source_rel(&m);
+        let rel = source(&m);
         let path = recorded_lean_path(root, &rel);
         if !path.is_file() {
             continue;
@@ -644,36 +685,49 @@ fn run_lake(root: &Path, config: &ModuleConfig, args: &[&str]) -> Result<(bool, 
     if let Some(path) = config.scoped_lakefile.as_deref() {
         return run(root, "lake", &[&["-f", path][..], args].concat());
     }
+    if config.module.starts_with("Aleph.") {
+        return run(&root.join("fm/lean"), "lake", args);
+    }
     run(root, "lake", args)
 }
 
-/// Match the scoped project's module graph and source paths to the files being hashed.
-fn verify_scoped_sources(root: &Path, config: &ModuleConfig, closure: &BTreeMap<String, String>) -> Result<(), String> {
+/// Resolve the module and every repository dependency through the selected Lake package.
+fn lake_sources(root: &Path, config: &ModuleConfig) -> Result<BTreeMap<String, std::path::PathBuf>, String> {
     let query = |targets: &[String]| -> Result<String, String> {
         let mut args = vec!["query", "--json"];
         args.extend(targets.iter().map(String::as_str));
         let (ok, stdout, stderr) = run_lake(root, config, &args)?;
         if !ok {
-            return Err(format!("Cannot resolve scoped Lake sources: {stdout}{stderr}"));
+            return Err(format!("Cannot resolve Lake sources: {stdout}{stderr}"));
         }
         Ok(stdout)
     };
     let imports = query(&[format!("+{}:transImports", config.module)])?;
     let mut modules: Vec<String> = serde_json::from_str(&imports).map_err(|e| format!("Invalid Lake import list: {e}"))?;
-    let imported_files: BTreeSet<_> = modules.iter().map(|m| module_source_rel(m)).collect();
-    if imported_files.len() != closure.len() || !imported_files.iter().all(|p| closure.contains_key(p)) {
-        return Err(format!("Scoped Lake import closure differs from the receipt sources for {}", config.module));
-    }
     modules.push(config.module.clone());
     let targets: Vec<_> = modules.iter().map(|m| format!("+{m}:lean")).collect();
     let output = query(&targets)?;
     let paths: Vec<_> = serde_json::Deserializer::from_str(&output)
         .into_iter::<std::path::PathBuf>().collect::<Result<_, _>>().map_err(|e| format!("Invalid Lake source path: {e}"))?;
     if paths.len() != modules.len() {
-        return Err(format!("Incomplete scoped Lake source paths for {}", config.module));
+        return Err(format!("Incomplete Lake source paths for {}", config.module));
     }
-    for (module, resolved) in modules.iter().zip(paths) {
-        let expected = recorded_lean_path(root, &module_source_rel(module));
+    Ok(modules.into_iter().zip(paths).collect())
+}
+
+/// Match the scoped project's module graph and source paths to the files being hashed.
+fn verify_scoped_sources(root: &Path, config: &ModuleConfig, closure: &BTreeMap<String, String>) -> Result<(), String> {
+    let sources = lake_sources(root, config)?;
+    let imports: BTreeSet<_> = sources.keys().filter(|&name| name != &config.module).map(|name| name.as_str()).collect();
+    if let Some(extra) = config.scoped_import_sources.keys().find(|name| !imports.contains(name.as_str())) {
+        return Err(format!("Scoped source override {extra} is outside the Lake import closure of {}", config.module));
+    }
+    let imported_files: BTreeSet<_> = imports.iter().map(|m| config.import_source(m)).collect();
+    if imported_files.len() != closure.len() || !imported_files.iter().all(|p| closure.contains_key(p)) {
+        return Err(format!("Scoped Lake import closure differs from the receipt sources for {}", config.module));
+    }
+    for (module, resolved) in sources {
+        let expected = recorded_lean_path(root, &config.import_source(&module));
         let canonical = |p: &Path| p.canonicalize().map_err(|e| format!("{}: {e}", p.display()));
         if canonical(&root.join(&resolved))? != canonical(&expected)? {
             return Err(format!("Scoped Lake source path mismatch for {module}: {} vs {}", resolved.display(), expected.display()));
@@ -699,12 +753,14 @@ pub fn environment_census(root: &Path, config: &ModuleConfig) -> Result<Census, 
             return Err(format!("lean --print-prefix failed: {err}"));
         }
         let olean_dir = tmp.path().join("olean");
-        let olean = olean_dir.join(format!("{}.olean", module.replace('.', "/")));
+        let parts = codex_check_common::lean_module_components(module)
+            .ok_or_else(|| format!("Invalid Lean module name: {module}"))?;
+        let olean = olean_dir.join(format!("{}.olean", parts.join("/")));
         if let Some(parent) = olean.parent() {
             std::fs::create_dir_all(parent).map_err(|e| format!("{}: {e}", parent.display()))?;
         }
         let src = recorded_lean_path(root, &module_source_rel(module));
-        let directory = src.ancestors().nth(module.split('.').count())
+        let directory = src.ancestors().nth(parts.len())
             .ok_or_else(|| format!("Invalid source path for {module}: {}", src.display()))?;
         let (ok, out, err) = run(
             root,
@@ -765,7 +821,37 @@ pub fn check(root: &Path, config: &ModuleConfig) -> Result<Receipt, String> {
         }).transpose()
     };
     let lakefile_before = lakefile_digest()?;
-    let closure_before = import_closure(root, module);
+    // The Aleph package selects among several local source directories. Ask
+    // Lake which files it compiles instead of hashing legacy relocation paths.
+    let aleph_sources = || -> Result<BTreeMap<String, String>, String> {
+        if !module.starts_with("Aleph.") || config.standalone || config.scoped_lakefile.is_some() {
+            return Ok(BTreeMap::new());
+        }
+        let canonical_root = root.canonicalize().map_err(|e| e.to_string())?;
+        let mut sources = BTreeMap::new();
+        for (name, path) in lake_sources(root, config)? {
+            let path = root.join(path).canonicalize().map_err(|e| e.to_string())?;
+            let relative = path.strip_prefix(&canonical_root)
+                .map_err(|_| format!("Lake source outside the checkout: {}", path.display()))?;
+            let relative = relative.to_string_lossy().replace('\\', "/");
+            if name == module && relative != source_rel {
+                return Err(format!("Unexpected Lake source for {module}: {relative}"));
+            }
+            sources.insert(name, relative);
+        }
+        Ok(sources)
+    };
+    let resolved = aleph_sources()?;
+    let closure = || -> Result<BTreeMap<String, String>, String> {
+        if resolved.is_empty() {
+            return Ok(import_closure_using(root, module, |name| config.import_source(name)));
+        }
+        resolved.iter().filter(|(name, _)| name.as_str() != module).map(|(_, path)| {
+            let bytes = std::fs::read(root.join(path)).map_err(|e| format!("{path}: {e}"))?;
+            Ok((path.clone(), sha256_hex(&bytes)))
+        }).collect()
+    };
+    let closure_before = closure()?;
     if config.scoped_lakefile.is_some() {
         verify_scoped_sources(root, config, &closure_before)?;
     }
@@ -828,7 +914,8 @@ pub fn check(root: &Path, config: &ModuleConfig) -> Result<Receipt, String> {
     }
     if sha256_hex(&read_source()?) != source_before
         || sha256_hex(&raw) != source_before
-        || import_closure(root, module) != closure_before
+        || closure()? != closure_before
+        || aleph_sources()? != resolved
         || lakefile_digest()? != lakefile_before
     {
         return Err("Lean source or import closure changed during verification".into());
@@ -848,12 +935,17 @@ pub fn check(root: &Path, config: &ModuleConfig) -> Result<Receipt, String> {
     }
     let mut direct = Vec::new();
     for name in &config.imports {
-        let rel = module_source_rel(name);
-        // Lake resolves these namespaces from the pinned toolchain unless a
-        // repository source supplies the module. Always hash a local source.
-        if matches!(name.split('.').next(), Some("Init" | "Std" | "Lean"))
-            && !recorded_lean_path(root, &rel).is_file()
-        {
+        let toolchain_import = matches!(name.split('.').next(), Some("Init" | "Std" | "Lean"));
+        if !resolved.is_empty() {
+            if let Some(rel) = resolved.get(name) {
+                direct.push((rel.clone(), J::str(&closure_before[rel])));
+            } else if !toolchain_import {
+                return Err(format!("No repository source resolved by Lake for {name}"));
+            }
+            continue;
+        }
+        let rel = config.import_source(name);
+        if toolchain_import && !recorded_lean_path(root, &rel).is_file() {
             continue;
         }
         let bytes = std::fs::read(recorded_lean_path(root, &rel)).map_err(|e| format!("{rel}: {e}"))?;

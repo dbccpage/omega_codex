@@ -3,7 +3,7 @@ import Derivation.Counting
 import Derivation.Ext
 import Derivation.FormTransport
 import Derivation.Initiality
-import Derivation.IsoBridge
+import Aleph.«0.4.4.0.34.IsoBridge»
 import Derivation.ResidualClosure
 import Derivation.RuleBridge
 import AntimorphicInvolution

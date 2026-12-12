@@ -1,21 +1,24 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/ResidueRefinement.lean",
-  "source_sha256": "44b3cba1d20e75465aefa98e79d90c4f92c060ad3eda486e072756a54a756f2a",
+  "source": "fm/lean/Aleph/1.1.0.0.148.ResidueRefinement.lean",
+  "source_sha256": "66c3246eed127ca2bb9bebf1293c7d193a64516900061b674429811b0f79c27b",
   "direct_imports": {
     "fm/lean/Math/Reasoning/ReportClosure.lean": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
-    "fm/lean/ReportDescent.lean": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
-    "fm/lean/SummarySufficiency.lean": "1ecdee9262c03d2be3eb988eb2510dd57ae59a881273e02b079d46e24d66080e",
-    "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+    "fm/lean/Derivations/Reasoning/ReportDescent.lean": "ae98e0c0383d8f353be86a51b77e74ef0aeb19176917a39a0deb760ac769bc5e",
+    "fm/lean/AnomalonCosmos/loose_files/SummarySufficiency.lean": "1ecdee9262c03d2be3eb988eb2510dd57ae59a881273e02b079d46e24d66080e",
+    "fm/lean/Aleph/1.1.0.0.28.FiniteHermitianization.lean": "0640458afa8735a733611ed4c65246afebcf6a9cbb049df99d677ee23b6d1645"
   },
   "import_closure": {
+    "fm/lean/Aleph/1.1.0.0.28.FiniteHermitianization.lean": "0640458afa8735a733611ed4c65246afebcf6a9cbb049df99d677ee23b6d1645",
+    "fm/lean/AnomalonCosmos/loose_files/ReportDescent.lean": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
+    "fm/lean/AnomalonCosmos/loose_files/SummarySufficiency.lean": "1ecdee9262c03d2be3eb988eb2510dd57ae59a881273e02b079d46e24d66080e",
+    "fm/lean/Archive/AdditiveTensorCompletion.lean": "f5f5504ce303dfb3e38986ff006c7dfd34b7e77b91a0821efc965d05f3e49957",
+    "fm/lean/Derivations/Reasoning/ReportDescent.lean": "ae98e0c0383d8f353be86a51b77e74ef0aeb19176917a39a0deb760ac769bc5e",
+    "fm/lean/Derivations/Reasoning/WalkHolonomy.lean": "a5212ad03b43151cb0667ea88c07d3bf0f971459567ec8ed3f9fd554a7e3d64a",
+    "fm/lean/Math/Algebra/RawFractionArithmetic.lean": "543750690524cb2f43ebc73f4d268a3edc6a43e374ef8ff67642ef3093afff13",
+    "fm/lean/Math/Probability/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9",
     "fm/lean/Math/Reasoning/ReportClosure.lean": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
-    "fm/lean/ReportDescent.lean": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
-    "fm/lean/SummarySufficiency.lean": "1ecdee9262c03d2be3eb988eb2510dd57ae59a881273e02b079d46e24d66080e",
-    "fm/lean/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9",
-    "fm/lean/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
-    "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
-    "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+    "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean": "1e66657577240fefecd524d17cd878211eecb5aaa1993c932b1596bf70ff369f"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

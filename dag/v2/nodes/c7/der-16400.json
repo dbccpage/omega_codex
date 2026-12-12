@@ -17,7 +17,7 @@
       ]
     },
     {
-      "content_sha256": "bcb984b45b1dac27a043c7e21d784102c08d85df74fb9f777e2543e85ab8975d",
+      "content_sha256": "af2728c180231f39fba86ba97a456bf73891eed7731da1799207f95d0c7e666a",
       "kind": "local_disk",
       "path": "fm/lean/Math/InformationTheory/ObserverPairs.lean",
       "role": "secondary_lean_source"
@@ -81,7 +81,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Delta descends on the two residual-quotient arguments with output modulo S exactly when delta is congruent modulo S. Two pairs of equivalent representatives whose deltas are unrelated by S refute any such factor.",
   "statement_sha256": "39db748f18044aa6844c1c81555508d9b32c1cccf9b5d79a5bc5d045d075daf8",

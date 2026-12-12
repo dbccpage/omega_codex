@@ -1,4 +1,4 @@
-import WitnessedDifference.CarryingMapObstruction
+import Aleph.«1.1.0.0.5.CarryingMapObstruction»
 import Computation.CircuitCounting
 
 /-! OWE-38. An asserted edge in either orientation separates its two colours.

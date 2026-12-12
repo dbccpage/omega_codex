@@ -1,0 +1,1012 @@
+{
+ "schema": "omega.retired-tests.v1",
+ "authority_effect": "None",
+ "base_commit": "b1962ba10a071cdebd737c87aa90d0edf7c330ce",
+ "decision_record": "omega_engine_pfp/PILOT_CORPUS_RETIRED.md",
+ "dispositions": {
+  "moved_and_runnable": "a successor with the same test names exists at the named commit and passed in the recorded run",
+  "moved_not_green_here": "a successor exists but did not pass in the recorded run; treated as owed",
+  "replaced_in_place": "the test was rewritten in the same file under a new name to assert current behaviour; the successor names are listed and must exist",
+  "retired_with_feature": "the feature it tested is retired here and now refuses with a typed error",
+  "still_owed": "a control whose subject still exists here; owed until the named decision is made"
+ },
+ "counts": {
+  "test_bearing_files_removed": 45,
+  "files_removed_without_tests": 1,
+  "test_functions_in_removed_files": 376,
+  "test_functions_removed_from_retained_files": 47,
+  "entries_by_disposition": {
+   "moved_and_runnable": 10,
+   "moved_not_green_here": 30,
+   "replaced_in_place": 2,
+   "retired_with_feature": 22
+  }
+ },
+ "recorded_run": {
+  "what": "successor test files at the destination commit",
+  "command": "PYTHONPATH=. python -m pytest <successor files>",
+  "environment": "anomalon .venv, Linux cloud container, 2026-11-11",
+  "result": "297 passed, 135 failed, 61 errors over all successor files"
+ },
+ "entries": [
+  {
+   "path": "omega_engine_pfp/tests/installed_package_probe.py",
+   "kind": "file",
+   "tests_at_base": 0,
+   "disposition": "moved_and_runnable",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/installed_package_probe.py",
+    "test_names_matched": 0,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/installed_package_probe.py",
+    "local_result": null
+   },
+   "decision": "Helper module with no tests; its consumers moved with it."
+  },
+  {
+   "path": "omega_engine_pfp/tests/judge_audit/test_current_owner.py",
+   "kind": "file",
+   "tests_at_base": 6,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/judge_audit/test_current_owner.py",
+    "test_names_matched": 6,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/judge_audit/test_current_owner.py",
+    "local_result": {
+     "failed": 1,
+     "passed": 7
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/judge_audit/test_custody_and_leakage.py",
+   "kind": "file",
+   "tests_at_base": 6,
+   "disposition": "moved_and_runnable",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/judge_audit/test_custody_and_leakage.py",
+    "test_names_matched": 6,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/judge_audit/test_custody_and_leakage.py",
+    "local_result": {
+     "passed": 8
+    }
+   },
+   "decision": null
+  },
+  {
+   "path": "omega_engine_pfp/tests/judge_audit/test_end_to_end_fake_packages.py",
+   "kind": "file",
+   "tests_at_base": 6,
+   "disposition": "moved_and_runnable",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/judge_audit/test_end_to_end_fake_packages.py",
+    "test_names_matched": 6,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/judge_audit/test_end_to_end_fake_packages.py",
+    "local_result": {
+     "passed": 6
+    }
+   },
+   "decision": null
+  },
+  {
+   "path": "omega_engine_pfp/tests/judge_audit/test_reference_values.py",
+   "kind": "file",
+   "tests_at_base": 6,
+   "disposition": "moved_and_runnable",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/judge_audit/test_reference_values.py",
+    "test_names_matched": 6,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/judge_audit/test_reference_values.py",
+    "local_result": {
+     "passed": 15
+    }
+   },
+   "decision": null
+  },
+  {
+   "path": "omega_engine_pfp/tests/judge_audit/test_semantic.py",
+   "kind": "file",
+   "tests_at_base": 5,
+   "disposition": "moved_and_runnable",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/judge_audit/test_semantic.py",
+    "test_names_matched": 5,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/judge_audit/test_semantic.py",
+    "local_result": {
+     "passed": 5
+    }
+   },
+   "decision": null
+  },
+  {
+   "path": "omega_engine_pfp/tests/judge_audit/test_static_analysis.py",
+   "kind": "file",
+   "tests_at_base": 4,
+   "disposition": "moved_and_runnable",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/judge_audit/test_static_analysis.py",
+    "test_names_matched": 4,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/judge_audit/test_static_analysis.py",
+    "local_result": {
+     "passed": 5
+    }
+   },
+   "decision": null
+  },
+  {
+   "path": "omega_engine_pfp/tests/judge_audit/test_summaries.py",
+   "kind": "file",
+   "tests_at_base": 2,
+   "disposition": "moved_and_runnable",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/judge_audit/test_summaries.py",
+    "test_names_matched": 2,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/judge_audit/test_summaries.py",
+    "local_result": {
+     "passed": 2
+    }
+   },
+   "decision": null
+  },
+  {
+   "path": "omega_engine_pfp/tests/judge_audit/test_worker_and_responders.py",
+   "kind": "file",
+   "tests_at_base": 9,
+   "disposition": "moved_and_runnable",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/judge_audit/test_worker_and_responders.py",
+    "test_names_matched": 9,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/judge_audit/test_worker_and_responders.py",
+    "local_result": {
+     "passed": 9
+    }
+   },
+   "decision": null
+  },
+  {
+   "path": "omega_engine_pfp/tests/mssn_contracts/test_current_mssn_bundle_corpus.py",
+   "kind": "file",
+   "tests_at_base": 24,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/mssn_contracts/test_current_mssn_bundle_corpus.py",
+    "test_names_matched": 24,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/mssn_contracts/test_current_mssn_bundle_corpus.py",
+    "local_result": {
+     "error": 45
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/protocol/test_h3v7n5qf_pin.py",
+   "kind": "file",
+   "tests_at_base": 3,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/protocol/test_h3v7n5qf_pin.py",
+    "test_names_matched": 3,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/protocol/test_h3v7n5qf_pin.py",
+    "local_result": {
+     "failed": 3
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_c001_task_adapter.py",
+   "kind": "file",
+   "tests_at_base": 10,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_c001_task_adapter.py",
+    "test_names_matched": 10,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_c001_task_adapter.py",
+    "local_result": {
+     "passed": 24,
+     "failed": 2
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_c051_c055_current_entrypoints.py",
+   "kind": "file",
+   "tests_at_base": 7,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_c051_c055_current_entrypoints.py",
+    "test_names_matched": 7,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_c051_c055_current_entrypoints.py",
+    "local_result": {
+     "failed": 17
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_challenge_accounted_boundary.py",
+   "kind": "file",
+   "tests_at_base": 9,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_challenge_accounted_boundary.py",
+    "test_names_matched": 6,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_challenge_accounted_boundary.py",
+    "local_result": {
+     "collection_error": 1
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_challenge_execution_seams.py",
+   "kind": "file",
+   "tests_at_base": 9,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_challenge_execution_seams.py",
+    "test_names_matched": 9,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_challenge_execution_seams.py",
+    "local_result": {
+     "passed": 8,
+     "failed": 10
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_challenge_learning.py",
+   "kind": "file",
+   "tests_at_base": 14,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_challenge_learning.py",
+    "test_names_matched": 14,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_challenge_learning.py",
+    "local_result": {
+     "passed": 40,
+     "failed": 3
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_challenge_snapshot_replay.py",
+   "kind": "file",
+   "tests_at_base": 1,
+   "disposition": "moved_and_runnable",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_challenge_snapshot_replay.py",
+    "test_names_matched": 1,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_challenge_snapshot_replay.py",
+    "local_result": {
+     "passed": 4
+    }
+   },
+   "decision": null
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_cot_miner.py",
+   "kind": "file",
+   "tests_at_base": 4,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_cot_miner.py",
+    "test_names_matched": 4,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_cot_miner.py",
+    "local_result": {
+     "passed": 3,
+     "failed": 1
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_current_numbered_profile.py",
+   "kind": "file",
+   "tests_at_base": 7,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_current_numbered_profile.py",
+    "test_names_matched": 5,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_current_numbered_profile.py",
+    "local_result": {
+     "failed": 14
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_legacy_live_preflight.py",
+   "kind": "file",
+   "tests_at_base": 5,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_legacy_live_preflight.py",
+    "test_names_matched": 5,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_legacy_live_preflight.py",
+    "local_result": {
+     "passed": 4,
+     "failed": 3
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_local_hf_mechanism_actual.py",
+   "kind": "file",
+   "tests_at_base": 16,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_local_hf_mechanism_actual.py",
+    "test_names_matched": 16,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_local_hf_mechanism_actual.py",
+    "local_result": {
+     "collection_error": 1
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_mechanism_panels.py",
+   "kind": "file",
+   "tests_at_base": 7,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_mechanism_panels.py",
+    "test_names_matched": 7,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_mechanism_panels.py",
+    "local_result": {
+     "collection_error": 1
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_mode_trials.py",
+   "kind": "file",
+   "tests_at_base": 9,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_mode_trials.py",
+    "test_names_matched": 9,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_mode_trials.py",
+    "local_result": {
+     "collection_error": 1
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_p0_evidence_integrity.py",
+   "kind": "file",
+   "tests_at_base": 22,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_p0_evidence_integrity.py",
+    "test_names_matched": 22,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_p0_evidence_integrity.py",
+    "local_result": {
+     "passed": 56,
+     "failed": 16
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_pfp_installed_resources.py",
+   "kind": "file",
+   "tests_at_base": 9,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_pfp_installed_resources.py",
+    "test_names_matched": 9,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_pfp_installed_resources.py",
+    "local_result": {
+     "collection_error": 1
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_pfp_runtime_migration.py",
+   "kind": "file",
+   "tests_at_base": 5,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_pfp_runtime_migration.py",
+    "test_names_matched": 5,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_pfp_runtime_migration.py",
+    "local_result": {
+     "collection_error": 1
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_pilot_catalog_execution.py",
+   "kind": "file",
+   "tests_at_base": 2,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_pilot_catalog_execution.py",
+    "test_names_matched": 2,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_pilot_catalog_execution.py",
+    "local_result": {
+     "failed": 2
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_po035_adaptive.py",
+   "kind": "file",
+   "tests_at_base": 5,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_po035_adaptive.py",
+    "test_names_matched": 5,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_po035_adaptive.py",
+    "local_result": {
+     "collection_error": 1
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_po035_closeout.py",
+   "kind": "file",
+   "tests_at_base": 2,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_po035_closeout.py",
+    "test_names_matched": 2,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_po035_closeout.py",
+    "local_result": {
+     "collection_error": 1
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_po035_derivation_runtime.py",
+   "kind": "file",
+   "tests_at_base": 12,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_po035_derivation_runtime.py",
+    "test_names_matched": 12,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_po035_derivation_runtime.py",
+    "local_result": {
+     "collection_error": 1
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_po035_experiment_models.py",
+   "kind": "file",
+   "tests_at_base": 7,
+   "disposition": "moved_and_runnable",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_po035_experiment_models.py",
+    "test_names_matched": 7,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_po035_experiment_models.py",
+    "local_result": {
+     "passed": 26
+    }
+   },
+   "decision": null
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_po035_experiment_prompts.py",
+   "kind": "file",
+   "tests_at_base": 12,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_po035_experiment_prompts.py",
+    "test_names_matched": 11,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_po035_experiment_prompts.py",
+    "local_result": {
+     "passed": 52,
+     "failed": 10
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_po035_experiment_runtime.py",
+   "kind": "file",
+   "tests_at_base": 11,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_po035_experiment_runtime.py",
+    "test_names_matched": 11,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_po035_experiment_runtime.py",
+    "local_result": {
+     "collection_error": 1
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_po035_simplified_checking.py",
+   "kind": "file",
+   "tests_at_base": 19,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_po035_simplified_checking.py",
+    "test_names_matched": 19,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_po035_simplified_checking.py",
+    "local_result": {
+     "collection_error": 1
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_po035_simplified_prompts.py",
+   "kind": "file",
+   "tests_at_base": 19,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_po035_simplified_prompts.py",
+    "test_names_matched": 19,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_po035_simplified_prompts.py",
+    "local_result": {
+     "failed": 53,
+     "passed": 23
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_po035_simplified_round.py",
+   "kind": "file",
+   "tests_at_base": 10,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_po035_simplified_round.py",
+    "test_names_matched": 10,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_po035_simplified_round.py",
+    "local_result": {
+     "collection_error": 1
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_po035_stage_replay.py",
+   "kind": "file",
+   "tests_at_base": 1,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_po035_stage_replay.py",
+    "test_names_matched": 1,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_po035_stage_replay.py",
+    "local_result": {
+     "collection_error": 1
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_research_current_callers.py",
+   "kind": "file",
+   "tests_at_base": 3,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_research_current_callers.py",
+    "test_names_matched": 3,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_research_current_callers.py",
+    "local_result": {
+     "collection_error": 1
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_typed_certificate_repair.py",
+   "kind": "file",
+   "tests_at_base": 6,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/test_typed_certificate_repair.py",
+    "test_names_matched": 6,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/test_typed_certificate_repair.py",
+    "local_result": {
+     "collection_error": 1
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_woland_challenge_route.py",
+   "kind": "file",
+   "tests_at_base": 13,
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "Tested the PFP route into woland challenge; that command now refuses with PILOT_CORPUS_RELOCATED (checked in test_pfp_use_cases)."
+  },
+  {
+   "path": "omega_engine_pfp/tests/types/test_demo_runners_and_judge_audit_yaml.py",
+   "kind": "file",
+   "tests_at_base": 3,
+   "disposition": "moved_not_green_here",
+   "destination": {
+    "repo": "dbccpage/proposal_fidelity_protocol_pfp",
+    "commit": "bbefd661c3ad873000b582b33a6f74d02178b729",
+    "path": "pfp/tests/types/test_demo_runners_and_judge_audit_yaml.py",
+    "test_names_matched": 3,
+    "invocation": "PYTHONPATH=. python -m pytest pfp/tests/types/test_demo_runners_and_judge_audit_yaml.py",
+    "local_result": {
+     "collection_error": 1
+    }
+   },
+   "decision": "Successor exists in the PFP repository but was not green in this run (anomalon .venv on Linux, not the PFP repository's own environment); owed until it is green there."
+  },
+  {
+   "path": "omega_engine_woland/tests/test_challenge_campaign_cli.py",
+   "kind": "file",
+   "tests_at_base": 3,
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "Tested woland challenge; the command now refuses with PILOT_CORPUS_RELOCATED and exits 2."
+  },
+  {
+   "path": "omega_engine_woland/tests/test_mechanism_cli.py",
+   "kind": "file",
+   "tests_at_base": 12,
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "Tested woland mechanism; the command now refuses with PILOT_CORPUS_RELOCATED and exits 2."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_demo_004_execution.py",
+   "kind": "functions",
+   "names": [
+    "test_actual_c039_judges_reject_mutated_degeneracy",
+    "test_saved_real_responses_reproduce_observed_outcomes",
+    "test_demo_reports_actual_failure",
+    "test_demo_executes_one_real_finite_control"
+   ],
+   "note": null,
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "Needed the moved pilot corpus; the code path now refuses with a typed error (PILOT_CORPUS_RELOCATED or PILOT_SEED_CORPUS_UNAVAILABLE), per the owner's 2026-11-11 retirement decision."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_detector_adequacy_battery.py",
+   "kind": "functions",
+   "names": [
+    "test_disjoint_triangle_detector_certifies_clean_traces",
+    "test_disjoint_triangle_detector_is_never_green_on_pre_lock_mutants",
+    "test_fabricated_witness_does_not_replay",
+    "test_judge_rejection_is_recorded_as_not_correct",
+    "test_lggr_adapter_certifies_adequacy_while_flagging_length_mismatch",
+    "test_local_detector_misses_drifted_given_copy_and_restricted_misses_upstream"
+   ],
+   "note": null,
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "The PREREG-DA-001 battery's locked outcome judge loads a checker that moved with the pilot corpus; the owner retired the battery here on 2026-11-11 rather than amend the lock. The battery now refuses with OUTCOME_JUDGE_UNAVAILABLE:PILOT_CORPUS_RELOCATED, which test_battery_refuses_to_judge_while_the_outcome_checker_is_relocated checks; the locked files are unchanged."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_detector_adequacy_stage_b.py",
+   "kind": "file",
+   "tests_at_base": 17,
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "Six of its tests left with the pilot corpus on 2026-11-11. On 2026-11-12 the owner deleted the PREREG-DA-001 Stage B harness (use_cases/detector_adequacy/stage_b.py and stage_b_analysis.py), because it called the Anthropic API directly with urllib, outside PFP and Woland. This file tested only that harness, so it went with it. The locked Stage B result and its raw outputs stay under documentation/detector_adequacy/, and the harness stays in git history at 39b55e9."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_final_prompt_resource_migration.py",
+   "kind": "functions",
+   "names": [
+    "test_current_profile_does_not_silently_read_an_old_paper"
+   ],
+   "note": "test_current_profile_does_not_silently_read_an_old_paper; in test_original_identity_reads_exact_frozen_bytes, the cross-check against the pilot evidence bundles (the pinned digest stays)",
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "Needed the moved pilot corpus; the code path now refuses with a typed error (PILOT_CORPUS_RELOCATED or PILOT_SEED_CORPUS_UNAVAILABLE), per the owner's 2026-11-11 retirement decision.",
+   "named_in_note_and_kept": [
+    "test_original_identity_reads_exact_frozen_bytes"
+   ]
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_matrix_ownership.py",
+   "kind": "functions",
+   "names": [
+    "test_c059_matrix_help_reaches_the_canonical_cli_without_a_provider"
+   ],
+   "note": null,
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "Needed the moved pilot corpus; the code path now refuses with a typed error (PILOT_CORPUS_RELOCATED or PILOT_SEED_CORPUS_UNAVAILABLE), per the owner's 2026-11-11 retirement decision."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_management_ladder.py",
+   "kind": "functions",
+   "names": [
+    "test_inputs_never_contain_expected_response_and_training_split_is_fixed",
+    "test_prereg_quotes_count_staged_calls_and_cannot_dispatch"
+   ],
+   "note": null,
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "Needed the moved pilot corpus; the code path now refuses with a typed error (PILOT_CORPUS_RELOCATED or PILOT_SEED_CORPUS_UNAVAILABLE), per the owner's 2026-11-11 retirement decision."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_p0_baseline.py",
+   "kind": "functions",
+   "names": [
+    "test_frozen_register_binds_complete_source_inventories",
+    "test_register_is_an_overlay_preserving_existing_matrix_bytes"
+   ],
+   "note": null,
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "Needed the moved pilot corpus; the code path now refuses with a typed error (PILOT_CORPUS_RELOCATED or PILOT_SEED_CORPUS_UNAVAILABLE), per the owner's 2026-11-11 retirement decision."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_pfp_consolidation.py",
+   "kind": "functions",
+   "names": [],
+   "note": "test_merged_public_modules_resolve_inside_the_active_owner(the challenge_execution and challenge_live parameter rows)",
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "Needed the moved pilot corpus; the code path now refuses with a typed error (PILOT_CORPUS_RELOCATED or PILOT_SEED_CORPUS_UNAVAILABLE), per the owner's 2026-11-11 retirement decision.",
+   "named_in_note_and_kept": [
+    "test_merged_public_modules_resolve_inside_the_active_owner"
+   ]
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_pfp_relocation_paths.py",
+   "kind": "functions",
+   "names": [
+    "test_replay_paths_accept_a_linked_worktree_file",
+    "test_replay_paths_find_woland_pilots_from_the_combined_application"
+   ],
+   "note": null,
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "Needed the moved pilot corpus; the code path now refuses with a typed error (PILOT_CORPUS_RELOCATED or PILOT_SEED_CORPUS_UNAVAILABLE), per the owner's 2026-11-11 retirement decision."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_pfp_seed_cli.py",
+   "kind": "functions",
+   "names": [
+    "test_live_output_or_accounting_cannot_be_reused",
+    "test_live_requires_explicit_limits_and_reports_credential_refusal",
+    "test_expected_negative_mode_control_does_not_fail_a_completed_prefix",
+    "test_live_cli_composes_explicit_bounds_and_original_pipeline"
+   ],
+   "note": "test_live_output_or_accounting_cannot_be_reused, test_live_requires_explicit_limits_and_reports_credential_refusal, test_expected_negative_mode_control_does_not_fail_a_completed_prefix, test_live_cli_composes_explicit_bounds_and_original_pipeline (run-seed now refuses with PILOT_SEED_CORPUS_UNAVAILABLE; test_unavailable_offline_seed_witness_returns_failure still checks a refusal)",
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "Needed the moved pilot corpus; the code path now refuses with a typed error (PILOT_CORPUS_RELOCATED or PILOT_SEED_CORPUS_UNAVAILABLE), per the owner's 2026-11-11 retirement decision.",
+   "named_in_note_and_kept": [
+    "test_unavailable_offline_seed_witness_returns_failure"
+   ]
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_pilot_scoured_types.py",
+   "kind": "functions",
+   "names": [
+    "test_max_pilot_matrix_yaml_and_results_estate",
+    "test_offline_evaluator_dry_run_execution",
+    "test_offline_evaluator_negative_mutation_suite",
+    "test_pilot_comparison_results_deserialization",
+    "test_pilot_response_deserialization",
+    "test_pilot_spec_deserialization",
+    "test_prompt_template_and_p_star",
+    "test_rewrite_test_plan_deserialization",
+    "test_seed_prompt_and_all_rewrites",
+    "test_test_spec_deserialization"
+   ],
+   "note": null,
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "Needed the moved pilot corpus; the code path now refuses with a typed error (PILOT_CORPUS_RELOCATED or PILOT_SEED_CORPUS_UNAVAILABLE), per the owner's 2026-11-11 retirement decision."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_pilot_suite.py",
+   "kind": "functions",
+   "names": [
+    "test_ab_intermediate_witness_verification",
+    "test_evaluate_pilot_suite_use_case_collects_prompts",
+    "test_observer_visibility_gate_requires_the_declared_certificate",
+    "test_p_star_prompts_validate",
+    "test_pilot_0000001_structure_and_gate",
+    "test_pilot_spec_schema_validates",
+    "test_results_validate",
+    "test_seed_prompts_validate",
+    "test_testplan_validates"
+   ],
+   "note": null,
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "Needed the moved pilot corpus; the code path now refuses with a typed error (PILOT_CORPUS_RELOCATED or PILOT_SEED_CORPUS_UNAVAILABLE), per the owner's 2026-11-11 retirement decision."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_seed_exact_checks.py",
+   "kind": "functions",
+   "names": [
+    "test_every_seed_has_an_explicit_check_or_unavailable_obligation"
+   ],
+   "note": null,
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "Needed the moved pilot corpus; the code path now refuses with a typed error (PILOT_CORPUS_RELOCATED or PILOT_SEED_CORPUS_UNAVAILABLE), per the owner's 2026-11-11 retirement decision."
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_synthesis_matrix_pfp.py",
+   "kind": "functions",
+   "names": [
+    "test_original_c052_command_runs_outside_pytest_import_aliases"
+   ],
+   "note": null,
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "Needed the moved pilot corpus; the code path now refuses with a typed error (PILOT_CORPUS_RELOCATED or PILOT_SEED_CORPUS_UNAVAILABLE), per the owner's 2026-11-11 retirement decision."
+  },
+  {
+   "path": "omega_engine_pfp/tests/types/test_pilot_yaml_roundtrip.py",
+   "kind": "functions",
+   "names": [
+    "test_pilot_0000000_documents_still_match_schemas"
+   ],
+   "note": null,
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "Needed the moved pilot corpus; the code path now refuses with a typed error (PILOT_CORPUS_RELOCATED or PILOT_SEED_CORPUS_UNAVAILABLE), per the owner's 2026-11-11 retirement decision."
+  },
+  {
+   "path": "omega_engine_pfp/tests/types/test_taxonomy_task_families_yaml.py",
+   "kind": "functions",
+   "names": [],
+   "note": "in test_catalog_covers_bedrock_directive_matrix_and_research_families, the check that every max pilot matrix task family is in the catalog (the bedrock and directive checks stay)",
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "Needed the moved pilot corpus; the code path now refuses with a typed error (PILOT_CORPUS_RELOCATED or PILOT_SEED_CORPUS_UNAVAILABLE), per the owner's 2026-11-11 retirement decision.",
+   "named_in_note_and_kept": [
+    "test_catalog_covers_bedrock_directive_matrix_and_research_families"
+   ]
+  },
+  {
+   "path": "omega_engine_pfp/tests/test_openrouter_seat_gateway.py",
+   "kind": "functions",
+   "names": [
+    "test_transport_failure_falls_through_to_next_leg"
+   ],
+   "successor": [
+    "test_transport_failure_retains_the_reservation_and_stops"
+   ],
+   "note": null,
+   "disposition": "replaced_in_place",
+   "destination": null,
+   "decision": "bedca4e44b: a send that raises now records OUTCOME_UNKNOWN, keeps the worst-case reservation and refuses instead of trying the next leg; the successor asserts that behaviour."
+  },
+  {
+   "path": "omega_engine_woland/tests/test_cli.py",
+   "kind": "functions",
+   "names": [
+    "test_persist_run_writes_digest_bound_five_file_bundle"
+   ],
+   "successor": [
+    "test_persist_run_writes_digest_bound_reported_bundle_v2"
+   ],
+   "note": null,
+   "disposition": "replaced_in_place",
+   "destination": null,
+   "decision": "5195f13a1c: the Woland CLI persists the v2 reported-run bundle; the successor asserts the v2 bundle in place of the five-file bundle."
+  },
+  {
+   "path": "omega_engine_woland/tests/test_m5_campaign.py",
+   "kind": "file",
+   "tests_at_base": 9,
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "Read the retired pilot corpus (omega_engine_woland/tests/pilots), so it could not run here; retired by the owner on 2026-11-13 ('retire the 7') in anomalon #1635. Recreate from history if needed."
+  },
+  {
+   "path": "omega_engine_woland/tests/test_teamwork_checked_query.py",
+   "kind": "file",
+   "tests_at_base": 5,
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "Read the retired pilot corpus (omega_engine_woland/tests/pilots), so it could not run here; retired by the owner on 2026-11-13 ('retire the 7') in anomalon #1635. Recreate from history if needed."
+  },
+  {
+   "path": "omega_engine_woland/tests/test_pfp_teamwork_integration.py",
+   "kind": "functions",
+   "names": [
+    "test_recorded_current_ide_reply_replays_with_independent_calculation"
+   ],
+   "note": null,
+   "disposition": "retired_with_feature",
+   "destination": null,
+   "decision": "Read the retired pilot corpus (omega_engine_woland/tests/pilots), so it could not run here; retired by the owner on 2026-11-13 ('retire the 7') in anomalon #1635. Recreate from history if needed."
+  }
+ ],
+ "completeness": "test_retired_tests_disposition.py recomputes, from git, every test file deleted and every test function removed from a retained test file since base_commit, and requires the entries to match it exactly"
+}

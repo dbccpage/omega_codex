@@ -328,6 +328,20 @@ def build_artifact_locators(
             loc["allowed_axioms"] = list(inv["allowed_axioms"])
         locators.append(loc)
 
+    for proof in artifacts.get("supporting_lean_proofs", []):
+        module = proof["lean_module"]
+        path = proof["lean_file"]
+        locator = {
+            "kind": "lean_decl", "role": "supporting_lean_proof", "module": module,
+            "file": path, "receipt_path": proof["receipt_json"], "theorems": proof["lean_theorems"],
+        }
+        digest = _file_sha256_cached(path, repo_root, file_sha_cache)
+        if digest:
+            locator["source_sha256"] = digest
+        if module in lean_by_module:
+            locator["allowed_axioms"] = lean_by_module[module]["allowed_axioms"]
+        locators.append(locator)
+
     # 2. Secondary lean_files (e.g. DER-366)
     for sec_lean in artifacts.get("lean_files") or []:
         sec_loc: dict[str, Any] = {

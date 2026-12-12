@@ -1,0 +1,21 @@
+{
+  "kind": "ORCHESTRATOR_DIAGNOSTICS_NOT_NATIVE_RECEIPTS",
+  "authority_effect": "None",
+  "attempts": [
+    {
+      "reason": "Patch indentation differed from the declared byte replacement.",
+      "result": {
+        "exit_code": 1,
+        "output": "Traceback (most recent call last):\r\n  File \"C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-evidence\\norms-mutation-b20957-driver.py\", line 34, in <module>\r\n    raise PreflightError(\"ONLY_EXACT_DECLARED_MUTATION_MAY_BE_DIRTY\")\r\nomega_engine_operations.use_cases.verification.windows_campaign_preflight.PreflightError: ONLY_EXACT_DECLARED_MUTATION_MAY_BE_DIRTY\r\n"
+      }
+    },
+    {
+      "reason": "An ambiguous inverse-patch line restored the wrong map expression; the next preflight refused before Cargo. Contextual restoration recovered exact original bytes.",
+      "result": {
+        "exit_code": 1,
+        "output": "Traceback (most recent call last):\r\n  File \"C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-evidence\\norms-mutation-b20957-driver.py\", line 34, in <module>\r\n    raise PreflightError(\"ONLY_EXACT_DECLARED_MUTATION_MAY_BE_DIRTY\")\r\nomega_engine_operations.use_cases.verification.windows_campaign_preflight.PreflightError: ONLY_EXACT_DECLARED_MUTATION_MAY_BE_DIRTY\r\n"
+      }
+    }
+  ],
+  "credited": false
+}

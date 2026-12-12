@@ -1,0 +1,192 @@
+{
+  "base_commit": "409c0936f06b174e10f0f8d6d0060e7fbccbe924",
+  "nodes": [
+    {
+      "id": "obstruction",
+      "kind": "core",
+      "owner": "Aleph.Obstruction"
+    },
+    {
+      "id": "defect_calculus",
+      "kind": "core",
+      "owner": "WitnessedDifference.EvaluatorGluingDefect"
+    },
+    {
+      "id": "aggregation_mass",
+      "kind": "core",
+      "owner": "WitnessedDifference.EvaluatorGluingDefect.abs_mass_zero_iff; WitnessedDifference.EvaluatorGluingDefect.abs_delta_mass_eq_egd"
+    },
+    {
+      "id": "refinement_repair",
+      "kind": "core",
+      "owner": "Aleph.Refinement (Joint, joint_least); Aleph.JointReports"
+    },
+    {
+      "id": "completion_descent",
+      "kind": "unresolved",
+      "owner": "Open beyond DER-14703; inverse limits and R¹lim require separate results"
+    },
+    {
+      "id": "seminormed_fibers",
+      "kind": "conditional_bridge",
+      "owner": null
+    },
+    {
+      "id": "repair_distance",
+      "kind": "conditional_bridge",
+      "owner": null
+    },
+    {
+      "id": "streaming_prefix",
+      "kind": "unresolved",
+      "owner": "LggrVIII (fetched truncated 415572/429590 B; named theorems verified present)"
+    },
+    {
+      "id": "vol6_aggregation_adjoint",
+      "kind": "unresolved",
+      "owner": null
+    },
+    {
+      "id": "vol7_residuals_cf",
+      "kind": "unresolved",
+      "owner": null
+    },
+    {
+      "id": "criterion_order",
+      "kind": "core",
+      "owner": "Aleph.Relation",
+      "checks": [
+        "CriterionRefines",
+        "infCriterion_refines",
+        "refines_infCriterion",
+        "refines_supCriterion",
+        "supCriterion_refines",
+        "criterion_bounds_need_not_be_represented"
+      ]
+    },
+    {
+      "id": "criterion_nonattainment",
+      "kind": "core",
+      "owner": "Aleph.Relation.no_attainable_common_lower_bound"
+    },
+    {
+      "id": "finite_nested_candidates",
+      "kind": "core",
+      "owner": "Aleph.Relation.finite_nested_attains_infCriterion",
+      "terms": [
+        "fixed finite list",
+        "nested criteria",
+        "classical reasoning"
+      ]
+    },
+    {
+      "id": "dyadic_nonattainment",
+      "kind": "core",
+      "owner": "WitnessedDifference.DyadicThreadTopologyPrices.dyadic_nonattainment",
+      "inputs": [
+        "Thread.ext",
+        "thirdThread_prefix_indistinguishable",
+        "not_isIntegerThread_thirdThread"
+      ]
+    },
+    {
+      "id": "three_patch",
+      "kind": "executable_construction",
+      "owner": "lggr_controls.py",
+      "terms": [
+        "LGGR V Theorem 3 interfaces",
+        "rational coefficients",
+        "independent amplitudes"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "obstruction",
+      "to": "defect_calculus",
+      "kind": "conditional_bridge",
+      "note": "Universal zero integer product defect supplies the product decoder. The singleton refutes the converse."
+    },
+    {
+      "from": "defect_calculus",
+      "to": "aggregation_mass",
+      "kind": "derivation"
+    },
+    {
+      "from": "obstruction",
+      "to": "refinement_repair",
+      "kind": "derivation"
+    },
+    {
+      "from": "obstruction",
+      "to": "completion_descent",
+      "kind": "conditional_bridge",
+      "note": "needs inverse systems + derived limits"
+    },
+    {
+      "from": "obstruction",
+      "to": "seminormed_fibers",
+      "kind": "conditional_bridge",
+      "note": "kernel membership = collision along defect directions, given contractivity"
+    },
+    {
+      "from": "aggregation_mass",
+      "to": "repair_distance",
+      "kind": "conditional_bridge",
+      "note": "raw mass != distance to repair image"
+    },
+    {
+      "from": "obstruction",
+      "to": "streaming_prefix",
+      "kind": "derivation",
+      "note": "finite prefix distinction; runtime gluing uninventoried"
+    },
+    {
+      "from": "defect_calculus",
+      "to": "vol6_aggregation_adjoint",
+      "kind": "historical",
+      "note": "unfetched"
+    },
+    {
+      "from": "repair_distance",
+      "to": "vol7_residuals_cf",
+      "kind": "historical",
+      "note": "unfetched"
+    },
+    {
+      "from": "completion_descent",
+      "to": "seminormed_fibers",
+      "kind": "external",
+      "note": "tags 086J/07KV cited in Vol IV"
+    },
+    {
+      "from": "criterion_order",
+      "to": "criterion_nonattainment",
+      "kind": "derivation"
+    },
+    {
+      "from": "criterion_order",
+      "to": "finite_nested_candidates",
+      "kind": "derivation"
+    },
+    {
+      "from": "criterion_nonattainment",
+      "to": "dyadic_nonattainment",
+      "kind": "instantiation"
+    },
+    {
+      "from": "dyadic_nonattainment",
+      "to": "completion_descent",
+      "kind": "conditional_bridge",
+      "note": "An exact obstruction on the original integer carrier is supplied by DER-14703."
+    },
+    {
+      "from": "seminormed_fibers",
+      "to": "three_patch",
+      "kind": "instantiation",
+      "note": "The rational control instantiates the source diagram and watcher projections."
+    }
+  ],
+  "muse002_corrections": "owners statement-verified where fetched; defect edge weakened",
+  "integration_main": "4c7e3893dcec9bdf804f5c8da80f4bb0e79f3489"
+}

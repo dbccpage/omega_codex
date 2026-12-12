@@ -2,7 +2,7 @@ import Mathlib.Data.Rat.Defs
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
-import IntegralRefinementC3C6
+import Aleph.«1.0.0.0.18.IntegralRefinementC3C6»
 
 /-!
 # TFQ-0027 (`FINITE_QCD`)

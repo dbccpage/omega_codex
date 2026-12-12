@@ -18,6 +18,8 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         ]),
         standalone: true,
         scoped_lakefile: None,
+        aliases: Vec::new(),
+        scoped_import_sources: Default::default(),
     };
     let root = repo_root();
     let result = check(&root, &config)?;

@@ -7,9 +7,9 @@ Each imported statement or implementation has one physical home. A subject descr
 Run these commands from the repository root. The first checks the working tree, including unstaged edits and new Lean files. The second shows current paths, required paths, subject directories and supporting evidence. The third prints the full index as TSV.
 
 ```sh
-python fm/audit_math_placements.py
-python fm/audit_math_placements.py --find mub
-python fm/audit_math_placements.py --list
+python fm/code/audit_math_placements.py
+python fm/code/audit_math_placements.py --find mub
+python fm/code/audit_math_placements.py --list
 ```
 
 | Source role | What determines its placement | What to check |

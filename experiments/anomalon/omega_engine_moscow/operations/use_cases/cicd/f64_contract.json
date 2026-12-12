@@ -1,0 +1,1907 @@
+{
+  "schema": "omega.f64_contract.v1",
+  "authority_effect": "None",
+  "_note": "Float use in tracked Rust code. sealed: agreed use only, each entry added or raised by Jeremy (dbccpage) alone, class SEARCH_OR_SOLVER or DIAGNOSTIC_ONLY; a float may propose but never authorize a result. legacy_debt: float use present when the gate was introduced on 2026-10-16 (origin/main bef50fb2e). Counts may shrink. A path the snapshot omitted may be recorded up to the count already in that file at the merge base, and not above that count or the ceiling. Lower it with f64_contract_gate.py --shrink.",
+  "sealed": {
+    "omega_engine/crates_rs/auto_p/src/bin/autop_check.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 1
+      }
+    },
+    "omega_engine/crates_rs/auto_p/src/compiler/boundary_check.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 1
+      }
+    },
+    "omega_engine/crates_rs/constants/src/lib.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "float_literal": 4
+      }
+    },
+    "omega_engine/crates_rs/omega_chemistry/src/ion_filter.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 17,
+        "float_literal": 57
+      }
+    },
+    "omega_engine/crates_rs/omega_chemistry/src/ion_filter_cli.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 2
+      }
+    },
+    "omega_engine/crates_rs/omega_chemistry/src/quantum_chemistry_chain.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 9
+      }
+    },
+    "omega_engine/crates_rs/omega_engines/src/obstruction_metrics.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 1
+      }
+    },
+    "omega_engine/crates_rs/omega_engines/src/obstruction_runtime.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "float_literal": 7
+      }
+    },
+    "omega_engine/crates_rs/omega_engines/src/operator_algebra_engine.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 1,
+        "float_literal": 3
+      }
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/complex_quantum_density_engine.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 4
+      }
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/cycle_space_projector.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 3
+      }
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/dda_orbit_state_solver.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 19
+      }
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/density_from_h1.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 1
+      }
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/eqcm_deliberation_engine.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 17
+      }
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/process_matrix_engine.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "float_literal": 5
+      }
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/prompt_density.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 2
+      }
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 4,
+        "float_literal": 14
+      }
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/semantic_geometry_engine.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 8
+      }
+    },
+    "omega_engine/crates_rs/omega_functional/src/distinguishability.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 1
+      }
+    },
+    "omega_engine/crates_rs/omega_functional/src/mub_feasibility_wall.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 3
+      }
+    },
+    "omega_engine/crates_rs/omega_functional/src/observer_gauge.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 2
+      }
+    },
+    "omega_engine/crates_rs/omega_functional/src/trace_diagnostics.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 2
+      }
+    },
+    "omega_engine/crates_rs/omega_functional/src/xi.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 2
+      }
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/cayley_menger.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 11
+      }
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/dec_laplacian.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 7
+      }
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/dihedral_angles.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 12
+      }
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/exact_regge/action.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "float_literal": 1
+      }
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/field_equation.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 3
+      }
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/hamiltonian_constraint.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 9
+      }
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/quantum_regge.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 12
+      }
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/regge_4d.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 15
+      }
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/regge_calculus.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 6
+      }
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/ricci_curvature.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 4
+      }
+    },
+    "omega_engine/crates_rs/omega_homology/src/cycle_space_projector.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 1,
+        "float_literal": 3
+      }
+    },
+    "omega_engine/crates_rs/omega_homology/src/dgla.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 2
+      }
+    },
+    "omega_engine/crates_rs/omega_homology/src/transition_scorer.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 5
+      }
+    },
+    "omega_engine/crates_rs/omega_id_run/src/run.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 1
+      }
+    },
+    "omega_engine/crates_rs/omega_linear_algebra/src/hermitian_eigen.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 12,
+        "float_literal": 2
+      }
+    },
+    "omega_engine/crates_rs/omega_linear_algebra/src/linear_algebra/density.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 1
+      }
+    },
+    "omega_engine/crates_rs/omega_linear_algebra/src/linear_algebra/eigen.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 6
+      }
+    },
+    "omega_engine/crates_rs/omega_linear_algebra/src/linear_algebra/l1_additivity.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 5
+      }
+    },
+    "omega_engine/crates_rs/omega_linear_algebra/src/linear_algebra/rank.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 1
+      }
+    },
+    "omega_engine/crates_rs/omega_local_green_global_red_lggr/src/adequacy.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 6,
+        "float_literal": 9
+      }
+    },
+    "omega_engine/crates_rs/omega_majorana/src/noise_mc.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "float_literal": 8
+      }
+    },
+    "omega_engine/crates_rs/omega_measurement/src/measurement_kernel.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 3
+      }
+    },
+    "omega_engine/crates_rs/omega_mub/src/omega_native/d10_gtfoc_cross_validation.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 6
+      }
+    },
+    "omega_engine/crates_rs/omega_mub/src/omega_native/d6_exact_deformation_invariance_probe_b.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 10
+      }
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/completely_positive_map.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 4,
+        "float_literal": 4
+      }
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/density_matrix.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 7
+      }
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/fidelity.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 4
+      }
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/hermitian_spectral.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 7
+      }
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/kraus_operators.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "float_literal": 1
+      }
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/observable.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 1
+      }
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/process_matrix.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 3,
+        "float_literal": 6
+      }
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/purification.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 1
+      }
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/quantum_channel.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 2
+      }
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/quantum_hamiltonian.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 6,
+        "float_literal": 6
+      }
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/quantum_regge_bridge.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 5
+      }
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/quantum_relative_entropy.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 6
+      }
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/teleportation.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 1
+      }
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/unitary_operator.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 12,
+        "float_literal": 12
+      }
+    },
+    "omega_engine/crates_rs/omega_solvers/src/cert_channel_capacity.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 20
+      }
+    },
+    "omega_engine/crates_rs/omega_solvers/src/cert_lggr_soundness.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 4
+      }
+    },
+    "omega_engine/crates_rs/omega_solvers/src/compliance.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 1
+      }
+    },
+    "omega_engine/crates_rs/omega_solvers/src/solver_cohomology_mayer_vietoris.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 1
+      }
+    },
+    "omega_engine/crates_rs/omega_solvers/src/solver_descent_gradient.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 4
+      }
+    },
+    "omega_engine/crates_rs/omega_solvers/src/solver_spectrum_laplacian.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 5
+      }
+    },
+    "omega_engine/crates_rs/omega_solvers/src/solver_spectrum_periodic.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 32
+      }
+    },
+    "omega_engine/crates_rs/omega_symbol_game/src/invoke/majorana_math.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "float_literal": 1
+      }
+    },
+    "omega_engine/crates_rs/omega_types/src/detector_adequacy.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 9
+      }
+    },
+    "omega_engine/crates_rs/omega_wdp/src/genesis_geometry.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 2
+      }
+    },
+    "omega_engine/crates_rs/omega_woland/src/stage/synthetic_diagnostic.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 2
+      }
+    },
+    "omega_engine/crates_rs/tests/omega_quantum_physics/bench_packed_vs_cmatrix.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 11
+      }
+    },
+    "omega_engine/crates_rs/tests/omega_quantum_physics/exact_channel_admission.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "float_literal": 11
+      }
+    },
+    "omega_engine/crates_rs/tests/omega_quantum_physics/packed_hermitian_contract_and_blas_suite.rs": {
+      "class": "SEARCH_OR_SOLVER",
+      "reason": "Repinned search/solver or diagnostic float allowance approved 2026-10-27.",
+      "approved_by": "dbccpage",
+      "approved_on": "2026-10-27",
+      "kinds": {
+        "f64": 3
+      }
+    }
+  },
+  "legacy_debt": {
+    "omega_engine/crates_rs/auto_p/src/benches/ptir_emission_benchmark.rs": {
+      "f64": 5,
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/auto_p/src/bin/autop_check.rs": {
+      "f64": 3,
+      "float_literal": 3
+    },
+    "omega_engine/crates_rs/auto_p/src/compiler/boundary_check.rs": {
+      "f64": 7,
+      "float_literal": 22
+    },
+    "omega_engine/crates_rs/auto_p/src/compiler/braid_schedule.rs": {
+      "f64": 14,
+      "float_literal": 11
+    },
+    "omega_engine/crates_rs/auto_p/src/compiler/codegen.rs": {
+      "float_literal": 12
+    },
+    "omega_engine/crates_rs/auto_p/src/compiler/light_cone.rs": {
+      "f64": 5,
+      "float_literal": 10
+    },
+    "omega_engine/crates_rs/auto_p/src/compiler/multi_module.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/auto_p/src/compiler/planck_calibration.rs": {
+      "f64": 4,
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/auto_p/src/compiler/predual_norm.rs": {
+      "f64": 2,
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/auto_p/src/compiler/ptir.rs": {
+      "f64": 2,
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/auto_p/src/compiler/ptir_bytecode.rs": {
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/auto_p/src/compiler/resource_graph.rs": {
+      "f64": 7,
+      "float_literal": 22
+    },
+    "omega_engine/crates_rs/auto_p/src/compiler/streaming_compiler.rs": {
+      "f64": 19,
+      "float_literal": 21
+    },
+    "omega_engine/crates_rs/auto_p/src/stubs/omega_engine_os.rs": {
+      "f64": 10,
+      "float_literal": 3
+    },
+    "omega_engine/crates_rs/constants/src/numeric_constants.rs": {
+      "f64": 4,
+      "float_literal": 4
+    },
+    "omega_engine/crates_rs/omega_category_theory/src/arrow.rs": {
+      "f64": 2
+    },
+    "omega_engine/crates_rs/omega_category_theory/src/density_matrix_functor.rs": {
+      "f64": 2
+    },
+    "omega_engine/crates_rs/omega_category_theory/src/finite_profunctor.rs": {
+      "f64": 3,
+      "float_literal": 9
+    },
+    "omega_engine/crates_rs/omega_category_theory/src/zeta_functor.rs": {
+      "f64": 2
+    },
+    "omega_engine/crates_rs/omega_chemistry/src/amide_docking.rs": {
+      "f64": 2
+    },
+    "omega_engine/crates_rs/omega_chemistry/src/chiral_amphetamine.rs": {
+      "f64": 1
+    },
+    "omega_engine/crates_rs/omega_chemistry/src/coboundary.rs": {
+      "f64": 32,
+      "float_literal": 41
+    },
+    "omega_engine/crates_rs/omega_chemistry/src/lysine.rs": {
+      "f64": 1
+    },
+    "omega_engine/crates_rs/omega_chemistry/src/quantum_chemistry_chain.rs": {
+      "f64": 44,
+      "float_literal": 99
+    },
+    "omega_engine/crates_rs/omega_contracts/src/contracts_contract.rs": {
+      "f64": 1
+    },
+    "omega_engine/crates_rs/omega_contracts/src/improvement_canonical_json.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_contracts/src/traits_evidence.rs": {
+      "f64": 4,
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/omega_contracts/src/witness_capability.rs": {
+      "f64": 4
+    },
+    "omega_engine/crates_rs/omega_contracts/src/witness_empirical.rs": {
+      "f64": 5,
+      "float_literal": 9
+    },
+    "omega_engine/crates_rs/omega_contracts/src/witness_evidence.rs": {
+      "f64": 3,
+      "float_literal": 3
+    },
+    "omega_engine/crates_rs/omega_contracts/src/witness_law_checker.rs": {
+      "f64": 11,
+      "float_literal": 8
+    },
+    "omega_engine/crates_rs/omega_engines/src/cycle_aware.rs": {
+      "f64": 8,
+      "float_literal": 66
+    },
+    "omega_engine/crates_rs/omega_engines/src/engine_invariants.rs": {
+      "f64": 5,
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_engines/src/everett.rs": {
+      "f64": 1
+    },
+    "omega_engine/crates_rs/omega_engines/src/obstruction_branch_search.rs": {
+      "f64": 17,
+      "float_literal": 54
+    },
+    "omega_engine/crates_rs/omega_engines/src/obstruction_metrics.rs": {
+      "f64": 20,
+      "float_literal": 47
+    },
+    "omega_engine/crates_rs/omega_engines/src/obstruction_runtime.rs": {
+      "f64": 7,
+      "float_literal": 74
+    },
+    "omega_engine/crates_rs/omega_engines/src/operator_algebra_engine.rs": {
+      "f64": 44,
+      "float_literal": 41
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/complex_quantum_density_engine.rs": {
+      "f64": 20,
+      "float_literal": 13
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/cycle_space_projector.rs": {
+      "f64": 5,
+      "float_literal": 7
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/dda_orbit_state_solver.rs": {
+      "f64": 30,
+      "float_literal": 23
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/density.rs": {
+      "f64": 11,
+      "float_literal": 8
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/density_diagnostics.rs": {
+      "f64": 24,
+      "float_literal": 36
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/density_from_h1.rs": {
+      "f64": 30,
+      "float_literal": 123
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/density_matrix.rs": {
+      "f64": 2
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/entropy.rs": {
+      "f64": 4,
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/eqcm_deliberation_engine.rs": {
+      "f64": 23,
+      "float_literal": 31
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/gomc_diagnostics.rs": {
+      "f64": 12,
+      "float_literal": 34
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/graph_density.rs": {
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/harmonic_density.rs": {
+      "f64": 4,
+      "float_literal": 23
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/process_matrix_engine.rs": {
+      "f64": 34,
+      "float_literal": 76
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/prompt_density.rs": {
+      "f64": 18,
+      "float_literal": 24
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/quantum_channel.rs": {
+      "f64": 1,
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/quantum_density_engine.rs": {
+      "f64": 17,
+      "float_literal": 9
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/quantum_geometry.rs": {
+      "f64": 4,
+      "float_literal": 10
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs": {
+      "f64": 63,
+      "float_literal": 67
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/reasoning_density.rs": {
+      "f64": 33,
+      "float_literal": 217
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/residual_density_bridge.rs": {
+      "f64": 36,
+      "float_literal": 122
+    },
+    "omega_engine/crates_rs/omega_engines/src/quantum/semantic_geometry_engine.rs": {
+      "f64": 42,
+      "float_literal": 46
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/cayley_menger.rs": {
+      "f64": 17,
+      "float_literal": 43
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/curvature_tensor.rs": {
+      "f64": 17,
+      "float_literal": 39
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/dec_laplacian.rs": {
+      "f64": 26,
+      "float_literal": 28
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/dihedral_angles.rs": {
+      "f64": 8,
+      "float_literal": 21
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/dirac_operator_discrete.rs": {
+      "f64": 24,
+      "float_literal": 61
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/einstein_hilbert_action.rs": {
+      "f64": 3,
+      "float_literal": 3
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/field_equation.rs": {
+      "f64": 14,
+      "float_literal": 16
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/hamiltonian_constraint.rs": {
+      "f64": 18,
+      "float_literal": 27
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/initial_value_formulation.rs": {
+      "f64": 12,
+      "float_literal": 19
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/quantum_regge.rs": {
+      "f64": 58,
+      "float_literal": 27
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/regge_4d.rs": {
+      "f64": 24,
+      "float_literal": 45
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/regge_action.rs": {
+      "f64": 12,
+      "float_literal": 10
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/regge_calculus.rs": {
+      "f64": 20,
+      "float_literal": 27
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/ricci_curvature.rs": {
+      "f64": 9,
+      "float_literal": 23
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/scalar_curvature.rs": {
+      "f64": 4,
+      "float_literal": 4
+    },
+    "omega_engine/crates_rs/omega_general_relativity/src/schlafli.rs": {
+      "f64": 8,
+      "float_literal": 4
+    },
+    "omega_engine/crates_rs/omega_homology/src/bottleneck_distance.rs": {
+      "f64": 10,
+      "float_literal": 7
+    },
+    "omega_engine/crates_rs/omega_homology/src/boundary_trace.rs": {
+      "f64": 10
+    },
+    "omega_engine/crates_rs/omega_homology/src/coboundary_matrix.rs": {
+      "f64": 3,
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_homology/src/cup_product.rs": {
+      "f64": 1,
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/omega_homology/src/cycle_aware.rs": {
+      "f64": 22,
+      "float_literal": 72
+    },
+    "omega_engine/crates_rs/omega_homology/src/cycle_space_projector.rs": {
+      "f64": 5,
+      "float_literal": 8
+    },
+    "omega_engine/crates_rs/omega_homology/src/dgla.rs": {
+      "f64": 58,
+      "float_literal": 276
+    },
+    "omega_engine/crates_rs/omega_homology/src/l_infinity_operad.rs": {
+      "f64": 14,
+      "float_literal": 67
+    },
+    "omega_engine/crates_rs/omega_homology/src/lefschetz.rs": {
+      "f64": 15,
+      "float_literal": 112
+    },
+    "omega_engine/crates_rs/omega_homology/src/maurer_cartan.rs": {
+      "f64": 22,
+      "float_literal": 131
+    },
+    "omega_engine/crates_rs/omega_homology/src/numerical_dual_witness.rs": {
+      "f64": 39,
+      "float_literal": 48
+    },
+    "omega_engine/crates_rs/omega_homology/src/primal_residual.rs": {
+      "f64": 7
+    },
+    "omega_engine/crates_rs/omega_homology/src/representative_cycle.rs": {
+      "f64": 5,
+      "float_literal": 3
+    },
+    "omega_engine/crates_rs/omega_homology/src/transition_scorer.rs": {
+      "f64": 28,
+      "float_literal": 24
+    },
+    "omega_engine/crates_rs/omega_homology/src/wasserstein_distance.rs": {
+      "f64": 6,
+      "float_literal": 9
+    },
+    "omega_engine/crates_rs/omega_homotopy_type_theory/src/a_infinity.rs": {
+      "f64": 3,
+      "float_literal": 16
+    },
+    "omega_engine/crates_rs/omega_id_run/src/lib.rs": {
+      "float_literal": 6
+    },
+    "omega_engine/crates_rs/omega_id_run/src/run.rs": {
+      "f64": 25
+    },
+    "omega_engine/crates_rs/omega_kernel/src/evidence.rs": {
+      "f64": 2,
+      "float_literal": 4
+    },
+    "omega_engine/crates_rs/omega_kernel/src/exact.rs": {
+      "f64": 2,
+      "float_literal": 6
+    },
+    "omega_engine/crates_rs/omega_lifts/src/certificate.rs": {
+      "f64": 6
+    },
+    "omega_engine/crates_rs/omega_linear_algebra/src/hermitian_eigen.rs": {
+      "f64": 47,
+      "float_literal": 119
+    },
+    "omega_engine/crates_rs/omega_linear_algebra/src/linear_algebra/complex_matrix.rs": {
+      "f64": 14,
+      "float_literal": 127
+    },
+    "omega_engine/crates_rs/omega_linear_algebra/src/linear_algebra/density.rs": {
+      "f64": 76,
+      "float_literal": 152
+    },
+    "omega_engine/crates_rs/omega_linear_algebra/src/linear_algebra/eigen.rs": {
+      "f64": 25,
+      "float_literal": 63
+    },
+    "omega_engine/crates_rs/omega_linear_algebra/src/linear_algebra/graph_laplacian.rs": {
+      "f64": 1,
+      "float_literal": 5
+    },
+    "omega_engine/crates_rs/omega_linear_algebra/src/linear_algebra/hermitian_mul.rs": {
+      "f64": 6,
+      "float_literal": 39
+    },
+    "omega_engine/crates_rs/omega_linear_algebra/src/linear_algebra/hermitian_mul_blocked.rs": {
+      "float_literal": 8
+    },
+    "omega_engine/crates_rs/omega_linear_algebra/src/linear_algebra/l1_additivity.rs": {
+      "f64": 14,
+      "float_literal": 33
+    },
+    "omega_engine/crates_rs/omega_linear_algebra/src/linear_algebra/rank.rs": {
+      "f64": 27,
+      "float_literal": 42
+    },
+    "omega_engine/crates_rs/omega_linear_algebra/src/linear_algebra/support_operations.rs": {
+      "f64": 24,
+      "float_literal": 66
+    },
+    "omega_engine/crates_rs/omega_linear_algebra/src/linear_algebra/vector_space.rs": {
+      "f64": 18,
+      "float_literal": 17
+    },
+    "omega_engine/crates_rs/omega_linear_algebra/src/packed_hermitian.rs": {
+      "f64": 8,
+      "float_literal": 37
+    },
+    "omega_engine/crates_rs/omega_linear_algebra/src/scalars.rs": {
+      "f64": 1
+    },
+    "omega_engine/crates_rs/omega_local_green_global_red_lggr/src/adequacy.rs": {
+      "f64": 23,
+      "float_literal": 182
+    },
+    "omega_engine/crates_rs/omega_local_green_global_red_lggr/src/bound_measurement.rs": {
+      "f64": 1
+    },
+    "omega_engine/crates_rs/omega_local_green_global_red_lggr/src/prime_seam.rs": {
+      "f64": 4,
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_majorana/src/noise_mc.rs": {
+      "f64": 14,
+      "float_literal": 8
+    },
+    "omega_engine/crates_rs/omega_majorana/src/packet_wall.rs": {
+      "f64": 2,
+      "float_literal": 3
+    },
+    "omega_engine/crates_rs/omega_measurement/src/measurement_envelope.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_measurement/src/measurement_kernel.rs": {
+      "f64": 8,
+      "float_literal": 20
+    },
+    "omega_engine/crates_rs/omega_mub/src/omega_native/d10_gtfoc_cross_validation.rs": {
+      "f64": 16,
+      "float_literal": 65
+    },
+    "omega_engine/crates_rs/omega_mub/src/omega_native/d10_wall_status.rs": {
+      "f64": 1,
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_mub/src/omega_native/d6_exact_deformation_invariance_probe.rs": {
+      "f64": 6,
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/omega_mub/src/omega_native/d6_exact_deformation_invariance_probe_b.rs": {
+      "f64": 18,
+      "float_literal": 9
+    },
+    "omega_engine/crates_rs/omega_mub/src/omega_native/d6_gtfoc_wall_cross_validation.rs": {
+      "f64": 16,
+      "float_literal": 28
+    },
+    "omega_engine/crates_rs/omega_mub/src/omega_native/d6_sos_float_sdp.rs": {
+      "f64": 154,
+      "float_literal": 166
+    },
+    "omega_engine/crates_rs/omega_mub/src/omega_native/gtfoc_float_wall.rs": {
+      "f64": 11,
+      "float_literal": 19
+    },
+    "omega_engine/crates_rs/omega_mub/src/omega_native/mub6_claim_gate.rs": {
+      "f64": 2,
+      "float_literal": 4
+    },
+    "omega_engine/crates_rs/omega_mub/src/omega_native/mub6_continuous_homotopy_solver.rs": {
+      "f64": 6,
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/omega_mub/src/omega_native/mub6_cover_run.rs": {
+      "f64": 26,
+      "float_literal": 14
+    },
+    "omega_engine/crates_rs/omega_mub/src/omega_native/mub6_dita_seed_cover.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_mub/src/omega_native/mub6_fixtures.rs": {
+      "f64": 1
+    },
+    "omega_engine/crates_rs/omega_mub/src/omega_native/mub6_haagerup_cover.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_mub/src/omega_native/mub6_karlsson_volume_cover.rs": {
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/omega_mub/src/omega_native/mub6_szollosi_deltoid_cover.rs": {
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/omega_mub/src/runtime_adapter.rs": {
+      "f64": 1
+    },
+    "omega_engine/crates_rs/omega_number_theory/src/real_embedding.rs": {
+      "f64": 12,
+      "float_literal": 15
+    },
+    "omega_engine/crates_rs/omega_operad_theory/src/geometric/little_disks.rs": {
+      "f64": 7,
+      "float_literal": 4
+    },
+    "omega_engine/crates_rs/omega_operad_theory/src/kernel/canonical.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_operads/src/skill_garden.rs": {
+      "f64": 6,
+      "float_literal": 4
+    },
+    "omega_engine/crates_rs/omega_prompt_civilization/src/metabolism.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_prompt_civilization/src/pharmacy.rs": {
+      "f64": 1
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/bell_state.rs": {
+      "float_literal": 22
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/completely_positive_map.rs": {
+      "f64": 12,
+      "float_literal": 21
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/density_matrix.rs": {
+      "f64": 28,
+      "float_literal": 85
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/engine_bridge.rs": {
+      "f64": 2,
+      "float_literal": 5
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/entanglement.rs": {
+      "f64": 9,
+      "float_literal": 43
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/entropy.rs": {
+      "f64": 8,
+      "float_literal": 45
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/exact_channel.rs": {
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/fidelity.rs": {
+      "f64": 16,
+      "float_literal": 62
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/ghz_state.rs": {
+      "float_literal": 10
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/hermitian_spectral.rs": {
+      "f64": 5,
+      "float_literal": 25
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/kraus_operators.rs": {
+      "f64": 8,
+      "float_literal": 26
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/measurement.rs": {
+      "f64": 6,
+      "float_literal": 15
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/measurement_update.rs": {
+      "f64": 1,
+      "float_literal": 15
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/no_cloning.rs": {
+      "f64": 5,
+      "float_literal": 26
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/observable.rs": {
+      "f64": 11,
+      "float_literal": 44
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/pauli.rs": {
+      "float_literal": 6
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/process_matrix.rs": {
+      "f64": 24,
+      "float_literal": 39
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/purification.rs": {
+      "f64": 5,
+      "float_literal": 33
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/quantum_channel.rs": {
+      "f64": 11,
+      "float_literal": 60
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/quantum_hamiltonian.rs": {
+      "f64": 16,
+      "float_literal": 64
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/quantum_mutual_information.rs": {
+      "f64": 11,
+      "float_literal": 12
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/quantum_regge_bridge.rs": {
+      "f64": 73,
+      "float_literal": 170
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/quantum_relative_entropy.rs": {
+      "f64": 3,
+      "float_literal": 23
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/quantum_state.rs": {
+      "f64": 10,
+      "float_literal": 91
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/stinespring_dilation.rs": {
+      "f64": 10,
+      "float_literal": 4
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/teleportation.rs": {
+      "f64": 11,
+      "float_literal": 26
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/unitary_operator.rs": {
+      "f64": 6,
+      "float_literal": 49
+    },
+    "omega_engine/crates_rs/omega_quantum_physics/src/w_state.rs": {
+      "f64": 1,
+      "float_literal": 9
+    },
+    "omega_engine/crates_rs/omega_replay/src/run_trace.rs": {
+      "f64": 35,
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/omega_search/src/beam.rs": {
+      "f64": 1
+    },
+    "omega_engine/crates_rs/omega_search/src/deterministic_sampling.rs": {
+      "f64": 7,
+      "float_literal": 18
+    },
+    "omega_engine/crates_rs/omega_search/src/generator_graph_topology.rs": {
+      "f64": 9,
+      "float_literal": 16
+    },
+    "omega_engine/crates_rs/omega_search/src/operators_phi_descent_beam_search.rs": {
+      "f64": 4,
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/omega_search/src/search_mcts_anf_synthesis.rs": {
+      "f64": 5,
+      "float_literal": 3
+    },
+    "omega_engine/crates_rs/omega_search/src/search_mcts_curvature.rs": {
+      "f64": 15,
+      "float_literal": 5
+    },
+    "omega_engine/crates_rs/omega_search/src/search_mcts_everett_a20.rs": {
+      "f64": 2,
+      "float_literal": 4
+    },
+    "omega_engine/crates_rs/omega_search/src/search_mcts_scheduler.rs": {
+      "f64": 1
+    },
+    "omega_engine/crates_rs/omega_search/src/search_mcts_unsat_ucb1.rs": {
+      "f64": 2,
+      "float_literal": 3
+    },
+    "omega_engine/crates_rs/omega_search/src/topos_search.rs": {
+      "f64": 1
+    },
+    "omega_engine/crates_rs/omega_solvers/src/cert_channel_capacity.rs": {
+      "f64": 33,
+      "float_literal": 47
+    },
+    "omega_engine/crates_rs/omega_solvers/src/cert_lggr_soundness.rs": {
+      "f64": 69,
+      "float_literal": 22
+    },
+    "omega_engine/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_extrema.rs": {
+      "f64": 17
+    },
+    "omega_engine/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_repair.rs": {
+      "f64": 22,
+      "float_literal": 6
+    },
+    "omega_engine/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/pyval.rs": {
+      "f64": 18,
+      "float_literal": 10
+    },
+    "omega_engine/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/sales_cochain.rs": {
+      "f64": 45,
+      "float_literal": 16
+    },
+    "omega_engine/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/store.rs": {
+      "f64": 39,
+      "float_literal": 4
+    },
+    "omega_engine/crates_rs/omega_solvers/src/compliance.rs": {
+      "f64": 7,
+      "float_literal": 7
+    },
+    "omega_engine/crates_rs/omega_solvers/src/solver_cohomology_mayer_vietoris.rs": {
+      "f64": 5
+    },
+    "omega_engine/crates_rs/omega_solvers/src/solver_cohomology_sheaf.rs": {
+      "f64": 10,
+      "float_literal": 17
+    },
+    "omega_engine/crates_rs/omega_solvers/src/solver_descent_gradient.rs": {
+      "f64": 29,
+      "float_literal": 117
+    },
+    "omega_engine/crates_rs/omega_solvers/src/solver_gauge_yang_mills.rs": {
+      "f64": 11,
+      "float_literal": 16
+    },
+    "omega_engine/crates_rs/omega_solvers/src/solver_quantum_lefschetz_thimble.rs": {
+      "f64": 17,
+      "float_literal": 30
+    },
+    "omega_engine/crates_rs/omega_solvers/src/solver_sat_multiscale_repair.rs": {
+      "f64": 3,
+      "float_literal": 7
+    },
+    "omega_engine/crates_rs/omega_solvers/src/solver_spectrum_laplacian.rs": {
+      "f64": 74,
+      "float_literal": 58
+    },
+    "omega_engine/crates_rs/omega_solvers/src/solver_spectrum_periodic.rs": {
+      "f64": 169,
+      "float_literal": 88
+    },
+    "omega_engine/crates_rs/omega_symbol_game/src/epics/manifold.rs": {
+      "f64": 18,
+      "float_literal": 33
+    },
+    "omega_engine/crates_rs/omega_symbol_game/src/genesis_resolution.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_symbol_game/src/invoke/majorana_math.rs": {
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/omega_symbol_game/src/invoke/native_functional.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_symbol_game/src/invoke/native_matrix.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_symbol_game/src/invoke/tests.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_symbol_game/src/projection.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_symbol_game/src/protocol.rs": {
+      "f64": 1
+    },
+    "omega_engine/crates_rs/omega_symbol_game/src/woland_host.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_symbol_game_runtime/src/driver.rs": {
+      "f64": 2
+    },
+    "omega_engine/crates_rs/omega_symbol_game_runtime/src/jcs.rs": {
+      "f64": 5,
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/omega_symbol_game_runtime/src/prompt_artifact.rs": {
+      "f64": 2,
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_symbol_game_runtime/src/prompt_turn.rs": {
+      "f64": 1
+    },
+    "omega_engine/crates_rs/omega_symbol_game_runtime/src/rational.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_types/src/analysis_kernel.rs": {
+      "f64": 25
+    },
+    "omega_engine/crates_rs/omega_types/src/calculus_types.rs": {
+      "f64": 7
+    },
+    "omega_engine/crates_rs/omega_types/src/closure_defect.rs": {
+      "f64": 4,
+      "float_literal": 6
+    },
+    "omega_engine/crates_rs/omega_types/src/detector_adequacy.rs": {
+      "f64": 88,
+      "float_literal": 49
+    },
+    "omega_engine/crates_rs/omega_types/src/diagnostic_vector.rs": {
+      "f64": 14,
+      "float_literal": 39
+    },
+    "omega_engine/crates_rs/omega_types/src/domain_types.rs": {
+      "f64": 8
+    },
+    "omega_engine/crates_rs/omega_types/src/dual_witness.rs": {
+      "f64": 6,
+      "float_literal": 3
+    },
+    "omega_engine/crates_rs/omega_types/src/epistemic_sieve.rs": {
+      "f64": 16
+    },
+    "omega_engine/crates_rs/omega_types/src/evaluation_trajectory.rs": {
+      "f64": 2
+    },
+    "omega_engine/crates_rs/omega_types/src/everett_dag_state.rs": {
+      "f64": 1
+    },
+    "omega_engine/crates_rs/omega_types/src/expr.rs": {
+      "f64": 1
+    },
+    "omega_engine/crates_rs/omega_types/src/fragment_delta.rs": {
+      "f64": 5
+    },
+    "omega_engine/crates_rs/omega_types/src/integral_test.rs": {
+      "f64": 4
+    },
+    "omega_engine/crates_rs/omega_types/src/ir.rs": {
+      "f32": 2,
+      "f64": 1,
+      "float_literal": 6
+    },
+    "omega_engine/crates_rs/omega_types/src/l1_projected_vector.rs": {
+      "f64": 10,
+      "float_literal": 8
+    },
+    "omega_engine/crates_rs/omega_types/src/lanczos_types.rs": {
+      "f64": 8,
+      "float_literal": 3
+    },
+    "omega_engine/crates_rs/omega_types/src/linear_algebra_types.rs": {
+      "f64": 2
+    },
+    "omega_engine/crates_rs/omega_types/src/mcts_scheduler.rs": {
+      "f64": 2
+    },
+    "omega_engine/crates_rs/omega_types/src/obstruction_mass.rs": {
+      "f64": 1,
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_types/src/operad.rs": {
+      "f64": 4
+    },
+    "omega_engine/crates_rs/omega_types/src/operator_signature.rs": {
+      "f64": 3
+    },
+    "omega_engine/crates_rs/omega_types/src/power_series.rs": {
+      "f64": 3
+    },
+    "omega_engine/crates_rs/omega_types/src/safe_step_result.rs": {
+      "f64": 2
+    },
+    "omega_engine/crates_rs/omega_types/src/sign_cancellation.rs": {
+      "f64": 1
+    },
+    "omega_engine/crates_rs/omega_types/src/sign_graph_types.rs": {
+      "f64": 3
+    },
+    "omega_engine/crates_rs/omega_types/src/solver_config.rs": {
+      "f64": 1,
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_types/src/solver_error.rs": {
+      "f64": 5,
+      "float_literal": 10
+    },
+    "omega_engine/crates_rs/omega_types/src/string_topology.rs": {
+      "f64": 2
+    },
+    "omega_engine/crates_rs/omega_types/src/symplectic_witnesses.rs": {
+      "f64": 2,
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/omega_types/src/tolerant_float.rs": {
+      "f64": 28,
+      "float_literal": 38
+    },
+    "omega_engine/crates_rs/omega_types/src/trace_step.rs": {
+      "f64": 6,
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_types/src/witness.rs": {
+      "f64": 4
+    },
+    "omega_engine/crates_rs/omega_types/src/zero_sum_types.rs": {
+      "f64": 1,
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_wdp/src/ddc/parser.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_wdp/src/ddc/sprint_trajectory_gate.rs": {
+      "float_literal": 3
+    },
+    "omega_engine/crates_rs/omega_wdp/src/genesis_geometry.rs": {
+      "f64": 3,
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/omega_wdp/src/genesis_guarded_history.rs": {
+      "f64": 1
+    },
+    "omega_engine/crates_rs/omega_woland/src/carrier.rs": {
+      "f64": 4
+    },
+    "omega_engine/crates_rs/omega_woland/src/render_record.rs": {
+      "f64": 3,
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/omega_woland/src/stage/numpy_rng.rs": {
+      "f64": 8,
+      "float_literal": 3
+    },
+    "omega_engine/crates_rs/omega_woland/src/stage/numpy_ziggurat.rs": {
+      "f64": 514
+    },
+    "omega_engine/crates_rs/omega_woland/src/stage/synthetic_diagnostic.rs": {
+      "f64": 4,
+      "float_literal": 11
+    },
+    "omega_engine/crates_rs/pfp_operads/src/mining.rs": {
+      "f64": 1
+    },
+    "omega_engine/crates_rs/pfp_operads/tests/duality.rs": {
+      "float_literal": 7
+    },
+    "omega_engine/crates_rs/pfp_operads/tests/wf06.rs": {
+      "float_literal": 5
+    },
+    "omega_engine/crates_rs/pfp_operads/tests/wf08.rs": {
+      "float_literal": 3
+    },
+    "omega_engine/crates_rs/pfp_operads/tests/wf12.rs": {
+      "float_literal": 3
+    },
+    "omega_engine/crates_rs/pfp_operads/tests/wf14.rs": {
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/pfp_operads/tests/wf16.rs": {
+      "float_literal": 5
+    },
+    "omega_engine/crates_rs/pfp_operads/tests/wf18.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/pfp_operads/tests/wf21.rs": {
+      "float_literal": 5
+    },
+    "omega_engine/crates_rs/pfp_operads/tests/wf23.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/pfp_operads/tests/wf29.rs": {
+      "float_literal": 6
+    },
+    "omega_engine/crates_rs/pfp_operads/tests/wf36.rs": {
+      "float_literal": 4
+    },
+    "omega_engine/crates_rs/pfp_operads/tests/wf39.rs": {
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/pfp_operads/tests/wf42.rs": {
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/pfp_operads/tests/wf43.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/pfp_operads/tests/wf44.rs": {
+      "float_literal": 9
+    },
+    "omega_engine/crates_rs/pfp_operads/tests/wf48.rs": {
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/tests/auto_p/test_multi_module_ptir_benchmarks.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/tests/omega_engines/prompt_density.rs": {
+      "f64": 12,
+      "float_literal": 68
+    },
+    "omega_engine/crates_rs/tests/omega_engines/semantic_geometry_1024_test.rs": {
+      "f64": 7,
+      "float_literal": 48
+    },
+    "omega_engine/crates_rs/tests/omega_engines/su2_holonomy_multipath.rs": {
+      "f64": 5,
+      "float_literal": 18
+    },
+    "omega_engine/crates_rs/tests/omega_engines/test_dda_orbit_state_solver.rs": {
+      "float_literal": 32
+    },
+    "omega_engine/crates_rs/tests/omega_engines/test_eqcm_deliberation_engine.rs": {
+      "f64": 1,
+      "float_literal": 121
+    },
+    "omega_engine/crates_rs/tests/omega_engines/test_reasoning_density_full.rs": {
+      "f64": 10,
+      "float_literal": 161
+    },
+    "omega_engine/crates_rs/tests/omega_engines/test_uhlmann_fidelity_integration.rs": {
+      "f64": 6,
+      "float_literal": 41
+    },
+    "omega_engine/crates_rs/tests/omega_epistemic_immune_system/independence_parity.rs": {
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/tests/omega_general_relativity/review_regressions.rs": {
+      "f64": 4,
+      "float_literal": 30
+    },
+    "omega_engine/crates_rs/tests/omega_general_relativity/test_dec_input_bounds.rs": {
+      "f64": 12,
+      "float_literal": 30
+    },
+    "omega_engine/crates_rs/tests/omega_general_relativity/test_regge_calculus_foundations.rs": {
+      "f64": 6,
+      "float_literal": 220
+    },
+    "omega_engine/crates_rs/tests/omega_linear_algebra/qm_complex_regression.rs": {
+      "float_literal": 5
+    },
+    "omega_engine/crates_rs/tests/omega_local_green_global_red_lggr/lggr_prime_seam.rs": {
+      "f64": 8,
+      "float_literal": 73
+    },
+    "omega_engine/crates_rs/tests/omega_local_green_global_red_lggr/v2_field_isolation.rs": {
+      "f64": 3,
+      "float_literal": 34
+    },
+    "omega_engine/crates_rs/tests/omega_mub/float_census.rs": {
+      "f64": 1
+    },
+    "omega_engine/crates_rs/tests/omega_mub/lane_v3_soundness_audit.rs": {
+      "float_literal": 3
+    },
+    "omega_engine/crates_rs/tests/omega_mub/mub6_backdoor_gate.rs": {
+      "float_literal": 3
+    },
+    "omega_engine/crates_rs/tests/omega_mub/s16_003_runtime_adapter.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/tests/omega_operad_theory/operad_theory_tests.rs": {
+      "float_literal": 6
+    },
+    "omega_engine/crates_rs/tests/omega_operads/estate_composition_contract.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/tests/omega_operads/skill_garden_cull.rs": {
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/tests/omega_operads/workflow_step_contract.rs": {
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/tests/omega_prompt_civilization/pharmacy_raw_binding_contract.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/tests/omega_quantum_physics/bench_packed_vs_cmatrix.rs": {
+      "f64": 47,
+      "float_literal": 11
+    },
+    "omega_engine/crates_rs/tests/omega_quantum_physics/fidelity_diagonal_agreement.rs": {
+      "f64": 1,
+      "float_literal": 19
+    },
+    "omega_engine/crates_rs/tests/omega_quantum_physics/mutation_kill_tests.rs": {
+      "float_literal": 13
+    },
+    "omega_engine/crates_rs/tests/omega_quantum_physics/packed_hermitian_contract_and_blas_suite.rs": {
+      "f64": 27,
+      "float_literal": 104
+    },
+    "omega_engine/crates_rs/tests/omega_quantum_physics/qm_certification_regressions.rs": {
+      "float_literal": 9
+    },
+    "omega_engine/crates_rs/tests/omega_quantum_physics/review_numeric_boundaries.rs": {
+      "f64": 2,
+      "float_literal": 32
+    },
+    "omega_engine/crates_rs/tests/omega_quantum_physics/states_channels_exact_tests.rs": {
+      "f64": 24,
+      "float_literal": 104
+    },
+    "omega_engine/crates_rs/tests/omega_solvers/blind_spot_capacity_conformance.rs": {
+      "f64": 5,
+      "float_literal": 16
+    },
+    "omega_engine/crates_rs/tests/omega_solvers/bqnf_cochain_pyval.rs": {
+      "f64": 4,
+      "float_literal": 9
+    },
+    "omega_engine/crates_rs/tests/omega_solvers/bqnf_cochain_quantile_boundaries.rs": {
+      "f64": 3,
+      "float_literal": 16
+    },
+    "omega_engine/crates_rs/tests/omega_solvers/bqnf_cochain_store.rs": {
+      "f64": 11,
+      "float_literal": 50
+    },
+    "omega_engine/crates_rs/tests/omega_solvers/bqnf_cochain_streams.rs": {
+      "f64": 12,
+      "float_literal": 40
+    },
+    "omega_engine/crates_rs/tests/omega_solvers/lggr_soundness_conformance.rs": {
+      "f64": 2,
+      "float_literal": 4
+    },
+    "omega_engine/crates_rs/tests/omega_solvers/obl1a_distribution_bound_conformance.rs": {
+      "f64": 1,
+      "float_literal": 10
+    },
+    "omega_engine/crates_rs/tests/omega_solvers/periodic_refinement_spectrum_conformance.rs": {
+      "f64": 4,
+      "float_literal": 14
+    },
+    "omega_engine/crates_rs/tests/omega_solvers/q_solver_conformance.rs": {
+      "f64": 30,
+      "float_literal": 211
+    },
+    "omega_engine/crates_rs/tests/omega_solvers/refinement_spectrum_conformance.rs": {
+      "f64": 4,
+      "float_literal": 11
+    },
+    "omega_engine/crates_rs/tests/omega_solvers/solver_integration.rs": {
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/tests/omega_symbol_game/foundation_contract.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/tests/omega_symbol_game/invoke_contract.rs": {
+      "float_literal": 7
+    },
+    "omega_engine/crates_rs/tests/omega_symbol_game/mcp_transport.rs": {
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/tests/omega_symbol_game/native_permutation_order.rs": {
+      "float_literal": 3
+    },
+    "omega_engine/crates_rs/tests/omega_symbol_game/pressure_cooling.rs": {
+      "f64": 2,
+      "float_literal": 20
+    },
+    "omega_engine/crates_rs/tests/omega_symbol_game/qm_classical.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/tests/omega_symbol_game/scoring_migration.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/tests/omega_symbol_game/turn_driver_prompt_contract.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/tests/omega_symbol_game_runtime/jcs_vectors.rs": {
+      "float_literal": 15
+    },
+    "omega_engine/crates_rs/tests/omega_symbol_game_runtime/pfp_task_turn.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/tests/omega_symbol_game_runtime/prompt_artifact_parity.rs": {
+      "float_literal": 5
+    },
+    "omega_engine/crates_rs/tests/omega_symbol_game_runtime/stabilizer.rs": {
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/tests/omega_wdp/test_d_sel_conformance.rs": {
+      "f64": 4,
+      "float_literal": 7
+    },
+    "omega_engine/crates_rs/tests/omega_wdp/test_genesis_geometry_extension.rs": {
+      "f64": 2,
+      "float_literal": 13
+    },
+    "omega_engine/crates_rs/tests/omega_wdp/test_guarded_chain_transport.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/tests/omega_wdp/test_question_preserving_encoding.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/tests/omega_wdp/wdp_source_packet.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/tests/omega_woland/novella_parity.rs": {
+      "f64": 2
+    },
+    "omega_engine/crates_rs/tests/omega_woland/pfp_gateway.rs": {
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/tests/omega_woland/reporting_projection.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/tests/omega_woland/research_pack.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/tests/omega_woland/source_contract_intergates.rs": {
+      "float_literal": 14
+    },
+    "omega_engine/crates_rs/tests/omega_woland/stage/emission_parity.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/tests/omega_woland/stage/oscillation_parity.rs": {
+      "f64": 4,
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/tests/omega_woland/stage/run_parity.rs": {
+      "float_literal": 2
+    },
+    "omega_engine/crates_rs/tests/omega_woland/stage/scheduler_parity.rs": {
+      "float_literal": 1
+    },
+    "omega_engine/crates_rs/tests/probes/row_value_order_green.rs": {
+      "f64": 8,
+      "float_literal": 8
+    },
+    "omega_engine/crates_rs/tests/probes/row_value_order_red.rs": {
+      "f64": 10,
+      "float_literal": 8
+    }
+  }
+}

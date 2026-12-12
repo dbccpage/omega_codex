@@ -3,7 +3,7 @@
     {
       "content_sha256": "17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/ShadowBoundary.lean",
+      "path": "fm/lean/AnomalonCosmos/ShadowBoundary.lean",
       "role": "document_reference"
     },
     {

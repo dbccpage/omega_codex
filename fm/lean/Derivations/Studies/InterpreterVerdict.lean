@@ -1,6 +1,6 @@
 import InternalMetatheory
-import PrimitiveDifference
-import WitnessedDifference.LawfulDiagonal
+import Aleph.«0.0.2.1.0.PrimitiveDifference»
+import Aleph.«1.1.0.0.90.LawfulDiagonal»
 
 /-!
 # Verdict-level interpreter boundary on the InternalMetatheory World

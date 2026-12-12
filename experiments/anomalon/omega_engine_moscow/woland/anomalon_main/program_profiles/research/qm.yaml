@@ -1,0 +1,13 @@
+id: qm
+estate_paths:
+  - omega_engine/research/published/003_quantum_foundations
+extra_obligation_kinds:
+  - prose_proof
+  - code_test
+  - replay
+default_lanes:
+  - prose
+  - py
+authority_effect: "None"
+notes: >
+  Quantum foundations programme profile (host data; not a skill SPOE).

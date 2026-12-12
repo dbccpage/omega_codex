@@ -89,9 +89,9 @@ theorem connected_cumulant_steiner_onset_factor (L : Nat) :
   exact factorial_normalization L
 
 /-!
-  ## Operator-Valued Short-Time Expansion & Finite-Dimensional Hamiltonian Trace-Defect Model
-  Discharges the conditional Taylor remainder envelope premise in `TFQ-0609` from:
-  1. Operator-space trace-norm subadditivity, homogeneous scaling, and reverse triangle inequality.
+  ## Integer-Scaled Operator Remainder Model
+  Models the remainder envelope in `TFQ-0609` from these supplied terms.
+  1. Subadditivity, natural scaling, and the reverse triangle inequality for the operator gauge.
   2. Support-counting commutator factors `2k` (first order) and `4k(k+1)` (second order) for
      one-site (`k = 1`: `2g`, `8g^2`) and two-site (`k = 2`: `24g^2`) reduced density derivatives.
   3. Leibniz product-rule assembly of the two-site correlation second derivative
@@ -99,7 +99,11 @@ theorem connected_cumulant_steiner_onset_factor (L : Nat) :
   4. Second-order integral Taylor remainder bound `2 * ||R_2(t)||_1 <= ||F_e''||_1 * t^2`,
      yielding `||R_2(t)||_1 <= 24 * g^2 * t^2 = (remainderFactor 1) * g^2 * t^2`.
   5. A concrete finite-dimensional `2x2` matrix/operator model with non-zero commutator `[H, rho_0]`
-     and non-zero double commutator `[H, [H, rho_0]]` that inhabits all premises and saturates the bound.
+     and non-zero double commutator `[H, [H, rho_0]]` that inhabits the integer model.
+
+  In the concrete matrix spaces below, `norm1` sums absolute values of the entries.
+  The continuous quantum theorem requires the Schatten-1 norm and a Taylor remainder
+  derived from the actual evolution.
 -/
 
 /-- First-order k-local commutator support factor `2 * k = 2^1 * rising k 1`. -/
@@ -111,8 +115,9 @@ def secondOrderCommutatorFactor (k : Nat) : Nat := 4 * k * (k + 1)
 theorem second_order_commutator_factor_two_site_eq_remainder :
     secondOrderCommutatorFactor 2 = remainderFactor 1 := by decide
 
-/-- Finite-dimensional operator carrier equipped with addition, negation, natural scalar action,
-    and an integer-scaled Schatten-1 trace norm satisfying subadditivity and reverse triangle inequality. -/
+/-- Operator carrier with addition, negation, natural scaling, and a supplied
+Nat-valued gauge satisfying the listed laws. The field `traceNorm` retains its
+original name for callers. -/
 structure OperatorTraceNormSpace where
   Op : Type
   zero : Op
@@ -203,7 +208,7 @@ theorem leibniz_correlation_second_deriv_bound
   rw [hcross_sq] at hcross
   omega
 
-/-- Taylor remainder operator trace-norm bound:
+/-- Taylor remainder bound in the supplied operator gauge:
     Combining `2 * ||R2(t)||_1 <= ||F_e''||_1 * t^2` with `||F_e''||_1 <= 48 * g^2`
     yields `||R2(t)||_1 <= (remainderFactor 1) * g^2 * t^2 = 24 * g^2 * t^2`. -/
 theorem hamiltonian_taylor_remainder_norm_bound
@@ -293,7 +298,7 @@ theorem hamiltonian_trace_defect_positive_window
 -/
 
 /-- Concrete `2x2` integer matrix space with non-commutative matrix multiplication,
-    Lie commutator `[H, X] = H * X - X * H`, and entrywise Schatten-1 norm. -/
+    Lie commutator `[H, X] = H * X - X * H`, and an entrywise ℓ¹ gauge. -/
 structure Mat2x2 where
   a00 : Int
   a01 : Int
@@ -328,9 +333,11 @@ def commutator (H X : Mat2x2) : Mat2x2 := sub (mul H X) (mul X H)
 /-- Double commutator `[H, [H, X]]`. -/
 def doubleCommutator (H X : Mat2x2) : Mat2x2 := commutator H (commutator H X)
 
-/-- Entrywise L1 trace norm `|a00| + |a01| + |a10| + |a11|`. -/
+/-- Entrywise ℓ¹ gauge `|a00| + |a01| + |a10| + |a11|`. -/
 def norm1 (A : Mat2x2) : Nat :=
   A.a00.natAbs + A.a01.natAbs + A.a10.natAbs + A.a11.natAbs
+
+theorem norm1_all_ones : norm1 ⟨1, 1, 1, 1⟩ = 4 := rfl
 
 theorem norm1_zero : norm1 zero = 0 := rfl
 
@@ -508,7 +515,7 @@ def doubleCommutator (H X : Mat4x4) : Mat4x4 := commutator H (commutator H X)
 /-- Two-qubit full trace `Tr(X) = Tr(b00) + Tr(b11)`. -/
 def trace (X : Mat4x4) : Int := Mat2x2.trace X.b00 + Mat2x2.trace X.b11
 
-/-- Entrywise `4x4` L1 Schatten-1 norm across all 16 matrix entries. -/
+/-- Entrywise ℓ¹ gauge across all 16 entries of a `4x4` matrix. -/
 def norm1 (X : Mat4x4) : Nat :=
   Mat2x2.norm1 X.b00 + Mat2x2.norm1 X.b01 + Mat2x2.norm1 X.b10 + Mat2x2.norm1 X.b11
 
@@ -566,7 +573,7 @@ theorem norm1_4x4_reverse_triangle (X Y : Mat4x4) : norm1 X ≤ norm1 (add X Y) 
   rw [add_neg_4x4_cancel_right X Y, norm1_4x4_neg Y] at hsub
   exact hsub
 
-/-- Exact multiplicativity of the Schatten-1 L1 norm under Kronecker tensor product:
+/-- Exact multiplicativity of the entrywise ℓ¹ gauge under Kronecker tensor product:
     `||A ⊗ B||_1 = ||A||_1 * ||B||_1`. -/
 theorem norm1_kron (A B : Mat2x2) : norm1 (kron A B) = Mat2x2.norm1 A * Mat2x2.norm1 B := by
   dsimp [norm1, kron]
@@ -895,7 +902,7 @@ def commutator (H X : Mat8x8) : Mat8x8 := sub (mul H X) (mul X H)
 /-- Trace `Tr(X) = Tr(b00) + Tr(b11)` of an `8x8` operator. -/
 def trace (A : Mat8x8) : Int := A.b00.trace + A.b11.trace
 
-/-- Entrywise Schatten-1 norm `||X||_1` on `8x8` operators. -/
+/-- Entrywise ℓ¹ gauge on `8x8` integer matrices. -/
 def norm1 (A : Mat8x8) : Nat :=
   A.b00.norm1 + A.b01.norm1 + A.b10.norm1 + A.b11.norm1
 
@@ -981,7 +988,7 @@ theorem norm1_kron3 (A B C : Mat2x2) :
   dsimp [kron3]
   rw [norm1_kron1_2, Mat4x4.norm1_kron, Nat.mul_assoc]
 
-/-- Every site-indexed two-site partial trace `Tr_{\setminus {i,j}}` on `Mat8x8` is trace-norm contractive:
+/-- Every site-indexed two-site partial trace `Tr_{\setminus {i,j}}` on `Mat8x8` contracts the entrywise ℓ¹ gauge:
     `||Tr_{\setminus {i,j}}(X)||_1 <= ||X||_1`. -/
 theorem norm1_partialTraceExceptPair_le (i j : Nat) (X : Mat8x8) :
     Mat4x4.norm1 (partialTraceExceptPair i j X) ≤ norm1 X := by

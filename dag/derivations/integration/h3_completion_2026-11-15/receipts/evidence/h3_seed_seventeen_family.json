@@ -1,14 +1,14 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/H3SeedSeventeenFamily.lean",
-  "source_sha256": "c261791204dca03382d9fd3f7148b9cce59b246ecc220b72cab1019d7909f35a",
+  "source": "fm/lean/Aleph/1.1.0.0.80.H3SeedSeventeenFamily.lean",
+  "source_sha256": "a3e1dc45d0ed8b19a5f437eeec174e5bd32ede053622b538718dd73c95bf214f",
   "direct_imports": {
-    "fm/lean/WitnessedDifference/Owe41Counterexample.lean": "e4aa1beed1fbad2a1e36cb0285a68cef635f384954b142d627e8f4bd7ca0638b"
+    "fm/lean/Aleph/1.1.0.0.132.Owe41Counterexample.lean": "831eef2c0edb7a903cb1ece748fe888a3bba614fcd82acda82964bad12984cf3"
   },
   "import_closure": {
-    "fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean": "36b5ce3e579fbfee2c6b1975f53d085ca853de57278d70d7ff17dee9661e5a13",
-    "fm/lean/WitnessedDifference/ObstructionReadings.lean": "38f1b37b11be948736e9204ca43793f08713a7feb332eef1fa0c0b2491a0716d",
-    "fm/lean/WitnessedDifference/Owe41Counterexample.lean": "e4aa1beed1fbad2a1e36cb0285a68cef635f384954b142d627e8f4bd7ca0638b"
+    "fm/lean/Aleph/1.1.0.0.124.ObstructionReadings.lean": "9bb3a2e3eb294cdfb1225c0b2c2215351e648555f74cf278e4a9bb20cc700f32",
+    "fm/lean/Aleph/1.1.0.0.132.Owe41Counterexample.lean": "831eef2c0edb7a903cb1ece748fe888a3bba614fcd82acda82964bad12984cf3",
+    "fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean": "36b5ce3e579fbfee2c6b1975f53d085ca853de57278d70d7ff17dee9661e5a13"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

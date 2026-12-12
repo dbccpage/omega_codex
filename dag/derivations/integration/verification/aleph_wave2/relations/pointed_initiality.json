@@ -1,0 +1,83 @@
+{
+  "verified": true,
+  "source": "fm/lean/Aleph/0.0.2.0.0.PointedInitiality.lean",
+  "source_sha256": "71c2374f3c1fce5752299f6f58383a57ff7a60452aef1d5c705bfefdfefa7e1c",
+  "direct_imports": {
+    "fm/lean/Aleph/0.0.1.0.0.PointedRelations.lean": "58745af57b2085c4e2c781ebd7f99a369589a0896871c5f9f94d7e6cbc5098b8"
+  },
+  "import_closure": {
+    "fm/lean/Aleph/0.0.0.0.0.Mark.lean": "ff5a80f3c7661f23b8888a70447eaf69566ca13f51824971faaf97f15a126097",
+    "fm/lean/Aleph/0.0.0.0.1.Relation.lean": "fc3c515070efda4459440ef450878f7ae1733b37c5a2692fe6f1430b3e184967",
+    "fm/lean/Aleph/0.0.1.0.0.PointedRelations.lean": "58745af57b2085c4e2c781ebd7f99a369589a0896871c5f9f94d7e6cbc5098b8"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 21,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "initial_unique": [],
+    "initial_unique_endo": [],
+    "d2_unique_endo": [
+      "Quot.sound"
+    ],
+    "d2_map_not_injective_into_loop": [
+      "Quot.sound"
+    ],
+    "s2_not_initial": [],
+    "wideHomA_ne_wideHomB": [
+      "propext",
+      "Quot.sound"
+    ],
+    "larger_not_initial": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wideObj_succ_two_distinct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pointed_rigid": [
+      "Quot.sound"
+    ],
+    "swap_preserves_s2": [
+      "propext"
+    ],
+    "swap_not_hom_s2": [],
+    "initial_carrier_bool": [
+      "Quot.sound"
+    ],
+    "initial_toBool_unique": [],
+    "initial_a_ne_b": [
+      "Quot.sound"
+    ],
+    "initial_edge_iff": [
+      "Quot.sound"
+    ],
+    "wideObj_zero_initial": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wideObj_zero_morphisms_equal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wideObj_initial_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wideObj_irrefl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ptd_on_every_larger_carrier": [
+      "propext",
+      "Quot.sound"
+    ],
+    "witnessed_endpoints": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "5fba3a23c9f62531268c42d86d36e2f231ca04f1186fd428aef1840a8b8ca149"
+}

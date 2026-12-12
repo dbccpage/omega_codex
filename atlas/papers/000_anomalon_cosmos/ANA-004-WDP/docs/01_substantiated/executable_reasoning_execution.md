@@ -28,7 +28,7 @@ and output hashes for this increment. Its executable harness is
 in the output directory named by each command. Reproduce it with Python 3.12,
 explicit installed `--lake` and `--rustc` paths, and a fresh `--output` directory.
 
-- The root `WdpReasoning` target builds. All 17 new declarations are audited;
+- The dated root `WdpReasoning` target built for that receipt. Current Lean is `fm/lean/Aleph/1.1.3.0.1.ExecutableReasoning.lean`, with the axiom-print audit at `fm/lean/Aleph/1.1.3.0.3.RefinementAxioms.lean` (no added theorems). All 17 new declarations are audited;
   their dependencies are limited to `propext` and `Quot.sound`, with no custom
   axioms or admitted proofs. The 15 previous abstract declarations are retained.
 - All 2,048 two-atom Horn tasks agree with independent Boolean valuations and

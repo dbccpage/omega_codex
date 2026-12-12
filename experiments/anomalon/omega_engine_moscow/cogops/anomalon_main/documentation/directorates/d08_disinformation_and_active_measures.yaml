@@ -1,0 +1,13 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: fictional_directorate
+parent_organization: CCRIC / TsKURI / The Apparatus
+provenance:
+  fictional: true
+  intended_use: storytelling, game design, speculative fiction, world-building
+  authority_effect: None
+directorate:
+  directorate_number: 8
+  name_en: Eighth Main Directorate — Directorate for Disinformation and Active Measures
+  name_ru: Управление дезинформации и активных мероприятий
+  fictional_scope: Active narrative campaigns, strategic ambiguity, and informational
+    countermeasures.

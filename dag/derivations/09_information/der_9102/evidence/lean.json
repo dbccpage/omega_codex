@@ -1,21 +1,21 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/LggrIEvaluatorResidual.lean",
-  "source_sha256": "7a31e714b03803b9a88d433e7abdcc10340221c994a9cbf6a80752f43db33ca3",
+  "source": "fm/lean/Aleph/1.1.0.0.101.LggrIEvaluatorResidual.lean",
+  "source_sha256": "2c466e34957313b6f6e65d9c3e53ea1412ffda46ab05f89552884b6453cdca8b",
   "direct_imports": {
     "fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean": "36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9",
-    "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
+    "fm/lean/Aleph/1.1.0.0.21.EvaluatorGluingDefect.lean": "57874e27521a18b34e537ca9809a4a23a325461e9b2781edb7a271eeb9790f66"
   },
   "import_closure": {
-    "fm/lean/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
-    "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
+    "fm/lean/Aleph/1.1.0.0.168.Succession.lean": "b3e21da2bf763bfe50931241cb9b334af28c79f099ef0181ece26d718d51de7c",
+    "fm/lean/Aleph/1.1.0.0.21.EvaluatorGluingDefect.lean": "57874e27521a18b34e537ca9809a4a23a325461e9b2781edb7a271eeb9790f66",
+    "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean": "36e37dc59bf0c0e635a7cd1ca4a2fa654d02685865541602535c9acbd605f4bd",
     "fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean": "36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9",
-    "fm/lean/Math/WitnessedDifference/PathAction.lean": "d3ad10104b7fd291e82ede0f2494351109a897ca4670f3c7f24a7a3332a3ded3",
-    "fm/lean/Math/WitnessedDifference/PathSum.lean": "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b",
-    "fm/lean/WitnessedDifference/Succession.lean": "5713213024bcd74fdadfb0dd0895b5efb13b35cd198e6a0328f9ad83f0c93223"
+    "fm/lean/Math/WitnessedDifference/PathAction.lean": "210211c02c96911182d5826ead44558e25feaa45c76cfe2456a315b730570d73",
+    "fm/lean/Math/WitnessedDifference/PathSum.lean": "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 19,
   "allowed_axioms": [
     "Quot.sound",

@@ -1,0 +1,107 @@
+== preflight
+  L000.json: target CHECKER_OF_RECORD:stage_000
+  L001.json: probe lists_emptied left to the target schema (needs_target_schema)
+  L001.json: target CHECKER_OF_RECORD:stage_001
+  L002.json: target CHECKER_OF_RECORD:stage_002
+  L003.json: target CHECKER_OF_RECORD:stage_003
+  L004.json: target CHECKER_OF_RECORD:stage_004
+  L005.json: target CHECKER_OF_RECORD:stage_005
+  L006.json: target CHECKER_OF_RECORD:stage_006
+  L007.json: target CHECKER_OF_RECORD:stage_007
+  L008.json: target CHECKER_OF_RECORD:stage_008
+  L009.json: target CHECKER_OF_RECORD:stage_009
+  L010.json: target CHECKER_OF_RECORD:stage_010
+  L011.json: probe lists_emptied left to the target schema (needs_target_schema)
+  L011.json: target CHECKER_OF_RECORD:stage_011
+  L013.json: target CHECKER_OF_RECORD:stage_013
+  L014.json: probe lists_emptied left to the target schema (needs_target_schema)
+  L014.json: target CHECKER_OF_RECORD:stage_014
+  L015.json: probe lists_emptied left to the target schema (needs_target_schema)
+  L015.json: target CHECKER_OF_RECORD:stage_015
+  L016.json: target CHECKER_OF_RECORD:stage_016
+  L017.json: target CHECKER_OF_RECORD:stage_017
+  L018.json: target CHECKER_OF_RECORD:stage_018
+  L019.json: target CHECKER_OF_RECORD:stage_019
+  L021.json: target CHECKER_OF_RECORD:stage_021
+  L022.json: target CHECKER_OF_RECORD:stage_022
+  L023.json: target CHECKER_OF_RECORD:stage_023
+  L027.json: target CHECKER_OF_RECORD:stage_027
+  L029.json: target CHECKER_OF_RECORD:stage_029
+  L030.json: target CHECKER_OF_RECORD:stage_030
+  L031.json: target CHECKER_OF_RECORD:stage_031
+  L032.json: target CHECKER_OF_RECORD:stage_032
+  L033.json: target CHECKER_OF_RECORD:stage_033
+  L035.json: target CHECKER_OF_RECORD:stage_035
+  L036.json: target CHECKER_OF_RECORD:stage_036
+  L037.json: target CHECKER_OF_RECORD:stage_037
+  L038.json: target CHECKER_OF_RECORD:stage_038
+  L039.json: target CHECKER_OF_RECORD:stage_039
+  L040.json: target CHECKER_OF_RECORD:stage_040
+  L041.json: target CHECKER_OF_RECORD:stage_041
+  L042.json: target CHECKER_OF_RECORD:stage_042
+  L043.json: target CHECKER_OF_RECORD:stage_043
+  L044.json: target CHECKER_OF_RECORD:stage_044
+  L045.json: target CHECKER_OF_RECORD:stage_045
+  L046.json: target CHECKER_OF_RECORD:stage_046
+  L047.json: target CHECKER_OF_RECORD:stage_047
+  L048.json: target CHECKER_OF_RECORD:stage_048
+  L049.json: target CHECKER_OF_RECORD:stage_049
+  L050.json: target CHECKER_OF_RECORD:stage_050
+  L051.json: target CHECKER_OF_RECORD:stage_051
+  L052.json: target CHECKER_OF_RECORD:stage_052
+  L054.json: target CHECKER_OF_RECORD:stage_054
+  L055.json: target CHECKER_OF_RECORD:stage_055
+  L056.json: target CHECKER_OF_RECORD:stage_056
+  L057.json: target CHECKER_OF_RECORD:stage_057
+  L058.json: target CHECKER_OF_RECORD:stage_058
+  L059.json: target CHECKER_OF_RECORD:stage_059
+  L060.json: target CHECKER_OF_RECORD:stage_060
+  L061.json: target CHECKER_OF_RECORD:stage_061
+  L062.json: target CHECKER_OF_RECORD:stage_062
+  L063.json: target CHECKER_OF_RECORD:stage_063
+  L064.json: target CHECKER_OF_RECORD:stage_064
+  L065.json: target CHECKER_OF_RECORD:stage_065
+  L066.json: target CHECKER_OF_RECORD:stage_066
+  L067.json: target CHECKER_OF_RECORD:stage_067
+  L068.json: target CHECKER_OF_RECORD:stage_068
+  L069.json: target CHECKER_OF_RECORD:stage_069
+  L070.json: target CHECKER_OF_RECORD:stage_070
+  L071.json: target CHECKER_OF_RECORD:stage_071
+  L072.json: target CHECKER_OF_RECORD:stage_072
+  L073.json: target CHECKER_OF_RECORD:stage_073
+  L074.json: target CHECKER_OF_RECORD:stage_074
+  L075.json: target CHECKER_OF_RECORD:stage_075
+  L076.json: target CHECKER_OF_RECORD:stage_076
+  L077.json: target CHECKER_OF_RECORD:stage_077
+  L078.json: target CHECKER_OF_RECORD:stage_078
+  L079.json: target CHECKER_OF_RECORD:stage_079
+  L080.json: target CHECKER_OF_RECORD:stage_080
+  L081.json: target CHECKER_OF_RECORD:stage_081
+  L083.json: target CHECKER_OF_RECORD:stage_083
+  L085.json: target CHECKER_OF_RECORD:stage_085
+  L087.json: target CHECKER_OF_RECORD:stage_087
+  L088.json: target CHECKER_OF_RECORD:stage_088
+  L089.json: target CHECKER_OF_RECORD:stage_089
+  L092.json: target CHECKER_OF_RECORD:stage_092
+  L094.json: target CHECKER_OF_RECORD:stage_094
+  L098.json: target CHECKER_OF_RECORD:stage_098
+  L099.json: target CHECKER_OF_RECORD:stage_099
+  L100.json: target CHECKER_OF_RECORD:stage_100
+  T023.json: target CHECKER_OF_RECORD:stage_023
+  T058.json: target CHECKER_OF_RECORD:stage_058
+  T059.json: probe lists_emptied left to the target schema (needs_target_schema)
+  T059.json: target CHECKER_OF_RECORD:stage_059
+  T060.json: probe lists_emptied left to the target schema (needs_target_schema)
+  T060.json: target CHECKER_OF_RECORD:stage_060
+  T061.json: probe lists_emptied left to the target schema (needs_target_schema)
+  T061.json: target CHECKER_OF_RECORD:stage_061
+  T062.json: probe lists_emptied left to the target schema (needs_target_schema)
+  T062.json: target CHECKER_OF_RECORD:stage_062
+  T065.json: probe lists_emptied left to the target schema (needs_target_schema)
+  T065.json: target CHECKER_OF_RECORD:stage_065
+  T066.json: probe lists_emptied left to the target schema (needs_target_schema)
+  T066.json: target CHECKER_OF_RECORD:stage_066
+  T072.json: target CHECKER_OF_RECORD:stage_072
+
+== summary
+  PASS  preflight

@@ -22,9 +22,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "1d1e3a9f25e0a8cbde159d70d7f74bcc71bd6d91573131308bc24d48142e598e",
+      "content_sha256": "b74582bd202289bec266c7e4fe79badbb4edb8e332209b4b4eb5baa35c7fedda",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/Level17HodgeDecomposition.lean",
+      "path": "fm/lean/Aleph/0.4.1.0.0.IntegerCochains.lean",
       "role": "document_reference"
     }
   ],
@@ -47,7 +47,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "d1 o d0 = 0 for the toy complex d0(v1,v2)=(v2-v1, v1-v2, 0), d1 = e1+e2+e3 (coboundary_nilpotent).",
   "statement_sha256": "509f841ab8f3e0f9368b7ccc80db675ec8bc8049375012f29677707f88abf079",

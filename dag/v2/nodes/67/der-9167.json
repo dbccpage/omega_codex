@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/loose_files/EdgeWithoutNodes.lean",
+      "file": "fm/lean/AnomalonCosmos/EdgeWithoutNodes.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.EdgeWithoutNodes",
       "receipt_path": "dag/derivations/owe_05_occurrence_license/edge_without_nodes/lean.json",

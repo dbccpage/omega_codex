@@ -8,9 +8,9 @@
       "file": "fm/lean/Derivations/Studies/InternalMetatheory.lean",
       "kind": "lean_decl",
       "module": "InternalMetatheory",
-      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json",
+      "receipt_path": "dag/derivations/integration/verification/aleph_wave2/internal_metatheory.json",
       "role": "primary_lean_proof",
-      "source_sha256": "242b6eae8c67a959c3d849a7dba5d0b87079ddffb66b616d15bd92e45785e0da",
+      "source_sha256": "7224073fb23fb4ef266d150e179c6947ceb0db5fef75c73c7ae7a5025b956b2f",
       "theorems": [
         "effectual_outside_dichotomy",
         "panel_equiv",
@@ -109,7 +109,7 @@
     "N12",
     "N24"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Worlds agreeing on operational support replay to identical support and identical violation/quiescence verdicts, whereas panel re-entry grows the represented view store by the re-entered panel size (effectual_outside_dichotomy); panel signature agreement is an equivalence relation; no internal evaluator eval : Code -> Code -> Bool represents its own diagonal negation diagNeg, and for any finite code list cs : List C and evaluator ev : C -> World -> Event -> World, diagEvent cs ev differs from every c in cs at (genesis, note 0), while Option ConstitutionDesc provides a typed refusal extension evalOpt. The diagonal world diagEvent cs ev w e changes only the notes field of w, which lies outside supp; tower_persists therefore exhibits a support-invisible difference (in notes length) from every listed code, not a semantic incompleteness of the operational support.",
   "statement_sha256": "044937d6628657f4684841f35768d27963dec9b487e779270eab23b5c6d17992",

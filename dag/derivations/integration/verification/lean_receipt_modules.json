@@ -291,21 +291,27 @@
       "scoped_project": true
     },
     {
-      "module": "WitnessedDifference.ClockComparison",
+      "module": "Aleph.«1.1.0.0.8.ClockComparison»",
+      "aliases": [
+        "WitnessedDifference.ClockComparison"
+      ],
       "namespace": "WitnessedDifference.ClockComparison",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization",
-        "WitnessedDifference.Observer",
-        "WitnessedDifference.Succession"
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»",
+        "Aleph.«1.1.0.0.120.Observer»",
+        "Aleph.«1.1.0.0.168.Succession»"
       ],
       "receipt": "dag/derivations/06_wdp/clock_comparison/evidence/lean_receipts/clock_comparison.json"
     },
     {
-      "module": "WitnessedDifference.EffectAckCrash",
+      "module": "Aleph.«1.1.0.0.15.EffectAckCrash»",
+      "aliases": [
+        "WitnessedDifference.EffectAckCrash"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.EffectAckCrash",
       "allowed_axioms": [
@@ -315,7 +321,10 @@
       "receipt": "dag/derivations/06_wdp/effect_ack_crash/evidence/lean_receipts/effect_ack_crash.json"
     },
     {
-      "module": "WitnessedDifference.EngineEvidence",
+      "module": "Aleph.«1.1.0.0.17.EngineEvidence»",
+      "aliases": [
+        "WitnessedDifference.EngineEvidence"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.EngineEvidence",
       "allowed_axioms": [
@@ -395,7 +404,10 @@
       "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json"
     },
     {
-      "module": "MinimalSeparation",
+      "module": "Aleph.«0.1.4.0.0.SeparationProgress»",
+      "aliases": [
+        "MinimalSeparation"
+      ],
       "namespace": "OmegaCodex.MinimalSeparation.",
       "allowed_axioms": [
         "Quot.sound",
@@ -403,9 +415,10 @@
       ],
       "imports": [
         "TorsorAndOperations",
-        "ZeroEquivalence"
+        "Aleph.«0.0.2.1.1.ZeroEquivalence»"
       ],
-      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json"
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/separation_progress.json",
+      "scoped_project": true
     },
     {
       "module": "RetentionAndRefusal",
@@ -442,10 +455,11 @@
       ],
       "imports": [
         "TorsorAndOperations",
-        "MinimalSeparation",
+        "Aleph.«0.1.4.0.0.SeparationProgress»",
         "RetentionAndRefusal"
       ],
-      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json"
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/internal_metatheory.json",
+      "scoped_project": true
     },
     {
       "module": "ProfilePreorderAndGenerator",
@@ -471,13 +485,16 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_generative_history_compression_verification.json"
     },
     {
-      "module": "WitnessedDifference.GenesisConstruction",
+      "module": "Aleph.«1.1.0.0.35.GenesisConstruction»",
+      "aliases": [
+        "WitnessedDifference.GenesisConstruction"
+      ],
       "namespace": "WitnessedDifference.GenesisConstruction.",
       "allowed_axioms": [
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.GenerativeHistoryCompression"
+        "GenerativeHistoryCompression"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_genesis_construction_verification.json"
     },
@@ -489,10 +506,14 @@
         "propext"
       ],
       "imports": [
-        "MinimalSeparation",
-        "WitnessedDifference.GenesisConstruction"
+        "Aleph.«0.1.4.0.0.SeparationProgress»",
+        "Aleph.«1.1.0.0.35.GenesisConstruction»"
       ],
-      "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/admission_replay_verification.json"
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/admission_replay.json",
+      "scoped_project": true,
+      "scoped_import_sources": {
+        "GenerativeHistoryCompression": "fm/lean/Archive/GenerativeHistoryCompression.lean"
+      }
     },
     {
       "module": "WitnessedDifference.FiniteDistinction",
@@ -525,7 +546,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_retention_choices_verification.json"
     },
     {
-      "module": "WitnessedDifference.Source25PairTransport",
+      "module": "Aleph.«1.1.0.0.163.Source25PairTransport»",
+      "aliases": [
+        "WitnessedDifference.Source25PairTransport"
+      ],
       "namespace": "WitnessedDifference.Source25PairTransport.",
       "allowed_axioms": [
         "Quot.sound",
@@ -593,7 +617,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_descent_verification.json"
     },
     {
-      "module": "WitnessedDifference.OriginalGenesisObserver",
+      "module": "Aleph.«1.1.0.0.131.OriginalGenesisObserver»",
+      "aliases": [
+        "WitnessedDifference.OriginalGenesisObserver"
+      ],
       "namespace": "WitnessedDifference.OriginalGenesisObserver.",
       "allowed_axioms": [
         "Quot.sound",
@@ -603,7 +630,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_original_genesis_observer_verification.json"
     },
     {
-      "module": "WitnessedDifference.PrimitiveTermsFloor",
+      "module": "Aleph.«1.1.0.0.138.PrimitiveTermsFloor»",
+      "aliases": [
+        "WitnessedDifference.PrimitiveTermsFloor"
+      ],
       "namespace": "WitnessedDifference.PrimitiveTermsFloor.",
       "allowed_axioms": [
         "propext"
@@ -612,7 +642,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_primitive_terms_floor_verification.json"
     },
     {
-      "module": "WitnessedDifference.PrimitiveContextFloor",
+      "module": "Aleph.«1.1.0.0.136.PrimitiveContextFloor»",
+      "aliases": [
+        "WitnessedDifference.PrimitiveContextFloor"
+      ],
       "namespace": "WitnessedDifference.PrimitiveContextFloor.",
       "allowed_axioms": [
         "propext"
@@ -621,7 +654,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_primitive_context_floor_verification.json"
     },
     {
-      "module": "WitnessedDifference.RootGaugeNormalization",
+      "module": "Aleph.«1.1.0.0.149.RootGaugeNormalization»",
+      "aliases": [
+        "WitnessedDifference.RootGaugeNormalization"
+      ],
       "namespace": "WitnessedDifference.RootGaugeNormalization.",
       "allowed_axioms": [
         "Quot.sound",
@@ -650,7 +686,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_trotter_char_poly_verification.json"
     },
     {
-      "module": "WitnessedDifference.WdpBatch9",
+      "module": "Aleph.«1.1.0.0.189.WdpBatch9»",
+      "aliases": [
+        "WitnessedDifference.WdpBatch9"
+      ],
       "namespace": "WitnessedDifference.WdpBatch9.",
       "allowed_axioms": [
         "Quot.sound",
@@ -710,7 +749,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_higher_simplicial_cohomology_verification.json"
     },
     {
-      "module": "WitnessedDifference.BridgeObligationReductions",
+      "module": "Aleph.«1.1.0.0.4.BridgeObligationReductions»",
+      "aliases": [
+        "WitnessedDifference.BridgeObligationReductions"
+      ],
       "namespace": "WitnessedDifference.BridgeObligationReductions.",
       "allowed_axioms": [
         "Quot.sound",
@@ -720,50 +762,62 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_bridge_obligation_reductions_verification.json"
     },
     {
-      "module": "WitnessedDifference.WdpBatch13",
+      "module": "Aleph.«1.1.0.0.181.WdpBatch13»",
+      "aliases": [
+        "WitnessedDifference.WdpBatch13"
+      ],
       "namespace": "WitnessedDifference.WdpBatch13.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.WdpBatch12"
+        "Aleph.«1.1.0.0.180.WdpBatch12»"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch13_verification.json"
     },
     {
-      "module": "WitnessedDifference.WdpBatch12",
+      "module": "Aleph.«1.1.0.0.180.WdpBatch12»",
+      "aliases": [
+        "WitnessedDifference.WdpBatch12"
+      ],
       "namespace": "WitnessedDifference.WdpBatch12.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.WdpBatch11"
+        "Aleph.«1.1.0.0.179.WdpBatch11»"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch12_verification.json"
     },
     {
-      "module": "WitnessedDifference.WdpBatch11",
+      "module": "Aleph.«1.1.0.0.179.WdpBatch11»",
+      "aliases": [
+        "WitnessedDifference.WdpBatch11"
+      ],
       "namespace": "WitnessedDifference.WdpBatch11.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.WdpBatch10"
+        "Aleph.«1.1.0.0.178.WdpBatch10»"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch11_verification.json"
     },
     {
-      "module": "WitnessedDifference.WdpBatch10",
+      "module": "Aleph.«1.1.0.0.178.WdpBatch10»",
+      "aliases": [
+        "WitnessedDifference.WdpBatch10"
+      ],
       "namespace": "WitnessedDifference.WdpBatch10.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.WdpBatch9"
+        "Aleph.«1.1.0.0.189.WdpBatch9»"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch10_verification.json"
     },
@@ -778,7 +832,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_balance_preserving_edits_verification.json"
     },
     {
-      "module": "WitnessedDifference.AdmissionCount",
+      "module": "Aleph.«1.1.0.0.2.AdmissionCount»",
+      "aliases": [
+        "WitnessedDifference.AdmissionCount"
+      ],
       "namespace": "WitnessedDifference.AdmissionCount.",
       "allowed_axioms": [
         "Quot.sound",
@@ -800,7 +857,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_functional_classification_verification.json"
     },
     {
-      "module": "WitnessedDifference.SelfReferenceBridges",
+      "module": "Aleph.«1.1.0.0.158.SelfReferenceBridges»",
+      "aliases": [
+        "WitnessedDifference.SelfReferenceBridges"
+      ],
       "namespace": "WitnessedDifference.SelfReferenceBridges.",
       "allowed_axioms": [
         "Quot.sound",
@@ -810,7 +870,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_self_reference_bridges_verification.json"
     },
     {
-      "module": "WitnessedDifference.DyadicPresentation",
+      "module": "Aleph.«1.1.0.0.13.DyadicPresentation»",
+      "aliases": [
+        "WitnessedDifference.DyadicPresentation"
+      ],
       "namespace": "WitnessedDifference.DyadicPresentation.",
       "allowed_axioms": [
         "Quot.sound",
@@ -842,15 +905,18 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_meron_thermo_limit_constants_verification.json"
     },
     {
-      "module": "WitnessedDifference.MarkedGaugeTransport",
+      "module": "Aleph.«1.1.0.0.116.MarkedGaugeTransport»",
+      "aliases": [
+        "WitnessedDifference.MarkedGaugeTransport"
+      ],
       "namespace": "WitnessedDifference.MarkedGaugeTransport.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.RootGaugeNormalization",
-        "WitnessedDifference.Source25PairTransport"
+        "Aleph.«1.1.0.0.149.RootGaugeNormalization»",
+        "Aleph.«1.1.0.0.163.Source25PairTransport»"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_marked_gauge_transport_verification.json"
     },
@@ -865,7 +931,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_complex_tensor_balancing_verification.json"
     },
     {
-      "module": "WitnessedDifference.GaussianIntQuantumReadout",
+      "module": "Aleph.«1.1.0.0.34.GaussianIntQuantumReadout»",
+      "aliases": [
+        "WitnessedDifference.GaussianIntQuantumReadout"
+      ],
       "namespace": "WitnessedDifference.GaussianIntQuantumReadout.",
       "allowed_axioms": [
         "Quot.sound",
@@ -897,7 +966,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_additive_tensor_completion_verification.json"
     },
     {
-      "module": "WitnessedDifference.ObserverAdapterCompleteness",
+      "module": "Aleph.«1.1.0.0.121.ObserverAdapterCompleteness»",
+      "aliases": [
+        "WitnessedDifference.ObserverAdapterCompleteness"
+      ],
       "namespace": "WitnessedDifference.ObserverAdapterCompleteness.",
       "allowed_axioms": [
         "Quot.sound",
@@ -907,7 +979,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_adapter_completeness_verification.json"
     },
     {
-      "module": "WitnessedDifference.FoundationalBridges",
+      "module": "Aleph.«1.1.0.0.32.FoundationalBridges»",
+      "aliases": [
+        "WitnessedDifference.FoundationalBridges"
+      ],
       "namespace": "WitnessedDifference.FoundationalBridges.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1001,7 +1076,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_descent_verification.json"
     },
     {
-      "module": "WitnessedDifference.Difference",
+      "module": "Aleph.«1.1.0.0.11.Difference»",
+      "aliases": [
+        "WitnessedDifference.Difference"
+      ],
       "namespace": "WitnessedDifference.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1013,26 +1091,32 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_difference_verification.json"
     },
     {
-      "module": "WitnessedDifference.Measurement",
+      "module": "Aleph.«1.1.0.0.117.Measurement»",
+      "aliases": [
+        "WitnessedDifference.Measurement"
+      ],
       "namespace": "WitnessedDifference.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.Observer"
+        "Aleph.«1.1.0.0.120.Observer»"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_measurement_verification.json"
     },
     {
-      "module": "WitnessedDifference.Observer",
+      "module": "Aleph.«1.1.0.0.120.Observer»",
+      "aliases": [
+        "WitnessedDifference.Observer"
+      ],
       "namespace": "WitnessedDifference.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.Difference"
+        "Aleph.«1.1.0.0.11.Difference»"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_verification.json"
     },
@@ -1049,14 +1133,17 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_resolution_verification.json"
     },
     {
-      "module": "WitnessedDifference.PacketAdapter",
+      "module": "Aleph.«1.1.0.0.133.PacketAdapter»",
+      "aliases": [
+        "WitnessedDifference.PacketAdapter"
+      ],
       "namespace": "WitnessedDifference.PacketAdapter.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.Measurement"
+        "Aleph.«1.1.0.0.117.Measurement»"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_packet_adapter_verification.json"
     },
@@ -1105,7 +1192,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_semiring_coarse_graining_verification.json"
     },
     {
-      "module": "WitnessedDifference.Succession",
+      "module": "Aleph.«1.1.0.0.168.Succession»",
+      "aliases": [
+        "WitnessedDifference.Succession"
+      ],
       "namespace": "WitnessedDifference.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1129,7 +1219,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_symmetry_verification.json"
     },
     {
-      "module": "WitnessedDifference.WdpBatch6",
+      "module": "Aleph.«1.1.0.0.185.WdpBatch6»",
+      "aliases": [
+        "WitnessedDifference.WdpBatch6"
+      ],
       "namespace": "WitnessedDifference.WdpBatch6.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1418,7 +1511,7 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization"
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_certified_preservers_verification.json"
     },
@@ -1598,13 +1691,17 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_executable_reasoning_verification.json"
     },
     {
-      "module": "WitnessedDifference.FiniteHermitianization",
+      "module": "Aleph.«1.1.0.0.28.FiniteHermitianization»",
+      "aliases": [
+        "WitnessedDifference.FiniteHermitianization"
+      ],
       "namespace": "WitnessedDifference.FiniteHermitianization.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
+        "Algebra.RawFractionArithmetic",
         "WitnessedDifference.DaggerObserverPairing"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_hermitianization_verification.json"
@@ -1639,7 +1736,7 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization"
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_state_effect_readout_verification.json"
     },
@@ -1673,7 +1770,7 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.Succession"
+        "Aleph.«1.1.0.0.168.Succession»"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_history_verification.json"
     },
@@ -1713,7 +1810,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_interference_verification.json"
     },
     {
-      "module": "WitnessedDifference.LegacyObserverAdapters",
+      "module": "Aleph.«1.1.0.0.93.LegacyObserverAdapters»",
+      "aliases": [
+        "WitnessedDifference.LegacyObserverAdapters"
+      ],
       "namespace": "WitnessedDifference.LegacyObserverAdapters.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1746,7 +1846,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_native_future_compression_verification.json"
     },
     {
-      "module": "WitnessedDifference.PolicyObserverAdapter",
+      "module": "Aleph.«1.1.0.0.135.PolicyObserverAdapter»",
+      "aliases": [
+        "WitnessedDifference.PolicyObserverAdapter"
+      ],
       "namespace": "WitnessedDifference.PolicyObserverAdapter.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1790,7 +1893,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_projective_frame_rigidity_verification.json"
     },
     {
-      "module": "WitnessedDifference.ProposalAdmissionBridge",
+      "module": "Aleph.«1.1.0.0.141.ProposalAdmissionBridge»",
+      "aliases": [
+        "WitnessedDifference.ProposalAdmissionBridge"
+      ],
       "namespace": "WitnessedDifference.ProposalAdmissionBridge.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1820,7 +1926,7 @@
       ],
       "imports": [
         "WitnessedDifference.Core",
-        "WitnessedDifference.Difference"
+        "Aleph.«1.1.0.0.11.Difference»"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_quantum_imports_verification.json"
     },
@@ -1857,7 +1963,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_refinement_factorization_verification.json"
     },
     {
-      "module": "WitnessedDifference.RejectionReuse",
+      "module": "Aleph.«1.1.0.0.147.RejectionReuse»",
+      "aliases": [
+        "WitnessedDifference.RejectionReuse"
+      ],
       "namespace": "WitnessedDifference.RejectionReuse.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1879,7 +1988,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_relation_laws_verification.json"
     },
     {
-      "module": "WitnessedDifference.Routing",
+      "module": "Aleph.«1.1.0.0.150.Routing»",
+      "aliases": [
+        "WitnessedDifference.Routing"
+      ],
       "namespace": "WitnessedDifference.Routing.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1923,7 +2035,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_toric_syndrome_correspondence_verification.json"
     },
     {
-      "module": "WitnessedDifference.TransferLaws",
+      "module": "Aleph.«1.1.0.0.173.TransferLaws»",
+      "aliases": [
+        "WitnessedDifference.TransferLaws"
+      ],
       "namespace": "WitnessedDifference.TransferLaws.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1955,13 +2070,16 @@
       ],
       "imports": [
         "WitnessedDifference.Core",
-        "WitnessedDifference.Difference",
+        "Aleph.«1.1.0.0.11.Difference»",
         "WitnessedDifference.Obstruction"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch2_verification.json"
     },
     {
-      "module": "WitnessedDifference.WdpBatch3",
+      "module": "Aleph.«1.1.0.0.182.WdpBatch3»",
+      "aliases": [
+        "WitnessedDifference.WdpBatch3"
+      ],
       "namespace": "WitnessedDifference.WdpBatch3.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1973,7 +2091,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch3_verification.json"
     },
     {
-      "module": "WitnessedDifference.WdpBatch4",
+      "module": "Aleph.«1.1.0.0.183.WdpBatch4»",
+      "aliases": [
+        "WitnessedDifference.WdpBatch4"
+      ],
       "namespace": "WitnessedDifference.WdpBatch4.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1985,7 +2106,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch4_verification.json"
     },
     {
-      "module": "WitnessedDifference.WdpBatch5",
+      "module": "Aleph.«1.1.0.0.184.WdpBatch5»",
+      "aliases": [
+        "WitnessedDifference.WdpBatch5"
+      ],
       "namespace": "WitnessedDifference.WdpBatch5.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1997,7 +2121,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch5_verification.json"
     },
     {
-      "module": "WitnessedDifference.WdpBatch7",
+      "module": "Aleph.«1.1.0.0.186.WdpBatch7»",
+      "aliases": [
+        "WitnessedDifference.WdpBatch7"
+      ],
       "namespace": "WitnessedDifference.WdpBatch7.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2009,7 +2136,10 @@
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch7_verification.json"
     },
     {
-      "module": "WitnessedDifference.WdpBatch8",
+      "module": "Aleph.«1.1.0.0.187.WdpBatch8»",
+      "aliases": [
+        "WitnessedDifference.WdpBatch8"
+      ],
       "namespace": "WitnessedDifference.WdpBatch8.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2063,7 +2193,7 @@
       ],
       "imports": [
         "OmegaCodex.Recovery",
-        "WitnessedDifference.GaussianIntQuantumReadout",
+        "Aleph.«1.1.0.0.34.GaussianIntQuantumReadout»",
         "WitnessedDifference.DaggerObserverPairing"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_bridge_verification.json"
@@ -2078,14 +2208,17 @@
       "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_identification_obstruction_verification.json"
     },
     {
-      "module": "WitnessedDifference.PairExcessCost",
+      "module": "Aleph.«1.1.0.0.134.PairExcessCost»",
+      "aliases": [
+        "WitnessedDifference.PairExcessCost"
+      ],
       "namespace": "WitnessedDifference.PairExcessCost.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.WdpBatch4"
+        "Aleph.«1.1.0.0.183.WdpBatch4»"
       ],
       "receipt": "dag/derivations/09_information/evidence/lean_receipts/wdp_pair_excess_cost_verification.json"
     },
@@ -2136,10 +2269,11 @@
         "propext"
       ],
       "imports": [
-        "MinimalSeparation",
+        "Aleph.«0.1.4.0.0.SeparationProgress»",
         "InternalMetatheory"
       ],
-      "receipt": "dag/derivations/08_succession/evidence/lean_receipts/admission_acyclicity_verification.json"
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/admission_acyclicity.json",
+      "scoped_project": true
     },
     {
       "module": "WitnessedDifference.CabelloParity",
@@ -2151,7 +2285,10 @@
       "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_cabello_parity_verification.json"
     },
     {
-      "module": "WitnessedDifference.ObstructionReadings",
+      "module": "Aleph.«1.1.0.0.124.ObstructionReadings»",
+      "aliases": [
+        "WitnessedDifference.ObstructionReadings"
+      ],
       "namespace": "WitnessedDifference.ObstructionReadings.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2163,28 +2300,34 @@
       "receipt": "dag/derivations/08_succession/evidence/lean_receipts/wdp_obstruction_readings_verification.json"
     },
     {
-      "module": "WitnessedDifference.ObstructionProtocolWitnesses",
+      "module": "Aleph.«1.1.0.0.123.ObstructionProtocolWitnesses»",
+      "aliases": [
+        "WitnessedDifference.ObstructionProtocolWitnesses"
+      ],
       "namespace": "WitnessedDifference.ObstructionProtocolWitnesses.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.ObstructionReadings",
-        "WitnessedDifference.PairExcessCost"
+        "Aleph.«1.1.0.0.124.ObstructionReadings»",
+        "Aleph.«1.1.0.0.134.PairExcessCost»"
       ],
       "receipt": "dag/derivations/08_succession/evidence/lean_receipts/wdp_obstruction_protocol_witnesses_verification.json"
     },
     {
-      "module": "WitnessedDifference.GaugeCostDistance",
+      "module": "Aleph.«1.1.0.0.33.GaugeCostDistance»",
+      "aliases": [
+        "WitnessedDifference.GaugeCostDistance"
+      ],
       "namespace": "WitnessedDifference.GaugeCostDistance.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.PairExcessCost",
-        "WitnessedDifference.MarkedGaugeTransport"
+        "Aleph.«1.1.0.0.134.PairExcessCost»",
+        "Aleph.«1.1.0.0.116.MarkedGaugeTransport»"
       ],
       "receipt": "dag/derivations/09_information/evidence/lean_receipts/wdp_gauge_cost_distance_verification.json"
     },
@@ -2199,14 +2342,17 @@
       "receipt": "dag/derivations/09_information/evidence/lean_receipts/wdp_triangle_blindness_verification.json"
     },
     {
-      "module": "WitnessedDifference.TwoRelationChangeCost",
+      "module": "Aleph.«1.1.0.0.175.TwoRelationChangeCost»",
+      "aliases": [
+        "WitnessedDifference.TwoRelationChangeCost"
+      ],
       "namespace": "WitnessedDifference.TwoRelationChangeCost.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.PairExcessCost"
+        "Aleph.«1.1.0.0.134.PairExcessCost»"
       ],
       "receipt": "dag/derivations/09_information/evidence/lean_receipts/wdp_two_relation_change_cost_verification.json"
     },
@@ -2255,14 +2401,17 @@
       "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_unordered_pointing_verification.json"
     },
     {
-      "module": "WitnessedDifference.OneWayReading",
+      "module": "Aleph.«1.1.0.0.130.OneWayReading»",
+      "aliases": [
+        "WitnessedDifference.OneWayReading"
+      ],
       "namespace": "WitnessedDifference.OneWayReading.",
       "allowed_axioms": [
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.ApartnessSchemaPrices",
-        "WitnessedDifference.NineReadings"
+        "Aleph.«0.0.2.1.2.ApartnessSchemaPrices»",
+        "Aleph.«1.1.0.0.119.NineReadings»"
       ],
       "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_one_way_reading_verification.json"
     },
@@ -2274,7 +2423,7 @@
       ],
       "imports": [
         "WitnessedDifference.PointingFloor",
-        "WitnessedDifference.OneWayReading"
+        "Aleph.«1.1.0.0.130.OneWayReading»"
       ],
       "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_rebuild_oneway_verification.json"
     },
@@ -2308,13 +2457,16 @@
       "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/tagged_carrier_verification.json"
     },
     {
-      "module": "WitnessedDifference.NineReadings",
+      "module": "Aleph.«1.1.0.0.119.NineReadings»",
+      "aliases": [
+        "WitnessedDifference.NineReadings"
+      ],
       "namespace": "WitnessedDifference.NineReadings.",
       "allowed_axioms": [
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.ApartnessSchemaPrices"
+        "Aleph.«0.0.2.1.2.ApartnessSchemaPrices»"
       ],
       "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_nine_readings_verification.json"
     },
@@ -2326,9 +2478,10 @@
         "propext"
       ],
       "imports": [
-        "MinimalSeparation"
+        "Aleph.«0.1.4.0.0.SeparationProgress»"
       ],
-      "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/rule_coverage_blindness_verification.json"
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/rule_coverage_blindness.json",
+      "scoped_project": true
     },
     {
       "module": "Regime4Renaming",
@@ -2338,21 +2491,25 @@
         "propext"
       ],
       "imports": [
-        "MinimalSeparation"
+        "Aleph.«0.1.4.0.0.SeparationProgress»"
       ],
-      "receipt": "dag/derivations/integration/evidence/lean_receipts/regime4_renaming_verification.json"
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/regime4_renaming.json",
+      "scoped_project": true
     },
     {
-      "module": "WitnessedDifference.RungIso",
+      "module": "Aleph.«1.1.0.0.153.RungIso»",
+      "aliases": [
+        "WitnessedDifference.RungIso"
+      ],
       "namespace": "WitnessedDifference.RungIso.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.WdpBatch9",
-        "WitnessedDifference.WdpBatch10",
-        "WitnessedDifference.WdpBatch11"
+        "Aleph.«1.1.0.0.189.WdpBatch9»",
+        "Aleph.«1.1.0.0.178.WdpBatch10»",
+        "Aleph.«1.1.0.0.179.WdpBatch11»"
       ],
       "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_rung_iso_verification.json"
     },
@@ -2404,7 +2561,7 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.GaussianIntQuantumReadout"
+        "Aleph.«1.1.0.0.34.GaussianIntQuantumReadout»"
       ],
       "receipt": "dag/derivations/09_information/evidence/lean_receipts/wdp_phase_multiplicity_verification.json"
     },
@@ -2472,7 +2629,7 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.ProposalAdmissionBridge"
+        "Aleph.«1.1.0.0.141.ProposalAdmissionBridge»"
       ],
       "receipt": "dag/derivations/09_information/evidence/lean_receipts/wdp_action_sufficiency_verification.json"
     },
@@ -2544,19 +2701,25 @@
       "receipt": "dag/derivations/09_information/evidence/lean_receipts/wdp_probe_acquisition_verification.json"
     },
     {
-      "module": "WitnessedDifference.ScopedAuthorization",
+      "module": "Aleph.«1.1.0.0.156.ScopedAuthorization»",
+      "aliases": [
+        "WitnessedDifference.ScopedAuthorization"
+      ],
       "namespace": "WitnessedDifference.ScopedAuthorization.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.FamilyKnowledge"
+        "FamilyKnowledge"
       ],
       "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_scoped_authorization_verification.json"
     },
     {
-      "module": "WitnessedDifference.Regime4Uncollapse",
+      "module": "Aleph.«1.1.0.0.146.Regime4Uncollapse»",
+      "aliases": [
+        "WitnessedDifference.Regime4Uncollapse"
+      ],
       "namespace": "WitnessedDifference.Regime4Uncollapse.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2670,74 +2833,92 @@
       "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_chord_square_repair_price_verification.json"
     },
     {
-      "module": "WitnessedDifference.RungRoundCounts",
+      "module": "Aleph.«1.1.0.0.154.RungRoundCounts»",
+      "aliases": [
+        "WitnessedDifference.RungRoundCounts"
+      ],
       "namespace": "WitnessedDifference.RungRoundCounts.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.RungIso"
+        "Aleph.«1.1.0.0.153.RungIso»"
       ],
       "receipt": "dag/derivations/08_succession/evidence/lean_receipts/wdp_rung_round_counts_verification.json"
     },
     {
-      "module": "WitnessedDifference.GenesisIsoTransport",
+      "module": "Aleph.«1.1.0.0.36.GenesisIsoTransport»",
+      "aliases": [
+        "WitnessedDifference.GenesisIsoTransport"
+      ],
       "namespace": "WitnessedDifference.GenesisIsoTransport.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.RungIso"
+        "Aleph.«1.1.0.0.153.RungIso»"
       ],
       "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_genesis_iso_transport_verification.json"
     },
     {
-      "module": "WitnessedDifference.StakeDemandInertia",
+      "module": "Aleph.«1.1.0.0.166.StakeDemandInertia»",
+      "aliases": [
+        "WitnessedDifference.StakeDemandInertia"
+      ],
       "namespace": "WitnessedDifference.StakeDemandInertia.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.RungIso"
+        "Aleph.«1.1.0.0.153.RungIso»"
       ],
       "receipt": "dag/derivations/08_succession/evidence/lean_receipts/wdp_stake_demand_inertia_verification.json"
     },
     {
-      "module": "WitnessedDifference.TwoNessFloor",
+      "module": "Aleph.«1.1.0.0.174.TwoNessFloor»",
+      "aliases": [
+        "WitnessedDifference.TwoNessFloor"
+      ],
       "namespace": "WitnessedDifference.TwoNessFloor.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.RungIso"
+        "Aleph.«1.1.0.0.153.RungIso»"
       ],
       "receipt": "dag/derivations/08_succession/evidence/lean_receipts/wdp_two_ness_floor_verification.json"
     },
     {
-      "module": "WitnessedDifference.SeparationNeedsMention",
+      "module": "Aleph.«1.1.0.0.160.SeparationNeedsMention»",
+      "aliases": [
+        "WitnessedDifference.SeparationNeedsMention"
+      ],
       "namespace": "WitnessedDifference.SeparationNeedsMention.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.RungIso"
+        "Aleph.«1.1.0.0.153.RungIso»"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_separation_needs_mention_verification.json"
     },
     {
-      "module": "WitnessedDifference.RungSuccessionCount",
+      "module": "Aleph.«1.1.0.0.155.RungSuccessionCount»",
+      "aliases": [
+        "WitnessedDifference.RungSuccessionCount"
+      ],
       "namespace": "WitnessedDifference.RungSuccessionCount.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.RungRoundCounts"
+        "Aleph.«1.1.0.0.154.RungRoundCounts»"
       ],
       "receipt": "dag/derivations/08_succession/evidence/lean_receipts/wdp_rung_succession_count_verification.json"
     },
@@ -2749,24 +2930,30 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.RungIso"
+        "Aleph.«1.1.0.0.153.RungIso»"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_binary_visibility_verification.json"
     },
     {
-      "module": "WitnessedDifference.RungAutomorphismMeet",
+      "module": "Aleph.«1.1.0.0.151.RungAutomorphismMeet»",
+      "aliases": [
+        "WitnessedDifference.RungAutomorphismMeet"
+      ],
       "namespace": "WitnessedDifference.RungAutomorphismMeet.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.GenesisIsoTransport"
+        "Aleph.«1.1.0.0.36.GenesisIsoTransport»"
       ],
       "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_rung_automorphism_meet_verification.json"
     },
     {
-      "module": "WitnessedDifference.LawfulDiagonal",
+      "module": "Aleph.«1.1.0.0.90.LawfulDiagonal»",
+      "aliases": [
+        "WitnessedDifference.LawfulDiagonal"
+      ],
       "namespace": "WitnessedDifference.LawfulDiagonal.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2787,48 +2974,60 @@
       "imports": [
         "InternalMetatheory",
         "PrimitiveDifference",
-        "WitnessedDifference.LawfulDiagonal"
+        "Aleph.«1.1.0.0.90.LawfulDiagonal»"
       ],
       "receipt": "dag/derivations/integration/evidence/lean_receipts/interpreter_verdict_verification.json"
     },
     {
-      "module": "WitnessedDifference.FeedbackRecordCost",
+      "module": "Aleph.«1.1.0.0.23.FeedbackRecordCost»",
+      "aliases": [
+        "WitnessedDifference.FeedbackRecordCost"
+      ],
       "namespace": "WitnessedDifference.FeedbackRecordCost.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.TwoRelationChangeCost"
+        "Aleph.«1.1.0.0.175.TwoRelationChangeCost»"
       ],
       "receipt": "dag/derivations/09_information/evidence/lean_receipts/wdp_feedback_record_cost_verification.json"
     },
     {
-      "module": "WitnessedDifference.FeedbackRecordReach",
+      "module": "Aleph.«1.1.0.0.24.FeedbackRecordReach»",
+      "aliases": [
+        "WitnessedDifference.FeedbackRecordReach"
+      ],
       "namespace": "WitnessedDifference.FeedbackRecordReach.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.FeedbackRecordCost"
+        "Aleph.«1.1.0.0.23.FeedbackRecordCost»"
       ],
       "receipt": "dag/derivations/08_succession/evidence/lean_receipts/wdp_feedback_record_reach_verification.json"
     },
     {
-      "module": "WitnessedDifference.IdentificationUndo",
+      "module": "Aleph.«1.1.0.0.89.IdentificationUndo»",
+      "aliases": [
+        "WitnessedDifference.IdentificationUndo"
+      ],
       "namespace": "WitnessedDifference.IdentificationUndo.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.TwoRelationChangeCost"
+        "Aleph.«1.1.0.0.175.TwoRelationChangeCost»"
       ],
       "receipt": "dag/derivations/08_succession/evidence/lean_receipts/wdp_identification_undo_verification.json"
     },
     {
-      "module": "WitnessedDifference.CarryingMapObstruction",
+      "module": "Aleph.«1.1.0.0.5.CarryingMapObstruction»",
+      "aliases": [
+        "WitnessedDifference.CarryingMapObstruction"
+      ],
       "namespace": "WitnessedDifference.CarryingMapObstruction.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2840,14 +3039,17 @@
       "receipt": "dag/derivations/08_succession/evidence/lean_receipts/wdp_carrying_map_obstruction_verification.json"
     },
     {
-      "module": "WitnessedDifference.FilledMarkCost",
+      "module": "Aleph.«1.1.0.0.26.FilledMarkCost»",
+      "aliases": [
+        "WitnessedDifference.FilledMarkCost"
+      ],
       "namespace": "WitnessedDifference.FilledMarkCost.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.GaugeCostDistance"
+        "Aleph.«1.1.0.0.33.GaugeCostDistance»"
       ],
       "receipt": "dag/derivations/09_information/evidence/lean_receipts/wdp_filled_mark_cost_verification.json"
     },
@@ -2940,7 +3142,10 @@
       "receipt": "dag/derivations/08_succession/evidence/lean_receipts/wdp_involution_cancellation_verification.json"
     },
     {
-      "module": "WitnessedDifference.DetectorAdmissionLemmas",
+      "module": "Aleph.«1.1.0.0.10.DetectorAdmissionLemmas»",
+      "aliases": [
+        "WitnessedDifference.DetectorAdmissionLemmas"
+      ],
       "namespace": "WitnessedDifference.DetectorAdmissionLemmas.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2998,7 +3203,10 @@
       "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.compat-4.33.json"
     },
     {
-      "module": "WitnessedDifference.EvaluatorGluingDefect",
+      "module": "Aleph.«1.1.0.0.21.EvaluatorGluingDefect»",
+      "aliases": [
+        "WitnessedDifference.EvaluatorGluingDefect"
+      ],
       "namespace": "WitnessedDifference.EvaluatorGluingDefect.",
       "allowed_axioms": [
         "Quot.sound",
@@ -3067,7 +3275,7 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.DyadicPresentation"
+        "Aleph.«1.1.0.0.13.DyadicPresentation»"
       ],
       "receipt": "dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_dual_threads_verification.json"
     },
@@ -3246,7 +3454,7 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.ProposalAdmissionBridge",
+        "Aleph.«1.1.0.0.141.ProposalAdmissionBridge»",
         "WitnessedDifference.PhaseMultiplicity",
         "WitnessedDifference.CycleL1Minimum"
       ],
@@ -3428,7 +3636,7 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization"
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»"
       ],
       "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_forward_difference_certificates_verification.json"
     },
@@ -3517,7 +3725,10 @@
       "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_detector_carrier_collapse_verification.json"
     },
     {
-      "module": "WitnessedDifference.ZeroObstructionWithoutFidelity",
+      "module": "Aleph.«1.1.0.0.197.ZeroObstructionWithoutFidelity»",
+      "aliases": [
+        "WitnessedDifference.ZeroObstructionWithoutFidelity"
+      ],
       "namespace": "WitnessedDifference.ZeroObstructionWithoutFidelity.",
       "allowed_axioms": [
         "Quot.sound",
@@ -3584,14 +3795,17 @@
       "receipt": "dag/derivations/09_information/evidence/lean_receipts/wdp_decoder_minimax_verification.json"
     },
     {
-      "module": "WitnessedDifference.PrimitivePassage",
+      "module": "Aleph.«1.1.0.0.137.PrimitivePassage»",
+      "aliases": [
+        "WitnessedDifference.PrimitivePassage"
+      ],
       "namespace": "WitnessedDifference.PrimitivePassage.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "PrimitiveDifference"
+        "Aleph.«0.0.2.1.0.PrimitiveDifference»"
       ],
       "receipt": "dag/derivations/08_succession/evidence/lean_receipts/wdp_primitive_passage_verification.json"
     },
@@ -3610,7 +3824,10 @@
       "receipt": "dag/derivations/08_succession/evidence/lean_receipts/wdp_sink_totalised_dynamics_verification.json"
     },
     {
-      "module": "WitnessedDifference.SignatureCensus",
+      "module": "Aleph.«1.1.0.0.162.SignatureCensus»",
+      "aliases": [
+        "WitnessedDifference.SignatureCensus"
+      ],
       "namespace": "WitnessedDifference.SignatureCensus.",
       "allowed_axioms": [
         "Quot.sound",
@@ -3677,7 +3894,7 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.NineReadings",
+        "Aleph.«1.1.0.0.119.NineReadings»",
         "WitnessedDifference.PointedInitiality"
       ],
       "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointing_floor_verification.json"
@@ -3727,7 +3944,7 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.GaussianIntQuantumReadout"
+        "Aleph.«1.1.0.0.34.GaussianIntQuantumReadout»"
       ],
       "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_no_cloning_storage_verification.json"
     },
@@ -3739,7 +3956,7 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.WdpBatch10"
+        "Aleph.«1.1.0.0.178.WdpBatch10»"
       ],
       "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_local_tomography_tensor_verification.json"
     },
@@ -3780,7 +3997,10 @@
       "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_drop_one_imports_verification.json"
     },
     {
-      "module": "WitnessedDifference.ShadowPhaseBlindDescent",
+      "module": "Aleph.«1.1.0.0.161.ShadowPhaseBlindDescent»",
+      "aliases": [
+        "WitnessedDifference.ShadowPhaseBlindDescent"
+      ],
       "namespace": "WitnessedDifference.ShadowPhaseBlindDescent.",
       "allowed_axioms": [
         "Quot.sound",
@@ -3811,19 +4031,22 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.Succession"
+        "Aleph.«1.1.0.0.168.Succession»"
       ],
       "receipt": "dag/derivations/08_succession/evidence/lean_receipts/wdp_succession_naturals_verification.json"
     },
     {
-      "module": "WitnessedDifference.Owe41Counterexample",
+      "module": "Aleph.«1.1.0.0.132.Owe41Counterexample»",
+      "aliases": [
+        "WitnessedDifference.Owe41Counterexample"
+      ],
       "namespace": "WitnessedDifference.Owe41Counterexample.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.ObstructionReadings"
+        "Aleph.«1.1.0.0.124.ObstructionReadings»"
       ],
       "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_owe41_counterexample_verification.json"
     },
@@ -3925,15 +4148,18 @@
       "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_external_witness_verification.json"
     },
     {
-      "module": "WitnessedDifference.AccountabilityInstances",
+      "module": "Aleph.«1.1.0.0.0.AccountabilityInstances»",
+      "aliases": [
+        "WitnessedDifference.AccountabilityInstances"
+      ],
       "namespace": "WitnessedDifference.AccountabilityInstances.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.ProposalAdmissionBridge",
-        "WitnessedDifference.EvaluatorGluingDefect"
+        "Aleph.«1.1.0.0.141.ProposalAdmissionBridge»",
+        "Aleph.«1.1.0.0.21.EvaluatorGluingDefect»"
       ],
       "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_accountability_instances_verification.json"
     },
@@ -3945,7 +4171,7 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.Succession"
+        "Aleph.«1.1.0.0.168.Succession»"
       ],
       "receipt": "dag/derivations/08_succession/evidence/lean_receipts/wdp_path_action_verification.json"
     },
@@ -4023,7 +4249,10 @@
       "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/PricedHiddenChordSquare.verification.json"
     },
     {
-      "module": "WitnessedDifference.WitnessRoleAdapter",
+      "module": "Aleph.«1.1.0.0.190.WitnessRoleAdapter»",
+      "aliases": [
+        "WitnessedDifference.WitnessRoleAdapter"
+      ],
       "namespace": "WitnessedDifference.WitnessRoleAdapter.",
       "allowed_axioms": [
         "propext"
@@ -4108,23 +4337,29 @@
       "imports": [
         "Init.Data.Rat",
         "WitnessedDifference.LggrIFiveTraceSource",
-        "WitnessedDifference.EvaluatorGluingDefect"
+        "Aleph.«1.1.0.0.21.EvaluatorGluingDefect»"
       ],
       "receipt": "dag/derivations/09_information/der_364/evidence/lean_adapter.json"
     },
     {
-      "module": "WitnessedDifference.ObserverReadout",
+      "module": "Aleph.«1.1.0.0.122.ObserverReadout»",
+      "aliases": [
+        "WitnessedDifference.ObserverReadout"
+      ],
       "namespace": "WitnessedDifference.ObserverReadout.",
       "allowed_axioms": [
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.ProposalAdmissionBridge"
+        "Aleph.«1.1.0.0.141.ProposalAdmissionBridge»"
       ],
       "receipt": "dag/derivations/06_wdp/observer_readout/evidence/observer_readout_verification.json"
     },
     {
-      "module": "WitnessedDifference.WolandFinalCandidate",
+      "module": "Aleph.«1.1.0.0.192.WolandFinalCandidate»",
+      "aliases": [
+        "WitnessedDifference.WolandFinalCandidate"
+      ],
       "namespace": "WitnessedDifference.WolandFinalCandidate.",
       "allowed_axioms": [],
       "imports": [
@@ -4133,20 +4368,26 @@
       "receipt": "dag/derivations/06_wdp/woland_final_candidate/evidence/lean_receipts/woland_final_candidate_verification.json"
     },
     {
-      "module": "WitnessedDifference.WolandAcceptanceSuccessor",
+      "module": "Aleph.«1.1.0.0.191.WolandAcceptanceSuccessor»",
+      "aliases": [
+        "WitnessedDifference.WolandAcceptanceSuccessor"
+      ],
       "namespace": "WitnessedDifference.WolandAcceptanceSuccessor.",
       "allowed_axioms": [],
       "imports": [
-        "WitnessedDifference.WolandFinalCandidate"
+        "Aleph.«1.1.0.0.192.WolandFinalCandidate»"
       ],
       "receipt": "dag/derivations/06_wdp/woland_acceptance_successor/evidence/lean_receipts/woland_acceptance_successor_verification.json"
     },
     {
-      "module": "WitnessedDifference.WolandSuccessorRecheck",
+      "module": "Aleph.«1.1.0.0.196.WolandSuccessorRecheck»",
+      "aliases": [
+        "WitnessedDifference.WolandSuccessorRecheck"
+      ],
       "namespace": "WitnessedDifference.WolandSuccessorRecheck.",
       "allowed_axioms": [],
       "imports": [
-        "WitnessedDifference.WolandAcceptanceSuccessor"
+        "Aleph.«1.1.0.0.191.WolandAcceptanceSuccessor»"
       ],
       "receipt": "dag/derivations/06_wdp/woland_successor_recheck/evidence/lean_receipts/woland_successor_recheck_verification.json"
     },
@@ -4165,7 +4406,10 @@
       "receipt": "dag/derivations/09_information/der_9101/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.LggrIEvaluatorResidual",
+      "module": "Aleph.«1.1.0.0.101.LggrIEvaluatorResidual»",
+      "aliases": [
+        "WitnessedDifference.LggrIEvaluatorResidual"
+      ],
       "namespace": "WitnessedDifference.LggrIEvaluatorResidual.",
       "allowed_axioms": [
         "propext",
@@ -4173,19 +4417,22 @@
       ],
       "imports": [
         "WitnessedDifference.LggrIKernelComposition",
-        "WitnessedDifference.EvaluatorGluingDefect"
+        "Aleph.«1.1.0.0.21.EvaluatorGluingDefect»"
       ],
       "receipt": "dag/derivations/09_information/der_9102/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.LggrIFullResidual",
+      "module": "Aleph.«1.1.0.0.102.LggrIFullResidual»",
+      "aliases": [
+        "WitnessedDifference.LggrIFullResidual"
+      ],
       "namespace": "WitnessedDifference.LggrIFullResidual.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.LggrIEvaluatorResidual"
+        "Aleph.«1.1.0.0.101.LggrIEvaluatorResidual»"
       ],
       "receipt": "dag/derivations/09_information/der_9103/evidence/lean.json"
     },
@@ -4195,104 +4442,128 @@
       "allowed_axioms": [],
       "imports": [
         "WitnessedDifference.LggrIFiveTraceSource",
-        "WitnessedDifference.EvaluatorGluingDefect"
+        "Aleph.«1.1.0.0.21.EvaluatorGluingDefect»"
       ],
       "receipt": "dag/derivations/09_information/der_9104/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.LggrIMetricDefinitions",
+      "module": "Aleph.«1.1.0.0.106.LggrIMetricDefinitions»",
+      "aliases": [
+        "WitnessedDifference.LggrIMetricDefinitions"
+      ],
       "namespace": "WitnessedDifference.LggrIMetricDefinitions.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization",
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»",
         "WitnessedDifference.LggrIFiveTraceSource",
-        "WitnessedDifference.EvaluatorGluingDefect"
+        "Aleph.«1.1.0.0.21.EvaluatorGluingDefect»"
       ],
       "receipt": "dag/derivations/09_information/der_9105/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.LggrICountGap",
+      "module": "Aleph.«1.1.0.0.96.LggrICountGap»",
+      "aliases": [
+        "WitnessedDifference.LggrICountGap"
+      ],
       "namespace": "WitnessedDifference.LggrICountGap.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.LggrIMetricDefinitions"
+        "Aleph.«1.1.0.0.106.LggrIMetricDefinitions»"
       ],
       "receipt": "dag/derivations/09_information/der_9106/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.LggrILocalDashboard",
+      "module": "Aleph.«1.1.0.0.104.LggrILocalDashboard»",
+      "aliases": [
+        "WitnessedDifference.LggrILocalDashboard"
+      ],
       "namespace": "WitnessedDifference.LggrILocalDashboard.",
       "allowed_axioms": [
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.LggrICountGap"
+        "Aleph.«1.1.0.0.96.LggrICountGap»"
       ],
       "receipt": "dag/derivations/09_information/der_9107/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.LggrILocalQuotient",
+      "module": "Aleph.«1.1.0.0.105.LggrILocalQuotient»",
+      "aliases": [
+        "WitnessedDifference.LggrILocalQuotient"
+      ],
       "namespace": "WitnessedDifference.LggrILocalQuotient.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.LggrICountGap",
-        "ZeroEquivalence"
+        "Aleph.«1.1.0.0.96.LggrICountGap»",
+        "Aleph.«0.0.2.1.1.ZeroEquivalence»"
       ],
       "receipt": "dag/derivations/09_information/der_9108/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.LggrINormalForms",
+      "module": "Aleph.«1.1.0.0.108.LggrINormalForms»",
+      "aliases": [
+        "WitnessedDifference.LggrINormalForms"
+      ],
       "namespace": "WitnessedDifference.LggrINormalForms.",
       "allowed_axioms": [
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.LggrICountGap"
+        "Aleph.«1.1.0.0.96.LggrICountGap»"
       ],
       "receipt": "dag/derivations/09_information/der_9109/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.LggrIZeroGate",
+      "module": "Aleph.«1.1.0.0.112.LggrIZeroGate»",
+      "aliases": [
+        "WitnessedDifference.LggrIZeroGate"
+      ],
       "namespace": "WitnessedDifference.LggrIZeroGate.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.LggrICountGap"
+        "Aleph.«1.1.0.0.96.LggrICountGap»"
       ],
       "receipt": "dag/derivations/09_information/der_9110/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.LggrIDecomposition",
+      "module": "Aleph.«1.1.0.0.97.LggrIDecomposition»",
+      "aliases": [
+        "WitnessedDifference.LggrIDecomposition"
+      ],
       "namespace": "WitnessedDifference.LggrIDecomposition.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.LggrIZeroGate"
+        "Aleph.«1.1.0.0.112.LggrIZeroGate»"
       ],
       "receipt": "dag/derivations/09_information/der_9111/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.LggrISignedBalance",
+      "module": "Aleph.«1.1.0.0.111.LggrISignedBalance»",
+      "aliases": [
+        "WitnessedDifference.LggrISignedBalance"
+      ],
       "namespace": "WitnessedDifference.LggrISignedBalance.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.LggrIDecomposition"
+        "Aleph.«1.1.0.0.97.LggrIDecomposition»"
       ],
       "receipt": "dag/derivations/09_information/der_9112/evidence/lean.json"
     },
@@ -4301,12 +4572,15 @@
       "namespace": "WitnessedDifference.LggrITwoRateDashboard.",
       "allowed_axioms": [],
       "imports": [
-        "WitnessedDifference.LggrISignedBalance"
+        "Aleph.«1.1.0.0.111.LggrISignedBalance»"
       ],
       "receipt": "dag/derivations/09_information/der_9113/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.LggrIDefectMoments",
+      "module": "Aleph.«1.1.0.0.99.LggrIDefectMoments»",
+      "aliases": [
+        "WitnessedDifference.LggrIDefectMoments"
+      ],
       "namespace": "WitnessedDifference.LggrIDefectMoments.",
       "allowed_axioms": [
         "propext",
@@ -4318,104 +4592,131 @@
       "receipt": "dag/derivations/09_information/der_9114/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.LggrINgdExposure",
+      "module": "Aleph.«1.1.0.0.107.LggrINgdExposure»",
+      "aliases": [
+        "WitnessedDifference.LggrINgdExposure"
+      ],
       "namespace": "WitnessedDifference.LggrINgdExposure.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.LggrIDefectMoments"
+        "Aleph.«1.1.0.0.99.LggrIDefectMoments»"
       ],
       "receipt": "dag/derivations/09_information/der_9115/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.LggrIDiagnosticQuotient",
+      "module": "Aleph.«1.1.0.0.100.LggrIDiagnosticQuotient»",
+      "aliases": [
+        "WitnessedDifference.LggrIDiagnosticQuotient"
+      ],
       "namespace": "WitnessedDifference.LggrIDiagnosticQuotient.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.LggrINgdExposure",
-        "WitnessedDifference.LggrILocalQuotient"
+        "Aleph.«1.1.0.0.107.LggrINgdExposure»",
+        "Aleph.«1.1.0.0.105.LggrILocalQuotient»"
       ],
       "receipt": "dag/derivations/09_information/der_9116/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.LggrIPacketInsufficiency",
+      "module": "Aleph.«1.1.0.0.110.LggrIPacketInsufficiency»",
+      "aliases": [
+        "WitnessedDifference.LggrIPacketInsufficiency"
+      ],
       "namespace": "WitnessedDifference.LggrIPacketInsufficiency.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.LggrIDiagnosticQuotient"
+        "Aleph.«1.1.0.0.100.LggrIDiagnosticQuotient»"
       ],
       "receipt": "dag/derivations/09_information/der_9117/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.LggrIOneBitReconstruction",
+      "module": "Aleph.«1.1.0.0.109.LggrIOneBitReconstruction»",
+      "aliases": [
+        "WitnessedDifference.LggrIOneBitReconstruction"
+      ],
       "namespace": "WitnessedDifference.LggrIOneBitReconstruction.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.LggrIPacketInsufficiency"
+        "Aleph.«1.1.0.0.110.LggrIPacketInsufficiency»"
       ],
       "receipt": "dag/derivations/09_information/der_9118/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.LggrIDefectKindNormalForm",
+      "module": "Aleph.«1.1.0.0.98.LggrIDefectKindNormalForm»",
+      "aliases": [
+        "WitnessedDifference.LggrIDefectKindNormalForm"
+      ],
       "namespace": "WitnessedDifference.LggrIDefectKindNormalForm.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.LggrIOneBitReconstruction"
+        "Aleph.«1.1.0.0.109.LggrIOneBitReconstruction»"
       ],
       "receipt": "dag/derivations/09_information/der_9119/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.LggrIBoolKeyMinimality",
+      "module": "Aleph.«1.1.0.0.94.LggrIBoolKeyMinimality»",
+      "aliases": [
+        "WitnessedDifference.LggrIBoolKeyMinimality"
+      ],
       "namespace": "WitnessedDifference.LggrIBoolKeyMinimality.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.LggrIDefectKindNormalForm"
+        "Aleph.«1.1.0.0.98.LggrIDefectKindNormalForm»"
       ],
       "receipt": "dag/derivations/09_information/der_9120/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.LggrICarrierKernel",
+      "module": "Aleph.«1.1.0.0.95.LggrICarrierKernel»",
+      "aliases": [
+        "WitnessedDifference.LggrICarrierKernel"
+      ],
       "namespace": "WitnessedDifference.LggrICarrierKernel.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.LggrILocalQuotient"
+        "Aleph.«1.1.0.0.105.LggrILocalQuotient»"
       ],
       "receipt": "dag/derivations/09_information/der_9121/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.LggrIGlobalFailure",
+      "module": "Aleph.«1.1.0.0.103.LggrIGlobalFailure»",
+      "aliases": [
+        "WitnessedDifference.LggrIGlobalFailure"
+      ],
       "namespace": "WitnessedDifference.LggrIGlobalFailure.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.LggrICountGap"
+        "Aleph.«1.1.0.0.96.LggrICountGap»"
       ],
       "receipt": "dag/derivations/09_information/der_9122/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.WolandNewestRecheck",
+      "module": "Aleph.«1.1.0.0.194.WolandNewestRecheck»",
+      "aliases": [
+        "WitnessedDifference.WolandNewestRecheck"
+      ],
       "namespace": "WitnessedDifference.WolandNewestRecheck.",
       "allowed_axioms": [
         "propext"
@@ -4424,14 +4725,17 @@
       "receipt": "dag/derivations/06_wdp/woland_newest_recheck/evidence/lean_receipts/woland_newest_recheck_verification.json"
     },
     {
-      "module": "WitnessedDifference.WolandSelectedRecheckVerdict",
+      "module": "Aleph.«1.1.0.0.195.WolandSelectedRecheckVerdict»",
+      "aliases": [
+        "WitnessedDifference.WolandSelectedRecheckVerdict"
+      ],
       "namespace": "WitnessedDifference.WolandSelectedRecheckVerdict.",
       "allowed_axioms": [
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.WolandNewestRecheck",
-        "WitnessedDifference.WolandSuccessorRecheck"
+        "Aleph.«1.1.0.0.194.WolandNewestRecheck»",
+        "Aleph.«1.1.0.0.196.WolandSuccessorRecheck»"
       ],
       "receipt": "dag/derivations/06_wdp/woland_selected_recheck_verdict/evidence/lean_receipts/woland_selected_recheck_verdict_verification.json"
     },
@@ -4456,12 +4760,15 @@
       ],
       "imports": [
         "Init.Grind",
-        "WitnessedDifference.FiniteHermitianization"
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»"
       ],
       "receipt": "dag/derivations/09_information/der_9124/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.WolandFirstBindingMismatch",
+      "module": "Aleph.«1.1.0.0.193.WolandFirstBindingMismatch»",
+      "aliases": [
+        "WitnessedDifference.WolandFirstBindingMismatch"
+      ],
       "namespace": "WitnessedDifference.WolandFirstBindingMismatch.",
       "allowed_axioms": [
         "propext"
@@ -4520,7 +4827,10 @@
       "receipt": "dag/derivations/09_information/der_9128/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.ExpertAggregation",
+      "module": "Aleph.«1.1.0.0.22.ExpertAggregation»",
+      "aliases": [
+        "WitnessedDifference.ExpertAggregation"
+      ],
       "namespace": "WitnessedDifference.ExpertAggregation",
       "allowed_axioms": [
         "propext",
@@ -4540,7 +4850,7 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization"
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»"
       ],
       "receipt": "dag/derivations/09_information/evidence/lean_receipts/rational_multiplicity_normalization_verification.json"
     },
@@ -4556,27 +4866,33 @@
       "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/boundary_receipt_verification.json"
     },
     {
-      "module": "WitnessedDifference.ReceiptAdmission",
+      "module": "Aleph.«1.1.0.0.143.ReceiptAdmission»",
+      "aliases": [
+        "WitnessedDifference.ReceiptAdmission"
+      ],
       "namespace": "WitnessedDifference.ReceiptAdmission.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.BoundaryReceipt",
-        "WitnessedDifference.FirstThings"
+        "BoundaryReceipt",
+        "Aleph.«1.1.0.0.29.FirstThings»"
       ],
       "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_admission_verification.replay-2026-11-24.json"
     },
     {
-      "module": "WitnessedDifference.ReceiptPartnerIncidence",
+      "module": "Aleph.«1.1.0.0.144.ReceiptPartnerIncidence»",
+      "aliases": [
+        "WitnessedDifference.ReceiptPartnerIncidence"
+      ],
       "namespace": "WitnessedDifference.ReceiptPartnerIncidence.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.ReceiptAdmission",
+        "Aleph.«1.1.0.0.143.ReceiptAdmission»",
         "IncidenceIdentity"
       ],
       "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_partner_incidence_verification.replay-2026-11-24.json"
@@ -4617,7 +4933,7 @@
       ],
       "imports": [
         "WitnessedDifference.PairedPartnerReturn",
-        "WitnessedDifference.ShadowPhaseBlindDescent"
+        "Aleph.«1.1.0.0.161.ShadowPhaseBlindDescent»"
       ],
       "receipt": "dag/derivations/06_wdp/return_pairing_bridge/evidence/lean.json"
     },
@@ -4763,7 +5079,7 @@
       ],
       "imports": [
         "WitnessedDifference.ConditionalCoordinateLift",
-        "WitnessedDifference.ShadowPhaseBlindDescent"
+        "Aleph.«1.1.0.0.161.ShadowPhaseBlindDescent»"
       ],
       "receipt": "dag/derivations/10_finite_qm_core/born_normalization_laws/evidence/lean.json"
     },
@@ -4788,7 +5104,7 @@
       ],
       "imports": [
         "WitnessedDifference.F2.FundamentalCalculus",
-        "WitnessedDifference.DyadicPresentation"
+        "Aleph.«1.1.0.0.13.DyadicPresentation»"
       ],
       "receipt": "dag/derivations/09_information/f2_dyadic_schedules/lean.json"
     },
@@ -4850,7 +5166,7 @@
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization"
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»"
       ],
       "receipt": "dag/derivations/11_registered_modules/rational_lorentz_boost/evidence/lean.json"
     },
@@ -4886,7 +5202,7 @@
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization"
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»"
       ],
       "receipt": "dag/derivations/09_information/scalar_walk_no_mixing/evidence/lean.json"
     },
@@ -4960,7 +5276,7 @@
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization"
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»"
       ],
       "receipt": "dag/derivations/03_finite_obstruction/transport_identifiability/evidence/lean.json"
     },
@@ -4972,7 +5288,7 @@
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization"
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»"
       ],
       "receipt": "dag/derivations/03_finite_obstruction/reconstruction_certificate/evidence/lean.json"
     },
@@ -5026,7 +5342,10 @@
       "receipt": "dag/derivations/06_wdp/interval_candidate_search/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.H3SeedEleventhThirteenth",
+      "module": "Aleph.«1.1.0.0.76.H3SeedEleventhThirteenth»",
+      "aliases": [
+        "WitnessedDifference.H3SeedEleventhThirteenth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3SeedEleventhThirteenth.",
       "allowed_axioms": [
@@ -5037,7 +5356,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_eleventh_thirteenth.json"
     },
     {
-      "module": "WitnessedDifference.H3SeedFourteenFifteenNineteen",
+      "module": "Aleph.«1.1.0.0.78.H3SeedFourteenFifteenNineteen»",
+      "aliases": [
+        "WitnessedDifference.H3SeedFourteenFifteenNineteen"
+      ],
       "standalone": true,
       "namespace": "H3SeedFourteenFifteenNineteen.",
       "allowed_axioms": [
@@ -5048,7 +5370,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_fourteen_fifteen_nineteen.json"
     },
     {
-      "module": "WitnessedDifference.H3SeedTwentyfourthFifth",
+      "module": "Aleph.«1.1.0.0.86.H3SeedTwentyfourthFifth»",
+      "aliases": [
+        "WitnessedDifference.H3SeedTwentyfourthFifth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3SeedTwentyfourthFifth.",
       "allowed_axioms": [
@@ -5059,7 +5384,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_twentyfourth_fifth.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeBase",
+      "module": "Aleph.«1.1.0.0.52.H3DischargeBase»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeBase"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeBase.",
       "allowed_axioms": [
@@ -5070,7 +5398,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_base.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeSecond",
+      "module": "Aleph.«1.1.0.0.62.H3DischargeSecond»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeSecond"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeSecond.",
       "allowed_axioms": [
@@ -5092,7 +5423,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_third.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeFourth",
+      "module": "Aleph.«1.1.0.0.59.H3DischargeFourth»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeFourth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeFourth.",
       "allowed_axioms": [
@@ -5103,7 +5437,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_fourth.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeFifth",
+      "module": "Aleph.«1.1.0.0.57.H3DischargeFifth»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeFifth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeFifth.",
       "allowed_axioms": [
@@ -5114,7 +5451,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_fifth.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeSixth",
+      "module": "Aleph.«1.1.0.0.65.H3DischargeSixth»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeSixth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeSixth.",
       "allowed_axioms": [
@@ -5125,7 +5465,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_sixth.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeSeventh",
+      "module": "Aleph.«1.1.0.0.63.H3DischargeSeventh»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeSeventh"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeSeventh.",
       "allowed_axioms": [
@@ -5136,7 +5479,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_seventh.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeEighth",
+      "module": "Aleph.«1.1.0.0.54.H3DischargeEighth»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeEighth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeEighth.",
       "allowed_axioms": [
@@ -5147,7 +5493,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_eighth.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeNinth",
+      "module": "Aleph.«1.1.0.0.61.H3DischargeNinth»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeNinth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeNinth.",
       "allowed_axioms": [
@@ -5158,7 +5507,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_ninth.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeTenth",
+      "module": "Aleph.«1.1.0.0.66.H3DischargeTenth»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeTenth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTenth.",
       "allowed_axioms": [
@@ -5169,7 +5521,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_tenth.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeEleventh",
+      "module": "Aleph.«1.1.0.0.55.H3DischargeEleventh»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeEleventh"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeEleventh.",
       "allowed_axioms": [
@@ -5180,7 +5535,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_eleventh.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeTwelfth",
+      "module": "Aleph.«1.1.0.0.68.H3DischargeTwelfth»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeTwelfth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTwelfth.",
       "allowed_axioms": [
@@ -5191,7 +5549,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_twelfth.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeThirteenth",
+      "module": "Aleph.«1.1.0.0.67.H3DischargeThirteenth»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeThirteenth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeThirteenth.",
       "allowed_axioms": [
@@ -5202,7 +5563,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_thirteenth.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeFourteenth",
+      "module": "Aleph.«1.1.0.0.58.H3DischargeFourteenth»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeFourteenth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeFourteenth.",
       "allowed_axioms": [
@@ -5213,7 +5577,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_fourteenth.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeFifteenth",
+      "module": "Aleph.«1.1.0.0.56.H3DischargeFifteenth»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeFifteenth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeFifteenth.",
       "allowed_axioms": [
@@ -5224,7 +5591,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_fifteenth.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeSixteenth",
+      "module": "Aleph.«1.1.0.0.64.H3DischargeSixteenth»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeSixteenth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeSixteenth.",
       "allowed_axioms": [
@@ -5235,7 +5605,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_sixteenth.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeEighteenth",
+      "module": "Aleph.«1.1.0.0.53.H3DischargeEighteenth»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeEighteenth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeEighteenth.",
       "allowed_axioms": [
@@ -5246,7 +5619,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_eighteenth.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeNineteenth",
+      "module": "Aleph.«1.1.0.0.60.H3DischargeNineteenth»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeNineteenth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeNineteenth.",
       "allowed_axioms": [
@@ -5257,7 +5633,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_nineteenth.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeTwentieth",
+      "module": "Aleph.«1.1.0.0.69.H3DischargeTwentieth»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeTwentieth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTwentieth.",
       "allowed_axioms": [
@@ -5268,7 +5647,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_twentieth.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeTwentyfirst",
+      "module": "Aleph.«1.1.0.0.71.H3DischargeTwentyfirst»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeTwentyfirst"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTwentyfirst.",
       "allowed_axioms": [
@@ -5279,7 +5661,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_twentyfirst.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeTwentysecond",
+      "module": "Aleph.«1.1.0.0.73.H3DischargeTwentysecond»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeTwentysecond"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTwentysecond.",
       "allowed_axioms": [
@@ -5290,7 +5675,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_twentysecond.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeTwentythird",
+      "module": "Aleph.«1.1.0.0.74.H3DischargeTwentythird»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeTwentythird"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTwentythird.",
       "allowed_axioms": [
@@ -5301,7 +5689,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_twentythird.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeTwentyfourth",
+      "module": "Aleph.«1.1.0.0.72.H3DischargeTwentyfourth»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeTwentyfourth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTwentyfourth.",
       "allowed_axioms": [
@@ -5312,7 +5703,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_twentyfourth.json"
     },
     {
-      "module": "WitnessedDifference.H3DischargeTwentyfifth",
+      "module": "Aleph.«1.1.0.0.70.H3DischargeTwentyfifth»",
+      "aliases": [
+        "WitnessedDifference.H3DischargeTwentyfifth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTwentyfifth.",
       "allowed_axioms": [
@@ -5330,7 +5724,7 @@
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization",
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»",
         "WitnessedDifference.ComponentQuantum"
       ],
       "receipt": "dag/derivations/03_finite_obstruction/rational_form_transport/evidence/lean.json"
@@ -5389,7 +5783,7 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.GaugeCostDistance"
+        "Aleph.«1.1.0.0.33.GaugeCostDistance»"
       ],
       "receipt": "dag/derivations/03_finite_obstruction/floor_and_joints/evidence/shift_sum_phi_one_lean.json"
     },
@@ -5660,7 +6054,10 @@
       "receipt": "dag/derivations/10_finite_qm_core/booked_phase_registered/checked/evidence/lean.json"
     },
     {
-      "module": "WitnessedDifference.H3AccountBase",
+      "module": "Aleph.«1.1.0.0.37.H3AccountBase»",
+      "aliases": [
+        "WitnessedDifference.H3AccountBase"
+      ],
       "namespace": "WitnessedDifference.H3AccountBase.",
       "allowed_axioms": [
         "propext",
@@ -5670,7 +6067,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_base.json"
     },
     {
-      "module": "WitnessedDifference.H3AccountEighteenth",
+      "module": "Aleph.«1.1.0.0.38.H3AccountEighteenth»",
+      "aliases": [
+        "WitnessedDifference.H3AccountEighteenth"
+      ],
       "namespace": "WitnessedDifference.H3AccountEighteenth.",
       "allowed_axioms": [
         "propext",
@@ -5680,7 +6080,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_eighteenth.json"
     },
     {
-      "module": "WitnessedDifference.H3AccountEleventh",
+      "module": "Aleph.«1.1.0.0.39.H3AccountEleventh»",
+      "aliases": [
+        "WitnessedDifference.H3AccountEleventh"
+      ],
       "namespace": "WitnessedDifference.H3AccountEleventh.",
       "allowed_axioms": [
         "propext",
@@ -5690,7 +6093,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_eleventh.json"
     },
     {
-      "module": "WitnessedDifference.H3AccountFifteenth",
+      "module": "Aleph.«1.1.0.0.40.H3AccountFifteenth»",
+      "aliases": [
+        "WitnessedDifference.H3AccountFifteenth"
+      ],
       "namespace": "WitnessedDifference.H3AccountFifteenth.",
       "allowed_axioms": [
         "propext",
@@ -5700,7 +6106,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_fifteenth.json"
     },
     {
-      "module": "WitnessedDifference.H3AccountFourteenth",
+      "module": "Aleph.«1.1.0.0.41.H3AccountFourteenth»",
+      "aliases": [
+        "WitnessedDifference.H3AccountFourteenth"
+      ],
       "namespace": "WitnessedDifference.H3AccountFourteenth.",
       "allowed_axioms": [
         "propext",
@@ -5710,7 +6119,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_fourteenth.json"
     },
     {
-      "module": "WitnessedDifference.H3AccountFourth",
+      "module": "Aleph.«1.1.0.0.42.H3AccountFourth»",
+      "aliases": [
+        "WitnessedDifference.H3AccountFourth"
+      ],
       "namespace": "WitnessedDifference.H3AccountFourth.",
       "allowed_axioms": [
         "propext",
@@ -5720,7 +6132,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_fourth.json"
     },
     {
-      "module": "WitnessedDifference.H3AccountNineteenth",
+      "module": "Aleph.«1.1.0.0.43.H3AccountNineteenth»",
+      "aliases": [
+        "WitnessedDifference.H3AccountNineteenth"
+      ],
       "namespace": "WitnessedDifference.H3AccountNineteenth.",
       "allowed_axioms": [
         "propext",
@@ -5740,7 +6155,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_ninth.json"
     },
     {
-      "module": "WitnessedDifference.H3AccountSecond",
+      "module": "Aleph.«1.1.0.0.44.H3AccountSecond»",
+      "aliases": [
+        "WitnessedDifference.H3AccountSecond"
+      ],
       "namespace": "WitnessedDifference.H3AccountSecond.",
       "allowed_axioms": [
         "propext",
@@ -5750,7 +6168,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_second.json"
     },
     {
-      "module": "WitnessedDifference.H3AccountSeventh",
+      "module": "Aleph.«1.1.0.0.45.H3AccountSeventh»",
+      "aliases": [
+        "WitnessedDifference.H3AccountSeventh"
+      ],
       "namespace": "WitnessedDifference.H3AccountSeventh.",
       "allowed_axioms": [
         "propext",
@@ -5760,7 +6181,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_seventh.json"
     },
     {
-      "module": "WitnessedDifference.H3AccountSixteenth",
+      "module": "Aleph.«1.1.0.0.46.H3AccountSixteenth»",
+      "aliases": [
+        "WitnessedDifference.H3AccountSixteenth"
+      ],
       "namespace": "WitnessedDifference.H3AccountSixteenth.",
       "allowed_axioms": [
         "propext",
@@ -5780,7 +6204,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_third.json"
     },
     {
-      "module": "WitnessedDifference.H3AccountThirteenth",
+      "module": "Aleph.«1.1.0.0.47.H3AccountThirteenth»",
+      "aliases": [
+        "WitnessedDifference.H3AccountThirteenth"
+      ],
       "namespace": "WitnessedDifference.H3AccountThirteenth.",
       "allowed_axioms": [
         "propext",
@@ -5790,7 +6217,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_thirteenth.json"
     },
     {
-      "module": "WitnessedDifference.H3AccountTwelfth",
+      "module": "Aleph.«1.1.0.0.48.H3AccountTwelfth»",
+      "aliases": [
+        "WitnessedDifference.H3AccountTwelfth"
+      ],
       "namespace": "WitnessedDifference.H3AccountTwelfth.",
       "allowed_axioms": [
         "propext",
@@ -5800,7 +6230,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_twelfth.json"
     },
     {
-      "module": "WitnessedDifference.H3AccountTwentieth",
+      "module": "Aleph.«1.1.0.0.49.H3AccountTwentieth»",
+      "aliases": [
+        "WitnessedDifference.H3AccountTwentieth"
+      ],
       "namespace": "WitnessedDifference.H3AccountTwentieth.",
       "allowed_axioms": [
         "propext",
@@ -5820,7 +6253,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_twentyfifth.json"
     },
     {
-      "module": "WitnessedDifference.H3AccountTwentyfirst",
+      "module": "Aleph.«1.1.0.0.50.H3AccountTwentyfirst»",
+      "aliases": [
+        "WitnessedDifference.H3AccountTwentyfirst"
+      ],
       "namespace": "WitnessedDifference.H3AccountTwentyfirst.",
       "allowed_axioms": [
         "propext",
@@ -5830,7 +6266,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_twentyfirst.json"
     },
     {
-      "module": "WitnessedDifference.H3AccountTwentyfourth",
+      "module": "Aleph.«1.1.0.0.51.H3AccountTwentyfourth»",
+      "aliases": [
+        "WitnessedDifference.H3AccountTwentyfourth"
+      ],
       "namespace": "WitnessedDifference.H3AccountTwentyfourth.",
       "allowed_axioms": [
         "propext",
@@ -5840,7 +6279,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_twentyfourth.json"
     },
     {
-      "module": "WitnessedDifference.H3SeedBaseSecond",
+      "module": "Aleph.«1.1.0.0.75.H3SeedBaseSecond»",
+      "aliases": [
+        "WitnessedDifference.H3SeedBaseSecond"
+      ],
       "namespace": "WitnessedDifference.H3SeedBaseSecond.",
       "allowed_axioms": [
         "propext",
@@ -5849,43 +6291,52 @@
       "imports": [
         "WitnessedDifference.AdditiveReachContainment",
         "WitnessedDifference.IdentificationObstruction",
-        "WitnessedDifference.ObstructionReadings"
+        "Aleph.«1.1.0.0.124.ObstructionReadings»"
       ],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_base_second.compat-4.33.json"
     },
     {
-      "module": "WitnessedDifference.H3SeedFifth",
+      "module": "Aleph.«1.1.0.0.77.H3SeedFifth»",
+      "aliases": [
+        "WitnessedDifference.H3SeedFifth"
+      ],
       "namespace": "WitnessedDifference.H3SeedFifth.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.H3SeedSixth"
+        "Aleph.«1.1.0.0.83.H3SeedSixth»"
       ],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_fifth.json"
     },
     {
-      "module": "WitnessedDifference.H3SeedNinthTenth",
+      "module": "Aleph.«1.1.0.0.79.H3SeedNinthTenth»",
+      "aliases": [
+        "WitnessedDifference.H3SeedNinthTenth"
+      ],
       "namespace": "WitnessedDifference.H3SeedNinthTenth.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.IdentificationUndo"
+        "Aleph.«1.1.0.0.89.IdentificationUndo»"
       ],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_ninth_tenth.json"
     },
     {
-      "module": "WitnessedDifference.H3SeedSeventeenFamily",
+      "module": "Aleph.«1.1.0.0.80.H3SeedSeventeenFamily»",
+      "aliases": [
+        "WitnessedDifference.H3SeedSeventeenFamily"
+      ],
       "namespace": "WitnessedDifference.H3SeedSeventeenFamily.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.Owe41Counterexample"
+        "Aleph.«1.1.0.0.132.Owe41Counterexample»"
       ],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_seventeen_family.json"
     },
@@ -5897,12 +6348,15 @@
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.Owe41Counterexample"
+        "Aleph.«1.1.0.0.132.Owe41Counterexample»"
       ],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_seventeenth.json"
     },
     {
-      "module": "WitnessedDifference.H3SeedSeventhEighth",
+      "module": "Aleph.«1.1.0.0.81.H3SeedSeventhEighth»",
+      "aliases": [
+        "WitnessedDifference.H3SeedSeventhEighth"
+      ],
       "namespace": "WitnessedDifference.H3SeedSeventhEighth.",
       "allowed_axioms": [
         "propext",
@@ -5912,21 +6366,27 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_seventh_eighth.json"
     },
     {
-      "module": "WitnessedDifference.H3SeedSixteenth",
+      "module": "Aleph.«1.1.0.0.82.H3SeedSixteenth»",
+      "aliases": [
+        "WitnessedDifference.H3SeedSixteenth"
+      ],
       "namespace": "WitnessedDifference.H3SeedSixteenth.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.FeedbackRecordCost",
-        "WitnessedDifference.FeedbackRecordReach",
-        "WitnessedDifference.AdmissionCount"
+        "Aleph.«1.1.0.0.23.FeedbackRecordCost»",
+        "Aleph.«1.1.0.0.24.FeedbackRecordReach»",
+        "Aleph.«1.1.0.0.2.AdmissionCount»"
       ],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_sixteenth.json"
     },
     {
-      "module": "WitnessedDifference.H3SeedSixth",
+      "module": "Aleph.«1.1.0.0.83.H3SeedSixth»",
+      "aliases": [
+        "WitnessedDifference.H3SeedSixth"
+      ],
       "namespace": "WitnessedDifference.H3SeedSixth.",
       "allowed_axioms": [
         "propext",
@@ -5936,7 +6396,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_sixth.json"
     },
     {
-      "module": "WitnessedDifference.H3SeedTenth",
+      "module": "Aleph.«1.1.0.0.84.H3SeedTenth»",
+      "aliases": [
+        "WitnessedDifference.H3SeedTenth"
+      ],
       "namespace": "WitnessedDifference.H3SeedTenth.",
       "allowed_axioms": [
         "propext",
@@ -5946,7 +6409,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_tenth.json"
     },
     {
-      "module": "WitnessedDifference.H3SeedThirdFourth",
+      "module": "Aleph.«1.1.0.0.85.H3SeedThirdFourth»",
+      "aliases": [
+        "WitnessedDifference.H3SeedThirdFourth"
+      ],
       "namespace": "WitnessedDifference.H3SeedThirdFourth.",
       "allowed_axioms": [
         "propext",
@@ -5958,7 +6424,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_third_fourth.json"
     },
     {
-      "module": "WitnessedDifference.H3SeedTwentysecond",
+      "module": "Aleph.«1.1.0.0.87.H3SeedTwentysecond»",
+      "aliases": [
+        "WitnessedDifference.H3SeedTwentysecond"
+      ],
       "namespace": "WitnessedDifference.H3SeedTwentysecond.",
       "allowed_axioms": [
         "propext",
@@ -5968,7 +6437,10 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_twentysecond.json"
     },
     {
-      "module": "WitnessedDifference.H3SeedTwentythird",
+      "module": "Aleph.«1.1.0.0.88.H3SeedTwentythird»",
+      "aliases": [
+        "WitnessedDifference.H3SeedTwentythird"
+      ],
       "namespace": "WitnessedDifference.H3SeedTwentythird.",
       "allowed_axioms": [
         "propext",
@@ -7024,7 +7496,7 @@
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.ShadowPhaseBlindDescent"
+        "Aleph.«1.1.0.0.161.ShadowPhaseBlindDescent»"
       ],
       "receipt": "dag/derivations/10_finite_qm_core/born_observer/evidence/lean.json"
     },
@@ -7117,7 +7589,7 @@
       ],
       "imports": [
         "WitnessedDifference.GaussianReadout",
-        "WitnessedDifference.GaussianIntQuantumReadout"
+        "Aleph.«1.1.0.0.34.GaussianIntQuantumReadout»"
       ],
       "receipt": "dag/derivations/08_l1_to_l2/evidence/lean_receipts/wdp_inner_bookkeeping_verification.json"
     },
@@ -7134,7 +7606,10 @@
       "receipt": "dag/derivations/08_l1_to_l2/evidence/lean_receipts/wdp_operational_inner_splitting_verification.json"
     },
     {
-      "module": "WitnessedDifference.FloorDependencyLedger",
+      "module": "Aleph.«1.1.0.0.30.FloorDependencyLedger»",
+      "aliases": [
+        "WitnessedDifference.FloorDependencyLedger"
+      ],
       "namespace": "WitnessedDifference.FloorDependencyLedger.",
       "allowed_axioms": [
         "propext",
@@ -7142,7 +7617,7 @@
       ],
       "imports": [
         "WitnessedDifference.TwonessSupply",
-        "WitnessedDifference.FirstThings"
+        "Aleph.«1.1.0.0.29.FirstThings»"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_floor_dependency_ledger_verification.replay-2026-11-24.json"
     },
@@ -7154,7 +7629,7 @@
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization"
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_gaussian_quadratic_selector_verification.json"
     },
@@ -7210,7 +7685,7 @@
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization"
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»"
       ],
       "receipt": "dag/derivations/09_information/myrheim_meyer/evidence/lean.json"
     },
@@ -7271,7 +7746,7 @@
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization",
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»",
         "PhaseKernels.CayleyStep"
       ],
       "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/qi_matrix_cayley/evidence/lean.json"
@@ -7284,7 +7759,7 @@
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization"
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»"
       ],
       "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/classical_branch_residual/evidence/lean.json"
     },
@@ -7308,7 +7783,7 @@
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization",
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»",
         "Computation.PeelOneForm"
       ],
       "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_phi_one_dichotomy_fixtures_verification.json"
@@ -7341,22 +7816,25 @@
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization",
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»",
         "Reasoning.ObservationIdentity"
       ],
       "receipt": "dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_joint_error_lineage_verification.json"
     },
     {
-      "module": "WitnessedDifference.LeftTailMinimality",
+      "module": "Aleph.«1.1.0.0.91.LeftTailMinimality»",
+      "aliases": [
+        "WitnessedDifference.LeftTailMinimality"
+      ],
       "namespace": "WitnessedDifference.LeftTailMinimality.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "Research.UnnamedStructure.C6.OrientationPrice",
-        "Research.UnnamedStructure.C3.ApartnessFibres",
-        "WitnessedDifference.FirstThings"
+        "Aleph.ResearchOrientationPrice",
+        "Aleph.ResearchApartnessFibres",
+        "Aleph.«1.1.0.0.29.FirstThings»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_left_tail_minimality_verification.replay-2026-11-24.json"
     },
@@ -7411,7 +7889,10 @@
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_w_code_succession_verification.replay-2026-11-24.json"
     },
     {
-      "module": "WitnessedDifference.SuccessionTranslationTotals",
+      "module": "Aleph.«1.1.0.0.169.SuccessionTranslationTotals»",
+      "aliases": [
+        "WitnessedDifference.SuccessionTranslationTotals"
+      ],
       "namespace": "WitnessedDifference.SuccessionTranslationTotals.",
       "allowed_axioms": [
         "propext",
@@ -7419,8 +7900,8 @@
       ],
       "imports": [
         "WitnessedDifference.SimulationCycleCollapse",
-        "WitnessedDifference.FeedbackRecordCost",
-        "WitnessedDifference.AdmissionCount"
+        "Aleph.«1.1.0.0.23.FeedbackRecordCost»",
+        "Aleph.«1.1.0.0.2.AdmissionCount»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_succession_translation_totals_verification.json"
     },
@@ -7527,7 +8008,10 @@
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cech_context_cohomology_verification.json"
     },
     {
-      "module": "WitnessedDifference.LocalGlobalObstructionSchema",
+      "module": "Aleph.«1.1.0.0.114.LocalGlobalObstructionSchema»",
+      "aliases": [
+        "WitnessedDifference.LocalGlobalObstructionSchema"
+      ],
       "namespace": "WitnessedDifference.LocalGlobalObstructionSchema.",
       "allowed_axioms": [
         "propext",
@@ -7608,7 +8092,7 @@
       ],
       "imports": [
         "WitnessedDifference.CechContextCohomology",
-        "WitnessedDifference.LocalGlobalObstructionSchema"
+        "Aleph.«1.1.0.0.114.LocalGlobalObstructionSchema»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_classical_zero_class_retract_verification.json"
     },
@@ -7664,7 +8148,10 @@
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_dyadic_thread_topology_prices_verification.json"
     },
     {
-      "module": "WitnessedDifference.FiniteCorrespondenceGate",
+      "module": "Aleph.«1.1.0.0.27.FiniteCorrespondenceGate»",
+      "aliases": [
+        "WitnessedDifference.FiniteCorrespondenceGate"
+      ],
       "namespace": "WitnessedDifference.FiniteCorrespondenceGate.",
       "allowed_axioms": [
         "propext",
@@ -7672,10 +8159,10 @@
       ],
       "imports": [
         "Reasoning.ReportDescent",
-        "WitnessedDifference.LocalGlobalObstructionSchema",
+        "Aleph.«1.1.0.0.114.LocalGlobalObstructionSchema»",
         "WitnessedDifference.NonabelianCurvatureShadow",
-        "WitnessedDifference.FiniteHermitianization",
-        "BlackHoles.HappyMincut"
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»",
+        "HappyMincut"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_finite_correspondence_gate_verification.json"
     },
@@ -7700,7 +8187,7 @@
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization"
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cayley_menger_schlafli_verification.json"
     },
@@ -7712,7 +8199,7 @@
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization",
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»",
         "WitnessedDifference.CayleyMengerSchlafli"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_curvature_refinement_verification.json"
@@ -7731,7 +8218,10 @@
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.compat-4.33.json"
     },
     {
-      "module": "WitnessedDifference.EngineReasoningGates",
+      "module": "Aleph.«1.1.0.0.20.EngineReasoningGates»",
+      "aliases": [
+        "WitnessedDifference.EngineReasoningGates"
+      ],
       "namespace": "WitnessedDifference.EngineReasoningGates.",
       "allowed_axioms": [
         "propext",
@@ -7748,7 +8238,10 @@
       "receipt": "dag/derivations/witnessed_difference/evidence/wdp_engine_reasoning_gates_verification.json"
     },
     {
-      "module": "WitnessedDifference.TranscriptEvaluatorConverse",
+      "module": "Aleph.«1.1.0.0.172.TranscriptEvaluatorConverse»",
+      "aliases": [
+        "WitnessedDifference.TranscriptEvaluatorConverse"
+      ],
       "namespace": "WitnessedDifference.TranscriptEvaluatorConverse.",
       "allowed_axioms": [
         "propext",
@@ -7760,14 +8253,17 @@
       "receipt": "dag/derivations/witnessed_difference/evidence/wdp_transcript_evaluator_converse_verification.json"
     },
     {
-      "module": "WitnessedDifference.UnaryCheckConverse",
+      "module": "Aleph.«1.1.0.0.176.UnaryCheckConverse»",
+      "aliases": [
+        "WitnessedDifference.UnaryCheckConverse"
+      ],
       "namespace": "WitnessedDifference.UnaryCheckConverse.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.RungIso"
+        "Aleph.«1.1.0.0.153.RungIso»"
       ],
       "receipt": "dag/derivations/witnessed_difference/evidence/wdp_unary_check_converse_verification.json"
     },
@@ -7780,26 +8276,32 @@
       ],
       "imports": [
         "WitnessedDifference.ProbeAcquisition",
-        "WitnessedDifference.TranscriptEvaluatorConverse"
+        "Aleph.«1.1.0.0.172.TranscriptEvaluatorConverse»"
       ],
       "receipt": "dag/derivations/witnessed_difference/evidence/wdp_at_most_n_probe_count_verification.json"
     },
     {
-      "module": "WitnessedDifference.RungDemandAndClassCount",
+      "module": "Aleph.«1.1.0.0.152.RungDemandAndClassCount»",
+      "aliases": [
+        "WitnessedDifference.RungDemandAndClassCount"
+      ],
       "namespace": "WitnessedDifference.RungDemandAndClassCount.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.RungIso",
-        "WitnessedDifference.UnaryCheckConverse",
-        "WitnessedDifference.TwoNessFloor"
+        "Aleph.«1.1.0.0.153.RungIso»",
+        "Aleph.«1.1.0.0.176.UnaryCheckConverse»",
+        "Aleph.«1.1.0.0.174.TwoNessFloor»"
       ],
       "receipt": "dag/derivations/witnessed_difference/evidence/wdp_rung_demand_and_class_count_verification.json"
     },
     {
-      "module": "WitnessedDifference.SwarmClaimLedgerContract",
+      "module": "Aleph.«1.1.0.0.170.SwarmClaimLedgerContract»",
+      "aliases": [
+        "WitnessedDifference.SwarmClaimLedgerContract"
+      ],
       "namespace": "WitnessedDifference.SwarmClaimLedgerContract.",
       "allowed_axioms": [
         "propext",
@@ -7807,12 +8309,15 @@
       ],
       "imports": [
         "Reasoning.ClaimTerms",
-        "WitnessedDifference.EngineReasoningGates"
+        "Aleph.«1.1.0.0.20.EngineReasoningGates»"
       ],
       "receipt": "dag/derivations/witnessed_difference/evidence/wdp_swarm_claim_ledger_contract_verification.json"
     },
     {
-      "module": "WitnessedDifference.SelfUpdateAdoptionGate",
+      "module": "Aleph.«1.1.0.0.159.SelfUpdateAdoptionGate»",
+      "aliases": [
+        "WitnessedDifference.SelfUpdateAdoptionGate"
+      ],
       "namespace": "WitnessedDifference.SelfUpdateAdoptionGate.",
       "allowed_axioms": [
         "propext",
@@ -7821,12 +8326,15 @@
       "imports": [
         "InternalMetatheory",
         "Reasoning.ClaimTerms",
-        "WitnessedDifference.SwarmClaimLedgerContract"
+        "Aleph.«1.1.0.0.170.SwarmClaimLedgerContract»"
       ],
       "receipt": "dag/derivations/witnessed_difference/evidence/wdp_self_update_adoption_gate_verification.json"
     },
     {
-      "module": "WitnessedDifference.ReachCheckerAsReach",
+      "module": "Aleph.«1.1.0.0.142.ReachCheckerAsReach»",
+      "aliases": [
+        "WitnessedDifference.ReachCheckerAsReach"
+      ],
       "namespace": "WitnessedDifference.ReachCheckerAsReach.",
       "allowed_axioms": [
         "propext",
@@ -7839,7 +8347,10 @@
       "receipt": "dag/derivations/witnessed_difference/evidence/wdp_reach_checker_as_reach_verification.json"
     },
     {
-      "module": "WitnessedDifference.ResidueRefinement",
+      "module": "Aleph.«1.1.0.0.148.ResidueRefinement»",
+      "aliases": [
+        "WitnessedDifference.ResidueRefinement"
+      ],
       "namespace": "WitnessedDifference.ResidueRefinement.",
       "allowed_axioms": [
         "propext",
@@ -7848,8 +8359,8 @@
       "imports": [
         "Reasoning.ReportClosure",
         "Reasoning.ReportDescent",
-        "Reasoning.SummarySufficiency",
-        "WitnessedDifference.FiniteHermitianization"
+        "SummarySufficiency",
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_residue_refinement_verification.compat-4.33.json"
     },
@@ -7864,13 +8375,16 @@
         "BlackHoles.HappyMincut",
         "Reasoning.ReportDescent",
         "Reasoning.ReportClosure",
-        "WitnessedDifference.LocalGlobalObstructionSchema",
-        "WitnessedDifference.FiniteHermitianization"
+        "Aleph.«1.1.0.0.114.LocalGlobalObstructionSchema»",
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»"
       ],
       "receipt": "dag/derivations/12_black_holes/evidence/lean_receipts/happy_three_readings_verification.compat-4.33.json"
     },
     {
-      "module": "WitnessedDifference.EngineObstructionGate",
+      "module": "Aleph.«1.1.0.0.18.EngineObstructionGate»",
+      "aliases": [
+        "WitnessedDifference.EngineObstructionGate"
+      ],
       "namespace": "WitnessedDifference.EngineObstructionGate.",
       "allowed_axioms": [
         "propext",
@@ -7879,7 +8393,7 @@
       "imports": [
         "Reasoning.ReportClosure",
         "Reasoning.ReportDescent",
-        "WitnessedDifference.LocalGlobalObstructionSchema"
+        "Aleph.«1.1.0.0.114.LocalGlobalObstructionSchema»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_engine_obstruction_gate_verification.json"
     },
@@ -7936,19 +8450,22 @@
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization"
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»"
       ],
       "receipt": "dag/derivations/integration/tfqm/evidence/ravera_dfm_tree_verification.json"
     },
     {
-      "module": "WitnessedDifference.EngineCertificateBoundary",
+      "module": "Aleph.«1.1.0.0.16.EngineCertificateBoundary»",
+      "aliases": [
+        "WitnessedDifference.EngineCertificateBoundary"
+      ],
       "namespace": "WitnessedDifference.EngineCertificateBoundary.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.EngineObstructionGate"
+        "Aleph.«1.1.0.0.18.EngineObstructionGate»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_engine_certificate_boundary_verification.json"
     },
@@ -7977,14 +8494,17 @@
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/der_16101.json"
     },
     {
-      "module": "WitnessedDifference.LeftoverTotality",
+      "module": "Aleph.«1.1.0.0.92.LeftoverTotality»",
+      "aliases": [
+        "WitnessedDifference.LeftoverTotality"
+      ],
       "namespace": "WitnessedDifference.LeftoverTotality.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.IdentificationUndo"
+        "Aleph.«1.1.0.0.89.IdentificationUndo»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/der_16102.json"
     },
@@ -7996,20 +8516,23 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.CarryingMapObstruction",
+        "Aleph.«1.1.0.0.5.CarryingMapObstruction»",
         "Computation.CircuitCounting"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/der_16103.json"
     },
     {
-      "module": "WitnessedDifference.ListingAttainment",
+      "module": "Aleph.«1.1.0.0.113.ListingAttainment»",
+      "aliases": [
+        "WitnessedDifference.ListingAttainment"
+      ],
       "namespace": "WitnessedDifference.ListingAttainment.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.ObstructionReadings"
+        "Aleph.«1.1.0.0.124.ObstructionReadings»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/der_16104.json"
     },
@@ -8026,14 +8549,17 @@
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/der_16105.json"
     },
     {
-      "module": "WitnessedDifference.FormExhaustionSteps",
+      "module": "Aleph.«1.1.0.0.31.FormExhaustionSteps»",
+      "aliases": [
+        "WitnessedDifference.FormExhaustionSteps"
+      ],
       "namespace": "WitnessedDifference.FormExhaustionSteps.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.TwoNessFloor"
+        "Aleph.«1.1.0.0.174.TwoNessFloor»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/der_16106.json"
     },
@@ -8050,27 +8576,33 @@
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/der_16107.json"
     },
     {
-      "module": "WitnessedDifference.NamedRelationProjection",
+      "module": "Aleph.«1.1.0.0.118.NamedRelationProjection»",
+      "aliases": [
+        "WitnessedDifference.NamedRelationProjection"
+      ],
       "namespace": "WitnessedDifference.NamedRelationProjection.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.TwoRelationChangeCost",
-        "WitnessedDifference.ObstructionReadings"
+        "Aleph.«1.1.0.0.175.TwoRelationChangeCost»",
+        "Aleph.«1.1.0.0.124.ObstructionReadings»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/der_16108.json"
     },
     {
-      "module": "WitnessedDifference.FeedbackTransport",
+      "module": "Aleph.«1.1.0.0.25.FeedbackTransport»",
+      "aliases": [
+        "WitnessedDifference.FeedbackTransport"
+      ],
       "namespace": "WitnessedDifference.FeedbackTransport.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.FeedbackRecordCost"
+        "Aleph.«1.1.0.0.23.FeedbackRecordCost»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/der_16109.json"
     },
@@ -8107,7 +8639,7 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.DyadicPresentation"
+        "Aleph.«1.1.0.0.13.DyadicPresentation»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/der_16112.json"
     },
@@ -8144,7 +8676,7 @@
       ],
       "imports": [
         "LocalStrategyCapacity",
-        "WitnessedDifference.PairExcessCost"
+        "Aleph.«1.1.0.0.134.PairExcessCost»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/der_16115.json"
     },
@@ -8171,7 +8703,7 @@
       ],
       "imports": [
         "TorsorAndOperations",
-        "WitnessedDifference.BridgeObligationReductions"
+        "Aleph.«1.1.0.0.4.BridgeObligationReductions»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/der_16117.json"
     },
@@ -8213,30 +8745,36 @@
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/der_16120.json"
     },
     {
-      "module": "WitnessedDifference.StakeMenuTransport",
+      "module": "Aleph.«1.1.0.0.167.StakeMenuTransport»",
+      "aliases": [
+        "WitnessedDifference.StakeMenuTransport"
+      ],
       "namespace": "WitnessedDifference.StakeMenuTransport.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.GenesisIsoTransport",
-        "WitnessedDifference.RungDemandAndClassCount",
-        "WitnessedDifference.WdpBatch12"
+        "Aleph.«1.1.0.0.36.GenesisIsoTransport»",
+        "Aleph.«1.1.0.0.152.RungDemandAndClassCount»",
+        "Aleph.«1.1.0.0.180.WdpBatch12»"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/stake_menu_transport_verification.json"
     },
     {
-      "module": "WitnessedDifference.TraceAndGluing",
+      "module": "Aleph.«1.1.0.0.171.TraceAndGluing»",
+      "aliases": [
+        "WitnessedDifference.TraceAndGluing"
+      ],
       "namespace": "WitnessedDifference.TraceAndGluing.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.BridgeObligationReductions",
+        "Aleph.«1.1.0.0.4.BridgeObligationReductions»",
         "WitnessedDifference.ComponentHolonomy",
-        "WitnessedDifference.RungDemandAndClassCount"
+        "Aleph.«1.1.0.0.152.RungDemandAndClassCount»"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/trace_and_gluing_verification.json"
     },
@@ -8250,7 +8788,7 @@
       "imports": [
         "WitnessedDifference.LeibnizianGraph",
         "WitnessedDifference.BehavioralQuotient",
-        "WitnessedDifference.RungIso"
+        "Aleph.«1.1.0.0.153.RungIso»"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/marked_graph_bounds_verification.json"
     },
@@ -8284,7 +8822,7 @@
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.PrimitivePassage",
+        "Aleph.«1.1.0.0.137.PrimitivePassage»",
         "WitnessedDifference.UnitCalibration",
         "FiniteToContinuum.EnclosureAlgebra"
       ],
@@ -8326,14 +8864,17 @@
       "receipt": "dag/derivations/08_spine/obligation_derivations/evidence/ShiftMinimumBounds.json"
     },
     {
-      "module": "WitnessedDifference.EnginePrefixSimulation",
+      "module": "Aleph.«1.1.0.0.19.EnginePrefixSimulation»",
+      "aliases": [
+        "WitnessedDifference.EnginePrefixSimulation"
+      ],
       "namespace": "WitnessedDifference.EnginePrefixSimulation.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.WdpBatch12"
+        "Aleph.«1.1.0.0.180.WdpBatch12»"
       ],
       "receipt": "dag/derivations/08_spine/obligation_derivations/evidence/EnginePrefixSimulation.json"
     },
@@ -8503,7 +9044,7 @@
       "imports": [
         "Init.Grind",
         "OmegaCodex.Presentation",
-        "WitnessedDifference.FiniteHermitianization",
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»",
         "WitnessedDifference.UniversalImageDescent",
         "WitnessedDifference.FaithfulRepresentation"
       ],
@@ -8809,7 +9350,7 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.EvaluatorGluingDefect",
+        "Aleph.«1.1.0.0.21.EvaluatorGluingDefect»",
         "WitnessedDifference.LggrIKernelComposition"
       ],
       "receipt": "dag/derivations/integration/shortlist_44/evidence/WeightedKernels.json"
@@ -8902,7 +9443,7 @@
         "Derivation.IsoCanon",
         "FidelityAdequacy",
         "NormalFormsCore",
-        "WitnessedDifference.LggrIGlobalFailure"
+        "Aleph.«1.1.0.0.103.LggrIGlobalFailure»"
       ],
       "receipt": "dag/derivations/integration/next_50_easy/evidence/source_layout/GuardedReadouts.json"
     },
@@ -9001,7 +9542,7 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.ResidueRefinement"
+        "Aleph.«1.1.0.0.148.ResidueRefinement»"
       ],
       "receipt": "dag/derivations/integration/encounter_and_replay/evidence/EncounterTestimony.compat-4.33.json"
     },
@@ -10120,13 +10661,17 @@
         "propext"
       ],
       "imports": [
-        "MinimalSeparation",
+        "Aleph.«0.1.4.0.0.SeparationProgress»",
         "AdmissionReplay",
-        "WitnessedDifference.IdentificationUndo",
+        "Aleph.«1.1.0.0.89.IdentificationUndo»",
         "WitnessedDifference.CancellationCertificate"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_pascal_layout/RegimeControls.json",
-      "scoped_project": true
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/regime_controls.json",
+      "scoped_project": true,
+      "scoped_import_sources": {
+        "GenerativeHistoryCompression": "fm/lean/Archive/GenerativeHistoryCompression.lean",
+        "WitnessedDifference.Core": "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
+      }
     },
     {
       "module": "Reasoning.OperationalCensus",
@@ -10186,15 +10731,18 @@
       "standalone": true
     },
     {
-      "module": "Reasoning.ObserverResolution",
+      "module": "Aleph.«0.2.2.0.0.ObserverResolution»",
       "namespace": "Reasoning.ObserverResolution",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ObserverResolution.json",
-      "standalone": true
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/observer_resolution/reasoning_observer_resolution.json",
+      "aliases": [
+        "Reasoning.ObserverResolution"
+      ],
+      "scoped_project": true
     },
     {
       "module": "Reasoning.ElementaryGradeOne",
@@ -10508,7 +11056,7 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization"
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»"
       ],
       "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_pascal_layout/PhaseAndAmplitude.json",
       "scoped_project": true
@@ -10545,7 +11093,7 @@
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization"
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»"
       ],
       "receipt": "dag/derivations/integration/grade_two_agent_5/FiniteEvidence.replay-2026-11-24.json",
       "scoped_project": true
@@ -11217,7 +11765,7 @@
       "imports": [
         "Research.UnnamedStructure.C2.UnnamedStructure",
         "WitnessedDifference.DropOneImports",
-        "WitnessedDifference.ShadowPhaseBlindDescent"
+        "Aleph.«1.1.0.0.161.ShadowPhaseBlindDescent»"
       ],
       "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_QuantumFork.replay-2026-11-24.json"
     },
@@ -11281,18 +11829,24 @@
       "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_ReflectionBridges.replay-2026-11-24.json"
     },
     {
-      "module": "WitnessedDifference.FirstThings",
+      "module": "Aleph.«1.1.0.0.29.FirstThings»",
+      "aliases": [
+        "WitnessedDifference.FirstThings"
+      ],
       "namespace": "WitnessedDifference.FirstThings",
       "allowed_axioms": [
         "Quot.sound"
       ],
       "imports": [
-        "Research.UnnamedStructure.C2.UnnamedStructure"
+        "Aleph.ResearchUnnamedStructure"
       ],
       "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/relocation/first_things_verification.replay-2026-11-24.json"
     },
     {
-      "module": "WitnessedDifference.ValidTimelikeJunction",
+      "module": "Aleph.«1.1.0.0.177.ValidTimelikeJunction»",
+      "aliases": [
+        "WitnessedDifference.ValidTimelikeJunction"
+      ],
       "namespace": "WitnessedDifference.ValidTimelikeJunction.",
       "allowed_axioms": [
         "propext",
@@ -11311,7 +11865,7 @@
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.FiniteHermitianization",
+        "Aleph.«1.1.0.0.28.FiniteHermitianization»",
         "WitnessedDifference.CayleyMengerSchlafli",
         "WitnessedDifference.FiniteGravityObstructions",
         "WitnessedDifference.NonabelianCurvatureShadow"
@@ -11319,7 +11873,10 @@
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_metric_induced_regge_holonomy_verification.json"
     },
     {
-      "module": "WitnessedDifference.ChalmersCoreBridge",
+      "module": "Aleph.«1.1.0.0.7.ChalmersCoreBridge»",
+      "aliases": [
+        "WitnessedDifference.ChalmersCoreBridge"
+      ],
       "namespace": "WitnessedDifference.ChalmersCoreBridge.",
       "allowed_axioms": [
         "propext",
@@ -11327,13 +11884,16 @@
       ],
       "imports": [
         "Reasoning.ReportDescent",
-        "WitnessedDifference.LocalGlobalObstructionSchema",
-        "WitnessedDifference.FiniteCorrespondenceGate"
+        "Aleph.«1.1.0.0.114.LocalGlobalObstructionSchema»",
+        "Aleph.«1.1.0.0.27.FiniteCorrespondenceGate»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_chalmers_core_bridge_verification.json"
     },
     {
-      "module": "WitnessedDifference.CechToHolonomyBridge",
+      "module": "Aleph.«1.1.0.0.6.CechToHolonomyBridge»",
+      "aliases": [
+        "WitnessedDifference.CechToHolonomyBridge"
+      ],
       "namespace": "WitnessedDifference.CechToHolonomyBridge.",
       "allowed_axioms": [
         "propext",
@@ -11342,15 +11902,18 @@
       "imports": [
         "WitnessedDifference.CechContextCohomology",
         "WitnessedDifference.ClassicalZeroClassRetract",
-        "WitnessedDifference.LocalGlobalObstructionSchema",
+        "Aleph.«1.1.0.0.114.LocalGlobalObstructionSchema»",
         "WitnessedDifference.NonabelianCurvatureShadow",
-        "WitnessedDifference.FiniteCorrespondenceGate",
-        "WitnessedDifference.ChalmersCoreBridge"
+        "Aleph.«1.1.0.0.27.FiniteCorrespondenceGate»",
+        "Aleph.«1.1.0.0.7.ChalmersCoreBridge»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cech_to_holonomy_bridge_verification.json"
     },
     {
-      "module": "WitnessedDifference.DyadicEncounterHandover",
+      "module": "Aleph.«1.1.0.0.12.DyadicEncounterHandover»",
+      "aliases": [
+        "WitnessedDifference.DyadicEncounterHandover"
+      ],
       "namespace": "WitnessedDifference.DyadicEncounterHandover.",
       "allowed_axioms": [
         "propext",
@@ -11359,14 +11922,17 @@
       "imports": [
         "Reasoning.EncounterTestimony",
         "Reasoning.ReportDescent",
-        "WitnessedDifference.ResidueRefinement",
-        "WitnessedDifference.NoSignallingCore",
-        "WitnessedDifference.ChalmersCoreBridge"
+        "Aleph.«1.1.0.0.148.ResidueRefinement»",
+        "NoSignallingCore",
+        "Aleph.«1.1.0.0.7.ChalmersCoreBridge»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_dyadic_encounter_handover_verification.compat-4.33.json"
     },
     {
-      "module": "WitnessedDifference.ReggeRenormalizationGate",
+      "module": "Aleph.«1.1.0.0.145.ReggeRenormalizationGate»",
+      "aliases": [
+        "WitnessedDifference.ReggeRenormalizationGate"
+      ],
       "namespace": "WitnessedDifference.ReggeRenormalizationGate.",
       "allowed_axioms": [
         "propext",
@@ -11374,11 +11940,11 @@
       ],
       "imports": [
         "Reasoning.ReportDescent",
-        "WitnessedDifference.FiniteCorrespondenceGate",
+        "Aleph.«1.1.0.0.27.FiniteCorrespondenceGate»",
         "WitnessedDifference.CurvatureRefinement",
-        "WitnessedDifference.BoxSubdivision",
-        "WitnessedDifference.LocalGlobalObstructionSchema",
-        "WitnessedDifference.ChalmersCoreBridge"
+        "BoxSubdivision",
+        "Aleph.«1.1.0.0.114.LocalGlobalObstructionSchema»",
+        "Aleph.«1.1.0.0.7.ChalmersCoreBridge»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_regge_renormalization_gate_verification.json"
     },

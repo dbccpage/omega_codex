@@ -1,15 +1,15 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/H3SeedFifth.lean",
-  "source_sha256": "be82950d91499846d7eb35f206ee68c1594dab24bceab29f96aa2c7c1a7d4a63",
+  "source": "fm/lean/Aleph/1.1.0.0.77.H3SeedFifth.lean",
+  "source_sha256": "6798802401fa4ee16cc026bf535edc1b49867f39eaec10690f74ed82ef96b719",
   "direct_imports": {
-    "fm/lean/WitnessedDifference/H3SeedSixth.lean": "5378705b3a5cc0cbc1e67ee45768dae6be5d57ba99265807bf3ce04d0b3365b4"
+    "fm/lean/Aleph/1.1.0.0.83.H3SeedSixth.lean": "078d9853a2e5a2caf672236d14977e791397438806066a0616e46962d2836235"
   },
   "import_closure": {
-    "fm/lean/WitnessedDifference/H3SeedSixth.lean": "5378705b3a5cc0cbc1e67ee45768dae6be5d57ba99265807bf3ce04d0b3365b4"
+    "fm/lean/Aleph/1.1.0.0.83.H3SeedSixth.lean": "078d9853a2e5a2caf672236d14977e791397438806066a0616e46962d2836235"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 9,
   "allowed_axioms": [
     "Quot.sound",

@@ -1,6 +1,6 @@
 
 import PrimitiveDifference
-import WorldObserverFunctoriality
+import Aleph.«1.0.0.0.38.WorldObserverFunctoriality»
 
 
 

@@ -1,4 +1,4 @@
-import IncidenceIdentity
+import Aleph.«1.2.0.0.29.IncidenceIdentity»
 
 /-! Counterexamples on the generated equivalence of two incidences. -/
 namespace Reasoning.IncidenceCountermodels

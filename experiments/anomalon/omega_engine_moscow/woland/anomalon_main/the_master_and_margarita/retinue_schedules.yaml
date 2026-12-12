@@ -1,0 +1,59 @@
+# Declared Retinue schedules (EPIC-OE-WOLAND-005, workstream A1-A3).
+# AuthorityEffect: None.
+#
+# A schedule keeps the closed 22-role roster and names when each seat contributes.
+# Hella, Azazello, Jeremy, Koroviev, Woland and Bezdomny are always on with chain view.
+# Activations: always | once | until_quorum | on_findings | off. Views: chain | blind.
+# once seats run in every fresh cohort; after a repair that answers seats' findings, only
+# the once seats that raised them review again.
+# until_quorum seats run until `quorum_clean_reviews` consecutive reviews have no findings.
+# repair_cohort: full reruns every scheduled reviewer after a repair; always_and_finders
+# reruns only always-on seats and the seats that raised findings.
+# Every skip is replayed from history and reported with its reason. With no schedule, a
+# run is the full scene-by-scene Retinue. Which schedule finds more error per unit cost is
+# an open question for the yardstick, not a claim made here.
+version: "1"
+schedules:
+  all_once_blind:
+    description: >-
+      Jeremy's choice A (2026-11-12). Every post-build reviewer reviews each fresh cohort
+      once, blind: it sees the intake and the candidate, not the other reviewers, so the
+      order of the line changes nothing it sees and no seat is skipped for its position.
+      After a repair that answers seats' findings, only the seats that raised them review
+      again. Woland and the other required seats keep the chain view. Credit per seat is
+      measured afterwards against host checks, not counted from wording.
+    repair_cohort: always_and_finders
+    intake_activation: always
+    review_activation: once
+    review_view: blind
+  quorum3:
+    description: >-
+      Post-build reviewers stop after three consecutive clean reviews; Woland still judges.
+      After a repair only always-on seats and the seats that raised findings review again.
+    quorum_clean_reviews: 3
+    repair_cohort: always_and_finders
+    intake_activation: always
+    review_activation: until_quorum
+  quorum3_blind:
+    description: >-
+      As quorum3, but reviewers do not see each other's reviews, so their agreement is not
+      herding.
+    quorum_clean_reviews: 3
+    repair_cohort: always_and_finders
+    intake_activation: always
+    review_activation: until_quorum
+    review_view: blind
+  full_blind:
+    description: >-
+      Every seat runs, but post-build reviewers review independently. Measures how much of
+      the reviewers' agreement came from seeing each other.
+    review_activation: always
+    review_view: blind
+  core:
+    description: >-
+      The smallest declared run: Hella, Azazello, Jeremy, Koroviev, Woland and Bezdomny.
+      Other intake seats never run; reviewers join only when the cohort already has findings.
+    quorum_clean_reviews: 1
+    repair_cohort: always_and_finders
+    intake_activation: "off"
+    review_activation: on_findings

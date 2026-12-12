@@ -320,6 +320,44 @@ def test_nine_ray_tomography_reconstruction_and_uniqueness() -> None:
     assert quad_ray(wrong_sign_rho, U12_I) != quad_ray(rho0, U12_I)
 
 
+def test_nine_ray_calibration_at_111() -> None:
+    """Replay the Lean calibration through the full rational Hermitian reconstruction."""
+    third = Fraction(1, 3)
+    zero = Fraction(0)
+    budget = Fraction(1, 2700)
+    mixed = HermForm3(third, third, third, zero, zero, zero, zero, zero, zero)
+    one = GaussRat.of_ints(1, 0)
+    witness = GVec(one, one, one)
+    diagonal_rays = (E1, E2, E3)
+    real_pair_rays = (U12_PLUS, U13_PLUS, U23_PLUS)
+    anchors = diagonal_rays + real_pair_rays + (U12_I, U13_I, U23_I)
+
+    def reference(ray: GVec) -> Fraction:
+        return quad_ray(mixed, ray)
+
+    def calibrated(ray: GVec) -> Fraction:
+        return reference(ray) + budget
+
+    def opposing_errors(ray: GVec) -> Fraction:
+        if ray in diagonal_rays:
+            return reference(ray) - budget
+        if ray in real_pair_rays:
+            return reference(ray) + budget
+        return reference(ray)
+
+    exact = quad_ray(tomography_form(reference), witness)
+    biased = quad_ray(tomography_form(calibrated), witness)
+    opposed = quad_ray(tomography_form(opposing_errors), witness)
+    assert all(exotic_qi3(ray) == reference(ray) == third for ray in anchors)
+    assert (exotic_qi3(witness), exact) == (Fraction(2, 3), third)
+    assert all(abs(calibrated(ray) - reference(ray)) == budget for ray in anchors)
+    assert all(abs(opposing_errors(ray) - reference(ray)) <= budget for ray in anchors)
+    assert biased == Fraction(901, 2700)
+    assert abs(biased - exact) == budget
+    assert abs(opposed - exact) == 3 * budget
+    assert abs(opposed - exact) <= 27 * budget == Fraction(1, 100)
+
+
 def test_quadray_frame_sum_on_non_unit_orthogonal_frames() -> None:
     """Verify quadRay_frame_sum on non-unit orthogonal frames in Q(i)^3, including norm-4 and norm-8 primitive rays."""
 

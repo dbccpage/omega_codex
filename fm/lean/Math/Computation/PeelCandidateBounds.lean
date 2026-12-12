@@ -1,4 +1,4 @@
-import LocalStrategyCapacity
+import Aleph.«1.2.0.0.32.LocalStrategyCapacity»
 import Computation.PeelOneForm
 
 namespace Computation.PeelCandidateBounds

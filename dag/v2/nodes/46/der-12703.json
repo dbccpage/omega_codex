@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/loose_files/RulerTransport.lean",
+      "file": "fm/lean/AnomalonCosmos/RulerTransport.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.RulerTransport",
       "receipt_path": "dag/derivations/03_finite_obstruction/gravity/evidence/ruler_transport_lean.json",

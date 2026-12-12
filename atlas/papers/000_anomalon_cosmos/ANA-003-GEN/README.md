@@ -1,4 +1,6 @@
-# Omega Codex Cosmos Atlas (`atlas/papers/000_genesis/`)
+# ANA-003-GEN (`atlas/papers/000_anomalon_cosmos/ANA-003-GEN/`)
+
+The path `atlas/papers/000_genesis/` is a historical name for this package. The current directory is `ANA-003-GEN`. The 255 theorems and 48 claim rows below are a historical GenesisAtlas receipt. They are not automatic Aleph owners. Reusable mathematics is `fm/lean/Aleph`. See [`../CANONICAL_ALEPH_ALIGNMENT.md`](../CANONICAL_ALEPH_ALIGNMENT.md).
 
 **AuthorityEffect:** None.
 **Status:** Steady-State Unified Package (post-cutover recomposition of the Omega Codex Genesis arc through the `06_wdp` interface).
@@ -43,7 +45,7 @@
 
 ## Claim Hygiene Summary
 
-1. **What it supports:** Unified `34`-file steady-state layout under `atlas/papers/000_genesis/`, compiling `255` public Lean 4 theorems (`0 Classical.choice`, `0 sorryAx`, `0` custom `axiom`s under pinned `v4.33.0`), `48/48` claim bindings, `18/18` Atlas unit tests, and preserved EBNF helper [check_grammars.py](code/grammar/check_grammars.py).
+1. **What it supports:** A historical `34`-file GenesisAtlas layout, previously described under `atlas/papers/000_genesis/`, with a recorded census of `255` public Lean 4 theorems. That census is not an Aleph ownership claim. The EBNF helper [check_grammars.py](code/grammar/check_grammars.py) remains a grammar tool. A passing parse is not a decoder.
 2. **What it does not support:** Discharging any of the `13` typed `.openObligation` frontier items, the `ANA-000` admission/folding contract, Hilbert/Tsirelson attainment in Chapter 6, CH11 Lean credit for `(0, 6, 4)`, or `TFQ-0581` ceiling capacity.
 3. **Narrowest defensible claim:** On their stated `Terms`, this package indexes and verifies the recomposed `8`-chapter Genesis-to-WDP spine (`255` Lean theorems — `Ch01`–`Ch03` active core with explicit boundary witnesses, `Ch04`–`Ch08` deferred scope — and `18` Python unit tests) while keeping every retired legacy file hash-pinned at `10f3346a48` in [docs/provenance_crosswalk.tsv](docs/provenance_crosswalk.tsv).
-4. **Next test needed:** Run `verify_lean4_atlas.py --also-v435`, `verify_atlas_bindings.py`, `unittest`, and `verify_chunk0_custody.py --check-callers` whenever any file under `atlas/papers/000_genesis/` changes.
+4. **Next test needed:** Run `verify_lean4_atlas.py`, `verify_atlas_bindings.py`, and `verify_chunk0_custody.py` from `ANA-003-GEN/code/` when a historical chapter proof changes. Those commands were not re-run for this ownership pass. Do not treat a green historical build as an Aleph transfer.

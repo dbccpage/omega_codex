@@ -22,9 +22,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+      "content_sha256": "ccb04159351e1bf5debcd6d94ce21303bce6288abcbceec1f30ece029acfd4b3",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+      "path": "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
       "role": "document_reference"
     }
   ],
@@ -47,7 +47,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The seven named integer residuals and the threshold and classical-limit residuals have their indicated zero tests. The interference residual vanishes precisely at zero interference input. Product defect vanishes precisely at equality of the two integer products.",
   "statement_sha256": "5e2c4dc1f73d9c4b0947b808cef429815ca1eb8ce114c393ffc047bee647456a",

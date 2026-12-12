@@ -1,0 +1,87 @@
+{
+  "verified": true,
+  "source": "fm/lean/Aleph/0.0.2.0.1.OccurrenceSupport.lean",
+  "source_sha256": "335fd10f8a91574028f7c1b241ccdce964543ab76a4d2a586dcdd0d97ca963ff",
+  "direct_imports": {
+    "lean4/WitnessedDifference/PointingFloor.lean": "2164369f024bd268ccc79b9538807c5afdda1a4e121a650daa7f5a32f3280eb9"
+  },
+  "import_closure": {
+    "fm/lean/Aleph/0.0.0.0.0.Mark.lean": "ff5a80f3c7661f23b8888a70447eaf69566ca13f51824971faaf97f15a126097",
+    "fm/lean/Aleph/0.0.0.0.1.Relation.lean": "fc3c515070efda4459440ef450878f7ae1733b37c5a2692fe6f1430b3e184967",
+    "fm/lean/Aleph/0.0.0.0.2.Reports.lean": "f7758acc637a651225690575617b5d30ef0f901a035c451ca69c87a930ffd04c",
+    "fm/lean/Aleph/0.0.0.0.3.Obstruction.lean": "276c44c77b782973f23166c9373fef3d76c535fd90807eeb79f75d3473218104",
+    "fm/lean/Aleph/0.0.1.0.0.PointedRelations.lean": "58745af57b2085c4e2c781ebd7f99a369589a0896871c5f9f94d7e6cbc5098b8",
+    "fm/lean/Aleph/0.0.1.1.0.BooleanDifference.lean": "ad1d943bd92c070b7b77928837f59d40b24e94ad64d8e1981524c49f382cef4b",
+    "fm/lean/Aleph/0.0.2.0.0.PointedInitiality.lean": "71c2374f3c1fce5752299f6f58383a57ff7a60452aef1d5c705bfefdfefa7e1c",
+    "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean": "ccb04159351e1bf5debcd6d94ce21303bce6288abcbceec1f30ece029acfd4b3",
+    "fm/lean/Aleph/0.0.2.1.1.ZeroEquivalence.lean": "43e283dc07d1a8d03934305d0a1f241b3b4f8e7db8f7a72c1dd5da5b33dc2acb",
+    "fm/lean/Aleph/0.0.2.1.2.ApartnessSchemaPrices.lean": "879a98cf99983834e010fb7058bca407ab3f3e931a7a09e34f8772027d0f3850",
+    "fm/lean/Aleph/0.2.1.0.0.Collision.lean": "d98f7bcf6c625217fe93b1d5ee9bb61febf9a86225b0c677ce94b73bb3d38436",
+    "lean4/WitnessedDifference/NineReadings.lean": "d07a89582f9816caba05b5e225c25cbb37a7b560fc9cb56cd1ad1fcdee265546",
+    "lean4/WitnessedDifference/PointingFloor.lean": "2164369f024bd268ccc79b9538807c5afdda1a4e121a650daa7f5a32f3280eb9"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 36,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "related_are_ends": [],
+    "unoccupied_unrelated": [],
+    "isEnd_iff_glue": [],
+    "supported_iff_glue_onto": [],
+    "ofEnds_injective": [
+      "Quot.sound"
+    ],
+    "ofEnds_onto_iff_supported": [],
+    "support_can_fail": [],
+    "rehouse_rel": [],
+    "rehouse_outside": [],
+    "rehouse_irrefl": [],
+    "merge_makes_loop": [],
+    "collapse_not_rehousing": [],
+    "rehouse_supported_iff": [],
+    "own_ends_glue_id": [],
+    "own_ends_supported": [],
+    "own_ends_asymm": [],
+    "oneOcc_initial": [
+      "Quot.sound"
+    ],
+    "oneOcc_ne": [
+      "Quot.sound"
+    ],
+    "oneOcc_edge_iff": [
+      "Quot.sound"
+    ],
+    "oneOcc_iso_d2": [
+      "Quot.sound"
+    ],
+    "twoOccA_ne_twoOccB": [],
+    "twoOcc_not_initial": [],
+    "not_forced_of_model": [],
+    "oneOcc_bill": [],
+    "oneOcc_no_third": [],
+    "oneOcc_no_second_edge": [
+      "Quot.sound"
+    ],
+    "third_not_forced": [],
+    "second_edge_not_forced": [
+      "Quot.sound"
+    ],
+    "bill_leaves_open": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ne_forced": [],
+    "beginning_embeds": [],
+    "step_oneway": [],
+    "step_carries_beginning": [],
+    "succ_step_raises": [],
+    "loop_step_not_oneway": [],
+    "oneOccWitness_endpoints": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "5fba3a23c9f62531268c42d86d36e2f231ca04f1186fd428aef1840a8b8ca149"
+}
