@@ -545,6 +545,12 @@ def scan_file(path: Path, prose: dict[str, str]) -> dict[str, Any]:
 def build_dag() -> dict[str, Any]:
     prose = prose_section_ids()
     nodes = [scan_file(path, prose) for path in lean_files()]
+    # Independent modules can share a printed reading address.
+    counts = collections.Counter(n["section_id"] for n in nodes if "section_id" in n)
+    for node in nodes:
+        section = node.get("section_id")
+        if section and counts[section] > 1:
+            node["section_id"] = f"{section}:{node['id']}"
     by_id = {node["id"]: node for node in nodes}
     if len(by_id) != len(nodes):
         raise SystemExit("duplicate module ids")
@@ -820,7 +826,7 @@ def build_dag() -> dict[str, Any]:
         "schema_notes": [
             "Nodes are the Lean modules fm/lean/Aleph.lean and fm/lean/Aleph/**/*.lean.",
             "formal_import edges run from the imported module to the importer.",
-            "internal_section edges are the same imports restricted to reading-address modules, using ids aleph:sec_<address>.",
+            "internal_section edges are the same imports restricted to reading-address modules, using ids aleph:sec_<address> with :<module_id> appended for shared addresses.",
             "external_import edges are header imports that do not resolve to an Aleph module. A file path is recorded when the module name matches a tracked Lean file under a Lake srcDir.",
             "There is no crosswalk_bridge edge. Those cosmos_dag links pointed at atlas, U0, and U1 paths that are not Aleph imports.",
             "Rungs are the cosmos_dag display buckets. A numbered module uses the second component of its reading address. They are not a separate proof of dependence.",

@@ -111,7 +111,8 @@ import Aleph.«0.4.2.1.0.LicensedFrames»
 import Aleph.«0.4.2.1.1.FiniteLadderReadings»
 import Aleph.«0.4.2.2.0.CycleChecks»
 import Aleph.«0.4.2.0.1.BoundaryAndEdgeExamples»
-import Aleph.«0.4.2.3.0.SignedCutProducts»
+import Aleph.«0.4.2.3.3.SignedCutSquarePhase»
+import Aleph.«0.4.2.3.2.SignedCutCyclePartition»
 import Aleph.«0.4.2.4.0.LipschitzDefect»
 import Aleph.«0.4.2.5.0.ContractiveObservers»
 import Aleph.«0.4.2.6.0.ChartAffine»
@@ -136,6 +137,9 @@ import Aleph.«0.7.3.0.0.NineRayCalibration»
 import Aleph.«0.8.0.0.0.BilateralRecordChecker»
 import Aleph.«0.8.1.0.0.FiniteReportIR»
 import Aleph.«0.8.1.0.1.FiniteReportReadouts»
+import Aleph.«0.8.1.0.6.OccurrenceSelection»
+import Aleph.Discovery.ObservationalAdequacy
+import Aleph.Discovery.PartitionAppendObstruction
 import Aleph.«0.8.2.0.0.PassageCertificates»
 import Aleph.«0.8.2.1.0.QuotientClassifiers»
 import Aleph.«0.8.2.1.1.RepairWitnesses»

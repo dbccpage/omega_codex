@@ -84,4 +84,35 @@ theorem combine_assoc {a b c : LLR} (ha : a.Structural) (hb : b.Structural)
   obtain ⟨w, _, rfl⟩ := (structural_iff_decode_normalize c).mp hc
   simp only [combine_normalizeColumn, List.append_assoc]
 
+/-- Validate both unbound certificates using the canonical owner before combining. -/
+def combineChecked (left right : LLR) : Option LLR :=
+  if structuralCheck left && structuralCheck right then some (combine left right) else none
+
+theorem combineChecked_normalizeColumn (u v : List Nat) :
+    combineChecked (normalizeColumn u) (normalizeColumn v) = some (normalizeColumn (u ++ v)) := by
+  simp [combineChecked, (structuralCheck_exact _).mpr (normalize_structural u),
+    (structuralCheck_exact _).mpr (normalize_structural v), combine_normalizeColumn]
+
+theorem combineChecked_spec (left right out : LLR) :
+    combineChecked left right = some out ↔
+      left.Structural ∧ right.Structural ∧ combine left right = out := by
+  by_cases hl : structuralCheck left = true <;> by_cases hr : structuralCheck right = true <;>
+    simp [combineChecked, hl, hr, ← structuralCheck_exact]
+
+theorem combineChecked_reject_duplicate :
+    combineChecked ⟨[0, 1], [7, 7]⟩ (normalizeColumn [8]) = none := by decide
+
+theorem combineChecked_reject_out_of_bounds :
+    combineChecked ⟨[9], [7]⟩ (normalizeColumn [8]) = none := by decide
+
+theorem combineChecked_reject_noncanonical_numbering :
+    combineChecked (normalizeColumn []) ⟨[1, 0], [7, 8]⟩ = none := by decide
+
+theorem combineChecked_accept_overlap :
+    combineChecked (normalizeColumn [7, 8]) (normalizeColumn [7]) =
+      some ⟨[1, 0, 1], [8, 7]⟩ := by decide
+
+#print axioms combineChecked_spec
+#print axioms combineChecked_normalizeColumn
+
 end Aleph.FiniteReport.IR

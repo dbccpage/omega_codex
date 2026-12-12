@@ -1,6 +1,10 @@
+import Aleph.Discovery.TransformationDescent
+
 /-!
 # Aleph.Discovery.ObservationalAdequacy
 
+Source: fm/lean/Aleph/Discovery/ObservationalAdequacy.lean at
+a2c2f1b4a79d8e17366a97be9cce8bcc37ae1ebd.
 AuthorityEffect: None.
 
 Finite deterministic observational adequacy and refinement stabilization.
@@ -13,38 +17,23 @@ No stochastic, quantum, or continuum claims are made here.
 
 namespace Aleph.Discovery.ObservationalAdequacy
 
-/-- Witnessed functional obstruction: equal report and unequal demand. -/
-def O {X R Q : Type} (pi : X → R) (need : X → Q) (a b : X) : Prop :=
-  pi a = pi b ∧ need a ≠ need b
-
-/-- Factorization: some decoder recovers `need` from `pi` at every element. -/
-def Factors {X R Q : Type} (pi : X → R) (need : X → Q) : Prop :=
-  ∃ d : R → Q, ∀ x, d (pi x) = need x
-
-/-- Induced transition on reports: `pi ∘ T = Tbar ∘ pi`. -/
-def InducedTransition {X R : Type} (pi : X → R) (T : X → X) : Prop :=
-  ∃ Tbar : R → R, ∀ x, Tbar (pi x) = pi (T x)
-
-/-- `T`-adequacy (behavioral congruence of `ker(pi)` under `T`). -/
-def TAdequate {X R : Type} (pi : X → R) (T : X → X) : Prop :=
-  ∀ a b, pi a = pi b → pi (T a) = pi (T b)
+/-- Compatibility names for the shared obstruction and descent owners. -/
+abbrev O := @Aleph.Obstruction.O
+abbrev Factors := @Aleph.Obstruction.Factors
+abbrev InducedTransition := @Aleph.Discovery.TransformationDescent.Descends
+abbrev TAdequate := @Aleph.Discovery.TransformationDescent.Adequate
 
 theorem induced_iff_factors {X R : Type} (pi : X → R) (T : X → X) :
     InducedTransition pi T ↔ Factors pi (fun x => pi (T x)) :=
   Iff.rfl
 
 theorem obstruction_blocks_induced {X R : Type} (pi : X → R) (T : X → X) {a b : X}
-    (h : O pi (fun x => pi (T x)) a b) : ¬ InducedTransition pi T := by
-  rintro ⟨Tbar, hT⟩
-  apply h.2
-  dsimp only
-  rw [← hT a, ← hT b, h.1]
+    (h : O pi (fun x => pi (T x)) a b) : ¬ InducedTransition pi T :=
+  TransformationDescent.obstruction_blocks_descent pi T h
 
 theorem induced_implies_adequate {X R : Type} (pi : X → R) (T : X → X)
-    (h : InducedTransition pi T) : TAdequate pi T := by
-  rcases h with ⟨Tbar, hT⟩
-  intro a b hab
-  rw [← hT a, ← hT b, hab]
+    (h : InducedTransition pi T) : TAdequate pi T :=
+  TransformationDescent.descends_implies_adequate pi T h
 
 theorem adequate_no_obstruction {X R : Type} (pi : X → R) (T : X → X) :
     TAdequate pi T ↔ ∀ a b, ¬ O pi (fun x => pi (T x)) a b := by
@@ -76,9 +65,7 @@ theorem induced_unique_on_image {X R : Type} (pi : X → R) (T : X → X)
   rw [h1 x, h2 x]
 
 /-- `n`-fold iteration of `T`. -/
-def iter {X : Type} (T : X → X) : Nat → X → X
-  | 0, x => x
-  | n + 1, x => iter T n (T x)
+abbrev iter := @Aleph.Discovery.TransformationDescent.iter
 
 /-- Depth-`n` observational refinement: `pi_n(x) = [pi(x), pi(Tx), ..., pi(T^n x)]`. -/
 def piN {X R : Type} (pi : X → R) (T : X → X) : Nat → X → List R
@@ -114,10 +101,10 @@ theorem piN_eq_iff_iter {X R : Type} (pi : X → R) (T : X → X) :
     constructor
     · intro h k hk
       cases Nat.le_zero.mp hk
-      simpa [piN, iter] using h
+      simpa [piN, TransformationDescent.iter] using h
     · intro h
       have h0 := h 0 (Nat.le_refl 0)
-      simpa [piN, iter] using h0
+      simpa [piN, TransformationDescent.iter] using h0
   | n + 1, a, b => by
     constructor
     · intro h k hk
@@ -426,50 +413,27 @@ private theorem exists_of_not_forall_list {γ : Type} (P : γ → Prop) [Decidab
       exact ⟨w, List.mem_cons_of_mem x hw, hnw⟩
     · exact ⟨x, List.mem_cons_self, hx⟩
 
-private theorem exists_stabilized_aux {m : Nat} {R : Type} [DecidableEq R]
-    (pi : Fin m → R) (T : Fin m → Fin m) :
-    ∀ (fuel n : Nat), m - classCount (piN pi T n) ≤ fuel →
-      ∃ k, k ≤ n + fuel ∧
-        ∀ a b : Fin m, piN pi T k a = piN pi T k b →
-          piN pi T (k + 1) a = piN pi T (k + 1) b
-  | 0, n, hfuel => by
-    have hnot : ∀ a b : Fin m, piN pi T n a = piN pi T n b →
-        piN pi T (n + 1) a = piN pi T (n + 1) b := by
-      intro a b hab
-      by_cases hne : piN pi T (n + 1) a = piN pi T (n + 1) b
-      · exact hne
-      · have hlt := strict_refinement_increases_classes (piN pi T n) (piN pi T (n + 1))
-          (piN_monotone pi T n) ⟨a, b, hab, hne⟩
-        have hle := classCount_le_card (piN pi T (n + 1))
-        omega
-    exact ⟨n, Nat.le_refl n, hnot⟩
-  | fuel + 1, n, hfuel => by
-    by_cases hstab : ∀ a b : Fin m, piN pi T n a = piN pi T n b →
-        piN pi T (n + 1) a = piN pi T (n + 1) b
-    · exact ⟨n, Nat.le_add_right n (fuel + 1), hstab⟩
-    · have hstrict : ∃ a b : Fin m, piN pi T n a = piN pi T n b ∧
-          piN pi T (n + 1) a ≠ piN pi T (n + 1) b := by
-        let pairs := (List.finRange m).flatMap fun a => (List.finRange m).map fun b => (a, b)
-        have hnot : ¬ ∀ p ∈ pairs,
-            piN pi T n p.1 = piN pi T n p.2 → piN pi T (n + 1) p.1 = piN pi T (n + 1) p.2 := by
-          intro hall
-          apply hstab
-          intro a b hab
-          have hm : (a, b) ∈ pairs :=
-            List.mem_flatMap.mpr ⟨a, List.mem_finRange a, List.mem_map.mpr ⟨b, List.mem_finRange b, rfl⟩⟩
-          exact hall (a, b) hm hab
-        obtain ⟨⟨a, b⟩, _, hnab⟩ := exists_of_not_forall_list
-          (fun p : Fin m × Fin m => piN pi T n p.1 = piN pi T n p.2 → piN pi T (n + 1) p.1 = piN pi T (n + 1) p.2)
-          pairs hnot
-        by_cases hab : piN pi T n a = piN pi T n b
-        · exact ⟨a, b, hab, fun hne => hnab (fun _ => hne)⟩
-        · exact False.elim (hnab (fun h => False.elim (hab h)))
-      have hlt := strict_refinement_increases_classes (piN pi T n) (piN pi T (n + 1))
-        (piN_monotone pi T n) hstrict
-      have hle := classCount_le_card (piN pi T (n + 1))
-      have hfuel' : m - classCount (piN pi T (n + 1)) ≤ fuel := by omega
-      obtain ⟨k, hk, hok⟩ := exists_stabilized_aux pi T fuel (n + 1) hfuel'
-      exact ⟨k, by omega, hok⟩
+private theorem strict_step_witness {m : Nat} {R : Type} [DecidableEq R]
+    (pi : Fin m → R) (T : Fin m → Fin m) (n : Nat)
+    (hstab : ¬ ∀ a b : Fin m, piN pi T n a = piN pi T n b →
+        piN pi T (n + 1) a = piN pi T (n + 1) b) :
+    ∃ a b : Fin m, piN pi T n a = piN pi T n b ∧
+      piN pi T (n + 1) a ≠ piN pi T (n + 1) b := by
+  let pairs := (List.finRange m).flatMap fun a => (List.finRange m).map fun b => (a, b)
+  have hnot : ¬ ∀ p ∈ pairs,
+      piN pi T n p.1 = piN pi T n p.2 → piN pi T (n + 1) p.1 = piN pi T (n + 1) p.2 := by
+    intro hall
+    apply hstab
+    intro a b hab
+    have hm : (a, b) ∈ pairs :=
+      List.mem_flatMap.mpr ⟨a, List.mem_finRange a, List.mem_map.mpr ⟨b, List.mem_finRange b, rfl⟩⟩
+    exact hall (a, b) hm hab
+  obtain ⟨⟨a, b⟩, _, hnab⟩ := exists_of_not_forall_list
+    (fun p : Fin m × Fin m => piN pi T n p.1 = piN pi T n p.2 → piN pi T (n + 1) p.1 = piN pi T (n + 1) p.2)
+    pairs hnot
+  by_cases hab : piN pi T n a = piN pi T n b
+  · exact ⟨a, b, hab, fun hne => hnab (fun _ => hne)⟩
+  · exact False.elim (hnab (fun h => False.elim (hab h)))
 
 /-- Constructive finite-carrier stabilization bound: on `Fin m`, `piN` stabilizes
 at some depth `k ≤ m - classCount pi` (`c_0 = classCount (piN pi T 0)`). -/
@@ -478,8 +442,12 @@ theorem finite_stabilization_bound {m : Nat} {R : Type} [DecidableEq R]
     ∃ k, k ≤ m - classCount (piN pi T 0) ∧
       ∀ a b : Fin m, piN pi T k a = piN pi T k b →
         piN pi T (k + 1) a = piN pi T (k + 1) b := by
-  have h := exists_stabilized_aux pi T (m - classCount (piN pi T 0)) 0 (Nat.le_refl _)
-  simpa using h
+  apply TransformationDescent.bounded_rank_stabilizes (fun n => classCount (piN pi T n)) m
+    (fun n => ∀ a b, piN pi T n a = piN pi T n b → piN pi T (n + 1) a = piN pi T (n + 1) b)
+  · intro n
+    exact classCount_le_card (piN pi T n)
+  · intro n h
+    exact strict_refinement_increases_classes _ _ (piN_monotone pi T n) (strict_step_witness pi T n h)
 
 /-- At a stabilized depth `n`, `ker(piN n)` coincides with infinite-horizon future equivalence. -/
 theorem stabilized_eq_future_equivalence {X R : Type} (pi : X → R) (T : X → X) (n : Nat)
@@ -568,6 +536,21 @@ theorem stabilization_bound_sharp :
 
 end FiniteStabilization
 
+/-- The finite trace at any stabilized depth classifies the shared behavioral relation. -/
+theorem stabilized_eq_behavioralEquiv {X R : Type} (pi : X → R) (T : X → X) (n : Nat)
+    (stable : ∀ a b, piN pi T n a = piN pi T n b → piN pi T (n + 1) a = piN pi T (n + 1) b)
+    (a b : X) :
+    piN pi T n a = piN pi T n b ↔
+      TransformationDescent.BehavioralEquiv pi (TransformationDescent.IterFamily T) a b := by
+  rw [stabilized_eq_future_equivalence pi T n stable]
+  constructor
+  · intro h f hf
+    obtain ⟨k, rfl⟩ := hf
+    exact h k
+  · intro h k
+    exact h (iter T k) ⟨k, rfl⟩
+
+#print axioms stabilized_eq_behavioralEquiv
 #print axioms induced_iff_factors
 #print axioms obstruction_blocks_induced
 #print axioms adequate_no_obstruction_decidable
