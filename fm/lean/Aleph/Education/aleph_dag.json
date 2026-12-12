@@ -76,9 +76,9 @@
   ],
   "summary": {
     "total_files": 724,
-    "total_lines": 237538,
-    "total_theorems": 14052,
-    "total_defs": 7873,
+    "total_lines": 237587,
+    "total_theorems": 14055,
+    "total_defs": 7877,
     "total_sorry": 0,
     "total_custom_axioms": 0,
     "exact_duplicate_clusters": 0,
@@ -236,9 +236,9 @@
       },
       "Reading addresses": {
         "files": 704,
-        "lines": 227214,
-        "theorems": 13744,
-        "defs": 7694,
+        "lines": 227263,
+        "theorems": 13747,
+        "defs": 7698,
         "sorry": 0,
         "custom_axioms": 0,
         "classical_files": 6,
@@ -268,8 +268,8 @@
       "focus": "Empty mark <>, ends, d2/oneOcc, UniqueFibers",
       "color": "#38bdf8",
       "files": 67,
-      "theorems": 1124,
-      "lines": 15394,
+      "theorems": 1127,
+      "lines": 15443,
       "sorry": 0,
       "aleph_sections": [
         "0.0.0.0.0",
@@ -323,7 +323,7 @@
         "1.0.0.0.8",
         "1.0.0.0.9"
       ],
-      "aleph_theorems": 961
+      "aleph_theorems": 964
     },
     {
       "rung": "R1",
@@ -2017,8 +2017,8 @@
               {
                 "name": "0.0.0.0.1.Relation.lean",
                 "id": "Aleph.«0.0.0.0.1.Relation»",
-                "lines": 278,
-                "theorems": 23,
+                "lines": 293,
+                "theorems": 24,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/0.0.0.0.1.Relation.lean",
                 "section_id": "aleph:sec_0.0.0.0.1"
@@ -2071,8 +2071,8 @@
               {
                 "name": "0.0.0.0.7.CriterionRetention.lean",
                 "id": "Aleph.«0.0.0.0.7.CriterionRetention»",
-                "lines": 95,
-                "theorems": 4,
+                "lines": 129,
+                "theorems": 6,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/0.0.0.0.7.CriterionRetention.lean",
                 "section_id": "aleph:sec_0.0.0.0.7"
@@ -9029,11 +9029,11 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.0.0.0.1, branch 0.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "4776563bd6bbe0c9",
+      "norm_sha16": "dcc4e1036de3afcd",
       "path": "fm/lean/Aleph/0.0.0.0.1.Relation.lean",
-      "lines": 278,
-      "theorem_count": 23,
-      "def_count": 13,
+      "lines": 293,
+      "theorem_count": 24,
+      "def_count": 15,
       "abbrev_count": 1,
       "opaque_count": 0,
       "structure_count": 1,
@@ -9042,7 +9042,7 @@
       "instance_count": 0,
       "example_count": 0,
       "custom_axiom_count": 0,
-      "print_axioms_count": 23,
+      "print_axioms_count": 24,
       "sorry_count": 0,
       "ctor_admit_count": 0,
       "uses_classical": true,
@@ -9055,12 +9055,12 @@
         "Aleph.Relation"
       ],
       "sample_theorems": [
+        "sameAt_ofComparison",
         "criterionRefines_refl",
         "criterionRefines_trans",
         "criterionEquivalent_iff",
         "criterion_disagreement_no_unindexed",
-        "sameAt_need_not_be_reflexive",
-        "infCriterion_refines"
+        "sameAt_need_not_be_reflexive"
       ],
       "declarations": [
         {
@@ -9082,214 +9082,232 @@
           "line": 41
         },
         {
+          "kind": "theorem",
+          "name": "sameAt_ofComparison",
+          "visibility": "public",
+          "line": 45
+        },
+        {
+          "kind": "def",
+          "name": "Preserves",
+          "visibility": "public",
+          "line": 50
+        },
+        {
+          "kind": "def",
+          "name": "Reflects",
+          "visibility": "public",
+          "line": 55
+        },
+        {
           "kind": "def",
           "name": "CriterionRefines",
           "visibility": "public",
-          "line": 46
+          "line": 60
         },
         {
           "kind": "def",
           "name": "CriterionEquivalent",
           "visibility": "public",
-          "line": 51
+          "line": 65
         },
         {
           "kind": "theorem",
           "name": "criterionRefines_refl",
           "visibility": "public",
-          "line": 55
+          "line": 69
         },
         {
           "kind": "theorem",
           "name": "criterionRefines_trans",
           "visibility": "public",
-          "line": 59
+          "line": 73
         },
         {
           "kind": "theorem",
           "name": "criterionEquivalent_iff",
           "visibility": "public",
-          "line": 65
+          "line": 79
         },
         {
           "kind": "theorem",
           "name": "criterion_disagreement_no_unindexed",
           "visibility": "public",
-          "line": 74
+          "line": 88
         },
         {
           "kind": "theorem",
           "name": "sameAt_need_not_be_reflexive",
           "visibility": "public",
-          "line": 82
+          "line": 96
         },
         {
           "kind": "def",
           "name": "infCriterion",
           "visibility": "public",
-          "line": 90
+          "line": 104
         },
         {
           "kind": "def",
           "name": "supCriterion",
           "visibility": "public",
-          "line": 94
+          "line": 108
         },
         {
           "kind": "theorem",
           "name": "infCriterion_refines",
           "visibility": "public",
-          "line": 97
+          "line": 111
         },
         {
           "kind": "theorem",
           "name": "refines_infCriterion",
           "visibility": "public",
-          "line": 101
+          "line": 115
         },
         {
           "kind": "theorem",
           "name": "refines_supCriterion",
           "visibility": "public",
-          "line": 106
+          "line": 120
         },
         {
           "kind": "theorem",
           "name": "supCriterion_refines",
           "visibility": "public",
-          "line": 110
+          "line": 124
         },
         {
           "kind": "theorem",
           "name": "criterion_bounds_need_not_be_represented",
           "visibility": "public",
-          "line": 117
+          "line": 131
         },
         {
           "kind": "theorem",
           "name": "criterionRefines_of_succ",
           "visibility": "public",
-          "line": 131
+          "line": 145
         },
         {
           "kind": "def",
           "name": "Attainable",
           "visibility": "public",
-          "line": 139
+          "line": 153
         },
         {
           "kind": "theorem",
           "name": "no_attainable_common_lower_bound",
           "visibility": "public",
-          "line": 144
+          "line": 158
         },
         {
           "kind": "theorem",
           "name": "finite_nested_attains_infCriterion",
           "visibility": "public",
-          "line": 153
+          "line": 167
         },
         {
           "kind": "def",
           "name": "markComparison",
           "visibility": "public",
-          "line": 180
+          "line": 194
         },
         {
           "kind": "def",
           "name": "markCriterion",
           "visibility": "public",
-          "line": 184
+          "line": 198
         },
         {
           "kind": "def",
           "name": "trivialOnMark",
           "visibility": "public",
-          "line": 187
+          "line": 201
         },
         {
           "kind": "theorem",
           "name": "trivialOnMark_holds",
           "visibility": "public",
-          "line": 191
+          "line": 205
         },
         {
           "kind": "theorem",
           "name": "markComparison_const",
           "visibility": "public",
-          "line": 195
+          "line": 209
         },
         {
           "kind": "def",
           "name": "Irrefl",
           "visibility": "public",
-          "line": 200
+          "line": 214
         },
         {
           "kind": "def",
           "name": "Symm",
           "visibility": "public",
-          "line": 203
+          "line": 217
         },
         {
           "kind": "theorem",
           "name": "irrefl_witness_ne",
           "visibility": "public",
-          "line": 206
+          "line": 220
         },
         {
           "kind": "structure",
           "name": "Witnessed",
           "visibility": "public",
-          "line": 213
+          "line": 227
         },
         {
           "kind": "theorem",
           "name": "witnessed_endpoints_ne",
           "visibility": "public",
-          "line": 221
+          "line": 235
         },
         {
           "kind": "theorem",
           "name": "subsingleton_irrefl_no_pair",
           "visibility": "public",
-          "line": 225
+          "line": 239
         },
         {
           "kind": "theorem",
           "name": "mark_no_witnessed",
           "visibility": "public",
-          "line": 230
+          "line": 244
         },
         {
           "kind": "theorem",
           "name": "empty_irrefl",
           "visibility": "public",
-          "line": 235
+          "line": 249
         },
         {
           "kind": "theorem",
           "name": "empty_symm",
           "visibility": "public",
-          "line": 239
+          "line": 253
         },
         {
           "kind": "def",
           "name": "directed",
           "visibility": "public",
-          "line": 243
+          "line": 257
         },
         {
           "kind": "theorem",
           "name": "directed_irrefl",
           "visibility": "public",
-          "line": 245
+          "line": 259
         },
         {
           "kind": "theorem",
           "name": "directed_holds",
           "visibility": "public",
-          "line": 251
+          "line": 265
         }
       ],
       "in_aggregate_closure": true,
@@ -10074,11 +10092,11 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.0.0.0.7, branch 0.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "e9a7bbea2c74235b",
+      "norm_sha16": "df95cbd911458e41",
       "path": "fm/lean/Aleph/0.0.0.0.7.CriterionRetention.lean",
-      "lines": 95,
-      "theorem_count": 4,
-      "def_count": 3,
+      "lines": 129,
+      "theorem_count": 6,
+      "def_count": 5,
       "abbrev_count": 0,
       "opaque_count": 0,
       "structure_count": 0,
@@ -10087,7 +10105,7 @@
       "instance_count": 0,
       "example_count": 0,
       "custom_axiom_count": 0,
-      "print_axioms_count": 4,
+      "print_axioms_count": 6,
       "sorry_count": 0,
       "ctor_admit_count": 0,
       "uses_classical": false,
@@ -10100,6 +10118,8 @@
         "Aleph.Relation"
       ],
       "sample_theorems": [
+        "retainsAt_iff_preserves",
+        "exactRecovery_does_not_force_commutation",
         "exactRecovery_implies_judgedRecovery",
         "retainsAt_comp",
         "judgedRecovery_comp",
@@ -10126,27 +10146,51 @@
         },
         {
           "kind": "theorem",
-          "name": "exactRecovery_implies_judgedRecovery",
+          "name": "retainsAt_iff_preserves",
           "visibility": "public",
           "line": 42
+        },
+        {
+          "kind": "def",
+          "name": "JudgedCommutation",
+          "visibility": "public",
+          "line": 50
+        },
+        {
+          "kind": "def",
+          "name": "RecoveredDynamics",
+          "visibility": "public",
+          "line": 55
+        },
+        {
+          "kind": "theorem",
+          "name": "exactRecovery_does_not_force_commutation",
+          "visibility": "public",
+          "line": 59
+        },
+        {
+          "kind": "theorem",
+          "name": "exactRecovery_implies_judgedRecovery",
+          "visibility": "public",
+          "line": 74
         },
         {
           "kind": "theorem",
           "name": "retainsAt_comp",
           "visibility": "public",
-          "line": 53
+          "line": 85
         },
         {
           "kind": "theorem",
           "name": "judgedRecovery_comp",
           "visibility": "public",
-          "line": 64
+          "line": 96
         },
         {
           "kind": "theorem",
           "name": "judgedRecovery_does_not_force_exact",
           "visibility": "public",
-          "line": 78
+          "line": 110
         }
       ],
       "in_aggregate_closure": true,
@@ -187353,11 +187397,11 @@
       "title": "Relation",
       "file": "fm/lean/Aleph/0.0.0.0.1.Relation.lean",
       "line_start": 1,
-      "line_end": 278,
+      "line_end": 293,
       "rung": "R0",
       "address_branch": "0",
-      "theorem_count": 23,
-      "lines": 278,
+      "theorem_count": 24,
+      "lines": 293,
       "prose_section_id": null
     },
     {
@@ -187437,11 +187481,11 @@
       "title": "CriterionRetention",
       "file": "fm/lean/Aleph/0.0.0.0.7.CriterionRetention.lean",
       "line_start": 1,
-      "line_end": 95,
+      "line_end": 129,
       "rung": "R0",
       "address_branch": "0",
-      "theorem_count": 4,
-      "lines": 95,
+      "theorem_count": 6,
+      "lines": 129,
       "prose_section_id": null
     },
     {
