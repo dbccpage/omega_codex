@@ -1,0 +1,1450 @@
+{
+  "source_commit": "e7420ae75737df9dbb0785cc102e8179fa6feb8c",
+  "source_paper": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme",
+  "source_manuscript_sha256": "0f922f446e1920ee33260de7aef13471c8d7bbbaeb2eff313e3fdebf09d3d931",
+  "excerpt_lines": [
+    [
+      83,
+      96
+    ],
+    [
+      116,
+      132
+    ],
+    [
+      358,
+      359
+    ],
+    [
+      541,
+      541
+    ],
+    [
+      1605,
+      1605
+    ],
+    [
+      3920,
+      3936
+    ],
+    [
+      4107,
+      4107
+    ],
+    [
+      4195,
+      4195
+    ],
+    [
+      4247,
+      4252
+    ],
+    [
+      4311,
+      4311
+    ],
+    [
+      4326,
+      4327
+    ],
+    [
+      4359,
+      4359
+    ],
+    [
+      4393,
+      4393
+    ],
+    [
+      4404,
+      4405
+    ],
+    [
+      4600,
+      4600
+    ],
+    [
+      4689,
+      4692
+    ],
+    [
+      4702,
+      4703
+    ],
+    [
+      4722,
+      4722
+    ],
+    [
+      4733,
+      4742
+    ],
+    [
+      4783,
+      4783
+    ],
+    [
+      4867,
+      4867
+    ],
+    [
+      4914,
+      4915
+    ],
+    [
+      8287,
+      8287
+    ],
+    [
+      8291,
+      8295
+    ],
+    [
+      8311,
+      8314
+    ],
+    [
+      8380,
+      8381
+    ],
+    [
+      8585,
+      8586
+    ],
+    [
+      8690,
+      8690
+    ],
+    [
+      8851,
+      8851
+    ],
+    [
+      8922,
+      8922
+    ],
+    [
+      9726,
+      9726
+    ],
+    [
+      10046,
+      10046
+    ],
+    [
+      13944,
+      13950
+    ],
+    [
+      14041,
+      14048
+    ],
+    [
+      14126,
+      14131
+    ],
+    [
+      14220,
+      14229
+    ],
+    [
+      15024,
+      15029
+    ],
+    [
+      15083,
+      15091
+    ],
+    [
+      15331,
+      15337
+    ],
+    [
+      15374,
+      15374
+    ],
+    [
+      15397,
+      15397
+    ],
+    [
+      15422,
+      15422
+    ],
+    [
+      15441,
+      15441
+    ],
+    [
+      15572,
+      15572
+    ],
+    [
+      15603,
+      15609
+    ],
+    [
+      15622,
+      15638
+    ],
+    [
+      15745,
+      15745
+    ],
+    [
+      15765,
+      15765
+    ],
+    [
+      15892,
+      15893
+    ],
+    [
+      15895,
+      15895
+    ],
+    [
+      15897,
+      15907
+    ],
+    [
+      15959,
+      15959
+    ],
+    [
+      15973,
+      15974
+    ],
+    [
+      15976,
+      15978
+    ],
+    [
+      15980,
+      15983
+    ],
+    [
+      15994,
+      15994
+    ],
+    [
+      15998,
+      15998
+    ],
+    [
+      16006,
+      16014
+    ],
+    [
+      16030,
+      16030
+    ],
+    [
+      16088,
+      16088
+    ],
+    [
+      16090,
+      16090
+    ],
+    [
+      16094,
+      16097
+    ]
+  ],
+  "source_excerpts_sha256": "7a41e3a6ead17df60d5c1ed6b7d422f05544e753685a99aee15e0635e54526bc",
+  "files": [
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/antibody_transfer/__init__.py",
+      "source_sha256": "28c95220424d0c5043a19bf8c41d5ea14ca961fbaaadfdcc8ce00ffbd7219044",
+      "destination": "omega_engine_applications/wdp_products/reference/antibody_transfer/__init__.py",
+      "sha256": "28c95220424d0c5043a19bf8c41d5ea14ca961fbaaadfdcc8ce00ffbd7219044"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/antibody_transfer/checker.py",
+      "source_sha256": "8979f2404fefc3a7121bf6a42d585159c75eae9a8888e006cea42c4b63e74bb0",
+      "destination": "omega_engine_applications/wdp_products/reference/antibody_transfer/checker.py",
+      "sha256": "8979f2404fefc3a7121bf6a42d585159c75eae9a8888e006cea42c4b63e74bb0"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/antibody_transfer/input.json",
+      "source_sha256": "d2831b5a9b32db5142313f9ddfbb8c272344fd98899efa2ba2f6119d8d53bbe4",
+      "destination": "omega_engine_applications/wdp_products/reference/antibody_transfer/input.json",
+      "sha256": "d2831b5a9b32db5142313f9ddfbb8c272344fd98899efa2ba2f6119d8d53bbe4"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/antibody_transfer/replay_examples.py",
+      "source_sha256": "d002e6f1c541b59a6e20b4be8f61eea6cf3a1f365e921ffc52c5990d8d956aac",
+      "destination": "omega_engine_applications/wdp_products/reference/antibody_transfer/replay_examples.py",
+      "sha256": "d002e6f1c541b59a6e20b4be8f61eea6cf3a1f365e921ffc52c5990d8d956aac"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/antibody_transfer/replay_receipt.json",
+      "source_sha256": "be8a4261dd73e3bbe6e862503b4dabe64293558f26ec3073a4a16b5b85131427",
+      "destination": "omega_engine_applications/wdp_products/reference/antibody_transfer/replay_receipt.json",
+      "sha256": "be8a4261dd73e3bbe6e862503b4dabe64293558f26ec3073a4a16b5b85131427"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/antibody_transfer/source_provenance.json",
+      "source_sha256": "df6d5032379fa0aba61f5be12e5907d206a88746c294dcfb292c6d5ed3f574a4",
+      "destination": "omega_engine_applications/wdp_products/reference/antibody_transfer/source_provenance.json",
+      "sha256": "df6d5032379fa0aba61f5be12e5907d206a88746c294dcfb292c6d5ed3f574a4"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/antibody_transfer/submitted_derivation.md",
+      "source_sha256": "653528780bacf1b7e865b4f47a227aaef362abd4513532e36b8fb8fd30119724",
+      "destination": "omega_engine_applications/wdp_products/reference/antibody_transfer/submitted_derivation.md",
+      "sha256": "653528780bacf1b7e865b4f47a227aaef362abd4513532e36b8fb8fd30119724"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/antibody_transfer/submitted_receipt.json",
+      "source_sha256": "e5b750d721a0fc0279ffcea16c7e5603a2648a21d2ee3c32f4f909d704bbd118",
+      "destination": "omega_engine_applications/wdp_products/reference/antibody_transfer/submitted_receipt.json",
+      "sha256": "e5b750d721a0fc0279ffcea16c7e5603a2648a21d2ee3c32f4f909d704bbd118"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/certified_progress/__init__.py",
+      "source_sha256": "23a96f505cc1be5b3f8b2ff6c74320bacf13f8e6c214c707282664c4b4567626",
+      "destination": "omega_engine_applications/wdp_products/reference/certified_progress/__init__.py",
+      "sha256": "49be471fdee8c5c1dcb922b203958441f5f4053a4ae67eb03c89f67080011630"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/certified_progress/checker.py",
+      "source_sha256": "9bf99feda73e4d9d046385704bf60201ba61a71832a5e5e05a059e164e555858",
+      "destination": "omega_engine_applications/wdp_products/reference/certified_progress/checker.py",
+      "sha256": "9bf99feda73e4d9d046385704bf60201ba61a71832a5e5e05a059e164e555858"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/certified_progress/evidence/records.json",
+      "source_sha256": "527acd393d9f5c3dcac56c079ec5327388d4ac351f32379f9ea5ea8d3cdf62cd",
+      "destination": "omega_engine_applications/wdp_products/reference/certified_progress/evidence/records.json",
+      "sha256": "527acd393d9f5c3dcac56c079ec5327388d4ac351f32379f9ea5ea8d3cdf62cd"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/certified_progress/fixtures.py",
+      "source_sha256": "a4e40075d3f44b3662b6f2e044067962f0336705344557d4c9941e08989ecd82",
+      "destination": "omega_engine_applications/wdp_products/reference/certified_progress/fixtures.py",
+      "sha256": "a4e40075d3f44b3662b6f2e044067962f0336705344557d4c9941e08989ecd82"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/certified_progress/model.py",
+      "source_sha256": "1f8be9c3d5f9d31f6963772475d35bf13086dff2df1e311ef28ff0521ee93625",
+      "destination": "omega_engine_applications/wdp_products/reference/certified_progress/model.py",
+      "sha256": "1f8be9c3d5f9d31f6963772475d35bf13086dff2df1e311ef28ff0521ee93625"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/certified_progress/observation.py",
+      "source_sha256": "502aeb2239953b55752563aca413647c5119b5b0cdba2f9f3b03a34bda9015d7",
+      "destination": "omega_engine_applications/wdp_products/reference/certified_progress/observation.py",
+      "sha256": "502aeb2239953b55752563aca413647c5119b5b0cdba2f9f3b03a34bda9015d7"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/certified_progress/producer.py",
+      "source_sha256": "537db74c3a288070cbd683be09d5d6d634264a0e1a05e575a1cae210a04ad8e9",
+      "destination": "omega_engine_applications/wdp_products/reference/certified_progress/producer.py",
+      "sha256": "537db74c3a288070cbd683be09d5d6d634264a0e1a05e575a1cae210a04ad8e9"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/certified_progress/reporting.py",
+      "source_sha256": "457840bad4eed68fa32651c3edb22c8dd789ec497d1689bd1d9ab0f5bf80c4ef",
+      "destination": "omega_engine_applications/wdp_products/reference/certified_progress/reporting.py",
+      "sha256": "457840bad4eed68fa32651c3edb22c8dd789ec497d1689bd1d9ab0f5bf80c4ef"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/certified_progress/structural.py",
+      "source_sha256": "f5184493db60c6db77c1b2883afbf0ea99162e1865bdd1b0aed8e275f7256d9c",
+      "destination": "omega_engine_applications/wdp_products/reference/certified_progress/structural.py",
+      "sha256": "f5184493db60c6db77c1b2883afbf0ea99162e1865bdd1b0aed8e275f7256d9c"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/finite_observation/__init__.py",
+      "source_sha256": "627a8e0fd4b9d7d05a74770da3348faed427684d4a4b90eacfa10f42de2ea5eb",
+      "destination": "omega_engine_applications/wdp_products/reference/finite_observation/__init__.py",
+      "sha256": "627a8e0fd4b9d7d05a74770da3348faed427684d4a4b90eacfa10f42de2ea5eb"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/finite_observation/observation_certificates.json",
+      "source_sha256": "ea57ade7e058c5ad459aa3abf1bc5ba6fc834426a4f17281b9517b0c8e887bdd",
+      "destination": "omega_engine_applications/wdp_products/reference/finite_observation/observation_certificates.json",
+      "sha256": "ea57ade7e058c5ad459aa3abf1bc5ba6fc834426a4f17281b9517b0c8e887bdd"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/finite_observation/replay_examples.py",
+      "source_sha256": "0d1dd49b5ea6dc29bdb66647cd74fc30f73a9ba5e11843209c5f7db9764b2ba8",
+      "destination": "omega_engine_applications/wdp_products/reference/finite_observation/replay_examples.py",
+      "sha256": "0d1dd49b5ea6dc29bdb66647cd74fc30f73a9ba5e11843209c5f7db9764b2ba8"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/finite_observation/replay_receipt.json",
+      "source_sha256": "5d84a8e71fb1de6b2cd2be595cd7b531f5ec3db61478cc1d8185435daae6de53",
+      "destination": "omega_engine_applications/wdp_products/reference/finite_observation/replay_receipt.json",
+      "sha256": "5d84a8e71fb1de6b2cd2be595cd7b531f5ec3db61478cc1d8185435daae6de53"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/finite_observation/solver.py",
+      "source_sha256": "9a855a69c041a8e011f625e3e47cd259a38723d8001743ff26dc3f8803090827",
+      "destination": "omega_engine_applications/wdp_products/reference/finite_observation/solver.py",
+      "sha256": "9a855a69c041a8e011f625e3e47cd259a38723d8001743ff26dc3f8803090827"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/finite_observation/source_provenance.json",
+      "source_sha256": "618c6478157e1d9256f63f7dae33b4864a62d5fdf5153278041ac11af78d76e4",
+      "destination": "omega_engine_applications/wdp_products/reference/finite_observation/source_provenance.json",
+      "sha256": "618c6478157e1d9256f63f7dae33b4864a62d5fdf5153278041ac11af78d76e4"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/finite_observation/submitted_derivation.md",
+      "source_sha256": "e6ebfabca643cf73292b36d17f21b92735d51f98d1f009ef968362045cf8e90b",
+      "destination": "omega_engine_applications/wdp_products/reference/finite_observation/submitted_derivation.md",
+      "sha256": "e6ebfabca643cf73292b36d17f21b92735d51f98d1f009ef968362045cf8e90b"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/native_wdp.py",
+      "source_sha256": "5a5a13269c9df024964513e1be534cda3b7213b27280de00b0527831a8da096d",
+      "destination": "omega_engine_applications/wdp_products/reference/native_wdp.py",
+      "sha256": "1bd49d41b1d463a1a2714968182a6e4057754affd65b786e906258f682b5a8ec"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/observer_completion/__init__.py",
+      "source_sha256": "136e6b9bc6eb0172d757aa10631687c7fbd1f063eb581e92e7b87fcc09efd0fe",
+      "destination": "omega_engine_applications/wdp_products/reference/observer_completion/__init__.py",
+      "sha256": "136e6b9bc6eb0172d757aa10631687c7fbd1f063eb581e92e7b87fcc09efd0fe"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/observer_completion/distinct_image.py",
+      "source_sha256": "242d950c7326721e12a1d292050b881750d88df0686f2f30a5e305320a763a26",
+      "destination": "omega_engine_applications/wdp_products/reference/observer_completion/distinct_image.py",
+      "sha256": "444e6e1effb5967870ec807da9fc57abb166be1a6633aa5e5502396e3f0d62d9"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/observer_completion/observer_completion.py",
+      "source_sha256": "1850a47cdee97b2420fff6793140c3f70340f9d46d3b5f14262d22d7500f02a8",
+      "destination": "omega_engine_applications/wdp_products/reference/observer_completion/observer_completion.py",
+      "sha256": "6c5127f1ceb194cdfa69f74ea9f9b624db9f81736e485e2e49bf2098ff4f45b0"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/original_genesis_observer.py",
+      "source_sha256": "4a80652b4f8e38371ab9f5d9a908ac882a995cd5dd8b1bed66433eb2b9014512",
+      "destination": "omega_engine_applications/wdp_products/reference/original_genesis_observer.py",
+      "sha256": "4a80652b4f8e38371ab9f5d9a908ac882a995cd5dd8b1bed66433eb2b9014512"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/realizable_observation/.gitattributes",
+      "source_sha256": "f24d1e8f7a570ddd749c4bf5adb633ee75a6610e89b795eb5d584f25a46f87b6",
+      "destination": "omega_engine_applications/wdp_products/reference/realizable_observation/.gitattributes",
+      "sha256": "f24d1e8f7a570ddd749c4bf5adb633ee75a6610e89b795eb5d584f25a46f87b6"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/realizable_observation/RelationLaws.lean",
+      "source_sha256": "241fcd984a01105e1453b6ab613135ff19834145f1044a7d2a54b1b42f963060",
+      "destination": "omega_engine_applications/wdp_products/reference/realizable_observation/RelationLaws.lean",
+      "sha256": "241fcd984a01105e1453b6ab613135ff19834145f1044a7d2a54b1b42f963060"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/realizable_observation/__init__.py",
+      "source_sha256": "cc2a7e27c37112cdb27c26f36341c21292725a54756d5f666828f6a8bb8214e1",
+      "destination": "omega_engine_applications/wdp_products/reference/realizable_observation/__init__.py",
+      "sha256": "cc2a7e27c37112cdb27c26f36341c21292725a54756d5f666828f6a8bb8214e1"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/realizable_observation/checker.py",
+      "source_sha256": "2d7e10c56fa097ead2c52bdaa9e1867f6d0279d3102e111beb0efd78378416fb",
+      "destination": "omega_engine_applications/wdp_products/reference/realizable_observation/checker.py",
+      "sha256": "1be2f0eec0f72662724c14e4bcee77a68caa55260e6ccd729ccb5e4881279f8a"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/realizable_observation/core.py",
+      "source_sha256": "4faa1f929d06e534a8755d8e6b026c25a237f8f7a42abc2dd0b8de13c77c2531",
+      "destination": "omega_engine_applications/wdp_products/reference/realizable_observation/core.py",
+      "sha256": "cc6ca35ece990149d07ae87af50793f38a8667b8b198c2b36cedf682c9167dfa"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/realizable_observation/finite_replay.json",
+      "source_sha256": "927b01b8e12a3942097b2a18fc5c53360b41687755d540b8978cc014a7cb7c0f",
+      "destination": "omega_engine_applications/wdp_products/reference/realizable_observation/finite_replay.json",
+      "sha256": "927b01b8e12a3942097b2a18fc5c53360b41687755d540b8978cc014a7cb7c0f"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/realizable_observation/finite_replay_v2.json",
+      "source_sha256": "f1afb2e93d5ad97456c8e7e86fa5063f07782fd533a4bbc66c47e3ad5d8bd606",
+      "destination": "omega_engine_applications/wdp_products/reference/realizable_observation/finite_replay_v2.json",
+      "sha256": "f1afb2e93d5ad97456c8e7e86fa5063f07782fd533a4bbc66c47e3ad5d8bd606"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/realizable_observation/finite_replay_v3.json",
+      "source_sha256": "adec61c3505a04a8cfd0712bd31c651688e4c80db713096f055f8054d62357a5",
+      "destination": "omega_engine_applications/wdp_products/reference/realizable_observation/finite_replay_v3.json",
+      "sha256": "adec61c3505a04a8cfd0712bd31c651688e4c80db713096f055f8054d62357a5"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/realizable_observation/lean_check.txt",
+      "source_sha256": "f033cc34e9cfb69b1e60435f186c2429491dd3e124351245ae6bd4e5d5539661",
+      "destination": "omega_engine_applications/wdp_products/reference/realizable_observation/lean_check.txt",
+      "sha256": "f033cc34e9cfb69b1e60435f186c2429491dd3e124351245ae6bd4e5d5539661"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/realizable_observation/replay.py",
+      "source_sha256": "41c99014bfd6ebc003aa7decd081fa900ff7132b10bf7a2e21ef9fb897c22036",
+      "destination": "omega_engine_applications/wdp_products/reference/realizable_observation/replay.py",
+      "sha256": "e44d7b3d37c0f8f832fd6b453eae2038babc4877492d8f4707a0004363d62e10"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/rejection_reuse/__init__.py",
+      "source_sha256": "59f77a5fe16bf1c1071ac64dadaa9bc09f16d2e482d723212b6296f791dd2d83",
+      "destination": "omega_engine_applications/wdp_products/reference/rejection_reuse/__init__.py",
+      "sha256": "59f77a5fe16bf1c1071ac64dadaa9bc09f16d2e482d723212b6296f791dd2d83"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/rejection_reuse/core.py",
+      "source_sha256": "2a7765b45a06c7405dcb8546fc2d1caa0cf9f8a4278556bffed6d032a11633cd",
+      "destination": "omega_engine_applications/wdp_products/reference/rejection_reuse/core.py",
+      "sha256": "522b68e6a457ea9bedab7353b65c87ccf4dc46cb80aec3466a6076b7c3ad8c74"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/rejection_reuse/rejection_reuse.lean",
+      "source_sha256": "0f657a65a9690fff23fe0f82f60ca415cc921d17b45276c1b08163d62c1c7d67",
+      "destination": "omega_engine_applications/wdp_products/reference/rejection_reuse/rejection_reuse.lean",
+      "sha256": "0f657a65a9690fff23fe0f82f60ca415cc921d17b45276c1b08163d62c1c7d67"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/rejection_reuse/replay.py",
+      "source_sha256": "0f85a3f9baa37250725977671792fef99112d89acf4e4822d2adcd8d81cec5d6",
+      "destination": "omega_engine_applications/wdp_products/reference/rejection_reuse/replay.py",
+      "sha256": "ee3ed75d778b83122026ba1d212432a44643f14c6a4bde7d21c63b544eb74943"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/rejection_reuse/trace_checker.py",
+      "source_sha256": "10f247d436b7cbc0dae1c0e2e091258bd7706f7c295e3b7cd208da36a8c76ae3",
+      "destination": "omega_engine_applications/wdp_products/reference/rejection_reuse/trace_checker.py",
+      "sha256": "10f247d436b7cbc0dae1c0e2e091258bd7706f7c295e3b7cd208da36a8c76ae3"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/witnessed_difference/__init__.py",
+      "source_sha256": "b4300c8f4bf2ca9de95eb2cbbdde4c9b5166a453c10215a379c18a7613977a50",
+      "destination": "omega_engine_applications/wdp_products/reference/witnessed_difference/__init__.py",
+      "sha256": "b4300c8f4bf2ca9de95eb2cbbdde4c9b5166a453c10215a379c18a7613977a50"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/witnessed_difference/calibration_composition.py",
+      "source_sha256": "86bf6bcd09810df51045f50e8045a70114639517194139e3c902ce7c3dc2d7b5",
+      "destination": "omega_engine_applications/wdp_products/reference/witnessed_difference/calibration_composition.py",
+      "sha256": "86bf6bcd09810df51045f50e8045a70114639517194139e3c902ce7c3dc2d7b5"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/witnessed_difference/claims.py",
+      "source_sha256": "11a970aa3f1b8bec88251cbeaab1f40cabec4bd7bd3d8a4feef28afb96c76df3",
+      "destination": "omega_engine_applications/wdp_products/reference/witnessed_difference/claims.py",
+      "sha256": "11a970aa3f1b8bec88251cbeaab1f40cabec4bd7bd3d8a4feef28afb96c76df3"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/witnessed_difference/cochains.py",
+      "source_sha256": "56d2c214f55aa7fa2844792d5114656936295171cd38f4acf908df83cc9e2326",
+      "destination": "omega_engine_applications/wdp_products/reference/witnessed_difference/cochains.py",
+      "sha256": "56d2c214f55aa7fa2844792d5114656936295171cd38f4acf908df83cc9e2326"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/witnessed_difference/exact.py",
+      "source_sha256": "c9b443238a00595ed43afaf0033031c28e98be2e87ed90b2222916c9c3f70f18",
+      "destination": "omega_engine_applications/wdp_products/reference/witnessed_difference/exact.py",
+      "sha256": "c9b443238a00595ed43afaf0033031c28e98be2e87ed90b2222916c9c3f70f18"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/witnessed_difference/finite_routing.py",
+      "source_sha256": "896255e332a3d9362657f10aa4c29b3985ba20dce5327f1cecc336ad38e2b3bd",
+      "destination": "omega_engine_applications/wdp_products/reference/witnessed_difference/finite_routing.py",
+      "sha256": "896255e332a3d9362657f10aa4c29b3985ba20dce5327f1cecc336ad38e2b3bd"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/witnessed_difference/measurement.py",
+      "source_sha256": "7bde5f1deb48e74db1816e3da208f07fef7ae4097f56b1ca04ad08387b2dda8a",
+      "destination": "omega_engine_applications/wdp_products/reference/witnessed_difference/measurement.py",
+      "sha256": "7bde5f1deb48e74db1816e3da208f07fef7ae4097f56b1ca04ad08387b2dda8a"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/witnessed_difference/measurement_replay.py",
+      "source_sha256": "42d4873d9638f6886e24bfc04537226cfa220d4947c3e87a1beeee32bbf15ee6",
+      "destination": "omega_engine_applications/wdp_products/reference/witnessed_difference/measurement_replay.py",
+      "sha256": "42d4873d9638f6886e24bfc04537226cfa220d4947c3e87a1beeee32bbf15ee6"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/witnessed_difference/native_functionals.py",
+      "source_sha256": "14e3cb2d970b9e0f863f60b7824ab3bd951830555781c31611ff6785a0651b39",
+      "destination": "omega_engine_applications/wdp_products/reference/witnessed_difference/native_functionals.py",
+      "sha256": "bbd65ea71e55cbf2e0db5d7df35c4180ee7761311d335b72b258927423a74694"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/witnessed_difference/observation.py",
+      "source_sha256": "22d1332275f3325522ad38638899059dedb7d0e04b9c7308cc3a1c8659e7f81a",
+      "destination": "omega_engine_applications/wdp_products/reference/witnessed_difference/observation.py",
+      "sha256": "22d1332275f3325522ad38638899059dedb7d0e04b9c7308cc3a1c8659e7f81a"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/witnessed_difference/obstruction.py",
+      "source_sha256": "2c39d5d66e90bfe5675526a4018e66a8290aa1daef019fdaceb85c4326a356d1",
+      "destination": "omega_engine_applications/wdp_products/reference/witnessed_difference/obstruction.py",
+      "sha256": "2c39d5d66e90bfe5675526a4018e66a8290aa1daef019fdaceb85c4326a356d1"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/witnessed_difference/outcomes.py",
+      "source_sha256": "7d62379ef46d86ff2813b8d6e4821096d18eb4f247cf1b92684a9bf124a77523",
+      "destination": "omega_engine_applications/wdp_products/reference/witnessed_difference/outcomes.py",
+      "sha256": "4d59ce736c2ab9a5c74dd41b93daef505793a5cd697beeb73db615cc480f54f9"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/witnessed_difference/ports.py",
+      "source_sha256": "51dc0e1ba320aaa34a8ceeaaf0b58d749b61de8f7b78e6fb1cf1b095bb3a6d4e",
+      "destination": "omega_engine_applications/wdp_products/reference/witnessed_difference/ports.py",
+      "sha256": "bcb552fa72fbe84ee1bed223b6ad26511943b9d76e4578728f73299739d4ace8"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/witnessed_difference/receipts.py",
+      "source_sha256": "642fe08cfd751f19b1a6f54820c67f2ec3f64e75d7aa10087820f62711341645",
+      "destination": "omega_engine_applications/wdp_products/reference/witnessed_difference/receipts.py",
+      "sha256": "642fe08cfd751f19b1a6f54820c67f2ec3f64e75d7aa10087820f62711341645"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/witnessed_difference/relative_status.py",
+      "source_sha256": "e55355c9eb02633eaf6f3b9e8354630a5caefdb07d459d8157e1b0ac310f31a6",
+      "destination": "omega_engine_applications/wdp_products/reference/witnessed_difference/relative_status.py",
+      "sha256": "e55355c9eb02633eaf6f3b9e8354630a5caefdb07d459d8157e1b0ac310f31a6"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/witnessed_difference/rop.py",
+      "source_sha256": "2dbdb9f9b7bf05cb18b8387dfc12a6531714699453c2fba62a96a2533443e78d",
+      "destination": "omega_engine_applications/wdp_products/reference/witnessed_difference/rop.py",
+      "sha256": "2dbdb9f9b7bf05cb18b8387dfc12a6531714699453c2fba62a96a2533443e78d"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/witnessed_difference/witness.py",
+      "source_sha256": "c948ab6ed9816c88c7df2c192ab018a295d278c66672b854d8d03417475b1d7b",
+      "destination": "omega_engine_applications/wdp_products/reference/witnessed_difference/witness.py",
+      "sha256": "c948ab6ed9816c88c7df2c192ab018a295d278c66672b854d8d03417475b1d7b"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/.gitattributes",
+      "source_sha256": "2dc4f58f41664fbc4173365b2edf38e748f7f735854d9d9844d57291538d074e",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/.gitattributes",
+      "sha256": "2dc4f58f41664fbc4173365b2edf38e748f7f735854d9d9844d57291538d074e"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/.gitignore",
+      "source_sha256": "8fca1124b29b52b16d248c65111d7d6c0b7a93878acf24dd9f834e9e24f2bc17",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/.gitignore",
+      "sha256": "8fca1124b29b52b16d248c65111d7d6c0b7a93878acf24dd9f834e9e24f2bc17"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/CITATION.cff",
+      "source_sha256": "9e47b192737dc0fc7a7d78e01b6c02eedd85d6a5507a6813f6a6cc4a2fc80076",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/CITATION.cff",
+      "sha256": "9e47b192737dc0fc7a7d78e01b6c02eedd85d6a5507a6813f6a6cc4a2fc80076"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/LICENSE",
+      "source_sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/LICENSE",
+      "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/LICENSE-CODE",
+      "source_sha256": "fdc1b580085fb2812b93559cd3d5568149dc027d2616b6c636eaee6126a82bb4",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/LICENSE-CODE",
+      "sha256": "fdc1b580085fb2812b93559cd3d5568149dc027d2616b6c636eaee6126a82bb4"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/MANIFEST.sha256",
+      "source_sha256": "211161a85e2cfd7009af10f631675202c546fec0c86a29758e27ae54c6e2f1eb",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/MANIFEST.sha256",
+      "sha256": "211161a85e2cfd7009af10f631675202c546fec0c86a29758e27ae54c6e2f1eb"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/README.md",
+      "source_sha256": "4e05bff31cdb8cbc12e2cda2edb68c4bc008b6dcea79d7fe15e066adcd2edda7",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/README.md",
+      "sha256": "4e05bff31cdb8cbc12e2cda2edb68c4bc008b6dcea79d7fe15e066adcd2edda7"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/SHA256SUMS",
+      "source_sha256": "247ee4aa80c0f6ee7a83493d1c29f568ae5804be336cd75bbb0f313ebfc7a6ee",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/SHA256SUMS",
+      "sha256": "247ee4aa80c0f6ee7a83493d1c29f568ae5804be336cd75bbb0f313ebfc7a6ee"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/chapters/01_e_exact_repair.md",
+      "source_sha256": "facad1b6c9eecf5ef6a67322e2bd5ad38035d258810c1faf2b4895ba806ad45c",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/chapters/01_e_exact_repair.md",
+      "sha256": "facad1b6c9eecf5ef6a67322e2bd5ad38035d258810c1faf2b4895ba806ad45c"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/chapters/02_r_residual_projection.md",
+      "source_sha256": "2e429eb23b4c5de4e4632a49b79cbffc90089fc99eb7c93c8282399b5772ec59",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/chapters/02_r_residual_projection.md",
+      "sha256": "2e429eb23b4c5de4e4632a49b79cbffc90089fc99eb7c93c8282399b5772ec59"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/chapters/03_c_context_exposure.md",
+      "source_sha256": "0b344b1a1a3f016c8367a94ae63efd9872c8b1967a73e5241d2d4cce42a687f3",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/chapters/03_c_context_exposure.md",
+      "sha256": "0b344b1a1a3f016c8367a94ae63efd9872c8b1967a73e5241d2d4cce42a687f3"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/chapters/04_i_integration.md",
+      "source_sha256": "8b84b8081e54a8f2bd3b8fff41d063aaad795862320325b38917c7842ad79a1c",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/chapters/04_i_integration.md",
+      "sha256": "8b84b8081e54a8f2bd3b8fff41d063aaad795862320325b38917c7842ad79a1c"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/chapters/05_lambda_structural_lift.md",
+      "source_sha256": "07ab087f4a358dea9748a141e8a152c7571cdf88886359bd2cc8bbd9e3fc2460",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/chapters/05_lambda_structural_lift.md",
+      "sha256": "07ab087f4a358dea9748a141e8a152c7571cdf88886359bd2cc8bbd9e3fc2460"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/chapters/06_d_descent.md",
+      "source_sha256": "6bba9af20b2495354fd62e71b54a7eb532ff8be170a5ac9c57670abc2e699b53",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/chapters/06_d_descent.md",
+      "sha256": "6bba9af20b2495354fd62e71b54a7eb532ff8be170a5ac9c57670abc2e699b53"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/chapters/07_m_typed_refusal.md",
+      "source_sha256": "5bdd9e5c389910e622f28617f4f2dddfa8b45db110fc162e5f3a75596b576cc3",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/chapters/07_m_typed_refusal.md",
+      "sha256": "5bdd9e5c389910e622f28617f4f2dddfa8b45db110fc162e5f3a75596b576cc3"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/chapters/08_t_terminalization.md",
+      "source_sha256": "95e56e5726dc8f86948fdbc702c12a0abd44551c9bafae9504871b8324431c40",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/chapters/08_t_terminalization.md",
+      "sha256": "95e56e5726dc8f86948fdbc702c12a0abd44551c9bafae9504871b8324431c40"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/ddc/automaton.py",
+      "source_sha256": "849bcc094090365603fe1049e2b024ed8b373c3df03ad58506098150f161857a",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/ddc/automaton.py",
+      "sha256": "849bcc094090365603fe1049e2b024ed8b373c3df03ad58506098150f161857a"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+      "source_sha256": "b1feb7dac81a2db402f8e3aa1dcbb79b27f6e50099e1bf08c452ef5c7e0a39ee",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/ddc/cochain.py",
+      "sha256": "b1feb7dac81a2db402f8e3aa1dcbb79b27f6e50099e1bf08c452ef5c7e0a39ee"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/ddc/context_exposure.py",
+      "source_sha256": "61d25ea6437eabd561e1fb112013ff9ea424d2cf546cc1a7bd801826ee1c4e6a",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/ddc/context_exposure.py",
+      "sha256": "61d25ea6437eabd561e1fb112013ff9ea424d2cf546cc1a7bd801826ee1c4e6a"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/ddc/demos.py",
+      "source_sha256": "d2cb73c2e702347c2d7125ea12390b2ea6647a4fc7b0153a67dd6feea26c54b6",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/ddc/demos.py",
+      "sha256": "d2cb73c2e702347c2d7125ea12390b2ea6647a4fc7b0153a67dd6feea26c54b6"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/ddc/descent.py",
+      "source_sha256": "8a9567202fb2d6b824b62700052104cc4cf4f4dde9b167a6a22474b592d62c0c",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/ddc/descent.py",
+      "sha256": "8a9567202fb2d6b824b62700052104cc4cf4f4dde9b167a6a22474b592d62c0c"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/ddc/exact_repair.py",
+      "source_sha256": "d9527fbc74d4d55fcffbb9b35c01785ceab2844043b4ed63a0d12941788130b7",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/ddc/exact_repair.py",
+      "sha256": "d9527fbc74d4d55fcffbb9b35c01785ceab2844043b4ed63a0d12941788130b7"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/ddc/fsm.py",
+      "source_sha256": "722fda4e586dbdd5aa3927da87f160ab45db1b8ae403e239a3b3f4fce7143564",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/ddc/fsm.py",
+      "sha256": "722fda4e586dbdd5aa3927da87f160ab45db1b8ae403e239a3b3f4fce7143564"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/ddc/integration_tape.py",
+      "source_sha256": "363d6ac1570ad87a5e3928d22246363f0ffaeedd4035890f6628e6a70e0ab95f",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/ddc/integration_tape.py",
+      "sha256": "363d6ac1570ad87a5e3928d22246363f0ffaeedd4035890f6628e6a70e0ab95f"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/ddc/residual_projection.py",
+      "source_sha256": "2b5cfed1a5e1d57d7bde70469be650a6bec2fcbfe9aebe814252d9c5d8de88ec",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/ddc/residual_projection.py",
+      "sha256": "2b5cfed1a5e1d57d7bde70469be650a6bec2fcbfe9aebe814252d9c5d8de88ec"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/ddc/structural_lift.py",
+      "source_sha256": "8b4f7dff03ba7a50211dec7c44318de7d95aed07186ebe1b7d37ec32347a20c8",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/ddc/structural_lift.py",
+      "sha256": "8b4f7dff03ba7a50211dec7c44318de7d95aed07186ebe1b7d37ec32347a20c8"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/ddc/terminalization.py",
+      "source_sha256": "448a7b50ba6014f2a34187a5c3c016db74af24b9f5bc7309801b02106a4cb67d",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/ddc/terminalization.py",
+      "sha256": "448a7b50ba6014f2a34187a5c3c016db74af24b9f5bc7309801b02106a4cb67d"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/ddc/typed_refusal.py",
+      "source_sha256": "159b087830320d6b5888ea5ff026602e030928a74b6ec7f182dd5cb03bddb420",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/ddc/typed_refusal.py",
+      "sha256": "159b087830320d6b5888ea5ff026602e030928a74b6ec7f182dd5cb03bddb420"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/tests/conftest.py",
+      "source_sha256": "72d90657784ba2c099fcf940142c02ece4c337875c29bf7fd3fefe171bb9ea26",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/tests/conftest.py",
+      "sha256": "72d90657784ba2c099fcf940142c02ece4c337875c29bf7fd3fefe171bb9ea26"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/tests/test_automaton.py",
+      "source_sha256": "de735186dcfba7fd9e05419d2073acea88c3c2415421bdaaa7e81e1499105454",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/tests/test_automaton.py",
+      "sha256": "de735186dcfba7fd9e05419d2073acea88c3c2415421bdaaa7e81e1499105454"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/tests/test_cochain.py",
+      "source_sha256": "4d76244b50a6711661b74cd891ec90c8fe099b7d5a017a80ea3ff3e04d81f84a",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/tests/test_cochain.py",
+      "sha256": "4d76244b50a6711661b74cd891ec90c8fe099b7d5a017a80ea3ff3e04d81f84a"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/tests/test_context_exposure.py",
+      "source_sha256": "df4e9b3c2c2d073ecfefd3d6157f9fec401c42d3d587b8a5d44c5403e3ff81c5",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/tests/test_context_exposure.py",
+      "sha256": "df4e9b3c2c2d073ecfefd3d6157f9fec401c42d3d587b8a5d44c5403e3ff81c5"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/tests/test_deposit_integrity.py",
+      "source_sha256": "dd7198bab8fdd2ad4af433a3f8e4695d3073ad18e5f70835ce4f827e28006633",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/tests/test_deposit_integrity.py",
+      "sha256": "dd7198bab8fdd2ad4af433a3f8e4695d3073ad18e5f70835ce4f827e28006633"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/tests/test_descent.py",
+      "source_sha256": "117b6f40698a14b785f238f7b19fea5c870f1e49c49dd56fc5b2873328258e19",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/tests/test_descent.py",
+      "sha256": "117b6f40698a14b785f238f7b19fea5c870f1e49c49dd56fc5b2873328258e19"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/tests/test_exact_repair.py",
+      "source_sha256": "02a40d01637b5861f99ac8da676ea1b41fc7247d4e76dce4c4a6a14d49e04f18",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/tests/test_exact_repair.py",
+      "sha256": "02a40d01637b5861f99ac8da676ea1b41fc7247d4e76dce4c4a6a14d49e04f18"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/tests/test_fsm_and_demos.py",
+      "source_sha256": "c6c6d1cee26c155c8f8b769d56ea37712625e5d22e5a801978bbdb6a5e57254b",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/tests/test_fsm_and_demos.py",
+      "sha256": "c6c6d1cee26c155c8f8b769d56ea37712625e5d22e5a801978bbdb6a5e57254b"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/tests/test_integration_tape.py",
+      "source_sha256": "176d5329c57c6efe646b45f9d869e8c2b574356ff7ff77efdc3afa1f36dc2167",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/tests/test_integration_tape.py",
+      "sha256": "176d5329c57c6efe646b45f9d869e8c2b574356ff7ff77efdc3afa1f36dc2167"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/tests/test_letter_modules.py",
+      "source_sha256": "976406525280cfd297975293156dabc3ce80bac95c3e9ce1b6e45ac73d02717f",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/tests/test_letter_modules.py",
+      "sha256": "976406525280cfd297975293156dabc3ce80bac95c3e9ce1b6e45ac73d02717f"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/tests/test_publication_regressions.py",
+      "source_sha256": "4c96055b25d5fee74e9265ecc13f910846b9931436f5806e8f82b603e75c7ad0",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/tests/test_publication_regressions.py",
+      "sha256": "4c96055b25d5fee74e9265ecc13f910846b9931436f5806e8f82b603e75c7ad0"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/tests/test_residual_projection.py",
+      "source_sha256": "ae901bf3062cc6d506d9e7024f9f902fd31c9ef4ef994e8fe2ac36564f06db95",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/tests/test_residual_projection.py",
+      "sha256": "ae901bf3062cc6d506d9e7024f9f902fd31c9ef4ef994e8fe2ac36564f06db95"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/tests/test_review_regressions.py",
+      "source_sha256": "08514965018093f98593af600e2cc7ffd015fdea05766fc5359bca879d38da16",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/tests/test_review_regressions.py",
+      "sha256": "08514965018093f98593af600e2cc7ffd015fdea05766fc5359bca879d38da16"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/tests/test_structural_lift.py",
+      "source_sha256": "f67e98b4baec46f5efbdedefc300ac07f7116b9af513a082647609384bdc5b73",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/tests/test_structural_lift.py",
+      "sha256": "f67e98b4baec46f5efbdedefc300ac07f7116b9af513a082647609384bdc5b73"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/tests/test_terminalization.py",
+      "source_sha256": "41600b6bed67d03265fd054d9b6a72bc0a607dc966245094a17edb433f72337f",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/tests/test_terminalization.py",
+      "sha256": "41600b6bed67d03265fd054d9b6a72bc0a607dc966245094a17edb433f72337f"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/code/tests/test_typed_refusal.py",
+      "source_sha256": "af30971a9ea9a4d15fe6ecaab38266b0bcf02a62f9ad4e97445254c19872ce71",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/tests/test_typed_refusal.py",
+      "sha256": "af30971a9ea9a4d15fe6ecaab38266b0bcf02a62f9ad4e97445254c19872ce71"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/discrete_deformation_calculus.md",
+      "source_sha256": "7935ad3787507480dfb21145f886a81525455e9accf5ca903964088fad694784",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/discrete_deformation_calculus.md",
+      "sha256": "7935ad3787507480dfb21145f886a81525455e9accf5ca903964088fad694784"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/discrete_deformation_calculus.pdf",
+      "source_sha256": "fd2ebb85fa72507ce2c3453e13adc63571fa57e460c40b091c6a6dc987fa1464",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/discrete_deformation_calculus.pdf",
+      "sha256": "fd2ebb85fa72507ce2c3453e13adc63571fa57e460c40b091c6a6dc987fa1464"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/discrete_deformation_calculus.tex",
+      "source_sha256": "3271e3d5f4f6e9a4071b58424a0acdd43ebf05b86c9090c9ffecadec58c75ed4",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/discrete_deformation_calculus.tex",
+      "sha256": "3271e3d5f4f6e9a4071b58424a0acdd43ebf05b86c9090c9ffecadec58c75ed4"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/discrete_deformation_calculus_2026-10-03.zip",
+      "source_sha256": "052ab1ab129efa8f752997371cb9ef541329435e074f353bdbd6007b1b2feb63",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/discrete_deformation_calculus_2026-10-03.zip",
+      "sha256": "052ab1ab129efa8f752997371cb9ef541329435e074f353bdbd6007b1b2feb63"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/discrete_deformation_calculus_change_log.md.txt",
+      "source_sha256": "80952ba653ad4a7ea787ea559a44f5b5f5cf0b19bb561bdcedd9eff066b7d6ec",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/discrete_deformation_calculus_change_log.md.txt",
+      "sha256": "80952ba653ad4a7ea787ea559a44f5b5f5cf0b19bb561bdcedd9eff066b7d6ec"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/docs/appendices.md",
+      "source_sha256": "a66e221a38e25be6fd07b654a29fefe24109c10a47623d7e901b33fa227b08ac",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/docs/appendices.md",
+      "sha256": "a66e221a38e25be6fd07b654a29fefe24109c10a47623d7e901b33fa227b08ac"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/docs/descriptions.md",
+      "source_sha256": "feeaa4e890303303181e8d92720065044b1712783fe0df97a13aba3154826148",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/docs/descriptions.md",
+      "sha256": "feeaa4e890303303181e8d92720065044b1712783fe0df97a13aba3154826148"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/docs/eadc.yaml",
+      "source_sha256": "fdacc98fe9a1f5f13b087984a11f2e541e860b2bd9e78a170fcf06c88508a84f",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/docs/eadc.yaml",
+      "sha256": "b273b3b00cce584ec728f48cd30621ab34b44c937a4ef6d64d01967ef5282fb1"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/docs/keywords.md",
+      "source_sha256": "9d8766ee5416087a59f40fba50269663b186af6a0de115aade76e04460be3c4a",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/docs/keywords.md",
+      "sha256": "9d8766ee5416087a59f40fba50269663b186af6a0de115aade76e04460be3c4a"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/docs/quick_start.md",
+      "source_sha256": "cbced8ad7592db4b37e0e06f3065a4e41db5baebd07c5b98a4aeec6328e3fe98",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/docs/quick_start.md",
+      "sha256": "cbced8ad7592db4b37e0e06f3065a4e41db5baebd07c5b98a4aeec6328e3fe98"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/docs/references.md",
+      "source_sha256": "63cb1652c00e942628ef505dd2ced0d5ad6ef7b1fb45de9849a78e148ba6eb1a",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/docs/references.md",
+      "sha256": "63cb1652c00e942628ef505dd2ced0d5ad6ef7b1fb45de9849a78e148ba6eb1a"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/docs/study_guide.md",
+      "source_sha256": "e6b5939e84715ee270e2e39233bab4719764eea915dd09b28667b581ab64571b",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/docs/study_guide.md",
+      "sha256": "e6b5939e84715ee270e2e39233bab4719764eea915dd09b28667b581ab64571b"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/jupyter_notebooks/01_enter_the_calculus.ipynb",
+      "source_sha256": "c262f350b32833251f701b16be8d6c2b216fb808d15d90870c9d0fda4f91fd98",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/jupyter_notebooks/01_enter_the_calculus.ipynb",
+      "sha256": "c262f350b32833251f701b16be8d6c2b216fb808d15d90870c9d0fda4f91fd98"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/jupyter_notebooks/02_falsify_the_laws.ipynb",
+      "source_sha256": "a83f5addea26aa9672ae86e90a1f89753475a081d07724c1215f543de1e6ffa6",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/jupyter_notebooks/02_falsify_the_laws.ipynb",
+      "sha256": "a83f5addea26aa9672ae86e90a1f89753475a081d07724c1215f543de1e6ffa6"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/lean4/.gitignore",
+      "source_sha256": "37e1b0779ff3e715234ab0de81368f94b627c55326d8678eedeec3080e206a15",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/lean4/.gitignore",
+      "sha256": "37e1b0779ff3e715234ab0de81368f94b627c55326d8678eedeec3080e206a15"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/lean4/AxiomCensus.lean",
+      "source_sha256": "9d7dafda9409dd2ba60faf8505655db7393e680c154cb371d68e8b6b5539281a",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/lean4/AxiomCensus.lean",
+      "sha256": "9d7dafda9409dd2ba60faf8505655db7393e680c154cb371d68e8b6b5539281a"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/lean4/Ddc.lean",
+      "source_sha256": "d772c1e9076e6f4d1cfd78c0d0d6e5e7cc789c340c305aeed7066b6d7ab6d549",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/lean4/Ddc.lean",
+      "sha256": "d772c1e9076e6f4d1cfd78c0d0d6e5e7cc789c340c305aeed7066b6d7ab6d549"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/lean4/Ddc/Basic.lean",
+      "source_sha256": "676589c7d0889480660ce20464101c1b25f5e7e125245307421e150ab2af1ff4",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/lean4/Ddc/Basic.lean",
+      "sha256": "676589c7d0889480660ce20464101c1b25f5e7e125245307421e150ab2af1ff4"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/lean4/Ddc/ContextExposure.lean",
+      "source_sha256": "b6827b2c20b98ea0fb303fdf20e3688b9122178c2413b40fee61aff91b8e3ebe",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/lean4/Ddc/ContextExposure.lean",
+      "sha256": "b6827b2c20b98ea0fb303fdf20e3688b9122178c2413b40fee61aff91b8e3ebe"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/lean4/Ddc/Descent.lean",
+      "source_sha256": "043c401ac55047031500fcb0b9f99280ab0408a5f3e0477a45f62ece615d84b7",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/lean4/Ddc/Descent.lean",
+      "sha256": "043c401ac55047031500fcb0b9f99280ab0408a5f3e0477a45f62ece615d84b7"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/lean4/Ddc/ExactRepair.lean",
+      "source_sha256": "b7e8ac31563ec091396084c8473589a619c8fd0ea1aad26a0e060af6a89263ee",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/lean4/Ddc/ExactRepair.lean",
+      "sha256": "b7e8ac31563ec091396084c8473589a619c8fd0ea1aad26a0e060af6a89263ee"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/lean4/Ddc/Integration.lean",
+      "source_sha256": "9071370dbb1806e882d32d01426bfd752e65993b4683da83458c05a559f8ee99",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/lean4/Ddc/Integration.lean",
+      "sha256": "9071370dbb1806e882d32d01426bfd752e65993b4683da83458c05a559f8ee99"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/lean4/Ddc/Law.lean",
+      "source_sha256": "890af97400149110b970a06b7ccf33d772707ad21fcee8dc59b415844732779b",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/lean4/Ddc/Law.lean",
+      "sha256": "890af97400149110b970a06b7ccf33d772707ad21fcee8dc59b415844732779b"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/lean4/Ddc/ResidualProjection.lean",
+      "source_sha256": "308ff91da97d0c47c53f38b1d258b1c132b84ffe26a5e4227b7736093aa710af",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/lean4/Ddc/ResidualProjection.lean",
+      "sha256": "308ff91da97d0c47c53f38b1d258b1c132b84ffe26a5e4227b7736093aa710af"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/lean4/Ddc/StructuralLift.lean",
+      "source_sha256": "67de716288494886baa407bcb4a470a9d6387185856574713611be20bfae6b4c",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/lean4/Ddc/StructuralLift.lean",
+      "sha256": "67de716288494886baa407bcb4a470a9d6387185856574713611be20bfae6b4c"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/lean4/Ddc/Terminalization.lean",
+      "source_sha256": "4a5625acc51b79f6205efea1407127f98f921a21428a5c1d43c833d1491b5a80",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/lean4/Ddc/Terminalization.lean",
+      "sha256": "4a5625acc51b79f6205efea1407127f98f921a21428a5c1d43c833d1491b5a80"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/lean4/Ddc/Theorems.lean",
+      "source_sha256": "7b7bae8d21b7f07a35f237952c895c2a430d3ca1eb7e2e6fc48b1f7b36c8eca9",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/lean4/Ddc/Theorems.lean",
+      "sha256": "7b7bae8d21b7f07a35f237952c895c2a430d3ca1eb7e2e6fc48b1f7b36c8eca9"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/lean4/Ddc/TypedRefusal.lean",
+      "source_sha256": "0ab6a1d4312357804b1e084dabed010c5778713a68b421b7c009305b310d174a",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/lean4/Ddc/TypedRefusal.lean",
+      "sha256": "0ab6a1d4312357804b1e084dabed010c5778713a68b421b7c009305b310d174a"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/lean4/axiom_report.txt",
+      "source_sha256": "6c674ce82afad8c43b96d06571d7f3022e8dcacf349e1fafa07471f745af9d3e",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/lean4/axiom_report.txt",
+      "sha256": "6c674ce82afad8c43b96d06571d7f3022e8dcacf349e1fafa07471f745af9d3e"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/lean4/lake-manifest.json",
+      "source_sha256": "b34a685c0c298e6206189ec0747a6386a2ab692ce560eacc78a9d7c33f41cd45",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/lean4/lake-manifest.json",
+      "sha256": "b34a685c0c298e6206189ec0747a6386a2ab692ce560eacc78a9d7c33f41cd45"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/lean4/lakefile.lean",
+      "source_sha256": "f8736d92e3818b2268a276ca626aaddbff976153ba92464dddfe15da95a11f71",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/lean4/lakefile.lean",
+      "sha256": "f8736d92e3818b2268a276ca626aaddbff976153ba92464dddfe15da95a11f71"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/lean4/lean-toolchain",
+      "source_sha256": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/lean4/lean-toolchain",
+      "sha256": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/pyproject.toml",
+      "source_sha256": "1a26b6fa53e4a0aedb1cd40bb97c91189f28e70a65b2723b0a37b40c269de800",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/pyproject.toml",
+      "sha256": "1a26b6fa53e4a0aedb1cd40bb97c91189f28e70a65b2723b0a37b40c269de800"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/scripts/build_paper_artifacts.py",
+      "source_sha256": "3a025ac066dba24e73b6d2c0b2e7e0b0b1de496db6f12a17be35d3a9b313ec53",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/scripts/build_paper_artifacts.py",
+      "sha256": "3a025ac066dba24e73b6d2c0b2e7e0b0b1de496db6f12a17be35d3a9b313ec53"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/scripts/deposit_files.py",
+      "source_sha256": "2bb6c79919670019387000725dc757602d4927ad16b52d4a51efb9ee205c23a5",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/scripts/deposit_files.py",
+      "sha256": "2bb6c79919670019387000725dc757602d4927ad16b52d4a51efb9ee205c23a5"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/scripts/lean_census.py",
+      "source_sha256": "211d95ed350d296027ce5f1b455dd56240b190aef2429b7b21d64ce01ef93671",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/scripts/lean_census.py",
+      "sha256": "211d95ed350d296027ce5f1b455dd56240b190aef2429b7b21d64ce01ef93671"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/scripts/mutation_audit.py",
+      "source_sha256": "abf633b3a267f8337743feee0022e4c1cb1021b3ae706f69caab44aaf660e28b",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/scripts/mutation_audit.py",
+      "sha256": "abf633b3a267f8337743feee0022e4c1cb1021b3ae706f69caab44aaf660e28b"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/scripts/preamble.tex",
+      "source_sha256": "202db109cf52a3917540cb897ee7be1e27412e5dfa77ee4668216b87f74eba9e",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/scripts/preamble.tex",
+      "sha256": "202db109cf52a3917540cb897ee7be1e27412e5dfa77ee4668216b87f74eba9e"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/scripts/regen_sha256sums.py",
+      "source_sha256": "e6e93d8bfcd6b8d87c03ccd462c87749bebde1a9598e77f9b184cd299b9c74ea",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/scripts/regen_sha256sums.py",
+      "sha256": "e6e93d8bfcd6b8d87c03ccd462c87749bebde1a9598e77f9b184cd299b9c74ea"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/scripts/replay_notebooks.py",
+      "source_sha256": "ce3e3b74506dd8091004b051fffd4e7246d75f9d55c749aa5619d6059782998e",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/scripts/replay_notebooks.py",
+      "sha256": "ce3e3b74506dd8091004b051fffd4e7246d75f9d55c749aa5619d6059782998e"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/verify_deposit.py",
+      "source_sha256": "6a0eda6cc9edfa11288bf39eb042d29e43cfa96bad5438b5ab913b45c886b047",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/verify_deposit.py",
+      "sha256": "6a0eda6cc9edfa11288bf39eb042d29e43cfa96bad5438b5ab913b45c886b047"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/zenodo_metadata.json",
+      "source_sha256": "af6e509244ca2e189aadd2549ec70429884a5d8a108cfd4ab56e00264cbc22ac",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/zenodo_metadata.json",
+      "sha256": "af6e509244ca2e189aadd2549ec70429884a5d8a108cfd4ab56e00264cbc22ac"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/CITATION.cff",
+      "source_sha256": "6c898b20257233c7d4b0fe1b2494a19f8e440e79b0fc8c86516ef5cc0fc4e384",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/CITATION.cff",
+      "sha256": "6c898b20257233c7d4b0fe1b2494a19f8e440e79b0fc8c86516ef5cc0fc4e384"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/LICENSE",
+      "source_sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/LICENSE",
+      "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/LICENSE-CODE",
+      "source_sha256": "fdc1b580085fb2812b93559cd3d5568149dc027d2616b6c636eaee6126a82bb4",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/LICENSE-CODE",
+      "sha256": "fdc1b580085fb2812b93559cd3d5568149dc027d2616b6c636eaee6126a82bb4"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/MANIFEST.sha256",
+      "source_sha256": "f915474d333432d3c21067bfe4816a11c74432c5bf8190577e7187aebc7d2417",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/MANIFEST.sha256",
+      "sha256": "f915474d333432d3c21067bfe4816a11c74432c5bf8190577e7187aebc7d2417"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/README.md",
+      "source_sha256": "242aa6c2e4b43e89bc84e6c1de4873fe2ea7b266d1de7a83c29d230390c24e98",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/README.md",
+      "sha256": "242aa6c2e4b43e89bc84e6c1de4873fe2ea7b266d1de7a83c29d230390c24e98"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/SHA256SUMS",
+      "source_sha256": "6db0206042686b737a9b6dd73899106214b1a984347de3591ee05ae985ebd44a",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/SHA256SUMS",
+      "sha256": "6db0206042686b737a9b6dd73899106214b1a984347de3591ee05ae985ebd44a"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+      "source_sha256": "41de42a6a6204a0adda1c5048b3eff2c7f6778eedef16235683ec7e3c5741c44",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/code/oe_prime_algorithms.py",
+      "sha256": "534e501b47fa40038d5c99e4403501d86b3c48cc0c8bf00350b94ed0885f4961",
+      "adaptations": [
+        "Functional ownership repair: analyze_1cochain delegates Phi1 and Gamma2 to omega_functional through RustExactEngineAdapter; original source_sha256 retained."
+      ]
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/code/test_deposit_tools.py",
+      "source_sha256": "6c5678f71ec5efe3a89a915dca2fa12c79bedc081530f8f58fb497fa3af3cecd",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/code/test_deposit_tools.py",
+      "sha256": "6c5678f71ec5efe3a89a915dca2fa12c79bedc081530f8f58fb497fa3af3cecd"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/code/test_oe_prime_algorithms.py",
+      "source_sha256": "26e5f1a4b47276ddec970b4359eafcbcd77ddeb33691feb80b8384febc5418ec",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/code/test_oe_prime_algorithms.py",
+      "sha256": "26e5f1a4b47276ddec970b4359eafcbcd77ddeb33691feb80b8384febc5418ec"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/docs/claim_code_map.yaml",
+      "source_sha256": "781cfd570c5525a9c86d8d8eab85547d4ff2e8a50fb3ebfa2bef136ceac4adea",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/docs/claim_code_map.yaml",
+      "sha256": "781cfd570c5525a9c86d8d8eab85547d4ff2e8a50fb3ebfa2bef136ceac4adea"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/docs/claim_ir.yaml",
+      "source_sha256": "b50a9b09511a047e93af00941355f4a1378afbe3919690a8e7b1f37df21f4be7",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/docs/claim_ir.yaml",
+      "sha256": "b50a9b09511a047e93af00941355f4a1378afbe3919690a8e7b1f37df21f4be7"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/docs/deposit_validation_2026_10_02.md",
+      "source_sha256": "a35d09bf0a2ecfbeaf494ef3b1e4e838515d5978196ed801108e736567cebe7b",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/docs/deposit_validation_2026_10_02.md",
+      "sha256": "a35d09bf0a2ecfbeaf494ef3b1e4e838515d5978196ed801108e736567cebe7b"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/docs/descriptions.md",
+      "source_sha256": "ec0e0635e3141dfd4c502d4b9a8453baee39382004bcce6ee372dd6f4387bccd",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/docs/descriptions.md",
+      "sha256": "ec0e0635e3141dfd4c502d4b9a8453baee39382004bcce6ee372dd6f4387bccd"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/docs/keywords.md",
+      "source_sha256": "fc25ca25642c39d967239d058eef4bb556cef4b4c4f5690c68d5da0ddc1b8055",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/docs/keywords.md",
+      "sha256": "fc25ca25642c39d967239d058eef4bb556cef4b4c4f5690c68d5da0ddc1b8055"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/docs/lean_claim_map.md",
+      "source_sha256": "f536099040c6e9e24000115a67c49a0ce6d263f231f553bfa920d1ed8b881cbf",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/docs/lean_claim_map.md",
+      "sha256": "f536099040c6e9e24000115a67c49a0ce6d263f231f553bfa920d1ed8b881cbf"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/docs/mutation_audit.md",
+      "source_sha256": "2d15c279f2f73b1e927a08d973ba4e8a6ae68fa524a692b69e8c260810f2534b",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/docs/mutation_audit.md",
+      "sha256": "2d15c279f2f73b1e927a08d973ba4e8a6ae68fa524a692b69e8c260810f2534b"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/docs/nonclaims.md",
+      "source_sha256": "5c2531fcbed9652d6a241eaafc8338f3d81bfb3de4c763b157e94015a6c38012",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/docs/nonclaims.md",
+      "sha256": "5c2531fcbed9652d6a241eaafc8338f3d81bfb3de4c763b157e94015a6c38012"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/docs/quick_start.md",
+      "source_sha256": "714822491bbf99068a1289693cdc02fdd98e3504aa7a83e9e55cbf9ecd15e6dd",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/docs/quick_start.md",
+      "sha256": "714822491bbf99068a1289693cdc02fdd98e3504aa7a83e9e55cbf9ecd15e6dd"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/docs/references.md",
+      "source_sha256": "a309f334ef19532c934c3640ef8375fc04503c7c6d4a7d7194ad651135bccaaf",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/docs/references.md",
+      "sha256": "a309f334ef19532c934c3640ef8375fc04503c7c6d4a7d7194ad651135bccaaf"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/docs/residual_aware_can_continue.md",
+      "source_sha256": "fcc3c98f623d6829bf53bb911916bb5bc4af3d2caa7ef61ec839b29abbb79d33",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/docs/residual_aware_can_continue.md",
+      "sha256": "fcc3c98f623d6829bf53bb911916bb5bc4af3d2caa7ef61ec839b29abbb79d33"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/jupyter_notebooks/01_enter_the_triad.ipynb",
+      "source_sha256": "f999f9371ccd86c7489a48e1a4e0ce4b56c55aae57217226191bd9fe4a0a839b",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/jupyter_notebooks/01_enter_the_triad.ipynb",
+      "sha256": "f999f9371ccd86c7489a48e1a4e0ce4b56c55aae57217226191bd9fe4a0a839b"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/jupyter_notebooks/02_falsify_the_laws.ipynb",
+      "source_sha256": "b6e448d256670f78436a17e5b930853ce1871cb5d268b6189b3b3d9676f61a80",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/jupyter_notebooks/02_falsify_the_laws.ipynb",
+      "sha256": "b6e448d256670f78436a17e5b930853ce1871cb5d268b6189b3b3d9676f61a80"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/lean4/.gitignore",
+      "source_sha256": "37e1b0779ff3e715234ab0de81368f94b627c55326d8678eedeec3080e206a15",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/lean4/.gitignore",
+      "sha256": "37e1b0779ff3e715234ab0de81368f94b627c55326d8678eedeec3080e206a15"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/lean4/AxiomCensus.lean",
+      "source_sha256": "8e50726a66dc8dd62af3d6e4b8e6ad043708e6e45232db69b9009ee8572b2d62",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/lean4/AxiomCensus.lean",
+      "sha256": "8e50726a66dc8dd62af3d6e4b8e6ad043708e6e45232db69b9009ee8572b2d62"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/lean4/Prime.lean",
+      "source_sha256": "7b345e5447bd8fffc8a6ad4edd61a75a443be5ec29b0e92f47455e535ebc2bb1",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/lean4/Prime.lean",
+      "sha256": "7b345e5447bd8fffc8a6ad4edd61a75a443be5ec29b0e92f47455e535ebc2bb1"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/lean4/Prime/Basic.lean",
+      "source_sha256": "4a336fdaf2dbc22b2a139f0b095de47a20e1778a7c74bc72aa4064e153403463",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/lean4/Prime/Basic.lean",
+      "sha256": "4a336fdaf2dbc22b2a139f0b095de47a20e1778a7c74bc72aa4064e153403463"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/lean4/Prime/Theorems.lean",
+      "source_sha256": "3d80e1fafe71ef725e649f9ac7cad1903e8126f6cf01d4d82695bf385b0b9b92",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/lean4/Prime/Theorems.lean",
+      "sha256": "3d80e1fafe71ef725e649f9ac7cad1903e8126f6cf01d4d82695bf385b0b9b92"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/lean4/axiom_report.txt",
+      "source_sha256": "5e51e846dd1500e4085c7fd11fea72e8a4ea4d6f605b526a3762aa3c4f8d4066",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/lean4/axiom_report.txt",
+      "sha256": "5e51e846dd1500e4085c7fd11fea72e8a4ea4d6f605b526a3762aa3c4f8d4066"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/lean4/lake-manifest.json",
+      "source_sha256": "73497df0e3b8504bce4a4bfb3060107c7d2e81f8c576358b87011ffffe29cbee",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/lean4/lake-manifest.json",
+      "sha256": "73497df0e3b8504bce4a4bfb3060107c7d2e81f8c576358b87011ffffe29cbee"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/lean4/lakefile.lean",
+      "source_sha256": "f693f77e8d6609b5ed521a268e37d2fdc62b038acd666ebee8d224dc3ce40792",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/lean4/lakefile.lean",
+      "sha256": "f693f77e8d6609b5ed521a268e37d2fdc62b038acd666ebee8d224dc3ce40792"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/lean4/lean-toolchain",
+      "source_sha256": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/lean4/lean-toolchain",
+      "sha256": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/oe_prime_algorithms.md",
+      "source_sha256": "3744d6f60ea1fa1f6800d8c9950daf80641f33090880de60264bc74279c850a6",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/oe_prime_algorithms.md",
+      "sha256": "3744d6f60ea1fa1f6800d8c9950daf80641f33090880de60264bc74279c850a6"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/oe_prime_algorithms.pdf",
+      "source_sha256": "776ad71ea5e8a0d02d1714c429330fe2a7971c0da409e975c7e0f44417c427cf",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/oe_prime_algorithms.pdf",
+      "sha256": "776ad71ea5e8a0d02d1714c429330fe2a7971c0da409e975c7e0f44417c427cf"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/oe_prime_algorithms.tex",
+      "source_sha256": "39e81a3873dd4df902bfd6449be788d7a147093affcfcbc78ad30b32861de6f7",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/oe_prime_algorithms.tex",
+      "sha256": "39e81a3873dd4df902bfd6449be788d7a147093affcfcbc78ad30b32861de6f7"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/oe_prime_algorithms_1.0.0_deposit.zip",
+      "source_sha256": "2c4cf492b983d0ca09b9a462ad84788b8a268b399d004c1479e0744491391526",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/oe_prime_algorithms_1.0.0_deposit.zip",
+      "sha256": "2c4cf492b983d0ca09b9a462ad84788b8a268b399d004c1479e0744491391526"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/oe_prime_algorithms_change_log.md.txt",
+      "source_sha256": "1326d37b09c4d0bedf4b67a891ed3a11075299da078506e26785ec4e7e42016f",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/oe_prime_algorithms_change_log.md.txt",
+      "sha256": "1326d37b09c4d0bedf4b67a891ed3a11075299da078506e26785ec4e7e42016f"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/oe_prime_algorithms_claim_ledger.md.txt",
+      "source_sha256": "1cd48f4149a96a39a50cba384a0ee7abcbd13acc155e242743865b4406b39999",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/oe_prime_algorithms_claim_ledger.md.txt",
+      "sha256": "1cd48f4149a96a39a50cba384a0ee7abcbd13acc155e242743865b4406b39999"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/oe_prime_algorithms_claim_ledger.yaml",
+      "source_sha256": "8bcf972d668881d4a5d9c59ac756e8c3ed8bfbec17601317d96d948cb8131ae9",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/oe_prime_algorithms_claim_ledger.yaml",
+      "sha256": "8bcf972d668881d4a5d9c59ac756e8c3ed8bfbec17601317d96d948cb8131ae9"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/pyproject.toml",
+      "source_sha256": "d2e7f1d6b0f21f4422ceddbe3c4c5d191a063c24aa4526edde0b415c3ee02e8e",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/pyproject.toml",
+      "sha256": "d2e7f1d6b0f21f4422ceddbe3c4c5d191a063c24aa4526edde0b415c3ee02e8e"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/scripts/build_claim_maps.py",
+      "source_sha256": "06afa52ce6d2e5a9854b791033ab9672f41f126e17d1a39013ff70c1e9a37a47",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/scripts/build_claim_maps.py",
+      "sha256": "06afa52ce6d2e5a9854b791033ab9672f41f126e17d1a39013ff70c1e9a37a47"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/scripts/build_paper_artifacts.py",
+      "source_sha256": "502770530b994176f66a1e5a5184e56c5926149072fb5aa9486d7abf4296efe8",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/scripts/build_paper_artifacts.py",
+      "sha256": "502770530b994176f66a1e5a5184e56c5926149072fb5aa9486d7abf4296efe8"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/scripts/deposit_files.py",
+      "source_sha256": "8c0798d56cc4f861bdbb6ef8afc6021d403880977d7c9ed79e91445a1f81d27b",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/scripts/deposit_files.py",
+      "sha256": "8c0798d56cc4f861bdbb6ef8afc6021d403880977d7c9ed79e91445a1f81d27b"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/scripts/lean_census.py",
+      "source_sha256": "e5c5e651350bc32dc40c8e0916277add6b755e87374a0093906dbf2868cbf72c",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/scripts/lean_census.py",
+      "sha256": "e5c5e651350bc32dc40c8e0916277add6b755e87374a0093906dbf2868cbf72c"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/scripts/mutation_audit.py",
+      "source_sha256": "24d73203ad8e3e0375f3ff16fb25b43e676ff6ba1db0cec378234fde43c32b49",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/scripts/mutation_audit.py",
+      "sha256": "24d73203ad8e3e0375f3ff16fb25b43e676ff6ba1db0cec378234fde43c32b49"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/scripts/preamble.tex",
+      "source_sha256": "e8393f3c6348c46c1c9f89ca344a771327275bd546527799e0409ecfffa81ba0",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/scripts/preamble.tex",
+      "sha256": "e8393f3c6348c46c1c9f89ca344a771327275bd546527799e0409ecfffa81ba0"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/scripts/regen_sha256sums.py",
+      "source_sha256": "96d95d60d064507c8cbd4e1d25c64724fe409719ab248b210dc4882842202c10",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/scripts/regen_sha256sums.py",
+      "sha256": "96d95d60d064507c8cbd4e1d25c64724fe409719ab248b210dc4882842202c10"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/verify_deposit.py",
+      "source_sha256": "a1bf2088f467e022d64ad4cc7d4a4f398d8920766ba6de33ed699805ea1921b3",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/verify_deposit.py",
+      "sha256": "a1bf2088f467e022d64ad4cc7d4a4f398d8920766ba6de33ed699805ea1921b3"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/prime_algorithm_package/zenodo_metadata.json",
+      "source_sha256": "96194b99be17a85a8e6ae8c9372ed4632c23f3f27e5ec43ba9b9895ea53ad60a",
+      "destination": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/zenodo_metadata.json",
+      "sha256": "96194b99be17a85a8e6ae8c9372ed4632c23f3f27e5ec43ba9b9895ea53ad60a"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/LICENSE",
+      "source_sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+      "destination": "omega_engine_applications/wdp_products/reference/LICENSE",
+      "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/LICENSE-CODE",
+      "source_sha256": "78d430850e29228f33758f63df85047d1016367557b02238159a67e8b44b212b",
+      "destination": "omega_engine_applications/wdp_products/reference/LICENSE-CODE",
+      "sha256": "78d430850e29228f33758f63df85047d1016367557b02238159a67e8b44b212b"
+    },
+    {
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/code/derivation_controls/prod_kernel_kill/witness.py",
+      "source_sha256": "cb5ac485c9d887adad1a0eb6162df03b594d39d8669a28d382fabbc97a39bb39",
+      "destination": "omega_engine_applications/wdp_products/kernel/kill_witness.py",
+      "sha256": "1279618fb96de548863e8ba3fef033855e9aafef1dc77221596cd65c31675204"
+    }
+  ],
+  "scope": "Preserved runtime dependency closure, finite comparison fixtures, historical product-contract excerpts, and two unchanged workbench source packages. Historical receipts remain historical; no paper or product status is promoted."
+}

@@ -1,0 +1,325 @@
+{
+  "profile": {
+    "cargo": "1.100.0 (3acc79c0c 2026-11-05)",
+    "cargo_lock_blob": "5723690422d723373ee876f2b04d53f74694921d",
+    "frozen_selection_revision": "ac0106c030d6740231b01e66c162898ba6858bd6",
+    "lean": "4.33.0 (d8b18978322de05a8f3dba51ef03cf5461676c17, x86_64-unknown-linux-gnu)",
+    "python": "3.12.14",
+    "rust_kernel_blob": "b54420b79aea35bfe03b892eb058ef7cb40f79d2",
+    "rustc": "1.100.0 (0ef1bc386 2026-11-09)",
+    "tested_revision": "088ed9f3c72ad5ca998a52dd417fae697eb46eda"
+  },
+  "score": {
+    "held_out_digest": "0a8517e7ee97e187a9796039fe194a39d6850c41829fbf4f0ab6670e264215bf",
+    "native_accepted": 60,
+    "native_tables": 61,
+    "rows": 2464,
+    "rust_checks": {
+      "compact_request_bytes": 210784,
+      "compact_response_bytes": 1055289,
+      "requests": 214,
+      "well_typed_mathematical_witnesses": 44193
+    },
+    "samples": 48,
+    "small_wire_domain": {
+      "invalid_encodings_refused": 70656,
+      "invalid_tables": 8832,
+      "round_trips": 3992,
+      "valid_tables": 499
+    },
+    "source_bytes": {
+      "existing_rust_library_source": {
+        "bytes": 870042,
+        "files": 66,
+        "source_set_digest": "61c85f2b7bf5e63eb17e265954c58510297f3b957aad0a25e926ff171905bc24"
+      },
+      "experiment_and_reference_fixture": {
+        "bytes": 27101,
+        "files": 3,
+        "source_set_digest": "4bb55ff6ddce6b123556fc936bea99b05be3156fa1fe00aa05b062532a19dc40"
+      },
+      "export_checker_encoder_decoder": {
+        "bytes": 12477,
+        "files": 3,
+        "source_set_digest": "b513c869e7c045671d659cc30e85bc6a6d465899f97a17202a4f409f39191789"
+      },
+      "lean_repository_proof_closure": {
+        "bytes": 157614,
+        "files": 15,
+        "source_set_digest": "0f715a458f6b0076faf98b2ae8f83a4bb0dd979527b0717448d15e2c4157acb9"
+      },
+      "rust_adapter": {
+        "bytes": 4035,
+        "files": 1,
+        "source_set_digest": "22b35bc436036e3544cef614432cf5e4596563fd82d59e414abb1fce3a2af29e"
+      }
+    },
+    "tasks": {
+      "equality": {
+        "by_family": {
+          "alternating": {
+            "best_of_four": 667,
+            "best_packed_or_runs": 667,
+            "literal": 992,
+            "packed": 667,
+            "raw": 2180,
+            "runs": 1431,
+            "selected": 667
+          },
+          "late-duplicate": {
+            "best_of_four": 1176,
+            "best_packed_or_runs": 1176,
+            "literal": 1272,
+            "packed": 1176,
+            "raw": 2910,
+            "runs": 1668,
+            "selected": 1176
+          },
+          "long-runs": {
+            "best_of_four": 826,
+            "best_packed_or_runs": 826,
+            "literal": 1168,
+            "packed": 851,
+            "raw": 2145,
+            "runs": 866,
+            "selected": 830
+          },
+          "permuted": {
+            "best_of_four": 828,
+            "best_packed_or_runs": 828,
+            "literal": 1130,
+            "packed": 828,
+            "raw": 2169,
+            "runs": 1296,
+            "selected": 828
+          },
+          "single-class": {
+            "best_of_four": 863,
+            "best_packed_or_runs": 863,
+            "literal": 1303,
+            "packed": 863,
+            "raw": 1708,
+            "runs": 879,
+            "selected": 879
+          },
+          "sparse-unique": {
+            "best_of_four": 1056,
+            "best_packed_or_runs": 1056,
+            "literal": 1143,
+            "packed": 1056,
+            "raw": 2451,
+            "runs": 1502,
+            "selected": 1056
+          }
+        },
+        "cases_tied_for_best_of_four": 0,
+        "decoded_position_pairs": 253132,
+        "host_measurements": {
+          "best_of_four": {
+            "encode_decode_ns": 18993560,
+            "peak_traced_python_bytes": 12884
+          },
+          "best_packed_or_runs": {
+            "encode_decode_ns": 12618146,
+            "peak_traced_python_bytes": 12884
+          },
+          "literal": {
+            "encode_decode_ns": 9806448,
+            "peak_traced_python_bytes": 12829
+          },
+          "packed": {
+            "encode_decode_ns": 7925916,
+            "peak_traced_python_bytes": 12884
+          },
+          "raw": {
+            "encode_decode_ns": 11237221,
+            "peak_traced_python_bytes": 14696
+          },
+          "runs": {
+            "encode_decode_ns": 10759849,
+            "peak_traced_python_bytes": 12915
+          },
+          "selected": {
+            "encode_decode_ns": 6532372,
+            "peak_traced_python_bytes": 12884
+          }
+        },
+        "selected_methods": {
+          "literal": 0,
+          "packed": 34,
+          "raw": 0,
+          "runs": 14
+        },
+        "wire_bytes": {
+          "best_of_four": 5416,
+          "best_packed_or_runs": 5416,
+          "literal": 7008,
+          "packed": 5441,
+          "raw": 13563,
+          "runs": 7642,
+          "selected": 5436
+        }
+      },
+      "exact": {
+        "by_family": {
+          "alternating": {
+            "best_of_four": 776,
+            "best_packed_or_runs": 776,
+            "literal": 1101,
+            "packed": 776,
+            "raw": 2180,
+            "runs": 1540,
+            "selected": 776
+          },
+          "late-duplicate": {
+            "best_of_four": 2910,
+            "best_packed_or_runs": 3165,
+            "literal": 3261,
+            "packed": 3165,
+            "raw": 2910,
+            "runs": 3657,
+            "selected": 3165
+          },
+          "long-runs": {
+            "best_of_four": 932,
+            "best_packed_or_runs": 932,
+            "literal": 1274,
+            "packed": 957,
+            "raw": 2145,
+            "runs": 972,
+            "selected": 936
+          },
+          "permuted": {
+            "best_of_four": 937,
+            "best_packed_or_runs": 937,
+            "literal": 1239,
+            "packed": 937,
+            "raw": 2169,
+            "runs": 1405,
+            "selected": 937
+          },
+          "single-class": {
+            "best_of_four": 878,
+            "best_packed_or_runs": 878,
+            "literal": 1318,
+            "packed": 878,
+            "raw": 1708,
+            "runs": 894,
+            "selected": 894
+          },
+          "sparse-unique": {
+            "best_of_four": 2451,
+            "best_packed_or_runs": 2731,
+            "literal": 2818,
+            "packed": 2731,
+            "raw": 2451,
+            "runs": 3177,
+            "selected": 2731
+          }
+        },
+        "cases_tied_for_best_of_four": 0,
+        "decoded_position_pairs": 253132,
+        "host_measurements": {
+          "best_of_four": {
+            "encode_decode_ns": 12907698,
+            "peak_traced_python_bytes": 14824
+          },
+          "best_packed_or_runs": {
+            "encode_decode_ns": 8719078,
+            "peak_traced_python_bytes": 15216
+          },
+          "literal": {
+            "encode_decode_ns": 10099077,
+            "peak_traced_python_bytes": 15097
+          },
+          "packed": {
+            "encode_decode_ns": 6628434,
+            "peak_traced_python_bytes": 15152
+          },
+          "raw": {
+            "encode_decode_ns": 12466299,
+            "peak_traced_python_bytes": 14696
+          },
+          "runs": {
+            "encode_decode_ns": 14734032,
+            "peak_traced_python_bytes": 15151
+          },
+          "selected": {
+            "encode_decode_ns": 6136890,
+            "peak_traced_python_bytes": 15152
+          }
+        },
+        "selected_methods": {
+          "literal": 0,
+          "packed": 34,
+          "raw": 0,
+          "runs": 14
+        },
+        "wire_bytes": {
+          "best_of_four": 8884,
+          "best_packed_or_runs": 9419,
+          "literal": 11011,
+          "packed": 9444,
+          "raw": 13563,
+          "runs": 11645,
+          "selected": 9439
+        }
+      }
+    },
+    "wire_mutations": [
+      "truncated",
+      "extra byte",
+      "first occurrence order",
+      "out of class range",
+      "inconsistent source",
+      "overlong count",
+      "nonzero packed padding",
+      "zero length run",
+      "repeated dictionary entry"
+    ]
+  },
+  "selection": {
+    "tasks": {
+      "equality": {
+        "shortlist": [
+          12,
+          6
+        ],
+        "threshold": 6,
+        "train_bytes": {
+          "12": 1991,
+          "2": 2014,
+          "3": 2003,
+          "4": 2003,
+          "6": 1997,
+          "8": 1997
+        },
+        "validation_bytes": {
+          "12": 3838,
+          "6": 3835
+        }
+      },
+      "exact": {
+        "shortlist": [
+          12,
+          6
+        ],
+        "threshold": 6,
+        "train_bytes": {
+          "12": 3568,
+          "2": 3591,
+          "3": 3580,
+          "4": 3580,
+          "6": 3574,
+          "8": 3574
+        },
+        "validation_bytes": {
+          "12": 6547,
+          "6": 6544
+        }
+      }
+    },
+    "train_digest": "f72bc3b6218434de8f037f9859abe808c557f17966249e92f989899a897e0950",
+    "validation_digest": "7953cc9415f5dbb07f6f0b7cc5be9d33afe09a7285337faa89e3780e345ed956"
+  }
+}

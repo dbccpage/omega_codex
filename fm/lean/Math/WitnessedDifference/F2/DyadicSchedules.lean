@@ -1,5 +1,5 @@
 import WitnessedDifference.F2.FundamentalCalculus
-import WitnessedDifference.DyadicPresentation
+import Aleph.«1.1.0.0.13.DyadicPresentation»
 
 /-! Cofinal dyadic partition schedules and quantitative dyadic error bounds on [0,1].
 Cofinality uses an explicit Archimedean hypothesis; rational schedules discharge it on Q

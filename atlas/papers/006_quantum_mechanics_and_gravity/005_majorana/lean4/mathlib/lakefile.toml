@@ -3,6 +3,7 @@ defaultTargets = ["MajoranaCompanions"]
 
 [[lean_lib]]
 name = "MajoranaCompanions"
+srcDir = ".."
 roots = [
   "EvaluatorControls",
   "TetronHomology",

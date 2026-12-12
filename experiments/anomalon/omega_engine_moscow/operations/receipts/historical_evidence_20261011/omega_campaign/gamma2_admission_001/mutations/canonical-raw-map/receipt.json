@@ -1,0 +1,115 @@
+{
+  "authority_effect": "None",
+  "build_environment": {
+    "CARGO_PROFILE_DEV_DEBUG": "0",
+    "CARGO_PROFILE_TEST_DEBUG": "0",
+    "CARGO_TARGET_DIR": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build",
+    "RUSTUP_TOOLCHAIN": "stable-x86_64-pc-windows-msvc"
+  },
+  "commands": [
+    {
+      "argv": [
+        "rustc",
+        "-vV"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T10:45:32.915490+00:00",
+      "name": "rustc-version",
+      "started_utc": "2026-09-05T10:45:32.863120+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "1fb10dcd2dd67ff767f95bad0b2d205e34c03d0a346f60593f2cbc35abf4bf52"
+    },
+    {
+      "argv": [
+        "cargo",
+        "--version"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T10:45:33.079763+00:00",
+      "name": "cargo-version",
+      "started_utc": "2026-09-05T10:45:32.915541+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "fb3f25aefd6d5441842d285f5a9b125b3f0f0b0bf2013d9a32677f9e99c6c854"
+    },
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_functional",
+        "--lib",
+        "gamma2::tests::signed_unreduced_inputs_are_canonicalized_and_bind_the_complete_complex",
+        "--",
+        "--exact"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 101,
+      "failure": null,
+      "finished_utc": "2026-09-05T10:45:43.356478+00:00",
+      "name": "native-witness",
+      "started_utc": "2026-09-05T10:45:33.079812+00:00",
+      "stderr_sha256": "8a69479e750f74ca6eccca63295e49aeb4941a41012daf60648a76533d2d0a5e",
+      "stdin_sha256": null,
+      "stdout_sha256": "0aa1888f3eb711ac891845af9696e5ec4f135621b89314f32ba305e4a31d6218"
+    }
+  ],
+  "finished_utc": "2026-09-05T10:45:43.360776+00:00",
+  "host": "Windows-11-10.0.26200-SP0",
+  "lockfiles": {
+    "omega_engine/crates_rs/Cargo.lock": "55a7405dfc5efda554e19b198f85e68fc025778c776b524d6538ce8a1a02f676"
+  },
+  "mutation": {
+    "anchor": ".map(|row| row.iter().map(canonical_rational).collect())",
+    "applied": ".cloned() // isolated raw map canonicalization bypass",
+    "applied_sha256": "6c26f96a92b25472188946e106187fcd3940053f1167c20cf8b476502ac36c78",
+    "original_sha256": "9b650dd6d13870b8bb2e3e84cc1068bc196c76354eb32bca194facfba0260a48",
+    "path": "omega_engine/crates_rs/omega_functional/src/gamma2.rs",
+    "test": "gamma2::tests::signed_unreduced_inputs_are_canonicalized_and_bind_the_complete_complex"
+  },
+  "name": "canonical-raw-map",
+  "nonclaims": [
+    "operational contract completeness",
+    "M1-M5 completion",
+    "native workloads",
+    "Linux",
+    "live providers"
+  ],
+  "populations": [
+    {
+      "binary": {
+        "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\deps\\omega_functional-1b819533c9d52b4e.exe",
+        "sha256": "3ce26d3b92d82432010ad557305da1e1afc311ef9d0cdcc858996c1fcfe07752"
+      },
+      "collected": 1,
+      "executed": 1,
+      "failed": 1,
+      "failing_tests": [
+        "gamma2::tests::signed_unreduced_inputs_are_canonicalized_and_bind_the_complete_complex"
+      ],
+      "filtered_out": 221,
+      "ignored": 0,
+      "passed": 0
+    }
+  ],
+  "python": "3.14.2 (main, Jan 27 2026, 23:46:05) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\a343o\\source\\repos\\anomalonpy\\.codex_test_envs\\anomalonpy-pr248\\Scripts\\python.exe",
+  "restoration_sha256": null,
+  "runner_sha256": "a43bf1a5051b2ac9f8e626dad34e646ce11b2d4766d85d9002a32b6159afe8d1",
+  "schema_version": "omega.gamma2-native.mutation.v1",
+  "source_commit": "15ee5bb3c6ca5c251c9a6cad08725dd9c9a665c0",
+  "source_tree": "588f4e3a60d3b8e5015c3b29847e84e42b2de163",
+  "started_utc": "2026-09-05T10:45:32.862982+00:00",
+  "status": "EXPECTED_BYPASS_REJECTED",
+  "tracked_dirty": true,
+  "untracked_paths": []
+}

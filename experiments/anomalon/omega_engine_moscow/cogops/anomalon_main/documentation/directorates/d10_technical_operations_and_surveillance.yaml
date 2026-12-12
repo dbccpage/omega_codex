@@ -1,0 +1,13 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: fictional_directorate
+parent_organization: CCRIC / TsKURI / The Apparatus
+provenance:
+  fictional: true
+  intended_use: storytelling, game design, speculative fiction, world-building
+  authority_effect: None
+directorate:
+  directorate_number: 10
+  name_en: Tenth Main Directorate — Directorate for Technical Operations and Surveillance
+  name_ru: Управление технических операций и наблюдения
+  fictional_scope: Technical monitoring, digital footprint tracking, and sensory collection
+    systems.

@@ -1,4 +1,4 @@
-import OmegaCodexEschaton.Observation
+import Aleph.«0.2.4.0.6.Observation»
 
 /-! Stages, three-gate obstructions and maps between observer quotients. -/
 set_option autoImplicit false

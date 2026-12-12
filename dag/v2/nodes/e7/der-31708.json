@@ -5,10 +5,10 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/ObserverResolution.lean",
+      "file": "fm/lean/Aleph/0.2.2.0.0.ObserverResolution.lean",
       "kind": "lean_decl",
-      "module": "Reasoning.ObserverResolution",
-      "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/ObserverResolution.json",
+      "module": "Aleph.«0.2.2.0.0.ObserverResolution»",
+      "receipt_path": "dag/derivations/integration/verification/aleph_wave2/observer_resolution/reasoning_observer_resolution.json",
       "role": "primary_lean_proof",
       "source_sha256": "3a5e6ad232d74e098157632ac250dfaf0ce8d6b77f14ffe33e81261a80e53c35",
       "theorems": [
@@ -98,7 +98,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Sharp observers, finite signatures and actor partitions. Checked declarations and their per-target source terms are listed in the linked results table.",
   "statement_sha256": "a07e6ccca653f36544d309c4c1ab26be843f9a8b6b1722526d6e28fe077c7791",

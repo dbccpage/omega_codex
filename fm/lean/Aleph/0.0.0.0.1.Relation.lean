@@ -99,6 +99,97 @@ theorem sameAt_need_not_be_reflexive :
   intro h
   exact h ()
 
+/-- The greatest common lower bound requires every supplied criterion.
+Use a pair as the result to combine relations. -/
+def infCriterion {R : Type v} {I : Type w} (P : I → R → Prop) : R → Prop :=
+  fun result => ∀ i, P i result
+
+/-- The least common upper bound accepts any witnessed alternative. -/
+def supCriterion {R : Type v} {I : Type w} (P : I → R → Prop) : R → Prop :=
+  fun result => ∃ i, P i result
+
+theorem infCriterion_refines {R : Type v} {I : Type w} (P : I → R → Prop) (i : I) :
+    CriterionRefines id (infCriterion P) (P i) :=
+  fun _ h => h i
+
+theorem refines_infCriterion {R : Type v} {I : Type w} {P : I → R → Prop}
+    {Q : R → Prop} (h : ∀ i, CriterionRefines id Q (P i)) :
+    CriterionRefines id Q (infCriterion P) :=
+  fun result hQ i => h i result hQ
+
+theorem refines_supCriterion {R : Type v} {I : Type w} (P : I → R → Prop) (i : I) :
+    CriterionRefines id (P i) (supCriterion P) :=
+  fun _ h => ⟨i, h⟩
+
+theorem supCriterion_refines {R : Type v} {I : Type w} {P : I → R → Prop}
+    {Q : R → Prop} (h : ∀ i, CriterionRefines id (P i) Q) :
+    CriterionRefines id (supCriterion P) Q :=
+  fun result ⟨i, hP⟩ => h i result hP
+
+/-- A family of two singleton criteria contains neither its infimum nor its supremum,
+even up to criterion equivalence. -/
+theorem criterion_bounds_need_not_be_represented :
+    let P := fun (i b : Bool) => b = i
+    (¬ ∃ i, CriterionEquivalent id (P i) (infCriterion P)) ∧
+    (¬ ∃ i, CriterionEquivalent id (P i) (supCriterion P)) := by
+  dsimp only
+  constructor
+  · rintro ⟨i, hi, _⟩
+    have bad := hi i rfl (!i)
+    cases i <;> cases bad
+  · rintro ⟨i, _, hi⟩
+    have bad := hi (!i) ⟨!i, rfl⟩
+    cases i <;> cases bad
+
+/-- Successive refinement implies refinement across any finite interval. -/
+theorem criterionRefines_of_succ {R : Type v} {P : Nat → R → Prop}
+    (step : ∀ n, CriterionRefines P (n + 1) n) {m n : Nat} (hmn : m ≤ n) :
+    CriterionRefines P n m := by
+  induction hmn with
+  | refl => exact criterionRefines_refl P _
+  | step _ ih => exact criterionRefines_trans (step _) ih
+
+/-- Attainment requires a witness meeting both the supplied terms and the criterion. -/
+def Attainable {R : Type v} (terms P : R → Prop) : Prop :=
+  ∃ result, terms result ∧ P result
+
+/-- An unattainable conjunction rules out every attainable common lower bound.
+This implication holds whether or not each member is attainable or the family is nested. -/
+theorem no_attainable_common_lower_bound {R : Type v} {I : Type w}
+    {terms : R → Prop} {P : I → R → Prop}
+    (h : ¬ Attainable terms (infCriterion P)) :
+    ¬ ∃ Q : R → Prop, Attainable terms Q ∧ ∀ i, CriterionRefines id Q (P i) := by
+  rintro ⟨Q, ⟨result, hterms, hQ⟩, hlower⟩
+  exact h ⟨result, hterms, refines_infCriterion hlower result hQ⟩
+
+/-- Classically, nonempty survival at each stage on a fixed finite list
+supplies a survivor of all nested stages. The proof gives no stopping-time bound. -/
+theorem finite_nested_attains_infCriterion {R : Type v}
+    (candidates : List R) {P : Nat → R → Prop}
+    (step : ∀ n, CriterionRefines P (n + 1) n)
+    (stage : ∀ n, Attainable (· ∈ candidates) (P n)) :
+    Attainable (· ∈ candidates) (infCriterion P) := by
+  classical
+  apply Classical.byContradiction
+  intro absent
+  have eventual_failure : ∀ x ∈ candidates, ∃ n, ¬ P n x := by
+    intro x hx
+    exact Classical.not_forall.mp (fun hall => absent ⟨x, hx, hall⟩)
+  have uniform_failure (xs : List R) (bad : ∀ x ∈ xs, ∃ n, ¬ P n x) :
+      ∃ n, ∀ x ∈ xs, ¬ P n x := by
+    induction xs with
+    | nil => exact ⟨0, fun _ hx => nomatch hx⟩
+    | cons x xs ih =>
+      obtain ⟨m, hm⟩ := bad x List.mem_cons_self
+      obtain ⟨n, hn⟩ := ih (fun y hy => bad y (List.mem_cons_of_mem x hy))
+      refine ⟨max m n, fun y hy hP => ?_⟩
+      rcases List.mem_cons.mp hy with rfl | hy
+      · exact hm (criterionRefines_of_succ step (Nat.le_max_left ..) y hP)
+      · exact hn y hy (criterionRefines_of_succ step (Nat.le_max_right ..) y hP)
+  obtain ⟨n, hn⟩ := uniform_failure candidates eventual_failure
+  obtain ⟨x, hx, hP⟩ := stage n
+  exact hn x hx hP
+
 /-- Mark comparison. Both arguments are discarded. The result is the token. -/
 def markComparison (_ _ : Aleph.Mark.Presentation) : Aleph.Mark.Presentation :=
   Aleph.Mark.token
@@ -184,5 +275,19 @@ theorem directed_holds : directed false true := ⟨rfl, rfl⟩
 #print axioms empty_symm
 #print axioms directed_irrefl
 #print axioms directed_holds
+
+#print axioms criterionRefines_refl
+#print axioms criterionRefines_trans
+#print axioms criterionEquivalent_iff
+#print axioms criterion_disagreement_no_unindexed
+#print axioms sameAt_need_not_be_reflexive
+#print axioms infCriterion_refines
+#print axioms refines_infCriterion
+#print axioms refines_supCriterion
+#print axioms supCriterion_refines
+#print axioms criterion_bounds_need_not_be_represented
+#print axioms criterionRefines_of_succ
+#print axioms no_attainable_common_lower_bound
+#print axioms finite_nested_attains_infCriterion
 
 end Aleph.Relation

@@ -13,10 +13,12 @@ import pytest
 from python.double_slit_complementarity_control import (
     cleared_duality,
     complementarity_squares,
+    controlled_phase_flip_gap,
     dephasing_off_diagonals,
     dilation_block,
     dilation_is_orthogonal,
     eraser_marginals,
+    eraser_unconditional,
     mixed_detector_gap,
     non_establishment,
     sorkin_i3,
@@ -35,6 +37,7 @@ from python.wdp_generator_crosswalk_control import (
     leibniz_holds,
     quarter_turn,
     rational_chsh_bounds,
+    rotation_population_witness,
     sample_pair,
 )
 
@@ -77,6 +80,53 @@ def test_slit_duality_nine_tenths_one_tenth() -> None:
     vis_num, dist_num, mass = cleared_duality(9, 1, 10, 1)
     assert (vis_num, dist_num, mass) == (36, 64, 100)
     assert vis_num + dist_num == mass
+
+
+def test_rotation_population_witness_splits_the_fiber() -> None:
+    report = rotation_population_witness()
+    assert report["shared_report"] == (Fraction(9, 25), Fraction(16, 25))
+    assert report["populations_input_minus"] == report["shared_report"]
+    assert report["input_populations_agree"] is True
+    assert report["rotated_plus"] == (Fraction(-7, 25), Fraction(24, 25))
+    assert report["populations_plus"] == (Fraction(49, 625), Fraction(576, 625))
+    assert report["rotated_minus"] == (Fraction(1), Fraction(0))
+    assert report["populations_minus"] == (Fraction(1), Fraction(0))
+    assert report["interference_plus"] == Fraction(-288, 625)
+    assert report["interference_minus"] == Fraction(288, 625)
+    assert report["plus_decomposition"] == Fraction(49, 625)
+    assert report["minus_decomposition"] == Fraction(1)
+    assert report["section_prediction"] == report["populations_plus"]
+    assert report["section_prediction"] != report["populations_minus"]
+    assert report["section_misses_other"] is True
+
+
+def test_controlled_phase_flip_splits_visibility_from_trace_norm() -> None:
+    report = controlled_phase_flip_gap(
+        Fraction(9, 10),
+        Fraction(1, 10),
+        (Fraction(3, 4), Fraction(1, 4)),
+    )
+    assert report["phase_factor"] == Fraction(1, 2)
+    assert report["coherence_square"] == Fraction(1, 4)
+    assert report["visibility_square"] == Fraction(9, 100)
+    assert report["distinguishability"] == Fraction(4, 5)
+    assert report["distinguishability_square"] == Fraction(16, 25)
+    assert report["distinguishability_square"] == Fraction(64, 100)
+    assert report["trace_norm"] == Fraction(4, 5)
+    assert report["sum"] == Fraction(73, 100)
+    assert report["gap"] == Fraction(27, 100)
+    assert report["visibility_square"] != 1 - report["distinguishability_square"]
+
+
+def test_eraser_unconditional_weights_conditionals() -> None:
+    report = eraser_unconditional(1, 1, 1, Fraction(1, 2))
+    assert report["plus"] == 4
+    assert report["minus"] == 0
+    assert report["unconditional"] == report["f_u"]
+    assert report["unconditional"] == 2
+    other = eraser_unconditional(1, 1, 1, Fraction(1, 4))
+    assert other["unconditional"] == Fraction(1)
+    assert other["unconditional"] != other["f_u"]
 
 
 def test_mixed_detector_gap_is_strict() -> None:

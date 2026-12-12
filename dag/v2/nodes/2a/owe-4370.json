@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
+      "content_sha256": "4601cd3e07bf7643186f9a827c9d5f8ea32b091f335c67dce27adc146386dae9",
       "kind": "local_disk",
       "path": "fm/lean/nf/NormalFormsCore.lean",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-24370. Recovered claim (low value): Quantile sketch routing: Repair iff count>0 and error<=tolerance, else Recompute (quantile_* theorems) Read in fm/lean/Math/Computability/NormalFormsCore.lean (sha256 41d66f85238b), lines 264-287. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "f2be5d493a60c31e0820207b1a9600c137983086afa407aff3f02f847c571114",

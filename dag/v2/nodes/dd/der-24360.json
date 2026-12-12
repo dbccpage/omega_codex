@@ -22,9 +22,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "25b81aaad39283d07b4af99705ffc6a32f092334597702e406a2f45bd3d1da42",
+      "content_sha256": "eb8e353420d8a745725b8fa22fbdccb6f27e78f8fbb1efba02f08f7932f3f62a",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/GrammarDepthCeiling.lean",
+      "path": "fm/lean/Archive/GrammarDepthCeiling.lean",
       "role": "document_reference"
     }
   ],
@@ -47,7 +47,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Nesting a declared unary operator to any depth over a term with declared symbols/operators introduces no undeclared symbol or operator (fixed_alphabet_nesting_preserves_declarations).",
   "statement_sha256": "daee3af4bd6bf7003240f4a12385e629daea7597708fe492886a06bb4ab4562e",

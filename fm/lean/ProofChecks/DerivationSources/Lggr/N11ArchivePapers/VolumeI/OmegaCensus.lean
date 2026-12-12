@@ -1,6 +1,6 @@
-import WitnessedDifference.EvaluatorGluingDefect
-import ZeroEquivalence
-import RetentionAndRefusal
+import Aleph.«1.1.0.0.21.EvaluatorGluingDefect»
+import Aleph.«0.0.2.1.1.ZeroEquivalence»
+import Aleph.«1.2.0.0.43.RetentionAndRefusal»
 import WitnessedDifference.FiberMinimaxAcceptor
 import WitnessedDifference.PathSum
 set_option pp.universes false

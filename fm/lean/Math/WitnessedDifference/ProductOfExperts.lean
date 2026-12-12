@@ -1,5 +1,5 @@
-import WitnessedDifference.ConstructiveOrderedField
-import WitnessedDifference.ConstructiveRationalHost
+import Algebra.ConstructiveOrderedField
+import Algebra.ConstructiveRationalHost
 
 /-! F4 finite common-support normalization and the declared Gibbs product law.
 No real exponential is constructed. Nonnegative expert scores need not be <=1.

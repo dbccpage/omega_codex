@@ -1,4 +1,4 @@
-import OmegaCodex.Core
+import Aleph.«0.4.4.0.23.Core»
 
 /-!
 # One Way of Seeing — recovery: the two moves over abstract comparison data

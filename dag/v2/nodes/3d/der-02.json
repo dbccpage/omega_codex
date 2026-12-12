@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/loose_files/TorsorAndOperations.lean",
+      "file": "fm/lean/AnomalonCosmos/TorsorAndOperations.lean",
       "kind": "lean_decl",
       "module": "TorsorAndOperations",
       "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json",

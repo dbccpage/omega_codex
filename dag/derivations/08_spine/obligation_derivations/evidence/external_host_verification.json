@@ -2,6 +2,14 @@
   "lean": "4.33.0",
   "lean_commit": "d8b18978322de05a8f3dba51ef03cf5461676c17",
   "mathlib_commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "census_sha256_status": "sha256 and theorem_dependencies below are the recorded census and are not replaced by the Aleph absorption",
+  "aleph_owners": {
+    "LocalCalculus": "Aleph.«0.6.3.0.0.LocalCalculus»",
+    "ActivationScore": "Aleph.«0.6.3.0.1.ActivationScore»",
+    "SingleCrossing": "Aleph.«0.6.3.0.2.SingleCrossing»",
+    "ActivationReal": "Aleph.«0.6.3.0.2.SingleCrossing»",
+    "FixedInterpreter": "Aleph.«0.8.4.0.0.BoundedMachineEvaluation»"
+  },
   "tfqm_commit": "fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d",
   "tfqm_file_sha256": {
     "fm/lean/Studies/GenesisCompTM.lean": "5e02374ea98ced960a8d3deef1dd84f1b0d053ef00b268d66804af665e2dfe5c",

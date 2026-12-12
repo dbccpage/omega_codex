@@ -1,10 +1,12 @@
 # Anomalon Cosmos (`atlas/papers/000_anomalon_cosmos/`)
 
 **AuthorityEffect:** None.  
-**Status:** Extended Cosmos Spine (`ANA-000-PREGEN` -> `ANA-001-SN` -> `ANA-002-MSSN` -> `ANA-003-GEN` -> `ANA-004-WDP` -> `ANA-005-LGGR` -> `ANA-006-COGOPS`), with historical provenance under `provenance/cosmos/` and active Moscow/swarm runtime track under `experiments/anomalon/`.  
-**Primary Sources:** [`ANA-003-GEN/`](ANA-003-GEN/README.md) *(8-chapter `GenesisAtlas`)*, [`ANA-004-WDP/`](ANA-004-WDP/README.md) *(WDP edition 2.4.5)*, [`ANA-005-LGGR/`](ANA-005-LGGR/README.md) *(LGGR Volumes I–VIII)*, [`ANA-006-COGOPS/`](ANA-006-COGOPS/README.md) *(cognitive operations, institutional warrant & inquiry)*, [`ANA-001-SN/lean4/SnArithmetic.lean`](ANA-001-SN/lean4/SnArithmetic.lean), [`provenance/cosmos/`](provenance/cosmos/cosmos.md), [`fm/lean/SourceTaxonomy.md`](../../../fm/lean/SourceTaxonomy.md), [`code/rust/ARCHITECTURE.md`](../../../code/rust/ARCHITECTURE.md), [`dag/`](../../../dag/README.md), [`experiments/0_u0_u1_genesis_results/GENESIS.md`](../../../experiments/0_u0_u1_genesis_results/GENESIS.md), and [`experiments/anomalon/README.md`](../../../experiments/anomalon/README.md).
+**Status:** Extended Cosmos Spine (`ANA-000-PREGEN` -> `ANA-001-SN` -> `ANA-002-MSSN` -> `ANA-003-GEN` -> `ANA-004-WDP` -> `ANA-005-LGGR` -> `ANA-006-COGOPS`), plus registers [`ANA-007-FIN-OBS-CALC`](ANA-007-FIN-OBS-CALC/README.md) and [`ANA-008-PROJ-OBS`](ANA-008-PROJ-OBS/README.md) for the finite-obstruction and projection-obstruction bands. The early Cosmos proofs in Aleph and the active Moscow/swarm runtime track under `experiments/anomalon/`.  
+**Primary Sources:** [`ANA-003-GEN/`](ANA-003-GEN/README.md) *(8-chapter `GenesisAtlas`)*, [`ANA-004-WDP/`](ANA-004-WDP/README.md) *(WDP edition 2.4.5)*, [`ANA-005-LGGR/`](ANA-005-LGGR/README.md) *(LGGR Volumes I–VIII)*, [`ANA-006-COGOPS/`](ANA-006-COGOPS/README.md) *(cognitive operations, institutional warrant & inquiry)*, [`ANA-001-SN/lean4/SnArithmetic.lean`](ANA-001-SN/lean4/SnArithmetic.lean), [Cosmos proofs in Aleph](../../../fm/lean/Aleph/README.md#cosmos-provenance), [`fm/lean/SourceTaxonomy.md`](../../../fm/lean/SourceTaxonomy.md), [`code/rust/ARCHITECTURE.md`](../../../code/rust/ARCHITECTURE.md), [`dag/`](../../../dag/README.md), [`experiments/0_u0_u1_genesis_results/GENESIS.md`](../../../experiments/0_u0_u1_genesis_results/GENESIS.md), and [`experiments/anomalon/README.md`](../../../experiments/anomalon/README.md).
 
-This folder houses the Anomalon Cosmos reconstruction from Pre-Genesis (`<>`) through the Witnessed Difference Programme (`ANA-004-WDP`), the Local Green, Global Red series (`ANA-005-LGGR`), and Cognitive Operations & Institutional Inquiry (`ANA-006-COGOPS`), plus the relocated genesis provenance studies inside their matching level `docs/` folders and `provenance/cosmos/`. All claims and transitions hold strictly **on terms** (`Terms`, `holds_on`, `supplies_terms`) and record what was checked in a typed `Receipt`. Nothing here assigns final standing off the declared terms, and every result keeps four layers separate: **(1) formal distinction**, **(2) structural obstruction**, **(3) operational specification**, and **(4) performed witnessing**.
+This folder houses the Anomalon Cosmos reconstruction from Pre-Genesis (`<>`) through the Witnessed Difference Programme (`ANA-004-WDP`), the Local Green, Global Red series (`ANA-005-LGGR`), and Cognitive Operations & Institutional Inquiry (`ANA-006-COGOPS`), plus the relocated genesis provenance studies inside their matching level `docs/` folders. All claims and transitions hold strictly **on terms** (`Terms`, `holds_on`, `supplies_terms`) and record what was checked in a typed `Receipt`. Nothing here assigns final standing off the declared terms, and every result keeps four layers separate: **(1) formal distinction**, **(2) structural obstruction**, **(3) operational specification**, and **(4) performed witnessing**.
+
+Reusable mathematics for ANA-000 through ANA-003 is `fm/lean/Aleph`. The papers explain that library. Reading order is not a proof dependency. The alignment register is [`CANONICAL_ALEPH_ALIGNMENT.md`](CANONICAL_ALEPH_ALIGNMENT.md). The mark does not generate a later paper's carriers.
 
 The `ANA-001` arithmetic appendix (§7) studies what a signed prime sum can detect about the zeros of zeta and where the independent cancellation argument stops: [Signed prime sums at modulus one](ANA-001-SN/docs/signed_sum_audit.md).
 
@@ -22,7 +24,7 @@ Starting from the raw two-byte mark `<>` (`[0x3C, 0x3E]`), **what must parties s
 3. **What parties can derive on those `Terms`:**
    - Constructive isomorphism from `Licensed` offers to `beginningBill` (`oneOcc` / `d2`), separating `x = ("<>", Bool, id)` from `y = ("<>", Unit, const false)`.
    - Exact report-factorization criteria (`q` descends through `p` iff `q` is constant on every `p`-fiber), finite pigeonhole and `S(n)` stage bounds (`ANA-001-SN`), grammar/horizon/one-copy bounds (`ANA-002-MSSN`), multi-observer gluing and authorization boundaries (`ANA-003-GEN`), and dual-certified `l^1` cochain / presheaf / source-bound replay checks (`ANA-004-WDP`).
-4. **One owner per concept:**
+4. **Where each paper explains a concept** (`fm/lean/Aleph` owns the reusable mathematics):
    - Pre-Genesis `<>` <-> `oneOcc` bridge and `(X, D, Z)` ground: [`ANA-000-PREGEN`](ANA-000-PREGEN/paper.md).
    - `S(n)` reporting towers, `LawfulLift`, `HasCapacity`, arithmetic completions (`Tally`, `BalInt`, `SnGauss`, `SnGaussRat`), and `SubsetSchedule`: [`ANA-001-SN`](ANA-001-SN/paper.md).
    - `MSS-N` 101-row specification atlas, Ascent Triad, EBNF alphabets/starts, `MssnObstructionDetector`, finite horizon (`SameReportTree`), and endogenous limits: [`ANA-002-MSSN`](ANA-002-MSSN/paper.md).
@@ -30,14 +32,16 @@ Starting from the raw two-byte mark `<>` (`[0x3C, 0x3E]`), **what must parties s
    - Witnessed Difference Programme (finite cochains, presheaves, observer completion, `Layer8Fda`, `authority_gap`, `authorization_incompleteness`, and source-bound replay): [`ANA-004-WDP`](ANA-004-WDP/README.md).
    - Local Green, Global Red (path kernels, gluing, completion-relative obstructions, projection residuals, and observer-fiber minimax error floors): [`ANA-005-LGGR`](ANA-005-LGGR/README.md).
    - Cognitive Operations & Limits of Knowing (contextual prediction, institutional warrant, bounded correction, and embedded observers): [`ANA-006-COGOPS`](ANA-006-COGOPS/README.md).
-   - Genesis provenance sources (`cosmos.md`, `Anomalon.lean`, early prototypes): [`provenance/cosmos/`](provenance/cosmos/cosmos.md).
+   - Finite obstruction calculus (repair and certification of a supplied finite record, kept apart from the action a supplied authority allows). Paper 080 lives in [`ANA-007-FIN-OBS-CALC`](ANA-007-FIN-OBS-CALC/README.md); the other manuscripts stay in band 002.
+   - Projection obstruction (a supplied map descends through a supplied report exactly when it carries each report fiber into one report fiber). Register only; manuscripts stay in band 003: [`ANA-008-PROJ-OBS`](ANA-008-PROJ-OBS/README.md).
+   - Early Cosmos proofs, finite checks and pinned editions: [Cosmos proofs in Aleph](../../../fm/lean/Aleph/README.md#cosmos-provenance).
    - Active runtime/swarm engineering companion track (Moscow 7-component architecture & Woland swarm replay): [`experiments/anomalon/`](../../../experiments/anomalon/README.md).
 
 ---
 
 ## 2. Resolved Disk Layout & Outline Reconciliation
 
-The prior draft outline stopped at `ANA-004-WDP` (`?` resolved as `ANA-003-GEN`, `tentative` resolved as `ANA-004-WDP`). The extended layout consolidates `ANA-005-LGGR`, `ANA-006-COGOPS`, level-matched `genesis_results` folders (`u0_eschaton_archive`, `u0_decision_memory`, `authorization_incompleteness`), and `provenance/cosmos/` alongside the five base levels:
+The prior draft outline stopped at `ANA-004-WDP` (`?` resolved as `ANA-003-GEN`, `tentative` resolved as `ANA-004-WDP`). The extended layout consolidates `ANA-005-LGGR`, `ANA-006-COGOPS`, and level-matched `genesis_results` folders (`u0_eschaton_archive`, `u0_decision_memory`, `authorization_incompleteness`) alongside the five base levels: `ANA-007-COSMOS-LADDER` is already on disk and keeps the bare level id `ANA-007`. [`ANA-007-FIN-OBS-CALC`](ANA-007-FIN-OBS-CALC/README.md) holds paper 080 from [`002_finite_obstruction_calculus`](../002_finite_obstruction_calculus/README.md); the other manuscripts in that band stay there. [`ANA-008-PROJ-OBS`](ANA-008-PROJ-OBS/README.md) registers [`003_projection_obstruction`](../003_projection_obstruction/README.md) without moving those manuscripts.
 
 ```text
 atlas/papers/000_anomalon_cosmos/
@@ -45,8 +49,6 @@ atlas/papers/000_anomalon_cosmos/
 ├── COSMOS_ASSEMBLY.md           # First working assembly route (engine_wdp --bin cosmos_assembly) & Star Map summary
 ├── CLAIM_LEDGER.md              # Unified Claim ID -> Terms -> Lean 4 -> Rust ledger (M6)
 ├── ESTATE_INVENTORY.md          # Tracked estate, crate retirement & provenance inventory
-├── provenance/
-│   └── cosmos/                  # Relocated 0_jeremys_insanity/cosmos provenance (cosmos.md, Anomalon.lean)
 ├── ANA-000-PREGEN/              # Level 0: Pre-Genesis (<> -> OWE-05 <-> Beginning.lean) + levels/ + education/ (41 files excl. .lake/)
 │   ├── paper.md
 │   ├── paper_claim_ledger.md
@@ -94,7 +96,13 @@ atlas/papers/000_anomalon_cosmos/
 │   └── code/
 ├── ANA-005-LGGR/                # Level 5: Local Green, Global Red Volumes I-VIII (370 files)
 │   └── README.md
-└── ANA-006-COGOPS/              # Level 6: Cognitive Warfare & Limits of Knowing library (1,657 files)
+├── ANA-006-COGOPS/              # Level 6: Cognitive Warfare & Limits of Knowing library (1,657 files)
+│   └── README.md
+├── ANA-007-COSMOS-LADDER/       # On-disk ladder; bare level id ANA-007
+│   └── README.md
+├── ANA-007-FIN-OBS-CALC/        # Register for band 002; manuscripts stay there
+│   └── README.md
+└── ANA-008-PROJ-OBS/            # Register for band 003; manuscripts stay there
     └── README.md
 ```
 
@@ -106,9 +114,9 @@ atlas/papers/000_anomalon_cosmos/
 
 ---
 
-## 3. Canonical Reading Path (`ANA-000` -> `ANA-006-COGOPS`)
+## 3. Canonical Reading Path (`ANA-000` -> `ANA-006-COGOPS`, then two band registers)
 
-Follow this single indexed reading path from `<>` through `ANA-006-COGOPS`, paired with the companion lesson path in [`experiments/0_u0_u1_genesis_results/reading_path/`](../../../experiments/0_u0_u1_genesis_results/reading_path/00_who_is_in_scope.md), the unified ledger [`CLAIM_LEDGER.md`](CLAIM_LEDGER.md), and [`ESTATE_INVENTORY.md`](ESTATE_INVENTORY.md):
+Follow this single indexed reading path from `<>` through `ANA-006-COGOPS`, then the two band registers, paired with the companion lesson path in [`experiments/0_u0_u1_genesis_results/reading_path/`](../../../experiments/0_u0_u1_genesis_results/reading_path/00_who_is_in_scope.md), the unified ledger [`CLAIM_LEDGER.md`](CLAIM_LEDGER.md), and [`ESTATE_INVENTORY.md`](ESTATE_INVENTORY.md):
 
 | Step | Level & Primary Document | Core Focus & First-Need `Terms` | Companion Reading-Path Link | Status |
 | --- | --- | --- | --- | --- |
@@ -119,6 +127,8 @@ Follow this single indexed reading path from `<>` through `ANA-006-COGOPS`, pair
 | **5** | [`ANA-004-WDP/README.md`](ANA-004-WDP/README.md) | WDP ed. 2.4.5 + [`docs/authorization_incompleteness/`](ANA-004-WDP/docs/authorization_incompleteness/README.md): `Q^1` / `H^1` linear repair, `presheaf` gluing (`DER-52`), `question_preserving_encoding`, `Layer8Fda` authorization firewall, `authority_gap`, `genesis_report_runtime` replay, and `reconstruction_certificate` limits. | [06 · What the model supplies](../../../experiments/0_u0_u1_genesis_results/reading_path/06_what_the_model_supplies.md) | `ACTIVE_CORE_WDP` (`GEN-WDP-O01..O05` `OPEN`) |
 | **6** | [`ANA-005-LGGR/README.md`](ANA-005-LGGR/README.md) | **LGGR Volumes I–VIII:** Boolean evaluator defects (`Delta_E`), local-green/global-red organizational gluing, completion-relative obstructions, projection residuals, and observer-fiber minimax error floors (`hidden_chord_square.md`, `editable_chord_square.md`). | [LGGR Index](ANA-005-LGGR/local_green_global_red_monograph_index.md) | `MERGED_SERIES` (`370` files; `lggr_derivations` compiles, joins `cosmos_assembly`, and passes `repo::tests::map_round_trips`, `2 passed; 0 failed`) |
 | **7** | [`ANA-006-COGOPS/README.md`](ANA-006-COGOPS/README.md) | **Cognitive Operations & Limits of Knowing (`010`–`247`):** embedded observers (`EmbeddedLimits.lean`), contextual prediction, institutional warrant (`institutional_darkening/`, `institutional_knowledge_transfer/`), and assertion auditing. | [CogOps Reader Guide](ANA-006-COGOPS/reading_guide.md) | `MERGED_LIBRARY` (`1,657` files; frozen SHA-256 `reading_edition.json` predates current `110_.../paper.md`) |
+| **8** | [`ANA-007-FIN-OBS-CALC/README.md`](ANA-007-FIN-OBS-CALC/README.md) | Finite obstruction calculus. Paper 080, the conditional density lift, lives in this folder. A finite check can settle an evidence question while a supplied authority term leaves the action open. | [Band 002](../002_finite_obstruction_calculus/README.md) | `MOVED` for paper 080; the other band 002 manuscripts remain in place. `ANA-007-COSMOS-LADDER` keeps bare `ANA-007`. |
+| **9** | [`ANA-008-PROJ-OBS/README.md`](ANA-008-PROJ-OBS/README.md) | Projection obstruction register. Descent through a supplied report holds exactly when the supplied map carries each report fiber into one report fiber. | [Band 003](../003_projection_obstruction/README.md) | `REGISTER` (manuscripts remain in the band) |
 
 Cross-estate pointers: [`COSMOS_ASSEMBLY.md`](COSMOS_ASSEMBLY.md) (first working `engine_wdp --bin cosmos_assembly` route & 4-label Star Map summary) · [`CLAIM_LEDGER.md`](CLAIM_LEDGER.md) (unified `Claim ID -> Terms -> Lean 4 -> Rust` map) · [`ESTATE_INVENTORY.md`](ESTATE_INVENTORY.md) (provenance, crate retirement, and copy grouping) · [`dag/derivations/owe_05_occurrence_license/README.md`](../../../dag/derivations/owe_05_occurrence_license/README.md) (`OWE-05` dossier).
 
@@ -138,6 +148,8 @@ Every level transports **one two-history pair `(x, y)`** sharing the old report 
 | **`ANA-004` (`WDP`)** | Transported `C^0` cochains `x = [0, 0, 0]` (`f_x(t) = 0`) vs `y = [1, 1, 1]` (`f_y(t) = 1`), or `haltedBlank` vs `haltedMarked` (`authorization_incompleteness`) | Unanchored `C^1` differences `R(x) = R(y) = edges([0, 0, 0])`, or control report `stay` | `Task::ValueAtZero` requires `A(x) = 0 != 1 = A(y)` (or blank vs marked tape cell) | `C^0` anchor `f(0)`, 3-window compatibility (`DER-52` / `presheaf`), `Layer8Fda` external verifier, and `authority_gap` + `genesis_report_runtime` / `tfqm_auth_incompleteness` replay |
 | **`ANA-005` (`LGGR`)** | Local-green chords/paths passing local edge/desk checks vs obstructed global circuit (`hidden_chord_square`) | Identical local green checks and equal scalar repair cost | Distinct global repairs required (`e01` vs `e32`; nonzero `Delta_E` / minimax floor) | Separating chord/path coordinate, explicit completion target, and `DualWitnessCertificate` |
 | **`ANA-006` (`COGOPS`)** | `blind_source` / `institutional_darkening` pairs (`live` vs `trusted_misreport`, capable vs erased review desk) | Identical public score/count report or summary table | Opposite warrant or external correction status | Bound execution receipt matching target snapshot, independent lineage root, and probe oracle session |
+| **`ANA-007-FIN-OBS-CALC`** | Evidence settled by a finite check, action still open (`160` authority firewall) | The finite record answers the evidence question | The action is not licensed by that answer | A separate authority term. This row points at band 002; it does not move the manuscripts. |
+| **`ANA-008-PROJ-OBS`** | Two carrier points in one report fiber whose images do not share a report | `p(x) = p(y)` | `p(T x)` differs from `p(T y)` | The map `T` is supplied. A section-selected map is not descent. Manuscripts stay in band 003. |
 
 ### Active Runtime & Swarm Companion Track (`experiments/anomalon/`)
 
@@ -177,7 +189,7 @@ Every active level paper under `atlas/papers/000_anomalon_cosmos/` adheres to:
 
 ## 7. Claim-Hygiene Summary
 
-1. **What it supports:** One reconciled directory layout and indexed reading path across `ANA-000-PREGEN`, `ANA-001-SN`, `ANA-002-MSSN`, `ANA-003-GEN`, `ANA-004-WDP`, `ANA-005-LGGR`, and `ANA-006-COGOPS` (with level-matched genesis provenance folders and a companion index to `experiments/anomalon/`), carrying the running pair `(x, y)` and recording preserved, qualified, refuted, and open statuses across levels.
+1. **What it supports:** One reconciled directory layout and indexed reading path across `ANA-000-PREGEN`, `ANA-001-SN`, `ANA-002-MSSN`, `ANA-003-GEN`, `ANA-004-WDP`, `ANA-005-LGGR`, `ANA-006-COGOPS`, the on-disk `ANA-007-COSMOS-LADDER`, and the band registers `ANA-007-FIN-OBS-CALC` and `ANA-008-PROJ-OBS` (with level-matched genesis provenance folders and a companion index to `experiments/anomalon/`), carrying the running pair `(x, y)` and recording preserved, qualified, refuted, and open statuses across levels.
 2. **What it does not support:** Discharging `OWE-05`'s external occurrence license, bridging `TFQ-0514` item cost `(2, 1)` to glyph counts, authorizing external grants in `Layer8Fda`, treating historical `reading_edition.json` hashes or `lggr_derivations` (`selectors.rs:2` compile failure) as green, or treating Moscow Wave 1 manifest-count failures as passing.
-3. **Narrowest defensible claim:** Serves as the `AuthorityEffect: None` canonical reading index and structural map for the seven on-disk Anomalon Cosmos levels (`ANA-000`..`ANA-006-COGOPS`) and relocated provenance folders, while indexing `experiments/anomalon/` as the separate runtime/swarm companion track with its measured test results.
+3. **Narrowest defensible claim:** Serves as the `AuthorityEffect: None` canonical reading index and structural map for `ANA-000`..`ANA-006-COGOPS`, the on-disk `ANA-007-COSMOS-LADDER`, and the registers `ANA-007-FIN-OBS-CALC` and `ANA-008-PROJ-OBS`. Paper 080 has moved into `ANA-007-FIN-OBS-CALC`. The other band 002 manuscripts and all of band 003 stay where they are. `experiments/anomalon/` stays the separate runtime/swarm companion track.
 4. **Next test needed:** Verify all updated relative Markdown links resolve on disk, re-run `ANA-003-GEN` tests/bindings plus scoped Cargo checks (`tfqm_auth_incompleteness`, `codex_check_common`, `inquiry-boundary`, `checks_g08`, `checks_g09`, `checks_g06`), and separately track repairs for `code/rust/lggr/selectors.rs` and Moscow Wave 1 manifest drift.

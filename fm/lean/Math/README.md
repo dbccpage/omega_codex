@@ -8,7 +8,7 @@ The [directory move](https://github.com/dbccpage/omega_codex/commit/566657d0f9a7
 
 ## Finding a file by subject
 
-The [placement register](Placement/README.md) covers the 453 original root sources and pairs comparator challenges with their implementation modules. From the repository root, run `python fm/audit_math_placements.py --find mub` to see how related sources have different owners, or use `--list` for the full inventory.
+The [placement register](Placement/README.md) covers the 453 original root sources and pairs comparator challenges with their implementation modules. From the repository root, run `python fm/code/audit_math_placements.py --find mub` to see how related sources have different owners, or use `--list` for the full inventory.
 
 ## Omega Codex libraries
 

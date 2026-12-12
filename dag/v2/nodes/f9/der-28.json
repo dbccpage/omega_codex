@@ -8,9 +8,9 @@
       "file": "fm/lean/Derivations/Studies/InternalMetatheory.lean",
       "kind": "lean_decl",
       "module": "InternalMetatheory",
-      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json",
+      "receipt_path": "dag/derivations/integration/verification/aleph_wave2/internal_metatheory.json",
       "role": "primary_lean_proof",
-      "source_sha256": "242b6eae8c67a959c3d849a7dba5d0b87079ddffb66b616d15bd92e45785e0da",
+      "source_sha256": "7224073fb23fb4ef266d150e179c6947ceb0db5fef75c73c7ae7a5025b956b2f",
       "theorems": [
         "oq08_full_guard_trace_commutes_at_zero_adm_ret_cost",
         "singleton_view_bounded_eq",
@@ -101,7 +101,7 @@
     "OQ-08",
     "RT-12"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Establishes multi-step trace commutation between FullWDPWorld and pinned legacy Represented.World replay at zero admission/retention cost (oq08_full_guard_trace_commutes_at_zero_adm_ret_cost), constructs the singleton-view embedding embedHWorld : HWorld -> Bool -> World and event map embedHEv : HEv -> Event (singleton_view_bounded_eq, singleton_view_mem_map_iff), shows unconditional commutation on admitTok, require, and setBudget events (embedHWorld_commutes_admit_require_budget), and characterizes exact addView step agreement iff v notin hw.views, increaseB (embedHWorld hw licensed) [v] = true, and licensed = true (embedHWorld_addView_commutes_of_novel_separating_licensed, embedHWorld_addView_accepted_iff), narrowing OWE-12 to non-singleton multi-locus views and prose-level cost-accounting reconciliation.",
   "statement_sha256": "67ea51489f18cbfd9646556b70be95c52c73e1e5ce2ea718d9e16c240279ca13",

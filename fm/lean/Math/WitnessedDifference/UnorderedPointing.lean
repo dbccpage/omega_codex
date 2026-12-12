@@ -1,4 +1,4 @@
-import WitnessedDifference.PointedInitiality
+import Aleph.«0.0.2.0.0.PointedInitiality»
 
 /-!
 # Unordered pointings
@@ -20,12 +20,12 @@ of two-ness; the price of producing the two ends of a symmetric single-edge rela
 data (OWE-202); any minimum (no comparison class and no cost measure is fixed under which
 an unordered pointing is least).
 
-Imports only `WitnessedDifference.PointedInitiality`.
+The pointed morphisms come from `Aleph.«0.0.2.0.0.PointedInitiality»`.
 -/
 
 namespace WitnessedDifference.UnorderedPointing
 
-open WitnessedDifference.PointedInitiality
+open Aleph.PointedRelations
 
 /-- Morphism that preserves the pointing only as an unordered pair. -/
 structure UHom (P Q : PtdRel) where

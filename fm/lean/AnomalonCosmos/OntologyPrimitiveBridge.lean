@@ -1,6 +1,6 @@
 
 import OntologyBasic
-import PrimitiveTerminalPacket
+import Aleph.«0.8.2.1.2.ReportedBoundaries»
 
 
 namespace FiniteCosmology
@@ -69,7 +69,7 @@ theorem repaired_primitive_packet_claim_has_authority
     {C : ObstructionClassifier Q} {q : Q}
     (packet : TerminalPacket C q)
     {descendsToPrimitiveDifference descendsToStructure : Prop}
-    (hRepaired : PacketRepaired packet)
+    (hRepaired : ReportedRepaired packet)
     (hDescent : descendsToPrimitiveDifference ∨ descendsToStructure) :
     (claimPacketFromPrimitiveTerminal packet
       descendsToPrimitiveDifference descendsToStructure).HasAuthority := by

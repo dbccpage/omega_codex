@@ -16,6 +16,7 @@ pub struct CheckMemo {
     pub file_sha: BTreeMap<String, Result<String, String>>,
     pub json_cache: BTreeMap<String, Result<Value, String>>,
     pub lean_imports: BTreeMap<String, Vec<String>>,
+    scoped_sources: Option<BTreeMap<(String, String), BTreeMap<String, String>>>,
     pub gated_vars: BTreeMap<String, Vec<String>>,
 }
 
@@ -44,6 +45,31 @@ impl CheckMemo {
             });
         self.json_cache.insert(rel.to_string(), res.clone());
         res
+    }
+
+    fn scoped_sources_for(&mut self, reader: &dyn StoreReader, module: &str, receipt: &str) -> BTreeMap<String, String> {
+        let sources = self.scoped_sources.get_or_insert_with(|| {
+            let mut sources = BTreeMap::new();
+            let registry = reader.read_repo_bytes("dag/derivations/integration/verification/lean_receipt_modules.json")
+                .ok().and_then(|bytes| serde_json::from_slice::<Value>(&bytes).ok());
+            if let Some(rows) = registry.as_ref().and_then(|table| table.get("modules")).and_then(Value::as_array) {
+                for row in rows {
+                    if row.get("scoped_project").and_then(Value::as_bool) != Some(true) {
+                        continue;
+                    }
+                    if let (Some(name), Some(path), Some(bindings)) = (
+                        row.get("module").and_then(Value::as_str),
+                        row.get("receipt").and_then(Value::as_str),
+                        row.get("scoped_import_sources").and_then(Value::as_object),
+                    ) {
+                        let resolved = bindings.iter().filter_map(|(key, value)| Some((key.clone(), value.as_str()?.to_owned()))).collect();
+                        sources.insert((name.to_owned(), path.to_owned()), resolved);
+                    }
+                }
+            }
+            sources
+        });
+        sources.get(&(module.to_owned(), receipt.to_owned())).cloned().unwrap_or_default()
     }
 
     pub fn lean_imports_for(&mut self, reader: &dyn StoreReader, rel: &str) -> Vec<String> {
@@ -488,19 +514,34 @@ pub fn verify_lean_locator(
     };
 
     // Check transitive closure completeness if module maps via lean_module_source or root file
-    let expected_closure = compute_lean_closure(reader, memo, relocations, module, file);
+    let scoped_sources = if receipt.get("scoped_lakefile_sha256").is_some() {
+        memo.scoped_sources_for(reader, module, rec_rel)
+    } else {
+        BTreeMap::new()
+    };
+    for (name, source) in &scoped_sources {
+        if let Err(error) = codex_check_common::validate_scoped_import(name, source) {
+            failures.push(format!("{context}: {error}"));
+        }
+    }
+    let expected_closure = compute_lean_closure(reader, memo, relocations, &scoped_sources, module, file);
+    for (name, source) in &scoped_sources {
+        if expected_closure.get(name).map(String::as_str) != Some(lean_source_path(relocations, source)) {
+            failures.push(format!("{context}: scoped source {source} is not imported as {name}"));
+        }
+    }
     let recorded: BTreeSet<_> = closure.keys().map(|key| lean_source_path(relocations, key)).collect();
     if recorded.len() != closure.len() {
         failures.push(format!("{context}: Lean receipt '{rec_rel}' repeats a relocated import"));
     }
-    for exp_rel in &expected_closure {
-        if !recorded.contains(exp_rel.as_str()) {
+    let expected_set: BTreeSet<&str> = expected_closure.values().map(String::as_str).collect();
+    for exp_rel in &expected_set {
+        if !recorded.contains(exp_rel) {
             failures.push(format!(
                 "{context}: Lean receipt '{rec_rel}' import_closure omits transitive import '{exp_rel}'"
             ));
         }
     }
-    let expected_set: BTreeSet<&str> = expected_closure.iter().map(String::as_str).collect();
     for k in recorded {
         if !expected_set.contains(k) {
             failures.push(format!(
@@ -598,18 +639,25 @@ fn compute_lean_closure(
     reader: &dyn StoreReader,
     memo: &mut CheckMemo,
     relocations: &BTreeMap<String, String>,
+    scoped_sources: &BTreeMap<String, String>,
     root_module: &str,
     root_file: &str,
-) -> Vec<String> {
-    let module_path = format!("{}.lean", root_module.replace('.', "/"));
+) -> BTreeMap<String, String> {
+    let module_file = |name: &str| codex_check_common::lean_module_components(name)
+        .map(|parts| format!("{}.lean", parts.join("/")))
+        .unwrap_or_else(|| format!("{}.lean", name.replace('.', "/")));
+    let module_path = module_file(root_module);
     let package_dir = root_file.strip_suffix(&module_path);
     let mut seen = BTreeSet::from([root_module.to_string()]);
     let mut stack = vec![(root_module.to_string(), Some(root_file.to_string()))];
-    let mut out = Vec::new();
+    let mut out = BTreeMap::new();
     while let Some((m, explicit_rel)) = stack.pop() {
         let rel = explicit_rel.unwrap_or_else(|| {
+            if let Some(path) = scoped_sources.get(&m) {
+                return path.clone();
+            }
             if let Some(dir) = package_dir {
-                let local = format!("{dir}{}.lean", m.replace('.', "/"));
+                let local = format!("{dir}{}", module_file(&m));
                 if reader.repo_file_exists(&local) {
                     return local;
                 }
@@ -621,7 +669,7 @@ fn compute_lean_closure(
             continue;
         }
         if m != root_module {
-            out.push(rel.to_owned());
+            out.insert(m.clone(), rel.to_owned());
         }
         for imp in memo.lean_imports_for(reader, rel) {
             if seen.insert(imp.clone()) {
@@ -629,7 +677,6 @@ fn compute_lean_closure(
             }
         }
     }
-    out.sort();
     out
 }
 

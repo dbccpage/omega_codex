@@ -1,6 +1,6 @@
 import DerivationDagQMClosure
-import Level17HodgeDecomposition
-import L1cLpDuality
+import Aleph.«0.4.1.0.0.IntegerCochains»
+import Aleph.«0.4.1.1.0.CirculationBounds»
 
 namespace Reasoning.GradeOne.ConstructiveBounds
 

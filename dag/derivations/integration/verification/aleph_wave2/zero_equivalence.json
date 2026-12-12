@@ -1,0 +1,221 @@
+{
+  "verified": true,
+  "source": "fm/lean/Aleph/0.0.2.1.1.ZeroEquivalence.lean",
+  "source_sha256": "43e283dc07d1a8d03934305d0a1f241b3b4f8e7db8f7a72c1dd5da5b33dc2acb",
+  "direct_imports": {
+    "fm/lean/Aleph/0.0.0.0.3.Obstruction.lean": "276c44c77b782973f23166c9373fef3d76c535fd90807eeb79f75d3473218104",
+    "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean": "ccb04159351e1bf5debcd6d94ce21303bce6288abcbceec1f30ece029acfd4b3"
+  },
+  "import_closure": {
+    "fm/lean/Aleph/0.0.0.0.0.Mark.lean": "ff5a80f3c7661f23b8888a70447eaf69566ca13f51824971faaf97f15a126097",
+    "fm/lean/Aleph/0.0.0.0.1.Relation.lean": "fc3c515070efda4459440ef450878f7ae1733b37c5a2692fe6f1430b3e184967",
+    "fm/lean/Aleph/0.0.0.0.2.Reports.lean": "f7758acc637a651225690575617b5d30ef0f901a035c451ca69c87a930ffd04c",
+    "fm/lean/Aleph/0.0.0.0.3.Obstruction.lean": "276c44c77b782973f23166c9373fef3d76c535fd90807eeb79f75d3473218104",
+    "fm/lean/Aleph/0.0.1.1.0.BooleanDifference.lean": "ad1d943bd92c070b7b77928837f59d40b24e94ad64d8e1981524c49f382cef4b",
+    "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean": "ccb04159351e1bf5debcd6d94ce21303bce6288abcbceec1f30ece029acfd4b3",
+    "fm/lean/Aleph/0.2.1.0.0.Collision.lean": "d98f7bcf6c625217fe93b1d5ee9bb61febf9a86225b0c677ce94b73bb3d38436"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 66,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "zeroRel_ofComparison": [],
+    "zeroRel_equivalence": [],
+    "nonzero_irrefl": [],
+    "nonzero_symm": [],
+    "nonzero_implies_ne": [],
+    "classOf_eq_iff_zeroRel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nonzero_iff_classes_ne": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exists_nonzero_iff_distinct_classes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quotient_subsingleton_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unaryFactor_mk": [],
+    "unary_descends_iff": [
+      "Quot.sound"
+    ],
+    "unaryFactor_unique": [
+      "Quot.sound"
+    ],
+    "unary_no_factor_of_witness": [
+      "Quot.sound"
+    ],
+    "binaryFactor_mk": [],
+    "binary_descends_iff": [
+      "Quot.sound"
+    ],
+    "binaryFactor_unique": [
+      "Quot.sound"
+    ],
+    "binary_no_factor_of_witness": [
+      "Quot.sound"
+    ],
+    "zero_status_descends_iff_refines": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_status_descends_own": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deltaFactor_exists_iff_deltaCongruent": [
+      "Quot.sound"
+    ],
+    "pair_descends_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "localGreenGlobalRed_pair_obstruction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fromSetoid_zeroRel": [],
+    "forget_reconstruct_zeroRel": [],
+    "fromSetoid_exact_descends": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exact_descends_implies_zero_status": [
+      "Quot.sound"
+    ],
+    "four_fixtures_zero_status_descends": [
+      "propext",
+      "Quot.sound"
+    ],
+    "constantAllZero_one_class": [
+      "propext",
+      "Quot.sound"
+    ],
+    "constantAllZero_exact_descends": [
+      "Quot.sound"
+    ],
+    "nonconstantAllZero_one_class": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nonconstantAllZero_failure_witness": [],
+    "nonconstantAllZero_not_exact_descends": [
+      "Quot.sound"
+    ],
+    "binary_zeroRel_iff_eq": [
+      "propext"
+    ],
+    "binary_nonzero_iff_S2": [
+      "propext"
+    ],
+    "binary_two_classes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "binary_exact_descends": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rich_zeroRel_classes": [
+      "propext"
+    ],
+    "rich_two_classes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rich_failure_witness": [
+      "propext"
+    ],
+    "rich_not_exact_descends": [
+      "propext",
+      "Quot.sound"
+    ],
+    "presentation_inequality_without_class_inequality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same_zeroRel_different_values": [],
+    "same_zeroRel_different_descent": [
+      "Quot.sound"
+    ],
+    "finite_localGreenGlobalRed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "isolatedEdge_irrefl": [
+      "propext"
+    ],
+    "isolatedEdge_symm": [
+      "propext"
+    ],
+    "isolatedEdge_witness": [],
+    "isolatedEdge_not_zero_complement": [
+      "propext"
+    ],
+    "isolatedEdge_not_equivalence_complement": [
+      "propext"
+    ],
+    "empty_quotient": [
+      "propext",
+      "Quot.sound"
+    ],
+    "singleton_quotient": [
+      "propext",
+      "Quot.sound"
+    ],
+    "empty_exact_descends": [
+      "Quot.sound"
+    ],
+    "singleton_exact_descends": [
+      "Quot.sound"
+    ],
+    "empty_and_singleton_zero_status": [
+      "propext",
+      "Quot.sound"
+    ],
+    "relabel_zeroRel": [],
+    "relabel_nonzero": [],
+    "relabel_quotient_left_inverse": [
+      "Quot.sound"
+    ],
+    "relabel_quotient_right_inverse": [
+      "Quot.sound"
+    ],
+    "relabel_exact_descends_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "relabel_unary_descends_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_status_refuses_nonzero_identification": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nonzero_collision_violates_irrefl": [],
+    "static_kernel_does_not_determine_terminal": [],
+    "quotient_obstruction_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quotient_factors_iff": [
+      "Quot.sound"
+    ],
+    "relWitness_iff_quotient_obstruction": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "93d8c1d1b9140400c993cc231dc0cbb8d44bf6e30bfe87fab9e9cd5b11cbf101"
+}

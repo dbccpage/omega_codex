@@ -50,7 +50,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** On a singleton carrier (`Unit`), every binary relation coincides on the sole point and admits no irreflexive pair. Symmetry-breaking requires external pointing or an explicit orientation choice (`DER-331`, `DER-102`), not a swap-equivariant operation on `Bool`.
 
-- **Lean / Rust / Receipt Pointers** [TorsorAndOperations Lean](../../../fm/lean/AnomalonCosmos/loose_files/TorsorAndOperations.lean) · [Lean receipt](evidence/lean_receipts/torsor_and_operations_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+- **Lean / Rust / Receipt Pointers** [TorsorAndOperations Lean](../../../fm/lean/AnomalonCosmos/TorsorAndOperations.lean) · [Lean receipt](evidence/lean_receipts/torsor_and_operations_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
 
 countermodel: Any subsingleton carrier maps all indexed entries to the same point, yielding `R x x` on every pair; any deterministic single-choice readout on the 3-token swap orbit merges swapped offers.
 

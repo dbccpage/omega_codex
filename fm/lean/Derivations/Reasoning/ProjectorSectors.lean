@@ -1,5 +1,5 @@
 import C750Purity
-import CoupledRelationalProjectors
+import Aleph.«1.2.0.0.16.CoupledRelationalProjectors»
 
 namespace Reasoning.ProjectorSectors
 

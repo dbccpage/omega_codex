@@ -151,6 +151,70 @@ def dephasing_off_diagonals(steps: int = 3) -> tuple[Fraction, ...]:
     return tuple(found)
 
 
+def interference_visibility_square(
+    w1: int | Fraction,
+    w2: int | Fraction,
+    coherence_sq: int | Fraction,
+) -> Fraction:
+    """Visibility square from the interference weight ``4 w1 w2 g / W^2``."""
+    left = require_rational(w1, "w1")
+    right = require_rational(w2, "w2")
+    marker = require_rational(coherence_sq, "gamma2")
+    total = left + right
+    if total == 0:
+        raise ZeroDivisionError("prior mass is zero")
+    return 4 * left * right * marker / (total * total)
+
+
+def diagonal_trace_norm(diag: tuple[Fraction, Fraction]) -> Fraction:
+    """Trace norm of a real diagonal matrix: the sum of absolute eigenvalues."""
+    first, second = diag
+    return abs(require_rational(first, "d0")) + abs(require_rational(second, "d1"))
+
+
+def controlled_phase_flip_gap(
+    w1: int | Fraction,
+    w2: int | Fraction,
+    detector_diag: tuple[Fraction, Fraction] = (Fraction(3, 4), Fraction(1, 4)),
+) -> dict[str, Fraction]:
+    """Mixed detector: visibility from the interference factor, distinguishability from the trace norm.
+
+    ``detector_diag`` is ``diag(p, q)`` with trace one. A controlled phase flip
+    multiplies the path cross term by ``Tr(rho Z) = p - q`` and leaves a
+    Z-diagonal state fixed, so the two conditional detector states are that
+    same state. ``V^2`` uses coherence square ``(p - q)^2``. ``D`` is
+    ``||w1 rho - w2 rho||_1 / (w1 + w2)``, not ``1 - V^2``.
+    """
+    left = require_rational(w1, "w1")
+    right = require_rational(w2, "w2")
+    population, partner = detector_diag
+    population = require_rational(population, "p")
+    partner = require_rational(partner, "q")
+    if population + partner != 1:
+        raise ValueError("detector diagonal must have trace one")
+    if population < 0 or partner < 0:
+        raise ValueError("detector populations must be nonnegative")
+    total = left + right
+    if total == 0:
+        raise ZeroDivisionError("prior mass is zero")
+    phase_factor = population - partner
+    visibility = interference_visibility_square(left, right, phase_factor * phase_factor)
+    raw_norm = diagonal_trace_norm(((left - right) * population, (left - right) * partner))
+    distinguishability = raw_norm / total
+    distinguishability_square = distinguishability * distinguishability
+    retained = visibility + distinguishability_square
+    return {
+        "phase_factor": phase_factor,
+        "coherence_square": phase_factor * phase_factor,
+        "visibility_square": visibility,
+        "distinguishability": distinguishability,
+        "distinguishability_square": distinguishability_square,
+        "trace_norm": raw_norm,
+        "sum": retained,
+        "gap": 1 - retained,
+    }
+
+
 def eraser_marginals(amplitude: int | Fraction, partner: int | Fraction, phase: int | Fraction) -> dict[str, Fraction]:
     """Which-path eraser pair and the flat unconditioned weight.
 
@@ -164,6 +228,32 @@ def eraser_marginals(amplitude: int | Fraction, partner: int | Fraction, phase: 
     minus = (left - marker * right) ** 2
     flat = left * left + (marker * marker) * (right * right)
     return {"plus": plus, "minus": minus, "f_u": flat, "sum": plus + minus}
+
+
+def eraser_unconditional(
+    amplitude: int | Fraction,
+    partner: int | Fraction,
+    phase: int | Fraction,
+    outcome_probability: int | Fraction = Fraction(1, 2),
+) -> dict[str, Fraction]:
+    """Weight each conditional intensity by an outcome probability.
+
+    ``q I_+ + (1 - q) I_-``. ``eraser_marginals_sum_flat`` says
+    ``I_+ + I_- = 2 f_U`` for every integer triple. The equiprobable weight
+    ``q = 1/2`` is an extra input. Under that input the unconditional weight
+    equals ``f_U``.
+    """
+    report = eraser_marginals(amplitude, partner, phase)
+    weight = require_rational(outcome_probability, "q")
+    unconditional = weight * report["plus"] + (1 - weight) * report["minus"]
+    return {
+        "plus": report["plus"],
+        "minus": report["minus"],
+        "f_u": report["f_u"],
+        "sum": report["sum"],
+        "outcome_probability": weight,
+        "unconditional": unconditional,
+    }
 
 
 def sorkin_i3(

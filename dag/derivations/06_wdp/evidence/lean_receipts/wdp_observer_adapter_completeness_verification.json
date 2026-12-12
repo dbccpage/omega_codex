@@ -1,11 +1,11 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean",
-  "source_sha256": "97bdac1e3919c830b55c79ba4471d65e640bdf0476c1a24f1b2d478e750a3a0e",
+  "source": "fm/lean/Aleph/1.1.0.0.121.ObserverAdapterCompleteness.lean",
+  "source_sha256": "c79283f00d3dff772950d735bb57a2d634142c51cd7b8e24e863ebe04669dc34",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 27,
   "allowed_axioms": [
     "Quot.sound",

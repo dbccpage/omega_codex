@@ -1,0 +1,289 @@
+{
+  "schema": "aleph_ir_families_and_bridges/v1",
+  "authority_effect": "None",
+  "generated_at_utc": "2026-12-11T20:19:30.091038+00:00",
+  "git_revision": "f37415b31739326d9a1617c5c2289d6a75284572",
+  "ir_families": [
+    {
+      "ir_id": "IR-OBS-ADEQ",
+      "name": "Observational Adequacy & Refinement Quotient IR",
+      "input_language": "Deterministic finite state carrier X, report pi : X -> R, transition T : X -> X",
+      "required_terms": [
+        "Supplied finite carrier X",
+        "DecidableEq R",
+        "Deterministic transition T"
+      ],
+      "available_operations": [
+        "obstruction_witness O",
+        "step_refinement piN",
+        "stabilization_check",
+        "quotient_transition Tbar"
+      ],
+      "equivalence_relation": "Kernel equivalence ker(pi_n) = {(a, b) | pi_n(a) = pi_n(b)}",
+      "normalization_laws": [
+        "piN_monotone",
+        "coarsest_adequate_refinement",
+        "stabilization_implies_adequate",
+        "stabilization_all_steps"
+      ],
+      "information_retained": "All future observable trajectories pi(T^k x) up to stabilization depth n",
+      "information_lost": "Internal state names/identities indistinguishable across all T-iterated observations",
+      "certificate_types": [
+        "O witness pair (a, b)",
+        "Tbar induced transition table + stabilization depth certificate"
+      ],
+      "composition_laws": [
+        "Refinement monotonicity pi_{n+1} <= pi_n",
+        "Unique induced map on image(pi_n)"
+      ],
+      "unsupported_cases": [
+        "Stochastic transition kernels (Markov lumpability requires probability preservation)",
+        "Quantum channels",
+        "Non-stabilizing infinite carriers"
+      ],
+      "existing_lean_owners": [
+        "fm/lean/Aleph/0.0.0.0.3.Obstruction.lean",
+        "fm/lean/Aleph/0.2.3.1.0.QuotientDescent.lean",
+        "fm/lean/Aleph/Discovery/ObservationalAdequacy.lean"
+      ],
+      "literature_sources": [
+        "experiments/ana_000_to_chalmers/paper.md (§1.2 ReportDescent)",
+        "atlas/papers/002_finite_obstruction_calculus/090_lggr_quantum_observer_presheaf/"
+      ],
+      "potential_applications": [
+        "Finite automaton minimization",
+        "Deterministic coarse-graining",
+        "Behavioral quotient synthesis"
+      ]
+    },
+    {
+      "ir_id": "IR-LLR",
+      "name": "Last-Literal Report Certificate IR",
+      "input_language": "Finite ordered column v : List Nat",
+      "required_terms": [
+        "Ordered finite column",
+        "Exact Nat equality"
+      ],
+      "available_operations": [
+        "normalizeColumn",
+        "decode",
+        "structuralCheck",
+        "restrictCert (OccurrenceSelection)",
+        "combine"
+      ],
+      "equivalence_relation": "Exact column equality after canonical last-occurrence dictionary indexing",
+      "normalization_laws": [
+        "structural_iff_decode_normalize",
+        "combine_normalizeColumn",
+        "combine_assoc",
+        "combine_empty_left/right"
+      ],
+      "information_retained": "Exact value at every row index + last-occurrence canonical literal dictionary",
+      "information_lost": "Earlier duplicate occurrence positions (compressed to shared dictionary slot)",
+      "certificate_types": [
+        "LLR (word, dict) with LLR.Structural proof",
+        "OccurrenceSelection n m"
+      ],
+      "composition_laws": [
+        "Associative monoid combine(a, b) over structurally valid certificates via dict relabeling"
+      ],
+      "unsupported_cases": [
+        "Partition-only word K(w) without dictionary (obstructed by K([7])=K([8]) vs K([7,7])!=K([7,8]))"
+      ],
+      "existing_lean_owners": [
+        "fm/lean/Aleph/0.8.1.0.5.LastLiteralCanonical.lean (PR #1254)",
+        "fm/lean/Aleph/0.8.1.0.6.OccurrenceSelection.lean (PR #1254)",
+        "fm/lean/Aleph/0.8.1.0.7.LastLiteralAppend.lean (PR #1254)",
+        "fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean"
+      ],
+      "literature_sources": [
+        "experiments/anomalon/aleph_llr/README.md (PR #1254)"
+      ],
+      "potential_applications": [
+        "Columnar compression with provable chunk concatenation",
+        "Provenance-bound row selection"
+      ]
+    },
+    {
+      "ir_id": "IR-BQNF",
+      "name": "Boundary-Quotient Normal Form IR (Change & MSS-N)",
+      "input_language": "Declared query/simplicial boundary + incoming write delta / 1-chain candidate",
+      "required_terms": [
+        "Pre-declared boundary fingerprint",
+        "Admitted operator fragment or pinned (d1, d2) incidence"
+      ],
+      "available_operations": [
+        "classify_defect",
+        "coboundary_repair",
+        "extremum_cochain_check",
+        "recompute_fallback"
+      ],
+      "equivalence_relation": "Quotient cohomology class [omega] in Q1 = C1 / im(d0) (or Z1 / im(d2_ext))",
+      "normalization_laws": [
+        "d1 . d0 == 0",
+        "repair iff [omega] == 0",
+        "recompute when cochain absent/empty or tolerance exceeded"
+      ],
+      "information_retained": "Boundary compatibility class and repaired query/homology output agreeing with full recomputation",
+      "information_lost": "Unobserved interior carrier history not needed for boundary-admitted queries",
+      "certificate_types": [
+        "Exact coboundary potential alpha (omega = d0 alpha)",
+        "Replay-checked qed<exact> receipt"
+      ],
+      "composition_laws": [
+        "Additive exactness composes for SUM/COUNT/AVG; MIN/MAX compose only via non-empty extremum cochain"
+      ],
+      "unsupported_cases": [
+        "Unbounded non-additive UDFs",
+        "Dynamic boundary enlargement at runtime"
+      ],
+      "existing_lean_owners": [
+        "normal_forms/nf.change.bqnf.yaml",
+        "normal_forms/nf.mssn.bqnf.yaml"
+      ],
+      "literature_sources": [
+        "coda_all_universe/mssn_sn_tower/definitions.md (cited in nf.change.bqnf.yaml)"
+      ],
+      "potential_applications": [
+        "Incremental view maintenance",
+        "Simplicial cycle-repair verification"
+      ]
+    },
+    {
+      "ir_id": "IR-COCHAIN-RESIDUAL",
+      "name": "Local-to-Global Cochain Compatibility IR",
+      "input_language": "Local patch sections + overlap compatibility constraints on finite cover",
+      "required_terms": [
+        "Declared finite patch cover",
+        "Observer tuple (X_O, P_O, q_O, C_O)"
+      ],
+      "available_operations": [
+        "local_defect",
+        "coboundary_quotient_norm Phi([omega])",
+        "global_extension_check"
+      ],
+      "equivalence_relation": "Cohomology class mod im(d0)",
+      "normalization_laws": [
+        "Local zero does not imply global zero without acyclic/exactness condition"
+      ],
+      "information_retained": "Local edge residuals and global 1-cochain obstruction class",
+      "information_lost": "Gauge-equivalent 0-cochain shifts",
+      "certificate_types": [
+        "DescentOutcome::NoGlobalExtension",
+        "L1 cochain dual witness"
+      ],
+      "composition_laws": [
+        "Edgewise L1 defect additivity under replica additivity (RE3)"
+      ],
+      "unsupported_cases": [
+        "Unbounded continuous covers without finite reduction"
+      ],
+      "existing_lean_owners": [
+        "fm/lean/Aleph/1.1.0.0.100.LggrIDiagnosticQuotient.lean",
+        "fm/lean/Aleph/1.1.0.0.114.LocalGlobalObstructionSchema.lean"
+      ],
+      "literature_sources": [
+        "atlas/papers/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
+        "atlas/papers/002_finite_obstruction_calculus/090_lggr_quantum_observer_presheaf/"
+      ],
+      "potential_applications": [
+        "Quantum marginal consistency",
+        "Sensor/distributed state agreement",
+        "Multi-agent verification"
+      ]
+    }
+  ],
+  "scientific_bridges": [
+    {
+      "branch": "Mathematics",
+      "construction": "Observational adequacy refinement pi_n and kernel stabilization",
+      "terms": [
+        "Finite carrier X",
+        "Deterministic map T : X -> X",
+        "DecidableEq R"
+      ],
+      "interpretation": "Coarsest behavioral congruence (Myhill-Nerode / bisimulation quotient for deterministic transitions).",
+      "excluded_scope": "Infinite-state non-Noetherian carriers without stabilization witness.",
+      "verification_status": "kernel_verified_finite_core"
+    },
+    {
+      "branch": "Quantum mechanics",
+      "construction": "Projection obstruction O_{pi, N} and Local Green / Global Red cochains",
+      "terms": [
+        "Trace-one Hermitian operators",
+        "Product retraction Pi",
+        "Local 2-body Hamiltonian"
+      ],
+      "interpretation": "Two-body marginals (report pi) agree with product states while 3-body ring observables (demand N) separate them at t_* = pi/(4|J|).",
+      "excluded_scope": "Relativistic QFT continuum limits and non-trace-class unbounded generators.",
+      "verification_status": "candidate_bridge"
+    },
+    {
+      "branch": "Relativity and geometry",
+      "construction": "Chart-invariant lapse ratio vs flat coordinate projection",
+      "terms": [
+        "Static Schwarzschild metric parameters (r_s, r_in, r_out)",
+        "Declared proper-time integration path"
+      ],
+      "interpretation": "Dropping curvature parameter r_s induces a projection collision (1 vs 2/3 lapse ratio) analogous to O_{pi, N}.",
+      "excluded_scope": "Full 3+1 numerical Einstein evolution without fixed chart terms.",
+      "verification_status": "candidate_bridge"
+    },
+    {
+      "branch": "Computation",
+      "construction": "Deterministic Moore/DFA state minimization & LLR chunk concatenation",
+      "terms": [
+        "Finite alphabet/column values",
+        "Retained ordered literal dictionary for LLR"
+      ],
+      "interpretation": "pi_n computes k-step behavioral equivalence classes; LLR combine merges columnar chunks iff dictionary is retained.",
+      "excluded_scope": "Nondeterministic/probabilistic automata without measure-preserving transition terms.",
+      "verification_status": "kernel_verified_finite_core"
+    },
+    {
+      "branch": "Economics",
+      "construction": "Coarse price/aggregate report vs individual-demand consistency (BQNF additive fragment)",
+      "terms": [
+        "Pre-declared additive SPJA observables (SUM/COUNT/AVG)",
+        "Explicit extremum cochain for MIN/MAX"
+      ],
+      "interpretation": "Aggregate summary reports mask distributional reallocations unless the summary is adequate for the policy demand.",
+      "excluded_scope": "Strategic equilibrium shifts that alter the boundary/policy rules endogenously.",
+      "verification_status": "candidate_bridge"
+    },
+    {
+      "branch": "Biology",
+      "construction": "Coarse-grained phenotype/state Markov lumpability vs deterministic reduction",
+      "terms": [
+        "Finite state network",
+        "Explicit lumpability condition (transition probability invariance across equivalence classes)"
+      ],
+      "interpretation": "Deterministic adequacy pi o T = Tbar o pi is the deterministic skeleton; stochastic biochemical networks require lumpability terms.",
+      "excluded_scope": "Inferring stochastic lumpability from deterministic adequacy alone.",
+      "verification_status": "candidate_bridge"
+    },
+    {
+      "branch": "Cognition",
+      "construction": "Freshness bit separation ([a, a] on [o_0, o_0] vs [o_0, o_1])",
+      "terms": [
+        "Finite memory automaton",
+        "1-bit write-on-read freshness stamp"
+      ],
+      "interpretation": "Token-only observation reports collide repeated vs renewed encounters; a 1-bit internal stamp removes the O obstruction.",
+      "excluded_scope": "Constitutive phenomenal consciousness claims (explicitly left open per FiniteCorrespondenceGate).",
+      "verification_status": "candidate_bridge"
+    },
+    {
+      "branch": "Woland",
+      "construction": "Verifier-bound premise retrieval & comparison-obligation routing",
+      "terms": [
+        "Pinned Git revision",
+        "Read-only retrieval packet (1,000-2,000 est. tokens)",
+        "Lean/Rust host receipt"
+      ],
+      "interpretation": "Fingerprints and vector hits suggest candidate bridges (AuthorityEffect: None); only Lean/Rust verifier receipts promote claims.",
+      "excluded_scope": "Autonomous self-promotion of conjectures without host verification.",
+      "verification_status": "operational_architecture_bridge"
+    }
+  ]
+}

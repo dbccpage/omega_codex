@@ -1,4 +1,4 @@
-import Research.UnnamedStructure.C3.ApartFirst
+import Aleph.ResearchApartFirst
 
 namespace Unnamed.ApartFirst.C3Mutants
 

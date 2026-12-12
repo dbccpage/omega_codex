@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="4.929" timestamp="2026-09-05T10:23:09.902943-04:00" hostname="OOUTWIRE"><testcase classname="omega_engine_governance.tests.integration.test_dda_pfp_type_admission" name="test_frontend_rejects_a_valid_looking_subclass_before_heuristic_checks" time="0.001"><failure message="Failed: DID NOT RAISE DDAPacketTypeError">def test_frontend_rejects_a_valid_looking_subclass_before_heuristic_checks():
+        class Subclass(ProposalEnvelope):
+            pass
+    
+        value = Subclass("p", "f", "0"*64, "1"*64, "fixture://p")
+&gt;       with pytest.raises(DDAPacketTypeError) as caught:
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE DDAPacketTypeError
+
+omega_engine_governance\tests\integration\test_dda_pfp_type_admission.py:39: Failed</failure></testcase></testsuite></testsuites>

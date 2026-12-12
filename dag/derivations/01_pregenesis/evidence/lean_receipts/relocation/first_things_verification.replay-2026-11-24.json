@@ -1,22 +1,31 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/FirstThings.lean",
-  "source_sha256": "2c9743d6c3998452c15b118f5b9b0e3ff2127535ff116b0214ba745b4f95ed17",
+  "source": "fm/lean/Aleph/1.1.0.0.29.FirstThings.lean",
+  "source_sha256": "45a4e870cd3c5b1aa825d03611a95fd6007b3b19fb50df276311259711f33cac",
   "direct_imports": {
-    "fm/lean/Research/UnnamedStructure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30"
+    "fm/lean/Aleph/ResearchUnnamedStructure.lean": "6d6e4fe070dbae139b383fc6749cced1d2878b3bed87f37b2365da1a7c595db1"
   },
   "import_closure": {
-    "fm/lean/Research/UnnamedStructure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
-    "fm/lean/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
-    "fm/lean/WitnessedDifference/Beginning.lean": "854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1",
+    "fm/lean/Aleph/0.0.0.0.0.Mark.lean": "ff5a80f3c7661f23b8888a70447eaf69566ca13f51824971faaf97f15a126097",
+    "fm/lean/Aleph/0.0.0.0.1.Relation.lean": "fc3c515070efda4459440ef450878f7ae1733b37c5a2692fe6f1430b3e184967",
+    "fm/lean/Aleph/0.0.0.0.2.Reports.lean": "f7758acc637a651225690575617b5d30ef0f901a035c451ca69c87a930ffd04c",
+    "fm/lean/Aleph/0.0.0.0.3.Obstruction.lean": "276c44c77b782973f23166c9373fef3d76c535fd90807eeb79f75d3473218104",
+    "fm/lean/Aleph/0.0.1.0.0.PointedRelations.lean": "58745af57b2085c4e2c781ebd7f99a369589a0896871c5f9f94d7e6cbc5098b8",
+    "fm/lean/Aleph/0.0.1.1.0.BooleanDifference.lean": "ad1d943bd92c070b7b77928837f59d40b24e94ad64d8e1981524c49f382cef4b",
+    "fm/lean/Aleph/0.0.2.0.0.PointedInitiality.lean": "71c2374f3c1fce5752299f6f58383a57ff7a60452aef1d5c705bfefdfefa7e1c",
+    "fm/lean/Aleph/0.0.2.0.1.OccurrenceSupport.lean": "335fd10f8a91574028f7c1b241ccdce964543ab76a4d2a586dcdd0d97ca963ff",
+    "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean": "ccb04159351e1bf5debcd6d94ce21303bce6288abcbceec1f30ece029acfd4b3",
+    "fm/lean/Aleph/0.0.2.1.1.ZeroEquivalence.lean": "43e283dc07d1a8d03934305d0a1f241b3b4f8e7db8f7a72c1dd5da5b33dc2acb",
+    "fm/lean/Aleph/0.0.2.1.2.ApartnessSchemaPrices.lean": "879a98cf99983834e010fb7058bca407ab3f3e931a7a09e34f8772027d0f3850",
+    "fm/lean/Aleph/0.2.1.0.0.Collision.lean": "d98f7bcf6c625217fe93b1d5ee9bb61febf9a86225b0c677ce94b73bb3d38436",
+    "fm/lean/Aleph/1.1.0.0.119.NineReadings.lean": "3117d3565521c1e93bc3c691f956f3b92c997dd36a8af0cea38d03f21ce1c589",
+    "fm/lean/Aleph/ResearchUnnamedStructure.lean": "6d6e4fe070dbae139b383fc6749cced1d2878b3bed87f37b2365da1a7c595db1",
     "fm/lean/Math/WitnessedDifference/LocatedCellPrices.lean": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
-    "fm/lean/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
-    "fm/lean/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
     "fm/lean/Math/WitnessedDifference/PointingExtraction.lean": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da",
-    "fm/lean/Math/WitnessedDifference/PointingFloor.lean": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85"
+    "fm/lean/Math/WitnessedDifference/PointingFloor.lean": "00d24b4f9f88360508263296a4418c0e27d69e2662a2b48a17e0dcde72e21a99"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 9,
   "allowed_axioms": [
     "Quot.sound"

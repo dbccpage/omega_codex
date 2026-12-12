@@ -1,0 +1,27 @@
+{
+  "schema": "omega.born-normalization.mutation-journal.v1",
+  "authority_effect": "None",
+  "source_commit": "a477befecafdd9b3588f3573342f9e651439420c",
+  "state": "BYTE_IDENTICAL_RESTORATION_PASSED_WITH_ONE_SURVIVOR",
+  "cases": [
+    "empty-weights",
+    "empty-amplitudes",
+    "zero-denominator",
+    "negative-weight",
+    "zero-total",
+    "normalization",
+    "imaginary-component"
+  ],
+  "killed": [
+    "empty-weights",
+    "zero-denominator",
+    "negative-weight",
+    "zero-total",
+    "normalization",
+    "imaginary-component"
+  ],
+  "survived": [
+    "empty-amplitudes"
+  ],
+  "survivor_disposition": "REDUNDANT_GUARD_REMOVAL_REQUIRED: empty amplitudes already reach the checked normalization entry point, which returns the same typed EmptyInput refusal. No kill credit."
+}

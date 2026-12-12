@@ -1,6 +1,8 @@
 # Omega Codex Cosmos Atlas — Canonical Claim Ledger
 
 **AuthorityEffect:** None.
+
+The 48 rows below are the historical GenesisAtlas ledger. They are not automatic Aleph owners. Refuted rows stay refuted. `GCA-C8-06` stays `OPEN`. Narrow Aleph matches are in [`../canonical_aleph_claim_crosswalk.tsv`](../canonical_aleph_claim_crosswalk.tsv). Reading order is not a proof dependency.
 **Status:** Chunk 4 Active (`GCA-C1`–`GCA-C8` all `48` canonical claims populated alongside `Audit_AllAxioms.lean`).
 **Baseline Revision:** `origin/main` at `10f3346a48` (`10f3346a481c132021f9f1745357cba772fbfb43`); Chunk 1 merged at `2908430856`; Chunk 2 committed at `0677155560`; Chunk 3 committed at `e528ed253b`.
 

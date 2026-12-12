@@ -1,0 +1,64 @@
+# =============================================================================
+# OMEGA ENGINE CANONICAL SYSTEM CONTRACT
+# Schema Version: omega.contract.v2
+# AuthorityEffect: None
+# =============================================================================
+# COMPILE-TIME ENFORCED by omega_symbol_game_runtime/build.rs via the shared engine at
+# omega_engine/crates_rs/contract_shapes_build.rs. Adding, removing or renaming
+# a field without amending this contract is a COMPILE ERROR.
+# =============================================================================
+
+schema_version: omega.contract.v2
+contract_id: "urn:omega:packet:symbol_game:anti_pattern_catalog:v1.0.0"
+title: "Anti-Pattern Catalog"
+kind: "packet_contract"
+layer: "40_packets"
+role: "PacketSpecification"
+status: active
+council_owner: "L3_logos_techne"
+
+descriptor:
+  authority_effect: None
+  evidence_ceiling: LocalReplay
+  runtime_enforcement: true
+  clean_architecture_layer: domain
+  refusals:
+    may_emit: ["FW-UNKNOWN-FIELD"]
+
+doctrine:
+  summary: >-
+    The colour and anti-pattern catalog the runtime loads: colours, anti-patterns and healthy operations.
+  invariants:
+    - "The shape declared here is the shape of Catalog in omega_symbol_game_runtime/src/catalog.rs, enforced at compile time by an exhaustive destructure."
+    - "The type declares deny_unknown_fields; the generated serde test checks that an undeclared field is refused."
+  non_roles:
+    - "authority_source"
+    - "promotion_granter"
+  required_negative_capabilities:
+    - no_self_certification
+    - no_implicit_authority_upgrade
+
+structure:
+  language: rust
+  rust_crate: omega_symbol_game_runtime
+  rust_module: catalog
+  rust_type: "Catalog"
+  form: struct
+  serde:
+    deny_unknown_fields: true
+    field_attributes_checked: true
+  fields:
+    - name: schema_version
+      rust_type: "String"
+    - name: authority_effect
+      rust_type: "String"
+    - name: scope
+      rust_type: "String"
+    - name: duality
+      rust_type: "String"
+    - name: colours
+      rust_type: "Vec<ColourDef>"
+    - name: anti_patterns
+      rust_type: "Vec<AntiPattern>"
+    - name: healthy_operations
+      rust_type: "Vec<HealthyOperation>"

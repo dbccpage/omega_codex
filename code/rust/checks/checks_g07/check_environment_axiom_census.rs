@@ -582,7 +582,12 @@ pub fn default_lib_dir() -> PathBuf {
 
 /// The modules with no `.olean` under the build's library directory.
 pub fn build_missing(modules: &[String], lib: &Path) -> Vec<String> {
-    modules.iter().filter(|m| !lib.join(format!("{}.olean", m.replace('.', "/"))).is_file()).cloned().collect()
+    modules.iter().filter(|module| {
+        let path = codex_check_common::lean_module_components(module)
+            .map(|parts| parts.join("/"))
+            .unwrap_or_else(|| module.replace('.', "/"));
+        !lib.join(format!("{path}.olean")).is_file()
+    }).cloned().collect()
 }
 
 /// The BUILD_MISSING refusal `main` reports before any Lean run; empty when built.

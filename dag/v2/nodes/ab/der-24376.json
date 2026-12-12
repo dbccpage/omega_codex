@@ -22,7 +22,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
+      "content_sha256": "4601cd3e07bf7643186f9a827c9d5f8ea32b091f335c67dce27adc146386dae9",
       "kind": "local_disk",
       "path": "fm/lean/nf/NormalFormsCore.lean",
       "role": "document_reference"
@@ -47,7 +47,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Translating an integer triple by a vector in the kernel of a supplied two-by-three integer matrix preserves both observed coordinates.",
   "statement_sha256": "eecbe7d377459f135e229ac5228a85d41baeda3d1f6d902f4632d2c94a66271e",

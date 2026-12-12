@@ -1,5 +1,7 @@
 """Verify mssn.ebnf and its 22 declared public starts against test cases.
 
+A passing parse is not a decoder, an evaluation, or an Aleph theorem.
+
 Development evidence only; not a production parser or semantic verifier.
 AuthorityEffect: None.
 """

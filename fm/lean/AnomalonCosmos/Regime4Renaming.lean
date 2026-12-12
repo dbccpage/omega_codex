@@ -1,4 +1,4 @@
-import MinimalSeparation
+import Aleph.«0.1.4.0.0.SeparationProgress»
 
 /-!
 # Regime4 renaming, `Iso4` symmetry and transitivity, collapse and separability transport

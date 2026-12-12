@@ -101,20 +101,25 @@ fn module_rel(module: &str) -> String {
 /// Repository Lean sources in the transitive import closure of `module` (module excluded),
 /// sorted. Import commands are read with their `public`, `meta` and `all` modifiers.
 pub fn lean_import_closure(src: &Source, module: &str) -> Vec<String> {
-    closure_with(module, |rel| src.is_file(rel), |rel| src.lean_imports(rel))
+    sorted(closure_with(module, module_rel, |rel| src.is_file(rel), |rel| src.lean_imports(rel)).into_values())
 }
 
-fn closure_with(module: &str, is_file: impl Fn(&str) -> bool, imports: impl Fn(&str) -> Vec<String>) -> Vec<String> {
+fn closure_with(
+    module: &str,
+    module_rel: impl Fn(&str) -> String,
+    is_file: impl Fn(&str) -> bool,
+    imports: impl Fn(&str) -> Vec<String>,
+) -> BTreeMap<String, String> {
     let mut seen: HashSet<String> = HashSet::from([module.to_string()]);
     let mut stack = vec![module.to_string()];
-    let mut out = Vec::new();
+    let mut out = BTreeMap::new();
     while let Some(m) = stack.pop() {
         let rel = module_rel(&m);
         if !is_file(&rel) {
             continue;
         }
         if m != module {
-            out.push(rel.clone());
+            out.insert(m, rel.clone());
         }
         for name in imports(&rel) {
             if seen.insert(name.clone()) {
@@ -122,7 +127,6 @@ fn closure_with(module: &str, is_file: impl Fn(&str) -> bool, imports: impl Fn(&
             }
         }
     }
-    out.sort();
     out
 }
 
@@ -250,7 +254,7 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
             }
         };
         let expected_src_rel = module_rel(module);
-        if entry.g("source").as_str() != Some(expected_src_rel.as_str()) {
+        if !entry.g("source").as_str().is_some_and(|p| src.path(p) == src.path(&expected_src_rel)) {
             return Err(format!(
                 "Lean inventory source path mismatch for module {}: got {}, expected {}",
                 py_repr(module),
@@ -258,7 +262,7 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
                 py_repr(&expected_src_rel)
             ));
         }
-        let src_rel = expected_src_rel.as_str();
+        let src_rel = entry.g("source").as_str().unwrap();
         let rec_rel = match entry.g("receipt").as_str() {
             Some(r) if !r.is_empty() && !inventory_by_receipt.contains_key(r) => r,
             _ => {
@@ -279,7 +283,7 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
         if !receipt.g("verified").truthy() {
             return Err(format!("Receipt not marked verified for {module}: {rec_rel}"));
         }
-        if receipt.g("source").as_str() != Some(src_rel) {
+        if !receipt.g("source").as_str().is_some_and(|p| src.path(p) == src.path(src_rel)) {
             let got = receipt.g("source");
             let shown = got.as_str().map(str::to_string).unwrap_or_else(|| got.repr());
             return Err(format!("Receipt source mismatch for {module}: {shown} != {src_rel}"));
@@ -323,11 +327,27 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
             }
         }
         // The recorded closure must be the closure of the current sources, file for file.
-        let expected_closure = closure_with(module, |rel| memo.is_file(rel), |rel| memo.lean_imports(rel));
-        if let Some(omitted) = expected_closure.iter().find(|rel| !closure.has(rel)) {
+        let overrides = match entry.get("scoped_import_sources") {
+            None => &EMPTY,
+            Some(paths @ J::Obj(_)) if entry.get("scoped_project") == Some(&J::Bool(true)) => paths,
+            _ => return Err(format!("Invalid scoped import sources for {module}")),
+        };
+        for (name, path) in overrides.members() {
+            let source = path.as_str().ok_or("Scoped import source path must be a string")?;
+            codex_check_common::validate_scoped_import(name, source)?;
+        }
+        let resolve = |name: &str| overrides.get(name).and_then(J::as_str)
+            .map(str::to_owned).unwrap_or_else(|| module_rel(name));
+        let expected_closure = closure_with(module, resolve, |rel| memo.is_file(rel), |rel| memo.lean_imports(rel));
+        for (name, path) in overrides.members() {
+            if expected_closure.get(name).map(String::as_str) != path.as_str() {
+                return Err(format!("Scoped import source {name} is outside the closure of {module}"));
+            }
+        }
+        let expected_set: BTreeSet<&str> = expected_closure.values().map(String::as_str).collect();
+        if let Some(omitted) = expected_set.iter().find(|rel| !closure.has(rel)) {
             return Err(format!("Receipt {rec_rel} import_closure omits transitive import {omitted}"));
         }
-        let expected_set: HashSet<&str> = expected_closure.iter().map(String::as_str).collect();
         let extra = sorted(
             closure.members().iter().filter(|(k, _)| !expected_set.contains(k.as_str())).map(|(k, _)| k.clone()),
         );
@@ -475,72 +495,85 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
             Some(a @ J::Obj(_)) => a,
             Some(_) => return Err(format!("Node {nid} artifacts must be an object")),
         };
-        let lean_file = artifacts.g("lean_file");
-        let lean_module = artifacts.g("lean_module");
-        let lean_theorems = artifacts.g("lean_theorems");
-        let receipt_json = artifacts.g("receipt_json");
+        let supporting_proofs = match artifacts.get("supporting_lean_proofs") {
+            None => &[][..],
+            Some(J::Arr(rows)) => rows.as_slice(),
+            Some(_) => return Err(format!("Node {nid} supporting_lean_proofs must be an array")),
+        };
+        if !supporting_proofs.is_empty() && !artifacts.g("lean_file").truthy() {
+            return Err(format!("Node {nid} needs a primary Lean proof alongside supporting proofs"));
+        }
+        for proof in std::iter::once(artifacts).chain(supporting_proofs) {
+            let lean_file = proof.g("lean_file");
+            let lean_module = proof.g("lean_module");
+            let lean_theorems = proof.g("lean_theorems");
+            let receipt_json = proof.g("receipt_json");
 
-        let has_any_lean =
-            lean_file.truthy() || receipt_json.truthy() || lean_theorems.truthy() || lean_module.truthy();
-        if has_any_lean {
-            let lean_file = match lean_file.as_str() {
-                Some(f) if !f.is_empty() => f,
-                _ => return Err(format!("Node {nid} specifies Lean receipt/theorems without a valid lean_file")),
-            };
-            if !memo.is_file(lean_file) {
-                return Err(format!("Node {nid} references missing lean_file: {lean_file}"));
+            let has_any_lean =
+                lean_file.truthy() || receipt_json.truthy() || lean_theorems.truthy() || lean_module.truthy();
+            if !has_any_lean && !std::ptr::eq(proof, artifacts) {
+                return Err(format!("Node {nid} has an empty supporting Lean proof"));
             }
-            let receipt_rel = match receipt_json.as_str() {
-                Some(r) if !r.is_empty() => r,
-                _ => return Err(format!("Node {nid} specifies lean_file without receipt_json")),
-            };
-            if !memo.is_file(receipt_rel) {
-                return Err(format!("Node {nid} references missing receipt_json: {receipt_rel}"));
-            }
-            let Some(inv_src) = inventory_by_source.get(lean_file) else {
-                return Err(format!(
-                    "Node {nid} references lean_file {} not registered in lean_inventory",
-                    py_repr(lean_file)
-                ));
-            };
-            let Some(inv_rec) = inventory_by_receipt.get(receipt_rel) else {
-                return Err(format!(
-                    "Node {nid} references receipt_json {} not registered in lean_inventory",
-                    py_repr(receipt_rel)
-                ));
-            };
-            if inv_src.g("receipt").as_str() != Some(receipt_rel) || inv_rec.g("source").as_str() != Some(lean_file) {
-                return Err(format!(
-                    "Node {nid} Lean source/receipt binding mismatch: lean_file={} (expects receipt {}) vs receipt_json={} (bound to source {})",
-                    py_repr(lean_file),
-                    inv_src.g("receipt").repr(),
-                    py_repr(receipt_rel),
-                    inv_rec.g("source").repr()
-                ));
-            }
-            if !lean_module.truthy() || lean_module.as_str() != inv_src.g("module").as_str() {
-                return Err(format!(
-                    "Node {nid} lean_module {} does not match {}",
-                    lean_module.repr(),
-                    inv_src.g("module").repr()
-                ));
-            }
-            let known = &receipt_theorems[receipt_rel];
-            let theorems = match lean_theorems {
-                J::Arr(t) if !t.is_empty() => str_list(lean_theorems).unwrap_or_default(),
-                _ => return Err(format!("Node {nid} specifies lean_file without non-empty lean_theorems")),
-            };
-            if theorems.iter().collect::<HashSet<_>>().len() != theorems.len() {
-                return Err(format!("Node {nid} has duplicate theorem names in lean_theorems"));
-            }
-            for thm in &theorems {
-                if !known.contains(thm) {
+            if has_any_lean {
+                let lean_file = match lean_file.as_str() {
+                    Some(f) if !f.is_empty() => f,
+                    _ => return Err(format!("Node {nid} specifies Lean receipt/theorems without a valid lean_file")),
+                };
+                if !memo.is_file(lean_file) {
+                    return Err(format!("Node {nid} references missing lean_file: {lean_file}"));
+                }
+                let receipt_rel = match receipt_json.as_str() {
+                    Some(r) if !r.is_empty() => r,
+                    _ => return Err(format!("Node {nid} specifies lean_file without receipt_json")),
+                };
+                if !memo.is_file(receipt_rel) {
+                    return Err(format!("Node {nid} references missing receipt_json: {receipt_rel}"));
+                }
+                let Some(inv_src) = inventory_by_source.get(lean_file) else {
                     return Err(format!(
-                        "Node {nid} references theorem {} not found in {receipt_rel} ({lean_file})",
-                        py_repr(thm)
+                        "Node {nid} references lean_file {} not registered in lean_inventory",
+                        py_repr(lean_file)
+                    ));
+                };
+                let Some(inv_rec) = inventory_by_receipt.get(receipt_rel) else {
+                    return Err(format!(
+                        "Node {nid} references receipt_json {} not registered in lean_inventory",
+                        py_repr(receipt_rel)
+                    ));
+                };
+                if inv_src.g("receipt").as_str() != Some(receipt_rel) || inv_rec.g("source").as_str() != Some(lean_file) {
+                    return Err(format!(
+                        "Node {nid} Lean source/receipt binding mismatch: lean_file={} (expects receipt {}) vs receipt_json={} (bound to source {})",
+                        py_repr(lean_file),
+                        inv_src.g("receipt").repr(),
+                        py_repr(receipt_rel),
+                        inv_rec.g("source").repr()
                     ));
                 }
-                referenced_theorems.get_mut(receipt_rel).unwrap().insert(thm.clone());
+                if !lean_module.truthy() || lean_module.as_str() != inv_src.g("module").as_str() {
+                    return Err(format!(
+                        "Node {nid} lean_module {} does not match {}",
+                        lean_module.repr(),
+                        inv_src.g("module").repr()
+                    ));
+                }
+                let known = &receipt_theorems[receipt_rel];
+                let theorems = match lean_theorems {
+                    J::Arr(t) if !t.is_empty() => str_list(lean_theorems).unwrap_or_default(),
+                    _ => return Err(format!("Node {nid} specifies lean_file without non-empty lean_theorems")),
+                };
+                if theorems.iter().collect::<HashSet<_>>().len() != theorems.len() {
+                    return Err(format!("Node {nid} has duplicate theorem names in lean_theorems"));
+                }
+                for thm in &theorems {
+                    if !known.contains(thm) {
+                        return Err(format!(
+                            "Node {nid} references theorem {} not found in {receipt_rel} ({lean_file})",
+                            py_repr(thm)
+                        ));
+                    }
+                    referenced_theorems.get_mut(receipt_rel).unwrap().insert(thm.clone());
+                }
             }
         }
 
@@ -603,7 +636,7 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
         }
 
         if bucket == "DERIVED" {
-            let has_lean = lean_file.truthy() && lean_theorems.truthy() && receipt_json.truthy();
+            let has_lean = artifacts.g("lean_file").truthy() && artifacts.g("lean_theorems").truthy() && artifacts.g("receipt_json").truthy();
             if !(has_lean || !checks.is_empty()) {
                 return Err(format!(
                     "DERIVED node {nid} must bind to verified Lean theorems or Rust checks"

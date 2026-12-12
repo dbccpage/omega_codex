@@ -1,0 +1,90 @@
+# PROMPT 02: MUB6 UNIFORM RATIONAL RADIUS DELTA PARAMETER BOX COVER
+# Standard: Categorical Operad Prompt Packet (PFP / COPP-v2)
+# AuthorityEffect: None.
+
+schema_id: omega.coda.categorical-operad-prompt.v2
+operad_meta:
+  family_name: mub6_operadic_cover_family
+  prompt_id: P_MUB6_RADIUS_COVER
+  generation_id: 1
+  authority_effect: None
+  polarity_structure: polarized_triad
+  symmetry: planar
+  execution_contract: bounded_tree
+
+# ---------------------------------------------------------------------------
+# 1. COLOURS (Types)
+# ---------------------------------------------------------------------------
+colours:
+  - id: ParameterBox
+    carrier: "IntervalBox(Q, 8)"
+    description: "Exact rational parameter neighborhood B_delta(p_*) of half-width delta."
+  - id: TorusBox5D
+    carrier: "IntervalBox(Q, 10)"
+    description: "10-dimensional real interval box [u_k, v_k]^10 in (a1..a5, b1..b5)."
+  - id: UniformKrawczykContraction
+    carrier: "KrawczykResult(Q)"
+    description: "Parameter-uniform rational Krawczyk contractor outcome: K(B_delta, X) subset int(X)."
+  - id: UniformPairGapReceipt
+    carrier: "Receipt"
+    description: "Verified non-zero cross-overlap interval on all 3,486 pairs uniformly across B_delta."
+
+# ---------------------------------------------------------------------------
+# 2. OPERATORS (Morphisms in O^+ : Forward Skills)
+# ---------------------------------------------------------------------------
+operators:
+  - id: evaluate_uniform_parameter_krawczyk
+    source_colours: [ParameterBox, TorusBox5D]
+    target_colour: UniformKrawczykContraction
+    arity: 2
+    description: "Computes interval Krawczyk contractor bounding all parameter variations within B_delta."
+
+  - id: evaluate_uniform_pair_separation
+    source_colours: [ParameterBox, TorusBox5D, TorusBox5D]
+    target_colour: UniformPairGapReceipt
+    arity: 3
+    description: "Certifies that for all p in B_delta and all ray pairs z, w, |<z, w>|^2 != 6."
+
+# ---------------------------------------------------------------------------
+# 3. CONGRUENCE IDEALS & ANNIHILATORS (Rules in I and Antibodies in O^-)
+# ---------------------------------------------------------------------------
+congruence_ideals:
+  - id: IDEAL_ZERO_FLOAT
+    assertion: "Strict zero-float discipline: f32/f64 types and literals strictly forbidden."
+    on_violation: "null_tree (Refuse float approximation)"
+
+  - id: IDEAL_FAIL_CLOSED_PARAMETER_BALL
+    assertion: "Every leaf must retain unique isolation and pairwise non-zero residual for all p in B_delta."
+    on_violation: "null_tree"
+
+annihilators:
+  - id: AB_UNSTABLE_ROOT_COLLISION
+    description: "Reporting a radius delta so large that roots collide or escape their isolating boxes."
+    refutation_witness:
+      equation: "K(B_delta, X_m) subset int(X_m) for all 84 roots"
+      action: "annihilate_tree (Refuse delta with root escape)"
+
+  - id: AB_FALSE_RADIUS_INFLATION
+    description: "Claiming an open neighborhood without an explicit rational radius delta > 0 and certified bounds."
+    refutation_witness:
+      equation: "delta > 0 in Q with typed machine receipt"
+      action: "annihilate_tree (Refuse uncertified neighborhood claim)"
+
+# ---------------------------------------------------------------------------
+# 4. TARGET RESPONSE SCHEMA
+# ---------------------------------------------------------------------------
+response_schema: |
+  schema_version: "omega.mub6.radius-cover-proposal.v1"
+  authority_effect: "None"
+  sample_center:
+    name: "generic_sample"
+    coordinates: [...]
+  parameter_radius_delta: string (exact rational fraction > 0)
+  uniform_leaf_statistics:
+    total_leaves: 84
+    isolating_leaves: 84
+    max_isolating_width: string (exact rational <= 1/1000)
+    min_pair_separation: string (exact rational > 0)
+  host_verification_receipt:
+    status: "PASS"
+    verified_sound: true

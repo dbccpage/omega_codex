@@ -66,6 +66,32 @@ def verified_edition(revision):
         source = row["source"]
         if source in entries or row["source_blob"] != sources.get(source):
             raise ValueError(f"Duplicate source or wrong original Git blob: {source}")
+        if row["placement"] == "removed_external_archive":
+            home = row["current_home"]
+            # The relocation map can still name an earlier path. This row records that
+            # the Archive copy itself is no longer in the tree.
+            if (not home.startswith("fm/lean/Archive/") or not home.endswith(".lean") or home in current):
+                raise ValueError(f"Removed archive source must be an absent Archive path: {source} -> {home}")
+            listed = "|".join(sorted(peers.get(row["current_blob"], set())))
+            if listed != row["other_exact_sources"]:
+                raise ValueError(f"Incorrect duplicate-body inventory: {source}")
+            if row["disposition"] == "preserve_historical":
+                if historical.setdefault(sources[source], home) != home:
+                    raise ValueError(f"Inconsistent historical owner: {source} -> {home}")
+            plan = row["proposed_home"]
+            location = PurePosixPath(plan)
+            if (location.parts[:2] != ("fm", "lean") or ".." in location.parts or "\\" in plan
+                    or location.as_posix() != plan or location.suffix != ".lean"):
+                raise ValueError(f"Invalid proposed home: {plan}")
+            for parent in location.parents:
+                names = directories[str(parent).casefold()]
+                names.add(str(parent))
+                if len(names) != 1:
+                    raise ValueError(f"Case collision in proposed home: {sorted(names)}")
+            if row["proposed_existing_blob"] != current.get(plan, ""):
+                raise ValueError(f"Incorrect existing edition at proposed home: {plan}")
+            entries[source] = row
+            continue
         witness = sources[source]
         recorded_home = aliases.get(source, source)
         if source in placed and recorded_home != source and recorded_home in current:
@@ -123,7 +149,8 @@ def export(revision, entries, prefix, destination):
             raise ValueError(f"Unsupported historical file mode at {path}: {mode}")
         row = entries.get(path)
         ref, owner = COHORT, path
-        if row and blob == row["current_blob"]:
+        if (row and blob == row["current_blob"]
+                and row.get("placement") != "removed_external_archive"):
             ref, owner = revision, row["current_home"]
         inputs[ref].setdefault(owner, []).append(path)
     with tempfile.TemporaryDirectory(dir=destination.parent) as scratch:

@@ -1,0 +1,74 @@
+{
+  "schema": "omega.verified-obstruction-mass.migration.v1",
+  "authority_effect": "None",
+  "source_commit_before_changes": "36b362c8207070e3f02ddeecfd3cec5b5b3b5465",
+  "owning_package": "omega_functional",
+  "wire_schema": "omega.verified-obstruction-mass.v1",
+  "compatibility": "BREAKING_REPLACEMENT_OF_UNVERSIONED_UNCHECKED_SCALAR_API",
+  "retired_interfaces": [
+    "ObstructionMass::new(CertifiedScalar, CarrierManifestHash, ToleranceProfileHash, CheckerRef, ReplayHash)",
+    "public writable ObstructionMass fields",
+    "unversioned scalar-only ObstructionMass serde wire"
+  ],
+  "new_interfaces": [
+    "ObstructionMass::from_certificate(ExactPhi1Certificate, EvidenceBindings) -> Result<ObstructionMass, ObstructionMassError>",
+    "ObstructionMass::from_verified_phi1(&VerifiedExactPhi1, EvidenceBindings) -> Result<ObstructionMass, ObstructionMassError>",
+    "read-only value(), certificate(), bindings() and display-only value_diagnostic()"
+  ],
+  "rust_constructor_census": {
+    "command": "git grep -n -E 'ObstructionMass::|ObstructionMass[[:space:]]*\\{' -- '*.rs'",
+    "declaration_and_callsite_files": [
+      "omega_engine/crates_rs/omega_functional/src/obstruction_mass.rs"
+    ],
+    "external_tracked_constructor_callers": 0,
+    "scope": "all tracked Rust files, not untracked or external consumers"
+  },
+  "preserved": [
+    "existing mathematical URNs and historical evidence",
+    "zero-carrier refusal semantics",
+    "finite exact weighted-l1 quotient-distance semantics",
+    "explicit separation from Gamma2 and authority",
+    "read-only copy of the submitted exact witness"
+  ],
+  "limitations": [
+    "binding labels are retained caller assertions, not independently authenticated here",
+    "six recovered placeholder definitions remain unimplemented",
+    "local Phi1 math document remains unreconciled with governance; lifecycle was not promoted",
+    "whole native workloads, all actor licensing and M1-M5 completion remain unverified"
+  ],
+  "reviewed_bindings": [
+    {
+      "document": "omega_engine_governance/contracts/contracts_omega_engine_crates/functional/verified_obstruction_mass.contract.yaml",
+      "contract_id": "urn:omega:rust:omega_functional:verified_obstruction_mass:file:v1.0.0",
+      "declared_file": "crates_rs/omega_functional/src/obstruction_mass.rs",
+      "source": "omega_engine/crates_rs/omega_functional/src/obstruction_mass.rs",
+      "owner": "omega_functional",
+      "document_sha256": "da623602b5dcac509352902b715eb27b1791d45ec8f623400442036be859f875",
+      "source_sha256": "02257be7c44e2b1fadc1b85e06c6b82fac6eea54057dcdc1cfd0b53b0c6655cf"
+    },
+    {
+      "document": "omega_engine_governance/contracts/contracts_omega_engine_crates/functional/verified_phi1_certificate.contract.yaml",
+      "contract_id": "urn:omega:rust:omega_functional:verified_phi1_certificate:file:v1.0.0",
+      "declared_file": "crates_rs/omega_functional/src/phi1.rs",
+      "source": "omega_engine/crates_rs/omega_functional/src/phi1.rs",
+      "owner": "omega_functional",
+      "document_sha256": "cffc042ea4a2c1c8f9cfc8dff263db0d444665ba7d6138a6e1ec510ee8a037c5",
+      "source_sha256": "480e42df5d8e33fa91b355c04b227481c707b6cb353b519ace90a1af0f72dd68"
+    },
+    {
+      "document": "omega_engine_governance/contracts/contracts_omega_engine_crates/functional/scalar_identity_carriers.contract.yaml",
+      "contract_id": "urn:omega:rust:omega_functional:scalar_identity_carriers:file:v1.0.0",
+      "declared_file": "crates_rs/omega_functional/src/hashes.rs",
+      "source": "omega_engine/crates_rs/omega_functional/src/hashes.rs",
+      "owner": "omega_functional",
+      "document_sha256": "457c950186661025ac700644b5788ae3f4dcc6420c1271b875a56dc9523834e2",
+      "source_sha256": "342df218eba0948f219e0440238bdb347cffc0ad942d41fda5a0e15b55440c05"
+    }
+  ],
+  "inherited_test_repair": {
+    "source": "omega_engine/crates_rs/omega_functional/src/hashes.rs",
+    "introduced_at": "ae566951405",
+    "finding": "The positive control incorrectly expected 2/4 to reduce to 1/1.",
+    "repair": "Expect 1/2 and cover positive, negative, negative-denominator, zero and integer normalization; production reduction is unchanged."
+  }
+}

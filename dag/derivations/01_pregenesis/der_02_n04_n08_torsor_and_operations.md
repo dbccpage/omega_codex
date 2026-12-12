@@ -76,7 +76,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** `D2` breaks swap symmetry and therefore fails `S2Bool` automorphisms; `merger_erases` collapses any pair merged into the diagonal; and on a 3-point carrier with two indistinguishable pairs `0 ~ 1` and `1 ~ 2` (equivalently `0 ≠ 2` without edge `(0,1)` or `(1,2)`), irreflexivity and symmetry hold without cotransitivity (`cotrans_not_forced_by_irrefl_symm`). Notice `D2_initial_pointed` in `TorsorAndOperations` requires `R x x = false` and existence only, differing from general pointed initiality in `DER-102`.
 
-- **Lean / Rust / Receipt Pointers** [TorsorAndOperations Lean](../../../fm/lean/AnomalonCosmos/loose_files/TorsorAndOperations.lean) · [Lean receipt](evidence/lean_receipts/torsor_and_operations_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+- **Lean / Rust / Receipt Pointers** [TorsorAndOperations Lean](../../../fm/lean/AnomalonCosmos/TorsorAndOperations.lean) · [Lean receipt](evidence/lean_receipts/torsor_and_operations_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
 
 countermodel: On a 3-point carrier, an irreflexive symmetric relation linking `(0, 2)` without `(0, 1)` or `(1, 2)` satisfies irreflexivity and symmetry while failing cotransitivity (`cotrans_not_forced_by_irrefl_symm`), matching the non-transitive tolerance `0 ~ 1`, `1 ~ 2`, `0 ≁ 2`.
 

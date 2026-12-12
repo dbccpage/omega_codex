@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/loose_files/DyadicThreadTopologyPrices.lean",
+      "file": "fm/lean/AnomalonCosmos/DyadicThreadTopologyPrices.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.DyadicThreadTopologyPrices",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_dyadic_thread_topology_prices_verification.json",

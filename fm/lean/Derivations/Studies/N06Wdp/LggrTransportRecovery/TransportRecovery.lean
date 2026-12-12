@@ -1,7 +1,7 @@
 import WitnessedDifference.CochainTransport
 import WitnessedDifference.PrefixEndpointAdmissibility
 import LggrVII
-import LggrVIII
+import Aleph.LggrVIII
 
 namespace LggrTransportRecovery
 open WitnessedDifference

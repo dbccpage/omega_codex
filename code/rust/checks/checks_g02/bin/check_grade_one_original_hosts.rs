@@ -67,6 +67,8 @@ fn run(write: bool) -> Result<(), String> {
             imports: imports.iter().map(|s| (*s).to_owned()).collect(),
             receipt: format!("{DIR}/evidence/source_layout_v2/{receipt_name}.json"),
             scoped_lakefile: Some(format!("{DIR}/lakefile_original_hosts.toml")),
+            aliases: Vec::new(),
+            scoped_import_sources: Default::default(),
             standalone: false,
         };
         check_worksheet(&root, &config, &format!("{DIR}/{name}.json"))?;

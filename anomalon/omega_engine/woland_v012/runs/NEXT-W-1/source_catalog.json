@@ -1,0 +1,284 @@
+{
+  "repository": "dbccpage/anomalon",
+  "revision": "9bd9ef0881e2b54fc9e1cd63a1c93159479fa78e",
+  "root": "omega_engine_pfp/infrastructure/yaml",
+  "tree": "d139f00cb7cd9969d006a79f5ef17adb33b52ffc",
+  "stage_index_blob": "aa872397b8f8fdf13a4a309cb8b282204cad0491",
+  "mode_index_blob": "22f8b4f2779af0668e1dd5b3a52d76165902bc3f",
+  "templates": {
+    "omega.pfp.finite-qm.prompt-template.v2": {
+      "file": "prompts/finite_qm/prompt_template.yaml",
+      "blob": "5396ed91b11201170093b6c7bd5759aefaa3b590"
+    },
+    "operad_categorical": {
+      "file": "prompts/templates/template_operad_categorical.yaml",
+      "blob": "1c9de1e14492b5c7900922455a5b027fca64615d"
+    },
+    "operad_compressed": {
+      "file": "prompts/templates/template_operad_compressed.yaml",
+      "blob": "00a996b225cbb41515d0fbee959a33b2adc91313"
+    },
+    "p_star_family": {
+      "file": "prompts/templates/template_p_star_family.yaml",
+      "blob": "92066952074cec04c0e6b738771e0f5b42b62a70"
+    },
+    "p_subprompt_family": {
+      "file": "prompts/templates/template_p_subprompt_family.yaml",
+      "blob": "dcb0b667f612a35d3bc94a0cacddd89df8027ff6"
+    },
+    "pfp_r0001": {
+      "file": "prompts/templates/template_pfp_r0001.yaml",
+      "blob": "6f1796a986bc894039bad56c5369ab8c5a65ce50"
+    },
+    "pfp_t0001": {
+      "file": "prompts/templates/template_pfp_t0001.yaml",
+      "blob": "3243e7bd94c6372d95b1985b6aab5eddf17f4875"
+    },
+    "pfp_t0002": {
+      "file": "prompts/templates/template_pfp_t0002.yaml",
+      "blob": "6c17a9b5c9b06cfd2a7bebd2f6fd456c680a9943"
+    },
+    "pfp_t0003": {
+      "file": "prompts/templates/template_pfp_t0003.yaml",
+      "blob": "a53231640e2b0c56ba1323e295c078545073a154"
+    },
+    "role_registry": {
+      "file": "prompts/templates/template_role_registry.yaml",
+      "blob": "a8ce37c837ef8e81f35e70351067e21a66a40b48"
+    },
+    "single_slot": {
+      "file": "prompts/templates/template_single_slot.yaml",
+      "blob": "d4458694f12cc3cb419b6f64b0e2f09b1b194319"
+    },
+    "standard_base": {
+      "file": "prompts/templates/template_standard_base.yaml",
+      "blob": "f90cb2f95c8e58031339d25588ec2d0afbb8c2cf"
+    },
+    "typed_contract": {
+      "file": "prompts/templates/template_typed_contract.yaml",
+      "blob": "bbc772baaf9111b89ad755d84bdeaf04341a291d"
+    }
+  },
+  "stages": [
+    {
+      "id": 1,
+      "file": "stage_1_admit.yaml",
+      "requires": [],
+      "executor": "host",
+      "seat_label": null,
+      "blob": "76dfedd94a67e19b1f4d287a8a5d69fe3c5e4853"
+    },
+    {
+      "id": 2,
+      "file": "stage_2_ideation.yaml",
+      "requires": [
+        1
+      ],
+      "executor": "model",
+      "seat_label": "seat_begemot",
+      "blob": "2cd2e5d79f4165d28b33e02912898232db099c42"
+    },
+    {
+      "id": 3,
+      "file": "stage_3_audit.yaml",
+      "requires": [
+        1,
+        2
+      ],
+      "executor": "model",
+      "seat_label": "seat_koroviev",
+      "blob": "30e8da80cd266a847dedad8c468f0e0724794d3e"
+    },
+    {
+      "id": 4,
+      "file": "stage_4_l2_extraction.yaml",
+      "requires": [
+        2,
+        3
+      ],
+      "executor": "model",
+      "seat_label": "seat_begemot",
+      "blob": "2994fe19df2362875d21efb9442597e0a793d5a9"
+    },
+    {
+      "id": 5,
+      "file": "stage_5_evaluation.yaml",
+      "requires": [
+        2,
+        4
+      ],
+      "executor": "host",
+      "seat_label": "seat_woland",
+      "blob": "f4008a7959fc0b2bf8ad7d88a975dacef63407eb"
+    },
+    {
+      "id": 6,
+      "file": "stage_6_adversarial.yaml",
+      "requires": [
+        2,
+        4,
+        5
+      ],
+      "executor": "model",
+      "seat_label": "seat_margarita",
+      "blob": "03d996993b7f6334829e30e8015beb40e713a496"
+    },
+    {
+      "id": 7,
+      "file": "stage_7_challenge_replay.yaml",
+      "requires": [
+        4,
+        5,
+        6
+      ],
+      "executor": "host",
+      "seat_label": null,
+      "blob": "7bbf51f4ee7b1e4526e092643d64c67b1731b54a"
+    },
+    {
+      "id": 8,
+      "file": "stage_8_selection.yaml",
+      "requires": [
+        5,
+        7
+      ],
+      "executor": "host",
+      "seat_label": "seat_the_master",
+      "blob": "134d68c3fff174d66baf13e013c4406503690669"
+    },
+    {
+      "id": 9,
+      "file": "stage_9_receipt.yaml",
+      "requires": [
+        1,
+        5,
+        7
+      ],
+      "executor": "host",
+      "seat_label": null,
+      "blob": "457c0435968293959981264d98892b0aa2c7262e"
+    },
+    {
+      "id": 10,
+      "file": "stage_10_hand_off.yaml",
+      "requires": [
+        9
+      ],
+      "executor": "host",
+      "seat_label": null,
+      "blob": "89463e6e025f3dc44eb07ad95108650f5af2dddb"
+    },
+    {
+      "id": 11,
+      "file": "stage_11_evidence_plan.yaml",
+      "requires": [
+        9
+      ],
+      "executor": "model",
+      "seat_label": null,
+      "blob": "730aedba4e098090357d8e899158ba16a516bea5"
+    }
+  ],
+  "modes": [
+    {
+      "id": 1,
+      "file": "mode_01_hieroglyphics_and_glyph_alphabets/contract.yaml",
+      "blob": "937471ad928b1ee01f5054f4a637569db17909f5"
+    },
+    {
+      "id": 2,
+      "file": "mode_02_packets_and_sealed_envelopes/contract.yaml",
+      "blob": "297b5d9fe5f7d79ccdb5add689aa93f6d7a8a8b6"
+    },
+    {
+      "id": 3,
+      "file": "mode_03_attention_head_and_logit_steering/contract.yaml",
+      "blob": "d9ebf76bf4b77355901837a6a927e96df515d4f3"
+    },
+    {
+      "id": 4,
+      "file": "mode_04_epistemic_antibody_injections/contract.yaml",
+      "blob": "8e7e5637487ed1eaf60ec393d7c2a4460d2b7346"
+    },
+    {
+      "id": 5,
+      "file": "mode_05_skill_injection_and_operad_morphisms/contract.yaml",
+      "blob": "bb9fe64a991cd60d1c5574ecda30989be1d8ab43"
+    },
+    {
+      "id": 6,
+      "file": "mode_06_cot_scratchpad_boundary_probes/contract.yaml",
+      "blob": "27b14b889e27aa04dd838e2f429596ebcc03f722"
+    },
+    {
+      "id": 7,
+      "file": "mode_07_sn_permutation_and_braid_equivariance/contract.yaml",
+      "blob": "d9e41a596d6acac9a08ff630ed92d780c3a357cc"
+    },
+    {
+      "id": 8,
+      "file": "mode_08_discrete_cochain_involutions/contract.yaml",
+      "blob": "412634996daa94216604a46dba1f724aeca53320"
+    },
+    {
+      "id": 9,
+      "file": "mode_09_lean4_proof_kernel_elaboration/contract.yaml",
+      "blob": "dc482d285aa176f4185a0df80c2947ab20ebe614"
+    },
+    {
+      "id": 10,
+      "file": "mode_10_cemetery_dag_mining/contract.yaml",
+      "blob": "a546329df6a5f338a573b4cf6cd85bd0c12dcaef"
+    },
+    {
+      "id": 11,
+      "file": "mode_11_woland_adversarial_tribunal/contract.yaml",
+      "blob": "ba2ce101dc657327fb39540c9d14f55269a541cc"
+    },
+    {
+      "id": 12,
+      "file": "mode_12_simplicial_triangulation_and_regge/contract.yaml",
+      "blob": "a0fd68ca5df2210f53bd9e1aa0512fff15b637d8"
+    },
+    {
+      "id": 13,
+      "file": "mode_13_normal_form_confluent_chase/contract.yaml",
+      "blob": "142fe8cdd0832c609d46e0a51f319c11b1da35f7"
+    },
+    {
+      "id": 14,
+      "file": "mode_14_fail_closed_typed_refusal/contract.yaml",
+      "blob": "6f8804ce2e7266d2d949577b6a4b4ef53fef5225"
+    },
+    {
+      "id": 15,
+      "file": "mode_15_interactive_tui_repl_board/contract.yaml",
+      "blob": "eb0d4d3ae52ae1f3e249be0506fc8ba914790559"
+    },
+    {
+      "id": 16,
+      "file": "mode_16_4e_cognitive_autopoiesis/contract.yaml",
+      "blob": "b88ee4781eea2745ef6f0ab0b0689d167653898c"
+    },
+    {
+      "id": 17,
+      "file": "mode_17_polygraph_confluence_consensus/contract.yaml",
+      "blob": "4293d2e1517c1952710a9fa4adb7d7f231b6c1df"
+    },
+    {
+      "id": 18,
+      "file": "mode_18_mub6_moduli_variety/contract.yaml",
+      "blob": "78e114cc46ee8acd8f9ce613103b8b25c123788f"
+    },
+    {
+      "id": 19,
+      "file": "mode_19_genesis_first_cut_arb/contract.yaml",
+      "blob": "23ee40906a6cd1c55f23452f26ad0fe73f9763ad"
+    },
+    {
+      "id": 20,
+      "file": "mode_20_multi_agent_debate_oversight/contract.yaml",
+      "blob": "35e799745a39e18a20b15eba85d96b1632d02f21"
+    }
+  ]
+}

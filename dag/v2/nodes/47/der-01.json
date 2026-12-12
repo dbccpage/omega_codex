@@ -40,7 +40,7 @@
       ]
     },
     {
-      "content_sha256": "5a6cd8798ecc6562a7ef2e73c197425b355bab45d661b3da7facb9bd6bb73aa3",
+      "content_sha256": "b756359658ae331b550f3a0e6390e9ca79fbccc5d55f242c739b29c21d4d3216",
       "kind": "local_disk",
       "path": "fm/lean/AnomalonCosmos/U0/PrimitiveWitness.lean",
       "role": "secondary_lean_source"
@@ -152,7 +152,7 @@
     "N06",
     "N08"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Global pairwise soundness of a relation R (every related pair is non-identical) is equivalent to irreflexivity of R; a local off-diagonal pair does not force global irreflexivity on larger carriers; on Bool, S2 is irreflexive, symmetric, and complete off-diagonal with unique counterpart involution.",
   "statement_sha256": "b3f5737a5b6683df52d41b3ea689c91a3b5b32f314f97b1bed089213a8a98f72",
