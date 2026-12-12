@@ -1,9 +1,0 @@
-[workspace]
-
-[package]
-name = "pfp_operads"
-version = "0.1.0"
-edition = "2021"
-description = "Standalone std-only v0.0 PFP Operads core kernel (AuthorityEffect: None)"
-
-[dependencies]

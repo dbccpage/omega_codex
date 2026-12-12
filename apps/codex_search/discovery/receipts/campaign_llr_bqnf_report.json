@@ -1,0 +1,46 @@
+{
+  "schema": "aleph_campaign_llr_bqnf_report/v1",
+  "authority_effect": "None",
+  "generated_at_utc": "2026-12-11T20:19:30.044042+00:00",
+  "git_revision": "f37415b31739326d9a1617c5c2289d6a75284572",
+  "sources_inspected": {
+    "pr_1254_head_commit": "aa129acdffe5ef221a889f12daa186d6a3e129ab",
+    "llr_modules": [
+      "fm/lean/Aleph/0.8.1.0.5.LastLiteralCanonical.lean",
+      "fm/lean/Aleph/0.8.1.0.6.OccurrenceSelection.lean",
+      "fm/lean/Aleph/0.8.1.0.7.LastLiteralAppend.lean",
+      "experiments/anomalon/aleph_llr/README.md"
+    ],
+    "bqnf_contracts": [
+      "normal_forms/nf.change.bqnf.yaml",
+      "normal_forms/nf.mssn.bqnf.yaml"
+    ],
+    "lean_obstruction_proof": "fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean"
+  },
+  "shared_interface": {
+    "kernel_vs_witness": "Both classify inputs against a declared invariant before operating and require an explicit reconstruction theorem.",
+    "typed_refusal_and_selection": "LLR uses OccurrenceSelection n m (Fin n indices); BQNF uses declared boundary fingerprints + terminal routes (Preserve/Repair/Recompute/Refuse).",
+    "certificate_composition": "LLR combine (u ++ v) composes certificates iff the ordered literal dictionary is retained; BQNF exactness omega = d0 alpha composes additively on the SPJA fragment (SUM/COUNT/AVG), while MIN/MAX require non-empty extremum cochains."
+  },
+  "mathematical_divergences": [
+    "LLR operates on ordered finite columns (List Nat) with exact dictionary-relabeling monoid structure (combine_assoc, combine_empty_left/right).",
+    "nf.change.bqnf operates on incremental database change streams over additive SPJA queries and explicitly states qualifies_as_true_normal_form: false (reconstruction is cache equality, not lossless join).",
+    "nf.mssn.bqnf operates on pinned simplicial boundary matrices d1, d2 (4 vertices, 5 edges, 1 face) over Z with integer homology exactness z = d2_ext c and requires solver replay beyond syntactic qed<exact>."
+  ],
+  "partition_append_obstruction": {
+    "formalized_file": "fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean",
+    "verified_theorems": [
+      "K_singleton_eq: K [7] = K [8]",
+      "K_prepend_ne: K [7, 7] != K [7, 8]",
+      "K_append_ne: K [7, 7] != K [8, 7]",
+      "partition_prepend_obstruction: O K (fun w => K (7 :: w)) [7] [8]",
+      "partition_append_obstruction: O K (fun w => K (w ++ [7])) [7] [8]",
+      "no_partition_only_prepend_decoder",
+      "no_partition_only_append_decoder",
+      "llr_separates_singletons: normalizeLLR [7] != normalizeLLR [8]",
+      "llr_combine_concrete"
+    ],
+    "removing_structure": "Retaining the ordered last-occurrence literal dictionary `dict : List Nat` alongside `word : List Nat` and relabeling indices via `dict.idxOf` (as in `Aleph.FiniteReport.IR.combine`) removes the obstruction."
+  },
+  "anti_unification_guard": "Do not merge LLR, nf.change.bqnf, and nf.mssn.bqnf into one universal normal form: their carriers, equivalences, and lost information differ fundamentally."
+}

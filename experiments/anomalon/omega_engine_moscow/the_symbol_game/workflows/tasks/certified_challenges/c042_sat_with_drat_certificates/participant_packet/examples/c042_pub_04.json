@@ -1,7 +1,0 @@
-{
-  "case_id": "c042_pub_04",
-  "family": "php",
-  "pigeons": 3,
-  "holes": 2,
-  "expected_kind": "UNSAT"
-}

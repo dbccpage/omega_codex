@@ -1,7 +1,0 @@
-categories:
-- id: UNVERIFIED
-  is_certified: false
-  description: Proposal uncertified or awaiting verification
-- id: VERIFIED
-  is_certified: true
-  description: Proposal formally verified and certified by gate receipt

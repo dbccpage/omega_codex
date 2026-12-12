@@ -2,6 +2,7 @@ import Aleph.«0.0.0.0.0.Mark»
 import Aleph.«0.0.0.0.1.Relation»
 import Aleph.«0.0.0.0.2.Reports»
 import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.7.CriterionRetention»
 import Aleph.«0.0.0.0.4.Refinement»
 import Aleph.«0.0.0.0.6.TeachingInterface»
 import Aleph.«0.0.1.0.0.PointedRelations»
@@ -414,6 +415,7 @@ import Aleph.«1.2.0.0.51.WarrantHistories»
 import Aleph.«1.2.0.0.52.WitnessedComparison»
 import Aleph.«1.2.0.0.53.ProfilePreorderBridge»
 import Aleph.«1.2.0.1.0.LooseFileAxioms»
+import Aleph.«1.1.0.0.21.EvaluatorGluingDefect»
 import Aleph.«1.1.0.0.198.FiniteDistinction»
 
 /-!
@@ -432,6 +434,7 @@ The original section identifiers below point into the Cosmos DAG.
 | `Aleph.«0.0.0.0.1.Relation»` | `ofComparison`, trivial relation on the mark, `Irrefl`, `Witnessed` |
 | `Aleph.«0.0.0.0.2.Reports»` | `Report`, `Demand`, one-valued occasion report |
 | `Aleph.«0.0.0.0.3.Obstruction»` | `O`, `Factors`, `Cert`, empty-source counterexample |
+| `Aleph.«0.0.0.0.7.CriterionRetention»` | criterion-relative retention, judged recovery, and composition; analysis-free bridge for tower constructions |
 | `Aleph.«0.0.0.0.4.Refinement»` | `Joint` pairs the report with the demanded answer |
 | `Aleph.«0.0.0.0.6.TeachingInterface»` | single-comparison specialization of `O`; not a replacement for separate codomains |
 | `Aleph.«0.9.1.0.0.AnaPaperAdapters»` | paper-facing applications of canonical declarations |
@@ -506,3 +509,4 @@ Some of those modules stay on disk and are not imported here.
 Their pfp `Derivation` imports declare the same `Derivation` names as
 Aleph.«0.0.2.3.3.DerivationBasic», or another import is not a lake root.
 -/
+

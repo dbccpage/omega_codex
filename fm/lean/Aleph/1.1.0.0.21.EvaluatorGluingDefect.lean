@@ -1,3 +1,5 @@
+import Aleph.«0.0.0.0.3.Obstruction»
+
 /-!
 Absorbed from `fm/lean/AnomalonCosmos/WitnessedDifference/EvaluatorGluingDefect.lean` at `4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4`.
 Declarations keep their statements. Imports of retired modules name the current owner.
@@ -196,6 +198,44 @@ def sumDelta : List EvalTriple → Int
 
 /-- The nonzero-defect count EGD. -/
 def egd (l : List EvalTriple) : Nat := cnt nz l
+
+/-- A zero integer product defect at every source element supplies the product decoder. -/
+theorem universal_zero_defect_factors {X : Type u} (E1 E2 EG : X → Int)
+    (h : ∀ x, EG x - E1 x * E2 x = 0) :
+    Aleph.Obstruction.Factors (fun x => (E1 x, E2 x)) EG :=
+  ⟨fun p => p.1 * p.2, fun x => (Int.sub_eq_zero.mp (h x)).symm⟩
+
+/-- On a singleton, the constant decoder recovers the verdict despite nonzero product defect. -/
+theorem singleton_factors_despite_defect :
+    Aleph.Obstruction.Factors (fun _ : Unit => ((1 : Int), (1 : Int))) (fun _ => (0 : Int)) ∧
+    (0 : Int) - 1 * 1 ≠ 0 :=
+  ⟨⟨fun _ => 0, fun _ => rfl⟩, by decide⟩
+
+/-- An arbitrary integer list has zero absolute mass exactly when every entry is zero. -/
+theorem abs_mass_zero_iff (l : List Int) :
+    (l.map Int.natAbs).sum = 0 ↔ ∀ d ∈ l, d = 0 := by
+  induction l with
+  | nil => simp
+  | cons d l ih =>
+    simp only [List.map_cons, List.sum_cons, Nat.add_eq_zero_iff,
+      Int.natAbs_eq_zero, ih, List.forall_mem_cons]
+
+/-- For Boolean verdicts, each nonzero defect contributes exactly one unit of mass. -/
+theorem abs_delta_mass_eq_egd (l : List EvalTriple) :
+    ((l.map delta).map Int.natAbs).sum = egd l := by
+  induction l with
+  | nil => rfl
+  | cons t l ih =>
+    have h : (delta t).natAbs = b2n (nz t) := by
+      rcases t with ⟨a, b, g⟩
+      cases a <;> cases b <;> cases g <;> decide
+    change (delta t).natAbs + ((l.map delta).map Int.natAbs).sum = b2n (nz t) + egd l
+    rw [h, ih]
+
+#print axioms universal_zero_defect_factors
+#print axioms singleton_factors_despite_defect
+#print axioms abs_mass_zero_iff
+#print axioms abs_delta_mass_eq_egd
 
 theorem delta_trichotomy (t : EvalTriple) :
     delta t = -1 ∨ delta t = 0 ∨ delta t = 1 := by
