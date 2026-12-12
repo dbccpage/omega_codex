@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/loose_files/ReportDescent.lean",
+      "file": "fm/lean/AnomalonCosmos/ReportDescent.lean",
       "kind": "lean_decl",
       "module": "Reasoning.ReportDescent",
       "receipt_path": "dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_report_descent_verification.json",

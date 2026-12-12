@@ -1,18 +1,24 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/LawfulDiagonal.lean",
-  "source_sha256": "c8ea990dc35720c5515aa70bf9335928af858a3f7dd609a0f852a35c56eedbd0",
+  "source": "fm/lean/Aleph/1.1.0.0.90.LawfulDiagonal.lean",
+  "source_sha256": "6154b9dadecbfe8de82832aa01c4342b161ef48cb4051601dac541230648d047",
   "direct_imports": {
-    "fm/lean/Studies/InternalMetatheory.lean": "242b6eae8c67a959c3d849a7dba5d0b87079ddffb66b616d15bd92e45785e0da"
+    "fm/lean/Derivations/Studies/InternalMetatheory.lean": "7224073fb23fb4ef266d150e179c6947ceb0db5fef75c73c7ae7a5025b956b2f"
   },
   "import_closure": {
-    "fm/lean/Studies/InternalMetatheory.lean": "242b6eae8c67a959c3d849a7dba5d0b87079ddffb66b616d15bd92e45785e0da",
-    "fm/lean/Studies/MinimalSeparation.lean": "909c6e2e1d9102d92d5352ba05990a9d17e888166ab4709b32b34d900504530f",
-    "fm/lean/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
-    "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
-    "fm/lean/RetentionAndRefusal.lean": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
-    "fm/lean/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
-    "fm/lean/Studies/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+    "fm/lean/Aleph/0.0.0.0.0.Mark.lean": "ff5a80f3c7661f23b8888a70447eaf69566ca13f51824971faaf97f15a126097",
+    "fm/lean/Aleph/0.0.0.0.1.Relation.lean": "fc3c515070efda4459440ef450878f7ae1733b37c5a2692fe6f1430b3e184967",
+    "fm/lean/Aleph/0.0.0.0.2.Reports.lean": "f7758acc637a651225690575617b5d30ef0f901a035c451ca69c87a930ffd04c",
+    "fm/lean/Aleph/0.0.0.0.3.Obstruction.lean": "276c44c77b782973f23166c9373fef3d76c535fd90807eeb79f75d3473218104",
+    "fm/lean/Aleph/0.0.1.1.0.BooleanDifference.lean": "ad1d943bd92c070b7b77928837f59d40b24e94ad64d8e1981524c49f382cef4b",
+    "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean": "ccb04159351e1bf5debcd6d94ce21303bce6288abcbceec1f30ece029acfd4b3",
+    "fm/lean/Aleph/0.0.2.1.1.ZeroEquivalence.lean": "43e283dc07d1a8d03934305d0a1f241b3b4f8e7db8f7a72c1dd5da5b33dc2acb",
+    "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean": "29f08a9429ac9a3a5563d53665478e0c9604f32c6ae55f2888b9cce37feff6eb",
+    "fm/lean/Aleph/0.2.1.0.0.Collision.lean": "d98f7bcf6c625217fe93b1d5ee9bb61febf9a86225b0c677ce94b73bb3d38436",
+    "fm/lean/AnomalonCosmos/loose_files/MirrorNonIdentification.lean": "24f7d68e8c67608d95274044f7c3038daf0bd4ad91eb9f97fbebb8ed3030387c",
+    "fm/lean/AnomalonCosmos/loose_files/RetentionAndRefusal.lean": "964882bfdc21dc1e69510235e597b08cd5b902f4026de6522dad8b9e396c4e6a",
+    "fm/lean/AnomalonCosmos/loose_files/TorsorAndOperations.lean": "5f0d2561796e9efee71f2db48af156d39c12065502172f42e027b607aa071138",
+    "fm/lean/Derivations/Studies/InternalMetatheory.lean": "7224073fb23fb4ef266d150e179c6947ceb0db5fef75c73c7ae7a5025b956b2f"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

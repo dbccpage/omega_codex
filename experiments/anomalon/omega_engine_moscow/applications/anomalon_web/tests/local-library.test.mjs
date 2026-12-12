@@ -1,0 +1,32 @@
+import assert from "node:assert/strict";
+import { mkdtempSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { test } from "node:test";
+import { loadTs } from "./_load.mjs";
+
+test("local library survives reopening and rejects other origins and production", async () => {
+  const dir = mkdtempSync(join(tmpdir(), "workbench-library-test-"));
+  const env = { NODE_ENV: "development", WORKBENCH_LOCAL_OFFLINE: "1" };
+  const route = loadTs("app/api/local-library/route.ts", { globals: { process: { env, cwd: () => dir } } });
+  const headers = { host: "127.0.0.1:3000", origin: "http://127.0.0.1:3000", "X-Local-Library": "1" };
+  const entry = { run_id: "0123456789abcdef", saved_at: "2026-11-07T00:00:00Z", seed_text: "A prompt", run: { run_id: "0123456789abcdef", operads: { operations: [{ name: "candidate" }] } } };
+  const post = (h, item = entry) => route.POST(new Request("http://127.0.0.1:3000/api/local-library", { method: "POST", headers: h, body: JSON.stringify(item) }));
+  const get = (h) => route.GET(new Request("http://127.0.0.1:3000/api/local-library", { headers: h }));
+  assert.equal((await post(headers)).status, 200);
+  assert.equal((await post(headers, { ...entry, seed_text: "Updated record" })).status, 200);
+  assert.equal((await post({ ...headers, origin: "https://other.example" })).status, 403);
+  assert.equal((await get({ host: "127.0.0.1:3000" })).status, 403);
+  assert.equal((await post(headers, { ...entry, run: { run_id: "another" } })).status, 400);
+  const restored = await (await get(headers)).json();
+  assert.equal(restored.entries[0].seed_text, "Updated record");
+  assert.equal(restored.entries[0].run.operads.operations[0].name, "candidate");
+  const { DatabaseSync } = await import("node:sqlite");
+  const db = new DatabaseSync(join(dir, "local_data", "workbench.sqlite"));
+  const versions = db.prepare("SELECT count(*) AS n FROM run_versions").get();
+  db.close();
+  assert.equal(versions.n, 2);
+  env.NODE_ENV = "production";
+  assert.equal((await get(headers)).status, 403);
+  assert.equal((await post(headers)).status, 403);
+});

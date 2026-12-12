@@ -1,5 +1,5 @@
 import WitnessedDifference.GaussianReadout
-import WitnessedDifference.GaussianIntQuantumReadout
+import Aleph.«1.1.0.0.34.GaussianIntQuantumReadout»
 
 /-!
 # Inner Bookkeeping, Quarter-Turn Symmetry, and Isotropic Norm Selection on `ℤ[i]` and `ℤ[i]^2`

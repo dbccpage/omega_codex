@@ -1,0 +1,18 @@
+{
+  "schema": "omega.verified-mass.mutation-journal.v1",
+  "authority_effect": "None",
+  "source_commit": "1441bad82bd310965a33c1328c7e68b606db5c79",
+  "state": "BYTE_IDENTICAL_RESTORATION_PASSED",
+  "cases": [
+    "schema",
+    "carrier",
+    "dual-value",
+    "denominator"
+  ],
+  "non_credit_attempts": [
+    {
+      "kind": "PATCH_CONTEXT_REJECTED",
+      "description": "An out-of-order combined restore/apply hunk was rejected atomically before execution; the corrected ordered patch was then observed by the exact-anchor preflight."
+    }
+  ]
+}

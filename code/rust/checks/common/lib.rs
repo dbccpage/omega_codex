@@ -18,9 +18,117 @@ pub fn repo_root() -> PathBuf {
     here.ancestors().nth(4).expect("repo root above code/rust/checks/common").to_path_buf()
 }
 
+fn starts_lean_identifier(c: char) -> bool {
+    c.is_alphabetic() || c == '_'
+}
+
+/// Source-name components. Dots inside a quoted identifier belong to its filename.
+pub fn lean_module_components(mut name: &str) -> Option<Vec<&str>> {
+    let mut parts = Vec::new();
+    let word = |c: char| c.is_alphanumeric() || c == '_' || c == '\'';
+    loop {
+        let (part, rest) = if let Some(quoted) = name.strip_prefix('«') {
+            let (part, rest) = quoted.split_once('»')?;
+            if !part.chars().any(word) || !part.chars().all(|c| word(c) || c == '.') {
+                return None;
+            }
+            (part, rest)
+        } else {
+            let end = name.find('.').unwrap_or(name.len());
+            let part = &name[..end];
+            let mut chars = part.chars();
+            if !chars.next().is_some_and(starts_lean_identifier) || !chars.all(word) {
+                return None;
+            }
+            (part, &name[end..])
+        };
+        parts.push(part);
+        if rest.is_empty() {
+            return Some(parts);
+        }
+        name = rest.strip_prefix('.')?;
+    }
+}
+
+fn skip_blank(s: &str) -> (&str, usize) {
+    let t = s.trim_start_matches([' ', '\t']);
+    (t, s.len() - t.len())
+}
+
+/// The module-name tails of Lean import commands, one per matching line:
+/// `^[ \t]*(?:public[ \t]+)?(?:meta[ \t]+)?import[ \t]+(?:all[ \t]+)?([^\r\n]*)`.
+pub fn lean_import_tails(text: &str) -> Vec<String> {
+    let mut out = Vec::new();
+    for line in text.split('\n') {
+        let line = line.split('\r').next().unwrap_or("");
+        let (mut rest, _) = skip_blank(line);
+        for modifier in ["public", "meta"] {
+            if let Some(after) = rest.strip_prefix(modifier) {
+                let (t, n) = skip_blank(after);
+                if n > 0 {
+                    rest = t;
+                }
+            }
+        }
+        let Some(after) = rest.strip_prefix("import") else { continue };
+        let (mut tail, n) = skip_blank(after);
+        if n == 0 {
+            continue;
+        }
+        if let Some(after_all) = tail.strip_prefix("all") {
+            let (t, n) = skip_blank(after_all);
+            if n > 0 {
+                tail = t;
+            }
+        }
+        out.push(tail.to_string());
+    }
+    out
+}
+
+/// Module names of the Lean import commands of `text` (comment tails after `--` dropped).
+pub fn lean_imported_names(text: &str) -> Vec<String> {
+    let mut out = Vec::new();
+    for tail in lean_import_tails(text) {
+        let code = tail.split("--").next().unwrap_or("");
+        // A bare modifier is not a module. The quoted identifier «all» is.
+        for name in code.split_whitespace().filter(|&name| name != "all") {
+            if let Some(parts) = lean_module_components(name) {
+                // A digit-leading or dotted component needs quoting when the name is parsed again.
+                let spelling: Vec<String> = parts.into_iter().map(|part| {
+                    if part.contains('.') || !part.starts_with(starts_lean_identifier) {
+                        format!("«{part}»")
+                    } else {
+                        part.to_owned()
+                    }
+                }).collect();
+                out.push(spelling.join("."));
+            }
+        }
+    }
+    out
+}
+
+/// Scoped receipt overrides name one physical Lean source inside the checkout.
+pub fn validate_scoped_import(name: &str, source: &str) -> Result<(), String> {
+    if lean_module_components(name).is_none() || !source.ends_with(".lean") ||
+        source.contains(['\\', ':']) ||
+        source.split('/').any(|part| matches!(part, "" | "." | ".."))
+    {
+        return Err(format!("Invalid scoped Lean import {name} at {source}"));
+    }
+    Ok(())
+}
+
 /// Locate registered Lean sources, including the source roots declared in lakefile.toml.
 pub fn lean_module_source(module: &str) -> String {
-    let suffix = format!("{}.lean", module.replace('.', "/"));
+    let path = lean_module_components(module)
+        .map(|parts| parts.join("/"))
+        .unwrap_or_else(|| module.replace('.', "/"));
+    let suffix = format!("{path}.lean");
+    if module == "Aleph" || module.starts_with("Aleph.") {
+        return format!("fm/lean/{suffix}");
+    }
     let recovered_dir = match module {
         "PointedObstructionClassifier" | "PrimitiveAdmissibleRepair" | "PrimitiveLiftCandidate" |
         "PrimitiveLiftCertificate" | "PrimitiveObstructionPipeline" | "PrimitiveRepairBoundary" |

@@ -1,5 +1,7 @@
 """Conformance checker for the pre-genesis inscription grammar.
 
+A passing parse is not a decoder, an evaluation, or an Aleph theorem.
+
 AuthorityEffect: None. GenesisEffect: None.
 
 Replays ``../../grammar/pre_genesis_conformance_cases.json`` against

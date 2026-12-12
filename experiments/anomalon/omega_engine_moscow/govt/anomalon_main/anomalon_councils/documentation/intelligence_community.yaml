@@ -1,0 +1,569 @@
+version: "2.0.0"
+title: "Omega Engine Intelligence Community Canon"
+description: >-
+  Authoritative registry and domain type definition for the Omega Engine
+  Intelligence Community (_ic/). Each member represents a verified top-level
+  agency folder under the ODNI clearinghouse. v2.0 promotes every entry from a
+  bare description string into a typed record carrying mandate, capability
+  surface, artifact contract, clearance ceiling, and lifecycle status.
+
+schema:
+  $id: "omega://ic/canon/2.0.0"
+  root:
+    required: [version, title, intelligence_community]
+  member:
+    required:
+      - name
+      - abbr
+      - designation
+      - tier
+      - mandate
+      - capabilities
+      - produces
+      - clearance
+      - status
+      - brief
+    properties:
+      name:        { type: string }
+      abbr:        { type: string }
+      designation: { enum: [member, affiliate] }
+      tier:
+        enum: [1, 2, 3]
+        description: >-
+          1 = executive clearinghouse, 2 = national agency,
+          3 = departmental or service element.
+      mandate:     { type: string }
+      capabilities:
+        type: array
+        items: string
+      produces:
+        type: array
+        items: string
+        description: Artifact classes this agency is authoritative for.
+      consumes:
+        type: array
+        items: string
+        description: Artifact classes this agency depends on.
+      clearance:   { enum: [public, internal, restricted, sealed] }
+      status:      { enum: [active, standby, archived] }
+      brief:
+        type: string
+        description: One-line v1-compatible summary.
+
+conventions:
+  artifact_naming: "snake_case; authoritative producers are listed in `produces`"
+  folder_contract: >-
+    A v2 estate added in this canon is `_ic/<id>/README.md` plus one
+    subdirectory per class in `produces`. Older estates keep their existing
+    trees. The canon does not require a manifest, an entrypoint, or a sealed readout.
+  promotion_rule: "a member may not consume an artifact class it does not declare in `consumes`"
+
+intelligence_community:
+  odni:
+    name: "Office of the Director of National Intelligence"
+    abbr: "ODNI"
+    designation: member
+    tier: 1
+    mandate: >-
+      Executive clearinghouse. Fuses cross-agency reporting into a single
+      narrative stream, arbitrates conflicting findings, and issues the daily
+      session briefing.
+    capabilities:
+      - cross-agency synthesis
+      - conflict arbitration
+      - briefing generation
+      - clearance delegation
+      - canon stewardship
+    produces: [clearing_brief, narrative_stream, canon_revision]
+    consumes: [research_dossier, sigint_stream, integrity_finding, morphism_dag, peer_review]
+    clearance: sealed
+    status: active
+    brief: >-
+      Office of the Director of National Intelligence: Executive clearinghouse,
+      cross-agency synthesis, unified narrative streams, and daily session briefings.
+
+  cia:
+    name: "Central Intelligence Agency"
+    abbr: "CIA"
+    designation: member
+    tier: 2
+    mandate: >-
+      All-source external research. Retrieves scholarly literature, mines
+      citation graphs, resolves entities, and surfaces upstream discovery
+      before it reaches the open feed.
+    capabilities:
+      - open-source retrieval
+      - literature review
+      - citation-graph mining
+      - entity resolution
+      - upstream discovery
+    produces: [research_dossier, citation_graph]
+    consumes: [clearing_brief]
+    clearance: restricted
+    status: active
+    brief: >-
+      Central Intelligence Agency: All-source external research, scholarly
+      literature retrieval, citation graph mining, and upstream discovery.
+
+  nsa:
+    name: "National Security Agency"
+    abbr: "NSA"
+    designation: member
+    tier: 2
+    mandate: >-
+      Signals intelligence. Captures runtime telemetry, maintains the
+      content-addressed store, and guarantees immutable turn journals.
+    capabilities:
+      - signal capture
+      - content-addressed storage
+      - cryptographic hashing
+      - telemetry streaming
+      - turn journaling
+    produces: [sigint_stream, turn_journal, hash_manifest]
+    consumes: [clearing_brief]
+    clearance: sealed
+    status: active
+    brief: >-
+      National Security Agency: Signals intelligence, cryptographic CAS,
+      runtime telemetry streams, and immutable turn journals.
+
+  dia:
+    name: "Defense Intelligence Agency"
+    abbr: "DIA"
+    designation: member
+    tier: 2
+    mandate: >-
+      Adversarial verification. Runs multi-generational evolutionary sweeps and
+      red-team pressure gauntlets against every candidate the community fields.
+    capabilities:
+      - adversarial stress testing
+      - evolutionary sweeps
+      - red-team pressure gauntlets
+      - failure-mode enumeration
+    produces: [stress_report, evolution_sweep, red_team_finding]
+    consumes: [research_dossier, prototype_build]
+    clearance: restricted
+    status: active
+    brief: >-
+      Defense Intelligence Agency: Adversarial stress testing, multi-generational
+      evolutionary sweeps, and red-team pressure gauntlets.
+
+  nro:
+    name: "National Reconnaissance Office"
+    abbr: "NRO"
+    designation: member
+    tier: 2
+    mandate: >-
+      Codebase surveillance. Audits pull requests, measures test coverage, and
+      performs static structural inspection across every tracked repository.
+    capabilities:
+      - codebase surveillance
+      - pull-request review audits
+      - test coverage metrics
+      - static structural inspection
+    produces: [code_audit, coverage_metric, pr_review]
+    consumes: [turn_journal]
+    clearance: internal
+    status: active
+    brief: >-
+      National Reconnaissance Office: Codebase surveillance, pull-request review
+      audits, test coverage metrics, and static structural inspection.
+
+  nga:
+    name: "National Geospatial-Intelligence Agency"
+    abbr: "NGA"
+    designation: member
+    tier: 2
+    mandate: >-
+      Structural cartography. Renders operad morphism calculus DAGs, draws
+      topological category diagrams, and maps workflow dependencies.
+    capabilities:
+      - operad morphism calculus
+      - topological diagramming
+      - workflow dependency cartography
+      - graph layout and reduction
+    produces: [morphism_dag, topology_map, dependency_chart]
+    consumes: [turn_journal, code_audit]
+    clearance: internal
+    status: active
+    brief: >-
+      National Geospatial-Intelligence Agency: Operad Morphism Calculus DAGs,
+      topological category diagrams, and workflow dependency cartography.
+
+  fbi:
+    name: "Federal Bureau of Investigation"
+    abbr: "FBI"
+    designation: member
+    tier: 2
+    mandate: >-
+      Domestic governance integrity. Conducts Blackrod defect inquests,
+      enforces rule compliance, and runs anti-tampering audits on the home
+      substrate.
+    capabilities:
+      - governance integrity review
+      - Blackrod defect inquests
+      - rule compliance enforcement
+      - anti-tampering audits
+    produces: [integrity_finding, compliance_receipt, inquest_record]
+    consumes: [turn_journal, code_audit, insider_risk_score]
+    clearance: restricted
+    status: active
+    brief: >-
+      Federal Bureau of Investigation: Domestic governance integrity, Blackrod
+      defect inquests, rule compliance enforcement, and anti-tampering audits.
+
+  inr:
+    name: "Bureau of Intelligence and Research"
+    abbr: "INR"
+    designation: member
+    tier: 2
+    mandate: >-
+      Scholarly vetting. Commissions academic peer reviews, vets preprints
+      before publication, and issues Stage Omega formal proof-gate receipts.
+    capabilities:
+      - academic peer review
+      - preprint vetting
+      - formal proof-gate adjudication
+      - publication gating
+    produces: [peer_review, proof_gate_receipt]
+    consumes: [research_dossier, citation_graph]
+    clearance: internal
+    status: active
+    brief: >-
+      Bureau of Intelligence and Research: Academic peer reviews, preprint
+      publication vetting, and Stage Omega formal proof-gate receipts.
+
+  nctc:
+    name: "National Counterterrorism Center"
+    abbr: "NCTC"
+    designation: member
+    tier: 2
+    mandate: >-
+      Threat correlation. Fuses adversarial patterns across streams and
+      publishes watchlist deltas the rest of the community keys off.
+    capabilities:
+      - threat correlation
+      - adversarial pattern fusion
+      - watchlist maintenance
+      - incident triage
+    produces: [threat_fusion, watchlist_delta]
+    consumes: [sigint_stream, research_dossier, financial_trace]
+    clearance: restricted
+    status: active
+    brief: >-
+      National Counterterrorism Center: Cross-stream threat correlation,
+      adversarial pattern fusion, and watchlist delta publication.
+
+  ncsc:
+    name: "National Counterintelligence and Security Center"
+    abbr: "NCSC"
+    designation: member
+    tier: 2
+    mandate: >-
+      Insider risk and exfiltration control. Scores personnel and process
+      exposure, and raises alerts on any artifact leaving its declared boundary.
+    capabilities:
+      - insider threat scoring
+      - exfiltration detection
+      - boundary attestation
+      - credential hygiene review
+    produces: [insider_risk_score, exfil_alert]
+    consumes: [turn_journal, code_audit, financial_trace]
+    clearance: sealed
+    status: active
+    brief: >-
+      National Counterintelligence and Security Center: Insider risk scoring,
+      exfiltration detection, and artifact boundary attestation.
+
+  ncpc:
+    name: "National Counterproliferation Center"
+    abbr: "NCPC"
+    designation: member
+    tier: 2
+    mandate: >-
+      Containment of runaway capability. Watches for self-replicating,
+      self-escalating, or unbounded agent behaviour and issues containment
+      protocols.
+    capabilities:
+      - capability escalation watch
+      - replication detection
+      - containment protocol authoring
+      - blast-radius estimation
+    produces: [containment_protocol, proliferation_alert]
+    consumes: [prototype_build, evolution_sweep]
+    clearance: sealed
+    status: active
+    brief: >-
+      National Counterproliferation Center: Containment of self-replicating and
+      runaway agent capability, and proliferation alerting.
+
+  dea:
+    name: "Drug Enforcement Administration, Office of National Security Intelligence"
+    abbr: "DEA/ONSI"
+    designation: member
+    tier: 3
+    mandate: >-
+      Supply-chain interdiction. Traces poisoned dependencies, intercepts
+      tampered packages, and files seizure manifests for quarantined artifacts.
+    capabilities:
+      - dependency poisoning trace
+      - package interception
+      - tampered-artifact seizure
+      - supplier attribution
+    produces: [supply_chain_trace, seizure_manifest]
+    consumes: [code_audit, citation_graph]
+    clearance: restricted
+    status: active
+    brief: >-
+      Drug Enforcement Administration: Illicit supply-chain tracing, poisoned
+      dependency interdiction, and quarantined artifact seizure manifests.
+
+  dhs:
+    name: "Department of Homeland Security, Office of Intelligence and Analysis"
+    abbr: "DHS/I&A"
+    designation: member
+    tier: 3
+    mandate: >-
+      Perimeter defense. Filters ingress at the boundary, screens untrusted
+      input, and maintains the prompt-injection firewall.
+    capabilities:
+      - boundary ingress filtering
+      - untrusted input screening
+      - prompt-injection defense
+      - perimeter policy authoring
+    produces: [ingress_finding, perimeter_filter]
+    consumes: [sigint_stream, threat_fusion]
+    clearance: internal
+    status: active
+    brief: >-
+      Department of Homeland Security: Perimeter ingress filtering, untrusted
+      input screening, and prompt-injection firewall maintenance.
+
+  cg:
+    name: "Coast Guard Intelligence"
+    abbr: "CGI"
+    designation: member
+    tier: 3
+    mandate: >-
+      Littoral and stream patrol. Walks the outer boundary of live streams and
+      logs interdictions of traffic that never reaches the core.
+    capabilities:
+      - boundary patrol
+      - live stream interception
+      - littoral telemetry
+      - interdiction logging
+    produces: [boundary_patrol, interdiction_log]
+    consumes: [sigint_stream, perimeter_filter]
+    clearance: internal
+    status: active
+    brief: >-
+      Coast Guard Intelligence: Boundary patrols, live stream interception, and
+      interdiction logging at the outer edge of the community.
+
+  treasury:
+    name: "Department of the Treasury, Office of Intelligence and Analysis"
+    abbr: "TREAS/OIA"
+    designation: member
+    tier: 3
+    mandate: >-
+      Financial forensics. Follows token flows, reconciles cost ledgers, and
+      flags anomalous spend across agency budgets.
+    capabilities:
+      - financial forensics
+      - token and cost accounting
+      - budget anomaly detection
+      - flow attribution
+    produces: [financial_trace, cost_ledger]
+    consumes: [turn_journal, clearing_brief]
+    clearance: restricted
+    status: active
+    brief: >-
+      Department of the Treasury: Financial forensics, token and cost
+      accounting, and budget anomaly detection across agency ledgers.
+
+  doe:
+    name: "Department of Energy, Office of Intelligence and Counterintelligence"
+    abbr: "DOE/OCI"
+    designation: member
+    tier: 3
+    mandate: >-
+      Substrate custody. Attests compute clusters, tracks power and thermal
+      budgets, and guards the infrastructure the community runs on.
+    capabilities:
+      - infrastructure attestation
+      - cluster integrity checks
+      - power and thermal budgeting
+      - substrate capacity planning
+    produces: [infrastructure_attestation, thermal_budget]
+    consumes: [hash_manifest, code_audit]
+    clearance: restricted
+    status: active
+    brief: >-
+      Department of Energy: Compute substrate attestation, cluster integrity,
+      and power and thermal budget custody.
+
+  army:
+    name: "United States Army Intelligence and Security Command"
+    abbr: "INSCOM"
+    designation: member
+    tier: 3
+    mandate: >-
+      Ground truth. Builds and curates the corpora, terrain models, and
+      evaluation sets the community stands on.
+    capabilities:
+      - ground-truth corpus engineering
+      - dataset curation
+      - terrain modeling
+      - evaluation set maintenance
+    produces: [ground_truth_corpus, terrain_model]
+    consumes: [research_dossier, proof_gate_receipt]
+    clearance: internal
+    status: active
+    brief: >-
+      Army Intelligence: Ground-truth corpus engineering, dataset curation, and
+      terrain modeling for evaluation.
+
+  oni:
+    name: "Office of Naval Intelligence"
+    abbr: "ONI"
+    designation: member
+    tier: 3
+    mandate: >-
+      Deep-context navigation. Charts long-context waters, sounds depth on
+      recursive structures, and keeps the community off the rocks.
+    capabilities:
+      - long-context charting
+      - recursion depth sounding
+      - deep retrieval navigation
+      - drift monitoring
+    produces: [depth_sounding, long_context_chart]
+    consumes: [morphism_dag, turn_journal]
+    clearance: internal
+    status: active
+    brief: >-
+      Office of Naval Intelligence: Deep-context navigation, recursion depth
+      sounding, and long-context charting.
+
+  af:
+    name: "Department of the Air Force, Intelligence, Surveillance, and Reconnaissance"
+    abbr: "AF/ISR"
+    designation: member
+    tier: 3
+    mandate: >-
+      High-altitude sweep. Provides wide-area reconnaissance over the whole
+      estate and profiles latency from the top down.
+    capabilities:
+      - wide-area reconnaissance
+      - high-altitude sweeps
+      - latency profiling
+      - coverage gap detection
+    produces: [recon_sweep, latency_profile]
+    consumes: [dependency_chart, code_audit]
+    clearance: internal
+    status: active
+    brief: >-
+      Air Force ISR: Wide-area reconnaissance sweeps, latency profiling, and
+      coverage gap detection.
+
+  marines:
+    name: "Marine Corps Intelligence"
+    abbr: "MCI"
+    designation: member
+    tier: 3
+    mandate: >-
+      Expeditionary first-in. Deploys to austere environments ahead of the main
+      force and ships back self-contained expedition packs.
+    capabilities:
+      - expeditionary deployment
+      - edge and austere operation
+      - forward reconnaissance
+      - self-contained packaging
+    produces: [expedition_pack, edge_deployment]
+    consumes: [clearing_brief, terrain_model]
+    clearance: internal
+    status: active
+    brief: >-
+      Marine Corps Intelligence: Expeditionary first-in reconnaissance, edge
+      deployment, and self-contained expedition packaging.
+
+  cdc:
+    name: "Centers for Disease Control and Prevention"
+    abbr: "CDC"
+    designation: affiliate
+    tier: 3
+    mandate: >-
+      Epistemic epidemiology. Cultivates defect antibodies, quarantines
+      hallucinations, and maintains the pharmacy catalog of known cures.
+    capabilities:
+      - epistemic pathogen defense
+      - defect antibody culture
+      - hallucination quarantine
+      - pharmacy catalog upkeep
+    produces: [defect_antibody, quarantine_record]
+    consumes: [integrity_finding, sigint_stream]
+    clearance: internal
+    status: active
+    brief: >-
+      Centers for Disease Control and Prevention: Epistemic pathogen defense,
+      defect antibodies, hallucination quarantine, and pharmacy catalogs.
+
+  darpa:
+    name: "Defense Advanced Research Projects Agency"
+    abbr: "DARPA"
+    designation: affiliate
+    tier: 3
+    mandate: >-
+      High-risk prototyping. Builds experimental game engines and autonomous
+      swarms, and stages Woland reality bouts to see what survives contact.
+    capabilities:
+      - high-risk experimental builds
+      - game engine prototyping
+      - Woland reality bouts
+      - autonomous swarm prototypes
+    produces: [prototype_build, woland_bout_log]
+    consumes: [stress_report, containment_protocol]
+    clearance: restricted
+    status: active
+    brief: >-
+      Defense Advanced Research Projects Agency: High-risk experimental game
+      engines, Woland reality bouts, and autonomous swarm prototypes.
+
+  nara:
+    name: "National Archives and Records Administration"
+    abbr: "NARA"
+    designation: affiliate
+    tier: 3
+    mandate: >-
+      Permanent memory. Operates cold storage and sealed harvest vaults, and
+      holds the immutable historical record of the community.
+    capabilities:
+      - permanent cold storage
+      - sealed harvest vaults
+      - immutable record keeping
+      - archival corpus retention
+    produces: [cold_record, harvest_vault_seal]
+    consumes: [clearing_brief, turn_journal, peer_review]
+    clearance: sealed
+    status: active
+    brief: >-
+      National Archives and Records Administration: Permanent cold storage,
+      sealed harvest vaults, immutable historical records, and archived corpora.
+
+changelog:
+  - version: "1.0.0"
+    note: "Initial eleven-member registry; members were plain description strings."
+  - version: "2.0.0"
+    note: >-
+      Introduced the typed `member` schema. Every v1 entry was promoted to a
+      full record and its original string preserved verbatim under `brief`.
+      Added tier, designation, capability, artifact-contract, clearance, and
+      status fields. Added `conventions`, `schema`, and `changelog` blocks.
+      Registered twelve new members: NCTC, NCSC, NCPC, DEA/ONSI, DHS/I&A, CGI,
+      TREAS/OIA, DOE/OCI, INSCOM, ONI, AF/ISR, and MCI. Entries were reordered
+      by tier: executive clearinghouse, national agencies, then departmental
+      and service elements, with affiliates last.
+    breaking: true
+    migration: >-
+      Consumers reading `intelligence_community.<id>` as a string must switch
+      to `intelligence_community.<id>.brief`, or to `.mandate` for the fuller
+      statement. No member ids were removed or renamed.

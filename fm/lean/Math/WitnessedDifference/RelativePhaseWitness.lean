@@ -1,4 +1,4 @@
-import WitnessedDifference.ProposalAdmissionBridge
+import Aleph.«1.1.0.0.141.ProposalAdmissionBridge»
 import WitnessedDifference.PhaseMultiplicity
 import WitnessedDifference.CycleL1Minimum
 

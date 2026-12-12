@@ -1,0 +1,61 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_wdp:primitives_alpha_projection_obstruction_observer_carriers:v1.0.0
+title: '§7.4 — observer carriers over a covering-edge diagram: the raw tally `I`,
+  each observer''s projected tally `J^α`, the ...'
+kind: rust_file_contract
+status: active
+crate: omega_wdp
+file: crates_rs/omega_wdp/src/primitives/alpha_projection_obstruction/observer_carriers.rs
+module: primitives::alpha_projection_obstruction::observer_carriers
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_wdp
+  module: primitives::alpha_projection_obstruction::observer_carriers
+  file: crates_rs/omega_wdp/src/primitives/alpha_projection_obstruction/observer_carriers.rs
+symbols:
+- LocalObserverCarrier
+- ObserverTallies
+- raw_tally
+- projected_tallies
+- lost_defect_tally
+- verify
+- all_green
+- PassivityRow
+- VisibilityGapDecomposition
+- PassivityCertificate
+- AllGreenKernelCertificate
+- JointInjectivityCertificate
+- LocalToGlobalCertificate
+- ObserverFamily
+- new
+- normalize_defects
+- watchers
+- full_edge_coverage
+- combined_watcher_map
+- joint_kernel_basis
+- jointly_injective
+- tallies
+- visibility_gap_decomposition
+- passivity_certificate
+- all_green_kernel_certificate
+- joint_injectivity_certificate
+- local_to_global_certificate
+- ThreePatchCertificate
+- ScalingFamilyCertificate
+- coordinate_deletion
+owns:
+- local_observer_carrier
+- observer_tallies
+- raw_tally
+- projected_tallies
+- lost_defect_tally
+- verify
+- all_green
+- passivity_row
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

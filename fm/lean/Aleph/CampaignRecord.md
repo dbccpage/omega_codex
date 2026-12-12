@@ -1,5 +1,26 @@
 # Aleph campaign record
 
+## Tfqm and WitnessedDifference absorption
+
+Resumption point for the migration off `4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4`.
+
+- Branch target: `feat/aleph-absorb-tfqm-wdp`
+- Source trees: `fm/lean/Tfqm` (40 Lean files), `fm/lean/AnomalonCosmos/WitnessedDifference` (202 Lean files), and `fm/lean/AnomalonCosmos/WdpReasoning` (4 Lean files)
+- Owners: `fm/lean/Aleph/TfqmWdpDisposition.tsv`
+- Init aggregate import: `Aleph.«1.9.0.0.0.AbsorbedInit»`
+- External target: `Aleph.«1.9.0.0.1.AbsorbedExternal»`
+- Mathlib companions stay in `fm/lean/Math` (`AlephExternal`, `Tfqm`). Core `Aleph` does not import them.
+- `GEN-WDP-O01` through `GEN-WDP-O05` stay open. `SourceTaxonomy.md` stays absent.
+- Imports use the Lake module name, the path relative to the owning library srcDir. Absorbed module docs follow the import block so Lean 4.33 accepts them.
+- Lake builds an imported module when a library root uses the srcDir that owns the file. `AlephSrcMath` and `AlephSrcProofChecks` hold roots that no existing library owned. Those libraries are not `needs` of `Aleph` or `AlephAbsorbedInit`, because that edge cycles through the imported roots.
+- `lake build AlephAbsorbedInit` completed 248 jobs on Lean 4.33.0 and exited 0. That build includes the four `WdpReasoning` modules at `Aleph.«1.1.3.0.0»` through `Aleph.«1.1.3.0.3»`. The two axiom-print modules add no theorems. `history_collision` depends on `Quot.sound`. The executable certificates depend on `propext` and `Quot.sound`.
+- `lake build Aleph CosmosSpineChecks Research.QuantumFork AnomalonCosmos.U0.PointedOccurrence SuccessionDuration WirPrimitiveChecks` completed 460 jobs on Lean 4.33.0 and exited 0. Log `aleph_aggregate4_ca8ac3af.log` starts `2026-12-11T05:36:03.6564737-05:00` and ends `Build completed successfully (460 jobs).` then `EXIT:0`. `Geometry.CayleyMengerSchlafli`, `WitnessedDifference.CurvatureRefinement`, and `MetricInducedReggeHolonomy` import `Aleph.«1.1.0.0.28.FiniteHermitianization»`. The Math copy of that module stays. An earlier aggregate stopped because both copies declared `WitnessedDifference.FiniteHermitianization.Plane`.
+- `Aleph.«1.9.0.0.1.AbsorbedExternal»` and `Aleph.«1.9.0.0.2.AbsorbedMathlib»` were not built on the core package. Their Mathlib sources stay in `fm/lean/Math`. `SecondRun.Run` has no core Lake source directory, so `GenesisNoReturn` and `GenesisReplayRefinement` stay out of the init hub. `GenesisCarrierBridge`, `GenesisHottShadow`, `PromptGenesisImplementation`, `ProtectedAnswerTransport`, `GenesisProcessComparison`, and `GenesisDemandPolicy` stay out of the init hub.
+- This commit removes `fm/lean/Tfqm`, `fm/lean/AnomalonCosmos/WitnessedDifference`, and `fm/lean/AnomalonCosmos/WdpReasoning`. `fm/lean/Aleph/TfqmWdpDisposition.tsv` is the owner map. `fm/lean/Math/Tfqm`, `fm/lean/Math/WitnessedDifference`, and `fm/lean/ProofChecks` stay.
+- The branch was merged with `origin/main` `b7839a8ffa0ca4599d55d53a93bb6d1ea2220ce0`. Main had already moved some callers to other Aleph addresses. Those addresses stay. `OmegaCodex.Bridge` imports `Aleph.«1.1.0.0.34.GaussianIntQuantumReadout»`.
+- `lake build Aleph CosmosSpineChecks Aleph.«0.3.5.0.5.SuccessionDuration» Aleph.«0.4.4.0.144.WirPrimitiveChecks»` completed 655 jobs on Lean 4.33.0 and exited 0. Log `aleph_merge_build4_ca8ac3af.log` ends `Build completed successfully (655 jobs).` then `EXIT:0`.
+
+
 ## Wave 2 naming migration
 
 The implementation starts at `9e03f5c3cdef0d5191edcbe3ee17a4a6f7f5e20e`. Its Aleph and Anomalon trees have the same Git objects as the reviewed `62385639f9391f9ec8278657e7e530770efa6e07`.
@@ -29,6 +50,49 @@ Report and need types can inhabit independent universes. `Aleph.Obstruction.RelW
 The three analytic host records now specialize the single role-indexed `Aleph.TwoPointIndexObstruction.IndexedHost`. The constructor, projections and recursor take the former host’s role. The two-point obstruction holds for every role on its supplied Nat indexing.
 
 The class ledger uses deduplicated need labels for its sharper bound. The existing finite-practice computation recovers the five corresponding fields of all three historic practice receipts. In the one-feature pool stream, execution finds three refusals, **two distinct retained residual pairs**, one resolved mistake, and four remaining ordered collisions. The literal historical tuple has a different residual count. The global verdict on the supplied three-edge integer cycle is true exactly when the cochain is exact.
+
+## Native semantic migration
+
+The new owners operate on finite reports, ordered histories, four-constructor extension syntax and integer cochains. This migration starts from the [comparison and receipt review](https://github.com/dbccpage/omega_codex/pull/1193). At its first native integration checkpoint, 47 of the 699 original Anomalon sources have been retired and 652 remain. The 47 comprise 20 semantic merges, seven moves, three duplicate sources and 17 wrappers. The ledger records the source blob, current owner and next obligation for each baseline file. Pending rows have an inventory entry and still require semantic review.
+
+| Family | Checked result | Scope and control |
+| --- | --- | --- |
+| Relations | 587 distinct compiler declarations, including private/generated names, resolve at the new owners. Lean compared all 550 expressions with bodies, the types of all 587, axiom sets and instance priorities. | The shared Beginning blob appeared at two paths. Eight substantive old files had 2,360 lines and their 24-file transitive source closure had 7,104. The revised owners have 2,365 lines and the 29-file closure has 8,002, including the added laws and controls. [Contract translations](../verification/aleph_relation_contracts.tsv) |
+| Original minimum | An actual two-item L extension and an anchored F extension attain the item minimum of 2 and lexicographic minimum of (2, 1) over the full language, including newRuleAll. | Infinitely many arities tie at item cost two. RT-09 retains the re-collapse of an unrequested distinction after a valid repair. RT-01 retains the zero price of extra unary terms under arity-only cost. [Original grammar interpretation](0.1.3.1.0.GrammarMinimum.lean) |
+| Report and practice | On a fixed ordered enumeration the first-occurrence word has exactly the original equality kernel, is invariant under equal kernels and is idempotent under re-embedding. The five-question learner stream retains two distinct residuals and four active ordered collisions. | An independent implementation replayed 9,331 inputs, including 8,832 inconsistent tables. The old four-residual pool total is recovered only after appending the full pair census. [Finite report normal form](0.2.2.0.1.FiniteReportNormalForm.lean) · [Practice receipts](0.3.3.1.1.PracticeReceipts.lean) |
+| Passage and diagnostics | An accepted indexed operation derives a real target, preserves the specified observations, and discharges its designated pair. Among nine previous classifier files, 425 of 438 elaborated types carry across the name map and 13 have explicit original-domain instantiations. | The initial reachable obstruction is directed. A forged diagonal obstruction is possible in a raw state. An operation can discharge one registered pair while another remains active. [Classifier crosswalk](../verification/repair-contracts.json) |
+| Restricted cochains | The two-vertex integer coboundary embeds into the three-edge cycle with vertices 0 and 2 identified. The dual certificate gives a lower bound and two attaining root-fixed gauges leave different residuals. | Multiplying integers by the same positive factor is injective. The stored objective pair alone certifies its gap. The constructive comparison with every competing gauge uses the actual finite minimization certificate. [Integer objectives](0.4.1.0.1.ObjectiveGap.lean) |
+| Bounded syntax | The evaluator returns a reachable halted word for the supplied machine and budget. Finite evidence for the eight Kleene constructors validates a particular input/output pair. | A timeout leaves existence of a later result open. The six separate finite controller/strategy theorems keep their source profile. [Bounded evaluator](0.8.4.0.0.BoundedMachineEvaluation.lean) · [Kleene certificates](0.8.4.0.1.KleeneEvaluationCertificates.lean) |
+
+The three old indexed host types and their 60 generated declarations specialize the role-indexed host. The independent reduction checks covered every projection and its recursor on a constructor at arbitrary role. Historical receipt keys denote the original edition. Live verification re-elaborates the current owner and checks registered theorem names, exact source paths, imports and transitive digests. Lean 4.33.0 checks the main package. The separately configured Init-only Math clients have also been compiled with their native Lean 4.34.1.
+
+From `fm/lean` the reproducible native checks include the following commands.
+
+```sh
+lake build Aleph +CosmosSpineChecks
+lake lean nf/NormalFormsCore.lean
+lake lean ProofChecks/Reasoning/GradeOne/CochainArithmetic.lean
+lake lean Derivations/Reasoning/GradeOne/ConstructiveBounds.lean
+lake env lean verification/RepairContracts.lean | python3 verification/check_repair_contracts.py
+lake env lean --run verification/ExportPassageCases.lean | python3 verification/check_passage_replays.py
+```
+
+## Cosmos experiments
+
+The five Babel sources have 1,385 named source declarations and 5,264 compiled constants. All five are retired. The full crosswalk covers arithmetic, quotient and localization universal properties, reconstruction and finite readouts. Across the campaign 52 original Anomalon paths are retired and 647 remain. [Babel contracts](../verification/aleph_babel_contracts.tsv) The on-disk folder `fm/lean/AnomalonCosmos/TheLibraryOfBabel/` contained only the `cosmos_dag` census and has been removed. The live module graph is [aleph_dag.json](Education/aleph_dag.json).
+
+| Experiment | Result under the stated terms |
+| --- | --- |
+| Feature acquisition | The policy sees reported residual pairs, offered features, prices and budget. On 48 held-out tasks the witnessed policy matched exhaustive minimum plans and ties, evaluating 128 subsets against 1,820. Greedy evaluated 387, missed a feasible budget and paid above minimum on two repairs. |
+| Minimum cost | At the original two-item/arities-at-most-two bounds the preserved executable gives three L classes and five F classes. The unrestricted proofs apply to the declared grammar. An explicit acquisition schedule costs four with local minima and three with a globally optimal shared instrument. |
+| Finite report encoding and task-bound replay | On 48 held-out tables, canonical equality frames used 5,436 bytes and literal frames 13,563. For exact values the selected frames used 9,439 bytes, with losses on some inputs. Proof and replay evidence adds its own cost. The independent checkers agreed on 3,396 typed trace cases and 467 remaining pairs across 107 policy prefixes. |
+| Dynamics | A weak simulation can write its state into an unobserved budget. The native observation is constant on the relevant cycle. An admitted reversible visible bit produces a faithful toggle with explicit old-state projection. |
+| Finite quantum and topology | For two rational preparations the Z report is (½, ½) while X yields 1 or 0. Both dephased preparations yield ½ on X. A classical two-box model shares the coarse-report obstruction. The torus needs exactly two charged binary readings to distinguish its four closed classes. All 256 edge records were replayed. |
+| Geometry and transport | Equal Regge zone totals preserve every zone variation while local deficit lists can differ. Three reported integer translations admit compatible origins exactly when their cycle fixes every reading. Tagged presentation transport preserves witnessed paths, including its automorphisms. |
+
+The common obstruction theorem explains failed decoding in these examples. The operations, measurement prices, rational matrices and evolution laws are supplied. Held-out subset counts and exact finite costs answer the stated tasks. They give no general search-speed or physical-selection theorem.
+
+Run the physics, geometry and clock examples from `fm/lean` with `lake env lean --run verification/RunCosmosExperiments.lean | python3 verification/check_cosmos_experiments.py`. The grouped build is `lake build Aleph`. From the repository root, `python3 fm/code/replay_aleph_genesis_minima.py` reconstructs the original bounded minimum certificates. The exact wire protocol and mutation entry points are in [task-bound replay](../verification/task-bound-replay.md).
 
 ## Historical Wave 1 handoff
 

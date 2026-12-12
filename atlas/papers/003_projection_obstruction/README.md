@@ -4,11 +4,15 @@
 
 AuthorityEffect: None.
 
+Cosmos register: [`ANA-008-PROJ-OBS`](../000_anomalon_cosmos/ANA-008-PROJ-OBS/README.md). The manuscripts stay in this band.
+
 The manuscripts in this band keep their own folders. The [proposal fidelity archive](../008_proposal_fidelity_protocol/README.md) links here from its reading guide and does not rewrite them.
 
 ## Experiment sources
 
-Recorded against origin/main `4f9bbaa6fd4964331298f910837adefda7f7ed47`. The packages under `experiments/projection_obstruction` stay there. None was deleted: no source file was byte-identical to a host manuscript. Lexical search used `omega_library.search_lexical` only. The DAG searches in the placement notes ran on snapshot `a97fc6d1c2b2a60dfb54cbfe5d4346925c2068d4`, which is not this revision. PDF, TeX, claim-ledger YAML, and deposit hashes of the edited packages were not regenerated.
+Recorded against origin/main `4f9bbaa6fd4964331298f910837adefda7f7ed47`. At that revision no source file under `experiments/projection_obstruction` was byte-identical to a host manuscript, so none was deleted in that placement. Lexical search used `omega_library.search_lexical` only. The DAG searches in the placement notes ran on snapshot `a97fc6d1c2b2a60dfb54cbfe5d4346925c2068d4`, which is not this revision. PDF, TeX, claim-ledger YAML, and deposit hashes of the edited packages were not regenerated.
+
+The walk directory is not in this working tree. Its notes remain at [`13f5b5b`](https://github.com/dbccpage/omega_codex/tree/13f5b5b248095eb2c63ad176ac8c1c916311d074/experiments/projection_obstruction). The earlier `sources/` packages remain at [`50633c1e`](https://github.com/dbccpage/omega_codex/tree/50633c1e5bf1e8f16f48290dcf4a71a13d49c581/experiments/projection_obstruction/sources).
 
 | Source | Where it now sits |
 | --- | --- |

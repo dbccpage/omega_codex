@@ -1,5 +1,5 @@
 import WitnessedDifference.PointingFloor
-import WitnessedDifference.OneWayReading
+import Aleph.«1.1.0.0.130.OneWayReading»
 
 /-!
 # The one-way rebuild is the pointing-floor rebuild

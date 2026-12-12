@@ -1,0 +1,12 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: fictional_directorate
+parent_organization: CCRIC / TsKURI / The Apparatus
+provenance:
+  fictional: true
+  intended_use: storytelling, game design, speculative fiction, world-building
+  authority_effect: None
+directorate:
+  directorate_number: 3
+  name_en: Third Main Directorate — Directorate for Reality Manipulation
+  name_ru: Управление манипулирования реальностью
+  fictional_scope: Constructing synthetic social consensus and perception engineering.

@@ -47,4 +47,4 @@ The frozen graph names its sibling evidence files and pins their bytes by SHA-25
 
 The paper citations use the path at the frozen source revision `b22e001fd996014edbd541f32450516130f83bb3`. The six cited section headings also occur at lines 30, 58, 72, 97, 111 and 123 in the relocated paper. [Paper at the reviewed revision](https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/atlas/archive/000_eschaton/paper.md) · [Current paper](../../../../../atlas/papers/000_genesis/paper.md)
 
-Run `python fm/audit_lean_sources.py` at the repository root to verify the hashes and follow the graph’s JSON pointers. The discussion transcript is separately supplied context for the proposals. A holder of the original Markdown can verify it from any location with `python fm/audit_lean_sources.py --transcript PATH`.
+Run `python fm/code/audit_lean_sources.py` at the repository root to verify the hashes and follow the graph’s JSON pointers. The discussion transcript is separately supplied context for the proposals. A holder of the original Markdown can verify it from any location with `python fm/code/audit_lean_sources.py --transcript PATH`.

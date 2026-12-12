@@ -1,7 +1,7 @@
 import Derivation.Apartness
 import Derivation.Attachment
 import Derivation.Bridge
-import Derivation.Composing
+import Aleph.«0.4.4.0.29.Composing»
 import Derivation.Constitution
 import Derivation.ContactKernel
 import Derivation.ControllerCategory

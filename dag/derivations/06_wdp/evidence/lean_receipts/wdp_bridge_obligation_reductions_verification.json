@@ -1,11 +1,11 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/BridgeObligationReductions.lean",
-  "source_sha256": "fa376e9a922ce5c7e75bc9423393b23d5b568ede4c1b5bdda6430a51ce38c2d3",
+  "source": "fm/lean/Aleph/1.1.0.0.4.BridgeObligationReductions.lean",
+  "source_sha256": "b46ccd4620eef113b02e3e522fc3fdbadaa75d1a361171d04e6bfc93bbf3f95d",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 38,
   "allowed_axioms": [
     "Quot.sound",

@@ -8,9 +8,9 @@
       "file": "fm/lean/Derivations/Studies/InternalMetatheory.lean",
       "kind": "lean_decl",
       "module": "InternalMetatheory",
-      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json",
+      "receipt_path": "dag/derivations/integration/verification/aleph_wave2/internal_metatheory.json",
       "role": "primary_lean_proof",
-      "source_sha256": "242b6eae8c67a959c3d849a7dba5d0b87079ddffb66b616d15bd92e45785e0da",
+      "source_sha256": "7224073fb23fb4ef266d150e179c6947ceb0db5fef75c73c7ae7a5025b956b2f",
       "theorems": [
         "oq08_singleton_discrepancy_regression",
         "oq08_duplicate_view_regression",
@@ -154,7 +154,7 @@
     "RT-11",
     "RT-12"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Exhibits 4 concrete regressions where legacy Represented.World refuses an addView event accepted by simplified HWorld (oq08_singleton_discrepancy_regression, oq08_duplicate_view_regression, oq08_disabled_license_regression, oq08_no_new_separation_regression) and shows that an adapted 5-gate FullWDPWorld commutes at c_adm = c_ret = 0 (oq08_full_guard_refinement_commutes_at_zero_adm_ret_cost; extended to multi-step traces and exact singleton-view guard equivalence in DER-28).",
   "statement_sha256": "d1e4f8f76118d8bf2b02ce34c85fc87b5ee3e11d943888638504a88c152c598d",

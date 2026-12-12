@@ -1,0 +1,234 @@
+[
+  {
+    "provider": "openrouter",
+    "model_id": "meta-llama/llama-3.3-70b-instruct",
+    "total_parameters": 70000000000,
+    "open_weights": true,
+    "architecture": "dense",
+    "source": "Meta model card: Llama 3.3 70B"
+  },
+  {
+    "provider": "openrouter",
+    "model_id": "meta-llama/llama-3.1-70b-instruct",
+    "total_parameters": 70000000000,
+    "open_weights": true,
+    "architecture": "dense",
+    "source": "Meta model card: Llama 3.1 70B"
+  },
+  {
+    "provider": "openrouter",
+    "model_id": "meta-llama/llama-3.1-8b-instruct",
+    "total_parameters": 8000000000,
+    "open_weights": true,
+    "architecture": "dense",
+    "source": "Meta model card: Llama 3.1 8B"
+  },
+  {
+    "provider": "openrouter",
+    "model_id": "meta-llama/llama-4-maverick-17b-128e-instruct",
+    "total_parameters": 400000000000,
+    "open_weights": true,
+    "architecture": "moe",
+    "source": "Meta model card: Llama 4 Maverick, 400B total, 17B active"
+  },
+  {
+    "provider": "openrouter",
+    "model_id": "qwen/qwen-2.5-7b-instruct",
+    "total_parameters": 7000000000,
+    "open_weights": true,
+    "architecture": "dense",
+    "source": "Qwen model card: Qwen2.5-7B-Instruct"
+  },
+  {
+    "provider": "openrouter",
+    "model_id": "qwen/qwen-2.5-coder-32b-instruct",
+    "total_parameters": 32000000000,
+    "open_weights": true,
+    "architecture": "dense",
+    "source": "Qwen model card: Qwen2.5-Coder-32B-Instruct"
+  },
+  {
+    "provider": "openrouter",
+    "model_id": "qwen/qwen-2.5-72b-instruct",
+    "total_parameters": 72000000000,
+    "open_weights": true,
+    "architecture": "dense",
+    "source": "Qwen model card: Qwen2.5-72B-Instruct"
+  },
+  {
+    "provider": "openrouter",
+    "model_id": "qwen/qwen3-30b-a3b",
+    "total_parameters": 30000000000,
+    "open_weights": true,
+    "architecture": "moe",
+    "source": "Qwen model card: Qwen3-30B-A3B, 30B total, 3B active"
+  },
+  {
+    "provider": "openrouter",
+    "model_id": "qwen/qwen3-235b-a22b",
+    "total_parameters": 235000000000,
+    "open_weights": true,
+    "architecture": "moe",
+    "source": "Qwen model card: Qwen3-235B-A22B, 235B total, 22B active"
+  },
+  {
+    "provider": "openrouter",
+    "model_id": "google/gemma-3-27b-it",
+    "total_parameters": 27000000000,
+    "open_weights": true,
+    "architecture": "dense",
+    "source": "Google model card: Gemma 3 27B"
+  },
+  {
+    "provider": "openrouter",
+    "model_id": "mistralai/mistral-small-24b-instruct-2501",
+    "total_parameters": 24000000000,
+    "open_weights": true,
+    "architecture": "dense",
+    "source": "Mistral model card: Mistral Small 24B Instruct 2501"
+  },
+  {
+    "provider": "openrouter",
+    "model_id": "mistralai/mixtral-8x22b-instruct",
+    "total_parameters": 141000000000,
+    "open_weights": true,
+    "architecture": "moe",
+    "source": "Mistral model card: Mixtral 8x22B, 141B total, 39B active"
+  },
+  {
+    "provider": "openrouter",
+    "model_id": "deepseek/deepseek-r1-distill-llama-70b",
+    "total_parameters": 70000000000,
+    "open_weights": true,
+    "architecture": "dense",
+    "source": "DeepSeek model card: DeepSeek-R1-Distill-Llama-70B"
+  },
+  {
+    "provider": "openrouter",
+    "model_id": "deepseek/deepseek-r1-distill-qwen-32b",
+    "total_parameters": 32000000000,
+    "open_weights": true,
+    "architecture": "dense",
+    "source": "DeepSeek model card: DeepSeek-R1-Distill-Qwen-32B"
+  },
+  {
+    "provider": "openrouter",
+    "model_id": "deepseek/deepseek-v4-flash",
+    "total_parameters": null,
+    "open_weights": false,
+    "architecture": "undisclosed",
+    "source": "parameter count not recorded in this estate"
+  },
+  {
+    "provider": "openrouter",
+    "model_id": "google/gemini-2.5-flash",
+    "total_parameters": null,
+    "open_weights": false,
+    "architecture": "undisclosed",
+    "source": "closed weights; parameter count undisclosed by the vendor"
+  },
+  {
+    "provider": "openrouter",
+    "model_id": "google/gemini-2.5-pro",
+    "total_parameters": null,
+    "open_weights": false,
+    "architecture": "undisclosed",
+    "source": "closed weights; parameter count undisclosed by the vendor"
+  },
+  {
+    "provider": "openrouter",
+    "model_id": "openai/gpt-4o-mini",
+    "total_parameters": null,
+    "open_weights": false,
+    "architecture": "undisclosed",
+    "source": "closed weights; parameter count undisclosed by the vendor"
+  },
+  {
+    "provider": "nvidia",
+    "model_id": "meta/llama-3.3-70b-instruct",
+    "total_parameters": 70000000000,
+    "open_weights": true,
+    "architecture": "dense",
+    "source": "Meta model card: Llama 3.3 70B"
+  },
+  {
+    "provider": "nvidia",
+    "model_id": "nvidia/llama-3.1-nemotron-70b-instruct",
+    "total_parameters": 70000000000,
+    "open_weights": true,
+    "architecture": "dense",
+    "source": "NVIDIA model card: Llama-3.1-Nemotron-70B-Instruct"
+  },
+  {
+    "provider": "nvidia",
+    "model_id": "deepseek-ai/deepseek-r1",
+    "total_parameters": 671000000000,
+    "open_weights": true,
+    "architecture": "moe",
+    "source": "DeepSeek model card: DeepSeek-R1, 671B total, 37B active"
+  },
+  {
+    "provider": "groq",
+    "model_id": "llama-3.1-8b-instant",
+    "total_parameters": 8000000000,
+    "open_weights": true,
+    "architecture": "dense",
+    "source": "Meta model card: Llama 3.1 8B"
+  },
+  {
+    "provider": "local",
+    "model_id": "qwen2.5:0.5b",
+    "total_parameters": 500000000,
+    "open_weights": true,
+    "architecture": "dense",
+    "source": "Qwen model card: Qwen2.5-0.5B-Instruct"
+  },
+  {
+    "provider": "anthropic",
+    "model_id": "claude-haiku-4-5-20251001",
+    "total_parameters": null,
+    "open_weights": false,
+    "architecture": "undisclosed",
+    "source": "https://platform.claude.com/docs/en/models/haiku-4-5/overview; parameter count undisclosed"
+  },
+  {
+    "provider": "anthropic",
+    "model_id": "claude-sonnet-4-20250514",
+    "total_parameters": null,
+    "open_weights": false,
+    "architecture": "undisclosed",
+    "source": "closed weights; parameter count undisclosed by the vendor"
+  },
+  {
+    "provider": "openai",
+    "model_id": "gpt-4o-mini",
+    "total_parameters": null,
+    "open_weights": false,
+    "architecture": "undisclosed",
+    "source": "closed weights; parameter count undisclosed by the vendor"
+  },
+  {
+    "provider": "grok",
+    "model_id": "grok-2-latest",
+    "total_parameters": null,
+    "open_weights": false,
+    "architecture": "undisclosed",
+    "source": "hosted deployment; parameter count not recorded in this estate"
+  },
+  {
+    "provider": "deepseek",
+    "model_id": "deepseek-v4-flash",
+    "total_parameters": null,
+    "open_weights": false,
+    "architecture": "undisclosed",
+    "source": "parameter count not recorded in this estate"
+  },
+  {
+    "provider": "gemini",
+    "model_id": "gemini-2.5-flash",
+    "total_parameters": null,
+    "open_weights": false,
+    "architecture": "undisclosed",
+    "source": "closed weights; parameter count undisclosed by the vendor"
+  }
+]

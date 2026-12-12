@@ -1,8 +1,10 @@
 # ANA-000-PREGEN Claim Ledger
 
 - **Level ID:** `ANA-000`
-- **Status:** `M1_POPULATED` (`ANA000-GND` populated & verified in Lean `4.33.0` + Rust `engine_wdp`; `ANA000-DK`, `ANA000-G3`, `ANA000-U1` `PENDING`)
+- **Status:** Active claims are the rows in [`../canonical_aleph_claim_crosswalk.tsv`](../canonical_aleph_claim_crosswalk.tsv). `OWE-05` stays `OPEN`.
 - **AuthorityEffect:** None.
+
+The table below is the historical bridge receipt. `PreGenesisOwe05Bridge.lean` is not the active mathematical owner. `fm/lean/Aleph` is. Rust finite bit lists are not the Lean `Type` carriers. Reading order is not a proof dependency.
 
 ---
 

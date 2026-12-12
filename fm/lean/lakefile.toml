@@ -8,7 +8,7 @@ roots = [
   "AttestationControls",
   "BinaryCoordinates",
   "Checkpoint",
-  "Compression",
+  "Aleph.«0.4.4.0.17.Compression»",
   "CorrectionCensus",
   "CorrectionOrigins",
   "EncounterAttestation",
@@ -18,8 +18,8 @@ roots = [
   "OccasionNameBinding",
   "PartnerNameWarrant",
   "PartnerOrbitCoverage",
-  "DifferenceVocabulary",
-  "PrimitiveVocabulary",
+  "Aleph.«0.0.2.2.0.DifferenceVocabulary»",
+  "Aleph.«0.0.2.2.1.PrimitiveVocabulary»",
   "ReaderCorpusReuse",
   "ReportReader",
   "TwoSidedCorrection",
@@ -42,28 +42,40 @@ roots = [
 
 [[lean_lib]]
 name = "U1Foundations"
-srcDir = "U1"
+srcDir = "."
 roots = [
-  "PrimDiff", "PrimitiveCore", "DerivationBasic", "DiffInterface", "RelationFoundations",
-  "ComputationDescent", "EncounterAlignment", "EncounterCollision", "PartialObservation", "ReciprocalHandoff",
-  "ContextReadings", "PassageReadings", "ColumnInstallation", "RosterPreparation", "ContextProgram",
-  "FourStartingPoints", "UnaryDescent",
+  "Aleph.«0.0.2.3.0.PrimDiff»",
+  "Aleph.«0.0.2.3.1.PrimitiveCore»",
+  "Aleph.«0.0.2.3.3.DerivationBasic»",
+  "Aleph.«0.0.2.3.2.DiffInterface»",
+  "Aleph.«0.0.2.4.0.RelationFoundations»",
+  "Aleph.«0.2.5.0.5.EncounterAlignment»",
+  "Aleph.«0.2.5.0.6.EncounterCollision»",
+  "Aleph.«0.2.5.0.10.PartialObservation»",
+  "Aleph.«0.2.5.0.13.ReciprocalHandoff»",
+  "Aleph.«0.2.5.0.4.ContextReadings»",
+  "Aleph.«0.2.5.0.12.PassageReadings»",
+  "Aleph.«0.2.5.0.1.ColumnInstallation»",
+  "Aleph.«0.2.5.0.14.RosterPreparation»",
+  "Aleph.«0.2.5.0.3.ContextProgram»",
+  "Aleph.«0.2.5.0.8.FourStartingPoints»",
+  "Aleph.«0.0.2.4.1.UnaryDescent»",
 ]
 
 [[lean_lib]]
 name = "GenesisFoundations"
-srcDir = "U1"
-roots = ["Eschaton", "GenesisReadings", "GenesisPassage", "GenesisRealization", "GenesisRoster", "U1Genesis"]
+srcDir = "."
+roots = ["Aleph.«0.0.2.4.0.RelationFoundations»", "Aleph.«0.2.5.0.4.ContextReadings»", "Aleph.«0.2.5.0.12.PassageReadings»", "Aleph.«0.2.5.0.1.ColumnInstallation»", "Aleph.«0.2.5.0.14.RosterPreparation»", "Aleph.«0.2.5.0.3.ContextProgram»"]
 
 [[lean_lib]]
 name = "GenesisPrototype"
-srcDir = "U1"
-roots = ["GenesisPrototype"]
+srcDir = "."
+roots = ["Aleph.«0.2.5.0.8.FourStartingPoints»"]
 
 [[lean_lib]]
 name = "U1ContactChecks"
-srcDir = "U1"
-roots = ["LocalContactWarrant", "ContactHandoff", "FixedCueResponse", "BypassContact"]
+srcDir = "."
+roots = ["Aleph.«0.2.5.0.9.LocalContactWarrant»", "Aleph.«0.2.5.0.2.ContactHandoff»", "Aleph.«0.2.5.0.7.FixedCueResponse»", "Aleph.«0.2.5.0.0.BypassContact»"]
 
 [[lean_lib]]
 # Each historical library builds its public import modules. This target builds both.
@@ -92,7 +104,7 @@ roots = [
 [[lean_lib]]
 name = "QuantumPhysics"
 srcDir = "Sciences/Physics/Quantum"
-roots = ["GleasonRationalPlane"]
+roots = ["AmplitudeBridge", "ComponentQuantum", "GleasonRationalPlane", "NoSignallingCore"]
 
 [[lean_lib]]
 name = "GleasonSpheres"
@@ -137,12 +149,11 @@ roots = [
   "AllowedCollarConcatenation",
   "AllowedCountableConcatenation",
   "AllowedPathRestriction",
-  "AmplitudeBridge",
-  "Apartness",
-  "ApartnessSchemaPrices",
-  "Attachment",
+  "Aleph.«0.0.2.1.3.PositiveApartness»",
+  "Aleph.«0.0.2.1.2.ApartnessSchemaPrices»",
+  "Aleph.«0.4.4.0.1.Attachment»",
   "BasePathCodes",
-  "Beginning",
+  "Aleph.«0.0.2.0.1.OccurrenceSupport»",
   "BehavioralQuotient",
   "BilipschitzPathCost",
   "BlockOperators",
@@ -163,9 +174,8 @@ roots = [
   "BoundaryReceipt",
   "BoxReggeAction",
   "BoxSubdivision",
-  "Bridge",
+  "Aleph.«0.4.4.0.9.Bridge»",
   "CHSHNormAdmission",
-  "CarrierBridge",
   "CarrierDependentInterpretation",
   "CayleyMengerSchlafli",
   "CechContextCohomology",
@@ -178,8 +188,8 @@ roots = [
   "ClopenNeighborhood",
   "ClosedMapDescent",
   "ClosedTimeCounts",
-  "ClosureContinuation",
-  "ClosureSymmetry",
+  "Aleph.«0.2.4.0.1.ClosureContinuation»",
+  "Aleph.«0.4.4.0.13.ClosureSymmetry»",
   "CoherentPresentation2Groupoid",
   "CollapseRelation",
   "CollarConcatenationCost",
@@ -189,13 +199,12 @@ roots = [
   "CompactRegularLevelContours",
   "CompactTransverseField",
   "CompactVectorFieldFlow",
-  "Completion",
+  "Aleph.«0.4.4.0.16.Completion»",
   "ComplexDimensionAndRungSymmetry",
   "ComplexTensorBalancing",
   "ComponentControl",
   "ComponentHolonomy",
   "ComponentLocalization",
-  "ComponentQuantum",
   "ComponentTopology",
   "Composing",
   "ConcatenatedIncidenceBounds",
@@ -208,16 +217,16 @@ roots = [
   "ConductivityContraction",
   "ConfigurationNorm",
   "Conjugation",
-  "Constitution",
+  "Aleph.«0.4.4.0.18.Constitution»",
   "ConstructiveOrderedField",
   "ConstructiveRationalHost",
-  "ContactBridge",
-  "ContactKernel",
+  "Aleph.«0.4.4.0.19.ContactBridge»",
+  "Aleph.«0.4.4.0.20.ContactKernel»",
   "ContextParityCertificates",
   "ContinuumDerivationSpine",
   "Core",
   "CoreCrossing",
-  "CountTransport",
+  "Aleph.«0.4.4.0.26.CountTransport»",
   "CountableConcatenationLength",
   "CountableConcatenationTolls",
   "CountableImageIncidence",
@@ -226,7 +235,7 @@ roots = [
   "CountablePhysicalCost",
   "CountablePhysicalLength",
   "CountableTagAssembly",
-  "Counting",
+  "Aleph.«0.4.4.0.27.Counting»",
   "CountingCost",
   "CountingFailure",
   "CoupledRelationalProjectors",
@@ -255,9 +264,9 @@ roots = [
   "EmpiricalRepair",
   "EncounterClocks",
   "EncounterTestimony",
-  "EndogenousFidelityGenerator",
+  "Aleph.«0.4.4.0.41.EndogenousFidelityGenerator»",
   "EntropyDefs",
-  "Erasure",
+  "Aleph.«0.4.4.0.42.Erasure»",
   "ExternalWitness",
   "FactorDomains",
   "FamilyClosureNaturality",
@@ -265,7 +274,7 @@ roots = [
   "FamilyRelations",
   "FiberConstants",
   "FiberEmbedding",
-  "FidelityClosure",
+  "Aleph.«0.4.4.0.46.FidelityClosure»",
   "FiniteCorrespondenceGate",
   "FiniteCostChartPaths",
   "FiniteDistinction",
@@ -279,22 +288,22 @@ roots = [
   "FundamentalCalculus",
   "GaussianIntQuantumReadout",
   "GenerativeHistoryCompression",
-  "Generator",
+  "Aleph.«0.4.4.0.56.Generator»",
   "GenericLevelTopology",
   "GenesisConstruction",
   "GleasonBornCompletion",
   "GleasonGaussianBridge",
-  "GraphGenesis",
+  "Aleph.«0.4.4.0.58.GraphGenesis»",
   "GraphTallyCohomology",
   "HausdorffPayment",
-  "HigherStructure",
+  "Aleph.«0.4.4.0.60.HigherStructure»",
   "HilbertSum",
   "HitConfigurations",
   "HitNormTopology",
-  "Horizon",
+  "Aleph.«0.4.4.0.63.Horizon»",
   "IncidenceIdentity",
-  "Inertia",
-  "Initiality",
+  "Aleph.«0.4.4.0.64.Inertia»",
+  "Aleph.«0.4.4.0.65.Initiality»",
   "InnerSeparability",
   "InnerSeparabilityCountermodel",
   "InstrumentAdapter",
@@ -324,11 +333,8 @@ roots = [
   "MarkBytePositions",
   "McMillanBound",
   "MeanVisits",
-  "Mention",
+  "Aleph.«0.4.4.0.76.Mention»",
   "MetricInducedReggeHolonomy",
-  "MinimalSeparation",
-  "Minimality",
-  "MinimalityF",
   "MirrorNonIdentification",
   "MixingClassification",
   "MomentLawBounds",
@@ -338,21 +344,21 @@ roots = [
   "NarrowedTagRules",
   "NarrowedTags",
   "NaturalSectionHolonomy",
-  "NetworkFidelity",
+  "Aleph.«0.2.4.0.4.NetworkFidelity»",
   "NineReadings",
   "NoCloningStorage",
   "NoOutside",
   "NoOutsideFidelity",
-  "NoSignallingCore",
+
   "NonabelianCurvatureShadow",
   "Nonseparation",
-  "Observation",
+  "Aleph.«0.2.4.0.6.Observation»",
   "ObservationIdentity",
-  "ObserverBridge",
+  "Aleph.«0.2.3.0.0.ObserverBridge»",
   "OccurrenceChartGluing",
   "OccurrenceCoverage",
   "OuterContours",
-  "PassageAttachment",
+  "Aleph.«0.2.4.0.9.PassageAttachment»",
   "PathAction",
   "PathEndpoints",
   "PathGates",
@@ -383,8 +389,8 @@ roots = [
   "PhysicalTimeLength",
   "PhysicalTimeSupport",
   "PointFiberConcentration",
-  "PointedInitiality",
-  "PointedOccurrence",
+  "Aleph.«0.0.2.0.0.PointedInitiality»",
+  "Aleph.«0.2.4.0.10.PointedOccurrence»",
   "PointingExtraction",
   "PointingFloor",
   "PositivePhysicalCost",
@@ -393,18 +399,15 @@ roots = [
   "PotentialRectangleACL",
   "Presentation",
   "InverseMaps",
-  "PresentationDescent",
+  "Aleph.«0.4.4.0.97.PresentationDescent»",
   "PresentationIdentity",
-  "PresentationNaturality",
-  "PresentationRelativity",
+  "Aleph.«0.4.4.0.98.PresentationNaturality»",
+  "Aleph.«0.4.4.0.99.PresentationRelativity»",
   "Presentations",
   "PreterminalTolls",
   "PreterminalVisits",
-  "PrimitiveCats",
-  "PrimitiveContact",
-  "PrimitiveDifference",
-  "PrimitivePassage",
-  "PrimitiveWitness",
+  "Aleph.«0.0.2.1.0.PrimitiveDifference»",
+  "Aleph.«0.2.4.0.12.PrimitiveWitness»",
   "PrincipalRealBeltrami",
   "PriorityInterpolation",
   "PriorityPointTrace",
@@ -413,7 +416,7 @@ roots = [
   "PriorityWeights",
   "ProbeAcquisition",
   "ProfilePreorderAndGenerator",
-  "Progress",
+  "Aleph.«0.4.4.0.102.Progress»",
   "ProjectionFactor",
   "QuadraticCancellationEq",
   "QuadraticPathHolonomy",
@@ -421,7 +424,7 @@ roots = [
   "QuantumFork",
   "QuantumReadouts",
   "QuaternionNormSymmetry",
-  "QuotientRetention",
+  "Aleph.«0.4.4.0.104.QuotientRetention»",
   "QuotientTopology",
   "RationalTimeIntervals",
   "ReadoutDescent",
@@ -430,8 +433,8 @@ roots = [
   "ReceiptPartnerIncidence",
   "RectifiableOccupationCode",
   "Reflection",
-  "Refusal",
-  "RefusalFrontier",
+  "Aleph.«0.4.4.0.108.Refusal»",
+  "Aleph.«0.4.4.0.109.RefusalFrontier»",
   "ReggeRenormalizationGate",
   "RegularContours",
   "RegularLevelCompactOrbit",
@@ -443,11 +446,11 @@ roots = [
   "RegularLevelReturn",
   "RelatedFamily2Groupoid",
   "ReportClosure",
-  "ReportCollision",
+  "Aleph.«0.2.4.0.16.ReportCollision»",
   "ReportDescent",
-  "Represented",
+  "Aleph.«0.4.4.0.114.Represented»",
   "ResidualClosedIntervals",
-  "ResidualClosure",
+  "Aleph.«0.4.4.0.115.ResidualClosure»",
   "ResidualConstraints",
   "ResidualImage",
   "ResidualIncidence",
@@ -455,11 +458,11 @@ roots = [
   "ResidualPieceAssembly",
   "ResidualVisits",
   "ResidueRefinement",
-  "ResponsePrices",
+  "Aleph.«0.2.4.0.18.ResponsePrices»",
   "RestrictedFragmentCosts",
   "RetentionAndRefusal",
-  "Rounds",
-  "RuleBridge",
+  "Aleph.«0.4.4.0.116.Rounds»",
+  "Aleph.«0.4.4.0.117.RuleBridge»",
   "RulerTransport",
   "RungIso",
   "RungRegimesAndSectorWeights",
@@ -482,11 +485,11 @@ roots = [
   "SphereChartLipschitz",
   "SphereLevels",
   "SphericalAreaLocalization",
-  "StableContent",
+  "Aleph.«0.4.4.0.126.StableContent»",
   "Stalk",
   "StalkExactnessAt",
   "Succession",
-  "SuccessionDuration",
+  "Aleph.«0.3.5.0.5.SuccessionDuration»",
   "SuccessionNaturals",
   "SummarySufficiency",
   "TagCodeSpace",
@@ -505,11 +508,11 @@ roots = [
   "TensorReachability",
   "TensorSchmidt",
   "TensorTomography",
-  "ThreePointMapInvalidation",
+  "Aleph.«0.2.4.0.20.ThreePointMapInvalidation»",
   "TimeIncidenceReparametrization",
   "TorsorAndOperations",
   "TraceNormCptpMonotone",
-  "TransitionTransport",
+  "Aleph.«0.4.4.0.138.TransitionTransport»",
   "TwoMoves",
   "TwonessSupply",
   "UnitCalibration",
@@ -523,65 +526,63 @@ roots = [
   "WitnessedIdentityGroupoid",
   "Witnesses",
   "Yardstick",
-  "ZeroEquivalence",
+  "Aleph.«0.0.2.1.1.ZeroEquivalence»",
 ]
 
 [[lean_lib]]
 name = "SourceWalk"
+needs = ["EschatonRelativeCompression"]
 roots = [
   "AutonomousStepping",
-  "BoundaryCancellation",
-  "BoundaryWeights",
-  "Breaking",
-  "CapacityBound",
+  "Aleph.«0.4.4.0.7.BoundaryCancellation»",
+  "Aleph.«0.2.4.0.23.BoundaryWeights»",
+  "Aleph.«0.4.4.0.8.Breaking»",
+  "Aleph.«0.4.4.0.11.CapacityBound»",
   "ChordSquareRepairPrice",
-  "ControllerCategory",
+  "Aleph.«0.4.4.0.22.ControllerCategory»",
   "DiscreteLinearSystem",
-  "Ext",
+  "Aleph.«0.4.4.0.43.Ext»",
   "FClassDistinctness",
-  "FactorDomainsCompat",
-  "G1Class",
+  "Aleph.«0.2.4.0.2.FactorDomainsCompat»",
+  "Aleph.«0.4.4.0.55.19L57G1G1Class»",
   "GeneralBoundaryCancellation",
   "GeneralCertificate",
   "HarmonicResidualL1",
-  "HistogramDescent",
+  "Aleph.«0.4.4.0.61.HistogramDescent»",
   "Ignition",
-  "InterpreterBoundary",
-  "InterpreterLimits",
-  "IsoCollapse",
+  "Aleph.«0.4.4.0.66.InterpreterBoundary»",
+  "Aleph.«0.2.4.0.3.InterpreterLimits»",
+  "Aleph.«0.4.4.0.69.IsoCollapse»",
   "LGGRPrimitiveDifference",
-  "LadderGeneral",
+  "Aleph.«0.4.4.0.71.LadderGeneral»",
   "LocalReuse",
-  "LocalStrategy",
+  "Aleph.«0.4.4.0.73.LocalStrategy»",
   "LocalStrategyCapacity",
-  "ObsDescentBridge",
-  "ObservationCompat",
-  "ObserverInventory",
+  "Aleph.«0.2.4.0.5.ObsDescentBridge»",
+  "Aleph.«0.2.4.0.7.ObservationCompat»",
+  "Aleph.«0.4.4.0.82.ObserverInventory»",
   "ObserverPairs",
-  "ObserverPairsCompat",
-  "ObserverResolution",
-  "Pigeonhole",
-  "PointedOccurrenceCompat",
-  "PrimitiveWitnessCompat",
-  "Quot",
-  "ReadingFClasses",
-  "RelativeCompression",
-  "RelativeCompressionCompat",
-  "RenamingStructure",
-  "ReportCollisionCompat",
+  "Aleph.«0.2.4.0.8.ObserverPairsCompat»",
+  "Aleph.«0.2.2.0.0.ObserverResolution»",
+  "Aleph.«0.4.4.0.94.Pigeonhole»",
+  "Aleph.«0.2.4.0.11.PointedOccurrenceCompat»",
+  "Aleph.«0.4.4.0.103.19L57G1Quot»",
+  "Aleph.«0.2.4.0.14.ReadingFClasses»",
+  "Aleph.«0.2.4.0.15.RelativeCompressionCompat»",
+  "Aleph.«0.4.4.0.112.RenamingStructure»",
+  "Aleph.«0.2.4.0.17.ReportCollisionCompat»",
   "SeparationCapacity",
   "StageRefinement",
-  "StageRefinementCompat",
+  "Aleph.«0.2.4.0.19.StageRefinementCompat»",
   "StagingBridge",
-  "StagingCore",
-  "StagingRecovery",
-  "SupplyAndDemand",
-  "TraceAlgebra",
-  "TransitionAlphabet",
-  "TransportObstruction",
-  "WeightProfile",
-  "WindowCapacity",
-  "WitnessedPackageComposition",
+  "Aleph.«0.4.4.0.23.Core»",
+  "Aleph.«0.3.5.0.6.SupplyAndDemand»",
+  "Aleph.«0.4.4.0.136.TraceAlgebra»",
+  "Aleph.«0.4.4.0.137.TransitionAlphabet»",
+  "Aleph.«0.2.4.0.21.TransportObstruction»",
+  "Aleph.«0.4.4.0.143.WeightProfile»",
+  "Aleph.«0.3.5.0.7.WindowCapacity»",
+  "Aleph.«0.4.4.0.145.WitnessedPackageComposition»",
   "ZeroGap",
 ]
 
@@ -589,10 +590,17 @@ roots = [
 name = "SourceWalkShared"
 srcDir = "."
 roots = [
-  "OmegaCodex.Core",
+  "Aleph.«0.2.4.0.5.ObsDescentBridge»",
+  "Aleph.«0.2.4.0.7.ObservationCompat»",
+  "Aleph.«0.2.4.0.10.PointedOccurrence»",
+  "Aleph.«0.2.4.0.11.PointedOccurrenceCompat»",
+  "Aleph.«0.2.4.0.13.PrimitiveWitnessCompat»",
+  "AnomalonCosmos.LGGRPrimitiveDifference",
+  "Aleph.«0.2.4.0.23.BoundaryWeights»",
+  "Aleph.«0.4.4.0.23.Core»",
   "OmegaCodex.HistogramDescent",
-  "OmegaCodexEschaton.Observation",
-  "OmegaCodexEschaton.PrimitiveWitness",
+  "Aleph.«0.2.4.0.6.Observation»",
+  "Aleph.«0.2.4.0.12.PrimitiveWitness»",
 ]
 
 [[lean_lib]]
@@ -608,6 +616,11 @@ roots = [
   "Computation.BinaryCoding",
   "Computation.BooleFromDifference",
   "Computation.CircuitCounting",
+  "Computation.CanonicalStartWord",
+  "Computation.KleeneArithmetic",
+  "Computation.KleeneDeciders",
+  "Computation.DiagonalHalting",
+  "WitnessedDifference.DiagonalFlip",
   "Computation.PolyTimeClasses",
   "Computation.RationalCircuitError",
   "Computation.ReachCertificate",
@@ -643,122 +656,100 @@ roots = ["AlgebraicTopology.Cohomology.Singular.Coefficients", "Probability.Enta
 name = "AnomalonCosmos"
 srcDir = "AnomalonCosmos"
 roots = [
+  "OccurrenceLadder",
+  "ProfilePreorderAndGenerator",
+  "StagingRecovery",
+  "OntologyBasic",
+  "OntologyPrimitiveBridge",
+  "FiniteConsequences",
+  "Sweeper",
+  "LGGR",
+  "LggrNonFactorization",
   "CosmosSpineChecks",
-  "Beginning",
-  "ZeroEquivalence",
   "ObsDescent",
-  "Minimality",
-  "MinimalSeparation",
-  "PrimitiveDifference",
-  "Apartness",
-  "ApartnessSchemaPrices",
   "NoOutside",
-  "PrimitivePassage",
-  "PrimitiveVocabulary",
   "ObservationIdentity",
-  "WitnessedDifference.FirstThings",
-  "WitnessedDifference.Beginning",
-  "WitnessedDifference.OccurrenceChartGluing",
-  "WitnessedDifference.OccurrenceCoverage",
-  "WitnessedDifference.ReceiptAdmission",
-  "WitnessedDifference.ReceiptPartnerIncidence",
-  "WitnessedDifference.NineReadings",
-  "WitnessedDifference.GenesisConstruction",
-  "WitnessedDifference.ApartnessSchemaPrices",
-  "WitnessedDifference.BoundaryReceipt",
-  "WitnessedDifference.PointedInitiality",
-  "WitnessedDifference.ContextParityCertificates",
-  "WitnessedDifference.LocalCompatibility",
-  "WitnessedDifference.GenerativeHistoryCompression",
-  "WitnessedDifference.EngineReasoningGates",
-  "WitnessedDifference.SwarmClaimLedgerContract",
-  "WitnessedDifference.SelfUpdateAdoptionGate",
-  "Research.UnnamedStructure",
-  "WdpReasoning.WitnessedReasoning",
-  "WdpReasoning.ExecutableReasoning",
-  "WdpReasoning.ReasoningAxioms",
-  "WdpReasoning.RefinementAxioms",
-  "TheLibraryOfBabel.DistinctionKernel",
-  "TheLibraryOfBabel.RsabreakTower",
-  "TheLibraryOfBabel.CosmosAssemblyGate",
-  "TheLibraryOfBabel.GenesisDiscoveries",
-  "TheLibraryOfBabel.aleph_001",
+  "Regime4Renaming",
+  "RuleCoverageBlindness",
 ]
 
 [[lean_lib]]
 name = "AnomalonCosmosU0"
-srcDir = "AnomalonCosmos/U0"
-roots = ["U0Beginning", "KeepEndorsement", "ThreePointMapInvalidation"]
+srcDir = "."
+roots = ["Aleph.«0.2.4.0.22.U0Beginning»", "Aleph.«0.3.5.0.3.KeepEndorsement»", "Aleph.«0.2.4.0.20.ThreePointMapInvalidation»", "Aleph.«0.3.5.0.5.SuccessionDuration»"]
 
 [[lean_lib]]
 name = "AnomalonCosmosU1"
-srcDir = "AnomalonCosmos/U1"
+srcDir = "."
 roots = [
-  "PrimDiff",
-  "PrimitiveCore",
-  "DerivationBasic",
-  "DiffInterface",
-  "UnaryDescent",
-  "RelationFoundations",
-  "ComputationDescent",
-  "EncounterAlignment",
-  "EncounterCollision",
-  "PartialObservation",
-  "ReciprocalHandoff",
-  "ContextReadings",
-  "PassageReadings",
-  "ColumnInstallation",
-  "RosterPreparation",
-  "ContextProgram",
-  "FourStartingPoints",
-  "Eschaton",
-  "GenesisReadings",
-  "GenesisPassage",
-  "GenesisRealization",
-  "GenesisRoster",
-  "U1Genesis",
-  "LocalContactWarrant",
-  "ContactHandoff",
-  "FixedCueResponse",
-  "BypassContact",
+  "Aleph.«0.0.2.3.0.PrimDiff»",
+  "Aleph.«0.0.2.3.1.PrimitiveCore»",
+  "Aleph.«0.0.2.3.3.DerivationBasic»",
+  "Aleph.«0.0.2.3.2.DiffInterface»",
+  "Aleph.«0.0.2.4.1.UnaryDescent»",
+  "Aleph.«0.0.2.4.0.RelationFoundations»",
+  "Aleph.«0.2.5.0.5.EncounterAlignment»",
+  "Aleph.«0.2.5.0.6.EncounterCollision»",
+  "Aleph.«0.2.5.0.10.PartialObservation»",
+  "Aleph.«0.2.5.0.13.ReciprocalHandoff»",
+  "Aleph.«0.2.5.0.4.ContextReadings»",
+  "Aleph.«0.2.5.0.12.PassageReadings»",
+  "Aleph.«0.2.5.0.1.ColumnInstallation»",
+  "Aleph.«0.2.5.0.14.RosterPreparation»",
+  "Aleph.«0.2.5.0.3.ContextProgram»",
+  "Aleph.«0.2.5.0.8.FourStartingPoints»",
+  "Aleph.«0.2.5.0.9.LocalContactWarrant»",
+  "Aleph.«0.2.5.0.2.ContactHandoff»",
+  "Aleph.«0.2.5.0.7.FixedCueResponse»",
+  "Aleph.«0.2.5.0.0.BypassContact»",
 ]
 
 [[lean_lib]]
 name = "AnomalonCosmos19L57G1"
-srcDir = "AnomalonCosmos/U1/19L57G1"
+srcDir = "."
 roots = [
-  "Compression",
-  "Inertia",
-  "Erasure",
-  "Mention",
-  "Progress",
-  "Rounds",
-  "TraceAlgebra",
-  "Bridge",
-  "CountTransport",
-  "Counting",
-  "Generator",
-  "PresentationRelativity",
-  "Refusal",
-  "RefusalFrontier",
-  "Represented",
-  "TransitionAlphabet",
-  "TransitionTransport",
+  "Aleph.«0.4.4.0.8.Breaking»",
+  "Aleph.«0.4.4.0.17.Compression»",
+  "Aleph.«0.4.4.0.64.Inertia»",
+  "Aleph.«0.4.4.0.42.Erasure»",
+  "Aleph.«0.4.4.0.76.Mention»",
+  "Aleph.«0.4.4.0.102.Progress»",
+  "Aleph.«0.4.4.0.116.Rounds»",
+  "Aleph.«0.4.4.0.136.TraceAlgebra»",
+  "Aleph.«0.4.4.0.9.Bridge»",
+  "Aleph.«0.4.4.0.26.CountTransport»",
+  "Aleph.«0.4.4.0.27.Counting»",
+  "Aleph.«0.4.4.0.56.Generator»",
+  "Aleph.«0.4.4.0.99.PresentationRelativity»",
+  "Aleph.«0.4.4.0.108.Refusal»",
+  "Aleph.«0.4.4.0.109.RefusalFrontier»",
+  "Aleph.«0.4.4.0.114.Represented»",
+  "Aleph.«0.4.4.0.137.TransitionAlphabet»",
+  "Aleph.«0.4.4.0.138.TransitionTransport»",
+  "Aleph.«0.4.4.0.144.WirPrimitiveChecks»",
 ]
 
 [[lean_lib]]
 name = "AnomalonCosmosLoose"
-srcDir = "AnomalonCosmos/loose_files"
+srcDir = "AnomalonCosmos"
 roots = [
+  "FamilyKnowledge",
+  "RulerTransport",
+  "SummarySufficiency",
+  "WitnessedComparison",
+  "EmpiricalModel",
+  "EmpiricalRepair",
+  "LocalToGlobalConfluence",
+  "EdgeWithoutNodes",
+  "GeneralBoundaryCancellation",
+  "EncounterAttestation",
   "BoundaryReceipt",
-  "PointedInitiality",
   "ContextParityCertificates",
   "LocalCompatibility",
   "TorsorAndOperations",
   "MirrorNonIdentification",
   "IncidenceIdentity",
   "CorrectionOrigins",
-  "DifferenceVocabulary",
   "EncounterPerformance",
   "FixedReader",
   "ReaderCorpusReuse",
@@ -769,32 +760,87 @@ roots = [
   "LocalReuse",
   "RetentionAndRefusal",
   "ReportDescent",
+  "FamilyClosureNaturality",
 ]
 
 [[lean_lib]]
 name = "AnomalonCosmosArchive"
 srcDir = "Archive"
-roots = ["GenerativeHistoryCompression"]
+roots = ["BehavioralQuotient", "FiniteDistinction", "AdditiveTensorCompletion", "GenerativeHistoryCompression"]
 
 [[lean_lib]]
 name = "AnomalonCosmosStudies"
 srcDir = "Derivations/Studies"
-roots = ["AdmissionReplay", "InternalMetatheory"]
+roots = ["InterpreterVerdict", "AdmissionReplay", "InternalMetatheory", "AdmissionAcyclicity"]
 
 [[lean_lib]]
 name = "AnomalonCosmosReasoning"
 srcDir = "Derivations"
 roots = [
+  "GradeTwo.NativeModelBridge",
+  "GradeTwo.AgentTwo",
+  "GradeTwo.JsonReplay",
   "Reasoning.ClaimTerms",
   "Reasoning.ObservationIdentity",
   "Reasoning.ReportDescent",
   "Reasoning.WalkHolonomy",
+  "Reasoning.RegimeControls",
 ]
 
 [[lean_lib]]
 name = "AnomalonCosmosMathWD"
 srcDir = "Math"
 roots = [
+  "WitnessedDifference.ChoicePrinciplePrices",
+  "WitnessedDifference.ChshRepairFloor",
+  "WitnessedDifference.ExternalWitness",
+  "WitnessedDifference.MorphismClasses",
+  "WitnessedDifference.SignedGraphBalance",
+  "WitnessedDifference.TwonessSupply",
+  "WitnessedDifference.UnorderedPointing",
+  "BookedPhase.Kernel",
+  "Contextuality.ContextualModels",
+  "OmegaCodex.Presentation",
+  "OmegaCodex.ReadoutDescent",
+  "InformationTheory.ObserverPairs",
+  "InformationTheory.StageRefinement",
+  "InformationTheory.FactorDomains",
+  "Analysis.HarmonicResidualL1",
+  "Algebra.ConstructiveOrderedField",
+  "Algebra.ConstructiveRationalHost",
+  "Algebra.LocalGlobalObstruction",
+  "Computation.AuthorizationBoundary",
+  "Computation.BoundaryProjectionBridge",
+  "Computation.CountDerivLowerBounds",
+  "Computation.DifferencePatchAlgebra",
+  "Computation.FanoRetractionAndMatchgates",
+  "Computation.LocalReplacementObstructions",
+  "Computation.LocalTableau",
+  "Computation.ReplacementCostAndReversalBarrier",
+  "Computation.SATGraphGadgets",
+  "Computation.TagColouring",
+  "Computation.WitnessedDifferenceErasure",
+  "Logic.HornSoundnessTransfer",
+  "OmegaCodex.Recovery",
+  "OmegaCodex.Bridge",
+  "WitnessedDifference.ActivationScore",
+  "WitnessedDifference.SingleCrossing",
+  "WitnessedDifference.ClassicalCorner",
+  "WitnessedDifference.ComponentReports",
+  "WitnessedDifference.F2WitnessTrichotomy",
+  "WitnessedDifference.FiniteWindowObstruction",
+  "WitnessedDifference.PrefixEndpointAdmissibility",
+  "WitnessedDifference.DaggerObserverPairing",
+  "WitnessedDifference.DropOneImports",
+  "WitnessedDifference.F2.IntervalDomain",
+  "WitnessedDifference.F2.MinimumPolynomial",
+  "WitnessedDifference.FiberMinimaxAcceptor",
+  "WitnessedDifference.FiniteHermitianization",
+  "WitnessedDifference.LocalCalculus",
+  "WitnessedDifference.PathAction",
+  "WitnessedDifference.PathSum",
+  "WitnessedDifference.ShadowPhaseBlindDescent",
+  "Imported.CoordinateWiseAdditivity.PrimitiveDifference",
   "WitnessedDifference.PointingFloor",
   "WitnessedDifference.LocatedCellPrices",
   "WitnessedDifference.PointingExtraction",
@@ -804,6 +850,11 @@ roots = [
   "WitnessedDifference.CechContextCohomology",
   "Probability.WalkHolonomy",
   "Reasoning.ReportClosure",
+  "WitnessedDifference.TseitinParity",
+  "WitnessedDifference.CancellationCertificate",
+  "WitnessedDifference.SimulationCycleCollapse",
+  "WitnessedDifference.PresentationIdentity",
+  "WitnessedDifference.WitnessedIdentityGroupoid",
 ]
 
 [[lean_lib]]
@@ -828,7 +879,172 @@ roots = [
   "Majorana.QcLimitsSchedules",
 ]
 
+
+
+# Lake builds an imported module only from a library whose srcDir owns that file.
+
+[[lean_lib]]
+name = "AlephSrcMath"
+srcDir = "Math"
+roots = ["WitnessedDifference.CertifiedPreservers", "WitnessedDifference.Obstruction", "WitnessedDifference.CycleL1Minimum", "WitnessedDifference.BalancePreservingEdits", "WitnessedDifference.ClassicalZeroClassRetract", "WitnessedDifference.FunctionalClassification", "WitnessedDifference.ProbeAcquisition", "WitnessedDifference.ProductOfExperts", "WitnessedDifference.AdditiveReachContainment", "Algebra.RawFractionArithmetic", "AlgebraicTopology.FiniteCochain", "LinearAlgebra.WeylCommutant", "Geometry.CayleyMengerSchlafli", "Reasoning.EncounterClocks", "Reasoning.EncounterTestimony", "WitnessedDifference.AreaSpectrumLadder", "WitnessedDifference.CoherentPresentation2Groupoid", "WitnessedDifference.ComponentHolonomy", "WitnessedDifference.FamilyRelations", "WitnessedDifference.IdentificationObstruction", "WitnessedDifference.LggrIKernelComposition", "WitnessedDifference.NaturalSectionHolonomy", "WitnessedDifference.NonabelianCurvatureShadow", "WitnessedDifference.RelatedFamily2Groupoid", "WitnessedDifference.CurvatureRefinement", "WitnessedDifference.FiniteGravityObstructions", "WitnessedDifference.GraphTallyCohomology"]
+
+[[lean_lib]]
+name = "AlephSrcProofChecks"
+srcDir = "ProofChecks"
+roots = ["WitnessedDifference.LggrITwoRateDashboard"]
+
 [[lean_lib]]
 name = "Aleph"
 srcDir = "."
 roots = ["Aleph"]
+
+[[lean_lib]]
+name = "ProjectionObstructionInit"
+srcDir = "Math"
+roots = [
+  "ProjectionObstruction.Curvature.SU2Curvature",
+  "ProjectionObstruction.Factorization.IsingBond",
+  "ProjectionObstruction.Factorization.ShortTimeJets",
+  "ProjectionObstruction.Factorization.ProjectionFactor.Fibers.Core",
+  "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1",
+  "ProjectionObstruction.OperatorNorm.SchattenOrthogonal",
+]
+
+[[lean_lib]]
+name = "AlephProjectionBridge"
+srcDir = "Math"
+roots = ["ProjectionObstruction.AlephBridge"]
+needs = ["ProjectionObstructionInit", "Aleph"]
+
+[[lean_lib]]
+name = "EschatonRelativeCompression"
+srcDir = "Math"
+roots = ["InformationTheory.RelativeCompression"]
+
+[[lean_lib]]
+name = "ReportFiberDescent"
+srcDir = "Math/InformationTheory"
+roots = ["PricedObservation", "ReportFiberDescent"]
+
+# Verified finite integer models sharing the three-edge Aleph interpretation.
+[[lean_lib]]
+name = "AlephDualWitnessSources"
+srcDir = "Math"
+roots = ["ProjectionObstruction.DualWitness.DiscreteLinearSystem", "ProjectionObstruction.DualWitness.ZeroGap"]
+
+[[lean_lib]]
+name = "LpCochains"
+srcDir = "Math/Imported/L1ObstructionFramework"
+
+[[lean_lib]]
+name = "AlephCochainConsumerSources"
+srcDir = "Sciences/Physics/Quantum"
+roots = ["DerivationDagQMClosure"]
+
+[[lean_lib]]
+name = "AnomalonRelationEvidence"
+srcDir = "ProofChecks"
+roots = ["DerivationSources.Lggr.N11ArchivePapers.VolumeI.OmegaCensus", "Research.UnnamedStructure.C1.Mutants", "Research.UnnamedStructure.C2.Mutants", "Research.UnnamedStructure.C3.Mutants", "Research.UnnamedStructure.C4.Mutants", "Research.UnnamedStructure.C5.Mutants", "Research.UnnamedStructure.C6.Mutants", "Research.UnnamedStructure.C6.ReviewMutants", "WitnessedDifference.EnergySlopeExperiment", "WitnessedDifference.LggrIFiveTraceSource"]
+
+# Replay the four boundary laws in their shared original Lean 4.33 source edition.
+
+[[lean_lib]]
+name = "AnomalonBoundaryLaws"
+srcDir = "../../atlas/papers/008_proposal_fidelity_protocol/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
+roots = ["Derivation.Attachment", "Derivation.BoundaryCancellation", "Derivation.Compression", "Derivation.HigherStructure", "Derivation.LadderGeneral", "Derivation.PrimDiff", "Derivation.PrimitiveCore", "Derivation.PrimitivePassage", "Derivation.RenamingStructure", "Derivation.TraceAlgebra", "Derivation.TransitionAlphabet", "Derivation.WeightProfile"]
+
+[[lean_lib]]
+name = "PassageClassifierReadouts"
+srcDir = "."
+roots = [
+  "Aleph.«1.0.0.0.19.PointedObstructionClassifier»",
+  "Aleph.«1.0.0.0.39.WorldPresentation»",
+  "Aleph.«1.0.0.0.37.WorldLiftExhaustion»",
+]
+
+[[lean_lib]]
+name = "AlephAbsorbedInit"
+srcDir = "."
+roots = ["Aleph.«1.9.0.0.0.AbsorbedInit»"]
+
+[[lean_lib]]
+name = "FiniteDistinctionAlephCheck"
+srcDir = "."
+roots = [
+  "Aleph.«1.1.0.0.198.FiniteDistinction»",
+  "Aleph.FiniteDistinctionAlephCheck",
+]
+
+[[lean_lib]]
+name = "GradeTwoTreeSources"
+srcDir = "Math/CategoryTheory"
+roots = ["PlanarTree", "SlotSelection", "ExplicitInputAction", "ExplicitGraftLaws", "SymmetricGateQuotient"]
+
+[[lean_lib]]
+name = "GradeTwoGateSource"
+srcDir = "Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland"
+roots = ["GateIdeal"]
+
+[[lean_lib]]
+name = "GradeTwoPacketSource"
+srcDir = "Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4"
+roots = ["SLevel"]
+
+[[lean_lib]]
+name = "PrimitiveRepairReadoutChecks"
+srcDir = "ProofChecks"
+roots = ["DerivationSources.Integration.Agent4SourceReadouts.Legacy.SourceChecks"]
+
+[[lean_lib]]
+name = "UnaryGrammarOwner"
+roots = ["Archive.GrammarDepthCeiling"]
+
+[[lean_lib]]
+name = "EschatonInterpreterSources"
+srcDir = "../../atlas/papers/008_proposal_fidelity_protocol/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
+roots = [
+  "Derivation.Basic",
+  "Derivation.Bridge",
+  "Derivation.CapacityBound",
+  "Derivation.Completion",
+  "Derivation.Constitution",
+  "Derivation.ControllerCategory",
+  "Derivation.Erasure",
+  "Derivation.G1Class",
+  "Derivation.Generator",
+  "Derivation.Inertia",
+  "Derivation.Initiality",
+  "Derivation.InterpreterBoundary",
+  "Derivation.LocalStrategy",
+  "Derivation.NoOutside",
+  "Derivation.Pigeonhole",
+  "Derivation.Refusal",
+  "Derivation.RefusalFrontier",
+  "Derivation.Represented",
+  "Derivation.SeparationCapacity",
+]
+
+[[lean_lib]]
+name = "NativePassageSources"
+srcDir = "."
+roots = ["Archive.Path", "Archive.Passage"]
+
+[[lean_lib]]
+name = "AlephQubitMatrixSource"
+srcDir = "Sciences/Physics/Quantum"
+roots = ["FiniteQM"]
+
+[[lean_lib]]
+name = "AlephReggeSource"
+srcDir = "Sciences/Physics/Relativity"
+roots = ["BoxReggeAction", "BoxSubdivision", "HappyMincut"]
+
+[[lean_lib]]
+name = "EmbeddedLimitsSource"
+srcDir = "../../atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4"
+roots = ["EmbeddedLimits"]
+
+[[lean_lib]]
+name = "GenesisAtlasMssnCrosswalk"
+srcDir = "../../atlas/papers/000_anomalon_cosmos/ANA-003-GEN/lean4"
+roots = ["GenesisAtlas.Ch01_GroundAndDiff", "GenesisAtlas.Ch02_FibersAndU1", "GenesisAtlas.Ch03_SnMssnCapacity", "GenesisAtlas.Ch04_HorizonAndEndogenous"]

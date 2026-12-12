@@ -1,4 +1,4 @@
-import WitnessedDifference.PrimitivePassage
+import Aleph.«1.1.0.0.137.PrimitivePassage»
 import WitnessedDifference.UnitCalibration
 import FiniteToContinuum.EnclosureAlgebra
 

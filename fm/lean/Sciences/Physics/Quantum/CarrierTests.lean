@@ -1,6 +1,6 @@
 
 import ExactRat
-import Imported.LegacyTopLevel.ShadowBoundary
+import ShadowBoundary
 
 namespace QuantumCarrierTests
 open ExactRat

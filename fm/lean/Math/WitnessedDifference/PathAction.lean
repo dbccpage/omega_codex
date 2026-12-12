@@ -1,4 +1,4 @@
-import WitnessedDifference.Succession
+import Aleph.«1.1.0.0.168.Succession»
 
 /-!
 # Path action: pairing, additive action and phase on finite paths

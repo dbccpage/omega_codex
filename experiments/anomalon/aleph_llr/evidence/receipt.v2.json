@@ -1,0 +1,151 @@
+{
+  "receipt_version": 2,
+  "authority_effect": "None",
+  "supersedes_pending_items_in": "experiments/anomalon/aleph_llr/evidence/receipt.v1.json",
+  "reproduced_draft_head": "ed3444c864ea1bfe2d5501dbc4d23e46385e5e24",
+  "tested_followup_source_commit": "a234954e1a900ccb30f39a844e2b9821d7a55b84",
+  "owning_package": "omega_codex",
+  "platform": "x86_64-unknown-linux-gnu",
+  "lean_version": "4.33.0",
+  "lean_commit": "d8b18978322de05a8f3dba51ef03cf5461676c17",
+  "lake_version": "5.0.0-src+d8b1897",
+  "python_version": "3.12.14",
+  "runs": [
+    {
+      "command": [
+        "lake",
+        "build",
+        "Aleph.«0.8.1.0.4.LastLiteralReportReadout»"
+      ],
+      "tested_commit": "ed3444c864ea1bfe2d5501dbc4d23e46385e5e24",
+      "exit_status": 0,
+      "jobs": 24,
+      "log": "reproduced-draft-build.txt"
+    },
+    {
+      "command": [
+        "lake",
+        "build",
+        "Aleph.«0.8.1.0.4.LastLiteralReportReadout»"
+      ],
+      "tested_commit": "a234954e1a900ccb30f39a844e2b9821d7a55b84",
+      "exit_status": 0,
+      "jobs": 24,
+      "log": "followup-lake-build.txt"
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "experiments/anomalon/aleph_llr/differential_check.py"
+      ],
+      "tested_commit": "a234954e1a900ccb30f39a844e2b9821d7a55b84",
+      "exit_status": 0,
+      "log": "followup-differential.txt",
+      "exhaustive_inputs": 7381,
+      "stress_inputs": 120,
+      "max_rows": 128,
+      "adversarial_certificates": 7,
+      "lean_python_mismatches": 0,
+      "checker_implementations_mutated": 7,
+      "checker_mutations_caught": 7,
+      "public_source_declarations_audited": 106,
+      "historical_pending_declarations_audited": 74,
+      "axioms_observed": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "experiments/anomalon/aleph_llr/import_audit.py"
+      ],
+      "tested_commit": "a234954e1a900ccb30f39a844e2b9821d7a55b84",
+      "exit_status": 0,
+      "log": "followup-import-audit.txt",
+      "explicit_repository_import_walk_files": 23,
+      "scope": "Sparse checkout containing the audited import closure",
+      "mathlib_hits": 0,
+      "ambiguous": 0,
+      "missing": 0
+    }
+  ],
+  "source_manifest": [
+    {
+      "path": "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean",
+      "sha256": "e93ca483c09c61954ecb8a69a9247f7e10d84ad0a97fd8e78fc6d0e5e6dc8dc7",
+      "git_blob": "660186a2e21eb5442ef63eeef8c1cbe70ba3e49a"
+    },
+    {
+      "path": "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean",
+      "sha256": "1da5d1aae354ff86ebedc8e6d879e3133ab72698b858f11f600ce45bcb6dc118",
+      "git_blob": "60497f6455f51e3ccd981b0a34560ee175a19628"
+    },
+    {
+      "path": "fm/lean/Aleph/0.8.1.0.4.LastLiteralReportReadout.lean",
+      "sha256": "9a7f5e18609b6c023a6c31ed39cf52f8c94aaed153b4aaa4e9b7f49af7077921",
+      "git_blob": "1a8a274f43818c6414d85c05e69191c8d1b92854"
+    },
+    {
+      "path": "experiments/anomalon/aleph_llr/differential_check.py",
+      "sha256": "d923fafd3182b907361deef4f948ff7a8959ba7fb28616c45628c0fa105e2ee1",
+      "git_blob": "ee0a0ee0ec053209632e3bdb7237b8999c9ede71"
+    },
+    {
+      "path": "experiments/anomalon/aleph_llr/reference_sweep.py",
+      "sha256": "98b4ff8820c605fcbdc92097663f471429c387508902e44af5d667563516bfc4",
+      "git_blob": "0fcfba413bddb998d8e3f0f3ac025c363065d6df"
+    },
+    {
+      "path": "experiments/anomalon/aleph_llr/import_audit.py",
+      "sha256": "25b94e7901f528a0866d7977db03b96049e97706cfe95c608d0f7f5cde4a86a9",
+      "git_blob": "f4a0a0b0b103d9b72ffa64356c570d8b958ed808"
+    },
+    {
+      "path": "experiments/anomalon/aleph_llr/evidence/receipt.v1.json",
+      "sha256": "c0b3316a7c56ef8ee6a1fd58e337d9a6e16927cc40997539c46c4ee6f5a02ee1",
+      "git_blob": "98b2305ff2a1c7d246a5f43b11244ab0f4992c79"
+    },
+    {
+      "path": "lakefile.toml",
+      "sha256": "5a61c7a27ad73326978faa4abcfc745b3212f04af98249d2b8256d57474cd60c",
+      "git_blob": "870ca5a3cae81a0deacd0f2b5e2bac305263d7fe"
+    },
+    {
+      "path": "lake-manifest.json",
+      "sha256": "5d756095a6182b36249389628859e715ec266a935bd9047d5d755ac90cb6761a",
+      "git_blob": "06e59a9dcb7fae2cc873e31aba54ffbcbd97a60d"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+      "git_blob": "025e59548e48cf71f2744154e2890beefe30a258"
+    }
+  ],
+  "log_manifest": [
+    {
+      "path": "experiments/anomalon/aleph_llr/evidence/reproduced-draft-build.txt",
+      "sha256": "988fdf3692c273457c63cc8861092a7a78ca3b69910081fcbe67bbe691cdbdea"
+    },
+    {
+      "path": "experiments/anomalon/aleph_llr/evidence/followup-lake-build.txt",
+      "sha256": "4eacdce0d56b877d2cccaa25f51c5a478dde4af657045f2943dfa9785af12b78"
+    },
+    {
+      "path": "experiments/anomalon/aleph_llr/evidence/followup-differential.txt",
+      "sha256": "5f53d3d97378c2f320248346e58f907d47560d1589faa860dd9e8f11ba8b72f8"
+    },
+    {
+      "path": "experiments/anomalon/aleph_llr/evidence/followup-import-audit.txt",
+      "sha256": "047a3663b13d1654d84f5662bc4bd86e92aa6bd8e9d49d8e02b43e5f9ecce8b9"
+    }
+  ],
+  "scope_notes": [
+    "All three LLR modules were built on both source commits. The follow-up build replayed cached dependencies.",
+    "The axiom census covers explicit source declarations, excluding compiler-generated names.",
+    "The binding checker compares a caller-supplied identity and ordered source occurrences.",
+    "The receipt records source and log hashes. These hashes carry no authentication."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "initial_ci_commit": "a29a7f676ea7d943760df11ca2c858a669bc83f6",
+  "initial_ci_failure": "pytest importlib collection could not resolve standalone fresh_tasks module",
+  "repair": "Add local pytest script-directory bootstrap; do not change or exclude frozen test cases",
+  "local_recipe": "pytest -q -x -p no:cacheprovider -o addopts= --import-mode=importlib",
+  "verified_cases": 14,
+  "unique_scenarios": 7,
+  "tests_run_in_copy": true,
+  "frozen_evidence_reverified_after_tests": true,
+  "primary_grader_or_grades_changed": false
+}

@@ -8,9 +8,9 @@
       "file": "fm/lean/Derivations/Studies/InternalMetatheory.lean",
       "kind": "lean_decl",
       "module": "InternalMetatheory",
-      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json",
+      "receipt_path": "dag/derivations/integration/verification/aleph_wave2/internal_metatheory.json",
       "role": "primary_lean_proof",
-      "source_sha256": "242b6eae8c67a959c3d849a7dba5d0b87079ddffb66b616d15bd92e45785e0da",
+      "source_sha256": "7224073fb23fb4ef266d150e179c6947ceb0db5fef75c73c7ae7a5025b956b2f",
       "theorems": [
         "support_determines",
         "support_determines_replay",
@@ -96,7 +96,7 @@
     "N04",
     "N12"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Operational support supp determines single-step and multi-step replay; the 6-boolean descriptor kernelDesc executes under the family interpreter interpStep to the exact sealed step function (interp_describe); across all 64 descriptors in allDescs, kernelDesc is the unique descriptor passing all six behavioral probes (dedupAdmit, guardRequire, guardAccept, gateBudget, gateLicense, certRefusal), each guard has an independent countermodel failing only its dedicated probe, and the panel-extended kernel CWorld retracts conservatively to World on base events. The uniqueness (d20_unique_compliant) is relative to the 64-descriptor six-probe class allDescs and is not an initiality theorem; the legacy 19L57G1@217130a ControllerCategory census over 1024 event grammars refutes initiality of the full controller, and that larger class is not modelled here.",
   "statement_sha256": "3d6a07588de803cab44ae04eb11fffd37ea8176ee1460ae014ea8c65d7feff77",

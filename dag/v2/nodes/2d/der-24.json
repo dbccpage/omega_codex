@@ -5,12 +5,12 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/MinimalSeparation.lean",
+      "file": "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean",
       "kind": "lean_decl",
-      "module": "MinimalSeparation",
-      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json",
+      "module": "Aleph.«0.1.4.0.0.SeparationProgress»",
+      "receipt_path": "dag/derivations/integration/verification/aleph_wave2/separation_progress.json",
       "role": "primary_lean_proof",
-      "source_sha256": "cfe4a95271afd7810f68223ea6d6881f873aeeb3106e6999a46dd5ca6bfa76fe",
+      "source_sha256": "29f08a9429ac9a3a5563d53665478e0c9604f32c6ae55f2888b9cce37feff6eb",
       "theorems": [
         "mem_foldr_append_iff",
         "mem_allSlotOptions4_iff",
@@ -47,7 +47,14 @@
         "stepFreshUnary4_class_count_growth",
         "regimeRefinementRun4_to_quotRefRun",
         "regimeRefinementRun4_round_bound",
-        "rt09_class_count_comparison"
+        "rt09_class_count_comparison",
+        "collapsed_single_unary_form",
+        "Run.append",
+        "Run.preserves",
+        "Run.class_growth",
+        "Run.round_bound",
+        "Run.replay",
+        "fresh_stage"
       ]
     },
     {
@@ -112,7 +119,7 @@
     "OQ-05",
     "RT-09"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharges the general Regime4 transition-to-class-count growth bridge (formerly OWE-11) in Lean 4.33.0 across all five components: (1) finite-carrier context enumeration (allSlotOptions4, allSlotLists4, allWfCtxs4, mem_allWfCtxs4_iff) and constructive boolean equivalence collapsed4Bool (collapsed4_iff_collapsed4Bool, separable4_iff_collapsed4Bool_false); (2) canonical least-element class representative counting on {0, ..., n - 1} (hasEarlierEquiv4, isRep4, classCount4, regimeClassCount4, classCount4_strict_mono_of_witness); (3) constructive canonical representative extraction (BoolEquivOn4, exists_rep_of_equiv4, StrictRefinementOn4, exists_new_rep_of_strictRefinementOn4, strict_refinement_classCount4_inc); (4) general StrictRegimeTransition4 class-count growth (regime4_strict_class_count_growth) and concrete fresh-unary form transitions (freshUnaryDelta4, stepFreshUnary4, applyDelta4_freshUnaryDelta4, stepFreshUnary4_strict_transition, stepFreshUnary4_class_count_growth); and (5) functorial bridge from m-step RegimeRefinementRun4 sequences to QuotRefRun (regimeRefinementRun4_to_quotRefRun, regimeRefinementRun4_round_bound m <= r.data - 1) and the RT-09 class-count comparison (rt09_class_count_comparison).",
   "statement_sha256": "f9030c32434d7bc405ab33121ef22bc053c7071d3b47419be73f5d4c9baa99d5",

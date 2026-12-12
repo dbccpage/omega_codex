@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/loose_files/MirrorNonIdentification.lean",
+      "file": "fm/lean/AnomalonCosmos/MirrorNonIdentification.lean",
       "kind": "lean_decl",
       "module": "MirrorNonIdentification",
       "receipt_path": "dag/derivations/01_pregenesis/lean_receipts/mirror_non_identification_verification.json",

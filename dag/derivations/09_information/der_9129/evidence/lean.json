@@ -1,20 +1,22 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/ExpertAggregation.lean",
-  "source_sha256": "cf767dd72d4a8b7f2224cfc3efedd18292b5a6f5ca53553d5f82007e3985416e",
+  "source": "fm/lean/Aleph/1.1.0.0.22.ExpertAggregation.lean",
+  "source_sha256": "7aa4358420a2186750cdfcc05accbd7dcb0405c118869c15bccaec5405943b98",
   "direct_imports": {
-    "fm/lean/Math/WitnessedDifference/ProductOfExperts.lean": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7"
+    "fm/lean/Math/WitnessedDifference/ProductOfExperts.lean": "1241a5c5a442764ac6ab6875ce7b3d359f3fcd345b33bf0b608e6a47fbb3612e"
   },
   "import_closure": {
-    "fm/lean/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
-    "fm/lean/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
-    "fm/lean/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
-    "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
-    "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
-    "fm/lean/Math/WitnessedDifference/ProductOfExperts.lean": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7"
+    "fm/lean/Aleph/1.1.0.0.28.FiniteHermitianization.lean": "0640458afa8735a733611ed4c65246afebcf6a9cbb049df99d677ee23b6d1645",
+    "fm/lean/Archive/AdditiveTensorCompletion.lean": "f5f5504ce303dfb3e38986ff006c7dfd34b7e77b91a0821efc965d05f3e49957",
+    "fm/lean/Math/Algebra/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+    "fm/lean/Math/Algebra/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "fm/lean/Math/Algebra/RawFractionArithmetic.lean": "543750690524cb2f43ebc73f4d268a3edc6a43e374ef8ff67642ef3093afff13",
+    "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean": "1e66657577240fefecd524d17cd878211eecb5aaa1993c932b1596bf70ff369f",
+    "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean": "a8fed4b12760f3ebb02c99677504d2fca1074baba7dbe48608374b76656f0057",
+    "fm/lean/Math/WitnessedDifference/ProductOfExperts.lean": "1241a5c5a442764ac6ab6875ce7b3d359f3fcd345b33bf0b608e6a47fbb3612e"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 24,
   "allowed_axioms": [
     "Quot.sound",

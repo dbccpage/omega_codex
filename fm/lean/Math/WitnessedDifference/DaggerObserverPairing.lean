@@ -1,4 +1,4 @@
-import WitnessedDifference.AdditiveTensorCompletion
+import AdditiveTensorCompletion
 
 /-!
 # Dagger extension and positive observer pairings

@@ -1,5 +1,5 @@
 import WitnessedDifference.PairedCycleRepair
-import WitnessedDifference.GaussianIntQuantumReadout
+import Aleph.«1.1.0.0.34.GaussianIntQuantumReadout»
 
 namespace WitnessedDifference.FourReturnRepair
 open OmegaCodex.Core OmegaCodex.Recovery

@@ -1,4 +1,4 @@
-import WitnessedDifference.BehavioralQuotient
+import BehavioralQuotient
 
 /-! Universal necessity lemmas for explicitly declared functional predicates.
 Linking means report factorization on realized presentation fibers. Calibration

@@ -1,6 +1,6 @@
 import WitnessedDifference.LeibnizianGraph
 import WitnessedDifference.BehavioralQuotient
-import WitnessedDifference.RungIso
+import Aleph.«1.1.0.0.153.RungIso»
 
 namespace WitnessedDifference.MarkedGraphBounds
 open LeibnizianGraph

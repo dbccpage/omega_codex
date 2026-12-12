@@ -23,7 +23,12 @@
     ],
     [
       "MinimalSeparation",
-      "dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json"
+      "dag/derivations/integration/verification/aleph_wave2/separation_progress.json",
+      {
+        "module": "Aleph.«0.1.4.0.0.SeparationProgress»",
+        "source": "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean",
+        "scoped_project": true
+      }
     ],
     [
       "RetentionAndRefusal",
@@ -35,7 +40,12 @@
     ],
     [
       "InternalMetatheory",
-      "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json"
+      "dag/derivations/integration/verification/aleph_wave2/internal_metatheory.json",
+      {
+        "module": "InternalMetatheory",
+        "source": "fm/lean/Derivations/Studies/InternalMetatheory.lean",
+        "scoped_project": true
+      }
     ],
     [
       "ProfilePreorderAndGenerator",
@@ -51,7 +61,15 @@
     ],
     [
       "AdmissionReplay",
-      "dag/derivations/06_wdp/evidence/lean_receipts/admission_replay_verification.json"
+      "dag/derivations/integration/verification/aleph_wave2/admission_replay.json",
+      {
+        "module": "AdmissionReplay",
+        "source": "fm/lean/Derivations/Studies/AdmissionReplay.lean",
+        "scoped_project": true,
+        "scoped_import_sources": {
+          "GenerativeHistoryCompression": "fm/lean/Archive/GenerativeHistoryCompression.lean"
+        }
+      }
     ],
     [
       "WitnessedDifference.FiniteDistinction",
@@ -655,7 +673,12 @@
     ],
     [
       "AdmissionAcyclicity",
-      "dag/derivations/08_succession/evidence/lean_receipts/admission_acyclicity_verification.json"
+      "dag/derivations/integration/verification/aleph_wave2/admission_acyclicity.json",
+      {
+        "module": "AdmissionAcyclicity",
+        "source": "fm/lean/Derivations/Studies/AdmissionAcyclicity.lean",
+        "scoped_project": true
+      }
     ],
     [
       "WitnessedDifference.CabelloParity",
@@ -699,11 +722,21 @@
     ],
     [
       "RuleCoverageBlindness",
-      "dag/derivations/06_wdp/evidence/lean_receipts/rule_coverage_blindness_verification.json"
+      "dag/derivations/integration/verification/aleph_wave2/rule_coverage_blindness.json",
+      {
+        "module": "RuleCoverageBlindness",
+        "source": "fm/lean/AnomalonCosmos/RuleCoverageBlindness.lean",
+        "scoped_project": true
+      }
     ],
     [
       "Regime4Renaming",
-      "dag/derivations/integration/evidence/lean_receipts/regime4_renaming_verification.json"
+      "dag/derivations/integration/verification/aleph_wave2/regime4_renaming.json",
+      {
+        "module": "Regime4Renaming",
+        "source": "fm/lean/AnomalonCosmos/Regime4Renaming.lean",
+        "scoped_project": true
+      }
     ],
     [
       "WitnessedDifference.RungIso",

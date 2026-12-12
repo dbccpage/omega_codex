@@ -1,6 +1,6 @@
-import WitnessedDifference.BehavioralQuotient
-import WitnessedDifference.LocalToGlobalConfluence
-import WitnessedDifference.FiniteDistinction
+import BehavioralQuotient
+import Aleph.«1.2.0.0.33.LocalToGlobalConfluence»
+import FiniteDistinction
 
 /-!
 # Presentation, compressed presentation, emission (DER-600, Codex spine rung 5)

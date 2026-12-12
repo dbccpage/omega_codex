@@ -1,0 +1,20 @@
+{
+  "authority_effect": "None",
+  "case_count": 47,
+  "challenge_id": "c029_surface_code_min_weight_decoding",
+  "commitment_status": "CURRENT_REGENERATED_NOT_A_PRE_RUN_COMMITMENT",
+  "digest_normalization": "CRLF_TO_LF",
+  "manifest_entry_count": 139,
+  "manifest_path": "judge_packet/manifest.json",
+  "manifest_sha256": "4613d0853faa8f2424fd4987a24e93bec2edc0c67ff540b0c2baefee609da13a",
+  "mutation_count": 56,
+  "phase": "PHASE_1_JUDGE_COMMITMENT",
+  "regeneration_note": "Regenerated on 2026-10-27 after the checker fixes Jeremy approved (M5 checker defects: second checker now checks the answer's certificate; crash and type guards). Judge cases and mutations are unchanged. Manifest entries and solver digests that were already stale on main after the package moves are re-pinned to the bytes at this regeneration. It is not a commitment made before any run. Earlier scoring receipts bind earlier digests and are kept unchanged.",
+  "superseded_commitment": {
+    "file_sha256": "f985b645f1962f4fce6ac84c1e4e8449a7a7bc4561d127b87405e1fc10f99eba",
+    "git_revision": "2cde0c544e2018e0102f3b3ef437240e8d5a2d51",
+    "manifest_sha256": "bcd0b081d98e95a7f03a663e967b89f4496f5955f519164f170a2595d895d224",
+    "path": "commitments/c029_sc_judge_commitment.json"
+  },
+  "timestamp_utc": "2026-10-27T23:24:31.124646Z"
+}

@@ -1,15 +1,15 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/StakeDemandInertia.lean",
-  "source_sha256": "dfd46efb14ef8f7b1c3d75734bfd4591d133ea13108de25cacc38aa5ab7e80c4",
+  "source": "fm/lean/Aleph/1.1.0.0.166.StakeDemandInertia.lean",
+  "source_sha256": "ba7747904ca9d96cd7d88f45c87e2b0df09e167108975f6fb0dea1f600bb32ef",
   "direct_imports": {
-    "fm/lean/WitnessedDifference/RungIso.lean": "254139fd33426055214bea049b742730af79a719b203b8a00137425cb72534e7"
+    "fm/lean/Aleph/1.1.0.0.153.RungIso.lean": "35b4467c17df83a3ba6282e51ef971a82597f36439117f50c32414011374b3ec"
   },
   "import_closure": {
-    "fm/lean/WitnessedDifference/RungIso.lean": "254139fd33426055214bea049b742730af79a719b203b8a00137425cb72534e7",
-    "fm/lean/WitnessedDifference/WdpBatch10.lean": "afaa656792b069530930e7291fb5f14c0542a48f6c713a6d45b77326c0808659",
-    "fm/lean/WitnessedDifference/WdpBatch11.lean": "3cef30055b7f54f63336d389ceab4fa429a6504aa7cd5e4fb15883581745be7f",
-    "fm/lean/WitnessedDifference/WdpBatch9.lean": "0cf9253ebb4396803f9b8ec0227a9d1b1f90eb6ac2603fd47ad4ed7060d1e02e"
+    "fm/lean/Aleph/1.1.0.0.153.RungIso.lean": "35b4467c17df83a3ba6282e51ef971a82597f36439117f50c32414011374b3ec",
+    "fm/lean/Aleph/1.1.0.0.178.WdpBatch10.lean": "0473a67616368ea424598bee2677febb969df863e73d5fef7d453bba5721358b",
+    "fm/lean/Aleph/1.1.0.0.179.WdpBatch11.lean": "2f97a627d4e1c7e8402a8739b447acd73c119e4b43ee9414f72183bc5832b069",
+    "fm/lean/Aleph/1.1.0.0.189.WdpBatch9.lean": "4af929f3d159af3c7ce347b5ede98ec39c9c6e35bfb7415b5084ff8a068fceac"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

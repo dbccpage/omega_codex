@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="6.672" timestamp="2026-09-04T21:52:51.787395-04:00" hostname="OOUTWIRE"><testcase classname="omega_engine_operations.tests.unit.test_omega_rust_binding_audit" name="test_complete_population_is_not_inferred_from_reviewed_rows" time="1.912"><failure message="AssertionError: assert {'omega_engin...e/src/lib.rs'} == {'external/un...e/src/lib.rs'}&#10;  &#10;  Extra items in the right set:&#10;  'external/unbound.rs'&#10;  Use -v to get more diff">git_fixture = (WindowsPath('C:/Users/a343o/.codex/visualizations/2026/09/01/01a05ec1-d080-7fc1-80cc-4ebdac839985/omega-campaign-evid...contracts/fixture/packet.contract.yaml': b'schema_version: omega.contract.v2\ncontract_id: urn:test:packet:v2\n', ...})
+
+    def test_complete_population_is_not_inferred_from_reviewed_rows(git_fixture):
+        root, commit, files = git_fixture
+        inventory, raw = audit.prepare_input(root, commit, BINDINGS)
+        request = json.loads(raw)
+&gt;       assert {row["path"] for row in request["sources"]} == {SOURCE, EXTERNAL}
+E       AssertionError: assert {'omega_engin...e/src/lib.rs'} == {'external/un...e/src/lib.rs'}
+E         
+E         Extra items in the right set:
+E         'external/unbound.rs'
+E         Use -v to get more diff
+
+omega_engine_operations\tests\unit\test_omega_rust_binding_audit.py:74: AssertionError</failure></testcase></testsuite></testsuites>

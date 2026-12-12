@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/loose_files/LocalStrategyCapacity.lean",
+      "file": "fm/lean/AnomalonCosmos/LocalStrategyCapacity.lean",
       "kind": "lean_decl",
       "module": "LocalStrategyCapacity",
       "receipt_path": "dag/derivations/09_information/evidence/lean_receipts/local_strategy_capacity_verification.json",

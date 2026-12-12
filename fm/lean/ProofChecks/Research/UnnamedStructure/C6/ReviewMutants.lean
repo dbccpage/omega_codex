@@ -1,7 +1,7 @@
-import Research.UnnamedStructure.C3.ApartnessFibres
-import Research.UnnamedStructure.C4.ContextualModels
-import Research.UnnamedStructure.C4.HalfExchangeExtension
-import Research.UnnamedStructure.C6.OrientationPrice
+import Aleph.ResearchApartnessFibres
+import Contextuality.ContextualModels
+import Aleph.ResearchHalfExchangeExtension
+import Aleph.ResearchOrientationPrice
 
 namespace Unnamed.ReviewMutants
 
@@ -10,7 +10,7 @@ open Unnamed.ApartFirst
 open Unnamed.LocalDifference
 open Unnamed.QuantumFork
 open Unnamed.Reflective
-open WitnessedDifference.PointedInitiality (D2 loop)
+open Aleph.PointedRelations (D2 loop)
 open WitnessedDifference.ChshRepairFloor (prBox)
 open OmegaCodex.Computation.ReachCertificate (encodeInput swapRules)
 

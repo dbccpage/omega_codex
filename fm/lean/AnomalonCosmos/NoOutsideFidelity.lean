@@ -1,5 +1,5 @@
-import FidelityClosure
-import PresentationRelativity
+import Aleph.«0.4.4.0.46.FidelityClosure»
+import Aleph.«0.4.4.0.99.PresentationRelativity»
 
 /-!
 # The operational outside is a noninvertible presentation projection

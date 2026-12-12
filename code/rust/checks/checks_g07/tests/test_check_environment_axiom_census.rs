@@ -204,6 +204,16 @@ fn lakefile_scanner_reads_names_and_roots() {
     assert_eq!(m::source_of_lakefile(text, "A").unwrap(), std::path::PathBuf::from("lean4/A.lean"));
     assert_eq!(m::source_of_lakefile(text, "B.One").unwrap(), std::path::PathBuf::from("./B/One.lean"));
     assert!(m::source_of_lakefile(text, "C").is_none());
+    let flat = "Aleph.«0.1.4.0.0.SeparationProgress»".to_owned();
+    let dir = std::env::temp_dir().join(format!("aleph-census-object-{}", std::process::id()));
+    let modules = [flat];
+    std::fs::create_dir_all(dir.join("Aleph")).unwrap();
+    let object = dir.join("Aleph/0.1.4.0.0.SeparationProgress.olean");
+    std::fs::write(&object, []).unwrap();
+    assert!(m::build_missing(&modules, &dir).is_empty());
+    std::fs::remove_file(object).unwrap();
+    assert_eq!(m::build_missing(&modules, &dir), modules);
+    std::fs::remove_dir_all(dir).unwrap();
 }
 
 #[test]
@@ -230,6 +240,17 @@ fn report_only_sources_detected() {
 #[test]
 fn gate_policies_load() {
     let p = m::gate_policies().unwrap();
+    for (flat, original) in [
+        ("Aleph.«0.0.2.0.0.PointedInitiality»", "WitnessedDifference.PointedInitiality"),
+        ("Aleph.«0.0.2.0.1.OccurrenceSupport»", "WitnessedDifference.Beginning"),
+        ("Aleph.«0.0.2.1.0.PrimitiveDifference»", "PrimitiveDifference"),
+        ("Aleph.«0.0.2.1.1.ZeroEquivalence»", "ZeroEquivalence"),
+        ("Aleph.«0.0.2.1.2.ApartnessSchemaPrices»", "WitnessedDifference.ApartnessSchemaPrices"),
+        ("Aleph.«0.1.4.0.0.SeparationProgress»", "MinimalSeparation"),
+    ] {
+        assert_eq!(m::allowed_for(flat, &p), m::allowed_for(original, &p));
+        assert_eq!(m::allowed_for(flat, &p).1, m::GATE_POLICY);
+    }
     assert_eq!(p["PrimitiveDifference"], ["propext".to_string()].into());
     assert!(p.values().all(|set| set.iter().all(|a| a == "propext" || a == "Quot.sound")));
 }

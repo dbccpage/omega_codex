@@ -172,17 +172,26 @@ fn edge(from: &str, to: &str, kind: &str, note: String) -> J {
 
 struct Receipts<'a> {
     src: &'a Source,
-    by_module: HashMap<String, String>,
+    by_module: HashMap<&'a str, &'a J>,
 }
 
 impl Receipts<'_> {
+    fn binding(&self, module: &str) -> Option<&J> {
+        self.by_module.get(module)?.items().get(2)
+    }
+
+    fn name<'a>(&'a self, module: &'a str) -> &'a str {
+        self.binding(module).and_then(|b| b.g("module").as_str()).unwrap_or(module)
+    }
+
     /// (receipt path, receipt source, theorem names in receipt order).
     fn of(&self, module: &str) -> Result<(String, String, Vec<String>), String> {
-        let rel = self.by_module.get(module).ok_or_else(|| format!("no receipt registered for module {module}"))?;
+        let rel = self.by_module.get(module).and_then(|row| row.items().get(1)).and_then(J::as_str)
+            .ok_or_else(|| format!("no receipt registered for module {module}"))?;
         let data = J::parse(&self.src.read_text(rel)?).map_err(|e| format!("{rel}: {e}"))?;
-        let source = text(&data, "source")?.to_string();
+        let source = self.binding(module).and_then(|b| b.g("source").as_str()).unwrap_or(text(&data, "source")?).to_string();
         let theorems = data.g("dependencies").members().iter().map(|(k, _)| k.clone()).collect();
-        Ok((rel.clone(), source, theorems))
+        Ok((rel.to_string(), source, theorems))
     }
 }
 
@@ -236,14 +245,14 @@ fn chapter_node(c: Chapter, receipts: &Receipts) -> Result<J, String> {
         ("research_map_refs", J::strs(&c.refs)),
         ("holds_on", J::strs(&["S0_lean_core_host"])),
         ("defines_terms", J::Arr(Vec::new())),
-        ("lean_module", J::s(c.module)),
+        ("lean_module", J::s(receipts.name(c.module))),
         ("lean_theorems", J::strs(&theorems)),
         ("rust_module", rust_module.map(|m| J::Str(m)).unwrap_or(J::Null)),
         (
             "artifacts",
             J::obj(vec![
                 ("lean_file", J::Str(source)),
-                ("lean_module", J::s(c.module)),
+                ("lean_module", J::s(receipts.name(c.module))),
                 ("receipt_json", J::Str(rec_rel)),
                 ("lean_theorems", J::strs(&theorems)),
                 ("rust_checks", J::strs(&checks)),
@@ -287,25 +296,38 @@ across all subsequent runs while separating from present-day observability in bo
 /// The Lean inventory and the extension nodes and edges (wave 2, wave 1, milestone 4,
 /// milestone 5, the 24 later modules, DER-86), built from the tables, receipts and papers.
 pub fn wave2_and_po_extension(inputs: &J, src: &Source) -> Result<(Vec<J>, Vec<J>, Vec<J>), String> {
-    let receipt_pairs: Vec<(String, String)> = inputs
-        .g("receipts")
-        .items()
-        .iter()
-        .filter_map(|kv| Some((kv.items().first()?.as_str()?.to_string(), kv.items().get(1)?.as_str()?.to_string())))
-        .collect();
-    let receipts = Receipts { src, by_module: receipt_pairs.iter().cloned().collect() };
+    let receipt_pairs = inputs.g("receipts").items();
+    let mut by_module = HashMap::new();
+    for pair in receipt_pairs {
+        let module = pair.items().first().and_then(J::as_str).ok_or("receipt recipe needs a module")?;
+        if by_module.insert(module, pair).is_some() {
+            return Err(format!("duplicate receipt recipe for {module}"));
+        }
+    }
+    let receipts = Receipts { src, by_module };
     let hygiene = Hygiene::from_inputs(inputs);
 
     let mut inventory = Vec::new();
-    for (module, rec_rel) in &receipt_pairs {
+    for pair in receipt_pairs {
+        let module = pair.items()[0].as_str().unwrap();
+        let rec_rel = pair.items().get(1).and_then(J::as_str).ok_or("receipt recipe needs a path")?;
         let rec = J::parse(&src.read_text(rec_rel)?).map_err(|e| format!("{rec_rel}: {e}"))?;
-        inventory.push(J::obj(vec![
-            ("module", J::s(module)),
-            ("source", rec.g("source").clone()),
+        let binding = receipts.binding(module);
+        let mut entry = J::obj(vec![
+            ("module", J::s(receipts.name(module))),
+            ("source", binding.and_then(|b| b.get("source")).unwrap_or(rec.g("source")).clone()),
             ("receipt", J::s(rec_rel)),
             ("theorems_checked", rec.g("theorems_checked").clone()),
             ("allowed_axioms", rec.g("allowed_axioms").clone()),
-        ]));
+        ]);
+        if let Some(b) = binding {
+            for field in ["scoped_project", "scoped_import_sources"] {
+                if let Some(value) = b.get(field) {
+                    entry.set(field, value.clone());
+                }
+            }
+        }
+        inventory.push(entry);
     }
 
     let mut nodes: Vec<J> = Vec::new();
@@ -572,7 +594,8 @@ pub fn wave2_and_po_extension(inputs: &J, src: &Source) -> Result<(Vec<J>, Vec<J
         (
             "artifacts",
             J::obj(vec![
-                ("lean_file", J::s("fm/lean/Studies/OccurrenceLadder.lean")),
+                ("lean_file", J::s(receipts.binding("OccurrenceLadder").and_then(|b| b.g("source").as_str())
+                    .unwrap_or("fm/lean/Studies/OccurrenceLadder.lean"))),
                 ("lean_module", J::s("OccurrenceLadder")),
                 ("receipt_json", J::Str(occ_rec)),
                 ("lean_theorems", J::strs(&occ_theorems)),
@@ -651,7 +674,9 @@ pub fn rebuild(data: &J, inputs: &J, src: &Source) -> Result<J, String> {
     new_edges.extend(ext_edges);
 
     // The historical receipt table covers only part of the current DAG.
-    let table_modules: HashSet<String> = inventory.iter().filter_map(|e| e.g("module").as_str().map(str::to_owned)).collect();
+    let table_modules: HashSet<&str> = inputs.g("receipts").items().iter()
+        .flat_map(|row| [row.items().first().and_then(J::as_str), row.items().get(2).and_then(|b| b.g("module").as_str())])
+        .flatten().collect();
     inventory.extend(data.g("lean_inventory").items().iter().filter(|e| {
         e.g("module").as_str().is_some_and(|module| !table_modules.contains(module))
     }).cloned());
@@ -675,7 +700,24 @@ pub fn rebuild(data: &J, inputs: &J, src: &Source) -> Result<J, String> {
         .iter()
         .filter_map(|n| Some((node_id(n).to_string(), n.g("artifacts").get("rust_modules")?.clone())))
         .collect();
+    let scoped_receipts: HashSet<&str> = inputs.g("receipts").items().iter()
+        .filter(|row| row.items().get(2).is_some_and(|b| b.g("scoped_project") == &J::Bool(true)))
+        .filter_map(|row| row.items().get(1).and_then(J::as_str)).collect();
+    let prior_evidence: HashMap<&str, &J> = old_nodes.iter().map(|n| (node_id(n), n.g("artifacts"))).collect();
     for node in new_nodes.iter_mut() {
+        if let Some(prior) = prior_evidence.get(node_id(node)) {
+            if let Some(arts) = node.get_mut("artifacts") {
+                let same_receipt = prior.g("receipt_json").as_str().is_some_and(|r|
+                    scoped_receipts.contains(r) && arts.g("receipt_json").as_str() == Some(r));
+                if same_receipt {
+                    for field in ["lean_file", "lean_module", "lean_theorems", "supporting_lean_proofs"] {
+                        if let Some(value) = prior.get(field) {
+                            arts.set(field, value.clone());
+                        }
+                    }
+                }
+            }
+        }
         if let Some(mods) = rust_modules.get(node_id(node)) {
             if node.get("artifacts").is_none() {
                 node.set("artifacts", J::Obj(Vec::new()));

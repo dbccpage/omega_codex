@@ -26,7 +26,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
+      "content_sha256": "4601cd3e07bf7643186f9a827c9d5f8ea32b091f335c67dce27adc146386dae9",
       "kind": "local_disk",
       "path": "fm/lean/nf/NormalFormsCore.lean",
       "role": "document_reference"
@@ -51,7 +51,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In the BQNF router zero defect preserves and an exact defect repairs. A deletion away from the extremum repairs. Deleting the extremum repairs precisely when a supplied cochain has elements, and otherwise recomputes.",
   "statement_sha256": "a7b4893381f3b123e04c797faa974b6500b4e70d12c099cc46f8830a5f2235d6",

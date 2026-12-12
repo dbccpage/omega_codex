@@ -1,7 +1,7 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/WolandFinalCandidate.lean",
-  "source_sha256": "d614bc3e24a6ce413b0285f25ad2c7bba100862cf4012c50a98c9de7701a93ce",
+  "source": "fm/lean/Aleph/1.1.0.0.192.WolandFinalCandidate.lean",
+  "source_sha256": "4b5df651a84a87dcc82c5f10852f34ae158d119d9e2c9d8040d4fb5dbfe0243b",
   "direct_imports": {
     "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"
   },
@@ -10,7 +10,7 @@
     "fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 4,
   "allowed_axioms": [],
   "dependencies": {

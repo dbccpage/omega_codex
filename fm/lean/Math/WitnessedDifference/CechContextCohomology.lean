@@ -1,5 +1,5 @@
-import WitnessedDifference.ContextParityCertificates
-import WitnessedDifference.LocalCompatibility
+import Aleph.«1.2.0.0.12.ContextParityCertificates»
+import Aleph.«1.2.0.0.30.LocalCompatibility»
 
 /-!
 # CechContextCohomology: Z/2 context-cover Cech cohomology, dual parity functionals, and Mermin-Peres, GHZ, Specker, and AllEven obstructions (DER-14501)

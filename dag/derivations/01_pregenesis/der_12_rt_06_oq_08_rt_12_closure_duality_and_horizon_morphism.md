@@ -48,7 +48,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** Does NOT hold unconditionally for legacy `Represented.World` when any of the 4 discrepancy guards fire (`DER-19`), nor for strictly positive `c_adm` (`oq08_five_gate_strictly_finer_when_adm_priced`). Multi-locus non-singleton prose `WDP-CH01-D03` alignment remains OWED (`OWE-12`).
 
-- **Lean / Rust / Receipt Pointers** [RetentionAndRefusal Lean](../../../fm/lean/AnomalonCosmos/loose_files/RetentionAndRefusal.lean) · [Lean receipt](../integration/evidence/lean_receipts/retention_and_refusal_verification.json) · [Rust sameness module](../../../code/rust/wdp/sameness_and_refinement.rs) · [Rust cochains/obstruction tests](../../../code/rust/tests/port/wdp/cochains_obstruction.rs)
+- **Lean / Rust / Receipt Pointers** [RetentionAndRefusal Lean](../../../fm/lean/AnomalonCosmos/RetentionAndRefusal.lean) · [Lean receipt](../integration/evidence/lean_receipts/retention_and_refusal_verification.json) · [Rust sameness module](../../../code/rust/wdp/sameness_and_refinement.rs) · [Rust cochains/obstruction tests](../../../code/rust/tests/port/wdp/cochains_obstruction.rs)
 
 countermodel: With `c_adm > 0` or under any of the four `Represented.World` discrepancy guards (`DER-19`), simplified `HWorld` admits transitions that the guarded 5-gate world rejects (`oq08_five_gate_strictly_finer_when_adm_priced`).
 

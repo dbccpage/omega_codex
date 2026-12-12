@@ -1,5 +1,5 @@
-import WitnessedDifference.FiniteHermitianization
-import WitnessedDifference.CayleyMengerSchlafli
+import Aleph.«1.1.0.0.28.FiniteHermitianization»
+import Geometry.CayleyMengerSchlafli
 
 /-!
 # CurvatureRefinement: Three Distinct Refinement Readouts — Closed-Surface Gauss-Bonnet, Shape-Regular Hemisphere vs Flat-Torus Cap, and Extrinsic Schwarz Lantern (`DER-15012`)

@@ -1,5 +1,5 @@
-import Derivation.TraceAlgebra
-import Reasoning.AgentFour.Legacy.ResearchNativeBridge.Path
+import Aleph.«0.4.4.0.136.TraceAlgebra»
+import Archive.Path
 
 /-!
 # Native passage paths

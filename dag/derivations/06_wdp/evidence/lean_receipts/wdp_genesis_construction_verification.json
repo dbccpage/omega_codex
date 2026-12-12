@@ -1,15 +1,15 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/GenesisConstruction.lean",
-  "source_sha256": "f1d9c3859de7ed4109600bb93ee59fa9cd3e1d1f2d9585183f8b4afa781a2904",
+  "source": "fm/lean/Aleph/1.1.0.0.35.GenesisConstruction.lean",
+  "source_sha256": "b9ff3d592d78f975866fd13e24be1209300c2c4b701432376c0cd59116593450",
   "direct_imports": {
-    "fm/lean/GenerativeHistoryCompression.lean": "9804d239b85207f6273a7b3a4a80d9f4c673afc9ca720b9899ec8c3439f3e6d4"
+    "fm/lean/Archive/GenerativeHistoryCompression.lean": "abab9706505ac69a71fb69d6b5155d9ae6a4df0e686935a329aa1e9b086e0d21"
   },
   "import_closure": {
-    "fm/lean/GenerativeHistoryCompression.lean": "9804d239b85207f6273a7b3a4a80d9f4c673afc9ca720b9899ec8c3439f3e6d4"
+    "fm/lean/Archive/GenerativeHistoryCompression.lean": "abab9706505ac69a71fb69d6b5155d9ae6a4df0e686935a329aa1e9b086e0d21"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 7,
   "allowed_axioms": [
     "propext"

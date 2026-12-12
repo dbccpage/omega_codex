@@ -1,11 +1,11 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean",
-  "source_sha256": "25c407572245c872c0d04b12158f7a72d286878cb2452ac2f1e209b99abaaf3b",
+  "source": "fm/lean/Aleph/1.1.0.0.149.RootGaugeNormalization.lean",
+  "source_sha256": "8587b37d9ba2ab5d8f47c9d5a38aa2719e03dacab2d9d74ff80edbcb983d7668",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 16,
   "allowed_axioms": [
     "Quot.sound",

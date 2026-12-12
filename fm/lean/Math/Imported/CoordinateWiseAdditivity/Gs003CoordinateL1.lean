@@ -362,24 +362,24 @@ def edgeL1 {k : Nat} (x : Fin k → ℝ) : ℝ :=
   ∑ i : Fin k, |x i|
 
 /-- Edge-weighted finite global ℓ¹ total. -/
-def edgeWeightedL1Total {E : Type} [Fintype E] {k : Nat}
+def edgeWeightedL1Total {E : Type*} [Fintype E] {k : Nat}
     (edgeWeight : E → ℝ) (δ : E → Fin k → ℝ) : ℝ :=
   ∑ e : E, edgeWeight e * edgeL1 (δ e)
 
 /-- Orbit-weighted finite global ℓ¹ total, represented by a declared orbit
     classifier `orbit : E → O` and one scalar weight for each orbit label. -/
-def orbitWeightedL1Total {E O : Type} [Fintype E] {k : Nat}
+def orbitWeightedL1Total {E O : Type*} [Fintype E] {k : Nat}
     (orbit : E → O) (orbitWeight : O → ℝ) (δ : E → Fin k → ℝ) : ℝ :=
   ∑ e : E, orbitWeight (orbit e) * edgeL1 (δ e)
 
 /-- A cochain supported on a single edge. -/
-def singleEdgeCochain {E : Type} [DecidableEq E] {k : Nat}
+def singleEdgeCochain {E : Type*} [DecidableEq E] {k : Nat}
     (e : E) (u : Fin k → ℝ) : E → Fin k → ℝ :=
   fun f => if f = e then u else fun _ => 0
 
 /-- The weighted total of a single-edge cochain is the edge weight times the
     coordinate ℓ¹ norm of the edge payload. -/
-theorem single_edge_weighted_l1_total {E : Type} [Fintype E] [DecidableEq E]
+theorem single_edge_weighted_l1_total {E : Type*} [Fintype E] [DecidableEq E]
     {k : Nat} (edgeWeight : E → ℝ) (e : E) (u : Fin k → ℝ) :
     edgeWeightedL1Total edgeWeight (singleEdgeCochain e u) =
       edgeWeight e * edgeL1 u := by
@@ -395,7 +395,7 @@ theorem single_edge_weighted_l1_total {E : Type} [Fintype E] [DecidableEq E]
     identified by the declared graph action and the fiber transport preserves
     the coordinate ℓ¹ norm, then the corresponding edge weights are equal. -/
 theorem orbit_weight_eq_of_isometric_single_edge_invariance
-    {E : Type} [Fintype E] [DecidableEq E] {k : Nat}
+    {E : Type*} [Fintype E] [DecidableEq E] {k : Nat}
     (edgeWeight : E → ℝ) (e e' : E) (u v : Fin k → ℝ)
     (hiso : edgeL1 v = edgeL1 u)
     (hu : edgeL1 u ≠ 0)
@@ -411,7 +411,7 @@ theorem orbit_weight_eq_of_isometric_single_edge_invariance
 /-- **Theorem 2 orbit aggregation core.** If edge weights factor through the
     declared orbit classifier, the global weighted ℓ¹ total is the
     orbit-weighted aggregation. -/
-theorem orbit_weighted_l1_aggregation {E O : Type} [Fintype E] {k : Nat}
+theorem orbit_weighted_l1_aggregation {E O : Type*} [Fintype E] {k : Nat}
     (edgeWeight : E → ℝ) (orbit : E → O) (orbitWeight : O → ℝ)
     (δ : E → Fin k → ℝ)
     (hfactor : ∀ e : E, edgeWeight e = orbitWeight (orbit e)) :
@@ -425,7 +425,7 @@ theorem orbit_weighted_l1_aggregation {E O : Type} [Fintype E] {k : Nat}
 /-- **Theorem 3 orbit-uniform bridge.** If the declared orbit weights are all
     one scalar `α`, the orbit-weighted aggregation collapses to `α` times the
     unweighted finite ℓ¹ total over all edges. -/
-theorem orbit_uniform_l1_collapse {E O : Type} [Fintype E] {k : Nat}
+theorem orbit_uniform_l1_collapse {E O : Type*} [Fintype E] {k : Nat}
     (orbit : E → O) (orbitWeight : O → ℝ) (α : ℝ)
     (δ : E → Fin k → ℝ)
     (huniform : ∀ e : E, orbitWeight (orbit e) = α) :
@@ -438,7 +438,7 @@ theorem orbit_uniform_l1_collapse {E O : Type} [Fintype E] {k : Nat}
 /-- **Theorem 3 edge-uniform bridge.** If the edge weights themselves are all
     one scalar `α`, the edge-weighted aggregation collapses to `α` times the
     unweighted finite ℓ¹ total over all edges. -/
-theorem edge_uniform_l1_collapse {E : Type} [Fintype E] {k : Nat}
+theorem edge_uniform_l1_collapse {E : Type*} [Fintype E] {k : Nat}
     (edgeWeight : E → ℝ) (α : ℝ) (δ : E → Fin k → ℝ)
     (huniform : ∀ e : E, edgeWeight e = α) :
     edgeWeightedL1Total edgeWeight δ =

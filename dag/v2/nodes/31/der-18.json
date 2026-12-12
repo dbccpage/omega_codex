@@ -8,9 +8,9 @@
       "file": "fm/lean/Derivations/Studies/InternalMetatheory.lean",
       "kind": "lean_decl",
       "module": "InternalMetatheory",
-      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json",
+      "receipt_path": "dag/derivations/integration/verification/aleph_wave2/internal_metatheory.json",
       "role": "primary_lean_proof",
-      "source_sha256": "242b6eae8c67a959c3d849a7dba5d0b87079ddffb66b616d15bd92e45785e0da",
+      "source_sha256": "7224073fb23fb4ef266d150e179c6947ceb0db5fef75c73c7ae7a5025b956b2f",
       "theorems": [
         "strict_measure_irrefl",
         "strict_measure_asymm",
@@ -97,7 +97,7 @@
     "N12",
     "N18"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Any append-only transition that strictly increases the cumulative regime measure mu(R) = |items| + |forms| + |insts| is irreflexive and asymmetric, preventing return to any prior regime state along non-empty positive-step chains.",
   "statement_sha256": "9aa95d9eaf80d854e61f183c3fa35591dbb8abb186bab64bb26b9116521dd5f4",

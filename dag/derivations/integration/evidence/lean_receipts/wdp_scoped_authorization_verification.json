@@ -1,12 +1,12 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/ScopedAuthorization.lean",
-  "source_sha256": "9cbeb944045ad74dc491f1929acf96047511fe0050eefaa12419dddde5560972",
+  "source": "fm/lean/Aleph/1.1.0.0.156.ScopedAuthorization.lean",
+  "source_sha256": "17f5172930c1e5bc5f140ca4bada8861697565041f8b3920fa80f241ec61105e",
   "direct_imports": {
-    "fm/lean/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0"
+    "fm/lean/AnomalonCosmos/loose_files/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0"
   },
   "import_closure": {
-    "fm/lean/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0"
+    "fm/lean/AnomalonCosmos/loose_files/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

@@ -22,9 +22,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "42c1523aba60b3a32a2e2b2891ad7f8c3f904d546bfcec874152196230a1bb22",
+      "content_sha256": "f84d29033521b23a40602d6856ba45369d12d83dda2ffbde04a369666eb1fe57",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/Level18ZeroFloatLaw.lean",
+      "path": "fm/lean/Aleph/0.4.1.0.1.ObjectiveGap.lean",
       "role": "document_reference"
     }
   ],
@@ -47,7 +47,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For scale > 0: v1 <= v2 iff v1*scale <= v2*scale, and v1*scale = v2*scale iff v1 = v2 (rat_scale_monotonic, rat_unscale_monotonic, exact_rat_div_sound).",
   "statement_sha256": "ff4031d771622e061853a50f6645145a904988fb7d35646813fcbfeaefb78481",
