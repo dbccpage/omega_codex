@@ -13,15 +13,16 @@ States* v6.9.26 (3,774 lines, recovered verbatim).
 | #1265 | open, dirty | `1239e1ef` | Criterion-indexed retention bridge (`SameAt`/`CriterionRefines`/`CriterionO`); Anthropic ISP provenance supplied, not verified in PR text |
 | #1266 | open | `c0b42e72` | New `Aleph/Woland/` (AdditiveRepair, DirectedSystem, GradedFactorization, ProjectionCertificate, +1 uninspected) |
 
-Open-PR declarations not consumed as merged. Lean fragments here copy
+This table records the campaign's source snapshot. Lean fragments here copy
 CriterionLE/InfCriterion/Factors definitions with provenance (standalone,
-Init-only, Lean 4.35.0; repo pin 4.33.0 fence).
+Init-only, checked on Lean 4.35.0 and the repository pin 4.33.0).
 
 ## PO estate fences
 
-Manuscript has no report/demand vocabulary ("demand" 0 hits; "report" only
-linear ℓ/Q), no claim-ID ledger, no nonattainment theorem (finite-dimensional
-Φ, d_M attained). Bridges to Aleph obstruction/criterion mathematics are
+The manuscript uses reports for linear maps and observer readouts. It has
+no Aleph-style report/demand formalism, internal claim-ID ledger, or
+nonattainment theorem. The finite-dimensional Φ and d_M are attained.
+Bridges to Aleph obstruction/criterion mathematics are
 built here, not recovered. Siblings: PO-001→060, PO-006→050, PO-007→030,
 PO-008→040, PO-009→020, PO-034→070.
 
@@ -54,8 +55,9 @@ marginals (O not necessary) — obstruction is Factors + priced marginal Term.
 Lean (conditional, verified): Attainable packaging, no-least-attainable in
 {Pₙ}∪{infimum} axiom-free; Pₙ schema with hApprox/hLower/hNonattain as
 named analytic hypotheses ⇒ ∀n Attainable(Pₙ) ∧ ¬Attainable(∧Pₙ).
-Finite controls 104/104 exact: conditional-variance identity exhaustive,
-Dirac⟺zero residual⟺a.s. factorization, conditional mean violating
+Finite controls 104/104 exact: conditional-variance identity replayed
+on sampled predictors, grid-exhaustive Dirac⟺zero residual⟺a.s. factorization,
+conditional mean violating
 marginals, residual 2/(k+1)² → 0 (no uniform bound from pointwise).
 
 ## Campaign B — coboundary expansion (manuscript recovered)
@@ -81,8 +83,9 @@ C (293): hyperinvariant ⟺ ∀A∈C(T) Factors(p_M, p_M∘A) **only under price
 Terms** (section, subtraction, kernel normalisation, cancellation); bare ⇒
 refuted by nonlinear counterexample. ¬hyper ⇒ witnessed O pair proved.
 Finite model T=diag(1,1,2), M=span(e₁) invariant not hyperinvariant.
-D (265): D_min(ε) attained as least Nat when reachable (Lean); e_D
-attainment independent; Schmidt tails exact (9/25, 13/49, 4/49),
+D (265): the least index satisfying the infimum criterion exists
+when the index set is nonempty (Lean). At equality e_D = ε, feasibility
+requires attainment of e_D. Schmidt tails exact (9/25, 13/49, 4/49),
 Eckart–Young supplied; normalized 2/7 vs unnormalized 13/49.
 289 directed criteria P(A,B)=0≠10=P(B,A); 365 gauge-modulo RelWitness;
 278 nonrepresentability ≠ ¬Factors both directions; 119/089/325 analogy,
@@ -118,5 +121,5 @@ controls A 104, B 79, CD exact, all exit 0 (re-run by coordinator).
 ## KWIO
 External proofs unverified; analytic hypotheses (disintegration,
 compactness, Eckart–Young, cosystolic input [23]) supplied; torus h exact
-values; geometric adapter for direct-sum example; 4.33.0/lake/import-boundary
-not run; PR #1265/#1266 integration; C/D external PDFs unread (catalog level).
+values; geometric adapter for direct-sum example; repository Lake build
+integration; C/D external PDFs unread (catalog level).

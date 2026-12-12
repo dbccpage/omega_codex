@@ -11,8 +11,8 @@ No fence needed: PDF recovered directly; overview.tex not used.
 Local: `Muse003Criterion.lean` (CriterionLE/InfCriterion, axiom-free GLB +
 dyadic nonattainment), Aleph `0.0.0.0.3.Obstruction` text in
 `~/workspace/lggr_aleph/muse002/texts/`.
-Lean toolchain 4.35.0 standalone; repo pin 4.33.0 unavailable — **fence**:
-pinned-toolchain integration not established.
+The standalone fragment was checked with Lean 4.35.0 during the campaign
+and with the repository's pinned Lean 4.33.0 during review.
 
 ## 1. Recovered theorem (supplied: read from manuscript, not reproved)
 
@@ -65,7 +65,7 @@ selection set, not just component totals; irregular branch choice cannot
 help. Lemma 2.1 needs no absolute continuity of ν (weaker-assumptions).
 
 Dependency DAG with per-segment classification:
-`dependency_dag.json` (21 nodes, 25 edges; classes: already-in-Aleph ×2,
+[`dag_campaignA.json`](dag_campaignA.json) (21 nodes, 25 edges; classes: already-in-Aleph ×2,
 specialization ×1, composition ×5, weaker-assumptions ×1, new-finite ×1,
 new-analytic ×9, unresolved-external-premise ×2). History references
 (Colombo–Di Marino etc.) are context, not premises: Prop 6.1 is reproved
@@ -121,8 +121,7 @@ alone (pointwise O) neither implies nor is implied by it (RED 1, RED 2a).
 ## 3. Lean fragment (verified, conditional schema)
 
 `CampaignA.lean`, Init-only, no imports, no sorry/admit/axiom declarations.
-Standalone exit code 0 under Lean 4.35.0.
-`~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean CampaignA.lean`
+Standalone `lean CampaignA.lean` exited 0 under Lean 4.35.0 and 4.33.0.
 
 - Copied with provenance: `CriterionLE`, `InfCriterion` (Muse003),
   `Factors`/`O` shapes (Aleph Obstruction). GLB lemmas reproved.
@@ -146,7 +145,6 @@ Standalone exit code 0 under Lean 4.35.0.
 - Fences: Rat-valued C, rational C* are a *schema* — manuscript cost is
   real/extended-real, possibly +∞; real analogue needs Archimedean ℝ.
   Admissible/C abstracted: no Borel, pushforward, or integral content.
-  4.33.0 pin not checked.
 
 Instantiation verdict: the *criterion shape* of Coulomb nonattainment
 instantiates MUSE-003 nonattainment exactly (finite-stage attainable,
@@ -234,7 +232,7 @@ KWIO (know what I owe):
   by manuscript, not verified in Aleph/Lean; bridge Terms in §5 owed by
   any Mathlib-side formalization.
 - Real/extended-real version of schema (Rat schema only here).
-- Lean 4.33.0 pinned-toolchain check (4.35.0 used; fence).
+- Repository Lake build integration of the standalone fragment.
 - Doob–Dynkin measurability boundary (RED 2b) cited as external premise,
   not proved.
 - History/external results (Colombo–Di Marino etc.) not verified; not
@@ -242,5 +240,6 @@ KWIO (know what I owe):
 - No claim: Coulomb theorem in Aleph, pointwise O ⇒ nonattainment,
   finite shadow ⇒ Lemma 2.1.
 
-Files: `paper.pdf`, `paper.txt`, `dependency_dag.json`, `CampaignA.lean`,
-`finite_controls.py`, `REPORT_A.md` in `~/workspace/po_muse004/campaignA/`.
+The campaign kept `paper.pdf` and `paper.txt` in its working directory.
+This directory includes [the dependency DAG](dag_campaignA.json),
+[`CampaignA.lean`](CampaignA.lean), and [`finite_controls.py`](finite_controls.py).

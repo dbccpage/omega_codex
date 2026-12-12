@@ -4,10 +4,12 @@ AuthorityEffect: None. Zero hype. Labels: **VERIFIED** (proved/computed here, ex
 **RECOVERED** (read from source text; proof not independently verified), **CONDITIONAL**
 (holds under stated hypotheses not discharged here), **SUPPLIED** (general/task-supplied, not in source).
 
-Deliverables: `external/paper.pdf`+`paper.txt`, `external/dependency_dag.json`,
-`python/controls_b.py`+`results.json` (79 exact checks, exit 0), `CampaignB.lean`
-(Lean 4.35.0 Init-only, exit 0, `#print axioms` = propext/Classical.choice/Quot.sound only;
-see `lean4/lean_output.txt`). Fence: Lean 4.33.0 not available/run.
+This directory includes [the dependency DAG](dag_campaignB.json),
+[`controls_b.py`](controls_b.py) (79 exact checks, exit 0), and
+[`CampaignB.lean`](CampaignB.lean) (Init-only, exit 0 on 4.35.0 and the
+repository pin 4.33.0). The printed dependencies are
+`propext`, `Classical.choice`, and `Quot.sound`. The PDF and extraction
+were kept in the campaign working directory.
 
 ## 1. External definitions recovered (RECOVERED)
 
@@ -49,7 +51,7 @@ Source fetched 2026-12-11: `openai/math@231fff3…/preprints/Bounded-degree-cobo
   `T_m=CC(G_m;(Hᵢ))` (coset complex), `X_m=skel_d T_m`, `m≥2`. Degree/growth (§5.2):
   `M=q^{C(N,2)}`, every vertex in exactly `M` chambers of `T_m`,
   `D=M·C(N−1,d)`, `|X_m⁽⁰⁾|≥Nq^m/M→∞`. Final constant `ε=η/M` (§5.3).
-- **Segments/DAG:** `external/dependency_dag.json`. §1 definitions+Thm 1.1; §2 congruence
+- **Segments/DAG:** [`dag_campaignB.json`](dag_campaignB.json). §1 definitions+Thm 1.1; §2 congruence
   complexes; §3 infinite coset complex `L`, reduced `H̃ⱼ(L;𝔽₂)=0` (`j<n−1`) via affine twin
   building/codistance filtration; §4 cohomology vanishing for finite quotients (Morrow [21],
   Iwasa [10], odd-index transfer, odd-order averaging); §5 KMS quantitative input (5.1) +
@@ -82,8 +84,9 @@ projection-to-cochain adapter."
 Definition (this campaign): `h_{k,ℓ} = inf_{ω∉Bᵏ} (‖dω‖+‖ℓω‖)/dist(ω,Bᵏ)`, with
 `ℓBᵏ=0`, `dBᵏ=0` (i.e. `d²=0`) so numerator and denominator are quotient quantities.
 If `Φ≡0` (quotient zero) the infimum is over the empty set: read `h=+∞`; the `K`-bound
-holds trivially. `h_{k,0}` is exactly the coboundary-expansion constant in ratio form
-(ε of (1.2) at degree `k`, modulo norm/coefficient choices).
+holds trivially. With the paper's norms and coefficients, `h_{k,0}` is
+the optimal expansion constant at degree `k`. The ε in (1.2) provides
+a lower bound on it.
 
 **Positivity ⟺ uniform quotient observability (VERIFIED, Lean).**
 `CampaignB.pos_h_iff_finite_K`: for abstract `Φ,num:α→ℚ` with only nonnegativity hypotheses,
@@ -176,9 +179,9 @@ bounds on `K`, not claimed optimal — hence torus `h` is bracketed, not compute
 |---|---|---|
 | `d₁:C¹→C²` | `δᵢ:Cⁱ→Cⁱ⁺¹` | EXACT form (PO fixes i=1; paper all i<d) |
 | `B=im d₀`, `Φ=dist(ω,B)` | `Bⁱ`, `dist(f,Bⁱ)` | EXACT definitionally; norm differs (real ℓ¹ vs weighted Hamming 𝔽₂); `B⁰` convention differs (paper: constants) |
-| `h_{k,0}` | `ε` in (1.2) | EXACT ratio form, modulo norm/coefficients |
+| `h_{k,0}` | `ε` in (1.2) | Optimal ratio bound, with `ε ≤ h_{k,0}` under matching norms and coefficients |
 | `h_{k,ℓ}`, `ℓ` separating `Hᵏ` | — (no ℓ; instead `Hⁱ=0` proved) | GENERALIZATION here; obstruction shared EXACTLY (invisible cocycle kills both) |
-| `K` in Thm 7.9 | `1/ε` | EXACT scaling (Lean VERIFIED abstractly) |
+| `K` in Thm 7.9 | `1/ε` | Reciprocal bound for identical data (Lean VERIFIED over ℚ) |
 | `ker d₁`, dist-to-`Z` | `Zⁱ`, cosystolic (5.1) | EXACT; PO augments dist-to-`B` by `ℓ`, paper replaces `Z` by `B` via vanishing |
 | uniformity of `K` across family | uniformity of `ε,D` across `X_m` | ANALOGY of content; mechanisms differ (PO: no degree/locality; paper: bounded degree + KMS + vanishing) |
 | direct-sum `K=1`, `dim H¹=N` | expander family `X_m` | ANALOGY only (§5: H≠0, ℓ external, dim 1, disconnected) |
@@ -202,7 +205,7 @@ bounds on `K`, not claimed optimal — hence torus `h` is bracketed, not compute
   well-definedness (`h=0` witness); scalar-collapsed `ℓ` destroys separation as `dim H¹`
   grows (`h=0` witness) — report dimension is a real cost; normalization mismatch costs a
   factor `N` (§5); torus `h` is only bracketed, not exact; compactness step of Thm 7.9 and
-  the entire external proof are RECOVERED, not verified; Lean is 4.35.0, not 4.33.0.
+  the entire external proof are RECOVERED, not verified.
 
 ## 8. KWIK / KWIO
 
@@ -213,7 +216,7 @@ bounds on `K`, not claimed optimal — hence torus `h` is bracketed, not compute
 - **KWIO (known unknowns / open):** external proof correctness (not checked); full cosystolic
   systole definition (not in paper); exact torus `h` values inside the brackets; optimal lift
   norms; connected higher-dimensional geometric realization with priced `ℓ` (§5 conditional);
-  Lean under 4.33.0; compactness/bounded-inverse formalization; whether any PO adapter
+  compactness/bounded-inverse formalization; whether any PO adapter
   realizes `ℓ` geometrically with bounded report dimension — PO fences this itself.
 
 ## 9. Fences
@@ -223,4 +226,4 @@ correspondences are classified in §6 and no stronger. External theorem is RECOV
 verified. Torus `h` bounds are not exact values. `h_{k,ℓ}` positivity for a single complex
 is CONDITIONAL on finite-dimensional norm equivalence (not mechanized). Python `dist`/`h`
 enumeration is exact only at the stated tiny dimensions; torus distance uses dual certificates,
-not enumeration. Lean checked under 4.35.0 Init-only; 4.33.0 fence stands.
+not enumeration. Lean checked under 4.35.0 and 4.33.0 in standalone Init-only mode.

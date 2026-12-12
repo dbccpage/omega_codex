@@ -207,8 +207,8 @@ check("coupling shadow: conditional non-Dirac, residual 1/2 > 0",
 
 # --- Positive residual, no uniform bound -------------------------------------
 # Family k>=1: X const, Y = (1/(k+1), -1/(k+1)) or its negation, eq. prob.
-# Residual = 2/(k+1)^2 > 0, -> 0. For each m, k=m gives residual < 1/(m+1)
-# eventually; checked exactly for k,m <= 12 plus closed form.
+# Residual = 2/(k+1)^2 > 0 and tends to zero. The checks below sample
+# k=1..30 and use the witness k=2m+2 for thresholds m=1..12.
 res = {}
 for k in range(1, 31):
     a = F(1, k + 1)

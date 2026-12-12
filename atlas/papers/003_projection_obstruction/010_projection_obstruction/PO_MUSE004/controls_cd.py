@@ -31,19 +31,23 @@ for entries in product([-1,0,1],repeat=9):
 print(f"C2 grid commutant = block-diag(2x2,scalar), {cnt} grid elements; span(e3) hyperinvariant on grid OK")
 # bare kernel-preservation does NOT imply factorization without linearity (finite counterexample)
 p=[0,1,1,2]; A=[0,1,3,3]  # X={0,1,2,3}, ker={0} preserved, p1=p2, pA1!=pA2
-assert [x for x in range(4) if p[x]==p[0]]==[0] and p[A[0]]==p[A[0]]
+kernel = [x for x in range(len(p)) if p[x] == p[0]]
+assert kernel == [0] and all(p[A[x]] == p[A[0]] for x in kernel)
 assert p[1]==p[2] and p[A[1]]!=p[A[2]]
 print("C3 nonlinear counterexample: kernel preserved, no decoder (linearity is a priced Term) OK")
 
 # ---- Campaign D: Schmidt truncation, diagonal rational states ----
 for c in [(F(3,5),F(4,5)),(F(2,7),F(3,7),F(6,7))]:
     assert sum(v*v for v in c)==1
-    s=sorted(c,reverse=True)
+    order = sorted(range(len(c)), key=lambda i: abs(c[i]), reverse=True)
     for D in range(len(c)+1):
-        tail=sum(v*v for v in s[D:])
-        # truncation achieves tail (exact); Gram diag(c^2) eigenvalues c^2 exact
-        trunc_err=sum(v*v for v in s[D:])
-        assert trunc_err==tail
+        kept = set(order[:D])
+        truncated = tuple(value if i in kept else F(0) for i, value in enumerate(c))
+        tail = sum(c[i] ** 2 for i in order[D:])
+        trunc_err = sum((original - approximation) ** 2
+                        for original, approximation in zip(c, truncated))
+        assert sum(value != 0 for value in truncated) == D
+        assert trunc_err == tail
         print(f"D c={tuple(str(v) for v in c)} D={D} tail_error2={tail}")
 # lower bound on grid: rank<=1 B=u v^T, u,v in (1/2)Z^3 bounded -> error2 >= tail (grid evidence only)
 c=(F(2,7),F(3,7),F(6,7)); tail1=F(13,49); best=None
@@ -55,14 +59,20 @@ for u in product(grid,repeat=3):
     best=err if best is None or err<best else best
 print(f"D grid rank<=1 lower-bound check OK (best grid err2={best} >= tail {tail1}); general inf = Eckart-Young, SUPPLIED")
 # normalized vs unnormalized: D=1, kept mass 36/49, sqrt=6/7 exact
-assert F(36,49)==F(6,7)**2
-print(f"D normalized truncation err2 = 2-2*(6/7) = {2-2*F(6,7)} vs unnormalized tail {tail1} OK")
-# D_min attained vs e_D infimum not attained: classes M_D={1/n: n>=1} target 0 (all D), e=0 inf not attained
-assert all(F(1,n)>0 for n in range(1,1000))
+normalized = (F(0), F(0), F(1))
+normalized_err = sum((original - approximation) ** 2
+                     for original, approximation in zip(c, normalized))
+assert sum(value ** 2 for value in normalized) == 1
+assert normalized_err == 2 - 2 * F(6, 7) == F(2, 7)
+print(f"D normalized truncation err2 = {normalized_err} vs unnormalized tail {tail1} OK")
+# Sample the analytic boundary example M_D = {1/n : n >= 1} for all D.
+# Each sample misses tolerance zero and provides an approximation at a positive tolerance.
+for n in range(1, 1000):
+    assert 0 < F(1, n + 1) < F(1, n)
 # nested e_D monotone finite model: e=(1,1/2,1/4,0) Dmin(eps=1/3)=2 attained as least Nat
 e=[F(1),F(1,2),F(1,4),F(0)]; assert all(e[i]>=e[i+1] for i in range(3))
 assert min(d for d in range(4) if e[d]<=F(1,3))==2
-print("D D_min least-Nat attained when reachable; e_D infimum attainment separate (1/n example) OK")
+print("D least index for a finite error table and positive approximants in the 1/n example OK")
 
 # ---- Secondary ----
 # 289 directed: A={0}, B={0,10}: P(A,B)=0, P(B,A)=10

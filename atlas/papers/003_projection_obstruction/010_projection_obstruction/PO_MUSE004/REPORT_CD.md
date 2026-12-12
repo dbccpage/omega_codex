@@ -65,16 +65,17 @@ trivial subspaces {0}, Q³ and span(e₃) are hyperinvariant.
 Setup: nested classes M_D ⊆ M_{D+1} (D = bond/Schmidt capacity),
 e_D = inf_{ψ∈M_D} ‖ψ − target‖ (or squared), D_min(ε) = min{D : e_D ≤ ε}.
 Two attainments are different questions:
-(i) **D_min attained whenever reachable**: {D∈Nat : e_D ≤ ε} nonempty ⇒
-least element exists (Lean `dmin_attained`, classical axioms only from
-by_cases; statement is about Nat, not about M_D). If no D reaches ε,
-D_min does not exist (∞ convention is a Term).
-(ii) **e_D attainment separate**: infimum over M_D need not be attained
-by any ψ∈M_D (finite-model shadow: class {1/n}, target 0, inf 0
-unattained; in PEPS classes attainment depends on closedness/compactness
-of the bond-D set — supplied analytic Term, not checked). Conversely
-e_D attained for each D does not give D_min if e_D > ε for all D
-(nonattainment across D, cf. Muse003 dyadic shape).
+(i) **Least index for the infimum criterion**. If {D∈Nat : e_D ≤ ε}
+is nonempty, it has a least element (Lean `dmin_attained`). If it is
+empty, D_min is undefined unless an ∞ convention is supplied.
+(ii) **Least index for a feasible approximant**. If e_D < ε, the infimum
+property gives an element of M_D with error below ε. If e_D = ε,
+an element has error at most ε exactly when e_D is attained. For
+example, take M_D = {1/n : n≥1} for every D, target 0 and ε=0.
+Then e_D=0 and D_min=0, while the feasible-index set is empty. The
+same Lean least-Nat theorem applies to the feasible-index predicate
+when that predicate has a witness. Closedness of the PEPS class and
+compactness of minimizing sequences are analytic conditions to check.
 Monotonicity e_{D+1} ≤ e_D from nesting: Lean `e_antitone_of_step`
 takes the step inequality as hypothesis (deriving it from infima needs
 order-completeness Terms for the error type — priced).
@@ -182,7 +183,7 @@ actual PEPS class; whether 119/089/325 admit a genuine approximate-
 Factors formalization (analogy only here); 281 finite-depth rates.
 
 ## Verification receipts
-- `lean CampaignCD.lean` (4.35.0, Init-only): exit 0. Axioms:
+- `lean CampaignCD.lean` (4.33.0, Init-only): exit 0. Axioms:
   O_blocks_factors, hyper_imp_invariant, factors_imp_hyper,
   hyper_imp_factors_of_terms, hyper_iff_factors_of_terms,
   relWitness_blocks_decoder — none. not_hyper_witnessed, dmin_attained —

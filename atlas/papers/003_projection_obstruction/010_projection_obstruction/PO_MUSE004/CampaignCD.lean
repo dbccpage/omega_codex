@@ -53,7 +53,7 @@ theorem factors_imp_hyper
 
 /-- Non-hyperinvariance is witnessed by an obstruction pair (x, zero):
 pM x = pM zero but pM (A x) ≠ pM (A zero), blocking Factors for that A.
-This direction needs no linearity and no choice. -/
+This direction uses classical logic and allows arbitrary functions. -/
 theorem not_hyper_witnessed (h : ¬ Hyperinvariant pM zero comm) :
     ∃ A, comm A ∧ ∃ x, O pM (fun y => pM (A y)) x zero ∧ ¬ Factors pM (fun y => pM (A y)) := by
   classical
@@ -107,9 +107,9 @@ end Hyper
 /-! ## Campaign D: D_min attainment (least Nat), e_D attainment separate -/
 
 /-- If some capacity D reaches the criterion, a least such D exists and is
-attained (it is a Nat witness, not an infimum). Constructive induction on
-the witness; no choice. This says nothing about whether `e_D` (infimum of
-errors over the class M_D) is attained by an element of M_D. -/
+attained as an index satisfying P. The proof uses induction on a given
+index and a classical test for existence below it. Whether `e_D`, the
+error infimum over M_D, is attained depends on the class M_D. -/
 theorem dmin_attained (P : Nat → Prop) (h : ∃ D, P D) :
     ∃ D, P D ∧ ∀ k, k < D → ¬ P k := by
   classical
