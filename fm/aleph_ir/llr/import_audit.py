@@ -10,6 +10,7 @@ import os
 import re
 import sys
 from collections import deque
+from pathlib import Path
 
 
 ENTRY = "fm/lean/Aleph/0.8.1.0.4.LastLiteralReportReadout.lean"
@@ -71,8 +72,13 @@ def resolve(index, mod: str):
     return hits
 
 
+def audit_root(args: list[str]) -> str:
+    """Default to the checkout containing this script, preserving the root override."""
+    return os.path.abspath(args[0]) if args else str(Path(__file__).resolve().parents[3])
+
+
 def main() -> None:
-    root = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.getcwd())
+    root = audit_root(sys.argv[1:])
     index = build_index(root)
     start = os.path.normpath(os.path.join(root, ENTRY.replace("/", os.sep)))
     seen = set()
@@ -91,7 +97,7 @@ def main() -> None:
         seen.add(path)
         rel = os.path.relpath(path, root).replace("\\", "/")
         order.append(rel)
-        text = open(path, encoding="utf-8", errors="replace").read()
+        text = Path(path).read_text(encoding="utf-8", errors="replace")
         if re.search(r"^import\s+Mathlib\b", text, re.M) or "Mathlib" in text:
             mathlib_files.append(rel)
         for mod in IMP_RE.findall(text):

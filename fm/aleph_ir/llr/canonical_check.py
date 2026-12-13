@@ -3,8 +3,12 @@
 import itertools
 import json
 
-from differential_check import HERE, lean
-from reference_sweep import canonical, decode
+if __package__:
+    from .differential_check import HERE, lean
+    from .reference_sweep import canonical, decode
+else:
+    from differential_check import HERE, lean
+    from reference_sweep import canonical, decode
 
 DRIVER = """
 import Aleph.«0.8.1.0.5.LastLiteralCanonical»
