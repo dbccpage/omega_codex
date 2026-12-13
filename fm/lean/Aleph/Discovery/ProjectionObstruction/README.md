@@ -1,5 +1,17 @@
 # Projection Obstruction → Discovery expansion
 
+> **Current state (piece 3, 2026-12-13).** PR #1274 merged
+> (head `17a7a082`); piece 3 on branch `arlo/discovery-po-piece3`
+> from main `49e1c47d`. New `../SixPredicates.lean`: 110's six
+> predicates formalized with complete implication graph (3 of 30
+> directed implications hold; 27 refuted by explicit models),
+> Theorem 2 selected-map iff, Proposition 3 quotient/sections.
+> 54 new theorems, 46 axiom-free, compiled BOTH Lean 4.33.0 (pin)
+> and 4.35.0. Controls: `controls_six.py` 28,029 exact passed,
+> plus prior suites unchanged. Ledger 117 rows (B110 rows updated
+> in place). Historical sections below preserved, superseded
+> where they conflict with this banner.
+
 > **Current state (round 3, 2026-12-13).** PR #1274, branch
 > `arlo/discovery-po-piece1`, head before round 3 `33411d0f`.
 > 97 theorems audited across `FiberDescent.lean` (36) and

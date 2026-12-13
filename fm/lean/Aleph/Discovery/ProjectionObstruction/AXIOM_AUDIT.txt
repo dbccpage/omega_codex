@@ -1,83 +1,31 @@
-Axiom audit — Aleph.Discovery.FiberDescent / FiberWidth
-AuthorityEffect: None. PR #1274 round-3 minor remediation.
-Current head before round 3: 33411d0f; this audit regenerated
-from the round-3 compile output and supersedes all earlier
-sections/counts in this file's history (63 theorems / 28
-axiom-free at head 26bd15fa; 54/102-row figures in older PR text).
+Axiom audit — Aleph.Discovery.FiberDescent / FiberWidth / SixPredicates
+AuthorityEffect: None. Piece 3 (110 six predicates), branch
+arlo/discovery-po-piece3 from main 49e1c47d (PR #1274 merged).
+Regenerated from piece-3 compile output; supersedes round-3
+counts (97 theorems / 36 axiom-free) as current state.
 
-Toolchains: Lean 4.33.0 (repo pin, both lean-toolchain files) AND
-Lean 4.35.0 (Jeremy's upgrade). Full dependency chain compiled
-file-by-file in scratch layout mirroring fm/lean/, `lean -o`,
-LEAN_PATH=<scratch>/olean, dependency order:
-  Mark -> Relation -> Reports -> Obstruction -> Refinement ->
-  ReportCapacity -> InstitutionRecovery -> FiniteDistinction ->
-  FiniteReportWidth -> TransformationDescent ->
-  ObservationalAdequacy -> FiberDescent -> FiberWidth.
-Both toolchains exit 0, no sorryAx, and the per-theorem axiom
-footprints are IDENTICAL under 4.33.0 and 4.35.0 (checked by
-diffing the parsed #print axioms rows). Warnings: deprecations
-only, in owner files and in if_pos/if_neg uses (4.35.0); none are
-errors under either toolchain. Full lake build / Aleph.lean
-aggregate NOT run (fence); Discovery modules are wired into
-Aleph.lean imports (round 1).
+Toolchains: Lean 4.33.0 (repo pin) AND Lean 4.35.0. Dependency
+chain compiled file-by-file, lean -o, dependency order ending
+... -> FiberDescent -> FiberWidth -> SixPredicates. Both exit 0,
+no sorryAx, per-theorem footprints IDENTICAL across toolchains
+(parsed rows diffed). Full lake build / Aleph aggregate NOT run
+(fence); modules wired into Aleph.lean imports.
 
-## Round-3 footprint changes (detector calculus)
-
-Before (head 26bd15fa audit):
-  obstructionIn_sound / obstructionIn_complete: [propext, Quot.sound]
-    (via core List.any_eq_true)
-  collisionPairs_eq_zero_iff: [propext, Classical.choice, Quot.sound]
-    (via core List.filter_eq_nil_iff)
-  collisionPairs_pos_iff_obstructionIn:
-    [propext, Classical.choice, Quot.sound]
-    (Classical.byContradiction + the above)
-After (round 3, constructive reproofs):
-  obstructionIn_sound / obstructionIn_complete: axiom-free
-    (list induction; no List.any_eq_true)
-  collisionOccurrenceCount_eq_zero_iff / collisionPairs_eq_zero_iff:
-    [propext, Quot.sound] -- inherited from core List.mem_flatMap /
-    List.mem_map / List.mem_filter membership lemmas; no choice.
-  collisionOccurrenceCount_pos_iff_obstructionIn /
-  collisionPairs_pos_iff_obstructionIn: [propext, Quot.sound],
-    same inheritance; no by-contradiction.
-  New distinct-count theorems: [propext] or [propext, Quot.sound]
-    (dedupList if-then-else / List.Perm core lemmas); no choice.
-    Core List.perm_ext_iff_of_nodup carries Classical.choice and
-    was deliberately not used; dedupList_perm is proved by
-    induction on the permutation instead.
-
-## Classical.choice classification (all 20, round 3)
-
-Detector / count / listed-witness theorems: NONE carries
-Classical.choice after round 3.
-Every remaining choice footprint is an arbitrary-decoder /
-arbitrary-extension construction, where choice (or explicit
-supplied data) is the mathematical content, labelled here rather
-than hidden:
-  FiberDescent (7): factors_of_fiberConstant,
-    factors_iff_fiberConstant, no_obstruction_iff_fiberConstant,
-    factors_of_refines, factors_of_obstructionIn_false
-    (decoder constructed on the whole report type from fiber
-    constancy: choice of representative per realized report +
-    default off-image), exists_descent_iff_fiber_law,
-    descent_unique_iff (descended map constructed off the
-    realized image; uniqueness case split on surjectivity).
-  FiberWidth (13): realized_bijective_subtype (inverse chooses a
-    preimage per realized report), factors_iff_recoverable_*
-    (3, total-decoder boundary), factors_joint_iff,
-    exists_side_fin_const_iff, side_fin_one_singleton,
-    factors_iff_refines, factors_jointFamily_empty_iff
-    (all via the Factors bridge above), exists_side_fin_
-    recoverable_iff + binary form + binary_width_minimal
-    (necessity chooses a representative per demand value in a
-    fiber; sufficiency direction is constructive index-in-fiber),
-    minimumReportWidth_obstructionEdge_sideWidth (inherits the
-    width iff; the bridge equivalence itself,
-    faithful_obstructionEdge_iff_recoverable_joint, is
-    [propext, Quot.sound] only).
-Constructive-decoder contrast: recoverable_joint_iff,
-exists_bool_side_separates_pair, fiber_list_length_le_of_side_fin
-and the four-machine theorems carry no Classical.choice.
+## Piece-3 Classical.choice classification (5 of 54 new theorems)
+Detector/model/separation theorems: NONE carries choice
+(46/54 axiom-free; classMap_eq_iff [propext, Quot.sound] from
+Quotient.sound/exact). The five:
+  descentFailure_iff_not_fiber_law,
+  descentFailure_iff_selectedMap_not_descends
+    (iff direction constructs descended map off realized image;
+    descentFailure_of_pair itself is choice-free),
+  compositionDefect_escape, escape_of_not_observationalZero
+    (classical search for an escaping point from ¬∀; finite
+    models exhibit witnesses explicitly),
+  exists_two_sections_of_identified
+    (section of a surjection: arbitrary-extension choice).
+Prior modules' 20 choice footprints classified in round-3 audit
+history; unchanged this piece.
 
 ## Summary (recomputed from captured output below)
 
@@ -101,17 +49,26 @@ FiberWidth.lean:
   depending on propext (any combination): 44
   depending on Quot.sound (any combination): 35
   depending on Classical.choice (any combination): 13
+SixPredicates.lean:
+  total theorems audited: 54
+  axiom-free: 46
+  [Classical.choice, Quot.sound, propext]: 5
+  [Quot.sound, propext]: 1
+  [propext]: 2
+  depending on propext (any combination): 8
+  depending on Quot.sound (any combination): 6
+  depending on Classical.choice (any combination): 5
 Combined:
-  total theorems audited: 97
-  axiom-free: 36
+  total theorems audited: 151
+  axiom-free: 82
   [Classical.choice, Quot.sound]: 1
-  [Classical.choice, Quot.sound, propext]: 19
+  [Classical.choice, Quot.sound, propext]: 24
   [Quot.sound]: 4
-  [Quot.sound, propext]: 19
-  [propext]: 18
-  depending on propext (any combination): 56
-  depending on Quot.sound (any combination): 43
-  depending on Classical.choice (any combination): 20
+  [Quot.sound, propext]: 20
+  [propext]: 20
+  depending on propext (any combination): 64
+  depending on Quot.sound (any combination): 49
+  depending on Classical.choice (any combination): 25
 
 == FiberDescent.lean (36 theorems) ==
 'Aleph.Discovery.FiberDescent.fiberConstant_of_factors' does not depend on any axioms
@@ -213,3 +170,59 @@ Combined:
 'Aleph.Discovery.FiberWidth.distinctCollisionCount_identity' depends on axioms: [propext]
 'Aleph.Discovery.FiberWidth.faithful_obstructionEdge_iff_recoverable_joint' depends on axioms: [propext, Quot.sound]
 'Aleph.Discovery.FiberWidth.minimumReportWidth_obstructionEdge_sideWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+== SixPredicates.lean (54 theorems) ==
+'Aleph.Discovery.SixPredicates.not_escape_of_literalInvariance' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.not_literalInvariance_of_escape' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.literalInvariance_iff_not_escape' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.descentFailure_iff_not_fiber_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.Discovery.SixPredicates.descentFailure_of_pair' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.selectedMap_descends_iff' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.descentFailure_iff_selectedMap_not_descends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.Discovery.SixPredicates.not_compositionDefect_of_descent' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.compositionDefect_descentFailure' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.not_literalInvariance_of_compositionDefect' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.not_compositionDefect_of_literalInvariance' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.compositionDefect_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.Discovery.SixPredicates.observationalZero_of_literalInvariance' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.observationalZero_of_total' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.observationalZero_eq_iff_literalInvariance' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.escape_of_not_observationalZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.Discovery.SixPredicates.classMap_surjective' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.classMap_eq_iff' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.SixPredicates.exists_two_sections_of_identified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.Discovery.SixPredicates.section_p0_i0' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.model_identity' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.model_flip_reported' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.model_toggle_hidden' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.model_descent_failure' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.model_flip_both' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.model_composition_defect' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.model_defect_no_motion' depends on axioms: [propext]
+'Aleph.Discovery.SixPredicates.sep_escape_descentFailure' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_escape_projectedMotion' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_escape_compositionDefect' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_escape_literalInvariance' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_escape_observationalZero' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_descentFailure_escape' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_descentFailure_projectedMotion' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_descentFailure_compositionDefect' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_descentFailure_literalInvariance' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_descentFailure_observationalZero' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_projectedMotion_escape' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_projectedMotion_descentFailure' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_projectedMotion_compositionDefect' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_projectedMotion_literalInvariance' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_projectedMotion_observationalZero' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_compositionDefect_projectedMotion' depends on axioms: [propext]
+'Aleph.Discovery.SixPredicates.sep_compositionDefect_literalInvariance' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_compositionDefect_observationalZero' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_literalInvariance_escape' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_literalInvariance_descentFailure' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_literalInvariance_projectedMotion' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_literalInvariance_compositionDefect' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_observationalZero_escape' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_observationalZero_descentFailure' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_observationalZero_projectedMotion' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_observationalZero_compositionDefect' does not depend on any axioms
+'Aleph.Discovery.SixPredicates.sep_observationalZero_literalInvariance' does not depend on any axioms

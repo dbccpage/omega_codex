@@ -1,4 +1,12 @@
-# Control counts — controls_fiber.py + controls_width.py
+# Control counts — controls_fiber.py + controls_width.py + controls_six.py
+
+> **Current (piece 3, 2026-12-13).** `controls_six.py` **28,029**
+> passed (E 27,956 / W 73 / S 0): exhaustive 256 maps x 15 zero
+> relations on BoolxBool (16 truth patterns; 3 implications hold,
+> 27 refuted), Theorem 2 over 4 sections x 256 maps, Proposition 3
+> over 15 partitions, named manuscript models with positive
+> detection (defect model fires CD; identity clean). Prior suites
+> unchanged: controls_fiber.py 6,330, controls_width.py 172,646.
 
 > **Current (round 3, 2026-12-13).** `controls_fiber.py` 6,330
 > passed (E 6,304 / W 25 / S 1; models 3,796, decoder comparisons

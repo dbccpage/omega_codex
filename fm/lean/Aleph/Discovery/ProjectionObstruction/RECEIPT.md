@@ -1,3 +1,44 @@
+# Verification receipt — piece 3 (110 six predicates)
+
+AuthorityEffect: None. Branch `arlo/discovery-po-piece3` from
+main `49e1c47d` (PR #1274 merge). Manuscripts untouched.
+
+Built: `Discovery/SixPredicates.lean` (54 theorems) +
+`controls_six.py`; wired into `Aleph.lean` imports.
+- Six predicates as manuscript states them (escape, descent
+  failure, projected motion, composition defect single-map form,
+  literal invariance, observational zero parameterized by a
+  supplied zero relation), section supplied throughout.
+- Graph: exactly 3/30 directed implications hold
+  (CD=>escape [classical search step, classified],
+  CD=>descent failure, LI=>observational zero [reflexive Z]);
+  27 non-implications as explicit BoolxBool model theorems
+  (`sep_*`). LI = negation of escape under DecidableEq:
+  manuscript's six words are five axes plus a negation.
+- Thm 2 selected-map iff fiber law (constructive, axiom-free);
+  Prop 3 quotient surjective/kernel/two-sections (choice
+  classified arbitrary-extension).
+- Compile: dependency chain file-by-file BOTH Lean 4.33.0 (pin)
+  and 4.35.0, exit 0, no sorryAx, identical footprints for the
+  new module (46/54 axiom-free; choice in 5:
+  descentFailure_iff_not_fiber_law,
+  descentFailure_iff_selectedMap_not_descends,
+  compositionDefect_escape, escape_of_not_observationalZero,
+  exists_two_sections_of_identified).
+- Controls exact: controls_six.py 28,029 (E 27,956 / W 73 / S 0)
+  exhaustive 256 maps x 15 zero relations (16 truth patterns),
+  Thm2 over 4 sections x 256 maps, Prop3 over 15 partitions,
+  named models. Prior suites re-run unchanged.
+- Fences: full lake build / Aleph aggregate not run; CI pr-fast
+  failures pre-existing at base (round-2 tree evidence);
+  080/090 headline-level, 020-070 manuscripts owed;
+  composition-defect family form S_uv recorded, single-map form
+  formalized; walk not closed.
+
+Historical receipts below preserved as written, superseded
+where they conflict with this section.
+
+---
 # Verification receipt — piece 1 (003 → Discovery)
 
 ## Round-3 minor remediation receipt (2026-12-13, current)

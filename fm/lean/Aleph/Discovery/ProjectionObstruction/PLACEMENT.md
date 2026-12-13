@@ -235,3 +235,14 @@ width-iff scope, boundary necessity, toolchain pin unknown):
 - Toolchain: compiled under both 4.33.0 (pin) and 4.35.0,
   identical axiom footprints; earlier "pin compatibility
   unverified" notes above are superseded.
+
+## Piece 3 placement (2026-12-13)
+
+`SixPredicates.lean` stays Discovery-local pending review, like
+FiberDescent/FiberWidth at their pieces. Placement if promoted:
+selected-map/descent predicates join TransformationDescent's
+neighbourhood; quotient statements bridge to the primitive-
+difference ZeroRel owner (not duplicated); separation models are
+Discovery fixtures. Queue: piece 4 = 060 descent/cokernel;
+then 020 countermodels + 050 fixtures; 070 + 010 Thm 5.16;
+080/090 fetch + 100/120 claim split; analytic Terms closure.
