@@ -1,4 +1,4 @@
-# Verification receipt — Discovery/Pfp pieces 1, 1.1, 2, 3
+# Verification receipt — Discovery/Pfp pieces 1, 1.1, 2, 3, 4
 
 AuthorityEffect: None. Base `main`
 `cf80c893245e0de65906f4d519d406d766444569` (verified still main
@@ -174,3 +174,73 @@ bounded-context campaign effects (NOT_RUN), quotient-carrier
 isomorphism without section data, profile as a finite quotient
 (codomain is a Term; splitting computes it only conditional on
 stabilization). Promotion/merge/retirement are Jeremy's calls.
+
+## Piece 4 (015 + non004 gluing)
+
+Fetch (sequential, ≥4 s/call, no 429): owner body
+`fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean` (ANA005 Gluing per
+DeclarationOwners), 015 directory + `code/` listings,
+015 `code/replay.py`.  Source replay rerun:
+`python3 code/replay.py` → PASS, 5 checks
+(every_local_relation_nonempty,
+incompatible_cycle_has_no_global_solution,
+submitted_disagreement_refused, compatible_family_decoded,
+two_original_solutions), provider_calls 0.  No non004 source
+suite rerun (its code/lean4 trees not fetched; claims bound
+only at the scalar finite-core level stated).
+
+Ledger: compound `pfp015:PFP015-GLUE#1` retired into 6 atomic
+rows (GLUE-EXIST, GLUE-UNIQUE, GLUE-BIJECT, GLUE-UNCOVERED,
+CYCLE, CHECK); 14 non004 rows bound (C02/C03/C05/C06/C07/C08/
+C09/C10/C11/C12/C17/C19/C23/C24); 665 → 670 rows, canonical IDs
+unique, validator PASS + `--self-test` PASS.  Relationship:
+CONDITIONAL 486, EXTERNAL 59, NOT_PORTED 48, OPEN 42,
+COUNTEREXAMPLE 31, EXACT 3, GENERALIZATION 1.  Formalization:
+kernel-checked 46 (EXACT 21 / SPECIALIZATION 9 / PARTIAL 16),
+owned-external 3, none 621.
+
+Lean: `Gluing.lean`, 53 theorems, core-only, no
+Mathlib/sorry/admit/custom axioms, standalone (no Pfp imports),
+checked under Lean 4.35.0 (commit eb6cafb7):
+`lean fm/lean/Aleph/Discovery/Pfp/Gluing.lean` → exit 0, no
+warnings.  Axiom audit (all 53, `#print axioms`): 13
+axiom-free, 22 propext-only, 1 Quot.sound-only, 17
+propext+Quot.sound, **no Classical.choice, no sorryAx** —
+contrast piece 3, whose choice footprint rides in core `Rat`
+lemmas; piece 4 uses `Int` scalars and computed list search,
+and `List.eq_nil_iff_forall_not_mem` (choice-bearing in core)
+was avoided in the checker proof.  Headline prints are in the
+file.  Coherence verdict: selected-row pairwise agreement iff
+gluing (no triple condition); relation-level pairwise
+satisfiability does not imply global satisfiability (cycle);
+restriction data needs triple flatness `K = 0`.
+
+Controls: `python3 controls/test_gluing.py` (Python 3.12.3) →
+PASS 1,073,126 checks by class (exhaustive 1,066,604 / oracle
+6,501 / witness 12 / boundary 9; integers/`Fraction`, no
+floats).  Exhaustive: all ordered families of ≤3 patches over
+3 Boolean variables (64 patch types) against brute-force glue
+enumeration and disagreement counting; scalar curvature
+identities over declared integer grids.  Oracle: all 4,096
+triples of edge relations on the 3-cycle by global enumeration
+(268 pairwise-satisfiable but globally unsatisfiable — exact
+count, printed by the control); Bell marginal extension by
+scaled-integer weight enumeration (0 extensions).
+
+Isolated lake build: temp project, lean_lib roots
+Aleph.Discovery.Pfp.{ProposalFidelityCore, ReentryScopeFuel,
+FutureFaithfulCompression, Gluing}, `lake build Aleph`
+(4.35.0) → Build completed successfully (6 jobs).  Aggregate
+lake build / import-boundary still **not run** (same fence as
+pieces 1–3: no full fm/lean checkout, Pfp not wired into
+Aleph.lean/lakefile, repo toolchain pins 4.33.0 vs 4.35.0
+checks).
+
+Not established by piece 4: Banach/contractive descent,
+general finite-poset saturated-chain completion (diamond case
+only), categorical presheaf interface, all-degree curved
+algebra, LP duality / Bell `Γ = 0` criterion, gauge
+rectification, metric/cyclotomic geometry, sheaf condition,
+infinite covers, authority of the glued object, packet/
+certificate protocol of 015 §4 beyond the disagreement
+checker.  Promotion/merge/retirement are Jeremy's calls.

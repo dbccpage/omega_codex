@@ -1,4 +1,4 @@
-# Owner recovery — Discovery/Pfp pieces 1, 1.1, 2, 3
+# Owner recovery — Discovery/Pfp pieces 1, 1.1, 2, 3, 4
 
 AuthorityEffect: None. Base `cf80c893245e0de65906f4d519d406d766444569`.
 Name match ≠ equivalence: owners below are marked
@@ -138,3 +138,50 @@ on cost alone).  Genuine generalization of the adequacy pattern;
 not an instance; not owned.  Promotion home if accepted: beside
 `Discovery/ObservationalAdequacy` (dynamic/cost extension), or
 Discovery/Pfp-local pending Jeremy's review.
+
+## Piece 4 statement-level diffs (015 + non004 gluing)
+
+Owners re-read at statement level for every 015/non004 claim
+touched: `0.3.2.3.0.JointReports` (`readout_eq_iff_forall`,
+`crowd_joint_report_eq_iff` — joint feature-report equality on a
+pair of states; **not** the scope-family gluing bijection, no
+scopes/rows/overlaps in its statements),
+`0.4.0.0.0.CyclePeriod` (fetched piece 4; the ANA005 Gluing
+module per `DeclarationOwners.tsv` — three-edge cycle `period`,
+`exact_iff_period_zero`, `nonzero_period_not_exact`,
+`globallyGreen_iff_exact`; a scalar loop-sum obstruction on one
+fixed triangle, distinct from assignment gluing over arbitrary
+scopes and from restriction-system curvature),
+`0.4.1.0.0.IntegerCochains` (`coboundary_nilpotent` — flat
+triangle with trivial restrictions; non004 `d1 d0 = K` is the
+curved generalization), `1.1.0.0.6.CechToHolonomyBridge`
+(C5/QSqrt2-specific, unchanged verdict),
+`Discovery/TransformationDescent` (`Descends`/`Adequate`/
+`BehavioralEquiv` for total transitions; no scope gluing),
+`Discovery/PartitionAppendObstruction` (partition-word append
+obstruction; distinct), piece-3 future profile/splitting
+(compression of one carrier; gluing is composition across
+scopes — no overlap), piece-2 certificate binding (receipt
+identity; glued-object authority explicitly not claimed).
+`DeclarationOwners.tsv` searches: descent/curvature/holonomy/
+compatible/overlap/sheaf/presheaf 0 hits; gluing hits are the
+ANA005/CyclePeriod module above; joint/refinement hits are the
+JointReports/LGGR readout family.  Joint refinement as least
+distinguishing partition is **not** invoked by 015/non004 and
+not claimed here (direction lesson from MUSE-001/003 retained:
+no least/greatest claim is made for the glued assignment; it is
+unique on covered variables, which is a different statement).
+
+Verdicts: no owner states the 015 pairwise-agreement gluing
+theorem, the disagreement checker, scalar descent curvature
+identities, or the Bell marginal support obstruction — residue
+built in `Gluing.lean`.  Withdrawn/not restated: general
+factorization-through-quotient iff (ProposalAdmissionBridge,
+packet instance only), triangle period exactness (CyclePeriod,
+cited not reproved), flat-triangle nilpotence (IntegerCochains).
+Priced Terms: Banach fibers/contractivity, general finite-poset
+saturated-chain completion (diamond case proved), categorical
+interface, all-degree curved algebra, LP duality and the Bell
+`Γ = 0` criterion, gauge rectification, metric/cyclotomic
+geometry, sheaf condition/infinite covers, authority of the
+glued object.
