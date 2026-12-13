@@ -148,3 +148,5 @@ Compiled Lean 4.33.0 (pin) and 4.35.0. CI pr-fast failures
 pre-existing at base (nonexistent omega_engine paths); see
 RECEIPT.md round-2 section. Earlier width-scope/toolchain fences
 above are superseded where they conflict with this paragraph.
+
+Piece 5 (2026-12-13): 020+050 manuscripts fetched full; GaugeCountermodels.lean Discovery-local (58 thms, 0 choice); CE1-CE4 exact, CE5 finite-settled/real-open, 050 swap/triangle/PhiQ/non-selection/TV/stochastic finite cores, analytic quantum priced. Promotion homes unchanged (gauge/obstruction owners), Jeremy's call.

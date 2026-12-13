@@ -601,3 +601,5 @@ the report analogue, e.g. joint/join not in a finite menu of reports, unstated).
    counterexample.
 Each with exact int/statement discipline, core-only Lean, and
 holds_on/boundary/does-not-establish fences per standing instructions.
+
+Piece 5 (2026-12-13): 020+050 manuscripts fetched full; GaugeCountermodels.lean Discovery-local (58 thms, 0 choice); CE1-CE4 exact, CE5 finite-settled/real-open, 050 swap/triangle/PhiQ/non-selection/TV/stochastic finite cores, analytic quantum priced. Promotion homes unchanged (gauge/obstruction owners), Jeremy's call.

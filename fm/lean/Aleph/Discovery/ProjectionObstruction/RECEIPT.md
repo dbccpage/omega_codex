@@ -1,3 +1,21 @@
+# Piece 5 receipt (2026-12-13) — 020 CE1-CE5 + 050 fixtures
+
+Manuscripts fetched in full: 020 coordinate_wise_additivity.md
+(62 KB), 050 vector_and_quantum_observer_geometries.md (62 KB).
+New module Discovery/GaugeCountermodels.lean: 58 theorems,
+11 axiom-free, ZERO Classical.choice (simp-induced choice in
+4.35 removed by decide-witness rewrites), footprints identical
+Lean 4.33.0 pin and 4.35.0, exit 0, no sorryAx. Combined audit:
+151 (pieces 1-3) + 31 (piece 4) + 58 = 240 theorems.
+Controls controls_gauge.py 27,361 (E 27,343 / W 18 / S 0);
+prior suites re-run unchanged. Aleph.lean import wired.
+Lake aggregate not run; CI pr-fast failures pre-existing at base.
+Real/Hilbert/CPTP/Helstrom/spectral content priced Terms.
+CE5 real p-power remains OPEN/NOT_VERIFIED (finite carrier settled).
+Swap identity requires projector P^2=P (counterexample without).
+
+---
+
 > **Receipt (piece 4, 2026-12-13).** 060 manuscript
 > fetched in full; new `../CoveringDescent.lean` (31 theorems,
 > 7 axiom-free, choice in 3 via omega/Rat core lemmas, both

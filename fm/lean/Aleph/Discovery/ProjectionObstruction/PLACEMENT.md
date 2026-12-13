@@ -253,3 +253,5 @@ No Aleph curvature/cokernel owner found (search_code: cokernel
 only campaign docs); Cochain/IntegerCochains triangle fixtures
 distinct (flat by construction); Pfp Gluing pairwise-vs-triple
 verdict compatible, different carrier.
+
+Piece 5 (2026-12-13): 020+050 manuscripts fetched full; GaugeCountermodels.lean Discovery-local (58 thms, 0 choice); CE1-CE4 exact, CE5 finite-settled/real-open, 050 swap/triangle/PhiQ/non-selection/TV/stochastic finite cores, analytic quantum priced. Promotion homes unchanged (gauge/obstruction owners), Jeremy's call.

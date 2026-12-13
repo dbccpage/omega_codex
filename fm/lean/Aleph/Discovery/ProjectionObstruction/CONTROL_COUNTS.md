@@ -1,4 +1,12 @@
-# Control counts — fiber + width + six + covering
+# Control counts — fiber + width + six + covering + gauge
+
+> **Current (piece 5).** `controls_gauge.py` **27,361**
+> (E 27,343 / W 18 / S 0) exact Int/Fraction: CE1-CE5 exhaustive
+> small gauges + positive detection, swap identity over 6 projector
+> samples x 625 matrices + non-idempotent failure witness, triangle/
+> PhiQ diagonal lower bounds exhaustive, halving monotonicity,
+> stochastic scaled contraction. Prior suites re-run unchanged:
+> 6,330 + 172,646 + 28,029 + 147,542.
 
 > **Current (piece 4).** `controls_covering.py` **147,542**
 > (E 147,535 / W 6 / S 1) exact Int/Fraction: Thm3.2/Cor3.3

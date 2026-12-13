@@ -235,3 +235,5 @@ weighted_max_attained); Classical.choice in 3 (flat_iff,
 scalar_diamond_flat_iff via omega; cokernel_two_rat_solvable
 via Rat core); rest propext/Quot.sound only. Both toolchains
 exit 0. Combined campaign: 182 theorems.
+
+Piece 5 GaugeCountermodels: 58 theorems, 11 axiom-free, 0 Classical.choice, rest propext[/Quot.sound]; identical 4.33.0/4.35.0.
