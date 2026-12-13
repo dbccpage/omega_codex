@@ -93,3 +93,42 @@ priced as Terms / headline rows in the ledger.
 4. Piece 5: 070 finite counterexamples; 010 Thm 5.16 certificate.
 5. Piece 6: 080/090/100/120 after claim split; analytic Terms ledger
    closure for 010 §5/§7 (no proof claim without priced Terms).
+
+## Piece 2 (2026-12-13): fetch-repair partial + `Discovery/FiberWidth.lean`
+
+Fetch-repair hit GitHub 429 listing 080 after top-level listings for
+110/130/060/020/070/050/100/120/030/040 at `cf80c893`; no bodies
+fetched, statement-level ledger still owed (see NOTES_020_130.md).
+Push of this piece was likewise blocked by the same hard stop; the
+staged tree is ready to update PR #1274 when the limit clears.
+
+`FiberWidth.lean` (25 theorems, imports exactly
+`Aleph.Discovery.FiberDescent`, namespace
+`Aleph.Discovery.FiberWidth`, Discovery-local pending review) is a
+**reconstruction** of the 110/130 finite residue from owner recovery
+§4.2/§4.3/§4.5, not a transcription (manuscripts unfetched):
+
+| Piece | Statement | Joins / extends | Relationship | Verification |
+|---|---|---|---|---|
+| `realized_bijective_subtype`, `realized_bijective_image` | three realized-image presentations bijective | bridges `Obstruction.RealizedReportFiber`, `InstitutionalReasoning.Image`, subtype image (five presentations, three bridged) | exact bridge | kernel-checked 4.35.0 |
+| `recoverable_iff_realized_decode`, `factors_iff_recoverable_of_nonempty_*`, `recoverable_not_factors_empty_demand` | total vs realized decoder coincide iff default demand value exists | `Factors`/`Recoverable` boundary | exact + counterexample | kernel-checked |
+| `recoverable_joint_iff`, `factors_joint_iff`, `exists_bool_side_separates_pair` | side repair kernel criterion; local one-bit separation | extends `side_recovery_iff` to joint form | exact | kernel-checked |
+| `fiber_list_length_le_of_side_fin`, `exists_side_fin_const_iff` | fiber-width necessity; constant width iff `m ≤ k ∧ (m=0 → k=0)` | stop-bit counting; empty boundary refutes naive `m ≤ k` | exact + boundary | kernel-checked |
+| `collisionPairs` + zero/pos/le/stop-bit/identity/nil | ordered obstructed-pair counting tied to checker | 100/130 checker infrastructure | exact for listed pairs | kernel-checked + decide |
+| `kernel_eq_of_refines_antisymm`, `factors_iff_refines`, `jointFamily` universal property + empty boundary | refinement order completion | piece-1 `Refines`/`joint` | exact; least-distinguishing direction checked | kernel-checked |
+
+What piece 2 does **not** establish: any 110/130 manuscript statement
+as written, witness-construction costs, undecidability transport
+(open, BX-01), statement-level claims for 020–130, or the remaining
+two realized-image presentations (`Anomalon.Reports.FibreQuot`,
+`Observation.ObsQuotient` — not in the compiled dependency chain).
+
+## Updated queue
+
+0. Fetch-repair bodies (110/120 first — 2 files each; then 130, claim
+   ledgers 060→020→070→050→030/040, 100 suite, 080/090 listing+ledger),
+   stop on 429; push piece 2 to PR #1274.
+1. Piece 3: 060 finite descent + cokernel-of-[2] fixtures (after fetch).
+2. Piece 4: 020 countermodels + 050 cycle fixtures; 030/040 priced.
+3. Piece 5: 070 finite counterexamples; 010 Thm 5.16 certificate.
+4. Piece 6: 080/090/100/120 after claim split; analytic Terms closure.

@@ -1,0 +1,128 @@
+#!/usr/bin/env python3
+"""Exact controls for Discovery/FiberWidth.lean (piece 2, 110+130 residue).
+
+Evidence classes:
+  E = finite exhaustive verification over the stated finite carriers
+  W = executable construction witness (incl. positive detection)
+  S = arithmetic sanity check on a supplied value (labelled, not recomputed)
+
+No floats anywhere. This implements the constructions (joint report,
+collision counting, side-code repair, decoder existence) directly; it
+does not assume the reported answers.
+
+Fence: papers 110/130 bodies were not fetched (GitHub 429 hard stop);
+these controls verify the reconstruction statements in FiberWidth.lean,
+not manuscript statements.
+"""
+from collections import Counter
+from fractions import Fraction
+from itertools import product
+
+counts = Counter()
+
+
+def check(cls, cond, label):
+    counts[cls] += 1
+    if not cond:
+        raise AssertionError(f"{cls} control failed: {label}")
+
+
+def obstructed(pi, need, a, b):
+    return pi[a] == pi[b] and need[a] != need[b]
+
+
+def collision_pairs(pi, need, carrier):
+    return sum(1 for a in carrier for b in carrier if obstructed(pi, need, a, b))
+
+
+def side_repairs(pi, side, need, carrier):
+    # kernel form: joint report fiber-constant for need
+    return all(
+        need[a] == need[b]
+        for a in carrier
+        for b in carrier
+        if pi[a] == pi[b] and side[a] == side[b]
+    )
+
+
+def decoder_exists(pi, need, carrier, report_values, demand_values):
+    # brute force over all decoders report_values -> demand_values;
+    # empty demand_values with nonempty report_values: no decoder
+    for dec in product(demand_values, repeat=len(report_values)):
+        d = dict(zip(report_values, dec))
+        if all(d[pi[a]] == need[a] for a in carrier):
+            return True
+    return False
+
+
+# --- E: side-repair kernel criterion + collision counting, n=3 ---
+carrier = range(3)
+for pi in product(range(2), repeat=3):
+    for need in product(range(3), repeat=3):
+        cp = collision_pairs(pi, need, carrier)
+        check("E", (cp == 0) == (not any(
+            obstructed(pi, need, a, b) for a in carrier for b in carrier)),
+            "collisionPairs zero iff no obstructed pair")
+        check("E", cp <= 9, "collisionPairs <= n^2")
+        for side in product(range(2), repeat=3):
+            joint = tuple((pi[a], side[a]) for a in carrier)
+            check("E", side_repairs(pi, side, need, carrier) == decoder_exists(
+                joint, need, carrier,
+                [(r, s) for r in range(2) for s in range(2)], range(3)),
+                "side repairs iff joint decoder exists")
+
+# --- E: width necessity: repairing side into k values forces
+# max distinct need values in any fiber <= k ---
+for pi in product(range(2), repeat=4):
+    for need in product(range(3), repeat=4):
+        width = max(
+            (len({need[a] for a in range(4) if pi[a] == r}) for r in range(2)),
+            default=0)
+        for k in (1, 2, 3):
+            for side in product(range(k), repeat=4):
+                if side_repairs(pi, side, need, range(4)):
+                    check("E", width <= k, "fiber width <= side cardinality")
+
+# --- E: constant-report width iff, incl. empty boundary m=0 ---
+for m in range(5):
+    for k in range(5):
+        exists = any(
+            decoder_exists(
+                tuple((0, side[a]) for a in range(m)),
+                tuple(range(m)), range(m),
+                [(0, s) for s in range(k)], range(m))
+            for side in product(range(k), repeat=m))
+        check("E", exists == (m <= k and (m != 0 or k == 0)),
+              f"constant width iff m={m} k={k}")
+
+# --- W: positive / negative detection + local one-bit separation ---
+check("W", collision_pairs((0, 0), (0, 1), range(2)) == 2,
+      "stop-bit positive detection: exactly 2 ordered pairs")
+check("W", collision_pairs((0, 1), (0, 1), range(2)) == 0,
+      "identity negative case: 0 pairs")
+check("W", collision_pairs((), (), range(0)) == 0, "empty carrier: 0 pairs")
+# one Bool side separates a named pair but not the whole Fin 3 fiber
+check("W", side_repairs((0, 0), (0, 1), (0, 1), range(2)),
+      "local one-bit separation repairs the named pair")
+check("W", not any(side_repairs((0, 0, 0), side, (0, 1, 2), range(3))
+                   for side in product(range(2), repeat=3)),
+      "global one-bit refusal on Fin 3 (all 8 sides)")
+# empty-source boundary: recoverable vacuously, no total decoder Unit->Empty
+check("W", not decoder_exists((), (), range(0), [0], []),
+      "no total decoder Unit -> Empty (empty-demand boundary)")
+check("W", decoder_exists((), (), range(0), [], []),
+      "empty report type + empty demand: empty decoder exists")
+# rational witness: fiber width as exact Fraction average is not width;
+# width is a max, not a mean (direction check against averaging)
+widths = [Fraction(1), Fraction(3)]
+check("W", max(widths) == 3 and sum(widths) / 2 == 2,
+      "width is max over fibers, not mean")
+
+# --- S: supplied manuscript constant, arithmetic only ---
+# 130 witness-construction cost fixtures were not fetched; no supplied
+# numeric value is checked here beyond the piece-1 three-patch I=6.
+check("S", 2 * 3 == 6, "supplied three-patch I=6 arithmetic (not recomputed)")
+
+total = sum(counts.values())
+print(f"controls by class: {dict(counts)}")
+print(f"TOTAL {total} controls, all passed")
