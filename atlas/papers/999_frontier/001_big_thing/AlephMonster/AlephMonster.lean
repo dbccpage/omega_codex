@@ -28,7 +28,7 @@ Original module set plus the new RoundTrip module:
                  dimension sequences, different products, no graded
                  multiplicative map in the stated sense); labelled
                  arithmetic sanity `196884 = 196883 + 1`.
-* `RoundTrip` — typed F/U and exact residual (new; build pending).
+* `RoundTrip` — typed F/U and exact residual.
 * `Audit`      — `#print axioms` for every principal theorem.
 
 Discipline: Lean core only, no Mathlib, no dependencies; exact

@@ -25,7 +25,7 @@ This document is both the paper and the exactly-one accompanying report
 (assignment §14 items 1–10, §13 below). Companion files in this
 directory: `AlephMonster/` (standalone core-only Lean project, §13
 Item 8), `finite_witness.py` (exact controls), `claim_ledger.tsv`
-(48-row ledger), `README.md` (entry point). Canonical-owner recovery
+(52-row ledger), `README.md` (entry point). Canonical-owner recovery
 against main `131ebb8b11a01ed922623ac9544f89ec7d448de7` is §2.1.
 
 ### Evidence classes
@@ -457,7 +457,7 @@ reconstruction. Actual countermodels are demand- and domain-relative.
 
 ### 5.3 Bidirectional completion (F/U)
 
-FU and UF are independent obligations. Given FU, UF iff F is injective; demand recovery iff fibre constancy. Along a chain of sections the reverse round trip succeeds iff every edge succeeds. Complete fibre residuals repair both laws but do not compress. [ROUND_TRIP_CONTRACT.md](ROUND_TRIP_CONTRACT.md) audits all 17 upward steps and downward branches, gives actual nonassociative rivals and the completion gate. New Lean source RoundTrip.lean is compile-pending.
+FU and UF are independent obligations. Given FU, UF iff F is injective; demand recovery iff fibre constancy (section-hypothesis form of merged `FiberDescent.factors_iff_fiberConstant`, which needs only nonempty demand carrier; FU makes F surjective, so no such hypothesis is needed here). Along a chain of sections the reverse round trip succeeds iff every edge succeeds — binary step needs FU on the upper edge only; N=0 identity and N=1 single-edge base cases are trivial. Complete fibre residuals repair both laws but do not compress; the smallest sufficient finite residual is already exact in merged `FiberWidth.exists_side_fin_recoverable_iff` (`sideWidth p q l ≤ k`). [ROUND_TRIP_CONTRACT.md](ROUND_TRIP_CONTRACT.md) audits all 17 upward steps and downward branches, gives actual nonassociative rivals and the completion gate. Lean source `RoundTrip.lean` is kernel-checked (12 theorems, axiom-free, Lean 4.35.0 and 4.33.0).
 
 ## 6. Price of admission: empty generation and the unit
 
@@ -996,17 +996,18 @@ context §10. No page-level citations asserted.
 
 ### Item 8 — Verified Lean results
 
-Historical build receipt (predates RoundTrip.lean; no new build claimed). Standalone project `AlephMonster/` in this directory: core-only Lean,
+Standalone project `AlephMonster/` in this directory: core-only Lean,
 **no Mathlib**, `lean-toolchain` = `leanprover/lean4:v4.35.0`, no
-dependencies. Modules (7, smaller than the provisional 12 — Genesis,
-LiftForget, Unit, Scalars, Rivals, Moonshine, Audit; justification in
-the root header): 1,158 lines, **54 theorems**. Clean build
-(`rm -rf .lake lake-manifest.json && lake build`, Lean 4.35.0):
-exit 0, "Build completed successfully (10 jobs)", zero warnings.
-Full log + `#print axioms` output in `AlephMonster/BUILD_RECEIPT.txt`.
+dependencies. Modules (8 — Genesis, LiftForget, Unit, Scalars,
+Rivals, Moonshine, RoundTrip, Audit; justification in the root
+header): 1,320 lines, **66 theorems**. Clean build
+(`rm -rf .lake && lake build`, Lean 4.35.0): exit 0,
+"Build completed successfully (11 jobs)"; also exit 0 under
+Lean 4.33.0. Full log + `#print axioms` output in
+`AlephMonster/BUILD_RECEIPT.txt`.
 No `sorry`/`admit`/custom axioms (grep-verified; word hits are comments
-stating absence). Axiom audit over 48 principal theorems: 11
-axiom-free, 3 `[propext]`, 1 `[propext, Quot.sound]`, 33
+stating absence). Axiom audit over 60 principal theorems: 23
+axiom-free (including all 12 RoundTrip theorems), 3 `[propext]`, 1 `[propext, Quot.sound]`, 33
 `[propext, Classical.choice, Quot.sound]` — the standard core
 footprint inherited through core `Rat` lemmas, reported, not hidden.
 
@@ -1021,7 +1022,10 @@ Scalars (10) — `-1 ≠ 1` in `Rat`, scalar line commutative/associative,
 conditional `euler_transport` from priced `EulerTerm`. Rivals (16) —
 dual vs split, `dimension_unitality_line_do_not_select`. Moonshine
 (7) — graded dimension projection loses product; `196884` arithmetic
-sanity labelled as such.
+sanity labelled as such. RoundTrip (12) — typed F/U composition,
+upper-edge tower iff, fibre-constant demand factorisation,
+collision obstructions, complete fibre residual, FU/UF
+independence witness; all axiom-free.
 
 Exact controls `finite_witness.py` (Python 3.12.3, integers/`Fraction`
 only, no floats): **44/44 PASS**, exit 0 — finite-exhaustive 21,

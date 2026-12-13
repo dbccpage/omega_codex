@@ -10,14 +10,33 @@ isomorphism requires a declared equivalence, not mere record equality.
 Given FU, UF iff F injective. For demand D : B → Q, a decoder exists
 iff D is constant on fibres, given FU; decoder = D ∘ U. Equal F
 reports and unequal D witnesses block every decoder.
+Owner cross-reference: this is the section-hypothesis form of
+`Aleph.Discovery.FiberDescent.factors_iff_fiberConstant` (merged
+estate, PR #1274), which needs only a nonempty demand carrier
+(`Nonempty Q`) and has an empty-demand counterexample; here FU
+makes F surjective, so no `Nonempty Q` hypothesis is needed and
+that counterexample does not apply. Same law, stronger hypothesis,
+explicit decoder — not a new owner.
 For adjacent edges A ↔ B ↔ C, F_total = F_AB ∘ F_BC,
 U_total = U_BC ∘ U_AB. FU and UF compose; given FU on the upper
-edge, composite UF iff each UF holds. By induction this applies to
-every finite chain of sections. One lost distinction cannot be hidden
-by a later section. A conservative exact repair is to keep the
-complete fibre witness B ≃ Σ a : A, {b : B // F b = a}.
-This is NOT compression; a smaller residual needs its own proof.
-RoundTrip.lean contains the proposed Lean proofs (compile pending).
+edge only (FU on the lower edge is not needed for the iff),
+composite UF iff each UF holds. By induction this applies to
+every finite chain of sections: N=0 is the identity edge (both
+laws hold trivially), N=1 is the single edge, and the step peels
+one upper edge at a time, using FU on that edge. One lost
+distinction cannot be hidden by a later section. A conservative
+exact repair is to keep the complete fibre witness
+B ≃ Σ a : A, {b : B // F b = a}.
+This is NOT compression. The smallest sufficient residual is not
+open in the finite case: `Aleph.Discovery.FiberWidth.exists_side_fin_recoverable_iff`
+(merged estate) gives the exact answer — a side record into
+`Fin k` making demand q recoverable from report p exists iff
+`sideWidth p q l ≤ k` on a listed carrier (full reconstruction is
+the q = id case, max fibre cardinality). Cite that owner rather
+than re-proving minimality here.
+RoundTrip.lean contains the Lean proofs: kernel-checked under
+Lean 4.35.0 and 4.33.0, all 12 theorems axiom-free (see
+AlephMonster/BUILD_RECEIPT.txt).
 
 ## Upward: audit every step
 
@@ -77,8 +96,11 @@ H(x,y*z) gives abc+cB(u,v)+aB(v,w)+bB(u,w).
 Nonassociativity: (e1*e1)*e2=e2, e1*(e1*e2)=0.
 Every orthogonal transformation of W extends to an automorphism.
 Sign reversal forces common fixed space exactly K1 (all automorphisms
-fix the unique unit). Rotations of a two-plane, parameterised by t with
-1+t²≠0, give infinitely many distinct automorphisms.
+fix the unique unit). Rotations of a two-plane give infinitely many
+distinct automorphisms: for t ∈ K the rational rotation
+(1/(1+t²))·[[1−t², −2t], [2t, 1−t²]] on span{e1,e2} (identity on
+the orthogonal complement) is orthogonal, and distinct t give
+distinct rotations.
 J_196883 therefore satisfies the stated dimension, unit, fixed line,
 actual nonassociativity, commutativity and form but full Aut is not the
 finite Monster. A finite signed-permutation subgroup acts faithfully
@@ -133,7 +155,9 @@ Aut is exactly S_n, not just a subgroup:
 1. For x=ae+u, trace of multiplication L_x is n a. The W-block
    is a id_W + k T_u, where T_u(v)=P(u⊙v). The trace of T_u on W
    is zero: the whole-space P diag(u) has diagonal entries
-   (1-1/n)u_i, sums to zero, and its image lies in W.
+   (1-1/n)u_i, sums to zero, and its image lies in W, so the
+   induced quotient map on E/W is zero and the W-block trace
+   equals the whole-space trace.
 2. Every algebra automorphism fixes the unique unit, and conjugates
    L_x to L_{g(x)}. It therefore preserves a and W.
 3. For u,v∈W, scalar and W projections of u*_k v recover B(u,v)
@@ -153,7 +177,14 @@ indices spans W. A permutation acting trivially on W and e is the
 identity. The full Aut group is finite and, for n≥3, not simple
 (the sign map has proper nontrivial kernel).
 
-At n=196884 this gives a commutative, actually nonassociative,
+Parameter boundaries: the Aut identification holds for every
+k≠0 (step 3 divides by k), so Aut *_k = S_n for all k≠0.
+Associativity holds iff k=±1 for n≥3 (associator factor 1−k²;
+k=1 is coordinatewise product, k=−1 its sign-flip conjugate).
+k=0 is the spin factor above, with larger (infinite) Aut.
+n=2 is associative for every k (dim W=1, associator vanishes)
+though Aut = S_2 still holds for k≠0.
+At n=196884, k=2, this gives a commutative, actually nonassociative,
 unital complex algebra of that dimension with a nondegenerate
 associating form, one-dimensional full-Aut fixed subspace, finite full
 Aut, and faithful irreducible complement of dimension 196883.

@@ -11,5 +11,10 @@ Demand checks cover Boolean demands on the section pairs.
 Chain checks cover pairs of section edges in the same finite domain.
 Algebra controls check integer/rational basis identities, not a census
 of full automorphism groups at target dimension.
-No Lean compiler available in this review environment. RoundTrip.lean
-remains compile-pending. No claim of new kernel verification.
+Lean verification (2026-12-13, review-fix pass): RoundTrip.lean
+compiles standalone and in the AlephMonster Lake project under
+Lean 4.35.0 and 4.33.0, exit 0; all 12 theorems axiom-free
+(no propext/Classical.choice/Quot.sound, no sorryAx). Controls
+above rerun unchanged in the same pass: 901/189/187/1287/1287 PASS.
+Parametric Aut/irreducibility claims remain algebraic argument,
+not kernel certificates.

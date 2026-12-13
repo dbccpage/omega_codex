@@ -35,7 +35,8 @@ theorem uf_compose_iff {A B C : Type} (e : Edge A B) (d : Edge B C)
       intro b
       have hh := congrArg d.F (h (d.U b))
       change d.F (d.U (e.U (e.F (d.F (d.U b))))) = d.F (d.U b) at hh
-      simpa only [hd] using hh
+      rw [hd b, hd (e.U (e.F b))] at hh
+      exact hh
     refine ⟨he, ?_⟩
     intro c
     have hc := h c
