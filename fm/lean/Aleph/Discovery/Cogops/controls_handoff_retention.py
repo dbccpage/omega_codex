@@ -227,6 +227,29 @@ for npos in range(1, 6):
                       tolerates == (x == y or dist >= f + 1),
                       f"232 panel criterion npos={npos} f={f}")
 
+# Panel multiplicity vs identifier class (PR #1275 review):
+# repeated identifier [p, p] vs repeated query [p, q] (distinct
+# occurrence identifiers, same differ value). f = 1 erasure.
+# Identifier class: erasing p removes both occurrences -> no
+# differing survivor. Occurrence class: one erasure removes one
+# occurrence -> differing survivor remains. Distinct identifiers
+# [p, q]: identifier distance 2 survives f = 1.
+def survives_identifier(panel, differ, f):
+    ids = {p for p in panel if differ[p]}
+    return len(ids) > f  # some differing id outside any f erasures
+
+def survives_occurrence(panel, differ, f):
+    occ = sum(1 for p in panel if differ[p])
+    return occ > f
+
+differ_pp = {"p": True}
+check("witness", not survives_identifier(["p", "p"], differ_pp, 1),
+      "232 panel [p,p] identifier distance 1 does not survive f=1")
+check("witness", survives_occurrence(["p", "p"], differ_pp, 1),
+      "232 panel [p,p] multiplicity distance 2 survives f=1 occurrence-erasure")
+check("witness", survives_identifier(["p", "q"], {"p": True, "q": True}, 1),
+      "232 panel [p,q] repeated query, distinct ids, survives f=1")
+
 # ---------------------------------------------- 232 separating family
 # Binary functions on 3 labels; serves docket a iff isolates a.
 funcs = list(product([0, 1], repeat=3))

@@ -46,7 +46,9 @@
       immutable data, visible erasures, immediate retry, source
       available. Fixed-in-advance panels are §3's class.
     * §3: cost = erasures tolerated f; class = fixed panel,
-      visible erasures only (wrong replies excluded).
+      visible erasures only (wrong replies excluded), identifier
+      class: erasure by identifier (Nodup differing identifiers;
+      occurrence/multiplicity class is §3 header, controls [p,p]).
     * §4: cost = binary response functions selected before the
       label is known; class = registrar/desk protocol of 232.
     * §5: cost = trusted lookups; class = responsive (after
@@ -66,6 +68,8 @@
   claim. AuthorityEffect: None. Init-only, Lean 4.35.0 core, no
   Mathlib, no sorry/admit. Every declaration audited at file end.
 -/
+
+import Aleph.Discovery.Cogops.PricedRefinement
 
 namespace Aleph.Discovery.Cogops.Handoff
 
@@ -100,31 +104,19 @@ def SummaryDecidesAll {S M C Q : Type} (summary : S → M)
 def FutureEquiv {S C Q : Type} (answer : S → C → Q) (s t : S) : Prop :=
   ∀ c, answer s c = answer t c
 
-/-- Shared finite-profile counting bound (counting consolidation):
-    a `Nat`-valued code bounded by `m` that separates every pair in
-    a list with pairwise-distinct profiles forces `l.length ≤ m`.
-    Every §1 state/width bound is this lemma plus a separation
-    fact; the pigeonhole step itself is core
-    `List.Nodup.length_le_of_subset` (owner shape:
-    `Aleph.ReportCapacity.fin_pigeonhole`, not reproved). -/
+/-- Shared finite-profile counting bound: single owner is
+    `Aleph.Discovery.Cogops.Priced.profile_counting_bound`
+    (PricedRefinement, imported above; counting consolidation,
+    PR #1275 review). This alias preserves the Handoff name; it
+    is not a second implementation. Every §1 state/width bound
+    is that lemma plus a separation fact. -/
 theorem profile_counting_bound {S P : Type} {code : S → Nat}
     {profile : S → P} {m : Nat} (hm : ∀ s, code s < m)
     (l : List S) (hdistinct : (l.map profile).Nodup)
     (hsep : ∀ x ∈ l, ∀ z ∈ l, profile x ≠ profile z →
       code x ≠ code z) :
-    l.length ≤ m := by
-  have hd : l.Pairwise (fun x z => profile x ≠ profile z) :=
-    List.pairwise_map.mp hdistinct
-  have hcodes : (l.map code).Nodup :=
-    List.pairwise_map.mpr (hd.imp_of_mem fun {x z} hx hz hne =>
-      hsep x hx z hz hne)
-  have hsub : ∀ v ∈ l.map code, v ∈ List.range m := by
-    intro v hv
-    rw [List.mem_map] at hv
-    obtain ⟨x, _, rfl⟩ := hv
-    exact List.mem_range.mpr (hm x)
-  have := hcodes.length_le_of_subset hsub
-  rwa [List.length_map, List.length_range] at this
+    l.length ≤ m :=
+  Aleph.Discovery.Cogops.Priced.profile_counting_bound hm l hdistinct hsep
 
 /-- Separation necessity: states sharing a context but differing in
     answer need distinct summaries. This is the owned adequacy
@@ -214,7 +206,11 @@ theorem summaryAll_separates {S M C Q : Type} {summary : S → M}
   exact hne (by rw [← h s c, ← h t c, hs])
 
 /-- Equal summaries force future equivalence under a deciding
-    reusable summary: the summary factors through future profiles. -/
+    reusable summary. Factorization direction: the future-answer
+    profile factors through the summary, `F = d ∘ m` with
+    `F s c = answer s c`, `m = summary`, `d = decode` — equal
+    summaries therefore force equal profiles. (Not the converse:
+    the summary need not factor through the profile.) -/
 theorem summaryAll_equal_future_equiv {S M C Q : Type}
     {summary : S → M} {answer : S → C → Q} {decode : M → C → Q}
     (h : SummaryDecidesAll summary answer decode)
@@ -247,15 +243,8 @@ theorem summaryAll_states_lower_bound {S C Q : Type}
     (l : List S) (hdistinct : (l.map answer).Nodup) :
     l.length ≤ m := by
   apply profile_counting_bound hm l hdistinct
-  intro x _ z _ hne
-  apply summaryAll_separates h
-  cases Classical.em (∃ c, answer x c ≠ answer z c) with
-  | inl hex => exact hex
-  | inr hcon =>
-      exfalso
-      apply hne
-      exact funext fun c =>
-        Classical.byContradiction fun hne_c => hcon ⟨c, hne_c⟩
+  intro x _ z _ hne hs
+  exact hne (funext (summaryAll_equal_future_equiv h hs))
 
 /-- Width form, reusable: fixed width `b` forces
     `#distinct future profiles ≤ 2^b`. Necessity only; sufficiency
@@ -384,13 +373,37 @@ theorem retryCost_zero_depth (f : Nat) :
 
 /-! ## 3. Fixed-panel erasure criterion (232)
 
-  Positions list `P` (with multiplicities), reply functions for two
-  states `x y` that must be distinguished. Distance = number of
-  positions where replies differ. Visible erasures only. -/
+  Positions list `P`, reply functions for two states `x y` that
+  must be distinguished. Visible erasures only.
 
-/-- Sufficiency direction: distance exceeding `f` means some
-    differing position survives any `f` erasures, so the surviving
-    transcripts still separate the pair. -/
+  Multiplicity / comparison class (PR #1275 review): a *repeated
+  query* (same question asked twice, two occurrence identifiers)
+  is not a *repeated position identifier* (same identifier listed
+  twice). Two different classes result:
+    * distance counted with multiplicity + erasure by occurrence:
+      each occurrence is erased independently; repeated queries
+      add distance and each must be erased separately.
+    * erasure by identifier: erasing identifier `p` removes every
+      occurrence of `p` at once; distance is then the number of
+      distinct differing identifiers, not occurrences.
+  The theorems below are the identifier class: `positions` is a
+  list of identifiers, `erased` a list of identifiers, and
+  `panel_distance_survives` carries `Nodup` on the differing
+  identifiers, so its distance counts distinct identifiers.
+  Without that hypothesis the multiplicity count would overstate
+  identifier-class distance (controls exhibit the split: panel
+  `[p, p]`, both differing, `f = 1` — multiplicity distance 2
+  survives one occurrence-erasure, identifier distance 1 does
+  not survive erasing `p`). Repeated queries are modelled by
+  distinct identifiers with equal `differ` values, which the
+  `Nodup` hypothesis permits. -/
+
+/-- Sufficiency direction (identifier class, see §3 header):
+    distinct-identifier distance exceeding `f` means some
+    differing identifier survives any `f` identifier erasures, so
+    the surviving transcripts still separate the pair. The `Nodup`
+    hypothesis is what makes the filtered length a count of
+    distinct identifiers rather than occurrences. -/
 theorem panel_distance_survives {P : Type} [DecidableEq P]
     (positions : List P) (differ : P → Bool) (erased : List P) {f : Nat}
     (hdist : (positions.filter differ).Nodup)
@@ -408,9 +421,13 @@ theorem panel_distance_survives {P : Type} [DecidableEq P]
   have := hdist.length_le_of_subset hsub
   omega
 
-/-- Necessity direction: if distance is at most `f`, erasing exactly
-    the differing positions makes the pair agree on every survivor —
-    no decoder separates them from the surviving transcript. -/
+/-- Necessity direction (identifier class): if the differing-
+    identifier list has length at most `f`, erasing exactly those
+    identifiers makes the pair agree on every survivor — no
+    decoder separates them from the surviving transcript. No
+    `Nodup` needed here: duplicate identifiers in `erased` only
+    spend budget, so the hypothesis is the occurrence count of
+    the filtered list, an upper bound on distinct identifiers. -/
 theorem panel_distance_necessary {P : Type} (positions : List P)
     (differ : P → Bool) {f : Nat} (hf : (positions.filter differ).length ≤ f) :
     ∃ erased : List P, erased.length ≤ f ∧

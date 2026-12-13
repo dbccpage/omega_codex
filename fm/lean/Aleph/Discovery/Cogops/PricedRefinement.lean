@@ -127,6 +127,33 @@ theorem side_code_adequate {S R Q : Type} {report : S → R} {demand : S → Q}
   have he : e x = e y := congrArg Prod.snd hxy
   rw [← h.2 x, ← h.2 y, hr, he]
 
+/-- Shared finite-profile counting bound (counting consolidation,
+    PR #1275 review): a `Nat`-valued code bounded by `m` that
+    separates every pair in a list with pairwise-distinct profiles
+    forces `l.length ≤ m`. Single owner for both the side-code
+    bound below and `HandoffRetention` §1 state/width bounds
+    (which imports this module); the pigeonhole step itself is
+    core `List.Nodup.length_le_of_subset` (owner shape:
+    `Aleph.ReportCapacity.fin_pigeonhole`, not reproved). -/
+theorem profile_counting_bound {S P : Type} {code : S → Nat}
+    {profile : S → P} {m : Nat} (hm : ∀ s, code s < m)
+    (l : List S) (hdistinct : (l.map profile).Nodup)
+    (hsep : ∀ x ∈ l, ∀ z ∈ l, profile x ≠ profile z →
+      code x ≠ code z) :
+    l.length ≤ m := by
+  have hd : l.Pairwise (fun x z => profile x ≠ profile z) :=
+    List.pairwise_map.mp hdistinct
+  have hcodes : (l.map code).Nodup :=
+    List.pairwise_map.mpr (hd.imp_of_mem fun {x z} hx hz hne =>
+      hsep x hx z hz hne)
+  have hsub : ∀ v ∈ l.map code, v ∈ List.range m := by
+    intro v hv
+    rw [List.mem_map] at hv
+    obtain ⟨x, _, rfl⟩ := hv
+    exact List.mem_range.mpr (hm x)
+  have := hcodes.length_le_of_subset hsub
+  rwa [List.length_map, List.length_range] at this
+
 /-- **030 Prop. 3, necessity (general finite form).**  If one report
     fibre contains a list of `k` points with pairwise-distinct demands
     (distinct answer profiles), any exact `b`-bit side code satisfies
@@ -140,19 +167,10 @@ theorem side_bits_lower_bound {S R Q : Type} {report : S → R} {demand : S → 
     (l : List S) (y : R)
     (hfiber : ∀ x ∈ l, report x = y)
     (hdistinct : (l.map demand).Nodup) :
-    l.length ≤ 2 ^ b := by
-  have hd : l.Pairwise (fun x z => demand x ≠ demand z) :=
-    List.pairwise_map.mp hdistinct
-  have hcodes : (l.map e).Nodup :=
-    List.pairwise_map.mpr (hd.imp_of_mem fun {x z} hx hz hne =>
+    l.length ≤ 2 ^ b :=
+  profile_counting_bound h.1 l hdistinct
+    (fun x hx z hz hne =>
       side_code_separates h (by rw [hfiber x hx, hfiber z hz]) hne)
-  have hsub : ∀ c ∈ l.map e, c ∈ List.range (2 ^ b) := by
-    intro c hc
-    rw [List.mem_map] at hc
-    obtain ⟨x, _, rfl⟩ := hc
-    exact List.mem_range.mpr (h.1 x)
-  have := hcodes.length_le_of_subset hsub
-  rwa [List.length_map, List.length_range] at this
 
 /-- Boundary: constant demand needs no side bits — the 0-bit code
     (`2^0 = 1` code value, always 0) recovers it, given one demand
@@ -510,6 +528,7 @@ theorem three_bit_sum_two_bits_suffice :
 
 end Aleph.Discovery.Cogops.Priced
 
+#print axioms Aleph.Discovery.Cogops.Priced.profile_counting_bound
 #print axioms Aleph.Discovery.Cogops.Priced.side_code_separates
 #print axioms Aleph.Discovery.Cogops.Priced.side_code_adequate
 #print axioms Aleph.Discovery.Cogops.Priced.side_bits_lower_bound
