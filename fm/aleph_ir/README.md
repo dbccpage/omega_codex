@@ -1,9 +1,13 @@
 # aleph_ir — typed declaration IR and normal-form detector
 
 Implementation of Astra's `Aleph_IR_NF.md` design (MUSE-IR-001).
-AuthorityEffect: None. Sibling of `fm/aleph_llr/`; LLR functionality is
-preserved and interfaced, not replaced — the last-literal report checker
-remains the owner for the ordered data it certifies.
+AuthorityEffect: None. The last-literal report (LLR) audit harness formerly
+at `fm/aleph_llr/` is combined here under `llr/` (2026-12-13; contents
+byte-identical except path references; Lean sources remain canonical
+Aleph modules `fm/lean/Aleph/0.8.1.0.*LastLiteral*`). LLR functionality
+is preserved, not replaced — the checker remains the owner for the
+ordered data it certifies. Removal of `fm/aleph_llr/` from the repo is a
+separate deletion change.
 
 Index a declaration by the operations and laws it supports. Preserve its
 elaborated expression as evidence. Ask which differences a proposed report

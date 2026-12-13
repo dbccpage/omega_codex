@@ -1,0 +1,27 @@
+mode reference-only
+lean_invoked false
+checker_implementation_mutated false
+inputs 7381
+consistent 1765
+conflicting 5616
+length 0 inputs 1 consistent 1 conflicting 0
+length 1 inputs 9 consistent 9 conflicting 0
+length 2 inputs 81 consistent 63 conflicting 18
+length 3 inputs 729 consistent 333 conflicting 396
+length 4 inputs 6561 consistent 1359 conflicting 5202
+property length passed 1765 failed 0
+property decode passed 1765 failed 0
+property distinct passed 1765 failed 0
+property bounds passed 1765 failed 0
+property slots passed 1765 failed 0
+property references_agree passed 1765 failed 0
+skipped reconstruction_on_conflicting_rows 5616
+skipped checker_implementation_mutations 7
+example_cases 7
+example_failures 0
+candidate_certificate_mutations 7
+candidate_mutations_distinct_from_reference 7
+candidate_mutations_equal_to_reference 0
+domain_count_failures 0
+property_failure_rows 0
+RESULT pass

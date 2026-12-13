@@ -134,3 +134,15 @@ adversarial pack tests (test_ir003_*.py), PR #1274 corpus evaluation
 partial fingerprint never environment-compatible; v2 DBs refused;
 staged FiberDescent import fenced (extracted decls used); CI base
 equivalence unestablished.
+
+## LLR combined (2026-12-13)
+
+`fm/aleph_llr/` (19 files, 142,507 bytes at main `131ebb8b`) moved under
+`fm/aleph_ir/llr/`, byte-identical except: `differential_check.py`
+repo-root depth (`parents[1]` -> `parents[2]`) and `llr/README.md` command
+paths. `aleph_ir.llr` exposes the harness + reference oracle; obstruction/
+refine LLR append models unchanged. `reference_sweep.py` rerun from the
+combined location: RESULT pass (7,381 inputs). Lean-dependent harness
+checks (differential/compiler/canonical/import audits) require the repo
+lake build of the Aleph LLR modules and were not rerun in staging.
+`fm/aleph_llr/` deletion from the repo is a separate change (not done here).
