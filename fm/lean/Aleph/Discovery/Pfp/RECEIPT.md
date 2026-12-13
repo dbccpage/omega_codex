@@ -1,4 +1,4 @@
-# Verification receipt — Discovery/Pfp pieces 1, 1.1, 2
+# Verification receipt — Discovery/Pfp pieces 1, 1.1, 2, 3
 
 AuthorityEffect: None. Base `main`
 `cf80c893245e0de65906f4d519d406d766444569` (verified still main
@@ -111,3 +111,66 @@ base. Unrelated paths not repaired (out of scope).
 - Task/witness identity mechanism for ScopedChecker: priced
   Term, queued with authority series.
 - Promotion/merge/retirement are Jeremy's calls.
+
+## Piece 3 (016 future-faithful compression)
+
+Fetch: 016 directory listing + `code/replay.py` fetched
+sequentially at base commit (not in piece-2 cache; no 429).
+Source replay rerun: `python3 code/replay.py` → PASS, 11 checks,
+`optimal_example_cost` 2, provider_calls 0. No other 008 suites
+rerun.
+
+Ledger: compound `pfp016:PFP016-QUOTIENT#1` retired into 17
+atomic rows (Q-NEC, Q-SUF, WORD, BEST, COARSEST, SPLIT-BOUND,
+CHAR, GENERALIZATION, CEX-COST, CEX-ENABLE, CHEAPEST, REPLAY,
+HORIZON, CLASS, ADVERSARIAL, CONTEXT, NATIVE); 649 → 665 rows,
+canonical IDs unique, validator PASS + `--self-test` PASS.
+GENERALIZATION row settled at statement level (see
+OWNER_RECOVERY.md): stability = totalised-action adequacy +
+fibre-constant label/enablement/cost, strictly stronger than
+Discovery adequacy. Piece-2 PLACEMENT relationship counts were
+stale (CONDITIONAL 470 printed vs 473 in ledger); corrected in
+piece 3 from the ledger itself.
+
+Lean: `FutureFaithfulCompression.lean`, 44 theorems, core-only,
+no Mathlib/sorry/admit/custom axioms, checked under Lean 4.35.0
+(commit eb6cafb7) against the piece-1 olean, and in the isolated
+lake build below. Axiom audit (all 44, `#print axioms`):
+14 axiom-free, 6 propext-only, 4 propext+Quot.sound, 20
+propext+Classical.choice+Quot.sound, no sorryAx. The
+Classical.choice footprint rides in core `Rat` arithmetic lemmas
+(e.g. `Rat.add_zero`, `Rat.natCast_add` themselves depend on
+[propext, Classical.choice, Quot.sound] in Lean 4.35.0 core);
+no choice principle is invoked by the proofs beyond those
+lemmas. Headline prints are in the file.
+
+Controls: `python3 controls/test_future_faithful_compression.py`
+(Python 3.12.3) → PASS 11,598,514 checks by class (exhaustive
+10,812,040 / oracle 786,434 / witness 30 / boundary 10;
+`Fraction` costs, no floats). Exhaustive grid: all 3-state /
+2-action tables, step choices {none,0,1,2}^6, costs {1,2}^6,
+four rotating label/report patterns — stability iff quotient
+descent, word preservation length ≤3, resolution-cost sets.
+Oracle (declared subsample, every 4th table): pair-graph
+future-indistinguishability vs splitting kernel; Dijkstra best
+cost vs simple-path enumeration. Splitting split-bound checked
+on the grid (≤2 = |X|−1); termination/`|X|−1` in general is a
+priced counting Term (Compression/ObservationalAdequacy owners),
+not Lean-proved. General cycle-erasure/simple-path optimum
+likewise controls + source replay only; Lean proves the concrete
+table and the positive self-loop lemma.
+
+Isolated lake build: temp project, lean_lib roots
+Aleph.Discovery.Pfp.{ProposalFidelityCore, ReentryScopeFuel,
+FutureFaithfulCompression}, `lake build Aleph` (4.35.0) →
+Build completed successfully (5 jobs). Aggregate lake build /
+import-boundary still **not run** (same fence as pieces 1–2:
+no full fm/lean checkout, Pfp not wired into Aleph.lean/lakefile,
+repo toolchain pins 4.33.0 vs 4.35.0 checks).
+
+Not established by piece 3: stochastic/adversarial (Appendix S)
+faithfulness, native Source-25 bindings, physical observer,
+bounded-context campaign effects (NOT_RUN), quotient-carrier
+isomorphism without section data, profile as a finite quotient
+(codomain is a Term; splitting computes it only conditional on
+stabilization). Promotion/merge/retirement are Jeremy's calls.

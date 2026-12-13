@@ -1,4 +1,4 @@
-# Owner recovery — Discovery/Pfp pieces 1, 1.1, 2
+# Owner recovery — Discovery/Pfp pieces 1, 1.1, 2, 3
 
 AuthorityEffect: None. Base `cf80c893245e0de65906f4d519d406d766444569`.
 Name match ≠ equivalence: owners below are marked
@@ -98,3 +98,43 @@ construction, coarsest partition, and minimum cardinality are
 CONDITIONAL / owner-recovery-required — the owner theorem takes
 representative+chosen as supplied witnesses and does not
 construct them, and states neither coarsest partition nor |Q(X)|.
+
+## Piece 3 statement-level diffs (016)
+
+Owners re-read at statement level for every 016 claim touched:
+`0.4.4.0.17.Compression` (`sigList`/`SigEq`, `Adequate` for a
+declared question family on a represented domain `D`,
+`factors_iff_fiberConstant`, signature quotient `pQ` with
+`pQ_exact`/`pQ_adequate`/`pQ_coarsest`, `enlarge_refines`,
+class-count and `chain_bounded` split bounds),
+`1.2.0.0.46.SummarySufficiency`
+(`summary_descent_iff_fibre_constant` constructive on a finite
+carrier, `checkSummarySufficient_iff`, `summaryClosed_iter` for a
+total step), `Discovery/TransformationDescent` (`Adequate`,
+`BehavioralEquiv`, `behavioralEquiv_coarsest`, `profile_eq_iff`,
+`adequate_iff_quotient` for total transitions) and
+`Discovery/ObservationalAdequacy` (`piN`, `coarsest_adequate_
+refinement`, `finite_stabilization_bound`,
+`stabilized_coarsest_adequate`, `induced_transition_exists_on_
+image`).
+
+Verdicts: static signature/factorization/coarsest-adequate and
+finite-carrier representative construction are owned — withdrawn,
+not restated; cited as priced Terms where 016 needs them
+(quotient sufficiency from a supplied section, split bound).
+Residue built in piece 3: partial-action enablement, per-action
+rational cost, word legality with accumulated cost,
+resolution-cost-set preservation, future profile over partial
+actions, signature splitting with cost/enablement, horizon and
+word-class relativity.
+
+GENERALIZATION row settled: 016 stability is exactly adequacy
+for every totalised action plus fibre-constant label, enablement,
+and enabled cost (`stable_implies_adequate_and_observables` /
+`stable_of_adequate_and_observables`), and strictly stronger
+than Discovery adequacy (`adequacy_not_stable_cost`: adequacy,
+label, and enablement hold in the §4 table while stability fails
+on cost alone).  Genuine generalization of the adequacy pattern;
+not an instance; not owned.  Promotion home if accepted: beside
+`Discovery/ObservationalAdequacy` (dynamic/cost extension), or
+Discovery/Pfp-local pending Jeremy's review.
