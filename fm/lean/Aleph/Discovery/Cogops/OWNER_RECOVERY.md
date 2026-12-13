@@ -320,3 +320,43 @@ model, Tsirelson/POVM/density, state contraction, tangent cone,
 Euclidean projection, quantum realizability/unboundedness,
 real-parameter CF/N lines, censuses (656/55/60, +75/256, 78
 certificates, 10 LFS archives absent).
+
+## Piece 8 addendum (carrier/transport + 080, COG-069–081)
+
+Manuscripts fetched piece 8 at default-branch head `131ebb8b`
+(short-SHA base ref unresolvable via connector; identity with
+`cf80c893` versions NOT established): 080 README blob
+`23de391c…`, 090 README blob `a2f2cec4…`, `obs_factor.py` blob
+`5c2bf7f9…` (rerun reproduces 6/6, 84/120, 6/16, 90/196; counting
+class = ordered pairs of nonconstant set partitions). Ledger
+corrections: COG-069 "17 thms" is whole ObserverBridge count;
+COG-070/080 sufficiency needs `Inhabited` + DecidableEq on
+sender side; COG-073 aligned always repairs / permuted CAN fail;
+COG-074 misalignment = unknown surjection; COG-078 five
+components is prose, mechanized = map+interp/op/accept;
+COG-079 fixture-grade; COG-081 add full-lawfulness
+sender-insufficiency open.
+
+Owners statement-level (main unless noted): factorization iff
+kernel inclusion `FiberWidth.factors_iff_refines` [Nonempty] +
+ObserverBridge KerLE/image forms + empty-demand boundary;
+joint least `Aleph.Refinement.joint_least` + FiberDescent
+meet form; join/common-invariant halves ObserverBridge
+(`commonInvariant_const_on_join`, `joinQuot_common`,
+`nontrivial_common_of_join_not_total`, fin3 fixture) — universal
+property iff unjoined = residue; obstruction transport
+`RestrictionTransport.obstruction_iff_on_image` (both squares,
+no injectivity/surjectivity, pair-level) + non-lifting boundary;
+one-carrier descent TransformationDescent/ObservationalAdequacy/
+FiberDescent; aligned/misaligned fixtures + Fin3 undecidability
+ObserverBridge; acceptance separate field + accept/reject +
+no-universal Unit/Bool fixtures CarrierDependentInterpretation
+(WTFATA, fixture-grade). PR #1276 Pfp Gluing (local-to-global),
+FutureFaithfulCompression (table-relative; Refines/Descends name
+collisions), ProposalFidelityCore acceptance scope — patch
+state, not cross-carrier transport. PR #1278 SixPredicates
+(section-relative), CoveringDescent (curvature, header withdraws
+factorization to FiberDescent) — patch state, not duplicated.
+Absence claims bounded to files read + keyword searches, not an
+estate census; `Aleph.Relation` criterion statements search-
+fragment only, unverified.

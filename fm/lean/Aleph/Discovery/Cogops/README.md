@@ -1,4 +1,4 @@
-# Discovery/Cogops — pieces 1–7 + review remediations
+# Discovery/Cogops — pieces 1–8 + review remediations
 
 Piece-by-piece expansion of `fm/lean/Aleph/Discovery/` from
 `atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/`, staged entirely
@@ -30,10 +30,10 @@ Nothing here identifies with a canonical two-rule calculus or an
 S^n promotion. Standalone restatements stay fenced Discovery-local
 pending statement-level diff against owners and Jeremy's review.
 
-## What pieces 1–7 deliver
+## What pieces 1–8 deliver
 
-- `CLAIM_LEDGER.tsv` — 151 rows, all 58 dirs + 9 top files + 7 built
-  slices (COG-145–151; COG-151 LP/Bell residue). Relationship and verification are separate columns;
+- `CLAIM_LEDGER.tsv` — 152 rows, all 58 dirs + 9 top files + 8 built
+  slices (COG-145–152; COG-152 carrier/transport residue). Relationship and verification are separate columns;
   compound rows carry `kernel_checked_component` /
   `finite_exhaustive_component` / `supplied_component` /
   `open_component` fields (COG-R2-05) and mixed verification
@@ -102,8 +102,10 @@ pending statement-level diff against owners and Jeremy's review.
   22,068 checks (22,042 finite-exhaustive, 25 witness, 1 sanity).
   `controls_darkening.py` 2,802 checks (2,781 finite-exhaustive,
   19 witness, 2 sanity); `controls_lp_bell.py` 99,891 checks
-  (99,836 finite-exhaustive, 50 witness, 5 sanity).
-  Total 337,914 exact checks, 202 theorems.
+  (99,836 finite-exhaustive, 50 witness, 5 sanity);
+  `controls_carrier_transport.py` 1,173 checks (1,159
+  finite-exhaustive, 12 witness, 2 sanity).
+  Total 339,087 exact checks, 226 theorems.
 - `Darkening.lean` — piece 6: darkening comparison classes
   (234–246 + institutional_darkening). Owner recovery found
   234–244 owned (InstitutionalCorrectionModel fixtures,
@@ -142,6 +144,30 @@ pending statement-level diff against owners and Jeremy's review.
   integral local model, Tsirelson/POVM, quantum realizability/
   unboundedness, real-parameter lines, censuses (656/55/60,
   +75/256, 78 certs) stay supplied analytic Terms.
+- `CarrierTransport.lean` — piece 8: carrier/transport + 080
+  residue (COG-069–081). Owners cited not rebuilt: factorization
+  iff (FiberWidth/ObserverBridge, empty-demand boundary), joint
+  least, join/common-invariant halves, obstruction transport
+  under squares (RestrictionTransport), aligned/misaligned
+  fixtures, WTFATA acceptance/no-universal fixtures. Residue:
+  adequacy across a carrier map needs both alignment squares +
+  surjectivity (each hypothesis refuted alone: nonsurjective,
+  report-only, demand-only, injective-only counterexamples),
+  transport composition, join-quotient universal property iff,
+  general lawful transport (kernel necessity, acceptance
+  blocking, image-level insufficiency — Candidate 11 refuted
+  form), permuted-channel characterization, general
+  no-universal-interpretation, rigid-bridge uniqueness
+  (Candidate 7 proved), input insufficiency generalized.
+  Alignment priced as Term; prose 5-component transport vs
+  mechanized map+interp/op/accept — syntactic/dimensional/gauge
+  unmechanized. 080 counts recomputed in controls (ordered
+  nonconstant partition pairs: 6/6, 84/120, 6/16, 90/196).
+  24 theorems, Init-only, Lean 4.35.0 + 4.33.0 identical axiom
+  footprints (15 axiom-free, 6 propext, 1 Quot, 1 propext+Quot,
+  1 Classical trio). Manuscripts read at head `131ebb8b`, blobs
+  pinned; base identity unverified. Candidate 6 convergence and
+  corrected Candidate 11 global-extension criterion open.
 - `PLACEMENT_MAP.md`, `VERIFICATION.md` — placement, queue, receipt
   incl. review remediation item-by-item and CI inheritance evidence.
 
@@ -167,6 +193,9 @@ python3 controls_darkening.py
 elan run leanprover/lean4:v4.35.0 lean LpBell.lean
 elan run leanprover/lean4:v4.33.0 lean LpBell.lean
 python3 controls_lp_bell.py
+elan run leanprover/lean4:v4.35.0 lean CarrierTransport.lean
+elan run leanprover/lean4:v4.33.0 lean CarrierTransport.lean
+python3 controls_carrier_transport.py
 ```
 
 ## Fences (read before citing)

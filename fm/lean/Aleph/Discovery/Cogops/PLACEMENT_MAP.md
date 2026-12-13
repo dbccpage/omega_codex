@@ -1,4 +1,4 @@
-# Placement map + ordered queue (pieces 1–7)
+# Placement map + ordered queue (pieces 1–8)
 
 Categories: **joins owner** (named), **extends owner**,
 **Discovery/Cogops-local** pending Jeremy review, **not ported**
@@ -43,15 +43,14 @@ GF2/product arguments, not profile counting. Owner
 | LP/Bell (020, 040, 160, 010 minimax) | **Built piece 7** `LpBell.lean` residue, Cogops-local; finite optima **owned** (ContextualFractionCertificates/ChshRepairFloor/CfNegativeMassFixtures/DecoderMinimax/RationalRepairMinima), cited not rebuilt; normalization bridges + Rat certificate/Farkas/ray soundness + TV transfer residue; strong duality/integral/Tsirelson/quantum/censuses **not ported analytic**, supplied Terms. Pfp triangle support (PR #1276) cited, not duplicated. |
 | Darkening (234–246, 140) | **Built piece 6** `Darkening.lean` comparison-class residue, Cogops-local; fixtures **owned** by InstitutionalCorrectionModel/ObserverCompletion (R6 PENDING port decision Jeremy's), decodability/width owned InstitutionRecovery/FiberWidth; 236 independence + 234 minimality + 240 numeric bills residue; 245/246 not ported as bounds. Historical/causal thesis not established. |
 | 120–150 companions, 190–220, 247, unnumbered | Statement-level rows now; placement per row (mostly joins/extends/not-ported); subdir depth owed. |
+| Carrier/transport + 080 (069–081) | **Built piece 8** `CarrierTransport.lean` residue, Cogops-local; factorization/joint/join-halves/obstruction-transport/fixtures **owned** (FiberWidth/ObserverBridge/Refinement/RestrictionTransport/WTFATA), cited; adequacy-across-map + alignment Term, join universal property, general lawful transport, permuted-channel iff, rigid bridge built; Candidate 6 + corrected Candidate 11 + gauge/collapse open. Pfp Gluing (PR #1276) / 003 CoveringDescent (PR #1278) diffed, not duplicated (patch state). |
 | Empirical/institutional | **Not ported** as formal claims; synthetic-fixture status retained. |
 
 ## Ordered queue (next pieces)
 
-1. **Carrier/transport + 080 residue**: alignment Term, candidates
-   proved/refuted with minimal counterexamples first.
-2. **Depth repair**: subdirs/sources/receipts for partial rows
+1. **Depth repair**: subdirs/sources/receipts for partial rows
    (120–150, 160–220, 247 applied papers, unnumbered audit dirs);
    `LggrVIII`/`TeachingInterface` statements; criterion-order
    placement (ANA-005); writer-communication 227/232 residue.
-3. **Promotion pass** (Jeremy's call): move settled files beside
+2. **Promotion pass** (Jeremy's call): move settled files beside
    owners, replace restatements with imports. Separate change.

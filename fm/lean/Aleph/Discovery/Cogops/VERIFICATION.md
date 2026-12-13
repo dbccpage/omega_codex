@@ -1,10 +1,52 @@
-# Verification receipt — pieces 1–7 + review remediations
+# Verification receipt — pieces 1–8 + review remediations
 
 Base: `main` `cf80c893245e0de65906f4d519d406d766444569`
 (re-verified at remediation; reviewed head
 `218585ba6fe1259becd8275456cc7a305178956e`, branch unmoved
 before push). Additive under `fm/lean/Aleph/Discovery/Cogops/`
 only. AuthorityEffect: None.
+
+## Piece 8 (carrier/transport + 080 residue)
+
+Head before: `cc41f2d4` (20 files, +7,893 vs base `cf80c893`,
+stage sync verified, PR mergeable_state unknown/unstable = CI
+not conflict). Manuscripts 080/090 fetched at head `131ebb8b`,
+blobs pinned in OWNER_RECOVERY piece 8; base identity
+unverified (short-SHA ref unresolvable). No 429.
+Owner recovery statement-level: factorization/joint/join-halves/
+obstruction-transport/descent/fixtures owned (FiberWidth,
+ObserverBridge, Refinement, RestrictionTransport,
+TransformationDescent, WTFATA fixture-grade), cited not
+rebuilt; Pfp PR #1276 + 003 PR #1278 diffed at patch state.
+Residue `CarrierTransport.lean`: 24 theorems (+1 helper),
+Init-only, no Mathlib/sorry/admit; compile PASS exit 0 no
+warnings Lean 4.35.0 and repo-pinned 4.33.0, `#print axioms`
+identical both: 15 axiom-free, 6 propext, 1 Quot.sound,
+1 propext+Quot, 1 standard Classical trio (nonconstant-common
+iff, Classical decide on Join). Candidate verdicts: adequacy
+transport proved under both alignment squares + surjectivity;
+nonsurjective / report-only / demand-only / injective-only
+refuted minimal; Candidate 11 image-level refuted (restated),
+corrected global-extension open; Candidate 7 rigid bridge
+proved; Candidate 6 convergence NOT recomputed (round protocol
+unpinned; refinement-chain bound controls only); Candidate 5
+generalized. Controls `controls_carrier_transport.py`: 1,173
+checks (1,159 finite-exhaustive, 12 witness, 2 sanity) PASS,
+exact int, positive detection (nonsurj/one-square/misaligned/
+acceptance-blocked fixtures fire; 080 counts 6/6, 84/120,
+6/16, 90/196 recomputed over ordered nonconstant partition
+pairs; join-total iff no nonconstant common invariant brute
+Bool readout |S|=3,4). Totals: 226 theorems, 339,087 controls,
+ledger 152 rows 14 cols 0 malformed (COG-069–081 component-
+split/corrected, COG-152 built slice).
+Fences: alignment squares+surjectivity supplied Terms;
+syntactic/dimensional/gauge transport unmechanized; general
+acceptance/operations criteria, collapse quantification,
+full-lawfulness sender-insufficiency open; owner files read
+statement-level not recompiled; canonical estate build not
+established; CI inherited from base, current-head CI not
+observed via connector. Queue: depth repair, promotion
+(Jeremy's call).
 
 ## Piece 7 (LP/Bell recompute)
 

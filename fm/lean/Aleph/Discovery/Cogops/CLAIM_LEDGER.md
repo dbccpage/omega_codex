@@ -1,11 +1,12 @@
-# Claim ledger — how to read it (pieces 1–7)
+# Claim ledger — how to read it (pieces 1–8)
 
-`CLAIM_LEDGER.tsv` (151 rows) accounts for every entry in
+`CLAIM_LEDGER.tsv` (152 rows) accounts for every entry in
 `ANA-006-COGOPS/` at base `cf80c893`: 50 numbered dirs, 8 unnumbered
-dirs, 9 top-level files (67 sources), plus 7 built-slice rows
+dirs, 9 top-level files (67 sources), plus 8 built-slice rows
 (COG-145 priced refinement, COG-146 operational classification,
 COG-147 handoff/retention, COG-148 warrant/mandate,
-COG-149 stopping/disclosure, COG-150 darkening, COG-151 LP/Bell).
+COG-149 stopping/disclosure, COG-150 darkening, COG-151 LP/Bell,
+COG-152 carrier/transport).
 Columns: id, source path, inventory depth, claim, class,
 **proposed Aleph relationship**, **verification status** (separate
 field), evidence class, owner-or-residue, notes/fences, plus
@@ -15,7 +16,7 @@ component fields `kernel_checked_component`,
 (COG-039/104/105/109/111/112/115/132) carry mixed verification
 status with each component classified separately; no compound
 inherits the strongest component. Built-slice rows
-COG-145–151 are atomic. TSV validator: 151 rows, 14 columns,
+COG-145–152 are atomic. TSV validator: 152 rows, 14 columns,
 0 malformed.
 
 ## Inventory depth (per row, honest)
