@@ -248,3 +248,14 @@ thm32_two_edge grind-induced; circle_const_bridge inherited
 from PlanarRotationGauge owner; selection_mechanisms_distinct
 via pyth_rotation_sq), rest propext[/Quot.sound]; identical
 4.33.0/4.35.0, no sorryAx. Combined: 317.
+
+Piece 8 CertifiedHolonomy: 34 theorems, 3 axiom-free
+(c6_matching_fixtures, circulation_vs_curvature,
+presentation_not_invariant), 6 propext+Quot.sound
+(iabs_triangle, c1_finite_sum_bound, d1_d0_zero,
+circ_gauge_invariant, stickiness_value -- detector choice-free,
+divergence_telescopes), 25 with Classical.choice, all
+grind-tactic-induced Rat/Int identities or Prod-case
+elimination; no arbitrary-extension choice, no sorryAx;
+identical footprints Lean 4.33.0/4.35.0 (audit output diffed).
+Combined campaign: 317 + 34 = 351 theorems.

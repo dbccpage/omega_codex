@@ -495,3 +495,21 @@ absent at base (get_file_contents: path does not exist). So the
 pr-fast fast-gate/web failures are pre-existing at base, not
 introduced by PR #1274. CI green is NOT claimed; repository-
 integrated verification remains owed via CI once infra paths exist.
+
+## Piece 8 (2026-12-13): 080/090 fetch + 100/120 split
+
+080 (24.5KB) + 090 (26.5KB) manuscripts and claim ledgers
+fetched in full from main; headline fence closed, all
+010-130 statement-level. CertifiedHolonomy.lean 34 theorems
+compiled standalone both Lean 4.33.0 and 4.35.0 exit 0, no
+sorryAx, axiom footprints identical (3 axiom-free, 25 choice
+grind-induced classified in AXIOM_AUDIT.txt). Combined 351.
+controls_holonomy.py 67,010 exact (E 66,997/W 13/S 0); prior
+suites re-run unchanged exit 0. 100 e2e_runner.py static audit
+only, not executed (fast mode runs subprocesses; checks/config
+absent in fetched tree). Ledger 117 rows: finite-core 52,
+analytic-Term-priced 51, external 7, open 7 (B020-04 CE5 real,
+B030-02c, B060-05, B080-05 integration enclosure, B080-06
+K=24g^2, B110-02 walk, BX-01 undecidability transport).
+Lake aggregate not run; CI pr-fast failures pre-existing.
+AuthorityEffect: None.

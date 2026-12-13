@@ -1,5 +1,22 @@
 # Projection Obstruction → Discovery expansion
 
+> **Current state (piece 8, 2026-12-13).** 080+090 manuscripts
+> fetched in full — every paper 010–130 now statement-level.
+> New `../CertifiedHolonomy.lean` (34 theorems, 3 axiom-free,
+> choice in 25 grind-tactic-induced classified, both Lean
+> 4.33.0/4.35.0, identical footprints): 080 C2 projector algebra
+> exact diagonal, C3 not-best 48/25<2, C4 sampled-estimate
+> countermodel, C5/C6 finite cores; 090 circulation/stickiness
+> exact value |circ| with dual witness, hexagon cosine=1
+> (deficit 2pi not 0), quotient-type corrections; 120 diag(1,-1)
+> null line/cone exact. 100 runner audited static (orchestrator,
+> vacuity gaps, not executed). Controls `controls_holonomy.py`
+> 67,010 exact; prior suites re-run unchanged. Ledger 117 rows
+> (finite-core 52 / analytic-Term 51 / external 7 / open 7).
+> Remaining open: B020-04, B030-02c, B060-05, B080-05, B080-06,
+> B110-02, BX-01. Historical banners below superseded where
+> they conflict.
+
 > **Current state (piece 7, 2026-12-13).** 030+040 manuscripts
 > fetched in full; new `../MCompatibleGauge.lean` (25 theorems,
 > 5 axiom-free, choice in 5 classified, both Lean 4.33.0 and

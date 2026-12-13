@@ -2,6 +2,15 @@
 
 AuthorityEffect: None. Base `cf80c893245e0de65906f4d519d406d766444569`.
 
+Piece 8 placement (2026-12-13): 080/090/120 finite residue in
+Discovery/CertifiedHolonomy.lean, Discovery-local pending review.
+No holonomy/indefinite owner recovered; COGOPS 080 counts cited
+not duplicated; circulation (additive) separated from
+CoveringDescent curvature (multiplicative). Analytic quantum/
+spacetime content priced Terms; 100 is evidence artifact only.
+All 010-130 statement-level; promotion/analytic-Terms closure
+are the remaining queue, Jeremy's calls.
+
 Piece 7 placement (2026-12-13): 030/040 finite residue in
 Discovery/MCompatibleGauge.lean, Discovery-local pending
 review. Canonical owners recovered: MaximalGaugeEndpoint

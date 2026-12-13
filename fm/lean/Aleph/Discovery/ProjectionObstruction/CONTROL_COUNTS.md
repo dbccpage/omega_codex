@@ -1,4 +1,12 @@
-# Control counts — fiber + width + six + covering + gauge + higher + mgauge
+# Control counts — fiber + width + six + covering + gauge + higher + mgauge + holonomy
+
+> **Current (piece 8).** `controls_holonomy.py` **67,010**
+> (E 66,997 / W 13 / S 0) exact int/Fraction: diagonal projector
+> grid marginal/idempotent/kernel-iff, C3 exact example,
+> triangle circ-iff-coboundary + stickiness brute-force value,
+> hexagon/Lorentz/telescoping, diag(1,-1) cone grid. Prior
+> suites re-run unchanged (6,330 + 172,646 + 28,029 + 147,542
+> + 27,361 + 23,586 + 12,349).
 
 
 > **Current (piece 7).** `controls_mgauge.py` **12,349**
