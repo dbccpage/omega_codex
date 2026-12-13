@@ -1,0 +1,382 @@
+import Aleph.Discovery.ObservationalAdequacy
+
+/-!
+# Aleph.Discovery.FiberDescent
+
+AuthorityEffect: None.
+
+Piece 1 of the piece-by-piece expansion of `Aleph.Discovery` from
+`atlas/papers/003_projection_obstruction` (papers 010--130), base
+`cf80c893245e0de65906f4d519d406d766444569`.
+
+This module is the finite fiber/report residue that the existing owners do
+not already state, recovered at statement level before writing:
+
+- `Aleph.Obstruction` (`0.0.0.0.3.Obstruction`) owns `O`, `Factors`
+  (decoder on the whole report type), `Cert`, `ReportKernel`,
+  `RealizedReportFiber`, and decode-from-realized-quotient iff fiber
+  constancy (`realized_fiber_decode_iff`).
+- `InstitutionalReasoning` (`0.2.4.9.0.InstitutionRecovery`) owns
+  `FiberConstant`, `Recoverable` (decoder on the image quotient), and
+  `recoverable_iff_fiber_constant`, `side_recovery_iff`.
+- `Aleph.Discovery.TransformationDescent` / `ObservationalAdequacy` own
+  descent/adequacy for a transition demand, behavioral profiles, and the
+  finite stabilization bound with `dedupList`/`classCount`.
+
+Residue built here (the finite core underlying 010's fiber/quotient
+language, 110 set-theoretic fiber descent, and 130 stop-bit fiber
+collisions, at statement level; 110/130 manuscripts were not fetched in
+this piece -- see the campaign ledger fence):
+
+1. The bridge `Factors pi need ↔ FiberConstant pi need`, which needs a
+   nonempty demand type, with the empty-demand counterexample showing the
+   hypothesis cannot be dropped (boundary check).
+2. The refinement order on reports: joint report is the least
+   distinguishing (coarsest) common refinement; obstruction persists
+   under coarsening and can be destroyed by refinement (counterexample);
+   factorization is monotone under refinement.
+3. A decidable finite obstruction checker over a listed carrier, sound
+   and complete for pairs in the list, with positive-detection (stop-bit)
+   and negative (identity report) cases.
+4. The stop-bit pigeonhole: a report `Fin (n+1) → Fin n` collides, so any
+   injective demand is obstructed; sharpness at `Fin n → Fin n` by the
+   identity report.
+
+Terms: carrier, report, and demand are supplied. No analytic, quantum,
+stochastic, or continuum claim is made. This module does not establish
+any theorem of papers 010--130 beyond the finite statements proved here;
+the analytic content of 010 (defect bounds, quotient observability with
+a finite constant `K`, minimax values) stays priced as Terms in the
+campaign ledger, not imported here.
+-/
+
+namespace Aleph.Discovery.FiberDescent
+
+open Aleph.Obstruction
+open InstitutionalReasoning
+
+universe u v w
+
+/-! ## 1. Factors versus fiber constancy: the nonempty boundary -/
+
+/-- A decoder on the whole report type restricts to fiber constancy.
+No hypothesis needed. -/
+theorem fiberConstant_of_factors {X : Type u} {R : Type v} {Q : Type w}
+    {pi : X → R} {need : X → Q} (h : Factors pi need) :
+    FiberConstant pi need := by
+  obtain ⟨d, hd⟩ := h
+  intro a b hab
+  exact (hd a).symm.trans ((congrArg d hab).trans (hd b))
+
+/-- Fiber constancy gives a decoder on the whole report type once a
+default demand value is supplied for unrealized reports. The decoder is
+built from the realized-fiber quotient owner
+(`demand_descends_to_realized_fibers`) plus the default; choice is used
+only to pick a preimage of a realized report. -/
+theorem factors_of_fiberConstant {X : Type u} {R : Type v} {Q : Type w}
+    [Nonempty Q] {pi : X → R} {need : X → Q}
+    (h : FiberConstant pi need) : Factors pi need := by
+  classical
+  refine ⟨fun r => if hr : ∃ a, pi a = r then need (Classical.choose hr)
+    else Classical.choice inferInstance, ?_⟩
+  intro a
+  have hr : ∃ b, pi b = pi a := ⟨a, rfl⟩
+  dsimp only
+  rw [dite_eq_left hr]
+  exact h _ a (Classical.choose_spec hr)
+
+/-- The bridge, with the exact hypothesis it needs. -/
+theorem factors_iff_fiberConstant {X : Type u} {R : Type v} {Q : Type w}
+    [Nonempty Q] (pi : X → R) (need : X → Q) :
+    Factors pi need ↔ FiberConstant pi need :=
+  ⟨fiberConstant_of_factors, factors_of_fiberConstant⟩
+
+/-- Boundary check: without a nonempty demand type the bridge fails.
+Empty carrier, unit report, empty demand: fiber constancy holds
+vacuously, but a decoder `Unit → Empty` does not exist. This is the
+singleton/empty counterexample searched before asserting the bridge. -/
+theorem fiberConstant_not_factors_empty_demand :
+    FiberConstant (fun _ : Empty => ()) (fun e : Empty => (Empty.elim e : Empty))
+      ∧ ¬ Factors (fun _ : Empty => ()) (fun e : Empty => (Empty.elim e : Empty)) := by
+  constructor
+  · intro a; exact a.elim
+  · rintro ⟨d, _⟩; exact Empty.elim (d ())
+
+/-- No obstruction pair anywhere is exactly fiber constancy. -/
+theorem no_obstruction_iff_fiberConstant {X : Type u} {R : Type v} {Q : Type w}
+    (pi : X → R) (need : X → Q) :
+    (∀ a b, ¬ O pi need a b) ↔ FiberConstant pi need := by
+  constructor
+  · intro h a b hab
+    by_cases hn : need a = need b
+    · exact hn
+    · exact absurd ⟨hab, hn⟩ (h a b)
+  · intro h a b habs
+    exact habs.2 (h a b habs.1)
+
+/-! ## 2. Refinement order and the joint report -/
+
+/-- `Refines p q`: `p` distinguishes at least everything `q` does
+(`p` is finer, `q` is coarser). -/
+def Refines {X : Type u} {R : Type v} {S : Type w} (p : X → R) (q : X → S) :
+    Prop :=
+  ∀ a b, p a = p b → q a = q b
+
+theorem refines_refl {X : Type u} {R : Type v} (p : X → R) : Refines p p :=
+  fun _ _ h => h
+
+theorem refines_trans {X : Type u} {R : Type v} {S : Type w} {T : Type u}
+    {p : X → R} {q : X → S} {r : X → T}
+    (h₁ : Refines p q) (h₂ : Refines q r) : Refines p r :=
+  fun a b h => h₂ a b (h₁ a b h)
+
+/-- Postprocessing a report coarsens it. -/
+theorem refines_postprocess {X : Type u} {R : Type v} {S : Type w}
+    (p : X → R) (g : R → S) : Refines p (g ∘ p) :=
+  fun _ _ h => congrArg g h
+
+/-- The joint (paired) report. -/
+def joint {X : Type u} {R : Type v} {S : Type w} (p : X → R) (q : X → S) :
+    X → R × S :=
+  fun x => (p x, q x)
+
+theorem joint_refines_left {X : Type u} {R : Type v} {S : Type w}
+    (p : X → R) (q : X → S) : Refines (joint p q) p :=
+  fun _ _ h => congrArg Prod.fst h
+
+theorem joint_refines_right {X : Type u} {R : Type v} {S : Type w}
+    (p : X → R) (q : X → S) : Refines (joint p q) q :=
+  fun _ _ h => congrArg Prod.snd h
+
+/-- Direction check: the joint report is the *least* distinguishing
+common refinement -- every common refinement refines it. It is not the
+greatest: the identity-style report `fun x => x` also refines both and
+is strictly finer in general. -/
+theorem refines_joint_of_refines_both {X : Type u} {R : Type v} {S : Type w}
+    {T : Type u} {p : X → R} {q : X → S} {r : X → T}
+    (hp : Refines r p) (hq : Refines r q) : Refines r (joint p q) :=
+  fun a b h => Prod.ext (hp a b h) (hq a b h)
+
+/-- Obstruction persists under coarsening: if `p` refines `q` and the
+demand is obstructed at the finer report, it is obstructed at the
+coarser one, at the same pair. -/
+theorem obstruction_of_refines {X : Type u} {R : Type v} {S : Type w}
+    {Q : Type u} {p : X → R} {q : X → S} {need : X → Q}
+    (href : Refines p q) {a b : X} (h : O p need a b) : O q need a b :=
+  ⟨href a b h.1, h.2⟩
+
+/-- Factorization is monotone under refinement: a demand decodable from
+a coarser report is decodable from any finer report (nonempty demand
+type for the bridge; fiber constancy itself needs no hypothesis). -/
+theorem fiberConstant_of_refines {X : Type u} {R : Type v} {S : Type w}
+    {Q : Type u} {p : X → R} {q : X → S} {need : X → Q}
+    (href : Refines p q) (h : FiberConstant q need) :
+    FiberConstant p need :=
+  fun a b hab => h a b (href a b hab)
+
+theorem factors_of_refines {X : Type u} {R : Type v} {S : Type w}
+    {Q : Type u} [Nonempty Q] {p : X → R} {q : X → S} {need : X → Q}
+    (href : Refines p q) (h : Factors q need) : Factors p need :=
+  factors_of_fiberConstant
+    (fiberConstant_of_refines href (fiberConstant_of_factors h))
+
+/-- Refinement can destroy an obstruction (the converse of
+`obstruction_of_refines` is false): the constant report on `Bool`
+obstructs the identity demand, its refinement by the identity report
+does not. Positive-detection pair for the checker below. -/
+theorem refinement_destroys_obstruction :
+    O (fun _ : Bool => ()) id false true
+      ∧ ¬ O (id : Bool → Bool) id false true
+      ∧ Factors (id : Bool → Bool) id := by
+  refine ⟨⟨rfl, by decide⟩, ?_, ⟨id, fun _ => rfl⟩⟩
+  rintro ⟨h, -⟩
+  cases h
+
+/-- Joint repair: pairing the report with the demand itself always
+removes the obstruction. (Fiber-constancy form is owned by
+`ReportFiberDescent.joint_report_sufficient` outside Aleph; the
+`Factors` form with an explicit decoder is stated here.) -/
+theorem factors_joint_demand {X : Type u} {R : Type v} {Q : Type w}
+    (pi : X → R) (need : X → Q) : Factors (joint pi need) need :=
+  ⟨Prod.snd, fun _ => rfl⟩
+
+/-! ## 3. Decidable finite obstruction checker -/
+
+/-- Exhaustive obstruction search over a listed carrier. Returns `true`
+iff some listed pair is obstructed. -/
+def obstructionIn {X : Type u} {R : Type v} {Q : Type w}
+    [DecidableEq R] [DecidableEq Q] (pi : X → R) (need : X → Q)
+    (l : List X) : Bool :=
+  l.any fun a => l.any fun b => decide (pi a = pi b ∧ need a ≠ need b)
+
+theorem obstructionIn_sound {X : Type u} {R : Type v} {Q : Type w}
+    [DecidableEq R] [DecidableEq Q] {pi : X → R} {need : X → Q}
+    {l : List X} (h : obstructionIn pi need l = true) :
+    ∃ a ∈ l, ∃ b ∈ l, O pi need a b := by
+  unfold obstructionIn at h
+  rw [List.any_eq_true] at h
+  obtain ⟨a, ha, h⟩ := h
+  rw [List.any_eq_true] at h
+  obtain ⟨b, hb, h⟩ := h
+  exact ⟨a, ha, b, hb, of_decide_eq_true h⟩
+
+theorem obstructionIn_complete {X : Type u} {R : Type v} {Q : Type w}
+    [DecidableEq R] [DecidableEq Q] {pi : X → R} {need : X → Q}
+    {l : List X} {a b : X} (ha : a ∈ l) (hb : b ∈ l)
+    (h : O pi need a b) : obstructionIn pi need l = true := by
+  unfold obstructionIn
+  rw [List.any_eq_true]
+  exact ⟨a, ha, List.any_eq_true.mpr ⟨b, hb, decide_eq_true h⟩⟩
+
+/-- Checker-clean on a list covering the carrier gives fiber constancy,
+hence (nonempty demand) a decoder. -/
+theorem factors_of_obstructionIn_false {X : Type u} {R : Type v} {Q : Type w}
+    [DecidableEq R] [DecidableEq Q] [Nonempty Q]
+    {pi : X → R} {need : X → Q} {l : List X}
+    (hcover : ∀ a, a ∈ l) (h : obstructionIn pi need l = false) :
+    Factors pi need := by
+  apply factors_of_fiberConstant
+  rw [← no_obstruction_iff_fiberConstant]
+  intro a b habs
+  have := obstructionIn_complete (hcover a) (hcover b) habs
+  rw [h] at this
+  cases this
+
+/-- Positive detection: the checker fires on the stop-bit collision
+(constant report, identity demand on `Bool`). -/
+theorem obstructionIn_stop_bit :
+    obstructionIn (fun _ : Bool => ()) id [false, true] = true := by
+  decide
+
+/-- Negative case: the checker is clean for the identity report. -/
+theorem obstructionIn_identity_clean :
+    obstructionIn (id : Bool → Bool) id [false, true] = false := by
+  decide
+
+/-! ## 4. Stop-bit pigeonhole -/
+
+open Aleph.Discovery.ObservationalAdequacy in
+/-- A report into a strictly smaller finite type collides: some pair
+shares a report value. Proof via the owned `dedupList` counting tools:
+the deduplicated image is a nodup sublist of `finRange n`, so it has at
+most `n` elements, but an injective report would give it `n + 1`. -/
+theorem exists_collision_of_report_fin_succ {n : Nat}
+    (pi : Fin (n + 1) → Fin n) :
+    ∃ a b : Fin (n + 1), a ≠ b ∧ pi a = pi b := by
+  apply Classical.byContradiction
+  intro hcon
+  have hinj : ∀ a b : Fin (n + 1), pi a = pi b → a = b := by
+    intro a b hab
+    apply Classical.byContradiction
+    intro hne
+    exact hcon ⟨a, b, hne, hab⟩
+  let img := dedupList ((List.finRange (n + 1)).map pi)
+  have hlen_img : img.length = n + 1 := by
+    have h1 : img.Pairwise (· ≠ ·) := dedupList_nodup _
+    have h2 : ((List.finRange (n + 1)).map pi).Pairwise (· ≠ ·) := by
+      rw [List.pairwise_map]
+      exact (List.nodup_finRange (n + 1)).imp
+        (fun {a b} hab heq => hab (hinj a b heq))
+    have hiff : ∀ x, x ∈ img ↔ x ∈ (List.finRange (n + 1)).map pi :=
+      fun x => mem_dedupList x _
+    have := nodup_length_eq_of_iff img ((List.finRange (n + 1)).map pi)
+      h1 h2 hiff
+    simpa using this
+  have hle : img.length ≤ n := by
+    have hsub : ∀ x ∈ img, x ∈ List.finRange n := by
+      intro x _
+      exact List.mem_finRange x
+    have := nodup_length_le_of_subset img (List.finRange n)
+      (dedupList_nodup _) (List.nodup_finRange n) hsub
+    simpa using this
+  omega
+
+/-- Stop-bit form: any injective demand on `Fin (n+1)` is obstructed by
+any report into `Fin n`, hence does not factor through it. -/
+theorem stop_bit_obstruction {n : Nat} {Q : Type u}
+    (pi : Fin (n + 1) → Fin n) (need : Fin (n + 1) → Q)
+    (hinj : ∀ a b, need a = need b → a = b) :
+    ∃ a b, O pi need a b ∧ ¬ Factors pi need := by
+  obtain ⟨a, b, hne, hpi⟩ := exists_collision_of_report_fin_succ pi
+  have hneed : need a ≠ need b := fun h => hne (hinj a b h)
+  exact ⟨a, b, ⟨hpi, hneed⟩, O_blocks_factors pi need ⟨hpi, hneed⟩⟩
+
+/-- Sharpness boundary: at equal size the identity report factors the
+identity demand, so `n + 1 → n` cannot be improved to `n → n`. -/
+theorem stop_bit_sharp (n : Nat) :
+    Factors (id : Fin n → Fin n) id :=
+  ⟨id, fun _ => rfl⟩
+
+/-- Degenerate boundary: `Fin 1 → Fin 0` has no report at all, and the
+pigeonhole statement at `n = 0` is vacuous for want of a report; the
+first real collision is `Fin 2 → Fin 1` (constant report). -/
+theorem stop_bit_first_collision :
+    ∃ a b : Fin 2, O (fun _ : Fin 2 => (0 : Fin 1)) id a b := by
+  exact ⟨0, 1, rfl, by decide⟩
+
+#print axioms factors_iff_fiberConstant
+#print axioms fiberConstant_not_factors_empty_demand
+#print axioms no_obstruction_iff_fiberConstant
+#print axioms refines_joint_of_refines_both
+#print axioms obstruction_of_refines
+#print axioms factors_of_refines
+#print axioms refinement_destroys_obstruction
+#print axioms factors_joint_demand
+#print axioms obstructionIn_sound
+#print axioms obstructionIn_complete
+#print axioms factors_of_obstructionIn_false
+#print axioms obstructionIn_stop_bit
+#print axioms obstructionIn_identity_clean
+#print axioms exists_collision_of_report_fin_succ
+#print axioms stop_bit_obstruction
+#print axioms stop_bit_sharp
+#print axioms stop_bit_first_collision
+
+/-! ## 5. Composition calculus and the one-bit refusal -/
+
+/-- Kernel-intersection form of the joint report: two source cases agree
+on the joint report iff they agree on each component. -/
+theorem joint_eq_iff {X : Type u} {R : Type v} {S : Type w}
+    (p : X → R) (q : X → S) (a b : X) :
+    joint p q a = joint p q b ↔ p a = p b ∧ q a = q b :=
+  Prod.ext_iff
+
+/-- Demand post-composition: decoding `need` decodes any function of it. -/
+theorem factors_postcompose_demand {X : Type u} {R : Type v} {Q : Type w}
+    {Q' : Type u} {pi : X → R} {need : X → Q} (g : Q → Q')
+    (h : Factors pi need) : Factors pi (g ∘ need) := by
+  obtain ⟨d, hd⟩ := h
+  exact ⟨g ∘ d, fun a => congrArg g (hd a)⟩
+
+/-- Report post-composition, sound direction: if the demand decodes from
+a coarsened report it decodes from the original. The converse is false
+(`refinement_destroys_obstruction`). -/
+theorem factors_of_postcompose_report {X : Type u} {R : Type v} {S : Type w}
+    {Q : Type u} {pi : X → R} {need : X → Q} (g : R → S)
+    (h : Factors (g ∘ pi) need) : Factors pi need := by
+  obtain ⟨d, hd⟩ := h
+  exact ⟨d ∘ g, hd⟩
+
+/-- One-bit refusal (boundary check): no single Bool side record repairs
+the constant report on a three-element carrier with identity demand.
+Naive "one extra bit always suffices" is false; the stop-bit pigeonhole
+is the general statement. -/
+theorem one_bit_side_insufficient (side : Fin 3 → Bool) :
+    ¬ Factors (joint (fun _ : Fin 3 => ()) side) id := by
+  intro h
+  have hfc : FiberConstant (joint (fun _ : Fin 3 => ()) side) id :=
+    fiberConstant_of_factors h
+  let pi2 : Fin 3 → Fin 2 := fun x => ⟨(side x).toNat, by
+    cases side x <;> decide⟩
+  obtain ⟨a, b, hne, hpi⟩ := exists_collision_of_report_fin_succ pi2
+  have hside : side a = side b := by
+    have : (side a).toNat = (side b).toNat := congrArg Fin.val hpi
+    cases ha : side a <;> cases hb : side b <;> simp_all
+  exact hne (hfc a b (Prod.ext rfl hside))
+
+#print axioms joint_eq_iff
+#print axioms factors_postcompose_demand
+#print axioms factors_of_postcompose_report
+#print axioms one_bit_side_insufficient
+
+end Aleph.Discovery.FiberDescent
