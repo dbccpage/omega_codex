@@ -244,3 +244,84 @@ rectification, metric/cyclotomic geometry, sheaf condition,
 infinite covers, authority of the glued object, packet/
 certificate protocol of 015 §4 beyond the disagreement
 checker.  Promotion/merge/retirement are Jeremy's calls.
+
+## Piece 5 (003 + 004 + non011 detectors/custody)
+
+Fetch (sequential, ≥4 s/call, no 429): 003/004/non011
+directory + `code/` + `code/tests/` listings;
+`003/code/detector_lemmas.py`, `danger_gate.py`,
+`tests/test_two_signals_one_detector.py`, `conftest.py`;
+`004/code/packet_firewall_host.py`,
+`tests/test_packet_firewall_host.py`;
+`non011/code/mod_verification_limits_core.py`,
+`proved_rows.py`, `reproduce_proved.py`,
+`tests/test_proved_rows.py`. Paper/monograph bodies and owner
+bodies were already in cache from fetch-repair/piece 1;
+DetectorAdmissionLemmas and ReceiptAdmission re-read at
+statement level from cache. Source suites rerun:
+non011 `python3 reproduce_proved.py` → PASS (`ok: true`,
+AVF-030-C11 complete coverage true, omitted coverage false,
+counterexample class-constant/agrees/disagrees);
+003 lemma tests → PASS 29 test cases via manual harness
+(pytest not installed in this environment; stub `raises`/
+`parametrize` only, test bodies unmodified);
+004 packet-firewall tests → PASS 6 test cases, same manual
+harness. Full package suites (003 host/demo tests, 004
+native/Rust targets, non011 16k test file) not rerun —
+fenced, claims bound only at the finite-core level stated.
+
+Ledger: compounds P3-20 (Lemma A) retired into 3 atomic rows,
+P3-21 (Lemma B) into 4, AVF-030-C11 into 2; 670 → 676 rows,
+canonical IDs unique, validator PASS + `--self-test` PASS.
+Relationship: CONDITIONAL 488, EXTERNAL 59, NOT_PORTED 48,
+OPEN 42, COUNTEREXAMPLE 31, EXACT 7, GENERALIZATION 1.
+Formalization: kernel-checked 64 (EXACT 23 / SPECIALIZATION
+9 / PARTIAL 32), owned-external 12 (EXACT 7 / PARTIAL 5),
+none 600. ScopedChecker identity binding settled (013 scope
+row declarations extended): `BoundChecker` exact-identifier
+equality, replay across task/witness/checker/scope refused;
+identifier authenticity remains a priced Term.
+
+Lean: `DetectorCustody.lean`, 47 theorems, core-only, no
+Mathlib/sorry/admit/custom axioms, imports
+`ProposalFidelityCore`, checked under Lean 4.35.0:
+`lake env lean Aleph/Discovery/Pfp/DetectorCustody.lean`
+(isolated project) → exit 0, no warnings. Axiom audit (all
+47, `#print axioms`): 19 axiom-free, 25 propext-only, 3
+propext+Quot.sound, **no Classical.choice, no sorryAx**.
+Tamper classes: detected — artifact/scope substitution under
+explicit digest-injectivity hypotheses, head-drop when next
+predecessor ≠ anchor, reorder/drop/tamper concrete chain,
+rehashed substitution under expected-artifact check, replay
+across any bound identity field, each gate stage missing.
+Undetectable in the finite model (countermodels proved) —
+digest collision (constant H), colluding holder recomputing
+digest, whole-chain re-anchoring (`rechain_valid`), subset
+verification blindness, unbound receipt replay.
+
+Controls: `python3 controls/test_detector_custody.py`
+(Python 3.12.3) → PASS 10,694 checks by class (exhaustive
+8,774 / oracle 1,898 / witness 19 / boundary 3; integers/
+`Fraction`, no floats). Calibration counterexamples counted:
+dropped-coverage 488, dropped-constancy 6,272 over the full
+A/D/representative grid; covering representative subsets
+exactly 27 (oracle recount); every single-field tamper of a
+valid 2-link chain fires (24/24).
+
+Isolated lake build: temp project, lean_lib roots
+Aleph.Discovery.Pfp.{ProposalFidelityCore, ReentryScopeFuel,
+FutureFaithfulCompression, Gluing, DetectorCustody},
+`lake build Aleph` (4.35.0) → Build completed
+successfully (7 jobs).
+Aggregate lake build / import-boundary still **not run**
+(same fence as pieces 1–4: Pfp not wired into
+Aleph.lean/lakefile, repo toolchain pins 4.33.0 vs 4.35.0
+checks).
+
+Not established by piece 5: cryptographic unforgeability or
+signature authenticity (supplied Bool stage), producer
+authentication, object-capability non-constructibility
+(priced Term), real-world identity, statistical error rates
+or learned-detector accuracy, host/package implementation
+conformance, liveness, authority. Promotion/merge/retirement
+are Jeremy's calls.

@@ -1,7 +1,7 @@
-# Placement map — Discovery/Pfp pieces 1, 1.1, 2, 3, 4
+# Placement map — Discovery/Pfp pieces 1, 1.1, 2, 3, 4, 5
 
 AuthorityEffect: None. Base `cf80c893245e0de65906f4d519d406d766444569`.
-Ledger: `CLAIM_LEDGER.tsv`, 670 rows, canonical IDs unique
+Ledger: `CLAIM_LEDGER.tsv`, 676 rows, canonical IDs unique
 (`<unit>:<source_claim_id>#<k>`; source IDs preserved verbatim and
 not unique). Relationship, source verification, and formalization
 record are separate fields. (Piece-2 PLACEMENT counts understated
@@ -10,12 +10,14 @@ here from the ledger itself, piece 3.)
 
 ## Counts
 
-Relationship: CONDITIONAL 486, EXTERNAL 59, NOT_PORTED 48,
-OPEN 42, COUNTEREXAMPLE 31, EXACT 3, GENERALIZATION 1.
-Formalization: kernel-checked 46 rows (EXACT 21, SPECIALIZATION 9,
-PARTIAL 16), owned-external EXACT 3, none 621.  (Piece 4:
-compound PFP015-GLUE retired into 6 atomic rows, 665 → 670;
-14 non004 rows bound to Gluing declarations.) Source
+Relationship: CONDITIONAL 488, EXTERNAL 59, NOT_PORTED 48,
+OPEN 42, COUNTEREXAMPLE 31, EXACT 7, GENERALIZATION 1.
+Formalization: kernel-checked 64 rows (EXACT 23, SPECIALIZATION 9,
+PARTIAL 32), owned-external 12 (EXACT 7, PARTIAL 5), none 600.
+(Piece 5: compounds P3-20/P3-21/AVF-030-C11 retired into
+3+4+2 atomic rows, 670 → 676; two-signal table, Lemma A, Lemma C
+owned-external EXACT via DetectorAdmissionLemmas, Lemma B
+owned-external PARTIAL in Nat form.) Source
 claims stay unchecked-by-us wherever the Lean residue is weaker
 (PARTIAL / SPECIALIZATION rows); checking a ledger's labels does
 not promote its claims. Values `unchecked` wherever numeric
@@ -36,7 +38,11 @@ claims), listing-only 2 (publication/tools). All pfp
   TransformationDescent/ObservationalAdequacy; authorization
   adequacy → AuthIncompleteness; scoped authorization →
   ScopedAuthorization; detector admission → DetectorAdmissionLemmas;
-  receipt licensing → ReceiptAdmission; static signature
+  receipt licensing → ReceiptAdmission; two-signal table,
+  Lemma A collapse, Lemma C screening →
+  DetectorAdmissionLemmas (EXACT, statement-read piece 5);
+  Lemma B Hill threshold → DetectorAdmissionLemmas in Nat
+  cleared-denominator form (real exponent priced); static signature
   quotient/factorization and finite representative construction →
   Compression/SummarySufficiency (statement-read piece 3).
 - **Owner-recovery required (not EXACT):** 01A3 representative
@@ -47,7 +53,10 @@ claims), listing-only 2 (publication/tools). All pfp
   (016 partial-action/cost exact quotient, future profile,
   signature splitting), piece-4 core (015 assignment gluing +
   disagreement checker, non004 scalar descent curvature, Bell
-  marginal obstruction). Promotion homes if accepted: pipeline/
+  marginal obstruction), piece-5 core (calibration coverage,
+  detector composition, bound receipts/BoundChecker, custody
+  chain, subset-verify blindness, witness gate). Promotion
+  homes if accepted: pipeline/
   scope near ProposalAdmissionBridge; sort separation near
   AuthIncompleteness; re-entry/fuel has no current owner
   (DeclarationOwners search, 0 hits) — new module or
@@ -56,18 +65,23 @@ claims), listing-only 2 (publication/tools). All pfp
   extension; assignment gluing beside JointReports/CyclePeriod
   (readout and triangle-period owners, distinct statements) or
   Discovery-local; scalar curvature beside IntegerCochains as
-  its curved generalization. Import wiring into
+  its curved generalization; calibration/detector composition
+  beside DetectorAdmissionLemmas; bound receipts/custody beside
+  ReceiptAdmission or Discovery-local (no custody owner exists
+  at declaration level). Import wiring into
   `Aleph.lean`/lakefile is a promotion step (outside Pfp scope).
 - **GENERALIZATION row settled (piece 3):** 016 stability =
   adequacy for every totalised action plus fibre-constant label,
   enablement, and enabled cost; strictly stronger than Discovery
   adequacy (cost countermodel). Genuine generalization, not an
   instance, not owned. See OWNER_RECOVERY.md piece-3 diffs.
-- **Extends owner (queue):** 003 calibration extends
-  DetectorAdmissionLemmas; non010 seven-guard extends
+- **Extends owner (queue):** non010 seven-guard extends
   AuthIncompleteness (guard Terms priced).  015 gluing done
-  piece 4 (JointReports readout-only, CyclePeriod triangle
-  period — both statement-read, neither duplicated).
+  piece 4; 003/004/non011 detectors/custody done piece 5
+  (DetectorAdmissionLemmas/ReceiptAdmission statement-read,
+  owned parts withdrawn, residue built).  ScopedChecker
+  task/witness/checker identity binding settled piece 5
+  (exact-identifier equality; authenticity priced).
 - **External, owned elsewhere:** operads OP/WOL-OP/SW rows
   (OP-22/23/24 NONCLAIMs NOT_PORTED); S(n)/MSS-N grammar; classical
   Lp/Schatten/spectral analysis (analytic Terms priced; finite
@@ -84,7 +98,7 @@ claims), listing-only 2 (publication/tools). All pfp
   adversarial model and native Source-25 target. Piece 3 does
   not close them.
 
-## What pieces 1–4 do not establish
+## What pieces 1–5 do not establish
 
 Checker completeness/usefulness (refuse-all is sound), natural-
 language adequacy, producer authentication, operational authority
@@ -101,26 +115,28 @@ only), categorical presheaf interface, all-degree curved
 algebra, LP duality or the Bell `Γ = 0` criterion (support
 obstruction only), gauge rectification, metric/cyclotomic
 geometry, sheaf condition or infinite covers, authority of a
-glued object, or that any CONDITIONAL row's hypotheses match
+glued object, cryptographic unforgeability or signature
+authenticity, producer authentication, object-capability
+non-constructibility, statistical detector error rates, or
+that any CONDITIONAL row's hypotheses match
 its candidate owner's. Finite-checkable
 statements are separate from analytic Terms;
 dynamics/hamilton_jacobi/commutators untouched.
 
 ## Ordered queue
 
-1. **Detectors and custody (003 + 004 + non011).**
-2. **Authority series (non010–016):** seven-guard predicate,
-   non-impersonation, finite authority; task/witness binding
-   mechanism for ScopedChecker priced here.
-3. **Finite obstruction calculus (pfp001/002 + non001–003,009).**
-4. **Selection/control diagnostics (non006–008):** continuation-
+1. **Authority series (non010–016):** seven-guard predicate,
+   non-impersonation, finite authority (ScopedChecker identity
+   binding settled piece 5; guard/authenticity Terms priced).
+2. **Finite obstruction calculus (pfp001/002 + non001–003,009).**
+3. **Selection/control diagnostics (non006–008):** continuation-
    stable equivalence (largest), residual inequalities priced.
-5. **Operadic composition interface (018 + operads):** OP-18/C₁₀
+4. **Operadic composition interface (018 + operads):** OP-18/C₁₀
    binding only, licence check first.
-6. **Channels, frontier, workflow mathematics (017/020/021):**
+5. **Channels, frontier, workflow mathematics (017/020/021):**
    statement-level residue; 017 Theorems 1–12 now ledgered,
    empirical assertions not revalidated.
 
 Open, carried: 016 Appendix S adversarial model, native
-Source-25 target, 01A3/01A5/01A6 owner recovery, ScopedChecker
-task/witness identity mechanism, non004 H² promotion (C15).
+Source-25 target, 01A3/01A5/01A6 owner recovery, non004 H²
+promotion (C15), identifier/anchor authenticity Terms.

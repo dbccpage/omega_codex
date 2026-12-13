@@ -185,3 +185,49 @@ interface, all-degree curved algebra, LP duality and the Bell
 `Γ = 0` criterion, gauge rectification, metric/cyclotomic
 geometry, sheaf condition/infinite covers, authority of the
 glued object.
+
+## Piece 5 statement-level diffs (003 + 004 + non011 detectors/custody)
+
+Owners re-read at statement level:
+`1.1.0.0.10.DetectorAdmissionLemmas` (657 lines: Lemma C
+screening `sound_all_iff`/`never_rejects_all_iff`/`both_all_iff`
++ self-panel + name-screen countermodel; two-signal
+`gateBaseline`/`gateCurrent`/`tables_differ_iff`; Lemma A
+`derived_decision_*`, `lemma_a_reach_baseline/current`,
+`lemma_a_two_outcomes_*`; Lemma B Nat cleared-denominator
+`hillFires`/`hill_iff_difference`/`hill_half_iff`/endpoint,
+one-sensor, bounded-count minimum + attainment, negative
+fixtures), `1.1.0.0.143.ReceiptAdmission` (`Licensed` =
+received frame + scope equality + unique fibres;
+`licensed_iff_received_scope_and_unique_fibers`,
+`check_indexed_iff_licensed` — receipt licensing, not custody
+chains or identity-bound receipts). `DeclarationOwners.tsv`
+(1,757 declarations) searches: custody 0, detector 0,
+calibrat 0, handoff 0, tamper 0, replay 0; chain 1
+(CyclePeriod); admission 1 (Reports); receipt 214
+(PointedRelations/FinitePractice/RecordedReceipts/CyclePeriod
+— no custody-chain or bound-receipt owner); witness 38
+(generic). Piece-1 core owns refuse-all, clean-scan coverage,
+sort separation, `no_authorization_decoder`; piece-2 owns
+certificate continuation refusals — cited, not reproved.
+
+Verdicts: two-signal table, Lemma A, Lemma C are owned
+EXACT (P3-08, P3-20A/C, P3-22 withdrawn as duplicates, bound
+owned-external); Lemma B owned in Nat/integer-exponent form
+only (P3-21A–D owned-external PARTIAL; real exponent, roots,
+`5/2` default stay priced Terms, as the owner header itself
+fences). Residue built in `DetectorCustody.lean`: calibration
+completeness/sharpness (non011 §2.4 — no owner; screening
+Lemma C is about panels, not partition representatives),
+detector sound/complete composition directions, identity-bound
+receipts and `BoundChecker` (settles the ScopedChecker
+task/witness/checker binding priced in piece 1.1: exact
+identifier equality checked by the verifier; identifier
+authenticity/anchor custody remains a priced Term), finite
+custody chain with detected vs undetectable tamper classes,
+subset-verification blindness, rehash-vs-anchor, fail-closed
+witness gate logic. Not formalized: object-capability
+non-constructibility (non011 C04 — set-theoretic function
+exists; priced Term), signature authenticity, host/package
+implementation specifics, statistical calibration (P3-17
+Bernoulli bound analytic Term), empirical detector effects.
