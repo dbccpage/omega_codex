@@ -7,7 +7,7 @@
 **AuthorityEffect:** `None`
 **Status:** Partial construction with exact boundary. The upward genesis
 from Aleph commitments and the downward forgetful analysis of the Monster
-meet at a precisely stated selection obstruction. The Monster construction
+meet at a selection obstruction on explicitly named constraints. See [ROUND_TRIP_CONTRACT.md](ROUND_TRIP_CONTRACT.md). The Monster construction
 is **not** declared complete. No step in this paper, alone or in
 combination, selects the Monster from the Aleph commitments as they stand.
 **Poster:** Jeremy's poem poster (PNG, 1122×1402, sha256
@@ -25,7 +25,7 @@ This document is both the paper and the exactly-one accompanying report
 (assignment §14 items 1–10, §13 below). Companion files in this
 directory: `AlephMonster/` (standalone core-only Lean project, §13
 Item 8), `finite_witness.py` (exact controls), `claim_ledger.tsv`
-(48-row ledger), `README.md` (entry point). Canonical-owner recovery
+(52-row ledger), `README.md` (entry point). Canonical-owner recovery
 against main `131ebb8b11a01ed922623ac9544f89ec7d448de7` is §2.1.
 
 ### Evidence classes
@@ -194,7 +194,7 @@ entry "—" means *genuinely absent*, stated, not omitted.
 | Step | Source presentation | Admitted commitments | Witnessed obstruction |
 |---|---|---|---|
 | 1 Admission / anti-admission | No presentation; the refusal to present | A report type `R`; admission as an act with a record; anti-admission (refusal) as a distinct outcome, not absence of outcome | Two silences equal as reports, unequal in demand: "not yet asked" vs "asked and refused". Refining the report (adding the refusal record) resolves it without new mathematics. |
-| 2 Comparison `C` | Two admitted reports `A, B ∈ R` | A comparison operation `C : R × R → R'` for some report type `R'` | `A` and `B` presented identically, demands differ (e.g. same string, different provenance). No internal operation distinguishes them until `C` (or provenance) is admitted. |
+| 2 Comparison `C` | Two admitted reports `A, B ∈ R` | A comparison operation `C : R × R → R'` for some report type `R'` | `A` and `B` presented identically, demands differ (e.g. same string, different provenance). No postprocessing of identical reports distinguishes them; C must receive new distinguishing input. |
 | 3 Sameness `S` | Output of `C` | A sameness predicate/report `S(α, β)` on reports | Comparisons equal as values, unequal as verdicts: `C(A,B) = C(A',B')` while one pair is to count same, the other not. |
 | 4 Witnessed non-sameness | `S` admitted | A witness type for `¬S(α, C(A,B))`: non-sameness as positive data, not mere failure to prove sameness | Constructive boundary: `¬¬S` vs `S`, and absence of `S`-proof vs witnessed `¬S`, are equal reports with unequal demands. |
 | 5 Witnessed irreflexive relation | Witnessed non-sameness | A relation `≠_w` with a witness `w : A ≠_w B` and irreflexivity `¬(A ≠_w A)` as admitted law | Without irreflexivity, a "distinction" of `A` from itself satisfies fields 1–4; demand (distinctness) unequal to report (a witness exists). |
@@ -204,7 +204,7 @@ entry "—" means *genuinely absent*, stated, not omitted.
 | 1 | Record, refuse, re-ask | None claimed; admission is primitive | Report type + admission record |
 | 2 | Identity on reports; pairing | Countermodel: `R` a singleton — no `C` distinguishes anything (`FINITE`, trivial) | Adjoin `C` with stated domain/codomain |
 | 3 | Boolean combination if admitted | `C` alone does not determine `S`: same `C`, two sameness verdicts (countermodel, §5) | Adjoin `S` as predicate or as report-valued |
-| 4 | Negation only if logic admitted | In classical logic `¬S` needs no witness type; in constructive reading it does. Choice is a commitment, not a theorem. | Witness type, or classical negation — inequivalent, both preserved |
+| 4 | Negation only if logic admitted | Constructive negation is a proof of S → False; a proof-relevant or computational witness is an additional commitment. | Witness type, or classical negation — inequivalent, both preserved |
 | 5 | Symmetry/transitivity *not* yet available | Irreflexivity does not imply symmetry or transitivity (`FINITE`: exhaustive relation census in `finite_witness.py` §6 — 3/16 witnessed-irreflexive relations on 2 elements, 63/512 on 3; `KERNEL` `Genesis.ne_of_irrefl_witness`: `R a b → ¬R a a → a ≠ b`) | Adjoin irreflexivity only; symmetry is a later, separate admission |
 
 | Step | Cost | Resolution witness | Preservation | Alternatives | Ambiguity |
@@ -233,10 +233,10 @@ or labelled admission-without-obstruction.
 | Step | Internal ops | Impossibility evidence | Extension | Cost |
 |---|---|---|---|---|
 | 6 | Witness manipulation | Irreflexive + symmetric ≠ apartness: finite countermodels (`FINITE`) | Apartness axioms, or decidable equality | Logic strength (cotransitivity is constructive content) |
-| 7 | Pairing, iteration once `·` given | No operation is definable from `≠_w` alone: automorphism argument — any definable op is invariant under all `≠_w`-preserving permutations, forcing triviality on ≥3 elements (argument, not mechanised; finite shadow: `KERNEL` `Genesis.negLeftOp_not_assoc`, `constFalseOp_no_unit`; `FINITE` op census §6) | Adjoin `·`, laws stated separately | Operation + law choices (assoc? comm? idempotent?) |
-| 8 | — | A semigroup need not have a unit (countermodel: `ℕ` under `+` restricted, or empty-carrier cases) | Adjoin unit element + laws, or freely adjoin (unitisation) | New element; unitisation changes carrier |
+| 7 | Pairing, iteration once `·` given | No particular composition law is selected by bare inequality: coordinate projections are distinct definable operations (finite shadow: `KERNEL` `Genesis.negLeftOp_not_assoc`, `constFalseOp_no_unit`; `FINITE` op census §6) | Adjoin `·`, laws stated separately | Operation + law choices (assoc? comm? idempotent?) |
+| 8 | — | A semigroup need not have a unit (positive integers under addition) | Adjoin unit element + laws, or freely adjoin (unitisation) | New element; unitisation changes carrier |
 | 9 | Iteration, recursion if admitted | `ℕ` not derivable from a bare set with `≠_w`: no induction principle present | Adjoin `ℕ` with induction; `ℤ` as quotient of pairs | Induction principle (strong Term) |
-| 10 | Ring operations once scalar ring chosen | `ℂ` not derivable from `ℤ` without choices: `ℚ`, `ℝ`, `ℂ`, `𝔽_p`, `ℚ(i)`, `ℚ(√-1)`-variants all extend `ℤ`-arithmetic inequivalently | Adjoin chosen scalar structure | Field axioms + (for `ℝ`,`ℂ`) completeness/analysis Terms |
+| 10 | Ring operations once scalar ring chosen | `ℂ` not derivable from `ℤ` without choices: `ℚ`, `ℝ`, `ℂ`, `𝔽_p`, `ℚ(i)`, `ℚ(√-1)`-variants are inequivalent scalar choices; finite characteristic receives a noninjective map from ℤ | Adjoin chosen scalar structure | Field axioms + (for `ℝ`,`ℂ`) completeness/analysis Terms |
 
 | Step | Resolution witness | Preservation | Alternatives preserved | Ambiguity |
 |---|---|---|---|---|
@@ -346,11 +346,11 @@ rivals appear.
 |---|---|---|---|---|---|---|
 | R0 | — (full `V♮` VOA) | All graded pieces, OPE data | Vertex operators `Y(a,z)`, `L0`, vacuum | VOA axioms | `Aut_VOA(V♮) ≅ M` (SUPPLIED) | — |
 | R1 | Forget vertex operators with `n ∉ {product on V_2}`; keep `G = V_2` product + form + unit | Elements of `G` | Griess product, form | Commutativity, unit, form invariance | `Aut(G) ≅ M` (SUPPLIED, Griess) | Higher graded pieces, OPE, moonshine character |
-| R2 | Forget Griess product; keep `G` as `M`-module + form + unit line | Vectors, invariant line | `M`-action, form | `G ≅ ℂ ⊕ W` decomposition | `Aut` enlarges: all form-preserving module automorphisms; `M` no longer recoverable as full `Aut` | Product; rival products on same module (§8) |
-| R3 | Forget `M`-action; keep vector space + form + distinguished unit vector | Vectors, unit line | Addition, scalar mult, form | Dimension `196884` | Orthogonal/unitary-type group of the form fixing unit: classical, huge | Everything Monster-specific |
+| R2 | Forget Griess product; keep `G` as `M`-module + form + unit line | Vectors, invariant line | `M`-action, form | `G ≅ ℂ ⊕ W` decomposition | Module automorphisms centralize the retained action (and preserve form if required); a faithful retained action already encodes M as its image | Product; rival products on same module (§8) |
+| R3 | Forget `M`-action; keep vector space + form + distinguished unit vector | Vectors, unit line | Addition, scalar mult, form | Dimension `196884` | Orthogonal group for complex symmetric bilinear form; unitary requires Hermitian form | Everything Monster-specific |
 | R4 | Forget form and unit; keep vector space | Vectors | Linear structure | `dim = 196884` | `GL(196884, ℂ)` | Unit, invariance, decomposition meaning |
 | R5 | Forget vector space; keep dimension / graded dimensions | Numbers | Arithmetic | `196884`, graded dims list | — (no object) | All structure; any space of that dimension is a rival |
-| R6 | Keep only character `j - 744` as `q`-series | Coefficients | Series arithmetic | Coefficient identities | — | VOA, group, product; countermodels §10 |
+| R6 (branch from R0) | Keep only character `j - 744` as `q`-series | Coefficients | Series arithmetic | Coefficient identities | — | VOA, group, product; countermodels §10 |
 | R7 | Keep only `196884 = 1 + 196883` | Two integers | Addition | `ARITH` identity | — | Everything else; infinitely many readings |
 
 Symmetric removals from the group side:
@@ -359,14 +359,14 @@ Symmetric removals from the group side:
 |---|---|---|---|
 | G0 | — (`M` as abstract finite simple group) | Group law, simplicity, order | Preferred representation/algebra |
 | G1 | Forget group law; keep underlying set + order | Cardinality | Multiplication; any group of that order (many) is a rival |
-| G2 | Keep character table only | Irrep dimensions incl. `196883`, class data | Group itself in general (non-isomorphic groups can share character tables — classical counterexamples, SUPPLIED) |
-| G3 | Keep minimal faithful dimension `196883` only | One integer | Group: many groups have minimal faithful dimension `196883` or share the number as a rep dimension |
+| G2 (branch from G0) | Keep character table only | Irrep dimensions incl. `196883`, class data | Group itself in general (non-isomorphic groups can share character tables — classical counterexamples, SUPPLIED) |
+| G3 (branch from G0) | Keep minimal faithful dimension `196883` only | One integer | Group: many groups have minimal faithful dimension `196883` or share the number as a rep dimension |
 
 ### 4.3 Smallest retained structure sufficient to reconstruct
 
 Honest answer: several incomparable packages suffice, each by a
 SUPPLIED identification theorem; no package below them is known here to
-suffice, and character/dimension data provably do not (§10).
+suffice without additional hypotheses; algebra dimension is insufficient, while the moonshine-character fibre is open here (§10).
 
 | Retained package | Sufficient? | By what | Cost |
 |---|---|---|---|
@@ -374,22 +374,15 @@ suffice, and character/dimension data provably do not (§10).
 | VOA structure on `V♮` (with `V_1=0` etc.) | Yes | FLM 1988 + Borcherds 1992 (SUPPLIED) | VOA axioms + construction of `V♮` (Leech lattice input, §9 route C/D) |
 | Majorana axes: generating set of 2A-axes + fusion law + form | Yes, as axiomatisation | Ivanov, *The Monster Group and Majorana Involutions* (2009) and Majorana theory (SUPPLIED) | Axis set + fusion table; identification still SUPPLIED |
 | `M`-module structure on `G` + product | Yes (product does the work) | Griess | As row 1 |
-| `M`-module structure alone (R2) | No | Rivals: other products, larger `Aut` (§8) | — |
-| Character `j-744` (R6) | No | §10 countermodels: same character, non-isomorphic / no VOA | — |
+| Faithful M-action (R2) | Yes for group as image; no general product recovery | Faithful action identifies domain with image | Retained action |
+| Character `j-744` (R6) | Open here on specified VOA class | General countermodels do not settle this fibre | Uniqueness theorem |
 | Dimension data (R5/R7) | No | §8 rivals at same dimension | — |
 
-**Descent ≠ unique ascent.** The forgetful chain R0→R7 is many-to-one
-at every step from R2 down (rivals exhibited or cited). Therefore no
-ascent procedure using only retained data at R2–R7 can reconstruct `M`
-uniquely: a function cannot invert a non-injective map. Ascent from
-R0/R1 packages is not reconstruction but recognition via SUPPLIED
-theorem. This is the downward face of the selection problem (§11).
+**Descent ≠ unique ascent.** These rows form a branched diagram, not a single chain. R5 cannot produce R6 by forgetting. A collision blocks recovery only of the object or a demand distinguishing its witnesses. R2 retains the group when the action is faithful; finite vector-space isomorphism classes are determined by dimension over a fixed field. The specific R6 moonshine-character fibre remains open. R0/R1 identify M by supplied theorems; full VOA reconstruction is separate.
 
 `holds_on`: SUPPLIED package §4.1. Boundary check: R1→R2 — is `M`
 recoverable from the module alone as e.g. the full automorphism group
-of the module? No: module automorphisms include scalars on each
-isotypic component (Schur, SUPPLIED over `ℂ`), already larger/different
-in kind. Does not establish: that R1 package is *minimal* among all
+of the module? Not in general as its centralizer. A retained faithful action itself recovers the acting group as image, not the product. Does not establish: that R1 package is *minimal* among all
 sufficient packages — Majorana axes may compress further (§9, §12);
 minimality is open here, sufficiency is SUPPLIED.
 
@@ -400,7 +393,7 @@ minimality is open here, sufficiency is SUPPLIED.
 ### 5.1 Formalism
 
 A *presentation* `P` is a package: carrier, operations, laws, admitted
-Terms. A **lift** `L : P → P'` adjoins structure (extension, §3). A
+Terms. An upward **lift** `U : P → P'` (L in earlier receipts) adjoins structure (extension, §3). A
 **forget** `F : P' → P` discards structure (removal, §4). Both are
 relative to stated categories/packages; without them `L`, `F` are
 slogans. Owner citations: §2.1 (Obstruction core
@@ -414,13 +407,13 @@ Composites, classified exactly:
 
 | Composite | Case | Criterion | Example here |
 |---|---|---|---|
-| `F ∘ L = id_P` | Exact reconstruction / section–retraction pair (`L` section, `F` retraction) | Lift then forget returns original presentation *on the nose* (or up to stated iso) | Adjoin unit freely (unitisation), then forget it: returns original algebra. Holds by construction (argument; finite section/retraction core `KERNEL` in `LiftForget`). |
-| `F ∘ L ≅ id`, not `=` | Reconstruction up to isomorphism | Canonical iso, not equality | `ℤ` via pairs, forget to `ℕ`-iteration counts: iso on nonnegative part only — actually fails globally; see failure row. |
-| `L ∘ F = id_{P'}` | `F` was lossless on its image; `P'` determined by `P`-shadow | Every `P'` in image is the lift of its shadow | Rare; would require uniqueness theorem (SUPPLIED if claimed). Not available for Griess/VOA from character. |
-| `L ∘ F ≠ id`, `F ∘ L = id` | Quotient / loss: `F` many-to-one, `L` picks a representative | Rivals in fibre `F^{-1}(P)` | `F` = character map; `L` = choose `V♮`. `L(F(V♮)) = V♮` by choice, but fibre contains rivals (§10), so the choice is the content. |
+| `F ∘ L = id_P` | Exact reconstruction / section–retraction pair (`L` section, `F` retraction) | Lift then forget returns original presentation *on the nose* (or up to stated iso) | Add a Boolean field with a default and project it away. Ordinary unitisation followed by forgetting the unit does not recover the original algebra. |
+| `F ∘ L ≅ id`, not `=` | Reconstruction up to isomorphism | Canonical iso, not equality | Changing a vector-space presentation by a specified linear isomorphism. |
+| `L ∘ F = id_{P'}` | `F` was lossless on its image; `P'` determined by `P`-shadow | Every upper presentation in the declared domain is recovered | Rare; would require uniqueness theorem (SUPPLIED if claimed). Not available for Griess/VOA from character. |
+| `L ∘ F ≠ id`, `F ∘ L = id` | Quotient / loss: `F` many-to-one, `L` picks a representative | Rivals in fibre `F^{-1}(P)` | Bool→Unit countermodel. Choosing V♮ over its character is a pointed supplied choice; that specific VOA fibre is not proved nonunique. |
 | Universal extension | `L(P)` initial among extensions with stated property | Universal property + proof | Free algebra on generators; unitisation; Grothendieck `ℤ`. Universality is a theorem to prove, not a naming convention. |
 | Nonunique completion | Fibre has ≥2 inequivalent elements, no universal one selected | Countermodels in fibre | Scalar choice (§3 step 10); Griess product from dimension (§8). |
-| Failure | No lift exists, or `F∘L` not identity even up to iso | Obstruction / countermodel | Lift `ℕ → ℤ` then forget sign: `F∘L ≠ id` on negative part — domain mismatch; char-2 lift destroys P8. |
+| Failure | No lift exists, or `F∘L` not identity even up to iso | Obstruction / countermodel | Inclusion U : ℕ → ℤ and absolute value F : ℤ → ℕ satisfy FU=id_ℕ, but UF fails on negative integers. |
 
 ### 5.2 Projection Obstruction and observational adequacy
 
@@ -457,10 +450,14 @@ Item 5.
 check: adequacy is demand-relative — `F` adequate for `D₁` need not be
 adequate for `D₂`; unqualified "lossless" is ill-formed. Does not
 establish: that any particular Monster projection is adequate for
-reconstruction — §4.3/§10 establish the opposite for R2–R7.
+reconstruction. Actual countermodels are demand- and domain-relative.
 
 
 ---
+
+### 5.3 Bidirectional completion (F/U)
+
+FU and UF are independent obligations. Given FU, UF iff F is injective; demand recovery iff fibre constancy (section-hypothesis form of merged `FiberDescent.factors_iff_fiberConstant`, which needs only nonempty demand carrier; FU makes F surjective, so no such hypothesis is needed here). Along a chain of sections the reverse round trip succeeds iff every edge succeeds — binary step needs FU on the upper edge only; N=0 identity and N=1 single-edge base cases are trivial. Complete fibre residuals repair both laws but do not compress; the smallest sufficient finite residual is already exact in merged `FiberWidth.exists_side_fin_recoverable_iff` (`sideWidth p q l ≤ k`). [ROUND_TRIP_CONTRACT.md](ROUND_TRIP_CONTRACT.md) audits all 17 upward steps and downward branches, gives actual nonassociative rivals and the completion gate. Lean source `RoundTrip.lean` is kernel-checked (12 theorems, axiom-free, Lean 4.35.0 and 4.33.0).
 
 ## 6. Price of admission: empty generation and the unit
 
@@ -647,8 +644,7 @@ commutativity checkers). Dimension is stated as carrier = pairs; no
 dimension theory is imported. Fence: non-isomorphism is mechanised as
 no injective multiplicative zero-preserving map dual→split; the
 inverse-map step for an isomorphism either direction is argument.
-Both toy rivals are associative; the Griess algebra's nonassociativity
-is SUPPLIED and is not modelled by the toys.
+Both toy rivals are associative, so cannot refute actual nonassociativity. The F/U contract gives genuine nonassociative spin-factor rivals at dimension 196884 (algebraic argument).
 
 **Parametric rivals at dimension 196884 (argument, not kernel).**
 (i) Componentwise `ℂ^196884`: commutative, associative, unital
@@ -662,9 +658,7 @@ commutative, associative, unital, scalar line `ℂ1`; `Aut ≅ GL(W)`
 `dim W ≥ 1`), fixed space exactly `ℂ1`. Its natural form is **not**
 associating (`⟨w·w', 1⟩ = 0 ≠ ⟨w, w'⟩`), so this rival does not meet a
 Frobenius-form commitment — stated, not hidden; rival (i) does.
-(iii) Generic commutative product / Jordan-type schemas: `Aut` shape
-not verified here and **not relied upon** for the obstruction; listed
-only as further schemas. The Griess algebra itself: `Aut ≅ M`
+(iii) Explicit spin-factor and deformed-coordinate rivals with proved Aut properties are in ROUND_TRIP_CONTRACT.md (algebraic arguments; not kernel-checked). The Griess algebra itself: `Aut ≅ M`
 SUPPLIED.
 
 Conclusion: dimension `196884` + invariant line + unitality +
@@ -749,10 +743,9 @@ compression — not by which route is "true". All four routes are true
   Conway–Norton 1979, "Monstrous moonshine", *Bulletin of the London
   Mathematical Society* — conjectural at statement, proved via
   Borcherds); modular forms / `j` function classical SUPPLIED.
-- Reconstruction: VOA determines `Aut_VOA` (SUPPLIED `≅ M`); character
-  does not determine VOA (§10).
+- Reconstruction: VOA determines `Aut_VOA` (SUPPLIED `≅ M`); character alone is not shown to reconstruct VOA and its specific fibre is not shown nonunique (§10).
 - Compression verdict: VOA axioms are compact; `V♮` existence proof is
-  not. Character `j-744` is maximally compressed and maximally lossy.
+  not. Character j-744 is a coarse graded-dimension report; no extremal claim is proved.
 
 ### Comparison table
 
@@ -761,7 +754,7 @@ compression — not by which route is "true". All four routes are true
 | A Griess | Product on 196884-dim space | Group + rep + lattice input | Yes (SUPPLIED id.) | None as definition; construction input smaller |
 | B Majorana | Axes + fusion law + form | Axial theory + id. theorem | Yes (SUPPLIED id.) | Fusion law tiny; axis existence + id. charged |
 | C Golay/Leech | Code/lattice in dim 24 | Coding, lattices, Conway, twisted sectors | Via A or D construction | Input tiny; machinery large |
-| D Moonshine/VOA | VOA axioms + `V♮` | VOA theory, modularity, Borcherds | Yes (SUPPLIED id.); character alone: no | Axioms compact; existence proof large |
+| D Moonshine/VOA | VOA axioms + `V♮` | VOA theory, modularity, Borcherds | Yes (SUPPLIED id.); character alone: open here | Axioms compact; existence proof large |
 
 Boundary check: routes are not independent — C feeds A and D; B
 axiomatises A's algebra; D contains A as weight-2 space. Counting them
@@ -784,16 +777,16 @@ Coefficient `196884` then reads as `dim V_2` and, via §8.2, as
 `1 + 196883`. The arithmetic is `ARITH`; every other step is SUPPLIED
 analytic/algebraic Term.
 
-### 10.2 Character does not reconstruct the VOA
+### 10.2 Character projection and unresolved reconstruction
 
 Loss chain: `V♮` (VOA) → graded dimensions / character (series) →
-individual coefficients (integers). Each arrow is many-to-one:
+individual coefficients (integers). The second arrow is many-to-one in general; a collision on the specific moonshine VOA fibre is not established:
 
 | Arrow | Fibre contains | Evidence |
 |---|---|---|
 | VOA → character | Non-isomorphic VOAs with same character (general phenomenon; specific `V♮`-character rivals are a subtle uniqueness question — see boundary below) | Finite analogue `KERNEL` `Moonshine.dimension_projection_loses_product` + `FINITE` controls §4; general VOA statement SUPPLIED/open as stated |
 | Character → coefficient `196884` | All series with that coefficient | Trivial countermodels (`ARITH`) |
-| Graded dims → rep characters | Same dimensions, different `M`-action | §8 rivals as modules |
+| Representation character → dimension | Same dimensions, different actions in general | Dimensions do not construct characters |
 | Rep character → group | Non-isomorphic groups, same character table (classical) | SUPPLIED |
 | McKay–Thompson series → element / OPE | Series forgets operator products entirely | By type: series is a function, OPE is algebra data |
 
@@ -801,9 +794,7 @@ Boundary check (honesty fence): whether `V♮` is the *unique* VOA with
 character `j-744` and `V_1 = 0` is a hard uniqueness question in the
 literature (holomorphic VOA classification territory, SUPPLIED);
 this paper does **not** claim a rival VOA with identical character.
-The claim is narrower and sufficient: character data *as a projection*
-does not by itself reconstruct product/OPE/`Aut` without supplementary
-observations + a SUPPLIED uniqueness/identification theorem; finite
+The claim is narrower and sufficient: this paper does not reconstruct product/OPE/Aut from character data; a uniqueness/identification theorem or extra observations would be needed; finite
 countermodels show the projection pattern is lossy in general
 `KERNEL` `Moonshine`: graded products `mulGraded k` on
 `Rat × Rat × Rat` (degrees 0/2/4) share one `dimSeq` while
@@ -816,15 +807,14 @@ bookkeeping only.
 
 ### 10.3 Supplementary observations needed
 
-To ascend from character toward `V♮`/`M`, adjoin at least: graded
+To ascend from character toward `V♮`/`M`, possible additional observations include: graded
 `M`-module structure (McKay–Thompson series for all conjugacy classes,
 not only identity), operator products / fusion rules, automorphism
 group action, and a SUPPLIED identification theorem consuming them.
 Distinguish: graded dimensions (identity trace) vs representation
 characters (class functions) vs McKay–Thompson series (twisted traces
 `Tr(g q^{L0-1})`) vs operator products (algebra) vs automorphism group
-(symmetry). Each is a strictly finer report in general; none is
-definable from the previous without extra commitments.
+(symmetry). Twisted traces refine identity traces on a fixed group. Operator products and actions are different kinds of data; no linear refinement order between all these reports is asserted.
 
 `holds_on`: SUPPLIED moonshine package. Does not establish: moonshine
 conjectures, uniqueness of `V♮`, or any coefficient beyond transcription.
@@ -837,27 +827,28 @@ conjectures, uniqueness of `V♮`, or any coefficient beyond transcription.
 classical group, or an arbitrary automorphism group of an arbitrary
 algebra satisfying steps 1–15?
 
-**Exact obstruction.** Steps 1–14 (§3) are satisfied by constructions
-whose automorphism groups are classical, symmetric, trivial, or other
-sporadics (via their own algebras/representations, SUPPLIED existence).
-Step 15 (nonassociative unital algebra + form) is satisfied by the §8.3
-rivals with `Aut` ≠ `M`. Therefore the conjunction of Aleph commitments
-through step 15 has models with `Aut ≠ M`; no derivation from them can
-select `M`. This is a countermodel obstruction, not a gap in effort:
-selection from current commitments is impossible, in the precise sense
-that the commitments do not entail the conclusion.
+**Exact obstruction on a declared algebra class.** Associative rivals
+do not satisfy actual nonassociativity. The spin-factor family in
+ROUND_TRIP_CONTRACT.md supplies a commutative nonassociative unital
+complex algebra of dimension 196884 with nondegenerate associating
+form and fixed scalar line but infinite full automorphism group.
+A second nonisomorphic product is separated by left-nuclear idempotents.
+The deformed coordinate algebra in ROUND_TRIP_CONTRACT.md improves this:
+its full Aut is exactly S_196884, finite and nonsimple, and its complement
+of the scalar line is faithful and irreducible. This proves nonselection
+from even these explicit constraints (algebraic argument). A rival must
+satisfy every axiom of a specified T before it proves T does not entail
+Aut ≅ M. The itinerary is not such an axiom list; specified fusion,
+minimum-faithful-dimension requirements and other admissions need separate
+testing. No all-17-step nonselection theorem is claimed.
 
-Formally: if `T` = commitments through step 15, and rival `R ⊨ T`
-with `Aut(R) ≇ M`, then `T ⊭ "Aut = M"`. Rivals §8.3 supply `R` (`KERNEL` dimension-2 core + parametric
-argument at 196884); classical examples supply `R` at steps ≤14.
-
-**Smallest additional commitments eliminating rivals** (each currently
+**Candidate additional commitments for eliminating rivals** (each currently
 does all the selecting; none is Aleph-derived):
 
 | Added commitment | Rivals eliminated | Remaining ambiguity | Class |
 |---|---|---|---|
 | Full Griess product (structure constants) | All §8.3 rivals | None for `Aut` (SUPPLIED id.) | Admission + SUPPLIED |
-| Majorana axis generating set + fusion law + form + dimension | Generic/Jordan/classical rivals (as axiomatised) | Identification with `M` still SUPPLIED | Admission + SUPPLIED |
+| Majorana axis generating set + fusion law + form + dimension | Some rivals under verified global axis axioms and generation | Identification with `M` still SUPPLIED | Admission + SUPPLIED |
 | VOA axioms + `V_1=0` + character `j-744` + holomorphicity-type hypotheses | Most VOA rivals | Uniqueness hard/SUPPLIED (§10 fence) | Admission + SUPPLIED |
 | Golay/Leech input + FLM/Griess construction | Rivals not arising from construction | Construction correctness SUPPLIED | Admission + SUPPLIED |
 | Bare stipulation "`Aut ≅ M`" | All | Everything (no construction) | Fiat; excluded |
@@ -925,20 +916,15 @@ nonassociativity, Griess product).
 
 §4: removal chains R0–R7 and G0–G3. Sufficient retained packages:
 full Griess product, VOA structure, Majorana axes — each by SUPPLIED
-identification. Insufficient: module alone, character, dimensions,
-`196884 = 1 + 196883`. Descent is many-to-one from R2 down; descent
-≠ unique ascent.
+identification. Insufficient for general product recovery: module data, dimensions, arithmetic. Faithful action retains the group; the moonshine-character fibre remains open.
 
 ### Item 3 — Where they meet
 
-They meet at the selection obstruction (§11), from opposite sides:
-upward, rivals satisfy all commitments through step 15; downward,
-fibres of forgetful projections contain rivals from R2 down. The
-meeting point is exact: the Griess product / fusion / axis / VOA
-package plus SUPPLIED identification is the unique (among considered
-packages) bridge, and it is imported, not derived. Lift/Forget
-formalism §5; observational adequacy fails for dimension/character/
-invariant projections relative to reconstruction demand.
+The meeting criterion is the typed F/U contract (§5.3).
+Spin-factor rivals block full algebra selection under named constraints;
+the specific moonshine-character fibre is open. Griess/axis/VOA
+packages plus supplied identification are candidate bridges, not a
+unique or minimal bridge. Their hypotheses need independent verification.
 
 ### Item 4 — Every additional commitment
 
@@ -1012,15 +998,16 @@ context §10. No page-level citations asserted.
 
 Standalone project `AlephMonster/` in this directory: core-only Lean,
 **no Mathlib**, `lean-toolchain` = `leanprover/lean4:v4.35.0`, no
-dependencies. Modules (7, smaller than the provisional 12 — Genesis,
-LiftForget, Unit, Scalars, Rivals, Moonshine, Audit; justification in
-the root header): 1,158 lines, **54 theorems**. Clean build
-(`rm -rf .lake lake-manifest.json && lake build`, Lean 4.35.0):
-exit 0, "Build completed successfully (10 jobs)", zero warnings.
-Full log + `#print axioms` output in `AlephMonster/BUILD_RECEIPT.txt`.
+dependencies. Modules (8 — Genesis, LiftForget, Unit, Scalars,
+Rivals, Moonshine, RoundTrip, Audit; justification in the root
+header): 1,320 lines, **66 theorems**. Clean build
+(`rm -rf .lake && lake build`, Lean 4.35.0): exit 0,
+"Build completed successfully (11 jobs)"; also exit 0 under
+Lean 4.33.0. Full log + `#print axioms` output in
+`AlephMonster/BUILD_RECEIPT.txt`.
 No `sorry`/`admit`/custom axioms (grep-verified; word hits are comments
-stating absence). Axiom audit over 48 principal theorems: 11
-axiom-free, 3 `[propext]`, 1 `[propext, Quot.sound]`, 33
+stating absence). Axiom audit over 60 principal theorems: 23
+axiom-free (including all 12 RoundTrip theorems), 3 `[propext]`, 1 `[propext, Quot.sound]`, 33
 `[propext, Classical.choice, Quot.sound]` — the standard core
 footprint inherited through core `Rat` lemmas, reported, not hidden.
 
@@ -1035,7 +1022,10 @@ Scalars (10) — `-1 ≠ 1` in `Rat`, scalar line commutative/associative,
 conditional `euler_transport` from priced `EulerTerm`. Rivals (16) —
 dual vs split, `dimension_unitality_line_do_not_select`. Moonshine
 (7) — graded dimension projection loses product; `196884` arithmetic
-sanity labelled as such.
+sanity labelled as such. RoundTrip (12) — typed F/U composition,
+upper-edge tower iff, fibre-constant demand factorisation,
+collision obstructions, complete fibre residual, FU/UF
+independence witness; all axiom-free.
 
 Exact controls `finite_witness.py` (Python 3.12.3, integers/`Fraction`
 only, no floats): **44/44 PASS**, exit 0 — finite-exhaustive 21,
@@ -1049,8 +1039,7 @@ square-formula equation solving stated with those controls.
 
 ### Item 9 — Exact unresolved boundary
 
-1. **Selection:** no Aleph-native obstruction selecting `M` over rivals
-   (§11). Boundary is countermodel-exact through step 15.
+1. **Selection:** no Aleph-native obstruction selecting M over rivals (§11). Countermodel-exact only for named algebra constraints.
 2. **Identification:** `Aut(G) ≅ M` / `Aut_VOA(V♮) ≅ M` imported;
    hypotheses verification for any Aleph-constructed object not done.
 3. **Scalars:** `ℂ` admitted, not derived; analytic package priced,
@@ -1106,8 +1095,8 @@ verification status as separate columns). Summary:
 | B03 | P2 character `= j-744` | Moonshine | External | `SUPPLIED` |
 | B04 | Steps 1–14 genesis vocabulary | Construction | Argument + finite fragments | `KERNEL`/`FINITE` fragments; vocabulary owned §2.1 |
 | B05 | Step 15 nonassociativity not forced | Rivals exist | §8.3 | `KERNEL` core + parametric argument |
-| B06 | Selection impossible through step 15 | Countermodel obstruction | §11, via B05 | Countermodel-exact as stated |
-| B07 | R2–R7 insufficient to reconstruct | Many-to-one descent | §4, rivals | Mixed |
+| B06 | Nonselection from named algebra constraints | Spin-factor obstruction | §11 and F/U contract | Algebraic argument, not all itinerary axioms |
+| B07 | Demand-relative loss on downward branches | Typed collisions | §4 and F/U contract | Mixed |
 | B08 | Griess/VOA/Majorana packages sufficient | Identification | External | `SUPPLIED` |
 | B09 | `⟨∅⟩=ℂ1` under unital generation only | Generation-relative | §6.2 | `KERNEL` `Unit.generated_empty` (Rat scalars) |
 | B10 | Euler transport on scalar line, no global assoc. | Conditional consequence | §7.2 | `KERNEL` `Scalars.euler_transport` (priced Term) |
@@ -1117,7 +1106,7 @@ verification status as separate columns). Summary:
 | B14 | `dim W=196883` | Dimension arithmetic | §8.2 | `ARITH` |
 | B15 | `W` irreducible; `196883` minimal faithful | Rep theory of `M` | External | `SUPPLIED` |
 | B16 | Rivals: same dim+line, different `Aut` | Non-uniqueness | §8.3 | `KERNEL` dim-2 + parametric argument |
-| B17 | Character does not reconstruct VOA (projection sense) | Lossy projection | §10 + fence | Mixed/`SUPPLIED` |
+| B17 | General character projection loss; specific moonshine fibre open | Conditional reconstruction | §10 + fence | Mixed/`SUPPLIED` |
 | B18 | No net compression vs conventional | Accounting | §12 | Argument |
 | B19 | Lift/Forget classification | Formalism | §5 | Definitions + `KERNEL` `LiftForget` core |
 | B20 | Monster construction complete | — | **Not claimed** | — |

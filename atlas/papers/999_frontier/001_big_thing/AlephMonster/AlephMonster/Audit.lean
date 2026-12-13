@@ -14,6 +14,7 @@ import AlephMonster.Unit
 import AlephMonster.Scalars
 import AlephMonster.Rivals
 import AlephMonster.Moonshine
+import AlephMonster.RoundTrip
 
 #print axioms AlephMonster.Genesis.ne_of_irrefl_witness
 #print axioms AlephMonster.Genesis.exists_two_distinct_of_irrefl_witness
@@ -68,3 +69,16 @@ import AlephMonster.Moonshine
 #print axioms AlephMonster.Moonshine.no_graded_mul_map_one_to_zero
 #print axioms AlephMonster.Moonshine.arithmetic_sanity_196884
 #print axioms AlephMonster.Moonshine.arithmetic_sanity_196883
+
+#print axioms AlephMonster.RoundTrip.fu_compose
+#print axioms AlephMonster.RoundTrip.uf_compose
+#print axioms AlephMonster.RoundTrip.uf_compose_iff
+#print axioms AlephMonster.RoundTrip.uf_iff_injective
+#print axioms AlephMonster.RoundTrip.factors_iff_fiberConstant
+#print axioms AlephMonster.RoundTrip.collision_blocks_factors
+#print axioms AlephMonster.RoundTrip.collision_blocks_uf
+#print axioms AlephMonster.RoundTrip.uniqueLift_of_inverse
+#print axioms AlephMonster.RoundTrip.unpack_pack
+#print axioms AlephMonster.RoundTrip.pack_unpack
+#print axioms AlephMonster.RoundTrip.notOnto_uf
+#print axioms AlephMonster.RoundTrip.notOnto_not_fu
