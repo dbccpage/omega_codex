@@ -38,6 +38,41 @@ def _block_network(monkeypatch):
     yield
 
 
+def _resolve_wave0_source(rel: str) -> Path:
+    direct = REPO_ROOT / rel
+    if direct.is_file():
+        return direct
+    prefix = "experiments/anomalon/omega_engine_moscow/"
+    if rel.startswith(prefix):
+        archived = MOSCOW_ROOT / "_archive" / "wave0_v13" / rel[len(prefix):]
+        if archived.is_file():
+            return archived
+    raise FileNotFoundError(f"Wave 0 source missing in worktree and _archive/wave0_v13: {rel}")
+
+
+@pytest.fixture
+def wave0_repo(tmp_path, monkeypatch):
+    repo = tmp_path / "wave0_fixture_repo"
+    moscow = repo / "experiments" / "anomalon" / "omega_engine_moscow"
+    moscow.mkdir(parents=True, exist_ok=True)
+    for rel in sorted(m.WAVE0_PATHS):
+        dst = repo / rel
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        dst.write_bytes(_resolve_wave0_source(rel).read_bytes())
+    cal_src = MOSCOW_ROOT / "woland" / "002_first_consolidation.md"
+    if cal_src.is_file():
+        cal_dst = moscow / "woland" / "002_first_consolidation.md"
+        cal_dst.parent.mkdir(parents=True, exist_ok=True)
+        cal_dst.write_bytes(cal_src.read_bytes())
+    rows = ["name\tlocation\ttype\tstructure\trelation\tbecause"]
+    for rel in sorted(m.WAVE0_PATHS):
+        rows.append(f"{Path(rel).name}\tomega_engine/moscow\tOMEGA_ENGINE\tomega_engine\tdefines\tfixture")
+    (moscow / "_omega_engine_files_sorted.tsv").write_text("\n".join(rows) + "\n", encoding="utf-8")
+    monkeypatch.setattr(m, "get_git_head_and_dirty", lambda _root: ("a" * 40, set()))
+    monkeypatch.setattr(m, "get_tracked_paths", lambda _root: set(m.WAVE0_PATHS))
+    return repo, moscow
+
+
 def _sha(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
@@ -138,9 +173,8 @@ def test_segment_ranges_edge_and_real_files():
     check(b"", 16)
     check(b"single line no newline", 16)
     check("🌍🌍🌍\nsecond 🌍 line\n".encode("utf-8"), 16)
-    wave0_dir = REPO_ROOT / "experiments" / "anomalon" / "omega_engine_moscow" / "omega_engine" / "moscow"
     for fname in ("001_the_omega_engine.md", "textbook.md"):
-        fpath = wave0_dir / fname
+        fpath = _resolve_wave0_source(f"experiments/anomalon/omega_engine_moscow/omega_engine/moscow/{fname}")
         assert fpath.is_file(), fpath
         raw = fpath.read_bytes()
         ranges = m.segment_ranges(raw, 4096)
@@ -355,14 +389,15 @@ def test_r07_budget_and_calibration_gates(monkeypatch):
         m.check_prompt_gates("sys", "contains CALIBRATION_CONCEPTS here", 10)
 
 
-def test_r07_fold_and_output_budget_controls(tmp_path, monkeypatch):
+def test_r07_fold_and_output_budget_controls(tmp_path, monkeypatch, wave0_repo):
+    repo_root, moscow_root = wave0_repo
     bad_out = _namespace(wave="0", out_dir=str(tmp_path / "bad_out"), stop_after="l0", max_context_tokens=1000, max_output_tokens=1000)
     with pytest.raises(ValueError, match="max_output_tokens"):
-        m.cmd_run(bad_out, REPO_ROOT, MOSCOW_ROOT, api_key="")
+        m.cmd_run(bad_out, repo_root, moscow_root, api_key="")
 
     bad_fold = _namespace(wave="0", out_dir=str(tmp_path / "bad_fold"), stop_after="l0", max_fold_tokens=0)
     with pytest.raises(ValueError, match="max_fold_tokens"):
-        m.cmd_run(bad_fold, REPO_ROOT, MOSCOW_ROOT, api_key="")
+        m.cmd_run(bad_fold, repo_root, moscow_root, api_key="")
 
     seen_l2_tokens = []
 
@@ -405,13 +440,14 @@ def test_r07_fold_and_output_budget_controls(tmp_path, monkeypatch):
         max_batch_tokens=2000,
         workers=1,
     )
-    m.cmd_run(ns, REPO_ROOT, MOSCOW_ROOT, api_key="k")
+    m.cmd_run(ns, repo_root, moscow_root, api_key="k")
     assert len(seen_l2_tokens) >= 2
     assert all(tok <= 700 for tok, _ in seen_l2_tokens)
     assert all(mo == 16384 for _, mo in seen_l2_tokens)
 
 
-def test_l4_intra_structure_record_splitting(tmp_path, monkeypatch):
+def test_l4_intra_structure_record_splitting(tmp_path, monkeypatch, wave0_repo):
+    repo_root, moscow_root = wave0_repo
     l4_calls = []
 
     def fake_call_openrouter(api_key=None, model=None, system_prompt=None, user_prompt=None, temperature=0.0, max_tokens=8192, **kwargs):
@@ -481,7 +517,7 @@ def test_l4_intra_structure_record_splitting(tmp_path, monkeypatch):
         max_file_bytes=16000,
         workers=1,
     )
-    m.cmd_run(ns, REPO_ROOT, MOSCOW_ROOT, api_key="k")
+    m.cmd_run(ns, repo_root, moscow_root, api_key="k")
     assert len(l4_calls) >= 2
     assert all(tok <= 16000 for tok in l4_calls)
     ci = json.loads((out_dir / "distillation" / "core_invariants.json").read_text(encoding="utf-8"))
@@ -502,7 +538,8 @@ def test_select_excerpt_group_respects_array_json_budget():
     assert len(selected) > 0 and dropped > 0
 
 
-def test_end_to_end_mock_provider(tmp_path, monkeypatch):
+def test_end_to_end_mock_provider(tmp_path, monkeypatch, wave0_repo):
+    repo_root, moscow_root = wave0_repo
     calls = []
     dropped_ids = []
 
@@ -583,7 +620,7 @@ def test_end_to_end_mock_provider(tmp_path, monkeypatch):
     monkeypatch.setattr(m.time, "sleep", lambda *a, **k: None)
     out_dir = tmp_path / "run"
     ns = _namespace(wave="0", out_dir=str(out_dir), stop_after="l4", models=list(m.DEFAULT_FREE_MODELS), final_models=list(m.HELD_OUT_FINAL_MODELS), use_final_paid=False, workers=1)
-    m.cmd_run(ns, REPO_ROOT, MOSCOW_ROOT, api_key="test-key")
+    m.cmd_run(ns, repo_root, moscow_root, api_key="test-key")
     assert calls
     for system_prompt, user_prompt, max_tokens in calls:
         assert m.estimate_tokens(system_prompt) + m.estimate_tokens(user_prompt) + int(max_tokens or 0) <= m.CONTEXT_TOKEN_LIMIT
@@ -634,13 +671,14 @@ def test_end_to_end_mock_provider(tmp_path, monkeypatch):
         assert re.search(rf"{re.escape(fname)}[^\n]*segment=\d+/([2-9]|\d{{2,}})", joined), fname
 
 
-def test_stop_after_l0_and_incomplete(tmp_path, monkeypatch):
+def test_stop_after_l0_and_incomplete(tmp_path, monkeypatch, wave0_repo):
+    repo_root, moscow_root = wave0_repo
     def _fail(*args, **kwargs):
         raise AssertionError("provider must not be called for l0")
     monkeypatch.setattr(m, "call_openrouter", _fail)
     out_dir = tmp_path / "run0"
     ns = _namespace(wave="0", out_dir=str(out_dir), stop_after="l0")
-    m.cmd_run(ns, REPO_ROOT, MOSCOW_ROOT, api_key="")
+    m.cmd_run(ns, repo_root, moscow_root, api_key="")
     assert list(out_dir.rglob("source_manifest.json"))
     assert list(out_dir.rglob("batches.tsv"))
     out2 = tmp_path / "run_incomplete"
@@ -648,7 +686,7 @@ def test_stop_after_l0_and_incomplete(tmp_path, monkeypatch):
     (out2 / "INCOMPLETE.json").write_text("{}", encoding="utf-8")
     ns2 = _namespace(wave="0", out_dir=str(out2), stop_after="l0")
     with pytest.raises(RuntimeError, match="partial outputs ineligible for reuse"):
-        m.cmd_run(ns2, REPO_ROOT, MOSCOW_ROOT, api_key="")
+        m.cmd_run(ns2, repo_root, moscow_root, api_key="")
 
 
 def test_calibration_isolation():
@@ -661,7 +699,8 @@ def test_calibration_isolation():
         assert "003" not in str(p)
 
 
-def test_r10_cache_binding_stale_regeneration(tmp_path, monkeypatch):
+def test_r10_cache_binding_stale_regeneration(tmp_path, monkeypatch, wave0_repo):
+    repo_root, moscow_root = wave0_repo
     assert m.cache_binding("L1", {"a": 1}, "head1", ["x/model:free"]) == m.cache_binding("L1", {"a": 1}, "head1", ["x/model:free"])
     assert m.cache_binding("L1", {"a": 1}, "head1", ["x/model:free"]) != m.cache_binding("L1", {"a": 1}, "head2", ["x/model:free"])
     assert m.cache_binding("L1", {"a": 1}, "head1", ["x/model:free"]) != m.cache_binding("L1", {"a": 2}, "head1", ["x/model:free"])
@@ -678,11 +717,11 @@ def test_r10_cache_binding_stale_regeneration(tmp_path, monkeypatch):
     monkeypatch.setattr(m.time, "sleep", lambda *a, **k: None)
     out_dir = tmp_path / "run_cache"
     ns = _namespace(wave="0", out_dir=str(out_dir), stop_after="l1", max_batches=2, workers=1)
-    m.cmd_run(ns, REPO_ROOT, MOSCOW_ROOT, api_key="k")
+    m.cmd_run(ns, repo_root, moscow_root, api_key="k")
     first_count = len(calls)
     assert first_count >= 1
     calls.clear()
-    m.cmd_run(ns, REPO_ROOT, MOSCOW_ROOT, api_key="k")
+    m.cmd_run(ns, repo_root, moscow_root, api_key="k")
     assert len(calls) == 0
     cache_files = sorted((out_dir / "l1").glob("*.json"))
     assert cache_files
@@ -692,7 +731,7 @@ def test_r10_cache_binding_stale_regeneration(tmp_path, monkeypatch):
     data["binding"] = "stale-bogus"
     first_cache.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
     calls.clear()
-    m.cmd_run(ns, REPO_ROOT, MOSCOW_ROOT, api_key="k")
+    m.cmd_run(ns, repo_root, moscow_root, api_key="k")
     assert len(calls) >= 1
 
 
@@ -736,7 +775,8 @@ def test_r12_model_authorization(monkeypatch):
     assert called == []
 
 
-def test_termination_noncompressing_mock(tmp_path, monkeypatch):
+def test_termination_noncompressing_mock(tmp_path, monkeypatch, wave0_repo):
+    repo_root, moscow_root = wave0_repo
     l2_calls = []
 
     def fake(api_key=None, model=None, system_prompt=None, user_prompt=None, temperature=0.0, max_tokens=8192, **kwargs):
@@ -776,29 +816,30 @@ def test_termination_noncompressing_mock(tmp_path, monkeypatch):
     out_dir = tmp_path / "run_term"
     ns = _namespace(wave="0", out_dir=str(out_dir), stop_after="l2", max_context_tokens=12000, max_batch_tokens=2000, max_fold_calls=2, workers=1)
     with pytest.raises(m.BudgetObstruction):
-        m.cmd_run(ns, REPO_ROOT, MOSCOW_ROOT, api_key="k")
+        m.cmd_run(ns, repo_root, moscow_root, api_key="k")
     assert len(l2_calls) <= 2
 
 
-def test_sealed_wave0(tmp_path, monkeypatch):
+def test_sealed_wave0(tmp_path, monkeypatch, wave0_repo):
+    repo_root, moscow_root = wave0_repo
     bad_plan_dir = tmp_path / "plan_bad_extra"
     ns_bad_plan = _namespace(wave="0", out_dir=str(bad_plan_dir), extra_roots="experiments/anomalon/omega_engine_moscow/woland")
     with pytest.raises(ValueError, match="M-01|extra_roots|Wave 0"):
-        m.cmd_plan(ns_bad_plan, REPO_ROOT, MOSCOW_ROOT)
+        m.cmd_plan(ns_bad_plan, repo_root, moscow_root)
 
     bad_run_dir = tmp_path / "run_bad_extra"
     ns_bad_run = _namespace(wave="0", out_dir=str(bad_run_dir), stop_after="l0", extra_roots="experiments/anomalon/omega_engine_moscow/woland")
     with pytest.raises(ValueError, match="M-01|extra_roots|Wave 0"):
-        m.cmd_run(ns_bad_run, REPO_ROOT, MOSCOW_ROOT, api_key="")
+        m.cmd_run(ns_bad_run, repo_root, moscow_root, api_key="")
 
     missing_extra_dir = tmp_path / "plan_missing_extra"
     ns_missing_extra = _namespace(wave="1", out_dir=str(missing_extra_dir), extra_roots="nonexistent_extra_root_xyz")
     with pytest.raises(FileNotFoundError, match="M-02|missing"):
-        m.cmd_plan(ns_missing_extra, REPO_ROOT, MOSCOW_ROOT)
+        m.cmd_plan(ns_missing_extra, repo_root, moscow_root)
 
     out_dir = tmp_path / "run_sealed"
     ns = _namespace(wave="0", out_dir=str(out_dir), stop_after="l0", extra_roots="")
-    m.cmd_run(ns, REPO_ROOT, MOSCOW_ROOT, api_key="")
+    m.cmd_run(ns, repo_root, moscow_root, api_key="")
     manifest_candidates = list(out_dir.rglob("source_manifest.json"))
     assert manifest_candidates
     text = manifest_candidates[0].read_text(encoding="utf-8").strip()
@@ -818,4 +859,50 @@ def test_sealed_wave0(tmp_path, monkeypatch):
     out2 = tmp_path / "run_sealed_bad"
     ns2 = _namespace(wave="0", out_dir=str(out2), stop_after="l0", extra_roots="")
     with pytest.raises(RuntimeError, match="missing|unexpected|sealed"):
-        m.cmd_run(ns2, REPO_ROOT, MOSCOW_ROOT, api_key="")
+        m.cmd_run(ns2, repo_root, moscow_root, api_key="")
+
+
+def test_archive_and_restore_option_b(tmp_path):
+    repo = tmp_path / "repo"
+    moscow = repo / "experiments" / "anomalon" / "omega_engine_moscow"
+    src_file = moscow / "woland" / "spec.md"
+    extra_file = repo / "anomalon" / "omega_engine" / "live.md"
+    src_file.parent.mkdir(parents=True, exist_ok=True)
+    extra_file.parent.mkdir(parents=True, exist_ok=True)
+    src_bytes = b"# Spec\nbody\n"
+    extra_bytes = b"# Live\n"
+    src_file.write_bytes(src_bytes)
+    extra_file.write_bytes(extra_bytes)
+
+    run_dir = moscow / "analyze_routine" / "runs" / "test_run_b"
+    dist = run_dir / "distillation"
+    dist.mkdir(parents=True, exist_ok=True)
+    (dist / "freeze.json").write_text("{}", encoding="utf-8")
+    (dist / "core_invariants.json").write_text(json.dumps({"meta": {"run_completeness": "FULL", "stop_after": "l4"}}), encoding="utf-8")
+    (dist / "source_manifest.json").write_text(json.dumps([
+        {"path": "experiments/anomalon/omega_engine_moscow/woland/spec.md", "sha256": _sha(src_bytes), "bytes": len(src_bytes), "origin_is_extra_root": False},
+        {"path": "anomalon/omega_engine/live.md", "sha256": _sha(extra_bytes), "bytes": len(extra_bytes), "origin_is_extra_root": True},
+    ]), encoding="utf-8")
+
+    # Dry-run leaves source intact and writes no archive_manifest.json
+    m.cmd_archive(_namespace(out_dir=str(run_dir), apply=False), repo, moscow)
+    assert src_file.is_file()
+    assert not (dist / "archive_manifest.json").exists()
+
+    # Apply moves Moscow file to _archive/<run_id>/... and leaves extra root untouched
+    m.cmd_archive(_namespace(out_dir=str(run_dir), apply=True), repo, moscow)
+    archived = moscow / "_archive" / "test_run_b" / "woland" / "spec.md"
+    assert not src_file.exists()
+    assert archived.read_bytes() == src_bytes
+    assert extra_file.read_bytes() == extra_bytes
+    assert (dist / "archive_manifest.json").is_file()
+
+    # Restore moves file back byte-identical and cleans _archive/<run_id>
+    m.cmd_restore(_namespace(out_dir=str(run_dir), apply=True), repo, moscow)
+    assert src_file.read_bytes() == src_bytes
+    assert not archived.exists()
+
+    # Incomplete run must fail closed
+    (dist / "core_invariants.json").write_text(json.dumps({"meta": {"run_completeness": "PARTIAL", "stop_after": "l4"}}), encoding="utf-8")
+    with pytest.raises(RuntimeError, match="FULL"):
+        m.cmd_archive(_namespace(out_dir=str(run_dir), apply=True), repo, moscow)
