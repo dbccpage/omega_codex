@@ -226,3 +226,12 @@ Combined:
 'Aleph.Discovery.SixPredicates.sep_observationalZero_projectedMotion' does not depend on any axioms
 'Aleph.Discovery.SixPredicates.sep_observationalZero_compositionDefect' does not depend on any axioms
 'Aleph.Discovery.SixPredicates.sep_observationalZero_literalInvariance' does not depend on any axioms
+
+Piece 4 CoveringDescent: 31 theorems, 7 axiom-free
+(delta2_delta1_residual_six, diamond_agreement_not_flat,
+diamond_path_independence, normal_form_mixed_terms_essential,
+scalar_diamond_curvature, weighted_ls_not_max_solver,
+weighted_max_attained); Classical.choice in 3 (flat_iff,
+scalar_diamond_flat_iff via omega; cokernel_two_rat_solvable
+via Rat core); rest propext/Quot.sound only. Both toolchains
+exit 0. Combined campaign: 182 theorems.

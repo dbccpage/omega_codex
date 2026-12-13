@@ -1,4 +1,10 @@
-# Control counts — controls_fiber.py + controls_width.py + controls_six.py
+# Control counts — fiber + width + six + covering
+
+> **Current (piece 4).** `controls_covering.py` **147,542**
+> (E 147,535 / W 6 / S 1) exact Int/Fraction: Thm3.2/Cor3.3
+> exhaustive, flat coboundary iff vs brute section search,
+> delta2K/delta2delta1/d2K, normal form/gauge, cokernel
+> parity, weighted-max/LS Fraction grids, residual-6 witness.
 
 > **Current (piece 3, 2026-12-13).** `controls_six.py` **28,029**
 > passed (E 27,956 / W 73 / S 0): exhaustive 256 maps x 15 zero

@@ -143,6 +143,7 @@ import Aleph.Discovery.PartitionAppendObstruction
 import Aleph.Discovery.FiberDescent
 import Aleph.Discovery.FiberWidth
 import Aleph.Discovery.SixPredicates
+import Aleph.Discovery.CoveringDescent
 import Aleph.«0.8.2.0.0.PassageCertificates»
 import Aleph.«0.8.2.1.0.QuotientClassifiers»
 import Aleph.«0.8.2.1.1.RepairWitnesses»

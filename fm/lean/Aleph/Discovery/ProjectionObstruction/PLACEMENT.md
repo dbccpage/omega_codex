@@ -246,3 +246,10 @@ difference ZeroRel owner (not duplicated); separation models are
 Discovery fixtures. Queue: piece 4 = 060 descent/cokernel;
 then 020 countermodels + 050 fixtures; 070 + 010 Thm 5.16;
 080/090 fetch + 100/120 claim split; analytic Terms closure.
+
+Piece 4 (060): CoveringDescent Discovery-local pending review;
+promotion home obstruction/refinement owners as pieces 1-3.
+No Aleph curvature/cokernel owner found (search_code: cokernel
+only campaign docs); Cochain/IntegerCochains triangle fixtures
+distinct (flat by construction); Pfp Gluing pairwise-vs-triple
+verdict compatible, different carrier.

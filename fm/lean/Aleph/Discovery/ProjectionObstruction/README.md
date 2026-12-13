@@ -1,5 +1,18 @@
 # Projection Obstruction → Discovery expansion
 
+> **Current state (piece 4, 2026-12-13).** 060 manuscript
+> fetched in full; new `../CoveringDescent.lean` (31 theorems,
+> 7 axiom-free, choice in 3 via omega/Rat core lemmas, both
+> Lean 4.33.0 and 4.35.0): curvature/flat locus, d1d0=K,
+> diamond path-independence + converse failure, flat coboundary
+> iff, d2K boundary, delta2K=0, Thm3.7 formula + residual-6,
+> normal form + gauge conjugation, cokernel[2] int-vs-rat,
+> weighted-max M>=1/2 attained + LS point scoring 2/3.
+> Controls `controls_covering.py` 147,542 exact. Thm3.5
+> withdrawn to FiberDescent; Thm4.3 LP duality priced external;
+> 4.1 all-degree algebra and general-poset/Banach forms owed.
+> Ledger 117 rows, B060 updated in place.
+
 > **Current state (piece 3, 2026-12-13).** PR #1274 merged
 > (head `17a7a082`); piece 3 on branch `arlo/discovery-po-piece3`
 > from main `49e1c47d`. New `../SixPredicates.lean`: 110's six
