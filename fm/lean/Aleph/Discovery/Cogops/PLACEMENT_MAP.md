@@ -26,7 +26,7 @@ bounded; durability open). No canonical two-rule / S^n claim.
 Counting consolidation map: single owner
 `Priced.profile_counting_bound` (PricedRefinement) backs
 piece-2 `side_bits_lower_bound` and Handoff §1 bounds via
-import + alias; teaching/capacity counts are
+import (alias retired promotion pass); teaching/capacity counts are
 GF2/product arguments, not profile counting. Owner
 `Aleph.ReportCapacity.fin_pigeonhole` not reproved.
 
@@ -48,17 +48,22 @@ GF2/product arguments, not profile counting. Owner
 
 ## Ordered queue
 
-Promotion only (Jeremy's call). Fourth-review recommendation:
-close Discovery PR before further modules; next canonical
-ownership/integration. Checklist:
-1. Rebase/merge decision vs moved main (mergeable unstable =
-   CI failing pre-existing at base, not conflict).
-2. Wire Cogops into `Aleph.lean` imports + lakefile roots;
-   aggregate lake build + import-boundary (never established).
-3. Counting-owner consolidation: single
-   `Priced.profile_counting_bound`, retire Handoff alias.
-4. Replace restatements with owner imports (Obstruction/
-   Refinement/Relation.CriterionRefines/LggrVIII names fenced);
-   move settled files beside owners.
-5. CI equivalence re-established at promotion head; unrelated
-   CI not repaired here.
+Promotion pass done 2026-12-13 (Jeremy-authorized); merge
+remains Jeremy's call. Checklist disposition:
+1. DONE merge-main: current main 6205e723 merged clean
+   (d700a063), no force/rebase-rewrite.
+2. DONE wiring: 8 Cogops imports Aleph.lean lines 155-162;
+   no lakefile change (roots=["Aleph"]); isolated lake build +
+   joint/co-import PASS both toolchains; aggregate
+   `lake build Aleph` + full-tree import-boundary NOT run
+   (no full checkout; CI pr-fast runs checker, unreadable 403).
+3. DONE counting consolidation: Handoff alias retired, single
+   owner Priced.profile_counting_bound.
+4. PARTIAL owner imports: Obstructed/Factors abbrev owner
+   Aleph.Obstruction shapes; Adequate (=FiberConstant) and
+   Priced.Refines (=FiberDescent.Refines) aliasing fenced
+   (import-weight/owner-choice); files stay Discovery annex,
+   relocation beside owners not done (Jeremy's call).
+5. DONE CI equivalence by tree evidence at main 6205e723
+   (omega_engine/ absent yet referenced by pr-fast; zip.ts
+   moved); unrelated CI not repaired.

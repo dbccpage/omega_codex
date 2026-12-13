@@ -104,19 +104,13 @@ def SummaryDecidesAll {S M C Q : Type} (summary : S → M)
 def FutureEquiv {S C Q : Type} (answer : S → C → Q) (s t : S) : Prop :=
   ∀ c, answer s c = answer t c
 
-/-- Shared finite-profile counting bound: single owner is
-    `Aleph.Discovery.Cogops.Priced.profile_counting_bound`
-    (PricedRefinement, imported above; counting consolidation,
-    PR #1275 review). This alias preserves the Handoff name; it
-    is not a second implementation. Every §1 state/width bound
-    is that lemma plus a separation fact. -/
-theorem profile_counting_bound {S P : Type} {code : S → Nat}
-    {profile : S → P} {m : Nat} (hm : ∀ s, code s < m)
-    (l : List S) (hdistinct : (l.map profile).Nodup)
-    (hsep : ∀ x ∈ l, ∀ z ∈ l, profile x ≠ profile z →
-      code x ≠ code z) :
-    l.length ≤ m :=
-  Aleph.Discovery.Cogops.Priced.profile_counting_bound hm l hdistinct hsep
+/- Counting consolidation (promotion pass): the shared
+   finite-profile counting bound has a single owner,
+   `Aleph.Discovery.Cogops.Priced.profile_counting_bound`
+   (PricedRefinement, imported above). The former Handoff alias
+   of the same name/statement is retired; §1 callers below use
+   the owner directly. Every §1 state/width bound is that lemma
+   plus a separation fact. -/
 
 /-- Separation necessity: states sharing a context but differing in
     answer need distinct summaries. This is the owned adequacy
@@ -144,7 +138,7 @@ theorem summary_states_lower_bound {S C Q : Type} {summary : S → Nat}
     (hctx : ∀ x ∈ l, context x = c)
     (hdistinct : (l.map answer).Nodup) :
     l.length ≤ m :=
-  profile_counting_bound hm l hdistinct
+  Aleph.Discovery.Cogops.Priced.profile_counting_bound hm l hdistinct
     (fun x hx z hz hne =>
       summary_separates h (by rw [hctx x hx, hctx z hz]) hne)
 
@@ -242,7 +236,7 @@ theorem summaryAll_states_lower_bound {S C Q : Type}
     {m : Nat} (hm : ∀ s, summary s < m)
     (l : List S) (hdistinct : (l.map answer).Nodup) :
     l.length ≤ m := by
-  apply profile_counting_bound hm l hdistinct
+  apply Aleph.Discovery.Cogops.Priced.profile_counting_bound hm l hdistinct
   intro x _ z _ hne hs
   exact hne (funext (summaryAll_equal_future_equiv h hs))
 
@@ -662,7 +656,6 @@ end Aleph.Discovery.Cogops.Handoff
 #print axioms Aleph.Discovery.Cogops.Handoff.panel_distance_necessary
 #print axioms Aleph.Discovery.Cogops.Handoff.bool_isolates_at_most_one
 #print axioms Aleph.Discovery.Cogops.Handoff.one_function_one_docket
-#print axioms Aleph.Discovery.Cogops.Handoff.profile_counting_bound
 #print axioms Aleph.Discovery.Cogops.Handoff.summaryAll_separates
 #print axioms Aleph.Discovery.Cogops.Handoff.summaryAll_equal_future_equiv
 #print axioms Aleph.Discovery.Cogops.Handoff.colliding_summaryAll_cannot_decide

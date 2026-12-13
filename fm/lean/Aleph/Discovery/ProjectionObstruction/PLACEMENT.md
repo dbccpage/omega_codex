@@ -1,6 +1,23 @@
 # Placement map — 003 Projection Obstruction into Aleph.Discovery (piece 1)
 
 AuthorityEffect: None. Base `cf80c893245e0de65906f4d519d406d766444569`.
+
+Piece 8 placement (2026-12-13): 080/090/120 finite residue in
+Discovery/CertifiedHolonomy.lean, Discovery-local pending review.
+No holonomy/indefinite owner recovered; COGOPS 080 counts cited
+not duplicated; circulation (additive) separated from
+CoveringDescent curvature (multiplicative). Analytic quantum/
+spacetime content priced Terms; 100 is evidence artifact only.
+All 010-130 statement-level; promotion/analytic-Terms closure
+are the remaining queue, Jeremy's calls.
+
+Piece 7 placement (2026-12-13): 030/040 finite residue in
+Discovery/MCompatibleGauge.lean, Discovery-local pending
+review. Canonical owners recovered: MaximalGaugeEndpoint
+(030 endpoint), PlanarRotationGauge (040 radial step),
+SignedCoordinateGauge (020/030 scalar) — promotion would
+join residue to those owners, not create a parallel gauge
+foundation. Analytic classifications priced Terms.
 Relationship and verification status are separate fields throughout
 (`CLAIM_LEDGER.tsv`); nothing below promotes a proposed relationship to a
 verified one.
@@ -235,3 +252,25 @@ width-iff scope, boundary necessity, toolchain pin unknown):
 - Toolchain: compiled under both 4.33.0 (pin) and 4.35.0,
   identical axiom footprints; earlier "pin compatibility
   unverified" notes above are superseded.
+
+## Piece 3 placement (2026-12-13)
+
+`SixPredicates.lean` stays Discovery-local pending review, like
+FiberDescent/FiberWidth at their pieces. Placement if promoted:
+selected-map/descent predicates join TransformationDescent's
+neighbourhood; quotient statements bridge to the primitive-
+difference ZeroRel owner (not duplicated); separation models are
+Discovery fixtures. Queue: piece 4 = 060 descent/cokernel;
+then 020 countermodels + 050 fixtures; 070 + 010 Thm 5.16;
+080/090 fetch + 100/120 claim split; analytic Terms closure.
+
+Piece 4 (060): CoveringDescent Discovery-local pending review;
+promotion home obstruction/refinement owners as pieces 1-3.
+No Aleph curvature/cokernel owner found (search_code: cokernel
+only campaign docs); Cochain/IntegerCochains triangle fixtures
+distinct (flat by construction); Pfp Gluing pairwise-vs-triple
+verdict compatible, different carrier.
+
+Piece 5 (2026-12-13): 020+050 manuscripts fetched full; GaugeCountermodels.lean Discovery-local (58 thms, 0 choice); CE1-CE4 exact, CE5 finite-settled/real-open, 050 swap/triangle/PhiQ/non-selection/TV/stochastic finite cores, analytic quantum priced. Promotion homes unchanged (gauge/obstruction owners), Jeremy's call.
+
+Piece 6 (2026-12-13): 070+010 manuscripts fetched full; HigherCellOnset.lean Discovery-local (52 thms, 13 axiom-free, choice in 18 grind/omega/simp-induced + classical onset search + Rat cokernel reuse, identical 4.33.0/4.35.0); Hodge triangle, (1,1,-2) exact correction, graded-square sign flip, chain-retraction defect 2-vs-0, cokernel[2] same-as-060 reused, Thm5.16 recurrence onset core with f(m)=0 correction; controls_higher.py 23,586 exact; analytic/dynamics/quantum priced. Combined audit 292 thms.

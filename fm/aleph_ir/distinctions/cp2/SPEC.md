@@ -101,8 +101,10 @@ uniqueness, totality).
 
 Two states are **equivalent** iff no finite operation sequence distinguishes
 them, where a sequence distinguishes iff the observed endpoints differ:
-exactly one side refuses during it, or both sides reach states whose readout
-vectors (all readouts, exact scalar equality) differ. The empty sequence
+exactly one side refuses during it, both refuse at different steps, or both
+sides reach states whose readout vectors (all readouts, exact scalar equality)
+differ. In the different-step case the earlier refusal already supplies a
+shorter separating prefix. The empty sequence
 distinguishes exactly when the readout vectors already differ.
 
 The solver computes the partition into equivalence classes by partition
@@ -155,7 +157,8 @@ per refinement signature computation, and per BFS pair expansion). If the
 work exceeds the budget the solver emits a receipt with
 `status: "BUDGET_EXHAUSTED"` (digest, budget, work used; **no** blocks or
 witnesses, hence no quotient claim) and exits 3. The checker rejects any
-non-`SUCCESS` receipt. Budget exhaustion is never reported as success, and a
+non-`SUCCESS` receipt. The work counter is solver-reported metadata checked
+for range, not an independently certified runtime bound. Budget exhaustion is never reported as success, and a
 partial partition is never emitted.
 
 ## 7. Exit codes

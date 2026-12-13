@@ -1,5 +1,7 @@
 # MUSE-IR-004 Checkpoint 4 — Report
 
+**Historical report:** recorded metrics and the legacy 564-byte receipt refer to the pre-integration prototype. CP4 now uses the CP2 solver/checker and input-bound v1 receipt via `core.py`/`run.py`. The legacy receipt has been retired; these historical metrics are not current verification receipts.
+
 AuthorityEffect: None. Nothing pushed. Work confined to `~/workspace/muse_ir004/cp4/`.
 
 **Starting state / self-containment.** At start, `cp2/` contained only an

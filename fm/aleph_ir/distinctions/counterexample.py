@@ -5,15 +5,14 @@ K(x) = position-equality report: first-occurrence labels (aleph_ir.obstruction
 .partition_word) together with the position-equality relation.  Marked variant
 K_P(x) additionally marks positions whose literal lies in P.
 
-Run from staging root:  cd ~/workspace/aleph_ir/fm/aleph_ir && \
-  python3 ~/workspace/muse_ir004/cp1/counterexample.py
+Run: python3 fm/aleph_ir/distinctions/counterexample.py from repository root.
 AuthorityEffect: None. Finite executable evidence only.
 """
 import itertools
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path.home() / "workspace/aleph_ir/fm/aleph_ir"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from aleph_ir.obstruction import partition_word, llr_append_example, find_obstructions
 from aleph_ir.refine import llr_append_refinement
 from aleph_ir import llr

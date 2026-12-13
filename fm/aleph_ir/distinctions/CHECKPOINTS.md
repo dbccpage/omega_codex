@@ -1,5 +1,7 @@
 # MUSE-IR-004 — Which distinctions must survive? Checkpoints
 
+**Integration repair (PR #1286):** The checkpoint records below are historical author reports, not new verification receipts. CP4 now delegates to CP2; the legacy CP4 receipt was retired. The old staging and toolchain claims remain scoped to the original runs. See `README.md` for replay and remaining gates.
+
 AuthorityEffect: None. Nothing pushed; parent pushes small stacked PRs. Reference merge 06242533 (#1283+#1284). Subsequent change recorded: `fm/aleph_ir/` is on main with final-review repair (schema v4, 196 tests 193 pass/3 skip, `test_llr_integration.py`); local staging `~/workspace/aleph_ir` is schema v3 / 194 tests — rebase staging onto main before pushing. Atlas packet: guide located (`apps/codex_search/atlas/README.md`), packet unobtainable in scope (needs checkout + DAG store) — gap recorded, exploratory evidence kept separate.
 
 ## Verdict headline
@@ -24,7 +26,7 @@ Characterization PROVED (Lean 4.35.0 core-only, axioms [propext, Quot.sound]) an
 - Transfer: length-2 distinguishing word minimal; redundant state merged; occurrence-selection invalid intermediate → REFUSAL, checker transfers only with refusal as outcome (erased-refusal counterexample 031F). Ordered values/source binding/partial selection/joint constraints distinct.
 - Attacks all rejected/demoted/witnessed. Frozen 12-statement: name search 6 false promotions; tree matching 7 unresolved-on-REJECT (not correct negatives); typed 11/12, 0 FP. Metrics single-run author-constructed set.
 - One-page argument 546 words, declaration names hidden; reader test UNPERFORMED (simulation labelled). run.py deterministic replay byte-identical, P-change invalidation demonstrated (coordinator re-ran).
-- Reconciliation owed: cp4 core.py self-contained (started before cp2/cp3 existed); definitions must reconcile with cp2 spec/checker before push — do not ship both checkers.
+- Reconciliation: original CP4 was self-contained; integration replaces its solver/checker with CP2 calls. CP4 refusal states are explicit readouts in a total machine, not implicit partial-operation refusals.
 
 ## Counts
 Obligations: 12 slices. Reused lemmas: 6 owner signatures verified, 0 duplicated. New general lemmas: 20 Lean theorems. Explanation: ONE_PAGE 3,404 B / 546 words; PROOF 10,038 B. Checker: cp2 checker.py 19,851 B/469 LOC; solver 15,856 B/424 LOC. Evidence: receipts 7,206 B + 3,705 B fixtures; cp4 evidence 46,471 B. Replay: cp2 tests ~0.75–10 s (load-dependent), cp3 20 tests 1.7 s, Lean compile ~14 s wall incl. axiom prints.

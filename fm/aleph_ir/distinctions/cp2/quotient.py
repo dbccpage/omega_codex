@@ -149,7 +149,7 @@ def validate_system(obj):
                 raise InvalidInput("operation " + repr(name) +
                                    " transition source outside carrier: " +
                                    repr(src))
-            if dst not in state_set:
+            if not isinstance(dst, str) or dst not in state_set:
                 raise InvalidInput("operation " + repr(name) +
                                    " transition target outside carrier: " +
                                    repr(dst))

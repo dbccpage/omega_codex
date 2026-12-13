@@ -128,7 +128,7 @@ def check_system(obj):
             require(src in carrier,
                     "operation " + repr(name) + " source outside carrier: "
                     + repr(src))
-            require(dst in carrier,
+            require(isinstance(dst, str) and dst in carrier,
                     "operation " + repr(name) + " target outside carrier: "
                     + repr(dst))
         if entry["applicability"] == "total":
@@ -233,7 +233,7 @@ def check_blocks(sysm, receipt):
         require(isinstance(block, list) and len(block) > 0,
                 "every block must be a non-empty list (missing/empty block)")
         for s in block:
-            require(s in sysm["carrier"],
+            require(isinstance(s, str) and s in sysm["carrier"],
                     "block contains state outside carrier: " + repr(s))
         flat.extend(block)
     require(len(flat) == len(set(flat)),
@@ -316,7 +316,7 @@ def check_witnesses(sysm, receipt, blocks):
         seq = witness["sequence"]
         require(isinstance(seq, list), "witness sequence must be a list")
         for op in seq:
-            require(op in sysm["transitions"],
+            require(isinstance(op, str) and op in sysm["transitions"],
                     "witness uses unknown/invalid operation: " + repr(op))
         ep_a = simulate(sysm, witness["state_a"], seq)
         ep_b = simulate(sysm, witness["state_b"], seq)
@@ -358,9 +358,7 @@ def check_refinement_log(sysm, receipt, blocks):
         require(is_int(entry["iteration"]) and entry["iteration"] == pos,
                 "refinement_log iterations must be 0,1,2,... in order")
         before = entry["blocks_before"]
-        require(before == canon_blocks(before) and
-                sorted(s for b in before for s in b) ==
-                sorted(sysm["states"]),
+        require(check_blocks(sysm, {"blocks": before}) == before,
                 "refinement_log blocks_before at iteration " + str(pos) +
                 " is not a canonical partition of the carrier")
         if pos == 0:
