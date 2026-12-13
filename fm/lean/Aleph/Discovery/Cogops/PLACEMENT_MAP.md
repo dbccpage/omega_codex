@@ -1,4 +1,4 @@
-# Placement map + ordered queue (pieces 1–3)
+# Placement map + ordered queue (pieces 1–3, second-review remediation)
 
 Categories: **joins owner** (named), **extends owner**,
 **Discovery/Cogops-local** pending Jeremy review, **not ported**
@@ -6,18 +6,26 @@ Categories: **joins owner** (named), **extends owner**,
 review/merge/retirement stay Jeremy's. Standalone restatements stay
 fenced Discovery-local until statement-level diff vs owners.
 
-## Architecture layers
+## Architecture spine
 
-Primitive Difference (assumed/owned elsewhere) → Obstruction
-(closed, owned) → Adequacy (closed, owned; dichotomy disjunctive)
-→ Transition (built local: classification, erasure/embedding) →
-Retention (built local piece 3: summary counting, retry, panel
-distance, chain, capacity, teaching desk vs recovered owners;
-atomicity/admission still open) → Price (built local under
-explicit cost functionals/classes) → Admission
-(open: mandate/admissibility, `AuthIncompleteness` lead,
-`AuthorityEffect: None`). No identification with a canonical
-two-rule calculus or S^n promotion.
+Difference (owned/assumed) → Obstruction (closed, owned) →
+Adequacy (closed, owned; dichotomy disjunctive) → Refinement
+(owned least-distinguishing; priced divergence local) →
+Retention (built local: `SummaryDecidesAll` future profiles) →
+Capacity (built local: shared `profile_counting_bound`;
+`ReportCapacity.fin_pigeonhole` owns pigeonhole step) → Price
+(built local, explicit functionals/classes; least ≠ cheapest) →
+Admission (open, `AuthIncompleteness` lead, Authority None) →
+Optimization (partial: finite/Nat-family minima, Rat
+nonattainment, admission unpriced) → Handoff (built local
+bounded; durability open). No canonical two-rule / S^n claim.
+
+Counting consolidation map: §1 summary/profile bounds share
+`profile_counting_bound` (HandoffRetention); piece-2
+`side_bits_lower_bound` is the same argument standalone (literal
+sharing = promotion import); teaching/capacity counts are
+GF2/product arguments, not profile counting. Owner
+`Aleph.ReportCapacity.fin_pigeonhole` not reproved.
 
 ## Placement
 
@@ -25,8 +33,8 @@ two-rule calculus or S^n promotion.
 |---|---|
 | Fiber/decoder core (010, 020, 030 Prop2, 040, 050, 070, 080 B, 090, 100, 126, 241, 243) | **Joins owner** `Aleph.Obstruction`. Crosswalk only. |
 | 248 obstruction + adequacy dichotomy | **Joins/extends owner**; dichotomy renamed, operational classification built local pending review. |
-| Priced refinement (030 side-bit, 221/225/226/227/229 prices) | **Built piece 2** `PricedRefinement.lean`, Cogops-local; extends `Aleph.Refinement`. Manuscript comparisons supplied. |
-| Handoff/retention (221/222/226/228/229/232) | **Built piece 3** `HandoffRetention.lean`, Cogops-local; extends owner kernels + priced bound. 228 general span/rank supplied; writer-communication (232/227) not built. |
+| Priced refinement (030 side-bit, 221/225/226/227/229 prices) | **Built piece 2** `PricedRefinement.lean`, Cogops-local; extends `Aleph.Refinement`. Necessity + conditional sufficiency only; general side-code iff owed (enumeration construction). |
+| Handoff/retention (221/222/226/228/229/232) | **Built piece 3** `HandoffRetention.lean`, Cogops-local; `SummaryDecidesAll` future-profile model, chain majority attribution. Compound source rows split by component in ledger; 228 span/rank, 226 subset encoding, 229 general optimality supplied/open. |
 | Warrant/mandate (100, 120, 150, 230, 242, 096) | **Discovery-local residue** vs `AuthIncompleteness`/`LocalContactWarrant`; no mandate calculus; Authority None. |
 | Stopping/disclosure (106/223, 116/233, 110) | **Discovery-local**; ski-rental correspondence priced Term; priority open. |
 | LP/Bell (020, 040, 160) | **Discovery-local residue / not ported analytic** until Terms priced; values supplied, recompute before citing. |

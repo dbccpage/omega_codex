@@ -147,3 +147,33 @@ G4 owners (digests fetched piece 2; no refetch needed):
   finite desk core + GF2 controls are claimed. Imports
   `WarrantsAt`/`SameAt`/`SingleValued` shapes are as forced by
   use in the fetched digests, not read from source.
+
+
+## Second-review update (COG-R2-01 / counting / integration)
+
+- `TransformationDescent.BehavioralEquiv p Tfam a b := ∀ t, Tfam t →
+  p (t a) = p (t b)` fetched statement-level from main
+  (blob `3e5d6a10…`). Diff vs `FutureEquiv answer s t := ∀ c,
+  answer s c = answer t c`: BehavioralEquiv contexts are carrier
+  endofunctions in a family, observed through presentation `p`;
+  FutureEquiv contexts are an arbitrary type (shift/request key/
+  future question) with arbitrary answers. Specializes at
+  `C = {t // Tfam t}`, `answer s t = p (t.1 s)`. The reusable-
+  summary separation + profile state/width lower bound is residue
+  not owned there; BehavioralEquiv itself not duplicated.
+- Counting owners: `Aleph.ReportCapacity.fin_pigeonhole`
+  (`Fin (n+1) → Fin n` collision, code-search statement at main)
+  and core `List.Nodup.length_le_of_subset` own the pigeonhole
+  step — not reproved. Shared local form
+  `profile_counting_bound` now backs every HandoffRetention §1
+  bound (assigned + reusable). Piece-2 `side_bits_lower_bound`
+  is the same argument in a standalone file; literal sharing
+  requires an import/promotion step, fenced. Teaching (GF2
+  span/rank) and capacity (product exchange) are different
+  counting arguments, mapped in PLACEMENT_MAP.
+- Integration: `fm/lean/lean-toolchain` pins v4.33.0;
+  `Aleph.lean` imports Discovery ObservationalAdequacy +
+  PartitionAppendObstruction, not Cogops; lakefile roots do not
+  include Cogops. Isolated lake build + pinned-toolchain compile
+  PASS (VERIFICATION); canonical estate integration owed at
+  promotion, not established here.

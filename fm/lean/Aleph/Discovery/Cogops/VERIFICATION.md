@@ -1,10 +1,83 @@
-# Verification receipt — pieces 1–3 + review remediation
+# Verification receipt — pieces 1–3 + second-review remediation
 
 Base: `main` `cf80c893245e0de65906f4d519d406d766444569`
-(re-verified piece 3, branch head before update
-`f3e28ea2626cd86bca9e131513dd8d9495616e12`, main unmoved).
-Additive under `fm/lean/Aleph/Discovery/Cogops/` only.
-AuthorityEffect: None.
+(re-verified at remediation; reviewed head
+`218585ba6fe1259becd8275456cc7a305178956e`, branch unmoved
+before push). Additive under `fm/lean/Aleph/Discovery/Cogops/`
+only. AuthorityEffect: None.
+
+## Second-review remediation (COG-R2-01..05) — all legitimate, none refuted
+
+- **R2-01 P1 reusable summaries — fixed.** Added
+  `SummaryDecidesAll` (∀ independently selected future context),
+  `FutureEquiv`, separation/obstruction, equal-summary⇒future-
+  equiv, profile state + width lower bounds, profile sufficiency,
+  reusable⇒assigned, assigned⇏reusable counterexample.
+  `SummaryDecides` retained as assigned specialization.
+  TransformationDescent `BehavioralEquiv` diffed statement-level
+  (OWNER_RECOVERY): transformation-family contexts vs arbitrary
+  context type; counting residue built, owner not duplicated.
+- **R2-02 P1 chain majority — fixed.** Tautological
+  `chain_two_sums_agree` removed; `chain_majority_correct`
+  (majority = s^^t), `chain_clean_no_exceptional`,
+  `chain_single_flip_exceptional` (exactly one exceptional =
+  flipped desk) under explicit chain model. Entry
+  indistinguishability retained. Controls: majority/exceptional
+  per assignment/flip + two-flips-distinct-paths majority-wrong
+  witness (model load-bearing).
+- **R2-05 P1 ledger granularity — fixed.** Component fields
+  added (kernel/finite/supplied/open); COG-104/105/109/112/115
+  plus audited COG-039/111/132 now mixed status, components
+  classified separately. 147 rows, 14 cols, 0 malformed (csv
+  parse). Relationship counts unchanged; verification:
+  supplied 134, mixed 8, built kernel/recomputed 4, unchecked 1.
+- **R2-04 P2 Nat prices — fixed.** Docs corrected (nonempty
+  Nat-priced family always has minimum; finite = effective
+  search) + `nat_price_minimum_exists` proved core-only
+  (bound induction; Classical trio via em, disclosed).
+  Rat descending nonattainment retained.
+- **R2-03 P2 side-code sufficiency — classification fixed,
+  construction owed.** Necessity + conditional construction
+  stated consistently (header, ledger COG-039/145, README,
+  placement); `side_code_exists_imp_bound` packages necessity.
+  General finite iff from bound alone NOT proved: enumeration
+  of realized profiles + DecidableEq + decoder totality owed.
+- **P2 counting consolidation — done bounded.** Shared
+  `profile_counting_bound` backs all Handoff §1 bounds;
+  `ReportCapacity.fin_pigeonhole` + core Nodup subset own
+  pigeonhole step (not reproved); piece-2 side-bit bound same
+  argument standalone, literal sharing = promotion import.
+- **P2 integration — partial, honestly bounded.** Isolated
+  `lake build` (3 Cogops roots, Lean 4.35.0) PASS; standalone
+  compile PASS under both 4.35.0 and repo-pinned 4.33.0
+  (`fm/lean/lean-toolchain`). Canonical estate build NOT
+  established: Cogops not in `Aleph.lean` imports or lakefile
+  roots; full estate not built. Promotion wiring owed.
+- **Spine adopted** README/PLACEMENT: Difference/Obstruction/
+  Adequacy/Refinement/Retention/Capacity/Price/Admission/
+  Optimization/Handoff with status. Least-distinguishing ≠
+  cheapest + monotone bridge unchanged.
+
+## Run and passed (remediation head, staged)
+
+- Lean 4.35.0, exit 0, no warnings, Init-only, no
+  Mathlib/sorry/admit: `RefineOrCreate.lean` 27 thms (22
+  axiom-free, 5 propext); `PricedRefinement.lean` 19 thms (10
+  axiom-free, 5 propext, 4 standard Classical trio);
+  `HandoffRetention.lean` 35 thms (18 axiom-free, 6 propext,
+  5 propext+Quot, 6 standard Classical trio). Total 81 thms
+  (was 68). Same files exit 0 under Lean 4.33.0.
+- Python 3.12.3 controls exit 0: refine 6,492; priced 146,643;
+  handoff 15,938 (15,920 finite-exhaustive, 15 witness,
+  3 sanity; was 15,259 — SummaryDecidesAll brute decoder
+  m≤4, chain majority/exceptional, two-flip witness added).
+  Total 169,073 exact checks.
+- CI: second-review run 49079694516 was in-progress at review
+  (reviewer-supplied). Prior import-boundary PASS; repo-wide
+  failures inherited from base by tree evidence below; not
+  fixed here. Current-head CI not observed by this connector.
+
+## Historical receipt (pieces 1–3, pre-remediation heads)
 
 ## Run and passed (piece 3, current staged head)
 
@@ -142,8 +215,10 @@ here (outside `Discovery/Cogops/` scope).
 
 ## Not run / owed
 
-- `lake build`, Aleph import-boundary, compilation against estate:
-  not run (standalone Init-only; restated shapes).
+- Canonical Aleph estate `lake build` / import-boundary with
+  Cogops wired in: not run / not wired (isolated lake + pinned
+  compile PASS above; promotion step). General side-code iff
+  enumeration construction owed (R2-03).
 - Manuscript Lean/Python/Rust estates: not rerun; numbers supplied
   unless row says recomputed/kernel-checked. Vendored Mathlib
   (020/040) LFS absent.

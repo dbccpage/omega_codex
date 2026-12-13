@@ -31,15 +31,22 @@
        containing k pairwise-distinct answer profiles forces
        k ≤ 2^b for any exact b-bit side code (030 Prop. 3, necessity,
        general finite form).
-    2. Sufficiency as an explicit construction: an index assignment
-       within fibres + shared decoding table recovers exactly
-       (030 Prop. 3, sufficiency — the enumeration/table is the
-       priced Term; its cost is excluded, exactly as in 030).
+    2. Sufficiency as a *conditional* construction only
+       (COG-R2-03): a supplied index assignment within fibres +
+       shared decoding table recovers exactly. This is necessity
+       plus conditional construction, NOT the general finite iff
+       `∃ e d, SideCode … ↔ max fibre profiles ≤ 2^b`: constructing
+       the index/table from the bound needs finite enumeration of
+       realized profiles + decidable equality + decoder totality
+       (inhabited demand or default), priced as data here and owed
+       as a construction. Ledger/README say so consistently.
     3. Cheapest adequate refinement: existence in a finite candidate
-       list with Nat prices; failure of uniqueness; abstract
-       nonattainment when prices descend without bound (no cheapest
-       adequate candidate need exist outside finite/well-ordered
-       price structures).
+       list with Nat prices, and over any nonempty family with Nat
+       prices by well-ordering (COG-R2-04: infinitude alone does
+       not defeat a Nat minimum; finite lists add effective
+       search, not existence); failure of uniqueness; abstract
+       nonattainment for descending Rat prices (non-well-ordered
+       scale).
     4. Least distinguishing ≠ cheapest in general (explicit finite
        counterexample with a non-monotone price), and the bridge:
        under a monotone price (refining never gets cheaper) the
@@ -179,13 +186,30 @@ theorem empty_carrier_vacuous {R Q : Type} {report : Empty → R}
     codebook/specification/verification costs excluded.  This does
     not construct `idx`/`d` from the bound `2^b ≥ max m_y` — that
     enumeration step needs finite fibres + choice of enumerations,
-    priced here as data, not smuggled. -/
+    priced here as data, not smuggled. Classification
+    (COG-R2-03): necessity (`side_bits_lower_bound`) plus this
+    conditional construction; the general finite iff from the
+    bound alone is owed, not claimed. -/
 theorem side_code_of_index_table {S R Q : Type} {report : S → R}
     {demand : S → Q} {b : Nat} {idx : S → Nat} {d : R → Nat → Q}
     (hbound : ∀ x, idx x < 2 ^ b)
     (htable : ∀ x, d (report x) (idx x) = demand x) :
     SideCode report demand b idx d :=
   ⟨hbound, htable⟩
+
+/-- Necessity direction packaged: existence of an exact side code
+    implies every fibre list bound. The converse from the bound
+    alone (general finite iff) is the owed enumeration
+    construction above, not this theorem. -/
+theorem side_code_exists_imp_bound {S R Q : Type} {report : S → R}
+    {demand : S → Q} {b : Nat}
+    (h : ∃ e d, SideCode report demand b e d)
+    (l : List S) (y : R)
+    (hfiber : ∀ x ∈ l, report x = y)
+    (hdistinct : (l.map demand).Nodup) :
+    l.length ≤ 2 ^ b := by
+  obtain ⟨e, d, hcode⟩ := h
+  exact side_bits_lower_bound hcode l y hfiber hdistinct
 
 /-- The joint report is an adequate refinement of any base report
     (owner shape `Aleph.Refinement.joint_adequate`, restated for the
@@ -224,8 +248,11 @@ def CheapestAdequate {S Q : Type} (demand : S → Q)
     list, candidates already known adequate — filtering a mixed list
     down to its adequate members needs decidability of adequacy,
     priced as a Term and not assumed here (finite carriers supply
-    it).  Does not establish uniqueness (refuted below) or existence
-    over infinite candidate families (refuted below). -/
+    it).  Does not establish uniqueness (refuted below). Existence
+    over infinite families is *not* refuted for Nat prices — see
+    `nat_price_minimum_exists`; what finiteness adds is effective
+    search. Nonattainment below needs a non-well-ordered (Rat)
+    price scale. -/
 theorem cheapest_adequate_exists {S Q : Type} {demand : S → Q}
     {price : (S → Nat) → Nat} :
     ∀ cands : List (S → Nat), cands ≠ [] →
@@ -259,6 +286,38 @@ theorem cheapest_adequate_exists {S Q : Type} {demand : S → Q}
           | head => exact Nat.le_of_lt (Nat.lt_of_not_le hle)
           | tail _ ht => exact hmmin r' ht hr'adeq⟩
 
+/-- **Nat-price minimum exists over any nonempty family**
+    (COG-R2-04). Infinitude of the candidate family does not
+    defeat existence when prices are natural numbers: realized
+    prices are a nonempty subset of `Nat`, well-ordered. The
+    finite-list theorem above adds effective search; this is
+    existence only, and selecting the minimizer effectively from
+    an infinite family is a further Term. Rat/Real prices differ:
+    descending sequences may have no minimum (next-but-one). -/
+theorem nat_price_minimum_exists {S Q ι : Type} {demand : S → Q}
+    {price : (S → Nat) → Nat} {cand : ι → (S → Nat)}
+    (i₀ : ι) (hadeq : ∀ i, Adequate (cand i) demand) :
+    ∃ i, Adequate (cand i) demand ∧
+      ∀ j, price (cand i) ≤ price (cand j) := by
+  have key : ∀ n i, price (cand i) ≤ n →
+      ∃ i, Adequate (cand i) demand ∧
+        ∀ j, price (cand i) ≤ price (cand j) := by
+    intro n
+    induction n with
+    | zero =>
+        intro i hi
+        exact ⟨i, hadeq i, fun j => by omega⟩
+    | succ n ih =>
+        intro i hi
+        cases Classical.em (∃ j, price (cand j) < price (cand i)) with
+        | inl hex =>
+            obtain ⟨j, hj⟩ := hex
+            exact ih j (by omega)
+        | inr hno =>
+            exact ⟨i, hadeq i, fun j =>
+              Nat.le_of_not_gt (fun hj => hno ⟨j, hj⟩)⟩
+  exact key (price (cand i₀)) i₀ (Nat.le_refl _)
+
 /-- Cheapest need not be unique: two distinct adequate candidates at
     the same minimal price.  Concrete refused strengthening of
     `cheapest_adequate_exists`. -/
@@ -285,8 +344,9 @@ theorem cheapest_not_unique :
     no cheapest member: every adequate candidate in the sequence is
     undercut by the next.  Stated abstractly over `Rat` prices
     (exact rationals; no floats) so it does not import the
-    unverified-on-main criterion estate.  Finite candidate lists and
-    Nat prices are exactly the hypotheses that exclude this. -/
+    unverified-on-main criterion estate.  Nat prices exclude this
+    at any family size (`nat_price_minimum_exists`); finite lists
+    exclude it at any price scale. -/
 theorem descending_prices_no_cheapest {S Q : Type} {demand : S → Q}
     {price : (S → Nat) → Rat} {cand : Nat → (S → Nat)}
     (_hadeq : ∀ n, Adequate (cand n) demand)
@@ -458,7 +518,9 @@ end Aleph.Discovery.Cogops.Priced
 #print axioms Aleph.Discovery.Cogops.Priced.side_code_of_index_table
 #print axioms Aleph.Discovery.Cogops.Priced.joint_adequate
 #print axioms Aleph.Discovery.Cogops.Priced.joint_least_distinguishing
+#print axioms Aleph.Discovery.Cogops.Priced.side_code_exists_imp_bound
 #print axioms Aleph.Discovery.Cogops.Priced.cheapest_adequate_exists
+#print axioms Aleph.Discovery.Cogops.Priced.nat_price_minimum_exists
 #print axioms Aleph.Discovery.Cogops.Priced.cheapest_not_unique
 #print axioms Aleph.Discovery.Cogops.Priced.descending_prices_no_cheapest
 #print axioms Aleph.Discovery.Cogops.Priced.joint_cheapest_of_monotone

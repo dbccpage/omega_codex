@@ -83,6 +83,49 @@ def SummaryDecides {S M C Q : Type} (summary : S → M) (context : S → C)
     (answer : S → Q) (decode : M → C → Q) : Prop :=
   ∀ s, decode (summary s) (context s) = answer s
 
+/-- **Reusable summary (COG-R2-01).** The summary is written before
+    an independently selected future context is known, and must
+    decide the answer in *every* context: `answer s c` is the
+    future-answer profile of `s`. This is the 221/226/232 class;
+    `SummaryDecides` above is the assigned-context specialization
+    (one context per state, known to the model). -/
+def SummaryDecidesAll {S M C Q : Type} (summary : S → M)
+    (answer : S → C → Q) (decode : M → C → Q) : Prop :=
+  ∀ s c, decode (summary s) c = answer s c
+
+/-- Future-answer equivalence: indistinguishable in every future
+    context. Summary form of `TransformationDescent.BehavioralEquiv`
+    (see header diff); distinct profiles are what a reusable
+    summary must separate. -/
+def FutureEquiv {S C Q : Type} (answer : S → C → Q) (s t : S) : Prop :=
+  ∀ c, answer s c = answer t c
+
+/-- Shared finite-profile counting bound (counting consolidation):
+    a `Nat`-valued code bounded by `m` that separates every pair in
+    a list with pairwise-distinct profiles forces `l.length ≤ m`.
+    Every §1 state/width bound is this lemma plus a separation
+    fact; the pigeonhole step itself is core
+    `List.Nodup.length_le_of_subset` (owner shape:
+    `Aleph.ReportCapacity.fin_pigeonhole`, not reproved). -/
+theorem profile_counting_bound {S P : Type} {code : S → Nat}
+    {profile : S → P} {m : Nat} (hm : ∀ s, code s < m)
+    (l : List S) (hdistinct : (l.map profile).Nodup)
+    (hsep : ∀ x ∈ l, ∀ z ∈ l, profile x ≠ profile z →
+      code x ≠ code z) :
+    l.length ≤ m := by
+  have hd : l.Pairwise (fun x z => profile x ≠ profile z) :=
+    List.pairwise_map.mp hdistinct
+  have hcodes : (l.map code).Nodup :=
+    List.pairwise_map.mpr (hd.imp_of_mem fun {x z} hx hz hne =>
+      hsep x hx z hz hne)
+  have hsub : ∀ v ∈ l.map code, v ∈ List.range m := by
+    intro v hv
+    rw [List.mem_map] at hv
+    obtain ⟨x, _, rfl⟩ := hv
+    exact List.mem_range.mpr (hm x)
+  have := hcodes.length_le_of_subset hsub
+  rwa [List.length_map, List.length_range] at this
+
 /-- Separation necessity: states sharing a context but differing in
     answer need distinct summaries. This is the owned adequacy
     kernel (AuthIncompleteness split-fibre) in summary form; the
@@ -108,19 +151,10 @@ theorem summary_states_lower_bound {S C Q : Type} {summary : S → Nat}
     (l : List S) (c : C)
     (hctx : ∀ x ∈ l, context x = c)
     (hdistinct : (l.map answer).Nodup) :
-    l.length ≤ m := by
-  have hd : l.Pairwise (fun x z => answer x ≠ answer z) :=
-    List.pairwise_map.mp hdistinct
-  have hsumm : (l.map summary).Nodup :=
-    List.pairwise_map.mpr (hd.imp_of_mem fun {x z} hx hz hne =>
+    l.length ≤ m :=
+  profile_counting_bound hm l hdistinct
+    (fun x hx z hz hne =>
       summary_separates h (by rw [hctx x hx, hctx z hz]) hne)
-  have hsub : ∀ v ∈ l.map summary, v ∈ List.range m := by
-    intro v hv
-    rw [List.mem_map] at hv
-    obtain ⟨x, _, rfl⟩ := hv
-    exact List.mem_range.mpr (hm x)
-  have := hsumm.length_le_of_subset hsub
-  rwa [List.length_map, List.length_range] at this
 
 /-- Width form: fixed width `b` bits means `2^b` states, so the
     same list forces `l.length ≤ 2^b`. Direction: necessity only;
@@ -165,6 +199,111 @@ theorem colliding_summary_cannot_decide {S M C Q : Type}
     ¬ ∃ decode : M → C → Q, SummaryDecides summary context answer decode := by
   rintro ⟨decode, h⟩
   exact hq (by rw [← h x, ← h y, hs, hc])
+
+/-- Reusable separation: states with distinct future-answer
+    profiles (some context where answers differ) need distinct
+    summaries. Obstruction form: `summary s = summary t ∧
+    ∃ c, answer s c ≠ answer t c` blocks every decoder. -/
+theorem summaryAll_separates {S M C Q : Type} {summary : S → M}
+    {answer : S → C → Q} {decode : M → C → Q}
+    (h : SummaryDecidesAll summary answer decode)
+    {s t : S} (hc : ∃ c, answer s c ≠ answer t c) :
+    summary s ≠ summary t := by
+  obtain ⟨c, hne⟩ := hc
+  intro hs
+  exact hne (by rw [← h s c, ← h t c, hs])
+
+/-- Equal summaries force future equivalence under a deciding
+    reusable summary: the summary factors through future profiles. -/
+theorem summaryAll_equal_future_equiv {S M C Q : Type}
+    {summary : S → M} {answer : S → C → Q} {decode : M → C → Q}
+    (h : SummaryDecidesAll summary answer decode)
+    {s t : S} (hs : summary s = summary t) :
+    FutureEquiv answer s t := by
+  intro c
+  rw [← h s c, ← h t c, hs]
+
+/-- Refused near-miss, reusable form: colliding summaries on
+    future-distinct states admit no decoder at all. -/
+theorem colliding_summaryAll_cannot_decide {S M C Q : Type}
+    {summary : S → M} {answer : S → C → Q}
+    {s t : S} (hs : summary s = summary t)
+    (hc : ∃ c, answer s c ≠ answer t c) :
+    ¬ ∃ decode : M → C → Q, SummaryDecidesAll summary answer decode := by
+  rintro ⟨decode, h⟩
+  exact summaryAll_separates h hc hs
+
+/-- State lower bound, reusable form: a list of states with
+    pairwise-distinct future-answer profiles forces at least that
+    many summary states. 221: profiles over reachable shifts;
+    226: committed-subset profiles over request keys; 232: K
+    answer vectors. No context is assigned in advance — this is
+    the bound the assigned-context form could not state. -/
+theorem summaryAll_states_lower_bound {S C Q : Type}
+    {summary : S → Nat} {answer : S → C → Q}
+    {decode : Nat → C → Q}
+    (h : SummaryDecidesAll summary answer decode)
+    {m : Nat} (hm : ∀ s, summary s < m)
+    (l : List S) (hdistinct : (l.map answer).Nodup) :
+    l.length ≤ m := by
+  apply profile_counting_bound hm l hdistinct
+  intro x _ z _ hne
+  apply summaryAll_separates h
+  cases Classical.em (∃ c, answer x c ≠ answer z c) with
+  | inl hex => exact hex
+  | inr hcon =>
+      exfalso
+      apply hne
+      exact funext fun c =>
+        Classical.byContradiction fun hne_c => hcon ⟨c, hne_c⟩
+
+/-- Width form, reusable: fixed width `b` forces
+    `#distinct future profiles ≤ 2^b`. Necessity only; sufficiency
+    is the profile summary below, encoding cost excluded. -/
+theorem summaryAll_width_lower_bound {S C Q : Type}
+    {summary : S → Nat} {answer : S → C → Q}
+    {decode : Nat → C → Q}
+    (h : SummaryDecidesAll summary answer decode)
+    {b : Nat} (hm : ∀ s, summary s < 2 ^ b)
+    (l : List S) (hdistinct : (l.map answer).Nodup) :
+    l.length ≤ 2 ^ b :=
+  summaryAll_states_lower_bound h hm l hdistinct
+
+/-- Sufficiency construction, reusable: storing the future-answer
+    profile itself decides every context. Alphabet = realized
+    profiles; agreeing the encoding is the excluded Term. -/
+theorem profile_summary_decidesAll {S C Q : Type}
+    (answer : S → C → Q) :
+    SummaryDecidesAll answer answer (fun f c => f c) :=
+  fun _ _ => rfl
+
+/-- Reusable ⇒ assigned: a summary deciding every future context
+    decides any assigned context function, with assigned answer
+    `fun s => answer s (context s)`. -/
+theorem summaryAll_to_assigned {S M C Q : Type} {summary : S → M}
+    {answer : S → C → Q} {decode : M → C → Q}
+    (h : SummaryDecidesAll summary answer decode) (context : S → C) :
+    SummaryDecides summary context (fun s => answer s (context s))
+      decode :=
+  fun s => h s (context s)
+
+/-- Converse is false (refused strengthening): assigned-context
+    decidability does not imply reusable decidability. Constant
+    summary, assigned context `id`, future answer `s && !c`:
+    assigned answer is constantly `false` (decided), but contexts
+    `c = false` separate `s = true` from `s = false` under the
+    same summary, so no reusable decoder exists. -/
+theorem assigned_not_reusable :
+    (∃ decode : Nat → Bool → Bool,
+      SummaryDecides (fun _ : Bool => 0) id
+        (fun s => s && !s) decode) ∧
+    ¬ ∃ decode : Nat → Bool → Bool,
+      SummaryDecidesAll (fun _ : Bool => 0)
+        (fun s c => s && !c) decode := by
+  constructor
+  · exact ⟨fun _ _ => false, fun s => by cases s <;> rfl⟩
+  · exact colliding_summaryAll_cannot_decide (s := true) (t := false) rfl
+      ⟨false, by decide⟩
 
 /-! ## 2. Immediate retry costs D + f (232); D > 0 is essential
 
@@ -314,29 +453,72 @@ theorem one_function_one_docket {f : Fin 3 → Bool}
   `(s^^mᵢ, mᵢ^^t)`. Finite Bool core, checked by `decide` over all
   hidden assignments and flip positions. -/
 
-/-- With at most one flip, the three path sums are never all
-    pairwise distinct in the exceptional pattern: either all equal
-    (clean) or exactly one differs from the other two (exceptional
-    path = faulty desk). Stated as: two of the sums agree. -/
-theorem chain_two_sums_agree :
+/-- Majority of three path sums. -/
+def majority3 (a b c : Bool) : Bool := (a && b) || (a && c) || (b && c)
+
+/-- Chain model (222): clean reports, flip selector
+    (`0` = clean, `1..6` = flip one entry), path sums. -/
+def chainReports (s t m₁ m₂ m₃ : Bool) : Fin 3 → Bool × Bool := fun i =>
+  match i with
+  | 0 => (s ^^ m₁, m₁ ^^ t)
+  | 1 => (s ^^ m₂, m₂ ^^ t)
+  | _ => (s ^^ m₃, m₃ ^^ t)
+
+def chainFlipped (s t m₁ m₂ m₃ : Bool) (flip : Fin 7) :
+    Fin 3 → Bool × Bool := fun i =>
+  let r := chainReports s t m₁ m₂ m₃ i
+  if flip = 0 then r
+  else if flip = 1 ∧ i = 0 then (!r.1, r.2)
+  else if flip = 2 ∧ i = 0 then (r.1, !r.2)
+  else if flip = 3 ∧ i = 1 then (!r.1, r.2)
+  else if flip = 4 ∧ i = 1 then (r.1, !r.2)
+  else if flip = 5 ∧ i = 2 then (!r.1, r.2)
+  else if flip = 6 ∧ i = 2 then (r.1, !r.2)
+  else r
+
+def chainSums (s t m₁ m₂ m₃ : Bool) (flip : Fin 7) : Fin 3 → Bool :=
+  fun i => (chainFlipped s t m₁ m₂ m₃ flip i).1 ^^
+    (chainFlipped s t m₁ m₂ m₃ flip i).2
+
+/-- Desk owning the flipped entry (`0` unused: clean case). -/
+def chainDesk (flip : Fin 7) : Fin 3 :=
+  match flip with
+  | 1 => 0
+  | 2 => 0
+  | 3 => 1
+  | 4 => 1
+  | 5 => 2
+  | 6 => 2
+  | _ => 0
+
+/-- **Majority attribution (COG-R2-02, replacing the tautological
+    `chain_two_sums_agree`).** Under at most one flipped entry the
+    majority path sum is the true parity `s ^^ t`. The single-flip
+    model is load-bearing: two flips on distinct paths make the
+    majority wrong (controls witness). -/
+theorem chain_majority_correct :
     ∀ s t m₁ m₂ m₃ : Bool, ∀ flip : Fin 7,
-      let reports : Fin 3 → Bool × Bool := fun i =>
-        match i with
-        | 0 => (s ^^ m₁, m₁ ^^ t)
-        | 1 => (s ^^ m₂, m₂ ^^ t)
-        | _ => (s ^^ m₃, m₃ ^^ t)
-      let flipped : Fin 3 → Bool × Bool := fun i =>
-        let r := reports i
-        if flip = 0 then r
-        else if flip = 1 ∧ i = 0 then (!r.1, r.2)
-        else if flip = 2 ∧ i = 0 then (r.1, !r.2)
-        else if flip = 3 ∧ i = 1 then (!r.1, r.2)
-        else if flip = 4 ∧ i = 1 then (r.1, !r.2)
-        else if flip = 5 ∧ i = 2 then (!r.1, r.2)
-        else if flip = 6 ∧ i = 2 then (r.1, !r.2)
-        else r
-      let sums : Fin 3 → Bool := fun i => (flipped i).1 ^^ (flipped i).2
-      sums 0 = sums 1 ∨ sums 0 = sums 2 ∨ sums 1 = sums 2 := by
+      majority3 (chainSums s t m₁ m₂ m₃ flip 0)
+        (chainSums s t m₁ m₂ m₃ flip 1)
+        (chainSums s t m₁ m₂ m₃ flip 2) = (s ^^ t) := by
+  decide
+
+/-- Clean case: no exceptional path — every sum is the true
+    parity, exceptional list empty. -/
+theorem chain_clean_no_exceptional :
+    ∀ s t m₁ m₂ m₃ : Bool,
+      ([0, 1, 2] : List (Fin 3)).filter
+        (fun i => chainSums s t m₁ m₂ m₃ 0 i != (s ^^ t)) = [] := by
+  decide
+
+/-- Single flipped entry: exactly one exceptional path, and it is
+    the flipped entry's desk — majority locates the desk. Which
+    entry flipped stays indistinguishable (next theorem). -/
+theorem chain_single_flip_exceptional :
+    ∀ s t m₁ m₂ m₃ : Bool, ∀ flip : Fin 7, flip ≠ 0 →
+      ([0, 1, 2] : List (Fin 3)).filter
+        (fun i => chainSums s t m₁ m₂ m₃ flip i != (s ^^ t))
+        = [chainDesk flip] := by
   decide
 
 /-- Indistinguishability of the two entries on the exceptional
@@ -463,7 +645,18 @@ end Aleph.Discovery.Cogops.Handoff
 #print axioms Aleph.Discovery.Cogops.Handoff.panel_distance_necessary
 #print axioms Aleph.Discovery.Cogops.Handoff.bool_isolates_at_most_one
 #print axioms Aleph.Discovery.Cogops.Handoff.one_function_one_docket
-#print axioms Aleph.Discovery.Cogops.Handoff.chain_two_sums_agree
+#print axioms Aleph.Discovery.Cogops.Handoff.profile_counting_bound
+#print axioms Aleph.Discovery.Cogops.Handoff.summaryAll_separates
+#print axioms Aleph.Discovery.Cogops.Handoff.summaryAll_equal_future_equiv
+#print axioms Aleph.Discovery.Cogops.Handoff.colliding_summaryAll_cannot_decide
+#print axioms Aleph.Discovery.Cogops.Handoff.summaryAll_states_lower_bound
+#print axioms Aleph.Discovery.Cogops.Handoff.summaryAll_width_lower_bound
+#print axioms Aleph.Discovery.Cogops.Handoff.profile_summary_decidesAll
+#print axioms Aleph.Discovery.Cogops.Handoff.summaryAll_to_assigned
+#print axioms Aleph.Discovery.Cogops.Handoff.assigned_not_reusable
+#print axioms Aleph.Discovery.Cogops.Handoff.chain_majority_correct
+#print axioms Aleph.Discovery.Cogops.Handoff.chain_clean_no_exceptional
+#print axioms Aleph.Discovery.Cogops.Handoff.chain_single_flip_exceptional
 #print axioms Aleph.Discovery.Cogops.Handoff.chain_entry_indistinguishable
 #print axioms Aleph.Discovery.Cogops.Handoff.capacity_exchange
 #print axioms Aleph.Discovery.Cogops.Handoff.receipts_depend_only_on_first_stop

@@ -1,4 +1,4 @@
-# Claim ledger — how to read it (pieces 1–3)
+# Claim ledger — how to read it (pieces 1–3, second-review remediation)
 
 `CLAIM_LEDGER.tsv` (147 rows) accounts for every entry in
 `ANA-006-COGOPS/` at base `cf80c893`: 50 numbered dirs, 8 unnumbered
@@ -7,7 +7,15 @@ dirs, 9 top-level files (67 sources), plus 3 built-slice rows
 COG-147 handoff/retention).
 Columns: id, source path, inventory depth, claim, class,
 **proposed Aleph relationship**, **verification status** (separate
-field), evidence class, owner-or-residue, notes/fences.
+field), evidence class, owner-or-residue, notes/fences, plus
+component fields `kernel_checked_component`,
+`finite_exhaustive_component`, `supplied_component`,
+`open_component` (COG-R2-05). Compound manuscript rows audited
+(COG-039/104/105/109/111/112/115/132) carry mixed verification
+status with each component classified separately; no compound
+inherits the strongest component. Built-slice rows
+COG-145/146/147 are atomic. TSV validator: 147 rows, 14 columns,
+0 malformed.
 
 ## Inventory depth (per row, honest)
 
@@ -41,9 +49,10 @@ unverified-lead 4, not-ported-empirical 4, refuted-framing 1.
 (Piece 2: discovery-local 51, extends-owner 11; piece 3 moved
 221/222/226/228/229/232 to extends-owner as built residue.)
 
-By verification: supplied-manuscript 134, kernel-checked /
-recomputed rows 12 (incl. compound-status rows and piece-3
-COG-104/105/109/111/112/115/147), unchecked-unfetched 1.
+By verification: supplied-manuscript 134, mixed component rows 8
+(COG-039/104/105/109/111/112/115/132), kernel-checked/recomputed
+built rows 4 (COG-133/145/146/147), unchecked-unfetched 1.
+Second-review remediation changed no relationship counts.
 Checking arithmetic around a supplied value was not treated as
 recomputing it; manuscript estates were not rerun.
 
@@ -66,7 +75,16 @@ recomputing it; manuscript estates were not rerun.
    comparisons are extensions to diff against them.
 5. Evidence-tag collisions (090 vs 100/110 A0–A5), stale internal
    paths, and the 080 refuted-framing row carry over from piece 1.
-6. **Handoff owners own the kernel, not the counts** (piece 3):
+6. **Reusable summaries need future contexts** (COG-R2-01):
+   `SummaryDecidesAll` (∀ future context) is strictly stronger
+   than assigned-context `SummaryDecides`; converse refuted by
+   counterexample. Future-profile counting bridges 221/226/232,
+   `TransformationDescent.BehavioralEquiv` (transformation-family
+   indexed; diff in OWNER_RECOVERY), and priced finite-fibre
+   capacity. Chain majority attribution (COG-R2-02) replaces the
+   tautological two-sums-agree: majority = parity, clean none,
+   single flip exactly one exceptional desk.
+7. **Handoff owners own the kernel, not the counts** (piece 3):
    ContactHandoff/ReciprocalHandoff/CriterionRetention/
    LocalContactWarrant/AuthIncompleteness contain no Nat count,
    width, distance, retry, chain, rank, or inspection budget

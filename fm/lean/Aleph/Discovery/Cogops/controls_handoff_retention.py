@@ -79,6 +79,40 @@ check("witness", 1 not in reachable(6, [2, 3], 2)
 check("finite-exhaustive", len(reachable(6, [], 5)) == 1, "221 no shifts")
 check("finite-exhaustive", len(reachable(1, [1], 3)) == 1, "221 n=1")
 
+# ------------------------------------------------- SummaryDecidesAll
+# COG-R2-01: reusable summary, future contexts not assigned.
+# S = 2-bit register, C = position 0..1, answer = register bit.
+# Distinct future profiles = 4, so summaries into m<4 states all
+# collide on future-distinct states (no decoder); m=4 profile
+# summary decides. Assigned-context converse counterexample too.
+profiles = {s: tuple((s >> c) & 1 for c in range(2)) for s in range(4)}
+check("witness", len(set(profiles.values())) == 4,
+      "SummaryDecidesAll 4 distinct future profiles")
+for m in range(1, 5):
+    for summary in product(range(m), repeat=4):
+        # decidable iff summary separates distinct profiles
+        separates = all(summary[s] != summary[t]
+                        for s in range(4) for t in range(4)
+                        if profiles[s] != profiles[t])
+        # brute decoder existence: decode[state][c] in {0,1}
+        decodable = False
+        for dec in product([0, 1], repeat=m * 2):
+            if all(dec[summary[s] * 2 + c] == profiles[s][c]
+                   for s in range(4) for c in range(2)):
+                decodable = True
+                break
+        check("finite-exhaustive", decodable == separates,
+              f"SummaryDecidesAll m={m} summary={summary}")
+        if m < 4:
+            check("finite-exhaustive", not decodable,
+                  f"SummaryDecidesAll m={m} below profile count fails")
+# Assigned decides but reusable does not: summary const, context=id,
+# future answer s and not c; assigned answer constantly 0.
+check("witness",
+      all((s & (1 - s)) == 0 for s in (0, 1))
+      and (1 & (1 - 0)) != (0 & (1 - 0)),
+      "assigned_not_reusable counterexample fires")
+
 # ---------------------------------------------------------------- 226
 # State count = distinct answer vectors (membership on eligible keys)
 # over all k-subsets of n keys.
@@ -233,6 +267,12 @@ for s, t in product([0, 1], repeat=2):
         clean = transcript(s, t, ms)
         check("finite-exhaustive", len(set(sums(clean))) == 1,
               "222 clean sums agree")
+        cs = sums(clean)
+        maj = (cs[0] & cs[1]) | (cs[0] & cs[2]) | (cs[1] & cs[2])
+        check("finite-exhaustive",
+              maj == (s ^ t)
+              and [i for i in range(3) if cs[i] != (s ^ t)] == [],
+              "222 clean majority correct, no exceptional")
         for desk in range(3):
             for entry in range(2):
                 rep = [list(r) for r in clean]
@@ -242,6 +282,12 @@ for s, t in product([0, 1], repeat=2):
                                if ss.count(ss[i]) == 1]
                 check("finite-exhaustive", exceptional == [desk],
                       f"222 majority locates desk {desk}")
+                maj = (ss[0] & ss[1]) | (ss[0] & ss[2]) | (ss[1] & ss[2])
+                check("finite-exhaustive",
+                      maj == (s ^ t)
+                      and [i for i in range(3)
+                           if ss[i] != (s ^ t)] == [desk],
+                      f"222 majority=parity, exactly one exceptional {desk}")
                 # Indistinguishable twin: toggle midpoint, flip other
                 # entry, same observed reports.
                 ms2 = list(ms)
@@ -262,6 +308,16 @@ for size in range(0, 4):
 rep = [(0, 0), (0, 0), (1, 1)]
 check("witness", len(set(sums(rep))) == 1,
       "222 two flips same path mask (boundary)")
+# Two flips on distinct paths: majority is WRONG (model load-bearing;
+# majority check fails without at-most-one-flip hypothesis).
+rep = [list(r) for r in transcript(0, 0, [0, 0, 0])]
+rep[0][0] ^= 1
+rep[1][0] ^= 1
+ss = sums([tuple(r) for r in rep])
+maj = (ss[0] & ss[1]) | (ss[0] & ss[2]) | (ss[1] & ss[2])
+check("witness", maj != 0
+      and [i for i in range(3) if ss[i] != 0] == [0, 1],
+      "222 two flips distinct paths: majority wrong, 2 exceptional")
 # Two desks only: disagreeing sums, either exceptional (boundary).
 check("witness", sums([(0, 0), (0, 1)]) == [0, 1],
       "222 two-desk ambiguity (boundary)")

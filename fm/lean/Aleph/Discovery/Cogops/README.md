@@ -1,4 +1,4 @@
-# Discovery/Cogops — pieces 1–3 + review remediation
+# Discovery/Cogops — pieces 1–3 + second-review remediation
 
 Piece-by-piece expansion of `fm/lean/Aleph/Discovery/` from
 `atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/`, staged entirely
@@ -7,21 +7,24 @@ and `Discovery/Pfp/`). Additive only; manuscripts untouched.
 **AuthorityEffect: None.** Review/merge stay Jeremy's.
 
 Base: `main` = `cf80c893245e0de65906f4d519d406d766444569`
-(re-verified piece 3; branch head before this update `f3e28ea2`).
+(re-verified second-review remediation; reviewed head `218585ba`).
 COGOPS at base: **58 directories (50 numbered 010–248 + 8
 unnumbered) + 9 top-level files**.
 
-## Architecture layers (organizing frame, review remediation)
+## Architecture spine (second-review frame)
 
-| Layer | Status |
-|---|---|
-| Primitive Difference | owned elsewhere / assumed as data; not built here |
-| Obstruction | **closed**: owned `Aleph.Obstruction.O/Factors`; crosswalk only |
-| Adequacy | **closed**: owned fibre iff; `adequacy_dichotomy` is disjunctive adequacy, not an operational calculus |
-| Transition | **built, Discovery-local**: operational classification separation-only / identification-only / both / neither, carrier-map erasure vs injective embedding (`RefineOrCreate.lean`) |
-| Retention | **built, Discovery-local** (piece 3): summary state/width counting, retry D+f, panel distance, chain attribution, capacity exchange, teaching desk (`HandoffRetention.lean`) diffed against recovered owners, which own only the qualitative kernel; atomicity/durability still open |
-| Price | **built, Discovery-local**: `PricedRefinement.lean` + piece-3 handoff prices under explicit cost functionals + comparison classes; 221/222/226/228/229/232 numbers recomputed in controls |
-| Admission | **open**: mandate/admissibility/authorization; owner lead `AuthIncompleteness` (authorization requires adequacy), no mandate calculus recovered; `AuthorityEffect: None` throughout |
+| Layer | Object | Status |
+|---|---|---|
+| Difference | witnessed distinction | owned/assumed as data |
+| Obstruction | report equality + demand inequality | **closed**: owned `Aleph.Obstruction.O/Factors`; crosswalk only |
+| Adequacy | demand descends through report | **closed**: owned fibre iff; `adequacy_dichotomy` disjunctive, not operational calculus |
+| Refinement | kernel inclusion, least distinguishing | owned `Aleph.Refinement.joint_least`; priced divergence built local |
+| Retention | distinctions preserved across transitions | **built local**: `SummaryDecidesAll` future-profile counting, retry/panel/chain/capacity/teaching; atomicity open |
+| Capacity | distinguishable future profiles | **built local**: shared `profile_counting_bound`; pigeonhole owner `ReportCapacity.fin_pigeonhole` |
+| Price | explicit cost functional + comparison class | **built local**: `PricedRefinement.lean`; least-distinguishing ≠ cheapest retained |
+| Admission | permitted transitions / mandate | **open**: `AuthIncompleteness` lead, no mandate calculus; `AuthorityEffect: None` |
+| Optimization | minimum price among adequate admitted | **partial**: finite + Nat-family minimum existence; Rat nonattainment; admission not priced |
+| Handoff | retention sufficient for future demands | **built local, bounded**: reusable-summary model; durability/admission open |
 
 Nothing here identifies with a canonical two-rule calculus or an
 S^n promotion. Standalone restatements stay fenced Discovery-local
@@ -30,7 +33,11 @@ pending statement-level diff against owners and Jeremy's review.
 ## What pieces 1–3 deliver
 
 - `CLAIM_LEDGER.tsv` — 147 rows, all 58 dirs + 9 top files + 3 built
-  slices. Relationship and verification are separate columns.
+  slices. Relationship and verification are separate columns;
+  compound rows carry `kernel_checked_component` /
+  `finite_exhaustive_component` / `supplied_component` /
+  `open_component` fields (COG-R2-05) and mixed verification
+  status — no compound inherits its strongest component.
   Fetch-repair (piece 2) fetched listings + principal text/ledger
   for all 47 dirs 120–248 + unnumbered, serialized throttled, no
   429; `supplied-via-index` rows went 41 → 0, `unverified-lead`
@@ -44,26 +51,30 @@ pending statement-level diff against owners and Jeremy's review.
   injective embedding + witness. 27 theorems, Init-only,
   kernel-checked Lean 4.35.0 (22 axiom-free, 5 propext-only).
 - `PricedRefinement.lean` — piece 2: 030 side-information bound
-  (necessity general finite form + sufficiency construction),
-  cheapest-adequate existence/non-uniqueness/nonattainment,
-  least-distinguishing ≠ cheapest counterexample + monotone-price
-  bridge, budget monotonicity, near-misses. 17 theorems,
-  kernel-checked Lean 4.35.0 (10 axiom-free, 5 propext-only, 2 with
-  standard `Classical.choice`/`Quot.sound` via core counting lemma,
-  disclosed). Cost functionals + comparison classes explicit in
-  the header; no quantitative claim without both.
-- `HandoffRetention.lean` — piece 3: summary separation + state/
-  width counting (221/226/232-K as priced-bound instances), retry
-  D+f with D=0 boundary, fixed-panel distance criterion both
-  directions, separating-family lemma, chain majority +
-  indistinguishability (222), capacity exchange + masked receipts
-  (229), teaching-desk separation (228). 24 theorems, Init-only,
-  kernel-checked Lean 4.35.0 (12 axiom-free, 4 propext-only,
-  5 propext+Quot, 3 standard Classical trio via core counting).
+  (necessity general finite form + *conditional* sufficiency;
+  general finite iff owed, COG-R2-03), cheapest-adequate finite
+  and Nat-family existence (well-ordering, COG-R2-04),
+  non-uniqueness, Rat nonattainment, least-distinguishing ≠
+  cheapest counterexample + monotone-price bridge, budget
+  monotonicity, near-misses. 19 theorems, kernel-checked Lean
+  4.35.0 (10 axiom-free, 5 propext-only, 4 standard Classical
+  trio via core counting, disclosed). Cost functionals +
+  comparison classes explicit; no quantitative claim without both.
+- `HandoffRetention.lean` — piece 3: reusable-summary
+  `SummaryDecidesAll` future-profile state/width counting
+  (COG-R2-01; assigned-context form retained as specialization,
+  converse refuted), retry D+f with D=0 boundary, fixed-panel
+  distance criterion both directions, separating-family lemma,
+  chain majority attribution — majority = parity, clean none,
+  single flip exactly one exceptional desk (COG-R2-02) +
+  indistinguishability (222), capacity exchange + masked
+  receipts (229), teaching-desk separation (228). 35 theorems,
+  Init-only, kernel-checked Lean 4.35.0 (18 axiom-free,
+  6 propext-only, 5 propext+Quot, 6 standard Classical trio).
 - Controls (exact, evidence-classed): `controls_refine_or_create.py`
   6,492 checks; `controls_priced_refinement.py` 146,643 checks;
-  `controls_handoff_retention.py` 15,259 checks (15,244
-  finite-exhaustive, 12 witness, 3 sanity) recomputing
+  `controls_handoff_retention.py` 15,938 checks (15,920
+  finite-exhaustive, 15 witness, 3 sanity) recomputing
   221/222/226/228/229/232 constructions and numbers.
 - `PLACEMENT_MAP.md`, `VERIFICATION.md` — placement, queue, receipt
   incl. review remediation item-by-item and CI inheritance evidence.
@@ -92,8 +103,11 @@ python3 controls_handoff_retention.py
   `3a7cbd227823adcddcc5e0772c84fdd626d3a4de`, both at base
   `cf80c893`; local copy hashes to the manuscript blob and the
   manuscript was fetched via GitHub in piece 2.
-- `lake build` / import-boundary against the Aleph estate not run
-  (standalone Init-only checks; restated shapes fenced).
+- Integration: isolated `lake build` of the three Cogops files
+  PASS (4.35.0); standalone compile also PASS under repo-pinned
+  4.33.0. Canonical estate build NOT established: Cogops is not
+  wired into `Aleph.lean`/lakefile roots (promotion step), and
+  the full estate was not built. Restated shapes fenced.
   `LggrVIII` statements names-only. Criterion order lives outside
   Aleph proper (ANA-005 `Muse003Criterion.lean`), placement open.
 - Bounded claims: adequacy dichotomy does not establish either
