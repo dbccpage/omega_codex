@@ -1,10 +1,10 @@
-# Claim ledger — how to read it (pieces 1–4)
+# Claim ledger — how to read it (pieces 1–3, second-review remediation)
 
-`CLAIM_LEDGER.tsv` (148 rows) accounts for every entry in
+`CLAIM_LEDGER.tsv` (147 rows) accounts for every entry in
 `ANA-006-COGOPS/` at base `cf80c893`: 50 numbered dirs, 8 unnumbered
-dirs, 9 top-level files (67 sources), plus 4 built-slice rows
+dirs, 9 top-level files (67 sources), plus 3 built-slice rows
 (COG-145 priced refinement, COG-146 operational classification,
-COG-147 handoff/retention, COG-148 warrant/mandate).
+COG-147 handoff/retention).
 Columns: id, source path, inventory depth, claim, class,
 **proposed Aleph relationship**, **verification status** (separate
 field), evidence class, owner-or-residue, notes/fences, plus
@@ -14,7 +14,7 @@ component fields `kernel_checked_component`,
 (COG-039/104/105/109/111/112/115/132) carry mixed verification
 status with each component classified separately; no compound
 inherits the strongest component. Built-slice rows
-COG-145/146/147/148 are atomic. TSV validator: 148 rows, 14 columns,
+COG-145/146/147 are atomic. TSV validator: 147 rows, 14 columns,
 0 malformed.
 
 ## Inventory depth (per row, honest)
@@ -40,20 +40,19 @@ other upgrades add exact values/scope without contradicting piece 1.
 Superseded headline text is not retained verbatim — correction
 notes state what changed.
 
-## Counts (piece 4)
+## Counts (piece 3)
 
-By relationship: discovery-local 43, joins-owner 24,
-owned-duplicate 20, extends-owner 20, index-only 13,
+By relationship: discovery-local 45, joins-owner 24,
+owned-duplicate 19, extends-owner 18, index-only 13,
 not-ported-institutional 12, not-ported-analytic-term 7,
 unverified-lead 4, not-ported-empirical 4, refuted-framing 1.
-(Piece 4: 230/231 discovery-local → extends-owner built residue;
-242 extends-owner → owned-duplicate, transfer owned by
-BenchmarkWarrant.lean and withdrawn.)
+(Piece 2: discovery-local 51, extends-owner 11; piece 3 moved
+221/222/226/228/229/232 to extends-owner as built residue.)
 
-By verification: supplied-manuscript 128, mixed component rows 14
-(8 from second review + COG-096/113/114/125/126/127 piece 4),
-kernel-checked/recomputed built rows 5 (COG-133/145/146/147/148),
-unchecked-unfetched 1.
+By verification: supplied-manuscript 134, mixed component rows 8
+(COG-039/104/105/109/111/112/115/132), kernel-checked/recomputed
+built rows 4 (COG-133/145/146/147), unchecked-unfetched 1.
+Second-review remediation changed no relationship counts.
 Checking arithmetic around a supplied value was not treated as
 recomputing it; manuscript estates were not rerun.
 
@@ -96,10 +95,3 @@ recomputing it; manuscript estates were not rerun.
    teaching desk are residue extensions, built in
    `HandoffRetention.lean`. 228's general span/rank statement
    remains supplied prose; TeachingInterface unchecked.
-8. **Admission is a predicate, not a price** (piece 4): admitted
-   minimum exists at Nat prices, but cheapest adequate may be
-   inadmissible and adequate ∩ admitted may be empty with both
-   nonempty. 242 transfer is owned by `BenchmarkWarrant.lean`;
-   only the restricted-family witness omission is residue.
-   230/231 lookup prices are decision-tree DP in controls;
-   adversary lower bound remains supplied prose component.

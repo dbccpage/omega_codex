@@ -1,4 +1,4 @@
-# Discovery/Cogops — pieces 1–4 + review remediations
+# Discovery/Cogops — pieces 1–3 + second-review remediation
 
 Piece-by-piece expansion of `fm/lean/Aleph/Discovery/` from
 `atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/`, staged entirely
@@ -22,18 +22,18 @@ unnumbered) + 9 top-level files**.
 | Retention | distinctions preserved across transitions | **built local**: `SummaryDecidesAll` future-profile counting, retry/panel/chain/capacity/teaching; atomicity open |
 | Capacity | distinguishable future profiles | **built local**: shared `profile_counting_bound`; pigeonhole owner `ReportCapacity.fin_pigeonhole` |
 | Price | explicit cost functional + comparison class | **built local**: `PricedRefinement.lean`; least-distinguishing ≠ cheapest retained |
-| Admission | permitted transitions / mandate | **built local bounded** (piece 4): admission predicate + gate ladder; who may admit is a Term; `AuthorityEffect: None` |
-| Optimization | minimum price among adequate admitted | **built local bounded**: admitted minimum exists; cheapest adequate may be inadmissible; Rat nonattainment |
+| Admission | permitted transitions / mandate | **open**: `AuthIncompleteness` lead, no mandate calculus; `AuthorityEffect: None` |
+| Optimization | minimum price among adequate admitted | **partial**: finite + Nat-family minimum existence; Rat nonattainment; admission not priced |
 | Handoff | retention sufficient for future demands | **built local, bounded**: reusable-summary model; durability/admission open |
 
 Nothing here identifies with a canonical two-rule calculus or an
 S^n promotion. Standalone restatements stay fenced Discovery-local
 pending statement-level diff against owners and Jeremy's review.
 
-## What pieces 1–4 deliver
+## What pieces 1–3 deliver
 
-- `CLAIM_LEDGER.tsv` — 148 rows, all 58 dirs + 9 top files + 3 built
-  slices (COG-148 warrant/mandate). Relationship and verification are separate columns;
+- `CLAIM_LEDGER.tsv` — 147 rows, all 58 dirs + 9 top files + 3 built
+  slices. Relationship and verification are separate columns;
   compound rows carry `kernel_checked_component` /
   `finite_exhaustive_component` / `supplied_component` /
   `open_component` fields (COG-R2-05) and mixed verification
@@ -71,22 +71,11 @@ pending statement-level diff against owners and Jeremy's review.
   receipts (229), teaching-desk separation (228). 35 theorems,
   Init-only, kernel-checked Lean 4.35.0 (18 axiom-free,
   6 propext-only, 5 propext+Quot, 6 standard Classical trio).
-- `WarrantMandate.lean` — piece 4: admission/optimization
-  (admitted minimum exists; cheapest adequate may be
-  inadmissible; no admitted adequate example), 230 overlap
-  bounds/dockets/count splits, 242 restricted-family witness
-  counterexample (transfer itself owned by
-  `BenchmarkWarrant.lean`, withdrawn not rebuilt), 150 gate
-  ladder admission instance, 243/244/231 fixtures. 20 theorems,
-  Init-only, kernel-checked Lean 4.35.0 + 4.33.0 (6 axiom-free,
-  9 propext-only, 2 propext+Quot, 3 standard Classical trio).
 - Controls (exact, evidence-classed): `controls_refine_or_create.py`
   6,492 checks; `controls_priced_refinement.py` 146,643 checks;
-  `controls_handoff_retention.py` 15,941 checks (15,920
-  finite-exhaustive, 18 witness, 3 sanity);
-  `controls_warrant_mandate.py` 44,077 checks (44,061
-  finite-exhaustive incl. lookup-price decision-tree DP,
-  15 witness, 1 sanity). Total 213,153 exact checks, 102 theorems.
+  `controls_handoff_retention.py` 15,938 checks (15,920
+  finite-exhaustive, 15 witness, 3 sanity) recomputing
+  221/222/226/228/229/232 constructions and numbers.
 - `PLACEMENT_MAP.md`, `VERIFICATION.md` — placement, queue, receipt
   incl. review remediation item-by-item and CI inheritance evidence.
 
@@ -101,8 +90,6 @@ LEAN_PATH=/tmp/cogops_build elan run leanprover/lean4:v4.35.0 lean HandoffRetent
 python3 controls_refine_or_create.py     # Python 3.12.3
 python3 controls_priced_refinement.py
 python3 controls_handoff_retention.py
-elan run leanprover/lean4:v4.35.0 lean WarrantMandate.lean
-python3 controls_warrant_mandate.py
 ```
 
 ## Fences (read before citing)
@@ -135,7 +122,8 @@ python3 controls_warrant_mandate.py
 
 ## Queue summary
 
-Next: stopping/disclosure (223/233); darkening comparison classes;
+Next: warrant/mandate (230/242 + 150) vs `AuthIncompleteness`;
+stopping/disclosure (223/233); darkening comparison classes;
 LP/Bell recompute; carrier/transport; depth repair incl.
 `TeachingInterface`; promotion pass (Jeremy's call). Full order
 in `PLACEMENT_MAP.md`.

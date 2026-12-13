@@ -176,33 +176,3 @@ G4 owners (digests fetched piece 2; no refetch needed):
   include Cogops. Isolated lake build + pinned-toolchain compile
   PASS (VERIFICATION); canonical estate integration owed at
   promotion, not established here.
-
-## Piece-4 update (warrant/mandate diff)
-
-Statement-level diff of 150/230/231/242/243/244 against
-`AuthIncompleteness` (0.0.0.0.5: FactorsThrough/Adequate,
-necessity + split-fibre block, no converse, no counts/prices/
-admission predicate), `LocalContactWarrant` (pointwise fibre
-warrant at two grips, copy histories; no counts/prices), and
-`fm/lean/Math/CognitiveWarfare/BenchmarkWarrant.lean`:
-
-- **242 transfer is owned**: `benchmark_adequate_for_all_reports_iff`,
-  `rsi_anchored_chain_preserves_adequacy`,
-  `rsi_kernel_refining_step_preserves_adequacy` duplicate the
-  manuscript claims exactly (Prop scopes vs Bool-scope restatement
-  here). Withdrawn, not rebuilt; residue is the restricted-family
-  witness-omission counterexample, which the owner file does not
-  state. COG-125 → owned-duplicate.
-- **150 gates are manuscript-owned** (`EvaluationSeparation.lean`,
-  12 thms supplied): field-presence Bool conjunctions, unlike
-  AuthIncompleteness report-only authorizer existence. Restated
-  in WarrantMandate §4 only as admission-predicate instance.
-- **Residue built**: admission/optimization predicate layer
-  (admitted minimum, inadmissible cheapest, empty intersection),
-  230 overlap bounds + count identities (lookup price DP in
-  controls, adversary prose supplied), 231 register/rectangle
-  fixtures (DP/exhaustive), 243 grant≠execution, 244 rows.
-- Fibre-constancy skeleton shared: Auth Adequate = 242
-  ScopedWarrant (Bool target, full scope) = 243 criterion =
-  LocalContactWarrant pointwise. Differences are scope,
-  pair-subsumption, copy histories — recorded, not conflated.

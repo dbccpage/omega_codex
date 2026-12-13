@@ -1,45 +1,10 @@
-# Verification receipt — pieces 1–4 + review remediations
+# Verification receipt — pieces 1–3 + second-review remediation
 
 Base: `main` `cf80c893245e0de65906f4d519d406d766444569`
 (re-verified at remediation; reviewed head
 `218585ba6fe1259becd8275456cc7a305178956e`, branch unmoved
 before push). Additive under `fm/lean/Aleph/Discovery/Cogops/`
 only. AuthorityEffect: None.
-
-## Piece 4 (warrant/mandate vs AuthIncompleteness) + concurrent corrections
-
-- Head before piece 4: `37fd0f43` (12 files +3,503/−0, base
-  `cf80c893`), re-verified unmoved. Concurrent nonblocking
-  corrections were present in stage, not yet in head, and are
-  included in this update: (i) `F = d ∘ m` factorization prose
-  (already correct direction; pointwise form), (ii) panel
-  identifier vs occurrence/multiplicity classes (§3 header +
-  controls `[p,p]`; file-top class phrase added piece 4;
-  necessity hypothesis is occurrence count, not exact converse
-  under duplicates), (iii) counting consolidation single owner
-  `Priced.profile_counting_bound`, Handoff imports PricedRefinement,
-  alias retirement is promotion step, (iv) Classical
-  distinguishing-context step removed via funext+decoder, axiom
-  footprints unchanged (core counting lemma carries trio).
-  Handoff controls 15,938 → 15,941; stale counts corrected.
-- Owner diff: 242 transfer owned by `BenchmarkWarrant.lean`
-  (withdrawn, not rebuilt); 150 gates manuscript-owned
-  (restated as admission instance, fenced); Auth/LocalContact
-  own fibre kernel, no counts/prices/admission predicate.
-- `WarrantMandate.lean` 20 thms, Init-only, exit 0 no warnings
-  Lean 4.35.0 and 4.33.0 (6 axiom-free, 9 propext, 2
-  propext+Quot, 3 standard Classical trio). Controls
-  `controls_warrant_mandate.py` 44,077 exact (44,061
-  finite-exhaustive incl. lookup DP N≤6 and transfer-iff
-  α=3, 15 witness, 1 sanity), Python 3.12.3 exit 0.
-- Totals: 102 theorems (27+20+35+20), 213,153 controls.
-  Ledger 148 rows, 14 cols, 0 malformed; mixed rows 14.
-- Admission/Optimization: built local bounded. Who may admit,
-  price correctness, execution/journal/alignment remain Terms.
-  Canonical estate build not established (as before).
-- CI: current-head CI not observed via connector; prior
-  import-boundary PASS, repo-wide failures inherited from base
-  by tree evidence below; not fixed here.
 
 ## Second-review remediation (COG-R2-01..05) — all legitimate, none refuted
 
