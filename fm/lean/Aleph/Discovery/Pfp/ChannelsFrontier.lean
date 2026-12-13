@@ -177,13 +177,71 @@ theorem executed_valid_admitted :
     channelAdmitted (fun m : Nat => some m) (fun _ => true)
       ⟨⟨0, true⟩, 0⟩ = true := rfl
 
-/-- Empty channel registry admits nothing: no packet exists to
-admit.  Stated as: admission implies a channel was supplied. -/
-theorem admission_supplies_channel {M W : Type}
+/-- A channel registry: the list of channels the host has
+registered.  Three distinct notions (review remediation,
+PR #1276): a *declared* channel is the provenance tag a
+packet carries; a *registered* channel is a member of this
+list; an *executed* channel has `executed = true`.  None
+implies another without an explicit check. -/
+def Registered (registry : List Channel) (c : Channel) : Prop :=
+  c ∈ registry
+
+/-- Registry admission: registered, executed, and
+host-accepted.  The registry check is an explicit hypothesis
+of the admission predicate, not inferred from declaration. -/
+def registryAdmitted {M W : Type} (registry : List Channel)
     (decode : M → Option W) (check : W → Bool)
-    (p : ChannelPacket M)
-    (_h : channelAdmitted decode check p = true) :
-    ∃ c : Channel, p.channel = c := ⟨p.channel, rfl⟩
+    (p : ChannelPacket M) : Bool :=
+  registry.contains p.channel && channelAdmitted decode check p
+
+theorem registry_admitted_registered {M W : Type}
+    (registry : List Channel) (decode : M → Option W)
+    (check : W → Bool) (p : ChannelPacket M)
+    (h : registryAdmitted registry decode check p = true) :
+    Registered registry p.channel := by
+  unfold registryAdmitted at h
+  cases hc : registry.contains p.channel with
+  | false => rw [hc] at h; simp at h
+  | true => exact List.contains_iff_mem.mp hc
+
+theorem registry_admitted_executed {M W : Type}
+    (registry : List Channel) (decode : M → Option W)
+    (check : W → Bool) (p : ChannelPacket M)
+    (h : registryAdmitted registry decode check p = true) :
+    p.channel.executed = true := by
+  unfold registryAdmitted at h
+  cases hc : registry.contains p.channel with
+  | false => rw [hc] at h; simp at h
+  | true =>
+    rw [hc] at h
+    exact (admitted_requires_executed decode check p
+      (by simpa using h)).1
+
+/-- Empty registry admits nothing, whatever the packet
+declares or however valid its content. -/
+theorem empty_registry_admits_nothing {M W : Type}
+    (decode : M → Option W) (check : W → Bool)
+    (p : ChannelPacket M) :
+    registryAdmitted [] decode check p = false := rfl
+
+/-- Declared ≠ registered: a packet declaring an executed
+channel with valid content is refused when that channel is
+not in the registry. -/
+theorem declared_not_registered_refused :
+    registryAdmitted [⟨1, true⟩] (fun m : Nat => some m)
+      (fun _ => true) ⟨⟨0, true⟩, 0⟩ = false := rfl
+
+/-- Registered ≠ executed: a registered but unexecuted
+channel is refused even with valid content. -/
+theorem registered_not_executed_refused :
+    registryAdmitted [⟨0, false⟩] (fun m : Nat => some m)
+      (fun _ => true) ⟨⟨0, false⟩, 0⟩ = false := rfl
+
+/-- Executed ≠ registered is not vacuous in the other
+direction either: registered + executed + valid admits. -/
+theorem registered_executed_valid_admitted :
+    registryAdmitted [⟨0, true⟩] (fun m : Nat => some m)
+      (fun _ => true) ⟨⟨0, true⟩, 0⟩ = true := rfl
 
 /-! ## 3. Status label versus certificate (017 Thm 12) -/
 
@@ -414,7 +472,12 @@ end Aleph.Discovery.Pfp
 #print axioms Aleph.Discovery.Pfp.admitted_requires_executed
 #print axioms Aleph.Discovery.Pfp.admitted_iff
 #print axioms Aleph.Discovery.Pfp.executed_valid_admitted
-#print axioms Aleph.Discovery.Pfp.admission_supplies_channel
+#print axioms Aleph.Discovery.Pfp.registry_admitted_registered
+#print axioms Aleph.Discovery.Pfp.registry_admitted_executed
+#print axioms Aleph.Discovery.Pfp.empty_registry_admits_nothing
+#print axioms Aleph.Discovery.Pfp.declared_not_registered_refused
+#print axioms Aleph.Discovery.Pfp.registered_not_executed_refused
+#print axioms Aleph.Discovery.Pfp.registered_executed_valid_admitted
 #print axioms Aleph.Discovery.Pfp.label_irrelevant_to_certificate
 #print axioms Aleph.Discovery.Pfp.false_solved_refused
 #print axioms Aleph.Discovery.Pfp.certificate_acceptance_sound

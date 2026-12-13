@@ -675,3 +675,50 @@ checkout available, private repo):
   see PR checks. Pre-existing unrelated CI failures
   (omega_engine/ paths) were established at old base;
   re-establish against new main if CI red.
+
+## Review remediation — PR #1276 REQUEST CHANGES (head 703b541a)
+
+All findings verified against source before fixing; none
+refuted.  No mathematical scope expansion.
+
+- P1 disposition (OperadicInterface): was vacuous-truth /
+  regression-precedence defective ([false,true]/[] and
+  [false,true]/[true] gave repaired; [true,true]/[true,false]
+  gave noRepairNeeded).  Now identity-bound: CheckOutcome
+  (id, pass); empty, duplicate-id, or identity mismatch
+  (missing/extra/reordered) refused; regression precedence
+  general theorem.  +9 theorems (66 total).  Controls
+  malformed-input boundary cases added; operadic controls
+  102,012 -> 102,085 by class.
+- P1 validator: raw field count validated before dict
+  construction (excess truncated / short KeyError defects
+  removed); canonical ID construction unit:source#k ordinal
+  enforced; formalization consistency both directions.
+  Self-tests now: duplicate, missing-locator, old-schema,
+  excess-column, missing-column, incorrect-ordinal,
+  inconsistent-formalization, unformalized-with-declaration;
+  PASS on current 708-row ledger (data was already correct).
+- P2 R-03 ChannelsFrontier: vacuous admission_supplies_channel
+  removed; explicit registry, declared != registered !=
+  executed, empty registry admits nothing, both separations
+  witnessed.  44 -> 49 theorems.  Controls 980 -> 996.
+- P2 R-04/R-05 AuthorityFirewall: grant identity structural
+  equality limitation (permuted scope same actions, not
+  revoked) and per-action budget non-cumulativity, each with
+  theorem + control; documentation fences; no redesign.
+  70 -> 72 theorems.  Controls 3,948 -> 3,952.
+- P2 R-06 aggregate: CI Aleph import-boundary independently
+  verified PASS on wiring head (review, run 49092350113).
+  Full lake build Aleph still NOT established (no full
+  checkout); fenced, not claimed.
+- P3 cross-PR consolidation note prepared in PLACEMENT.md;
+  not executed.
+
+Verification: all ten modules rebuilt + joint import PASS
+under Lean 4.33.0 (pin) and 4.35.0; axiom audit all 493
+theorems both toolchains identical: 259 axiom-free, 127
+propext-only, 3 Quot-only, 81 propext+Quot, 23
++Classical.choice (all FutureFaithfulCompression via Rat),
+sorryAx 0.  Controls total 13,666,139 by class.  Ledger
+708 rows unchanged in count; PFP018-EXAMPLE binding updated
+to identity-bound disposition declarations.

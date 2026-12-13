@@ -7,10 +7,17 @@ the 1-based occurrence ordinal of that source_claim_id within the
 unit, in ledger row order.  source_claim_id is preserved verbatim
 from the source and is NOT unique; canonical_claim_id must be.
 
-Checks: exact header, canonical ID uniqueness, source_path /
-source_locator / statement presence, relationship and
-formalization vocabularies, kernel-checked/owned rows carry a Lean
-declaration, module, and receipt pointer.
+Checks: exact header, raw row field count BEFORE dictionary
+construction (excess/missing columns are controlled errors,
+never truncated or KeyError), canonical ID uniqueness and
+construction (`<unit>:<source_claim_id>#<k>`, k the 1-based
+occurrence ordinal of that source_claim_id within the unit in
+ledger row order), source_path / source_locator / statement
+presence, relationship and formalization vocabularies, and
+formalization field consistency (kernel-checked/owned rows
+carry declaration, module, receipt, and non-NONE relationship;
+none rows carry NONE relationship, empty declaration/module,
+receipt "none" -- the convention in the ledger data).
 
 Usage: validate_claim_ledger.py [path]   (default: ../CLAIM_LEDGER.tsv)
        validate_claim_ledger.py --self-test
@@ -40,16 +47,34 @@ def validate(text):
     rows = list(csv.reader(io.StringIO(text), delimiter="\t"))
     if not rows or rows[0] != HEADER:
         return [f"header mismatch: {rows[0] if rows else 'empty file'}"]
-    body = [dict(zip(HEADER, r)) for r in rows[1:] if r]
-    for i, r in enumerate(body, 2):
-        if len(r) != len(HEADER):
-            errors.append(f"row {i}: {len(r)} fields, expected {len(HEADER)}")
+    body = []
+    for i, fields in enumerate(rows[1:], 2):
+        if not fields:
+            continue
+        if len(fields) != len(HEADER):
+            errors.append(
+                f"row {i}: {len(fields)} fields, "
+                f"expected {len(HEADER)}")
+            continue
+        body.append(dict(zip(HEADER, fields)))
     ids = collections.Counter(r["canonical_claim_id"] for r in body)
     for cid, n in ids.items():
         if n > 1:
             errors.append(f"duplicate canonical_claim_id {cid!r} x{n}")
         if not cid.strip():
             errors.append("empty canonical_claim_id")
+    # Canonical ID construction: unit:source_claim_id#k with k
+    # the occurrence ordinal within (unit, source_claim_id).
+    seen = collections.Counter()
+    for i, r in enumerate(body, 2):
+        cid = r["canonical_claim_id"]
+        unit = cid.split(":", 1)[0] if ":" in cid else ""
+        seen[(unit, r["source_claim_id"])] += 1
+        expected = f"{unit}:{r['source_claim_id']}#{seen[(unit, r['source_claim_id'])]}"
+        if cid != expected:
+            errors.append(
+                f"row {i}: canonical_claim_id {cid!r} != "
+                f"constructed {expected!r}")
     for i, r in enumerate(body, 2):
         for field in ("source_claim_id", "source_path", "source_locator",
                       "source_commit", "statement"):
@@ -68,6 +93,18 @@ def validate(text):
                                   f"formalized row missing {field}")
             if r["formalization_relationship"] == "NONE":
                 errors.append(f"row {i}: formalized row with relationship NONE")
+        else:
+            if r["formalization_relationship"] != "NONE":
+                errors.append(f"row {i}: unformalized row with relationship "
+                              f"{r['formalization_relationship']!r}")
+            for field in ("lean_declaration", "lean_module"):
+                if r[field].strip():
+                    errors.append(f"row {i} ({r['canonical_claim_id']}): "
+                                  f"unformalized row carries {field}")
+            if r["verification_receipt"].strip() != "none":
+                errors.append(f"row {i} ({r['canonical_claim_id']}): "
+                              f"unformalized row receipt "
+                              f"{r['verification_receipt']!r} != 'none'")
     return errors
 
 
@@ -97,6 +134,27 @@ def self_test():
     errs = validate(old)
     assert any("header mismatch" in e for e in errs), errs
     print(f"self-test old-schema fixture correctly rejected: {errs}")
+    excess = head + "\n" + row() + "\textra\n"
+    errs = validate(excess)
+    assert any("18 fields, expected 17" in e for e in errs), errs
+    print(f"self-test excess-column fixture correctly rejected: {errs}")
+    missing = head + "\n" + "\t".join(row().split("\t")[:-1]) + "\n"
+    errs = validate(missing)
+    assert any("16 fields, expected 17" in e for e in errs), errs
+    print(f"self-test missing-column fixture correctly rejected: {errs}")
+    badord = head + "\n" + row(canonical_claim_id="pfp000:C1#7") + "\n"
+    errs = validate(badord)
+    assert any("constructed" in e for e in errs), errs
+    print(f"self-test incorrect-ordinal fixture correctly rejected: {errs}")
+    badform = head + "\n" + row(formalization_status="kernel-checked",
+                                formalization_relationship="PARTIAL") + "\n"
+    errs = validate(badform)
+    assert any("formalized row missing" in e for e in errs), errs
+    print(f"self-test inconsistent-formalization fixture correctly rejected: {errs}")
+    badnone = head + "\n" + row(lean_declaration="some_decl") + "\n"
+    errs = validate(badnone)
+    assert any("unformalized row carries" in e for e in errs), errs
+    print(f"self-test unformalized-with-declaration fixture correctly rejected: {errs}")
     ok = head + "\n" + row() + "\n" + row(canonical_claim_id="pfp000:C1#2") + "\n"
     assert validate(ok) == [], validate(ok)
     print("self-test valid fixture accepted")

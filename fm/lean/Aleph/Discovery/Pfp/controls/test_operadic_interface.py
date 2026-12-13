@@ -183,28 +183,62 @@ for steps in [declared, declared[:-1], declared[::-1],
 ck("witness", declared[:-1] != declared, "missing step refused")
 
 def disposition(before, after):
-    if all(before):
-        return "noRepairNeeded"
-    if all(after):
-        return "repaired"
-    if any(b and not a for b, a in zip(before, after)):
+    # Identity-bound outcomes: list of (check_id, pass).
+    # Fail-closed on empty/duplicate/mismatched identities;
+    # regression precedence over success dispositions.
+    if not before:
+        return "refused"
+    bids = [i for i, _ in before]
+    if len(set(bids)) != len(bids):
+        return "refused"
+    if bids != [i for i, _ in after]:
+        return "refused"
+    if any(b and not a for (_, b), (_, a) in zip(before, after)):
         return "regression"
-    if any(not b and a for b, a in zip(before, after)):
+    if all(b for _, b in before):
+        return "noRepairNeeded"
+    if all(a for _, a in after):
+        return "repaired"
+    if any(not b and a for (_, b), (_, a) in zip(before, after)):
         return "partialImprovement"
     return "ineffective"
 
+def vec(bs):
+    return list(enumerate(bs))
+
 for before in product([False, True], repeat=3):
     for after in product([False, True], repeat=3):
-        d = disposition(list(before), list(after))
+        d = disposition(vec(before), vec(after))
         ck("exhaustive", (d == "repaired") ==
-           (not all(before) and all(after)), f"disp repaired {before} {after}")
+           (not all(before) and all(after)
+            and not any(b and not a for b, a in zip(before, after))),
+           f"disp repaired {before} {after}")
         ck("exhaustive", (d == "regression") ==
-           (not all(before) and not all(after)
-            and any(b and not a for b, a in zip(before, after))),
+           any(b and not a for b, a in zip(before, after)),
            f"disp regression {before} {after}")
-ck("witness", disposition([False, True], [True, True]) == "repaired",
-   "018 worked example")
-ck("witness", disposition([False, True], [True, False]) == "regression",
+        ck("exhaustive", (d == "noRepairNeeded") ==
+           (all(before) and all(after)),
+           f"disp noRepair {before} {after}")
+# Malformed inputs: missing/extra/reordered/duplicate/empty.
+# Oracle: every malformed comparison refuses.
+malformed = [
+    (vec([False, True]), []),
+    (vec([False, True]), vec([True])),
+    (vec([False]), vec([True, True])),
+    (vec([False, True]), [(1, True), (0, True)]),
+    ([(0, False), (0, True)], [(0, True), (0, True)]),
+    ([], []),
+    ([], vec([True])),
+    (vec([True, True]), [(0, True), (2, True)]),
+]
+for b, a in malformed:
+    ck("boundary", disposition(b, a) == "refused",
+       f"malformed refused {b} {a}")
+ck("witness", disposition(vec([True, True]), vec([True, False]))
+   == "regression", "baseline regression precedence")
+ck("witness", disposition(vec([False, True]), vec([True, True]))
+   == "repaired", "018 worked example")
+ck("witness", disposition(vec([False, True]), vec([True, False])) == "regression",
    "control regression")
 
 total = sum(counts.values())

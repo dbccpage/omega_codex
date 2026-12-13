@@ -607,38 +607,130 @@ inductive Disposition
   | noRepairNeeded
   deriving DecidableEq, Repr
 
-/-- Disposition from baseline and post-patch check outcomes
-(`true` = check passes), 018 §3 step M shape: a baseline
-already passing needs no repair; a passing post-state after a
-failing baseline is a repair only if no previously passing
-check regressed. -/
-def disposition (before after : List Bool) : Disposition :=
-  if before.all id then .noRepairNeeded
-  else if after.all id then .repaired
-  else if (before.zip after).any (fun p => p.1 && Bool.not p.2) then .regression
-  else if (before.zip after).any (fun p => Bool.not p.1 && p.2) then .partialImprovement
+/-- One check outcome, bound to the identity of the check that
+produced it.  Identity binding is the design choice here
+(review remediation, PR #1276): equal-length `Bool` vectors
+cannot detect a changed, dropped, duplicated, or reordered
+check set, and a missing verification result must refuse
+rather than pass vacuously. -/
+structure CheckOutcome where
+  id : Nat
+  pass : Bool
+deriving DecidableEq, Repr
+
+/-- No duplicate check identities (core-only; `List.dedup`
+is not in Lean core). -/
+def idsUnique : List Nat → Bool
+  | [] => true
+  | x :: xs => !xs.contains x && idsUnique xs
+
+/-- Disposition from baseline and post-patch check outcomes,
+018 §3 step M shape, fail-closed: empty check set, duplicate
+check identities, or any identity mismatch (missing, extra,
+or reordered checks) is `refused`; regression (a previously
+passing check now failing) takes precedence over every
+success disposition; a baseline already passing with no
+regression needs no repair; a passing post-state after a
+failing baseline with no regression is a repair. -/
+def disposition (before after : List CheckOutcome) : Disposition :=
+  if before.isEmpty then .refused
+  else if idsUnique (before.map CheckOutcome.id) = false then .refused
+  else if before.map CheckOutcome.id ≠ after.map CheckOutcome.id then .refused
+  else if (before.zip after).any
+      (fun p => p.1.pass && Bool.not p.2.pass) then .regression
+  else if before.all (fun o => o.pass) then .noRepairNeeded
+  else if after.all (fun o => o.pass) then .repaired
+  else if (before.zip after).any
+      (fun p => Bool.not p.1.pass && p.2.pass) then .partialImprovement
   else .ineffective
 
-/-- The 018 worked example shape: exits `[1,0]` then `[0,0]`,
-i.e. pass-vectors `[false,true]` then `[true,true]`, repairs
-while preserving the negative control. -/
+/-- The 018 worked example shape: exits `[1,0]` then `[0,0]`
+on checks 0,1, repairs while preserving the negative
+control. -/
 theorem worked_example_repaired :
-    disposition [false, true] [true, true] = .repaired := by decide
+    disposition [⟨0, false⟩, ⟨1, true⟩] [⟨0, true⟩, ⟨1, true⟩]
+      = .repaired := by decide
 
 theorem control_regression_detected :
-    disposition [false, true] [true, false] = .regression := by decide
+    disposition [⟨0, false⟩, ⟨1, true⟩] [⟨0, true⟩, ⟨1, false⟩]
+      = .regression := by decide
 
 theorem baseline_passing_no_repair :
-    disposition [true, true] [true, true] = .noRepairNeeded := by decide
+    disposition [⟨0, true⟩, ⟨1, true⟩] [⟨0, true⟩, ⟨1, true⟩]
+      = .noRepairNeeded := by decide
 
 theorem ineffective_detected :
-    disposition [false, true] [false, true] = .ineffective := by decide
+    disposition [⟨0, false⟩, ⟨1, true⟩] [⟨0, false⟩, ⟨1, true⟩]
+      = .ineffective := by decide
+
+/-- Review counterexample 1: missing post-patch results refuse;
+vacuous truth over an empty after-vector is not a repair. -/
+theorem disposition_missing_after_refused :
+    disposition [⟨0, false⟩, ⟨1, true⟩] [] = .refused := by decide
+
+/-- Review counterexample 2: a dropped check refuses even when
+the surviving result passes. -/
+theorem disposition_dropped_check_refused :
+    disposition [⟨0, false⟩, ⟨1, true⟩] [⟨0, true⟩]
+      = .refused := by decide
+
+/-- Review counterexample 3: regression takes precedence over
+a passing baseline. -/
+theorem disposition_baseline_regression :
+    disposition [⟨0, true⟩, ⟨1, true⟩] [⟨0, true⟩, ⟨1, false⟩]
+      = .regression := by decide
+
+theorem disposition_empty_refused :
+    disposition [] [] = .refused := by decide
+
+theorem disposition_extra_check_refused :
+    disposition [⟨0, false⟩] [⟨0, true⟩, ⟨1, true⟩]
+      = .refused := by decide
+
+theorem disposition_reordered_checks_refused :
+    disposition [⟨0, false⟩, ⟨1, true⟩] [⟨1, true⟩, ⟨0, true⟩]
+      = .refused := by decide
+
+theorem disposition_duplicate_id_refused :
+    disposition [⟨0, false⟩, ⟨0, true⟩] [⟨0, true⟩, ⟨0, true⟩]
+      = .refused := by decide
+
+/-- General mismatch refusal: any identity-list mismatch
+refuses, whatever the pass values. -/
+theorem disposition_id_mismatch_refused
+    {before after : List CheckOutcome}
+    (hne : before ≠ [])
+    (hdedup : idsUnique (before.map CheckOutcome.id) = true)
+    (hmis : before.map CheckOutcome.id
+      ≠ after.map CheckOutcome.id) :
+    disposition before after = .refused := by
+  unfold disposition
+  rw [if_neg (by simp [List.isEmpty_iff, hne]),
+    if_neg (by simp [hdedup]), if_pos hmis]
+
+/-- General regression precedence: on a well-formed matched
+check set, any previously passing check now failing yields
+`regression`, ahead of `noRepairNeeded` and `repaired`. -/
+theorem disposition_regression_precedence
+    {before after : List CheckOutcome}
+    (hne : before ≠ [])
+    (hdedup : idsUnique (before.map CheckOutcome.id) = true)
+    (hmatch : before.map CheckOutcome.id
+      = after.map CheckOutcome.id)
+    (hreg : (before.zip after).any
+      (fun p => p.1.pass && Bool.not p.2.pass) = true) :
+    disposition before after = .regression := by
+  unfold disposition
+  rw [if_neg (by simp [List.isEmpty_iff, hne]),
+    if_neg (by simp [hdedup]), if_neg (by simp [hmatch]),
+    if_pos hreg]
 
 /-- A `repaired` disposition does not construct source
 application or production admission: those are separate fields
 the disposition function cannot see (018 §3 step T). -/
 theorem repaired_not_admission :
-    disposition [false, true] [true, true] = .repaired ∧
+    disposition [⟨0, false⟩, ⟨1, true⟩] [⟨0, true⟩, ⟨1, true⟩]
+      = .repaired ∧
     admissionCheck ⟨true, true, false, false⟩ = .error .notAdmitted :=
   ⟨worked_example_repaired, rfl⟩
 
@@ -709,3 +801,12 @@ end Aleph.Discovery.Pfp
 #print axioms Aleph.Discovery.Pfp.ineffective_detected
 #print axioms Aleph.Discovery.Pfp.repaired_not_admission
 #print axioms Aleph.Discovery.Pfp.request_identity_separates
+#print axioms Aleph.Discovery.Pfp.disposition_missing_after_refused
+#print axioms Aleph.Discovery.Pfp.disposition_dropped_check_refused
+#print axioms Aleph.Discovery.Pfp.disposition_baseline_regression
+#print axioms Aleph.Discovery.Pfp.disposition_empty_refused
+#print axioms Aleph.Discovery.Pfp.disposition_extra_check_refused
+#print axioms Aleph.Discovery.Pfp.disposition_reordered_checks_refused
+#print axioms Aleph.Discovery.Pfp.disposition_duplicate_id_refused
+#print axioms Aleph.Discovery.Pfp.disposition_id_mismatch_refused
+#print axioms Aleph.Discovery.Pfp.disposition_regression_precedence

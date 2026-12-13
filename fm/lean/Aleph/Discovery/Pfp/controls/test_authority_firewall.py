@@ -152,5 +152,15 @@ for s1 in scopes:
             ck((a in union) == (a in s1 or a in s2), "oracle")
 ck(2 in ({1} | {2}) and 2 not in {1}, "witness")
 
+# R-04/R-05 limitations: grant identity is structural (scope
+# list order matters for revocation, not for membership);
+# budget is per-action affordability, not cumulative.
+g_orig = (1, (1, 2), 10, 10)   # scope as ordered tuple
+g_perm = (1, (2, 1), 10, 10)
+ck(set(g_orig[1]) == set(g_perm[1]), "witness")  # same actions
+ck(g_orig != g_perm, "witness")                  # different grant
+ck(g_perm not in [g_orig], "witness")            # not revoked
+ck(6 <= 10 and 6 <= 10 and 6 + 6 > 10, "boundary")  # not cumulative
+
 total = sum(counts.values())
 print(f"PASS {total} by class {counts}")

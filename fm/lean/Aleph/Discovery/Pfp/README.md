@@ -37,13 +37,13 @@ delegation/revocation calculus).
 | `controls/test_gluing.py` | Exact Python controls, piece 4: 1,073,126 checks by class (exhaustive 1,066,604 / oracle 6,501 / witness 12 / boundary 9; integers/`Fraction`, no floats). |
 | `DetectorCustody.lean` | Piece-5 kernel-checked finite core (003/004/non011): calibration completeness + omitted-class sharpness, detector sound/complete composition, bound receipts + BoundChecker identity binding, custody chain (detected vs undetectable tamper), subset-verify blindness, rehash-vs-anchor, fail-closed gate. 47 theorems; imports `ProposalFidelityCore`. |
 | `controls/test_detector_custody.py` | Exact Python controls, piece 5: 10,694 checks by class (exhaustive 8,774 / oracle 1,898 / witness 19 / boundary 3; integers/`Fraction`, no floats). |
-| `AuthorityFirewall.lean` | Piece-6 kernel-checked finite core (non010/012–016): seven guards + asserted-guard countermodel, role/failure bijection, refusal pipeline, descent adjunction/exactness/mixed-fibre/composition/conjunction/empty-fibre, finite NGD counts, eight-gate stack, selector/plenitude, boundary lift/roles, imported grant attenuation/revocation extension (no source row). 70 theorems; imports ProposalFidelityCore + DetectorCustody. |
+| `AuthorityFirewall.lean` | Piece-6 kernel-checked finite core (non010/012–016): seven guards + asserted-guard countermodel, role/failure bijection, refusal pipeline, descent adjunction/exactness/mixed-fibre/composition/conjunction/empty-fibre, finite NGD counts, eight-gate stack, selector/plenitude, boundary lift/roles, imported grant attenuation/revocation extension (no source row). 72 theorems; imports ProposalFidelityCore + DetectorCustody. |
 | `controls/test_authority_firewall.py` | Exact Python controls, piece 6: 3,948 checks by class (exhaustive 3,152 / oracle 769 / witness 13 / boundary 14; integers/`Fraction`, no floats). |
 | `FiniteObstruction.lean` | Piece-7 kernel-checked finite core (pfp001/002, non001–003/009): edge-list cost/pairing, weak duality, certificate Φ, exactness iff attained zero, gauge-shift invariance, cycle lower bound/attainment, NSP split uniqueness, dyadic descent, signed gauge parity/path, stoquastic flip, pairing, aggregation monotonicity, plaquette/degree/tolerance/collapsing-detector, Φ distinct from curvature/width. 55 theorems, no Classical.choice; standalone. |
 | `controls/test_finite_obstruction.py` | Exact Python controls, piece 7: 671,582 checks by class (exhaustive 626,734 / oracle 44,780 / witness 57 / boundary 11; integers/`Fraction`, no floats). |
 | `Diagnostics.lean` | Piece-8 kernel-checked finite core (non006–008): ratio/ε-ratio conventions, Prop 4.1 label independence, continuation-stable equivalence largest (Thm 6.1), local≠global exactness, deletion blindness, tolerance ranking, observer quotient-vs-raw estimates, transfer/unobserved blindness, cumulative tolerance. 60 theorems, no Classical.choice; standalone. |
 | `controls/test_diagnostics.py` | Exact Python controls, piece 8: 20,628 checks by class (exhaustive 16,115 / oracle 4,479 / witness 29 / boundary 5; integers/`Fraction`, no floats). |
-| `OperadicInterface.lean` | Piece-9 kernel-checked finite core (018 + operads): port erasure/refinement order, base-vs-exact checker disagreement (swap, Audit boundary, settled-code and facet-order splits), structural identity, signature plugging + graft checker, quotient-not-strict, slice/residual, match≠fidelity, admission vs discovery/compilation, C/R/E/I/M/T trace + disposition. 57 theorems, no Classical.choice; imports `ProposalFidelityCore`. Licence gate in OWNER_RECOVERY.md; C₁₀ kernel EXTERNAL, not duplicated. |
+| `OperadicInterface.lean` | Piece-9 kernel-checked finite core (018 + operads): port erasure/refinement order, base-vs-exact checker disagreement (swap, Audit boundary, settled-code and facet-order splits), structural identity, signature plugging + graft checker, quotient-not-strict, slice/residual, match≠fidelity, admission vs discovery/compilation, C/R/E/I/M/T trace + disposition. 66 theorems, no Classical.choice; imports `ProposalFidelityCore`. Licence gate in OWNER_RECOVERY.md; C₁₀ kernel EXTERNAL, not duplicated. |
 | `controls/test_operadic_interface.py` | Exact Python controls, piece 9: 102,012 checks by class (exhaustive 84,698 / oracle 17,295 / witness 7 / boundary 12; integers/`Fraction`, no floats). |
 | `controls/validate_claim_ledger.py` | Ledger schema validator + self-test (duplicate-ID / missing-locator / old-schema fixtures must fail). |
 | `OWNER_RECOVERY.md` | Canonical owners recovered before building; piece-2 statement-level diffs vs name-only owners. |
@@ -79,7 +79,7 @@ promotion decision (stale-base rebase, Aleph.lean/lakefile
 wiring, aggregate lake + import-boundary), packaged as options
 in `PLACEMENT.md`, not executed.
 
-| `ChannelsFrontier.lean` | Piece-10 kernel-checked finite core (017/020/021): channel-independent soundness, metadata-leak/vacuous countermodels, registered-unexecuted refusal, status-label vs certificate, identity-prefix action/defect invariance, tolerance verdicts, workflow ranking/stage-trace/terminal absorption. 44 theorems, no Classical.choice; standalone. |
+| `ChannelsFrontier.lean` | Piece-10 kernel-checked finite core (017/020/021): channel-independent soundness, metadata-leak/vacuous countermodels, registered-unexecuted refusal, status-label vs certificate, identity-prefix action/defect invariance, tolerance verdicts, workflow ranking/stage-trace/terminal absorption. 49 theorems, no Classical.choice; standalone. |
 | `controls/test_channels_frontier.py` | Exact Python controls, piece 10: 980 checks by class (exhaustive 760 / oracle 184 / witness 12 / boundary 24; integers/Fraction, no floats). |
 
 ## Final totals (recomputed from ledger/modules, piece 10)
@@ -88,11 +88,12 @@ Ledger 708 rows; relationship CONDITIONAL 488, EXTERNAL 66,
 NOT_PORTED 65, OPEN 41, COUNTEREXAMPLE 40, EXACT 7,
 GENERALIZATION 1.  Formalization kernel-checked 183
 (EXACT 36, SPECIALIZATION 12, PARTIAL 135), owned-external 13
-(EXACT 7, PARTIAL 6), none 512.  Ten Pfp modules, 477
-kernel-checked theorems (Lean 4.35.0 core-only): 251
-axiom-free, 124 propext-only, 3 Quot.sound-only, 79
-propext+Quot.sound, 20 propext+Classical.choice+Quot.sound
-(all 20 in piece 3, via core Rat lemmas), no sorryAx.
-Controls across pieces 1–10: 13,666,046 checks by class
+(EXACT 7, PARTIAL 6), none 512.  Ten Pfp modules, 493
+kernel-checked theorems (core-only, both 4.33.0 pin and
+4.35.0, identical footprints; review remediation included):
+259 axiom-free, 127 propext-only, 3 Quot.sound-only, 81
+propext+Quot.sound, 23 propext+Classical.choice+Quot.sound
+(all 23 in piece 3, via core Rat lemmas), no sorryAx.
+Controls across pieces 1–10: 13,666,139 checks by class
 (exhaustive 12,803,195 / oracle 862,556 / witness 203 /
 boundary 92), exact arithmetic, no floats.

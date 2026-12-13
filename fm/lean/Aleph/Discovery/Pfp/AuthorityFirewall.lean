@@ -560,7 +560,13 @@ deriving DecidableEq
 /-- Grant authorizes holder/action at time `now` with `cost`:
 holder matches, action in scope, not expired (`now ≤ expiry`),
 budget covers cost.  Expiry and budget exhaustion are distinct
-from revocation and from refusal. -/
+from revocation and from refusal.
+LIMITATION (review R-05): `cost ≤ g.budget` is a per-action
+affordability predicate, not cumulative resource accounting:
+repeated individually affordable actions can exceed the
+budget in total, and delegated grants share no ledger (see
+`budget_not_cumulative`).  A stateful resource ledger is not
+modelled. -/
 def grantAuthorizes (g : Grant) (holder action now cost : Nat) : Prop :=
   g.holder = holder ∧ action ∈ g.scope ∧ now ≤ g.expiry ∧
   cost ≤ g.budget
@@ -636,7 +642,15 @@ theorem unbound_delegation_undetectable :
      simp at this⟩
 
 /-- Revocation: revoked grant (by identity in the revocation
-list) authorizes nothing now, whatever it authorized at issue. -/
+list) authorizes nothing now, whatever it authorized at issue.
+LIMITATION (review R-04): grant identity here is structural
+equality of the whole record, scope list included, while
+scope semantics is membership.  `[1,2]` and `[2,1]` permit
+the same actions but are different grants; revoking one does
+not revoke the other (see
+`permuted_scope_not_revoked`).  This is not a complete
+authorization/revocation protocol; identifier authenticity
+remains a priced Term. -/
 def grantAuthorizesNow (g : Grant) (revoked : List Grant)
     (holder action now cost : Nat) : Prop :=
   g ∉ revoked ∧ grantAuthorizes g holder action now cost
@@ -771,4 +785,32 @@ theorem evidence_packet_not_grant :
 #print axioms holder_not_determined_by_report
 #print axioms evidence_packet_not_grant
 
+
+/-- R-04 limitation witness: permuted scope lists permit the
+same actions (membership semantics) but are structurally
+different grants, so revoking the original does not revoke
+the permutation. -/
+theorem permuted_scope_not_revoked :
+    (∀ a : Nat, a ∈ [1, 2] ↔ a ∈ [2, 1]) ∧
+    grantAuthorizesNow ⟨1, [2, 1], 10, 10⟩ [⟨1, [1, 2], 10, 10⟩]
+      1 1 0 1 := by
+  constructor
+  · intro a; simp only [List.mem_cons, List.mem_singleton, List.not_mem_nil, or_false]
+    constructor <;> rintro (rfl | rfl) <;> simp
+  · refine ⟨?_, rfl, by simp, by decide, by decide⟩
+    simp
+
+/-- R-05 limitation witness: two actions each affordable
+against budget 10 (cost 6 each) exceed it cumulatively
+(6 + 6 > 10); the predicate does not conserve budget across
+repeated actions. -/
+theorem budget_not_cumulative :
+    grantAuthorizes ⟨1, [1], 10, 10⟩ 1 1 0 6 ∧
+    grantAuthorizes ⟨1, [1], 10, 10⟩ 1 1 0 6 ∧
+    10 < 6 + 6 :=
+  ⟨⟨rfl, by simp, by decide, by decide⟩,
+   ⟨rfl, by simp, by decide, by decide⟩, by decide⟩
+
 end Aleph.Discovery.Pfp
+#print axioms Aleph.Discovery.Pfp.permuted_scope_not_revoked
+#print axioms Aleph.Discovery.Pfp.budget_not_cumulative

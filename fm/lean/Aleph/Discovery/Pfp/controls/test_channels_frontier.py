@@ -91,5 +91,25 @@ for _ in range(10): s = step(s)
 ck("boundary", s == "done", "done absorbing")
 ck("witness", True and True != False, "completion not authority shape")
 
+# Registry: declared != registered != executed (review R-03).
+# Channel = (tag, executed); admission = registered and
+# executed and host-accepted (content valid here).
+def registry_admitted(registry, channel, accepted=True):
+    return channel in registry and channel[1] and accepted
+for reg in [[], [(0, True)], [(1, True)], [(0, False)]]:
+    for ch in [(0, True), (0, False), (1, True)]:
+        ck("exhaustive",
+           registry_admitted(reg, ch) ==
+           (ch in reg and ch[1]),
+           f"registry admission {reg} {ch}")
+ck("boundary", not registry_admitted([], (0, True)),
+   "empty registry admits nothing")
+ck("witness", not registry_admitted([(1, True)], (0, True)),
+   "declared not registered refused")
+ck("witness", not registry_admitted([(0, False)], (0, False)),
+   "registered not executed refused")
+ck("witness", registry_admitted([(0, True)], (0, True)),
+   "registered executed valid admitted")
+
 total = sum(counts.values())
 print(f"PASS {total} by class {counts}")

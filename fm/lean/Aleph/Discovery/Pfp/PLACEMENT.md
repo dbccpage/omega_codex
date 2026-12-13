@@ -324,3 +324,25 @@ OP-18 prototype/live convention call (Jeremy's).
 4. **Merge as-is without wiring**: preserves checked annex,
    aggregate integration remains unverified — explicitly the
    weakest option.
+
+### Cross-PR consolidation note (prepared, not executed)
+
+PR #1275 (COGOPS) and PR #1276 (Pfp) share the kernel
+x ~_F y iff forall f in F, f(x) = f(y); a report must refine
+this equivalence to retain the observations F represents.
+Correspondences: FutureEquiv (1275) / FutureEq +
+futureProfile (1276 FutureFaithfulCompression);
+SummaryDecidesAll / Stable + Faithful; profile counting
+capacity / future-profile quotient coarsest faithful;
+priced refinement / cost-sensitive faithful compression;
+warrant-mandate admission / authority firewall.  Pfp supplies
+the dynamic specialization (transitions, enablement, labels,
+accumulated costs); COGOPS supplies quantitative capacity
+and pricing.  Canonical promotion should consolidate one
+future-equivalence definition rather than preserve two
+systems: options (a) canonical home beside
+ObservationalAdequacy with both PRs' results restated as
+specializations, (b) new shared Discovery module imported by
+both annexes, (c) keep annexes separate with a proved
+translation theorem.  No code consolidation in PR #1276;
+decision is Jeremy's at promotion.
