@@ -210,9 +210,28 @@ width-iff scope, boundary necessity, toolchain pin unknown):
   Discovery-local bridge; promotion home TransformationDescent
   (Descends/Adequate owner) if promoted.
 - Exact side width (FiberWidth §6): Discovery-local; bridge to
-  FiniteReportWidth MinimumReportWidth (edge := obstructed pairs)
-  still owed. Chromatic reading χ(obstruction graph)=W is a
-  placement note only — no coloring owner recovered, not asserted.
+  FiniteReportWidth MinimumReportWidth was owed at round 2 and is
+  proved in round 3 (below). Chromatic reading
+  χ(obstruction graph)=W is a placement note only — no coloring
+  owner recovered, not asserted.
 - CI: pr-fast failures pre-existing at base cf80c893 (workflow
   references nonexistent omega_engine/crates_rs and
   omega_engine_woland at base); see RECEIPT.md round-2 section.
+
+## Round-3 placement notes (2026-12-13)
+
+- Collision counting (FiberWidth §3): `collisionOccurrenceCount`
+  is the presentation-dependent occurrence count (legacy alias
+  `collisionPairs`); `distinctCollisionCount` is the
+  presentation-invariant carrier count and is the one to promote
+  as a quantitative obstruction measure. Detector/count theorems
+  are choice-free; remaining Classical.choice footprints are
+  arbitrary-decoder constructions (AXIOM_AUDIT.txt classification).
+- MinimumReportWidth bridge (FiberWidth §7, proved):
+  `minimumReportWidth_obstructionEdge_sideWidth` joins §6 side
+  width to the canonical `Anomalon.FiniteReports` owner with
+  edge := `O p q`. Promotion home if promoted: FiniteReportWidth
+  (owner) or Discovery bridge module; χ = W remains unasserted.
+- Toolchain: compiled under both 4.33.0 (pin) and 4.35.0,
+  identical axiom footprints; earlier "pin compatibility
+  unverified" notes above are superseded.

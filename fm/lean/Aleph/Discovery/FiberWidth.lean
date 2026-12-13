@@ -1,4 +1,5 @@
 import Aleph.Discovery.FiberDescent
+import Aleph.«0.2.1.3.0.FiniteReportWidth»
 
 /-!
 # Aleph.Discovery.FiberWidth
@@ -10,16 +11,20 @@ Piece 2 of the piece-by-piece expansion of `Aleph.Discovery` from
 descent and 130 stop-bit fiber collisions), base
 `cf80c893245e0de65906f4d519d406d766444569`.
 
-Fence, stated before any claim: the 110/130 manuscript bodies were not
-fetched in this piece. A GitHub HTTP 429 hard stop hit while listing
-paper 080, after top-level listings for 110 and 130 were obtained
-(110: `README.md` + `set_theoretic_fiber_descent.md`, 8,618 B, no code;
-130: `README.md` + `stop_bit_fiber_collisions.md`, 5,657 B, + `code/`).
-This module is therefore a **reconstruction** of the finite fiber-width /
-collision-counting residue identified by piece 1's owner recovery
+Fence, stated before any claim (updated round 3; supersedes the
+piece-2 header, which recorded a GitHub 429 before the bodies were
+fetched): the 110/120/130 notes have since been fetched in full and
+are ledgered at statement level in
+`ProjectionObstruction/CLAIM_LEDGER.tsv`. This module remains a
+**reconstruction** of the finite fiber-width / collision-counting
+residue identified by piece 1's owner recovery
 (`ProjectionObstruction/OWNER_RECOVERY.md` §4.2, §4.3, §4.5), not a
-transcription of 110/130 statements. No theorem here is claimed to be a
-theorem of those manuscripts as written.
+transcription: where a manuscript statement was found false as
+written (110 Thm 1 uniqueness; 130 sufficient-report direction),
+the corrected statement is what is proved, in `FiberDescent` §6,
+and the ledger records the correction. Papers 080/090 remain
+headline-level and the 020--070 manuscripts remain unfetched
+(claim-ledger level only).
 
 Residue built (absent from the 39-file Aleph baseline recovered in
 piece 1; "absent" means absent from that subset, not from all Aleph):
@@ -45,16 +50,29 @@ piece 1; "absent" means absent from that subset, not from all Aleph):
    that repairs must have `k` at least the number of distinct demand
    values in any single fiber (listed form). Constant-report width is
    exact: a repairing side code `Fin m → Fin k` for the identity
-   demand exists iff `m ≤ k` (both directions; sharpness is the
-   `m = k` case, refusal is `m = k + 1`, generalizing piece 1's
-   one-bit refusal). One Bool side separates one named collision pair
+   demand exists iff `m ≤ k ∧ (m = 0 → k = 0)` -- the matched-
+   emptiness clause is a real boundary (no total decoder
+   `Unit × Fin k → Fin 0` at `m = 0, k > 0`), so naive `m ≤ k`
+   alone is false there. Sharpness is the `m = k > 0` case, refusal
+   is `m = k + 1`, generalizing piece 1's one-bit refusal. The
+   general (non-constant-report) exact width is §6:
+   `exists_side_fin_recoverable_iff`, `sideWidth p q l ≤ k` iff a
+   `Fin k` side record makes the demand recoverable. One Bool side
+   separates one named collision pair
    (local form); the global one-bit form is false (piece 1,
    `one_bit_side_insufficient`).
-3. Collision counting: `collisionPairs` counts ordered obstructed
-   pairs in a listed carrier; it is zero iff no listed pair is
-   obstructed, positive iff piece 1's checker fires, and bounded by
-   the square of the list length. Positive detection: constant report
-   on `Bool` counts exactly 2; identity report counts 0.
+3. Collision counting: `collisionOccurrenceCount` (legacy alias
+   `collisionPairs`) counts ordered obstructed pairs of list
+   *occurrences* -- presentation-dependent under duplication, and
+   now named as such. `distinctCollisionCount` counts over the
+   deduplicated carrier and is presentation-invariant (permutation
+   and duplicate-insertion invariance proved; equal to the
+   occurrence count on duplicate-free lists). Both are zero iff no
+   listed pair is obstructed and positive iff piece 1's checker
+   fires; the occurrence count is bounded by the square of the list
+   length. Detector/count theorems are choice-free (round 3).
+   Positive detection: constant report on `Bool` counts exactly 2
+   under both; identity report counts 0.
 4. Refinement order completion: antisymmetry up to kernel equality,
    `Factors p q ↔ Refines p q` (nonempty codomain), and the indexed
    joint report with its universal property and empty-family boundary
@@ -67,6 +85,17 @@ piece 1; "absent" means absent from that subset, not from all Aleph):
    report injective and factoring the disposition, and four realized
    values necessary for any injective report (via the width counting
    of item 2), sharp at `Fin 4`.
+
+6. Exact side-record width (§6, round 2): listed covering carrier,
+   `sideWidth p q l ≤ k` iff a `Fin k` side record makes the demand
+   recoverable from the joint report; binary form and minimal bit
+   count; codes reused across fibers (width is a maximum, not a
+   sum). Empty carrier width `0`; nonempty width `≥ 1`.
+7. Bridge to the canonical width owner (§7, round 3): with the
+   obstruction edge `p a = p b ∧ q a ≠ q b`,
+   `Anomalon.FiniteReports.MinimumReportWidth edge (sideWidth p q l)`
+   -- the side width *is* the owner's minimum report width for that
+   edge relation. No chromatic-number claim is asserted.
 
 Terms: carrier, report, demand, side record, and listed carrier are
 supplied. No analytic, quantum, stochastic, or continuum claim is
@@ -348,65 +377,162 @@ theorem recoverable_joint_empty_carrier :
   intro a
   exact a.elim
 
-/-! ## 3. Collision counting -/
+/-! ## 3. Collision counting
 
-/-- Ordered obstructed pairs in a listed carrier. -/
-def collisionPairs {X : Type u} {R : Type v} {Q : Type w}
+Round-3 remediation (multiplicity + classical footprint): the
+original `collisionPairs` counts ordered pairs of list
+*occurrences*, so duplicating a carrier element changes the number
+(constant Bool report, identity demand: `[false, true]` counts 2,
+`[false, false, true]` counts 4, `[false, false, true, true]`
+counts 8 -- same carrier, three numbers). It is renamed
+`collisionOccurrenceCount` (legacy name kept as an abbrev alias,
+existing theorem names preserved) and joined by
+`distinctCollisionCount`, the count over the deduplicated carrier,
+which is presentation-invariant. The detector/count theorems are
+also reproved constructively: the previous proofs routed through
+`List.filter_eq_nil_iff` (core proof carries `Classical.choice`)
+and `Classical.byContradiction`; a decidable finite count needs
+neither. Target footprint for this section: no `Classical.choice`;
+`propext`/`Quot.sound` only where a core `List.Perm`/`List.mem`
+lemma carries them, justified in `AXIOM_AUDIT.txt`. -/
+
+/-- The obstructed-pair predicate as a Bool, for filter/count
+arguments below. -/
+private def obstructedPair {X : Type u} {R : Type v} {Q : Type w}
+    [DecidableEq R] [DecidableEq Q] (pi : X → R) (need : X → Q)
+    (p : X × X) : Bool :=
+  decide (pi p.1 = pi p.2 ∧ need p.1 ≠ need p.2)
+
+/-- Ordered obstructed pairs of list **occurrences** in a listed
+carrier. Presentation-dependent: duplicating an element of `l`
+changes the count. For the presentation-invariant count use
+`distinctCollisionCount`. -/
+def collisionOccurrenceCount {X : Type u} {R : Type v} {Q : Type w}
     [DecidableEq R] [DecidableEq Q] (pi : X → R) (need : X → Q)
     (l : List X) : Nat :=
   ((l.flatMap (fun a => l.map (Prod.mk a))).filter
-    (fun p => decide (pi p.1 = pi p.2 ∧ need p.1 ≠ need p.2))).length
+    (obstructedPair pi need)).length
 
+/-- Legacy alias (pieces 1--2 name), definitionally the occurrence
+count. New work should name which count it means. -/
+abbrev collisionPairs {X : Type u} {R : Type v} {Q : Type w}
+    [DecidableEq R] [DecidableEq Q] (pi : X → R) (need : X → Q)
+    (l : List X) : Nat :=
+  collisionOccurrenceCount pi need l
+
+/-- Membership in the filtered pair list, constructive form
+(avoiding `List.mem_flatMap`/`List.mem_map` is unnecessary -- they
+carry only `propext`/`Quot.sound` -- but the filter step is done by
+hand to keep `Classical.choice` out). -/
+private theorem mem_filtered_pairs {X : Type u} {R : Type v} {Q : Type w}
+    [DecidableEq R] [DecidableEq Q] {pi : X → R} {need : X → Q}
+    {l : List X} {a b : X} (ha : a ∈ l) (hb : b ∈ l)
+    (h : O pi need a b) :
+    (a, b) ∈ (l.flatMap (fun x => l.map (Prod.mk x))).filter
+      (obstructedPair pi need) := by
+  rw [List.mem_filter]
+  exact ⟨List.mem_flatMap.mpr ⟨a, ha, List.mem_map.mpr ⟨b, hb, rfl⟩⟩,
+    decide_eq_true h⟩
+
+private theorem obstructed_of_mem_filtered_pairs
+    {X : Type u} {R : Type v} {Q : Type w}
+    [DecidableEq R] [DecidableEq Q] {pi : X → R} {need : X → Q}
+    {l : List X} {p : X × X}
+    (hp : p ∈ (l.flatMap (fun x => l.map (Prod.mk x))).filter
+      (obstructedPair pi need)) :
+    p.1 ∈ l ∧ p.2 ∈ l ∧ O pi need p.1 p.2 := by
+  rw [List.mem_filter] at hp
+  obtain ⟨a, ha, hpa⟩ := List.mem_flatMap.mp hp.1
+  obtain ⟨b, hb, rfl⟩ := List.mem_map.mp hpa
+  exact ⟨ha, hb, of_decide_eq_true hp.2⟩
+
+/-- Constructive filter-nil: if no listed element passes, the
+filter is empty. (Core `List.filter_eq_nil_iff` carries
+`Classical.choice`; this induction does not.) -/
+private theorem filter_eq_nil_of_forall_not {α : Type u} {p : α → Bool} :
+    ∀ {l : List α}, (∀ a ∈ l, ¬ p a = true) → l.filter p = []
+  | [], _ => rfl
+  | a :: t, h => by
+    rw [List.filter_cons]
+    have hpa : ¬ p a = true := h a (List.mem_cons_self)
+    cases hpa' : p a with
+    | true => exact absurd hpa' hpa
+    | false =>
+      simp only [Bool.false_eq_true, ↓reduceIte]
+      exact filter_eq_nil_of_forall_not
+        (fun b hb => h b (List.mem_cons_of_mem a hb))
+
+theorem collisionOccurrenceCount_eq_zero_iff
+    {X : Type u} {R : Type v} {Q : Type w}
+    [DecidableEq R] [DecidableEq Q] {pi : X → R} {need : X → Q}
+    {l : List X} :
+    collisionOccurrenceCount pi need l = 0 ↔
+      ∀ a ∈ l, ∀ b ∈ l, ¬ O pi need a b := by
+  constructor
+  · intro h a ha b hb habs
+    have hmem := mem_filtered_pairs ha hb habs
+    have hpos := List.length_pos_of_mem hmem
+    unfold collisionOccurrenceCount at h
+    omega
+  · intro h
+    unfold collisionOccurrenceCount
+    have : (l.flatMap (fun x => l.map (Prod.mk x))).filter
+        (obstructedPair pi need) = [] := by
+      apply filter_eq_nil_of_forall_not
+      intro p hp hdec
+      obtain ⟨a, ha, hpa⟩ := List.mem_flatMap.mp hp
+      obtain ⟨b, hb, rfl⟩ := List.mem_map.mp hpa
+      exact h a ha b hb (of_decide_eq_true hdec)
+    rw [this]; rfl
+
+/-- Legacy name, same statement about the occurrence count. -/
 theorem collisionPairs_eq_zero_iff {X : Type u} {R : Type v}
     {Q : Type w} [DecidableEq R] [DecidableEq Q] {pi : X → R}
     {need : X → Q} {l : List X} :
     collisionPairs pi need l = 0 ↔
-      ∀ a ∈ l, ∀ b ∈ l, ¬ O pi need a b := by
-  unfold collisionPairs
-  rw [List.length_eq_zero_iff, List.filter_eq_nil_iff]
-  constructor
-  · intro h a ha b hb habs
-    have hmem : (a, b) ∈ l.flatMap (fun x => l.map (Prod.mk x)) :=
-      List.mem_flatMap.mpr ⟨a, ha, List.mem_map.mpr ⟨b, hb, rfl⟩⟩
-    have := h (a, b) hmem
-    simp [habs] at this
-  · intro h p hp hdec
-    obtain ⟨a, ha, hpa⟩ := List.mem_flatMap.mp hp
-    obtain ⟨b, hb, rfl⟩ := List.mem_map.mp hpa
-    exact h a ha b hb (of_decide_eq_true hdec)
+      ∀ a ∈ l, ∀ b ∈ l, ¬ O pi need a b :=
+  collisionOccurrenceCount_eq_zero_iff
 
-/-- The count is positive exactly when piece 1's checker fires. -/
-theorem collisionPairs_pos_iff_obstructionIn {X : Type u} {R : Type v}
-    {Q : Type w} [DecidableEq R] [DecidableEq Q] {pi : X → R}
-    {need : X → Q} {l : List X} :
-    0 < collisionPairs pi need l ↔ obstructionIn pi need l = true := by
+/-- The occurrence count is positive exactly when piece 1's
+checker fires. Constructive: both directions exhibit or consume a
+listed obstructed pair; no by-contradiction. -/
+theorem collisionOccurrenceCount_pos_iff_obstructionIn
+    {X : Type u} {R : Type v} {Q : Type w}
+    [DecidableEq R] [DecidableEq Q] {pi : X → R} {need : X → Q}
+    {l : List X} :
+    0 < collisionOccurrenceCount pi need l ↔
+      obstructionIn pi need l = true := by
   constructor
   · intro hpos
-    apply Classical.byContradiction
-    intro hnot
-    have hfalse : obstructionIn pi need l = false := by
-      cases h : obstructionIn pi need l with
-      | false => rfl
-      | true => exact absurd h hnot
-    have hzero : collisionPairs pi need l = 0 := by
-      rw [collisionPairs_eq_zero_iff]
-      intro a ha b hb habs
-      have := obstructionIn_complete ha hb habs
-      rw [hfalse] at this
-      cases this
-    omega
+    unfold collisionOccurrenceCount at hpos
+    cases hf : (l.flatMap (fun x => l.map (Prod.mk x))).filter
+        (obstructedPair pi need) with
+    | nil => rw [hf] at hpos; cases hpos
+    | cons p t =>
+      have hp : p ∈ (l.flatMap (fun x => l.map (Prod.mk x))).filter
+          (obstructedPair pi need) := by
+        rw [hf]; exact List.mem_cons_self
+      obtain ⟨ha, hb, habs⟩ := obstructed_of_mem_filtered_pairs hp
+      exact obstructionIn_complete ha hb habs
   · intro htrue
     obtain ⟨a, ha, b, hb, habs⟩ := obstructionIn_sound htrue
-    apply Classical.byContradiction
-    intro hnot
-    have hzero : collisionPairs pi need l = 0 := by omega
-    exact (collisionPairs_eq_zero_iff.mp hzero) a ha b hb habs
+    unfold collisionOccurrenceCount
+    exact List.length_pos_of_mem (mem_filtered_pairs ha hb habs)
 
-theorem collisionPairs_le_sq {X : Type u} {R : Type v} {Q : Type w}
+/-- Legacy name, same statement about the occurrence count. -/
+theorem collisionPairs_pos_iff_obstructionIn
+    {X : Type u} {R : Type v} {Q : Type w}
+    [DecidableEq R] [DecidableEq Q] {pi : X → R} {need : X → Q}
+    {l : List X} :
+    0 < collisionPairs pi need l ↔ obstructionIn pi need l = true :=
+  collisionOccurrenceCount_pos_iff_obstructionIn
+
+theorem collisionOccurrenceCount_le_sq
+    {X : Type u} {R : Type v} {Q : Type w}
     [DecidableEq R] [DecidableEq Q] (pi : X → R) (need : X → Q)
     (l : List X) :
-    collisionPairs pi need l ≤ l.length * l.length := by
-  unfold collisionPairs
+    collisionOccurrenceCount pi need l ≤ l.length * l.length := by
+  unfold collisionOccurrenceCount
   have hflat : (l.flatMap (fun a => l.map (Prod.mk a))).length
       = l.length * l.length := by
     rw [List.length_flatMap]
@@ -427,10 +553,34 @@ theorem collisionPairs_le_sq {X : Type u} {R : Type v} {Q : Type w}
         List.length_filter_le _ _
     _ = l.length * l.length := hflat
 
+/-- Legacy name, same statement about the occurrence count. -/
+theorem collisionPairs_le_sq {X : Type u} {R : Type v} {Q : Type w}
+    [DecidableEq R] [DecidableEq Q] (pi : X → R) (need : X → Q)
+    (l : List X) :
+    collisionPairs pi need l ≤ l.length * l.length :=
+  collisionOccurrenceCount_le_sq pi need l
+
 /-- Positive detection: the constant report on `Bool` with identity
-demand has exactly the two ordered obstructed pairs. -/
+demand has exactly the two ordered obstructed occurrence pairs. -/
+theorem collisionOccurrenceCount_stop_bit :
+    collisionOccurrenceCount (fun _ : Bool => ()) id [false, true] = 2 := by
+  decide
+
+/-- Legacy name. -/
 theorem collisionPairs_stop_bit :
-    collisionPairs (fun _ : Bool => ()) id [false, true] = 2 := by
+    collisionPairs (fun _ : Bool => ()) id [false, true] = 2 :=
+  collisionOccurrenceCount_stop_bit
+
+/-- Multiplicity witness (reviewer's lists): duplicating carrier
+elements changes the occurrence count -- 2, 4, 8 for the same
+underlying carrier. This is why the occurrence count is not a
+carrier invariant. -/
+theorem collisionOccurrenceCount_multiplicity :
+    collisionOccurrenceCount (fun _ : Bool => ()) id [false, true] = 2
+    ∧ collisionOccurrenceCount (fun _ : Bool => ()) id
+        [false, false, true] = 4
+    ∧ collisionOccurrenceCount (fun _ : Bool => ()) id
+        [false, false, true, true] = 8 := by
   decide
 
 /-- Negative case: the identity report has no obstructed pairs. -/
@@ -442,8 +592,254 @@ theorem collisionPairs_identity :
 count says nothing about unlisted cases. -/
 theorem collisionPairs_nil {X : Type u} {R : Type v} {Q : Type w}
     [DecidableEq R] [DecidableEq Q] (pi : X → R) (need : X → Q) :
-    collisionPairs pi need ([] : List X) = 0 := by
+    collisionPairs pi need ([] : List X) = 0 :=
   rfl
+
+/-! ### Distinct (presentation-invariant) collision count -/
+
+/-- Ordered obstructed pairs of **distinct** carrier elements:
+the occurrence count over the deduplicated carrier
+(`ObservationalAdequacy.dedupList`, keeping last occurrences).
+Requires decidable equality on the carrier itself, unlike the
+occurrence count. -/
+def distinctCollisionCount {X : Type} {R : Type v} {Q : Type w}
+    [DecidableEq X] [DecidableEq R] [DecidableEq Q]
+    (pi : X → R) (need : X → Q) (l : List X) : Nat :=
+  collisionOccurrenceCount pi need
+    (Aleph.Discovery.ObservationalAdequacy.dedupList l)
+
+/-- Deduplication is the identity on duplicate-free lists. -/
+private theorem dedupList_eq_self_of_nodup {X : Type} [DecidableEq X] :
+    ∀ {l : List X}, l.Pairwise (· ≠ ·) →
+      Aleph.Discovery.ObservationalAdequacy.dedupList l = l
+  | [], _ => rfl
+  | a :: t, h => by
+    have ha : a ∉ t := by
+      intro hat
+      exact (List.pairwise_cons.mp h).1 a hat rfl
+    have ht : t.Pairwise (· ≠ ·) := (List.pairwise_cons.mp h).2
+    show (if a ∈ t then
+        Aleph.Discovery.ObservationalAdequacy.dedupList t
+      else a :: Aleph.Discovery.ObservationalAdequacy.dedupList t) = a :: t
+    rw [if_neg ha, dedupList_eq_self_of_nodup ht]
+
+/-- On a duplicate-free list the two counts agree. -/
+theorem distinctCollisionCount_eq_occurrence_of_nodup
+    {X : Type} {R : Type v} {Q : Type w}
+    [DecidableEq X] [DecidableEq R] [DecidableEq Q]
+    {pi : X → R} {need : X → Q} {l : List X}
+    (h : l.Pairwise (· ≠ ·)) :
+    distinctCollisionCount pi need l
+      = collisionOccurrenceCount pi need l := by
+  unfold distinctCollisionCount
+  rw [dedupList_eq_self_of_nodup h]
+
+/-- Duplicate insertion does not change the distinct count. -/
+theorem distinctCollisionCount_cons_of_mem
+    {X : Type} {R : Type v} {Q : Type w}
+    [DecidableEq X] [DecidableEq R] [DecidableEq Q]
+    (pi : X → R) (need : X → Q) {a : X} {l : List X} (ha : a ∈ l) :
+    distinctCollisionCount pi need (a :: l)
+      = distinctCollisionCount pi need l := by
+  unfold distinctCollisionCount
+  show collisionOccurrenceCount pi need
+      (if a ∈ l then Aleph.Discovery.ObservationalAdequacy.dedupList l
+       else a :: Aleph.Discovery.ObservationalAdequacy.dedupList l) = _
+  rw [if_pos ha]
+
+/-- Deduplication respects permutation (constructive induction on
+the permutation; core `List.perm_ext_iff_of_nodup` carries
+`Classical.choice` and is deliberately not used). -/
+private theorem dedupList_perm {X : Type} [DecidableEq X]
+    {l₁ l₂ : List X} (h : l₁.Perm l₂) :
+    (Aleph.Discovery.ObservationalAdequacy.dedupList l₁).Perm (Aleph.Discovery.ObservationalAdequacy.dedupList l₂) := by
+  induction h with
+  | nil => exact List.Perm.refl _
+  | @cons a l₁ l₂ h ih =>
+    by_cases ha : a ∈ l₁
+    · have ha₂ : a ∈ l₂ := h.subset ha
+      show (if a ∈ l₁ then Aleph.Discovery.ObservationalAdequacy.dedupList l₁ else a :: Aleph.Discovery.ObservationalAdequacy.dedupList l₁).Perm
+        (if a ∈ l₂ then Aleph.Discovery.ObservationalAdequacy.dedupList l₂ else a :: Aleph.Discovery.ObservationalAdequacy.dedupList l₂)
+      rw [if_pos ha, if_pos ha₂]; exact ih
+    · have ha₂ : a ∉ l₂ := fun hm => ha (h.symm.subset hm)
+      show (if a ∈ l₁ then Aleph.Discovery.ObservationalAdequacy.dedupList l₁ else a :: Aleph.Discovery.ObservationalAdequacy.dedupList l₁).Perm
+        (if a ∈ l₂ then Aleph.Discovery.ObservationalAdequacy.dedupList l₂ else a :: Aleph.Discovery.ObservationalAdequacy.dedupList l₂)
+      rw [if_neg ha, if_neg ha₂]; exact List.Perm.cons a ih
+  | swap x y l =>
+    by_cases hxy : x = y
+    · subst hxy; exact List.Perm.refl _
+    · by_cases hx : x ∈ l <;> by_cases hy : y ∈ l
+      · have e1 : Aleph.Discovery.ObservationalAdequacy.dedupList (y :: x :: l) = Aleph.Discovery.ObservationalAdequacy.dedupList l := by
+          show (if y ∈ x :: l then Aleph.Discovery.ObservationalAdequacy.dedupList (x :: l) else _) = _
+          rw [if_pos (List.mem_cons_of_mem x hy)]
+          show (if x ∈ l then Aleph.Discovery.ObservationalAdequacy.dedupList l else _) = _
+          rw [if_pos hx]
+        have e2 : Aleph.Discovery.ObservationalAdequacy.dedupList (x :: y :: l) = Aleph.Discovery.ObservationalAdequacy.dedupList l := by
+          show (if x ∈ y :: l then Aleph.Discovery.ObservationalAdequacy.dedupList (y :: l) else _) = _
+          rw [if_pos (List.mem_cons_of_mem y hx)]
+          show (if y ∈ l then Aleph.Discovery.ObservationalAdequacy.dedupList l else _) = _
+          rw [if_pos hy]
+        rw [e1, e2]
+      · have e1 : Aleph.Discovery.ObservationalAdequacy.dedupList (y :: x :: l) = y :: Aleph.Discovery.ObservationalAdequacy.dedupList l := by
+          show (if y ∈ x :: l then Aleph.Discovery.ObservationalAdequacy.dedupList (x :: l) else y :: Aleph.Discovery.ObservationalAdequacy.dedupList (x :: l)) = _
+          have hyx : y ∉ x :: l := by
+            intro hm; cases List.mem_cons.mp hm with
+            | inl he => exact hxy he.symm
+            | inr ht => exact hy ht
+          rw [if_neg hyx]
+          show y :: (if x ∈ l then Aleph.Discovery.ObservationalAdequacy.dedupList l else x :: Aleph.Discovery.ObservationalAdequacy.dedupList l) = _
+          rw [if_pos hx]
+        have e2 : Aleph.Discovery.ObservationalAdequacy.dedupList (x :: y :: l) = y :: Aleph.Discovery.ObservationalAdequacy.dedupList l := by
+          show (if x ∈ y :: l then Aleph.Discovery.ObservationalAdequacy.dedupList (y :: l) else _) = _
+          rw [if_pos (List.mem_cons_of_mem y hx)]
+          show (if y ∈ l then Aleph.Discovery.ObservationalAdequacy.dedupList l else y :: Aleph.Discovery.ObservationalAdequacy.dedupList l) = _
+          rw [if_neg hy]
+        rw [e1, e2]
+      · have e1 : Aleph.Discovery.ObservationalAdequacy.dedupList (y :: x :: l) = x :: Aleph.Discovery.ObservationalAdequacy.dedupList l := by
+          show (if y ∈ x :: l then Aleph.Discovery.ObservationalAdequacy.dedupList (x :: l) else _) = _
+          rw [if_pos (List.mem_cons_of_mem x hy)]
+          show (if x ∈ l then Aleph.Discovery.ObservationalAdequacy.dedupList l else x :: Aleph.Discovery.ObservationalAdequacy.dedupList l) = _
+          rw [if_neg hx]
+        have e2 : Aleph.Discovery.ObservationalAdequacy.dedupList (x :: y :: l) = x :: Aleph.Discovery.ObservationalAdequacy.dedupList l := by
+          have hxy' : x ∉ y :: l := by
+            intro hm; cases List.mem_cons.mp hm with
+            | inl he => exact hxy he
+            | inr ht => exact hx ht
+          show (if x ∈ y :: l then Aleph.Discovery.ObservationalAdequacy.dedupList (y :: l) else x :: Aleph.Discovery.ObservationalAdequacy.dedupList (y :: l)) = _
+          rw [if_neg hxy']
+          show x :: (if y ∈ l then Aleph.Discovery.ObservationalAdequacy.dedupList l else y :: Aleph.Discovery.ObservationalAdequacy.dedupList l) = _
+          rw [if_pos hy]
+        rw [e1, e2]
+      · have hyx : y ∉ x :: l := by
+          intro hm; cases List.mem_cons.mp hm with
+          | inl he => exact hxy he.symm
+          | inr ht => exact hy ht
+        have hxy' : x ∉ y :: l := by
+          intro hm; cases List.mem_cons.mp hm with
+          | inl he => exact hxy he
+          | inr ht => exact hx ht
+        show (if y ∈ x :: l then Aleph.Discovery.ObservationalAdequacy.dedupList (x :: l) else y :: Aleph.Discovery.ObservationalAdequacy.dedupList (x :: l)).Perm
+          (if x ∈ y :: l then Aleph.Discovery.ObservationalAdequacy.dedupList (y :: l) else x :: Aleph.Discovery.ObservationalAdequacy.dedupList (y :: l))
+        rw [if_neg hyx, if_neg hxy']
+        show (y :: (if x ∈ l then Aleph.Discovery.ObservationalAdequacy.dedupList l else x :: Aleph.Discovery.ObservationalAdequacy.dedupList l)).Perm
+          (x :: (if y ∈ l then Aleph.Discovery.ObservationalAdequacy.dedupList l else y :: Aleph.Discovery.ObservationalAdequacy.dedupList l))
+        rw [if_neg hx, if_neg hy]
+        exact List.Perm.swap x y (Aleph.Discovery.ObservationalAdequacy.dedupList l)
+  | trans _ _ ih₁ ih₂ => exact List.Perm.trans ih₁ ih₂
+
+/-- The occurrence count is permutation-invariant (duplication is
+the only presentation dependence). -/
+theorem collisionOccurrenceCount_perm
+    {X : Type u} {R : Type v} {Q : Type w}
+    [DecidableEq R] [DecidableEq Q] (pi : X → R) (need : X → Q)
+    {l₁ l₂ : List X} (h : l₁.Perm l₂) :
+    collisionOccurrenceCount pi need l₁
+      = collisionOccurrenceCount pi need l₂ := by
+  have hflat_inner : ∀ (l : List X), l₁.Perm l₂ →
+      (l.flatMap (fun a => l₁.map (Prod.mk a))).Perm
+        (l.flatMap (fun a => l₂.map (Prod.mk a))) := by
+    intro l hperm
+    induction l with
+    | nil => exact List.Perm.refl _
+    | cons a t ih =>
+      exact List.Perm.append (List.Perm.map (Prod.mk a) hperm) ih
+  have hflat_outer : ∀ (m : List X) {l₁ l₂ : List X}, l₁.Perm l₂ →
+      (l₁.flatMap (fun a => m.map (Prod.mk a))).Perm
+        (l₂.flatMap (fun a => m.map (Prod.mk a))) := by
+    intro m l₁ l₂ hperm
+    induction hperm with
+    | nil => exact List.Perm.refl _
+    | cons a _ ih =>
+      exact List.Perm.append (List.Perm.refl _) ih
+    | swap x y l =>
+      show ((m.map (Prod.mk y)) ++ ((m.map (Prod.mk x))
+          ++ l.flatMap (fun a => m.map (Prod.mk a)))).Perm
+        ((m.map (Prod.mk x)) ++ ((m.map (Prod.mk y))
+          ++ l.flatMap (fun a => m.map (Prod.mk a))))
+      rw [← List.append_assoc, ← List.append_assoc]
+      exact List.Perm.append_right _
+        List.perm_append_comm
+    | trans _ _ ih₁ ih₂ => exact List.Perm.trans ih₁ ih₂
+  unfold collisionOccurrenceCount
+  exact List.Perm.length_eq
+    (List.Perm.filter _ (List.Perm.trans (hflat_inner l₁ h)
+      (hflat_outer l₂ h)))
+
+/-- The distinct count is presentation-invariant under
+permutation; with `distinctCollisionCount_cons_of_mem`
+(duplicate insertion) this covers the presentation equivalence
+generated by reordering and duplicating listed elements. -/
+theorem distinctCollisionCount_perm
+    {X : Type} {R : Type v} {Q : Type w}
+    [DecidableEq X] [DecidableEq R] [DecidableEq Q]
+    (pi : X → R) (need : X → Q)
+    {l₁ l₂ : List X} (h : l₁.Perm l₂) :
+    distinctCollisionCount pi need l₁
+      = distinctCollisionCount pi need l₂ :=
+  collisionOccurrenceCount_perm pi need (dedupList_perm h)
+
+/-- Zero-detection, distinct form: zero iff no listed pair (in the
+original list, duplicates or not) is obstructed. -/
+theorem distinctCollisionCount_eq_zero_iff
+    {X : Type} {R : Type v} {Q : Type w}
+    [DecidableEq X] [DecidableEq R] [DecidableEq Q]
+    {pi : X → R} {need : X → Q} {l : List X} :
+    distinctCollisionCount pi need l = 0 ↔
+      ∀ a ∈ l, ∀ b ∈ l, ¬ O pi need a b := by
+  unfold distinctCollisionCount
+  rw [collisionOccurrenceCount_eq_zero_iff]
+  constructor
+  · intro h a ha b hb
+    exact h a ((Aleph.Discovery.ObservationalAdequacy.mem_dedupList a l).mpr ha)
+      b ((Aleph.Discovery.ObservationalAdequacy.mem_dedupList b l).mpr hb)
+  · intro h a ha b hb
+    exact h a ((Aleph.Discovery.ObservationalAdequacy.mem_dedupList a l).mp ha)
+      b ((Aleph.Discovery.ObservationalAdequacy.mem_dedupList b l).mp hb)
+
+/-- Positive detection, distinct form: positive iff the checker
+fires on the original list. -/
+theorem distinctCollisionCount_pos_iff_obstructionIn
+    {X : Type} {R : Type v} {Q : Type w}
+    [DecidableEq X] [DecidableEq R] [DecidableEq Q]
+    {pi : X → R} {need : X → Q} {l : List X} :
+    0 < distinctCollisionCount pi need l ↔
+      obstructionIn pi need l = true := by
+  constructor
+  · intro hpos
+    cases hcheck : obstructionIn pi need l with
+    | true => rfl
+    | false =>
+      exfalso
+      have hzero : distinctCollisionCount pi need l = 0 := by
+        rw [distinctCollisionCount_eq_zero_iff]
+        intro a ha b hb habs
+        have := obstructionIn_complete ha hb habs
+        rw [hcheck] at this
+        cases this
+      omega
+  · intro htrue
+    obtain ⟨a, ha, b, hb, habs⟩ := obstructionIn_sound htrue
+    unfold distinctCollisionCount
+    exact List.length_pos_of_mem (mem_filtered_pairs
+      ((Aleph.Discovery.ObservationalAdequacy.mem_dedupList a l).mpr ha)
+      ((Aleph.Discovery.ObservationalAdequacy.mem_dedupList b l).mpr hb)
+      habs)
+
+/-- The reviewer's three lists under the distinct count: one
+carrier, one number. Positive detection included. -/
+theorem distinctCollisionCount_multiplicity_invariant :
+    distinctCollisionCount (fun _ : Bool => ()) id [false, true] = 2
+    ∧ distinctCollisionCount (fun _ : Bool => ()) id
+        [false, false, true] = 2
+    ∧ distinctCollisionCount (fun _ : Bool => ()) id
+        [false, false, true, true] = 2 := by
+  decide
+
+/-- Negative case, distinct form. -/
+theorem distinctCollisionCount_identity :
+    distinctCollisionCount (id : Bool → Bool) id
+      [false, false, true, true] = 0 := by
+  decide
 
 /-! ## 4. Refinement order completion -/
 
@@ -892,9 +1288,65 @@ theorem sideWidth_reuse_across_fibers :
   decide
 
 
+/-! ## 7. Bridge to the canonical minimum-report-width owner
+
+Round-3 (reviewer sequence 2.3): `FiniteReportWidth`
+(`0.2.1.3.0`, `Anomalon.FiniteReports`) owns the edge-form width:
+`Proper edge report`, `Faithful edge report` (per-edge Bool
+decoder), `faithful_iff_proper`, and
+`MinimumReportWidth edge width` (a faithful `Fin width` report
+exists and no smaller width admits one). With the obstruction
+edge `O p q` -- equal report, unequal demand -- a side record is
+faithful for that edge exactly when it makes the demand
+recoverable from the joint report, so §6's `sideWidth` *is* the
+owner's minimum report width for the obstruction edge. This is
+the proved bridge; the chromatic reading `χ(obstruction graph)
+= W` remains a placement note only (no coloring owner recovered,
+not asserted). -/
+
+/-- A side record is faithful for the obstruction edge iff it
+repairs the report: both say obstructed pairs get distinct side
+codes. -/
+theorem faithful_obstructionEdge_iff_recoverable_joint
+    {X : Type} {R : Type} {Q : Type} {k : Nat}
+    [DecidableEq Q] (p : X → R) (q : X → Q) (side : X → Fin k) :
+    Anomalon.FiniteReports.Faithful (O p q) side ↔
+      Recoverable (Aleph.Refinement.Joint p side) q := by
+  rw [Anomalon.FiniteReports.faithful_iff_proper,
+    recoverable_joint_iff]
+  constructor
+  · intro hproper a b hp hs
+    by_cases hq : q a = q b
+    · exact hq
+    · exact absurd hs (hproper a b ⟨hp, hq⟩)
+  · intro hrec a b habs hs
+    exact habs.2 (hrec a b habs.1 hs)
+
+/-- The exact side width is the canonical owner's minimum report
+width for the obstruction edge (listed covering carrier). Empty
+carrier: width `0`, the `Fin 0` side record is vacuously faithful
+and minimal. -/
+theorem minimumReportWidth_obstructionEdge_sideWidth
+    {X : Type} {R : Type} {Q : Type}
+    [DecidableEq R] [DecidableEq Q]
+    (p : X → R) (q : X → Q) (l : List X) (hcover : ∀ x, x ∈ l) :
+    Anomalon.FiniteReports.MinimumReportWidth (O p q)
+      (sideWidth p q l) := by
+  constructor
+  · obtain ⟨side, hrec⟩ :=
+      (exists_side_fin_recoverable_iff p q l hcover
+        (sideWidth p q l)).mpr (Nat.le_refl _)
+    exact ⟨side,
+      (faithful_obstructionEdge_iff_recoverable_joint p q side).mpr
+        hrec⟩
+  · intro k side hfaith
+    exact (exists_side_fin_recoverable_iff p q l hcover k).mp
+      ⟨side, (faithful_obstructionEdge_iff_recoverable_joint
+        p q side).mp hfaith⟩
+
 /-! ## Axiom audit (complete)
 
-`#print axioms` for every theorem in this file (46 theorems).
+`#print axioms` for every theorem in this file (61 theorems).
 Output captured in `ProjectionObstruction/AXIOM_AUDIT.txt`.
 -/
 
@@ -956,5 +1408,21 @@ Output captured in `ProjectionObstruction/AXIOM_AUDIT.txt`.
 #print axioms sideWidth_le_one_binary_zero
 
 #print axioms sideWidth_reuse_across_fibers
+
+#print axioms collisionOccurrenceCount_eq_zero_iff
+#print axioms collisionOccurrenceCount_pos_iff_obstructionIn
+#print axioms collisionOccurrenceCount_le_sq
+#print axioms collisionOccurrenceCount_stop_bit
+#print axioms collisionOccurrenceCount_multiplicity
+#print axioms collisionOccurrenceCount_perm
+#print axioms distinctCollisionCount_eq_occurrence_of_nodup
+#print axioms distinctCollisionCount_cons_of_mem
+#print axioms distinctCollisionCount_perm
+#print axioms distinctCollisionCount_eq_zero_iff
+#print axioms distinctCollisionCount_pos_iff_obstructionIn
+#print axioms distinctCollisionCount_multiplicity_invariant
+#print axioms distinctCollisionCount_identity
+#print axioms faithful_obstructionEdge_iff_recoverable_joint
+#print axioms minimumReportWidth_obstructionEdge_sideWidth
 
 end Aleph.Discovery.FiberWidth

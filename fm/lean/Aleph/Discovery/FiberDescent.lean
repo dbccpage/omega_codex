@@ -230,24 +230,45 @@ def obstructionIn {X : Type u} {R : Type v} {Q : Type w}
     (l : List X) : Bool :=
   l.any fun a => l.any fun b => decide (pi a = pi b ∧ need a ≠ need b)
 
+/-- Constructive `List.any` elimination (round 3): proved by list
+induction instead of `List.any_eq_true`, whose core proof carries
+`propext`/`Quot.sound`. The detector calculus is decidable finite
+computation and should carry no axioms. -/
+private theorem exists_mem_of_any_eq_true {α : Type u} {g : α → Bool} :
+    ∀ {l : List α}, l.any g = true → ∃ a ∈ l, g a = true
+  | [], h => by cases h
+  | a :: t, h => by
+    rw [List.any_cons] at h
+    cases hga : g a with
+    | true => exact ⟨a, List.mem_cons_self, hga⟩
+    | false =>
+      rw [hga] at h
+      obtain ⟨b, hb, hgb⟩ := exists_mem_of_any_eq_true h
+      exact ⟨b, List.mem_cons_of_mem a hb, hgb⟩
+
+/-- Constructive `List.any` introduction, companion to the above. -/
+private theorem any_eq_true_of_mem {α : Type u} {g : α → Bool} :
+    ∀ {l : List α} {a : α}, a ∈ l → g a = true → l.any g = true
+  | [], _, ha, _ => by cases ha
+  | b :: t, a, ha, hga => by
+    rw [List.any_cons]
+    cases ha with
+    | head _ => rw [hga]; rfl
+    | tail _ ht => rw [any_eq_true_of_mem ht hga]; cases g b <;> rfl
+
 theorem obstructionIn_sound {X : Type u} {R : Type v} {Q : Type w}
     [DecidableEq R] [DecidableEq Q] {pi : X → R} {need : X → Q}
     {l : List X} (h : obstructionIn pi need l = true) :
     ∃ a ∈ l, ∃ b ∈ l, O pi need a b := by
-  unfold obstructionIn at h
-  rw [List.any_eq_true] at h
-  obtain ⟨a, ha, h⟩ := h
-  rw [List.any_eq_true] at h
-  obtain ⟨b, hb, h⟩ := h
+  obtain ⟨a, ha, h⟩ := exists_mem_of_any_eq_true h
+  obtain ⟨b, hb, h⟩ := exists_mem_of_any_eq_true h
   exact ⟨a, ha, b, hb, of_decide_eq_true h⟩
 
 theorem obstructionIn_complete {X : Type u} {R : Type v} {Q : Type w}
     [DecidableEq R] [DecidableEq Q] {pi : X → R} {need : X → Q}
     {l : List X} {a b : X} (ha : a ∈ l) (hb : b ∈ l)
-    (h : O pi need a b) : obstructionIn pi need l = true := by
-  unfold obstructionIn
-  rw [List.any_eq_true]
-  exact ⟨a, ha, List.any_eq_true.mpr ⟨b, hb, decide_eq_true h⟩⟩
+    (h : O pi need a b) : obstructionIn pi need l = true :=
+  any_eq_true_of_mem ha (any_eq_true_of_mem hb (decide_eq_true h))
 
 /-- Checker-clean on a list covering the carrier gives fiber constancy,
 hence (nonempty demand) a decoder. -/
@@ -552,7 +573,7 @@ theorem sufficient_not_constant_within_answer_classes :
 
 /-! ## Axiom audit (complete)
 
-`#print axioms` for every theorem in this file (35 theorems).
+`#print axioms` for every theorem in this file (36 theorems).
 Output captured in `ProjectionObstruction/AXIOM_AUDIT.txt`.
 -/
 

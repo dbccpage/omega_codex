@@ -1,5 +1,24 @@
 # Projection Obstruction → Discovery expansion
 
+> **Current state (round 3, 2026-12-13).** PR #1274, branch
+> `arlo/discovery-po-piece1`, head before round 3 `33411d0f`.
+> 97 theorems audited across `FiberDescent.lean` (36) and
+> `FiberWidth.lean` (61), 36 axiom-free, compiled under BOTH
+> Lean 4.33.0 (repo pin) and 4.35.0 with identical axiom
+> footprints. Ledger 117 rows. Controls: `controls_fiber.py`
+> 6,330 and `controls_width.py` 172,646, all passed (round-3
+> occurrence/distinct counting controls included). Round 3:
+> collision counting split into presentation-dependent
+> `collisionOccurrenceCount` (legacy alias `collisionPairs`) and
+> presentation-invariant `distinctCollisionCount`; detector/count
+> theorems choice-free; bridge
+> `minimumReportWidth_obstructionEdge_sideWidth` to the canonical
+> `FiniteReportWidth` owner proved. Historical sections below are
+> preserved as written at their dates and are superseded where
+> they conflict with this banner (stale heads, "staged, not
+> pushed", constant-report-only width scope, pin-compatibility
+> unverified, older control counts).
+
 AuthorityEffect: None. Piece-by-piece build-out of
 `atlas/papers/003_projection_obstruction` (010–130) in
 `fm/lean/Aleph/Discovery/`, then placement into Aleph. Manuscripts are
@@ -19,14 +38,13 @@ Piece 1: `../FiberDescent.lean` (finite fiber/report core) +
 residue reconstruction: realized-image bridges, fiber-width necessity,
 constant-report width iff, collision counting, four-machine carrier
 example) + `controls_width.py`. **Both pieces are in PR #1274**
-(head `e606f590` before this remediation; earlier "piece 2 not
-pushed" statements are superseded — see RECEIPT.md).
+(historical head `e606f590`; see banner above for current head).
 
 Ledger: 117 rows. 010 statement-level; 110/120/130 full-note
 statement-level; 020/030/040/050/060/070 claim-ledger statement-level;
 100 runner-level; 080/090 headline-level fenced (bodies not obtained,
-429). Ledger upgrade + this remediation are staged locally, not yet
-pushed.
+429). Ledger upgrade and rounds 1--2 remediation are pushed
+(historical: staged locally at first writing).
 
 Scope fences (PR #1274 review remediation):
 
@@ -66,7 +84,7 @@ Control counts: `controls_fiber.py` 6,330 and `controls_width.py`
 59,434, all passed (by evidence class in RECEIPT.md; re-verify at
 push).
 
-PR #1274 review remediation (Lean items, staged, not pushed):
+PR #1274 review remediation (Lean items; historical, since pushed):
 `../FiberDescent.lean` now imports the owners
 `Aleph.«0.0.0.0.4.Refinement»` (`Joint`, `joint_adequate`,
 `joint_eq_iff`; local `joint` copy removed) and

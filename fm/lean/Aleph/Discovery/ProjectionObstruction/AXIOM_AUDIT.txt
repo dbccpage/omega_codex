@@ -1,70 +1,119 @@
 Axiom audit — Aleph.Discovery.FiberDescent / FiberWidth
-AuthorityEffect: None. PR #1274 review remediation, staged, not pushed.
+AuthorityEffect: None. PR #1274 round-3 minor remediation.
+Current head before round 3: 33411d0f; this audit regenerated
+from the round-3 compile output and supersedes all earlier
+sections/counts in this file's history (63 theorems / 28
+axiom-free at head 26bd15fa; 54/102-row figures in older PR text).
 
-Toolchain: Lean 4.35.0 (~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean), core-only.
-Method: real-import compile in scratch layout mirroring fm/lean/
-  (~/workspace/discovery_po/scratch_import/fm/lean/), file-by-file with
-  `lean -o <olean>`, LEAN_PATH=<scratch>/olean, dependency order:
+Toolchains: Lean 4.33.0 (repo pin, both lean-toolchain files) AND
+Lean 4.35.0 (Jeremy's upgrade). Full dependency chain compiled
+file-by-file in scratch layout mirroring fm/lean/, `lean -o`,
+LEAN_PATH=<scratch>/olean, dependency order:
   Mark -> Relation -> Reports -> Obstruction -> Refinement ->
   ReportCapacity -> InstitutionRecovery -> FiniteDistinction ->
-  TransformationDescent -> ObservationalAdequacy -> FiberDescent -> FiberWidth.
-  All exit 0; warnings only pre-existing deprecations in owner files
-  (ReportCapacity dif_pos/dif_neg, ObservationalAdequacy if_pos/if_neg),
-  none in FiberDescent/FiberWidth. No sorry/admit/axiom declarations.
-Owners: Refinement from local text ~/workspace/lggr_aleph/muse002/texts/
-  0.0.0.0.4.Refinement.lean; ReportCapacity fetched from dbccpage/omega_codex
-  fm/lean/Aleph/0.1.5.0.0.ReportCapacity.lean (blob SHA
-  2324cfa2bdc53087fad8f360ee60ad33985b411c), byte-identical to the copy
-  already in discovery_po/src. Other chain files from discovery_po/src
-  (piece-1 fetched baseline). Full Aleph.lean aggregate not compiled (fence).
+  FiniteReportWidth -> TransformationDescent ->
+  ObservationalAdequacy -> FiberDescent -> FiberWidth.
+Both toolchains exit 0, no sorryAx, and the per-theorem axiom
+footprints are IDENTICAL under 4.33.0 and 4.35.0 (checked by
+diffing the parsed #print axioms rows). Warnings: deprecations
+only, in owner files and in if_pos/if_neg uses (4.35.0); none are
+errors under either toolchain. Full lake build / Aleph.lean
+aggregate NOT run (fence); Discovery modules are wired into
+Aleph.lean imports (round 1).
 
-Notes:
-- exists_collision_of_report_fin_succ is a wrapper of
-  Aleph.ReportCapacity.fin_pigeonhole; footprint [propext] only, no
-  Classical.choice (fin_pigeonhole itself: [propext], despite its
-  docstring claiming 0 propext). Downstream stop_bit_obstruction and
-  one_bit_side_insufficient: [propext] only.
-- jointFamily_empty_kernel: [Quot.sound] only. Its proof is funext over
-  Empty; funext in Lean core depends on Quot.sound, which accounts for
-  the entire footprint. Same for refines_jointFamily_of_refines_all.
-- factors_iff_recoverable_and_nonempty_of_nonempty_report (exact
-  total-decoder boundary): [propext, Classical.choice, Quot.sound];
-  Classical.choice from the case split on Nonempty Q, as specified.
+## Round-3 footprint changes (detector calculus)
 
-Summary (counts derived from the captured #print axioms output below):
+Before (head 26bd15fa audit):
+  obstructionIn_sound / obstructionIn_complete: [propext, Quot.sound]
+    (via core List.any_eq_true)
+  collisionPairs_eq_zero_iff: [propext, Classical.choice, Quot.sound]
+    (via core List.filter_eq_nil_iff)
+  collisionPairs_pos_iff_obstructionIn:
+    [propext, Classical.choice, Quot.sound]
+    (Classical.byContradiction + the above)
+After (round 3, constructive reproofs):
+  obstructionIn_sound / obstructionIn_complete: axiom-free
+    (list induction; no List.any_eq_true)
+  collisionOccurrenceCount_eq_zero_iff / collisionPairs_eq_zero_iff:
+    [propext, Quot.sound] -- inherited from core List.mem_flatMap /
+    List.mem_map / List.mem_filter membership lemmas; no choice.
+  collisionOccurrenceCount_pos_iff_obstructionIn /
+  collisionPairs_pos_iff_obstructionIn: [propext, Quot.sound],
+    same inheritance; no by-contradiction.
+  New distinct-count theorems: [propext] or [propext, Quot.sound]
+    (dedupList if-then-else / List.Perm core lemmas); no choice.
+    Core List.perm_ext_iff_of_nodup carries Classical.choice and
+    was deliberately not used; dedupList_perm is proved by
+    induction on the permutation instead.
+
+## Classical.choice classification (all 20, round 3)
+
+Detector / count / listed-witness theorems: NONE carries
+Classical.choice after round 3.
+Every remaining choice footprint is an arbitrary-decoder /
+arbitrary-extension construction, where choice (or explicit
+supplied data) is the mathematical content, labelled here rather
+than hidden:
+  FiberDescent (7): factors_of_fiberConstant,
+    factors_iff_fiberConstant, no_obstruction_iff_fiberConstant,
+    factors_of_refines, factors_of_obstructionIn_false
+    (decoder constructed on the whole report type from fiber
+    constancy: choice of representative per realized report +
+    default off-image), exists_descent_iff_fiber_law,
+    descent_unique_iff (descended map constructed off the
+    realized image; uniqueness case split on surjectivity).
+  FiberWidth (13): realized_bijective_subtype (inverse chooses a
+    preimage per realized report), factors_iff_recoverable_*
+    (3, total-decoder boundary), factors_joint_iff,
+    exists_side_fin_const_iff, side_fin_one_singleton,
+    factors_iff_refines, factors_jointFamily_empty_iff
+    (all via the Factors bridge above), exists_side_fin_
+    recoverable_iff + binary form + binary_width_minimal
+    (necessity chooses a representative per demand value in a
+    fiber; sufficiency direction is constructive index-in-fiber),
+    minimumReportWidth_obstructionEdge_sideWidth (inherits the
+    width iff; the bridge equivalence itself,
+    faithful_obstructionEdge_iff_recoverable_joint, is
+    [propext, Quot.sound] only).
+Constructive-decoder contrast: recoverable_joint_iff,
+exists_bool_side_separates_pair, fiber_list_length_le_of_side_fin
+and the four-machine theorems carry no Classical.choice.
+
+## Summary (recomputed from captured output below)
+
 FiberDescent.lean:
-  total theorems audited: 29
-  axiom-free: 18
-  [Classical.choice, Quot.sound, propext]: 5
-  [Quot.sound, propext]: 2
-  [propext]: 4
-  depending on propext (any combination): 11
-  depending on Quot.sound (any combination): 7
-  depending on Classical.choice (any combination): 5
+  total theorems audited: 36
+  axiom-free: 23
+  [Classical.choice, Quot.sound, propext]: 7
+  [Quot.sound]: 1
+  [propext]: 5
+  depending on propext (any combination): 12
+  depending on Quot.sound (any combination): 8
+  depending on Classical.choice (any combination): 7
 FiberWidth.lean:
-  total theorems audited: 34
-  axiom-free: 10
+  total theorems audited: 61
+  axiom-free: 13
   [Classical.choice, Quot.sound]: 1
-  [Classical.choice, Quot.sound, propext]: 10
+  [Classical.choice, Quot.sound, propext]: 12
   [Quot.sound]: 3
-  [Quot.sound, propext]: 7
-  [propext]: 3
-  depending on propext (any combination): 20
-  depending on Quot.sound (any combination): 21
-  depending on Classical.choice (any combination): 11
+  [Quot.sound, propext]: 19
+  [propext]: 13
+  depending on propext (any combination): 44
+  depending on Quot.sound (any combination): 35
+  depending on Classical.choice (any combination): 13
 Combined:
-  total theorems audited: 63
-  axiom-free: 28
+  total theorems audited: 97
+  axiom-free: 36
   [Classical.choice, Quot.sound]: 1
-  [Classical.choice, Quot.sound, propext]: 15
-  [Quot.sound]: 3
-  [Quot.sound, propext]: 9
-  [propext]: 7
-  depending on propext (any combination): 31
-  depending on Quot.sound (any combination): 28
-  depending on Classical.choice (any combination): 16
+  [Classical.choice, Quot.sound, propext]: 19
+  [Quot.sound]: 4
+  [Quot.sound, propext]: 19
+  [propext]: 18
+  depending on propext (any combination): 56
+  depending on Quot.sound (any combination): 43
+  depending on Classical.choice (any combination): 20
 
-== FiberDescent.lean (29 theorems) ==
+== FiberDescent.lean (36 theorems) ==
 'Aleph.Discovery.FiberDescent.fiberConstant_of_factors' does not depend on any axioms
 'Aleph.Discovery.FiberDescent.factors_of_fiberConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Aleph.Discovery.FiberDescent.factors_iff_fiberConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -81,79 +130,8 @@ Combined:
 'Aleph.Discovery.FiberDescent.factors_of_refines' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Aleph.Discovery.FiberDescent.refinement_destroys_obstruction' does not depend on any axioms
 'Aleph.Discovery.FiberDescent.factors_joint_demand' does not depend on any axioms
-'Aleph.Discovery.FiberDescent.obstructionIn_sound' depends on axioms: [propext, Quot.sound]
-'Aleph.Discovery.FiberDescent.obstructionIn_complete' depends on axioms: [propext, Quot.sound]
-'Aleph.Discovery.FiberDescent.factors_of_obstructionIn_false' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Aleph.Discovery.FiberDescent.obstructionIn_stop_bit' does not depend on any axioms
-'Aleph.Discovery.FiberDescent.obstructionIn_identity_clean' does not depend on any axioms
-'Aleph.Discovery.FiberDescent.exists_collision_of_report_fin_succ' depends on axioms: [propext]
-'Aleph.Discovery.FiberDescent.stop_bit_obstruction' depends on axioms: [propext]
-'Aleph.Discovery.FiberDescent.stop_bit_sharp' does not depend on any axioms
-'Aleph.Discovery.FiberDescent.stop_bit_first_collision' depends on axioms: [propext]
-'Aleph.Discovery.FiberDescent.joint_eq_iff' does not depend on any axioms
-'Aleph.Discovery.FiberDescent.factors_postcompose_demand' does not depend on any axioms
-'Aleph.Discovery.FiberDescent.factors_of_postcompose_report' does not depend on any axioms
-'Aleph.Discovery.FiberDescent.one_bit_side_insufficient' depends on axioms: [propext]
-
-== FiberWidth.lean (34 theorems) ==
-'Aleph.Discovery.FiberWidth.realized_bijective_subtype' depends on axioms: [Classical.choice, Quot.sound]
-'Aleph.Discovery.FiberWidth.realized_bijective_image' depends on axioms: [Quot.sound]
-'Aleph.Discovery.FiberWidth.recoverable_iff_realized_decode' depends on axioms: [propext, Quot.sound]
-'Aleph.Discovery.FiberWidth.factors_iff_recoverable_of_nonempty_demand' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Aleph.Discovery.FiberWidth.factors_iff_recoverable_of_nonempty_source' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Aleph.Discovery.FiberWidth.recoverable_not_factors_empty_demand' depends on axioms: [propext, Quot.sound]
-'Aleph.Discovery.FiberWidth.factors_empty_report_empty_demand' does not depend on any axioms
-'Aleph.Discovery.FiberWidth.factors_iff_recoverable_and_nonempty_of_nonempty_report' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Aleph.Discovery.FiberWidth.recoverable_joint_iff' depends on axioms: [propext, Quot.sound]
-'Aleph.Discovery.FiberWidth.factors_joint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Aleph.Discovery.FiberWidth.exists_bool_side_separates_pair' depends on axioms: [propext]
-'Aleph.Discovery.FiberWidth.fiber_list_length_le_of_side_fin' depends on axioms: [propext, Quot.sound]
-'Aleph.Discovery.FiberWidth.exists_side_fin_const_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Aleph.Discovery.FiberWidth.side_fin_one_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Aleph.Discovery.FiberWidth.recoverable_joint_empty_carrier' depends on axioms: [propext, Quot.sound]
-'Aleph.Discovery.FiberWidth.collisionPairs_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Aleph.Discovery.FiberWidth.collisionPairs_pos_iff_obstructionIn' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Aleph.Discovery.FiberWidth.collisionPairs_le_sq' depends on axioms: [propext, Quot.sound]
-'Aleph.Discovery.FiberWidth.collisionPairs_stop_bit' does not depend on any axioms
-'Aleph.Discovery.FiberWidth.collisionPairs_identity' does not depend on any axioms
-'Aleph.Discovery.FiberWidth.collisionPairs_nil' does not depend on any axioms
-'Aleph.Discovery.FiberWidth.kernel_eq_of_refines_antisymm' does not depend on any axioms
-'Aleph.Discovery.FiberWidth.factors_iff_refines' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Aleph.Discovery.FiberWidth.jointFamily_refines' does not depend on any axioms
-'Aleph.Discovery.FiberWidth.refines_jointFamily_of_refines_all' depends on axioms: [Quot.sound]
-'Aleph.Discovery.FiberWidth.jointFamily_empty_kernel' depends on axioms: [Quot.sound]
-'Aleph.Discovery.FiberWidth.factors_jointFamily_empty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Aleph.Discovery.FiberWidth.stopBit_obstructed_completed_refused' does not depend on any axioms
-'Aleph.Discovery.FiberWidth.stopBit_obstructed_cyclic_productive' does not depend on any axioms
-'Aleph.Discovery.FiberWidth.not_factors_stopBit_disposition' does not depend on any axioms
-'Aleph.Discovery.FiberWidth.joint_stopBit_sideBit_injective' depends on axioms: [propext]
-'Aleph.Discovery.FiberWidth.factors_joint_stopBit_sideBit_disposition' does not depend on any axioms
-'Aleph.Discovery.FiberWidth.machine_injective_report_fin_width_ge_four' depends on axioms: [propext, Quot.sound]
-'Aleph.Discovery.FiberWidth.machineCode_injective' depends on axioms: [propext]
-
-
-## Round-2 audit (Lean 4.35.0; 4.33.0 compile also exit 0, same declarations)
-
-'Aleph.Discovery.FiberDescent.fiberConstant_of_factors' does not depend on any axioms
-'Aleph.Discovery.FiberDescent.factors_of_fiberConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Aleph.Discovery.FiberDescent.factors_iff_fiberConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Aleph.Discovery.FiberDescent.fiberConstant_not_factors_empty_demand' does not depend on any axioms
-'Aleph.Discovery.FiberDescent.no_obstruction_iff_fiberConstant' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'Aleph.Discovery.FiberDescent.refines_refl' does not depend on any axioms
-'Aleph.Discovery.FiberDescent.refines_trans' does not depend on any axioms
-'Aleph.Discovery.FiberDescent.refines_postprocess' does not depend on any axioms
-'Aleph.Discovery.FiberDescent.joint_refines_left' does not depend on any axioms
-'Aleph.Discovery.FiberDescent.joint_refines_right' does not depend on any axioms
-'Aleph.Discovery.FiberDescent.refines_joint_of_refines_both' does not depend on any axioms
-'Aleph.Discovery.FiberDescent.obstruction_of_refines' does not depend on any axioms
-'Aleph.Discovery.FiberDescent.fiberConstant_of_refines' does not depend on any axioms
-'Aleph.Discovery.FiberDescent.factors_of_refines' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Aleph.Discovery.FiberDescent.refinement_destroys_obstruction' does not depend on any axioms
-'Aleph.Discovery.FiberDescent.factors_joint_demand' does not depend on any axioms
-'Aleph.Discovery.FiberDescent.obstructionIn_sound' depends on axioms: [propext, Quot.sound]
-'Aleph.Discovery.FiberDescent.obstructionIn_complete' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.FiberDescent.obstructionIn_sound' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.obstructionIn_complete' does not depend on any axioms
 'Aleph.Discovery.FiberDescent.factors_of_obstructionIn_false' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Aleph.Discovery.FiberDescent.obstructionIn_stop_bit' does not depend on any axioms
 'Aleph.Discovery.FiberDescent.obstructionIn_identity_clean' does not depend on any axioms
@@ -172,20 +150,16 @@ Combined:
 'Aleph.Discovery.FiberDescent.sufficient_iff_refines' does not depend on any axioms
 'Aleph.Discovery.FiberDescent.minimally_sufficient_iff_kernel_eq' does not depend on any axioms
 'Aleph.Discovery.FiberDescent.sufficient_not_constant_within_answer_classes' depends on axioms: [propext]
+
+== FiberWidth.lean (61 theorems) ==
 'Aleph.Discovery.FiberWidth.realized_bijective_subtype' depends on axioms: [Classical.choice, Quot.sound]
 'Aleph.Discovery.FiberWidth.realized_bijective_image' depends on axioms: [Quot.sound]
 'Aleph.Discovery.FiberWidth.recoverable_iff_realized_decode' depends on axioms: [propext, Quot.sound]
-'Aleph.Discovery.FiberWidth.factors_iff_recoverable_of_nonempty_demand' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'Aleph.Discovery.FiberWidth.factors_iff_recoverable_of_nonempty_source' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
+'Aleph.Discovery.FiberWidth.factors_iff_recoverable_of_nonempty_demand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.Discovery.FiberWidth.factors_iff_recoverable_of_nonempty_source' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Aleph.Discovery.FiberWidth.recoverable_not_factors_empty_demand' depends on axioms: [propext, Quot.sound]
 'Aleph.Discovery.FiberWidth.factors_empty_report_empty_demand' does not depend on any axioms
-'Aleph.Discovery.FiberWidth.factors_iff_recoverable_and_nonempty_of_nonempty_report' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
+'Aleph.Discovery.FiberWidth.factors_iff_recoverable_and_nonempty_of_nonempty_report' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Aleph.Discovery.FiberWidth.recoverable_joint_iff' depends on axioms: [propext, Quot.sound]
 'Aleph.Discovery.FiberWidth.factors_joint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Aleph.Discovery.FiberWidth.exists_bool_side_separates_pair' depends on axioms: [propext]
@@ -193,10 +167,8 @@ Combined:
 'Aleph.Discovery.FiberWidth.exists_side_fin_const_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Aleph.Discovery.FiberWidth.side_fin_one_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Aleph.Discovery.FiberWidth.recoverable_joint_empty_carrier' depends on axioms: [propext, Quot.sound]
-'Aleph.Discovery.FiberWidth.collisionPairs_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Aleph.Discovery.FiberWidth.collisionPairs_pos_iff_obstructionIn' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
+'Aleph.Discovery.FiberWidth.collisionPairs_eq_zero_iff' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.FiberWidth.collisionPairs_pos_iff_obstructionIn' depends on axioms: [propext, Quot.sound]
 'Aleph.Discovery.FiberWidth.collisionPairs_le_sq' depends on axioms: [propext, Quot.sound]
 'Aleph.Discovery.FiberWidth.collisionPairs_stop_bit' does not depend on any axioms
 'Aleph.Discovery.FiberWidth.collisionPairs_identity' does not depend on any axioms
@@ -222,9 +194,22 @@ Combined:
 'Aleph.Discovery.FiberWidth.idxOf_lt_length' depends on axioms: [propext]
 'Aleph.Discovery.FiberWidth.eq_of_idxOf_eq' depends on axioms: [propext]
 'Aleph.Discovery.FiberWidth.exists_side_fin_recoverable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Aleph.Discovery.FiberWidth.exists_side_binary_recoverable_iff' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
+'Aleph.Discovery.FiberWidth.exists_side_binary_recoverable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Aleph.Discovery.FiberWidth.binary_width_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Aleph.Discovery.FiberWidth.sideWidth_le_one_binary_zero' does not depend on any axioms
 'Aleph.Discovery.FiberWidth.sideWidth_reuse_across_fibers' depends on axioms: [propext]
+'Aleph.Discovery.FiberWidth.collisionOccurrenceCount_eq_zero_iff' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.FiberWidth.collisionOccurrenceCount_pos_iff_obstructionIn' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.FiberWidth.collisionOccurrenceCount_le_sq' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.FiberWidth.collisionOccurrenceCount_stop_bit' does not depend on any axioms
+'Aleph.Discovery.FiberWidth.collisionOccurrenceCount_multiplicity' does not depend on any axioms
+'Aleph.Discovery.FiberWidth.collisionOccurrenceCount_perm' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.FiberWidth.distinctCollisionCount_eq_occurrence_of_nodup' depends on axioms: [propext]
+'Aleph.Discovery.FiberWidth.distinctCollisionCount_cons_of_mem' depends on axioms: [propext]
+'Aleph.Discovery.FiberWidth.distinctCollisionCount_perm' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.FiberWidth.distinctCollisionCount_eq_zero_iff' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.FiberWidth.distinctCollisionCount_pos_iff_obstructionIn' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.FiberWidth.distinctCollisionCount_multiplicity_invariant' depends on axioms: [propext]
+'Aleph.Discovery.FiberWidth.distinctCollisionCount_identity' depends on axioms: [propext]
+'Aleph.Discovery.FiberWidth.faithful_obstructionEdge_iff_recoverable_joint' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.FiberWidth.minimumReportWidth_obstructionEdge_sideWidth' depends on axioms: [propext, Classical.choice, Quot.sound]

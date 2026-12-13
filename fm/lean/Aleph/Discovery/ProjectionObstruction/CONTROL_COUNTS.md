@@ -1,5 +1,18 @@
 # Control counts — controls_fiber.py + controls_width.py
 
+> **Current (round 3, 2026-12-13).** `controls_fiber.py` 6,330
+> passed (E 6,304 / W 25 / S 1; models 3,796, decoder comparisons
+> 1,595). `controls_width.py` **172,646** passed (E 172,610 /
+> W 35 / S 1; models 160,797, hypotheses satisfied 57,240 /
+> rejected 69,768, decoder comparisons 6,937), including round-3
+> occurrence-vs-distinct counting: multiplicity witnesses
+> (occurrence 2/4/8 vs distinct 2/2/2 on the reviewer's lists)
+> and exhaustive invariance/zero-detection over lists of length
+> ≤ 4 on a 3-element carrier × all reports into 2 values × all
+> demands into 3 values. Historical sections below preserved as
+> written; superseded where they conflict (older totals 59,434 /
+> 64,639, "staging only, not pushed").
+
 AuthorityEffect: None. Exact int/Fraction only; no floats.
 Remediation of PR #1274 review items 8–9 (staging only, not pushed).
 

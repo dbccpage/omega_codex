@@ -1,5 +1,62 @@
 # Verification receipt — piece 1 (003 → Discovery)
 
+## Round-3 minor remediation receipt (2026-12-13, current)
+
+AuthorityEffect: None. PR #1274 branch `arlo/discovery-po-piece1`,
+head before round 3 `33411d0f` (verified via list_commits).
+Review addressed: head-`26bd15fa` minor-changes review; its P1
+(110 uniqueness), P2 general width, and toolchain findings were
+already done in round 2 and were not redone. Manuscripts
+unchanged. Sections below this one are historical, preserved as
+written at their dates, superseded where they conflict.
+
+Findings verified + fixed:
+1. Collision multiplicity: `collisionPairs` counted ordered
+   pairs of list occurrences (reviewer's lists 2/4/8 verified by
+   `decide` as `collisionOccurrenceCount_multiplicity`). Renamed
+   `collisionOccurrenceCount` (legacy abbrev alias + theorem names
+   preserved); new `distinctCollisionCount` over `dedupList`
+   carrier with permutation invariance
+   (`distinctCollisionCount_perm`), duplicate-insertion invariance
+   (`distinctCollisionCount_cons_of_mem`), equality on
+   duplicate-free lists, zero/positive detection for both counts,
+   reviewer lists 2/2/2 distinct.
+2. Detector classical footprint: `obstructionIn_sound/complete`
+   [propext, Quot.sound] -> axiom-free (list induction, no
+   `List.any_eq_true`); `collisionPairs_eq_zero_iff` and
+   `collisionPairs_pos_iff_obstructionIn`
+   [propext, Classical.choice, Quot.sound] -> [propext, Quot.sound]
+   (constructive reproofs; choice came from core
+   `List.filter_eq_nil_iff` + `Classical.byContradiction`).
+   Remaining 20 Classical.choice footprints classified in
+   AXIOM_AUDIT.txt: all arbitrary-decoder/extension constructions,
+   none detector/count/listed-witness.
+3. Stale documentation: FiberWidth header (manuscripts fetched;
+   constant-width condition `m ≤ k ∧ (m = 0 → k = 0)`; general
+   sideWidth iff §6), README/RECEIPT/CONTROL_COUNTS banners with
+   current counts, PLACEMENT round-3 notes, PR description
+   recomputed (97 theorems, 36 axiom-free, 117 ledger rows --
+   not the reviewer's 63/28, which predated round 2).
+4. MinimumReportWidth bridge (bounded attempt, succeeded):
+   `faithful_obstructionEdge_iff_recoverable_joint` and
+   `minimumReportWidth_obstructionEdge_sideWidth` --
+   `Anomalon.FiniteReports.MinimumReportWidth (O p q)
+   (sideWidth p q l)` for listed covering carriers, empty
+   carrier width 0 included. χ = W still not asserted (no
+   chromatic owner recovered).
+
+Compile: full dependency chain file-by-file, BOTH Lean 4.33.0
+(repo pin) and 4.35.0, exit 0, no sorryAx, identical axiom
+footprints. Full lake build / Aleph.lean aggregate not run.
+Controls: controls_width.py 172,646 passed (E 172,610 / W 35 /
+S 1; round-3 occurrence/distinct exhaustive over lists length
+≤4 on 3 elements × all reports/demands, multiplicity witnesses);
+controls_fiber.py 6,330 unchanged. Exact int/Fraction.
+CI: pr-fast failures pre-existing at base (round-2 tree
+evidence); CI green not claimed. Owed: 080/090 bodies, 020–070
+manuscripts, repository-integrated lake verification,
+merge/promotion (Jeremy's calls).
+
 > **Superseded statements (PR #1274 review remediation, 2026-12-13,
 > staged, not pushed).** Historical sections below stand as written
 > at their dates; where they conflict with this banner and the final

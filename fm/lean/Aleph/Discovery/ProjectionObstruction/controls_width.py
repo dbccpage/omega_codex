@@ -13,6 +13,8 @@ does not assume the reported answers.
 Round 2 adds exact-width controls for FiberWidth §6. Papers 110/130
 bodies were fetched in fetch-repair round 2; controls verify the
 Lean statements, with manuscript corrections recorded in the ledger.
+Round 3 adds occurrence-vs-distinct collision counting controls
+(multiplicity witnesses, permutation/duplication invariance).
 """
 from collections import Counter
 from fractions import Fraction
@@ -211,6 +213,54 @@ for W in range(17):
         bmin = (W - 1).bit_length()  # ceil(log2 W) for W>=2, exact int
     check("W", W <= 2 ** bmin and (bmin == 0 or W > 2 ** (bmin - 1)),
           f"binary minimal bits W={W} b={bmin}")
+
+# --- E/W: occurrence vs distinct collision count (round 3) ---
+# Occurrence count: ordered obstructed pairs of list occurrences
+# (presentation-dependent). Distinct count: same over the
+# deduplicated carrier (dedupList mirrors the Lean definition,
+# keeping last occurrences). Exhaustive over lists of length <= 4
+# over a 3-element carrier, all reports into 2 values and demands
+# into 3 values.
+def dedup_last(lst):
+    return [a for i, a in enumerate(lst) if a not in lst[i + 1:]]
+
+
+def occurrence_count(pi, need, lst):
+    return sum(1 for a in lst for b in lst if obstructed(pi, need, a, b))
+
+
+def distinct_count(pi, need, lst):
+    return occurrence_count(pi, need, dedup_last(lst))
+
+
+# W: reviewer's three lists, same carrier, occurrence 2/4/8 vs
+# distinct 2/2/2 (positive detection under both counts)
+for lst, occ in (([0, 1], 2), ([0, 0, 1], 4), ([0, 0, 1, 1], 8)):
+    check("W", occurrence_count((0, 0), (0, 1), lst) == occ,
+          f"occurrence multiplicity {lst} == {occ}")
+    check("W", distinct_count((0, 0), (0, 1), lst) == 2,
+          f"distinct invariant {lst} == 2")
+check("W", distinct_count((0, 1), (0, 1), [0, 0, 1, 1]) == 0,
+      "distinct negative case with duplicates: 0")
+
+lists_small = [list(lst) for n in range(5)
+               for lst in product(range(3), repeat=n)]
+for pi in product(range(2), repeat=3):
+    for need in product(range(3), repeat=3):
+        for lst in lists_small:
+            model()
+            occ = occurrence_count(pi, need, lst)
+            dis = distinct_count(pi, need, lst)
+            check("E", dis == distinct_count(pi, need, dedup_last(lst)),
+                  "distinct invariant under deduplication")
+            check("E", dis == distinct_count(pi, need, lst[::-1]),
+                  "distinct invariant under permutation (reversal)")
+            check("E", (occ == 0) == (dis == 0),
+                  "zero-detection agrees occurrence/distinct")
+            check("E", dis <= occ, "distinct <= occurrence")
+            if len(set(lst)) == len(lst):
+                check("E", dis == occ,
+                      "distinct == occurrence on duplicate-free list")
 
 # --- S: supplied manuscript constant, arithmetic only ---
 # 130 witness-construction cost fixtures were not fetched; no supplied
