@@ -328,7 +328,14 @@ class TestEndToEnd(unittest.TestCase):
             add_checked_edge(conn, decl_id[r["left"]], decl_id[r["right"]],
                              r["relation"], theorem_name=r["theorem_name"],
                              environment=r["environment"],
-                             axiom_audit=r["axioms"], owner=r["owner"] or "")
+                             axiom_audit=r["axioms"], owner=r["owner"] or "",
+                             proposition=r.get("proposition"),
+                             contract=r.get("contract"), scope=r.get("scope"),
+                             hypotheses=r.get("elaborated_hypotheses"),
+                             substitution=r.get("substitution"),
+                             proof_artifact=r.get("theorem_name"),
+                             env_manifest=r.get("environment_manifest"),
+                             environment_kind=r.get("env_fingerprint_kind"))
         edges_db = conn.execute(
             "SELECT relation FROM checked_edge ORDER BY id").fetchall()
         self.assertEqual([e[0] for e in edges_db],

@@ -124,3 +124,13 @@ Functionality owners mapped: canonical normalization
    positive edge, replayable separating instance per promoted negative.
 5. Typed occurrence-selection owner (`0.8.1.0.6`) fetch + LLR interface
    test against detector profiles.
+
+## MUSE-IR-003 status
+Second-review remediation complete in staging: elaborated contract
+validation, inventory deletion/batch invalidation, schema-v3 evidence
+identity + lifecycle enforcement, evidence levels/recorded-evidence,
+adversarial pack tests (test_ir003_*.py), PR #1274 corpus evaluation
+(PR1274_EVALUATION.md). Fences: vacuity exact False/Empty only;
+partial fingerprint never environment-compatible; v2 DBs refused;
+staged FiberDescent import fenced (extracted decls used); CI base
+equivalence unestablished.

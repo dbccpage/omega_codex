@@ -131,9 +131,9 @@ class TestP0DagIdentity(SliceACase):
 
 class TestP1IndexIdentity(SliceACase):
     def test_schema_version_bumped_and_v1_refused(self):
-        self.assertEqual(idx.SCHEMA_VERSION, 2)
+        self.assertEqual(idx.SCHEMA_VERSION, 3)  # IR003: v3 evidence identity
         self.assertEqual(
-            self.conn.execute("PRAGMA user_version").fetchone()[0], 2)
+            self.conn.execute("PRAGMA user_version").fetchone()[0], 3)
         old = sqlite3.connect(os.path.join(self.tmp, "old.db"))
         old.execute("CREATE TABLE expr_node(id INTEGER PRIMARY KEY,"
                     " node_key TEXT UNIQUE, tag TEXT, scalars_json TEXT,"
@@ -203,11 +203,14 @@ class TestP1IndexIdentity(SliceACase):
                                  [], owner="aleph")
         z = idx.add_checked_edge(self.conn, a, b, "equal", "thm1", "env2",
                                  [], owner="aleph")
-        self.assertEqual(len({x, y, z}), 3)
+        # IR003: theorem name is an attribute, not identity: thm1/thm2
+        # with identical (absent) proposition dedup; env change distinct.
+        self.assertEqual(x, y)
+        self.assertEqual(len({x, y, z}), 2)
         self.assertEqual(idx.add_checked_edge(
             self.conn, a, b, "equal", "thm1", "env1", [], owner="aleph"), x)
         self.assertEqual(self.conn.execute(
-            "SELECT COUNT(*) FROM checked_edge").fetchone()[0], 3)
+            "SELECT COUNT(*) FROM checked_edge").fetchone()[0], 2)
 
     def test_counterexample_witness_and_scope(self):
         a, b = self._two_decls()

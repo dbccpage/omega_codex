@@ -4,6 +4,17 @@ open Lean
    Trusted, same-version .olean shards only; bounded args.
    Usage: lean --run ExportIR.lean [--include-proofs] [--include-internal]
           [--max N] [--module NAME] file.olean ...
+   Env-query mode (MUSE-IR-003 slice A, elaborated-proposition contract):
+          lean --run ExportIR.lean --env-query --module Checked
+               --decl AlephIRCheck.check0 --decl Synth.P ...
+   imports the named module (found via LEAN_PATH; LEAN_SYSROOT or a `lean`
+   on PATH locates the toolchain) and emits one JSON object per requested
+   declaration: {"requested_name":..., "found":bool, "record":<record|null>}
+   where <record> is exactly the per-declaration record of the .olean mode
+   (same typed-IR tree encoding), so a verification theorem's elaborated
+   type and the candidate declarations' types/telescopes can be validated
+   on elaborated Expr trees rather than surface syntax.  A missing or
+   undecodable name yields found=false, never a guessed record.
    One JSON object per declaration (JSONL). Normalized trees erase binder
    names/metadata and number universe params (pilot-compatible encoding);
    binder names+kinds are retained in separate type_binders/body_binders.
@@ -81,6 +92,8 @@ structure Opts where
   includeInternal : Bool := false
   maxDecls : Nat := 100000
   moduleOverride : Option String := none
+  envQuery : Bool := false
+  decls : List String := []
 
 def moduleOf (file : String) (o : Opts) : String :=
   match o.moduleOverride with
@@ -146,12 +159,44 @@ partial def parse : List String → Opts → List String → IO (Opts × List St
   | "--include-internal" :: rest, o, files => parse rest { o with includeInternal := true } files
   | "--max" :: n :: rest, o, files => parse rest { o with maxDecls := n.toNat! } files
   | "--module" :: m :: rest, o, files => parse rest { o with moduleOverride := some m } files
+  | "--env-query" :: rest, o, files => parse rest { o with envQuery := true } files
+  | "--decl" :: d :: rest, o, files => parse rest { o with decls := o.decls ++ [d] } files
   | f :: rest, o, files => parse rest o (f :: files)
+
+/-- Env-query mode: import one module and export the elaborated records of
+    the named declarations (verification theorems and candidate
+    declarations alike) in the same record/tree encoding as `scan`. -/
+def envQuery (o : Opts) : IO Unit := do
+  let some modName := o.moduleOverride
+    | throw <| IO.userError "--env-query requires --module NAME"
+  let some mod := Syntax.decodeNameLit ("`" ++ modName)
+    | throw <| IO.userError s!"undecodable module name {modName}"
+  initSearchPath (← findSysroot)
+  let env ← importModules #[{ module := mod }] {}
+  for d in o.decls do
+    let row : Json := match Syntax.decodeNameLit ("`" ++ d) with
+      | none => Json.mkObj [("requested_name", toJson d),
+          ("found", toJson false), ("record", Json.null),
+          ("error", toJson "undecodable declaration name")]
+      | some n => match env.find? n with
+        | none => Json.mkObj [("requested_name", toJson d),
+            ("found", toJson false), ("record", Json.null),
+            ("error", toJson "declaration not found in imported environment")]
+        | some ci => Json.mkObj [("requested_name", toJson d),
+            ("found", toJson true),
+            ("record", (record o modName ci).getD Json.null)]
+    IO.println row.compress
 
 end ExportIR
 
 def main (args : List String) : IO Unit := do
   let (o, files) ← ExportIR.parse args {} []
+  if o.envQuery then
+    if o.decls.isEmpty then
+      IO.eprintln "usage: ExportIR --env-query --module M --decl NAME [--decl NAME ...]"
+      IO.Process.exit 2
+    ExportIR.envQuery o
+    return
   if files.isEmpty then
     IO.eprintln "usage: ExportIR [--include-proofs] [--include-internal] [--max N] [--module M] file.olean ..."
     IO.Process.exit 2

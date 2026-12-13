@@ -8,31 +8,51 @@ Method (generalising the pilot ``check.py`` / ``Bridge.lean`` / ``Checked.lean``
 
 1. Batch-compile ``Trial.lean`` with one single-line theorem per check attempt,
    so compiler errors attribute to exactly one attempt by line number.
-2. Clean-recompile only the survivors in ``Checked.lean`` together with
-   ``#print axioms`` for each.  Only this second compile is positive evidence.
-3. Classify per pair from the first successful attempt (attempts run in the
-   order supplied, so ``[rfl, separating]`` mirrors the pilot adjudication).
+2. Clean-recompile only the survivors in ``Checked.lean`` (to
+   ``Checked.olean``) together with ``#print axioms`` for each.  Only this
+   second compile is positive evidence.
+3. Export each survivor's *elaborated* type (and the candidate
+   declarations' types/telescopes) as typed IR trees via
+   ``lean/ExportIR.lean --env-query`` and validate the claimed edge
+   contract on the elaborated ``Expr`` tree (``classify_elaborated_contract``).
+4. Classify per pair from the strongest proved attempt (scope rank, then
+   supplied order, so ``[rfl, separating]`` mirrors the pilot adjudication
+   and a demoted attempt never blocks a later validated one).
 
 Classes: ``exact-structural`` (same body tree *and* ``rfl``),
 ``kernel-definitional`` (``rfl`` with different/unknown body trees),
 ``proved-propositional``, ``proved-logical-iff``, ``conditional``
 (hypotheses recorded, not discharged), ``verified-separating-counterexample``,
+``specialized-agreement``, ``vacuous-no-promotion``,
 ``kernel-checked-statement``, and ``unresolved``.
 
-Kernel-checked statement vs validated edge contract (MUSE-IR-002 slice B):
-a replayed proof only shows the supplied statement, as written, is true.
-It promotes the pair to a relation-specific class only when the statement
-*structurally* matches the claimed edge contract (see
-``classify_statement_contract``): equivalence is an ``Eq``/``Iff`` between
-applications of the two declarations to identical arguments (under a
-``∀`` telescope where applicable), separation is a separating instance
-``L args ∧ ¬ R args`` (concrete, or under ``∃``/``∀`` binders), and a
-conditional is an implication whose antecedents are exactly the recorded
-hypotheses and whose conclusion relates the two declarations.  Caller
-``kind`` plus mere name-mention never promotes: a proved statement whose
-shape does not match its claimed contract is recorded as
-``kernel-checked-statement`` with ``edge_promoted=False`` -- the statement
-evidence is retained, the edge stays unresolved.  A failed ``rfl`` is
+Elaborated-proposition contract (MUSE-IR-003 slice A; supersedes the
+MUSE-IR-002 slice B surface-shape gate): a replayed proof only shows the
+supplied statement, as elaborated, is true.  Promotion requires the
+elaborated type tree to match the claimed relation at a recorded scope
+(row field ``scope``): ``declaration-wide-definitional`` (generated
+``@L = @R := rfl``), ``full-domain-logical-equivalence`` (``∀`` binders
+exactly the declaration telescope, applied identically to both heads,
+matching binder types and universe instantiations), ``conditional-equivalence``
+(extra hypothesis binders/antecedents recorded in ``elaborated_hypotheses``;
+promoted only as the conditional relation, never unconditional),
+``separating-witness`` (``∃`` binders or a concrete instance
+``L args ∧ ¬ R args``, instance recorded), ``specialized-agreement``
+(concrete/partial/diagonal/permuted arguments, differing implicit
+instance arguments, or differing universe instantiations; recorded in
+``elaborated_arguments``/``left_universes``/``right_universes``,
+``edge_promoted=False``), ``vacuous-no-promotion`` (a ``False``/``Empty``
+hypothesis binder, e.g. ``∀ h : False, L ↔ R``; never promoted), or
+``kernel-checked-statement`` (shape/kind mismatch, or elaborated export
+unavailable/failed -- then *nothing* promotes, not even ``rfl``).  The
+Python surface parser (``classify_statement_contract``) is demoted to a
+prefilter recorded in ``surface_prefilter``; it neither promotes nor
+blocks -- constant identity, binder types, implicit/explicit arguments,
+hypotheses, and universe instantiations are read from the elaborated
+tree, so e.g. short names under ``open`` validate by their elaborated
+qualified identity.  Caller ``kind`` must still agree with the elaborated
+conclusion shape (``iff``/``Eq``/separating/conditional family).  A failed
+``rfl`` is
 *unresolved*, never inequivalence:
 only a replayed separating instance licenses a negative edge (spec section 4
 production gate).  A survivor whose axiom audit contains ``sorryAx`` is
@@ -93,9 +113,32 @@ CLASSES = (
     "proved-logical-iff",
     "conditional",
     "verified-separating-counterexample",
+    "specialized-agreement",
+    "vacuous-no-promotion",
     "kernel-checked-statement",
     "unresolved",
 )
+
+# Elaborated-contract scope classes (row/attempt field ``scope``).
+SCOPES = (
+    "declaration-wide-definitional",
+    "full-domain-logical-equivalence",
+    "specialized-agreement",
+    "conditional-equivalence",
+    "separating-witness",
+    "vacuous-no-promotion",
+    "kernel-checked-statement",
+)
+# Strongest proved attempt wins; ties keep supplied order.
+_SCOPE_RANK = {
+    "declaration-wide-definitional": 5,
+    "full-domain-logical-equivalence": 5,
+    "separating-witness": 5,
+    "conditional-equivalence": 4,
+    "specialized-agreement": 3,
+    "vacuous-no-promotion": 2,
+    "kernel-checked-statement": 1,
+}
 
 # The environment digest is a partial replay fingerprint.  It is labelled
 # as such in every output row and must never be used to bind provenance:
@@ -182,16 +225,16 @@ def explicit_ref(name, count):
 
 
 # ---------------------------------------------------------------------------
-# Structural statement-shape checker (MUSE-IR-002 slice B).
+# Structural statement-shape checker (MUSE-IR-002 slice B; demoted to a
+# surface prefilter by MUSE-IR-003 slice A).
 #
 # A conservative recursive-descent parser for the single-line Lean Prop
-# fragments accepted as check statements.  It exists to answer one
-# question: does the elaborated proposition, as written, have the shape
-# of the claimed edge contract between the two declarations?  Anything
-# the parser cannot handle (tactics, let/fun/match, exotic notation,
-# short names relying on `open`, differing argument terms, ...) is *not*
-# a validated contract: the statement may still kernel-check, but the
-# edge is never promoted on it.  Name-mention/substring tests are not
+# fragments accepted as check statements.  It is recorded per attempt as
+# ``surface_prefilter`` for diagnostics only: it cannot see hypothesis
+# binders (∀ h : False, ...), specialized arguments (L 0 ↔ R 0), implicit
+# arguments, or universe instantiations, so it neither promotes nor blocks.
+# Promotion is decided solely by ``classify_elaborated_contract`` on the
+# exported elaborated type tree.  Name-mention/substring tests are not
 # used anywhere in classification.
 #
 # AST nodes are tuples: ("name", dotted_name, universes|None),
@@ -529,7 +572,14 @@ def _describe_shape(node):
 
 
 def classify_statement_contract(kind, statement, left, right, hypotheses=()):
-    """Validate a check statement against its claimed edge contract.
+    """Surface prefilter: does the statement *as written* have the shape?
+
+    Demoted by MUSE-IR-003 slice A -- this verdict is recorded as
+    ``surface_prefilter`` and never gates promotion (see
+    ``classify_elaborated_contract``).  In particular it validates
+    ``∀ h : False, L ↔ R`` and ``L 0 ↔ R 0``, which elaborated validation
+    demotes to vacuous/specialized, and it rejects short names under
+    ``open``, which elaborated validation accepts by qualified identity.
 
     Conservative and structural (never substring/name-mention):
 
@@ -546,11 +596,8 @@ def classify_statement_contract(kind, statement, left, right, hypotheses=()):
       recorded ``hypotheses`` as ASTs, and the conclusion is an Eq/Iff/
       separating/And-of-both shape relating the pair -> ``conditional``.
 
-    Kind and shape must agree: an Eq labelled ``iff`` (or vice versa)
-    does not promote.  Unparseable or non-matching statements return
-    ``validated=False``; if such a statement kernel-checks it is
-    evidence about that statement only (``kernel-checked-statement``),
-    never about the edge.
+    Unparseable or non-matching statements return ``validated=False``
+    as a prefilter signal only.
     """
     if kind == "rfl":
         return ContractVerdict(True, "eq-rfl-generated",
@@ -621,13 +668,479 @@ def _conditional_verdict(node, left, right, hypotheses):
     return None
 
 
+# ---------------------------------------------------------------------------
+# Elaborated-proposition contract validation (MUSE-IR-003 slice A).
+#
+# Operates on ExportIR typed-IR trees of the *elaborated* verification
+# theorem type and of the two candidate declarations (constant identities,
+# universe instantiations, binder types/infos, implicit+explicit argument
+# spines, hypothesis binders).  Tree encoding (lean/ExportIR.lean):
+# ["c", name_tree, [level, ...]], ["@", f, x], ["pi", binder_info, dom, body],
+# ["lam", binder_info, dom, body], ["v", de_bruijn_index], ["sort", level],
+# ["nat", n], ...; levels ["0"], ["s", l], ["max"/"imax", l, r], ["u", i]
+# (i-th level parameter of the exported declaration), ["param", name_tree].
+# Binder info: 0 default, 1 implicit, 2 strict-implicit, 3 instance-implicit.
+#
+# Reproduced false promotions this replaces (Lean 4.35.0, surface gate):
+#   (1) ∀ h : False, A.P ↔ B.Q  (P := True, Q := False) -> proved-logical-iff
+#   (2) ∀ h : False, A.P ∧ ¬ B.Q (both True)           -> separating
+#   (3) A.P 0 ↔ B.Q 0 (P n := n = 0, Q n := True)       -> proved-logical-iff
+# All three are now vacuous-no-promotion / vacuous-no-promotion /
+# specialized-agreement respectively (tests/test_ir003_contract.py).
+
+_BINDER_INFO_NAMES = {0: "default", 1: "implicit", 2: "strict-implicit",
+                      3: "instance-implicit"}
+_VACUOUS_HYPOTHESIS_HEADS = frozenset({"False", "Empty"})
+
+
+@dataclass
+class ElaboratedVerdict:
+    """Scope verdict for one proved attempt, from its elaborated type."""
+    scope: str
+    shape: str | None          # conclusion shape: iff/eq/and/separating-instance
+    detail: str
+    cls: str                   # row class this attempt would produce
+    edge_promoted: bool        # promoted at the recorded scope/relation
+    unconditional_edge_promoted: bool
+    hypotheses: list = field(default_factory=list)   # elaborated hypothesis records
+    arguments: list = field(default_factory=list)    # left argument trees
+    right_arguments: list = field(default_factory=list)
+    left_universes: list = field(default_factory=list)
+    right_universes: list = field(default_factory=list)
+    differing_implicit_positions: list = field(default_factory=list)
+    witness: dict | None = None
+    vacuous_hypothesis: bool = False
+    binders: list = field(default_factory=list)
+    proposition_tree: object = None  # elaborated type tree of the check
+
+    @property
+    def validated(self):
+        return self.edge_promoted
+
+    def to_dict(self):
+        return {
+            "scope": self.scope, "shape": self.shape, "detail": self.detail,
+            "class": self.cls, "edge_promoted": self.edge_promoted,
+            "unconditional_edge_promoted": self.unconditional_edge_promoted,
+            "hypotheses": self.hypotheses, "arguments": self.arguments,
+            "right_arguments": self.right_arguments,
+            "left_universes": self.left_universes,
+            "right_universes": self.right_universes,
+            "differing_implicit_positions":
+                self.differing_implicit_positions,
+            "witness": self.witness,
+            "vacuous_hypothesis": self.vacuous_hypothesis,
+            "binders": self.binders,
+            "proposition_tree": self.proposition_tree,
+        }
+
+
+def _normalize_decl_name(name):
+    """``A.«0.2.odd»`` and the tree reconstruction ``A.0.2.odd`` agree."""
+    return name.replace("«", "").replace("»", "") if isinstance(name, str) \
+        else name
+
+
+def _tree_const(tree):
+    """(qualified_name, universe_levels) if tree is a constant, else None."""
+    if not (isinstance(tree, list) and len(tree) == 3 and tree[0] == "c"):
+        return None
+    parts, node = [], tree[1]
+    while node is not None:
+        if not (isinstance(node, list) and len(node) == 2):
+            return None
+        parts.append(str(node[1]))
+        node = node[0]
+    return ".".join(reversed(parts)), tree[2]
+
+
+def _tree_spine(tree):
+    """(head_tree, [arg, ...]) flattening application nodes."""
+    args = []
+    while isinstance(tree, list) and len(tree) == 3 and tree[0] == "@":
+        args.append(tree[2])
+        tree = tree[1]
+    return tree, args[::-1]
+
+
+def _peel_pi(tree):
+    """([(binder_info, dom_tree), ...], body) for a pi telescope."""
+    binders = []
+    while isinstance(tree, list) and len(tree) == 4 and tree[0] == "pi":
+        binders.append((tree[1], tree[2]))
+        tree = tree[3]
+    return binders, tree
+
+
+def _occurs_bvar(tree, index, depth=0):
+    """Does de Bruijn ``index`` (at the top) occur in ``tree``?"""
+    if not isinstance(tree, list) or not tree:
+        return False
+    tag = tree[0]
+    if tag == "v":
+        return len(tree) == 2 and tree[1] == index + depth
+    if tag in ("pi", "lam") and len(tree) == 4:
+        return (_occurs_bvar(tree[2], index, depth)
+                or _occurs_bvar(tree[3], index, depth + 1))
+    if tag == "let" and len(tree) == 5:
+        return (_occurs_bvar(tree[2], index, depth)
+                or _occurs_bvar(tree[3], index, depth)
+                or _occurs_bvar(tree[4], index, depth + 1))
+    return any(_occurs_bvar(child, index, depth)
+               for child in tree[1:] if isinstance(child, list))
+
+
+def _subst_levels(tree, levels):
+    """Replace level-parameter nodes ["u", i] by ``levels[i]`` (deep copy).
+
+    Used to instantiate a declaration telescope (encoded against the
+    declaration's own level parameters) at the universe instantiation
+    appearing on its head in the check theorem (encoded against the check
+    theorem's level parameters), so binder types compare in one encoding.
+    """
+    if isinstance(tree, list):
+        if len(tree) == 2 and tree[0] == "u" and isinstance(tree[1], int) \
+                and 0 <= tree[1] < len(levels):
+            return json.loads(json.dumps(levels[tree[1]]))
+        return [_subst_levels(child, levels) for child in tree]
+    return tree
+
+
+def _is_vacuous_type(tree):
+    const = _tree_const(tree)
+    return const is not None and const[0] in _VACUOUS_HYPOTHESIS_HEADS \
+        and not const[1]
+
+
+def _kernel_verdict(detail, shape=None):
+    return ElaboratedVerdict(
+        scope="kernel-checked-statement", shape=shape, detail=detail,
+        cls="kernel-checked-statement", edge_promoted=False,
+        unconditional_edge_promoted=False)
+
+
+def classify_elaborated_contract(kind, left, right, same_body,
+                                 check_record, left_record, right_record,
+                                 export_detail=""):
+    """Validate a proved attempt's elaborated type against its contract.
+
+    ``check_record``/``left_record``/``right_record`` are ExportIR records
+    (or ``None`` when export was unavailable or the declaration was not
+    found).  No record, no promotion: the verdict is
+    ``kernel-checked-statement``.  See the module docstring for scopes.
+    """
+    if check_record is None:
+        return _kernel_verdict(
+            "elaborated type export unavailable/failed"
+            + (f" ({export_detail})" if export_detail else "")
+            + "; kernel-checked statement only, no promotion")
+    type_tree = check_record.get("type_tree")
+    if not isinstance(type_tree, list):
+        return _kernel_verdict("exported check record has no type tree")
+
+    # Peel interleaved ∀/∃ binders.  ∃ is an application of Exists to a
+    # lambda; its binder domain is the Exists type argument.
+    binders = []  # dicts: kind pi/exists, binder_info, type_tree
+    body = type_tree
+    while True:
+        if isinstance(body, list) and len(body) == 4 and body[0] == "pi":
+            binders.append({"kind": "pi", "binder_info": body[1],
+                            "type_tree": body[2]})
+            body = body[3]
+            continue
+        head, args = _tree_spine(body)
+        const = _tree_const(head)
+        if const is not None and const[0] == "Exists" and len(args) == 2 \
+                and isinstance(args[1], list) and len(args[1]) == 4 \
+                and args[1][0] == "lam":
+            binders.append({"kind": "exists", "binder_info": args[1][1],
+                            "type_tree": args[0]})
+            body = args[1][3]
+            continue
+        break
+    n_binders = len(binders)
+
+    # Conclusion shape.
+    head, args = _tree_spine(body)
+    const = _tree_const(head)
+    head_name = const[0] if const else None
+    shape = sides = eq_type = None
+    positive = negative = None
+    if head_name == "Iff" and len(args) == 2:
+        shape, sides = "iff", args
+    elif head_name == "Eq" and len(args) == 3:
+        shape, eq_type, sides = "eq", args[0], args[1:]
+    elif head_name == "And" and len(args) == 2:
+        neg = [i for i, side in enumerate(args)
+               if (lambda h, a: _tree_const(h) is not None
+                   and _tree_const(h)[0] == "Not" and len(a) == 1)
+               (*_tree_spine(side))]
+        if len(neg) == 1:
+            shape = "separating-instance"
+            negative = _tree_spine(args[neg[0]])[1][0]
+            positive = args[1 - neg[0]]
+            sides = [positive, negative]
+        else:
+            shape, sides = "and", args
+    if shape is None:
+        return _kernel_verdict(
+            f"elaborated conclusion head {head_name!r} is not an "
+            "Iff/Eq/And relating the pair")
+
+    # Caller kind must agree with the elaborated conclusion family.
+    kind_shapes = {"rfl": {"eq"}, "iff": {"iff"},
+                   "propositional": {"eq"}, "separating":
+                   {"separating-instance"},
+                   "conditional": {"iff", "eq", "and", "separating-instance"}}
+    if shape not in kind_shapes.get(kind, set()):
+        return _kernel_verdict(
+            f"elaborated conclusion shape {shape!r} does not match claimed "
+            f"kind {kind!r}", shape=shape)
+
+    # Both sides must apply exactly the two declarations.
+    side_info = []
+    for side in sides:
+        side_head, side_args = _tree_spine(side)
+        side_const = _tree_const(side_head)
+        if side_const is None:
+            return _kernel_verdict(
+                "elaborated conclusion side is not an application of a "
+                "named declaration", shape=shape)
+        side_info.append({"name": side_const[0], "universes": side_const[1],
+                          "arguments": side_args})
+    names = [s["name"] for s in side_info]
+    wanted = {_normalize_decl_name(left), _normalize_decl_name(right)}
+    if set(names) != wanted or (left != right and names[0] == names[1]):
+        return _kernel_verdict(
+            f"elaborated conclusion heads {names} are not the candidate "
+            f"pair {left} / {right}", shape=shape)
+    if left_record is None or right_record is None:
+        missing = left if left_record is None else right
+        return _kernel_verdict(
+            f"candidate declaration {missing} not found in exported "
+            "environment; telescope unknown, no promotion", shape=shape)
+    telescopes = {}
+    for name, record in ((left, left_record), (right, right_record)):
+        tele, _result = _peel_pi(record.get("type_tree"))
+        telescopes[_normalize_decl_name(name)] = tele
+    # Order sides as (left, right) for argument/universe recording; for a
+    # separating instance keep positive/negative identity in the witness.
+    by_name = {s["name"]: s for s in side_info}
+    left_side = by_name[_normalize_decl_name(left)]
+    right_side = by_name[_normalize_decl_name(right)] \
+        if left != right else side_info[1]
+    left_args, right_args = left_side["arguments"], right_side["arguments"]
+    left_universes = left_side["universes"]
+    right_universes = right_side["universes"]
+    tele_left = telescopes[_normalize_decl_name(left)]
+    tele_right = telescopes[_normalize_decl_name(right)]
+
+    def verdict(scope, detail, cls, promoted, unconditional, **kw):
+        return ElaboratedVerdict(
+            scope=scope, shape=shape, detail=detail, cls=cls,
+            edge_promoted=promoted,
+            unconditional_edge_promoted=unconditional,
+            arguments=left_args, right_arguments=right_args,
+            left_universes=left_universes, right_universes=right_universes,
+            binders=binder_records, **kw)
+
+    # Binder roles: a pi binder occurring in the conclusion arguments is
+    # (part of) the argument substitution; one occurring nowhere is a
+    # hypothesis.  In a separating statement every pi binder is a
+    # universal/hypothesis binder (no witness instance is recorded by a
+    # ∀), while ∃ binders are witness binders.
+    conclusion_trees = list(left_args) + list(right_args) \
+        + ([eq_type] if eq_type is not None else [])
+    binder_records = []
+    hypotheses = []
+    vacuous = False
+    for pos, binder in enumerate(binders):
+        index = n_binders - 1 - pos  # de Bruijn index in the body
+        occurs = any(_occurs_bvar(tree, index) for tree in conclusion_trees)
+        if binder["kind"] == "exists":
+            role = "witness"
+        elif shape == "separating-instance":
+            role = "universal"
+        elif occurs:
+            role = "argument"
+        else:
+            role = "hypothesis"
+        is_vacuous = _is_vacuous_type(binder["type_tree"]) and (
+            role in ("hypothesis", "universal", "witness"))
+        vacuous = vacuous or is_vacuous
+        record = {
+            "binder_index": pos, "binder_kind": binder["kind"],
+            "binder_info": binder["binder_info"],
+            "binder_info_name": _BINDER_INFO_NAMES.get(
+                binder["binder_info"], str(binder["binder_info"])),
+            "type_tree": binder["type_tree"], "role": role,
+            "vacuous": is_vacuous,
+        }
+        binder_records.append(record)
+        if role in ("hypothesis", "universal"):
+            hypotheses.append(record)
+
+    witness = None
+    if shape == "separating-instance":
+        witness = {
+            "positive": names[0], "negative": names[1],
+            "arguments": left_args,
+            "existential_binders": [r for r in binder_records
+                                    if r["role"] == "witness"],
+            "concrete_instance": not any(
+                r["role"] == "witness" for r in binder_records),
+        }
+
+    if vacuous:
+        return verdict(
+            "vacuous-no-promotion",
+            "elaborated statement is vacuous under a False/Empty "
+            "hypothesis/witness binder; it establishes no relation "
+            "between the declarations",
+            "vacuous-no-promotion", False, False,
+            hypotheses=hypotheses, witness=witness, vacuous_hypothesis=True)
+
+    if any(b["kind"] == "exists" for b in binders) \
+            and shape != "separating-instance":
+        return _kernel_verdict(
+            "existential binder in a non-separating statement records no "
+            "instance in the elaborated type; no promotion", shape=shape)
+
+    # Argument agreement.
+    if len(left_args) != len(right_args):
+        return _kernel_verdict(
+            f"argument arity mismatch ({len(left_args)} vs "
+            f"{len(right_args)}); declarations are not applied to "
+            "identical arguments", shape=shape)
+    if len(left_args) > len(tele_left) or len(right_args) > len(tele_right):
+        return _kernel_verdict(
+            "conclusion applies a declaration beyond its exported "
+            "telescope", shape=shape)
+    differing = [i for i, (a, b) in enumerate(zip(left_args, right_args))
+                 if a != b]
+    differing_implicit = [
+        i for i in differing
+        if i < len(tele_left) and i < len(tele_right)
+        and tele_left[i][0] != 0 and tele_right[i][0] != 0]
+    if differing and differing != differing_implicit:
+        return _kernel_verdict(
+            f"explicit arguments differ at positions {differing}; not an "
+            "agreement/separation on identical arguments", shape=shape)
+    universes_differ = left_universes != right_universes
+
+    # Conditional: hypothesis/universal binders present.  Promoted only as
+    # the conditional relation, with elaborated hypotheses recorded.
+    if hypotheses:
+        return verdict(
+            "conditional-equivalence",
+            "proved only under the recorded elaborated hypotheses; "
+            "promoted as a conditional relation only, never unconditional",
+            "conditional", True, False, hypotheses=hypotheses,
+            witness=witness,
+            differing_implicit_positions=differing_implicit)
+    if kind == "conditional":
+        return _kernel_verdict(
+            "conditional check has no elaborated hypothesis binder; "
+            "kind/shape mismatch", shape=shape)
+    if shape == "and":
+        return _kernel_verdict(
+            "conjunction of both declarations is not an equivalence or "
+            "separation contract", shape=shape)
+
+    # Separating witness: ∃ binders and/or a concrete instance, identical
+    # explicit arguments, no pi binder (handled above as conditional).
+    if shape == "separating-instance":
+        if differing_implicit or universes_differ:
+            return verdict(
+                "specialized-agreement",
+                "separating body at differing implicit arguments or "
+                "universe instantiations; scope preserved, no separation "
+                "promotion for the declarations as such",
+                "specialized-agreement", False, False, witness=witness,
+                differing_implicit_positions=differing_implicit)
+        return verdict(
+            "separating-witness",
+            "separating instance/witness replayed on identical arguments; "
+            "negative edge licensed at the recorded instance",
+            "verified-separating-counterexample", True, True,
+            witness=witness)
+
+    # Generated rfl: Eq between the declarations themselves.
+    if kind == "rfl":
+        if binders or left_args or right_args or universes_differ:
+            return _kernel_verdict(
+                "generated rfl check elaborated to an unexpected shape; "
+                "no promotion", shape=shape)
+        return verdict(
+            "declaration-wide-definitional",
+            "rfl replayed between the declarations themselves at "
+            "identical universe instantiations",
+            "exact-structural" if same_body else "kernel-definitional",
+            True, True)
+
+    # Full-domain logical equivalence: binders are exactly the telescope,
+    # applied identically and in order, binder types matching both
+    # telescopes at the heads' universe instantiations.  The empty
+    # telescope (Prop declarations, or an Eq between the declarations
+    # themselves) is full-domain with no binders/arguments.
+    arg_binder_positions = [
+        n_binders - 1 - arg[1]
+        if isinstance(arg, list) and len(arg) == 2 and arg[0] == "v"
+        and isinstance(arg[1], int) and 0 <= arg[1] < n_binders else None
+        for arg in left_args]
+    full_domain = (
+        not differing and not universes_differ
+        and len(left_args) == len(tele_left) == len(tele_right)
+        and n_binders == len(left_args)
+        and arg_binder_positions == list(range(n_binders))
+        and all(binders[pos]["type_tree"]
+                == _subst_levels(tele_left[pos][1], left_universes)
+                == _subst_levels(tele_right[pos][1], right_universes)
+                for pos in range(n_binders)))
+    declaration_eq = (shape == "eq" and not binders and not left_args
+                      and not differing and not universes_differ)
+    if full_domain or declaration_eq:
+        cls = "proved-logical-iff" if shape == "iff" \
+            else "proved-propositional"
+        detail = ("binders are exactly the declaration telescope applied "
+                  "identically to both heads at identical universe "
+                  "instantiations" if full_domain else
+                  "Eq between the declarations themselves at identical "
+                  "universe instantiations")
+        return verdict("full-domain-logical-equivalence", detail, cls,
+                       True, True)
+
+    reasons = []
+    if differing_implicit:
+        reasons.append(f"implicit/instance arguments differ at positions "
+                       f"{differing_implicit}")
+    if universes_differ:
+        reasons.append("universe instantiations on the two heads differ")
+    if len(left_args) != len(tele_left) or len(right_args) != len(tele_right):
+        reasons.append("partial application of the declaration telescope")
+    elif arg_binder_positions != list(range(n_binders)) \
+            or n_binders != len(left_args):
+        reasons.append("arguments are concrete/substituted/permuted/"
+                       "diagonal rather than exactly the telescope binders")
+    else:
+        reasons.append("binder types do not match the declaration "
+                       "telescopes at the recorded universe instantiations")
+    return verdict(
+        "specialized-agreement",
+        "agreement only at the recorded specialization (" +
+        "; ".join(reasons) + "); not a declaration equivalence",
+        "specialized-agreement", False, False,
+        differing_implicit_positions=differing_implicit)
+
+
 @dataclass
 class CheckSpec:
     """One attempted check for a pair.
 
     ``kind='rfl'`` needs nothing else.  Other kinds need an explicit
-    single-line ``statement`` (a Lean Prop whose shape must match the
-    claimed edge contract, see ``classify_statement_contract``) and a
+    single-line ``statement`` (a Lean Prop whose elaborated type must
+    match the claimed edge contract, see
+    ``classify_elaborated_contract``) and a
     ``proof_term``; ``owner`` names the theorem that owns the evidence
     (defaults to the proof term when it is a plain name, else to the
     generated check theorem).  ``conditional`` additionally requires
@@ -692,6 +1205,10 @@ class LeanEnv:
     workdir: str | Path = "."
     preamble: str = ""
     timeout: float = 600.0
+    # Elaborated-type exporter (lean/ExportIR.lean).  None locates it
+    # relative to this package; a missing/failing exporter demotes every
+    # proved attempt to kernel-checked-statement (no promotion).
+    export_ir_path: str | Path | None = None
 
     def resolved_lean(self):
         if self.lean_bin:
@@ -1069,9 +1586,9 @@ def _validate_pair(pair):
         _validate_code_fragment(spec.statement, "statement")
         _validate_code_fragment(spec.proof_term, "proof_term")
         # No name-mention validation: whether the statement is about this
-        # pair in the claimed relation is decided structurally by
-        # classify_statement_contract at classification time.  A proved
-        # statement whose shape does not match the claimed contract is
+        # pair in the claimed relation is decided on its elaborated type
+        # by classify_elaborated_contract at classification time.  A proved
+        # statement that does not validate is specialized/vacuous/
         # kernel-checked-statement evidence, never a promoted edge --
         # it is data, not a malformed candidate.
         if spec.kind == "conditional":
@@ -1124,6 +1641,67 @@ def _parse_axioms(log, theorem_names):
     return {n: axioms[f"{NAMESPACE}.{n}"] for n in theorem_names}
 
 
+def _export_elaborated(env, workdir, names):
+    """Export elaborated records for ``names`` from ``Checked.olean``.
+
+    Returns ``(records, status, detail)``: ``records`` maps each requested
+    name to its ExportIR record or ``None`` (not found); ``status`` is
+    ``"ok"``, ``"unavailable"`` (exporter file missing), or ``"failed"``
+    (nonzero exit/timeout/unparseable output).  Any non-ok status demotes
+    promotion to kernel-checked-statement in the caller -- elaborated
+    validation is mandatory, the surface prefilter never substitutes.
+    Artifacts: ``elaborated_export.jsonl`` / ``elaborated_export.log`` in
+    the workdir.
+    """
+    if env.export_ir_path is not None:
+        export_path = Path(env.export_ir_path)
+    else:
+        export_path = Path(__file__).resolve().parent.parent \
+            / "lean" / "ExportIR.lean"
+    if not export_path.is_file():
+        return {}, "unavailable", f"ExportIR exporter not found at {export_path}"
+    lean_bin = env.resolved_lean()
+    sub_env = env.subprocess_env()
+    lean_path = [str(Path(workdir).resolve())] \
+        + env.effective_lean_path()
+    sub_env["LEAN_PATH"] = os.pathsep.join(lean_path)
+    lean_dir = Path(lean_bin).resolve().parent
+    sysroot = lean_dir.parent
+    if (sysroot / "lib" / "lean").is_dir():
+        sub_env["LEAN_SYSROOT"] = str(sysroot)
+    sub_env["PATH"] = str(lean_dir) + os.pathsep + sub_env.get("PATH", "")
+    cmd = [lean_bin, "--run", str(export_path), "--env-query",
+           "--module", "Checked"]
+    for name in names:
+        cmd += ["--decl", name]
+    try:
+        proc = subprocess.run(cmd, cwd=workdir, env=sub_env,
+                              stdout=subprocess.PIPE,
+                              stderr=subprocess.PIPE, text=True,
+                              timeout=env.timeout)
+    except (OSError, subprocess.TimeoutExpired) as exc:
+        return {}, "failed", f"elaborated export did not run: {exc}"
+    (Path(workdir) / "elaborated_export.jsonl").write_text(proc.stdout)
+    (Path(workdir) / "elaborated_export.log").write_text(proc.stderr)
+    if proc.returncode != 0:
+        return {}, "failed", ("elaborated export exited "
+                              f"{proc.returncode}: "
+                              f"{(proc.stderr or proc.stdout)[:500]}")
+    records = {}
+    try:
+        for line in proc.stdout.splitlines():
+            if not line.strip():
+                continue
+            row = json.loads(line)
+            records[row["requested_name"]] = \
+                row["record"] if row.get("found") else None
+    except (ValueError, KeyError, TypeError) as exc:
+        return {}, "failed", f"elaborated export output unparseable: {exc}"
+    for name in names:
+        records.setdefault(name, None)
+    return records, "ok", ""
+
+
 def verify_pairs(pairs, env=None, out_path=None):
     """Generate, batch-compile, clean-recompile, and classify candidate pairs.
 
@@ -1133,9 +1711,12 @@ def verify_pairs(pairs, env=None, out_path=None):
     ``ValueError``; a broken environment (header/import failure, survivor
     failing the clean recompile) raises ``RuntimeError``.  A failed proof
     attempt is data, not an exception: the pair is ``unresolved``.  A
-    proved statement whose shape does not match its claimed edge
-    contract (``classify_statement_contract``) is likewise data: the
-    pair is ``kernel-checked-statement`` with ``edge_promoted=False``.
+    proved statement whose elaborated type does not validate its claimed
+    edge contract (``classify_elaborated_contract``) is likewise data:
+    ``specialized-agreement`` / ``vacuous-no-promotion`` /
+    ``kernel-checked-statement`` with ``edge_promoted=False`` (conditional
+    scope promotes only as the conditional relation).  If elaborated
+    export is unavailable or fails, nothing promotes.
     """
     env = env or LeanEnv()
     pairs = [p if isinstance(p, CandidatePair) else CandidatePair.from_dict(p)
@@ -1165,9 +1746,11 @@ def verify_pairs(pairs, env=None, out_path=None):
                 "line_text": line_text,
                 "status": "not-generated" if line_text is None else "pending",
                 "detail": reason or "",
-                "contract": classify_statement_contract(
+                # Surface parser: prefilter only, never promotion authority.
+                "surface": classify_statement_contract(
                     spec.kind, spec.statement, pair.left, pair.right,
                     spec.hypotheses),
+                "verdict": None,
             })
 
     generated = [a for a in attempts if a["line_text"] is not None]
@@ -1202,7 +1785,8 @@ def verify_pairs(pairs, env=None, out_path=None):
             + "".join(f"#print axioms {a['theorem']}\n" for a in survivors) \
             + f"end {NAMESPACE}\n"
         (workdir / "Checked.lean").write_text(checked_text)
-        proc = _run_lean(env, ["Checked.lean"], cwd=workdir)
+        proc = _run_lean(env, ["-o", "Checked.olean", "Checked.lean"],
+                         cwd=workdir)
         checked_log = proc.stdout
         (workdir / "checked.log").write_text(checked_log)
         if proc.returncode != 0:
@@ -1218,22 +1802,48 @@ def verify_pairs(pairs, env=None, out_path=None):
             else:
                 attempt["status"] = "proved"
 
+    # Elaborated contract validation: export survivors' elaborated types
+    # plus candidate declaration telescopes from Checked.olean.  Export
+    # failure demotes every proved attempt to kernel-checked-statement.
+    proved = [a for a in attempts if a["status"] == "proved"]
+    export_status, export_detail = "not-run", ""
+    if proved:
+        names = []
+        for attempt in proved:
+            pair = pairs[attempt["pair_idx"]]
+            for name in (f"{NAMESPACE}.{attempt['theorem']}",
+                         pair.left, pair.right):
+                if name not in names:
+                    names.append(name)
+        records, export_status, export_detail = _export_elaborated(
+            env, workdir, names)
+        for attempt in proved:
+            pair = pairs[attempt["pair_idx"]]
+            attempt["verdict"] = classify_elaborated_contract(
+                attempt["spec"].kind, pair.left, pair.right,
+                pair.same_body,
+                records.get(f"{NAMESPACE}.{attempt['theorem']}"),
+                records.get(pair.left), records.get(pair.right),
+                export_detail=export_detail
+                if export_status != "ok" else "")
+            check_record = records.get(f"{NAMESPACE}.{attempt['theorem']}")
+            if check_record is not None:
+                attempt["verdict"].proposition_tree = \
+                    check_record.get("type_tree")
+
     rows = []
     for pair_idx, pair in enumerate(pairs):
         pair_attempts = [a for a in attempts if a["pair_idx"] == pair_idx]
-        # A relation-specific class requires both a replayed proof and a
-        # statement shape validating the claimed edge contract.  The
-        # first proved+validated attempt wins; a proved but
-        # shape-mismatched attempt is retained as kernel-checked
-        # statement evidence and does not block a later validated one.
-        winner = next((a for a in pair_attempts
-                       if a["status"] == "proved"
-                       and a["contract"].validated), None)
-        statement_only = None
-        if winner is None:
-            statement_only = next(
-                (a for a in pair_attempts if a["status"] == "proved"), None)
-        shown = winner if winner is not None else statement_only
+        # Strongest proved attempt wins (elaborated scope rank, then
+        # supplied order); demoted attempts are retained as evidence and
+        # never block a later validated one.
+        proved_attempts = [a for a in pair_attempts
+                           if a["status"] == "proved"]
+        shown = max(proved_attempts,
+                    key=lambda a: _SCOPE_RANK[a["verdict"].scope],
+                    default=None)
+        # max() keeps the first maximal element: supplied order breaks ties.
+        verdict = shown["verdict"] if shown is not None else None
         attempt_rows = [{
             "kind": a["spec"].kind,
             "theorem": f"{NAMESPACE}.{a['theorem']}",
@@ -1245,9 +1855,28 @@ def verify_pairs(pairs, env=None, out_path=None):
             "axioms": a.get("axioms"),
             "statement_evidence": ("kernel-checked-statement"
                                    if a["status"] == "proved" else None),
-            "contract_validated": a["contract"].validated,
-            "contract_shape": a["contract"].shape,
-            "contract_detail": a["contract"].detail,
+            # Elaborated contract (promotion authority).
+            "contract_validated": bool(a["verdict"]
+                                       and a["verdict"].edge_promoted),
+            "contract_shape": a["verdict"].shape if a["verdict"] else None,
+            "contract_detail": a["verdict"].detail if a["verdict"] else None,
+            "scope": a["verdict"].scope if a["verdict"] else None,
+            "class": a["verdict"].cls if a["verdict"] else None,
+            "relation": a["verdict"].cls if a["verdict"] else None,
+            "edge_promoted": bool(a["verdict"]
+                                  and a["verdict"].edge_promoted),
+            "unconditional_edge_promoted": bool(
+                a["verdict"] and a["verdict"].unconditional_edge_promoted),
+            "elaborated_contract": (a["verdict"].to_dict()
+                                    if a["verdict"] else None),
+            "elaborated_export_status": export_status
+                if a["status"] == "proved" else None,
+            # Surface parser prefilter (recorded, not gating).
+            "surface_prefilter": {
+                "validated": a["surface"].validated,
+                "shape": a["surface"].shape,
+                "detail": a["surface"].detail,
+            },
         } for a in pair_attempts]
         if shown is None:
             cls, proof, owner, axioms, hypotheses = \
@@ -1257,13 +1886,7 @@ def verify_pairs(pairs, env=None, out_path=None):
                     "licenses a negative edge")
         else:
             spec = shown["spec"]
-            if winner is None:
-                cls = "kernel-checked-statement"
-            elif spec.kind == "rfl":
-                cls = "exact-structural" if pair.same_body else \
-                    "kernel-definitional"
-            else:
-                cls = _KIND_TO_CLASS[spec.kind]
+            cls = verdict.cls
             proof = shown["line_text"]
             if spec.owner:
                 owner = spec.owner
@@ -1273,26 +1896,36 @@ def verify_pairs(pairs, env=None, out_path=None):
                 owner = f"{NAMESPACE}.{shown['theorem']}"
             axioms = shown["axioms"]
             hypotheses = list(spec.hypotheses)
-            if cls == "kernel-checked-statement":
-                note = ("statement kernel-checked as stated, but "
-                        + shown["contract"].detail
-                        + "; edge unresolved, not promoted")
-            else:
-                note = {
-                    "exact-structural": "same body tree and rfl replayed",
-                    "kernel-definitional": "rfl replayed despite "
-                                           "different/unknown body trees",
-                    "proved-logical-iff": "iff proof replayed and statement "
-                                          "shape validates the iff contract",
-                    "proved-propositional": "Eq proof replayed and statement "
-                                            "shape validates the eq contract",
-                    "conditional": "proved only under the recorded "
-                                   "hypotheses; not discharged",
-                    "verified-separating-counterexample":
-                        "separating instance replayed and statement shape "
-                        "validates the separating contract; negative edge "
-                        "licensed",
-                }[cls]
+            note = {
+                "exact-structural": "same body tree and rfl replayed; "
+                                    "elaborated type is declaration-wide",
+                "kernel-definitional": "rfl replayed despite "
+                                       "different/unknown body trees; "
+                                       "elaborated type is declaration-wide",
+                "proved-logical-iff": "iff proof replayed and elaborated "
+                                      "type validates full-domain logical "
+                                      "equivalence",
+                "proved-propositional": "Eq proof replayed and elaborated "
+                                        "type validates full-domain "
+                                        "equivalence",
+                "conditional": "proved only under the recorded elaborated "
+                               "hypotheses; promoted as a conditional "
+                               "relation only, not discharged",
+                "verified-separating-counterexample":
+                    "separating witness replayed and elaborated type "
+                    "validates the separating contract; negative edge "
+                    "licensed at the recorded instance",
+                "specialized-agreement":
+                    "statement kernel-checked, but agreement is only at "
+                    "the recorded specialization; edge not promoted as a "
+                    "declaration equivalence",
+                "vacuous-no-promotion":
+                    "statement kernel-checked but vacuous under a "
+                    "False/Empty hypothesis; edge not promoted",
+                "kernel-checked-statement":
+                    "statement kernel-checked as stated, but "
+                    + verdict.detail + "; edge unresolved, not promoted",
+            }[cls]
         rows.append({
             # shared evidence schema (aleph_ir.schemas); class/toolchain
             # below remain the verbatim fine-grained record
@@ -1316,12 +1949,57 @@ def verify_pairs(pairs, env=None, out_path=None):
             "env_fingerprint_kind": ENV_FINGERPRINT_KIND,
             "env_provenance_binding_use": ENV_PROVENANCE_BINDING_USE,
             "env_unresolved_modules": env_payload["unresolved_modules"],
-            # kernel-checked statement vs validated edge contract
+            # kernel-checked statement vs validated elaborated contract
             "statement_evidence": ("kernel-checked-statement"
                                    if shown is not None else None),
-            "validated_edge_contract": (winner["contract"].shape
-                                        if winner is not None else None),
-            "edge_promoted": winner is not None,
+            "validated_edge_contract": (verdict.shape
+                                        if verdict and verdict.edge_promoted
+                                        else None),
+            "edge_promoted": bool(verdict and verdict.edge_promoted),
+            "unconditional_edge_promoted": bool(
+                verdict and verdict.unconditional_edge_promoted),
+            "scope": verdict.scope if verdict else None,
+            "elaborated_contract": verdict.to_dict() if verdict else None,
+            "elaborated_hypotheses": verdict.hypotheses if verdict else [],
+            "elaborated_arguments": verdict.arguments if verdict else [],
+            "elaborated_right_arguments": (verdict.right_arguments
+                                           if verdict else []),
+            "specialized_arguments": (verdict.arguments
+                                      if verdict and verdict.scope
+                                      == "specialized-agreement" else None),
+            "separating_witness": verdict.witness if verdict else None,
+            "vacuous_hypothesis": bool(verdict
+                                       and verdict.vacuous_hypothesis),
+            "left_universes": verdict.left_universes if verdict else [],
+            "right_universes": verdict.right_universes if verdict else [],
+            "differing_implicit_positions": (
+                verdict.differing_implicit_positions if verdict else []),
+            "elaborated_export_status": export_status if shown else None,
+            "elaborated_export_detail": export_detail if shown else "",
+            "surface_prefilter": ({
+                "validated": shown["surface"].validated,
+                "shape": shown["surface"].shape,
+                "detail": shown["surface"].detail,
+            } if shown else None),
+            # Shared evidence-schema v2 aliases (aleph_ir.schemas):
+            # proposition as written/generated, contract = elaborated
+            # scope, substitution = recorded specialization.
+            "proposition": (shown["spec"].statement if shown
+                            and shown["spec"].statement else
+                            (f"{explicit_ref(pair.left, pair.universe_counts()[0])}"
+                             f" = {explicit_ref(pair.right, pair.universe_counts()[1])}"
+                             if shown else None)),
+            "elaborated_proposition_tree": (verdict.proposition_tree
+                                            if verdict else None),
+            "contract": verdict.scope if verdict else None,
+            "substitution": ({
+                "arguments": verdict.arguments,
+                "right_arguments": verdict.right_arguments,
+                "left_universes": verdict.left_universes,
+                "right_universes": verdict.right_universes,
+                "differing_implicit_positions":
+                    verdict.differing_implicit_positions,
+            } if verdict else None),
             # checked_edge index aliases + attempt-level detail
             "relation": cls,
             "theorem_name": (f"{NAMESPACE}.{shown['theorem']}"

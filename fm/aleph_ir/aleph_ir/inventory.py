@@ -6,25 +6,53 @@ unsupported | unscanned (known but not yet processed in this pass).
 Pinned toolchain (what the source declares) and checked toolchain (what we
 actually ran) are distinct fields; mismatch => unsupported, never silently ok.
 
-Scan is two-pass, separating discovery from resolution/classification:
-  pass 1 (discovery): walk every source, record path/digest/module/imports
-    in a temp table. No classification decisions are made here.
-  pass 2 (resolve+classify): for each discovered source, resolve its
-    transitive import closure against the *complete* discovery set (so the
-    closure digest is independent of walk/scan order and of batch limits),
-    then apply the resume key.
+Scan separates discovery, immediate invalidation, and bounded reprocessing:
+  pass 1 (discovery): walk every source under the root, record
+    path/digest/module/imports in a temp table. Discovery always covers
+    the whole root -- ``batch`` never limits it -- so a scan that returns
+    holds a complete snapshot for that root. A scan that cannot complete
+    discovery (root missing/not a directory, walk or read error) raises
+    before touching stored records, so unscanned paths are never falsely
+    deleted. (The snapshot is not atomic against concurrent mutation of
+    the tree during the walk; each digest is as read.)
+  pass 2 (immediate invalidation + deletion reconciliation, unbounded):
+    every discovered record whose resume key mismatches the current
+    environment is demoted in the stored record at once -- classification
+    ``unscanned``, ``stale=True`` with a ``stale_reason``, compile and
+    extraction statuses reset -- however small ``batch`` is. Previously
+    known paths absent from the complete snapshot become ``missing`` /
+    stale (deleted sources are never retained as valid, with or without
+    an explicit ``expected`` list). New paths beyond the batch get an
+    ``unscanned``/stale placeholder record. This pass commits before
+    reprocessing, so a crash during reprocessing cannot resurrect stale
+    evidence as current.
+  pass 3 (bounded reprocessing): at most ``batch`` pending records are
+    (re)classified this pass, clearing ``stale``; call again to converge.
+    ``batch`` bounds only this pass (and the compile/extraction work it
+    gates), never invalidation or reconciliation.
+
+The inventory DB is scoped to one root, identified by ``root_id`` (hash of
+the canonical root path) on each record. Deletion reconciliation applies
+only to absent records of the scanned root (legacy records without a
+``root_id`` are treated as in scope); absent records from another root
+are out of scope and left untouched for the index layer to distinguish
+by ``root_id``. Do not share one DB across roots: paths are root-relative.
 
 Resume key: a stored record is skipped only if ALL of source sha256,
 repository revision, package, pinned toolchain, checked toolchain, parsed
-imports, and import closure digest match the current scan, and its
-classification is terminal (ok|unsupported). Any difference invalidates:
-the record is rewritten, classification recomputed, and compile/extraction
-statuses reset. In particular a toolchain change or a dependency source
-change (which changes importers' closure digests) never leaves a stale ok.
+imports, import closure digest, module, and root match the current scan,
+its classification is terminal (ok|unsupported), and it is not stale.
+Any difference invalidates as in pass 2. In particular a toolchain change
+or a dependency source change (which changes importers' closure digests)
+never leaves a stale ok, and reverting the environment before
+reprocessing does not silently restore ok -- the record stays stale
+until pass 3 reclassifies it. Demoted/missing records retain their last
+known module/digest/imports so the index layer can invalidate derived
+evidence; inventory itself is standalone and does not touch the index.
 """
 from __future__ import annotations
 import argparse, hashlib, json, os, re, sqlite3, sys, time
-from dataclasses import dataclass, field, asdict
+from dataclasses import dataclass, field, asdict, fields
 from typing import Iterator, Optional
 
 # A module-name component is either a plain identifier or a quoted
@@ -35,6 +63,8 @@ _IMPORT = re.compile(
     + _COMPONENT + r"(?:\." + _COMPONENT + r")*)",
     re.M)
 _COMPONENT_SPLIT = re.compile(r"«([^»]*)»|([^.]+)")
+
+_TERMINAL = ("ok", "unsupported")
 
 @dataclass
 class SourceRecord:
@@ -52,6 +82,12 @@ class SourceRecord:
     extraction_status: str = "not_attempted"  # ok|failed|not_attempted
     classification: str = "unscanned"         # ok|missing|unsupported|unscanned
     size: int = 0
+    root_id: str = ""              # scope: hash of canonical root path
+    # Derived-evidence status for the index layer: stale=True means the
+    # record (and anything derived from it) must not be treated as
+    # current -- pending reprocessing, deleted/missing, or unprocessed.
+    stale: bool = False
+    stale_reason: str = ""         # e.g. deleted, resume_key_mismatch:...
 
 def git_blob_digest(data: bytes) -> str:
     return hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
@@ -75,6 +111,26 @@ def canon_module(name: str) -> str:
         parts.append(quoted if quoted else plain)
     return ".".join(parts)
 
+def root_id_of(root: str) -> str:
+    return hashlib.sha256(os.path.realpath(root).encode()).hexdigest()
+
+_RECORD_FIELDS = {f.name for f in fields(SourceRecord)}
+
+def _record_from_dict(data: dict, path: Optional[str] = None) -> SourceRecord:
+    """Build a record from stored JSON, tolerating legacy records that
+    predate newer fields and ignoring unknown fields."""
+    kw = {k: v for k, v in data.items() if k in _RECORD_FIELDS}
+    if path is not None:
+        kw["path"] = path
+    kw.setdefault("path", "")
+    if not isinstance(kw.get("imports", []), list):
+        kw["imports"] = []
+    if not isinstance(kw.get("size", 0), int):
+        kw["size"] = 0
+    kw["stale"] = bool(kw.get(
+        "stale", kw.get("classification") not in _TERMINAL))
+    return SourceRecord(**kw)
+
 class Inventory:
     def __init__(self, db_path: str):
         self.db_path = os.path.abspath(db_path)
@@ -82,38 +138,69 @@ class Inventory:
         self.conn.execute("PRAGMA journal_mode=WAL")
         self.conn.execute("""CREATE TABLE IF NOT EXISTS inventory_state(
             path TEXT PRIMARY KEY, sha256 TEXT, classification TEXT,
-            record_json TEXT, updated REAL)""")
+            record_json TEXT, updated REAL,
+            stale INTEGER NOT NULL DEFAULT 0)""")
+        cols = {r[1] for r in
+                self.conn.execute("PRAGMA table_info(inventory_state)")}
+        if "stale" not in cols:  # pre-IR003 DB: add queryable stale flag
+            self.conn.execute(
+                "ALTER TABLE inventory_state "
+                "ADD COLUMN stale INTEGER NOT NULL DEFAULT 0")
         self.conn.commit()
 
     def close(self):
         self.conn.close()
 
-    def _known_record(self, path: str) -> Optional[dict]:
+    def _known(self, path: str):
+        """(record dict | None if unknown | {} if corrupt/legacy-broken,
+        classification column | None, needs_backfill). Legacy dicts are
+        normalized with stale/stale_reason/root_id defaults."""
         row = self.conn.execute(
-            "SELECT record_json FROM inventory_state WHERE path=?",
-            (path,)).fetchone()
+            "SELECT classification, record_json FROM inventory_state "
+            "WHERE path=?", (path,)).fetchone()
         if not row:
-            return None
+            return None, None, False
         try:
-            return json.loads(row[0])
+            data = json.loads(row[1])
         except (ValueError, TypeError):
-            return {}  # corrupt/legacy record: matches nothing, reprocessed
+            return {}, row[0], False  # corrupt: matches nothing
+        if not isinstance(data, dict):
+            return {}, row[0], False
+        backfill = any(k not in data
+                       for k in ("stale", "stale_reason", "root_id"))
+        data.setdefault("stale",
+                        data.get("classification") not in _TERMINAL)
+        data.setdefault("stale_reason", "")
+        data.setdefault("root_id", "")
+        return data, row[0], backfill or not data["root_id"]
+
+    def _known_record(self, path: str) -> Optional[dict]:
+        return self._known(path)[0]
 
     def _store(self, rec: SourceRecord):
         self.conn.execute(
-            "INSERT INTO inventory_state VALUES(?,?,?,?,?) "
+            "INSERT INTO inventory_state"
+            "(path,sha256,classification,record_json,updated,stale) "
+            "VALUES(?,?,?,?,?,?) "
             "ON CONFLICT(path) DO UPDATE SET sha256=excluded.sha256,"
             "classification=excluded.classification,"
-            "record_json=excluded.record_json,updated=excluded.updated",
+            "record_json=excluded.record_json,updated=excluded.updated,"
+            "stale=excluded.stale",
             (rec.path, rec.sha256, rec.classification,
-             json.dumps(asdict(rec)), time.time()))
+             json.dumps(asdict(rec)), time.time(), int(rec.stale)))
 
     def mark(self, path: str, compile_status=None, extraction_status=None):
         row = self.conn.execute(
             "SELECT record_json FROM inventory_state WHERE path=?", (path,)).fetchone()
         if not row:
             raise KeyError(path)
-        rec = SourceRecord(**json.loads(row[0]))
+        rec = _record_from_dict(json.loads(row[0]), path)
+        if "ok" in (compile_status, extraction_status) and (
+                rec.stale or rec.classification != "ok"):
+            raise ValueError(
+                f"refusing to mark {path} ok: classification="
+                f"{rec.classification} stale={rec.stale} "
+                f"({rec.stale_reason or 'not current'}); reprocess first")
         if compile_status: rec.compile_status = compile_status
         if extraction_status: rec.extraction_status = extraction_status
         self._store(rec)
@@ -122,7 +209,7 @@ class Inventory:
     def get(self, path: str) -> Optional[SourceRecord]:
         row = self.conn.execute(
             "SELECT record_json FROM inventory_state WHERE path=?", (path,)).fetchone()
-        return SourceRecord(**json.loads(row[0])) if row else None
+        return _record_from_dict(json.loads(row[0]), path) if row else None
 
     def counts(self) -> dict:
         return dict(self.conn.execute(
@@ -130,16 +217,20 @@ class Inventory:
 
     def _discover(self, root: str) -> int:
         """Pass 1: record every source's digest/module/imports in a temp
-        table. Makes no classification or resume decisions, so pass 2 sees
-        the complete dependency graph regardless of walk order or batch."""
+        table. Makes no classification or resume decisions, so later
+        passes see the complete dependency graph and the complete path
+        set regardless of walk order or batch. Raises on any walk/read
+        error: an incomplete snapshot must never reconcile deletions."""
         self.conn.execute("DROP TABLE IF EXISTS temp.discovery")
         self.conn.execute("""CREATE TEMP TABLE discovery(
             path TEXT PRIMARY KEY, sha256 TEXT, git_blob TEXT, module TEXT,
             module_canon TEXT, imports_json TEXT, size INTEGER)""")
         seen = 0
+        root_real = os.path.realpath(root)
+        db_real = os.path.realpath(self.db_path)
+        own_state = {db_real, db_real + "-wal", db_real + "-shm"}
         for rel in self._walk(root):
-            if os.path.abspath(os.path.join(root, rel)) in (
-                    self.db_path, self.db_path + "-wal", self.db_path + "-shm"):
+            if os.path.join(root_real, rel) in own_state:
                 continue  # never inventory our own state DB
             with open(os.path.join(root, rel), "rb") as fh:
                 data = fh.read()
@@ -179,92 +270,260 @@ class Inventory:
         return hashlib.sha256("\n".join(sorted(parts)).encode()).hexdigest()
 
     @staticmethod
+    def _mismatch_reasons(known: Optional[dict], *, sha256, repo_revision,
+                          package, pinned_toolchain, checked_toolchain,
+                          imports, closure_digest, module=None,
+                          root_id="") -> list:
+        """Resume-key components that differ from the current scan.
+        Empty means the stored record may be skipped as current."""
+        if not known:
+            return ["corrupt_record"] if known is not None else ["unprocessed"]
+        reasons = []
+        for name, current in (
+                ("sha256", sha256), ("repo_revision", repo_revision),
+                ("package", package),
+                ("pinned_toolchain", pinned_toolchain),
+                ("checked_toolchain", checked_toolchain),
+                ("imports", imports),
+                ("import_closure_digest", closure_digest),
+                ("module", module)):
+            if current is not None and known.get(name, "" if name != "imports"
+                                                else []) != current:
+                reasons.append(name)
+        if root_id and known.get("root_id", "") not in ("", root_id):
+            reasons.append("root_id")
+        if known.get("classification") not in _TERMINAL:
+            reasons.append("classification:" + str(known.get("classification")))
+        if known.get("stale", known.get("classification") not in _TERMINAL):
+            reasons.append("stale")
+        return reasons
+
+    @staticmethod
     def _resume_key_matches(known: Optional[dict], *, sha256, repo_revision,
                             package, pinned_toolchain, checked_toolchain,
-                            imports, closure_digest) -> bool:
+                            imports, closure_digest, module=None,
+                            root_id="") -> bool:
         """Skip only when every input to classification is unchanged."""
-        if not known:
+        return bool(known) and not Inventory._mismatch_reasons(
+            known, sha256=sha256, repo_revision=repo_revision,
+            package=package, pinned_toolchain=pinned_toolchain,
+            checked_toolchain=checked_toolchain, imports=imports,
+            closure_digest=closure_digest, module=module, root_id=root_id)
+
+    @staticmethod
+    def _was_current(known: Optional[dict], classification_col) -> bool:
+        """Was this record exposed as current evidence before this scan?
+        A terminal classification counts even if a stale flag was also
+        set inconsistently; corrupt JSON counts by its column."""
+        if known is None:
             return False
-        return (
-            known.get("classification") in ("ok", "unsupported")
-            and known.get("sha256") == sha256
-            and known.get("repo_revision", "") == repo_revision
-            and known.get("package", "") == package
-            and known.get("pinned_toolchain", "") == pinned_toolchain
-            and known.get("checked_toolchain", "") == checked_toolchain
-            and known.get("imports", []) == imports
-            and known.get("import_closure_digest", "") == closure_digest)
+        if not known:
+            return classification_col in _TERMINAL
+        return known.get("classification") in _TERMINAL
 
     def scan(self, root: str, *, repo_revision="", package="",
              pinned_toolchain="", checked_toolchain="",
              batch: Optional[int] = None, expected: Optional[list] = None) -> dict:
-        """One bounded pass. Idempotent: records whose full resume key
-        (source digest, revision, package, pinned+checked toolchain,
-        imports, dependency closure digest) is unchanged are skipped; any
-        difference invalidates (record rewritten, classification recomputed,
-        statuses reset). Batch bounds records (re)classified this pass;
-        discovery always covers the whole tree so closures are complete
-        even in a partial pass. Returns stats; call again to resume after
-        interruption/batch limit."""
+        """One pass: complete discovery, unbounded immediate invalidation
+        and deletion reconciliation, then at most ``batch`` records
+        reprocessed (``batch=None``: all; ``batch=0``: none, but stale
+        marking and deletion reconciliation still happen). Idempotent:
+        records whose full resume key is unchanged are skipped. Returns
+        per-scan stats: seen/processed/skipped/invalidated (records that
+        stopped being current this scan)/missing (absent known or
+        expected paths observed)/deleted (newly missing)/unsupported
+        (processed this scan)/stale_pending == remaining_estimate
+        (discovered records still awaiting reprocessing)/
+        discovery_complete/root_id. Call again to resume after a batch
+        limit; scans converge. Raises if discovery cannot complete."""
+        if batch is not None and (isinstance(batch, bool)
+                                  or not isinstance(batch, int)
+                                  or batch < 0):
+            raise ValueError("batch must be an int >= 0 or None")
+        if not os.path.exists(root):
+            raise FileNotFoundError(root)
+        if not os.path.isdir(root):
+            raise NotADirectoryError(root)
+        rid = root_id_of(root)
         stats = dict(seen=0, processed=0, skipped=0, invalidated=0,
-                     missing=0, unsupported=0, remaining_estimate=None)
+                     missing=0, deleted=0, unsupported=0,
+                     stale_pending=0, remaining_estimate=None,
+                     discovery_complete=True, root_id=rid)
         toolchain_mismatch = bool(pinned_toolchain and checked_toolchain
                                   and pinned_toolchain != checked_toolchain)
         stats["seen"] = self._discover(root)
-        pending = 0
+
+        def snapshot(rel, sha, blob, module, imports, closure, size,
+                     classification, stale, reason):
+            return SourceRecord(
+                path=rel, repo_revision=repo_revision, git_blob=blob,
+                sha256=sha, package=package, module=module,
+                pinned_toolchain=pinned_toolchain,
+                checked_toolchain=checked_toolchain, imports=imports,
+                import_closure_digest=closure, classification=classification,
+                size=size, root_id=rid, stale=stale, stale_reason=reason)
+
+        # Pass 2a: immediate invalidation sweep over the complete
+        # snapshot. Every mismatched/new record is stored stale now;
+        # batch does not apply here.
+        self.conn.execute("DROP TABLE IF EXISTS temp.pending")
+        self.conn.execute("""CREATE TEMP TABLE pending(
+            path TEXT PRIMARY KEY, closure_digest TEXT)""")
+        writes = 0
         rows = self.conn.execute(
             "SELECT path, sha256, git_blob, module, imports_json, size "
             "FROM discovery ORDER BY path")
         for rel, sha, blob, module, imports_json, size in rows:
             imports = json.loads(imports_json)
             closure = self._closure_digest(imports)
-            known = self._known_record(rel)
-            if self._resume_key_matches(
+            known, col_class, backfill = self._known(rel)
+            if known is None:
+                self._store(snapshot(rel, sha, blob, module, imports,
+                                     closure, size, "unscanned", True,
+                                     "unprocessed"))
+                self.conn.execute("INSERT INTO pending VALUES(?,?)",
+                                  (rel, closure))
+                writes += 1
+            else:
+                reasons = self._mismatch_reasons(
                     known, sha256=sha, repo_revision=repo_revision,
                     package=package, pinned_toolchain=pinned_toolchain,
                     checked_toolchain=checked_toolchain, imports=imports,
-                    closure_digest=closure):
-                stats["skipped"] += 1
+                    closure_digest=closure, module=module, root_id=rid)
+                if not reasons:
+                    stats["skipped"] += 1
+                    if backfill:  # legacy record: fill root_id/stale fields
+                        rec = _record_from_dict(known, rel)
+                        rec.root_id = rid
+                        self._store(rec)
+                        writes += 1
+                    continue
+                if self._was_current(known, col_class):
+                    stats["invalidated"] += 1
+                self.conn.execute("INSERT INTO pending VALUES(?,?)",
+                                  (rel, closure))
+                if not known:  # corrupt record: no identity to retain
+                    self._store(snapshot(rel, sha, blob, module, imports,
+                                         closure, size, "unscanned", True,
+                                         "corrupt_record"))
+                else:
+                    # Demote, retaining last-known identity/environment
+                    # for derived-evidence invalidation downstream.
+                    rec = _record_from_dict(known, rel)
+                    substantive = [r for r in reasons
+                                   if r != "stale"
+                                   and not r.startswith("classification:")]
+                    if substantive:
+                        rec.stale_reason = ("resume_key_mismatch:"
+                                            + ",".join(substantive))
+                    elif known.get("classification") == "missing":
+                        rec.stale_reason = "stale_pending:reappeared"
+                    elif not rec.stale_reason:
+                        rec.stale_reason = "stale_pending"
+                    rec.classification = "unscanned"
+                    rec.stale = True
+                    rec.compile_status = "not_attempted"
+                    rec.extraction_status = "not_attempted"
+                    if not rec.root_id:
+                        rec.root_id = rid
+                    self._store(rec)
+                writes += 1
+            if writes % 500 == 0:
+                self.conn.commit()
+
+        # Pass 2b: deletion reconciliation against the complete
+        # snapshot, same root scope only. Absent previously known paths
+        # become missing/stale; no explicit `expected` needed.
+        self.conn.execute("DROP TABLE IF EXISTS temp.absent")
+        self.conn.execute("CREATE TEMP TABLE absent(path TEXT PRIMARY KEY)")
+        self.conn.execute(
+            "INSERT INTO absent SELECT path FROM inventory_state "
+            "WHERE path NOT IN (SELECT path FROM discovery)")
+        for (rel,) in self.conn.execute(
+                "SELECT path FROM absent ORDER BY path"):
+            known, col_class, _ = self._known(rel)
+            if known and known.get("root_id", "") not in ("", rid):
+                continue  # another root's record: out of scope
+            stats["missing"] += 1
+            was_missing = (col_class == "missing" if not known
+                           else known.get("classification") == "missing")
+            if not was_missing:
+                stats["deleted"] += 1
+                if self._was_current(known, col_class):
+                    stats["invalidated"] += 1
+            if not known:  # corrupt record for a vanished path
+                rec = SourceRecord(path=rel, module=module_of(rel),
+                                   root_id=rid, classification="missing",
+                                   stale=True, stale_reason="deleted")
+            else:
+                rec = _record_from_dict(known, rel)
+                rec.classification = "missing"
+                rec.stale = True
+                rec.compile_status = "not_attempted"
+                rec.extraction_status = "not_attempted"
+                if not was_missing or not rec.stale_reason:
+                    rec.stale_reason = "deleted"
+                if not rec.root_id:
+                    rec.root_id = rid
+            self._store(rec)
+            writes += 1
+            if writes % 500 == 0:
+                self.conn.commit()
+
+        # Expected-but-absent paths not already reconciled above.
+        for rel in dict.fromkeys(os.path.normpath(p)
+                                 for p in (expected or [])):
+            if self.conn.execute(
+                    "SELECT 1 FROM discovery WHERE path=?", (rel,)).fetchone() \
+                    or os.path.exists(os.path.join(root, rel)):
                 continue
-            if batch is not None and stats["processed"] >= batch:
-                pending += 1  # leave for resume; not classified this pass
-                continue
-            if known:
-                stats["invalidated"] += 1
-            rec = SourceRecord(
-                path=rel, repo_revision=repo_revision, git_blob=blob,
-                sha256=sha, package=package, module=module,
-                pinned_toolchain=pinned_toolchain,
-                checked_toolchain=checked_toolchain, imports=imports,
-                import_closure_digest=closure, size=size)
+            known, col_class, _ = self._known(rel)
+            if known and known.get("root_id", "") in ("", rid):
+                continue  # absent known path: counted in pass 2b
+            stats["missing"] += 1
+            if known is not None and col_class != "missing":
+                # Explicitly expected in this root but held under
+                # another root's scope: it is missing here.
+                stats["deleted"] += 1
+                if self._was_current(known, col_class):
+                    stats["invalidated"] += 1
+            self._store(SourceRecord(
+                path=rel, repo_revision=repo_revision, package=package,
+                module=module_of(rel), pinned_toolchain=pinned_toolchain,
+                checked_toolchain=checked_toolchain,
+                classification="missing", root_id=rid, stale=True,
+                stale_reason="expected_missing"))
+        # Invalidation/reconciliation durable before bounded reprocessing.
+        self.conn.commit()
+
+        # Pass 3: bounded reprocessing of pending records only.
+        pending_total = self.conn.execute(
+            "SELECT COUNT(*) FROM pending").fetchone()[0]
+        limit = "" if batch is None else f" LIMIT {int(batch)}"
+        rows = self.conn.execute(
+            "SELECT d.path, d.sha256, d.git_blob, d.module, "
+            "d.imports_json, d.size, p.closure_digest FROM pending p "
+            "JOIN discovery d ON d.path = p.path ORDER BY d.path" + limit)
+        for rel, sha, blob, module, imports_json, size, closure in rows:
+            rec = snapshot(rel, sha, blob, module, json.loads(imports_json),
+                           closure, size, "ok", False, "")
             if not rel.endswith(".lean") or toolchain_mismatch:
                 rec.classification = "unsupported"
                 stats["unsupported"] += 1
-            else:
-                rec.classification = "ok"
             self._store(rec)
             stats["processed"] += 1
             if stats["processed"] % 500 == 0:
                 self.conn.commit()
-        stats["remaining_estimate"] = pending
-        # expected-but-absent => missing
-        for rel in (expected or []):
-            if not self.conn.execute(
-                    "SELECT 1 FROM discovery WHERE path=?", (rel,)).fetchone() \
-                    and not os.path.exists(os.path.join(root, rel)):
-                rec = SourceRecord(path=rel, repo_revision=repo_revision,
-                                   package=package, module=module_of(rel),
-                                   pinned_toolchain=pinned_toolchain,
-                                   checked_toolchain=checked_toolchain,
-                                   classification="missing")
-                self._store(rec)
-                stats["missing"] += 1
+        stats["stale_pending"] = pending_total - stats["processed"]
+        stats["remaining_estimate"] = stats["stale_pending"]
         self.conn.commit()
         return stats
 
     @staticmethod
     def _walk(root: str) -> Iterator[str]:
-        for dirpath, dirnames, filenames in os.walk(root):
+        def _raise(err):
+            raise err
+        for dirpath, dirnames, filenames in os.walk(root, onerror=_raise):
             dirnames.sort()
             for fn in sorted(filenames):
                 yield os.path.relpath(os.path.join(dirpath, fn), root)

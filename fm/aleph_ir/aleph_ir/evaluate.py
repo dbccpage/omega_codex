@@ -41,12 +41,34 @@ Methods (spec Aleph_IR_NF.md section 4, "Next evaluation")
                      readout_invariance / round_trip / binary_transport)
                      extracted from theorem conclusion trees, pilot
                      ``detect.py`` shape logic reimplemented here.
-``lean-replay``      consume verification rows; a candidate is promoted
-                     only on ``RFL``/``IFF`` evidence whose recorded
-                     toolchain equals the expected toolchain.  Evidence
-                     recorded under a different toolchain (e.g. pilot
-                     4.33.0 vs a 4.35.0 check) is flagged distinct and
-                     never promoted on the strength of the old record.
+``recorded-evidence`` consume recorded verification rows (renamed from
+                     ``lean-replay``, MUSE-IR-003 slice C: nothing is
+                     replayed here, so the old name overstated the
+                     evidence; ``lean-replay`` remains a backward-compat
+                     alias in ``METHODS`` and in the report).  A candidate
+                     is promoted only on ``RFL``/``IFF`` evidence at the
+                     level the caller demands (see evidence levels
+                     below).  Evidence recorded under a different
+                     toolchain (e.g. pilot 4.33.0 vs a 4.35.0 check) is
+                     flagged distinct and never promoted on the strength
+                     of the old record.
+
+Evidence levels (``evidence_status``): ``historical`` (toolchain
+mismatch/unknown: a record only), ``toolchain-compatible`` (recorded
+toolchain matches; environment not established), ``environment-compatible``
+(toolchain matches *and* a full environment-manifest identity matches
+the expected environment), ``current-replay`` (environment-compatible
+and replayed in the current run, asserted via ``Edge.replayed`` -- never
+inferred from a record).  A partial environment fingerprint
+(``partial-replay-fingerprint``) or an unknown-kind environment identity
+caps evidence at ``toolchain-compatible`` however well it matches: a
+partial fingerprint is never sufficient for environment-compatible or
+current evidence.  By default the method promotes toolchain-compatible
+recorded evidence (its honest scope); when the caller supplies
+``expected_environment``, promotion additionally requires
+environment-compatible/current-replay *and* complete evidence
+(proposition/contract/proof artifact/environment), so the same Lean
+version with a changed dependency environment does not promote.
 
 Metrics per method: eligible coverage, candidates/query, verified hits in
 first 10, missed known bridges, false promotions, unresolved count, wall
@@ -105,6 +127,23 @@ class Edge:
     toolchain: str | None = None  # normalized bare version, if known
     fine_class: str | None = None  # verifier class/relation, verbatim
     owner: str | None = None
+    # Proposition-bearing evidence identity (schemas v2); absent = the
+    # record is incomplete and cannot promote as current evidence.
+    proposition: object = None
+    contract: object = None
+    proof_artifact: object = None
+    environment: str | None = None  # environment identity, if recorded
+    environment_kind: str | None = None  # partial fingerprint vs full manifest
+    env_manifest: object = None
+    replayed: bool = False  # replayed in the current run (caller-asserted)
+
+    @property
+    def evidence_complete(self) -> bool:
+        return _schemas.evidence_completeness(
+            proposition=self.proposition, contract=self.contract,
+            proof_artifact=self.proof_artifact,
+            environment=self.environment,
+            env_manifest=self.env_manifest)[0]
 
 
 def corpus_of(file: str, name: str = "", module: str = "") -> str:
@@ -130,7 +169,47 @@ def edge_from_row(row: dict, *, toolchain: str | None = None) -> Edge:
     """Canonical ``Edge`` from any producer row (see ``schemas``)."""
     r = _schemas.normalize_evidence_row(row, toolchain=toolchain)
     return Edge(r["left"], r["right"], r["evidence"], r["toolchain"],
-                fine_class=r["class"], owner=r["owner"])
+                fine_class=r["class"], owner=r["owner"],
+                proposition=r["proposition"], contract=r["contract"],
+                proof_artifact=r["proof_artifact"],
+                environment=r["environment"],
+                environment_kind=r["environment_kind"],
+                env_manifest=r["env_manifest"],
+                replayed=bool(row.get("replayed")))
+
+
+# ---------------------------------------------------------------- evidence levels
+EVIDENCE_LEVELS = ("historical", "toolchain-compatible",
+                   "environment-compatible", "current-replay")
+_LEVEL_RANK = {name: i for i, name in enumerate(EVIDENCE_LEVELS)}
+
+
+def evidence_status(edge: Edge, expected_toolchain=DEFAULT_TOOLCHAIN, *,
+                    expected_environment=None,
+                    expected_environment_kind=None) -> str:
+    """Level of one recorded edge against the expected toolchain/env.
+
+    ``historical`` < ``toolchain-compatible`` <
+    ``environment-compatible`` < ``current-replay``.  Environment
+    compatibility requires the expected environment to be supplied, the
+    recorded identity to equal it, and *both* kinds to be a full
+    environment manifest: a partial fingerprint (or unknown kind) caps
+    at toolchain-compatible even when the values match, because the
+    unhashed remainder of the environment may have changed.  Current
+    replay additionally requires ``edge.replayed``; a recorded row alone
+    is never current evidence.
+    """
+    if not _schemas.toolchain_matches(edge.toolchain, expected_toolchain):
+        return "historical"
+    full = _schemas.FULL_ENVIRONMENT_KIND
+    env_ok = (expected_environment is not None
+              and edge.environment is not None
+              and edge.environment == expected_environment
+              and edge.environment_kind == full
+              and expected_environment_kind == full)
+    if not env_ok:
+        return "toolchain-compatible"
+    return "current-replay" if edge.replayed else "environment-compatible"
 
 
 def load_edges(path: str | Path, *, toolchain: str | None = None,
@@ -254,6 +333,9 @@ class MethodResult:
     index_bytes: int = 0
     wall_s: float = 0.0
     flags: Counter = field(default_factory=Counter)
+    # Per-level counts over verification rows (recorded-evidence only);
+    # kept out of flags, whose exact contents older reports pin.
+    evidence_levels: Counter = field(default_factory=Counter)
 
 
 def _eligible_defs(decls: list[Decl]) -> list[Decl]:
@@ -351,59 +433,110 @@ def method_typed_law(decls, queries, **_) -> MethodResult:
     return res
 
 
-def method_lean_replay(decls, queries, *, verification=(),
-                       expected_toolchain=DEFAULT_TOOLCHAIN, **_) -> MethodResult:
+def method_recorded_evidence(decls, queries, *, verification=(),
+                             expected_toolchain=DEFAULT_TOOLCHAIN,
+                             expected_environment=None,
+                             expected_environment_kind=None,
+                             **_) -> MethodResult:
+    """Score candidates from *recorded* verification rows.
+
+    Nothing is replayed: promotion rests on the recorded evidence level
+    (``evidence_status``).  Without ``expected_environment`` the bar is
+    toolchain-compatible recorded evidence; with it, the bar is
+    environment-compatible/current-replay complete evidence, so a
+    changed dependency environment under the same Lean version, an
+    equal-but-partial fingerprint, and proposition-less records are
+    each flagged and not promoted.
+    """
     t0 = time.perf_counter()
-    res = MethodResult("lean-replay")
+    res = MethodResult("recorded-evidence")
     res.index_bytes = len(json.dumps(
         [[e.left, e.right, e.evidence, e.toolchain] for e in verification]).encode())
-    # Toolchains compare by normalized bare version, so a verifier row's
-    # full "Lean (version 4.35.0, ...) [toolchain-upgraded]" string
-    # matches expected "4.35.0" while a 4.33.0 record still does not.
-    def toolchain_ok(e: Edge) -> bool:
-        return _schemas.toolchain_matches(e.toolchain, expected_toolchain)
+    env_required = expected_environment is not None
+
+    def level(e: Edge) -> str:
+        return evidence_status(
+            e, expected_toolchain,
+            expected_environment=expected_environment,
+            expected_environment_kind=expected_environment_kind)
+
+    def promotable(e: Edge) -> bool:
+        if e.evidence not in POSITIVE:
+            return False
+        if not env_required:
+            return _LEVEL_RANK[level(e)] >= _LEVEL_RANK["toolchain-compatible"]
+        return (_LEVEL_RANK[level(e)]
+                >= _LEVEL_RANK["environment-compatible"]
+                and e.evidence_complete)
 
     by_left: dict[str, list[Edge]] = defaultdict(list)
     for e in verification:
         by_left[e.left].append(e)
-        by_left[e.right].append(Edge(e.right, e.left, e.evidence, e.toolchain,
-                                     e.fine_class, e.owner))
+        by_left[e.right].append(Edge(
+            e.right, e.left, e.evidence, e.toolchain, e.fine_class,
+            e.owner, proposition=e.proposition, contract=e.contract,
+            proof_artifact=e.proof_artifact, environment=e.environment,
+            environment_kind=e.environment_kind,
+            env_manifest=e.env_manifest, replayed=e.replayed))
     for q in queries:
         rows = by_left.get(q.name, [])
-
-        def rank(e: Edge):
-            ok = e.evidence in POSITIVE and toolchain_ok(e)
-            return (0 if ok else 1, e.right)
-
-        res.candidates[q.name] = [e.right for e in sorted(rows, key=rank)]
+        ranked = sorted(rows, key=lambda e: (
+            0 if promotable(e) else 1, -_LEVEL_RANK[level(e)], e.right))
+        res.candidates[q.name] = [e.right for e in ranked]
         for e in rows:
-            if e.evidence in POSITIVE and toolchain_ok(e):
+            if promotable(e):
                 res.promoted.add((q.name, e.right))
-    # Flag stale/unknown-toolchain positive records once per verification
-    # row (not per query): evidence recorded under another toolchain is
-    # distinct evidence; it must be rechecked, not promoted as-is.
+    # Flag non-promoted positive records once per verification row (not
+    # per query), with the reason the level fell short.
     for e in verification:
-        if e.evidence in POSITIVE and not toolchain_ok(e):
-            key = ("toolchain_unknown_not_promoted"
-                   if _schemas.normalize_toolchain(e.toolchain) is None
-                   else "toolchain_mismatch_not_promoted")
-            res.flags[key] += 1
+        res.evidence_levels[level(e)] += 1
+        if e.evidence not in POSITIVE or promotable(e):
+            continue
+        if _schemas.normalize_toolchain(e.toolchain) is None:
+            key = "toolchain_unknown_not_promoted"
+        elif not _schemas.toolchain_matches(e.toolchain, expected_toolchain):
+            key = "toolchain_mismatch_not_promoted"
+        elif not e.evidence_complete:
+            key = "incomplete_evidence_not_promoted"
+        elif (e.environment_kind == _schemas.PARTIAL_FINGERPRINT_KIND
+              or expected_environment_kind
+              == _schemas.PARTIAL_FINGERPRINT_KIND
+              or e.environment_kind != _schemas.FULL_ENVIRONMENT_KIND
+              or expected_environment_kind
+              != _schemas.FULL_ENVIRONMENT_KIND):
+            key = "partial_fingerprint_not_promoted"
+        else:
+            key = "environment_mismatch_not_promoted"
+        res.flags[key] += 1
     res.wall_s = time.perf_counter() - t0
     return res
+
+
+# Backward-compat alias: the old name claimed a replay that never
+# happened.  Kept so existing callers/reports keep working.
+method_lean_replay = method_recorded_evidence
 
 
 METHODS = {
     "name-search": method_name_search,
     "normalized-tree": method_normalized_tree,
     "typed-law": method_typed_law,
-    "lean-replay": method_lean_replay,
+    "recorded-evidence": method_recorded_evidence,
+    # Backward-compat alias (deprecated name; same scoring, no replay).
+    "lean-replay": method_recorded_evidence,
 }
+# Canonical method names, in report order (aliases excluded so a method
+# is never scored or counted twice).
+_CANONICAL_METHODS = ("name-search", "normalized-tree", "typed-law",
+                      "recorded-evidence")
 
 
 # ---------------------------------------------------------------- scoring
 def evaluate(decls: list[Decl], ground_truth: list[Edge],
              verification: list[Edge] | None = None,
-             expected_toolchain: str = DEFAULT_TOOLCHAIN) -> dict:
+             expected_toolchain: str = DEFAULT_TOOLCHAIN,
+             expected_environment=None,
+             expected_environment_kind=None) -> dict:
     by_name = {d.name: d for d in decls}
     gt_lefts = sorted({e.left for e in ground_truth})
     queries = [by_name[n] for n in gt_lefts if n in by_name]
@@ -424,11 +557,16 @@ def evaluate(decls: list[Decl], ground_truth: list[Edge],
         "queries_in_ir": len(queries),
         "eligible_coverage": (len(queries) / len(gt_lefts)) if gt_lefts else 0.0,
         "expected_toolchain": expected_toolchain,
+        "expected_environment": expected_environment,
+        "expected_environment_kind": expected_environment_kind,
         "methods": {},
     }
-    for name, fn in METHODS.items():
+    for name in _CANONICAL_METHODS:
+        fn = METHODS[name]
         r = fn(decls, queries, verification=verification or [],
-               expected_toolchain=expected_toolchain)
+               expected_toolchain=expected_toolchain,
+               expected_environment=expected_environment,
+               expected_environment_kind=expected_environment_kind)
         cand_pairs = {(q, c) for q, cs in r.candidates.items() for c in cs}
         top10 = {(q, c) for q, cs in r.candidates.items() for c in cs[:10]}
         false_prom = {p for p in r.promoted if p in negatives or p in unresolved_gt}
@@ -451,7 +589,12 @@ def evaluate(decls: list[Decl], ground_truth: list[Edge],
             "wall_s": round(r.wall_s, 6),
             "storage_bytes": r.index_bytes,
             "flags": dict(r.flags),
+            "evidence_levels": dict(r.evidence_levels),
         }
+    # Deprecated alias entry: identical scoring under the old name, so
+    # existing reports/consumers reading methods["lean-replay"] keep
+    # working without the method being scored twice.
+    out["methods"]["lean-replay"] = dict(out["methods"]["recorded-evidence"])
     return out
 
 
@@ -461,6 +604,8 @@ def markdown_table(report: dict) -> str:
     lines = ["| method | " + " | ".join(c.replace("_", " ") for c in cols) + " |",
              "|---|" + "---:|" * len(cols)]
     for name, m in report["methods"].items():
+        if name == "lean-replay":  # deprecated alias of recorded-evidence
+            continue
         cells = [f"{m[c]:.3f}" if isinstance(m[c], float) else str(m[c]) for c in cols]
         lines.append(f"| {name} | " + " | ".join(cells) + " |")
     return "\n".join(lines)
@@ -522,7 +667,7 @@ def synthetic_corpus(seed: int = 0):
     separated same-type pair (Factors pattern), same-name different-meaning,
     unresolved same-type pairs, classifier/readout law theorems on both
     sides, and one positive whose only verification record is stamped with
-    the old 4.33.0 toolchain (lean-replay must flag, not promote, it).
+    the old 4.33.0 toolchain (recorded-evidence must flag, not promote, it).
     """
     D = lambda corpus, name, kind, ty, body=None, u=0: Decl(
         f"out/{corpus}/{name}.olean", name, kind, u, ty, body, corpus)
