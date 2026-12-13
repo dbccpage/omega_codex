@@ -2,11 +2,12 @@
 
 ## Promotion pass (2026-12-13)
 
-Merge-main: main 6205e723 merged into branch clean
-(update_pull_request_branch, expected head 785d2710 pinned;
-new head d700a063, base 6205e723, diff vs main 22 Cogops files
-+9,565 before wiring). Wiring: fm/lean/Aleph.lean +8 import
-lines 155-162 after FiberWidth (branch blob pre-edit identical
+Merge-main: update_pull_request_branch clean (expected head
+785d2710 pinned; merge head d700a063). Main moved during
+pass: Jeremy merged Pfp (000c184e) and Cogops pieces1-9
+(ff1ddfa8) to main, head cc4b1c4f; branch contains cc4b1c4f,
+promotion delta delivered as follow-up PR vs current main. Wiring: fm/lean/Aleph.lean +8 import
+lines 155-162 after Pfp ChannelsFrontier (branch blob pre-edit identical
 to main 9e68f2b3); no lakefile change. Consolidation: Handoff
 profile_counting_bound alias deleted (34 thms), callers
 qualified to Priced owner; RefineOrCreate Obstructed/Factors

@@ -2,10 +2,12 @@
 
 ## Promotion pass (Jeremy-authorized, 2026-12-13)
 
-Merged current main `6205e723` into branch (clean merge commit,
-no force/rebase-rewrite; head before wiring `d700a063`). Wired
+Merged current main into branch (clean merge commit, no
+force/rebase-rewrite; main moved during pass, Pfp wiring and
+pieces 1-9 merged to main by Jeremy ff1ddfa8/cc4b1c4f; this
+promotion delta is a follow-up PR against current main). Wired
 the 8 Cogops modules into `fm/lean/Aleph.lean` import lines
-155–162, after FiberWidth; no lakefile change (Aleph lib
+155–162, after Pfp ChannelsFrontier; no lakefile change (Aleph lib
 `roots=["Aleph"]`); modules stay in the Discovery/Cogops annex,
 no relocation. Counting consolidation: Handoff alias
 `profile_counting_bound` retired, callers use single owner
