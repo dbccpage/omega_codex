@@ -43,9 +43,19 @@ Context (`R7`, Stage 8 Problem 2B, retiring `OWE-22` `unary_check_converse_terms
    - `asymmetric_stake_separates_unordered_hasDemandBool`: on well-formed arity-one
      `⟨2, [1], [], [], []⟩`, an asymmetric stake with `S 0 1 = .free` and `S 1 0 = .apart`
      yields `hasDemandBool = true` while `orderedHasDemandBool = false` and `¬ HasDemand`.
-   - Exhaustive `data = 2` censuses: `8 / 8` agreement on single-unary-form regimes (`2`
-     separable, `6` collapsed), `64 / 64` agreement on two-unary-form regimes (`28` separable,
-     `36` collapsed), and `18 / 32` agreement (`14` divergences) on single-binary-form regimes.
+   - Finite `data = 2` censuses (regression evidence, not semantic certification):
+     over the explicitly mask-enumerated regime families, `ctxSeparableBool` on the
+     listed contexts agrees with `unarySeparatedBool` on `8 / 8` single-unary-form
+     regimes (`2` ctx-separated) and `64 / 64` two-unary-form regimes (`28`
+     ctx-separated, `36` not unary-separated), and diverges on `14 / 32`
+     single-binary-form regimes. No theorem in this module proves
+     `ctxSeparableBool … = true ↔ separable …` (context-list completeness against
+     `wfCtx`), nor that the mask families exhaust the well-formed regimes of each
+     shape or that each enumerated regime is `wf`; so the census counts are exact
+     computations over the enumerated families, and reading them as semantic
+     separable/collapsed counts is an unproved identification (see the open
+     obligation at `ctxSeparableBool`). The semantic equivalence that is proved
+     is item 2 above, under `wf` + `AllUnaryForms`.
 
 Terms used: `S0_lean_core_host`.
 -/
@@ -406,7 +416,7 @@ theorem firstDemandIndexOpt_eq_some_iff_isFirstDemandIndex
     intro hpj
     exact hmin j hj ((hpoint j).mp hpj)
 
-/-! ## 4. Sharpness Countermodels and Exhaustive `data = 2` Regime Censuses -/
+/-! ## 4. Sharpness Countermodels and Finite Regime Censuses (regression evidence) -/
 
 /-- Arity-two hypothesis sharpness: `binaryForm` (`forms = [2]`) is well-formed and separable at
     `(0, 1)`, yet `unarySeparatedBool binaryForm 0 1 = false`. -/
@@ -458,9 +468,10 @@ def maskSublist {α : Type} : List α → Nat → List α
       let rest := maskSublist xs (mask / 2)
       if mask % 2 == 1 then x :: rest else rest
 
-/-- Executable full-context separator on `data = 2` for a single binary form (`forms = [2]`),
-    checking all five well-formed hole contexts `[none, none]`, `[none, some 0]`, `[none, some 1]`,
-    `[some 0, none]`, `[some 1, none]`. -/
+/-- Explicit list of five hole contexts for a single binary form (`forms = [2]`) on
+    `data = 2`: `[none, none]`, `[none, some 0]`, `[none, some 1]`, `[some 0, none]`,
+    `[some 1, none]`. That these are all the `wfCtx` contexts (and each is `wfCtx`)
+    is not proved in this module. -/
 def binaryCtxsData2 : List RungCtx :=
   [ ⟨0, [none, none]⟩
   , ⟨0, [none, some 0]⟩
@@ -472,32 +483,63 @@ def binarySeparableBoolData2 (r : RungRegime) (i j : Nat) : Bool :=
   binaryCtxsData2.any (fun c =>
     decide (derivableRung r (plugCtx c i)) != decide (derivableRung r (plugCtx c j)))
 
-/-- Census over all `8` well-formed 1-unary-form regimes on `data = 2`
-    (`(total, separableCount, unaryCount, mismatchCount)`). -/
+/- Independent separator over an explicit context list: returns `true` iff some
+listed context reads the two data differently (`derivableRung` after `plugCtx`).
+It does not call `unarySeparatedBool`, so census mismatches against it are
+genuinely computed. It is NOT proved here to agree with the semantic predicate
+`separable`: that needs context-list completeness against `wfCtx` (every listed
+context `wfCtx`, and every `wfCtx` context listed, up to equal readings).
+For unary forms `wfCtx_allUnary_slots_eq_singleton_none` forces `slots = [none]`,
+which motivates the census lists `⟨f, [none]⟩` per form `f`, but the resulting
+iff is an open obligation, e.g. for the unary case:
+  `∀ {r : RungRegime}, wf r → AllUnaryForms r → ∀ i j : Nat,
+     ctxSeparableBool ((List.range r.forms.length).map (fun f => ⟨f, [none]⟩)) r i j
+       = true ↔ separable r i j`
+(and analogously `binarySeparableBoolData2/Data3 … = true ↔ separable …` for
+`forms = [2]`, `data = 2 / 3`). Until then census counts below are finite
+regression evidence over the enumerated families, not semantic equivalence. -/
+def ctxSeparableBool (ctxs : List RungCtx) (r : RungRegime) (i j : Nat) : Bool :=
+  ctxs.any (fun c =>
+    decide (derivableRung r (plugCtx c i)) != decide (derivableRung r (plugCtx c j)))
+
+/-- Census over the `8` mask-enumerated 1-unary-form regimes on `data = 2`
+    (`(total, ctxSeparatedCount, unaryCount, mismatchCount)`); the ctx count
+    and mismatch are computed from `ctxSeparableBool [⟨0, [none]⟩]`, independently
+    of `unarySeparatedBool`. Exhaustiveness over well-formed regimes and the
+    identification of the ctx count with semantic separability are not proved
+    (see `ctxSeparableBool`). -/
 def censusOneUnaryFormData2 : Nat × Nat × Nat × Nat :=
   let allInsts : List (Nat × List Nat) := [(0, [0]), (0, [1])]
   let allRules : List Nat := [0]
   (List.range 4).foldl (fun acc im =>
     (List.range 2).foldl (fun (tot, sepC, unC, misC) rm =>
       let r : RungRegime := ⟨2, [1], maskSublist allInsts im, maskSublist allRules rm, []⟩
+      let s := ctxSeparableBool [⟨0, [none]⟩] r 0 1
       let u := unarySeparatedBool r 0 1
-      (tot + 1, if u then sepC + 1 else sepC, if u then unC + 1 else unC, misC)) acc)
+      (tot + 1, if s then sepC + 1 else sepC, if u then unC + 1 else unC,
+        if s != u then misC + 1 else misC)) acc)
     (0, 0, 0, 0)
 
-/-- Census over all `64` well-formed 2-unary-form regimes on `data = 2`
-    (`(total, separableCount, collapsedCount, mismatchCount)`). -/
+/-- Census over the `64` mask-enumerated 2-unary-form regimes on `data = 2`
+    (`(total, ctxSeparatedCount, notUnarySeparatedCount, mismatchCount)`), with
+    ctx list `[⟨0, [none]⟩, ⟨1, [none]⟩]`. Same unproved identifications as
+    `censusOneUnaryFormData2`. -/
 def censusTwoUnaryFormsData2 : Nat × Nat × Nat × Nat :=
   let allInsts : List (Nat × List Nat) := [(0, [0]), (0, [1]), (1, [0]), (1, [1])]
   let allRules : List Nat := [0, 1]
   (List.range 16).foldl (fun acc im =>
     (List.range 4).foldl (fun (tot, sepC, colC, misC) rm =>
       let r : RungRegime := ⟨2, [1, 1], maskSublist allInsts im, maskSublist allRules rm, []⟩
+      let s := ctxSeparableBool [⟨0, [none]⟩, ⟨1, [none]⟩] r 0 1
       let u := unarySeparatedBool r 0 1
-      (tot + 1, if u then sepC + 1 else sepC, if u then colC else colC + 1, misC)) acc)
+      (tot + 1, if s then sepC + 1 else sepC, if u then colC else colC + 1,
+        if s != u then misC + 1 else misC)) acc)
     (0, 0, 0, 0)
 
-/-- Census over all `32` well-formed 1-binary-form regimes on `data = 2`
-    (`(total, fullCtxSeparable, unarySeparable, divergenceCount)`). -/
+/-- Census over the `32` mask-enumerated 1-binary-form regimes on `data = 2`
+    (`(total, binaryCtxSeparatedCount, unarySeparatedCount, divergenceCount)`),
+    with the five contexts of `binaryCtxsData2`. Completeness of that context
+    list against `wfCtx` is not proved (see `ctxSeparableBool`). -/
 def censusOneBinaryFormData2 : Nat × Nat × Nat × Nat :=
   let allInsts : List (Nat × List Nat) := [(0, [0, 0]), (0, [0, 1]), (0, [1, 0]), (0, [1, 1])]
   let allRules : List Nat := [0]
@@ -512,19 +554,21 @@ def censusOneBinaryFormData2 : Nat × Nat × Nat × Nat :=
       , if s != u then divC + 1 else divC )) acc)
     (0, 0, 0, 0)
 
-/-- Exhaustive `data = 2` censuses:
-    - `1` unary form (`8` regimes): `2` separable, `2` unary-separated, `0` mismatches.
-    - `2` unary forms (`64` regimes): `28` separable, `36` collapsed, `0` mismatches.
-    - `1` binary form (`32` regimes): `14` full-context separable, `0` unary-separated, `14` divergences. -/
+/-- Exact `data = 2` census values over the mask-enumerated families (finite
+    regression evidence; semantic separable/collapsed readings are unproved
+    identifications, see `ctxSeparableBool`):
+    - `1` unary form (`8` regimes): `2` ctx-separated, `2` unary-separated, `0` mismatches.
+    - `2` unary forms (`64` regimes): `28` ctx-separated, `36` not unary-separated, `0` mismatches.
+    - `1` binary form (`32` regimes): `14` binary-ctx-separated, `0` unary-separated, `14` divergences. -/
 theorem unary_vs_binary_regime_censuses :
     censusOneUnaryFormData2 = (8, 2, 2, 0) ∧
     censusTwoUnaryFormsData2 = (64, 28, 36, 0) ∧
     censusOneBinaryFormData2 = (32, 14, 0, 14) := by
   decide
 
-/-- Executable full-context separator on `data = 3` for a single binary form (`forms = [2]`),
-    checking all seven well-formed hole contexts `[none, none]`, `[none, some d]`, `[some d, none]`
-    for `d ∈ {0, 1, 2}`. -/
+/-- Explicit list of seven hole contexts for a single binary form (`forms = [2]`) on
+    `data = 3`: `[none, none]`, `[none, some d]`, `[some d, none]` for `d ∈ {0, 1, 2}`.
+    That these are all the `wfCtx` contexts (and each is `wfCtx`) is not proved. -/
 def binaryCtxsData3 : List RungCtx :=
   [ ⟨0, [none, none]⟩
   , ⟨0, [none, some 0]⟩
@@ -560,10 +604,13 @@ def binaryData3Outer : Nat → Nat → (Nat × Nat × Nat) → (Nat × Nat × Na
   | 0, _, acc => acc
   | b + 1, base, acc => binaryData3Outer b (base + 32) (binaryData3Inner 32 base acc)
 
-/-- Exhaustive `data = 3` single-binary-form census (`2^9 = 512` rule-free instance tables,
-    matching `swarm3` `#160`): on pair `(0, 1)`, `16` (`2^4`) tables leave `(0, 1)` collapsed and
-    `496` (`512 - 16`) separate `(0, 1)` with `unarySeparatedBool = false` (`496 × 3 = 1,488`
-    unordered pair discrepancies across `{0,1}, {0,2}, {1,2}`). -/
+/-- Exact `data = 3` single-binary-form census value over the `2^9 = 512` mask-enumerated
+    rule-free instance tables (matching `swarm3` `#160`): on pair `(0, 1)`, `16` (`2^4`)
+    tables have `binarySeparableBoolData3 = false` and `496` (`512 - 16`) have it `true`
+    with `unarySeparatedBool = false`. Reading these as semantic collapsed/separated
+    counts needs the unproved context-completeness identification (see
+    `ctxSeparableBool`); the `496 × 3 = 1,488` figure across `{0,1}, {0,2}, {1,2}` is
+    an arithmetic extrapolation by symmetry, not computed or proved here. -/
 theorem binary_form_data3_census_512 :
     binaryData3Outer 16 0 (0, 0, 0) = (512, 16, 496) := by
   decide +kernel

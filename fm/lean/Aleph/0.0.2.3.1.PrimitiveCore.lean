@@ -84,7 +84,10 @@ theorem located_of_decidable {X : Type} (r : X → X → Prop)
     [inst : ∀ x y, Decidable (r x y)] : Located r :=
   (classifierOfDecidable r).located
 
-/-- Classical decisions give existence in Prop for every relation. -/
+/-- Classical decisions give existence in Prop for every relation.
+The cost is classical decidability of each `r x y`, not a choice of
+witnesses: a uniform choice-free A-to-Bl implication would give excluded
+middle (`em_of_uniform_a_bl`). -/
 theorem located_classical {X : Type} (r : X → X → Prop) : Located r := by
   classical
   exact located_of_decidable r
@@ -881,7 +884,10 @@ theorem bool_class (r : Bool → Bool → Prop)
 cross-checking against the theorem names in this file:
 "IMPLIES" ↔ `imp_<src>_<tgt>`, "COUNTERMODEL" ↔ `nimp_<src>_<tgt>`,
 "OPEN_LOCATED" marks the four choice-free obligations. The classical
-view resolves each by `imp_<src>_bl_classical`. -/
+view resolves each by `imp_<src>_bl_classical`.
+Boundary: this list is metadata. No declaration in this file checks that
+a cell corresponds to the named theorem or countermodel; the tally
+theorems below check only the list's own length and status counts. -/
 def matrixCells : List (String × String × String) := [
   ("W", "A", "COUNTERMODEL"),
   ("W", "Bs", "COUNTERMODEL"),

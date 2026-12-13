@@ -28,11 +28,32 @@ namespace ObstructionClassifier
 
 variable {Q : Type u}
 
+/-- Definitional status only (Kimi-triage K401-B1): `Phi q = 0`.  No repair
+program, transition, or operational repair is asserted by this predicate. -/
 def IsExactRepair (C : ObstructionClassifier Q) (q : Q) : Prop :=
   C.Phi q = 0
 
+/-- Definitional status only (Kimi-triage K401-B2): `Phi q ≠ 0 ∧ Gamma q = 0`.
+No stabilization dynamics or survivor semantics is asserted here. -/
 def IsStabilizedSurvivor (C : ObstructionClassifier Q) (q : Q) : Prop :=
   C.Phi q ≠ 0 ∧ C.Gamma q = 0
+
+/-- Exact-arithmetic alias for `IsExactRepair`; same proposition by `Iff.rfl`. -/
+def IsPhiZero (C : ObstructionClassifier Q) (q : Q) : Prop :=
+  C.Phi q = 0
+
+theorem isExactRepair_iff_isPhiZero (C : ObstructionClassifier Q) (q : Q) :
+    C.IsExactRepair q ↔ C.IsPhiZero q :=
+  Iff.rfl
+
+/-- Exact-arithmetic alias for `IsStabilizedSurvivor`; same proposition. -/
+def IsPhiPosGammaZero (C : ObstructionClassifier Q) (q : Q) : Prop :=
+  C.Phi q ≠ 0 ∧ C.Gamma q = 0
+
+theorem isStabilizedSurvivor_iff_isPhiPosGammaZero
+    (C : ObstructionClassifier Q) (q : Q) :
+    C.IsStabilizedSurvivor q ↔ C.IsPhiPosGammaZero q :=
+  Iff.rfl
 
 def IsOpenObstruction (C : ObstructionClassifier Q) (q : Q) : Prop :=
   C.Phi q ≠ 0 ∧ C.Gamma q ≠ 0
