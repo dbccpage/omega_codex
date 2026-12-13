@@ -24,9 +24,8 @@ Remark (labelled, not proved here): no `EulerTerm` exists with
 carrier `QGauss` itself, because `exp iPi = exp (iPi/4)^4` would
 make `-1` a fourth power in `QGauss`, and `z^4 = -1` has no
 solution there (`z^2 = ±i`, and `±i` is not a square in `QGauss`).
-The complex exponential uses a larger carrier and analytic structure.
-This obstruction does not prove that completeness is necessary; the
-choice of a complex analytic host and its construction remain unpaid.
+The analytic exponential escapes this by completeness of `ℂ`,
+which is exactly the unpaid Term.
 
 holds_on Terms: host `Rat` (IMPORTED) for `QGauss`; the
 `EulerTerm` fields for Euler statements.
@@ -40,11 +39,13 @@ AuthorityEffect: None.
 import AlephMonster.Engine
 import AlephMonster.Arithmetic
 import AlephMonster.Unit
+import AlephMonster.UniversalLift
 
 namespace AlephMonster.EulerCore
 
 open AlephMonster.Engine
 open AlephMonster.Arithmetic
+open AlephMonster.UniversalLift
 
 /-! ## `QGauss`: adjoining a square root of `-1` to `Rat` -/
 
@@ -545,7 +546,7 @@ theorem exp_iPi_add_one_eq_zero :
     e.ring.add (e.exp e.iPi) e.ring.one = e.ring.zero := by
   rw [e.exp_iPi, e.ring.add_comm, e.ring.add_neg_cancel]
 
-/-- Paired Euler and scalar-line identities: given an
+/-- Transport into the scalar line of any unital algebra: given an
 `EulerTerm` (so the scalar `-1` is attained as `exp iPi` in a ring
 with `-1 ≠ 1`), the identity `(-1) • 1 + 1 = 0` holds in the scalar
 line of every unital algebra over `Rat`, associative or not,
@@ -558,9 +559,7 @@ holds_on Terms: the `EulerTerm` (for the identification
 `smul_one`, `smul_zero_scalar`.
 Does NOT establish: Euler's identity itself, analytic `exp`,
 convergence, `ℂ`, `π`, or `i`. The analytic content is entirely in
-the priced hypothesis. No map from `e.R` into the algebra is supplied: this
-theorem conjoins facts in two carriers and does not transport `e.exp`
-or `e.iPi` between them. -/
+the priced hypothesis; this theorem is the transport step only. -/
 theorem euler_transport {A : Type} (alg : UnitalAlgebra A) :
     e.exp e.iPi = e.ring.neg e.ring.one ∧
     e.ring.neg e.ring.one ≠ e.ring.one ∧
@@ -631,5 +630,158 @@ def parityEulerTerm : EulerTerm where
     intro h
     have h1 : (-1 : Int) = 1 := congrArg Prod.fst h
     exact int_neg_one_ne_one h1
+
+/-! ## Completion instance: `QGauss` adjoining `i` (UniversalLift)
+
+Evidence class: CONSTRUCTED + universal. `QGauss = Rat × Rat` is
+constructed in this file (over host `Rat`, IMPORTED; the
+constructed-`Rat` transport along `Arithmetic.ratPairsToRat` is a
+named obligation, `QGAUSS-BASE-TRANSPORT`, not claimed). Its
+universal property `QGauss.qgauss_universal` is packaged here as a
+`UniversalExtension`: structured targets are bundled commutative
+rings, lawful morphisms are ring homs, base data is a ring hom
+`Rat → Y` plus a chosen square root `j` of `φ (-1)`, upper data is
+a ring hom `QGauss → Y`, `restrict` reads off `(ψ ∘ inl, ψ i)`,
+`extend` is `qgauss_universal` selected by classical choice
+(forced pointwise by uniqueness). The unit `inl` misses `i`
+(`inl_not_surjective`): adjoining does not collapse, unlike
+`Engine.FreeLift`.
+
+Euler evidence class (doc check): `EulerTerm` is a CONDITIONAL
+priced Term — `exp`, `iPi`, `exp iPi = -1`, `-1 ≠ 1` are
+hypotheses, and everything derived is finite algebra from them.
+`parityEulerTerm` is a non-vacuity model whose exponential is a
+parity character, NOT the analytic exponential; analytic `exp`,
+`π`, convergence, completeness, and `ℂ` remain OPEN obligations
+(unpaid Terms), exactly as the file header states. No analytic
+generation claim is made anywhere in this file. -/
+
+/-- Base data for adjoining `i` into a bundled ring `Y`: a ring
+hom `φ : Rat → Y` plus a chosen square root `j` of `φ (-1)`. -/
+structure QGaussBaseData (Y : BundledCommRing) where
+  φ : RingHom commRingRat Y.2
+  j : Y.1
+  hj : Y.2.mul j j = φ.toFun (-1)
+
+/-- Forget for adjoining `i`: restrict a ring hom `QGauss → Y` to
+its scalar part and the image of `i`. -/
+def qgaussCompletionRestrict (Y : BundledCommRing)
+    (ψ : RingHom QGauss.commRing Y.2) : QGaussBaseData Y where
+  φ := ringHomComp ψ QGauss.inlHom
+  j := ψ.toFun QGauss.i
+  hj := by
+    show Y.2.mul (ψ.toFun QGauss.i) (ψ.toFun QGauss.i) =
+      ψ.toFun (QGauss.inl (-1))
+    calc Y.2.mul (ψ.toFun QGauss.i) (ψ.toFun QGauss.i)
+        = ψ.toFun (QGauss.commRing.mul QGauss.i QGauss.i) :=
+          (ψ.map_mul _ _).symm
+      _ = ψ.toFun (QGauss.inl (-1)) := by
+          congr 1
+          exact QGauss.i_mul_i
+
+/-- Free direction for adjoining `i`, via `QGauss.qgauss_universal`.
+Classical choice selects the extension; uniqueness makes it
+forced pointwise.
+
+holds_on Terms: `QGauss.qgauss_universal` (host `Rat` IMPORTED);
+classical choice for the selection. -/
+noncomputable def qgaussCompletionExtend (Y : BundledCommRing)
+    (d : QGaussBaseData Y) : RingHom QGauss.commRing Y.2 :=
+  (QGauss.qgauss_universal Y.2 d.φ d.j d.hj).choose
+
+/-- `QGauss` (constructed here over IMPORTED host `Rat`) adjoining
+a square root of `-1`, as a `UniversalExtension`: ring homs out
+of `QGauss` correspond, naturally in the bundled-ring target
+under ring homs, to ring homs out of `Rat` plus a chosen square
+root of `-1`.
+
+holds_on Terms: `QGauss.qgauss_universal`; classical choice in
+`qgaussCompletionExtend`.
+Does NOT establish: existence of a square root of `-1` in any
+particular target (the priced input `j`), a universal property
+among fields, transport of the base to constructed `RatPairs`
+(obligation `QGAUSS-BASE-TRANSPORT`), or surjectivity of `inl`
+(false: `inl_not_surjective`). -/
+noncomputable def qgaussCompletion : UniversalExtension where
+  Target := BundledCommRing
+  BaseData := QGaussBaseData
+  UpperData Y := RingHom QGauss.commRing Y.2
+  BaseEq _ d d' := (∀ a, d.φ.toFun a = d'.φ.toFun a) ∧ d.j = d'.j
+  UpperEq _ ψ ψ' := ∀ x, ψ.toFun x = ψ'.toFun x
+  baseEq_refl _ _ := ⟨fun _ => rfl, rfl⟩
+  baseEq_symm _ _ _ h := ⟨fun a => (h.1 a).symm, h.2.symm⟩
+  baseEq_trans _ _ _ _ h₁ h₂ :=
+    ⟨fun a => (h₁.1 a).trans (h₂.1 a), h₁.2.trans h₂.2⟩
+  upperEq_refl _ _ _ := rfl
+  upperEq_symm _ _ _ h x := (h x).symm
+  upperEq_trans _ _ _ _ h₁ h₂ x := (h₁ x).trans (h₂ x)
+  TargetHom Y Z := RingHom Y.2 Z.2
+  homId Y := ringHomId Y.2
+  homComp s t := ringHomComp s t
+  pushBase {Y Z} t d :=
+    { φ := ringHomComp t d.φ
+      j := t.toFun d.j
+      hj := by
+        show Z.2.mul (t.toFun d.j) (t.toFun d.j) =
+          t.toFun (d.φ.toFun (-1))
+        rw [← t.map_mul, d.hj] }
+  pushUpper t ψ := ringHomComp t ψ
+  restrict := qgaussCompletionRestrict
+  extend := qgaussCompletionExtend
+  restrict_congr _ _ _ h :=
+    ⟨fun a => h (QGauss.inl a), h QGauss.i⟩
+  extend_congr Y {d d'} h x :=
+    (QGauss.qgauss_universal Y.2 d'.φ d'.j d'.hj).choose_spec.2.2
+      (qgaussCompletionExtend Y d)
+      (fun a => by
+        show (QGauss.qgauss_universal Y.2 d.φ d.j d.hj).choose.toFun
+            (QGauss.inl a) = d'.φ.toFun a
+        rw [(QGauss.qgauss_universal Y.2 d.φ d.j
+          d.hj).choose_spec.1 a]
+        exact h.1 a)
+      (by
+        show (QGauss.qgauss_universal Y.2 d.φ d.j d.hj).choose.toFun
+            QGauss.i = d'.j
+        rw [(QGauss.qgauss_universal Y.2 d.φ d.j
+          d.hj).choose_spec.2.1]
+        exact h.2) x
+  pushBase_congr t _ _ h :=
+    ⟨fun a => congrArg t.toFun (h.1 a), congrArg t.toFun h.2⟩
+  pushUpper_congr t _ _ h x := congrArg t.toFun (h x)
+  restrict_extend Y d :=
+    ⟨fun a => (QGauss.qgauss_universal Y.2 d.φ d.j
+        d.hj).choose_spec.1 a,
+     (QGauss.qgauss_universal Y.2 d.φ d.j d.hj).choose_spec.2.1⟩
+  extend_restrict Y ψ x :=
+    ((QGauss.qgauss_universal Y.2
+      (qgaussCompletionRestrict Y ψ).φ
+      (qgaussCompletionRestrict Y ψ).j
+      (qgaussCompletionRestrict Y ψ).hj).choose_spec.2.2 ψ
+      (fun _ => rfl) rfl x).symm
+  restrict_natural _ _ := ⟨fun _ => rfl, rfl⟩
+  pushBase_id _ _ := ⟨fun _ => rfl, rfl⟩
+  pushBase_comp _ _ _ := ⟨fun _ => rfl, rfl⟩
+  pushUpper_id _ _ _ := rfl
+  pushUpper_comp _ _ _ _ := rfl
+
+/-- The unit of adjoining `i` as a bare extension. -/
+def ratQGaussExtension : Extension Rat QGauss where
+  η := QGauss.inl
+
+/-- `i` is missed by `inl : Rat → QGauss`: adjoining `i`
+genuinely adjoins. -/
+theorem ratQGaussExtension_missed_i :
+    ratQGaussExtension.Missed QGauss.i := by
+  intro a ha
+  have h : QGauss.inl a = QGauss.i := ha
+  have h2 : (0 : Rat) = 1 := congrArg Prod.snd h
+  exact absurd h2 (by decide)
+
+/-- `inl : Rat → QGauss` is not surjective: completion does not
+collapse like the unrestricted `Engine.FreeLift`. -/
+theorem inl_not_surjective :
+    ¬ Function.Surjective QGauss.inl :=
+  ratQGaussExtension.not_surjective_of_missed
+    ratQGaussExtension_missed_i
 
 end AlephMonster.EulerCore

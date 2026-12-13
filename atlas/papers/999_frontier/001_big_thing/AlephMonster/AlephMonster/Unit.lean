@@ -228,13 +228,24 @@ theorem map_smul_one_of_scalar_linear {B : Type}
 
 /-! ## The scalar line
 
-The scalar line `{a • 1 | a : Rat}` is a commutative, associative
-copy of `Rat` inside an algebra whose multiplication is assumed
-neither commutative nor associative. The associativity and
-commutativity on the line come from `Rat`, transported through
-`smul_mul_smul` — not from any ambient law. -/
+The scalar line is the *image* `{a • 1 | a : Rat}` of the scalar map
+`scalarLine`. That image is always commutative and associative under
+`mul` (and under `add`), even though the ambient multiplication is
+assumed neither: the laws on the image come from `Rat`, transported
+through `smul_mul_smul` / `smul_add_scalar`, not from any ambient law.
 
-/-- The scalar-line embedding `a ↦ a • 1`.
+Image versus embedding: `scalarLine` is a scalar *embedding* (i.e.
+injective, a genuine copy of `Rat`) only under the extra
+nontriviality Term `zero ≠ one`, which is not a field of
+`UnitalAlgebra`. Precisely,
+`scalarLine_injective_iff : Function.Injective alg.scalarLine ↔
+alg.zero ≠ alg.one`. Without nontriviality the image can collapse
+to a point (`trivialAlgebra_scalarLine_not_injective` below), so no
+unconditional "copy of `Rat`" is claimed. -/
+
+/-- The scalar map `a ↦ a • 1`. Its image is the scalar line; it is
+an embedding only under nontriviality (`zero ≠ one`), see
+`scalarLine_injective_iff`.
 
 holds_on Terms: none; definition. -/
 def scalarLine : Rat → A :=
@@ -320,6 +331,94 @@ holds_on Terms: `smul_zero_scalar`, `smul_one`. -/
 theorem scalar_line_zero_one :
     alg.smul 0 alg.one = alg.zero ∧ alg.smul 1 alg.one = alg.one :=
   ⟨alg.smul_zero_scalar alg.one, alg.smul_one alg.one⟩
+
+/-- `scalarLine 0 = zero`.
+
+holds_on Terms: `smul_zero_scalar`. -/
+theorem scalarLine_zero : alg.scalarLine 0 = alg.zero :=
+  alg.smul_zero_scalar alg.one
+
+/-- `scalarLine 1 = one`.
+
+holds_on Terms: `smul_one`. -/
+theorem scalarLine_one : alg.scalarLine 1 = alg.one :=
+  alg.smul_one alg.one
+
+/-- Nontriviality makes the scalar map an embedding: if
+`zero ≠ one` then `a ↦ a • 1` is injective.
+
+Proof: if `a • 1 = b • 1` with `a ≠ b`, add `(-b) • 1` to both
+sides (scalar-line elements have additive inverses on the line,
+even though the ambient algebra prices no negation) to get
+`(a - b) • 1 = zero` via `scalar_line_add`; then scale by
+`(a - b)⁻¹` (core `Rat.inv_mul_cancel`, `a - b ≠ 0`) using
+`smul_smul` and `smul_zero_elem` to get `one = zero`,
+contradicting nontriviality.
+
+holds_on Terms: `smul_add_scalar` (via `scalar_line_add`),
+`smul_smul`, `smul_zero_scalar` (via `smul_zero_elem`), `smul_one`,
+plus the hypothesis `zero ≠ one` and core `Rat` inverse laws.
+Does NOT establish: injectivity without nontriviality (false; see
+`trivialAlgebra_scalarLine_not_injective`), nor that the scalar
+image is proper in the carrier. -/
+theorem scalarLine_injective_of_zero_ne_one
+    (h : alg.zero ≠ alg.one) : Function.Injective alg.scalarLine := by
+  intro a b hab
+  by_cases hab' : a = b
+  · exact hab'
+  · exfalso
+    -- `hab : a • 1 = b • 1`, unfolded from `scalarLine`.
+    have hab'' : alg.smul a alg.one = alg.smul b alg.one := hab
+    have hdiff : alg.smul (a - b) alg.one = alg.zero := by
+      have key : alg.add (alg.smul a alg.one) (alg.smul (-b) alg.one) =
+          alg.add (alg.smul b alg.one) (alg.smul (-b) alg.one) := by
+        rw [hab'']
+      rw [alg.scalar_line_add, alg.scalar_line_add] at key
+      have h1 : a + -b = a - b := by grind
+      have h2 : b + -b = 0 := Rat.add_neg_cancel b
+      rw [h1, h2] at key
+      rw [key]
+      exact alg.smul_zero_scalar alg.one
+    have hdne : a - b ≠ 0 := by grind
+    have hone : alg.one = alg.zero := by
+      calc alg.one = alg.smul 1 alg.one := (alg.smul_one alg.one).symm
+        _ = alg.smul ((a - b)⁻¹ * (a - b)) alg.one := by
+            rw [Rat.inv_mul_cancel (a - b) hdne]
+        _ = alg.smul (a - b)⁻¹ (alg.smul (a - b) alg.one) :=
+            (alg.smul_smul (a - b)⁻¹ (a - b) alg.one).symm
+        _ = alg.smul (a - b)⁻¹ alg.zero := by rw [hdiff]
+        _ = alg.zero := alg.smul_zero_elem _
+    exact h hone.symm
+
+/-- Converse: if the scalar map is injective then the algebra is
+nontrivial, since `scalarLine 0 = zero` and `scalarLine 1 = one`
+while `(0 : Rat) ≠ 1`.
+
+holds_on Terms: `smul_zero_scalar`, `smul_one`, plus the
+injectivity hypothesis.
+Does NOT establish: anything about non-scalar elements. -/
+theorem zero_ne_one_of_scalarLine_injective
+    (h : Function.Injective alg.scalarLine) : alg.zero ≠ alg.one := by
+  intro hzo
+  have h01 : (0 : Rat) = 1 := by
+    apply h
+    rw [alg.scalarLine_zero, alg.scalarLine_one, hzo]
+  exact absurd h01 (by decide)
+
+/-- The scalar map is an embedding iff the algebra is nontrivial:
+`Function.Injective alg.scalarLine ↔ alg.zero ≠ alg.one`. The
+scalar *image* (with its commutative, associative laws above)
+exists unconditionally; the *embedding* costs exactly the
+nontriviality Term.
+
+holds_on Terms: as in `scalarLine_injective_of_zero_ne_one` and
+`zero_ne_one_of_scalarLine_injective`.
+Does NOT establish: nontriviality of any particular algebra, or
+properness of the scalar image. -/
+theorem scalarLine_injective_iff :
+    Function.Injective alg.scalarLine ↔ alg.zero ≠ alg.one :=
+  ⟨alg.zero_ne_one_of_scalarLine_injective,
+   alg.scalarLine_injective_of_zero_ne_one⟩
 
 /-! ## Subalgebra generated by a set, as a Galois closure
 
@@ -570,8 +669,9 @@ end UnitalAlgebra
 /-! ## Models: the laws do not force more than they state -/
 
 /-- IMPORTED carrier: `Rat` as a unital algebra over itself
-(`smul` is multiplication). The scalar line is everything and the
-scalar embedding is the identity.
+(`smul` is multiplication). The scalar image is everything and the
+scalar map is the identity (hence, in this model, an embedding:
+its `zero ≠ one`).
 
 holds_on Terms: host `Rat` ring lemmas (IMPORTED).
 Does NOT establish: nontriviality of any other algebra. -/
@@ -615,7 +715,7 @@ def trivialAlgebra : UnitalAlgebra Unit where
   smul_smul _ _ x := by cases x; rfl
   smul_mul_smul _ _ _ _ := rfl
 
-/-- Engine instance: in the trivial algebra the scalar embedding
+/-- Engine instance: in the trivial algebra the scalar map
 collapses `0` and `1` — its residual is nonempty. Scalar-line
 faithfulness is not forced by the algebra laws.
 
@@ -625,7 +725,24 @@ theorem trivialAlgebra_scalarLine_residual :
     Residual trivialAlgebra.scalarLine 0 1 :=
   ⟨rfl, by decide⟩
 
-/-- Engine instance: in `ratAlgebra` the scalar embedding is the
+/-- Negative control for `scalarLine_injective_iff`: the trivial
+algebra has `zero = one`, and its scalar map is not injective.
+So the nontriviality hypothesis in
+`scalarLine_injective_of_zero_ne_one` cannot be dropped: the
+scalar image always exists, the scalar embedding does not.
+
+holds_on Terms: none; explicit model.
+Does NOT establish: non-injectivity in any nontrivial algebra
+(the opposite holds there, by the iff). -/
+theorem trivialAlgebra_scalarLine_not_injective :
+    trivialAlgebra.zero = trivialAlgebra.one ∧
+    ¬ Function.Injective trivialAlgebra.scalarLine := by
+  refine ⟨rfl, ?_⟩
+  intro hinj
+  have h01 : (0 : Rat) = 1 := hinj rfl
+  exact absurd h01 (by decide)
+
+/-- Engine instance: in `ratAlgebra` the scalar map is the
 identity, so its residual is empty.
 
 holds_on Terms: host `Rat` (IMPORTED).

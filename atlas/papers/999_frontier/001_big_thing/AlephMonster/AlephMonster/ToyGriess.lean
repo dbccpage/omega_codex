@@ -491,6 +491,193 @@ theorem perms_aut (f : Toy → Toy) (hf : f ∈ perms) : IsToyAut f := by
 
 theorem perms_length : perms.length = 6 := rfl
 
+/-! ## The `S₃` action, packaged as a group action
+
+The six labelled maps above are packaged as the action `s3Act`
+(`ρ`) of an explicit six-element group type `S3`: an inductive with
+six constructors, a multiplication table (`S3.mul`, exposed as `*`),
+identity (`S3.one`, exposed as `1`), and inverse (`S3.inv`, exposed
+as `⁻¹`). The table is the composition table of the coordinate
+permutations: `σ * τ` is "first `τ`, then `σ`", matching
+`s3Act_mul : s3Act (σ * τ) a = s3Act σ (s3Act τ a)`.
+
+Exactly what is proved: the group laws for the table
+(`S3.mul_assoc`, `S3.one_mul`, `S3.mul_one`, `S3.inv_mul`,
+`S3.mul_inv`, all by finite cases), the action laws
+(`s3Act_one`, `s3Act_mul`), faithfulness of the action in pointwise
+form (`s3Act_injective_pointwise`), and that every `s3Act σ` is a
+toy automorphism (`s3Act_aut`).
+Does NOT establish: that `S3` (via `s3Act`) exhausts `Aut(G_toy)`
+— no classification of the full automorphism group is claimed; see
+`fixed_by_all_aut_iff_scalar` for what is known about the full
+group's fixed points without a classification. -/
+
+/-- The symmetric group on the three `V`-coordinates, as an explicit
+six-constructor inductive. Constructor names match the `perm*`
+maps: `swap12` swaps `x1 ↔ x2`, `cycle123` sends
+`(x1, x2, x3) ↦ (x2, x3, x1)`, etc. -/
+inductive S3 where
+  | id
+  | swap12
+  | swap13
+  | swap23
+  | cycle123
+  | cycle132
+deriving DecidableEq
+
+namespace S3
+
+/-- Identity element of `S3`. -/
+def one : S3 := .id
+
+/-- Multiplication table of `S3`: `mul σ τ` is the permutation
+"first `τ`, then `σ`" (composition order matching `s3Act_mul`). -/
+def mul : S3 → S3 → S3
+  | .id, τ => τ
+  | .swap12, .id => .swap12
+  | .swap12, .swap12 => .id
+  | .swap12, .swap13 => .cycle123
+  | .swap12, .swap23 => .cycle132
+  | .swap12, .cycle123 => .swap13
+  | .swap12, .cycle132 => .swap23
+  | .swap13, .id => .swap13
+  | .swap13, .swap12 => .cycle132
+  | .swap13, .swap13 => .id
+  | .swap13, .swap23 => .cycle123
+  | .swap13, .cycle123 => .swap23
+  | .swap13, .cycle132 => .swap12
+  | .swap23, .id => .swap23
+  | .swap23, .swap12 => .cycle123
+  | .swap23, .swap13 => .cycle132
+  | .swap23, .swap23 => .id
+  | .swap23, .cycle123 => .swap12
+  | .swap23, .cycle132 => .swap13
+  | .cycle123, .id => .cycle123
+  | .cycle123, .swap12 => .swap23
+  | .cycle123, .swap13 => .swap12
+  | .cycle123, .swap23 => .swap13
+  | .cycle123, .cycle123 => .cycle132
+  | .cycle123, .cycle132 => .id
+  | .cycle132, .id => .cycle132
+  | .cycle132, .swap12 => .swap13
+  | .cycle132, .swap13 => .swap23
+  | .cycle132, .swap23 => .swap12
+  | .cycle132, .cycle123 => .id
+  | .cycle132, .cycle132 => .cycle123
+
+/-- Inverse in `S3`: swaps are self-inverse, the two 3-cycles are
+mutually inverse. -/
+def inv : S3 → S3
+  | .id => .id
+  | .swap12 => .swap12
+  | .swap13 => .swap13
+  | .swap23 => .swap23
+  | .cycle123 => .cycle132
+  | .cycle132 => .cycle123
+
+instance : Mul S3 := ⟨mul⟩
+instance : One S3 := ⟨one⟩
+instance : Inv S3 := ⟨inv⟩
+
+/-- All six elements of `S3`, as a list. -/
+def all : List S3 :=
+  [.id, .swap12, .swap13, .swap23, .cycle123, .cycle132]
+
+theorem all_length : all.length = 6 := rfl
+
+theorem mem_all (σ : S3) : σ ∈ all := by
+  cases σ <;> simp [all]
+
+/-- Associativity of the `S3` table, by finite cases (216 cases).
+
+holds_on Terms: the table definition.
+Does NOT establish: associativity of `mulToy` (false;
+`mulToy_not_assoc`) — this is associativity of the symmetry group,
+not of the algebra product. -/
+theorem mul_assoc (σ τ υ : S3) : (σ * τ) * υ = σ * (τ * υ) := by
+  cases σ <;> cases τ <;> cases υ <;> rfl
+
+theorem one_mul (σ : S3) : (1 : S3) * σ = σ := by
+  cases σ <;> rfl
+
+theorem mul_one (σ : S3) : σ * (1 : S3) = σ := by
+  cases σ <;> rfl
+
+theorem inv_mul (σ : S3) : σ⁻¹ * σ = 1 := by
+  cases σ <;> rfl
+
+theorem mul_inv (σ : S3) : σ * σ⁻¹ = 1 := by
+  cases σ <;> rfl
+
+end S3
+
+/-- The action `ρ : S3 → Toy → Toy`: each group element acts by the
+corresponding coordinate permutation. -/
+def s3Act : S3 → Toy → Toy
+  | .id => permId
+  | .swap12 => permSwap12
+  | .swap13 => permSwap13
+  | .swap23 => permSwap23
+  | .cycle123 => permCycle123
+  | .cycle132 => permCycle132
+
+/-- The identity element acts as the identity, pointwise.
+
+holds_on Terms: the definitions. -/
+theorem s3Act_one (a : Toy) : s3Act 1 a = a := rfl
+
+/-- Composition law for the action: `ρ (σ * τ) = ρ σ ∘ ρ τ`,
+pointwise. Finite case split (36 pairs) on coordinates; this is
+the substantive check that the `S3.mul` table is the composition
+table of the six permutation maps, in the stated order.
+
+holds_on Terms: the definitions; exact `Rat` coordinate identities.
+Does NOT establish: that these are all the automorphisms. -/
+theorem s3Act_mul (σ τ : S3) (a : Toy) :
+    s3Act (σ * τ) a = s3Act σ (s3Act τ a) := by
+  cases σ <;> cases τ <;> obtain ⟨r, x1, x2⟩ := a <;>
+    change s3Act (S3.mul _ _) _ = _ <;>
+    simp only [S3.mul, s3Act, permId, permSwap12, permSwap13, permSwap23,
+      permCycle123, permCycle132, Prod.mk.injEq] <;> grind
+
+/-- Faithfulness of the action, pointwise form: if `ρ σ` and `ρ τ`
+agree on every element then `σ = τ`. (Stated pointwise to avoid
+function extensionality.) The single element `(0, 1, 0)`, whose
+`V`-coordinates `(1, 0, -1)` are pairwise distinct, already
+separates all six actions.
+
+holds_on Terms: the definitions; exact `Rat` computation at the
+separating element.
+Does NOT establish: faithfulness of any larger group action. -/
+theorem s3Act_injective_pointwise {σ τ : S3}
+    (h : ∀ a, s3Act σ a = s3Act τ a) : σ = τ := by
+  have h0 := h (0, 1, 0)
+  cases σ <;> cases τ <;>
+    simp only [s3Act, permId, permSwap12, permSwap13, permSwap23,
+      permCycle123, permCycle132] at h0 <;>
+    grind
+
+/-- Every element of `S3` acts as a toy automorphism (preserving
+product, form, unit, addition, scalars, with two-sided inverse):
+the image of `ρ` lies in `Aut(G_toy)`.
+
+holds_on Terms: the six `perm*_aut` theorems.
+Does NOT establish: surjectivity onto `Aut(G_toy)` (no
+classification claimed). -/
+theorem s3Act_aut (σ : S3) : IsToyAut (s3Act σ) := by
+  cases σ
+  · exact permId_aut
+  · exact permSwap12_aut
+  · exact permSwap13_aut
+  · exact permSwap23_aut
+  · exact permCycle123_aut
+  · exact permCycle132_aut
+
+/-- The action's image is exactly the `perms` list, elementwise:
+each `s3Act σ` is a member of `perms`. -/
+theorem s3Act_mem_perms (σ : S3) : s3Act σ ∈ perms := by
+  cases σ <;> simp [s3Act, perms]
+
 /-! ## Fixed points are exactly the scalar line -/
 
 /-- Fixed by all six permutations iff on the scalar line:
@@ -498,9 +685,10 @@ theorem perms_length : perms.length = 6 := rfl
 `permSwap12` (forces `x1 = x2`) and `permSwap13` (forces `x1 = x3`).
 
 holds_on Terms: the definitions.
-Does NOT establish: that the fixed subalgebra of the *full*
-automorphism group is the scalar line (only these six maps are
-considered), nor any analogue for a larger algebra. -/
+Does NOT establish: any analogue for a larger algebra. (The
+fixed points of the *full* automorphism group are settled
+separately in `fixed_by_all_aut_iff_scalar` below: they are the
+same scalar line, without classifying the full group.) -/
 theorem fixed_by_perms_iff_scalar (a : Toy) :
     (∀ f ∈ perms, f a = a) ↔ ∃ r : Rat, a = (r, 0, 0) := by
   constructor
@@ -527,6 +715,83 @@ theorem fixed_by_perms_iff_smul_one (a : Toy) :
     exact ⟨r, (algToy_scalar_line r).symm⟩
   · rintro ⟨r, rfl⟩
     exact ⟨r, algToy_scalar_line r⟩
+
+/-! ## Fixed points of the full automorphism group: `G^Aut = ℚ·1`
+
+No classification of `Aut(G_toy)` is needed (or claimed) to compute
+its fixed points: the six permutations already cut the fixed set
+down to the scalar line (`fixed_by_perms_iff_scalar`), and every
+toy automorphism fixes the scalar line pointwise because
+`IsToyAut` prices preservation of `oneToy` and of scalars. -/
+
+/-- Every toy automorphism fixes the scalar line pointwise:
+`f (r, 0, 0) = (r, 0, 0)`, since `(r, 0, 0) = r • 1`
+(`algToy_scalar_line`) and `IsToyAut f` preserves `oneToy` and
+`smulToy`.
+
+holds_on Terms: the `oneToy`- and `smulToy`-preservation clauses of
+`IsToyAut f`, plus `algToy_scalar_line`. The product/form/addition/
+inverse clauses are not used.
+Does NOT establish: that `f` is one of the six permutations. -/
+theorem isToyAut_fixed_scalar (f : Toy → Toy) (hf : IsToyAut f)
+    (r : Rat) : f (r, 0, 0) = (r, 0, 0) := by
+  have hone : f oneToy = oneToy := hf.2.2.1
+  have hsmul : ∀ (s : Rat) a, f (smulToy s a) = smulToy s (f a) :=
+    hf.2.2.2.2.1
+  calc f (r, 0, 0) = f (smulToy r oneToy) := by
+        congr 1
+        simp only [Prod.mk.injEq, smulToy, oneToy]
+        grind
+    _ = smulToy r (f oneToy) := hsmul r oneToy
+    _ = smulToy r oneToy := by rw [hone]
+    _ = (r, 0, 0) := by
+        simp only [Prod.mk.injEq, smulToy, oneToy]
+        grind
+
+/-- `G^Aut = ℚ·1` for the toy: an element fixed by *every* toy
+automorphism is exactly a scalar. Forward: the six permutations
+are automorphisms (`perms_aut`), so full-Aut fixed implies
+perm-fixed, hence scalar. Backward: every automorphism fixes the
+scalar line (`isToyAut_fixed_scalar`).
+
+holds_on Terms: `perms_aut`, `fixed_by_perms_iff_scalar`,
+`isToyAut_fixed_scalar`.
+Does NOT establish: a classification of `Aut(G_toy)` (in
+particular not that `Aut(G_toy)` is the image of `s3Act`), nor any
+analogue for a larger algebra. -/
+theorem fixed_by_all_aut_iff_scalar (a : Toy) :
+    (∀ f, IsToyAut f → f a = a) ↔ ∃ r : Rat, a = (r, 0, 0) := by
+  constructor
+  · intro h
+    apply (fixed_by_perms_iff_scalar a).mp
+    intro f hf
+    exact h f (perms_aut f hf)
+  · rintro ⟨r, rfl⟩ f hf
+    exact isToyAut_fixed_scalar f hf r
+
+/-- Same statement with the scalar line written as `r • 1`:
+`G^Aut = ℚ·1` in `algToy` notation. -/
+theorem fixed_by_all_aut_iff_smul_one (a : Toy) :
+    (∀ f, IsToyAut f → f a = a) ↔
+      ∃ r : Rat, a = algToy.smul r algToy.one := by
+  rw [fixed_by_all_aut_iff_scalar]
+  constructor
+  · rintro ⟨r, rfl⟩
+    exact ⟨r, (algToy_scalar_line r).symm⟩
+  · rintro ⟨r, rfl⟩
+    exact ⟨r, algToy_scalar_line r⟩
+
+/-- The full automorphism group and the six permutations have the
+same fixed points, even though the group itself is not classified
+here: enlarging `perms` to all of `Aut(G_toy)` does not shrink the
+fixed set below the scalar line.
+
+holds_on Terms: `fixed_by_all_aut_iff_scalar`,
+`fixed_by_perms_iff_scalar`. -/
+theorem fixed_by_all_aut_iff_fixed_by_perms (a : Toy) :
+    (∀ f, IsToyAut f → f a = a) ↔ (∀ f ∈ perms, f a = a) :=
+  (fixed_by_all_aut_iff_scalar a).trans
+    (fixed_by_perms_iff_scalar a).symm
 
 /-- The scalar line is a subalgebra in the concrete sense: closed under
 `addToy`, `mulToy`, `smulToy`, and contains `zeroToy`/`oneToy`. -/
@@ -557,10 +822,221 @@ theorem toy_griess_package :
    formToy_assoc, formToy_nondegenerate, perms_aut,
    fixed_by_perms_iff_scalar⟩
 
-/-- Engine instance (Stage 5 wiring): the scalar-coordinate forget
-`Toy → Rat` has a witnessed residual — two distinct non-scalar
-elements over the same scalar coordinate.  The invariant forget
-(fixed points = scalar line) is `fixed_by_perms_iff_scalar` above.
+/-! ## Engine wiring: the Reynolds projector as Lift ∘ Forget
+
+The poem line "`G^M = ℚ·1`" becomes, in the toy, an exact
+Lift ∘ Forget fixed-point theorem. The forget map is not the bare
+coordinate projection `a ↦ a.1` but the form-theoretic scalar
+extraction `forgetScalar a = ⟨a, 1⟩` (`formToy a oneToy`, which
+equals `a.1` by `formToy_one_right`); the lift is
+`liftScalar r = (r, 0, 0) = r • 1`. Their composite
+`reynoldsProjector = liftScalar ∘ forgetScalar` is the Reynolds
+average `(1/6) Σ_{σ ∈ S3} σ(a)` over the six permutations
+(`s3Average_eq_reynoldsProjector`), and its fixed-point set is
+exactly the `S3`-invariant elements, exactly the full-Aut fixed
+elements, exactly `ℚ·1` (`lift_forget_fixed_iff_s3_invariant`,
+`lift_forget_fixed_iff_aut_invariant`,
+`lift_forget_fixed_iff_scalar`). -/
+
+/-- Lift: `r ↦ (r, 0, 0)`, the scalar line parametrization
+(`liftScalar_eq_smul_one`: this is `r • 1`). -/
+def liftScalar (r : Rat) : Toy := (r, 0, 0)
+
+/-- Forget: `a ↦ ⟨a, 1⟩`, scalar extraction by the invariant form.
+Equals the scalar coordinate `a.1` (`forgetScalar_eq_fst`), but is
+defined through the form, not as a bare projection. -/
+def forgetScalar (a : Toy) : Rat := formToy a oneToy
+
+/-- The Reynolds projector `Lift ∘ Forget`:
+`a ↦ (⟨a, 1⟩, 0, 0)`. -/
+def reynoldsProjector (a : Toy) : Toy := liftScalar (forgetScalar a)
+
+/-- The Reynolds average over `S3`, by explicit enumeration of the
+six permutations: `(1/6) Σ_σ σ(a)`. -/
+def s3Average (a : Toy) : Toy :=
+  smulToy (1 / 6)
+    (addToy (s3Act .id a)
+      (addToy (s3Act .swap12 a)
+        (addToy (s3Act .swap13 a)
+          (addToy (s3Act .swap23 a)
+            (addToy (s3Act .cycle123 a) (s3Act .cycle132 a))))))
+
+/-- Forget through the form is the scalar coordinate:
+`⟨a, 1⟩ = a.1` (`formToy_one_right`). -/
+theorem forgetScalar_eq_fst (a : Toy) : forgetScalar a = a.1 :=
+  formToy_one_right a
+
+/-- Lift lands on the scalar line as `r • 1`. -/
+theorem liftScalar_eq_smul_one (r : Rat) :
+    liftScalar r = algToy.smul r algToy.one :=
+  (algToy_scalar_line r).symm
+
+/-- Section law: `Forget (Lift r) = r`. The lift is a section of
+the forget (Engine Tier-1 `SectionRetraction` below); the other
+composite is the projector, not the identity.
+
+holds_on Terms: `formToy_one_right`. -/
+theorem forgetScalar_liftScalar (r : Rat) :
+    forgetScalar (liftScalar r) = r :=
+  formToy_one_right (liftScalar r)
+
+/-- Engine instance: `(forgetScalar, liftScalar)` is a
+section/retraction pair in the Engine sense.
+
+holds_on Terms: `forgetScalar_liftScalar`.
+Does NOT establish: `liftScalar (forgetScalar a) = a` off the
+scalar line (false; see `lift_forget_fixed_iff_scalar`). -/
+theorem scalar_sectionRetraction :
+    Engine.SectionRetraction forgetScalar liftScalar :=
+  ⟨forgetScalar_liftScalar⟩
+
+/-- The lift is injective (Engine: a section is injective). -/
+theorem liftScalar_injective : Function.Injective liftScalar :=
+  Engine.injective_of_section scalar_sectionRetraction
+
+/-- The forget is surjective (Engine: a retraction is surjective). -/
+theorem forgetScalar_surjective : Function.Surjective forgetScalar :=
+  Engine.surjective_of_retraction scalar_sectionRetraction
+
+/-- The projector in coordinates: `a ↦ (a.1, 0, 0)`. -/
+theorem reynoldsProjector_eq (a : Toy) :
+    reynoldsProjector a = (a.1, 0, 0) := by
+  simp only [reynoldsProjector, liftScalar, forgetScalar_eq_fst]
+
+/-- The Reynolds average is the Lift ∘ Forget projector:
+`(1/6) Σ_{σ ∈ S3} σ(a) = (⟨a, 1⟩, 0, 0)`, by explicit enumeration
+of the six permutations. The `V`-coordinates average to zero
+because each of `x1, x2, x3` occurs twice and `x1 + x2 + x3 = 0`;
+the scalar coordinate averages to `r`.
+
+holds_on Terms: the definitions; exact `Rat` coordinate identities.
+Does NOT establish: any averaging statement for a larger group or
+algebra. -/
+theorem s3Average_eq_reynoldsProjector (a : Toy) :
+    s3Average a = reynoldsProjector a := by
+  obtain ⟨r, x1, x2⟩ := a
+  simp only [s3Average, s3Act, permId, permSwap12, permSwap13, permSwap23,
+    permCycle123, permCycle132, addToy, smulToy, reynoldsProjector,
+    liftScalar, forgetScalar, formToy, oneToy, innerV, thirdCoord,
+    Prod.mk.injEq]
+  grind
+
+/-- The projector is idempotent: projecting twice is projecting
+once (Engine `roundtrip_idempotent` for the section/retraction
+pair). -/
+theorem reynoldsProjector_idempotent (a : Toy) :
+    reynoldsProjector (reynoldsProjector a) = reynoldsProjector a :=
+  Engine.roundtrip_idempotent scalar_sectionRetraction a
+
+/-- `S3`-invariant elements are exactly the scalar line:
+`(∀ σ, s3Act σ a = a) ↔ ∃ r, a = (r, 0, 0)`.
+
+holds_on Terms: `fixed_by_perms_iff_scalar` and the definitions of
+`s3Act`/`perms`. -/
+theorem fixed_by_s3Act_iff_scalar (a : Toy) :
+    (∀ σ : S3, s3Act σ a = a) ↔ ∃ r : Rat, a = (r, 0, 0) := by
+  constructor
+  · intro h
+    apply (fixed_by_perms_iff_scalar a).mp
+    intro f hf
+    simp only [perms, List.mem_cons, List.not_mem_nil, or_false] at hf
+    rcases hf with rfl | rfl | rfl | rfl | rfl | rfl
+    · exact h .id
+    · exact h .swap12
+    · exact h .swap13
+    · exact h .swap23
+    · exact h .cycle123
+    · exact h .cycle132
+  · rintro ⟨r, rfl⟩ σ
+    cases σ <;>
+      simp only [Prod.mk.injEq, s3Act, permId, permSwap12, permSwap13,
+        permSwap23, permCycle123, permCycle132] <;> grind
+
+/-- Round-trip fixed points are exactly the scalar line:
+`Lift (Forget a) = a ↔ ∃ r, a = (r, 0, 0)`.
+
+holds_on Terms: `forgetScalar_eq_fst`, `forgetScalar_liftScalar`. -/
+theorem lift_forget_fixed_iff_scalar (a : Toy) :
+    liftScalar (forgetScalar a) = a ↔ ∃ r : Rat, a = (r, 0, 0) := by
+  constructor
+  · intro h
+    refine ⟨a.1, ?_⟩
+    rw [← h]
+    simp only [liftScalar, forgetScalar_eq_fst]
+  · rintro ⟨r, rfl⟩
+    show liftScalar (forgetScalar (liftScalar r)) = liftScalar r
+    rw [forgetScalar_liftScalar]
+
+/-- The Lift ∘ Forget fixed-point theorem, `S3` form: the Reynolds
+projector fixes `a` iff `a` is `S3`-invariant. This is the toy
+form of the poem line "`G^M = ℚ·1`": the invariant part is the
+image, and the fixed set, of Lift ∘ Forget.
+
+holds_on Terms: `lift_forget_fixed_iff_scalar`,
+`fixed_by_s3Act_iff_scalar`.
+Does NOT establish: the corresponding statement for the Monster
+or any larger algebra; `M` here is `S3` acting on `G_toy`. -/
+theorem lift_forget_fixed_iff_s3_invariant (a : Toy) :
+    liftScalar (forgetScalar a) = a ↔ ∀ σ : S3, s3Act σ a = a :=
+  (lift_forget_fixed_iff_scalar a).trans
+    (fixed_by_s3Act_iff_scalar a).symm
+
+/-- The Lift ∘ Forget fixed-point theorem, full-Aut form: the
+Reynolds projector fixes `a` iff every toy automorphism fixes `a`
+(`G^Aut = ℚ·1`, `fixed_by_all_aut_iff_scalar`, restated as a
+projector fixed-point set).
+
+holds_on Terms: `lift_forget_fixed_iff_scalar`,
+`fixed_by_all_aut_iff_scalar`.
+Does NOT establish: a classification of `Aut(G_toy)`. -/
+theorem lift_forget_fixed_iff_aut_invariant (a : Toy) :
+    liftScalar (forgetScalar a) = a ↔
+      ∀ f, IsToyAut f → f a = a :=
+  (lift_forget_fixed_iff_scalar a).trans
+    (fixed_by_all_aut_iff_scalar a).symm
+
+/-- Exact residual characterization for the form-theoretic forget:
+`Residual forgetScalar a b ↔ a.1 = b.1 ∧ a ≠ b`. The forget loses
+exactly the `V`-coordinates: two elements are residual against
+each other iff they share a scalar coordinate but differ.
+
+holds_on Terms: `Engine.Residual` definition, `forgetScalar_eq_fst`.
+Does NOT establish: that any particular pair is residual (that is
+the witness below). -/
+theorem residual_forgetScalar_iff (a b : Toy) :
+    Engine.Residual forgetScalar a b ↔ a.1 = b.1 ∧ a ≠ b := by
+  show (forgetScalar a = forgetScalar b ∧ a ≠ b) ↔ a.1 = b.1 ∧ a ≠ b
+  rw [forgetScalar_eq_fst, forgetScalar_eq_fst]
+
+/-- Engine instance: the round trip either moves `a` inside its own
+fiber (residual pair `(a, Lift (Forget a))`) or fixes it
+(Engine `roundtrip_residual_or_eq`). By
+`lift_forget_fixed_iff_scalar`, the second case is exactly the
+scalar line. -/
+theorem reynolds_roundtrip_residual_or_eq (a : Toy) :
+    Engine.Residual forgetScalar a (liftScalar (forgetScalar a)) ∨
+      liftScalar (forgetScalar a) = a :=
+  Engine.roundtrip_residual_or_eq scalar_sectionRetraction a
+
+/-- Witnessed residual for `forgetScalar`: two distinct non-scalar
+elements over the same scalar coordinate `0`, via
+`residual_forgetScalar_iff`.
+
+holds_on Terms: `residual_forgetScalar_iff`; exact `Rat`
+computation.
+Does NOT establish: any selection of the toy algebra over rivals. -/
+theorem forgetScalar_residual_witness :
+    Engine.Residual forgetScalar (0, 1, 0) (0, 0, 1) := by
+  rw [residual_forgetScalar_iff]
+  exact ⟨rfl, by decide⟩
+
+/-- Engine instance (Stage 5 wiring, retained name): the bare
+scalar-coordinate forget `Toy → Rat` has a witnessed residual.
+This is the coordinate shadow of `forgetScalar_residual_witness`
+(`forgetScalar_eq_fst`: the form-theoretic forget *is* the scalar
+coordinate), upgraded above to the Reynolds projector
+`liftScalar ∘ forgetScalar` with its exact fixed-point and
+residual characterizations.
 holds_on Terms: `Engine.Residual` definition only.
 Does NOT establish: any selection of the toy algebra over rivals. -/
 theorem scalarCoord_forget_residual :

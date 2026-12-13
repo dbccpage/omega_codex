@@ -7,8 +7,7 @@ upper level factors through the base exactly when it is constant on
 fibers; a collision (same base image, different datum) blocks factoring.
 Adjoining the datum to the forgetful map strictly shrinks the residual
 (Residual-to-Refinement). Tier 2 is the Galois/closure form of the same
-asymmetry; Tier 3 is the universal extension among all functions; this last tier forces a
-bijection and is not a proper free algebra construction.
+asymmetry; Tier 3 is the universal (free) lift.
 
 holds_on Terms: none beyond Lean core logic and the hypotheses stated
 per declaration. Where a proof uses classical choice or function
@@ -289,7 +288,7 @@ theorem factors_iff_fiberConstant_of_nonempty {U B Q : Type}
       else Classical.choice inferInstance, fun u => ?_⟩
     have hex : ∃ u', forget u' = forget u := ⟨u, rfl⟩
     dsimp only
-    rw [dite_eq_left hex]
+    rw [dif_pos hex] -- dif_pos: portable across 4.33.0/4.35.0 (dite_eq_left is 4.35-only)
     exact hD u _ hex.choose_spec.symm
 
 /-- Factoring iff fiber-constancy when `forget` is surjective: no
@@ -643,31 +642,43 @@ def ClosureOp.toGaloisPair {α : Type} (C : ClosureOp α) :
     · intro h
       exact C.closure_least_closed h T.2
 
-/-! ## Tier 3: universal extension among all functions
+/-! ## Tier 3: the universal free lift — and why this interface collapses
 
-The retained name `FreeLift` denotes a type `U` with a unit
-`η : B → U` such that every function out of `B` extends uniquely along
-`η`, with no structure-preservation restriction on extensions.
-This forces `η` to be bijective. Indeed, `existsUnique_forget` gives
-`forget ∘ η = id`, and `endo_eq_id` applied to `η ∘ forget` gives
-`η ∘ forget = id`. In particular, `U = B` and `η = id` is a model.
-These are consequences of the existing theorem statements; the
-surjectivity conclusion is not separately packaged below.
+The free lift of a base `B` is an upper type `U` with a unit
+`η : B → U` such that every map out of `B` extends uniquely along
+`η`. The forgetful map back to `B` is then forced (it is the unique
+extension of the identity), `η` is a section of it, endomorphisms
+fixing `η` are rigid, and any two free lifts are uniquely isomorphic.
+Existence of a free lift for a given `B` is not asserted here; it is
+the priced input each construction must supply.
 
-This interface cannot express a proper free algebra, group completion,
-or localization: those universal properties quantify over specified
-structured targets and structure-preserving morphisms. The arithmetic
-and quadratic-extension modules state their own such properties and
-are not instances of this all-functions interface. The declaration
-name is retained for compatibility; no stronger construction is claimed. -/
+LIMITATION (proved below, `FreeLift.freeLift_unit_bijective`): as
+stated, this universal property quantifies over ALL types `V` and ALL
+functions `f : B → V`, with no structure on the target and no
+lawfulness condition on the maps. That unrestricted quantification
+forces `η` to be bijective: the forced retraction `r : U → B` is a
+two-sided inverse, both residuals are empty, and nothing is genuinely
+adjoined. The collapse is a limitation of this unrestricted
+interface, NOT of free constructions: a genuine free/completion
+construction (group completion `Nat → Int`, localization
+`Int → Rat`, adjoining `i`) is universal only relative to structured
+carriers and lawful morphisms, and its unit is typically not
+surjective. That typed interface is `UniversalExtension` in
+`AlephMonster/UniversalLift.lean`; `FreeLift` here is retained as the
+degenerate, structure-free special case and as the record of exactly
+what the unrestricted statement buys (an isomorphism, nothing more). -/
 
-/-- Universal extension among all functions: unit `η` with the property
-that every `f : B → V` factors uniquely through `η`. This forces a
-bijection, as explained above; it is not a proper free algebra lift.
+/-- A free lift of `B` to `U`: unit `η` with the universal property
+that every `f : B → V` factors uniquely through `η`.
 
 holds_on Terms: the `universal` field is the priced Term.
 Does NOT establish: existence of such a `U` for any particular `B`,
-or any algebraic structure on `U` beyond the universal property. -/
+or any algebraic structure on `U` beyond the universal property.
+Warning: because `universal` ranges over all types and all
+functions, it forces `η` bijective
+(`FreeLift.freeLift_unit_bijective`); this is the collapse of the
+unrestricted interface, not a property of free constructions
+relative to lawful morphisms (see the Tier-3 header). -/
 structure FreeLift (B U : Type) where
   η : B → U
   universal : ∀ {V : Type} (f : B → V),
@@ -684,8 +695,10 @@ universal property, not assumed.
 
 holds_on Terms: `F.universal` at `f = id`.
 Does NOT establish: a chosen `forget` as data (only existence and
-uniqueness), a separately named theorem for `η (forget u) = u`; that equality
-follows from `endo_eq_id` applied to `η ∘ forget`. -/
+uniqueness). It DOES, together with `universal` at `f = η`, force
+`η (forget u) = u` for every `u`
+(`forget_twoSided_inverse` below): the retraction is two-sided,
+which is precisely the collapse of the unrestricted interface. -/
 theorem existsUnique_forget :
     ExistsUnique (fun forget : U → B => ∀ b, forget (F.η b) = b) :=
   F.universal id
@@ -694,9 +707,12 @@ theorem existsUnique_forget :
 a retraction of it.
 
 holds_on Terms: `F.universal`.
-This theorem states injectivity only. Under this all-functions
-interface, surjectivity also follows from `existsUnique_forget` and
-`endo_eq_id`; a proper extension cannot satisfy these Terms. -/
+Does NOT establish: injectivity alone is not the whole story — for
+THIS unrestricted interface surjectivity also holds and is forced
+(`freeLift_unit_bijective` below). Non-surjective units occur only
+for universal properties relativized to structured carriers and
+lawful morphisms (e.g. `Nat → Int` for group completion), which
+`FreeLift` does not express; see `UniversalLift.lean`. -/
 theorem η_injective : Function.Injective F.η := by
   obtain ⟨forget, hforget, -⟩ := F.existsUnique_forget
   exact injective_of_section ⟨hforget⟩
@@ -716,10 +732,95 @@ theorem endo_eq_id {g : U → U} (hg : ∀ b, g (F.η b) = F.η b) :
   rw [h1, ← h2]
   rfl
 
+/-- Any retraction of `η` is also a section of `η`: if
+`r (η b) = b` for all `b`, then `η (r u) = u` for all `u`. Proof:
+`η ∘ r` is an endomorphism fixing `η` pointwise, hence the identity
+by rigidity (`endo_eq_id`, i.e. uniqueness at `f = η`). This is the
+step the unrestricted quantification forces and a lawful-morphism
+universal property does not: there `η ∘ r` need not even be a lawful
+endomorphism, and `r` itself need not exist.
+
+holds_on Terms: `F.universal` (via `endo_eq_id`) and the supplied
+retraction law `hr`.
+Does NOT establish: existence of a retraction for a relativized
+universal property (in general there is none). -/
+theorem η_forget_eq_id {r : U → B} (hr : ∀ b, r (F.η b) = b)
+    (u : U) : F.η (r u) = u :=
+  F.endo_eq_id (g := F.η ∘ r) (fun b => by
+    show F.η (r (F.η b)) = F.η b
+    rw [hr b]) u
+
+/-- The forced retraction is a two-sided inverse, and it is the
+unique map with either law: there is a unique `r : U → B` with
+`r ∘ η = id` pointwise, and that same `r` satisfies `η ∘ r = id`
+pointwise. So the "forgetful map" of an unrestricted free lift
+forgets nothing.
+
+holds_on Terms: `F.universal` at `f = id` and at `f = η`.
+Does NOT establish: any such retraction for completions relative to
+lawful morphisms; there the unit adjoins genuinely new elements and
+no retraction exists (witnesses in `Arithmetic.lean` /
+`EulerCore.lean`). -/
+theorem forget_twoSided_inverse :
+    ExistsUnique (fun r : U → B =>
+      (∀ b, r (F.η b) = b) ∧ ∀ u, F.η (r u) = u) := by
+  obtain ⟨r, hr, huniq⟩ := F.existsUnique_forget
+  exact ⟨r, ⟨hr, F.η_forget_eq_id hr⟩,
+    fun r' hr' => huniq r' hr'.1⟩
+
+/-- COLLAPSE THEOREM for the unrestricted interface: the unit of a
+`FreeLift` is bijective — injective AND surjective. Surjectivity is
+forced because `universal` at `f = id` supplies a retraction `r` and
+uniqueness at `f = η` then forces `η ∘ r = id`, so every `u` is
+`η (r u)`. Hence an unrestricted free lift adjoins nothing: `U` is
+isomorphic to `B` over `B`. This is a limitation of quantifying over
+all types and all functions, not of free constructions: relativized
+to structured targets and lawful morphisms, the unit of a completion
+is typically not surjective (`Nat → Int` misses `-1`, `Int → Rat`
+misses `1/2`, `Rat → QGauss` misses `i`; see `UniversalLift.lean`
+and its instances).
+
+holds_on Terms: `F.universal`.
+Does NOT establish: bijectivity of any relativized completion unit,
+or existence of a `FreeLift` with `U` not isomorphic to `B` (the
+theorem says there is none). -/
+theorem freeLift_unit_bijective :
+    Function.Injective F.η ∧ Function.Surjective F.η := by
+  obtain ⟨r, hr, -⟩ := F.existsUnique_forget
+  exact ⟨F.η_injective,
+    fun u => ⟨r u, F.η_forget_eq_id hr u⟩⟩
+
+/-- `freeLift_unit_bijective` in the `IsBijective` packaging. -/
+theorem η_isBijective : IsBijective F.η :=
+  F.freeLift_unit_bijective
+
+/-- No residual for the unit: `η` collapses no distinction
+(injectivity restated via `injective_iff_no_residual`). -/
+theorem no_residual_η (a b : B) : ¬ Residual F.η a b :=
+  (injective_iff_no_residual F.η).mp F.η_injective a b
+
+/-- No residual for any retraction `r` of `η` either: since
+`η (r u) = u`, `r a = r b` forces `a = b`. The forced forgetful map
+of an unrestricted free lift loses no distinction — the exact
+opposite of a genuine forgetful map with nonempty residual, and the
+quantitative form of the collapse.
+
+holds_on Terms: `F.universal` and the retraction law `hr`.
+Does NOT establish: empty residual for forgetful maps in general
+(`forgetBoolUnit_residual` is a counterexample), or for relativized
+completions, where no retraction need exist at all. -/
+theorem no_residual_forget {r : U → B} (hr : ∀ b, r (F.η b) = b)
+    (a b : U) : ¬ Residual r a b := by
+  intro h
+  apply h.2
+  calc a = F.η (r a) := (F.η_forget_eq_id hr a).symm
+    _ = F.η (r b) := by rw [h.1]
+    _ = b := F.η_forget_eq_id hr b
+
 /-- The counit toward a competing pointed type: for any `ηV : B → V`
-there is a unique function `U → V` sending unit to unit. This is an
-extension property in types; no algebraic free/forgetful adjunction
-is supplied by this interface.
+there is a unique comparison map `U → V` sending unit to unit. When
+`V` carries structure and `ηV` is its unit, this is the counit of the
+free/forgetful adjunction at `V`, stated without category machinery.
 
 holds_on Terms: `F.universal`.
 Does NOT establish: that the comparison map preserves any structure

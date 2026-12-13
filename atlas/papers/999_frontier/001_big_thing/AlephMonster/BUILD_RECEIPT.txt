@@ -1,228 +1,502 @@
-✔ [2/13] Built AlephMonster.Engine (731ms)
-✔ [3/13] Built AlephMonster.Genesis (552ms)
-✔ [4/13] Built AlephMonster.Arithmetic (1.7s)
-✔ [5/13] Built AlephMonster.Unit (2.5s)
-✔ [6/13] Built AlephMonster.EulerCore (4.3s)
-✔ [7/13] Built AlephMonster.ToyGriess (5.2s)
-✔ [8/13] Built AlephMonster.Rivals (1.2s)
-✔ [9/13] Built AlephMonster.Moonshine (823ms)
-✔ [10/13] Built AlephMonster.MetaSynthesis (420ms)
-ℹ [11/13] Built AlephMonster.Audit (411ms)
-info: AlephMonster/Audit.lean:30:0: 'AlephMonster.Genesis.ne_of_irrefl_witness' does not depend on any axioms
-info: AlephMonster/Audit.lean:31:0: 'AlephMonster.Genesis.exists_two_distinct_of_irrefl_witness' does not depend on any axioms
-info: AlephMonster/Audit.lean:32:0: 'AlephMonster.Genesis.residual_const_forget' does not depend on any axioms
-info: AlephMonster/Audit.lean:33:0: 'AlephMonster.Genesis.not_isDistinction_of_const' does not depend on any axioms
-info: AlephMonster/Audit.lean:34:0: 'AlephMonster.Genesis.exists_two_distinct_of_isDistinction' does not depend on any axioms
-info: AlephMonster/Audit.lean:35:0: 'AlephMonster.Genesis.not_residual_of_separated' does not depend on any axioms
-info: AlephMonster/Audit.lean:36:0: 'AlephMonster.Genesis.exists_separating_forget_prop' does not depend on any axioms
-info: AlephMonster/Audit.lean:37:0: 'AlephMonster.Genesis.first_distinction_of_irrefl_witness' does not depend on any axioms
-info: AlephMonster/Audit.lean:38:0: 'AlephMonster.Genesis.constFalseOp_no_unit' depends on axioms: [propext]
-info: AlephMonster/Audit.lean:39:0: 'AlephMonster.Genesis.negLeftOp_not_assoc' depends on axioms: [propext]
-info: AlephMonster/Audit.lean:40:0: 'AlephMonster.Genesis.negLeftOp_not_comm' depends on axioms: [propext]
-info: AlephMonster/Audit.lean:43:0: 'AlephMonster.Engine.residual_irrefl' does not depend on any axioms
-info: AlephMonster/Audit.lean:44:0: 'AlephMonster.Engine.residual_symm' does not depend on any axioms
-info: AlephMonster/Audit.lean:45:0: 'AlephMonster.Engine.injective_iff_no_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:46:0: 'AlephMonster.Engine.collision_blocks_factors' does not depend on any axioms
-info: AlephMonster/Audit.lean:47:0: 'AlephMonster.Engine.fiberConstant_of_factors' does not depend on any axioms
-info: AlephMonster/Audit.lean:48:0: 'AlephMonster.Engine.factors_unique_on_image' does not depend on any axioms
-info: AlephMonster/Audit.lean:49:0: 'AlephMonster.Engine.injective_of_section' does not depend on any axioms
-info: AlephMonster/Audit.lean:50:0: 'AlephMonster.Engine.surjective_of_retraction' does not depend on any axioms
-info: AlephMonster/Audit.lean:51:0: 'AlephMonster.Engine.bijective_of_mutual_inverse' does not depend on any axioms
-info: AlephMonster/Audit.lean:52:0: 'AlephMonster.Engine.uf_compose_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:53:0: 'AlephMonster.Engine.roundtrip_idempotent' does not depend on any axioms
-info: AlephMonster/Audit.lean:54:0: 'AlephMonster.Engine.roundtrip_residual_or_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:55:0: 'AlephMonster.Engine.factors_of_fiberConstant_of_section' does not depend on any axioms
-info: AlephMonster/Audit.lean:56:0: 'AlephMonster.Engine.factors_iff_fiberConstant_of_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:57:0: 'AlephMonster.Engine.factors_iff_fiberConstant_of_surjective' depends on axioms: [Classical.choice]
-info: AlephMonster/Audit.lean:58:0: 'AlephMonster.Engine.residual_refine_subset' does not depend on any axioms
-info: AlephMonster/Audit.lean:59:0: 'AlephMonster.Engine.residual_refine_separated' does not depend on any axioms
-info: AlephMonster/Audit.lean:60:0: 'AlephMonster.Engine.refinement_strict_at_collision' does not depend on any axioms
-info: AlephMonster/Audit.lean:61:0: 'AlephMonster.Engine.residual_refine_eq_of_factors' does not depend on any axioms
-info: AlephMonster/Audit.lean:62:0: 'AlephMonster.Engine.factors_iff_no_separated_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:63:0: 'AlephMonster.Engine.forgetBoolUnit_section' does not depend on any axioms
-info: AlephMonster/Audit.lean:64:0: 'AlephMonster.Engine.lift_after_forget_not_id' depends on axioms: [propext]
-info: AlephMonster/Audit.lean:65:0: 'AlephMonster.Engine.forgetBoolUnit_residual' does not depend on any axioms
-info: AlephMonster/Audit.lean:66:0: 'AlephMonster.Engine.snd_not_factors_fst' does not depend on any axioms
-info: AlephMonster/Audit.lean:69:0: 'AlephMonster.Engine.GaloisPair.lift_monotone' depends on axioms: [propext]
-info: AlephMonster/Audit.lean:70:0: 'AlephMonster.Engine.GaloisPair.forget_monotone' depends on axioms: [propext]
-info: AlephMonster/Audit.lean:71:0: 'AlephMonster.Engine.GaloisPair.forget_lift_inflationary' depends on axioms: [propext]
-info: AlephMonster/Audit.lean:72:0: 'AlephMonster.Engine.GaloisPair.lift_forget_deflationary' depends on axioms: [propext]
-info: AlephMonster/Audit.lean:73:0: 'AlephMonster.Engine.GaloisPair.forget_lift_idempotent_le' depends on axioms: [propext]
-info: AlephMonster/Audit.lean:74:0: 'AlephMonster.Engine.GaloisPair.lift_forget_idempotent_le' depends on axioms: [propext]
-info: AlephMonster/Audit.lean:75:0: 'AlephMonster.Engine.GaloisPair.forget_lift_idempotent_of_antisymm' depends on axioms: [propext]
-info: AlephMonster/Audit.lean:76:0: 'AlephMonster.Engine.GaloisPair.lift_forget_idempotent_of_antisymm' depends on axioms: [propext]
-info: AlephMonster/Audit.lean:77:0: 'AlephMonster.Engine.ClosureOp.cl_isClosed' does not depend on any axioms
-info: AlephMonster/Audit.lean:78:0: 'AlephMonster.Engine.ClosureOp.closure_least_closed' does not depend on any axioms
-info: AlephMonster/Audit.lean:79:0: 'AlephMonster.Engine.FreeLift.existsUnique_forget' does not depend on any axioms
-info: AlephMonster/Audit.lean:80:0: 'AlephMonster.Engine.FreeLift.η_injective' does not depend on any axioms
-info: AlephMonster/Audit.lean:81:0: 'AlephMonster.Engine.FreeLift.endo_eq_id' does not depend on any axioms
-info: AlephMonster/Audit.lean:82:0: 'AlephMonster.Engine.FreeLift.existsUnique_counit' does not depend on any axioms
-info: AlephMonster/Audit.lean:83:0: 'AlephMonster.Engine.FreeLift.unique_iso' does not depend on any axioms
-info: AlephMonster/Audit.lean:86:0: 'AlephMonster.UnitalAlgebra.carrier_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:87:0: 'AlephMonster.UnitalAlgebra.empty_carrier_no_unital_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:88:0: 'AlephMonster.UnitalAlgebra.unit_unique_op' does not depend on any axioms
-info: AlephMonster/Audit.lean:89:0: 'AlephMonster.UnitalAlgebra.eq_one_of_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:90:0: 'AlephMonster.UnitalAlgebra.map_one_of_mul_pres_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:91:0: 'AlephMonster.UnitalAlgebra.automorphism_fixes_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:92:0: 'AlephMonster.UnitalAlgebra.map_smul_one_of_scalar_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:93:0: 'AlephMonster.UnitalAlgebra.generated_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:94:0: 'AlephMonster.UnitalAlgebra.generatedZeroSeeded_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:95:0: 'AlephMonster.UnitalAlgebra.generatedBare_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:98:0: 'AlephMonster.Arithmetic.rat_neg_one_ne_one' depends on axioms: [propext, Quot.sound]
-info: AlephMonster/Audit.lean:99:0: 'AlephMonster.Arithmetic.rat_neg_one_mul_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:100:0: 'AlephMonster.Arithmetic.rat_add_inv_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:101:0: 'AlephMonster.Arithmetic.rat_mul_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:102:0: 'AlephMonster.UnitalAlgebra.scalar_line_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:103:0: 'AlephMonster.UnitalAlgebra.scalar_line_add' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:104:0: 'AlephMonster.UnitalAlgebra.scalar_line_mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:105:0: 'AlephMonster.UnitalAlgebra.scalar_line_mul_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:106:0: 'AlephMonster.UnitalAlgebra.scalar_line_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:107:0: 'AlephMonster.EulerCore.EulerTerm.euler_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:110:0: 'AlephMonster.ToyGriess.toQuad_sum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:111:0: 'AlephMonster.ToyGriess.toQuad_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:112:0: 'AlephMonster.ToyGriess.toQuad_surjective_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:113:0: 'AlephMonster.ToyGriess.bullet_sum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:114:0: 'AlephMonster.ToyGriess.bullet3_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:115:0: 'AlephMonster.ToyGriess.thirdCoord_mulToy' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:116:0: 'AlephMonster.ToyGriess.mulToy_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:117:0: 'AlephMonster.ToyGriess.mulToy_one_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:118:0: 'AlephMonster.ToyGriess.mulToy_mul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:119:0: 'AlephMonster.ToyGriess.mulToy_zero_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:120:0: 'AlephMonster.ToyGriess.mulToy_mul_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:121:0: 'AlephMonster.ToyGriess.mulToy_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:122:0: 'AlephMonster.ToyGriess.mulToy_add_right' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:123:0: 'AlephMonster.ToyGriess.addToy_negToy' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:124:0: 'AlephMonster.ToyGriess.negToy_addToy' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:125:0: 'AlephMonster.ToyGriess.algToy_scalar_line' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:126:0: 'AlephMonster.ToyGriess.nonassoc_left_value' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:127:0: 'AlephMonster.ToyGriess.nonassoc_right_value' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:128:0: 'AlephMonster.ToyGriess.mulToy_not_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:129:0: 'AlephMonster.ToyGriess.exists_nonassoc_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:130:0: 'AlephMonster.ToyGriess.formToy_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:131:0: 'AlephMonster.ToyGriess.formToy_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:132:0: 'AlephMonster.ToyGriess.formToy_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:133:0: 'AlephMonster.ToyGriess.formToy_smul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:134:0: 'AlephMonster.ToyGriess.formToy_nondegenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:135:0: 'AlephMonster.ToyGriess.formToy_one_right' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:136:0: 'AlephMonster.ToyGriess.permId_aut' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:137:0: 'AlephMonster.ToyGriess.permSwap12_aut' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:138:0: 'AlephMonster.ToyGriess.permSwap13_aut' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:139:0: 'AlephMonster.ToyGriess.permSwap23_aut' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:140:0: 'AlephMonster.ToyGriess.permCycle123_aut' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:141:0: 'AlephMonster.ToyGriess.permCycle132_aut' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:142:0: 'AlephMonster.ToyGriess.perms_aut' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:143:0: 'AlephMonster.ToyGriess.perms_length' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:144:0: 'AlephMonster.ToyGriess.fixed_by_perms_iff_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:145:0: 'AlephMonster.ToyGriess.fixed_by_perms_iff_smul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:146:0: 'AlephMonster.ToyGriess.scalar_line_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:147:0: 'AlephMonster.ToyGriess.toy_griess_package' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:150:0: 'AlephMonster.Rivals.mulSplit_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:151:0: 'AlephMonster.Rivals.mulDual_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:152:0: 'AlephMonster.Rivals.mulSplit_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:153:0: 'AlephMonster.Rivals.mulDual_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:154:0: 'AlephMonster.Rivals.mulSplit_one_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:155:0: 'AlephMonster.Rivals.mulSplit_mul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:156:0: 'AlephMonster.Rivals.mulDual_one_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:157:0: 'AlephMonster.Rivals.mulDual_mul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:158:0: 'AlephMonster.Rivals.rat_mul_mul_comm_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:159:0: 'AlephMonster.Rivals.rivals_same_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:160:0: 'AlephMonster.Rivals.rivals_same_scalar_line' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:161:0: 'AlephMonster.Rivals.dual_nilpotent' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:162:0: 'AlephMonster.Rivals.split_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:163:0: 'AlephMonster.Rivals.split_no_nonzero_nilpotent' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:164:0: 'AlephMonster.Rivals.no_injective_mul_map_dual_to_split' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:165:0: 'AlephMonster.Rivals.dimension_unitality_line_do_not_select' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:166:0: 'AlephMonster.Rivals.forgetMul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:167:0: 'AlephMonster.Rivals.forgetMul_scalarLine' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:168:0: 'AlephMonster.Rivals.forgetMul_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:169:0: 'AlephMonster.Rivals.forgetMul_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:170:0: 'AlephMonster.Rivals.one_factors_forgetMul' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:171:0: 'AlephMonster.Rivals.scalarLine_factors_forgetMul' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:172:0: 'AlephMonster.Rivals.forgetMul_factors_forgetRefined' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:173:0: 'AlephMonster.Rivals.nilpotent_factors_forgetRefined' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:174:0: 'AlephMonster.Rivals.associator_factors_forgetRefined' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:175:0: 'AlephMonster.Rivals.forgetRefined_eq_refineForget' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:176:0: 'AlephMonster.Rivals.forgetMul_split_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:177:0: 'AlephMonster.Rivals.algSplit_ne_algDual' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:178:0: 'AlephMonster.Rivals.residual_split_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:179:0: 'AlephMonster.Rivals.nilpotentInvariant_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:180:0: 'AlephMonster.Rivals.not_nilpotentInvariant_split' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:181:0: 'AlephMonster.Rivals.nilpotentInvariant_split_ne_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:182:0: 'AlephMonster.Rivals.not_factors_forgetMul_nilpotent' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:183:0: 'AlephMonster.Rivals.associatorVanishes_split' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:184:0: 'AlephMonster.Rivals.associatorVanishes_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:185:0: 'AlephMonster.Rivals.forgetRefined_separates_split_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:186:0: 'AlephMonster.Rivals.refinement_strict_split_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:187:0: 'AlephMonster.Rivals.forgetMul_fiber_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:188:0: 'AlephMonster.Rivals.mulAssoc3_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:189:0: 'AlephMonster.Rivals.mulAssoc3_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:190:0: 'AlephMonster.Rivals.algAssoc3_scalar_line' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:191:0: 'AlephMonster.Rivals.forgetMul_toy_assoc3' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:192:0: 'AlephMonster.Rivals.mulToy_ne_mulAssoc3_at_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:193:0: 'AlephMonster.Rivals.algToy_ne_algAssoc3' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:194:0: 'AlephMonster.Rivals.residual_toy_assoc3' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:195:0: 'AlephMonster.Rivals.associatorVanishes_assoc3' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:196:0: 'AlephMonster.Rivals.not_associatorVanishes_toy' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:197:0: 'AlephMonster.Rivals.associatorVanishes_toy_ne_assoc3' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:198:0: 'AlephMonster.Rivals.not_factors_forgetMul_associator' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:199:0: 'AlephMonster.Rivals.forgetRefined_separates_toy_assoc3' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:200:0: 'AlephMonster.Rivals.refinement_strict_toy_assoc3' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:203:0: 'AlephMonster.Moonshine.epsilon_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:204:0: 'AlephMonster.Moonshine.mulGraded_one_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:205:0: 'AlephMonster.Moonshine.mulGraded_mul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:206:0: 'AlephMonster.Moonshine.dimension_projection_loses_product' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:207:0: 'AlephMonster.Moonshine.no_graded_mul_map_one_to_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:208:0: 'AlephMonster.Moonshine.datumZero_ne_datumOne' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:209:0: 'AlephMonster.Moonshine.residual_datumZero_datumOne' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:210:0: 'AlephMonster.Moonshine.mul_not_factors_forgetToDimSeq' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:211:0: 'AlephMonster.Moonshine.dimension_projection_loses_product_engine' depends on axioms: [propext,
+BUILD RECEIPT — AlephMonster (PR #1285 remediation)
+AuthorityEffect: None.
+Compiled modules (17 jobs): Genesis, Engine, UniversalLift, Unit,
+Arithmetic, EulerCore, ToyGriess, Rivals, Moonshine, MetaSynthesis,
+LiftForget (retired), RoundTrip (retired), Scalars (retired), Audit,
+root AlephMonster. Uncompiled modules: none in the retained estate.
+Theorems: 410 (381 active + 29 retired legacy); Audit prints axioms
+for every theorem exactly once (124 axiom-free, 286 standard-core
+footprint, no sorryAx, no custom axioms).
+Toolchains: clean lake build exit 0 under Lean 4.35.0 (pinned) and
+under Lean 4.33.0 (copy with lean-toolchain overridden; required
+replacing 4.35-only dite_eq_left with portable dif_pos in Engine
+and Arithmetic).
+
+=== lake build (Lean 4.35.0, clean .lake) — exit 0 ===
+✔ [2/17] Built AlephMonster.LiftForget (5.3s)
+⚠ [3/17] Built AlephMonster.Engine (8.9s)
+warning: AlephMonster/Engine.lean:291:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+ℹ [4/17] Built AlephMonster.RoundTrip (6.7s)
+info: AlephMonster/RoundTrip.lean:144:0: 'AlephMonster.RoundTrip.fu_compose' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:145:0: 'AlephMonster.RoundTrip.uf_compose' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:146:0: 'AlephMonster.RoundTrip.uf_compose_iff' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:147:0: 'AlephMonster.RoundTrip.uf_iff_injective' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:148:0: 'AlephMonster.RoundTrip.factors_iff_fiberConstant' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:149:0: 'AlephMonster.RoundTrip.collision_blocks_factors' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:150:0: 'AlephMonster.RoundTrip.collision_blocks_uf' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:151:0: 'AlephMonster.RoundTrip.uniqueLift_of_inverse' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:152:0: 'AlephMonster.RoundTrip.unpack_pack' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:153:0: 'AlephMonster.RoundTrip.pack_unpack' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:154:0: 'AlephMonster.RoundTrip.notOnto_uf' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:155:0: 'AlephMonster.RoundTrip.notOnto_not_fu' does not depend on any axioms
+✔ [5/17] Built AlephMonster.Genesis (4.6s)
+✔ [6/17] Built AlephMonster.UniversalLift (6.2s)
+⚠ [7/17] Built AlephMonster.Arithmetic (42s)
+warning: AlephMonster/Arithmetic.lean:2519:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: AlephMonster/Arithmetic.lean:2577:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: AlephMonster/Arithmetic.lean:2577:22: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: AlephMonster/Arithmetic.lean:2600:11: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: AlephMonster/Arithmetic.lean:2618:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: AlephMonster/Arithmetic.lean:2618:22: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [8/17] Built AlephMonster.Unit (23s)
+✔ [9/17] Built AlephMonster.Scalars (5.3s)
+✔ [10/17] Built AlephMonster.EulerCore (23s)
+✔ [11/17] Built AlephMonster.ToyGriess (49s)
+✔ [12/17] Built AlephMonster.Rivals (10s)
+✔ [13/17] Built AlephMonster.Moonshine (8.1s)
+✔ [14/17] Built AlephMonster.MetaSynthesis (5.1s)
+ℹ [15/17] Built AlephMonster.Audit (4.9s)
+info: AlephMonster/Audit.lean:29:0: 'AlephMonster.Genesis.ne_of_irrefl_witness' does not depend on any axioms
+info: AlephMonster/Audit.lean:30:0: 'AlephMonster.Genesis.exists_two_distinct_of_irrefl_witness' does not depend on any axioms
+info: AlephMonster/Audit.lean:31:0: 'AlephMonster.Genesis.residual_const_forget' does not depend on any axioms
+info: AlephMonster/Audit.lean:32:0: 'AlephMonster.Genesis.not_isDistinction_of_const' does not depend on any axioms
+info: AlephMonster/Audit.lean:33:0: 'AlephMonster.Genesis.exists_two_distinct_of_isDistinction' does not depend on any axioms
+info: AlephMonster/Audit.lean:34:0: 'AlephMonster.Genesis.not_residual_of_separated' does not depend on any axioms
+info: AlephMonster/Audit.lean:35:0: 'AlephMonster.Genesis.exists_separating_forget_prop' does not depend on any axioms
+info: AlephMonster/Audit.lean:36:0: 'AlephMonster.Genesis.first_distinction_of_irrefl_witness' does not depend on any axioms
+info: AlephMonster/Audit.lean:37:0: 'AlephMonster.Genesis.constFalseOp_no_unit' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:38:0: 'AlephMonster.Genesis.negLeftOp_not_assoc' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:39:0: 'AlephMonster.Genesis.negLeftOp_not_comm' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:42:0: 'AlephMonster.Engine.residual_irrefl' does not depend on any axioms
+info: AlephMonster/Audit.lean:43:0: 'AlephMonster.Engine.residual_symm' does not depend on any axioms
+info: AlephMonster/Audit.lean:44:0: 'AlephMonster.Engine.injective_iff_no_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:45:0: 'AlephMonster.Engine.collision_blocks_factors' does not depend on any axioms
+info: AlephMonster/Audit.lean:46:0: 'AlephMonster.Engine.fiberConstant_of_factors' does not depend on any axioms
+info: AlephMonster/Audit.lean:47:0: 'AlephMonster.Engine.factors_unique_on_image' does not depend on any axioms
+info: AlephMonster/Audit.lean:48:0: 'AlephMonster.Engine.injective_of_section' does not depend on any axioms
+info: AlephMonster/Audit.lean:49:0: 'AlephMonster.Engine.surjective_of_retraction' does not depend on any axioms
+info: AlephMonster/Audit.lean:50:0: 'AlephMonster.Engine.bijective_of_mutual_inverse' does not depend on any axioms
+info: AlephMonster/Audit.lean:51:0: 'AlephMonster.Engine.uf_compose_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:52:0: 'AlephMonster.Engine.roundtrip_idempotent' does not depend on any axioms
+info: AlephMonster/Audit.lean:53:0: 'AlephMonster.Engine.roundtrip_residual_or_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:54:0: 'AlephMonster.Engine.factors_of_fiberConstant_of_section' does not depend on any axioms
+info: AlephMonster/Audit.lean:55:0: 'AlephMonster.Engine.factors_iff_fiberConstant_of_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:56:0: 'AlephMonster.Engine.factors_iff_fiberConstant_of_surjective' depends on axioms: [Classical.choice]
+info: AlephMonster/Audit.lean:57:0: 'AlephMonster.Engine.residual_refine_subset' does not depend on any axioms
+info: AlephMonster/Audit.lean:58:0: 'AlephMonster.Engine.residual_refine_separated' does not depend on any axioms
+info: AlephMonster/Audit.lean:59:0: 'AlephMonster.Engine.refinement_strict_at_collision' does not depend on any axioms
+info: AlephMonster/Audit.lean:60:0: 'AlephMonster.Engine.residual_refine_eq_of_factors' does not depend on any axioms
+info: AlephMonster/Audit.lean:61:0: 'AlephMonster.Engine.factors_iff_no_separated_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:62:0: 'AlephMonster.Engine.forgetBoolUnit_section' does not depend on any axioms
+info: AlephMonster/Audit.lean:63:0: 'AlephMonster.Engine.lift_after_forget_not_id' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:64:0: 'AlephMonster.Engine.forgetBoolUnit_residual' does not depend on any axioms
+info: AlephMonster/Audit.lean:65:0: 'AlephMonster.Engine.snd_not_factors_fst' does not depend on any axioms
+info: AlephMonster/Audit.lean:66:0: 'AlephMonster.Engine.GaloisPair.lift_monotone' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:67:0: 'AlephMonster.Engine.GaloisPair.forget_monotone' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:68:0: 'AlephMonster.Engine.GaloisPair.forget_lift_inflationary' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:69:0: 'AlephMonster.Engine.GaloisPair.lift_forget_deflationary' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:70:0: 'AlephMonster.Engine.GaloisPair.forget_lift_monotone' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:71:0: 'AlephMonster.Engine.GaloisPair.lift_forget_monotone' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:72:0: 'AlephMonster.Engine.GaloisPair.forget_lift_idempotent_le' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:73:0: 'AlephMonster.Engine.GaloisPair.lift_forget_idempotent_le' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:74:0: 'AlephMonster.Engine.GaloisPair.forget_lift_idempotent_of_antisymm' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:75:0: 'AlephMonster.Engine.GaloisPair.lift_forget_idempotent_of_antisymm' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:76:0: 'AlephMonster.Engine.ClosureOp.cl_isClosed' does not depend on any axioms
+info: AlephMonster/Audit.lean:77:0: 'AlephMonster.Engine.ClosureOp.closure_least_closed' does not depend on any axioms
+info: AlephMonster/Audit.lean:78:0: 'AlephMonster.Engine.FreeLift.existsUnique_forget' does not depend on any axioms
+info: AlephMonster/Audit.lean:79:0: 'AlephMonster.Engine.FreeLift.η_injective' does not depend on any axioms
+info: AlephMonster/Audit.lean:80:0: 'AlephMonster.Engine.FreeLift.endo_eq_id' does not depend on any axioms
+info: AlephMonster/Audit.lean:81:0: 'AlephMonster.Engine.FreeLift.η_forget_eq_id' does not depend on any axioms
+info: AlephMonster/Audit.lean:82:0: 'AlephMonster.Engine.FreeLift.forget_twoSided_inverse' does not depend on any axioms
+info: AlephMonster/Audit.lean:83:0: 'AlephMonster.Engine.FreeLift.freeLift_unit_bijective' does not depend on any axioms
+info: AlephMonster/Audit.lean:84:0: 'AlephMonster.Engine.FreeLift.η_isBijective' does not depend on any axioms
+info: AlephMonster/Audit.lean:85:0: 'AlephMonster.Engine.FreeLift.no_residual_η' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:86:0: 'AlephMonster.Engine.FreeLift.no_residual_forget' does not depend on any axioms
+info: AlephMonster/Audit.lean:87:0: 'AlephMonster.Engine.FreeLift.existsUnique_counit' does not depend on any axioms
+info: AlephMonster/Audit.lean:88:0: 'AlephMonster.Engine.FreeLift.unique_iso' does not depend on any axioms
+info: AlephMonster/Audit.lean:91:0: 'AlephMonster.UniversalLift.Refinement.residual_refined_subset' does not depend on any axioms
+info: AlephMonster/Audit.lean:92:0: 'AlephMonster.UniversalLift.Refinement.separated_not_residual' does not depend on any axioms
+info: AlephMonster/Audit.lean:93:0: 'AlephMonster.UniversalLift.Extension.not_surjective_of_missed' depends on axioms: [Classical.choice]
+info: AlephMonster/Audit.lean:94:0: 'AlephMonster.UniversalLift.Extension.no_residual_of_injective' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-info: AlephMonster/Audit.lean:212:0: 'AlephMonster.Moonshine.refinement_strict_datumZero_datumOne' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:213:0: 'AlephMonster.Moonshine.modPlus_ne_modSignFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:214:0: 'AlephMonster.Moonshine.residual_modPlus_modSignFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:215:0: 'AlephMonster.Moonshine.forgetDims_modPlus_eq_modSignFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:216:0: 'AlephMonster.Moonshine.traceId_modPlus_eq_modSignFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:217:0: 'AlephMonster.Moonshine.traceNontrivial_modPlus_two' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:218:0: 'AlephMonster.Moonshine.traceNontrivial_modSignFlip_two' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:219:0: 'AlephMonster.Moonshine.traceNontrivial_modPlus_ne_modSignFlip' depends on axioms: [propext,
+info: AlephMonster/Audit.lean:95:0: 'AlephMonster.UniversalLift.Extension.bijective_of_freeLift' does not depend on any axioms
+info: AlephMonster/Audit.lean:96:0: 'AlephMonster.UniversalLift.UniversalExtension.restrict_injective_up_to_eq' does not depend on any axioms
+info: AlephMonster/Audit.lean:97:0: 'AlephMonster.UniversalLift.UniversalExtension.extend_injective_up_to_eq' does not depend on any axioms
+info: AlephMonster/Audit.lean:98:0: 'AlephMonster.UniversalLift.UniversalExtension.extend_unique' does not depend on any axioms
+info: AlephMonster/Audit.lean:99:0: 'AlephMonster.UniversalLift.UniversalExtension.extend_natural' does not depend on any axioms
+info: AlephMonster/Audit.lean:100:0: 'AlephMonster.UniversalLift.UniversalExtension.extend_id' does not depend on any axioms
+info: AlephMonster/Audit.lean:101:0: 'AlephMonster.UniversalLift.UniversalExtension.extend_comp' does not depend on any axioms
+info: AlephMonster/Audit.lean:102:0: 'AlephMonster.UniversalLift.UniversalExtension.restrict_surjective_up_to_eq' does not depend on any axioms
+info: AlephMonster/Audit.lean:105:0: 'AlephMonster.UnitalAlgebra.zero_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:106:0: 'AlephMonster.UnitalAlgebra.mul_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:107:0: 'AlephMonster.UnitalAlgebra.zero_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:108:0: 'AlephMonster.UnitalAlgebra.smul_zero_elem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:109:0: 'AlephMonster.UnitalAlgebra.carrier_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:110:0: 'AlephMonster.UnitalAlgebra.empty_carrier_no_unital_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:111:0: 'AlephMonster.UnitalAlgebra.unit_unique_op' does not depend on any axioms
+info: AlephMonster/Audit.lean:112:0: 'AlephMonster.UnitalAlgebra.eq_one_of_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:113:0: 'AlephMonster.UnitalAlgebra.map_one_of_mul_pres_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:114:0: 'AlephMonster.UnitalAlgebra.automorphism_fixes_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:115:0: 'AlephMonster.UnitalAlgebra.map_smul_one_of_scalar_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:116:0: 'AlephMonster.UnitalAlgebra.scalar_line_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:117:0: 'AlephMonster.UnitalAlgebra.scalar_line_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:118:0: 'AlephMonster.UnitalAlgebra.scalar_line_mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:119:0: 'AlephMonster.UnitalAlgebra.scalar_line_mul_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:120:0: 'AlephMonster.UnitalAlgebra.scalar_line_add_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:121:0: 'AlephMonster.UnitalAlgebra.scalar_line_add_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:122:0: 'AlephMonster.UnitalAlgebra.scalar_line_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:123:0: 'AlephMonster.UnitalAlgebra.scalar_line_zero_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:124:0: 'AlephMonster.UnitalAlgebra.scalarLine_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:125:0: 'AlephMonster.UnitalAlgebra.scalarLine_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:126:0: 'AlephMonster.UnitalAlgebra.scalarLine_injective_of_zero_ne_one' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-info: AlephMonster/Audit.lean:220:0: 'AlephMonster.Moonshine.trace_not_factors_forgetDims' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:221:0: 'AlephMonster.Moonshine.forgetDimsRefined_eq_refineForget' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:222:0: 'AlephMonster.Moonshine.forgetDims_factors_forgetDimsRefined' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:223:0: 'AlephMonster.Moonshine.trace_factors_forgetDimsRefined' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:224:0: 'AlephMonster.Moonshine.refinement_strict_modPlus_modSignFlip' depends on axioms: [propext,
+info: AlephMonster/Audit.lean:127:0: 'AlephMonster.UnitalAlgebra.zero_ne_one_of_scalarLine_injective' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-info: AlephMonster/Audit.lean:225:0: 'AlephMonster.Moonshine.equivariant_trace_refinement_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:226:0: 'AlephMonster.Moonshine.arithmetic_sanity_196884' does not depend on any axioms
-info: AlephMonster/Audit.lean:227:0: 'AlephMonster.Moonshine.arithmetic_sanity_196883' does not depend on any axioms
-info: AlephMonster/Audit.lean:230:0: 'AlephMonster.MetaSynthesis.separating_datum_not_factors' does not depend on any axioms
-info: AlephMonster/Audit.lean:231:0: 'AlephMonster.MetaSynthesis.factors_constant_on_residual' does not depend on any axioms
-info: AlephMonster/Audit.lean:232:0: 'AlephMonster.MetaSynthesis.collision_no_unique_inverse' does not depend on any axioms
-info: AlephMonster/Audit.lean:233:0: 'AlephMonster.MetaSynthesis.residual_no_unique_inverse' does not depend on any axioms
-info: AlephMonster/Audit.lean:234:0: 'AlephMonster.MetaSynthesis.forget_to_unit_no_inverse' does not depend on any axioms
-info: AlephMonster/Audit.lean:235:0: 'AlephMonster.MetaSynthesis.empty_signature_no_bare_generation' depends on axioms: [propext,
+info: AlephMonster/Audit.lean:128:0: 'AlephMonster.UnitalAlgebra.scalarLine_injective_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:129:0: 'AlephMonster.UnitalAlgebra.generated_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:130:0: 'AlephMonster.UnitalAlgebra.generated_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:131:0: 'AlephMonster.UnitalAlgebra.generated_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:132:0: 'AlephMonster.UnitalAlgebra.generatedZeroSeeded_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:133:0: 'AlephMonster.UnitalAlgebra.generatedBare_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:134:0: 'AlephMonster.UnitalAlgebra.generated_empty_three_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:135:0: 'AlephMonster.trivialAlgebra_scalarLine_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:136:0: 'AlephMonster.trivialAlgebra_scalarLine_not_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:137:0: 'AlephMonster.ratAlgebra_scalarLine_no_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:138:0: 'AlephMonster.nonAssocNonComm_not_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:139:0: 'AlephMonster.nonAssocNonComm_not_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:140:0: 'AlephMonster.nonAssoc_no_assoc_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:143:0: 'AlephMonster.Arithmetic.AddCommGroup.zero_add' does not depend on any axioms
+info: AlephMonster/Audit.lean:144:0: 'AlephMonster.Arithmetic.AddCommGroup.neg_add_cancel' does not depend on any axioms
+info: AlephMonster/Audit.lean:145:0: 'AlephMonster.Arithmetic.AddCommGroup.neg_unique' does not depend on any axioms
+info: AlephMonster/Audit.lean:146:0: 'AlephMonster.Arithmetic.AddCommGroup.neg_neg' does not depend on any axioms
+info: AlephMonster/Audit.lean:147:0: 'AlephMonster.Arithmetic.AddCommGroup.neg_add' does not depend on any axioms
+info: AlephMonster/Audit.lean:148:0: 'AlephMonster.Arithmetic.AddCommGroup.add_add_neg_cancel' does not depend on any axioms
+info: AlephMonster/Audit.lean:149:0: 'AlephMonster.Arithmetic.AddCommGroup.add_left_cancel' does not depend on any axioms
+info: AlephMonster/Audit.lean:150:0: 'AlephMonster.Arithmetic.CommRing.zero_add' does not depend on any axioms
+info: AlephMonster/Audit.lean:151:0: 'AlephMonster.Arithmetic.CommRing.one_mul' does not depend on any axioms
+info: AlephMonster/Audit.lean:152:0: 'AlephMonster.Arithmetic.CommRing.mul_add' does not depend on any axioms
+info: AlephMonster/Audit.lean:153:0: 'AlephMonster.Arithmetic.CommRing.neg_add_cancel' does not depend on any axioms
+info: AlephMonster/Audit.lean:154:0: 'AlephMonster.Arithmetic.CommRing.add_add_add_comm' does not depend on any axioms
+info: AlephMonster/Audit.lean:155:0: 'AlephMonster.Arithmetic.CommRing.neg_unique' does not depend on any axioms
+info: AlephMonster/Audit.lean:156:0: 'AlephMonster.Arithmetic.CommRing.neg_neg' does not depend on any axioms
+info: AlephMonster/Audit.lean:157:0: 'AlephMonster.Arithmetic.CommRing.add_left_cancel' does not depend on any axioms
+info: AlephMonster/Audit.lean:158:0: 'AlephMonster.Arithmetic.CommRing.mul_zero' does not depend on any axioms
+info: AlephMonster/Audit.lean:159:0: 'AlephMonster.Arithmetic.CommRing.zero_mul' does not depend on any axioms
+info: AlephMonster/Audit.lean:160:0: 'AlephMonster.Arithmetic.CommRing.neg_mul' does not depend on any axioms
+info: AlephMonster/Audit.lean:161:0: 'AlephMonster.Arithmetic.CommRing.mul_neg' does not depend on any axioms
+info: AlephMonster/Audit.lean:162:0: 'AlephMonster.Arithmetic.CommRing.mul_mul_mul_comm' does not depend on any axioms
+info: AlephMonster/Audit.lean:163:0: 'AlephMonster.Arithmetic.CommRing.eq_of_mul_eq_mul_of_unit' does not depend on any axioms
+info: AlephMonster/Audit.lean:164:0: 'AlephMonster.Arithmetic.CommRing.inv_unique' does not depend on any axioms
+info: AlephMonster/Audit.lean:165:0: 'AlephMonster.Arithmetic.CommRing.mul_inv_mul' does not depend on any axioms
+info: AlephMonster/Audit.lean:166:0: 'AlephMonster.Arithmetic.CommRing.div_eq_div_of_cross' does not depend on any axioms
+info: AlephMonster/Audit.lean:167:0: 'AlephMonster.Arithmetic.RingHom.map_zero' does not depend on any axioms
+info: AlephMonster/Audit.lean:168:0: 'AlephMonster.Arithmetic.RingHom.map_neg' does not depend on any axioms
+info: AlephMonster/Audit.lean:169:0: 'AlephMonster.Arithmetic.commRingInt_mul' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:170:0: 'AlephMonster.Arithmetic.commRingInt_add' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:171:0: 'AlephMonster.Arithmetic.commRingInt_one' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:172:0: 'AlephMonster.Arithmetic.commRingRat_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:173:0: 'AlephMonster.Arithmetic.commRingRat_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:174:0: 'AlephMonster.Arithmetic.commRingRat_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:175:0: 'AlephMonster.Arithmetic.commRingRat_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:176:0: 'AlephMonster.Arithmetic.NNO.induction' does not depend on any axioms
+info: AlephMonster/Audit.lean:177:0: 'AlephMonster.Arithmetic.NNO.s_ne_z' does not depend on any axioms
+info: AlephMonster/Audit.lean:178:0: 'AlephMonster.Arithmetic.NNO.s_injective' does not depend on any axioms
+info: AlephMonster/Audit.lean:179:0: 'AlephMonster.Arithmetic.NNO.eq_z_or_succ' does not depend on any axioms
+info: AlephMonster/Audit.lean:180:0: 'AlephMonster.Arithmetic.junk_induction_fails' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:181:0: 'AlephMonster.Arithmetic.junk_no_iter' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:182:0: 'AlephMonster.Arithmetic.nat_add_eq_zero' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:183:0: 'AlephMonster.Arithmetic.nat_no_add_inv_one' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:184:0: 'AlephMonster.Arithmetic.int_add_inv_one' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:185:0: 'AlephMonster.Arithmetic.int_neg_one_ne_one' does not depend on any axioms
+info: AlephMonster/Audit.lean:186:0: 'AlephMonster.Arithmetic.int_neg_one_mul_neg_one' does not depend on any axioms
+info: AlephMonster/Audit.lean:187:0: 'AlephMonster.Arithmetic.residual_natCast_empty' does not depend on any axioms
+info: AlephMonster/Audit.lean:188:0: 'AlephMonster.Arithmetic.int_grothendieck_universal' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:189:0: 'AlephMonster.Arithmetic.int_no_inv_two' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:190:0: 'AlephMonster.Arithmetic.rat_inv_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:191:0: 'AlephMonster.Arithmetic.residual_intCast_empty' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:192:0: 'AlephMonster.Arithmetic.rat_neg_one_ne_one' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:193:0: 'AlephMonster.Arithmetic.rat_neg_one_mul_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:194:0: 'AlephMonster.Arithmetic.rat_add_inv_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:195:0: 'AlephMonster.Arithmetic.int_mul_eq_zero' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:196:0: 'AlephMonster.Arithmetic.rat_mul_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:197:0: 'AlephMonster.Arithmetic.rat_mul_inv_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:198:0: 'AlephMonster.Arithmetic.rat_no_sqrt_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:199:0: 'AlephMonster.Arithmetic.rat_localization_universal_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:200:0: 'AlephMonster.Arithmetic.rat_localization_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:201:0: 'AlephMonster.Arithmetic.additive_map_zero' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:202:0: 'AlephMonster.Arithmetic.ringHom_intCast_inv_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:203:0: 'AlephMonster.Arithmetic.natIntExtension_missed_neg_one' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:204:0: 'AlephMonster.Arithmetic.natCast_not_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:205:0: 'AlephMonster.Arithmetic.intRatExtension_missed_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:206:0: 'AlephMonster.Arithmetic.intCast_not_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:207:0: 'AlephMonster.Arithmetic.AddCommGroup.add_add_add_comm' does not depend on any axioms
+info: AlephMonster/Audit.lean:208:0: 'AlephMonster.Arithmetic.AddCommGroup.neg_zero' does not depend on any axioms
+info: AlephMonster/Audit.lean:209:0: 'AlephMonster.Arithmetic.AddCommGroup.add_add_add_neg_cancel' does not depend on any axioms
+info: AlephMonster/Audit.lean:210:0: 'AlephMonster.Arithmetic.additive_map_zero_of' does not depend on any axioms
+info: AlephMonster/Audit.lean:211:0: 'AlephMonster.Arithmetic.IntPairs.mk_eq_mk' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:212:0: 'AlephMonster.Arithmetic.IntPairs.add_mk' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:213:0: 'AlephMonster.Arithmetic.IntPairs.neg_mk' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:214:0: 'AlephMonster.Arithmetic.intPairs_grothendieck_universal' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:215:0: 'AlephMonster.Arithmetic.intPairsToInt_mk' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:216:0: 'AlephMonster.Arithmetic.intToIntPairs_intPairsToInt' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:217:0: 'AlephMonster.Arithmetic.intPairsToInt_intToIntPairs' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:218:0: 'AlephMonster.Arithmetic.intPairsToInt_add' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:219:0: 'AlephMonster.Arithmetic.natIntPairsExtension_missed' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:220:0: 'AlephMonster.Arithmetic.intPairs_ofNat_not_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:221:0: 'AlephMonster.Arithmetic.RatPairs.mk_eq_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:222:0: 'AlephMonster.Arithmetic.RatPairs.add_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:223:0: 'AlephMonster.Arithmetic.RatPairs.mul_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:224:0: 'AlephMonster.Arithmetic.RatPairs.neg_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:225:0: 'AlephMonster.Arithmetic.ringHom_ratPairs_inv_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:226:0: 'AlephMonster.Arithmetic.ratPairs_localization_universal_data' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-info: AlephMonster/Audit.lean:236:0: 'AlephMonster.MetaSynthesis.positive_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:237:0: 'AlephMonster.MetaSynthesis.negative_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:238:0: 'AlephMonster.MetaSynthesis.two_sided_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:239:0: 'AlephMonster.MetaSynthesis.stageRegistry_length' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:240:0: 'AlephMonster.MetaSynthesis.stageRegistry_all_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:241:0: 'AlephMonster.MetaSynthesis.engine_tier2_tier3_reference' does not depend on any axioms
-info: AlephMonster/Audit.lean:242:0: 'AlephMonster.MetaSynthesis.openStages_length' does not depend on any axioms
-info: AlephMonster/Audit.lean:246:0: 'AlephMonster.Arithmetic.NNO.induction' does not depend on any axioms
-info: AlephMonster/Audit.lean:247:0: 'AlephMonster.Arithmetic.NNO.s_ne_z' does not depend on any axioms
-info: AlephMonster/Audit.lean:248:0: 'AlephMonster.Arithmetic.NNO.s_injective' does not depend on any axioms
-info: AlephMonster/Audit.lean:249:0: 'AlephMonster.Arithmetic.int_grothendieck_universal' depends on axioms: [propext, Quot.sound]
-info: AlephMonster/Audit.lean:250:0: 'AlephMonster.Arithmetic.rat_no_sqrt_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:251:0: 'AlephMonster.EulerCore.QGauss.i_mul_i' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: AlephMonster/Audit.lean:252:0: 'AlephMonster.EulerCore.QGauss.qgauss_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [12/13] Built AlephMonster (319ms)
-Build completed successfully (13 jobs).
-build exit:0
+info: AlephMonster/Audit.lean:227:0: 'AlephMonster.Arithmetic.ratPairsToRat_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:228:0: 'AlephMonster.Arithmetic.ratToRatPairs_ratPairsToRat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:229:0: 'AlephMonster.Arithmetic.ratPairsToRat_ratToRatPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:230:0: 'AlephMonster.Arithmetic.ratPairsToRat_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:231:0: 'AlephMonster.Arithmetic.ratPairsToRat_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:232:0: 'AlephMonster.Arithmetic.intRatPairsExtension_missed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:233:0: 'AlephMonster.Arithmetic.ratPairs_ofInt_not_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:234:0: 'AlephMonster.Arithmetic.Nat.toNatC_toNat' does not depend on any axioms
+info: AlephMonster/Audit.lean:235:0: 'AlephMonster.Arithmetic.NatC.toNat_toNatC' does not depend on any axioms
+info: AlephMonster/Audit.lean:238:0: 'AlephMonster.EulerCore.QGauss.i_mul_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:239:0: 'AlephMonster.EulerCore.QGauss.neg_one_ne_one' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:240:0: 'AlephMonster.EulerCore.QGauss.neg_one_mul_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:241:0: 'AlephMonster.EulerCore.QGauss.residual_inl_empty' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:242:0: 'AlephMonster.EulerCore.QGauss.snd_not_factors_fst' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:243:0: 'AlephMonster.EulerCore.QGauss.rat_sq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:244:0: 'AlephMonster.EulerCore.QGauss.rat_sum_sq_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:245:0: 'AlephMonster.EulerCore.QGauss.mul_inv_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:246:0: 'AlephMonster.EulerCore.QGauss.mul_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:247:0: 'AlephMonster.EulerCore.QGauss.eq_inl_add_inl_mul_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:248:0: 'AlephMonster.EulerCore.QGauss.qgauss_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:249:0: 'AlephMonster.EulerCore.qgauss_scalarLine_eq_inl' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:250:0: 'AlephMonster.EulerCore.EulerTerm.exp_iPi_add_self' does not depend on any axioms
+info: AlephMonster/Audit.lean:251:0: 'AlephMonster.EulerCore.EulerTerm.exp_iPi_ne_one' does not depend on any axioms
+info: AlephMonster/Audit.lean:252:0: 'AlephMonster.EulerCore.EulerTerm.exp_iPi_add_one_eq_zero' does not depend on any axioms
+info: AlephMonster/Audit.lean:253:0: 'AlephMonster.EulerCore.EulerTerm.euler_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:254:0: 'AlephMonster.EulerCore.paritySign_add' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:255:0: 'AlephMonster.EulerCore.ratQGaussExtension_missed_i' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:256:0: 'AlephMonster.EulerCore.inl_not_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:259:0: 'AlephMonster.ToyGriess.toQuad_sum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:260:0: 'AlephMonster.ToyGriess.toQuad_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:261:0: 'AlephMonster.ToyGriess.toQuad_surjective_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:262:0: 'AlephMonster.ToyGriess.bullet_sum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:263:0: 'AlephMonster.ToyGriess.bullet3_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:264:0: 'AlephMonster.ToyGriess.thirdCoord_mulToy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:265:0: 'AlephMonster.ToyGriess.mulToy_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:266:0: 'AlephMonster.ToyGriess.mulToy_one_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:267:0: 'AlephMonster.ToyGriess.mulToy_mul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:268:0: 'AlephMonster.ToyGriess.mulToy_zero_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:269:0: 'AlephMonster.ToyGriess.mulToy_mul_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:270:0: 'AlephMonster.ToyGriess.mulToy_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:271:0: 'AlephMonster.ToyGriess.mulToy_add_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:272:0: 'AlephMonster.ToyGriess.addToy_negToy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:273:0: 'AlephMonster.ToyGriess.negToy_addToy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:274:0: 'AlephMonster.ToyGriess.algToy_scalar_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:275:0: 'AlephMonster.ToyGriess.nonassoc_left_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:276:0: 'AlephMonster.ToyGriess.nonassoc_right_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:277:0: 'AlephMonster.ToyGriess.mulToy_not_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:278:0: 'AlephMonster.ToyGriess.exists_nonassoc_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:279:0: 'AlephMonster.ToyGriess.formToy_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:280:0: 'AlephMonster.ToyGriess.formToy_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:281:0: 'AlephMonster.ToyGriess.formToy_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:282:0: 'AlephMonster.ToyGriess.formToy_smul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:283:0: 'AlephMonster.ToyGriess.formToy_nondegenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:284:0: 'AlephMonster.ToyGriess.formToy_one_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:285:0: 'AlephMonster.ToyGriess.permId_aut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:286:0: 'AlephMonster.ToyGriess.permSwap12_aut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:287:0: 'AlephMonster.ToyGriess.permSwap13_aut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:288:0: 'AlephMonster.ToyGriess.permSwap23_aut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:289:0: 'AlephMonster.ToyGriess.permCycle123_aut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:290:0: 'AlephMonster.ToyGriess.permCycle132_aut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:291:0: 'AlephMonster.ToyGriess.perms_aut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:292:0: 'AlephMonster.ToyGriess.perms_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:293:0: 'AlephMonster.ToyGriess.S3.all_length' does not depend on any axioms
+info: AlephMonster/Audit.lean:294:0: 'AlephMonster.ToyGriess.S3.mem_all' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:295:0: 'AlephMonster.ToyGriess.S3.mul_assoc' does not depend on any axioms
+info: AlephMonster/Audit.lean:296:0: 'AlephMonster.ToyGriess.S3.one_mul' does not depend on any axioms
+info: AlephMonster/Audit.lean:297:0: 'AlephMonster.ToyGriess.S3.mul_one' does not depend on any axioms
+info: AlephMonster/Audit.lean:298:0: 'AlephMonster.ToyGriess.S3.inv_mul' does not depend on any axioms
+info: AlephMonster/Audit.lean:299:0: 'AlephMonster.ToyGriess.S3.mul_inv' does not depend on any axioms
+info: AlephMonster/Audit.lean:300:0: 'AlephMonster.ToyGriess.s3Act_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:301:0: 'AlephMonster.ToyGriess.s3Act_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:302:0: 'AlephMonster.ToyGriess.s3Act_injective_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:303:0: 'AlephMonster.ToyGriess.s3Act_aut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:304:0: 'AlephMonster.ToyGriess.s3Act_mem_perms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:305:0: 'AlephMonster.ToyGriess.fixed_by_perms_iff_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:306:0: 'AlephMonster.ToyGriess.fixed_by_perms_iff_smul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:307:0: 'AlephMonster.ToyGriess.isToyAut_fixed_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:308:0: 'AlephMonster.ToyGriess.fixed_by_all_aut_iff_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:309:0: 'AlephMonster.ToyGriess.fixed_by_all_aut_iff_smul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:310:0: 'AlephMonster.ToyGriess.fixed_by_all_aut_iff_fixed_by_perms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:311:0: 'AlephMonster.ToyGriess.scalar_line_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:312:0: 'AlephMonster.ToyGriess.toy_griess_package' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:313:0: 'AlephMonster.ToyGriess.forgetScalar_eq_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:314:0: 'AlephMonster.ToyGriess.liftScalar_eq_smul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:315:0: 'AlephMonster.ToyGriess.forgetScalar_liftScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:316:0: 'AlephMonster.ToyGriess.scalar_sectionRetraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:317:0: 'AlephMonster.ToyGriess.liftScalar_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:318:0: 'AlephMonster.ToyGriess.forgetScalar_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:319:0: 'AlephMonster.ToyGriess.reynoldsProjector_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:320:0: 'AlephMonster.ToyGriess.s3Average_eq_reynoldsProjector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:321:0: 'AlephMonster.ToyGriess.reynoldsProjector_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:322:0: 'AlephMonster.ToyGriess.fixed_by_s3Act_iff_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:323:0: 'AlephMonster.ToyGriess.lift_forget_fixed_iff_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:324:0: 'AlephMonster.ToyGriess.lift_forget_fixed_iff_s3_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:325:0: 'AlephMonster.ToyGriess.lift_forget_fixed_iff_aut_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:326:0: 'AlephMonster.ToyGriess.residual_forgetScalar_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:327:0: 'AlephMonster.ToyGriess.reynolds_roundtrip_residual_or_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:328:0: 'AlephMonster.ToyGriess.forgetScalar_residual_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:329:0: 'AlephMonster.ToyGriess.scalarCoord_forget_residual' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:332:0: 'AlephMonster.Rivals.mulSplit_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:333:0: 'AlephMonster.Rivals.mulDual_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:334:0: 'AlephMonster.Rivals.mulSplit_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:335:0: 'AlephMonster.Rivals.mulDual_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:336:0: 'AlephMonster.Rivals.mulSplit_one_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:337:0: 'AlephMonster.Rivals.mulSplit_mul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:338:0: 'AlephMonster.Rivals.mulDual_one_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:339:0: 'AlephMonster.Rivals.mulDual_mul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:340:0: 'AlephMonster.Rivals.rat_mul_mul_comm_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:341:0: 'AlephMonster.Rivals.rivals_same_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:342:0: 'AlephMonster.Rivals.rivals_same_scalar_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:343:0: 'AlephMonster.Rivals.dual_nilpotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:344:0: 'AlephMonster.Rivals.split_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:345:0: 'AlephMonster.Rivals.split_no_nonzero_nilpotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:346:0: 'AlephMonster.Rivals.no_injective_mul_map_dual_to_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:347:0: 'AlephMonster.Rivals.dimension_unitality_line_do_not_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:348:0: 'AlephMonster.Rivals.forgetMul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:349:0: 'AlephMonster.Rivals.forgetMul_scalarLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:350:0: 'AlephMonster.Rivals.forgetMul_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:351:0: 'AlephMonster.Rivals.forgetMul_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:352:0: 'AlephMonster.Rivals.one_factors_forgetMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:353:0: 'AlephMonster.Rivals.scalarLine_factors_forgetMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:354:0: 'AlephMonster.Rivals.forgetMul_factors_forgetRefined' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:355:0: 'AlephMonster.Rivals.nilpotent_factors_forgetRefined' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:356:0: 'AlephMonster.Rivals.associator_factors_forgetRefined' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:357:0: 'AlephMonster.Rivals.forgetRefined_eq_refineForget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:358:0: 'AlephMonster.Rivals.forgetMul_split_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:359:0: 'AlephMonster.Rivals.algSplit_ne_algDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:360:0: 'AlephMonster.Rivals.residual_split_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:361:0: 'AlephMonster.Rivals.nilpotentInvariant_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:362:0: 'AlephMonster.Rivals.not_nilpotentInvariant_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:363:0: 'AlephMonster.Rivals.nilpotentInvariant_split_ne_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:364:0: 'AlephMonster.Rivals.not_factors_forgetMul_nilpotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:365:0: 'AlephMonster.Rivals.associatorVanishes_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:366:0: 'AlephMonster.Rivals.associatorVanishes_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:367:0: 'AlephMonster.Rivals.forgetRefined_separates_split_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:368:0: 'AlephMonster.Rivals.refinement_strict_split_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:369:0: 'AlephMonster.Rivals.forgetMul_fiber_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:370:0: 'AlephMonster.Rivals.mulAssoc3_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:371:0: 'AlephMonster.Rivals.mulAssoc3_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:372:0: 'AlephMonster.Rivals.algAssoc3_scalar_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:373:0: 'AlephMonster.Rivals.forgetMul_toy_assoc3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:374:0: 'AlephMonster.Rivals.mulToy_ne_mulAssoc3_at_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:375:0: 'AlephMonster.Rivals.algToy_ne_algAssoc3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:376:0: 'AlephMonster.Rivals.residual_toy_assoc3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:377:0: 'AlephMonster.Rivals.associatorVanishes_assoc3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:378:0: 'AlephMonster.Rivals.not_associatorVanishes_toy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:379:0: 'AlephMonster.Rivals.associatorVanishes_toy_ne_assoc3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:380:0: 'AlephMonster.Rivals.not_factors_forgetMul_associator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:381:0: 'AlephMonster.Rivals.forgetRefined_separates_toy_assoc3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:382:0: 'AlephMonster.Rivals.refinement_strict_toy_assoc3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:385:0: 'AlephMonster.Moonshine.epsilon_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:386:0: 'AlephMonster.Moonshine.mulGraded_one_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:387:0: 'AlephMonster.Moonshine.mulGraded_mul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:388:0: 'AlephMonster.Moonshine.dimension_projection_loses_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:389:0: 'AlephMonster.Moonshine.no_graded_mul_map_one_to_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:390:0: 'AlephMonster.Moonshine.datumZero_ne_datumOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:391:0: 'AlephMonster.Moonshine.residual_datumZero_datumOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:392:0: 'AlephMonster.Moonshine.mul_not_factors_forgetToDimSeq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:393:0: 'AlephMonster.Moonshine.dimension_projection_loses_product_engine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AlephMonster/Audit.lean:394:0: 'AlephMonster.Moonshine.refinement_strict_datumZero_datumOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:395:0: 'AlephMonster.Moonshine.modPlus_ne_modSignFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:396:0: 'AlephMonster.Moonshine.residual_modPlus_modSignFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:397:0: 'AlephMonster.Moonshine.forgetDims_modPlus_eq_modSignFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:398:0: 'AlephMonster.Moonshine.traceId_modPlus_eq_modSignFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:399:0: 'AlephMonster.Moonshine.traceNontrivial_modPlus_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:400:0: 'AlephMonster.Moonshine.traceNontrivial_modSignFlip_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:401:0: 'AlephMonster.Moonshine.traceNontrivial_modPlus_ne_modSignFlip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AlephMonster/Audit.lean:402:0: 'AlephMonster.Moonshine.trace_not_factors_forgetDims' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:403:0: 'AlephMonster.Moonshine.forgetDimsRefined_eq_refineForget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:404:0: 'AlephMonster.Moonshine.forgetDims_factors_forgetDimsRefined' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:405:0: 'AlephMonster.Moonshine.trace_factors_forgetDimsRefined' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:406:0: 'AlephMonster.Moonshine.refinement_strict_modPlus_modSignFlip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AlephMonster/Audit.lean:407:0: 'AlephMonster.Moonshine.equivariant_trace_refinement_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:408:0: 'AlephMonster.Moonshine.arithmetic_sanity_196884' does not depend on any axioms
+info: AlephMonster/Audit.lean:409:0: 'AlephMonster.Moonshine.arithmetic_sanity_196883' does not depend on any axioms
+info: AlephMonster/Audit.lean:412:0: 'AlephMonster.MetaSynthesis.separating_datum_not_factors' does not depend on any axioms
+info: AlephMonster/Audit.lean:413:0: 'AlephMonster.MetaSynthesis.factors_constant_on_residual' does not depend on any axioms
+info: AlephMonster/Audit.lean:414:0: 'AlephMonster.MetaSynthesis.collision_no_unique_inverse' does not depend on any axioms
+info: AlephMonster/Audit.lean:415:0: 'AlephMonster.MetaSynthesis.residual_no_unique_inverse' does not depend on any axioms
+info: AlephMonster/Audit.lean:416:0: 'AlephMonster.MetaSynthesis.forget_to_unit_no_inverse' does not depend on any axioms
+info: AlephMonster/Audit.lean:417:0: 'AlephMonster.MetaSynthesis.empty_signature_no_bare_generation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AlephMonster/Audit.lean:418:0: 'AlephMonster.MetaSynthesis.positive_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:419:0: 'AlephMonster.MetaSynthesis.negative_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:420:0: 'AlephMonster.MetaSynthesis.two_sided_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:421:0: 'AlephMonster.MetaSynthesis.stageRegistry_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:422:0: 'AlephMonster.MetaSynthesis.stageRegistry_all_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:423:0: 'AlephMonster.MetaSynthesis.engine_tier2_tier3_reference' does not depend on any axioms
+info: AlephMonster/Audit.lean:424:0: 'AlephMonster.MetaSynthesis.openStages_length' does not depend on any axioms
+info: AlephMonster/Audit.lean:425:0: 'AlephMonster.MetaSynthesis.tierTable_length' does not depend on any axioms
+info: AlephMonster/Audit.lean:426:0: 'AlephMonster.MetaSynthesis.completion_instances' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:427:0: 'AlephMonster.MetaSynthesis.completionInstanceRefs_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:430:0: 'AlephMonster.LiftForget.injective_of_section' does not depend on any axioms
+info: AlephMonster/Audit.lean:431:0: 'AlephMonster.LiftForget.surjective_of_retraction' does not depend on any axioms
+info: AlephMonster/Audit.lean:432:0: 'AlephMonster.LiftForget.bijective_of_mutual_inverse' does not depend on any axioms
+info: AlephMonster/Audit.lean:433:0: 'AlephMonster.LiftForget.forget_after_lift_id' does not depend on any axioms
+info: AlephMonster/Audit.lean:434:0: 'AlephMonster.LiftForget.lift_after_forget_not_id' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:435:0: 'AlephMonster.LiftForget.forgetBoolUnit_nonunique_lifts' does not depend on any axioms
+info: AlephMonster/Audit.lean:436:0: 'AlephMonster.LiftForget.fst_nonunique_lifts' does not depend on any axioms
+info: AlephMonster/Audit.lean:439:0: 'AlephMonster.RoundTrip.fu_compose' does not depend on any axioms
+info: AlephMonster/Audit.lean:440:0: 'AlephMonster.RoundTrip.uf_compose' does not depend on any axioms
+info: AlephMonster/Audit.lean:441:0: 'AlephMonster.RoundTrip.uf_compose_iff' does not depend on any axioms
+info: AlephMonster/Audit.lean:442:0: 'AlephMonster.RoundTrip.uf_iff_injective' does not depend on any axioms
+info: AlephMonster/Audit.lean:443:0: 'AlephMonster.RoundTrip.factors_iff_fiberConstant' does not depend on any axioms
+info: AlephMonster/Audit.lean:444:0: 'AlephMonster.RoundTrip.collision_blocks_factors' does not depend on any axioms
+info: AlephMonster/Audit.lean:445:0: 'AlephMonster.RoundTrip.collision_blocks_uf' does not depend on any axioms
+info: AlephMonster/Audit.lean:446:0: 'AlephMonster.RoundTrip.uniqueLift_of_inverse' does not depend on any axioms
+info: AlephMonster/Audit.lean:447:0: 'AlephMonster.RoundTrip.unpack_pack' does not depend on any axioms
+info: AlephMonster/Audit.lean:448:0: 'AlephMonster.RoundTrip.pack_unpack' does not depend on any axioms
+info: AlephMonster/Audit.lean:449:0: 'AlephMonster.RoundTrip.notOnto_uf' does not depend on any axioms
+info: AlephMonster/Audit.lean:450:0: 'AlephMonster.RoundTrip.notOnto_not_fu' does not depend on any axioms
+info: AlephMonster/Audit.lean:453:0: 'AlephMonster.Scalars.neg_one_ne_one_rat' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:454:0: 'AlephMonster.Scalars.neg_one_mul_neg_one_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:455:0: 'AlephMonster.Scalars.add_inv_unique_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:456:0: 'AlephMonster.Scalars.rat_mul_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:457:0: 'AlephMonster.Scalars.scalar_line_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:458:0: 'AlephMonster.Scalars.scalar_line_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:459:0: 'AlephMonster.Scalars.scalar_line_mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:460:0: 'AlephMonster.Scalars.scalar_line_mul_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:461:0: 'AlephMonster.Scalars.scalar_line_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:462:0: 'AlephMonster.Scalars.euler_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [16/17] Built AlephMonster (3.4s)
+Build completed successfully (17 jobs).
+
+=== lake env lean AlephMonster/Audit.lean (4.35.0) — exit 0 ===
 'AlephMonster.Genesis.ne_of_irrefl_witness' does not depend on any axioms
 'AlephMonster.Genesis.exists_two_distinct_of_irrefl_witness' does not depend on any axioms
 'AlephMonster.Genesis.residual_const_forget' does not depend on any axioms
@@ -262,6 +536,8 @@ build exit:0
 'AlephMonster.Engine.GaloisPair.forget_monotone' depends on axioms: [propext]
 'AlephMonster.Engine.GaloisPair.forget_lift_inflationary' depends on axioms: [propext]
 'AlephMonster.Engine.GaloisPair.lift_forget_deflationary' depends on axioms: [propext]
+'AlephMonster.Engine.GaloisPair.forget_lift_monotone' depends on axioms: [propext]
+'AlephMonster.Engine.GaloisPair.lift_forget_monotone' depends on axioms: [propext]
 'AlephMonster.Engine.GaloisPair.forget_lift_idempotent_le' depends on axioms: [propext]
 'AlephMonster.Engine.GaloisPair.lift_forget_idempotent_le' depends on axioms: [propext]
 'AlephMonster.Engine.GaloisPair.forget_lift_idempotent_of_antisymm' depends on axioms: [propext]
@@ -271,8 +547,32 @@ build exit:0
 'AlephMonster.Engine.FreeLift.existsUnique_forget' does not depend on any axioms
 'AlephMonster.Engine.FreeLift.η_injective' does not depend on any axioms
 'AlephMonster.Engine.FreeLift.endo_eq_id' does not depend on any axioms
+'AlephMonster.Engine.FreeLift.η_forget_eq_id' does not depend on any axioms
+'AlephMonster.Engine.FreeLift.forget_twoSided_inverse' does not depend on any axioms
+'AlephMonster.Engine.FreeLift.freeLift_unit_bijective' does not depend on any axioms
+'AlephMonster.Engine.FreeLift.η_isBijective' does not depend on any axioms
+'AlephMonster.Engine.FreeLift.no_residual_η' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Engine.FreeLift.no_residual_forget' does not depend on any axioms
 'AlephMonster.Engine.FreeLift.existsUnique_counit' does not depend on any axioms
 'AlephMonster.Engine.FreeLift.unique_iso' does not depend on any axioms
+'AlephMonster.UniversalLift.Refinement.residual_refined_subset' does not depend on any axioms
+'AlephMonster.UniversalLift.Refinement.separated_not_residual' does not depend on any axioms
+'AlephMonster.UniversalLift.Extension.not_surjective_of_missed' depends on axioms: [Classical.choice]
+'AlephMonster.UniversalLift.Extension.no_residual_of_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AlephMonster.UniversalLift.Extension.bijective_of_freeLift' does not depend on any axioms
+'AlephMonster.UniversalLift.UniversalExtension.restrict_injective_up_to_eq' does not depend on any axioms
+'AlephMonster.UniversalLift.UniversalExtension.extend_injective_up_to_eq' does not depend on any axioms
+'AlephMonster.UniversalLift.UniversalExtension.extend_unique' does not depend on any axioms
+'AlephMonster.UniversalLift.UniversalExtension.extend_natural' does not depend on any axioms
+'AlephMonster.UniversalLift.UniversalExtension.extend_id' does not depend on any axioms
+'AlephMonster.UniversalLift.UniversalExtension.extend_comp' does not depend on any axioms
+'AlephMonster.UniversalLift.UniversalExtension.restrict_surjective_up_to_eq' does not depend on any axioms
+'AlephMonster.UnitalAlgebra.zero_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.UnitalAlgebra.mul_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.UnitalAlgebra.zero_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.UnitalAlgebra.smul_zero_elem' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.UnitalAlgebra.carrier_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.UnitalAlgebra.empty_carrier_no_unital_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.UnitalAlgebra.unit_unique_op' does not depend on any axioms
@@ -280,19 +580,149 @@ build exit:0
 'AlephMonster.UnitalAlgebra.map_one_of_mul_pres_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.UnitalAlgebra.automorphism_fixes_one' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.UnitalAlgebra.map_smul_one_of_scalar_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
-'AlephMonster.UnitalAlgebra.generated_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
-'AlephMonster.UnitalAlgebra.generatedZeroSeeded_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
-'AlephMonster.UnitalAlgebra.generatedBare_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
-'AlephMonster.Arithmetic.rat_neg_one_ne_one' depends on axioms: [propext, Quot.sound]
-'AlephMonster.Arithmetic.rat_neg_one_mul_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-'AlephMonster.Arithmetic.rat_add_inv_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
-'AlephMonster.Arithmetic.rat_mul_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.UnitalAlgebra.scalar_line_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.UnitalAlgebra.scalar_line_add' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.UnitalAlgebra.scalar_line_mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.UnitalAlgebra.scalar_line_mul_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.UnitalAlgebra.scalar_line_add_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.UnitalAlgebra.scalar_line_add_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.UnitalAlgebra.scalar_line_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.UnitalAlgebra.scalar_line_zero_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.UnitalAlgebra.scalarLine_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.UnitalAlgebra.scalarLine_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.UnitalAlgebra.scalarLine_injective_of_zero_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AlephMonster.UnitalAlgebra.zero_ne_one_of_scalarLine_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AlephMonster.UnitalAlgebra.scalarLine_injective_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.UnitalAlgebra.generated_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.UnitalAlgebra.generated_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.UnitalAlgebra.generated_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.UnitalAlgebra.generatedZeroSeeded_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.UnitalAlgebra.generatedBare_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.UnitalAlgebra.generated_empty_three_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.trivialAlgebra_scalarLine_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.trivialAlgebra_scalarLine_not_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ratAlgebra_scalarLine_no_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.nonAssocNonComm_not_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.nonAssocNonComm_not_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.nonAssoc_no_assoc_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.AddCommGroup.zero_add' does not depend on any axioms
+'AlephMonster.Arithmetic.AddCommGroup.neg_add_cancel' does not depend on any axioms
+'AlephMonster.Arithmetic.AddCommGroup.neg_unique' does not depend on any axioms
+'AlephMonster.Arithmetic.AddCommGroup.neg_neg' does not depend on any axioms
+'AlephMonster.Arithmetic.AddCommGroup.neg_add' does not depend on any axioms
+'AlephMonster.Arithmetic.AddCommGroup.add_add_neg_cancel' does not depend on any axioms
+'AlephMonster.Arithmetic.AddCommGroup.add_left_cancel' does not depend on any axioms
+'AlephMonster.Arithmetic.CommRing.zero_add' does not depend on any axioms
+'AlephMonster.Arithmetic.CommRing.one_mul' does not depend on any axioms
+'AlephMonster.Arithmetic.CommRing.mul_add' does not depend on any axioms
+'AlephMonster.Arithmetic.CommRing.neg_add_cancel' does not depend on any axioms
+'AlephMonster.Arithmetic.CommRing.add_add_add_comm' does not depend on any axioms
+'AlephMonster.Arithmetic.CommRing.neg_unique' does not depend on any axioms
+'AlephMonster.Arithmetic.CommRing.neg_neg' does not depend on any axioms
+'AlephMonster.Arithmetic.CommRing.add_left_cancel' does not depend on any axioms
+'AlephMonster.Arithmetic.CommRing.mul_zero' does not depend on any axioms
+'AlephMonster.Arithmetic.CommRing.zero_mul' does not depend on any axioms
+'AlephMonster.Arithmetic.CommRing.neg_mul' does not depend on any axioms
+'AlephMonster.Arithmetic.CommRing.mul_neg' does not depend on any axioms
+'AlephMonster.Arithmetic.CommRing.mul_mul_mul_comm' does not depend on any axioms
+'AlephMonster.Arithmetic.CommRing.eq_of_mul_eq_mul_of_unit' does not depend on any axioms
+'AlephMonster.Arithmetic.CommRing.inv_unique' does not depend on any axioms
+'AlephMonster.Arithmetic.CommRing.mul_inv_mul' does not depend on any axioms
+'AlephMonster.Arithmetic.CommRing.div_eq_div_of_cross' does not depend on any axioms
+'AlephMonster.Arithmetic.RingHom.map_zero' does not depend on any axioms
+'AlephMonster.Arithmetic.RingHom.map_neg' does not depend on any axioms
+'AlephMonster.Arithmetic.commRingInt_mul' depends on axioms: [propext, Quot.sound]
+'AlephMonster.Arithmetic.commRingInt_add' depends on axioms: [propext, Quot.sound]
+'AlephMonster.Arithmetic.commRingInt_one' depends on axioms: [propext, Quot.sound]
+'AlephMonster.Arithmetic.commRingRat_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.commRingRat_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.commRingRat_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.commRingRat_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.NNO.induction' does not depend on any axioms
+'AlephMonster.Arithmetic.NNO.s_ne_z' does not depend on any axioms
+'AlephMonster.Arithmetic.NNO.s_injective' does not depend on any axioms
+'AlephMonster.Arithmetic.NNO.eq_z_or_succ' does not depend on any axioms
+'AlephMonster.Arithmetic.junk_induction_fails' depends on axioms: [propext]
+'AlephMonster.Arithmetic.junk_no_iter' depends on axioms: [propext]
+'AlephMonster.Arithmetic.nat_add_eq_zero' depends on axioms: [propext]
+'AlephMonster.Arithmetic.nat_no_add_inv_one' depends on axioms: [propext]
+'AlephMonster.Arithmetic.int_add_inv_one' depends on axioms: [propext, Quot.sound]
+'AlephMonster.Arithmetic.int_neg_one_ne_one' does not depend on any axioms
+'AlephMonster.Arithmetic.int_neg_one_mul_neg_one' does not depend on any axioms
+'AlephMonster.Arithmetic.residual_natCast_empty' does not depend on any axioms
+'AlephMonster.Arithmetic.int_grothendieck_universal' depends on axioms: [propext, Quot.sound]
+'AlephMonster.Arithmetic.int_no_inv_two' depends on axioms: [propext, Quot.sound]
+'AlephMonster.Arithmetic.rat_inv_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.residual_intCast_empty' depends on axioms: [propext, Quot.sound]
+'AlephMonster.Arithmetic.rat_neg_one_ne_one' depends on axioms: [propext, Quot.sound]
+'AlephMonster.Arithmetic.rat_neg_one_mul_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.rat_add_inv_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.int_mul_eq_zero' depends on axioms: [propext]
+'AlephMonster.Arithmetic.rat_mul_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.rat_mul_inv_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.rat_no_sqrt_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.rat_localization_universal_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.rat_localization_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.additive_map_zero' depends on axioms: [propext]
+'AlephMonster.Arithmetic.ringHom_intCast_inv_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.natIntExtension_missed_neg_one' depends on axioms: [propext, Quot.sound]
+'AlephMonster.Arithmetic.natCast_not_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.intRatExtension_missed_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.intCast_not_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.AddCommGroup.add_add_add_comm' does not depend on any axioms
+'AlephMonster.Arithmetic.AddCommGroup.neg_zero' does not depend on any axioms
+'AlephMonster.Arithmetic.AddCommGroup.add_add_add_neg_cancel' does not depend on any axioms
+'AlephMonster.Arithmetic.additive_map_zero_of' does not depend on any axioms
+'AlephMonster.Arithmetic.IntPairs.mk_eq_mk' depends on axioms: [propext, Quot.sound]
+'AlephMonster.Arithmetic.IntPairs.add_mk' depends on axioms: [propext, Quot.sound]
+'AlephMonster.Arithmetic.IntPairs.neg_mk' depends on axioms: [propext, Quot.sound]
+'AlephMonster.Arithmetic.intPairs_grothendieck_universal' depends on axioms: [propext, Quot.sound]
+'AlephMonster.Arithmetic.intPairsToInt_mk' depends on axioms: [propext, Quot.sound]
+'AlephMonster.Arithmetic.intToIntPairs_intPairsToInt' depends on axioms: [propext, Quot.sound]
+'AlephMonster.Arithmetic.intPairsToInt_intToIntPairs' depends on axioms: [propext, Quot.sound]
+'AlephMonster.Arithmetic.intPairsToInt_add' depends on axioms: [propext, Quot.sound]
+'AlephMonster.Arithmetic.natIntPairsExtension_missed' depends on axioms: [propext, Quot.sound]
+'AlephMonster.Arithmetic.intPairs_ofNat_not_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.RatPairs.mk_eq_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.RatPairs.add_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.RatPairs.mul_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.RatPairs.neg_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.ringHom_ratPairs_inv_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.ratPairs_localization_universal_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AlephMonster.Arithmetic.ratPairsToRat_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.ratToRatPairs_ratPairsToRat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.ratPairsToRat_ratToRatPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.ratPairsToRat_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.ratPairsToRat_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.intRatPairsExtension_missed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.ratPairs_ofInt_not_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Arithmetic.Nat.toNatC_toNat' does not depend on any axioms
+'AlephMonster.Arithmetic.NatC.toNat_toNatC' does not depend on any axioms
+'AlephMonster.EulerCore.QGauss.i_mul_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.EulerCore.QGauss.neg_one_ne_one' depends on axioms: [propext, Quot.sound]
+'AlephMonster.EulerCore.QGauss.neg_one_mul_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.EulerCore.QGauss.residual_inl_empty' depends on axioms: [propext, Quot.sound]
+'AlephMonster.EulerCore.QGauss.snd_not_factors_fst' depends on axioms: [propext, Quot.sound]
+'AlephMonster.EulerCore.QGauss.rat_sq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.EulerCore.QGauss.rat_sum_sq_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.EulerCore.QGauss.mul_inv_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.EulerCore.QGauss.mul_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.EulerCore.QGauss.eq_inl_add_inl_mul_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.EulerCore.QGauss.qgauss_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.EulerCore.qgauss_scalarLine_eq_inl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.EulerCore.EulerTerm.exp_iPi_add_self' does not depend on any axioms
+'AlephMonster.EulerCore.EulerTerm.exp_iPi_ne_one' does not depend on any axioms
+'AlephMonster.EulerCore.EulerTerm.exp_iPi_add_one_eq_zero' does not depend on any axioms
 'AlephMonster.EulerCore.EulerTerm.euler_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.EulerCore.paritySign_add' depends on axioms: [propext, Quot.sound]
+'AlephMonster.EulerCore.ratQGaussExtension_missed_i' depends on axioms: [propext, Quot.sound]
+'AlephMonster.EulerCore.inl_not_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.ToyGriess.toQuad_sum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.ToyGriess.toQuad_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.ToyGriess.toQuad_surjective_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -327,10 +757,43 @@ build exit:0
 'AlephMonster.ToyGriess.permCycle132_aut' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.ToyGriess.perms_aut' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.ToyGriess.perms_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.S3.all_length' does not depend on any axioms
+'AlephMonster.ToyGriess.S3.mem_all' depends on axioms: [propext]
+'AlephMonster.ToyGriess.S3.mul_assoc' does not depend on any axioms
+'AlephMonster.ToyGriess.S3.one_mul' does not depend on any axioms
+'AlephMonster.ToyGriess.S3.mul_one' does not depend on any axioms
+'AlephMonster.ToyGriess.S3.inv_mul' does not depend on any axioms
+'AlephMonster.ToyGriess.S3.mul_inv' does not depend on any axioms
+'AlephMonster.ToyGriess.s3Act_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.s3Act_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.s3Act_injective_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.s3Act_aut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.s3Act_mem_perms' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.ToyGriess.fixed_by_perms_iff_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.ToyGriess.fixed_by_perms_iff_smul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.isToyAut_fixed_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.fixed_by_all_aut_iff_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.fixed_by_all_aut_iff_smul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.fixed_by_all_aut_iff_fixed_by_perms' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.ToyGriess.scalar_line_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.ToyGriess.toy_griess_package' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.forgetScalar_eq_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.liftScalar_eq_smul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.forgetScalar_liftScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.scalar_sectionRetraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.liftScalar_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.forgetScalar_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.reynoldsProjector_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.s3Average_eq_reynoldsProjector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.reynoldsProjector_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.fixed_by_s3Act_iff_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.lift_forget_fixed_iff_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.lift_forget_fixed_iff_s3_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.lift_forget_fixed_iff_aut_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.residual_forgetScalar_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.reynolds_roundtrip_residual_or_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.forgetScalar_residual_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.ToyGriess.scalarCoord_forget_residual' depends on axioms: [propext, Quot.sound]
 'AlephMonster.Rivals.mulSplit_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.Rivals.mulDual_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.Rivals.mulSplit_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -428,11 +891,42 @@ build exit:0
 'AlephMonster.MetaSynthesis.stageRegistry_all_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlephMonster.MetaSynthesis.engine_tier2_tier3_reference' does not depend on any axioms
 'AlephMonster.MetaSynthesis.openStages_length' does not depend on any axioms
-'AlephMonster.Arithmetic.NNO.induction' does not depend on any axioms
-'AlephMonster.Arithmetic.NNO.s_ne_z' does not depend on any axioms
-'AlephMonster.Arithmetic.NNO.s_injective' does not depend on any axioms
-'AlephMonster.Arithmetic.int_grothendieck_universal' depends on axioms: [propext, Quot.sound]
-'AlephMonster.Arithmetic.rat_no_sqrt_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-'AlephMonster.EulerCore.QGauss.i_mul_i' depends on axioms: [propext, Classical.choice, Quot.sound]
-'AlephMonster.EulerCore.QGauss.qgauss_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
-audit exit:0
+'AlephMonster.MetaSynthesis.tierTable_length' does not depend on any axioms
+'AlephMonster.MetaSynthesis.completion_instances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.MetaSynthesis.completionInstanceRefs_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.LiftForget.injective_of_section' does not depend on any axioms
+'AlephMonster.LiftForget.surjective_of_retraction' does not depend on any axioms
+'AlephMonster.LiftForget.bijective_of_mutual_inverse' does not depend on any axioms
+'AlephMonster.LiftForget.forget_after_lift_id' does not depend on any axioms
+'AlephMonster.LiftForget.lift_after_forget_not_id' depends on axioms: [propext]
+'AlephMonster.LiftForget.forgetBoolUnit_nonunique_lifts' does not depend on any axioms
+'AlephMonster.LiftForget.fst_nonunique_lifts' does not depend on any axioms
+'AlephMonster.RoundTrip.fu_compose' does not depend on any axioms
+'AlephMonster.RoundTrip.uf_compose' does not depend on any axioms
+'AlephMonster.RoundTrip.uf_compose_iff' does not depend on any axioms
+'AlephMonster.RoundTrip.uf_iff_injective' does not depend on any axioms
+'AlephMonster.RoundTrip.factors_iff_fiberConstant' does not depend on any axioms
+'AlephMonster.RoundTrip.collision_blocks_factors' does not depend on any axioms
+'AlephMonster.RoundTrip.collision_blocks_uf' does not depend on any axioms
+'AlephMonster.RoundTrip.uniqueLift_of_inverse' does not depend on any axioms
+'AlephMonster.RoundTrip.unpack_pack' does not depend on any axioms
+'AlephMonster.RoundTrip.pack_unpack' does not depend on any axioms
+'AlephMonster.RoundTrip.notOnto_uf' does not depend on any axioms
+'AlephMonster.RoundTrip.notOnto_not_fu' does not depend on any axioms
+'AlephMonster.Scalars.neg_one_ne_one_rat' depends on axioms: [propext, Quot.sound]
+'AlephMonster.Scalars.neg_one_mul_neg_one_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Scalars.add_inv_unique_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Scalars.rat_mul_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Scalars.scalar_line_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Scalars.scalar_line_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Scalars.scalar_line_mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Scalars.scalar_line_mul_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Scalars.scalar_line_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlephMonster.Scalars.euler_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== lake build (Lean 4.33.0, toolchain-overridden copy) — exit 0, tail ===
+info: AlephMonster/Audit.lean:460:0: 'AlephMonster.Scalars.scalar_line_mul_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:461:0: 'AlephMonster.Scalars.scalar_line_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:462:0: 'AlephMonster.Scalars.euler_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [16/17] Built AlephMonster (2.6s)
+Build completed successfully (17 jobs).
