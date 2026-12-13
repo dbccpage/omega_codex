@@ -1,5 +1,25 @@
 # Verification receipt — piece 1 (003 → Discovery)
 
+> **Superseded statements (PR #1274 review remediation, 2026-12-13,
+> staged, not pushed).** Historical sections below stand as written
+> at their dates; where they conflict with this banner and the final
+> remediation section, the latter govern: (a) pieces 1+2 **are**
+> pushed, PR #1274 head `e606f590` pre-remediation — "piece 2 not
+> pushed / push blocked" is stale; (b) ledger is **117 rows**, 110/130
+> statement-level (full notes fetched; re-fetched this remediation),
+> 080/090 still headline-fenced; (c) toolchain pin is known:
+> `leanprover/lean4:v4.33.0` in both `lean-toolchain` and
+> `fm/lean/lean-toolchain` (review-supplied, not fetched here),
+> checked under 4.35.0 per Jeremy's instruction, pin compatibility
+> **unverified**, pins unchanged here, separate toolchain-upgrade PR
+> recommended — "pin not verified / still unverified" below now means
+> compatibility unverified, not pin unknown; (d) boundary exact form
+> `Factors ↔ Recoverable ∧ (Nonempty R → Nonempty Q)`, `Nonempty Q`
+> sufficient not necessary (`X=R=Q=∅`); (e) width iff scoped to
+> constant-report specialization; (f) `Aleph.Refinement`
+> `Joint`/`joint_eq_iff`/`joint_adequate` and `fin_pigeonhole` reused — Discovery is
+> bridges between owners, not a parallel foundation.
+
 AuthorityEffect: None. Base `cf80c893245e0de65906f4d519d406d766444569`
 (verified as main HEAD via `list_commits` before fetch).
 
@@ -148,3 +168,91 @@ Piece-1 `controls_fiber.py` re-run: 6,277 passed.
    NOTES_020_130.md), incl. first listing of 080/090.
 3. Repo toolchain pin + `lake build` + import-boundary check.
 4. Owner check beyond 39-file baseline before promotion.
+
+## Ledger upgrade receipt (fetch-repair round 2, 2026-12-13)
+
+Local-only; no GitHub requests, no push, no Lean edits.
+AuthorityEffect: None. Parent fetch-repair obtained at `cf80c893`:
+parent README; 110/120/130 full notes; 020/030/040/050/060/070
+README+claim ledger; 100 runner + checks listing. 080 listing hit
+429; 080/090 bodies not obtained, rows headline+fence.
+
+`CLAIM_LEDGER.tsv` 102 → 117 rows (15 suffixed splits; per-paper and
+corrections in NOTES_020_130.md round-2 section). By type:
+finite-core 50, analytic-Term-priced 54, external 6, open 7.
+TSV validated 8 columns, no tabs/newlines inside fields (script
+assert). BX-01 re-attributed to 130/PO-023 boundary on explicit
+fetched text. B110-04/B130-03 comparison verdicts recorded in row
+notes: substrate agreement, statement gaps listed, not transcription.
+
+Controls re-run in this directory: see delivery report for counts
+(`controls_fiber.py`, `controls_width.py`). Not run: Lean build,
+100 suite, 130 simulator, any fetched package suite.
+
+## PR #1274 review remediation receipt (2026-12-13, staged, not pushed)
+
+AuthorityEffect: None. Docs/ledger only in this slice; Lean and
+controls edited by siblings (assumed final state: `fin_pigeonhole`
+reused, `Aleph.Refinement` `Joint` reused, exact boundary theorem
+`Factors ↔ Recoverable ∧ (Nonempty R → Nonempty Q)`, four-machine
+example mechanized, complete axiom audit in `AXIOM_AUDIT.txt`).
+
+Fetched this remediation (GitHub `get_file_contents`, no 429):
+110 `set_theoretic_fiber_descent.md` full note (8,510 chars),
+130 `stop_bit_fiber_collisions.md` full note (5,657 chars),
+`Discovery/TransformationDescent.lean` declarations
+(`Adequate`/`Descends`/`adequate_iff_quotient`/`projected_commutes`/
+`projected_comp`/`representative_counterexample`),
+`0.2.1.3.0.FiniteReportWidth.lean` headline declarations
+(`Anomalon.FiniteReports.Proper`/`Faithful`/`faithful_iff_proper`/
+`MinimumReportWidth`). Supplied, not fetched here (labelled as such
+in ledger/docs): repo toolchain pins `leanprover/lean4:v4.33.0` in
+both `lean-toolchain` and `fm/lean/lean-toolchain`;
+`Math/WitnessedDifference/Descent.lean` split-surjective receipts
+(via 110 manuscript); `Aleph.Refinement` `Joint`/`joint_eq_iff`/`joint_adequate`
+existence; sibling Lean/controls final state above.
+
+Toolchain: checked Lean 4.35.0 per Jeremy's instruction against repo
+pin v4.33.0 (both toolchain files); **pin compatibility unverified**
+(no 4.33.0 build run in this campaign); recommendation: separate
+toolchain-upgrade PR; pins unchanged in PR #1274. `lake build`,
+import-boundary checker, repo CI still not run (fence unchanged).
+
+Boundary prose corrected everywhere it appears: `Nonempty Q`
+sufficient, not necessary; exact condition `Factors pi need ↔
+Recoverable pi need ∧ (Nonempty R → Nonempty Q)`; necessity
+counterexample `X = R = Q = ∅`; failure case `X = ∅, R = Unit, Q = ∅`.
+
+Width scope corrected: fiber-width iff = constant-report
+specialization only; general sufficiency and `FiniteReportWidth`
+bridge are next-slice obligations (PLACEMENT.md queue).
+
+Ledger: 117 rows preserved, 110/130 rows amended in place
+(B110-01/01b/01c/01d/02/03/04, B130-01/01b/02/03) with manuscript
+statements (six predicates; four-machine carrier, two obstructed
+fibers, ≥4 realized values, one side bit sufficient on that carrier)
+and implemented-vs-outstanding distinguished per row. TSV revalidated
+8 columns, no tabs/newlines in fields.
+
+### Control counts (run in this remediation, 2026-12-13)
+
+Exact int/Fraction, no floats; classes E = finite exhaustive,
+W = executable witness, S = arithmetic sanity (supplied, not
+recomputed). Re-verify at push if sibling controls change again;
+historical 6,277 fiber count is superseded. Receipt semantics and
+reconciliation: `CONTROL_COUNTS.md` (sibling).
+
+- `controls_fiber.py`: **6,330 controls, all passed**
+  (E 6,304 / W 25 / S 1; models enumerated 3,796, hypotheses
+  satisfied 449, rejected 842, assertions evaluated 6,330,
+  counterexamples 0, independent decoder comparisons 1,595).
+- `controls_width.py`: **59,434 controls, all passed**
+  (E 59,425 / W 8 / S 1; models enumerated 129,476, hypotheses
+  satisfied 57,240, rejected 69,768, assertions evaluated 59,434,
+  counterexamples 0, independent decoder comparisons 1,753).
+- Axiom audit: `AXIOM_AUDIT.txt`, complete per-declaration audit
+  (63 theorems: FiberDescent 29, FiberWidth 34; axiom-free 28,
+  propext-only 7, Quot.sound-only 3, [propext, Quot.sound] 9,
+  [Classical.choice, Quot.sound] 1,
+  [propext, Classical.choice, Quot.sound] 15). Verified present
+  and recompiled in scratch import layout, exit 0, Lean 4.35.0.

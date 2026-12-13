@@ -22,23 +22,29 @@ Imports exactly `Aleph.Discovery.ObservationalAdequacy` (transitively
 `TransformationDescent`, `0.0.0.0.3.Obstruction`,
 `0.2.4.9.0.InstitutionRecovery`, `1.1.0.0.198.FiniteDistinction`).
 No Mathlib, no Std import in the new file. Namespace
-`Aleph.Discovery.FiberDescent` — Discovery-local pending review; the
-natural canonical homes, if promoted, are `0.0.0.0.3.Obstruction`
-(bridge, composition) and a refinement-order owner that does not yet
-exist in the recovered baseline (join/greatest common coarsening has no
-owner at all — deferred, see queue).
+`Aleph.Discovery.FiberDescent` — Discovery-local pending review.
+CORRECTED (PR #1274 review): a refinement-order owner **exists** —
+`Aleph.Refinement` (`Joint`/`joint_eq_iff`/`joint_adequate`) — it was outside the
+39-file owner-recovery baseline, so "does not yet exist" was a
+baseline-scope artifact, not an estate fact. Discovery's role is
+bridges between existing owners (`Obstruction`, `InstitutionRecovery`,
+`Refinement`, `TransformationDescent`, `Descent.lean`,
+`FiniteReportWidth`), not a parallel foundation; joint is reused from
+`Aleph.Refinement`, and `fin_pigeonhole` is reused for counting.
+(Join/greatest common coarsening remains unowned in the baseline —
+deferred, see queue.)
 
 | Piece | Statement | Joins / extends | Relationship | Verification |
 |---|---|---|---|---|
-| `factors_iff_fiberConstant` | `Factors pi need ↔ FiberConstant pi need` given `Nonempty Q` | bridges `Aleph.Obstruction.Factors` ↔ `InstitutionalReasoning.FiberConstant` | exact bridge (statement-checked) | kernel-checked 4.35.0 |
+| `factors_iff_fiberConstant` | `Factors pi need ↔ FiberConstant pi need` given `Nonempty Q` (**sufficient, not necessary**; exact boundary `Factors ↔ Recoverable ∧ (Nonempty R → Nonempty Q)`, counterexample to necessity `X=R=Q=∅`) | bridges `Aleph.Obstruction.Factors` ↔ `InstitutionalReasoning.FiberConstant` | exact bridge (statement-checked) | kernel-checked 4.35.0 |
 | `fiberConstant_not_factors_empty_demand` | bridge fails without nonempty demand (empty carrier/unit report/empty demand) | boundary for above; cf. owned `empty_source_no_factors` | counterexample | kernel-checked, axiom-free |
 | `no_obstruction_iff_fiberConstant` | no `O` pair anywhere iff fiber constancy | `Aleph.Obstruction.O` | exact | kernel-checked |
-| `Refines`, `joint`, `refines_joint_of_refines_both` | joint = least distinguishing (coarsest) common refinement; kernel-intersection `joint_eq_iff` | new refinement preorder; kernel condition previously owned only as recovery iff (`side_recovery_iff`) | exact; direction checked (least, not greatest) | kernel-checked, axiom-free |
+| `Refines`, joint bridge | joint = least distinguishing (coarsest) common refinement, **reused from `Aleph.Refinement` `Joint`/`joint_eq_iff`/`joint_adequate`**; Discovery states the bridge/kernel form | existing refinement-order owner `Aleph.Refinement` (outside 39-file baseline); kernel condition also owned as recovery iff (`side_recovery_iff`) | exact; direction checked (least, not greatest) | kernel-checked, axiom-free |
 | `obstruction_of_refines`, `factors_of_refines` | obstruction persists under coarsening; factorization monotone under refinement | extends `Collision`/`postprocess_obstruction` owners | exact | kernel-checked |
 | `refinement_destroys_obstruction` | converse false (const→id on Bool) | fence for above | counterexample | kernel-checked, axiom-free |
 | `factors_joint_demand`, composition laws | joint-with-demand repair; demand/report post-composition | `Factors` calculus (previously unnamed) | exact | kernel-checked, axiom-free |
 | `obstructionIn` + sound/complete | decidable exhaustive checker over listed carrier; fires on stop-bit, clean on identity | finite checker for 100 verification suite / 130 fixtures | exact for listed pairs | kernel-checked + `decide` cases |
-| `exists_collision_of_report_fin_succ`, `stop_bit_obstruction`, `stop_bit_sharp`, `one_bit_side_insufficient` | pigeonhole `Fin (n+1) → Fin n`; injective demand obstructed; sharp at `n → n`; one Bool side bit insufficient on `Fin 3` | 130 stop-bit finite core; uses owned `dedupList`/`classCount` counting | exact finite core; 130 manuscript itself unfetched (fence) | kernel-checked |
+| `exists_collision_of_report_fin_succ`, `stop_bit_obstruction`, `stop_bit_sharp`, `one_bit_side_insufficient` | pigeonhole `Fin (n+1) → Fin n`; injective demand obstructed; sharp at `n → n`; one Bool side bit insufficient on `Fin 3` | 130 stop-bit finite core; `fin_pigeonhole` owner reused, plus owned `dedupList`/`classCount` counting | exact finite core; 130 manuscript itself unfetched (fence) | kernel-checked |
 
 What piece 1 does **not** establish: any analytic theorem of 010
 (defect bounds Thm 5.1, quotient observability constant `K` Thm 7.9
@@ -113,9 +119,9 @@ staged tree is ready to update PR #1274 when the limit clears.
 | `realized_bijective_subtype`, `realized_bijective_image` | three realized-image presentations bijective | bridges `Obstruction.RealizedReportFiber`, `InstitutionalReasoning.Image`, subtype image (five presentations, three bridged) | exact bridge | kernel-checked 4.35.0 |
 | `recoverable_iff_realized_decode`, `factors_iff_recoverable_of_nonempty_*`, `recoverable_not_factors_empty_demand` | total vs realized decoder coincide iff default demand value exists | `Factors`/`Recoverable` boundary | exact + counterexample | kernel-checked |
 | `recoverable_joint_iff`, `factors_joint_iff`, `exists_bool_side_separates_pair` | side repair kernel criterion; local one-bit separation | extends `side_recovery_iff` to joint form | exact | kernel-checked |
-| `fiber_list_length_le_of_side_fin`, `exists_side_fin_const_iff` | fiber-width necessity; constant width iff `m ≤ k ∧ (m=0 → k=0)` | stop-bit counting; empty boundary refutes naive `m ≤ k` | exact + boundary | kernel-checked |
+| `fiber_list_length_le_of_side_fin`, `exists_side_fin_const_iff` | fiber-width **necessity** (general report); width **iff scoped to constant-report specialization**: `m ≤ k ∧ (m=0 → k=0)` | stop-bit counting; empty boundary refutes naive `m ≤ k`; general sufficiency + `FiniteReportWidth` bridge = next slice, not established | exact + boundary, scoped | kernel-checked |
 | `collisionPairs` + zero/pos/le/stop-bit/identity/nil | ordered obstructed-pair counting tied to checker | 100/130 checker infrastructure | exact for listed pairs | kernel-checked + decide |
-| `kernel_eq_of_refines_antisymm`, `factors_iff_refines`, `jointFamily` universal property + empty boundary | refinement order completion | piece-1 `Refines`/`joint` | exact; least-distinguishing direction checked | kernel-checked |
+| `kernel_eq_of_refines_antisymm`, `factors_iff_refines`, `jointFamily` universal property + empty boundary | refinement-order bridges | `Aleph.Refinement` `Joint`/`joint_eq_iff`/`joint_adequate` (reused) + piece-1 `Refines` bridge | exact; least-distinguishing direction checked | kernel-checked |
 
 What piece 2 does **not** establish: any 110/130 manuscript statement
 as written, witness-construction costs, undecidability transport
@@ -132,3 +138,68 @@ two realized-image presentations (`Anomalon.Reports.FibreQuot`,
 2. Piece 4: 020 countermodels + 050 cycle fixtures; 030/040 priced.
 3. Piece 5: 070 finite counterexamples; 010 Thm 5.16 certificate.
 4. Piece 6: 080/090/100/120 after claim split; analytic Terms closure.
+
+
+## Ledger upgrade (fetch-repair round 2, 2026-12-13)
+
+Fetch-status statements above are superseded where they say
+020–130 bodies unfetched / statement-level ledger owed / piece 2
+unpushed: pieces 1+2 pushed (PR #1274 at `e606f590`); parent
+fetch-repair then obtained parent README, 110/120/130 full notes,
+020/030/040/050/060/070 README+claim ledger, 100 runner+checks
+listing at `cf80c893`. 080 listing hit 429; 080/090 bodies not
+obtained. Ledger upgraded locally 102→117 rows (see
+NOTES_020_130.md round 2); this upgrade is not yet pushed.
+Placement proposals unchanged except B050-05/B100-01/BX-01/
+B110-04/B130-03 row wording. Queue head now: push ledger upgrade;
+080/090 fetch when limit clears; manuscript fetch for fragment
+rows absent from claim ledgers; then piece 3 (060) on fetched
+PO001 claims. 110/130 FiberWidth remains reconstruction with
+substrate agreement and listed statement gaps, not transcription.
+
+## PR #1274 review remediation (2026-12-13, staged, not pushed)
+
+AuthorityEffect: None. Supersedes stale statements above where they
+conflict (fetch status, "piece 2 unpushed", refinement owner absent,
+width-iff scope, boundary necessity, toolchain pin unknown):
+
+- Both pieces are in PR #1274 (head `e606f590` pre-remediation);
+  ledger is 117 rows with 110/130 statement-level rows amended
+  in place (implemented vs outstanding distinguished per row).
+- **Owners, not parallel foundation.** Refinement order:
+  `Aleph.Refinement` `Joint`/`joint_eq_iff`/`joint_adequate` reused. Counting:
+  `fin_pigeonhole` reused. 110 descent: `TransformationDescent`
+  `Adequate`/`Descends`/`adequate_iff_quotient`/`projected_commutes`/
+  `projected_comp`/`representative_counterexample` (declarations
+  fetched this remediation) plus `Math/WitnessedDifference/Descent.lean`
+  split-surjective owner (`function_descends_iff_fiber_constant`,
+  `factor_unique_of_surjective`; manuscript-supplied receipt, file not
+  re-fetched). Section-free Theorem 1 total-map iff, Theorem 2
+  selected-map iff as written, Proposition 3, and the six-predicate
+  separation table remain outstanding (B110-01/01b/01c/01d).
+- **130:** four-machine carrier mechanized (sibling): two obstructed
+  fibers (`h=1` Completed/Refused, `h=0` Cyclic/Productive), ≥4
+  realized values for any sufficient report, one side bit beyond `h`
+  sufficient on this carrier only. Machine semantics, witness costs,
+  coarsest-report universal property, silent-cycle countermodel
+  outstanding (B130-01/01b/02). Undecidability transport open (BX-01).
+- **Boundary:** exact condition `Factors pi need ↔ Recoverable pi
+  need ∧ (Nonempty R → Nonempty Q)`. `Nonempty Q` sufficient, not
+  necessary (`X=R=Q=∅` counterexample); `X=∅, R=Unit, Q=∅` is the
+  failure case.
+- **Width scope:** iff = constant-report specialization only.
+  Next-slice obligations, in order: (1) general fiber-width
+  sufficiency for arbitrary reports; (2) bridge to
+  `0.2.1.3.0.FiniteReportWidth` `Anomalon.FiniteReports`
+  (`Proper edge report := ∀ a b, edge a b → report a ≠ report b`;
+  `Faithful` = per-edge Bool decoder; `faithful_iff_proper`
+  `[DecidableEq R]`; `MinimumReportWidth edge width` = realized
+  `Fin width` faithful report + minimality — declarations fetched
+  this remediation), edge := demand-differing/collision pairs.
+- **Toolchain:** repo pins `leanprover/lean4:v4.33.0` in both
+  `lean-toolchain` and `fm/lean/lean-toolchain` (review-supplied, not
+  fetched here); checked 4.35.0 per Jeremy's instruction; pin
+  compatibility unverified; recommend a separate toolchain-upgrade
+  PR, pins unchanged in this PR.
+- Axiom audit: complete audit in `AXIOM_AUDIT.txt` (sibling).
+  Control counts: RECEIPT.md placeholder, sibling supplies.

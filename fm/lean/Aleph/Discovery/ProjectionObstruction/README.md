@@ -3,17 +3,96 @@
 AuthorityEffect: None. Piece-by-piece build-out of
 `atlas/papers/003_projection_obstruction` (010–130) in
 `fm/lean/Aleph/Discovery/`, then placement into Aleph. Manuscripts are
-not modified by this campaign.
+not modified by this campaign. Discovery here is **bridges between
+existing owners** (`Aleph.Obstruction.Factors`,
+`InstitutionalReasoning.FiberConstant`/`Recoverable`,
+`Aleph.Refinement` `Joint`/`joint_eq_iff`/`joint_adequate`,
+`Discovery.TransformationDescent`, `Math/WitnessedDifference/Descent.lean`,
+`0.2.1.3.0.FiniteReportWidth`), not a parallel foundation: the
+refinement-order owner exists (`Aleph.Refinement`), and the
+`fin_pigeonhole` counting owner is reused, not re-proved.
 
 Piece 1: `../FiberDescent.lean` (finite fiber/report core) +
-`CLAIM_LEDGER.tsv` (100 rows; 010 statement-level, 020–130
-headline-level fenced) + `PLACEMENT.md` (where each piece fits, ordered
-queue) + `RECEIPT.md` (commands, versions, fences) +
-`controls_fiber.py` (exact controls) + `OWNER_RECOVERY.md`,
-`NOTES_010.md`, `NOTES_020_130.md` (inventory working notes).
+`CLAIM_LEDGER.tsv` + `PLACEMENT.md` + `RECEIPT.md` +
+`controls_fiber.py` + `OWNER_RECOVERY.md`, `NOTES_010.md`,
+`NOTES_020_130.md`. Piece 2: `../FiberWidth.lean` (110/130 finite
+residue reconstruction: realized-image bridges, fiber-width necessity,
+constant-report width iff, collision counting, four-machine carrier
+example) + `controls_width.py`. **Both pieces are in PR #1274**
+(head `e606f590` before this remediation; earlier "piece 2 not
+pushed" statements are superseded — see RECEIPT.md).
 
-Piece 2: `../FiberWidth.lean` (110/130 finite residue reconstruction:
-realized-image bridges, fiber-width iff, collision counting) +
-`controls_width.py`. Fetch-repair for 020–130 hit a GitHub 429 hard
-stop after directory listings; statement-level ledger still owed and
-piece 2 staged locally pending push to PR #1274 (see RECEIPT.md).
+Ledger: 117 rows. 010 statement-level; 110/120/130 full-note
+statement-level; 020/030/040/050/060/070 claim-ledger statement-level;
+100 runner-level; 080/090 headline-level fenced (bodies not obtained,
+429). Ledger upgrade + this remediation are staged locally, not yet
+pushed.
+
+Scope fences (PR #1274 review remediation):
+
+- **Fiber-width iff is the constant-report specialization only**
+  (constant report, demand realizes `m` values, side into `Fin k`:
+  repair iff `m ≤ k ∧ (m = 0 → k = 0)`). For arbitrary reports only
+  necessity is proved. General sufficiency (side into `Fin k`,
+  `k ≥` max distinct demand values per fiber, repairs) and the bridge
+  to `FiniteReportWidth` (`Proper`/`Faithful`/`MinimumReportWidth`)
+  are next-slice obligations.
+- **Exact boundary:** `Factors pi need ↔ Recoverable pi need ∧
+  (Nonempty R → Nonempty Q)` (`pi : X → R`, `need : X → Q`).
+  `Nonempty Q` is sufficient, **not necessary**: at `X = R = Q = ∅`,
+  `Factors` and `Recoverable` both hold with `Nonempty Q` false.
+  Failure case: `X = ∅, R = Unit, Q = ∅` — `Recoverable` holds,
+  `Factors` fails.
+- **130 four-machine carrier:** two obstructed fibers
+  (`h = 1`: Completed/Refused; `h = 0`: Cyclic/Productive), any
+  sufficient report realizes ≥ 4 values, and one side bit beyond `h`
+  is sufficient **on this carrier** (two-bit tag) — not a general
+  one-bit repair. Machine semantics, witness costs, and the
+  silent-cycle countermodel remain outstanding (ledger B130-01/02).
+- **110 six predicates** (escape, descent failure, projected motion,
+  composition defect, literal invariance, observational zero) are
+  ledgered statement-level (B110-01d); the separation table is not
+  mechanized in Discovery. Adjacent owners:
+  `TransformationDescent.adequate_iff_quotient`, `projected_comp`,
+  `representative_counterexample`; split-surjective descent owner is
+  `Math/WitnessedDifference/Descent.lean` (manuscript receipt).
+- **Toolchain:** repo pins `leanprover/lean4:v4.33.0` in both
+  `lean-toolchain` and `fm/lean/lean-toolchain` (review-supplied);
+  this campaign checked under Lean 4.35.0 per Jeremy's instruction.
+  Pin compatibility is **unverified**; pins are unchanged here and a
+  separate toolchain-upgrade PR is recommended. See RECEIPT.md.
+
+Control counts: `controls_fiber.py` 6,330 and `controls_width.py`
+59,434, all passed (by evidence class in RECEIPT.md; re-verify at
+push).
+
+PR #1274 review remediation (Lean items, staged, not pushed):
+`../FiberDescent.lean` now imports the owners
+`Aleph.«0.0.0.0.4.Refinement»` (`Joint`, `joint_adequate`,
+`joint_eq_iff`; local `joint` copy removed) and
+`Aleph.«0.1.5.0.0.ReportCapacity»`
+(`exists_collision_of_report_fin_succ` is a wrapper of
+`Aleph.ReportCapacity.fin_pigeonhole`, no Classical reproof).
+`../FiberWidth.lean` gains the exact total-decoder boundary
+`factors_iff_recoverable_and_nonempty_of_nonempty_report`
+(`Factors p q ↔ Recoverable p q ∧ (Nonempty R → Nonempty Q)`;
+`Nonempty Q` sufficient, not necessary) and the four-machine
+stop-bit example (§5). Complete `#print axioms` audit blocks in
+both files; output in `AXIOM_AUDIT.txt`.
+
+Build target choice: staged `../../Aleph.lean` (fetched
+`fm/lean/Aleph.lean`, blob SHA
+`d437ab1c546beac8ce3b0e43b8b73b76b90bbf7d`) plus exactly two import
+lines after `Aleph.Discovery.PartitionAppendObstruction`:
+`Aleph.Discovery.FiberDescent`, `Aleph.Discovery.FiberWidth`.
+Evidence: fetched `Aleph.lean` already imports
+`Aleph.Discovery.ObservationalAdequacy` and
+`Aleph.Discovery.PartitionAppendObstruction` (lines 141–142);
+`Aleph.Discovery.TransformationDescent` is not imported directly
+(it enters transitively via both). FiberDescent's other imports,
+`0.0.0.0.4.Refinement` (line 6) and `0.1.5.0.0.ReportCapacity`
+(line 34), are already in the aggregate import surface, so the two
+new lines add no new owner surface. Fence: full `Aleph.lean`
+(514 lines, ~500 imports) was not compiled; the Discovery
+dependency chain was compiled file-by-file in a scratch layout
+mirroring `fm/lean/` (see `AXIOM_AUDIT.txt` header).

@@ -1,5 +1,33 @@
 # Aleph owner map (statement level) — Discovery expansion, papers 010/110/130 residue
 
+> **PR #1274 review correction (2026-12-13, staged).** The 39-file
+> baseline below is a subset; three "gap/absent" conclusions are
+> superseded and must not be cited as estate facts:
+> (1) A refinement-order owner **exists**: `Aleph.Refinement`
+> (`Joint`/`joint_eq_iff`/`joint_adequate`, review-supplied; outside the baseline).
+> §4.1/§4.5 "no named joint / no packaged refinement order" describe
+> the baseline only; remediation reuses `Joint`/`joint_eq_iff`/`joint_adequate`.
+> Discovery is bridges between owners, not a parallel foundation.
+> (2) `fin_pigeonhole` (§1.8/§4.3) is the counting owner and is
+> **reused**, not re-proved. (3) 110/130 manuscripts are now fetched
+> statement-level (full notes re-fetched this remediation);
+> `TransformationDescent` owners for 110 are `adequate_iff_quotient`,
+> `projected_commutes`, `projected_comp`,
+> `representative_counterexample` (declarations fetched), and the
+> split-surjective descent owner is
+> `Math/WitnessedDifference/Descent.lean`
+> (`function_descends_iff_fiber_constant` under a supplied section,
+> `factor_unique_of_surjective`; manuscript-supplied receipt, not
+> re-fetched). Exact decoder boundary (§4.2 corrected):
+> `Factors ↔ Recoverable ∧ (Nonempty R → Nonempty Q)`; `Nonempty Q`
+> sufficient, not necessary (`X=R=Q=∅`). Width iff (§4.3) is
+> constant-report specialization only; general sufficiency +
+> `FiniteReportWidth` `Proper`/`Faithful`/`MinimumReportWidth` bridge
+> are next-slice obligations. Toolchain: repo pins
+> `leanprover/lean4:v4.33.0` (both `lean-toolchain` files,
+> review-supplied); checked 4.35.0 per Jeremy; pin compatibility
+> unverified; separate upgrade PR recommended, pins unchanged here.
+
 Base: `main cf80c893`, `dbccpage/omega_codex`. AuthorityEffect: None.
 No GitHub calls made (429 hard stop respected).
 
@@ -439,7 +467,7 @@ indexed profile demand (`profile_fiber_constant_iff`), profile relation
 transformation profile report (`behavioralProfile` + `profile_eq_iff` +
 `profile_recoverable_from_adequate`), trivial `joint_report_sufficient (r, d)`,
 pair-demand descent splitting (`pair_descends_iff`).
-**Gap:** no named joint-report construction for two arbitrary reports with its
+**Gap (baseline only — superseded, see banner: `Aleph.Refinement` `Joint`/`joint_eq_iff`/`joint_adequate` exists and is reused):** no named joint-report construction in the 39 files for two arbitrary reports with its
 universal property in Obstruction terms:
 `ker (fun x => (pi₁ x, pi₂ x)) = ker pi₁ ∩ ker pi₂`, and
 `(∀ a b, rho a = rho b → pi₁ a = pi₁ b) ∧ (… pi₂ …) ↔ ∀ a b, rho a = rho b → (pi₁ a, pi₂ a) = (pi₁ b, pi₂ b)`,
@@ -465,11 +493,12 @@ Exists (realized image, unconditional): `realized_fiber_decode_iff`,
 `canonical_readout_iff` (mutual translation, arbitrary A).
 **Gap:** the general total-decoder boundary is not packaged:
 `Factors pi need → FiberConstant pi need` is not even a named lemma
-(only contrapositive via O, and D/Nat versions); converse
-`FiberConstant pi need → Factors pi need` holds classically iff a default
-answer exists — sufficient: `Nonempty Q`, or `Nonempty X` (then `need x₀`
-inhabits Q) — and **fails exactly at empty source + nonempty report type +
-empty answer type** (witnessed only by the concrete `empty_source_no_factors`:
+(only contrapositive via O, and D/Nat versions); converse boundary, exact form (corrected): `Factors pi need ↔
+Recoverable pi need ∧ (Nonempty R → Nonempty Q)`. `Nonempty Q` (or
+`Nonempty X`, then `need x₀` inhabits Q) is **sufficient, not
+necessary** — counterexample `X = R = Q = ∅` (`Factors`/`Recoverable`
+hold, `Nonempty Q` false). Failure is exactly at empty source +
+nonempty report type + empty answer type (witnessed only by the concrete `empty_source_no_factors`:
 X = Empty, R = Unit, Q = Empty, fiber constancy vacuous). Singleton source:
 no obstruction and Factors holds whenever `need` exists (Q inhabited by its
 value); empty answer type with nonempty source is impossible since `need`
@@ -499,7 +528,7 @@ distinct need values (counterexample: X = Fin 3, pi constant, need = id;
 any `side : Fin 3 → Bool` collides two points with different needs —
 pigeonhole). What is missing and true: (a) local form — a Bool side separating
 one named collision pair (owned only in ObserverResolution/Mirror special forms);
-(b) finite counting form — necessary and sufficient side-code cardinality =
+(b) finite counting form — necessity proved in piece 2, iff only for the constant-report specialization; general sufficiency outstanding (next slice, with `FiniteReportWidth` bridge). Target form: side-code cardinality =
 max over pi-fibers of #distinct need values in the fiber; minimum width
 `⌈log₂⌉` version; (c) collision-pair counting (number of obstructed pairs,
 rounds-to-resolve bound) — only abstract decreasing-budget lemma exists.
@@ -538,7 +567,7 @@ definition + coarsenMap + antisymmetry-up-to-quotient-iso (StageRefinement);
 family-inclusion refinement + SplitsAt + strict chains bounded by |D|
 (Compression); horizon monotonicity + coarsest congruence (FiniteDistinction);
 coarsest adequate objects in three settings (pQ, BehavioralEquiv, stabilized piN).
-**Gap:** no packaged refinement order on reports: named `Refines pi rho :=
+**Gap (baseline only — superseded, see banner: `Aleph.Refinement` is the refinement-order owner):** no packaged refinement order on reports in the 39 files: named `Refines pi rho :=
 ∀ a b, pi a = pi b → rho a = rho b` (or kernel inclusion) with refl/trans,
 antisymmetry up to kernel equality (`SameKernelOn` exists only on D/Nat),
 meet = joint report (§4.1), and **join = greatest common coarsening**

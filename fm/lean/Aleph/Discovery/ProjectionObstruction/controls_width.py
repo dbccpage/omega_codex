@@ -20,11 +20,54 @@ from itertools import product
 
 counts = Counter()
 
+# Receipt semantics (see CONTROL_COUNTS.md for definitions):
+#   models_enumerated: configuration visits at loop levels where an
+#     assertion or hypothesis is evaluated (nested levels and revisits
+#     in distinct sub-loops count separately; one-off named witnesses
+#     outside a loop are not counted). In the width-necessity loop a
+#     model is counted before the repair hypothesis is tested, so
+#     models whose side does not repair are counted too.
+#   hypotheses_satisfied/rejected: the width-necessity antecedent
+#     (side_repairs) evaluated per model; no other loop in this suite
+#     gates an assertion on a hypothesis.
+#   assertions_evaluated: check() calls (the historical TOTAL)
+#   counterexamples_discovered: check() calls whose condition was False
+#     (positive-detection obstruction witnesses are not counterexamples
+#     to the claimed theorems and are not counted here)
+#   independent_decoder_comparisons: assertions comparing two
+#     independent decision procedures (side-repair kernel criterion vs
+#     brute-force decoder existence; brute-force existence vs the
+#     constant-width closed form). Brute force vs a literal expected
+#     value in a named witness is a regression assertion, not counted.
+STATS = {
+    "models_enumerated": 0,
+    "hypotheses_satisfied": 0,
+    "hypotheses_rejected": 0,
+    "assertions_evaluated": 0,
+    "counterexamples_discovered": 0,
+    "independent_decoder_comparisons": 0,
+}
+
 
 def check(cls, cond, label):
     counts[cls] += 1
+    STATS["assertions_evaluated"] += 1
     if not cond:
+        STATS["counterexamples_discovered"] += 1
         raise AssertionError(f"{cls} control failed: {label}")
+
+
+def model(n=1):
+    STATS["models_enumerated"] += n
+
+
+def hypothesis(cond):
+    STATS["hypotheses_satisfied" if cond else "hypotheses_rejected"] += 1
+    return bool(cond)
+
+
+def decoder_comparison(n=1):
+    STATS["independent_decoder_comparisons"] += n
 
 
 def obstructed(pi, need, a, b):
@@ -59,13 +102,16 @@ def decoder_exists(pi, need, carrier, report_values, demand_values):
 carrier = range(3)
 for pi in product(range(2), repeat=3):
     for need in product(range(3), repeat=3):
+        model()
         cp = collision_pairs(pi, need, carrier)
         check("E", (cp == 0) == (not any(
             obstructed(pi, need, a, b) for a in carrier for b in carrier)),
             "collisionPairs zero iff no obstructed pair")
         check("E", cp <= 9, "collisionPairs <= n^2")
         for side in product(range(2), repeat=3):
+            model()
             joint = tuple((pi[a], side[a]) for a in carrier)
+            decoder_comparison()
             check("E", side_repairs(pi, side, need, carrier) == decoder_exists(
                 joint, need, carrier,
                 [(r, s) for r in range(2) for s in range(2)], range(3)),
@@ -80,18 +126,26 @@ for pi in product(range(2), repeat=4):
             default=0)
         for k in (1, 2, 3):
             for side in product(range(k), repeat=4):
-                if side_repairs(pi, side, need, range(4)):
+                # count the model even when the repair hypothesis fails
+                model()
+                if hypothesis(side_repairs(pi, side, need, range(4))):
                     check("E", width <= k, "fiber width <= side cardinality")
 
 # --- E: constant-report width iff, incl. empty boundary m=0 ---
 for m in range(5):
     for k in range(5):
-        exists = any(
-            decoder_exists(
+        model()
+        # enumerate every side (no short-circuit) so the model count
+        # is the full side space, not the prefix up to first success
+        side_results = []
+        for side in product(range(k), repeat=m):
+            model()
+            side_results.append(decoder_exists(
                 tuple((0, side[a]) for a in range(m)),
                 tuple(range(m)), range(m),
-                [(0, s) for s in range(k)], range(m))
-            for side in product(range(k), repeat=m))
+                [(0, s) for s in range(k)], range(m)))
+        exists = any(side_results)
+        decoder_comparison()
         check("E", exists == (m <= k and (m != 0 or k == 0)),
               f"constant width iff m={m} k={k}")
 
@@ -126,3 +180,5 @@ check("S", 2 * 3 == 6, "supplied three-patch I=6 arithmetic (not recomputed)")
 total = sum(counts.values())
 print(f"controls by class: {dict(counts)}")
 print(f"TOTAL {total} controls, all passed")
+for key, value in STATS.items():
+    print(f"receipt {key}={value}")
