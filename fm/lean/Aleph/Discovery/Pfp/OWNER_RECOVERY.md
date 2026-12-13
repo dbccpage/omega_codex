@@ -1,0 +1,66 @@
+# Owner recovery — Discovery/Pfp piece 1
+
+AuthorityEffect: None. Base `cf80c893245e0de65906f4d519d406d766444569`.
+Name match ≠ equivalence: owners below are marked
+**statement-read** (body fetched and declarations compared),
+**ledger-read**, or **name-only** (732-entry Aleph root listing).
+No overlap verdict is claimed for name-only owners.
+
+## Discovery conventions (statement-read)
+
+- `Discovery/TransformationDescent.lean` imports numbered modules
+  (`Aleph.«0.0.0.0.3.Obstruction»`, InstitutionRecovery,
+  FiniteDistinction) and owns `Descends`/`Adequate`/`BehavioralEquiv`,
+  `behavioralEquiv_coarsest`, `adequate_iff_quotient`, `iter`,
+  `bounded_rank_stabilizes`. `ObservationalAdequacy` owns
+  preservation-under-transition, coarsest adequate refinement, and
+  stabilization equivalences (classical dependence quarantined, with
+  a decidable twin). `PartitionAppendObstruction` extends the
+  canonical `Aleph.FiniteReport.IR` namespace — the anti-duplication
+  precedent — and imports `0.8.1.0.7.LastLiteralAppend`.
+- Header style: `/-!` block, pinned source, `AuthorityEffect: None`,
+  prose Terms. `#print axioms` audits trail the headline theorems.
+- Aleph root is flat numbered modules plus `Discovery/`, `Education/`,
+  `Woland/`, `AlephExternal/` subfolders (listing-level), so a
+  `Discovery/Pfp/` subfolder with namespace `Aleph.Discovery.Pfp`
+  follows existing precedent and avoids collision with the concurrent
+  003 expansion at the Discovery root. Education/Woland namespaces
+  were not fetched (fence).
+- Piece-1 Lean is standalone core-only (no Aleph imports): importing
+  numbered owners would require a lake build to verify module
+  resolution, which was not run (see RECEIPT). Compatibility is
+  stated in prose against statement-read owners; wiring imports is a
+  promotion step for Jeremy's review, not silently assumed.
+
+## Topic → owner (evidence level)
+
+| Topic | Owner | Evidence | Residue for 008 |
+|---|---|---|---|
+| Static fidelity / factorization (012 §3A, SW-01) | `1.1.0.0.141.ProposalAdmissionBridge`: `factorization_iff_fiber_constancy`, `equal_report_opposite_decision_no_decoder`, `evaluation_does_not_determine_authorization`, admitted-step replay | statement-read | **Withdrawn as duplicate.** Not restated in piece 1. |
+| Preservation under report/transition; coarsest adequate refinement (016 structural part) | `Discovery/TransformationDescent`, `Discovery/ObservationalAdequacy` | statement-read | Cost/enablement/successor-fibre conditions (016) are a generalization; queue piece. |
+| Authorization adequacy; self-receipt split | `0.0.0.0.5.AuthIncompleteness`: `total_authorization_requires_adequacy`, `split_fiber_blocks_total_authorization`, `self_receipt_blocks_authorization` | statement-read | Coproduct sort separation + packet field independence (piece 1) bind proposal/evidence/authorization sorts; seven-guard predicate (non010 AF-20) not modelled. |
+| Scoped authorization / determination ≠ truth | `1.1.0.0.156.ScopedAuthorization` (`authorization_not_correctness`, `determination_not_truth`, scoped-sound rules) | statement-read (declarations) | Authority-gap prose (non013) largely owned here; ledger rows stay CONDITIONAL pending statement-level diff. |
+| Failure detectors (pfp003, non011) | `1.1.0.0.10.DetectorAdmissionLemmas` (`admits`/`fires`/`soundOn`, calibration tables) | statement-read (declarations) | Host-admission protocol and 4-case calibration record are residue. |
+| Receipts / custody (pfp004) | `1.1.0.0.143.ReceiptAdmission` (licensed iff scope+unique fibres), receipt family (7 files) | statement-read / name-only | Packet-envelope/host inventory claims are implementation residue, mostly NOT_PORTED. |
+| Operads C₁₀ / OP-18 / OP-19 (operads, pfp018) | Operads kernel outside Aleph numbered modules: `experiments/pfp/operads/lean4/PfpOperads.lean` + Moscow consolidated targets named in the operads ledger; no `Operad*` file in Aleph root | ledger-read | **Not duplicated.** Ledger rows EXTERNAL. Licensing: pfp packages state code PolyForm Noncommercial 1.0.0 / text CC BY 4.0 (collection README, statement-read); the Moscow-vs-standalone-Woland licence split is supplied from prior work, not verified in fetched text — no source reused either way. |
+| Woland contracts / recheck | `src/rust/omega_engine/woland_v013/` (listing: Cargo + src/tests), `1.1.0.0.191–196.Woland*`, `Woland/` dir | listing / name-only | v013 bodies not fetched; no contract claims restated. |
+| ℓ¹/cochain obstruction (pfp001, non001–009) | `0.4.1.0.0.IntegerCochains`, `0.4.4.0.14.Cochain`, obstruction family (11 files) | name-only | Finite-exact cores portable CONDITIONAL; Lp/Schatten/spectral/operator-norm claims are analytic Terms, priced separately, never finite-checked by association. |
+| Holonomy (pfp010) | `1.1.0.0.6.CechToHolonomyBridge` | name-only | Pilot/empirical rows NOT_PORTED (010 erratum: prompts named expected results for 36/60 cases). |
+| Local-to-global (pfp015, non004) | JointReports / LGGR family (23 `Lggr*` files), `LocalGlobalObstructionSchema` | name-only | Gluing bijection is standard; PFP packet/integration contract is residue. |
+| Task-bound claims (pfp013) | `0.8.2.2.3.TaskBoundReplay`, `SwarmClaimLedgerContract` | name-only | Scope theorem + countermodel in piece-1 core. |
+| Recursive re-entry / evidence scope / shared fuel (pfp014) | no name-level owner found | listing search | Weakest coverage; first queue candidate after foundations. |
+| Proposal channels (pfp017) | `BinaryChannel` only | name-only | Glyph/logit/attention channels are registered-unexecuted in source; NOT_PORTED until executed evidence exists. |
+| Compression (pfp016) | Discovery adequacy (above) + `0.4.4.0.17.Compression`, `SummarySufficiency` | statement-read / name-only | Exact-cost quotient is the residue. |
+| MUSE-001–004 outputs | `Lggr*` family present; no `ProjectionObstruction*` at Aleph root | listing | Crosswalk discipline reused; no claims imported. |
+
+## Duplication risks honoured
+
+1. Fidelity was not redefined: piece 1 states pipeline preservation
+   for partial steps, which `Adequate`/`Descends` (total transitions
+   on one carrier, report-side) do not state.
+2. The authority firewall was not rebuilt: only sort separation and
+   field independence, with guard predicates and adequacy left to
+   their owners.
+3. C₁₀/OP-18/Woland-recheck were not restated outside their owners.
+4. No parallel runtime: controls implement the Lean constructions
+   directly, exact arithmetic only.
