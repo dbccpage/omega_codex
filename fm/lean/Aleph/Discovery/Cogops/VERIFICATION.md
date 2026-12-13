@@ -37,6 +37,10 @@ AuthorityEffect: None.
   targets), rank differences, erasure panels 2/4, adaptive 3;
   229 balanced capacity + exchange, seven-desk 7/4/3, strategy
   worst-case recursion, masked suffix counts.
+- Paper-extraction check: 229 suffix formula corrected to
+  max(0,k-j) (healthy j=k+1 needs 0; manuscript k-j assumes
+  stopped j≤k); 221 common-license 4 assumes common summary
+  before license known to encoder. Both marked in ledger.
 - Ledger 146 → 147 rows (COG-147 built slice); COG-104/105/109/
   111/112/115 discovery-local → extends-owner, verification
   supplied → kernel-checked/recomputed-piece3. Relationship:
