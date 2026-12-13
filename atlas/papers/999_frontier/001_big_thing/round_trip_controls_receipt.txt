@@ -1,0 +1,20 @@
+F/U independent finite control receipt
+Python 3.13.5; executed exact committed source, git blob b6da4806a2d965b627141480fcf0419201b17281.
+Exit 0.
+map pairs=901; sections=27; upper inverses=27; chains=189; demands=187
+spin factors: 1287 basis-triple checks, n=3..8
+deformed coordinate algebras: 1287 basis-triple checks, n=3..8
+PASS (finite controls only)
+
+Map pairs cover carriers of sizes 0 through 3 and all total maps.
+Demand checks cover Boolean demands on the section pairs.
+Chain checks cover pairs of section edges in the same finite domain.
+Algebra controls check integer/rational basis identities, not a census
+of full automorphism groups at target dimension.
+Lean verification (2026-12-13, review-fix pass): RoundTrip.lean
+compiles standalone and in the AlephMonster Lake project under
+Lean 4.35.0 and 4.33.0, exit 0; all 12 theorems axiom-free
+(no propext/Classical.choice/Quot.sound, no sorryAx). Controls
+above rerun unchanged in the same pass: 901/189/187/1287/1287 PASS.
+Parametric Aut/irreducibility claims remain algebraic argument,
+not kernel certificates.

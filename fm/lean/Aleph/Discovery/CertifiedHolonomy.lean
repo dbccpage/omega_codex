@@ -50,8 +50,7 @@ error (`d1 delta` lies in `C^2`, `im d0` in `C^1`) -- the
 manuscript ledger flags both.  Comparison with piece 4:
 CoveringDescent curvature `K = r_ba*r_cb - r_ca` is multiplicative
 restriction defect; 090 circulation is additive cochain defect.
-Both vanish exactly on flat/exact data; neither is the other
-(witness below).
+Their zero sets are incomparable on the triple carrier (witnesses below).
 
 120 verdict: diag(1,-1) statement exact over Rat; null line is
 its own orthogonal complement and does not split the plane (both
@@ -161,6 +160,21 @@ theorem proj_three_term_boundary :
 
 /-! ## 080 C3: not a best tangent approximation (exact) -/
 
+def d4Sub (x y : D4) : D4 :=
+  ⟨x.a-y.a, x.b-y.b, x.c-y.c, x.d-y.d⟩
+def d4Trace (x : D4) : Rat := x.a+x.b+x.c+x.d
+def d4Abs (x : Rat) : Rat := if 0 ≤ x then x else -x
+def d4L1 (x : D4) : Rat :=
+  d4Abs x.a + d4Abs x.b + d4Abs x.c + d4Abs x.d
+def d4Pair (x y : D4) : Rat :=
+  x.a*y.a + x.b*y.b + x.c*y.c + x.d*y.d
+
+def c3Z : D4 := ⟨1, 0, 0, -1⟩
+def c3X : D4 := ⟨7/10, 3/10, -7/10, -3/10⟩
+def c3Sign : D4 := ⟨-1, 1, 1, -1⟩
+def c3Competitor : D4 := ⟨143/100, -53/100, -43/100, -47/100⟩
+
+
 /-- §2.3 example, exact: `rho_A = diag(4/5,1/5)`,
 `rho_B = diag(7/10,3/10)`, `Z = diag(1,0,0,-1)` gives
 `R = Z - P Z = diag(-1/2,1/2,1/2,-1/2)`. -/
@@ -171,26 +185,49 @@ theorem c3_residual :
     (-1 - (proj (4/5) (7/10) ⟨1, 0, 0, -1⟩).d = -1/2) := by
   refine ⟨?_, ?_, ?_, ?_⟩ <;> simp only [proj] <;> grind
 
-/-- §2.3 improvement, exact: shifting by `-1/10 X`,
-`X = diag(1,-1) x rho_B = diag(7/10,3/10,-7/10,-3/10)`,
-gives diagonal trace norm `48/25 < 2 = ||R||_1`.  The marginal
-projector is not generally a trace-norm best approximation;
-the polar witness pairing `-4/5` with `X` is the obstruction
-(annihilation is the extra optimality condition). -/
+/-- A trace-zero projector fixed point with strictly smaller diagonal
+L1 residual; sign pairing with the one-local direction is explicit.
+No general polar theorem is asserted. -/
 theorem c3_not_best :
-    (48 : Rat) / 25 < 2 ∧
-    (43 : Rat)/100 + 53/100 + 43/100 + 53/100 = 48/25 ∧
-    (-1 : Rat) * (7/10) + 1 * (3/10) + 1 * (-7/10)
-      + (-1) * (-3/10) = -4/5 := by
-  refine ⟨by grind, by grind, by grind⟩
+    proj (4/5) (7/10) c3Competitor = c3Competitor ∧
+    d4Trace c3Competitor = 0 ∧
+    d4L1 (d4Sub c3Z c3Competitor) = 48/25 ∧
+    d4L1 (d4Sub c3Z (proj (4/5) (7/10) c3Z)) = 2 ∧
+    d4L1 (d4Sub c3Z c3Competitor) <
+      d4L1 (d4Sub c3Z (proj (4/5) (7/10) c3Z)) ∧
+    d4Pair c3Sign c3X = -4/5 := by
+  have hR : d4Sub c3Z (proj (4/5) (7/10) c3Z) =
+      ⟨-1/2, 1/2, 1/2, -1/2⟩ := by
+    simp only [d4Sub, c3Z, D4.mk.injEq]
+    exact c3_residual
+  have hT : d4Sub c3Z c3Competitor =
+      ⟨-43/100, 53/100, 43/100, -53/100⟩ := by
+    simp only [d4Sub, c3Z, c3Competitor, D4.mk.injEq] <;> first | decide | grind
+  have hnew : d4L1 (d4Sub c3Z c3Competitor) = 48/25 := by
+    rw [hT]
+    simp only [d4L1, d4Abs] <;> first | decide | grind
+  have hold : d4L1 (d4Sub c3Z (proj (4/5) (7/10) c3Z)) = 2 := by
+    rw [hR]
+    simp only [d4L1, d4Abs] <;> first | decide | grind
+  refine ⟨?_, ?_, hnew, hold, ?_, ?_⟩
+  · simp only [c3Competitor, proj, D4.mk.injEq] <;> first | decide | grind
+  · simp only [d4Trace, c3Competitor] <;> first | decide | grind
+  · rw [hnew, hold]
+    first | decide | grind
+  · simp only [d4Pair, c3Sign, c3X] <;> first | decide | grind
 
-/-- Diagonal norm witness (finite C3 core): sign vector
-`(-1,1,1,-1)` has entries bounded by 1 and pairs with `R`
-to its trace norm `2`.  Thin-SVD/polar existence in general
-is a priced Term. -/
+/-- The sign vector pairs with the actual projected residual to
+its L1 norm. General polar existence remains priced. -/
 theorem c3_sign_witness :
-    (-1 : Rat) * (-1/2) + 1 * (1/2) + 1 * (1/2) + (-1) * (-1/2)
-      = 2 := by grind
+    d4Pair c3Sign (d4Sub c3Z (proj (4/5) (7/10) c3Z)) = 2 ∧
+    d4Pair c3Sign (d4Sub c3Z (proj (4/5) (7/10) c3Z)) =
+      d4L1 (d4Sub c3Z (proj (4/5) (7/10) c3Z)) := by
+  have hR : d4Sub c3Z (proj (4/5) (7/10) c3Z) =
+      ⟨-1/2, 1/2, 1/2, -1/2⟩ := by
+    simp only [d4Sub, c3Z, D4.mk.injEq]
+    exact c3_residual
+  rw [hR]
+  simp only [d4Pair, d4L1, d4Abs, c3Sign] <;> first | decide | grind
 
 /-! ## 080 C1/C4/C5/C6 finite cores -/
 
@@ -213,14 +250,25 @@ theorem c1_finite_sum_bound (x0 x1 x2 m : Int)
   unfold iabs at *
   split at * <;> omega
 
-/-- C4 countermodel: sampled estimate is not a bound.
-Rates sampled at endpoints are `0, 0`, so the trapezoidal
-estimate is `0`; the actual defect on the interval is
-positive (midpoint spike `2`, exact integral surrogate `1`).
-Positive detection: certification from samples alone fails,
-`HEURISTIC_UNCERTIFIED` is correct. -/
+/-- Rates at times 0, 1/2, 1. The integral is the sum of the two
+trapezoids for the declared piecewise-linear interpolation. -/
+abbrev Rate3 := Rat × Rat × Rat
+def rateEndpoints (r : Rate3) : Rat × Rat := (r.1, r.2.2)
+def coarseEstimate (r : Rate3) : Rat := (r.1 + r.2.2) / 2
+def fineIntegral (r : Rate3) : Rat := (r.1 + 2*r.2.1 + r.2.2) / 4
+def c4Spike : Rate3 := (0, 2, 0)
+def c4Zero : Rate3 := (0, 0, 0)
+
+/-- Equal endpoint samples, different exact interpolation integrals.
+The coarse endpoint estimate is not an upper bound. No continuum
+error enclosure is asserted. -/
 theorem c4_sampled_estimate_not_bound :
-    ((0 : Rat) + 0) / 2 * 1 = 0 ∧ (0 : Rat) < 1 := by grind
+    rateEndpoints c4Spike = rateEndpoints c4Zero ∧
+    coarseEstimate c4Spike = 0 ∧ fineIntegral c4Spike = 1 ∧
+    fineIntegral c4Zero = 0 ∧
+    coarseEstimate c4Spike < fineIntegral c4Spike := by
+  simp only [rateEndpoints, coarseEstimate, fineIntegral, c4Spike, c4Zero] <;>
+    first | decide | grind
 
 /-- C5 one-step rate: `B(t)/t = r0` exactly for the linear
 surrogate, `t ≠ 0`; the continuous limit and `O(t^2)`
@@ -228,11 +276,17 @@ remainder are priced (Lipschitz Term). -/
 theorem c5_one_step_rate (r0 t : Rat) (ht : t ≠ 0) :
     (r0 * t) / t = r0 := by grind
 
-/-- C5 cancellation: identity observable has zero error
-while the bound `||O|| r0 t` is positive -- the bound's
-leading coefficient is not every observable's. -/
+def c5Error : D4 := d4Sub ⟨1, 0, 0, 0⟩ ⟨0, 1, 0, 0⟩
+
+/-- A difference of two unit-trace diagonal data has zero identity
+pairing and strictly positive L1 error. This is cancellation, not
+a general short-time asymptotic or CPTP bound. -/
 theorem c5_observable_cancellation :
-    (0 : Rat) < 1 * 2 * 1 ∧ (0 : Rat) = 0 := by grind
+    d4Trace c5Error = 0 ∧
+    d4Pair ⟨1, 1, 1, 1⟩ c5Error = 0 ∧
+    d4L1 c5Error = 2 ∧ 0 < d4L1 c5Error := by
+  simp only [d4Trace, d4Pair, d4L1, d4Abs, c5Error, d4Sub] <;>
+    first | decide | grind
 
 /-- C6 algebra: `D >= nu t - K t^2` and `2 K t ≤ nu`
 (with `t ≥ 0`) imply `D >= nu t / 2`, exact scaled form
@@ -367,8 +421,8 @@ theorem stickiness_value (e : Int × Int × Int) :
 
 /-- Hexagon signed-cosine identity (Thm 6.1): for exact
 cochain legs `x = delta(u,v)`, `y = delta(u,w)`,
-`delta(v,w) = y - x`, the cosine-law ratio is exactly `1`
-(scaled form, no division): `x^2 + y^2 - (y-x)^2 = 2xy`.
+`delta(v,w) = y - x`, for nonzero legs the cosine-law ratio is exactly `1`
+(the theorem is a scaled polynomial identity, no division): `x^2 + y^2 - (y-x)^2 = 2xy`.
 Hence each printed angle is `arccos 1 = 0` and the deficit
 is `2pi`, not `0`: the flatness reading is false, as the
 manuscript itself withdraws.  `arccos` is priced. -/
@@ -376,19 +430,13 @@ theorem hexagon_cosine_one (x y : Int) :
     x * x + y * y - (y - x) * (y - x) = 2 * x * y := by
   grind
 
-/-- Comparison with piece 4 (CoveringDescent): additive
-circulation and multiplicative curvature are distinct
-obstructions.  Restrictions `r_ba = r_cb = 2`, `r_ca = 4`
-are flat multiplicatively (`2*2 - 4 = 0`) while the
-additive cochain `(2,2,4)` has circulation `0` too, but
-`(2,2,3)`: multiplicative defect `2*2-3 = 1 ≠ 0` and
-additive circulation `2+2-3 = 1`; separating witness:
-`(r_ba,r_cb,r_ca) = (2,3,6)` multiplicative flat, additive
-circulation `2+3-6 = -1 ≠ 0`.  Neither vanishes iff the
-other does. -/
+/-- Additive and multiplicative defects have incomparable zero sets. -/
+def multiplicativeDefect (e : Int × Int × Int) : Int :=
+  e.1 * e.2.1 - e.2.2
+
 theorem circulation_vs_curvature :
-    2 * 3 - 6 = 0 ∧ circ (2, 3, 6) = -1 ∧
-    1 * 1 - 1 = 0 ∧ circ (1, 1, 1) = 1 := by decide
+    multiplicativeDefect (2, 3, 6) = 0 ∧ circ (2, 3, 6) = -1 ∧
+    circ (1, 1, 2) = 0 ∧ multiplicativeDefect (1, 1, 2) = -1 := by decide
 
 /-- Rational Lorentz boost (R01 finite fixture):
 `gamma = 5/4`, `beta = 3/5` (scaled: `t' = (5t-3x)/4`,
@@ -441,16 +489,30 @@ theorem null_line_not_split :
   rintro ⟨a, b, h⟩
   grind
 
-/-- Splitting control: `span{(1,0)}` meets its complement
-`span{(0,1)}` only at `0`, and every vector decomposes
-uniquely. -/
+def planeAdd (v w : Rat × Rat) : Rat × Rat :=
+  (v.1 + w.1, v.2 + w.2)
+
+/-- Zero intersection and unique sum of vectors in the two coordinate
+lines, with the second line the orthogonal complement of the first. -/
 theorem splitting_control (v : Rat × Rat) :
     Bform (1, 0) (1, 0) = 1 ∧
     (Bform v (1, 0) = 0 ↔ v.1 = 0) ∧
-    v = (v.1, v.2) := by
-  unfold Bform; refine ⟨by grind, ⟨fun h => by grind,
-    fun h => by grind⟩, ?_⟩
-  obtain ⟨p, q⟩ := v; grind
+    (∀ a : Rat, Bform (a, 0) (1, 0) = 0 → (a, (0 : Rat)) = (0, 0)) ∧
+    ∃ a b : Rat, v = planeAdd (a, 0) (0, b) ∧
+      ∀ a' b' : Rat, v = planeAdd (a', 0) (0, b') → a' = a ∧ b' = b := by
+  obtain ⟨p, q⟩ := v
+  refine ⟨?_, ?_, ?_, p, q, ?_, ?_⟩
+  · unfold Bform; grind
+  · unfold Bform; constructor <;> intro h <;> grind
+  · intro a ha
+    have ha0 : a = 0 := by unfold Bform at ha; grind
+    rw [ha0]
+  · simp [planeAdd, Rat.add_zero, Rat.zero_add]
+  · intro a b h
+    have ha := congrArg Prod.fst h
+    have hb := congrArg Prod.snd h
+    simp only [planeAdd, Rat.add_zero, Rat.zero_add] at ha hb
+    exact ⟨ha.symm, hb.symm⟩
 
 /-- Null cone characterization: `B v v = 0 ↔ v.2 = v.1 ∨
 v.2 = -v.1`; cone is the union of the two null lines,

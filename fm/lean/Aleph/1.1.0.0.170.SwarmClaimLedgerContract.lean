@@ -474,6 +474,19 @@ def microdollarsPerClosedOpt (rows : List BatchOutcome) : Option Nat :=
 def batchAccountedBool (rows : List BatchOutcome) : Bool :=
   rows.all (fun r => !isSilentOutcome r.outcome && r.hasLocalReceipt)
 
+/-- Distinct-obligation condition, not implied by `batchAccountedBool`:
+counts above count rows. A caller needing distinct obligations must
+supply this separately. -/
+def distinctObligationIds (rows : List BatchOutcome) : Prop :=
+  (rows.map BatchOutcome.obligationId).Nodup
+
+theorem batchAccounted_does_not_imply_distinct_obligations :
+    ∃ rows : List BatchOutcome,
+      batchAccountedBool rows = true ∧ ¬ distinctObligationIds rows := by
+  refine ⟨[⟨7, .closedWithReceipt, 0, true, 0⟩,
+    ⟨7, .closedWithReceipt, 0, true, 0⟩], rfl, ?_⟩
+  simp [distinctObligationIds]
+
 theorem zero_silent_runs_of_batchAccounted {rows : List BatchOutcome}
     (hacc : batchAccountedBool rows = true) :
     silentCount rows = 0 := by

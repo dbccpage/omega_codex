@@ -1,3 +1,5 @@
+HISTORICAL AUDIT: the output below predates PR #1278 review remediation. Re-run the changed modules before asserting current footprints.
+
 Axiom audit — Aleph.Discovery.FiberDescent / FiberWidth / SixPredicates
 AuthorityEffect: None. Piece 3 (110 six predicates), branch
 arlo/discovery-po-piece3 from main 49e1c47d (PR #1274 merged).

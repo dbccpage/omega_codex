@@ -968,7 +968,10 @@ theorem extension_resolves (s : PState) (c : List Nat) (i j : Nat)
 
 def obstructedPairs (s : PState) : List (Nat × Nat) := s.prot.filter (fun r => obstP s r.1 r.2)
 
-/-- Repair blocks for every same-level repair, funded extension blocks for every proposal. -/
+/-- Proposal menu, not an enabled/executable menu: repair blocks for every
+same-level repair, funded extension blocks for every proposal. Membership
+does not imply `enabledP` after funding (`unlicensed_fixture`) or a
+positive budget; enabledness is `enabledP` and execution is `step`/`replayP`. -/
 def nextFamilyP (s : PState) : List (List PEvent) :=
   (obstructedPairs s).flatMap fun r =>
     (repairFamily s r.1 r.2).map (fun m => [PEvent.refineCol m.1 m.2])

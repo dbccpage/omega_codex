@@ -1,0 +1,95 @@
+AlephMonster build receipt
+Directory: atlas/papers/999_frontier/001_big_thing/AlephMonster
+Command: rm -rf .lake && lake build
+Lean 4.35.0 (pinned lean-toolchain): exit 0, Build completed successfully (11 jobs).
+Also verified: lake build exit 0 under Lean 4.33.0; RoundTrip.lean
+standalone exit 0 under both toolchains, all 12 theorems axiom-free.
+Modules: 8 (Genesis, LiftForget, Unit, Scalars, Rivals, Moonshine,
+RoundTrip, Audit). Theorems: 66. Axiom audit: 60 principal theorems
+(23 axiom-free incl. all RoundTrip, 3 [propext], 1 [propext, Quot.sound],
+33 [propext, Classical.choice, Quot.sound]); no sorryAx, no custom axioms.
+Controls: round_trip_controls.py 901/189/187/1287/1287 PASS;
+finite_witness.py 44/44 PASS (rerun 2026-12-13 review-fix pass).
+--- lake build log (Lean 4.35.0) ---
+✔ [2/11] Built AlephMonster.Genesis (1.3s)
+✔ [3/11] Built AlephMonster.LiftForget (1.4s)
+ℹ [4/11] Built AlephMonster.RoundTrip (1.6s)
+info: AlephMonster/RoundTrip.lean:142:0: 'AlephMonster.RoundTrip.fu_compose' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:143:0: 'AlephMonster.RoundTrip.uf_compose' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:144:0: 'AlephMonster.RoundTrip.uf_compose_iff' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:145:0: 'AlephMonster.RoundTrip.uf_iff_injective' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:146:0: 'AlephMonster.RoundTrip.factors_iff_fiberConstant' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:147:0: 'AlephMonster.RoundTrip.collision_blocks_factors' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:148:0: 'AlephMonster.RoundTrip.collision_blocks_uf' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:149:0: 'AlephMonster.RoundTrip.uniqueLift_of_inverse' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:150:0: 'AlephMonster.RoundTrip.unpack_pack' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:151:0: 'AlephMonster.RoundTrip.pack_unpack' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:152:0: 'AlephMonster.RoundTrip.notOnto_uf' does not depend on any axioms
+info: AlephMonster/RoundTrip.lean:153:0: 'AlephMonster.RoundTrip.notOnto_not_fu' does not depend on any axioms
+✔ [5/11] Built AlephMonster.Unit (1.7s)
+✔ [6/11] Built AlephMonster.Scalars (447ms)
+✔ [7/11] Built AlephMonster.Rivals (594ms)
+✔ [8/11] Built AlephMonster.Moonshine (414ms)
+ℹ [9/11] Built AlephMonster.Audit (345ms)
+info: AlephMonster/Audit.lean:19:0: 'AlephMonster.Genesis.ne_of_irrefl_witness' does not depend on any axioms
+info: AlephMonster/Audit.lean:20:0: 'AlephMonster.Genesis.exists_two_distinct_of_irrefl_witness' does not depend on any axioms
+info: AlephMonster/Audit.lean:21:0: 'AlephMonster.Genesis.constFalseOp_no_unit' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:22:0: 'AlephMonster.Genesis.negLeftOp_not_assoc' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:24:0: 'AlephMonster.LiftForget.injective_of_section' does not depend on any axioms
+info: AlephMonster/Audit.lean:25:0: 'AlephMonster.LiftForget.surjective_of_retraction' does not depend on any axioms
+info: AlephMonster/Audit.lean:26:0: 'AlephMonster.LiftForget.bijective_of_mutual_inverse' does not depend on any axioms
+info: AlephMonster/Audit.lean:27:0: 'AlephMonster.LiftForget.forget_after_lift_id' does not depend on any axioms
+info: AlephMonster/Audit.lean:28:0: 'AlephMonster.LiftForget.lift_after_forget_not_id' depends on axioms: [propext]
+info: AlephMonster/Audit.lean:29:0: 'AlephMonster.LiftForget.forgetBoolUnit_nonunique_lifts' does not depend on any axioms
+info: AlephMonster/Audit.lean:30:0: 'AlephMonster.LiftForget.fst_nonunique_lifts' does not depend on any axioms
+info: AlephMonster/Audit.lean:32:0: 'AlephMonster.UnitalAlgebra.carrier_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:33:0: 'AlephMonster.UnitalAlgebra.empty_carrier_no_unital_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:34:0: 'AlephMonster.UnitalAlgebra.unit_unique_op' does not depend on any axioms
+info: AlephMonster/Audit.lean:35:0: 'AlephMonster.UnitalAlgebra.eq_one_of_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:36:0: 'AlephMonster.UnitalAlgebra.map_one_of_mul_pres_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:37:0: 'AlephMonster.UnitalAlgebra.automorphism_fixes_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:38:0: 'AlephMonster.UnitalAlgebra.map_smul_one_of_scalar_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:39:0: 'AlephMonster.UnitalAlgebra.generated_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:40:0: 'AlephMonster.UnitalAlgebra.generatedZeroSeeded_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:41:0: 'AlephMonster.UnitalAlgebra.generatedBare_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:43:0: 'AlephMonster.Scalars.neg_one_ne_one_rat' depends on axioms: [propext, Quot.sound]
+info: AlephMonster/Audit.lean:44:0: 'AlephMonster.Scalars.neg_one_mul_neg_one_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:45:0: 'AlephMonster.Scalars.add_inv_unique_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:46:0: 'AlephMonster.Scalars.rat_mul_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:47:0: 'AlephMonster.Scalars.scalar_line_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:48:0: 'AlephMonster.Scalars.scalar_line_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:49:0: 'AlephMonster.Scalars.scalar_line_mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:50:0: 'AlephMonster.Scalars.scalar_line_mul_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:51:0: 'AlephMonster.Scalars.scalar_line_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:52:0: 'AlephMonster.Scalars.euler_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:54:0: 'AlephMonster.Rivals.mulSplit_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:55:0: 'AlephMonster.Rivals.mulDual_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:56:0: 'AlephMonster.Rivals.mulSplit_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:57:0: 'AlephMonster.Rivals.mulDual_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:58:0: 'AlephMonster.Rivals.rivals_same_scalar_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:59:0: 'AlephMonster.Rivals.dual_nilpotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:60:0: 'AlephMonster.Rivals.split_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:61:0: 'AlephMonster.Rivals.split_no_nonzero_nilpotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:62:0: 'AlephMonster.Rivals.no_injective_mul_map_dual_to_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:63:0: 'AlephMonster.Rivals.dimension_unitality_line_do_not_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:65:0: 'AlephMonster.Moonshine.epsilon_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:66:0: 'AlephMonster.Moonshine.mulGraded_one_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:67:0: 'AlephMonster.Moonshine.mulGraded_mul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:68:0: 'AlephMonster.Moonshine.dimension_projection_loses_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:69:0: 'AlephMonster.Moonshine.no_graded_mul_map_one_to_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlephMonster/Audit.lean:70:0: 'AlephMonster.Moonshine.arithmetic_sanity_196884' does not depend on any axioms
+info: AlephMonster/Audit.lean:71:0: 'AlephMonster.Moonshine.arithmetic_sanity_196883' does not depend on any axioms
+info: AlephMonster/Audit.lean:73:0: 'AlephMonster.RoundTrip.fu_compose' does not depend on any axioms
+info: AlephMonster/Audit.lean:74:0: 'AlephMonster.RoundTrip.uf_compose' does not depend on any axioms
+info: AlephMonster/Audit.lean:75:0: 'AlephMonster.RoundTrip.uf_compose_iff' does not depend on any axioms
+info: AlephMonster/Audit.lean:76:0: 'AlephMonster.RoundTrip.uf_iff_injective' does not depend on any axioms
+info: AlephMonster/Audit.lean:77:0: 'AlephMonster.RoundTrip.factors_iff_fiberConstant' does not depend on any axioms
+info: AlephMonster/Audit.lean:78:0: 'AlephMonster.RoundTrip.collision_blocks_factors' does not depend on any axioms
+info: AlephMonster/Audit.lean:79:0: 'AlephMonster.RoundTrip.collision_blocks_uf' does not depend on any axioms
+info: AlephMonster/Audit.lean:80:0: 'AlephMonster.RoundTrip.uniqueLift_of_inverse' does not depend on any axioms
+info: AlephMonster/Audit.lean:81:0: 'AlephMonster.RoundTrip.unpack_pack' does not depend on any axioms
+info: AlephMonster/Audit.lean:82:0: 'AlephMonster.RoundTrip.pack_unpack' does not depend on any axioms
+info: AlephMonster/Audit.lean:83:0: 'AlephMonster.RoundTrip.notOnto_uf' does not depend on any axioms
+info: AlephMonster/Audit.lean:84:0: 'AlephMonster.RoundTrip.notOnto_not_fu' does not depend on any axioms
+✔ [10/11] Built AlephMonster (327ms)
+Build completed successfully (11 jobs).

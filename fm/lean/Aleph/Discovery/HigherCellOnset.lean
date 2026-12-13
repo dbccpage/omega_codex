@@ -685,8 +685,8 @@ theorem sharpJets_values :
     sharpJets 0 = 0 ∧ sharpJets 1 = 0 ∧ sharpJets 2 = 2 := by
   decide
 
-/-- Sharpness recurrence: annihilator `(s-1)^3`,
-`kappa = 3`, `q = (0, 2, -3)` (annihilator `s(s-1)(s-2)`). -/
+/-- Sharpness recurrence: annihilator `s(s-1)(s-2)`,
+`kappa = 3`, `q = (0, 2, -3)`. -/
 theorem sharpJets_recurrence :
     Recurrence sharpJets
       (fun i => if i = 0 then 0 else if i = 1 then 2 else -3) 3 := by

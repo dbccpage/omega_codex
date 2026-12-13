@@ -1,5 +1,16 @@
 # Piece 7 receipt (2026-12-13) — 030 M-compatible + 040 SO(k) gauge
 
+## PR #1278 review remediation (2026-12-13)
+
+The previous piece-8 receipts apply to head `fef62991d33bfe0be5977d1e97bcd2aebea12679`, not to the changed proof bodies. No Lean compiler is available in this session; fresh 4.33.0 / 4.35.0 compilation, axiom audit and full aggregate build are outstanding. The theorem count is unchanged; no new analytic claims are promoted.
+
+C3 now states trace-zero projector membership, actual residual norm comparison and sign pairing. C4 compares zero and spike profiles with identical endpoint observations and different exact piecewise-linear integrals. C5 uses a concrete trace-zero diagonal error with zero identity pairing and positive L1 norm. The additive/multiplicative separation is bidirectional, the cosine interpretation requires nonzero legs, splitting specifies zero intersection and unique decomposition, and the sharpJets annihilator is corrected.
+
+Independent targeted Python Fraction calculations passed (C3–C5, both separation witnesses and finite splitting on the 9-element scalar grid). The entire updated Python script and Lean suite were not executed; historical control counts and axiom footprints below are not fresh results. Main imports are preserved alongside all six PO imports. No full campaign theorem-by-theorem audit is claimed.
+
+AuthorityEffect: None.
+
+
 Manuscripts fetched in full: 030 (74 KB), 040 (39 KB).
 New module Discovery/MCompatibleGauge.lean: 25 theorems,
 5 axiom-free, choice in 5 (grind tactic-induced +

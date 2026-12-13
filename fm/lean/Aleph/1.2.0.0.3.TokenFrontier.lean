@@ -89,5 +89,11 @@ theorem support_partition_conservation
 
 end MSSN.TokenFrontier
 
+/-- Correctly-scoped name: this is multiplication commutativity of the
+retained-mass numerator/denominator, not a collapse theorem. -/
+theorem retained_mass_num_den_comm (num den : Nat) :
+    num * den = den * num :=
+  Nat.mul_comm num den
+
 #print axioms MSSN.TokenFrontier.single_token_deterministic_collapse
 #print axioms MSSN.TokenFrontier.support_partition_conservation

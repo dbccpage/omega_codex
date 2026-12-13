@@ -45,12 +45,33 @@ X = (F(7, 10), F(3, 10), F(-7, 10), F(-3, 10))
 shifted = tuple(R[i] + F(1, 10)*X[i] for i in range(4))
 check('W', sum(abs(x) for x in shifted) == F(48, 25) < 2)
 check('W', sum(abs(x) for x in R) == 2)
+T = tuple(p[i] - F(1, 10)*X[i] for i in range(4))
+check('W', T == (F(143,100), F(-53,100), F(-43,100), F(-47,100))
+      and proj(F(4,5), F(7,10), T) == T and sum(T) == 0
+      and tuple(z-t for z,t in zip((1,0,0,-1), T)) == shifted)
 sgn = (-1, 1, 1, -1)
 check('W', sum(sgn[i]*R[i] for i in range(4)) == 2)
 check('W', sum(sgn[i]*X[i] for i in range(4)) == F(-4, 5))
 
 # C4 spike: sampled trapezoid zero, actual positive
-check('W', (F(0)+F(0))/2 == 0 and F(1) > 0)
+def endpoints(r):
+    return r[0], r[2]
+
+def coarse(r):
+    return (r[0]+r[2])/2
+
+def fine(r):
+    return (r[0]+2*r[1]+r[2])/4
+
+spike = (F(0), F(2), F(0))
+zero = (F(0), F(0), F(0))
+check('W', endpoints(spike) == endpoints(zero)
+      and coarse(spike) == 0 and fine(spike) == 1 and fine(zero) == 0
+      and coarse(spike) < fine(spike))
+error = tuple(F(x-y) for x,y in zip((1,0,0,0),(0,1,0,0)))
+check('W', sum(error) == 0
+      and sum(o*e for o,e in zip((1,1,1,1), error)) == 0
+      and sum(abs(e) for e in error) == 2)
 # C6 halving exhaustive small ints
 for nu in range(0, 9):
     for k in range(0, 5):
@@ -85,6 +106,7 @@ for e in itertools.product(R3, repeat=3):
     check('E', e[0] + e[1] - e[2] == circ(e))
 check('W', circ((1, 0, 0)) == 1)          # positive detection
 check('W', circ((2, 3, 6)) == -1 and 2*3-6 == 0)  # vs curvature
+check('W', circ((1, 1, 2)) == 0 and 1*1-2 == -1)
 check('W', circ((1, 0, 0)) == circ((2, 0, 1)))
 
 # hexagon cosine identity exhaustive
@@ -107,6 +129,11 @@ for v in itertools.product(grid, repeat=2):
     check('E', (B(v, (1, 1)) == 0) == (v[1] == v[0]))
     check('E', (B(v, (1, 0)) == 0) == (v[0] == 0))
     check('E', (B(v, v) == 0) == (v[1] == v[0] or v[1] == -v[0]))
+    decompositions = [(a,b) for a,b in itertools.product(grid, repeat=2)
+                      if (a+F(0), F(0)+b) == v]
+    check('E', decompositions == [v])
+for a in grid:
+    check('E', (B((a,0), (1,0)) == 0) == ((a,0) == (0,0)))
 check('W', B((1, 1), (1, 1)) == 0 and B((1, 1), (1, -1)) == 2)
 check('W', B((2, 1), (2, 1)) == 3 and B((1, 2), (1, 2)) == -3)
 check('W', not any((1, 0) == (a+b, a+b)

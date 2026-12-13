@@ -82,6 +82,10 @@ def ClaimPacket.DescendsToReal0 (packet : ClaimPacket) : Prop :=
 def ClaimPacket.Terminalized (packet : ClaimPacket) : Prop :=
   packet.DescendsToReal0 ∨ packet.typedRefusal
 
+/-- Authority is defined as descent plus authoritative status; theorems
+projecting it (e.g. `no_authority_without_descent`) are typing/packaging
+rules. Descent evidence is supplied in packet fields, not derived from
+terminal status or certificates in this module. AuthorityEffect: None. -/
 def ClaimPacket.HasAuthority (packet : ClaimPacket) : Prop :=
   packet.DescendsToReal0 ∧ packet.terminalStatus.Authoritative
 
