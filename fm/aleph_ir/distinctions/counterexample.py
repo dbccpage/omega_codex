@@ -3,7 +3,8 @@
 
 K(x) = position-equality report: first-occurrence labels (aleph_ir.obstruction
 .partition_word) together with the position-equality relation.  Marked variant
-K_P(x) additionally marks positions whose literal lies in P.
+K_P(x) here is only a membership mask; it is used with singleton P.
+For multiple named probes the CP3 marked report also preserves the probe name.
 
 Run: python3 fm/aleph_ir/distinctions/counterexample.py from repository root.
 AuthorityEffect: None. Finite executable evidence only.

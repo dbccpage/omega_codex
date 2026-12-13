@@ -17,6 +17,7 @@ python3 fm/aleph_ir/distinctions/counterexample.py
 python3 -m unittest discover -s fm/aleph_ir/distinctions/cp2 -p 'test_*.py'
 python3 -m unittest discover -s fm/aleph_ir/distinctions/cp3 -p 'test_*.py'
 python3 fm/aleph_ir/distinctions/cp3/regression.py --heldout
+python3 -m unittest discover -s fm/aleph_ir/distinctions/cp4 -p 'test_*.py'
 python3 fm/aleph_ir/distinctions/cp4/transfer.py
 python3 fm/aleph_ir/distinctions/cp4/attacks.py
 python3 fm/aleph_ir/distinctions/cp4/run.py
@@ -26,6 +27,10 @@ lean fm/aleph_ir/distinctions/cp3/MarkedPartition.lean
 The original Lean report names 4.35.0; the root repository pin may differ.
 Recheck the theorem and axiom inventory under the actual pinned toolchain.
 Historical checkpoint metrics are not receipts for the integration repair.
+The integration changes are pending executable replay; do not promote them
+on the strength of the original author runs. The finite-alphabet threshold
+is a mathematical argument, not a cardinality theorem checked by the
+current Lean file.
 No atlas packet, campaign binding repair, reader trial, or general
 encoding-variant equivalence is claimed here. Fixed named probes are
 minimal in the stated word family, not a general storage lower bound.

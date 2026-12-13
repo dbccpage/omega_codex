@@ -33,6 +33,8 @@ class System:
         self.delta = dict(delta)
         self.readout = dict(readout)
         self.probe = dict(probe)
+        if any(type(x) is not str or not x for x in self.states + self.alphabet):
+            raise ValueError("state and letter names must be nonempty strings")
         if len(set(self.alphabet)) != len(self.alphabet):
             raise ValueError("duplicate letters")
         if set(self.delta) != {(s, a) for s in self.states for a in self.alphabet}:

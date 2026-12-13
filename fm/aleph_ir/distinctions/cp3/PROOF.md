@@ -74,7 +74,7 @@ A report `R` is adequate (for `P`) if `R` refines `K`
 | 7 | Adequate `R`: `R(x)=R(y) ⟹ M_P(x)=M_P(y)` | 3,4 | `R` any type | Refinement gives `K` equality at `x,y` and at `x++[p],y++[p]` (via stability); that is the singleton profile; apply 3,1. | PROVED; Lean `universal_coarsest` |
 | 8 | `M_P` itself is adequate | 4,5 | — | Refines `K` by 5; append-stable: `M_P(x)=M_P(y) ⟹ x~_P y ⟹ x++[p] ~_P y++[p]` (futures `z ↦ [p]++z ∈ P*`) `⟹ M_P` equal by 4. | PROVED |
 | 9 | Induced append ops exist on the realized image `Im(M_P)`, uniquely there | 8 | image only | `append_p(M_P(x)) := M_P(x++[p])` is well-defined by 8 and forced on the image. | PROVED |
-| 10 | Extension of `append_p` / a decoder beyond `Im(M_P)` is not canonical | 9 | priced term: choice/section | Off-image values are unconstrained by adequacy. Extending requires extra data: a section `s` of `M_P` over its image (choice of representative per fibre) plus arbitrary off-image defaults, or an explicit decoder+default rule. Different choices agree on the image, may differ off it. A decoder to the word itself (inverse) exists iff threshold below; a mere section always exists only with choice and is not an inverse. | PROVED (non-canonicity: two extensions differing off-image); existence of section ASSUMED if choice invoked |
+| 10 | Extension of `append_p` / a decoder beyond `Im(M_P)` is not canonical | 9 | priced term: choice/section | Off-image values are unconstrained by adequacy. Extending requires extra data: a section `s` of `M_P` over its image (choice of representative per fibre) plus arbitrary off-image defaults, or an explicit decoder+default rule. Different choices agree on the image, may differ off it. A decoder to the word itself (inverse) exists iff threshold below; a section is not an inverse on the full domain; a general existence argument may use choice, whereas an ordered finite known alphabet allows an explicit least representative. | PROVED (non-canonicity: two extensions differing off-image); existence of section ASSUMED if choice invoked |
 
 Cost minimized = distinctions, precisely: by 7+8, `M_P` is the coarsest
 adequate report — its fibres are exactly the `~_P` classes, it identifies
@@ -95,7 +95,7 @@ is trivially injective — threshold is about `A*`).
 
 | # | Statement | Depends | Terms | Reason | Tag |
 |---|---|---|---|---|---|
-| 11 | `M_P` injective on `A*` ⟺ `|A∖P| ≤ 1` | 1 | fixed finite known `A`; all singleton probes `p∈P` allowed | ⟸: probed positions read off marks; unlabelled positions, if any, must carry the sole unprobed literal. ⟹: if `c≠d` both unprobed, `M_P([c])=M_P([d])`, `[c]≠[d]`. | PROVED; Lean `injective_of_at_most_one_unprobed` (⟸, in the form "every literal probed or `=c`"), `fresh_unprobed_failure` (⟹ witness); FINITELY CHECKED |
+| 11 | `M_P` injective on `A*` ⟺ `|A∖P| ≤ 1` | 1 | fixed finite known `A`; all singleton probes `p∈P` allowed | ⟸: probed positions read off marks; unlabelled positions, if any, must carry the sole unprobed literal. ⟹: if `c≠d` both unprobed, `M_P([c])=M_P([d])`, `[c]≠[d]`. | PROVED; Lean `fresh_unprobed_failure` (necessity witness); finite-alphabet sufficiency is mathematical and FINITELY CHECKED, not yet formalized on restricted words |
 | 12 | Min distinct fixed named probes for injectivity `= max(0, |A|-1)` | 11 | `P` fixed in advance, named literals, counted distinct | Sufficiency: `P = A` minus one literal (or `∅` if `|A|≤1`). Necessity: `|P| ≤ |A|-2` leaves ≥2 unprobed, apply 11. Edge cases: `A=∅`: `A*={ε}` only, `P=∅`, min `0=max(0,-1)` ✓. `A={a}`: `P=∅` already injective (`K` = length determines `a^n`), min `0=|A|-1` ✓. `|A|≥2`: min `|A|-1≥1`. | PROVED |
 | 13 | Fresh unprobed failure, smallest counterexample | 11 | — | Any `c≠d ∉ P`: `[c]` vs `[d]`, length 1, minimal since length 0 has only `ε`. Also append form: same report, appending `c` separates. | PROVED; Lean `fresh_unprobed_failure` |
 
@@ -115,6 +115,7 @@ Distinctions not covered by 11–12:
 
 ## Open obligations
 
+- O0: formalize finite-alphabet sufficiency and the cardinality threshold on words over `A`. The existing Lean `injective_of_at_most_one_unprobed` quantifies over **all** `Nat` with a finite list `P`; its hypothesis is impossible in that ambient type. It does not establish nonvacuous sufficiency for a finite alphabet. The mathematical proof in row 11 remains valid.
 - O1: formal equivalence of rank encoding (Python) and first-index
   encoding (Lean) fibres. Currently FINITELY CHECKED only.
 - O2: last-occurrence label presentation in Lean. Mathematically proved
