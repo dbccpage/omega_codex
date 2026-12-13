@@ -1,5 +1,11 @@
-# Control counts — fiber + width + six + covering + gauge
+# Control counts — fiber + width + six + covering + gauge + higher
 
+
+> **Current (piece 6).** `controls_higher.py` **23,586**
+> (E 23,569 / W 16 / S 1) exact int/Fraction: triangle Hodge
+> exhaustive, graded-square sign, projector algebra,
+> retraction defect, recurrence onset exhaustive k<=3,
+> sharpness, hockey-stick. Prior suites re-run unchanged.
 > **Current (piece 5).** `controls_gauge.py` **27,361**
 > (E 27,343 / W 18 / S 0) exact Int/Fraction: CE1-CE5 exhaustive
 > small gauges + positive detection, swap identity over 6 projector

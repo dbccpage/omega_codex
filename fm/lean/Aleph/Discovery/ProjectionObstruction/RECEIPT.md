@@ -1,3 +1,26 @@
+# Piece 6 receipt (2026-12-13) — 070 higher-cell + 010 Thm 5.16
+
+Manuscripts fetched in full: 070 higher_cell...md (79 KB),
+010 projection_obstruction.md (285 KB, sec 5.16).
+New module Discovery/HigherCellOnset.lean: 52 theorems,
+13 axiom-free, choice in 18 (grind/omega/simp-induced,
+classical onset search, Rat cokernel reuse; classified in
+AXIOM_AUDIT.txt), footprints identical Lean 4.33.0/4.35.0,
+exit 0, no sorryAx. Combined audit 240 + 52 = 292.
+Controls controls_higher.py 23,586 (E 23,569 / W 16 / S 1);
+prior suites re-run unchanged (6,330+172,646+28,029+
+147,542+27,361). Aleph.lean import wired.
+Corrections: (1,1,-2) exact not non-exact; C1-NS absent
+from 070 manuscript; Thm 5.16 row omitted load-bearing
+f(m)=0 and lifted kappa; graded-square sign flip
+load-bearing (single-matrix model is anticommutator).
+Lake aggregate not run; CI failures pre-existing.
+Dynamics/Hilbert/trace-norm/exponential priced Terms.
+Next: 030/040 gauge; 080/090 fetch + 100/120 split;
+analytic Terms closure; promotion (Jeremy's call).
+
+---
+
 # Piece 5 receipt (2026-12-13) — 020 CE1-CE5 + 050 fixtures
 
 Manuscripts fetched in full: 020 coordinate_wise_additivity.md
