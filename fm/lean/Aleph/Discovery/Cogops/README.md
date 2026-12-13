@@ -1,4 +1,44 @@
-# Discovery/Cogops — pieces 1–9 + review remediations
+# Discovery/Cogops — pieces 1–9 + promotion pass
+
+## Promotion pass (Jeremy-authorized, 2026-12-13)
+
+Merged current main into branch (clean merge commit, no
+force/rebase-rewrite; main moved during pass, Pfp wiring and
+pieces 1-9 merged to main by Jeremy ff1ddfa8/cc4b1c4f; this
+promotion delta is a follow-up PR against current main). Wired
+the 8 Cogops modules into `fm/lean/Aleph.lean` import lines
+155–162, after Pfp ChannelsFrontier; no lakefile change (Aleph lib
+`roots=["Aleph"]`); modules stay in the Discovery/Cogops annex,
+no relocation. Counting consolidation: Handoff alias
+`profile_counting_bound` retired, callers use single owner
+`Priced.profile_counting_bound` directly. Owner imports:
+`RefineOrCreate.Obstructed`/`Factors` are now abbrevs of
+`Aleph.Obstruction.O`/`Factors` (bodies verified identical);
+`Adequate` stays local (no Obstruction/Refinement owner; equals
+InstitutionRecovery.FiberConstant, aliasing fenced), Priced
+`Refines` stays local (aliasing imports heavy FiberDescent
+closure), Joint-shaped Cogops theorems are not owner
+restatements. Verification: isolated lake build 8 modules PASS
+both Lean 4.33.0 (pin) and 4.35.0; joint import PASS both;
+co-import 8 Cogops + 10 Pfp + 5 Discovery-root modules (21-module
+transitive closure fetched at main) PASS both, no collisions;
+axiom audit 237/237 decls both toolchains, sorryAx 0, nothing
+beyond standard trio (two footprints gain Classical.choice on
+4.35.0, pre-existing); all 8 control suites rerun PASS 339,156;
+ledger 152 rows/14 cols/0 malformed, verification tally
+corrected supplied 90/mixed 53/kernel-checked 9/unchecked 0.
+Import boundary: checker mechanics verified, wiring lines cannot
+violate it (Cogops-only stub exit 0, negative control flags
+Mathlib/unresolved); full-tree checker + aggregate
+`lake build Aleph` NOT run (no full checkout) — CI pr-fast route
+runs the checker, result unreadable via connector (403).
+CI failures pre-existing at main by tree evidence
+(`omega_engine/` absent at main yet referenced by pr-fast;
+zip.ts at moved path); not repaired here. Totals after
+consolidation: **236 principal theorems + 1 helper, 339,156
+controls, ledger 152 rows.** Merge remains Jeremy's call.
+Sections below are piece-by-piece history; counts there are as
+of their piece unless updated.
 
 Piece-by-piece expansion of `fm/lean/Aleph/Discovery/` from
 `atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/`, staged entirely
@@ -68,9 +108,10 @@ pending statement-level diff against owners and Jeremy's review.
   chain majority attribution — majority = parity, clean none,
   single flip exactly one exceptional desk (COG-R2-02) +
   indistinguishability (222), capacity exchange + masked
-  receipts (229), teaching-desk separation (228). 35 theorems,
-  Init-only, kernel-checked Lean 4.35.0 (18 axiom-free,
-  6 propext-only, 5 propext+Quot, 6 standard Classical trio).
+  receipts (229), teaching-desk separation (228). 34 theorems (35 before promotion alias retirement),
+  kernel-checked Lean 4.35.0 (historical 35-declaration footprint:
+  18 axiom-free, 6 propext-only, 5 propext+Quot, 6 standard Classical trio;
+  the retired alias is excluded from the current count).
 - `WarrantMandate.lean` — piece 4: admission/optimization
   (admitted minimum exists; cheapest adequate may be
   inadmissible; no admitted adequate example), 230 overlap
@@ -101,11 +142,11 @@ pending statement-level diff against owners and Jeremy's review.
   15 witness, 1 sanity); `controls_stopping_disclosure.py`
   22,068 checks (22,042 finite-exhaustive, 25 witness, 1 sanity).
   `controls_darkening.py` 2,802 checks (2,781 finite-exhaustive,
-  19 witness, 2 sanity); `controls_lp_bell.py` 99,891 checks
-  (99,836 finite-exhaustive, 50 witness, 5 sanity);
-  `controls_carrier_transport.py` 1,173 checks (1,159
-  finite-exhaustive, 12 witness, 2 sanity).
-  Total 339,087 exact checks, 226 theorems.
+  19 witness, 2 sanity); `controls_lp_bell.py` 99,947 checks
+  (99,883 finite-exhaustive, 59 witness, 5 sanity);
+  `controls_carrier_transport.py` 1,186 checks (1,168
+  finite-exhaustive, 17 witness, 1 sanity).
+  Total 339,156 exact checks, 236 principal theorems + 1 helper.
 - `Darkening.lean` — piece 6: darkening comparison classes
   (234–246 + institutional_darkening). Owner recovery found
   234–244 owned (InstitutionalCorrectionModel fixtures,
@@ -163,9 +204,10 @@ pending statement-level diff against owners and Jeremy's review.
   mechanized map+interp/op/accept — syntactic/dimensional/gauge
   unmechanized. 080 counts recomputed in controls (ordered
   nonconstant partition pairs: 6/6, 84/120, 6/16, 90/196).
-  24 theorems, Init-only, Lean 4.35.0 + 4.33.0 identical axiom
-  footprints (15 axiom-free, 6 propext, 1 Quot, 1 propext+Quot,
-  1 Classical trio). Manuscripts read at head `131ebb8b`, blobs
+  35 principal theorems (36 decls incl. helper; 24 at piece 8,
+  +11 structured-rigidity piece 9), Init-only, Lean 4.35.0 + 4.33.0 identical axiom
+  footprints for the original 24 piece-8 theorems (15 axiom-free,
+  6 propext, 1 Quot, 1 propext+Quot, 1 Classical trio). Manuscripts read at head `131ebb8b`, blobs
   pinned; base identity unverified. Candidate 6 convergence and
   corrected Candidate 11 global-extension criterion open.
 - `PLACEMENT_MAP.md`, `VERIFICATION.md` — placement, queue, receipt
@@ -272,8 +314,8 @@ sanity. P3 Fin2/Fin3 docs fixed. All 8 modules compile pinned
 4.33.0 and 4.35.0 (16/16); pieces 5-6 axiom footprints gain
 Classical.choice on 4.35.0 (pre-existing, fenced).
 
-**Final totals recomputed: 237 theorems, 339,156 controls,
-ledger 152 rows/14 cols/0 malformed.** Queue: promotion only
-(Jeremy's call) — see PLACEMENT_MAP checklist. Review
+**Piece-9 totals: 237 theorems, 339,156 controls,
+ledger 152 rows/14 cols/0 malformed.** Promotion pass done
+(see top); merge Jeremy's call. Review
 recommendation noted: close Discovery PR before further modules;
 next canonical ownership/integration, merge Jeremy's.

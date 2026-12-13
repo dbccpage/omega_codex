@@ -1,4 +1,4 @@
-# Claim ledger — how to read it (pieces 1–8)
+# Claim ledger — how to read it (pieces 1–9 + promotion)
 
 `CLAIM_LEDGER.tsv` (152 rows) accounts for every entry in
 `ANA-006-COGOPS/` at base `cf80c893`: 50 numbered dirs, 8 unnumbered
@@ -42,7 +42,7 @@ other upgrades add exact values/scope without contradicting piece 1.
 Superseded headline text is not retained verbatim — correction
 notes state what changed.
 
-## Counts (piece 7)
+## Counts (piece 7, historical; current in Piece 9 section)
 
 By relationship: discovery-local 35, joins-owner 28,
 owned-duplicate 19, extends-owner 29, index-only 13,
@@ -129,5 +129,12 @@ fenced 35; unverified-lead 4->3 (COG-009 discovery-local
 supplied); unchecked 1->0. Relationship: discovery-local 36,
 extends 30, joins 28, owned-duplicate 19, index-only 13,
 not-ported-institutional 12, analytic-term 6, empirical 4,
-unverified-lead 3, refuted 1. Candidate 7 structured rigidity
-landed piece9 (R4-02); Candidate 6 still proposed/open.
+unverified-lead 3, refuted 1. Verification: supplied 90,
+mixed 53, kernel-checked 9, unchecked 0 (promotion recount;
+piece-9 doc tally 89 corrected). Candidate 7 structured
+rigidity landed piece9 (R4-02); Candidate 6 still
+proposed/open. Promotion and follow-up bookkeeping: COG-075 records
+the strengthened image-criterion counterexample, COG-076 distinguishes
+structured rigidity from the bare-type precursor, and COG-147/151/152
+reconcile built-slice evidence counts (34 thms; 99,947 controls;
+35 principal + 1 helper/1,186 controls).

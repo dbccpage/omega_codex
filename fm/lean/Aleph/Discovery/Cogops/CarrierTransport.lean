@@ -957,6 +957,7 @@ end Aleph.Discovery.Cogops.CarrierTransport
 #print axioms Aleph.Discovery.Cogops.CarrierTransport.misaligned_channel_can_fail
 #print axioms Aleph.Discovery.Cogops.CarrierTransport.no_universal_interpretation_general
 #print axioms Aleph.Discovery.Cogops.CarrierTransport.selection_suffices_general
+#print axioms Aleph.Discovery.Cogops.CarrierTransport.fin3_cases
 #print axioms Aleph.Discovery.Cogops.CarrierTransport.rigid_bridge_unique
 #print axioms Aleph.Discovery.Cogops.CarrierTransport.structured_iso_unique
 #print axioms Aleph.Discovery.Cogops.CarrierTransport.structured_iso_unique_exists
