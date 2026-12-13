@@ -116,4 +116,18 @@ theorem unbound_receipt_source_ignored (expected actual : Option String)
     receiptSourceMismatch expected actual = false := by
   simp [receiptSourceMismatch, unbound]
 
+/-- Exact optional-source comparison, for callers where absence and an
+empty supplied source are operationally distinct. The default-string
+semantics above (`acceptanceMismatch`, `receiptSourceMismatch`) collapse
+`none` and `some ""` by design (`absent_acceptance_source_matches_empty`,
+`unbound_receipt_source_ignored`). -/
+def sourceExactMismatch (expected actual : Option String) : Bool :=
+  decide (expected ≠ actual)
+
+theorem sourceExactMismatch_distinguishes_absent_empty :
+    sourceExactMismatch none (some "") = true ∧
+    sourceExactMismatch none none = false ∧
+    sourceExactMismatch (some "") (some "") = false := by
+  decide
+
 end WitnessedDifference.WolandFirstBindingMismatch

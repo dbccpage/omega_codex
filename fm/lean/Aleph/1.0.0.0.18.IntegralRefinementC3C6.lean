@@ -148,6 +148,36 @@ theorem refined_beta3_charge_is_three :
     charge6 (blockLastRefine beta3) = 3 := by
   rw [block_last_refinement_preserves_charge, beta3_charge_is_three]
 
+/-- Kimi-triage K401-E3: the block refinement is injective.  Its image is
+exactly the even-coordinate-zero subclass of `Z6` (next theorem); it is not
+surjective onto `Z6`.  This is a statement about `blockLastRefine` only and
+does not give a full `C6` charge classification. -/
+theorem block_last_refinement_injective :
+    Function.Injective blockLastRefine := by
+  intro v w h
+  have h1 : v.c0 = w.c0 := congrArg Z6.c1 h
+  have h3 : v.c1 = w.c1 := congrArg Z6.c3 h
+  have h5 : v.c2 = w.c2 := congrArg Z6.c5 h
+  cases v; cases w; simp_all
+
+theorem block_last_refinement_image (u : Z6) :
+    (∃ v : Z3, blockLastRefine v = u) ↔
+      u.c0 = 0 ∧ u.c2 = 0 ∧ u.c4 = 0 := by
+  constructor
+  · rintro ⟨v, rfl⟩
+    exact ⟨rfl, rfl, rfl⟩
+  · rintro ⟨h0, h2, h4⟩
+    refine ⟨⟨u.c1, u.c3, u.c5⟩, ?_⟩
+    cases u
+    simp_all [blockLastRefine]
+
+theorem block_last_refinement_not_surjective :
+    ¬ Function.Surjective blockLastRefine := by
+  intro hsurj
+  obtain ⟨v, hv⟩ := hsurj ⟨1, 0, 0, 0, 0, 0⟩
+  have : (0 : Int) = 1 := congrArg Z6.c0 hv
+  exact absurd this (by decide)
+
 def naiveDuplicate (v : Z3) : Z6 :=
   { c0 := v.c0, c1 := v.c0
     c2 := v.c1, c3 := v.c1

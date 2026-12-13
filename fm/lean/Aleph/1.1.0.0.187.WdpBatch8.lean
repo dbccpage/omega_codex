@@ -109,6 +109,13 @@ def sixCostTwoMinima : List CandidateAugmentation :=
   [ ⟨1, 1, 1⟩, ⟨1, 1, 1⟩,
     ⟨1, 1, 2⟩, ⟨1, 1, 2⟩, ⟨1, 1, 2⟩, ⟨1, 1, 2⟩ ]
 
+/-- Fence: `sixCostTwoMinima` is a declared list with duplicate records
+(two distinct records, multiplicities 2 and 4), and `111` below is a
+declared total, not an enumeration of 111 candidates or six classes. -/
+theorem sixCostTwoMinima_has_duplicates :
+    ¬ sixCostTwoMinima.Nodup ∧ sixCostTwoMinima.length = 6 := by
+  decide
+
 theorem first_separation_six_mu1_ties_and_two_mu2_unary_minima :
     let totalDeclaredCandidates : Nat := 111
     totalDeclaredCandidates = 111 ∧

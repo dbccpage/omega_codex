@@ -53,6 +53,14 @@ theorem proper_subperiod_open (steps : Nat) (h : steps < 3) :
     (steps : Int) ≠ 3 := by
   omega
 
+/-- Exact-name alias (Kimi-triage K401-C9): the statement above is only that
+a natural number below three is not the integer three.  It formulates no
+period, subperiod, or openness claim; `proper_subperiod_open` is retained
+unchanged for compatibility. -/
+theorem nat_lt_three_not_int_three (steps : Nat) (h : steps < 3) :
+    (steps : Int) ≠ 3 :=
+  proper_subperiod_open steps h
+
 theorem no_integer_multiple_of_phi1_is_the_pairing (k : Int) :
     phi1 = (3 : Rat) ∧ periodPairing = (1 : Rat) ∧ k * (3 : Int) ≠ 1 := by
   refine ⟨rfl, rfl, ?_⟩

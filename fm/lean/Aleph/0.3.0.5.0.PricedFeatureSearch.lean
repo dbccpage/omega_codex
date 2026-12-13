@@ -9,6 +9,15 @@ increasing case order. Policies receive this table, the original report and the
 admitted instrument readings and prices. Execution retains the original report
 and reads only selected instruments. The public task has no field for need
 values or label queries. Adequacy here concerns the image of the report.
+
+Boundary (Kimi triage K101-B): no theorem in this file connects `search`
+to `replay`, and none proves `exhaustive`/`witnessed` complete, `greedy`
+partially correct, or the `SearchWork` counters an accounting of work done.
+`Verdict.repaired` certifies only that the listed selections pass `check`
+and have equal cost to each other; it does not prove that cost minimal over
+all masks, nor that the tie list is complete. `checked_image_adequate`
+takes `t.announced = announce t.base need` as an external hypothesis;
+`validPublic` cannot establish it, since need values are absent by design.
 -/
 
 namespace Aleph.PricedFeatures

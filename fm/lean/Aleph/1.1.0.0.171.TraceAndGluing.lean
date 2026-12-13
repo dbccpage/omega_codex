@@ -156,4 +156,17 @@ theorem chain_separates_wlem_em :
     (∀ v, max (chainNeg v).val (chainNeg (chainNeg v)).val = 2) ∧
     max 1 (chainNeg 1).val ≠ 2 := by decide
 
+/-- The three-chain operations (meet `min`, join `max`, `chainNeg`) satisfy
+the bounded distributive-lattice laws and `chainNeg` is pseudocomplement,
+checked exhaustively on `Fin 3`; with `a ≤ b` as `min a b = a` this is the
+three-element Heyting chain, not merely a table computation. -/
+theorem chain3_heyting_laws :
+    (∀ a b c : Fin 3, min (min a b) c = min a (min b c)) ∧
+    (∀ a b c : Fin 3, max (max a b) c = max a (max b c)) ∧
+    (∀ a b : Fin 3, min a (max a b) = a) ∧
+    (∀ a b : Fin 3, max a (min a b) = a) ∧
+    (∀ a b c : Fin 3, min a (max b c) = max (min a b) (min a c)) ∧
+    (∀ a b : Fin 3, min a b = 0 ↔ min b (chainNeg a) = b) := by
+  decide
+
 end WitnessedDifference.TraceAndGluing

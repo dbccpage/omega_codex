@@ -78,6 +78,13 @@ theorem gaussian_rat_one_plus_i_inverse :
     re1 * re2 - im1 * im2 = 2 ∧ re1 * im2 + im1 * re2 = 0 := by
   decide
 
+/-- The same inverse stated over `Rat` coordinates: `(1 + i)(1/2 - i/2) = 1`.
+No Gaussian-rational field structure is defined or claimed. -/
+theorem gaussian_rat_one_plus_i_inverse_exact :
+    (1 : Rat) * (1 / 2) - 1 * (-1 / 2) = 1 ∧
+    (1 : Rat) * (-1 / 2) + 1 * (1 / 2) = 0 := by
+  decide +kernel
+
 /-- A `2 × 2` rational matrix `[[a, b], [c, d]]` satisfying `J^2 = -I_2` and skew-symmetry `J^T = -J`
 has `a = 0`, `d = 0`, `c = -b`, and `b^2 = 1`, yielding the two conjugate complex structures `b = ±1`. -/
 theorem skew_complex_structure_two_orientations (a b c d : Int)
@@ -90,6 +97,33 @@ theorem skew_complex_structure_two_orientations (a b c d : Int)
     rw [ha, hskew01, Int.mul_neg] at hsq00
     omega
   exact ⟨ha, hd, hskew01, hb2⟩
+
+/-- Integer form of the two orientations: `b * b = 1` over `Int` gives
+`b = 1 ∨ b = -1` (the header's rational-matrix reading is not formalized). -/
+theorem skew_complex_structure_b_eq_one_or_neg_one (a b c d : Int)
+    (hskew00 : a = -a) (hskew11 : d = -d) (hskew01 : c = -b)
+    (hsq00 : a * a + b * c = -1) :
+    b = 1 ∨ b = -1 := by
+  have hb2 : b * b = 1 :=
+    (skew_complex_structure_two_orientations a b c d hskew00 hskew11 hskew01 hsq00).2.2.2
+  have h1 : b.natAbs * b.natAbs = 1 := by
+    have hc := congrArg Int.natAbs hb2
+    simpa [Int.natAbs_mul] using hc
+  have h2 : b.natAbs = 1 := by
+    cases hb : b.natAbs with
+    | zero => simp [hb] at h1
+    | succ n =>
+      cases n with
+      | zero => rfl
+      | succ m =>
+        rw [hb] at h1
+        have hge : 4 ≤ (m + 2) * (m + 2) :=
+          Nat.mul_le_mul (Nat.le_add_left 2 m) (Nat.le_add_left 2 m)
+        have hnorm : (m + 1 + 1) * (m + 1 + 1) = (m + 2) * (m + 2) := rfl
+        omega
+  cases b with
+  | ofNat n => simp at h2; left; simp [h2]
+  | negSucc n => simp at h2; right; omega
 
 /-! ## 2. `TFQ-0543`: Incidence-to-Coboundary Orientation Transport (`PGW-WDP-INCIDENCE-ORIENTATION-TRANSPORT`) -/
 

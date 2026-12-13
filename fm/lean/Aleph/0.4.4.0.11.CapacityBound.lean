@@ -240,13 +240,19 @@ theorem capacity_at_one_colour (d n : Nat) (hn : 2 * d + 3 ≤ n) :
   have : (1 : Nat) ^ (2 * d + 1) = 1 := Nat.one_pow _
   omega
 
-/-- **The locality hypothesis is load-bearing.**  At exactly `k = 2`,
+/-- **Below-threshold non-vacuity (not a locality-necessity control).**
+At exactly `k = 2`,
 `d = 0`, and `n = 3`, the deep indices `1` and `2` lie strictly below
 the threshold `2 ^ (2 * 0 + 1) + 2 * 0 + 2 = 4`, and the local parity
 view separates every distinct deep pair (and, in particular, separates
 `1` and `2`). Thus the forced-collision conclusion is false at this
 below-threshold instance: `capacity_bound` is not vacuously true of
-every local view, and its threshold is not decoration. -/
+every local view, and its threshold is not decoration.  This example
+keeps `ViewLocal` and drops the threshold; it does not exhibit failure
+of `capacity_bound` when `ViewLocal` is removed.  That separate control
+is the identity view above threshold (it separates every distinct pair
+and does not factor through a constant colour ball); it is not proved
+in this module. -/
 theorem local_view_can_separate :
     ∃ (colour v : Nat → Nat),
       (∀ x, colour x < 2) ∧

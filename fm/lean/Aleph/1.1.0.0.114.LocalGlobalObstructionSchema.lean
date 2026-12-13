@@ -674,4 +674,25 @@ theorem fork5_heyting_wlem_separation :
     fork5Wlem 1 ≠ 4 := by
   exact ⟨rfl, rfl, rfl, rfl, by decide⟩
 
+/-- The `Fork5` operations satisfy the bounded distributive-lattice laws
+(commutativity, associativity, absorption, meet-over-join distributivity),
+checked exhaustively on `Fin 5`. With `a ≤ b` read as `fork5Meet a b = a`,
+this is the five-upset Heyting algebra of the fork, not merely a table. -/
+theorem fork5_lattice_laws :
+    (∀ a b : Fin 5, fork5Meet a b = fork5Meet b a) ∧
+    (∀ a b : Fin 5, fork5Join a b = fork5Join b a) ∧
+    (∀ a b c : Fin 5, fork5Meet (fork5Meet a b) c = fork5Meet a (fork5Meet b c)) ∧
+    (∀ a b c : Fin 5, fork5Join (fork5Join a b) c = fork5Join a (fork5Join b c)) ∧
+    (∀ a b : Fin 5, fork5Meet a (fork5Join a b) = a) ∧
+    (∀ a b : Fin 5, fork5Join a (fork5Meet a b) = a) ∧
+    (∀ a b c : Fin 5,
+      fork5Meet a (fork5Join b c) = fork5Join (fork5Meet a b) (fork5Meet a c)) := by
+  decide
+
+/-- `fork5Neg a` is the pseudocomplement of `a`: `a ⊓ b = 0` iff `b ≤ ¬a`
+(with `b ≤ ¬a` read as `fork5Meet b (fork5Neg a) = b`). -/
+theorem fork5_neg_pseudocomplement :
+    ∀ a b : Fin 5, fork5Meet a b = 0 ↔ fork5Meet b (fork5Neg a) = b := by
+  decide
+
 end WitnessedDifference.LocalGlobalObstructionSchema

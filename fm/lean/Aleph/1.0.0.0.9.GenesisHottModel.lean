@@ -305,6 +305,16 @@ theorem code_univalence_fails :
         BaseCode.unitC ≠ BaseCode.reflC :=
   ⟨toUnit_toRefl, toRefl_toUnit, base_codes_distinct⟩
 
+/-- Exact-name alias (Kimi-triage K401-C1): two distinct codes have inverse
+one-element interpretations.  No univalence statement is formulated or
+refuted here (see the file header); `code_univalence_fails` is retained
+unchanged for compatibility. -/
+theorem code_equality_not_reflection_of_carrier_bijection :
+    (∀ u : Unit, toUnit (toRefl u) = u) ∧
+      (∀ p : Vtx.v0 = Vtx.v0, toRefl (toUnit p) = p) ∧
+        BaseCode.unitC ≠ BaseCode.reflC :=
+  code_univalence_fails
+
 def reflV0 : Term := .refl (.cst .v0)
 
 def reflV0Deriv : Deriv .emp reflV0 (.iden (.cst .v0) (.cst .v0)) :=

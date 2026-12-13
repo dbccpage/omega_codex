@@ -472,16 +472,29 @@ def binarySeparableBoolData2 (r : RungRegime) (i j : Nat) : Bool :=
   binaryCtxsData2.any (fun c =>
     decide (derivableRung r (plugCtx c i)) != decide (derivableRung r (plugCtx c j)))
 
+/- Independent general-context separator over an explicit context list:
+separable iff some listed context reads the two data differently. For
+unary forms the well-formed contexts are exactly `⟨f, [none]⟩` per form
+`f`; this does not call `unarySeparatedBool`, so census mismatches
+against it are genuinely computed. -/
+def ctxSeparableBool (ctxs : List RungCtx) (r : RungRegime) (i j : Nat) : Bool :=
+  ctxs.any (fun c =>
+    decide (derivableRung r (plugCtx c i)) != decide (derivableRung r (plugCtx c j)))
+
 /-- Census over all `8` well-formed 1-unary-form regimes on `data = 2`
-    (`(total, separableCount, unaryCount, mismatchCount)`). -/
+    (`(total, separableCount, unaryCount, mismatchCount)`); separable count
+    and mismatch are computed from `ctxSeparableBool`, independently of
+    `unarySeparatedBool`. -/
 def censusOneUnaryFormData2 : Nat × Nat × Nat × Nat :=
   let allInsts : List (Nat × List Nat) := [(0, [0]), (0, [1])]
   let allRules : List Nat := [0]
   (List.range 4).foldl (fun acc im =>
     (List.range 2).foldl (fun (tot, sepC, unC, misC) rm =>
       let r : RungRegime := ⟨2, [1], maskSublist allInsts im, maskSublist allRules rm, []⟩
+      let s := ctxSeparableBool [⟨0, [none]⟩] r 0 1
       let u := unarySeparatedBool r 0 1
-      (tot + 1, if u then sepC + 1 else sepC, if u then unC + 1 else unC, misC)) acc)
+      (tot + 1, if s then sepC + 1 else sepC, if u then unC + 1 else unC,
+        if s != u then misC + 1 else misC)) acc)
     (0, 0, 0, 0)
 
 /-- Census over all `64` well-formed 2-unary-form regimes on `data = 2`
@@ -492,8 +505,10 @@ def censusTwoUnaryFormsData2 : Nat × Nat × Nat × Nat :=
   (List.range 16).foldl (fun acc im =>
     (List.range 4).foldl (fun (tot, sepC, colC, misC) rm =>
       let r : RungRegime := ⟨2, [1, 1], maskSublist allInsts im, maskSublist allRules rm, []⟩
+      let s := ctxSeparableBool [⟨0, [none]⟩, ⟨1, [none]⟩] r 0 1
       let u := unarySeparatedBool r 0 1
-      (tot + 1, if u then sepC + 1 else sepC, if u then colC else colC + 1, misC)) acc)
+      (tot + 1, if s then sepC + 1 else sepC, if u then colC else colC + 1,
+        if s != u then misC + 1 else misC)) acc)
     (0, 0, 0, 0)
 
 /-- Census over all `32` well-formed 1-binary-form regimes on `data = 2`

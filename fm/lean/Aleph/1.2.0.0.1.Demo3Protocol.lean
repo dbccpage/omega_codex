@@ -148,6 +148,15 @@ theorem model_self_claim_insufficient (c : HostCertificate) :
     c.oracleVerified = true :=
   c.h_valid
 
+/-- `modelClaimedVerified` is independent of the stored oracle field:
+both claim values occur with `oracleVerified = true`. The name
+`model_self_claim_insufficient` above only projects `h_valid`. -/
+theorem model_claimed_verified_independent :
+    ∃ c1 c2 : HostCertificate,
+      c1.oracleVerified = true ∧ c2.oracleVerified = true ∧
+      c1.modelClaimedVerified = true ∧ c2.modelClaimedVerified = false :=
+  ⟨⟨"fixture", true, true, rfl⟩, ⟨"fixture", true, false, rfl⟩, rfl, rfl, rfl, rfl⟩
+
 #print axioms fuel_strictly_decreases
 #print axioms trace_fuel_accounting
 #print axioms execution_bounded_by_fuel
