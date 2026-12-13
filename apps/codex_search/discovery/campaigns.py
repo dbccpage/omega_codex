@@ -240,7 +240,7 @@ def build_llr_bqnf_report() -> dict[str, Any]:
                 "fm/lean/Aleph/0.8.1.0.5.LastLiteralCanonical.lean",
                 "fm/lean/Aleph/0.8.1.0.6.OccurrenceSelection.lean",
                 "fm/lean/Aleph/0.8.1.0.7.LastLiteralAppend.lean",
-                "fm/aleph_llr/README.md",
+                "fm/aleph_ir/llr/README.md",
             ],
             "bqnf_contracts": [
                 "normal_forms/nf.change.bqnf.yaml",
@@ -328,7 +328,7 @@ def build_ir_families_and_bridges() -> dict[str, Any]:
                 "fm/lean/Aleph/0.8.1.0.7.LastLiteralAppend.lean (PR #1254)",
                 "fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean",
             ],
-            "literature_sources": ["fm/aleph_llr/README.md (PR #1254)"],
+            "literature_sources": ["fm/aleph_ir/llr/README.md (PR #1254)"],
             "potential_applications": ["Columnar compression with provable chunk concatenation", "Provenance-bound row selection"],
         },
         {
@@ -626,7 +626,7 @@ def build_sample_woland_packets() -> dict[str, Any]:
         ],
         relevant_paper_passages=[
             {
-                "paper": "fm/aleph_llr/README.md",
+                "paper": "fm/aleph_ir/llr/README.md",
                 "passage": (
                     "combine_normalizeColumn proves that combining the normal forms of u and v equals the normal "
                     "form of u ++ v. A literal found in the right dictionary takes its final-occurrence order "
@@ -653,7 +653,7 @@ def build_sample_woland_packets() -> dict[str, Any]:
         ],
         available_certificates=[
             "lake env lean Aleph/Discovery/PartitionAppendObstruction.lean",
-            "fm/aleph_llr/compiler_audit.py --composition",
+            "fm/aleph_ir/llr/compiler_audit.py --composition",
         ],
         remaining_obligations=[
             "Formalize the shared partial-selection / boundary-adequacy interface between LLR and BQNF without erasing their distinct equivalence relations.",

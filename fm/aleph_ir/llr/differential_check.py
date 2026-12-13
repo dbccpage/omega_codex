@@ -10,10 +10,13 @@ import re
 import subprocess
 from tempfile import TemporaryDirectory
 
-from reference_sweep import canonical, conflicting
+if __package__:
+    from .reference_sweep import canonical, conflicting
+else:
+    from reference_sweep import canonical, conflicting
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
+ROOT = HERE.parents[2]
 IMPORT = "import Aleph.«0.8.1.0.4.LastLiteralReportReadout»"
 CHECKER = ROOT / "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean"
 

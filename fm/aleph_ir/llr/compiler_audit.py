@@ -9,7 +9,10 @@ import re
 import subprocess
 from pathlib import Path
 
-from differential_check import ROOT, lean
+if __package__:
+    from .differential_check import ROOT, lean
+else:
+    from differential_check import ROOT, lean
 
 READOUT = "0.8.1.0.4.LastLiteralReportReadout"
 CANONICAL = "0.8.1.0.5.LastLiteralCanonical"

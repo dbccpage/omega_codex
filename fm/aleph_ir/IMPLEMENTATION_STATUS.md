@@ -96,8 +96,7 @@ effect); name search false-promotes; replay promotes nothing from
 
 ## LLR baseline
 
-`experiments/anomalon/aleph_llr/` does not exist at HEAD; `fm/aleph_llr/`
-does (README, CODEX_FOLLOWUP, 5 Python harness files, evidence/).
+At the historical IR pilot, `experiments/anomalon/aleph_llr/` had already moved to `fm/aleph_llr/`. The current consolidated location is `fm/aleph_ir/llr/` (README, CODEX_FOLLOWUP, five Python harness files, evidence/).
 Functionality owners mapped: canonical normalization
 (`normalizeColumn`, `structural_iff_decode_normalize`), reconstruction
 (`decode`, `boundLLRCheck_reconstructs`), occurrence selection (untyped
@@ -105,7 +104,7 @@ Functionality owners mapped: canonical normalization
 `0.8.1.0.6` file not in the 39 — README headline only), append
 (`combine*`, `0.8.1.0.7`), composition (`selectOccs_flatten`,
 `restrict_flatten`, `incremental_is_batch`), source binding
-(`BoundLLR`/`boundLLRCheck*` + receipt hashes). Nothing in LLR modified.
+(`BoundLLR`/`boundLLRCheck*` + receipt hashes). The pilot did not modify LLR. The subsequent directory consolidation adjusts harness imports and root discovery only; historical receipts remain unchanged.
 
 ## Failed attempts / limits
 
