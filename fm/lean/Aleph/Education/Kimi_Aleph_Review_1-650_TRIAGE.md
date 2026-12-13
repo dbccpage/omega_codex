@@ -19,13 +19,15 @@ Descriptive §1 summaries were adjudicated only where they assert a defect.
 
 Per slice: 1–100: 76 rows (L6/P28/B8/U32/Prop2); 101–200: 78 (L11/P7/B0/U58/Prop2);
 201–300: 83 (L3/P42/U38); 301–400: 132 (L1/P101/B13/U17);
-401–500: 154 (P65/B20/U69); 501–650: 119 (L40/P57/B10/U4/Prop8).
+401–500: 154 (P65/B20/U69); 501–650: 119 (L40/P57/B10/U4/Prop8). These are enumeration counts, not source-checked counts (see governing fence and M04).
 
 ## Governing fence — read before citing counts
 
 GitHub returned HTTP 429 during parallel source fetching for slices 1–500
-(hard stop honoured; no retries). Slice 501–650 fetched 72 files cleanly and
-is fully source-verified. Elsewhere, PARTIALLY LEGITIMATE includes rows that
+(hard stop honoured; no retries). Slice 501–650 received targeted source verification across 72
+files. Four assertions remain unverifiable. External artifacts,
+unfetched declarations, and compilation-dependent claims remain
+outside the verified scope. Elsewhere, PARTIALLY LEGITIMATE includes rows that
 are sound *conditional on Kimi's quoted statement* or accurate-but-already-
 self-fenced in source headers; UNVERIFIABLE rows are fetch obligations, not
 acquittals. Each slice below carries its exact re-fetch queue. Do not cite
@@ -1075,7 +1077,7 @@ collision, hardcoded census mismatches, and ontology authority projections.
 | K501-B2 | §2B `pairCount_eq` → `.86` | PARTIALLY LEGITIMATE | Arithmetic identity recursive counter = `choose2 (n-1)`, true; it does count cone coordinates via `rankTarget_eq_pairCount`, but no listing/enumeration theorem. |
 | K501-B3 | §2B `twoTermOrbits_eq_noteFormula` → `.86` | PARTIALLY LEGITIMATE | Equality of two arithmetic definitions; no tuple enumeration. Note it also *refutes* the reading note's printed series — more than a control. |
 | K501-B4 | §2B `free_no_bra_orbit`/`free_bra_orbit` → `.85` | BULLSHIT | Canonical-index characterization (attainment + uniqueness + index range `r/2 ≤ i ≤ r` resp. `i ≤ r/2`, count identities) is strictly stronger than a duplicate-free list; a list would be a corollary, not missing evidence. |
-| K501-C1 | §2C `phi1Ordered`, `shiftSum` → `.88` | LEGITIMATE | Was: `phi1Ordered := shiftSum 0 0`, no `∀ g₁ g₂` bound; header says "least ordered shift sum". **Fixed staged**: `phi1Ordered_le_shiftSum` proved (disjoint triangle bounds `|1-g1|+|g1|≥1`, `|-1+g1-g2|+|g2-g1|≥1`), `.88` compiles PASS. |
+| K501-C1 | §2C `phi1Ordered`, `shiftSum` → `.88` | LEGITIMATE | Was: `phi1Ordered := shiftSum 0 0`, no `∀ g₁ g₂` bound; header says "least ordered shift sum". **Fixed staged**: `phi1Ordered_le_shiftSum` proved (disjoint triangle bounds `\|1-g1\|+\|g1\|≥1`, `\|-1+g1-g2\|+\|g2-g1\|≥1`), `.88` compiles PASS. |
 | K501-C2 | §2C `readBack3_some_of_cost_le_three` → `.88` | LEGITIMATE | Bounds returned value `c ≤ 3`, not a cost. Staged doc fence; rename deferred (downstream name stability). |
 | K501-C3 | §2C `cost3_arbTwice`, `first_pair_merge` → `.88` | PARTIALLY LEGITIMATE | Conjunctions of values from `costOf` table and `cost3` arithmetic; no semantic identification proved — but none is stated in the types either. |
 | K501-D1 | §2D `fieldSize/twonessRank/extraPrice/verdict` tables → `.91` | PARTIALLY LEGITIMATE | Tables are hand-declared, but header already scopes: "Stage 1 minimality of U0 inside pre-frozen class C_left_tail", "Explicit finite enumeration of the 14 bills". `verdict` is tied to semantics by `interpretsU0_iff`; prices are not derived. |
@@ -1255,3 +1257,907 @@ declarations (downstream stability), no new owners.
 - O8 CorrectionCensus `#guard` counts → named theorems, build-verified.
 - Build verification owed for all compile-unverified staged files, incl.
   re-deciding `.176` census values and `.188` namespace downstream references.
+
+---
+
+# Remediation receipt (PR #1277 review, M01–M09)
+
+**AuthorityEffect: None.** Added in response to the PR #1277 review.
+All rows below were completed in the remediation pass; evidence classes
+(snippet / module / import-closure) are kept separate, and fences are
+stated where a check could not be run.
+
+| Item | Subject | Status |
+|---|---|---|
+| M01 | Compile all 26 modified modules + import closure | done (bounded) — full transitive import closure (95 modules: 26 modified + 69 deps) fetched and compiled module-by-module in dependency order under BOTH pinned v4.33.0 (`fm/lean/lean-toolchain`) and v4.35.0: **26/26 modified modules PASS both** after two fixes found by this check (Swarm `decide`→`simp [distinctObligationIds]`, PR-introduced; chain3 laws restated over local `chainMeet`/`chainJoin`/`chain3Meet` tables, no `Min (Fin n)` in v4.33). Full `lake build` not run: needs essentially all of fm/lean (~731 Aleph files, 58 libs) via MCP; note only 5/26 modified modules are in `Aleph.lean`'s 414 imports, so `lake build Aleph` alone would not check the other 21. pr-fast CI status unverifiable via connector (403 on check runs). |
+| M02 | WdpBatch8/WdpBatch8Rat co-import regression | done — `fm/lean/verification/WdpBatch8CoImportCheck.lean` imports both .187/.188, 9 `#check`s across both namespaces, PASS v4.33.0 and v4.35.0; exactly 25 shared names confirmed; no .lean file imports either module, no fm/lean consumer of Rat decls under old namespace (code search). |
+| M03 | Recompute unary census | done — census recomputed by `#eval` on compiled module: (8,2,2,0), (64,28,36,0), (32,14,0,14), data3 (512,16,496); all match in-file claims. Semantic certification (ctxSeparableBool ↔ separable) NOT proved — exact obligations U1/U2/U3 recorded in UnaryCheckConverse docs; census is finite regression evidence. |
+| M04 | Correct the 501–650 source-verification overclaim | done — this section |
+| M05 | Import-boundary check | done (bounded) — no repo import-boundary checker located (search: only build_aleph_dag.py; verification/ checkers cover other scopes). Bounded check: PR adds zero import lines in 26 files; no `import Mathlib`, no sorry/admit/axiom declarations in 95-module closure; Std/Init imports pre-existing only. Does not establish any unlocated boundary rule outside closure. |
+| M06 | Axiom audit of new theorems | done — every PR-added theorem `#print axioms`-audited on compiled modules; all within {propext, Classical.choice, Quot.sound}, several axiom-free (incl. phi1Ordered_le_shiftSum [propext, Quot.sound]; Heyting completions [propext]). |
+| M07 | Narrow/complete Heyting certification | done (completion) — fork5_heyting_completion + chain3_heyting_completion add bounds, idempotence, join-over-meet, neg = imp · 0, implication adjunction; chain3_neg_pseudocomplement proved; unsupported '4-element Boolean diamond' header claim removed; docs narrowed to exact laws, no structure instance packaged. Module-compiled both toolchains (see M01). |
+| M08 | Taxonomy: evidence/claim/defect/repair dimensions | done — this section |
+| M09 | Detector-category handoff to Aleph IR/NF | done — this section (handoff only, not implemented here) |
+
+## M04 — 501–650 verification scope, corrected
+
+The governing fence at the top of this ledger previously described slice
+501–650 with an unqualified source-verification claim. That was an
+overclaim and contradicted this ledger's own rows: of the 119 rows in
+501–650, exactly **4 are UNVERIFIABLE-AS-STATED** — K501-S2 and K551-S2
+(external repos/pins/programs not fetched), K601-S2 (external
+programs/runs/manifests/custody not fetched), and K601-S6 (the
+`AutonomousStepping` body was not fetched, so the assertion is neither
+confirmed nor refuted). The reviewer's count of four was verified against
+the rows, not assumed. The corrected statement, now used in the governing
+fence, is:
+
+> Slice 501–650 received targeted source verification across 72 files. Four assertions remain unverifiable. External artifacts, unfetched declarations, and compilation-dependent claims remain outside the verified scope.
+
+Aggregate counts in this ledger (642 rows; per-slice and per-verdict) are
+**enumeration counts, not source-checked counts**. Source checking extends
+only to the fetched subsets named in each slice's fence: targeted files in
+501–650 as bounded above; 10 non-provisional rows in 401–500 (144 rows are
+provisional †); the fetched subset in 101–200; one fetched file plus
+standalone logic checks in 201–300 and 301–400; GitHub fetches plus
+size-matched local copies in 1–100. Any citation of the totals must carry
+that fence.
+
+## M08 — Taxonomy: four independent dimensions per row
+
+The single verdict column conflated four questions. Each of the 642 rows
+now also carries, in the appendix TSV below, four independent dimensions.
+**No verdict was reclassified**: LEGITIMATE 61 / PARTIALLY LEGITIMATE 300 /
+BULLSHIT 51 / UNVERIFIABLE-AS-STATED 218 / PROPOSAL 12 are preserved
+exactly, and the validator reconciles them. Row ids are the ledger's
+existing stable ids (634 table rows) plus the 8 grouped §4 proposal
+bullets in 501–650 (K501-P1/P2, K551-P1/P2/P3, K601-P1/P2/P3), which were
+already counted in the 642 but had no table row; no new ids were invented.
+
+- **EvidenceStatus**: `sourceVerified` (fetched repo source at the pinned
+  revision, or listing metadata where the row says so),
+  `localCopyVerified` (size-matched local copy, slice 1–100),
+  `suppliedOnly` (rests on Kimi's quoted text / provisional † / conditional
+  logic check), `unavailable` (target or external artifact not fetched, or
+  no anchor).
+- **ClaimStatus**: `correct` / `incorrect` / `conditional` (sound only
+  conditional on the quoted statement) / `undecided`.
+- **DefectStatus**: `genuine` / `alreadyFenced` (true scope, already
+  fenced in source — the largest BULLSHIT/PARTIALLY class) / `noDefect` /
+  `undecided`.
+- **RepairStatus**: `unnecessary` / `proposed` / `staged` / `verified` /
+  `open`. `verified` is used **only** where the row itself records a
+  compile pass and does not also record compile-unverified (10 rows);
+  every other staged fix is `staged`, however plausible, until the M01
+  compile receipt lands.
+
+### Derivation rules (deterministic, from verdict + row notes)
+
+The appendix is generated by these rules and checked by
+`validate_taxonomy.py` (kept with the working papers, not in the repo);
+editing a verdict or note without regenerating the appendix fails the
+validator. The rules classify the *recorded* adjudication; they do not
+re-adjudicate.
+
+1. Evidence: UNVERIFIABLE rows are `unavailable` when the note says the
+   target/external artifact was not fetched or unanchored, else
+   `suppliedOnly`. Provisional † rows (401–500) are `suppliedOnly`; the 10
+   non-† rows there are `sourceVerified`. Slice 501–650 non-unverifiable
+   rows are `sourceVerified` (targeted fetch, M04 fence applies);
+   301–400 rows are `sourceVerified` only where the note marks FETCHED
+   (or listing-size verified), else `suppliedOnly`; 201–300 likewise for
+   the one fetched file; 101–200 LEGITIMATE/PARTIALLY rows are the fetched
+   subset (`sourceVerified`), proposals `suppliedOnly`; 1–100 line-cited
+   rows are `localCopyVerified`, purely conditional rows `suppliedOnly`.
+2. UNVERIFIABLE-AS-STATED ⇒ claim `undecided`, defect `undecided`, repair
+   `open`, reason `unverifiableEvidence`. PROPOSAL ⇒ claim `undecided`
+   (a proposal is not a truth claim), defect `noDefect`, repair
+   `proposed`, reason `proposalNotClaim`.
+3. LEGITIMATE ⇒ claim `correct`, defect `genuine`, except two true-scope
+   rows whose notes say the scope was already fenced / not a source defect
+   (K101-F7, K201-S6): defect `alreadyFenced`, reason `scopeNoteVerdict`,
+   verdict kept.
+4. BULLSHIT: where the note shows already-fenced scope (including every
+   "BULLSHIT (as defect)" row) ⇒ claim `correct` (or `conditional` if
+   provisional †), defect `alreadyFenced`; where the note shows a false
+   statement ⇒ claim `incorrect` (or `conditional` if †), defect
+   `noDefect`; repair `unnecessary` either way. If neither basis is
+   legible from the note ⇒ claim/defect `undecided`, reason
+   `bullshitBasisUnclear` (3 rows).
+5. PARTIALLY LEGITIMATE: claim `conditional` when the evidence is
+   supplied-only/provisional, else `correct`. Defect is `alreadyFenced`
+   only when the note carries fenced-scope signals and no genuine-residue
+   signals, `genuine` only for the converse, `noDefect` where the note
+   says so explicitly; **mixed or silent notes stay `undecided`** with
+   reason `partialMixed` rather than being forced (200 rows). This is the
+   honest residue of the conflated verdict, not a new adjudication.
+6. Repair: `verified`/`staged` from explicit staged-fix notes as bounded
+   above; `unnecessary` for already-fenced/no-defect/no-fix rows;
+   `proposed` for proposals and recommendation rows; otherwise `open`.
+
+Ambiguity accounting: defect is `undecided` on 421 rows
+(`unverifiableEvidence` 218 + `partialMixed` 200 + `bullshitBasisUnclear`
+3); claim is `undecided` on 233 rows (the same 218 + 3, plus 12
+`proposalNotClaim`). Fetch-repair (evidence) and note-splitting
+(partialMixed) are the two distinct ways that count comes down; they must
+not be conflated.
+
+### Cross-counts (generated; validator-reconciled)
+
+| Dimension | Value | Count |
+|---|---|---|
+| evidence | localCopyVerified | 31 |
+| evidence | sourceVerified | 153 |
+| evidence | suppliedOnly | 381 |
+| evidence | unavailable | 77 |
+| claim | conditional | 265 |
+| claim | correct | 130 |
+| claim | incorrect | 14 |
+| claim | undecided | 233 |
+| defect | alreadyFenced | 42 |
+| defect | genuine | 145 |
+| defect | noDefect | 34 |
+| defect | undecided | 421 |
+| repair | open | 489 |
+| repair | proposed | 22 |
+| repair | staged | 39 |
+| repair | unnecessary | 82 |
+| repair | verified | 10 |
+| reason | bullshitBasisUnclear | 3 |
+| reason | none | 207 |
+| reason | partialMixed | 200 |
+| reason | proposalNotClaim | 12 |
+| reason | scopeNoteVerdict | 2 |
+| reason | unverifiableEvidence | 218 |
+
+Verdict × defect (verdicts unchanged; dimensions independent):
+
+| Verdict | genuine | alreadyFenced | noDefect | undecided |
+|---|---|---|---|---|
+| LEGITIMATE | 59 | 2 | 0 | 0 |
+| PARTIALLY LEGITIMATE | 86 | 9 | 5 | 200 |
+| BULLSHIT | 0 | 31 | 17 | 3 |
+| UNVERIFIABLE-AS-STATED | 0 | 0 | 0 | 218 |
+| PROPOSAL | 0 | 0 | 12 | 0 |
+
+### ReviewReceipt specification (spec only, not compiled in Aleph)
+
+The intended typed form of a row. This is a **specification code block**:
+it is not part of Aleph, is not imported by any Aleph module, and proves
+nothing about Aleph. It was compiled standalone with Lean 4.35.0, core
+only (no imports, no `sorry`/`admit`/axiom), solely to prove the spec is
+well-formed; that receipt covers the spec's syntax/types only.
+
+```lean
+-- M08 specification only: NOT part of Aleph, not imported anywhere.
+-- Compiled standalone, Lean core only, to prove the spec is well-formed.
+namespace KimiTriageSpec
+
+inductive Verdict where
+  | legitimate | partiallyLegitimate | bullshit
+  | unverifiableAsStated | proposal
+deriving DecidableEq, Repr
+
+inductive EvidenceStatus where
+  | sourceVerified | localCopyVerified | suppliedOnly | unavailable
+deriving DecidableEq, Repr
+
+inductive ClaimStatus where
+  | correct | incorrect | conditional | undecided
+deriving DecidableEq, Repr
+
+inductive DefectStatus where
+  | genuine | alreadyFenced | noDefect | undecided
+deriving DecidableEq, Repr
+
+inductive RepairStatus where
+  | unnecessary | proposed | staged | verified | open
+deriving DecidableEq, Repr
+
+/-- One ledger row: the original verdict is retained, never replaced by
+    the four independent dimensions. -/
+structure ReviewReceipt where
+  id       : String
+  verdict  : Verdict
+  evidence : EvidenceStatus
+  claim    : ClaimStatus
+  defect   : DefectStatus
+  repair   : RepairStatus
+deriving DecidableEq, Repr
+
+-- Example: K601-A1 (namespace collision, staged rename, compile-unverified).
+def exampleReceipt : ReviewReceipt where
+  id := "K601-A1"
+  verdict := .legitimate
+  evidence := .sourceVerified
+  claim := .correct
+  defect := .genuine
+  repair := .staged
+
+#check exampleReceipt
+#guard exampleReceipt.repair = RepairStatus.staged
+
+end KimiTriageSpec
+```
+
+### Appendix — per-row dimensions (TSV, 642 rows)
+
+<!-- BEGIN TAXONOMY TSV -->
+```tsv
+id	evidence	claim	defect	repair	reason
+K001	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K002	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K003	localCopyVerified	conditional	undecided	unnecessary	partialMixed
+K004	unavailable	undecided	undecided	open	unverifiableEvidence
+K005	localCopyVerified	conditional	undecided	proposed	partialMixed
+K006	localCopyVerified	correct	genuine	open	none
+K007	localCopyVerified	correct	genuine	open	none
+K008	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K009	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K010	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K011	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K012	localCopyVerified	correct	genuine	open	none
+K013	localCopyVerified	correct	genuine	staged	none
+K014	localCopyVerified	correct	genuine	staged	none
+K015	localCopyVerified	correct	genuine	staged	none
+K016	localCopyVerified	conditional	undecided	staged	partialMixed
+K017	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K018	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K019	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K020	localCopyVerified	correct	genuine	staged	none
+K021	localCopyVerified	correct	genuine	staged	none
+K022	localCopyVerified	correct	genuine	open	none
+K023	suppliedOnly	conditional	noDefect	unnecessary	none
+K024	localCopyVerified	correct	genuine	unnecessary	none
+K025	localCopyVerified	correct	genuine	open	none
+K026	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K027	suppliedOnly	conditional	undecided	unnecessary	partialMixed
+K028	localCopyVerified	correct	alreadyFenced	unnecessary	none
+K029	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K030	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K031	localCopyVerified	correct	genuine	unnecessary	none
+K032	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K033	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K034	localCopyVerified	correct	genuine	unnecessary	none
+K035	localCopyVerified	correct	alreadyFenced	unnecessary	none
+K036	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K037	localCopyVerified	correct	alreadyFenced	unnecessary	none
+K038	suppliedOnly	undecided	noDefect	proposed	proposalNotClaim
+K039	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K040	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K041	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K042	suppliedOnly	conditional	undecided	proposed	partialMixed
+K043	suppliedOnly	conditional	genuine	open	none
+K044	suppliedOnly	conditional	genuine	open	none
+K045	suppliedOnly	conditional	genuine	open	none
+K046	suppliedOnly	conditional	genuine	proposed	none
+K047	suppliedOnly	conditional	genuine	open	none
+K048	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K049	localCopyVerified	conditional	undecided	open	partialMixed
+K050	localCopyVerified	correct	genuine	open	none
+K051	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K052	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K053	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K054	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K055	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K056	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K057	localCopyVerified	correct	alreadyFenced	unnecessary	none
+K058	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K059	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K060	localCopyVerified	correct	genuine	unnecessary	none
+K061	localCopyVerified	correct	alreadyFenced	unnecessary	none
+K062	suppliedOnly	incorrect	noDefect	unnecessary	none
+K063	suppliedOnly	incorrect	noDefect	unnecessary	none
+K064	suppliedOnly	conditional	genuine	open	none
+K065	localCopyVerified	correct	alreadyFenced	unnecessary	none
+K066	localCopyVerified	correct	genuine	open	none
+K067	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K068	localCopyVerified	conditional	undecided	unnecessary	partialMixed
+K069	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K070	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K071	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K072	localCopyVerified	correct	genuine	unnecessary	none
+K073	localCopyVerified	correct	genuine	unnecessary	none
+K074	localCopyVerified	correct	genuine	open	none
+K075	localCopyVerified	conditional	undecided	unnecessary	partialMixed
+K076	suppliedOnly	undecided	noDefect	proposed	proposalNotClaim
+K101-B1	sourceVerified	correct	genuine	staged	none
+K101-B2	sourceVerified	correct	genuine	open	none
+K101-B3	sourceVerified	correct	genuine	open	none
+K101-B4	sourceVerified	correct	genuine	open	none
+K101-B5	sourceVerified	correct	genuine	staged	none
+K101-B6	sourceVerified	correct	genuine	staged	none
+K101-B7	sourceVerified	correct	genuine	staged	none
+K101-C1	sourceVerified	conditional	undecided	proposed	partialMixed
+K101-C2	sourceVerified	conditional	undecided	open	partialMixed
+K101-C3	sourceVerified	conditional	undecided	open	partialMixed
+K101-C4	sourceVerified	conditional	undecided	open	partialMixed
+K101-C5	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-C6	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-C7	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-C8	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-D1	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-D2	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-D3	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-D4	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-D5	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-D6	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-E1	sourceVerified	correct	genuine	staged	none
+K101-E2	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-E3	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-E4	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-E5	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-E6	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-F1	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-F2	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-F3	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-F4	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-F6	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-F5	sourceVerified	conditional	undecided	staged	partialMixed
+K101-F7	sourceVerified	correct	alreadyFenced	unnecessary	scopeNoteVerdict
+K101-G1	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-G2	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-G3	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-G4	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-G5	sourceVerified	correct	genuine	open	none
+K101-S1	sourceVerified	correct	genuine	open	none
+K101-S2	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-S3	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-S4	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-S5	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-S6	sourceVerified	correct	genuine	open	none
+K101-S7	unavailable	undecided	undecided	open	unverifiableEvidence
+K101-PROP	suppliedOnly	undecided	noDefect	proposed	proposalNotClaim
+K151-A1	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-A2	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-F1	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-F2	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-F3	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-F4	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-G1	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-G2	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-G3	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-G4	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-G5	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-G6	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-H1	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-H2	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-H3	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-H4	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-H5	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-H6	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-I1	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-I2	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-I3	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-I4	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-I6	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-I5	sourceVerified	correct	genuine	open	none
+K151-S1	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-S2	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-S3	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-S4	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-S5	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-S6	unavailable	undecided	undecided	open	unverifiableEvidence
+K151-PROP	suppliedOnly	undecided	noDefect	proposed	proposalNotClaim
+K201-A1	unavailable	undecided	undecided	open	unverifiableEvidence
+K201-A2	unavailable	undecided	undecided	open	unverifiableEvidence
+K201-A3	suppliedOnly	conditional	noDefect	unnecessary	none
+K201-C1	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K201-C2	suppliedOnly	conditional	genuine	open	none
+K201-D1	sourceVerified	correct	genuine	open	none
+K201-D2	suppliedOnly	correct	genuine	staged	none
+K201-E1	suppliedOnly	conditional	undecided	open	partialMixed
+K201-E2	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K201-F1	suppliedOnly	conditional	genuine	open	none
+K201-F2	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K201-G1	suppliedOnly	conditional	undecided	open	partialMixed
+K201-H1	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K201-H2	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K201-H3	suppliedOnly	conditional	genuine	open	none
+K201-I1	suppliedOnly	conditional	undecided	open	partialMixed
+K201-I2	suppliedOnly	conditional	noDefect	unnecessary	none
+K201-I3	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K201-I4	suppliedOnly	conditional	undecided	open	partialMixed
+K201-J1	suppliedOnly	conditional	genuine	proposed	none
+K201-J2	suppliedOnly	conditional	genuine	open	none
+K201-J3	suppliedOnly	conditional	genuine	open	none
+K201-J4	suppliedOnly	conditional	genuine	open	none
+K201-J5	suppliedOnly	conditional	genuine	open	none
+K201-S1	suppliedOnly	conditional	undecided	open	partialMixed
+K201-S2	suppliedOnly	conditional	undecided	open	partialMixed
+K201-S3	suppliedOnly	conditional	undecided	open	partialMixed
+K201-S4	suppliedOnly	conditional	undecided	open	partialMixed
+K201-S5	suppliedOnly	conditional	undecided	open	partialMixed
+K201-S6	sourceVerified	correct	alreadyFenced	unnecessary	scopeNoteVerdict
+K201-S7	suppliedOnly	conditional	undecided	open	partialMixed
+K201-S8	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K201-S9	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K201-S10	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K201-S11	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K201-PROPOSAL	suppliedOnly	conditional	genuine	staged	none
+K251-A1	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-A2	unavailable	undecided	undecided	open	unverifiableEvidence
+K251-A3	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-A4	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-A5	suppliedOnly	conditional	undecided	proposed	partialMixed
+K251-B1	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-B2	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-B3	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-B4	suppliedOnly	conditional	undecided	open	partialMixed
+K251-B5	suppliedOnly	conditional	undecided	open	partialMixed
+K251-C1	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-C2	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-D1	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-D2	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-D3	suppliedOnly	conditional	undecided	open	partialMixed
+K251-D4	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-D5	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-D6	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-F1	suppliedOnly	conditional	undecided	open	partialMixed
+K251-F2	suppliedOnly	conditional	undecided	open	partialMixed
+K251-G1	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-G2	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-G3	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-G4	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-G5	suppliedOnly	conditional	undecided	open	partialMixed
+K251-H1	suppliedOnly	conditional	genuine	open	none
+K251-H2	suppliedOnly	conditional	undecided	open	partialMixed
+K251-H3	suppliedOnly	conditional	undecided	open	partialMixed
+K251-H4	suppliedOnly	conditional	undecided	open	partialMixed
+K251-I1	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-I2	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-I3	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-I4	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-I5	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-J1	suppliedOnly	conditional	undecided	open	partialMixed
+K251-J2	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-J3	suppliedOnly	conditional	undecided	open	partialMixed
+K251-T1	suppliedOnly	conditional	undecided	open	partialMixed
+K251-T2	suppliedOnly	conditional	undecided	open	partialMixed
+K251-T3	suppliedOnly	conditional	undecided	open	partialMixed
+K251-T4	suppliedOnly	conditional	undecided	open	partialMixed
+K251-T5	suppliedOnly	conditional	undecided	open	partialMixed
+K251-T6	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-T7	suppliedOnly	conditional	undecided	proposed	partialMixed
+K251-T8	suppliedOnly	conditional	undecided	open	partialMixed
+K251-T9	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K251-PROPOSAL	suppliedOnly	conditional	genuine	staged	none
+K301-A1	sourceVerified	incorrect	noDefect	unnecessary	none
+K301-A2	unavailable	undecided	undecided	open	unverifiableEvidence
+K301-A3	unavailable	undecided	undecided	open	unverifiableEvidence
+K301-A4	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K301-A5	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K301-A6	suppliedOnly	correct	alreadyFenced	unnecessary	none
+K301-A7	suppliedOnly	conditional	genuine	unnecessary	none
+K301-B1	suppliedOnly	conditional	genuine	open	none
+K301-B2	suppliedOnly	conditional	genuine	open	none
+K301-C1	suppliedOnly	conditional	undecided	open	partialMixed
+K301-C2	suppliedOnly	conditional	undecided	open	partialMixed
+K301-D1	suppliedOnly	conditional	undecided	open	partialMixed
+K301-D2	suppliedOnly	conditional	undecided	open	partialMixed
+K301-E1	suppliedOnly	conditional	genuine	open	none
+K301-E2	suppliedOnly	conditional	undecided	open	partialMixed
+K301-F1	sourceVerified	correct	alreadyFenced	unnecessary	none
+K301-F2	sourceVerified	conditional	undecided	open	partialMixed
+K301-F3	sourceVerified	conditional	undecided	open	partialMixed
+K301-F4	sourceVerified	conditional	undecided	unnecessary	partialMixed
+K301-F5	suppliedOnly	conditional	undecided	open	partialMixed
+K301-F6	suppliedOnly	conditional	undecided	open	partialMixed
+K301-F7	suppliedOnly	conditional	undecided	open	partialMixed
+K301-G1	suppliedOnly	conditional	undecided	open	partialMixed
+K301-G2	suppliedOnly	conditional	undecided	open	partialMixed
+K301-G3	suppliedOnly	conditional	undecided	open	partialMixed
+K301-G4	suppliedOnly	conditional	undecided	open	partialMixed
+K301-G5	suppliedOnly	incorrect	noDefect	unnecessary	none
+K301-H1	suppliedOnly	conditional	undecided	open	partialMixed
+K301-H2	sourceVerified	correct	alreadyFenced	unnecessary	none
+K301-H3	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K301-H4	suppliedOnly	conditional	undecided	open	partialMixed
+K301-H5	suppliedOnly	conditional	genuine	open	none
+K301-I1	suppliedOnly	conditional	undecided	open	partialMixed
+K301-I2	suppliedOnly	conditional	undecided	open	partialMixed
+K301-I3	sourceVerified	correct	genuine	staged	none
+K301-J1	suppliedOnly	conditional	undecided	unnecessary	partialMixed
+K301-J2	unavailable	undecided	undecided	open	unverifiableEvidence
+K301-J3	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K301-J4	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K301-J5	unavailable	undecided	undecided	open	unverifiableEvidence
+K301-J6	suppliedOnly	conditional	undecided	open	partialMixed
+K301-S1	suppliedOnly	incorrect	noDefect	unnecessary	none
+K301-S2	suppliedOnly	conditional	undecided	open	partialMixed
+K301-S3	suppliedOnly	conditional	undecided	open	partialMixed
+K301-S4	suppliedOnly	conditional	undecided	open	partialMixed
+K301-S5	sourceVerified	conditional	undecided	open	partialMixed
+K301-S6	unavailable	undecided	undecided	open	unverifiableEvidence
+K301-S7	suppliedOnly	conditional	undecided	open	partialMixed
+K301-S8	suppliedOnly	conditional	undecided	open	partialMixed
+K301-S9	suppliedOnly	correct	alreadyFenced	unnecessary	none
+K301-S10	suppliedOnly	conditional	undecided	open	partialMixed
+K301-S11	suppliedOnly	incorrect	noDefect	unnecessary	none
+K301-S12	suppliedOnly	conditional	undecided	open	partialMixed
+K301-PROPOSAL	suppliedOnly	conditional	undecided	proposed	partialMixed
+K351-A1	suppliedOnly	conditional	genuine	open	none
+K351-A2	suppliedOnly	conditional	undecided	open	partialMixed
+K351-A3	suppliedOnly	conditional	undecided	open	partialMixed
+K351-A4	suppliedOnly	conditional	undecided	open	partialMixed
+K351-A5	suppliedOnly	conditional	undecided	open	partialMixed
+K351-A6	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K351-A7	suppliedOnly	conditional	undecided	open	partialMixed
+K351-A8	suppliedOnly	conditional	undecided	open	partialMixed
+K351-A9	suppliedOnly	conditional	genuine	open	none
+K351-A10	suppliedOnly	conditional	undecided	open	partialMixed
+K351-B1	suppliedOnly	conditional	undecided	open	partialMixed
+K351-B2	suppliedOnly	conditional	undecided	open	partialMixed
+K351-B3	suppliedOnly	conditional	undecided	open	partialMixed
+K351-C1	suppliedOnly	conditional	genuine	open	none
+K351-C2	suppliedOnly	conditional	genuine	staged	none
+K351-C3	suppliedOnly	conditional	undecided	open	partialMixed
+K351-C4	suppliedOnly	conditional	undecided	open	partialMixed
+K351-C5	suppliedOnly	conditional	undecided	open	partialMixed
+K351-C6	suppliedOnly	conditional	undecided	open	partialMixed
+K351-D1	suppliedOnly	conditional	undecided	open	partialMixed
+K351-D2	suppliedOnly	conditional	undecided	open	partialMixed
+K351-D3	suppliedOnly	conditional	undecided	open	partialMixed
+K351-D4	suppliedOnly	conditional	genuine	open	none
+K351-D5	suppliedOnly	conditional	undecided	open	partialMixed
+K351-D6	suppliedOnly	conditional	undecided	open	partialMixed
+K351-D7	suppliedOnly	conditional	undecided	open	partialMixed
+K351-D8	suppliedOnly	conditional	alreadyFenced	unnecessary	none
+K351-D9	suppliedOnly	incorrect	noDefect	unnecessary	none
+K351-E1	suppliedOnly	conditional	genuine	open	none
+K351-E2	suppliedOnly	conditional	undecided	open	partialMixed
+K351-E3	suppliedOnly	conditional	genuine	open	none
+K351-E4	suppliedOnly	conditional	genuine	unnecessary	none
+K351-E5	suppliedOnly	conditional	genuine	open	none
+K351-E6	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K351-E7	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K351-F1	suppliedOnly	conditional	undecided	open	partialMixed
+K351-F2	suppliedOnly	conditional	undecided	open	partialMixed
+K351-F3	suppliedOnly	conditional	undecided	open	partialMixed
+K351-F4	suppliedOnly	conditional	undecided	open	partialMixed
+K351-G1	suppliedOnly	conditional	undecided	open	partialMixed
+K351-G2	suppliedOnly	conditional	undecided	open	partialMixed
+K351-G3	unavailable	undecided	undecided	open	unverifiableEvidence
+K351-G4	suppliedOnly	conditional	genuine	open	none
+K351-G5	suppliedOnly	conditional	undecided	open	partialMixed
+K351-G6	suppliedOnly	conditional	undecided	open	partialMixed
+K351-G7	suppliedOnly	conditional	undecided	open	partialMixed
+K351-G8	suppliedOnly	conditional	genuine	staged	none
+K351-H1	suppliedOnly	conditional	undecided	open	partialMixed
+K351-H2	suppliedOnly	conditional	undecided	open	partialMixed
+K351-H3	suppliedOnly	conditional	undecided	open	partialMixed
+K351-H4	suppliedOnly	conditional	undecided	open	partialMixed
+K351-I1	suppliedOnly	conditional	undecided	open	partialMixed
+K351-I2	suppliedOnly	conditional	genuine	open	none
+K351-I3	suppliedOnly	conditional	undecided	open	partialMixed
+K351-I4	suppliedOnly	conditional	undecided	open	partialMixed
+K351-I5	suppliedOnly	conditional	undecided	open	partialMixed
+K351-I6	suppliedOnly	conditional	undecided	open	partialMixed
+K351-I7	suppliedOnly	incorrect	noDefect	unnecessary	none
+K351-I8	suppliedOnly	conditional	undecided	open	partialMixed
+K351-I9	suppliedOnly	conditional	undecided	open	partialMixed
+K351-I10	suppliedOnly	conditional	undecided	proposed	partialMixed
+K351-J1	unavailable	undecided	undecided	open	unverifiableEvidence
+K351-J2	suppliedOnly	conditional	undecided	open	partialMixed
+K351-J3	suppliedOnly	conditional	undecided	open	partialMixed
+K351-J4	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K351-S1	suppliedOnly	incorrect	noDefect	unnecessary	none
+K351-S2	suppliedOnly	conditional	undecided	open	partialMixed
+K351-S3	suppliedOnly	correct	alreadyFenced	unnecessary	none
+K351-S4	suppliedOnly	incorrect	noDefect	unnecessary	none
+K351-S5	suppliedOnly	conditional	undecided	open	partialMixed
+K351-S6	suppliedOnly	conditional	undecided	open	partialMixed
+K351-S7	suppliedOnly	incorrect	noDefect	unnecessary	none
+K351-S8	suppliedOnly	conditional	undecided	open	partialMixed
+K351-S9	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K351-S10	suppliedOnly	incorrect	noDefect	unnecessary	none
+K351-S11	suppliedOnly	conditional	undecided	open	partialMixed
+K351-S12	suppliedOnly	conditional	undecided	open	partialMixed
+K351-PROPOSAL	suppliedOnly	conditional	undecided	proposed	partialMixed
+K401-A1	unavailable	undecided	undecided	open	unverifiableEvidence
+K401-A2	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-A3	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-A4	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-A5	suppliedOnly	conditional	genuine	unnecessary	none
+K401-B1	sourceVerified	conditional	undecided	staged	partialMixed
+K401-B2	sourceVerified	correct	genuine	staged	none
+K401-B3	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-B4	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-B5	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-B6	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-B7	suppliedOnly	conditional	noDefect	unnecessary	none
+K401-C1	sourceVerified	conditional	undecided	staged	partialMixed
+K401-C2	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-C3	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-C4	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-C5	suppliedOnly	conditional	undecided	open	partialMixed
+K401-C6	suppliedOnly	conditional	undecided	open	partialMixed
+K401-C7	suppliedOnly	conditional	undecided	open	partialMixed
+K401-C8	suppliedOnly	conditional	undecided	open	partialMixed
+K401-C9	sourceVerified	correct	genuine	verified	none
+K401-C10	suppliedOnly	conditional	noDefect	unnecessary	none
+K401-D1	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-D2	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-D3	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-D4	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-D5	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-D6	suppliedOnly	conditional	alreadyFenced	unnecessary	none
+K401-E1	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-E2	suppliedOnly	conditional	undecided	open	partialMixed
+K401-E3	sourceVerified	correct	genuine	verified	none
+K401-E4	suppliedOnly	conditional	alreadyFenced	unnecessary	none
+K401-E5	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-F1	suppliedOnly	conditional	genuine	open	none
+K401-F2	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-F3	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-F4	suppliedOnly	conditional	alreadyFenced	unnecessary	none
+K401-F5	unavailable	undecided	undecided	open	unverifiableEvidence
+K401-F6	suppliedOnly	conditional	undecided	open	partialMixed
+K401-G1	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-G2	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-G3	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-G4	suppliedOnly	conditional	alreadyFenced	unnecessary	none
+K401-H1	suppliedOnly	conditional	alreadyFenced	unnecessary	none
+K401-H2	suppliedOnly	conditional	undecided	open	partialMixed
+K401-H3	suppliedOnly	conditional	undecided	open	partialMixed
+K401-H4	suppliedOnly	undecided	undecided	unnecessary	bullshitBasisUnclear
+K401-H5	suppliedOnly	conditional	alreadyFenced	unnecessary	none
+K401-H6	suppliedOnly	conditional	alreadyFenced	unnecessary	none
+K401-I1	suppliedOnly	conditional	undecided	open	partialMixed
+K401-I2	sourceVerified	correct	genuine	open	none
+K401-I3	sourceVerified	conditional	undecided	open	partialMixed
+K401-I4	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-I5	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-I6	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-I7	unavailable	undecided	undecided	open	unverifiableEvidence
+K401-I8	suppliedOnly	conditional	alreadyFenced	unnecessary	none
+K401-S1	sourceVerified	correct	alreadyFenced	unnecessary	none
+K401-S2	sourceVerified	incorrect	noDefect	unnecessary	none
+K401-S3	sourceVerified	conditional	undecided	open	partialMixed
+K401-S4	suppliedOnly	conditional	noDefect	unnecessary	none
+K401-S5	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-S6	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K401-S7	suppliedOnly	conditional	alreadyFenced	unnecessary	none
+K401-S8	suppliedOnly	conditional	alreadyFenced	unnecessary	none
+K401-S9	suppliedOnly	conditional	undecided	open	partialMixed
+K401-S10	suppliedOnly	conditional	alreadyFenced	unnecessary	none
+K401-S11	suppliedOnly	undecided	undecided	unnecessary	bullshitBasisUnclear
+K401-S12	suppliedOnly	undecided	undecided	unnecessary	bullshitBasisUnclear
+K401-P1	suppliedOnly	conditional	undecided	open	partialMixed
+K401-P2	suppliedOnly	conditional	undecided	open	partialMixed
+K401-P3	suppliedOnly	conditional	undecided	open	partialMixed
+K451-A1	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-A2	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-A3	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-A4	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-A5	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-A6	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-A7	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-A8	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-A9	suppliedOnly	conditional	undecided	open	partialMixed
+K451-B1	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-B2a	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-B2b	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-B2c	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-B2d	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-B2e	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-B2f	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-B2g	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-B2h	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-B3	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-B4	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-B5	suppliedOnly	conditional	genuine	open	none
+K451-C1	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-C2	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-C3	suppliedOnly	conditional	genuine	open	none
+K451-C4	suppliedOnly	conditional	genuine	open	none
+K451-C5	suppliedOnly	conditional	genuine	open	none
+K451-C6	suppliedOnly	conditional	genuine	open	none
+K451-C7	suppliedOnly	conditional	undecided	open	partialMixed
+K451-C8	suppliedOnly	conditional	noDefect	unnecessary	none
+K451-D1	suppliedOnly	conditional	undecided	open	partialMixed
+K451-D2	suppliedOnly	conditional	undecided	open	partialMixed
+K451-D3	suppliedOnly	conditional	undecided	open	partialMixed
+K451-D4	suppliedOnly	conditional	undecided	open	partialMixed
+K451-D5	suppliedOnly	conditional	undecided	open	partialMixed
+K451-D6	suppliedOnly	conditional	undecided	open	partialMixed
+K451-D7	suppliedOnly	conditional	undecided	open	partialMixed
+K451-D8	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-D9	suppliedOnly	conditional	undecided	open	partialMixed
+K451-D10	suppliedOnly	conditional	undecided	open	partialMixed
+K451-D11	suppliedOnly	conditional	undecided	open	partialMixed
+K451-D12	suppliedOnly	conditional	undecided	open	partialMixed
+K451-E1	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-E2	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-E3	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-E4	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-E5	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-E6	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-E7	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-E8	suppliedOnly	conditional	undecided	open	partialMixed
+K451-F1	suppliedOnly	conditional	undecided	open	partialMixed
+K451-F2	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-F3	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-G1	suppliedOnly	conditional	undecided	open	partialMixed
+K451-G2	suppliedOnly	conditional	undecided	open	partialMixed
+K451-G3	suppliedOnly	conditional	undecided	open	partialMixed
+K451-G4	suppliedOnly	conditional	undecided	open	partialMixed
+K451-G5	suppliedOnly	conditional	undecided	open	partialMixed
+K451-G6	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-H1	suppliedOnly	conditional	undecided	open	partialMixed
+K451-H2	suppliedOnly	conditional	undecided	open	partialMixed
+K451-H3	suppliedOnly	conditional	undecided	open	partialMixed
+K451-H4	suppliedOnly	conditional	undecided	open	partialMixed
+K451-H5	suppliedOnly	conditional	undecided	open	partialMixed
+K451-H6	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-I1	suppliedOnly	conditional	noDefect	unnecessary	none
+K451-I2	suppliedOnly	conditional	undecided	open	partialMixed
+K451-I3	suppliedOnly	conditional	genuine	open	none
+K451-J1	suppliedOnly	conditional	undecided	open	partialMixed
+K451-J2	unavailable	undecided	undecided	open	unverifiableEvidence
+K451-J3	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-J4	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-J5	suppliedOnly	conditional	undecided	open	partialMixed
+K451-S1	suppliedOnly	conditional	alreadyFenced	unnecessary	none
+K451-S2	suppliedOnly	conditional	undecided	open	partialMixed
+K451-S3	suppliedOnly	conditional	alreadyFenced	unnecessary	none
+K451-S4	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-S5	suppliedOnly	conditional	alreadyFenced	unnecessary	none
+K451-S6	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-S7	suppliedOnly	undecided	undecided	open	unverifiableEvidence
+K451-P1	suppliedOnly	conditional	undecided	open	partialMixed
+K451-P2	suppliedOnly	conditional	undecided	open	partialMixed
+K451-P3	suppliedOnly	conditional	undecided	open	partialMixed
+K501-A1	sourceVerified	correct	genuine	open	none
+K501-A2	sourceVerified	correct	genuine	open	none
+K501-B1	sourceVerified	correct	genuine	verified	none
+K501-B2	sourceVerified	correct	genuine	open	none
+K501-B3	sourceVerified	correct	genuine	open	none
+K501-B4	sourceVerified	incorrect	noDefect	unnecessary	none
+K501-C1	sourceVerified	correct	genuine	verified	none
+K501-C2	sourceVerified	correct	genuine	staged	none
+K501-C3	sourceVerified	conditional	undecided	open	partialMixed
+K501-D1	sourceVerified	conditional	undecided	open	partialMixed
+K501-D2	sourceVerified	conditional	undecided	open	partialMixed
+K501-D3	sourceVerified	conditional	undecided	open	partialMixed
+K501-D4	sourceVerified	correct	genuine	open	none
+K501-D5	sourceVerified	conditional	undecided	open	partialMixed
+K501-E1	sourceVerified	correct	genuine	staged	none
+K501-F1	sourceVerified	correct	alreadyFenced	unnecessary	none
+K501-H1	sourceVerified	correct	genuine	open	none
+K501-H2	sourceVerified	correct	genuine	open	none
+K501-H3	sourceVerified	conditional	undecided	open	partialMixed
+K501-H4	sourceVerified	correct	alreadyFenced	unnecessary	none
+K501-H5	sourceVerified	correct	alreadyFenced	unnecessary	none
+K501-H6	sourceVerified	conditional	undecided	open	partialMixed
+K501-I1	sourceVerified	correct	genuine	open	none
+K501-I2	sourceVerified	correct	genuine	open	none
+K501-I3	sourceVerified	correct	genuine	open	none
+K501-I4	sourceVerified	correct	genuine	open	none
+K551-A1	sourceVerified	conditional	undecided	open	partialMixed
+K551-A2	sourceVerified	correct	genuine	open	none
+K551-D1	sourceVerified	conditional	undecided	staged	partialMixed
+K551-D2	sourceVerified	conditional	undecided	open	partialMixed
+K551-D3	sourceVerified	correct	alreadyFenced	unnecessary	none
+K551-E1	sourceVerified	correct	genuine	staged	none
+K551-E2	sourceVerified	correct	genuine	open	none
+K551-F1	sourceVerified	conditional	undecided	open	partialMixed
+K551-F2	sourceVerified	correct	genuine	open	none
+K551-F3	sourceVerified	correct	genuine	open	none
+K551-F4	sourceVerified	conditional	undecided	open	partialMixed
+K551-F5	sourceVerified	correct	genuine	open	none
+K551-F6	sourceVerified	correct	genuine	open	none
+K551-F7	sourceVerified	correct	genuine	open	none
+K551-F8	sourceVerified	correct	genuine	open	none
+K551-G1	sourceVerified	conditional	undecided	staged	partialMixed
+K551-H1	sourceVerified	correct	genuine	open	none
+K551-H2	sourceVerified	correct	genuine	open	none
+K551-H3	sourceVerified	conditional	undecided	open	partialMixed
+K551-H4	sourceVerified	correct	genuine	open	none
+K551-I1	sourceVerified	correct	genuine	staged	none
+K551-I2	sourceVerified	correct	alreadyFenced	unnecessary	none
+K551-I3	sourceVerified	conditional	undecided	open	partialMixed
+K551-I4	sourceVerified	correct	alreadyFenced	unnecessary	none
+K551-I5	sourceVerified	conditional	undecided	open	partialMixed
+K551-I6	sourceVerified	correct	genuine	staged	none
+K601-A1	sourceVerified	correct	genuine	staged	none
+K601-B1	sourceVerified	correct	genuine	staged	none
+K601-B2	sourceVerified	correct	genuine	staged	none
+K601-B3	sourceVerified	conditional	undecided	open	partialMixed
+K601-B4	sourceVerified	correct	alreadyFenced	unnecessary	none
+K601-B5	sourceVerified	correct	genuine	open	none
+K601-B6	sourceVerified	correct	genuine	staged	none
+K601-B7	sourceVerified	correct	genuine	open	none
+K601-B8	sourceVerified	correct	genuine	verified	none
+K601-B9	sourceVerified	correct	genuine	verified	none
+K601-F1	sourceVerified	correct	genuine	verified	none
+K601-F2	sourceVerified	correct	genuine	open	none
+K601-F3	sourceVerified	correct	genuine	open	none
+K601-F4	sourceVerified	correct	genuine	open	none
+K601-G1	sourceVerified	correct	genuine	open	none
+K601-G2	sourceVerified	correct	genuine	open	none
+K601-G3	sourceVerified	correct	genuine	open	none
+K601-G4	sourceVerified	correct	genuine	open	none
+K601-H1	sourceVerified	correct	genuine	verified	none
+K601-H2	sourceVerified	correct	genuine	staged	none
+K601-I1	sourceVerified	correct	genuine	verified	none
+K601-I2	sourceVerified	correct	genuine	open	none
+K601-I3	sourceVerified	correct	genuine	open	none
+K601-I4	sourceVerified	correct	genuine	verified	none
+K601-I5	sourceVerified	conditional	undecided	open	partialMixed
+K601-I6	sourceVerified	conditional	undecided	open	partialMixed
+K601-I7	sourceVerified	correct	genuine	staged	none
+K601-J1	sourceVerified	conditional	undecided	open	partialMixed
+K601-J2	sourceVerified	correct	genuine	open	none
+K501-S1	sourceVerified	conditional	undecided	open	partialMixed
+K501-S2	unavailable	undecided	undecided	open	unverifiableEvidence
+K501-S3	sourceVerified	correct	genuine	open	none
+K501-S4	sourceVerified	correct	genuine	open	none
+K501-S5	sourceVerified	correct	genuine	staged	none
+K501-S6	sourceVerified	correct	alreadyFenced	unnecessary	none
+K501-S7	sourceVerified	correct	genuine	staged	none
+K501-S8	sourceVerified	correct	alreadyFenced	unnecessary	none
+K501-S9	sourceVerified	correct	alreadyFenced	unnecessary	none
+K501-S10	sourceVerified	correct	genuine	open	none
+K501-S11	sourceVerified	correct	alreadyFenced	unnecessary	none
+K551-S1	sourceVerified	conditional	undecided	open	partialMixed
+K551-S2	unavailable	undecided	undecided	open	unverifiableEvidence
+K551-S3	sourceVerified	conditional	undecided	open	partialMixed
+K551-S4	sourceVerified	conditional	undecided	open	partialMixed
+K551-S5	sourceVerified	correct	genuine	staged	none
+K551-S6	sourceVerified	conditional	undecided	open	partialMixed
+K551-S7a	sourceVerified	correct	genuine	staged	none
+K551-S7b	sourceVerified	conditional	undecided	open	partialMixed
+K551-S8	sourceVerified	correct	alreadyFenced	unnecessary	none
+K601-S1	sourceVerified	conditional	undecided	open	partialMixed
+K601-S2	unavailable	undecided	undecided	open	unverifiableEvidence
+K601-S3	sourceVerified	correct	genuine	staged	none
+K601-S4	sourceVerified	correct	genuine	open	none
+K601-S5	sourceVerified	correct	genuine	open	none
+K601-S6	unavailable	undecided	undecided	open	unverifiableEvidence
+K601-S7	sourceVerified	correct	genuine	open	none
+K601-S8	sourceVerified	correct	genuine	open	none
+K601-S9	sourceVerified	conditional	undecided	open	partialMixed
+K601-S10	sourceVerified	correct	alreadyFenced	unnecessary	none
+K501-P1	sourceVerified	undecided	noDefect	proposed	proposalNotClaim
+K501-P2	sourceVerified	undecided	noDefect	proposed	proposalNotClaim
+K551-P1	sourceVerified	undecided	noDefect	proposed	proposalNotClaim
+K551-P2	sourceVerified	undecided	noDefect	proposed	proposalNotClaim
+K551-P3	sourceVerified	undecided	noDefect	proposed	proposalNotClaim
+K601-P1	sourceVerified	undecided	noDefect	proposed	proposalNotClaim
+K601-P2	sourceVerified	undecided	noDefect	proposed	proposalNotClaim
+K601-P3	sourceVerified	undecided	noDefect	proposed	proposalNotClaim
+```
+<!-- END TAXONOMY TSV -->
+
+## M09 — Detector-category handoff to Aleph IR/NF
+
+The categories below are **audit signals requiring classification, not
+automatic defects**. Each names a shape that *can* be an overclaim and
+*can* be legitimate: a projection theorem can be a legitimate interface
+lemma, a declared census can be an honest fixture, an alias can be the
+correct compatibility surface. A detector hit therefore owes a
+classification (in M08 terms: claim/defect/repair status with evidence),
+never a verdict by shape alone. Instances are mapped only where this
+ledger's rows support them, with their evidence status; conditional († /
+supplied-only) instances are candidates for fetch-repair first, not
+findings.
+
+**Handoff**: implementation belongs to the Aleph IR/NF detector work
+(PR #1273). Nothing here is implemented in this PR, and `fm/aleph_ir/` is
+untouched by it. The detector question in each row is the handoff spec:
+what the IR/NF detector must decide, with what evidence, before the signal
+may be reported as a defect.
+
+| Category | Audit signal | Why it is not automatically a defect | Ledger instances (evidence) | Detector question for IR/NF |
+|---|---|---|---|---|
+| HYPOTHESIS_PROJECTION | Theorem conclusion is a projection of a hypothesis (e.g. `h.1`, supplied step bound) | Legitimate interface lemma when the hypothesis is the priced interface and the name/doc says so | K601-F1 `no_authority_without_descent` is `h.1` (sourceVerified, LEGITIMATE, staged fence); K601-B4 `closure_round_bound_allPairs` projects supplied `hstep`, docstring explicitly conditional (sourceVerified, PARTIALLY) | Is the projected hypothesis named/priced at the interface, and does the theorem name claim more than the projection? |
+| RECORD_PROJECTION | Conclusion reads a field of a supplied record/structure | Record accessors are normal API; defect only when presented as derivation | K601-F2 `authority_descent` is a structure field, supplied not derived; K601-F3 field projections; K601-I4 proof is `c.h_valid` (all sourceVerified, LEGITIMATE) | Is the field's provenance (supplied vs derived) tracked in the IR, and is any consumer citing it as derived? |
+| DECLARED_CENSUS | Counts/tables are declared literals or `#guard`s wearing census names | Honest fixture when labelled declared; defect when presented as computed enumeration | K601-B6 `totalDeclaredCandidates = 111` tautological, duplicated minima; K601-B7 declared `BaselineTreeSummary` fields; K601-B9 144/64 declared Bool tables; K601-I7 census counts are `#guard`s; K020 `matrixCells` metadata with only length checks (source/localVerified, LEGITIMATE) | Can the detector distinguish declared literals from computed enumerations in the IR, and flag only unlabelled presentation as computed? |
+| REFLEXIVE_CERTIFICATE | Certificate/authority/audit status asserted by comment, string, or command presence | Declared status is legitimate bookkeeping when never cited as checked | K101-F7 `AuthorityEffect: None` is comment text (sourceVerified, LEGITIMATE scope note); K501-A2 `#print axioms` commands are requests, not output; K601-I4 `oracleVerified` conclusion from supplied field | Does any consumer treat the declaration as verification? Detector must track citation-as-proof, not mere presence |
+| UNUSED_PREMISE | Hypothesis/argument unused in proof (incl. underscore-named) | Disclosed unused premises can be interface stability; defect when the name claims the premise matters | K601-I1 unused `t`, `h_num_pos`, `base_mass` (linter-confirmed, LEGITIMATE); K501-H4 `_hdistinct` unused and underscore-disclosed (PARTIALLY); K351-C3 unused `_hcop` (suppliedOnly — candidate only) | Is the premise disclosed as unused, and does the statement/name imply dependence on it? |
+| SEMANTIC_ALIAS | Two names, one definition (abbrev/defeq alias, exact-name alias) | Aliases are the correct compatibility/crosswalk surface when ownership is singular | K006 `PrimitiveDifference.Irrefl` is an abbrev alias, not a copy; K050 `FibreConstant` defeq alias (localCopyVerified, PARTIALLY); staged exact-name aliases e.g. K401-C9 (sourceVerified) | Does the alias have one canonical owner in the IR, or two definitions that can drift? |
+| NAMESPACE_COLLISION | Same namespace + declaration names in two modules, carriers differing | Shared namespace is fine until names collide; collision is a build/co-import fact, not a style point | K601-A1 `.187`/`.188` both `WitnessedDifference.WdpBatch8`, 25 shared names, Int vs Rat carriers; staged rename to `WdpBatch8Rat`, compile-unverified (sourceVerified, LEGITIMATE) | Can the detector report name-level collisions across modules before co-import, with carrier types? |
+| SELF_COMPARISON | A check compares a quantity to itself / both sides from one source, so mismatch is impossible | Self-consistency checks are legitimate controls when labelled as such | K551-E1 both unary counters derived from the same `u`, mismatch field literally unchanged, header agreement not computed (sourceVerified, LEGITIMATE, staged independent census, values pending M03) | Are the two sides independently derived in the IR dataflow, or does one side's provenance contain the other? |
+| SCOPE_MISMATCH | Name/doc/headline scope stronger than the statement (incl. this ledger's own M04 overclaim) | Broad names with explicit fences are a documentation debt, not a false theorem | K501-E1/K551-I1 Heyting table values without laws (staged laws; Kripke semantics interpretive); K501-B1 `rank_is_minimum` without rank/minimum-family content; K401-C1 univalence name, header already fences; M04 governing-fence overclaim, corrected above | Does name/doc scope exceed statement scope, and is there an explicit fence at the same site? |
+| UNVERIFIED_DESCENT | Descent/authority/quotient step supplied as field or hypothesis, construction owed | Priced descent hypotheses are legitimate Terms; defect only when authority is claimed without the construction | K601-F1/F2 authority descent supplied, not constructed (sourceVerified, LEGITIMATE; obligation O6); K601-P3 proposal to make evidence-producing assumptions explicit (PROPOSAL) | Is descent evidence constructed, priced as a hypothesis, or silently assumed — and which consumers rely on it? |

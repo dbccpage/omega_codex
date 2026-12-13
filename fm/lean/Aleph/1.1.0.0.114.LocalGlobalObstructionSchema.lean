@@ -53,9 +53,12 @@ This module establishes:
      obstruction witness type is empty (`signPropFamily_loopObstruction_empty`), and existence of a
      natural section for all `p : Prop` is equivalent to weak excluded middle `∀ p : Prop, ¬ p ∨ ¬¬ p`,
      pricing `OWE-28` (`holonomy_root_choice_terms`) at `WLEM` (`PRICED` by `WLEM` / `DER-14502`);
-   - `fork5_heyting_wlem_separation`: finite Heyting algebra check showing `WLEM` evaluates to top
-     on the 3-chain and 4-element Boolean diamond yet fails at `{l}` on the 5-element Kripke fork
-     upset algebra `Fork5 = {∅, {l}, {t}, {l, t}, {r, l, t}}`.
+   - `fork5_heyting_wlem_separation`: finite table check showing `¬a ∨ ¬¬a` evaluates to top
+     (`2`) at every element of the 3-chain yet equals `3 ≠ 4` at `{l}` (`1`) in the 5-element
+     Kripke fork upset table `Fork5 = {∅, {l}, {t}, {l, t}, {r, l, t}}`; `fork5_lattice_laws`,
+     `fork5_neg_pseudocomplement`, and `fork5_heyting_completion` prove the bounded
+     distributive-lattice laws and the implication adjunction for the `Fork5` operations
+     (as a conjunction of laws; no Heyting-algebra structure instance is packaged).
 
 Terms used: `S0_lean_core_host`.
 -/
@@ -622,7 +625,7 @@ theorem owe28_unrestrictedGluing_implies_wlem (h : UnrestrictedGluing) :
     ∀ p : Prop, ¬ p ∨ ¬¬ p :=
   unrestricted_gluing_implies_weak_excluded_middle h
 
-/-! ## 7. Finite Heyting truth-value separation (`Fork5` vs `<= 4` controls) -/
+/-! ## 7. Finite Heyting truth-value separation (3-chain control vs `Fork5`) -/
 
 /-- Five upsets of the 3-world Kripke fork `r <= l`, `r <= t`:
 `0 = ∅`, `1 = {l}`, `2 = {t}`, `3 = {l, t}`, `4 = {r, l, t}` (top). -/
@@ -645,7 +648,25 @@ def fork5Join (a b : Fin 5) : Fin 5 :=
   | 2, 2 => 2
   | _, _ => 3
 
-/-- Heyting pseudocomplement `¬u := u => 0` in `Fork5`. -/
+/-- Heyting implication table for `Fork5`: `fork5Imp a b` is the largest upset `c`
+(with `≤` read as `fork5Meet c d = c`) such that `fork5Meet a c ≤ b`; the adjunction
+is proved in `fork5_heyting_completion`, not assumed from this description. -/
+def fork5Imp (a b : Fin 5) : Fin 5 :=
+  match a.val, b.val with
+  | 0, _ => 4
+  | 1, 1 | 1, 3 | 1, 4 => 4
+  | 1, _ => 2
+  | 2, 2 | 2, 3 | 2, 4 => 4
+  | 2, _ => 1
+  | 3, 0 => 0
+  | 3, 1 => 1
+  | 3, 2 => 2
+  | 3, _ => 4
+  | 4, _ => b
+  | _, _ => 0
+
+/-- Negation table in `Fork5`; proved equal to `fork5Imp a 0` and a pseudocomplement
+in `fork5_heyting_completion` / `fork5_neg_pseudocomplement`. -/
 def fork5Neg (a : Fin 5) : Fin 5 :=
   match a.val with
   | 0 => 4
@@ -656,12 +677,18 @@ def fork5Neg (a : Fin 5) : Fin 5 :=
 def fork5Wlem (a : Fin 5) : Fin 5 :=
   fork5Join (fork5Neg a) (fork5Neg (fork5Neg a))
 
-/-- Heyting pseudocomplement `¬u` in the 3-element chain `{0 < 1 < 2}`. -/
+/-- Negation table in the 3-element chain `{0 < 1 < 2}` (`0 ↦ 2`, otherwise `0`);
+proved a pseudocomplement (for meet `chain3Meet`) in `chain3_neg_pseudocomplement` below. -/
 def chain3Neg (a : Fin 3) : Fin 3 :=
   if a.val = 0 then 2 else 0
 
 def chain3Join (a b : Fin 3) : Fin 3 :=
   if a.val ≤ b.val then b else a
+
+/-- Meet table on the 3-chain; local definition rather than `min` on `Fin 3`
+(no `Min (Fin n)` instance in pinned toolchain v4.33.0). -/
+def chain3Meet (a b : Fin 3) : Fin 3 :=
+  if a.val ≤ b.val then a else b
 
 /-- Sharp finite Heyting witness: on the 3-chain `{0 < 1 < 2}`, `¬a ∨ ¬¬a = 2` (top) for all `a`,
 whereas in the 5-element Kripke fork algebra `Fork5`, at `p = {l}` (`1 : Fin 5`), `¬p = {t}` (`2`),
@@ -674,10 +701,12 @@ theorem fork5_heyting_wlem_separation :
     fork5Wlem 1 ≠ 4 := by
   exact ⟨rfl, rfl, rfl, rfl, by decide⟩
 
-/-- The `Fork5` operations satisfy the bounded distributive-lattice laws
-(commutativity, associativity, absorption, meet-over-join distributivity),
-checked exhaustively on `Fin 5`. With `a ≤ b` read as `fork5Meet a b = a`,
-this is the five-upset Heyting algebra of the fork, not merely a table. -/
+/-- The `Fork5` operations satisfy exactly these lattice laws, checked exhaustively
+on `Fin 5`: commutativity and associativity of meet and join, both absorption laws,
+and meet-over-join distributivity. Bounds, join-over-meet distributivity, and the
+implication adjunction are in `fork5_heyting_completion`; together the two
+conjunctions are the bounded distributive-lattice + Heyting-implication laws for
+the five-upset table (no structure instance is packaged). -/
 theorem fork5_lattice_laws :
     (∀ a b : Fin 5, fork5Meet a b = fork5Meet b a) ∧
     (∀ a b : Fin 5, fork5Join a b = fork5Join b a) ∧
@@ -693,6 +722,30 @@ theorem fork5_lattice_laws :
 (with `b ≤ ¬a` read as `fork5Meet b (fork5Neg a) = b`). -/
 theorem fork5_neg_pseudocomplement :
     ∀ a b : Fin 5, fork5Meet a b = 0 ↔ fork5Meet b (fork5Neg a) = b := by
+  decide
+
+/-- Completion of the `Fork5` Heyting laws, checked exhaustively on `Fin 5`:
+bounds (`0` bottom, `4` top for both operations), idempotence, join-over-meet
+distributivity, `fork5Neg a = fork5Imp a 0`, and the implication adjunction
+`a ∧ b ≤ c ↔ b ≤ (a ⇒ c)` with `x ≤ y` read as `fork5Meet x y = x`. -/
+theorem fork5_heyting_completion :
+    (∀ a : Fin 5, fork5Meet a 4 = a) ∧
+    (∀ a : Fin 5, fork5Join a 0 = a) ∧
+    (∀ a : Fin 5, fork5Meet a 0 = 0) ∧
+    (∀ a : Fin 5, fork5Join a 4 = 4) ∧
+    (∀ a : Fin 5, fork5Meet a a = a ∧ fork5Join a a = a) ∧
+    (∀ a b c : Fin 5,
+      fork5Join a (fork5Meet b c) = fork5Meet (fork5Join a b) (fork5Join a c)) ∧
+    (∀ a : Fin 5, fork5Neg a = fork5Imp a 0) ∧
+    (∀ a b c : Fin 5,
+      fork5Meet (fork5Meet a b) c = fork5Meet a b ↔
+        fork5Meet b (fork5Imp a c) = b) := by
+  decide
+
+/-- `chain3Neg a` is the pseudocomplement of `a` for meet `chain3Meet` on `Fin 3`:
+`chain3Meet a b = 0` iff `b ≤ chain3Neg a` (read as `chain3Meet b (chain3Neg a) = b`). -/
+theorem chain3_neg_pseudocomplement :
+    ∀ a b : Fin 3, chain3Meet a b = 0 ↔ chain3Meet b (chain3Neg a) = b := by
   decide
 
 end WitnessedDifference.LocalGlobalObstructionSchema

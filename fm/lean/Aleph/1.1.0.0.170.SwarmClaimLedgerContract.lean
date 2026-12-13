@@ -485,7 +485,7 @@ theorem batchAccounted_does_not_imply_distinct_obligations :
       batchAccountedBool rows = true ∧ ¬ distinctObligationIds rows := by
   refine ⟨[⟨7, .closedWithReceipt, 0, true, 0⟩,
     ⟨7, .closedWithReceipt, 0, true, 0⟩], rfl, ?_⟩
-  decide
+  simp [distinctObligationIds]
 
 theorem zero_silent_runs_of_batchAccounted {rows : List BatchOutcome}
     (hacc : batchAccountedBool rows = true) :
