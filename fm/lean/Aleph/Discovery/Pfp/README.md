@@ -1,4 +1,4 @@
-# Discovery/Pfp — Proposal Fidelity Protocol expansion, pieces 1–9
+# Discovery/Pfp — Proposal Fidelity Protocol expansion, pieces 1–10
 
 AuthorityEffect: None. Base: `main` at
 `cf80c893245e0de65906f4d519d406d766444569`. Additive only under
@@ -26,7 +26,7 @@ delegation/revocation calculus).
 
 | File | Contents |
 |---|---|
-| `CLAIM_LEDGER.tsv` | 705 statement-level rows across all of `atlas/papers/008_proposal_fidelity_protocol/` (pfp 000–021 + publication/tools, operads, non_pfp 001–016). Relationship and verification status are separate fields. Piece 2: 573 depth upgrades, 26 rows added, 20 stub-ledger rows reclassified, 4 named corrections; piece 1.1: canonical claim IDs + validator, PFP-SHAPE-01A split into 6 atomic rows, formalization record fields. |
+| `CLAIM_LEDGER.tsv` | 708 statement-level rows across all of `atlas/papers/008_proposal_fidelity_protocol/` (pfp 000–021 + publication/tools, operads, non_pfp 001–016). Relationship and verification status are separate fields. Piece 2: 573 depth upgrades, 26 rows added, 20 stub-ledger rows reclassified, 4 named corrections; piece 1.1: canonical claim IDs + validator, PFP-SHAPE-01A split into 6 atomic rows, formalization record fields. |
 | `ProposalFidelityCore.lean` | Piece-1 kernel-checked finite core (Lean 4.35.0, core-only): terminal-sort separation, partial-step pipeline preservation + violation scan, receipt scope, host-acceptance soundness, authorization countermodels. 20 theorems (piece 1.1: violatesOn_iff, clean-scan coverage, ScopedChecker, authorization projection). |
 | `ReentryScopeFuel.lean` | Piece-2 kernel-checked finite core (014): backward/forward composition, recovery law, shared-fuel bound, soundness≠coverage, antibody transfer, certificate binding (stale parent / changed task / fuel reset refused). 27 theorems; imports `ProposalFidelityCore`. |
 | `controls/test_proposal_fidelity_core.py` | Exact Python controls, piece 1: 1,717 checks by class (exhaustive 1,486 / oracle 216 / witness 11 / boundary 4). |
@@ -69,6 +69,30 @@ licence gate first: abstract port/checker/plugging/admission/
 trace residue formalized from scratch; the C₁₀/OP-18 kernel
 stays EXTERNAL and unduplicated.
 
-Queue next: channels/frontier/workflow residue (017/020/021),
-then queue exhausted except open carried items.
-See `PLACEMENT.md`.
+Piece 10 closes the queue (017 channels, 020 frontier residue,
+021 workflow DAG, publication/tools depth closure).  The 008
+corpus disposition is complete in `PLACEMENT.md`: every unit
+pfp 000–021, operads, non_pfp 001–016, publication/tools has a
+ledger disposition; no row lacks relationship/formalization
+status.  Remaining work is open-carried items and Jeremy's
+promotion decision (stale-base rebase, Aleph.lean/lakefile
+wiring, aggregate lake + import-boundary), packaged as options
+in `PLACEMENT.md`, not executed.
+
+| `ChannelsFrontier.lean` | Piece-10 kernel-checked finite core (017/020/021): channel-independent soundness, metadata-leak/vacuous countermodels, registered-unexecuted refusal, status-label vs certificate, identity-prefix action/defect invariance, tolerance verdicts, workflow ranking/stage-trace/terminal absorption. 44 theorems, no Classical.choice; standalone. |
+| `controls/test_channels_frontier.py` | Exact Python controls, piece 10: 980 checks by class (exhaustive 760 / oracle 184 / witness 12 / boundary 24; integers/Fraction, no floats). |
+
+## Final totals (recomputed from ledger/modules, piece 10)
+
+Ledger 708 rows; relationship CONDITIONAL 488, EXTERNAL 66,
+NOT_PORTED 65, OPEN 41, COUNTEREXAMPLE 40, EXACT 7,
+GENERALIZATION 1.  Formalization kernel-checked 183
+(EXACT 36, SPECIALIZATION 12, PARTIAL 135), owned-external 13
+(EXACT 7, PARTIAL 6), none 512.  Ten Pfp modules, 477
+kernel-checked theorems (Lean 4.35.0 core-only): 251
+axiom-free, 124 propext-only, 3 Quot.sound-only, 79
+propext+Quot.sound, 20 propext+Classical.choice+Quot.sound
+(all 20 in piece 3, via core Rat lemmas), no sorryAx.
+Controls across pieces 1–10: 13,666,046 checks by class
+(exhaustive 12,803,195 / oracle 862,556 / witness 203 /
+boundary 92), exact arithmetic, no floats.

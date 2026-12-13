@@ -399,3 +399,31 @@ operads paper's Terms and were **not** rechecked under 4.35.0.
   is canonical remains Jeremy's/OP-18's call.
 - Woland v014 OP-18 port binding is roadmap, not built; nothing
   here binds it.
+
+
+## Piece 10 owner diffs (017/020/021 + publication/tools)
+
+- DeclarationOwners.tsv: channel/workflow/frontier/attention/
+  logit/provenance 0 hits.  Piece-9 admission
+  (registered-unexecuted/provenance-only refused) and piece-1
+  host_acceptance_sound cited, not reproved; piece-10 residue
+  is channel substitution invariance, metadata-leak and
+  vacuous-channel countermodels, identity-prefix invariance,
+  tolerance verdicts, workflow ranking/stage discipline.
+- 017 Theorems 2–11: finite residue already owned by pieces
+  4/7/8/9 (cycle obstruction, diagnostics, operad interface)
+  or analytic Terms; rows remain CONDITIONAL, empirical
+  campaigns NOT_PORTED.  Theorem 3 operad ideal EXTERNAL
+  (OP-18 kernel).  Theorem 12 bound PARTIAL (label vs
+  certificate).
+- 020: SO(4N)/SO(16) orthogonality, determinant, commutation
+  defect, noise models EXTERNAL; proposer/provider/tournament
+  empirical NOT_PORTED; identity-prefix + tolerance +
+  parameter boundary kernel-checked PARTIAL, 23/1200 supplied.
+- 021: WF1–WF5 runner claims source-claimed CONDITIONAL;
+  WF6–WF23/WF49 OPEN designs; WF24–49 NOT_PORTED
+  design/empirical; DAG acyclicity/stage sequence finite
+  residue bound.  Workflow completion ≠ authority.
+- Publication/tools: listings fetched (15 + 9 entries);
+  NOT_PORTED duplicate rendering/tooling, no independent
+  claims, source suites not rerun.

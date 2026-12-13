@@ -198,3 +198,130 @@ authority (OP-24), callback semantic correctness, hash
 properties, Woland v014 binding.  Queue next: channels/
 frontier/workflow residue (017/020/021), then queue exhausted
 except open carried items.
+
+
+## Piece 10 placement + complete corpus disposition (queue closer)
+
+`ChannelsFrontier.lean` Pfp-local pending review; promotion home
+beside ProposalAdmissionBridge/AuthIncompleteness (channel
+boundary) or Discovery-local.  017 Theorems 2–11 remain
+CONDITIONAL ledger rows whose finite residue is owned by
+pieces 4/7/8/9 modules or priced analytic Terms; empirical
+campaigns NOT_PORTED.  020 matrix/orthogonality/noise claims
+EXTERNAL, empirical/provider claims NOT_PORTED, identity-prefix
+and tolerance residue kernel-checked PARTIAL (23/1200 supplied,
+not recomputed).  021 WF6–WF23/WF49 OPEN designs (design ≠
+execution, refused checked admission), WF24–49 NOT_PORTED
+workflow-design/empirical, DAG/stage finite residue bound.
+Publication (15 listing entries) and tools (9 files) listings
+fetched piece 10; depth listing+manifest, NOT_PORTED
+duplicate-rendering/tooling, no independent claims.
+
+### Disposition by unit (recomputed from CLAIM_LEDGER.tsv)
+
+| Unit | Rows | Kernel | Owned-ext | None | Relationships |
+|---|---:|---:|---:|---:|---|
+| pfp000 | 12 | 0 | 0 | 12 | CONDITIONAL 8, COUNTEREXAMPLE 1, NOT_PORTED 2, OPEN 1 |
+| pfp001 | 10 | 6 | 0 | 4 | CONDITIONAL 5, COUNTEREXAMPLE 1, EXTERNAL 1, NOT_PORTED 3 |
+| pfp002 | 12 | 4 | 0 | 8 | CONDITIONAL 5, EXTERNAL 2, NOT_PORTED 5 |
+| pfp003 | 39 | 4 | 9 | 26 | CONDITIONAL 31, COUNTEREXAMPLE 2, EXACT 4, EXTERNAL 1, NOT_PORTED 1 |
+| pfp004 | 22 | 4 | 0 | 18 | CONDITIONAL 20, EXTERNAL 1, NOT_PORTED 1 |
+| pfp005 | 23 | 0 | 0 | 23 | CONDITIONAL 17, COUNTEREXAMPLE 1, EXTERNAL 1, NOT_PORTED 4 |
+| pfp006 | 22 | 0 | 0 | 22 | CONDITIONAL 21, EXTERNAL 1 |
+| pfp007 | 14 | 0 | 0 | 14 | CONDITIONAL 11, EXTERNAL 1, NOT_PORTED 2 |
+| pfp008 | 20 | 0 | 0 | 20 | CONDITIONAL 19, EXTERNAL 1 |
+| pfp009 | 22 | 0 | 0 | 22 | CONDITIONAL 18, COUNTEREXAMPLE 3, EXTERNAL 1 |
+| pfp010 | 48 | 0 | 0 | 48 | CONDITIONAL 41, COUNTEREXAMPLE 1, NOT_PORTED 4, OPEN 2 |
+| pfp011 | 1 | 0 | 0 | 1 | NOT_PORTED 1 |
+| pfp012 | 20 | 2 | 3 | 15 | CONDITIONAL 15, EXACT 3, NOT_PORTED 2 |
+| pfp013 | 9 | 1 | 0 | 8 | CONDITIONAL 7, COUNTEREXAMPLE 1, EXTERNAL 1 |
+| pfp014 | 13 | 7 | 0 | 6 | CONDITIONAL 6, COUNTEREXAMPLE 2, NOT_PORTED 4, OPEN 1 |
+| pfp015 | 10 | 6 | 0 | 4 | CONDITIONAL 6, NOT_PORTED 4 |
+| pfp016 | 21 | 14 | 0 | 7 | CONDITIONAL 8, COUNTEREXAMPLE 5, GENERALIZATION 1, NOT_PORTED 5, OPEN 2 |
+| pfp017 | 16 | 2 | 0 | 14 | CONDITIONAL 11, EXTERNAL 1, NOT_PORTED 4 |
+| pfp018 | 10 | 5 | 0 | 5 | CONDITIONAL 3, NOT_PORTED 7 |
+| pfp019 | 9 | 0 | 0 | 9 | CONDITIONAL 5, EXTERNAL 1, NOT_PORTED 2, OPEN 1 |
+| pfp020 | 13 | 4 | 0 | 9 | CONDITIONAL 5, COUNTEREXAMPLE 1, EXTERNAL 4, NOT_PORTED 3 |
+| pfp021 | 11 | 4 | 0 | 7 | CONDITIONAL 7, EXTERNAL 1, NOT_PORTED 1, OPEN 2 |
+| operads | 32 | 10 | 0 | 22 | EXTERNAL 29, NOT_PORTED 3 |
+| non001 | 20 | 7 | 0 | 13 | CONDITIONAL 9, EXTERNAL 11 |
+| non002 | 28 | 6 | 0 | 22 | CONDITIONAL 9, COUNTEREXAMPLE 3, EXTERNAL 5, NOT_PORTED 2, OPEN 9 |
+| non003 | 23 | 5 | 0 | 18 | CONDITIONAL 19, COUNTEREXAMPLE 1, OPEN 3 |
+| non004 | 27 | 14 | 0 | 13 | CONDITIONAL 26, OPEN 1 |
+| non005 | 7 | 0 | 0 | 7 | CONDITIONAL 7 |
+| non006 | 15 | 13 | 1 | 1 | CONDITIONAL 9, COUNTEREXAMPLE 6 |
+| non007 | 7 | 7 | 0 | 0 | CONDITIONAL 5, COUNTEREXAMPLE 2 |
+| non008 | 7 | 7 | 0 | 0 | CONDITIONAL 5, COUNTEREXAMPLE 2 |
+| non009 | 25 | 6 | 0 | 19 | CONDITIONAL 18, COUNTEREXAMPLE 1, NOT_PORTED 1, OPEN 5 |
+| non010 | 25 | 4 | 0 | 21 | CONDITIONAL 17, EXTERNAL 1, OPEN 7 |
+| non011 | 14 | 10 | 0 | 4 | CONDITIONAL 11, COUNTEREXAMPLE 2, NOT_PORTED 1 |
+| non012 | 16 | 10 | 0 | 6 | CONDITIONAL 14, COUNTEREXAMPLE 2 |
+| non013 | 18 | 4 | 0 | 14 | CONDITIONAL 15, COUNTEREXAMPLE 3 |
+| non014 | 33 | 6 | 0 | 27 | CONDITIONAL 28, EXTERNAL 1, OPEN 4 |
+| non015 | 14 | 6 | 0 | 8 | CONDITIONAL 12, EXTERNAL 1, NOT_PORTED 1 |
+| non016 | 18 | 5 | 0 | 13 | CONDITIONAL 15, OPEN 3 |
+| pfp-misc | 2 | 0 | 0 | 2 | NOT_PORTED 2 |
+
+Totals: 708 rows.  Relationship × formalization:
+CONDITIONAL 488 (kernel 140, owned-external 6, none 342);
+EXTERNAL 66 (kernel 10, none 56); NOT_PORTED 65 (kernel 4,
+none 61); OPEN 41 (kernel 3, none 38); COUNTEREXAMPLE 40
+(kernel 25, none 15); EXACT 7 (owned-external 7);
+GENERALIZATION 1 (kernel 1).  Depth: ledger+paper 329,
+ledger+monograph 268, full-body 89, ledger(stub)+paper 20,
+listing+manifest 2.  No row lacks a disposition (validator
+PASS + self-test PASS, piece 10).  Piece coverage: 1 core
+012/013/non010 sorts; 2 014; 3 016; 4 015+non004; 5
+003/004/non011; 6 non010/012–016; 7 pfp001/002+non001–003/009;
+8 non006–008; 9 018+operads; 10 017/020/021+publication/tools.
+Units with no kernel-bound rows (pfp000/005–011/019, non005)
+are inventory-complete with CONDITIONAL/NOT_PORTED/OPEN
+dispositions — guide/empirical/harness/frontier prose, not
+unexamined gaps.
+
+### Open carried (exact missing hypotheses)
+
+AF-07 federation: common adapter + per-encoding factorization
+proof.  AF-08 MAJOR-3: comparison-cell/pentagon/unit/naturality
+data.  AF-09: C4 verifier soundness itself.  PL-027-1 gate
+counterfeit catalog.  016 Appendix S adversarial/stochastic
+model; Source-25 native bindings.  01A3 representative
+construction, 01A5 coarsest partition, 01A6 minimum
+cardinality owner recovery.  non004 H² promotion (C15).
+Identifier/anchor authenticity (who mints IDs, anchor custody).
+DetectorAdequacy PL-014-2.  Licence discrepancies: 018 package
+missing LICENSE-CODE vs collection README; operads folder no
+licence file; OP-18 prototype unspecified + cited path absent.
+OP-18 prototype/live convention call (Jeremy's).
+
+### Promotion decision package (options, not executed)
+
+1. **Rebase onto current main** (base cf80c893 stale; main
+   moved, PR #1274 merged): additive Pfp folder, low conflict
+   risk; consequence — CI reruns on new base, pre-existing
+   unrelated CI failures (missing omega_engine/ paths at base)
+   need re-verification on new main.
+2. **Wire into Aleph.lean + lakefile roots**: enables aggregate
+   `lake build` and import-boundary check (never run; isolated
+   10-module build passes, 12 jobs, 4.35.0); consequence —
+   Pfp becomes canonical-path code, repo toolchain pin 4.33.0
+   vs 4.35.0 checks must be reconciled (piece-3 Rat choice
+   footprint and any 4.35-only lemmas rechecked under 4.33).
+3. **Module-by-module promotion homes**: ProposalFidelityCore
+   near ProposalAdmissionBridge; ReentryScopeFuel new module
+   (no owner); FutureFaithfulCompression beside
+   ObservationalAdequacy; Gluing beside JointReports/
+   IntegerCochains; DetectorCustody near DetectorAdmissionLemmas;
+   AuthorityFirewall near AuthIncompleteness (grant extension
+   labelled imported — consider dropping on promotion);
+   FiniteObstruction beside CyclePeriod/IntegerCochains;
+   Diagnostics beside FiniteObstruction; OperadicInterface as
+   Aleph-side OP-18 interface spec (licence call first);
+   ChannelsFrontier near ProposalAdmissionBridge.  Alternative:
+   keep all ten Discovery/Pfp-local as a checked annex.
+   Consequence of promotion: declaration-owner registry and
+   import closure must be updated; duplicate-owner risk if
+   canonical owners move meanwhile.
+4. **Merge as-is without wiring**: preserves checked annex,
+   aggregate integration remains unverified — explicitly the
+   weakest option.

@@ -572,3 +572,40 @@ rows; 10 operads rows + 5 018 rows newly kernel-checked
 PARTIAL (173 total); validator PASS + --self-test PASS.
 Aggregate lake/import-boundary not run (Pfp unwired, promotion
 step; base cf80c893 stale, no rebase).
+
+
+## Piece 10 — channels/frontier/workflow (017/020/021) + queue closer
+
+Depth closure: publication listing (15 entries) and tools
+listing (9 files) fetched sequentially via GitHub connector
+(no 429); 017/020/021 bodies already in cache from fetch-repair.
+DeclarationOwners.tsv (1,757 declarations): channel/workflow/
+frontier/attention/logit/provenance all 0 hits — no owner.
+Licence: no new source copied; 020/021 empirical/provider
+claims NOT_PORTED, matrix claims EXTERNAL.
+
+Lean: `ChannelsFrontier.lean`, 44 theorems, core-only,
+standalone, Lean 4.35.0 exit 0.  Axiom audit all 44: 29
+axiom-free, 11 propext-only, 2 Quot.sound-only, 2
+propext+Quot.sound, no Classical.choice, no sorryAx.
+Controls: `python3 controls/test_channels_frontier.py`
+PASS 980 by class (exhaustive 760 / oracle 184 / witness 12 /
+boundary 24).  Positive detection: metadata leak, non-inverse
+prefix, skip/reorder refusal.  Ledger 705 → 708 rows
+(WF35/WF49/WF24-49 atomic rows added; 10 rows newly
+kernel-checked, 183 total); validator PASS + self-test PASS.
+Isolated lake build all ten Pfp modules: `lake build Aleph`
+(4.35.0) Build completed successfully (12 jobs).  Aggregate
+lake/import-boundary still not run (Pfp unwired, promotion
+step; base cf80c893 stale, no rebase; repo pins 4.33.0).
+
+Final totals (recomputed piece 10): ledger 708 rows,
+relationship CONDITIONAL 488 / EXTERNAL 66 / NOT_PORTED 65 /
+OPEN 41 / COUNTEREXAMPLE 40 / EXACT 7 / GENERALIZATION 1;
+formalization kernel-checked 183, owned-external 13, none 512;
+477 theorems across ten modules (251 axiom-free, 124
+propext-only, 3 Quot-only, 79 propext+Quot, 20 with
+Classical.choice all in piece 3 via Rat); controls
+13,666,046 by class across pieces 1–10.  Complete unit
+disposition table and promotion options in PLACEMENT.md.
+Queue exhausted except open carried items listed there.
