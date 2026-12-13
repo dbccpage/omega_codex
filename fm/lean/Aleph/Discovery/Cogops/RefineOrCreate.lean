@@ -17,14 +17,25 @@
     * post-processing cannot remove the obstruction
       (0.0.0.0.6.TeachingInterface, 0.2.1.0.0.Collision)
   So the two-reports core itself is already owned and is NOT rebuilt here.
-  The residue built here is the part no recovered owner states:
-  248 §1's "exactly two moves, there is no third" as an exhaustive,
-  priced dichotomy — any adequate response, on the same carrier or after
-  a carrier change, either separates the obstructed pair in the new
-  report (Rule 1, resolve) or identifies its demands in the new demand
-  (Rule 2, create structure / change what is demanded) — together with
-  the two forced-move corollaries and the demand-collapse price of
-  Rule 2 when the report is left unchanged.
+  The residue built here is the part no recovered owner states, in two
+  layers that must not be conflated (PR #1275 review remediation):
+  (i) an *adequacy dichotomy* — any adequate response, on the same
+  carrier or after a carrier map, separates the pair in the new report
+  or identifies its demands in the new demand; this is a disjunctive
+  consequence of adequacy alone (the obstruction hypothesis is unused
+  in its proof) and is NOT by itself the operational two-rule
+  calculus of 248 §1; (ii) an *operational transition classification*
+  relative to the original obstructed pair — separation-only /
+  identification-only / both / neither (obstruction persists) — where
+  the obstruction hypothesis is what makes each disjunct a genuine
+  change (was identified, now separated; was different, now
+  identified), plus retention corollaries and carrier-map erasure.
+  No cost functional is admitted in this file: "price" language from
+  piece 1 is replaced by structural necessities; quantitative prices
+  live in piece 2 (`PricedRefinement.lean`) under an explicitly
+  stated cost functional + comparison class.  This file does not
+  identify with any canonical two-rule calculus or S^n promotion;
+  it is Discovery-local pending review.
 
   This file is Init-only and restates the owner shapes (`Obstructed`,
   `Factors`) rather than importing them, so it checks standalone under
@@ -76,9 +87,9 @@ theorem adequate_iff_no_obstructed {S R Q : Type} [DecidableEq Q]
     · exact hd
     · exact absurd ⟨hxy, hd⟩ (h x y)
 
-/-! ## The dichotomy (248 §1: "exactly two moves. There is no third.") -/
+/-! ## Adequacy dichotomy (disjunctive; not the operational calculus) -/
 
-/-- **No third move, same carrier.**  Let `(report, demand)` be obstructed
+/-- **Adequacy dichotomy, same carrier.**  Let `(report, demand)` be obstructed
     at `x, y`.  Any adequate response `(report', demand')` on the same
     carrier either separates the pair in the new report (Rule 1: resolve
     — refine until the reports differ) or identifies the pair's demands
@@ -95,7 +106,7 @@ theorem adequate_iff_no_obstructed {S R Q : Type} [DecidableEq Q]
     either move is available, admissible, or affordable — price and
     admissibility are Terms the manuscripts attach per instance
     (222/225/226 in 248 §1) and are not priced here. -/
-theorem dichotomy {S R Q R' Q' : Type} [DecidableEq R']
+theorem adequacy_dichotomy {S R Q R' Q' : Type} [DecidableEq R']
     {report : S → R} {demand : S → Q} {report' : S → R'} {demand' : S → Q'}
     {x y : S} (_hobs : Obstructed report demand x y)
     (hadeq : Adequate report' demand') :
@@ -104,16 +115,18 @@ theorem dichotomy {S R Q R' Q' : Type} [DecidableEq R']
   · exact Or.inr (hadeq x y hsep)
   · exact Or.inl hsep
 
-/-- **No third move, carrier change.**  Rule 2 in 248 also creates a new
-    carrier.  Formalized: embed the old carrier by `e : S → S'` (the new
-    container, jurisdiction, key, name) with new report/demand adequate
-    on `S'`.  For the obstructed pair, still either the new report
-    separates their images (the difference became visible — resolution
-    relocated) or the new demand identifies them (the difference no
-    longer matters).  The obstruction, if it persists, lives at the
-    router: this theorem does not claim `e` itself is computable,
-    authorized, or report-decidable — those are priced Terms. -/
-theorem dichotomy_carrier {S S' R Q R' Q' : Type} [DecidableEq R']
+/-- **Adequacy dichotomy, carrier map.**  Let `e : S → S'` be an
+    arbitrary carrier *map* (not assumed injective — calling it an
+    embedding without that hypothesis was piece-1 overclaim, fixed
+    per review) with new report/demand adequate on `S'`.  For the
+    obstructed pair, still either the new report separates their
+    images or the new demand identifies them.  If `e` collapses the
+    pair (`e x = e y`), separation is impossible and identification
+    is forced: that is erasure, classified below, not successful
+    structure creation.  The injective-embedding variant is separate.
+    This theorem does not claim `e` is computable, authorized, or
+    report-decidable — those are priced Terms. -/
+theorem adequacy_dichotomy_carrier_map {S S' R Q R' Q' : Type} [DecidableEq R']
     {report : S → R} {demand : S → Q}
     (e : S → S') {report' : S' → R'} {demand' : S' → Q'}
     {x y : S} (_hobs : Obstructed report demand x y)
@@ -125,7 +138,7 @@ theorem dichotomy_carrier {S S' R Q R' Q' : Type} [DecidableEq R']
 
 /-- Boundary check on the dichotomy's strength: separating the named
     pair (or identifying its demands) does NOT by itself give adequacy
-    — a third element can carry a fresh obstruction.  So `dichotomy`
+    — a third element can carry a fresh obstruction.  So `adequacy_dichotomy`
     is a necessary condition on responses, not a sufficient recipe.
     Refused near-miss, by `decide` on `Fin 3`. -/
 theorem separation_at_pair_not_adequate :
@@ -136,7 +149,7 @@ theorem separation_at_pair_not_adequate :
   have := h 1 2 (by decide)
   exact (by decide : ¬ ((1 : Fin 3) = 2)) this
 
-/-! ## The two moves exist (constructions), and what each costs -/
+/-! ## Constructions exist; structural necessities (no cost functional) -/
 
 /-- Rule 1 always exists at the level of functions: refine by pairing
     the report with the demand.  This is `Aleph.Refinement.Joint` /
@@ -158,8 +171,8 @@ theorem resolve_joint_refines {S R Q : Type} (report : S → R) (demand : S → 
   congrArg Prod.fst h
 
 /-- Rule 2 always exists at the level of functions: replace the demand
-    by a constant one (the difference no longer matters).  The price
-    is total demand collapse, made exact by
+    by a constant one (the difference no longer matters).  The structural
+    consequence is total demand collapse, made exact by
     `report_unchanged_forces_collapse` below; whether the collapsed
     demand is acceptable is an institutional Term, not a theorem. -/
 theorem create_constant_demand {S R Q : Type} (report : S → R) (q : Q) :
@@ -167,12 +180,10 @@ theorem create_constant_demand {S R Q : Type} (report : S → R) (q : Q) :
   intro x y _
   rfl
 
-/-- **Price of Rule 2 with the report unchanged.**  If the report is
-    kept and the response is adequate, the new demand must identify
-    every pair the old report identified — in particular the
-    obstructed pair, whose old demands differed.  Structure creation
-    that leaves the report alone pays by surrendering exactly those
-    demand distinctions. -/
+/-- **Structural necessity: report unchanged.**  If the report is
+    kept and the response is adequate, the new demand identifies the
+    obstructed pair, whose old demands differed.  No cost functional
+    is admitted here, so this is not a quantitative price claim. -/
 theorem report_unchanged_forces_collapse {S R Q Q' : Type}
     {report : S → R} {demand : S → Q} {demand' : S → Q'} {x y : S}
     (hobs : Obstructed report demand x y)
@@ -180,7 +191,7 @@ theorem report_unchanged_forces_collapse {S R Q Q' : Type}
     demand' x = demand' y ∧ demand x ≠ demand y :=
   ⟨hadeq x y hobs.1, hobs.2⟩
 
-/-- **Price of Rule 1 with the demand unchanged.**  If the demand is
+/-- **Structural necessity: demand unchanged.**  If the demand is
     kept and the response is adequate, the new report must separate
     the obstructed pair: resolution cannot be faked by relabelling. -/
 theorem demand_unchanged_forces_separation {S R Q R' : Type}
@@ -191,7 +202,7 @@ theorem demand_unchanged_forces_separation {S R Q R' : Type}
   intro hsep
   exact hobs.2 (hadeq x y hsep)
 
-/-- No third move by post-processing: composing the report with any
+/-- Post-processing cannot resolve: composing the report with any
     function `g` (re-encoding, hashing, renaming the container) keeps
     the obstruction.  Restates the owners'
     `Teaching.postprocess_keeps_obstruction` /
@@ -227,8 +238,10 @@ theorem no_obstruction_subsingleton {S R Q : Type} [Subsingleton S]
     `(true, true)` ("both values present in each coordinate"); the
     marginal computation itself is recomputed exactly in
     `controls_refine_or_create.py`.  Demand: the support itself,
-    encoded by the identity.  Rule 1 price: one parity bit
-    (`parity x = 0`, `parity y = 1`), here the second coordinate. -/
+    encoded by the identity.  One Boolean parity coordinate
+    (`parity x = 0`, `parity y = 1`) separates them; quantitative
+    minimality is stated only against the constant-report comparison
+    class below. -/
 
 /-- Witness report: equal full marginals for both supports. -/
 def witnessReport : Bool → Bool × Bool := fun _ => (true, true)
@@ -251,7 +264,10 @@ theorem witness_no_decoder : ¬ Factors witnessReport witnessDemand :=
   obstructed_blocks_factors witness_obstructed
 
 /-- Rule 1 on the witness: add the parity bit; adequate, and the pair
-    is separated.  Price: exactly one bit (248 §2). -/
+    is separated.  One Boolean coordinate suffices (248 §2); the
+    matching lower bound is only against constant reports
+    (`witness_constant_report_not_adequate`), not a general
+    one-bit optimality claim. -/
 theorem witness_resolve_parity :
     Adequate (fun b => (witnessReport b, b)) witnessDemand ∧
     (witnessReport false, false) ≠ (witnessReport true, true) :=
@@ -259,7 +275,7 @@ theorem witness_resolve_parity :
 
 /-- Rule 2 on the witness: constant demand is adequate but collapses
     the two supports' demands — the refused near-miss showing the
-    price is real, not notational. -/
+    collapse is real, not notational. -/
 theorem witness_create_collapses :
     Adequate witnessReport (fun _ => false) ∧
     witnessDemand false ≠ witnessDemand true :=
@@ -271,6 +287,154 @@ theorem witness_postprocess_fails (g : Bool × Bool → Bool) :
     ¬ Adequate (g ∘ witnessReport) witnessDemand :=
   postprocess_cannot_resolve g witness_obstructed
 
+/-! ## Operational transition classification (review remediation P1a/P1b)
+
+    Relative to the original obstructed pair `(x, y)` — originally
+    identified by the report, distinguished by the demand — a response
+    `(report', demand')` is separation-only, identification-only,
+    both, or neither.  "Neither" is obstruction persistence at the
+    pair.  Adequacy excludes neither; the obstruction hypothesis is
+    what makes separation/identification genuine changes rather than
+    restatements.  Retention connects the layers: a response that
+    retains the demand distinction must separate; a response that
+    retains the report identification must identify (collapse).
+    This is a classification of transitions at one pair, not a
+    canonical two-rule calculus and not an S^n promotion. -/
+
+/-- The four operational response classes at a named pair. -/
+inductive ResponseClass where
+  | separationOnly
+  | identificationOnly
+  | both
+  | neither
+  deriving DecidableEq, Repr
+
+/-- Classify a response at the pair by (separates?, identifies?). -/
+def classify {S R' Q' : Type} [DecidableEq R'] [DecidableEq Q']
+    (report' : S → R') (demand' : S → Q') (x y : S) : ResponseClass :=
+  if report' x ≠ report' y then
+    if demand' x = demand' y then ResponseClass.both
+    else ResponseClass.separationOnly
+  else
+    if demand' x = demand' y then ResponseClass.identificationOnly
+    else ResponseClass.neither
+
+/-- **Adequate responses exclude neither, and each surviving class is
+    a genuine change.**  Given the original obstruction
+    (`report x = report y`, `demand x ≠ demand y`) and an adequate
+    response, the classification is separation-only,
+    identification-only, or both; separation reverses the original
+    report identification and identification reverses the original
+    demand distinction.  Holds on `DecidableEq` for the response
+    types (classification is a decision); the underlying disjunction
+    needs only `DecidableEq R'` (`adequacy_dichotomy`).  Does not
+    establish that any class is available, admissible, or affordable
+    — operation, adequacy, retention, price, and admission are
+    separate layers (see PLACEMENT_MAP.md). -/
+theorem adequate_response_classification {S R Q R' Q' : Type}
+    [DecidableEq R'] [DecidableEq Q']
+    {report : S → R} {demand : S → Q} {report' : S → R'} {demand' : S → Q'}
+    {x y : S} (hobs : Obstructed report demand x y)
+    (hadeq : Adequate report' demand') :
+    classify report' demand' x y ≠ ResponseClass.neither ∧
+    (report' x ≠ report' y → report x = report y) ∧
+    (demand' x = demand' y → demand x ≠ demand y) := by
+  refine ⟨?_, fun _ => hobs.1, fun _ => hobs.2⟩
+  by_cases hsep : report' x ≠ report' y
+  · by_cases hident : demand' x = demand' y <;> simp [classify, hsep, hident]
+  · have hrep : report' x = report' y := by
+      by_cases h2 : report' x = report' y
+      · exact h2
+      · exact absurd h2 hsep
+    have hident : demand' x = demand' y := hadeq x y hrep
+    simp [classify, hsep, hident]
+
+/-- Neither = obstruction persistence at the pair: a response that
+    neither separates nor identifies leaves the pair obstructed in
+    the new report/demand.  Positive detection for the classifier. -/
+theorem neither_is_persistence {S R' Q' : Type}
+    [DecidableEq R'] [DecidableEq Q']
+    {report' : S → R'} {demand' : S → Q'} {x y : S}
+    (h : classify report' demand' x y = ResponseClass.neither) :
+    Obstructed report' demand' x y := by
+  by_cases hsep : report' x ≠ report' y
+  · by_cases hident : demand' x = demand' y <;> simp [classify, hsep, hident] at h
+  · by_cases hident : demand' x = demand' y
+    · simp [classify, hsep, hident] at h
+    · have hrep : report' x = report' y := by
+        by_cases h2 : report' x = report' y
+        · exact h2
+        · exact absurd h2 hsep
+      exact ⟨hrep, hident⟩
+
+/-- Retention forces separation: an adequate response that retains
+    the demand distinction at the pair must separate the pair in the
+    new report.  (Retention layer; no price/admission content.) -/
+theorem retention_forces_separation {S R' Q' : Type}
+    {report' : S → R'} {demand' : S → Q'} {x y : S}
+    (hadeq : Adequate report' demand') (hretain : demand' x ≠ demand' y) :
+    report' x ≠ report' y :=
+  fun hsep => hretain (hadeq x y hsep)
+
+/-- Report-retention forces identification: an adequate response
+    that keeps the pair identified in the report must identify its
+    demands (collapse at the pair). -/
+theorem report_retention_forces_identification {S R' Q' : Type}
+    {report' : S → R'} {demand' : S → Q'} {x y : S}
+    (hadeq : Adequate report' demand') (hkeep : report' x = report' y) :
+    demand' x = demand' y :=
+  hadeq x y hkeep
+
+/-- An obstructed pair consists of distinct inputs. -/
+theorem obstructed_ne {S R Q : Type} {report : S → R} {demand : S → Q}
+    {x y : S} (hobs : Obstructed report demand x y) : x ≠ y :=
+  fun h => hobs.2 (by rw [h])
+
+/-- **Carrier-map erasure.**  If a carrier map collapses the
+    obstructed pair (`e x = e y`), then every adequate response on
+    the new carrier identifies the pair's demands at the collapsed
+    point, and no response can both be adequate and retain the
+    original demand distinction through `e`.  Non-injective carrier
+    change at the pair is erasure/identification, not successful
+    structure creation. -/
+theorem carrier_map_erasure {S S' R Q R' Q' : Type}
+    {report : S → R} {demand : S → Q} (e : S → S')
+    {report' : S' → R'} {demand' : S' → Q'} {x y : S}
+    (_hobs : Obstructed report demand x y) (hcollapse : e x = e y)
+    (_hadeq : Adequate report' demand') :
+    demand' (e x) = demand' (e y) ∧
+    ¬ demand' (e x) ≠ demand' (e y) := by
+  have h1 : demand' (e x) = demand' (e y) := by rw [hcollapse]
+  exact ⟨h1, fun hne => hne h1⟩
+
+/-- **Injective-embedding variant.**  With `e` injective, the
+    obstructed pair's images remain distinct, so separation at the
+    images is not ruled out by the carrier map itself; the adequacy
+    dichotomy then applies as stated.  Injectivity is the priced
+    hypothesis that earns the word "embedding". -/
+theorem adequacy_dichotomy_carrier_embedding {S S' R Q R' Q' : Type}
+    [DecidableEq R']
+    {report : S → R} {demand : S → Q} (e : S → S')
+    (hinj : Function.Injective e)
+    {report' : S' → R'} {demand' : S' → Q'} {x y : S}
+    (hobs : Obstructed report demand x y)
+    (hadeq : Adequate report' demand') :
+    e x ≠ e y ∧
+    (report' (e x) ≠ report' (e y) ∨ demand' (e x) = demand' (e y)) :=
+  ⟨fun h => obstructed_ne hobs (hinj h),
+   adequacy_dichotomy_carrier_map e hobs hadeq⟩
+
+/-- Lower bound in the stated comparison class only: no constant
+    report is adequate for the witness demand.  Together with
+    `witness_resolve_parity` (one Boolean coordinate suffices) this
+    is the exact quantitative content; no general one-bit optimality
+    over arbitrary report types is claimed. -/
+theorem witness_constant_report_not_adequate (c : Bool × Bool) :
+    ¬ Adequate (fun _ => c) witnessDemand := by
+  intro h
+  exact (by decide : ¬ (false = true)) (h false true rfl)
+
+
 end Aleph.Discovery.Cogops
 
 -- Axioms audit: every declaration above must depend on no axioms
@@ -278,8 +442,8 @@ end Aleph.Discovery.Cogops
 -- `Classical.choice` would be reported here and is not used).
 #print axioms Aleph.Discovery.Cogops.obstructed_blocks_factors
 #print axioms Aleph.Discovery.Cogops.adequate_iff_no_obstructed
-#print axioms Aleph.Discovery.Cogops.dichotomy
-#print axioms Aleph.Discovery.Cogops.dichotomy_carrier
+#print axioms Aleph.Discovery.Cogops.adequacy_dichotomy
+#print axioms Aleph.Discovery.Cogops.adequacy_dichotomy_carrier_map
 #print axioms Aleph.Discovery.Cogops.separation_at_pair_not_adequate
 #print axioms Aleph.Discovery.Cogops.resolve_joint
 #print axioms Aleph.Discovery.Cogops.resolve_joint_refines
@@ -295,3 +459,11 @@ end Aleph.Discovery.Cogops
 #print axioms Aleph.Discovery.Cogops.witness_resolve_parity
 #print axioms Aleph.Discovery.Cogops.witness_create_collapses
 #print axioms Aleph.Discovery.Cogops.witness_postprocess_fails
+#print axioms Aleph.Discovery.Cogops.adequate_response_classification
+#print axioms Aleph.Discovery.Cogops.neither_is_persistence
+#print axioms Aleph.Discovery.Cogops.retention_forces_separation
+#print axioms Aleph.Discovery.Cogops.report_retention_forces_identification
+#print axioms Aleph.Discovery.Cogops.obstructed_ne
+#print axioms Aleph.Discovery.Cogops.carrier_map_erasure
+#print axioms Aleph.Discovery.Cogops.adequacy_dichotomy_carrier_embedding
+#print axioms Aleph.Discovery.Cogops.witness_constant_report_not_adequate

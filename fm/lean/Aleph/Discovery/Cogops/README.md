@@ -1,4 +1,4 @@
-# Discovery/Cogops — piece 1
+# Discovery/Cogops — pieces 1–2 + review remediation
 
 Piece-by-piece expansion of `fm/lean/Aleph/Discovery/` from
 `atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/`, staged entirely
@@ -7,81 +7,96 @@ and `Discovery/Pfp/`). Additive only; manuscripts untouched.
 **AuthorityEffect: None.** Review/merge stay Jeremy's.
 
 Base: `main` = `cf80c893245e0de65906f4d519d406d766444569`
-(re-verified at start; Discovery had exactly its 3 files).
-Correction to the commissioning note: the COGOPS listing at this base
-has **58 directories (50 numbered 010–248 + 8 unnumbered) + 9 top-level
-files**, not 56 dirs — 247/248 are newer than the note.
+(re-verified piece 2; branch head before this update `4f982ce5`).
+COGOPS at base: **58 directories (50 numbered 010–248 + 8
+unnumbered) + 9 top-level files**.
 
-## What piece 1 delivers
+## Architecture layers (organizing frame, review remediation)
 
-- `CLAIM_LEDGER.tsv` — 144 claim rows covering all 58 dirs + 9 top
-  files. Proposed Aleph relationship and verification status are
-  separate columns. `CLAIM_LEDGER.md` explains depth/evidence labels
-  and gives counts.
-- `OWNER_RECOVERY.md` — statement-level canonical owners recovered
-  before building (blob-SHA-matched to main). Headline: the
-  two-reports obstruction core is **already owned**
-  (`Aleph.Obstruction.O/Factors`, `Aleph.Refinement.Joint/joint_least`,
-  post-processing impossibility), so it was not rebuilt.
-- `RefineOrCreate.lean` — the uncovered foundational residue:
-  manuscript 248's "exactly two moves, no third" as an exhaustive
-  dichotomy (same carrier and carrier-change forms), forced-move
-  price corollaries, constructions, degenerate boundaries, and the
-  248/241 parity witness. 19 theorems + 5 definitions, Init-only,
-  no Mathlib, no `sorry`/`admit`. Restates owner shapes instead of
-  importing them so it checks standalone — a fence, not a new owner
-  (promotion replaces restatements with imports; see placement map).
-- `controls_refine_or_create.py` — exact Python controls, classified
-  by evidence class: 5,794 finite-exhaustive + 9 witness + 3 sanity
-  = 5,806 checks, all passing. Exact int/Fraction only.
-- `PLACEMENT_MAP.md` — per-stratum placement (joins owner / extends /
-  Discovery-local pending review / not ported + reason) and the
-  ordered queue for pieces 2..N.
-- `VERIFICATION.md` — receipt: what ran, versions, what did not run,
-  what is owed.
+| Layer | Status |
+|---|---|
+| Primitive Difference | owned elsewhere / assumed as data; not built here |
+| Obstruction | **closed**: owned `Aleph.Obstruction.O/Factors`; crosswalk only |
+| Adequacy | **closed**: owned fibre iff; `adequacy_dichotomy` is disjunctive adequacy, not an operational calculus |
+| Transition | **built, Discovery-local**: operational classification separation-only / identification-only / both / neither, carrier-map erasure vs injective embedding (`RefineOrCreate.lean`) |
+| Retention | **partial**: retention corollaries here; owners `CriterionRetention.RetainsAt`, `ContactHandoff`, `LocalContactWarrant` recovered statement-level; priced handoff comparisons (221/226/228/232) still residue |
+| Price | **built, Discovery-local**: `PricedRefinement.lean` under explicit cost functionals + comparison classes; manuscript price comparisons supplied, not recomputed except 030 |
+| Admission | **open**: mandate/admissibility/authorization; owner lead `AuthIncompleteness` (authorization requires adequacy), no mandate calculus recovered; `AuthorityEffect: None` throughout |
+
+Nothing here identifies with a canonical two-rule calculus or an
+S^n promotion. Standalone restatements stay fenced Discovery-local
+pending statement-level diff against owners and Jeremy's review.
+
+## What pieces 1–2 deliver
+
+- `CLAIM_LEDGER.tsv` — 146 rows, all 58 dirs + 9 top files + 2 built
+  slices. Relationship and verification are separate columns.
+  Fetch-repair (piece 2) fetched listings + principal text/ledger
+  for all 47 dirs 120–248 + unnumbered, serialized throttled, no
+  429; `supplied-via-index` rows went 41 → 0, `unverified-lead`
+  48 → 4. Depth per row is fenced (subdirs/sources often unfetched).
+- `OWNER_RECOVERY.md` — owners recovered before building, updated
+  piece 2: `DeclarationOwners.tsv` fetched, `CriterionLE` located
+  outside Aleph proper, G4 warrant/handoff/retention owners fetched
+  statement-level.
+- `RefineOrCreate.lean` — adequacy dichotomy + operational
+  transition classification + retention + carrier-map erasure /
+  injective embedding + witness. 27 theorems, Init-only,
+  kernel-checked Lean 4.35.0 (22 axiom-free, 5 propext-only).
+- `PricedRefinement.lean` — piece 2: 030 side-information bound
+  (necessity general finite form + sufficiency construction),
+  cheapest-adequate existence/non-uniqueness/nonattainment,
+  least-distinguishing ≠ cheapest counterexample + monotone-price
+  bridge, budget monotonicity, near-misses. 17 theorems,
+  kernel-checked Lean 4.35.0 (10 axiom-free, 5 propext-only, 2 with
+  standard `Classical.choice`/`Quot.sound` via core counting lemma,
+  disclosed). Cost functionals + comparison classes explicit in
+  the header; no quantitative claim without both.
+- Controls (exact, evidence-classed): `controls_refine_or_create.py`
+  6,492 checks; `controls_priced_refinement.py` 146,643 checks
+  (030 construction brute-forced, incl. 216-case enumeration
+  recomputed; identity with 030's supplied 216 not claimed).
+- `PLACEMENT_MAP.md`, `VERIFICATION.md` — placement, queue, receipt
+  incl. review remediation item-by-item and CI inheritance evidence.
 
 ## How to verify
 
 ```sh
-lean --version   # Lean 4.35.0 (toolchain used here; label retained)
-lean RefineOrCreate.lean        # exit 0; #print axioms audit at file end
-python3 controls_refine_or_create.py   # Python 3.12.3; ALL CHECKS PASSED
+elan run leanprover/lean4:v4.35.0 lean RefineOrCreate.lean
+elan run leanprover/lean4:v4.35.0 lean PricedRefinement.lean
+python3 controls_refine_or_create.py     # Python 3.12.3
+python3 controls_priced_refinement.py
 ```
-
-Expected axioms audit: 16 declarations depend on no axioms;
-3 (`separation_at_pair_not_adequate`, `postprocess_cannot_resolve`,
-`witness_postprocess_fails`) depend on `propext` only. No
-`Classical.choice` (decidability is priced as an explicit
-`DecidableEq` hypothesis where the disjunction needs it).
 
 ## Fences (read before citing)
 
-- **GitHub 429 throttling** cut inventory: dirs 010–110 + top-level
-  docs inventoried at statement level (full/partial); 120–247 and the
-  8 unnumbered dirs are index/README-summary/listing/name-level only,
-  each row fenced in the ledger. No unfetched body was reconstructed
-  from its title. Manuscript 248 was read from a local copy whose
-  byte sizes (8,669 B + 2,385 B) match the main listing exactly; its
-  body was not fetched via GitHub in this piece.
-- Every manuscript number not recomputed here is labelled supplied.
-  Only the 248 witness arithmetic and the dichotomy controls were
-  recomputed; only `RefineOrCreate.lean` was kernel-checked here.
-  Manuscript Lean estates (010–110 etc.) were not rerun; vendored
-  Mathlib for 020/040 is in Git LFS archives absent from the repo.
-- `lake build` / import-boundary against the Aleph estate were not
-  run (standalone Init-only check instead). CriterionLE/InfCriterion
-  presence on current main is unverified (local copies only).
-- Bounded claim for the slice: the dichotomy holds for arbitrary
-  types with `DecidableEq` on the new report type; it does not
-  establish that either move is available, admissible, authorized,
-  or affordable — price/admissibility are per-instance Terms
-  (248 §1, §6), priced in the queue, not discharged here.
+- Manuscript numbers are supplied unless a row says recomputed /
+  kernel-checked. Manuscript Lean/Python/Rust estates were not
+  rerun; subdirectories (`code/`, `lean4/`, `sources/`, receipts)
+  are listing-only unless a row says fetched. Partial-depth rows:
+  120–150, 160–220, unnumbered principal texts; 247 plan only;
+  160/180 one release/example each.
+- 248 provenance is blob-SHA verified, not size-matched: manuscript
+  `d46a210e605e1e8624573a7164555e3840cc614e`, `finite_witness.py`
+  `3a7cbd227823adcddcc5e0772c84fdd626d3a4de`, both at base
+  `cf80c893`; local copy hashes to the manuscript blob and the
+  manuscript was fetched via GitHub in piece 2.
+- `lake build` / import-boundary against the Aleph estate not run
+  (standalone Init-only checks; restated shapes fenced).
+  `LggrVIII` statements names-only. Criterion order lives outside
+  Aleph proper (ANA-005 `Muse003Criterion.lean`), placement open.
+- Bounded claims: adequacy dichotomy does not establish either
+  move available/admissible/affordable; priced results are relative
+  to admitted cost functionals + comparison classes; price,
+  admissibility, codebook, mandate are per-instance Terms.
+- CI: import boundary PASS, Vercel PASS; fast gate/web/dev CI FAIL
+  on missing/moved paths already absent at base `cf80c893`
+  (evidence in `VERIFICATION.md`). Repo-wide CI not fixed here.
 
 ## Queue summary
 
-Piece 2: fetch-repair 120–248 + unnumbered to statement level
-(serialized, throttled), fetch `DeclarationOwners.tsv` + warrant/
-handoff owner leads. Then priced refinement (030 side-bit bound,
-221–233 finite comparisons), warrant/mandate (230/242, 100/120/150),
-stopping/disclosure (223/233, 110), Bell/LP residue (020/040) —
-full order and dependencies in `PLACEMENT_MAP.md`.
+Next: handoff/retention finite cores (221/232/228) against
+recovered owners; warrant/mandate (230/242 + 150) vs
+`AuthIncompleteness`; stopping/disclosure (223/233); darkening
+comparison classes; LP/Bell recompute; carrier/transport;
+promotion pass (Jeremy's call). Full order in `PLACEMENT_MAP.md`.

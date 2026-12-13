@@ -72,3 +72,34 @@ throughout.
 - **G6** Name collisions to fence: `Refinement.Joint` vs
   `JointReports`; `O` vs `Collision` vs `Teaching.obstruction`;
   Discovery compatibility abbrevs are not owners.
+
+## Piece-2 update (fetch-repair + review remediation)
+
+- `DeclarationOwners.tsv` fetched from main `cf80c893` (blob
+  `a0fc49a90d16fdb1d9c58def2522b36a59f533fc`, 1,758 rows):
+  `Aleph.Refinement.joint_least` owner destination
+  `0.0.0.4.Refinement.lean` confirmed; no `CriterionLE` row.
+- `CriterionLE`/`InfCriterion` located on main by code search, but
+  **not in Aleph proper**: `atlas/papers/000_anomalon_cosmos/
+  ANA-005-LGGR/LGGR_ALEPH/Muse003Criterion.lean` and PO_MUSE004
+  CampaignA (duplicate-definition lead).  Gap G5 stands as a
+  placement question, not an absence.
+- G4 leads fetched statement-level from main (blob SHAs in
+  VERIFICATION.md): `0.0.0.0.5.AuthIncompleteness`
+  (`total_authorization_requires_adequacy`,
+  `split_fiber_blocks_total_authorization` — authorization needs
+  adequacy; restates AnomalonCosmos source, filing address not a
+  parent), `0.0.0.0.7.CriterionRetention` (`RetainsAt`,
+  `JudgedRecovery`, composition under explicit hypotheses),
+  `0.2.5.0.2.ContactHandoff` (replay/covers/consistent iff),
+  `0.2.5.0.9.LocalContactWarrant` (`local_warrant_iff`,
+  `common_reading_iff`), `0.2.5.0.13.ReciprocalHandoff`
+  (`reciprocal_iff`, silence blocks).  So warrant/handoff/retention
+  have real Aleph owners at the interface level; COGOPS priced
+  finite comparisons (221–233) are residue *extensions* to check
+  against these statements before building, not unowned territory.
+  `mandate` occurs in Aleph only as a Bool field
+  (`0.3.5.6.0.SourceInstitution.Admission`), not a mandate calculus.
+- Standalone restatements in Cogops remain fenced Discovery-local;
+  no promotion language until statement-level diff against the
+  owners above (review P2).  `LggrVIII` statements still names-only.

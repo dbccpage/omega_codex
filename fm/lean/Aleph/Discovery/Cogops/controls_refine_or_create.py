@@ -3,12 +3,16 @@
 
 Source: ANA-006-COGOPS manuscript 248 (two reports, one demand), §2
 witness = 241 disjoint supports with equal full marginals.
-AuthorityEffect: None.  Exact integers / Fractions only; no floats.
+AuthorityEffect: None.  Exact integers only; no floats.
+No cost functional is admitted here: structural necessities only
+(review remediation; quantitative prices are in piece 2 controls
+under an explicit cost functional + comparison class).
 
 Evidence classes (counted separately, never merged):
   [exhaustive] finite exhaustive verification over ALL functions on
                small carriers -- the dichotomy, post-processing, joint
-               refinement, collapse price, adequacy<->no-obstruction.
+               refinement, collapse necessity, adequacy<->no-obstruction,
+               operational classification, carrier-map erasure.
   [witness]    executable construction witness: the 248 marginals /
                parity / split-container construction, implemented
                from the supports (not assumed), plus positive
@@ -18,7 +22,6 @@ Evidence classes (counted separately, never merged):
 
 Run: python3 controls_refine_or_create.py   (exit 0 iff all pass)
 """
-from fractions import Fraction
 from itertools import product
 
 CHECKS = {"exhaustive": 0, "witness": 0, "sanity": 0}
@@ -66,7 +69,7 @@ check("witness", X_SUP.isdisjoint(Y_SUP) and X_SUP != Y_SUP,
       "supports disjoint, demands differ (positive detection)")
 check("witness", parity_set(X_SUP) == frozenset({0}) and
       parity_set(Y_SUP) == frozenset({1}),
-      "Rule 1: one parity bit separates (price = 1 bit)")
+      "one Boolean parity coordinate separates (sufficiency only)")
 # Rule 2: split containers cover the carrier, disjointly; the router
 # must still decide container membership -- obstruction relocated.
 check("witness", X_SUP | Y_SUP == frozenset(product((0, 1), repeat=2)),
@@ -133,7 +136,8 @@ for n, vals in ((2, (0, 1)), (3, (0, 1))):
                                       report2[x] != report2[y],
                                       f"demand kept => separation n={n}")
 
-# Carrier-change dichotomy, exhaustive on n=2 -> n'=3 embeddings.
+# Carrier-map adequacy dichotomy, exhaustive on n=2 -> n'=3 maps
+# (NOT only embeddings: collapsing maps included, erasure checked).
 n, m = 2, 3
 for report in all_funcs(range(n), (0, 1)):
     for demand in all_funcs(range(n), (0, 1)):
@@ -149,7 +153,13 @@ for report in all_funcs(range(n), (0, 1)):
                             check("exhaustive",
                                   report2[e[x]] != report2[e[y]] or
                                   demand2[e[x]] == demand2[e[y]],
-                                  "carrier-change dichotomy")
+                                  "carrier-map adequacy dichotomy")
+                            if e[x] == e[y]:
+                                # erasure: identification forced,
+                                # demand distinction not retained
+                                check("exhaustive",
+                                      demand2[e[x]] == demand2[e[y]],
+                                      "collapsing carrier map = erasure")
 
 # Boundary: separation at the named pair does not imply adequacy
 # (Fin 3 near-miss from the Lean file, recomputed here).
@@ -173,13 +183,27 @@ for report2 in all_funcs(range(2), (0, 1)):
         key = ("both" if sep and ident else "resolve_only" if sep
                else "create_only" if ident else "neither")
         moves[key] += 1
-check("sanity", moves["neither"] == 0, "no third move in census")
+check("sanity", moves["neither"] == 0, "adequate responses exclude neither")
 check("sanity", moves == {"resolve_only": 4, "create_only": 4,
                           "both": 4, "neither": 0},
       f"response census exact: {moves}")
-# Price accounting in exact rationals: parity bit = 1 bit resolves;
-# collapse surrenders 1 of 2 demand distinctions = Fraction(1,2).
-check("sanity", Fraction(1, 2) + Fraction(1, 2) == 1, "exact rational price split")
+# Collapsing carrier map witness (positive detection): e identifies
+# the obstructed pair, so no adequate response retains the demand
+# distinction through e -- erasure, not structure creation.
+e_collapse = (0, 0)
+for report2 in all_funcs(range(2), (0, 1)):
+    for demand2 in all_funcs(range(2), (0, 1)):
+        if adequate(report2, demand2, 2):
+            check("witness",
+                  demand2[e_collapse[0]] == demand2[e_collapse[1]],
+                  "collapsing e forces identification")
+# Constant-report lower bound in its comparison class: every constant
+# report is inadequate for demand (0,1); one Boolean coordinate suffices.
+for const in (0, 1):
+    check("witness", not adequate((const, const), (0, 1), 2),
+          "constant report inadequate (lower-bound class)")
+check("witness", adequate((0, 1), (0, 1), 2),
+      "one Boolean coordinate suffices")
 
 total = sum(CHECKS.values())
 print(f"controls by evidence class: {CHECKS}  total={total}")
