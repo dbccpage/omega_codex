@@ -1,0 +1,144 @@
+import io, json, os, sqlite3, sys, tempfile, unittest
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+from aleph_ir.ir import (DeclRecord, Interner, exact_key, type_key, skeleton_key,
+                         read_jsonl, write_jsonl)
+from aleph_ir.inventory import Inventory, git_blob_digest, parse_imports
+from aleph_ir import index as idx
+
+def rec(name="A.f", module="A", owner_tree=None, body=None, binders=None):
+    ty = owner_tree or ["pi", 0, ["c", [None, "Nat"], []],
+                        ["c", [None, "Nat"], []]]
+    return DeclRecord(module=module, name=name, kind="def", type_tree=ty,
+                      body_tree=body or ["lam", 0, ["c", [None, "Nat"], []], ["v", 0]],
+                      type_binders=binders or [["x", 0]])
+
+class TestIR(unittest.TestCase):
+    def test_interning_roundtrip_and_sharing(self):
+        t = ["@", ["@", ["c", [None, "f"], []], ["nat", 1]],
+             ["@", ["c", [None, "f"], []], ["nat", 1]]]
+        i = Interner(); root = i.intern(t)
+        self.assertEqual(i.reconstruct(root), t)
+        # shared subterm interned once: nodes < tree node count (7)
+        self.assertLess(len(i), 7)
+        self.assertEqual(i.intern(t), root)
+
+    def test_key_stability_under_binder_rename(self):
+        a, b = rec(binders=[["x", 0]]), rec(binders=[["y", 0]])
+        self.assertEqual(exact_key(a), exact_key(b))
+        self.assertEqual(type_key(a), type_key(b))
+        self.assertEqual(skeleton_key(a), skeleton_key(b))
+
+    def test_skeleton_erases_literals_levels(self):
+        a = rec(body=["nat", 1]); b = rec(body=["nat", 2])
+        self.assertNotEqual(exact_key(a), exact_key(b))
+        self.assertEqual(skeleton_key(a), skeleton_key(b))  # skeleton is type-only
+
+    def test_jsonl_roundtrip_and_pilot_row(self):
+        buf = io.StringIO(); write_jsonl([rec()], buf); buf.seek(0)
+        [r] = list(read_jsonl(buf)); self.assertEqual(r.name, "A.f")
+        pilot = io.StringIO(json.dumps(["f.olean", "A.g", "theorem", 2,
+                                        ["sort", ["u", 0]], None]) + "\n")
+        [p] = list(read_jsonl(pilot))
+        self.assertEqual(p.universe_count, 2); self.assertEqual(p.schema_version, 0)
+
+class TestInventory(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        os.makedirs(os.path.join(self.tmp, "Sub"))
+        for rel, txt in [("A.lean", "import Sub.B\ndef a := 1\n"),
+                         ("Sub/B.lean", "def b := 2\n"),
+                         ("C.lean", "import A\ndef c := 3\n")]:
+            with open(os.path.join(self.tmp, rel), "w") as fh: fh.write(txt)
+        self.db = os.path.join(self.tmp, "inv.db")
+
+    def test_git_blob_and_imports(self):
+        self.assertEqual(git_blob_digest(b"hello\n"),
+                         "ce013625030ba8dba906f756967f9e9ca394464a")
+        self.assertEqual(parse_imports("import A.B\nimport C\n"), ["A.B", "C"])
+
+    def test_resume_idempotent_and_batch(self):
+        inv = Inventory(self.db)
+        s1 = inv.scan(self.tmp, batch=1, pinned_toolchain="4.35.0",
+                      checked_toolchain="4.35.0")
+        self.assertEqual(s1["processed"], 1)
+        s2 = inv.scan(self.tmp, pinned_toolchain="4.35.0", checked_toolchain="4.35.0")
+        self.assertEqual(s2["processed"], 2); self.assertEqual(s2["skipped"], 1)
+        s3 = inv.scan(self.tmp, pinned_toolchain="4.35.0", checked_toolchain="4.35.0")
+        self.assertEqual((s3["processed"], s3["skipped"]), (0, 3))  # idempotent
+        inv.close()
+
+    def test_invalidation_on_change(self):
+        inv = Inventory(self.db)
+        inv.scan(self.tmp, pinned_toolchain="4.35.0", checked_toolchain="4.35.0")
+        inv.mark("A.lean", compile_status="ok")
+        with open(os.path.join(self.tmp, "A.lean"), "a") as fh: fh.write("-- change\n")
+        s = inv.scan(self.tmp, pinned_toolchain="4.35.0", checked_toolchain="4.35.0")
+        self.assertEqual(s["invalidated"], 1)
+        self.assertEqual(inv.get("A.lean").compile_status, "not_attempted")
+        inv.close()
+
+    def test_missing_and_unsupported(self):
+        inv = Inventory(self.db)
+        s = inv.scan(self.tmp, pinned_toolchain="4.33.0", checked_toolchain="4.35.0",
+                     expected=["Nope.lean"])
+        self.assertEqual(s["missing"], 1)
+        self.assertEqual(inv.counts().get("unsupported"), 3)  # toolchain mismatch
+        self.assertEqual(inv.get("Nope.lean").classification, "missing")
+        r = inv.get("A.lean")
+        self.assertEqual((r.pinned_toolchain, r.checked_toolchain), ("4.33.0", "4.35.0"))
+        self.assertTrue(r.import_closure_digest)
+        inv.close()
+
+class TestIndex(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.conn = idx.connect(os.path.join(self.tmp, "idx.db")); idx.init_db(self.conn)
+
+    def tearDown(self): self.conn.close()
+
+    def test_ingest_dedup_multi_owner(self):
+        r = rec()
+        s = idx.ingest_records(self.conn, [r, r], owner="aleph")
+        self.assertEqual((s["inserted"], s["deduped"]), (1, 1))
+        idx.ingest_records(self.conn, [r], owner="math")  # same class, 2nd owner kept
+        rows = idx.query_declarations(self.conn, type_key_=type_key(r))
+        self.assertEqual(sorted(x["owner"] for x in rows), ["aleph", "math"])
+
+    def test_bounded_keyset_pagination(self):
+        idx.ingest_records(self.conn, [rec(name=f"A.f{i}") for i in range(10)])
+        page1 = idx.query_declarations(self.conn, limit=4)
+        page2 = idx.query_declarations(self.conn, limit=4, after_id=page1[-1]["id"])
+        self.assertEqual(len(page1), 4); self.assertEqual(len(page2), 4)
+        self.assertTrue(all(x["id"] > page1[-1]["id"] for x in page2))
+        with self.assertRaises(ValueError):
+            idx.query_declarations(self.conn, limit=0)
+
+    def test_invalidation_keeps_evidence(self):
+        idx.ingest_records(self.conn, [rec()])
+        self.assertEqual(idx.invalidate_module(self.conn, "A"), 1)
+        self.assertEqual(idx.query_declarations(self.conn), [])
+        self.assertEqual(len(idx.query_declarations(self.conn, include_stale=True)), 1)
+
+    def test_crash_safety_rollback(self):
+        idx.ingest_records(self.conn, [rec(name="A.ok")])
+        # Simulate kill mid-transaction: begin, insert, rollback.
+        self.conn.execute("BEGIN")
+        self.conn.execute("INSERT INTO declaration(module,name,owner) VALUES('A','A.partial','')")
+        self.conn.rollback()
+        names = [x["name"] for x in idx.query_declarations(self.conn)]
+        self.assertEqual(names, ["A.ok"])
+        mode = self.conn.execute("PRAGMA journal_mode").fetchone()[0]
+        self.assertEqual(mode.lower(), "wal")
+
+    def test_edges_laws_counterexamples(self):
+        idx.ingest_records(self.conn, [rec(name="A.f"), rec(name="B.g", module="B")])
+        a, b = [x["id"] for x in idx.query_declarations(self.conn)]
+        idx.add_law_candidate(self.conn, a, "classifier", {"shape": "iff"}, owner="aleph")
+        idx.add_checked_edge(self.conn, a, b, "equal", "pair1", "env", [], owner="aleph")
+        idx.add_counterexample(self.conn, a, b, {"x": "empty"}, "finite", owner="math")
+        for t in ("law_candidate", "checked_edge", "counterexample", "expr_node"):
+            self.assertGreaterEqual(
+                self.conn.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0], 1)
+
+if __name__ == "__main__":
+    unittest.main()

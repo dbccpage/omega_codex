@@ -1,0 +1,608 @@
+"""Method-comparison evaluation harness (MUSE-IR-001 slice 5).
+
+AuthorityEffect: None.  This module only *measures* candidate-generation
+methods against ground-truth edges; it promotes nothing in any source tree.
+"Promotion" below is a per-method scoring rule used to count false
+promotions, not an authority-bearing act.
+
+Inputs
+------
+IR JSONL, pilot ``Export.lean`` row format (one JSON array per line)::
+
+    [file, qualified_name, kind, universe_param_count, type_tree, body_or_null]
+
+Dict rows with keys ``file/name/kind/universes/type/body`` (``corpus``
+optional) are also accepted, so other slices' IR can be fed in unchanged.
+
+Ground-truth edges: TSV with header ``Aleph<TAB>Math<TAB>evidence<TAB>owner``
+(the pilot ``adjudicated.tsv``) or generic ``left/right/evidence`` TSV/JSONL.
+Evidence classes: ``RFL`` and ``IFF`` are positive bridges, ``SEPARATED``
+is a negative bridge, ``UNRESOLVED`` is neither (a failed check is not a
+separation).  Verification rows: pilot ``results.tsv``
+(``id/Aleph/Math/same_body/check``) or generic ``left/right/check`` rows,
+optionally carrying a ``toolchain`` field.
+
+Methods (spec Aleph_IR_NF.md section 4, "Next evaluation")
+----------------------------------------------------------
+``name-search``      normalized last-component name similarity (difflib).
+``normalized-tree``  exact (universe count, type tree, body tree) key.
+                     Body matching alone is expected to miss wrapper /
+                     renamed-body bridges; that miss rate is the point.
+``typed-law``        join on law-shape roles (classifier / idempotence /
+                     readout_invariance / round_trip / binary_transport)
+                     extracted from theorem conclusion trees, pilot
+                     ``detect.py`` shape logic reimplemented here.
+``lean-replay``      consume verification rows; a candidate is promoted
+                     only on ``RFL``/``IFF`` evidence whose recorded
+                     toolchain equals the expected toolchain.  Evidence
+                     recorded under a different toolchain (e.g. pilot
+                     4.33.0 vs a 4.35.0 check) is flagged distinct and
+                     never promoted on the strength of the old record.
+
+Metrics per method: eligible coverage, candidates/query, verified hits in
+first 10, missed known bridges, false promotions, unresolved count, wall
+time, storage bytes (serialized index size).  Deterministic given a seed;
+the only nondeterminism is wall time, reported separately from counts.
+
+Fence: if no pilot ``decl.jsonl`` is present, ``--synthetic`` builds a
+seeded synthetic corpus modelled on the pilot's shapes.  Synthetic numbers
+measure the harness, not the corpus; no recall claim follows from them.
+"""
+from __future__ import annotations
+
+import argparse
+import difflib
+import json
+import random
+import re
+import time
+from collections import Counter, defaultdict
+from dataclasses import dataclass, field
+from pathlib import Path
+
+POSITIVE = {"RFL", "IFF"}
+DEFAULT_TOOLCHAIN = "4.35.0"  # toolchain-upgraded label; pilot evidence is 4.33.0
+
+
+# ---------------------------------------------------------------- records
+@dataclass(frozen=True)
+class Decl:
+    file: str
+    name: str
+    kind: str
+    universes: int
+    type_tree: object
+    body_tree: object
+    corpus: str
+
+    @property
+    def last(self) -> str:
+        return self.name.rsplit(".", 1)[-1]
+
+
+@dataclass(frozen=True)
+class Edge:
+    left: str
+    right: str
+    evidence: str
+    toolchain: str | None = None
+
+
+def corpus_of(file: str, name: str = "") -> str:
+    f = file.replace("\\", "/")
+    if "/Aleph/" in f or f.startswith("out/Aleph/") or "Aleph" in f.split("/"):
+        return "Aleph"
+    return "Math"
+
+
+def load_ir(path: str | Path) -> list[Decl]:
+    decls: list[Decl] = []
+    for line in Path(path).read_text().splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        row = json.loads(line)
+        if isinstance(row, list):
+            file, name, kind, universes, type_tree, body = row[:6]
+            corpus = corpus_of(str(file), str(name))
+        else:
+            file = str(row.get("file", ""))
+            name = str(row["name"])
+            kind = str(row.get("kind", "def"))
+            universes = int(row.get("universes", row.get("universe_count", 0)))
+            type_tree = row.get("type", row.get("type_tree"))
+            body = row.get("body", row.get("body_tree"))
+            corpus = str(row.get("corpus") or corpus_of(file, name))
+        decls.append(Decl(str(file), str(name), str(kind), int(universes),
+                          type_tree, body, corpus))
+    return decls
+
+
+def _rows(path: str | Path) -> list[dict]:
+    text = Path(path).read_text()
+    if str(path).endswith((".jsonl", ".json")):
+        return [json.loads(l) for l in text.splitlines() if l.strip()]
+    lines = [l for l in text.splitlines() if l.strip()]
+    header = lines[0].split("\t")
+    return [dict(zip(header, l.split("\t"))) for l in lines[1:]]
+
+
+def load_edges(path: str | Path, *, toolchain: str | None = None,
+               evidence_key: str = "evidence") -> list[Edge]:
+    edges = []
+    for r in _rows(path):
+        left = r.get("left") or r.get("Aleph") or ""
+        right = r.get("right") or r.get("Math") or ""
+        ev = str(r.get(evidence_key) or r.get("check") or "UNRESOLVED").upper()
+        edges.append(Edge(left, right, ev, r.get("toolchain") or toolchain))
+    return edges
+
+
+# ---------------------------------------------------------------- names
+def normalize_name(name: str) -> str:
+    last = name.rsplit(".", 1)[-1].lower()
+    return re.sub(r"[^a-z0-9]", "", last)
+
+
+def name_similarity(a: str, b: str) -> float:
+    na, nb = normalize_name(a), normalize_name(b)
+    if not na or not nb:
+        return 0.0
+    ratio = difflib.SequenceMatcher(None, na, nb).ratio()
+    # Containment (normalize vs normalizeColumn) is a real retrieval signal.
+    if na in nb or nb in na:
+        ratio = max(ratio, min(len(na), len(nb)) / max(len(na), len(nb)) + 0.15)
+    return min(ratio, 1.0)
+
+
+# ---------------------------------------------------------------- law shapes
+# Reimplementation of the pilot detect.py conclusion-shape logic over the
+# Export.lean tree encoding.  Syntactic leads only: hypotheses stay in the
+# tree and a shape hit does not prove a contract (spec section 3).
+def _peel(e, tag):
+    while isinstance(e, list) and e and e[0] == tag:
+        e = e[-1]
+    return e
+
+
+def _app(e):
+    args = []
+    while isinstance(e, list) and e and e[0] == "@":
+        args.append(e[2])
+        e = e[1]
+    return e, args[::-1]
+
+
+def _const_name(n) -> str:
+    parts = []
+    while n:
+        parts.append(str(n[1]))
+        n = n[0]
+    return ".".join(reversed(parts))
+
+
+def _head(e) -> str:
+    h, _ = _app(e)
+    return _const_name(h[1]) if isinstance(h, list) and h and h[0] == "c" else ""
+
+
+def _args(e, c):
+    h, a = _app(e)
+    return a if isinstance(h, list) and h and h[0] == "c" and h[1] == [None, c] else []
+
+
+def _unary(e) -> bool:
+    return (isinstance(e, list) and len(e) == 3 and e[0] == "@"
+            and bool(_head(e)) and isinstance(e[2], list) and e[2][0] == "v")
+
+
+def law_roles(type_tree) -> list[tuple[str, str]]:
+    """Return [(role, operation_head)] for a theorem type tree."""
+    out: list[tuple[str, str]] = []
+    if not isinstance(type_tree, list):
+        return out
+    e = _peel(type_tree, "pi")
+    sides = _args(e, "Iff")
+    for eq in sides or [e]:
+        vs = _args(eq, "Eq")
+        if len(vs) != 3:
+            continue
+        _, l, r = vs
+        for a, b in ((l, r), (r, l)):
+            if not _unary(b) or not (isinstance(a, list) and a[0] == "@") or a[1] != b[1]:
+                continue
+            if sides and _unary(a) and a[2] != b[2]:
+                out.append(("classifier", _head(b)))
+                break
+            if not sides and _unary(a[2]) and a[2][2] == b[2]:
+                role = "idempotence" if a[2][1] == b[1] else "readout_invariance"
+                out.append((role, _head(b)))
+                break
+        if not sides:
+            for a, b in ((l, r), (r, l)):
+                if (isinstance(b, list) and b[0] == "v" and isinstance(a, list)
+                        and a[0] == "@" and _head(a) and _unary(a[2]) and a[2][2] == b):
+                    out.append(("round_trip", _head(a[2])))
+                _, xs = _app(a)
+                _, ys = _app(b)
+                if (_head(a) and _head(b) and len(xs) >= 2 and ys
+                        and _unary(xs[-1]) and _unary(xs[-2])
+                        and xs[-1][1] == xs[-2][1]
+                        and isinstance(b, list) and b[0] == "v"
+                        and _app(ys[-1])[1][-2:] == [xs[-2][2], xs[-1][2]]):
+                    out.append(("binary_transport", _head(b)))
+    return out
+
+
+# ---------------------------------------------------------------- methods
+@dataclass
+class MethodResult:
+    method: str
+    candidates: dict[str, list[str]] = field(default_factory=dict)  # query -> ranked names
+    promoted: set[tuple[str, str]] = field(default_factory=set)
+    index_bytes: int = 0
+    wall_s: float = 0.0
+    flags: Counter = field(default_factory=Counter)
+
+
+def _eligible_defs(decls: list[Decl]) -> list[Decl]:
+    return [d for d in decls if d.kind == "def"
+            and not re.search(r"(^|\.)match_\d+($|\.)", d.name)]
+
+
+def _cross(decls: list[Decl], query: Decl) -> list[Decl]:
+    """Candidates live in a different corpus when corpora are known."""
+    others = [d for d in decls if d.name != query.name]
+    cross = [d for d in others if d.corpus != query.corpus]
+    return cross or others
+
+
+def method_name_search(decls, queries, **_) -> MethodResult:
+    t0 = time.perf_counter()
+    res = MethodResult("name-search")
+    pool = _eligible_defs(decls)
+    index = {d.name: normalize_name(d.name) for d in pool}
+    res.index_bytes = len(json.dumps(index, sort_keys=True).encode())
+    for q in queries:
+        scored = [(name_similarity(q.name, d.name), d.name) for d in _cross(pool, q)]
+        ranked = [n for s, n in sorted(scored, key=lambda x: (-x[0], x[1])) if s >= 0.45]
+        res.candidates[q.name] = ranked
+        for s, n in scored:
+            if s >= 0.90:
+                res.promoted.add((q.name, n))
+    res.wall_s = time.perf_counter() - t0
+    return res
+
+
+def _tree_key(d: Decl) -> str:
+    return json.dumps([d.universes, d.type_tree, d.body_tree],
+                      separators=(",", ":"), sort_keys=True)
+
+
+def method_normalized_tree(decls, queries, **_) -> MethodResult:
+    t0 = time.perf_counter()
+    res = MethodResult("normalized-tree")
+    pool = _eligible_defs(decls)
+    index: dict[str, list[Decl]] = defaultdict(list)
+    for d in pool:
+        index[_tree_key(d)].append(d)
+    res.index_bytes = sum(len(k.encode()) + sum(len(d.name) for d in v)
+                          for k, v in index.items())
+    for q in queries:
+        hits = [d.name for d in index.get(_tree_key(q), [])
+                if d.name != q.name and d.corpus != q.corpus]
+        if not hits:  # single-corpus fallback, mirroring _cross
+            hits = [d.name for d in index.get(_tree_key(q), []) if d.name != q.name]
+        res.candidates[q.name] = sorted(hits)
+        for n in hits:
+            res.promoted.add((q.name, n))
+    res.wall_s = time.perf_counter() - t0
+    return res
+
+
+def decl_roles(decls: list[Decl]) -> dict[str, set[str]]:
+    """Roles per definition, via same-corpus theorems naming it as operation."""
+    roles: dict[str, set[str]] = defaultdict(set)
+    by_last: dict[tuple[str, str], list[str]] = defaultdict(list)
+    for d in _eligible_defs(decls):
+        by_last[(d.corpus, d.last)].append(d.name)
+        by_last[(d.corpus, d.name)].append(d.name)
+    for d in decls:
+        if d.kind != "theorem":
+            continue
+        for role, op in law_roles(d.type_tree):
+            for key in ((d.corpus, op), (d.corpus, op.rsplit(".", 1)[-1])):
+                for name in by_last.get(key, []):
+                    roles[name].add(role)
+    return roles
+
+
+def method_typed_law(decls, queries, **_) -> MethodResult:
+    t0 = time.perf_counter()
+    res = MethodResult("typed-law")
+    pool = _eligible_defs(decls)
+    roles = decl_roles(decls)
+    res.index_bytes = len(json.dumps(
+        {k: sorted(v) for k, v in roles.items()}, sort_keys=True).encode())
+    for q in queries:
+        qroles = roles.get(q.name, set())
+        scored = []
+        for d in _cross(pool, q):
+            shared = qroles & roles.get(d.name, set())
+            if shared:
+                scored.append((len(shared), name_similarity(q.name, d.name), d.name))
+        ranked = [n for _, _, n in sorted(scored, key=lambda x: (-x[0], -x[1], x[2]))]
+        res.candidates[q.name] = ranked
+        for nshared, sim, n in scored:
+            if nshared >= 1 and sim >= 0.50:
+                res.promoted.add((q.name, n))
+    res.wall_s = time.perf_counter() - t0
+    return res
+
+
+def method_lean_replay(decls, queries, *, verification=(),
+                       expected_toolchain=DEFAULT_TOOLCHAIN, **_) -> MethodResult:
+    t0 = time.perf_counter()
+    res = MethodResult("lean-replay")
+    res.index_bytes = len(json.dumps(
+        [[e.left, e.right, e.evidence, e.toolchain] for e in verification]).encode())
+    by_left: dict[str, list[Edge]] = defaultdict(list)
+    for e in verification:
+        by_left[e.left].append(e)
+        by_left[e.right].append(Edge(e.right, e.left, e.evidence, e.toolchain))
+    for q in queries:
+        rows = by_left.get(q.name, [])
+
+        def rank(e: Edge):
+            ok = e.evidence in POSITIVE and e.toolchain == expected_toolchain
+            return (0 if ok else 1, e.right)
+
+        res.candidates[q.name] = [e.right for e in sorted(rows, key=rank)]
+        for e in rows:
+            if e.evidence in POSITIVE and e.toolchain == expected_toolchain:
+                res.promoted.add((q.name, e.right))
+    # Flag stale/unknown-toolchain positive records once per verification
+    # row (not per query): evidence recorded under another toolchain is
+    # distinct evidence; it must be rechecked, not promoted as-is.
+    for e in verification:
+        if e.evidence in POSITIVE and e.toolchain != expected_toolchain:
+            key = ("toolchain_unknown_not_promoted" if e.toolchain is None
+                   else "toolchain_mismatch_not_promoted")
+            res.flags[key] += 1
+    res.wall_s = time.perf_counter() - t0
+    return res
+
+
+METHODS = {
+    "name-search": method_name_search,
+    "normalized-tree": method_normalized_tree,
+    "typed-law": method_typed_law,
+    "lean-replay": method_lean_replay,
+}
+
+
+# ---------------------------------------------------------------- scoring
+def evaluate(decls: list[Decl], ground_truth: list[Edge],
+             verification: list[Edge] | None = None,
+             expected_toolchain: str = DEFAULT_TOOLCHAIN) -> dict:
+    by_name = {d.name: d for d in decls}
+    gt_lefts = sorted({e.left for e in ground_truth})
+    queries = [by_name[n] for n in gt_lefts if n in by_name]
+    positives = {(e.left, e.right) for e in ground_truth if e.evidence in POSITIVE}
+    negatives = {(e.left, e.right) for e in ground_truth if e.evidence == "SEPARATED"}
+    unresolved_gt = {(e.left, e.right) for e in ground_truth
+                     if e.evidence == "UNRESOLVED"}
+    eligible = _eligible_defs(decls)
+    out: dict = {
+        "decls": len(decls),
+        "eligible_defs": len(eligible),
+        "ground_truth_edges": len(ground_truth),
+        "positive_bridges": len(positives),
+        "separated": len(negatives),
+        "unresolved_gt": len(unresolved_gt),
+        "queries_total": len(gt_lefts),
+        "queries_in_ir": len(queries),
+        "eligible_coverage": (len(queries) / len(gt_lefts)) if gt_lefts else 0.0,
+        "expected_toolchain": expected_toolchain,
+        "methods": {},
+    }
+    for name, fn in METHODS.items():
+        r = fn(decls, queries, verification=verification or [],
+               expected_toolchain=expected_toolchain)
+        cand_pairs = {(q, c) for q, cs in r.candidates.items() for c in cs}
+        top10 = {(q, c) for q, cs in r.candidates.items() for c in cs[:10]}
+        false_prom = {p for p in r.promoted if p in negatives or p in unresolved_gt}
+        unknown_prom = {p for p in r.promoted
+                        if p not in positives and p not in false_prom}
+        out["methods"][name] = {
+            "candidates_per_query": (sum(len(c) for c in r.candidates.values())
+                                     / len(queries)) if queries else 0.0,
+            "candidates_total": len(cand_pairs),
+            "verified_hits_first10": len(positives & top10),
+            "verified_hits_total": len(positives & cand_pairs),
+            "missed_known_bridges": len(positives - cand_pairs),
+            "missed_in_first10": len(positives - top10),
+            "false_promotions": len(false_prom),
+            "promoted_total": len(r.promoted),
+            "promoted_unknown": len(unknown_prom),
+            "unresolved_count": len(unresolved_gt - cand_pairs)
+                                + r.flags.get("toolchain_mismatch_not_promoted", 0)
+                                + r.flags.get("toolchain_unknown_not_promoted", 0),
+            "wall_s": round(r.wall_s, 6),
+            "storage_bytes": r.index_bytes,
+            "flags": dict(r.flags),
+        }
+    return out
+
+
+def markdown_table(report: dict) -> str:
+    cols = ["candidates_per_query", "verified_hits_first10", "missed_known_bridges",
+            "false_promotions", "unresolved_count", "wall_s", "storage_bytes"]
+    lines = ["| method | " + " | ".join(c.replace("_", " ") for c in cols) + " |",
+             "|---|" + "---:|" * len(cols)]
+    for name, m in report["methods"].items():
+        cells = [f"{m[c]:.3f}" if isinstance(m[c], float) else str(m[c]) for c in cols]
+        lines.append(f"| {name} | " + " | ".join(cells) + " |")
+    return "\n".join(lines)
+
+
+# ---------------------------------------------------------------- synthetic
+def _nm(name: str):
+    parts = name.split(".")
+    out = None
+    for p in parts:
+        out = [out, p]
+    return out
+
+
+def _c(name: str):
+    return ["c", _nm(name), []]
+
+
+def _app2(f, *args):
+    for a in args:
+        f = ["@", f, a]
+    return f
+
+
+def _pi(dom, body):
+    return ["pi", 0, dom, body]
+
+
+def _v(i):
+    return ["v", i]
+
+
+_NAT = _c("Nat")
+_PROP = ["sort", ["0"]]
+_PRED_TYPE = _pi(_pi(_v(0), _v(1)), _pi(_pi(_v(1), _v(2)), _PROP))  # (r:X->Y)(d:X->Z):Prop-ish
+_PRED_BODY = _pi(_v(0), _v(0))
+_WRAPPER_BODY = _app2(_c("B.ConstantOnFibers"), _v(1), _v(0))
+_FACTORS_BODY = _app2(_c("Exists"), _v(0))
+
+
+def _classifier_thm(op: str):
+    # forall x y, op x = op y <-> E x y   (pilot classifier shape)
+    lhs = _app2(_c("Eq"), _NAT, _app2(_c(op), _v(1)), _app2(_c(op), _v(0)))
+    rhs = _app2(_c("E"), _v(1), _v(0))
+    return _pi(_NAT, _pi(_NAT, _app2(_c("Iff"), lhs, rhs)))
+
+
+def _readout_thm(readout: str, op: str):
+    # forall x, readout (op x) = readout x   (readout_invariance shape)
+    lhs = _app2(_c(readout), _app2(_c(op), _v(0)))
+    rhs = _app2(_c(readout), _v(0))
+    return _pi(_NAT, _app2(_c("Eq"), _NAT, lhs, rhs))
+
+
+def synthetic_corpus(seed: int = 0):
+    """Seeded corpus modelled on pilot shapes.  Returns (decls, gt, verification).
+
+    Includes: same-body bridge, wrapper bridge (body differs, rfl holds),
+    separated same-type pair (Factors pattern), same-name different-meaning,
+    unresolved same-type pairs, classifier/readout law theorems on both
+    sides, and one positive whose only verification record is stamped with
+    the old 4.33.0 toolchain (lean-replay must flag, not promote, it).
+    """
+    D = lambda corpus, name, kind, ty, body=None, u=0: Decl(
+        f"out/{corpus}/{name}.olean", name, kind, u, ty, body, corpus)
+    decls = [
+        D("Aleph", "A.FiberConstant", "def", _PRED_TYPE, _PRED_BODY, 3),
+        D("Aleph", "A.FibreConstant", "def", _PRED_TYPE, _WRAPPER_BODY, 3),
+        D("Aleph", "A.Factors", "def", _PRED_TYPE, _FACTORS_BODY, 3),
+        D("Aleph", "A.Recoverable", "def", _PRED_TYPE, ["lam", 0, _NAT, _v(0)], 3),
+        D("Math", "B.ConstantOnFibers", "def", _PRED_TYPE, _PRED_BODY, 3),
+        D("Aleph", "A.SigEq", "def", _pi(_NAT, _PROP), _pi(_v(0), _v(0))),
+        D("Math", "B.SigEq", "def", _pi(_NAT, _PROP), _pi(_v(0), _v(0))),
+        D("Aleph", "A.ind", "def", _pi(_NAT, _NAT), ["lam", 0, _NAT, ["nat", 1]]),
+        D("Math", "B.ind", "def", _pi(_NAT, _NAT), ["lam", 0, _NAT, ["nat", 2]]),
+        D("Aleph", "A.rank", "def", _NAT, ["nat", 7]),
+        D("Math", "B.rank", "def", _NAT, ["nat", 8]),
+        D("Math", "B.capacity", "def", _NAT, ["nat", 9]),
+        D("Aleph", "A.normalize", "def", _pi(_NAT, _NAT), ["lam", 0, _NAT, _v(0)]),
+        D("Math", "B.normalizeColumn", "def", _pi(_NAT, _NAT),
+          ["lam", 0, _NAT, _app2(_c("B.helper"), _v(0))]),
+        D("Aleph", "A.labels", "def", _pi(_NAT, _NAT), ["lam", 0, _NAT, _v(0)]),
+        D("Math", "B.labels", "def", _pi(_NAT, _NAT),
+          ["lam", 0, _NAT, _app2(_c("B.helper"), _v(0))]),
+        D("Aleph", "A.normalize_classifies", "theorem", _classifier_thm("A.normalize")),
+        D("Math", "B.normalizeColumn_classifies", "theorem",
+          _classifier_thm("B.normalizeColumn")),
+        D("Aleph", "A.labels_idempotent", "theorem", _readout_thm("A.labels", "A.normalize")),
+        D("Math", "B.labels_idempotent", "theorem", _readout_thm("B.labels", "B.normalizeColumn")),
+        D("Aleph", "A.match_1", "def", _NAT, ["nat", 7]),  # ineligible: generated helper
+    ]
+    gt = [
+        Edge("A.FiberConstant", "B.ConstantOnFibers", "RFL"),
+        Edge("A.FibreConstant", "B.ConstantOnFibers", "RFL"),   # wrapper
+        Edge("A.Factors", "B.ConstantOnFibers", "SEPARATED"),   # empty-domain pattern
+        Edge("A.Recoverable", "B.ConstantOnFibers", "IFF"),
+        Edge("A.SigEq", "B.SigEq", "RFL"),
+        Edge("A.ind", "B.ind", "RFL"),
+        Edge("A.rank", "B.rank", "SEPARATED"),                  # same name, diff meaning
+        Edge("A.rank", "B.capacity", "UNRESOLVED"),
+        Edge("A.normalize", "B.normalizeColumn", "RFL"),
+        Edge("A.labels", "B.labels", "RFL"),
+    ]
+    tc = DEFAULT_TOOLCHAIN
+    verification = [
+        Edge("A.FiberConstant", "B.ConstantOnFibers", "RFL", tc),
+        Edge("A.FibreConstant", "B.ConstantOnFibers", "RFL", tc),
+        Edge("A.Factors", "B.ConstantOnFibers", "SEPARATED", tc),
+        Edge("A.Recoverable", "B.ConstantOnFibers", "IFF", tc),
+        Edge("A.SigEq", "B.SigEq", "RFL", tc),
+        Edge("A.ind", "B.ind", "RFL", "4.33.0"),  # stale-toolchain record only
+        Edge("A.rank", "B.capacity", "UNRESOLVED", tc),
+        Edge("A.normalize", "B.normalizeColumn", "RFL", tc),
+        Edge("A.labels", "B.labels", "RFL", tc),
+    ]
+    random.Random(seed).shuffle(decls)
+    return decls, gt, verification
+
+
+# ---------------------------------------------------------------- CLI
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--ir", help="IR JSONL (pilot decl.jsonl format)")
+    ap.add_argument("--ground-truth", help="adjudicated.tsv or generic edge TSV/JSONL")
+    ap.add_argument("--verification", help="results.tsv or generic verification rows")
+    ap.add_argument("--verification-toolchain",
+                    help="toolchain stamp for verification rows lacking one")
+    ap.add_argument("--expected-toolchain", default=DEFAULT_TOOLCHAIN)
+    ap.add_argument("--synthetic", action="store_true",
+                    help="use the seeded synthetic corpus (fence: harness check only)")
+    ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--out", help="write JSON report here")
+    args = ap.parse_args(argv)
+
+    fence = None
+    if args.synthetic or not args.ir:
+        decls, gt, verification = synthetic_corpus(args.seed)
+        fence = ("SYNTHETIC corpus (seed=%d): numbers measure the harness on "
+                 "pilot-shaped fixtures, not corpus recall." % args.seed)
+        if not args.synthetic:
+            fence += " No --ir supplied (pilot decl.jsonl not present)."
+    else:
+        decls = load_ir(args.ir)
+        gt = load_edges(args.ground_truth) if args.ground_truth else []
+        verification = (load_edges(args.verification,
+                                   toolchain=args.verification_toolchain)
+                        if args.verification else [])
+    report = evaluate(decls, gt, verification, args.expected_toolchain)
+    if fence:
+        report["fence"] = fence
+        print(fence)
+    print(f"decls={report['decls']} eligible_defs={report['eligible_defs']} "
+          f"gt_edges={report['ground_truth_edges']} "
+          f"positives={report['positive_bridges']} separated={report['separated']} "
+          f"unresolved_gt={report['unresolved_gt']} "
+          f"eligible_coverage={report['eligible_coverage']:.3f} "
+          f"({report['queries_in_ir']}/{report['queries_total']} queries in IR)")
+    print(markdown_table(report))
+    if args.out:
+        Path(args.out).write_text(json.dumps(report, indent=2) + "\n")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
