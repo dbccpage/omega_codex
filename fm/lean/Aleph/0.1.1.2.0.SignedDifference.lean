@@ -1,4 +1,5 @@
 import Aleph.«0.0.0.0.0.Mark»
+import Aleph.«0.1.1.1.0.TallyArithmetic»
 
 /-!
 # The signed-difference rung over the host
@@ -124,5 +125,42 @@ theorem empty_carrier_no_separated_pair
     (r : Aleph.EmptyCarrier.Presentation → Aleph.EmptyCarrier.Presentation → Prop) :
     ¬ ∃ a b, r a b :=
   Aleph.EmptyCarrier.no_witness r
+
+/-! ## Bridge from `Aleph.Arithmetic.Tally` -/
+
+/-- Carry a tally into the signed-difference rung through its host count. -/
+def Diff.ofTally (t : Aleph.Arithmetic.Tally) : Diff :=
+  Diff.ofNat t.toNat
+
+/-- The signed reading of a carried tally is its natural count. -/
+theorem toInt_ofTally (t : Aleph.Arithmetic.Tally) :
+    (Diff.ofTally t).toInt = (t.toNat : Int) :=
+  toInt_ofNat t.toNat
+
+/-- Tally addition carries to pairwise signed-difference addition. -/
+theorem ofTally_add (a b : Aleph.Arithmetic.Tally) :
+    Diff.ofTally (Aleph.Arithmetic.Tally.add a b) =
+      Diff.add (Diff.ofTally a) (Diff.ofTally b) := by
+  simp only [Diff.ofTally, Diff.ofNat, Diff.add, Aleph.Arithmetic.Tally.toNat_add, Nat.add_zero]
+
+/-- The tally subtraction obstruction and its signed removal on the carried successor. -/
+theorem tally_subtraction_obstruction_removed :
+    (¬ ∃ x : Aleph.Arithmetic.Tally, Aleph.Arithmetic.Tally.add x (.next .zero) = .zero) ∧
+      Diff.same (Diff.add ⟨0, 1⟩ (Diff.ofTally (.next .zero))) (Diff.ofTally .zero) :=
+  ⟨Aleph.Arithmetic.Tally.subtraction_obstruction, rfl⟩
+
+/-- Subtracting a carried tally on the right cancels in `Diff.toInt`. -/
+theorem ofTally_right_cancel {a b c : Aleph.Arithmetic.Tally}
+    (h : (Diff.add (Diff.ofTally a) ⟨0, c.toNat⟩).toInt =
+      (Diff.add (Diff.ofTally b) ⟨0, c.toNat⟩).toInt) :
+    a = b := by
+  rw [toInt_add, toInt_add, toInt_ofTally, toInt_ofTally] at h
+  have hdiff : (Diff.mk 0 c.toNat).toInt = -(c.toNat : Int) := by
+    unfold Diff.toInt
+    simp only [Int.ofNat_zero, Int.zero_sub]
+  rw [hdiff] at h
+  have hnat : a.toNat = b.toNat := by omega
+  have hof := congrArg Aleph.Arithmetic.Tally.ofNat hnat
+  simpa only [Aleph.Arithmetic.Tally.ofNat_toNat] using hof
 
 end Aleph.Arithmetic.Signed

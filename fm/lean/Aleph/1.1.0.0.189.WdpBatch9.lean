@@ -684,4 +684,77 @@ theorem l1_residual_sector_weights_unweighted_and_weighted_characterization :
   exact ⟨h.1.trans h.2.1.symm, h.2.2.2.1.trans h.2.2.2.2.1.symm,
     h.2.2.2.2.2.1.trans h.2.2.2.2.2.2.1.symm, h.2.2.2.2.2.2.2.2.2⟩
 
+/-- Pointwise addition of 4-cycle cochains. -/
+def add4 (a b : Cochain4) : Cochain4 :=
+  ⟨a.e0 + b.e0, a.e1 + b.e1, a.e2 + b.e2, a.e3 + b.e3⟩
+
+/-- Pointwise subtraction of 4-cycle cochains. -/
+def sub4 (a b : Cochain4) : Cochain4 :=
+  ⟨a.e0 - b.e0, a.e1 - b.e1, a.e2 - b.e2, a.e3 - b.e3⟩
+
+/-- Holonomy on the 4-cycle is invariant under adding a coboundary `d0_4 h`. -/
+theorem hol4_add_d0 (r h : Cochain4) : hol4 (add4 r (d0_4 h)) = hol4 r := by
+  simp only [hol4, add4, d0_4]
+  omega
+
+/-- Explicit coboundary witness relating `singleEdge0 S` and `singleEdge1 S`. -/
+theorem singleEdge0_sub_singleEdge1_eq_d0 (S : Int) :
+    sub4 (singleEdge0 S) (singleEdge1 S) = d0_4 ⟨0, S, 0, 0⟩ := by
+  simp only [sub4, singleEdge0, singleEdge1, d0_4]
+
+/-- Under strictly minimal edge-0 mass (`m.e0 < m.e1, m.e2, m.e3`), `singleEdge0 S`
+    uniquely minimizes `weightedL1_4 m` among non-negative residuals of holonomy `S`. -/
+theorem weighted_l1_strict_minimal_mass_unique
+    (m r : Cochain4) (S : Int)
+    (hS : 0 ≤ S)
+    (hr0 : 0 ≤ r.e0) (hr1 : 0 ≤ r.e1) (hr2 : 0 ≤ r.e2) (hr3 : 0 ≤ r.e3)
+    (hHol : hol4 r = S)
+    (hm1 : m.e0 < m.e1) (hm2 : m.e0 < m.e2) (hm3 : m.e0 < m.e3) :
+    weightedL1_4 m (singleEdge0 S) ≤ weightedL1_4 m r ∧
+      (weightedL1_4 m r = weightedL1_4 m (singleEdge0 S) ↔ r = singleEdge0 S) ∧
+      (0 < r.e1 + r.e2 + r.e3 → weightedL1_4 m (singleEdge0 S) < weightedL1_4 m r) := by
+  have hNotLtS : ¬ (S < 0) := by omega
+  have hZeroNotLt : ¬ ((0 : Int) < 0) := by decide
+  have hSingle : weightedL1_4 m (singleEdge0 S) = m.e0 * S := by
+    simp only [weightedL1_4, singleEdge0, ratAbs, hNotLtS, hZeroNotLt, ite_false]
+    omega
+  have hDecomp := weighted_l1_unique_minimal_mass_concentration m r S hr0 hr1 hr2 hr3 hHol
+  have hdm1 : 0 < m.e1 - m.e0 := by omega
+  have hdm2 : 0 < m.e2 - m.e0 := by omega
+  have hdm3 : 0 < m.e3 - m.e0 := by omega
+  have ht1 : 0 ≤ (m.e1 - m.e0) * r.e1 := Int.mul_nonneg (by omega) hr1
+  have ht2 : 0 ≤ (m.e2 - m.e0) * r.e2 := Int.mul_nonneg (by omega) hr2
+  have ht3 : 0 ≤ (m.e3 - m.e0) * r.e3 := Int.mul_nonneg (by omega) hr3
+  have hle : weightedL1_4 m (singleEdge0 S) ≤ weightedL1_4 m r := by
+    rw [hSingle]
+    omega
+  have hstrict : 0 < r.e1 + r.e2 + r.e3 → weightedL1_4 m (singleEdge0 S) < weightedL1_4 m r := by
+    intro hpos
+    rw [hSingle]
+    have hcases : 0 < r.e1 ∨ 0 < r.e2 ∨ 0 < r.e3 := by omega
+    rcases hcases with h1 | h2 | h3
+    · have hp := Int.mul_pos hdm1 h1; omega
+    · have hp := Int.mul_pos hdm2 h2; omega
+    · have hp := Int.mul_pos hdm3 h3; omega
+  refine ⟨hle, ?_, hstrict⟩
+  constructor
+  · intro heq
+    have hnotpos : ¬ (0 < r.e1 + r.e2 + r.e3) := by
+      intro hp
+      have hlt := hstrict hp
+      omega
+    have he1 : r.e1 = 0 := by omega
+    have he2 : r.e2 = 0 := by omega
+    have he3 : r.e3 = 0 := by omega
+    have he0 : r.e0 = S := by
+      simp only [hol4] at hHol
+      omega
+    cases r
+    simp only [singleEdge0]
+    simp only at he0 he1 he2 he3
+    subst he0; subst he1; subst he2; subst he3
+    rfl
+  · intro hr
+    rw [hr]
+
 end WitnessedDifference.WdpBatch9

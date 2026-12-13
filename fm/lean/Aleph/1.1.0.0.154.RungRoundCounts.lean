@@ -1196,4 +1196,136 @@ theorem no_return_noclean {b b' r : RungRegime} {e : RungEvent} {h : List RungEv
   have : changes b [] = 0 := rfl
   omega
 
+/-- `tally` stops at the first refused event, summing only the accepted prefix. -/
+theorem tally_accepted_prefix_before_refusal
+    (w : RungRegime → RungRegime → Nat)
+    {b m : RungRegime} {e : RungEvent}
+    (h₁ h₂ : List RungEvent)
+    (hm : replayRung h₁ b = some m)
+    (href : stepRung m e = none) :
+    tally w b (h₁ ++ e :: h₂) = tally w b h₁ ∧
+      replayRung (h₁ ++ e :: h₂) b = none := by
+  constructor
+  · rw [tally_append w h₁ (e :: h₂) b m hm, tally_cons_none w href]
+    exact Nat.add_zero _
+  · have hrep : ∀ (p : List RungEvent) (s : RungRegime),
+        replayRung p s = some m → replayRung (p ++ e :: h₂) s = none := by
+      intro p
+      induction p with
+      | nil =>
+        intro s hs0
+        have hb : s = m := Option.some.inj hs0
+        subst hb
+        exact replay_cons_none h₂ href
+      | cons e0 es ih =>
+        intro s hs0
+        cases hs : stepRung s e0 with
+        | none =>
+          rw [replay_cons_none es hs] at hs0
+          cases hs0
+        | some s' =>
+          rw [replay_cons_some es hs] at hs0
+          rw [List.cons_append, replay_cons_some (es ++ e :: h₂) hs]
+          exact ih s' hs0
+    exact hrep h₁ b hm
+
+/-- Whole-history tally that returns `none` if any event is refused by `stepRung`. -/
+def tallyWhole (w : RungRegime → RungRegime → Nat) : RungRegime → List RungEvent → Option Nat
+  | _, [] => some 0
+  | r, e :: es =>
+    match stepRung r e with
+    | none => none
+    | some r' =>
+      match tallyWhole w r' es with
+      | none => none
+      | some k => some (w r r' + k)
+
+/-- `tallyWhole` succeeds with `some k` iff `replayRung` succeeds on the whole history and `tally` produces `k`. -/
+theorem tallyWhole_eq_some_iff
+    (w : RungRegime → RungRegime → Nat) (b : RungRegime) (h : List RungEvent) (k : Nat) :
+    tallyWhole w b h = some k ↔ (∃ r, replayRung h b = some r) ∧ tally w b h = k := by
+  induction h generalizing b k with
+  | nil =>
+    constructor
+    · intro hk
+      cases hk
+      exact ⟨⟨b, rfl⟩, rfl⟩
+    · rintro ⟨_, hk⟩
+      dsimp [tally] at hk
+      subst hk
+      rfl
+  | cons e es ih =>
+    cases hs : stepRung b e with
+    | none =>
+      constructor
+      · intro hw
+        simp only [tallyWhole, hs] at hw
+        cases hw
+      · rintro ⟨⟨r, hr⟩, _⟩
+        rw [replay_cons_none es hs] at hr
+        cases hr
+    | some b' =>
+      simp only [tallyWhole, hs, tally_cons w hs, replay_cons_some es hs]
+      cases hsub : tallyWhole w b' es with
+      | none =>
+        simp only []
+        constructor
+        · intro hw
+          cases hw
+        · rintro ⟨hr, _⟩
+          have hk' := (ih b' (tally w b' es)).mpr ⟨hr, rfl⟩
+          rw [hsub] at hk'
+          cases hk'
+      | some k' =>
+        simp only []
+        have hih := (ih b' k').mp hsub
+        constructor
+        · intro hw
+          have heq : w b b' + k' = k := Option.some.inj hw
+          exact ⟨hih.1, by rw [hih.2, heq]⟩
+        · rintro ⟨_, hk⟩
+          rw [hih.2] at hk
+          exact congrArg some hk
+
+/-- `tallyWhole` refuses the history (`none`) iff `replayRung` refuses it (`none`). -/
+theorem tallyWhole_none_iff_replay_none
+    (w : RungRegime → RungRegime → Nat) (b : RungRegime) (h : List RungEvent) :
+    tallyWhole w b h = none ↔ replayRung h b = none := by
+  induction h generalizing b with
+  | nil =>
+    constructor
+    · intro hw; cases hw
+    · intro hr; cases hr
+  | cons e es ih =>
+    cases hs : stepRung b e with
+    | none =>
+      simp only [tallyWhole, hs, replay_cons_none es hs]
+    | some b' =>
+      simp only [tallyWhole, hs, replay_cons_some es hs]
+      cases hsub : tallyWhole w b' es with
+      | none =>
+        have hrep := (ih b').mp hsub
+        simp [hrep]
+      | some _ =>
+        simp only []
+        constructor
+        · intro hw; cases hw
+        · intro hr
+          have hnone := (ih b').mpr hr
+          rw [hsub] at hnone
+          cases hnone
+
+/-- On a history with an accepted prefix `h₁` followed by a refused event `e`,
+`tally` keeps the prefix sum whereas `tallyWhole` rejects the whole history. -/
+theorem tally_vs_tallyWhole_on_rejected_history
+    (w : RungRegime → RungRegime → Nat)
+    {b m : RungRegime} {e : RungEvent}
+    (h₁ h₂ : List RungEvent)
+    (hm : replayRung h₁ b = some m)
+    (href : stepRung m e = none) :
+    tally w b (h₁ ++ e :: h₂) = tally w b h₁ ∧
+      tallyWhole w b (h₁ ++ e :: h₂) = none := by
+  have hpre := tally_accepted_prefix_before_refusal w h₁ h₂ hm href
+  exact ⟨hpre.1, (tallyWhole_none_iff_replay_none w b (h₁ ++ e :: h₂)).mpr hpre.2⟩
+
 end WitnessedDifference.RungRoundCounts

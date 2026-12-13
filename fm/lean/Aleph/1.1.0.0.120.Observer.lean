@@ -160,4 +160,66 @@ theorem presentation_blind_spot
     evaluate (present left) = evaluate (present right) := by
   exact congrArg evaluate hsame
 
+/-- Coherence condition pairing a three-valued evaluator with its Boolean `accepts` predicate. -/
+def Evaluator.StatusAligned {Report : Type _}
+    (E : Evaluator Report EvaluationStatus) : Prop :=
+  ∀ s : EvaluationStatus, E.accepts s = true ↔ s = .accept
+
+/-- Under an aligned evaluator, every `AcceptedObservation` satisfies `AcceptedBy`. -/
+theorem AcceptedObservation.acceptedBy_of_aligned
+    {World Report Trace : Type _}
+    (obs : AcceptedObservation World Report Trace)
+    (halign : obs.receipt.observer.evaluator.StatusAligned) :
+    AcceptedBy obs.receipt.observer.evaluator obs.receipt.report := by
+  dsimp [AcceptedBy]
+  rw [← obs.receipt.status_eq]
+  exact (halign obs.receipt.status).mpr obs.accepted
+
+/-- Under an aligned evaluator, `receipt.status = .accept` holds iff `AcceptedBy` holds on its report. -/
+theorem ObservationReceipt.status_accept_iff_acceptedBy_of_aligned
+    {World Report Trace : Type _}
+    (r : ObservationReceipt World Report Trace)
+    (halign : r.observer.evaluator.StatusAligned) :
+    r.status = .accept ↔ AcceptedBy r.observer.evaluator r.report := by
+  dsimp [AcceptedBy]
+  rw [← r.status_eq]
+  exact (halign r.status).symm
+
+/-- Construct an `AcceptedObservation` for a world whenever an aligned evaluator accepts its report. -/
+def AcceptedObservation.ofAcceptedBy
+    {World Report Trace : Type _}
+    (obs : ObserverPacket World Report Trace EvaluationStatus)
+    (world : World)
+    (halign : obs.evaluator.StatusAligned)
+    (hacc : AcceptedBy obs.evaluator (obs.report world)) :
+    AcceptedObservation World Report Trace :=
+  let report := obs.report world
+  { receipt :=
+      { observer := obs
+        world := world
+        report := report
+        trace := obs.memory.store report
+        status := obs.evaluator.evaluate report
+        report_eq := rfl
+        trace_eq := rfl
+        status_eq := rfl }
+    accepted := (halign (obs.evaluator.evaluate report)).mp hacc }
+
+/-- Equivalence between inhabiting `AcceptedObservation` at a world and `AcceptedBy` under an aligned evaluator. -/
+theorem acceptedObservation_nonempty_iff_acceptedBy_of_aligned
+    {World Report Trace : Type _}
+    (obs : ObserverPacket World Report Trace EvaluationStatus)
+    (world : World)
+    (halign : obs.evaluator.StatusAligned) :
+    (∃ a : AcceptedObservation World Report Trace,
+      a.receipt.observer = obs ∧ a.receipt.world = world) ↔
+      AcceptedBy obs.evaluator (obs.report world) := by
+  constructor
+  · rintro ⟨a, hobs, hw⟩
+    have hacc := a.acceptedBy_of_aligned (by rw [hobs]; exact halign)
+    rw [a.receipt.report_eq, hobs, hw] at hacc
+    exact hacc
+  · intro hacc
+    exact ⟨AcceptedObservation.ofAcceptedBy obs world halign hacc, rfl, rfl⟩
+
 end WitnessedDifference

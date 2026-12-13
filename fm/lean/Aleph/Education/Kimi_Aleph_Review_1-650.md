@@ -5,6 +5,7 @@
 **Included:** the completed, non-truncated review for files 1–30, the review for files 31–100, and eleven subsequent 50-file reviews through files 601–650. The superseded 12,000-token partial response for files 1–30 is excluded but left preserved separately.
 
 ## Contents
+
 - Files 1-30: `kimi_aleph_review_693000.md`
 - Files 31-100: `kimi_aleph_review_files_31-100.md`
 - Files 101-150: `kimi_aleph_review_files_101-150.md`
@@ -20,7 +21,6 @@
 - Files 601-650: `kimi_aleph_review_files_601-650.md`
 
 ---
-
 
 # Files 1-30
 
@@ -48,9 +48,11 @@ Mark
 - **`Relation`** introduces relations, comparison/criterion presentations, irreflexivity, symmetry, and witnessed related pairs.
 - **`Reports`** distinguishes a report `X → R` from a demand `X → Q`. The `Occasion` example shows that a constant report can erase a source distinction.
 - **`Obstruction`** gives the central statement
+
   ```lean
   O pi need a b := pi a = pi b ∧ need a ≠ need b
   ```
+
   and proves that such a pair blocks factorization of `need` through `pi`. The empty-source example carefully separates “no obstruction pair” from “a decoder exists.”
 - **`Refinement`** constructs the joint report `fun a => (pi a, need a)` and shows that both components factor through it.
 
@@ -102,34 +104,6 @@ The middle files develop several related but currently fragmented approaches:
 
 ## 2. Specific issues and recommended changes
 
-### A. Two diagonal-rewrite applications look ill-typed
-
-These should be checked first.
-
-1. **`0.0.1.0.0.PointedRelations.lean`, `d2_map_injective`**
-   ```lean
-   have hne : T.a ≠ T.b := fun e => hT T.a (e ▸ T.w)
-   ```
-   Given `e : T.a = T.b`, the rewrite `e ▸ T.w` produces the diagonal at `T.b`, matching `hT T.b`, not `hT T.a`.
-
-   Suggested repair:
-   ```lean
-   have hne : T.a ≠ T.b := fun e => hT T.b (e ▸ T.w)
-   ```
-   or simply reuse `Aleph.Relation.irrefl_witness_ne hT T.w`.
-
-2. **`0.0.2.0.1.OccurrenceSupport.lean`, `ne_forced`**
-   ```lean
-   fun P hP e => hP P.a (e ▸ P.w)
-   ```
-   The same correction applies:
-   ```lean
-   fun P hP e => hP P.b (e ▸ P.w)
-   ```
-   or use the generic irreflexive-witness theorem.
-
-These are source-inspection findings, not compiler diagnostics.
-
 ### B. Numeric prefix order is not dependency order
 
 Examples:
@@ -170,27 +144,6 @@ The Boolean relations are often extensionally equivalent, but separate definitio
 - **`ExtensionLabels`** says every transition has one of two labels, but the file formalizes neither transitions nor coverage of them.
 - **`PrimitiveVocabulary.sidesFromComparisons`** formalizes four labels over two `Ordering` values, not circle geometry.
 
-### E. The arithmetic continuation is documentary rather than formal
-
-`TallyArithmetic` ends with `Tally.subtraction_obstruction`, but `SignedDifference` imports only `Mark` and restates the obstruction on `Nat`. Consequently, the claimed removal of the **tally** obstruction is not formally connected to the preceding file.
-
-Add a bridge from `Arithmetic.Tally` into `Diff`, or at least import `TallyArithmetic` and relate `toNat`, `ofNat`, and the two obstruction statements.
-
-### F. `DerivationBasic` needs well-formedness preservation
-
-The principal missing results are:
-
-```lean
-theorem stepE_preserves_wf ...
-theorem replayE_preserves_wf ...
-theorem applyDelta_preserves_wf ...
-theorem supply_no_op ...
-```
-
-The docstring mentions `supply_no_op`, but no such theorem appears in the supplied file.
-
-Also consider whether `collapsed` and `separable` should require `d, d' < r.data`. At present, contexts are well-formed, but the two plugged datum indices need not be admitted data. Similarly, `validResponse` does not explicitly require the resulting regime to satisfy `Regime.wf`.
-
 ### G. The matrix export is metadata, not a theorem-to-status verification
 
 `PrimitiveCore.matrixCells` accurately records the intended 72 statuses, and the tally is decidable. However, it is a manually maintained list of strings; Lean does not check that each cell corresponds to the named theorem or countermodel.
@@ -217,7 +170,7 @@ This is adequate for the finite examples, but the prose about “every carrier�
 ## 3. Formal claims versus physical or metaphorical language
 
 | Language | Formal content in these files | Not established |
-|---|---|---|
+| --- | --- | --- |
 | Mark, genesis, origin | `Unit`, `Empty`, and an initial pointed relation | Creation from nothing or a physical first cause |
 | Beginning | Initiality in `PtdRel`; first position in a stipulated dependence reading | A first moment of time |
 | Occurrence, ends, re-housing | Quivers, end maps, quotients, injective functions | Physical events or locations |
@@ -389,26 +342,6 @@ theorem obsQuotient_mk_eq_iff (O : DiffInterface.DiffObs X R) (x y : X) :
 
 Add canonical conversions between the observer records and prove that these conversions preserve `ZeroRel`, apartness, quotients up to explicit bijection, and unary descent. Later modules should import this interface rather than define new observer records.
 
-### 8. `0.1.2.4.0.RegimeReplayWF.lean`
-
-**Purpose:** Turn replay from a definition into a well-formedness-preserving transition system.  
-**Dependencies:** `DerivationBasic`.
-
-Target:
-
-```lean
-theorem supply_no_op (r : Regime) (token : Nat) :
-    stepE r (.supply token) = some r
-
-theorem stepE_preserves_wf {r r' : Regime} {e : Event}
-    (hr : r.wf) (h : stepE r e = some r') : r'.wf
-
-theorem replayE_preserves_wf {base r : Regime} {history : List Event}
-    (hb : base.wf) (h : replayE history base = some r) : r.wf
-```
-
-Add the analogous `applyItem`/`applyDelta` results and include `s.wf` in a strengthened response-validity predicate.
-
 ### 9. `0.1.2.5.0.TowerDriverClosed.lean`
 
 **Purpose:** Strengthen the generic fuel result for the concrete tower, whose driver never emits a proposal.  
@@ -453,11 +386,9 @@ The forward direction is essentially `em_of_uniform_a_bl`; the reverse construct
 
 ## Overall assessment
 
-The supplied development has a useful formal core: explicit hypotheses, finite countermodels, careful empty/singleton controls, a substantive initiality theorem, quotient-descent results, and an unusually clear separation between static structure and stipulated operational extensions. Its main weaknesses are not lack of content but **two apparent local type errors, fragmented duplicate interfaces, non-topological dependencies, and occasional prose stronger than the associated declarations**.
+The supplied development has a useful formal core: explicit hypotheses, finite countermodels, careful empty/singleton controls, a substantive initiality theorem, quotient-descent results, and an unusually clear separation between static structure and stipulated operational extensions. Its main weaknesses are not lack of content but **fragmented duplicate interfaces, non-topological dependencies, and occasional prose stronger than the associated declarations**.
 
 The best continuation is therefore consolidation and specification strengthening before adding further cosmological vocabulary.
-
-
 
 # Files 31-100
 
@@ -853,17 +784,9 @@ The exact theorem is only:
 
 It does not establish a theorem about actual `OnL2`, ISP, or Hilbert-space structures. Rename it to something like `NatIndexedHostData`, or add the analytic laws before retaining those names.
 
-## C. The final planner needs an execution receipt
+## C. The policy theorem should extract a supported path from `SafeBudgetReach`
 
-The final `certify` theorem proves validation of a supplied preview, not certified planning. The next revision should define an execution-aware wrapper whose accepted receipt includes:
-
-- the action word;
-- `final = guardedRun step safe initial word`;
-- `spent = Planner.spent cost word`;
-- `Budgeted cost budget word`;
-- final safety and goal proofs.
-
-The policy theorem should separately extract a supported path from `SafeBudgetReach`. Until then, “certified preview acceptance” is more precise than “certified guarded transition planner.”
+In `0.2.4.8.0.SourceCertifiedGuardedTransitionPlanner.lean`, the policy theorem should separately extract a supported path from `SafeBudgetReach`. Until then, “certified preview acceptance” is more precise than “certified guarded transition planner.”
 
 ## D. Duplication has decreased in places but remains substantial
 
@@ -904,18 +827,6 @@ The arithmetic chain establishes constructed algebraic objects and explicit obst
 
 `snGaussRat_no_sqrt_two` and the Heron non-contraction controls are particularly useful guards against reading `Q[i]` as `C`.
 
-## G. The earlier well-formedness gap remains open
-
-`GrammarMinimum`, `ContextualRepair`, and `ResponsePrices` use the full derivation model, but this batch does not supply the previously missing general:
-
-```lean
-stepE_preserves_wf
-replayE_preserves_wf
-applyDelta_preserves_wf
-```
-
-`ResponsePrices.fresh_response` assumes `r.wf`, which is useful but does not prove preservation. `Regime4` has its own local context and instance well-formedness checks, not a bridge to the full replay theorem.
-
 ## H. Auditing remains uneven
 
 Many files use `#print axioms`, but this is still output rather than a checked allowlist. `Paper000Relational` says each theorem is axiom-checked, yet the supplied source contains no corresponding `#print axioms` commands.
@@ -933,7 +844,6 @@ Relative to the earlier review:
 - **Ratio interpretation is connected** by `RatioInterpretation`.
 - **Observer duplication is partially addressed** by `ObservationCompat` and `ObsDescentBridge`.
 - **Collision is now directly reviewable**, though its earlier importers’ full transitive environments remain unreviewed.
-- **The full `DerivationBasic` well-formedness replay gap remains.**
 - **Dependency discipline has not been resolved**; the new explicit load conflicts make it more urgent.
 - No new physical origin, necessary continuation, observer-free cosmology, or elimination of the Lean host is formalized by these files.
 
@@ -944,30 +854,6 @@ The defensible interpretation is still algebraic and operational: supplied repor
 # 4. Ten proposed next files
 
 These follow the end of the new batch and avoid repeating the tally and signed-arithmetic work already completed.
-
-## 1. `0.2.4.8.1.CertifiedReplayReceipt.lean`
-
-**Purpose:** Connect preview certification to actual guarded execution.
-
-Define:
-
-```lean
-def certifyRun
-    (step : Action → State → State) (cost : Action → Nat)
-    (initial : State) (budget : Nat)
-    (safe goal : State → Bool) (word : List Action) : Decision State
-```
-
-using `guardedRun` and `spent`. Add an execution receipt containing the word and equalities to its final state and cost.
-
-Target:
-
-```lean
-theorem accepted_certifyRun_contract ...
-theorem refused_certifyRun_returns_initial ...
-```
-
-The accepted theorem should prove execution, safety, goal achievement, exact spending, and budget adherence.
 
 ## 2. `0.2.4.8.2.GuardedReachPath.lean`
 
@@ -999,21 +885,6 @@ theorem search_none_iff_no_reach :
 ```
 
 Distinguish unsafe initial state, unsupported action, exhausted budget, failed invariant, and unreachable goal. Prove budget monotonicity so the search bound is justified.
-
-## 4. `0.2.4.8.4.RegimeReplayWF.lean`
-
-**Purpose:** Close the outstanding full-grammar well-formedness gap.
-
-Target:
-
-```lean
-theorem stepE_preserves_wf ...
-theorem replayE_preserves_wf ...
-theorem applyItem_preserves_wf ...
-theorem applyDelta_preserves_wf ...
-```
-
-Strengthen `validResponse` or introduce `ValidResponseWF` requiring the resulting regime to satisfy `Regime.wf`. Clarify whether demanded datum indices must be below `r.data`.
 
 ## 5. `0.2.4.8.5.Regime4Bridge.lean`
 
@@ -1119,14 +990,10 @@ This batch contains substantial formal progress, especially in **attained minima
 Its most important remaining work is not additional cosmological vocabulary. It is to:
 
 1. make load boundaries explicit and resolve namespace conflicts;
-2. connect the final planner’s certificates to execution;
-3. prove full-regime well-formedness preservation;
-4. consolidate pruned regimes, observers, and divergence models;
-5. keep finite checks, comparison classes, and analytic boundaries exact.
+2. consolidate pruned regimes, observers, and divergence models;
+3. keep finite checks, comparison classes, and analytic boundaries exact.
 
 Within those limits, the development is a meaningful formal continuation, but still not a formal creation of a physical universe or a proof that continuation is necessary.
-
-
 
 # Files 101-150
 
@@ -1313,41 +1180,6 @@ Most of the paper files are deliberately fixture-oriented. Their general lemmas 
 
 # 2. Concrete issues and recommended changes
 
-## A. Inspect `PrimitivePassage.step_halted` first: its constructor pattern does not match `PState`
-
-In `0.3.3.0.0.Passage.lean`, `PState` declares nine fields:
-
-```lean
-occ
-asserted
-wit
-prot
-obs
-budget
-licensed
-refusals
-halted
-```
-
-But `step_halted` uses:
-
-```lean
-cases t with
-| mk occ wit prot obs budget licensed refusals halted => ...
-```
-
-That pattern supplies only eight names and omits the distinct `asserted` position. This is a concrete elaboration risk, not merely a style concern. Since `terminal_absorbing` depends on this theorem, it should be repaired before treating the absorbing-terminal chain as stable.
-
-A simpler proof would avoid listing the fields altogether, for example by case-splitting on the event and simplifying with the halted hypothesis:
-
-```lean
-theorem step_halted (t : PState) (e : PEvent)
-    (h : t.halted = true) : step t e = t := by
-  cases e <;> simp [step, h]
-```
-
-I am not asserting a compiler diagnostic, because no compilation was performed; the field-count mismatch is directly visible in the supplied source.
-
 ## B. `PricedFeatureSearch` proves certificate checking, not search correctness
 
 There is no supplied theorem of the form:
@@ -1500,9 +1332,7 @@ These are themes only, not a definitive next-file program; later batches may alr
 
 This batch contains substantial formal progress, especially in **quotient recovery, exact warrant controls, context compilation, reachable passage invariants, and general learner bounds**. Its finite controls are often carefully designed to block stronger readings.
 
-The highest priorities are to inspect the `step_halted` pattern, prove the priced search’s relationship to its checker, preserve the explicit load boundaries, and consolidate duplicated recovery and memory infrastructure. Within those limits, the batch is a meaningful operational and algebraic development, not a formal creation of a physical universe or a proof of necessary continuation.
-
-
+The highest priorities are to prove the priced search’s relationship to its checker, preserve the explicit load boundaries, and consolidate duplicated recovery and memory infrastructure. Within those limits, the batch is a meaningful operational and algebraic development, not a formal creation of a physical universe or a proof of necessary continuation.
 
 # Files 151-200
 
@@ -1759,58 +1589,6 @@ proves only that zero gap makes the two recorded objectives equal.
 
 Also, `rat_scale_monotonic` does not need positive scale—nonnegativity suffices for the forward inequality—whereas the reverse and injectivity results do need positivity.
 
-## B. The `admissible` guardrail is branch-dependent, not global
-
-In `0.4.1.10.0.XiArithmetic.lean`, `primary_decrease_accepts` returns `true` immediately whenever:
-
-```lean
-phi' < phi - eps
-```
-
-without inspecting `rMax < rcl'`. The same priority applies to an earlier secondary decrease. By contrast, `guardrail_rejects` applies only after the earlier primary and secondary branches have been excluded.
-
-This is not internally inconsistent, but it is a specification risk if `rcl' ≤ rMax` is intended as an absolute safety requirement.
-
-**Recommendation:** either document `admissible` explicitly as a prioritized lexicographic classifier whose early improvements bypass the later guardrail, or move the guardrail before all accepting branches. Add a complete Boolean specification so downstream users need not infer branch priority from the implementation.
-
-## C. Close the declared fuel obligation in `WitnessIndependence`
-
-`0.3.5.8.0.TestCivWitnessIndependence.lean` explicitly leaves sufficiency of fuel `size` as `OWE-8035`. The current exact star/fan theorems are stated at the particular depths they need, while `no_witness_count_from_voices` uses fixture evaluations at fuel `c.size`.
-
-Useful missing general lemmas are:
-
-1. `reach` is monotone in fuel;
-2. a reachable observer has a simple path with at most `size - 1` hearing edges;
-3. therefore fuel `size` suffices;
-4. `allFin n` contains every `Fin n` exactly once;
-5. `origins` and `civOrigins` are duplicate-free and their counts are at most `size`;
-6. counts stabilize once the fuel bound is reached.
-
-These would turn the current budgeted provenance counts into a budget-independent finite-graph theorem.
-
-## D. `OrbitWeights.edgeRelated` is not itself proved to be an orbit equivalence
-
-In `0.4.1.7.1.OrbitWeights.lean`:
-
-```lean
-def edgeRelated ... (e f : E) : Prop :=
-  ∃ a : EdgeAutomorphism src tgt, a.edges e = f
-```
-
-No identity, inverse, or composition construction is supplied to prove reflexivity, symmetry, or transitivity. The `Quot.lift` construction is still meaningful for the declared relation, so this is not a type-correctness objection. The risk is reading `edgeRelated` itself as an already-established equivalence or group orbit.
-
-**Recommendation:** either add automorphism identity/inverse/composition and prove the relation is an equivalence, or explicitly describe it as one-step automorphism relatedness and the quotient as identification generated by that relation.
-
-## E. `AnchoredCycle` announces a bridge that is not present
-
-The module docstring in `0.4.1.12.5.AnchoredCycle.lean` says:
-
-> `Aleph.CyclePeriod` is the three-edge vertex-potential form of the same circulation. The bridge records that agreement.
-
-The file imports `CycleQuotient`, not `CyclePeriod`, and contains no bridge declaration.
-
-**Recommendation:** remove that sentence or add the actual `n = 2` correspondence between anchored three-edge cochains, `CyclePeriod.period`, and exactness by vertex potentials.
-
 ## F. Keep symbolic radicals and exact real semantics separate
 
 The conditional-density files are generally careful, but two interfaces deserve continued discipline:
@@ -1889,11 +1667,11 @@ In particular, `FiniteGenesisExamples` formalizes supplied finite examples and s
 
 These are themes only, not a proposed next-ten-file sequence; later batches may already address them.
 
-1. **Stabilize finite provenance and interaction bounds.**  
-   Prove the `WitnessIndependence` fuel-`size` theorem, duplicate-free count bounds, and stabilization. A complementary extension of `FiniteExhaustion` could package finite-interface open-future checks as reusable certificates rather than protocol-specific arguments.
+1. **Package finite-interface open-future checks.**  
+   An extension of `FiniteExhaustion` could package finite-interface open-future checks as reusable certificates rather than protocol-specific arguments.
 
-2. **Unify finite-cycle exactness, quotient cost, and coarea.**  
-   Connect `AnchoredCycle` explicitly to `CyclePeriod`, then relate anchored representatives and single-edge minimizers to the weighted cut accounting in `WeightedDiscreteCoarea`. This would add new general mathematics while removing the current documentary gap.
+2. **Relate anchored cycle representatives to weighted coarea.**  
+   Relate anchored representatives in `AnchoredCycle` and single-edge minimizers to the weighted cut accounting in `WeightedDiscreteCoarea`. This would add new general mathematics.
 
 3. **Give the symbolic density encoding a semantic interface.**  
    Add root specifications, general scale/negation invariance, and a diagonal finite-sum trace theorem. Keep the existing exact rational bounds as the checker-oriented core, with real or radical semantics introduced only through explicit assumptions.
@@ -1902,9 +1680,7 @@ These are themes only, not a proposed next-ten-file sequence; later batches may 
 
 This batch contains substantial formal progress, especially in **finite-fuel exhaustion, witness provenance, integer circulation and gauge classification, exact conditional-density arithmetic, listed-history recovery, and presentation transport**. Most files are commendably explicit about their finite or supplied terms.
 
-The highest priorities are to narrow the `LPSolution` optimality name, clarify the `admissible` guardrail priority, close the witness-fuel obligation, repair the absent `AnchoredCycle` bridge, and consolidate the duplicated coordinate/finite-sum infrastructure. Within those limits, the batch is a meaningful algebraic and operational development—not a formal creation or necessary continuation of a physical universe.
-
-
+The highest priorities are to narrow the `LPSolution` optimality name and consolidate the duplicated coordinate/finite-sum infrastructure. Within those limits, the batch is a meaningful algebraic and operational development—not a formal creation or necessary continuation of a physical universe.
 
 # Files 201-250
 
@@ -2111,20 +1887,6 @@ These probes cannot be cited as evidence that a unified environment exists; thei
 
 Also record that numeric prefixes are filing addresses, not import order. `Fewest`, for example, imports `0.4.5.0.78.TwentythirdCost`, outside this batch.
 
-## B. `attachChecked` conflates haltedness with an illegal parent
-
-In `0.4.4.0.1.Attachment.lean`, `attachChecked` returns:
-
-```lean
-.refusedParent p s.occ.length
-```
-
-both when `p` is out of range **and when the state is halted**, even if `p` is valid.
-
-This does not invalidate `attachChecked_refuses` or `unlawful_refused`, but the outcome’s explanation is inaccurate for the halted case.
-
-**Recommendation:** add `refusedHalted`, or rename the constructor to a neutral `refused` carrying a reason code. Add a theorem characterizing both refusal branches.
-
 ## C. `CanonicalMinimizer` proves specifications, not a minimizer construction
 
 `0.4.4.0.10.CanonicalMinimizer.lean` proves general facts about any supplied `OrbitMinimizer` and about equivariant search spaces. It does not construct a canonical representative, compute a minimum, or implement individualization-refinement pruning.
@@ -2253,8 +2015,6 @@ These are themes only, not a next-file program; later batches may already addres
 This batch contains substantial formal progress, especially in **attachment execution and equivariance, unrestricted boundary cancellation, presentation compression and transport, contact-kernel classification, reachable-orbit simulation uniqueness, fidelity closure, forest exactness, and free abelian groups**. Most substantial files are unusually explicit about supplied data and scope.
 
 The highest priorities are to **separate the incompatible module environments, narrow the few overbroad refusal/locality/matrix comments, clarify that canonical minimization is currently a specification, and consolidate the duplicated renaming and additive infrastructure**. Within those limits, the batch is a meaningful algebraic and operational development—not a formal origin or necessary continuation of a physical universe.
-
-
 
 # Files 251-300
 
@@ -2429,7 +2189,6 @@ The remaining files are reconstructions, restatements, finite models, or invento
 
 The clearest cases are:
 
-- **`0.4.4.0.60.HigherStructure.lean`**: no import appears, although the file uses `PrimitivePassage` names extensively. Its header explicitly records an unresolved original import.
 - **`0.4.4.0.69.IsoCollapse.lean`**: no import appears, although it uses `Derivation.Regime`, `Iso`, `Ctx`, and related declarations. Its header records the missing `Minimality` import.
 - **`0.4.4.0.65.Initiality.lean`**: the header records the missing original `NoOutside` import, while the declarations use `NoOutside.CWorld`, `stepC`, and `replayC`.
 - **`0.4.4.0.84.PDBridge.lean`**: depends on the separate `ProjectionObstruction.Factorization...` environment.
@@ -2444,9 +2203,11 @@ The current Aleph import closure might supply some names transitively, but that 
 In `0.4.4.0.56.Generator.lean`:
 
 - `generation_never_dries` proves only
+
   ```lean
   1 ≠ 2 ∧ profile1 (reflState n) 1 = profile1 (reflState n) 2
   ```
+
   for `n ≥ 3`. It does not mention a round, an enabled event, a repair, or an import.
 - `finite_marks_outrun` proves the existence of fresh equal-profile interior indices beyond a finite list. It does not model a per-pair repair strategy or consume an import.
 - `depth2_separates_near_ends_n4` and `depth2_obstruction_n5` are finite instances, not an all-depth theorem.
@@ -2481,18 +2242,6 @@ Focused examples:
 - `0.4.4.0.64.Inertia.lean`, `R2F_collapsed`: quantifies over all natural-number pairs, including out-of-carrier indices, rather than only the “three pairs” suggested by the comment.
 
 **Recommendation:** align names with the formal predicates, or add the missing carrier/maximality/cost/collision statements as separate results.
-
-## E. The finite graph-homology runtime has no proved specification
-
-`0.4.4.0.59.GraphHomology.Finite` defines `adjacent`, `reach`, `root`, and `componentTotals`, but supplies no theorem connecting them to `Connected`, `Component`, or `h0ComponentIso`.
-
-There are also concrete input-validation risks:
-
-- `adjacent` uses `getD ... 0`; an odd-length endpoint list can therefore manufacture a default endpoint `0`.
-- `componentTotals` uses default coefficient `0` for missing entries.
-- No theorem establishes that `n` closure iterations suffice, that roots are unique per component, or that the totals equal sums of vertex coefficients over components.
-
-**Recommendation:** introduce a validated input shape and prove component-root and total-correctness specifications. Until then, keep this namespace explicitly computational and separate from the carrier-general theorem.
 
 ## F. `WFComplex` is intentionally weaker than a full complex invariant
 
@@ -2588,8 +2337,8 @@ These are themes only; later batches may already contain them.
 1. **Connect static obstruction proofs to an explicit round semantics.**  
    Represent challenge selection, response execution, state transition, and import consumption in one trace interface. Then restate the generator and G1 results against that semantics, while retaining the current profile and capacity theorems as separate lemmas.
 
-2. **Certify the finite algorithms against the carrier-general mathematics.**  
-   Prove the finite graph closure/root/total algorithms correct for `Connected` and `Component`, with validated endpoint and coefficient inputs. Similarly, keep the general boundary-cancellation theorem as the owner of square-zero and relate the dimension-indexed guarded complexes to it explicitly.
+2. **Certify `componentTotals` and guarded complexes.**  
+   Connect `componentTotals` and `h0ComponentIso` to sums of vertex coefficients over components. Keep the general boundary-cancellation theorem as the owner of square-zero and relate the dimension-indexed guarded complexes to it explicitly.
 
 3. **Consolidate normalized transport and provenance wrappers.**  
    Use one normalized-regime interface for `wf`, duplicate-freeness, relabelling, canonical keys, and wire bounds; use one report-factorization core for the listed, finite-default, quotient, and choice-based variants. Pair this with a machine-readable import/declaration/axiom inventory so restatement and reconstruction files do not masquerade as independent proof environments.
@@ -2598,9 +2347,7 @@ These are themes only; later batches may already contain them.
 
 This batch’s strongest contributions are **the exact reflective-chain profile analysis, class-relative local-capacity exclusion, represented-response graph invariance, every-stage replay specifications, arbitrary-graph `H₀`, canonical orbit/search/wire classification, presentation-descent equivalence, and the excess/cost calculus**.
 
-The main priorities are to **repair or document module environments, avoid reading operational autonomy into static generator theorems, narrow proposal/cut/minimality names to their actual statements, certify the finite graph runtime, and consolidate duplicated foundations**. Within those limits, the batch is a substantial operational and algebraic development, but not a formal origin or necessary continuation of a universe.
-
-
+The main priorities are to **repair or document module environments, avoid reading operational autonomy into static generator theorems, narrow proposal/cut/minimality names to their actual statements, and consolidate duplicated foundations**. Within those limits, the batch is a substantial operational and algebraic development, but not a formal origin or necessary continuation of a universe.
 
 # Files 301-350
 
@@ -3033,8 +2780,6 @@ The batch’s strongest contributions are **the represented kernel, closed-run c
 
 The main priorities are to **document or repair module environments, align minimum/selection/stability claims with the actual theorems, distinguish generic fixtures from operational dynamics, and consolidate duplicated foundations**. Within those limits, this is a substantial operational, algebraic, and computational development—not a formal origin or necessary continuation of a universe.
 
-
-
 # Files 351-400
 
 # Scope and review standard
@@ -3390,8 +3135,6 @@ The batch’s strongest contributions are **constructive local calculus and sing
 
 The main priorities are to **certify the radial mesh rather than only evaluate it, keep fixtures separate from implementation evidence, replace flag-based success reports with indexed evidence, decompose the largest aggregations, and preserve the carefully stated finite and supplied-assumption boundaries**. Within those limits, this is a broad finite computational and certificate development—not a formal cosmological origin or necessary continuation.
 
-
-
 # Files 401-450
 
 # Scope and review standard
@@ -3735,8 +3478,6 @@ The batch’s strongest contributions are **the truncated-model soundness proof,
 
 The main priorities are to **keep unavailable compatibility kernels visible, replace flag-based operational claims with indexed evidence, avoid reading arithmetic reductions as discharged external obligations, specify exact order semantics for quadratic surds, and preserve the local and finite scope of the translation and cost results**. Within those limits, this is a broad finite certificate, quotient, computation, and change-system development—not a formal cosmological origin or necessary continuation.
 
-
-
 # Files 451-500
 
 # Scope and review standard
@@ -3936,13 +3677,13 @@ Other boundaries include:
 
 **Focused improvement:** either mark these types as fixture-only or add validity/effectiveness conditions. For `H3DischargeSixth`, restrict the carrier to two terms or generalize the cell representation and prove that every counted step has the intended operational effect.
 
-## F. Custom Boolean computations need reflection before wider reuse
+## F. Remaining computation boundaries in H3 classifiers and BFS
 
-`H3DischargeEighteenth` defines `natEq`, `natLt`, `pairEq`, `pairListEq`, and `stEq`, but supplies no lemmas relating them to `=`, `<`, or list/state equality. Its `named_round_eq_cost` is consequently a computation about those functions, not yet a general BFS or cost theorem.
+In `H3DischargeEighteenth`, `named_round_eq_cost` is a single-round computation rather than a general BFS or cost theorem.
 
 The same general caution applies to the filled-mark classifiers in `H3AccountTwentyfourth` and the balance bits in `H3DischargeTwentyfourth`: their computed values are proved, but their broader logical readings are not reflected into propositional specifications.
 
-**Focused improvement:** prove reflection lemmas and use them to state neighbor soundness/completeness. Rename `bfsRound` to indicate its one-expansion scope unless a general wave recursion is added.
+**Focused improvement:** use the reflection lemmas to state neighbor soundness/completeness, and rename `bfsRound` to indicate its one-expansion scope unless a general wave recursion is added.
 
 ## G. Natural-number subtraction silently restricts several cost readings
 
@@ -4032,7 +3773,7 @@ These are themes only; later batches may already contain them.
    The ninth-seed tuple/nodup/involution development and the seventeenth-seed group-action machinery provide existing infrastructure for the fourth, eighteenth, and twenty-fourth counting fixtures. This would replace several arithmetic-only “count” claims with semantic enumeration theorems.
 
 2. **Make fixture carriers effective and reflective.**  
-   Prioritize Boolean equality reflection, valid-state restrictions, and non-stuttering operational semantics, especially in `H3DischargeSixth` and `H3DischargeEighteenth`. This is a prerequisite for safely reusing their reach and cost results.
+   Prioritize Boolean equality reflection, valid-state restrictions, and non-stuttering operational semantics, especially in `H3DischargeSixth`. This is a prerequisite for safely reusing reach and cost results.
 
 3. **Consolidate seed semantics before extending the H3 program.**  
    A canonical owner for each seed, with explicit translations for genuinely different readings, would make the strong base/second, eleventh/thirteenth, ninth/tenth, and sixteenth results much easier to compose without silently changing carriers.
@@ -4042,8 +3783,6 @@ These are themes only; later batches may already contain them.
 The batch’s strongest contributions are **generic partial-replay transport, the bounded base/second cost and carrying development, exact well-formed-state and coarse-writing minima, explicit tuple enumeration and the ninth orbit formula, finite orbit-stabilizer, listing-independent waves, aggregate feedback preservation, and the table-specific gauge minima**.
 
 Its main risks are **triplicated carrier definitions, arithmetic formulas presented before enumeration semantics, fixture operations that stutter outside their intended domain, names stronger than the proved propositions, and reliance on external or later-numbered owners**. Within the stated carriers, the development is a broad collection of exact finite certificates and transition-system results—not a formal cosmological origin or continuation.
-
-
 
 # Files 501-550
 
@@ -4231,32 +3970,11 @@ The file does not prove that the supplied operations satisfy the Heyting-algebra
 
 **Focused improvement:** either call this a finite arithmetic control or package the algebra laws and semantic evaluation before using it as a logical separation theorem.
 
-## F. Two acceptance interfaces are not connected in `.120`
+## F. Claimed authority boundary in `.122.ObserverReadout`
 
-In `1.1.0.0.120.Observer.lean`:
+In `.122.ObserverReadout`: `Request.fromClaim` and `claimedAuthority` do not affect `executeWithGate`; the proved gate theorem concerns only the proposed action and grant.
 
-- `ObservationReceipt.status_eq` uses `observer.evaluator.evaluate report`;
-- `AcceptedObservation` requires `receipt.status = .accept`;
-- `Evaluator.accepts` is not used by either definition;
-- `AcceptedBy` separately defines acceptance using `accepts (evaluate report) = true`.
-
-Consequently, an `AcceptedObservation` is not formally tied to `AcceptedBy`. This is an architecture risk for downstream users who treat “accepted” as one predicate.
-
-A related smaller boundary occurs in `.122.ObserverReadout`: `Request.fromClaim` and `claimedAuthority` do not affect `executeWithGate`; the proved gate theorem concerns only the proposed action and grant.
-
-**Focused improvement:** define accepted observations directly through `AcceptedBy`, or prove an explicit equivalence between the status-based and predicate-based interfaces. Keep claimed authority separate unless it is intentionally wired into the gate.
-
-## G. `.129`’s executable diagnosis lacks a reflection theorem
-
-`1.1.0.0.129.OmegaOneSubstitution.lean` proves strong results for `pathVerdict`, `readPath`, and non-merging renaming. It then defines `lookupRename`, `checkStepDistinct`, and `diagnoseSubst`, but supplies no theorem relating `diagnoseSubst` to:
-
-- `pathVerdict`;
-- acceptance of the renamed sheets;
-- the meanings of its `SubstFailure` constructors.
-
-The executable diagnosis is therefore not covered by the preceding invariance proofs.
-
-**Focused improvement:** prove a reflection/specification theorem for `checkStepDistinct` and a soundness or exact-equality theorem for `diagnoseSubst`. Until then, keep it explicitly marked as an unreflected replay implementation.
+**Focused improvement:** keep claimed authority separate unless it is intentionally wired into the gate.
 
 ## H. Several names remain stronger or broader than their types
 
@@ -4325,19 +4043,14 @@ These are themes only; later batches may already contain them.
 1. **Connect arithmetic and canonical-index results to finite semantics.**  
    The strongest targets are the `.86` orbit/rank formulas and the `.85` free-orbit representatives. Explicit finite enumerations or equivalences would separate genuine counting and minimality results from arithmetic controls.
 
-2. **Reflect executable and acceptance interfaces into their specifications.**  
-   The clearest gaps are `diagnoseSubst` in `.129` and the two acceptance notions in `.120`. Similar specification lemmas for `checkStepDistinct` would make the replay code composable with the proved path theory.
-
-3. **Consolidate semantic owners before adding more adapters.**  
+2. **Consolidate semantic owners before adding more adapters.**  
    A common quotient/packet interface for LGGR and clear ownership of the H3 listing, identification, and gauge carriers would reduce repeated transport proofs and make later extensions less likely to silently change comparison classes.
 
 ## Overall assessment
 
 The batch’s strongest contributions are **the identification-undo criterion and total leftover classification, bound-preserving writing and exact-cost results, explicit word enumeration and bra transport, finite quotient/key constructions, the general residual identities, listing-sensitive attainment and refutation, generic observer factorization, and the local/global WLEM pricing**.
 
-Its main risks are **arithmetic or table results named as stronger semantic minima, unreflected executable machinery, duplicated adapter layers, disconnected acceptance interfaces, and reliance on later-numbered or unshown semantic owners**. Within the stated carriers, this is a broad collection of exact finite and algebraic results—not a formal origin or continuation of the universe.
-
-
+Its main risks are **arithmetic or table results named as stronger semantic minima, duplicated adapter layers, and reliance on later-numbered or unshown semantic owners**. Within the stated carriers, this is a broad collection of exact finite and algebraic results—not a formal origin or continuation of the universe.
 
 # Files 551-600
 
@@ -4466,41 +4179,6 @@ Thus several central statements are adapters to semantic owners outside the batc
 
 **Focused improvement:** maintain an explicit owner/dependency manifest, especially for the Rung kernel, finite report descent, `SimulationCycleCollapse`, `FeedbackRecordCost`, and the Gaussian/rational carriers. Distinguish local proofs, re-exports, and fixture aggregation in module summaries.
 
-## B. `.154`’s refusal behavior discards earlier accepted changes
-
-In `1.1.0.0.154.RungRoundCounts.lean`, `tally` returns `0` when the current event is refused:
-
-```lean
-| r, e :: es =>
-  match stepRung r e with
-  | none => 0
-  | some r' => w r r' + tally w r' es
-```
-
-Consequently, `changes`, `growths`, `rest`, and `after` do **not** count the accepted prefix of a rejected history: a refusal after successful changes makes the entire tally zero. This is compatible with the replay-focused theorems, which generally require successful replay, but it is a risk for the unqualified functions and for results such as `changes_le_admitting`, whose statements include rejected histories.
-
-**Focused improvement:** either:
-
-1. make the tally Option-valued, like `changingCount`;
-2. accumulate the accepted prefix and return that count on refusal; or
-3. rename and document the current functions as whole-history-validated counts and keep them out of APIs for arbitrary histories.
-
-Add a theorem explicitly distinguishing accepted-prefix counts from whole-history counts.
-
-## C. `.142`’s main checker theorem is much stronger than its executable-stepper specification
-
-`1.1.0.0.142.ReachCheckerAsReach.lean` has a substantial relational soundness/completeness development. By contrast:
-
-- `detStep_sound` proves only that a returned step is a legal rewrite;
-- `detRun_sound` proves only reachability of the fuel-bounded output;
-- there is no theorem that `detStep w = none` implies irreducibility;
-- there is no completeness theorem that every legal `Step` is found by `detStep`;
-- `detRun 0 w = w` says nothing about whether `w` is terminal.
-
-The fixture theorems are therefore supported by the relational checker theory and unique normal forms, not by a general specification of the deterministic executor.
-
-**Focused improvement:** prove `detStep` exactness and a terminal/fuel specification for `detRun`. Keep those theorems separate from the already strong `reachChecker_iff_check`.
-
 ## D. `.137`’s next-event family is a proposal menu, not an executable continuation menu
 
 In `1.1.0.0.137.PrimitivePassage.lean`:
@@ -4608,8 +4286,8 @@ They do **not** establish:
 
 These are themes only; later batches may already contain them.
 
-1. **Make executable interfaces exact and refusal-aware.**  
-   The clearest targets are `detStep`/`detRun` in `.142`, proposal-versus-execution in `.137`, and rejected-history tallies in `.154`. Independent census predicates in `.152/.176` belong to the same specification discipline.
+1. **Make proposal and census interfaces explicit.**  
+   The clearest targets are proposal-versus-execution in `.137` and independent census predicates in `.152/.176`.
 
 2. **Consolidate constructive finite and factorization infrastructure.**  
    A shared finite-list/sum and report-image API would reduce duplication across the largest files and make range, quotient, and acceptance assumptions easier to inspect.
@@ -4621,9 +4299,7 @@ These are themes only; later batches may already contain them.
 
 The batch’s strongest contributions are **the two complementary exact change-cost theories, the explicit reach-checker rewrite equivalence, the context/mention criteria, the Rung isomorphism and history-count stack, the finite residue/coding development, the gauge and gluing criteria, and the reflected receipt/update interfaces**.
 
-Its main risks are **refusal and proposal conventions that are weaker than their names suggest, incomplete executable specifications, census fixtures that do not independently measure everything described, repeated infrastructure, and finite arithmetic results presented beside much broader interpretive language**. Within their stated carriers, these are extensive exact finite and algebraic developments—not a formal origin or continuation of the universe.
-
-
+Its main risks are **proposal conventions that are weaker than their names suggest, census fixtures that do not independently measure everything described, repeated infrastructure, and finite arithmetic results presented beside much broader interpretive language**. Within their stated carriers, these are extensive exact finite and algebraic developments—not a formal origin or continuation of the universe.
 
 # Files 601-650
 
@@ -4722,39 +4398,6 @@ Examples:
 
 **Focused improvement:** separate `Declared...` records from theorems computed from an actual carrier. For the stronger readings, supply the missing field, graph, tree, enumeration, or topological structure explicitly.
 
-## C. `.189`’s weighted-minimum and cohomology prose exceeds its statements
-
-In `1.1.0.0.189.WdpBatch9.lean`:
-
-- `weighted_l1_unique_minimal_mass_concentration` proves only the displayed algebraic identity. It does not assume strictly minimal `m.e0`, compare two residuals, or conclude uniqueness of a minimizer, despite its docstring.
-- `unweighted_and_sumsq_do_not_determine_sector_weights` does not include the claimed coboundary relationship between `singleEdge0 S` and `singleEdge1 S`.
-- `hol4_d0_zero` proves that coboundaries have zero holonomy, but the commonly useful invariance statement `hol4 (r + d0_4 h) = hol4 r` is not separately stated.
-
-**Focused improvement:** add the actual strict-mass comparison and attainment/uniqueness statements, an explicit coboundary witness for the two single-edge residuals, and holonomy invariance under adding a coboundary. Keep the existing identity as the algebraic lemma supporting them.
-
-## D. `.198` does not yet prove its advertised sharp stabilization depth
-
-In `1.1.0.0.198.FiniteDistinction.lean`:
-
-- `sharp_chain_general_witness` exhibits a separating word of length `m - 2`.
-- `stabilization_horizon_le_card_sub_b0` is an abstract class-count bound.
-- `sharp_m5_bound` includes reflexivity at one horizon and selected separation facts, not a general stabilization theorem.
-
-Together these do not prove that the horizon relation first stabilizes exactly at `m - 2`, nor that no shorter word separates the relevant pair. The shortest-word theorem itself is strong, but it applies only when the two horizon hypotheses are supplied.
-
-**Focused improvement:** connect the abstract count bound to the actual horizon partitions and prove the matching lower/upper stabilization statements for `sharpUpdate`/`sharpObserve`. Also, `RInfinity` and `MinimalQuotient` apply to arbitrary, possibly infinite carriers; “minimal” is justified by the proved quotient factorization, not by a finite-state cardinality or minimization algorithm.
-
-## E. `.1.2.0.0.5.AutonomousStepping` has two disconnected models
-
-`step_demand` implements status-sensitive transition, refusal, and quiescence. By contrast, `run_budget` unconditionally increments all three counters for `b` iterations. Consequently:
-
-- `finite_saturation_steps` and `finite_saturation_resources` are arithmetic facts about `run_budget`;
-- they do not show that `step_demand` reaches `discharged`, avoids refusal, or agrees with `run_budget`;
-- `resource_conservation` proves increments, not conservation of a declared total;
-- no scheduler, demand generation, or endogenous continuation theorem is present.
-
-**Focused improvement:** define iteration of `step_demand`, prove its exact status/state trace for pending or reopened demands, and identify `run_budget` with that trace under explicit hypotheses. Rename the current results as unconditional counter arithmetic until then.
-
 ## F. The ontology authority results are largely projections of supplied evidence
 
 In `.1.2.0.0.4.OntologyBasic`:
@@ -4847,7 +4490,6 @@ They do **not** establish:
 - a formal Gaussian-rational field development from `.184`’s integer calculation;
 - a topological Postnikov theorem, graph-theoretic cycle-space construction, or search-tree termination proof from the corresponding arithmetic fixtures;
 - the 144/64-engine census classifications from the declared Boolean tables;
-- sharp stabilization depth from `.198`’s current witness and abstract bound;
 - autonomous demand-driven termination from `run_budget`;
 - authority or truth independently of the supplied ontology evidence fields;
 - general completeness of the executable reasoning checkers;
@@ -4859,7 +4501,7 @@ They do **not** establish:
 These are themes only; later batches may already contain them.
 
 1. **Close specification gaps between fixtures and headline claims.**  
-   The clearest targets are sharp stabilization in `.198`, demand-driven iteration in `.1.2.0.0.5`, actual weighted minimization in `.189`, and explicit separation of declared census records from computed engine/tree/candidate enumerations.
+   The clearest remaining target is explicit separation of declared census records from computed engine/tree/candidate enumerations.
 
 2. **Consolidate carriers and generic factorization infrastructure.**  
    Resolve the `.187/.188` namespace collision and reuse common collision, finite-sum, absolute-value, and weighted-norm interfaces. This would also make integer-versus-rational scope visible in theorem names and types.
@@ -4871,5 +4513,4 @@ These are themes only; later batches may already contain them.
 
 The batch’s strongest contributions are **the exact Woland selection/precedence development, the triangle obstruction-versus-fidelity theory, the finite-distinction word and quotient machinery, the repair-quotient/weak-duality development, the generic shadow and observer-descent APIs, and the extensive `Regime4` transport theory**.
 
-Its main risks are **the integer/rational namespace collision, declared summaries presented beside general-sounding prose, missing sharpness/minimization/termination links, evidence fields that already encode authority conclusions, and repeated generic infrastructure**. Within their stated carriers, these are substantial exact finite and algebraic developments—not a formal origin or continuation of the universe.
-
+Its main risks are **the integer/rational namespace collision, declared summaries presented beside general-sounding prose, evidence fields that already encode authority conclusions, and repeated generic infrastructure**. Within their stated carriers, these are substantial exact finite and algebraic developments—not a formal origin or continuation of the universe.

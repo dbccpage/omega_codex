@@ -4,6 +4,20 @@
 
 ---
 
+## 2026-12-12 — Compile & Axiom-Audit `Q-08` Renewal Package (`SnRenewal.lean`) & `Q-09` Anti-Admission Calculus (`SnAntiAdmission.lean`) (`ANA-001-SN`)
+
+- **Added [`lean4/SnRenewal.lean`](lean4/SnRenewal.lean) (`Q-08`):**
+  - Formalized the 3-term renewal package (`Tower`, `LengthSeparating`, `TowerExpressible`), showing `tower_novel`, `renewal_package_forces_novel_and_renew`, `tower_extends`, `renewal_unbounded`, and `package_supplies_first_admission` (bridging to `SnArithmetic.FirstAdmission`).
+  - Checked that `Unit` / subsingleton carriers block `LengthSeparating ∧ TowerExpressible` (`subsingleton_blocks_renewal`, `mark_carrier_blocks_renewal`) and that each of the three terms can fail while the other two hold (`mark_sustains_first_step_only`, `mark_const_renews_without_novelty`, `cm_drop_tower`). `Q-08` remains `OPEN` from bare `<>`.
+- **Added [`lean4/SnAntiAdmission.lean`](lean4/SnAntiAdmission.lean) (`Q-09`):**
+  - Formalized a declared finite-universe four-status (`absent`, `admitted`, `withdrawn`, `prohibited`) / four-event (`admit`, `withdraw`, `prohibit`, `readmit`) calculus with typed refusals, showing `withdrawal_reversible_prohibition_permanent`, `readmit_zero_fresh`, `run_preserves_closed`, `run_keeps_protected`, per-event `surviving` laws (`admit_live`, `withdraw_live`, `readmit_live`, `prohibit_live`), `run_accounting` (`live + retired ≤ fresh`), `demand_erasure_is_not_satisfaction`, `satisfaction_needs_admitted_witness`, and finite witness `bool_run_receipt` / `bool_refusals`.
+- **Registered & compiled (`lakefile.lean`, `lake build SnRenewal SnAntiAdmission`, `leanprover/lean4:v4.35.0`, `Init`-only, exit `0`, zero warnings on both new files):**
+  - `SnRenewal.lean`: `15` audited declarations (`2` `[]`, `1` `[propext]`, `12` `[propext, Quot.sound]`; `0 sorryAx`, `0 Classical.choice`, `0` custom axioms).
+  - `SnAntiAdmission.lean`: `29` audited declarations (`22` `[]`, `7` `[propext, Quot.sound]`; `0 sorryAx`, `0 Classical.choice`, `0` custom axioms).
+- **Updated [`paper.md`](paper.md) and [`paper_claim_ledger.md`](paper_claim_ledger.md)** with the observed compilation receipts, `Unit`-mark obstruction, and scope boundaries.
+
+---
+
 ## 2026-12-12 — Compile & Axiom-Audit `(C, S)` Kernel (`SnKernel.lean`, `Q-10` Discharged) & `Q-08` Narrowing (`ANA-001-SN`)
 
 - **Added [`lean4/SnKernel.lean`](lean4/SnKernel.lean) and registered `` `SnKernel `` in [`lean4/lakefile.lean`](lean4/lakefile.lean):**

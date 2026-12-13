@@ -1,4 +1,9 @@
 import Aleph.«0.0.2.3.1.PrimitiveCore»
+import Aleph.«0.0.2.3.2.DiffInterface»
+import Aleph.«1.2.0.0.8.ObsDescent»
+import Aleph.«1.2.0.0.9.PrimitiveCats»
+import Aleph.«0.0.2.1.3.PositiveApartness»
+import Aleph.«0.3.3.0.0.Passage»
 
 /-!
 # Aleph.«0.4.4.0.19.ContactBridge»
@@ -11,10 +16,10 @@ Terms are the hypotheses of each declaration.
 This module does not support an inference the source does not prove.
 One example in the source stays one example.
 The reading address is a filing address. It is not a parent, not a value of S(n), and not a dimension.
-`import Imported.GenesisDerivation.Derivation.ObsDescent` does not resolve in this package. The declarations that needed it are not a proof of that missing target.
-`import Imported.GenesisDerivation.Derivation.PrimitiveCats` does not resolve in this package. The declarations that needed it are not a proof of that missing target.
-`import Imported.GenesisDerivation.Derivation.Apartness` does not resolve in this package. The declarations that needed it are not a proof of that missing target.
-`import Imported.GenesisDerivation.Derivation.PrimitivePassage` does not resolve in this package. The declarations that needed it are not a proof of that missing target.
+`ObsDescent` is supplied by `Aleph.«1.2.0.0.8.ObsDescent»` (`DiffInterface` by `Aleph.«0.0.2.3.2.DiffInterface»`).
+`PrimitiveCats` is supplied by `Aleph.«1.2.0.0.9.PrimitiveCats»`.
+`Apartness` is supplied by `Aleph.«0.0.2.1.3.PositiveApartness»`.
+`PrimitivePassage` is supplied by `Aleph.«0.3.3.0.0.Passage»`.
 -/
 
 /- Imported so that this repository carries its own Lean evidence.

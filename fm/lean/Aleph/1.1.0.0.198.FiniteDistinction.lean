@@ -343,6 +343,77 @@ theorem sharp_chain_general_witness (m : Nat) (hm : 2 ≤ m) :
   · rw [h0, h1, hobs0, hobs1]
     decide
 
+/-- Every word over the singleton alphabet `[0]` is a repetition of `0`. -/
+theorem wordInAlphabet_singleton_zero (w : List Nat) (hw : WordInAlphabet [0] w) :
+    w = List.replicate w.length 0 := by
+  induction w with
+  | nil => rfl
+  | cons σ w' ih =>
+      rcases wordInAlphabet_cons.mp hw with ⟨hσ, hw'⟩
+      have h0 : σ = 0 := List.mem_singleton.mp hσ
+      subst h0
+      simp only [List.length_cons, List.replicate_succ]
+      exact congrArg (0 :: ·) (ih hw')
+
+/-- Strictly before horizon `m - 2`, states `0` and `1` on the `m`-chain remain indistinguishable
+under `related (sharpObserve m) (sharpUpdate m) [0]`. -/
+theorem sharp_chain_not_separated_before (m k : Nat) (hm : 2 ≤ m) (hk : k < m - 2) :
+    related (sharpObserve m) (sharpUpdate m) [0] k 0 1 = true := by
+  apply (word_kernel_agreement (sharpObserve m) (sharpUpdate m) [0] k 0 1).mpr
+  intro w hw hlen
+  have hrep := wordInAlphabet_singleton_zero w hw
+  rw [hrep]
+  have h0 : runWord (sharpUpdate m) 0 (List.replicate w.length 0) = w.length := by
+    rw [runWord_sharpUpdate_replicate m 0 w.length (by omega)]
+    omega
+  have h1 : runWord (sharpUpdate m) 1 (List.replicate w.length 0) = 1 + w.length := by
+    rw [runWord_sharpUpdate_replicate m 1 w.length (by omega)]
+    omega
+  have hobs0 : sharpObserve m w.length = 0 := by
+    unfold sharpObserve
+    split
+    · omega
+    · split
+      · omega
+      · rfl
+  have hobs1 : sharpObserve m (1 + w.length) = 0 := by
+    unfold sharpObserve
+    split
+    · omega
+    · split
+      · omega
+      · rfl
+  rw [h0, h1, hobs0, hobs1]
+
+/-- At or beyond horizon `m - 2`, states `0` and `1` on the `m`-chain are separated under
+`related (sharpObserve m) (sharpUpdate m) [0]`. -/
+theorem sharp_chain_separates_all_at (m n : Nat) (hm : 2 ≤ m) (hn : m - 2 ≤ n) :
+    related (sharpObserve m) (sharpUpdate m) [0] n 0 1 = false := by
+  cases hrel : related (sharpObserve m) (sharpUpdate m) [0] n 0 1 with
+  | false => rfl
+  | true =>
+      have hkern := (word_kernel_agreement (sharpObserve m) (sharpUpdate m) [0] n 0 1).mp hrel
+      let w : List Nat := List.replicate (m - 2) 0
+      have hwin : WordInAlphabet [0] w := by
+        intro σ hσ
+        have hσ0 := List.eq_of_mem_replicate hσ
+        subst hσ0
+        exact List.Mem.head _
+      have hwlen : w.length ≤ n := by
+        dsimp [w]
+        rw [List.length_replicate]
+        exact hn
+      have hwit := sharp_chain_general_witness m hm
+      exact absurd (hkern w hwin hwlen) hwit.2.2.2
+
+/-- Exact stabilization horizon on the `m`-chain: `0` and `1` are `related` at every step `k < m - 2`
+and separated at every step `n ≥ m - 2`. -/
+theorem sharp_chain_exact_stabilization (m : Nat) (hm : 2 ≤ m) :
+    (∀ k : Nat, k < m - 2 → related (sharpObserve m) (sharpUpdate m) [0] k 0 1 = true) ∧
+      (∀ n : Nat, m - 2 ≤ n → related (sharpObserve m) (sharpUpdate m) [0] n 0 1 = false) :=
+  ⟨fun k hk => sharp_chain_not_separated_before m k hm hk,
+   fun n hn => sharp_chain_separates_all_at m n hm hn⟩
+
 /-!
 ## WD2-T3: Four-Way No-Escape Update-Congruence Equivalence (TFQ-0562)
 -/

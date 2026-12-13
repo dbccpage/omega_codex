@@ -696,6 +696,273 @@ theorem witness_38_to_aa_merge :
     (∀ x y : EndOn p', ¬ IrreflAlong p' x y) :=
   ⟨rfl, Or.inl rfl, rfl, irreflAlong_empty_of_merge renameAA rfl⟩
 
+theorem lookupRename_some_mem :
+    ∀ {tbl : List (Nat × Nat)} {k v : Nat}, lookupRename tbl k = some v → (k, v) ∈ tbl
+  | [], _, _, h => by cases h
+  | (a, b) :: rest, k, v, h => by
+      dsimp [lookupRename] at h
+      by_cases hk : a = k
+      · rw [if_pos hk] at h
+        cases h
+        subst hk
+        exact List.Mem.head _
+      · rw [if_neg hk] at h
+        exact List.Mem.tail _ (lookupRename_some_mem h)
+
+private theorem checkStepDistinct_go_isEnd (p : Nat × Nat) :
+    ∀ (prev : Nat) (xs : List Nat),
+      checkStepDistinct.go p prev xs = true → ∀ v ∈ xs, IsEnd p v
+  | _, [], _ => fun _ hv => by cases hv
+  | prev, y :: ys, h => by
+      simp only [checkStepDistinct.go, Bool.and_eq_true, decide_eq_true_eq] at h
+      intro v hv
+      cases hv with
+      | head => exact h.1.1
+      | tail _ hv' => exact checkStepDistinct_go_isEnd p y ys h.2 v hv'
+
+theorem checkStepDistinct_isEnd {p : Nat × Nat} {xs : List Nat}
+    (h : checkStepDistinct p xs = true) : ∀ v ∈ xs, IsEnd p v := by
+  cases xs with
+  | nil => simp [checkStepDistinct] at h
+  | cons x rest =>
+      simp only [checkStepDistinct, Bool.and_eq_true, decide_eq_true_eq] at h
+      intro v hv
+      cases hv with
+      | head => exact h.1
+      | tail _ hv' => exact checkStepDistinct_go_isEnd p x rest h.2 v hv'
+
+private theorem checkStepDistinct_go_iff_scanPath_isSome {p : Nat × Nat} (apart : p.1 ≠ p.2) :
+    ∀ (rest : List Nat) (cur cnt : Nat), IsEnd p cur →
+      (checkStepDistinct.go p cur rest = true ↔ (scanPath p cur cnt rest).isSome = true)
+  | [], _, _, _ => ⟨fun _ => rfl, fun _ => rfl⟩
+  | y :: ys, cur, cnt, hcur => by
+      rcases hcur with rfl | rfl
+      · dsimp only [checkStepDistinct.go, scanPath]
+        rw [if_pos rfl]
+        simp only [Bool.and_eq_true, decide_eq_true_eq]
+        by_cases hy : y = p.2
+        · subst hy
+          rw [if_pos rfl]
+          have h1 : (p.2 = p.1 ∨ p.2 = p.2) ∧ p.1 ≠ p.2 := ⟨Or.inr rfl, apart⟩
+          rw [iff_true_intro h1, true_and]
+          exact checkStepDistinct_go_iff_scanPath_isSome apart ys p.2 (cnt + 1) (Or.inr rfl)
+        · have hnot : ¬ ((y = p.1 ∨ y = p.2) ∧ p.1 ≠ y) := by
+            rintro ⟨h1 | h2, hne⟩
+            · exact hne h1.symm
+            · exact hy h2
+          rw [if_neg hy, iff_false_intro hnot, false_and]
+          constructor <;> intro bad <;> cases bad
+      · have hne21 : p.2 ≠ p.1 := fun h => apart h.symm
+        dsimp only [checkStepDistinct.go, scanPath]
+        rw [if_neg hne21]
+        simp only [Bool.and_eq_true, decide_eq_true_eq]
+        by_cases hy : y = p.1
+        · subst hy
+          rw [if_pos rfl]
+          have h1 : (p.1 = p.1 ∨ p.1 = p.2) ∧ p.2 ≠ p.1 := ⟨Or.inl rfl, hne21⟩
+          rw [iff_true_intro h1, true_and]
+          exact checkStepDistinct_go_iff_scanPath_isSome apart ys p.1 (cnt + 1) (Or.inl rfl)
+        · have hnot : ¬ ((y = p.1 ∨ y = p.2) ∧ p.2 ≠ y) := by
+            rintro ⟨h1 | h2, hne⟩
+            · exact hy h1
+            · exact hne h2.symm
+          rw [if_neg hy, iff_false_intro hnot, false_and]
+          constructor <;> intro bad <;> cases bad
+
+theorem checkStepDistinct_iff_readPath_isSome {p : Nat × Nat} (apart : p.1 ≠ p.2)
+    (xs : List Nat) :
+    checkStepDistinct p xs = true ↔ (readPath p xs).isSome = true := by
+  cases xs with
+  | nil => simp [checkStepDistinct, readPath]
+  | cons x rest =>
+      by_cases hx : x = p.1 ∨ x = p.2
+      · simp only [checkStepDistinct, readPath, hx, ↓reduceIte, Bool.and_eq_true,
+          decide_eq_true_eq, true_and]
+        have hgo := checkStepDistinct_go_iff_scanPath_isSome apart rest x 0 hx
+        cases hscan : scanPath p x 0 rest with
+        | none =>
+            rw [hscan] at hgo
+            simpa using hgo
+        | some pair =>
+            rw [hscan] at hgo
+            simpa using hgo
+      · simp only [checkStepDistinct, readPath, hx, ↓reduceIte, decide_false, Bool.false_and]
+        constructor <;> intro bad <;> cases bad
+
+theorem diagnoseSubst_none_agrees_with_pathVerdict
+    {l r : Sheet} {tblL tblR : List (Nat × Nat)} {hist : Bool}
+    {xs ys : List Nat} {ch : Char}
+    (h : diagnoseSubst l r tblL tblR (some hist) xs ys = (ch, .none)) :
+    accepts .edge l r = true ∧
+      ∃ p aL bL,
+        l.edge = some p ∧
+        lookupRename tblL p.1 = some aL ∧
+        lookupRename tblL p.2 = some bL ∧
+        tblL = tblR ∧
+        aL ≠ bL ∧
+        let σ : Nat → Nat := fun n => if n = p.1 then aL else if n = p.2 then bL else n
+        ch = pathVerdict (renameSheet σ l) (renameSheet σ r) hist (xs.map σ) (ys.map σ) ∧
+        ch = pathVerdict l r hist xs ys := by
+  unfold diagnoseSubst at h
+  cases he : accepts .edge l r with
+  | false =>
+      simp [he] at h
+  | true =>
+      simp only [he, Bool.not_true, Bool.false_eq_true, ↓reduceIte] at h
+      cases hl : l.edge with
+      | none =>
+          rw [hl] at h
+          simp at h
+      | some p =>
+          rw [hl] at h
+          dsimp at h
+          cases h1 : lookupRename tblL p.1 with
+          | none => rw [h1] at h; simp at h
+          | some aL =>
+              cases h2 : lookupRename tblL p.2 with
+              | none => rw [h1, h2] at h; simp at h
+              | some bL =>
+                  cases h3 : lookupRename tblR p.1 with
+                  | none => rw [h1, h2, h3] at h; simp at h
+                  | some aR =>
+                      cases h4 : lookupRename tblR p.2 with
+                      | none => rw [h1, h2, h3, h4] at h; simp at h
+                      | some bR =>
+                          rw [h1, h2, h3, h4] at h
+                          dsimp at h
+                          by_cases hmismatch : (aL != aR || bL != bR || tblL != tblR) = true
+                          · rw [if_pos hmismatch] at h
+                            cases h
+                          · rw [if_neg hmismatch] at h
+                            have htbl : tblL = tblR := by
+                              have hnbne : (tblL != tblR) = false := by
+                                cases htb : (tblL != tblR)
+                                · rfl
+                                · exfalso; apply hmismatch; simp [htb]
+                              have hbeq : (tblL == tblR) = true := by
+                                simpa [bne] using hnbne
+                              exact beq_iff_eq.mp hbeq
+                            by_cases heqab : (aL == bL) = true
+                            · rw [if_pos heqab] at h
+                              cases h
+                            · rw [if_neg heqab] at h
+                              have hneab : aL ≠ bL := fun e => heqab (beq_iff_eq.mpr e)
+                              let σ : Nat → Nat :=
+                                fun n => if n = p.1 then aL else if n = p.2 then bL else n
+                              let p' : Nat × Nat := (aL, bL)
+                              have hxs_valid : checkStepDistinct p xs = true := by
+                                by_cases hv : (checkStepDistinct p xs && checkStepDistinct p' (xs.map σ)) = true
+                                · exact (Bool.and_eq_true _ _).mp hv |>.1
+                                · exfalso
+                                  have hneg : (!(checkStepDistinct p xs && checkStepDistinct p' (xs.map σ))) = true := by
+                                    cases hb : (checkStepDistinct p xs && checkStepDistinct p' (xs.map σ))
+                                    · rfl
+                                    · exact absurd hb hv
+                                  change (if (!(checkStepDistinct p xs && checkStepDistinct p' (xs.map σ))) = true then _ else _) = _ at h
+                                  rw [if_pos hneg] at h
+                                  cases h
+                              have hys_valid : checkStepDistinct p ys = true := by
+                                by_cases hvl : (checkStepDistinct p xs && checkStepDistinct p' (xs.map σ)) = true
+                                · have hnegL : (!(checkStepDistinct p xs && checkStepDistinct p' (xs.map σ))) = false := by
+                                    rw [hvl]; rfl
+                                  change (if (!(checkStepDistinct p xs && checkStepDistinct p' (xs.map σ))) = true then _ else _) = _ at h
+                                  rw [if_neg (by rw [hnegL]; decide)] at h
+                                  by_cases hvr : (checkStepDistinct p ys && checkStepDistinct p' (ys.map σ)) = true
+                                  · exact (Bool.and_eq_true _ _).mp hvr |>.1
+                                  · exfalso
+                                    have hnegR : (!(checkStepDistinct p ys && checkStepDistinct p' (ys.map σ))) = true := by
+                                      cases hb : (checkStepDistinct p ys && checkStepDistinct p' (ys.map σ))
+                                      · rfl
+                                      · exact absurd hb hvr
+                                    change (if (!(checkStepDistinct p ys && checkStepDistinct p' (ys.map σ))) = true then _ else _) = _ at h
+                                    rw [if_pos hnegR] at h
+                                    cases h
+                                · exfalso
+                                  have hnegL : (!(checkStepDistinct p xs && checkStepDistinct p' (xs.map σ))) = true := by
+                                    cases hb : (checkStepDistinct p xs && checkStepDistinct p' (xs.map σ))
+                                    · rfl
+                                    · exact absurd hb hvl
+                                  change (if (!(checkStepDistinct p xs && checkStepDistinct p' (xs.map σ))) = true then _ else _) = _ at h
+                                  rw [if_pos hnegL] at h
+                                  cases h
+                              have hvl_true : (checkStepDistinct p xs && checkStepDistinct p' (xs.map σ)) = true := by
+                                cases hb : (checkStepDistinct p xs && checkStepDistinct p' (xs.map σ))
+                                · exfalso
+                                  have hneg : (!(checkStepDistinct p xs && checkStepDistinct p' (xs.map σ))) = true := by
+                                    rw [hb]; rfl
+                                  change (if (!(checkStepDistinct p xs && checkStepDistinct p' (xs.map σ))) = true then _ else _) = _ at h
+                                  rw [if_pos hneg] at h
+                                  cases h
+                                · rfl
+                              have hvr_true : (checkStepDistinct p ys && checkStepDistinct p' (ys.map σ)) = true := by
+                                cases hb : (checkStepDistinct p ys && checkStepDistinct p' (ys.map σ))
+                                · exfalso
+                                  have hnegL : (!(checkStepDistinct p xs && checkStepDistinct p' (xs.map σ))) = false := by
+                                    rw [hvl_true]; rfl
+                                  change (if (!(checkStepDistinct p xs && checkStepDistinct p' (xs.map σ))) = true then _ else _) = _ at h
+                                  rw [if_neg (by rw [hnegL]; decide)] at h
+                                  have hnegR : (!(checkStepDistinct p ys && checkStepDistinct p' (ys.map σ))) = true := by
+                                    rw [hb]; rfl
+                                  change (if (!(checkStepDistinct p ys && checkStepDistinct p' (ys.map σ))) = true then _ else _) = _ at h
+                                  rw [if_pos hnegR] at h
+                                  cases h
+                                · rfl
+                              have hnegL : (!(checkStepDistinct p xs && checkStepDistinct p' (xs.map σ))) = false := by
+                                rw [hvl_true]; rfl
+                              have hnegR : (!(checkStepDistinct p ys && checkStepDistinct p' (ys.map σ))) = false := by
+                                rw [hvr_true]; rfl
+                              change (if (!(checkStepDistinct p xs && checkStepDistinct p' (xs.map σ))) = true then _ else _) = _ at h
+                              rw [if_neg (by rw [hnegL]; decide)] at h
+                              change (if (!(checkStepDistinct p ys && checkStepDistinct p' (ys.map σ))) = true then _ else _) = _ at h
+                              rw [if_neg (by rw [hnegR]; decide)] at h
+                              cases hr1 : readPath p' (xs.map σ) with
+                              | none =>
+                                  rw [hr1] at h
+                                  simp at h
+                              | some ra =>
+                                  cases hr2 : readPath p' (ys.map σ) with
+                                  | none =>
+                                      rw [hr1, hr2] at h
+                                      simp at h
+                                  | some rb =>
+                                      rw [hr1, hr2] at h
+                                      dsimp at h
+                                      by_cases hnotpar : (ra.start != rb.start || ra.finish != rb.finish) = true
+                                      · rw [if_pos hnotpar] at h
+                                        cases h
+                                      · rw [if_neg hnotpar] at h
+                                        obtain ⟨_, p0, _, hl0, _, apart, _, _⟩ := (edge_iff l r).mp he
+                                        have hp0 : p0 = p := Option.some.inj (hl0.symm.trans hl)
+                                        subst p0
+                                        have hσ1 : σ p.1 = aL := by simp [σ]
+                                        have hσ2 : σ p.2 = bL := by
+                                          have h21 : p.2 ≠ p.1 := fun e => apart e.symm
+                                          simp [σ, h21]
+                                        have hsep : σ p.1 ≠ σ p.2 := by rw [hσ1, hσ2]; exact hneab
+                                        have hrp : renamePair σ p = p' := by
+                                          simp only [renamePair, p', hσ1, hσ2]
+                                        have he' : accepts .edge (renameSheet σ l) (renameSheet σ r) = true :=
+                                          (rename_edge_iff he hl σ).mpr hsep
+                                        have hl' : (renameSheet σ l).edge = some p' := by
+                                          simp [renameSheet, hl, hrp]
+                                        have hpv_ren :
+                                            pathVerdict (renameSheet σ l) (renameSheet σ r) hist (xs.map σ) (ys.map σ) = ch := by
+                                          simp only [pathVerdict, he', hl', ↓reduceIte, hr1, hr2]
+                                          change (if (ra.start != rb.start || ra.finish != rb.finish) = true then 'r'
+                                            else if (hist && ra.crossings != rb.crossings) = true then 'd' else 'e') = ch
+                                          rw [if_neg hnotpar]
+                                          by_cases hdiff : (hist && ra.crossings != rb.crossings) = true
+                                          · rw [if_pos hdiff] at h ⊢
+                                            exact (Prod.mk.inj h).1
+                                          · rw [if_neg hdiff] at h ⊢
+                                            exact (Prod.mk.inj h).1
+                                        have hxs_end := checkStepDistinct_isEnd hxs_valid
+                                        have hys_end := checkStepDistinct_isEnd hys_valid
+                                        have hinv := verdict_invariant_under_rename he hl σ hsep hist xs ys hxs_end hys_end
+                                        refine ⟨rfl, p, aL, bL, rfl, h1, h2, htbl, hneab, ?_, ?_⟩
+                                        · exact hpv_ren.symm
+                                        · exact hpv_ren.symm.trans hinv
+
 #print axioms mapEnd_surjective
 #print axioms mapEnd_injective_iff
 #print axioms invEnd_left
@@ -717,5 +984,9 @@ theorem witness_38_to_aa_merge :
 #print axioms merging_rename_failure_diagnosis
 #print axioms witness_38_to_ab
 #print axioms witness_38_to_aa_merge
+#print axioms lookupRename_some_mem
+#print axioms checkStepDistinct_isEnd
+#print axioms checkStepDistinct_iff_readPath_isSome
+#print axioms diagnoseSubst_none_agrees_with_pathVerdict
 
 end WitnessedDifference.OmegaOneSubstitution

@@ -1,4 +1,5 @@
 import Aleph.«0.4.1.12.2.CycleQuotient»
+import Aleph.«0.4.0.0.0.CyclePeriod»
 
 /-!
 # Anchored cycle exactness
@@ -88,9 +89,30 @@ theorem same_circulation_iff_anchored_coset {n : Nat}
   · rintro ⟨tail, rfl⟩
     rw [cycleCirculation_add, finSum_anchored, Int.add_zero]
 
+/-- On `Fin 3`, `CycleQuotient.finSum` agrees with `CyclePeriod.period`. -/
+theorem finSum_eq_period (g : Aleph.CyclePeriod.C1) :
+    finSum g = Aleph.CyclePeriod.period g := by
+  show g ⟨0, by decide⟩ + (g ⟨1, by decide⟩ + (g ⟨2, by decide⟩ + 0)) =
+    g ⟨0, by decide⟩ + g ⟨1, by decide⟩ + g ⟨2, by decide⟩
+  omega
+
+/-- Exact cochains in `CyclePeriod` are precisely anchored cochains with a 2-edge tail. -/
+theorem cyclePeriod_isExact_iff_anchored (g : Aleph.CyclePeriod.C1) :
+    Aleph.CyclePeriod.IsExact g ↔ ∃ tail : Fin 2 → Int, g = anchored tail := by
+  rw [Aleph.CyclePeriod.exact_iff_period_zero, ← finSum_eq_period g,
+    zero_circulation_iff_anchored]
+
+/-- Every coboundary `CyclePeriod.d0 f` is an anchored cochain with a 2-edge tail. -/
+theorem cyclePeriod_d0_is_anchored (f : Aleph.CyclePeriod.C0) :
+    ∃ tail : Fin 2 → Int, Aleph.CyclePeriod.d0 f = anchored tail :=
+  (cyclePeriod_isExact_iff_anchored (Aleph.CyclePeriod.d0 f)).mp ⟨f, rfl⟩
+
 #print axioms finSum_anchored
 #print axioms zero_circulation_iff_anchored
 #print axioms same_circulation_iff_difference_anchored
 #print axioms same_circulation_iff_anchored_coset
+#print axioms finSum_eq_period
+#print axioms cyclePeriod_isExact_iff_anchored
+#print axioms cyclePeriod_d0_is_anchored
 
 end Aleph.AnchoredCycle

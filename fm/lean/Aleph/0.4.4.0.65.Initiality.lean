@@ -1,4 +1,5 @@
 import Aleph.«0.4.4.0.18.Constitution»
+import Aleph.«1.2.0.0.6.NoOutside»
 
 /-!
 # Aleph.«0.4.4.0.65.Initiality»
@@ -11,7 +12,7 @@ Terms are the hypotheses of each declaration.
 This module does not support an inference the source does not prove.
 One example in the source stays one example.
 The reading address is a filing address. It is not a parent, not a value of S(n), and not a dimension.
-`import Imported.GenesisDerivation.Derivation.NoOutside` does not resolve in this package. The declarations that needed it are not a proof of that missing target.
+`NoOutside` is supplied by `Aleph.«1.2.0.0.6.NoOutside»`.
 -/
 
 /- Imported so that this repository carries its own Lean evidence.

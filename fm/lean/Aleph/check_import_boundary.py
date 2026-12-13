@@ -62,7 +62,7 @@ def main():
         suffix = Path(*parts[:-1], parts[-1] + ".lean")
         return {root / suffix for root in roots} & files
 
-    external_math = FM / "Aleph" / "Math" / "AlephExternal"
+    external_math = FM / "Aleph" / "AlephExternal"
     seeds = {
         p for p in files
         if p == FM / "Aleph.lean"
