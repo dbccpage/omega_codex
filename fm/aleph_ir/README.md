@@ -1,0 +1,113 @@
+# aleph_ir — typed declaration IR and normal-form detector
+
+Implementation of Astra's `Aleph_IR_NF.md` design (MUSE-IR-001).
+AuthorityEffect: None. Sibling of `fm/aleph_llr/`; LLR functionality is
+preserved and interfaced, not replaced — the last-literal report checker
+remains the owner for the ordered data it certifies.
+
+Index a declaration by the operations and laws it supports. Preserve its
+elaborated expression as evidence. Ask which differences a proposed report
+loses, and whether any permitted use can expose the loss.
+
+## Pipeline
+
+1. **Inventory** (`aleph_ir/inventory.py`) — per-source revision, path,
+   git-blob + sha256 digest, package/module, pinned vs checked toolchain
+   (distinct fields; mismatch ⇒ unsupported), imports + import-closure
+   digest, compile/extraction status, missing/unsupported/unscanned.
+   Streaming walk, bounded batches, interrupt/resume idempotent,
+   changed digest invalidates. Designed for ~185k files; no full load.
+2. **Typed IR** (`lean/ExportIR.lean`, `aleph_ir/ir.py`) — elaborated
+   declarations from trusted same-version `.olean` shards: kind, qualified
+   identity, level params, full type/body trees, binder names+kinds in
+   separate fields (normalized tree erases them, pilot-compatible encoding),
+   de Bruijn indices, universes, constants/apps/projections/literals,
+   direct dependencies. Expression DAG interning (hash-consing) with
+   original trees retained and reconstructible. JSONL streaming.
+3. **Candidate detection** (`aleph_ir/detect.py`) — exact normalized-tree
+   matching, elaborated type bucketing, definitional-equality candidates
+   ranked for replay, 8 law patterns (classification, representative,
+   idempotence, readout preservation, reconstruction, transformation
+   descent, composition/binary transport, certificate validation) with
+   hypotheses/substitutions/universe/direction/domain restrictions recorded,
+   bounded alias expansion (whitelist, one level), typed subterm matching.
+   Hashes are indexes only; structural agreement requires full comparison.
+   Hot buckets emit a ranked prefix with `incomplete=true` and counts.
+   Incompatible laws are never joined on shape alone: join key is
+   (operation, substitution signature); violations raise `IncompatibleJoin`.
+4. **Lean verification** (`aleph_ir/verify.py`) — generated checks replayed
+   in batch (`Trial.lean`, per-attempt error attribution), survivors
+   recompiled clean (`Checked.lean`) with `#print axioms`. Ten classes:
+   exact-structural, kernel-definitional, proved-propositional,
+   proved-logical-iff, conditional, verified-separating-counterexample,
+   specialized-agreement, vacuous-no-promotion, kernel-checked-statement,
+   unresolved. Structural identity is recomputed from exported type/body
+   trees and universe counts. The caller's `same_body` hint is retained
+   as `claimed_same_body` and cannot establish structural identity.
+   A relation-specific class
+   requires the proved statement's shape to match the claimed edge
+   contract (Eq/Iff between the declarations, separating instance, or
+   conditional implication from exactly the recorded hypotheses);
+   otherwise the proof is kernel-checked-statement evidence and the edge
+   stays unresolved. **A failed `rfl` is unresolved, never
+   inequivalence.** `sorryAx` demotes to unresolved. Proof, owner and
+   axiom dependencies recorded per edge, plus `env_digest`: a labelled
+   *partial* replay fingerprint (compiler executable contents, transitive
+   artifact closure, cwd, `LEAN_PATH`), prohibited as a provenance
+   binding; gaps are listed in the environment manifest.
+5. **Obstruction + refinement** (`aleph_ir/obstruction.py`,
+   `aleph_ir/refine.py`) — finite search for pairs merged by a report but
+   separated by protected observation, reconstruction, transformation,
+   composition, or joint lawful-response intersection (three-way failure
+   pair tests miss). First reproducible counterexample per class, scope
+   recorded. Coarsest stable partition refinement, ≤ |X|−b₀ strict passes,
+   distinguishing operation sequence per split.
+6. **Persistent indexes** (`aleph_ir/index.py`) — SQLite (WAL) relations
+   `module_build`, `declaration`, `expr_node`, `law_candidate`,
+   `checked_edge`, `counterexample` (+ inventory). Versioned evidence,
+   incremental invalidation (stale retained, never deleted), bounded keyset
+   queries, dedup, transactional crash recovery, multiple owners per class
+   preserved. Schema v4 includes the axiom audit in edge identity and
+   refuses older databases for re-ingestion. Superseded evidence remains
+   historical and is excluded from current queries.
+   Sources are never deleted or rewritten.
+7. **Evaluation** (`aleph_ir/evaluate.py`) — name search vs normalized
+   tree vs typed law vs +Lean replay: coverage, candidates/query, verified
+   hits@10, missed bridges, false promotions, unresolved, time, storage.
+   Stale-toolchain evidence is flagged, never promoted.
+
+## Toolchain
+
+All verification in this implementation ran under **Lean 4.35.0**,
+labelled toolchain-upgraded against Astra's 4.33.0 pilot (per Jeremy's
+decision). Inventory records pinned and checked toolchains separately so
+4.33.0-pinned sources and 4.35.0-checked evidence stay distinct.
+Python 3.12, standard library only.
+
+## Run
+
+```sh
+cd fm/aleph_ir
+python3 -m unittest discover -s tests          # includes Lean replay tests
+python3 tests/run_regression.py                # pilot evidence checks
+python3 -m aleph_ir.detect decl.jsonl --mode cross --out detect.json
+python3 -m aleph_ir.index init --db ir.db
+python3 -m aleph_ir.index ingest --db ir.db decl.jsonl
+python3 -m aleph_ir.index query --db ir.db --limit 10
+lean --run lean/ExportIR.lean module.olean > decl.jsonl   # trusted, same-version artifacts only
+```
+
+Pilot reproduction (39 files) requires the omega_codex sources listed in
+the pilot `sources.json`; see IMPLEMENTATION_STATUS.md for measured
+results and the exact reproduction record.
+
+## Boundaries
+
+- Law hits are syntactic leads (`confidence="syntactic-lead"`), not verified
+  contracts. Promotion requires a replayable proof (positive edge) or a
+  replayable separating instance (negative edge).
+- Finite-search evidence has the scope of its enumeration.
+- No corpus-scale recall or performance claim. The 39-file pilot
+  concentrates on reports/compression and cannot estimate prevalence.
+- A direct equality licenses a claim about those expressions in the tested
+  environment. It does not authorize deleting a source or changing owners.

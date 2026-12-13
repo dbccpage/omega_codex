@@ -1,0 +1,1 @@
+{"evidence":"RFL","expected_toolchain":"4.35.0","left":"Adv.ToolchainMismatch.leftDef","note":"Recorded under the pilot toolchain; current checks run the toolchain-upgraded 4.35.0 label. Distinct evidence: recheck before promotion.","right":"Adv.ToolchainMismatch.rightDef","toolchain":"4.33.0"}
