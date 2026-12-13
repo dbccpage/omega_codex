@@ -1,10 +1,49 @@
-# Verification receipt — pieces 1–8 + review remediations
+# Verification receipt — pieces 1–9 + review remediations
 
 Base: `main` `cf80c893245e0de65906f4d519d406d766444569`
 (re-verified at remediation; reviewed head
 `218585ba6fe1259becd8275456cc7a305178956e`, branch unmoved
 before push). Additive under `fm/lean/Aleph/Discovery/Cogops/`
 only. AuthorityEffect: None.
+
+
+## Piece 9 (depth repair + fourth review)
+
+Fetch: 209 serialized get_file_contents at base cf80c893, no
+429 (one transient 503 retried). 67 rows: upgraded 31,
+corrected 7, fenced 35. Skipped large/binary listing-only:
+PDFs (090 sources, 200, 210), zips, transfer graph/map/claims
+(1.6MB/2.4MB/321KB), darkening prompts 169-417KB, 160
+disk-failure log, lean_verification.json 49364, findings.json
+68817. Archived receipts not rerun; verifier COG-009 not run.
+
+LggrVIII blob 2cc19f21 fully read (429590B, 6458 lines, 199
+decls, no imports/sorry); TeachingInterface blob a01084ca;
+Relation blob 27798fce owns CriterionRefines; Muse003 blob
+e673f8d7 stays ANA-005. None compiled piece9 (statement-level).
+
+Counts recomputed from files: theorems grep ^theorem 238 decls
+incl. 1 helper fin3_cases = 237 principal (Refine27 Priced20
+Handoff35 Warrant20 Stopping31 Darkening27 LpBell42 Carrier35
+principal/36 decls). Controls all 8 suites rerun exit 0:
+339,156 (priced146643 lp99947 warrant44077 stopping22068
+handoff15941 refine6492 darkening2802 carrier1186).
+Ledger 152 rows 14 cols 0 malformed IDs unique contiguous;
+relationship discovery-local36 extends30 joins28 owned19
+index13 not-ported-inst12 analytic6 empirical4 unverified3
+refuted1; verification supplied89 mixed53 kernel9 unchecked0
+(COG-009 now supplied). Discrepancies fixed: PLACEMENT 227
+overclaim, COG-145 stale 19 tally; inventory_depth free-text
+variants retained, labelled.
+
+R4 remediation evidence: checkers reject review example +
+18 unsupported-sense + 15 dimension + 14 type cases, <= both
+ways, 9000 malformed fuzz 0 exceptions; carrier enumeration
+0/1, 1/3, 1/3 lawful. Compile 8 modules x {4.33.0,4.35.0}
+16/16 PASS no warnings; new axioms identical both toolchains;
+pieces5-6 two footprints gain Classical.choice on 4.35.0.
+CI: pre-existing at base (tree evidence pieces1-8), not
+repaired, equivalence to re-establish at promotion.
 
 ## Piece 8 (carrier/transport + 080 residue)
 

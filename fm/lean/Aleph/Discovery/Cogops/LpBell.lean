@@ -349,21 +349,27 @@ theorem checkCert_sound {m n : Nat} {A : Fin m → Fin n → Rat}
     (fun j hj => ratLeB_sound (hcol j hj))
     hgap x' hx' hrow'
 
-/-- Positive detection, kernel side: a perturbed certificate
-    (dual objective strictly below primal) is refused — the
-    checker's equality conjuncts cannot both hold. -/
+/-- Positive detection, kernel side: any certificate whose primal
+    and dual objectives differ (`c·x ≠ b·y`, either direction) is
+    refused — the checker's two objective conjuncts
+    (`b·y ≤ c·x` and `c·x ≤ b·y`) cannot both hold.  (Fourth
+    review R4-04: the earlier form assumed only `c·x < b·y` while
+    its docstring described the opposite direction, dual objective
+    strictly below primal; the `≠` form covers both and the
+    direction confusion with it.) -/
 theorem checkCert_refuses_gap {m n : Nat} {A : Fin m → Fin n → Rat}
     {b : Fin m → Rat} {c : Fin n → Rat} {x : Fin n → Rat}
     {y : Fin m → Rat}
     (hgap : sumRat (List.finRange n) (fun j => c j * x j)
-      < sumRat (List.finRange m) (fun i => y i * b i)) :
+      ≠ sumRat (List.finRange m) (fun i => y i * b i)) :
     checkCert A b c x y = false := by
   by_cases h : checkCert A b c x y = true
   · exfalso
     unfold checkCert at h
     simp only [Bool.and_eq_true] at h
-    have hle := ratLeB_sound h.1.2
-    grind
+    have hle₁ := ratLeB_sound h.1.2
+    have hle₂ := ratLeB_sound h.2
+    exact hgap (by grind)
   · cases hc : checkCert A b c x y with
     | false => rfl
     | true => exact absurd hc h

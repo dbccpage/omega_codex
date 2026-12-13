@@ -1,4 +1,4 @@
-# Discovery/Cogops — pieces 1–8 + review remediations
+# Discovery/Cogops — pieces 1–9 + review remediations
 
 Piece-by-piece expansion of `fm/lean/Aleph/Discovery/` from
 `atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/`, staged entirely
@@ -30,7 +30,7 @@ Nothing here identifies with a canonical two-rule calculus or an
 S^n promotion. Standalone restatements stay fenced Discovery-local
 pending statement-level diff against owners and Jeremy's review.
 
-## What pieces 1–8 deliver
+## What pieces 1–9 deliver
 
 - `CLAIM_LEDGER.tsv` — 152 rows, all 58 dirs + 9 top files + 8 built
   slices (COG-145–152; COG-152 carrier/transport residue). Relationship and verification are separate columns;
@@ -231,3 +231,49 @@ python3 controls_carrier_transport.py
 Next: carrier/transport; depth repair incl.
 `TeachingInterface`; promotion pass (Jeremy's call). Full order
 in `PLACEMENT_MAP.md`.
+
+## Piece 9 (depth repair + fourth-review remediation, final pre-promotion)
+
+Depth repair: 209 serialized fetches at base `cf80c893`, no 429.
+67 partial rows examined: **upgraded 31, corrected 7, fenced 35**.
+COG-009 verifier fetched/corrected (009->100, 010->110; archived
+axiom-name check only; not run), relationship unverified-lead ->
+discovery-local. Unverified-lead now 3 (COG-060/076/081, fenced
+with reasons). Corrections: 120 editions/0.2 second edition; 150
+no DAG file; 160 all 7 Bell releases, census supplied, v0.7.1
+Thm8 correction; 180 broader than RSI example (T_glue withdrawn,
+native-gateway 3687/3 not full pass); 210 first_draft is a
+different reading; COG-032 stale fence. Large/binary listing-only
+sized in VERIFICATION.
+
+Owners: `LggrVIII` fully recovered (199 decls, blob 2cc19f21;
+107/142 fixture tail, names not owners; optional stopping =
+2-step fair-tree conservation only, no martingale/regret).
+`TeachingInterface` recovered (19 decls); does not own 228
+span/rank. Criterion order owned in Aleph proper:
+`Aleph.Relation.CriterionRefines/infCriterion/supCriterion`;
+`CriterionLE` stays ANA-005; G5 closed as absence.
+227/232 writer-communication: classified, **no build** —
+necessity owned by profile counting, non-definitional parts need
+docket/hold-vs-write semantics absent from stage; fetch 227
+definitions before building.
+
+Fourth review (head 290a8165) remediation, all findings verified,
+none refuted: R4-01 LP checkers fail-closed (dimensions, senses
+incl. correct `<=`, exact int/Fraction types; review example
+rejected; 9000-call malformed fuzz, 0 exceptions). R4-02
+structured `Presentation`/`Iso`/`Rigid`, `structured_iso_unique`
++ exists form; Fin3 order + directed path rigid, directed cycle
+non-rigid, (Z,S) non-rigid, (Z,S,0) rigid (finite analogues
+labelled + infinite Int proved). R4-03 image op-preservation
+antecedent explicit. R4-04 `checkCert_refuses_gap` generalized
+c.x != b.y. R4-05 candidate-map enumeration replaces kerLE
+sanity. P3 Fin2/Fin3 docs fixed. All 8 modules compile pinned
+4.33.0 and 4.35.0 (16/16); pieces 5-6 axiom footprints gain
+Classical.choice on 4.35.0 (pre-existing, fenced).
+
+**Final totals recomputed: 237 theorems, 339,156 controls,
+ledger 152 rows/14 cols/0 malformed.** Queue: promotion only
+(Jeremy's call) — see PLACEMENT_MAP checklist. Review
+recommendation noted: close Discovery PR before further modules;
+next canonical ownership/integration, merge Jeremy's.

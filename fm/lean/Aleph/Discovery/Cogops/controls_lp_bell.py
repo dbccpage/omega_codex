@@ -312,23 +312,127 @@ def simplex_solve(c, A, b, senses, budget=10000):
 # calls neither solver nor the linear-algebra helpers above)
 # ---------------------------------------------------------------------------
 
+SUPPORTED_SENSES = (">=", "<=", "=")
+
+
+def _is_seq(v):
+    return isinstance(v, (list, tuple))
+
+
+def _coerce_vec(v, name):
+    """(exact vector, []) or (None, [reason]).  Fail-closed: only
+    list/tuple of int (not bool) / Fraction entries is accepted;
+    float, bool, str, Decimal, complex, None, generators, ... are
+    refused before any evaluation."""
+    if not _is_seq(v):
+        return None, ["%s is not a list/tuple vector" % name]
+    try:
+        return vec(v), []
+    except TypeError as exc:
+        return None, ["%s has a non-exact entry: %s" % (name, exc)]
+
+
+def _coerce_mat(A):
+    """(exact matrix, []) or (None, [reason]); rows must all be
+    list/tuple vectors of one common length (checked by caller
+    against the problem dimension where one is known)."""
+    if not _is_seq(A):
+        return None, ["A is not a list/tuple of rows"]
+    rows = []
+    for i, row in enumerate(A):
+        r, reasons = _coerce_vec(row, "A[%d]" % i)
+        if reasons:
+            return None, reasons
+        rows.append(r)
+    return rows, []
+
+
+def _validate_senses(senses, m):
+    """[] iff senses is a list/tuple of length m over SUPPORTED_SENSES.
+    Anything else (including "<", ">", "==", "", None, a bare string)
+    is refused: an unrecognised sense must never be silently ignored
+    (fourth review R4-01: senses=["<="] was dropped by check_ray and
+    a bounded LP was certified unbounded)."""
+    if not _is_seq(senses):
+        return ["senses is not a list/tuple"]
+    if len(senses) != m:
+        return ["dimension mismatch: len(senses)=%d, rows=%d"
+                % (len(senses), m)]
+    bad = [s for s in senses if s not in SUPPORTED_SENSES]
+    if bad:
+        return ["unsupported sense(s) %r; supported: %s"
+                % (bad, ", ".join(SUPPORTED_SENSES))]
+    return []
+
+
+def _validate_common(A, b, senses, n):
+    """Validate (A, b, senses) against column count n (None = infer
+    from A's rows, requiring them mutually consistent).  Returns
+    (A_exact, b_exact, reasons); evaluation may proceed only when
+    reasons is empty.  Dimensions, senses, and exact types are all
+    checked here, before any arithmetic on the values."""
+    if not _is_seq(A):
+        return None, None, ["A is not a list/tuple of rows"]
+    if not _is_seq(b):
+        return None, None, ["b is not a list/tuple vector"]
+    m = len(A)
+    if len(b) != m:
+        return None, None, ["dimension mismatch: len(b)=%d, rows=%d"
+                            % (len(b), m)]
+    reasons = _validate_senses(senses, m)
+    if reasons:
+        return None, None, reasons
+    A_exact, reasons = _coerce_mat(A)
+    if reasons:
+        return None, None, reasons
+    widths = {len(row) for row in A_exact}
+    if len(widths) > 1:
+        return None, None, ["row length mismatch: widths %s"
+                            % sorted(widths)]
+    if n is not None and widths and widths != {n}:
+        return None, None, ["row length mismatch: width %s, n=%d"
+                            % (sorted(widths), n)]
+    b_exact, reasons = _coerce_vec(b, "b")
+    if reasons:
+        return None, None, reasons
+    return A_exact, b_exact, []
+
+
 def check_certificate(c, A, b, senses, x, y):
     """Verify (x, y) certifies optimality. Returns (ok, reasons).
 
-    Checks, all exact: dimensions; x >= 0; each primal row sense;
-    y_i >= 0 on ">=" rows; (A^T y)_j <= c_j for all j; b.y == c.x.
-    Weak duality then gives optimality; no solver output is trusted.
+    Primal: min c.x s.t. A_i.x sense_i b_i, x >= 0, with senses in
+    {">=", "<=", "="} (the solver emits only ">=" / "="; "<=" is
+    supported here correctly rather than ignored or refused).
+    Checks, all exact and fail-closed (dimensions, supported
+    senses, and int/Fraction entry types are validated before any
+    evaluation; malformed input is refused, never raised on):
+    x >= 0; each primal row sense; dual sign y_i >= 0 on ">=" rows,
+    y_i <= 0 on "<=" rows, y_i free on "=" rows; (A^T y)_j <= c_j
+    for all j; b.y == c.x.  Weak duality then gives optimality;
+    no solver output is trusted.
     """
+    for name, v in (("c", c), ("x", x), ("y", y)):
+        if not _is_seq(v):
+            return (False, ["%s is not a list/tuple vector" % name])
+    n = len(c)
+    if len(x) != n:
+        return (False, ["dimension mismatch: len(x)=%d, len(c)=%d"
+                        % (len(x), n)])
+    if _is_seq(A) and len(y) != len(A):
+        return (False, ["dimension mismatch: len(y)=%d, rows=%d"
+                        % (len(y), len(A))])
+    A, b, reasons = _validate_common(A, b, senses, n)
+    if reasons:
+        return (False, reasons)
+    m = len(A)
+    coerced = {}
+    for name, v in (("c", c), ("x", x), ("y", y)):
+        coerced[name], reasons = _coerce_vec(v, name)
+        if reasons:
+            return (False, reasons)
+    c, x, y = coerced["c"], coerced["x"], coerced["y"]
     reasons = []
-    n, m = len(c), len(A)
-    if len(x) != n or len(y) != m or len(b) != m or len(senses) != m:
-        return (False, ["dimension mismatch"])
-    if any(len(A[i]) != n for i in range(m)):
-        return (False, ["row length mismatch"])
-    try:
-        c, A, b, x, y = vec(c), mat(A), vec(b), vec(x), vec(y)
-    except TypeError as exc:
-        return (False, ["non-exact entry: %s" % exc])
     for j in range(n):
         if x[j] < 0:
             reasons.append("x[%d] < 0" % j)
@@ -337,11 +441,16 @@ def check_certificate(c, A, b, senses, x, y):
         if senses[i] == ">=" and lhs < b[i]:
             reasons.append("primal row %d violated: %s < %s"
                            % (i, fmt(lhs), fmt(b[i])))
+        if senses[i] == "<=" and lhs > b[i]:
+            reasons.append("primal row %d violated: %s > %s"
+                           % (i, fmt(lhs), fmt(b[i])))
         if senses[i] == "=" and lhs != b[i]:
             reasons.append("primal equality row %d violated: %s != %s"
                            % (i, fmt(lhs), fmt(b[i])))
         if senses[i] == ">=" and y[i] < 0:
             reasons.append("y[%d] < 0 on a >= row" % i)
+        if senses[i] == "<=" and y[i] > 0:
+            reasons.append("y[%d] > 0 on a <= row" % i)
     for j in range(n):
         lhs = sum(A[i][j] * y[i] for i in range(m))
         if lhs > c[j]:
@@ -356,18 +465,32 @@ def check_certificate(c, A, b, senses, x, y):
 
 
 def check_farkas(A, b, senses, y):
-    """Verify infeasibility certificate: y_i>=0 on >= rows,
-    A^T y <= 0, b.y > 0. (Then any primal-feasible x would give
-    0 >= (A^T y).x = y.(A x) >= y.b > 0, contradiction.)"""
-    reasons = []
+    """Verify infeasibility certificate: y_i >= 0 on ">=" rows,
+    y_i <= 0 on "<=" rows, y_i free on "=" rows, A^T y <= 0,
+    b.y > 0. (Then any primal-feasible x >= 0 would give
+    0 >= (A^T y).x = y.(A x) >= y.b > 0, contradiction; the middle
+    inequality uses exactly the sign convention above.)
+    Fail-closed: dimensions, supported senses, and int/Fraction
+    entry types are validated before any evaluation."""
+    if not _is_seq(y):
+        return (False, ["y is not a list/tuple vector"])
+    if _is_seq(A) and len(y) != len(A):
+        return (False, ["dimension mismatch: len(y)=%d, rows=%d"
+                        % (len(y), len(A))])
+    A, b, reasons = _validate_common(A, b, senses, None)
+    if reasons:
+        return (False, reasons)
+    y, reasons = _coerce_vec(y, "y")
+    if reasons:
+        return (False, reasons)
     m = len(A)
     n = len(A[0]) if m else 0
-    if len(y) != m:
-        return (False, ["dimension mismatch"])
-    A, b, y = mat(A), vec(b), vec(y)
+    reasons = []
     for i in range(m):
         if senses[i] == ">=" and y[i] < 0:
             reasons.append("y[%d] < 0 on a >= row" % i)
+        if senses[i] == "<=" and y[i] > 0:
+            reasons.append("y[%d] > 0 on a <= row" % i)
     for j in range(n):
         lhs = sum(A[i][j] * y[i] for i in range(m))
         if lhs > 0:
@@ -379,11 +502,29 @@ def check_farkas(A, b, senses, y):
 
 
 def check_ray(c, A, b, senses, x0, d):
-    """Verify unboundedness certificate: x0 primal feasible, d >= 0,
-    A_i.d >= 0 on >= rows, = 0 on = rows, c.d < 0."""
+    """Verify unboundedness certificate: x0 primal feasible
+    (x0 >= 0 and each row sense), d >= 0, A_i.d >= 0 on ">=" rows,
+    A_i.d <= 0 on "<=" rows, A_i.d = 0 on "=" rows, c.d < 0.
+    Fail-closed: dimensions, supported senses, and int/Fraction
+    entry types are validated before any evaluation."""
+    for name, v in (("c", c), ("x0", x0), ("d", d)):
+        if not _is_seq(v):
+            return (False, ["%s is not a list/tuple vector" % name])
+    n = len(c)
+    if len(x0) != n or len(d) != n:
+        return (False, ["dimension mismatch: len(c)=%d, len(x0)=%d, "
+                        "len(d)=%d" % (n, len(x0), len(d))])
+    A, b, reasons = _validate_common(A, b, senses, n)
+    if reasons:
+        return (False, reasons)
+    coerced = {}
+    for name, v in (("c", c), ("x0", x0), ("d", d)):
+        coerced[name], reasons = _coerce_vec(v, name)
+        if reasons:
+            return (False, reasons)
+    c, x0, d = coerced["c"], coerced["x0"], coerced["d"]
+    m = len(A)
     reasons = []
-    n, m = len(c), len(A)
-    c, A, b, x0, d = vec(c), mat(A), vec(b), vec(x0), vec(d)
     if any(t < 0 for t in x0):
         reasons.append("x0 has negative entry")
     if any(t < 0 for t in d):
@@ -393,10 +534,14 @@ def check_ray(c, A, b, senses, x0, d):
         lhsd = sum(A[i][j] * d[j] for j in range(n))
         if senses[i] == ">=" and lhs0 < b[i]:
             reasons.append("x0 violates row %d" % i)
+        if senses[i] == "<=" and lhs0 > b[i]:
+            reasons.append("x0 violates row %d" % i)
         if senses[i] == "=" and lhs0 != b[i]:
             reasons.append("x0 violates equality row %d" % i)
         if senses[i] == ">=" and lhsd < 0:
             reasons.append("ray decreases row %d" % i)
+        if senses[i] == "<=" and lhsd > 0:
+            reasons.append("ray increases row %d" % i)
         if senses[i] == "=" and lhsd != 0:
             reasons.append("ray moves equality row %d" % i)
     if sum(c[j] * d[j] for j in range(n)) >= 0:
@@ -664,6 +809,121 @@ r5 = simplex_solve([1, 1], [[1, 1], [1, 1]], [1, 1], [">=", ">="])
 ok, why = check_certificate([1, 1], [[1, 1], [1, 1]], [1, 1],
                             [">=", ">="], r5["x"], r5["y"])
 check("witness", r5["value"] == 1 and ok, f"duplicate-row LP {why}")
+
+# fail-closed checker controls (fourth review R4-01): an unrecognised
+# sense must never be silently ignored, "<=" is handled correctly
+# (dual sign y<=0, ray A.d<=0), and dimensions / exact entry types
+# are validated before evaluation in ALL THREE checkers.  The solver
+# emits only ">=" / "=" (assert in simplex_solve); "<=" acceptance
+# below is checker-side correctness, not a solver claim.
+# Exact review example: bounded min -x s.t. x>=0, x<=0 was certified
+# unbounded by check_ray([-1], [[1]], [0], ["<="], [0], [1]).
+ok, why = check_ray([-1], [[1]], [0], ["<="], [0], [1])
+check("witness", not ok, f"R4-01 review example rejected {why}")
+ok, why = check_ray([-1], [[1], [1]], [0, 0], [">=", "<="], [0], [1])
+check("witness", not ok, f"R4-01 review example, x>=0 explicit {why}")
+# "<=" handled correctly, positive detection both ways:
+# min -x s.t. x<=1, x>=0: optimum x=1, dual y=-1 (sign y<=0).
+ok, why = check_certificate([-1], [[1]], [1], ["<="], [1], [-1])
+check("witness", ok, f"<= certificate accepted {why}")
+ok, _ = check_certificate([-1], [[1]], [1], ["<="], [1], [1])
+check("witness", not ok, "<= certificate, wrong dual sign rejected")
+ok, _ = check_certificate([0], [[1]], [0], ["<="], [5], [0])
+check("witness", not ok, "<= primal violation rejected (was ignored)")
+# Farkas: x<=0 and x>=1 infeasible, y=(-1, 1); sign-flip rejected.
+ok, why = check_farkas([[1], [1]], [0, 1], ["<=", ">="], [-1, 1])
+check("witness", ok, f"<= Farkas accepted {why}")
+ok, _ = check_farkas([[1], [1]], [0, 1], ["<=", ">="], [1, -1])
+check("witness", not ok, "<= Farkas, wrong signs rejected")
+# Ray: min -x s.t. -x<=0 is genuinely unbounded, d=1, A.d=-1<=0.
+ok, why = check_ray([-1], [[-1]], [0], ["<="], [0], [1])
+check("witness", ok, f"<= ray accepted {why}")
+ok, _ = check_ray([-1], [[-1]], [0], ["<="], [-1], [1])
+check("witness", not ok, "<= ray, infeasible base rejected")
+# Unsupported senses refused by every checker, on otherwise-valid
+# certificates (ignoring the sense would have accepted each one).
+for bad_sense in ["<", ">", "==", "", None, 1]:
+    ok, _ = check_certificate([1], [[1]], [1], [bad_sense], [1], [1])
+    check("finite-exhaustive", not ok,
+          f"certificate refuses sense {bad_sense!r}")
+    ok, _ = check_farkas([[1], [-1]], [2, -1], [bad_sense, ">="], [1, 1])
+    check("finite-exhaustive", not ok,
+          f"Farkas refuses sense {bad_sense!r}")
+    ok, _ = check_ray([-1], [[1]], [1], [bad_sense], [1], [1])
+    check("finite-exhaustive", not ok,
+          f"ray refuses sense {bad_sense!r}")
+# Dimension mismatches refused by every checker (no exception).
+dim_cases = [
+    ("cert x short", lambda: check_certificate(
+        [1, 1], [[1, 1]], [1], [">="], [1], [1])),
+    ("cert y short", lambda: check_certificate(
+        [1], [[1], [1]], [1, 1], [">=", ">="], [1], [1])),
+    ("cert b short", lambda: check_certificate(
+        [1], [[1], [1]], [1], [">=", ">="], [1], [1, 0])),
+    ("cert senses short", lambda: check_certificate(
+        [1], [[1], [1]], [1, 1], [">="], [1], [1, 0])),
+    ("cert row narrow", lambda: check_certificate(
+        [1, 1], [[1]], [1], [">="], [1, 0], [1])),
+    ("cert row wide", lambda: check_certificate(
+        [1], [[1, 1]], [1], [">="], [1], [1])),
+    ("farkas b short", lambda: check_farkas(
+        [[1], [-1]], [2], [">=", ">="], [1, 1])),
+    ("farkas senses short", lambda: check_farkas(
+        [[1], [-1]], [2, -1], [">="], [1, 1])),
+    ("farkas y short", lambda: check_farkas(
+        [[1], [-1]], [2, -1], [">=", ">="], [1])),
+    ("farkas ragged rows", lambda: check_farkas(
+        [[1], [-1, 0]], [2, -1], [">=", ">="], [1, 1])),
+    ("ray x0 short", lambda: check_ray(
+        [-1, 0], [[1, 0]], [1], [">="], [1], [1, 0])),
+    ("ray d short", lambda: check_ray(
+        [-1, 0], [[1, 0]], [1], [">="], [1, 0], [1])),
+    ("ray row narrow", lambda: check_ray(
+        [-1, 0], [[1]], [1], [">="], [1, 0], [1, 0])),
+    ("ray senses long", lambda: check_ray(
+        [-1], [[1]], [1], [">=", ">="], [1], [1])),
+    ("ray b long", lambda: check_ray(
+        [-1], [[1]], [1, 1], [">="], [1], [1])),
+]
+for label, thunk in dim_cases:
+    ok, _ = thunk()
+    check("finite-exhaustive", not ok, f"dimension refusal: {label}")
+# Non-exact entry types refused by every checker, on otherwise-valid
+# certificates (float even when integral, bool, str, None, complex),
+# and non-sequence containers refused rather than raised on.
+type_cases = [
+    ("cert c float", lambda: check_certificate(
+        [1.0], [[1]], [1], [">="], [1], [1])),
+    ("cert A bool", lambda: check_certificate(
+        [1], [[True]], [1], [">="], [1], [1])),
+    ("cert x float", lambda: check_certificate(
+        [1], [[1]], [1], [">="], [1.0], [1])),
+    ("cert y str", lambda: check_certificate(
+        [1], [[1]], [1], [">="], [1], ["1"])),
+    ("cert c not a vector", lambda: check_certificate(
+        1, [[1]], [1], [">="], [1], [1])),
+    ("cert senses bare string", lambda: check_certificate(
+        [1], [[1]], [1], ">=", [1], [1])),
+    ("farkas A float", lambda: check_farkas(
+        [[1.0], [-1]], [2, -1], [">=", ">="], [1, 1])),
+    ("farkas y bool", lambda: check_farkas(
+        [[1], [-1]], [2, -1], [">=", ">="], [True, 1])),
+    ("farkas b None", lambda: check_farkas(
+        [[1], [-1]], [2, None], [">=", ">="], [1, 1])),
+    ("farkas A not rows", lambda: check_farkas(
+        1, [2], [">="], [1])),
+    ("ray d float", lambda: check_ray(
+        [-1], [[1]], [1], [">="], [1], [1.0])),
+    ("ray c complex", lambda: check_ray(
+        [complex(-1, 0)], [[1]], [1], [">="], [1], [1])),
+    ("ray x0 None entry", lambda: check_ray(
+        [-1], [[1]], [1], [">="], [None], [1])),
+    ("ray d not a vector", lambda: check_ray(
+        [-1], [[1]], [1], [">="], [1], 1)),
+]
+for label, thunk in type_cases:
+    ok, _ = thunk()
+    check("finite-exhaustive", not ok, f"non-exact refusal: {label}")
 
 # random cross-check: vertex enumeration vs simplex, all certified
 rng = random.Random(20261213)

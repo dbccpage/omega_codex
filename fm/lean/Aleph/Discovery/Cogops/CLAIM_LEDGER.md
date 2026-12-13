@@ -121,3 +121,13 @@ recomputing it; manuscript estates were not rerun.
     Rat certificate soundness. Deterministic PR win count is
     1 or 3, not always 3. Analytic halves (strong duality,
     integral, Tsirelson, quantum, censuses) remain supplied.
+
+## Piece 9
+
+152 rows unchanged count; depth upgraded 31, corrected 7,
+fenced 35; unverified-lead 4->3 (COG-009 discovery-local
+supplied); unchecked 1->0. Relationship: discovery-local 36,
+extends 30, joins 28, owned-duplicate 19, index-only 13,
+not-ported-institutional 12, analytic-term 6, empirical 4,
+unverified-lead 3, refuted 1. Candidate 7 structured rigidity
+landed piece9 (R4-02); Candidate 6 still proposed/open.

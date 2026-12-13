@@ -39,7 +39,16 @@
   kernel necessity, acceptance blocking, image-level insufficiency;
   alignment-as-data characterization of permuted channels; general
   no-universal-interpretation from disagreement; rigid-bridge
-  uniqueness (080 Candidate 7, proposed in manuscript); general
+  uniqueness (080 Candidate 7, proposed in manuscript) in bare-type
+  form and, after fourth-review R4-02, in structured-presentation
+  form (`Presentation`/`Iso`/`Rigid`: relation + unary operation +
+  distinguished predicate preservation, `Aut(A) = {id}` plus a
+  structured isomorphism gives a unique one; three-element linear
+  order and directed path rigid, directed cycle and cyclic
+  successor non-rigid, distinguished-zero successor rigid, with
+  finite `Fin 3` successor analogues labelled as such and the
+  infinite `(ℤ, S)` / `(ℤ, S, 0)` versions proved on `Int`);
+  general
   input-insufficiency of kernel inclusion from one side / misaligned
   reports (080 Candidate 5 generalized off Fin 3).
 
@@ -330,20 +339,31 @@ theorem same_kernel_acceptance_blocks :
   exact acceptance_blocks_general () trivial (fun y h => h)
 
 /-- **Image-level conditions are insufficient** (Candidate 11 refuted
-    form, manuscript fixture restated): kernel inclusion and
-    acceptance monotonicity on the image of `interp` hold, yet no
-    lawful transport exists, because preservation quantifies over
-    every semantic element — the sender accepts `true`, which no
-    inscription denotes.  Corrected global-extension criterion open. -/
+    form, manuscript fixture restated): kernel inclusion, acceptance
+    monotonicity on the image of `interp`, and operation
+    preservation on the image of `interp` (the would-be transport
+    `interp_H e ↦ interp_A e` respects `op` whenever the sender's
+    operation on denoted elements lands on a denoted element) all
+    hold, yet no lawful transport exists, because preservation
+    quantifies over every semantic element — the sender accepts
+    `true`, which no inscription denotes.  Corrected
+    global-extension criterion open.  (Fourth review R4-03: the
+    image-level operation-preservation antecedent is explicit here;
+    it was previously absent, so the refuted criterion was weaker
+    than the Candidate 11 form it names.) -/
 theorem image_conditions_insufficient :
     ∃ (KH KA : CarrierG Unit),
       KerLE KH.interp KA.interp ∧
       (∀ e, KH.accept (KH.interp e) → KA.accept (KA.interp e)) ∧
+      (∀ e₁ e₂ e₃, KH.op (KH.interp e₁) (KH.interp e₂) = KH.interp e₃ →
+        KA.op (KA.interp e₁) (KA.interp e₂) = KA.interp e₃) ∧
       ¬ Nonempty (LawfulTransportG KH KA) := by
   refine ⟨⟨Bool, fun _ => false, fun _ _ => false, fun x => x = true⟩,
     ⟨Unit, fun _ => (), fun _ _ => (), fun _ => False⟩,
-    fun _ _ _ => rfl, ?_, ?_⟩
+    fun _ _ _ => rfl, ?_, ?_, ?_⟩
   · intro e h; cases h
+  · intro e₁ e₂ e₃ _
+    rfl
   · exact acceptance_blocks_general true rfl (fun y h => h)
 
 /-! ## Alignment as data: permuted channels characterized -/
@@ -371,8 +391,9 @@ theorem aligned_channel_repairs_general {S A B : Type}
     KerLE (fun s => (QB s, QA s)) QA :=
   (permuted_channel_repairs_iff QA QB id).2 (fun _ _ _ hτ => hτ)
 
-/-- Misalignment can fail, minimal form: swap on Fin 2 destroys
-    repair of the identity report by a constant companion. -/
+/-- Misalignment can fail: swap of `0` and `2` on Fin 3 (the carrier
+    as stated; not claimed minimal) destroys repair of the
+    identity report by a constant companion. -/
 theorem misaligned_channel_can_fail :
     ¬ KerLE (fun s : Fin 3 => (false,
         decide ((if s = 0 then (2 : Fin 3) else if s = 2 then 0 else 1) = 2)))
@@ -403,18 +424,31 @@ theorem selection_suffices_general {K E M : Type}
     ∃ f : E → M, ∀ e, f e = interp (select e) e :=
   ⟨fun e => interp (select e) e, fun _ => rfl⟩
 
+/-- Case split on `Fin 3` (helper for the structured examples
+    and the misaligned-reports witness below). -/
+theorem fin3_cases (s : Fin 3) : s = 0 ∨ s = 1 ∨ s = 2 := by
+  have h : ∀ s : Fin 3, s = 0 ∨ s = 1 ∨ s = 2 := by decide
+  exact h s
+
 /-! ## Candidate 7 rigid bridge (proposed in 080; proved here) -/
 
-/-- **Rigid bridge uniqueness**: if `A` is rigid (only identity
-    self-equivalence), any two equivalences `A ≃ B` agree.  Rigidity
-    of `A` alone suffices; no hypothesis on `B`.  Candidate 7 was
-    proposed-only in the manuscript. -/
+/-- Bare-type bijection (no structure preserved).  Retained as the
+    elementary core of the rigid-bridge argument; Candidate 7's
+    rigidity is about structured presentations, for which see
+    `Presentation`/`Iso`/`Rigid` below (fourth review R4-02). -/
 structure Bijection (A B : Type) where
   toFun : A → B
   invFun : B → A
   left_inv : ∀ a, invFun (toFun a) = a
   right_inv : ∀ b, toFun (invFun b) = b
 
+/-- **Rigid bridge uniqueness, bare-type form**: if `A` is rigid
+    (only identity self-bijection), any two bijections `A ≃ B`
+    agree pointwise.  Rigidity of `A` alone suffices; no
+    hypothesis on `B`.  Candidate 7 was proposed-only in the
+    manuscript.  Fence: bare-type rigidity forces `|A| ≤ 1`, so
+    this lemma alone does not express Candidate 7 for structured
+    presentations; `structured_iso_unique` below is that form. -/
 theorem rigid_bridge_unique {A B : Type}
     (hA : ∀ f : Bijection A A, ∀ a, f.toFun a = a)
     (e₁ e₂ : Bijection A B) : ∀ a, e₁.toFun a = e₂.toFun a := by
@@ -425,6 +459,411 @@ theorem rigid_bridge_unique {A B : Type}
     fun x => by rw [e₁.right_inv, e₂.left_inv]⟩ a
   have := congrArg e₂.toFun h
   rwa [e₂.right_inv] at this
+
+/-! ### Candidate 7, structured form (fourth review R4-02)
+
+    The bare-type lemma above does not by itself express
+    Candidate 7: rigidity is a property of a structured
+    presentation (a linear order, a directed graph, a successor
+    structure), not of a bare carrier type, whose only
+    self-bijections being the identity would force the carrier
+    to have at most one element.  The structured form follows. -/
+
+/-- A structured presentation: carrier type with a binary relation,
+    a unary operation, and a distinguished predicate (unary
+    relation).  Signature components not used by an example are set
+    to the trivial structure (`False` relation/predicate, identity
+    operation), so e.g. a linear order, a directed graph, and a
+    successor structure with or without a distinguished zero are
+    all presentations in one signature. -/
+structure Presentation where
+  carrier : Type
+  rel : carrier → carrier → Prop
+  op : carrier → carrier
+  distinguished : carrier → Prop
+
+/-- Isomorphism of structured presentations: a bijection preserving
+    the relation and the distinguished predicate in both directions
+    and commuting with the operation.  This is the Candidate 7
+    notion: unlike the bare-type `Bijection` above, an `Iso` must
+    preserve the structure that makes a presentation rigid or not. -/
+structure Iso (A B : Presentation) where
+  toFun : A.carrier → B.carrier
+  invFun : B.carrier → A.carrier
+  left_inv : ∀ a, invFun (toFun a) = a
+  right_inv : ∀ b, toFun (invFun b) = b
+  preserves_rel : ∀ x y, B.rel (toFun x) (toFun y) ↔ A.rel x y
+  preserves_op : ∀ x, B.op (toFun x) = toFun (A.op x)
+  preserves_distinguished :
+    ∀ x, B.distinguished (toFun x) ↔ A.distinguished x
+
+/-- Rigidity of a structured presentation: every structured
+    automorphism is the identity (pointwise).  `Aut(A) = {id}` in
+    pointwise form; `structured_iso_unique` upgrades to equality
+    of isomorphisms. -/
+def Rigid (A : Presentation) : Prop :=
+  ∀ f : Iso A A, ∀ a, f.toFun a = a
+
+def Iso.refl (A : Presentation) : Iso A A where
+  toFun := id
+  invFun := id
+  left_inv := fun _ => rfl
+  right_inv := fun _ => rfl
+  preserves_rel := fun _ _ => Iff.rfl
+  preserves_op := fun _ => rfl
+  preserves_distinguished := fun _ => Iff.rfl
+
+def Iso.symm {A B : Presentation} (f : Iso A B) : Iso B A where
+  toFun := f.invFun
+  invFun := f.toFun
+  left_inv := f.right_inv
+  right_inv := f.left_inv
+  preserves_rel := by
+    intro x y
+    constructor
+    · intro h
+      have h' := (f.preserves_rel (f.invFun x) (f.invFun y)).2 h
+      rwa [f.right_inv, f.right_inv] at h'
+    · intro h
+      exact (f.preserves_rel (f.invFun x) (f.invFun y)).1
+        (by rwa [f.right_inv, f.right_inv])
+  preserves_op := by
+    intro x
+    have h := f.preserves_op (f.invFun x)
+    rw [f.right_inv] at h
+    calc A.op (f.invFun x) = f.invFun (f.toFun (A.op (f.invFun x))) :=
+          (f.left_inv _).symm
+      _ = f.invFun (B.op x) := by rw [← h]
+  preserves_distinguished := by
+    intro x
+    constructor
+    · intro h
+      have h' := (f.preserves_distinguished (f.invFun x)).2 h
+      rwa [f.right_inv] at h'
+    · intro h
+      exact (f.preserves_distinguished (f.invFun x)).1
+        (by rwa [f.right_inv])
+
+def Iso.trans {A B C : Presentation} (f : Iso A B) (g : Iso B C) :
+    Iso A C where
+  toFun := fun a => g.toFun (f.toFun a)
+  invFun := fun c => f.invFun (g.invFun c)
+  left_inv := by
+    intro a
+    show f.invFun (g.invFun (g.toFun (f.toFun a))) = a
+    rw [g.left_inv, f.left_inv]
+  right_inv := by
+    intro c
+    show g.toFun (f.toFun (f.invFun (g.invFun c))) = c
+    rw [f.right_inv, g.right_inv]
+  preserves_rel := fun x y =>
+    (g.preserves_rel (f.toFun x) (f.toFun y)).trans
+      (f.preserves_rel x y)
+  preserves_op := by
+    intro x
+    show C.op (g.toFun (f.toFun x)) = g.toFun (f.toFun (A.op x))
+    rw [g.preserves_op, f.preserves_op]
+  preserves_distinguished := fun x =>
+    (g.preserves_distinguished (f.toFun x)).trans
+      (f.preserves_distinguished x)
+
+/-- **Structured rigid bridge uniqueness** (Candidate 7, structured
+    form): if `A` is rigid as a structured presentation, any two
+    structured isomorphisms `A ≅ B` are equal.  Rigidity of `A`
+    alone suffices; no hypothesis on `B`, and no nonemptiness
+    hypothesis is needed for the pairwise statement (it is vacuous
+    if no isomorphism exists). -/
+theorem structured_iso_unique {A B : Presentation} (hA : Rigid A)
+    (f g : Iso A B) : f = g := by
+  have hto : ∀ a, f.toFun a = g.toFun a := by
+    intro a
+    have h := hA (f.trans g.symm) a
+    simp only [Iso.trans, Iso.symm] at h
+    have h2 := congrArg g.toFun h
+    rwa [g.right_inv] at h2
+  have hinv : ∀ b, f.invFun b = g.invFun b := by
+    intro b
+    have h := hto (g.invFun b)
+    rw [g.right_inv] at h
+    have h2 := congrArg f.invFun h
+    rw [f.left_inv] at h2
+    exact h2.symm
+  obtain ⟨fto, finv, fl, fr, frel, fop, fdist⟩ := f
+  obtain ⟨gto, ginv, gl, gr, grel, gop, gdist⟩ := g
+  have h1 : fto = gto := funext hto
+  have h2 : finv = ginv := funext hinv
+  subst h1
+  subst h2
+  rfl
+
+/-- `|Iso(A, B)| = 1` form: rigidity plus existence of one
+    structured isomorphism gives an isomorphism every other
+    structured isomorphism equals. -/
+theorem structured_iso_unique_exists {A B : Presentation}
+    (hA : Rigid A) (hne : Nonempty (Iso A B)) :
+    ∃ f : Iso A B, ∀ g : Iso A B, g = f := by
+  obtain ⟨f₀⟩ := hne
+  exact ⟨f₀, fun g => structured_iso_unique hA g f₀⟩
+
+theorem iso_injective {A B : Presentation} (f : Iso A B) :
+    Function.Injective f.toFun := by
+  intro x y h
+  have h2 := congrArg f.invFun h
+  rwa [f.left_inv, f.left_inv] at h2
+
+/-! ### Structured examples: rigidity is a property of the
+    presentation, not of the bare carrier.  The same `Fin 3`
+    carrier is rigid as a linear order and as a directed path,
+    and non-rigid as a directed cycle and as a cyclic successor
+    structure; adjoining a distinguished zero to the successor
+    structure makes it rigid again.  The finite successor
+    examples are finite analogues of `(ℤ, S)` and `(ℤ, S, 0)`,
+    labelled as such; the infinite `Int` versions are proved
+    separately below and are not inferred from the finite ones. -/
+
+/-- Three-element linear order. -/
+abbrev linOrder3 : Presentation where
+  carrier := Fin 3
+  rel := fun x y => x ≤ y
+  op := id
+  distinguished := fun _ => False
+
+/-- Directed path `0 → 1 → 2`. -/
+abbrev directedPath3 : Presentation where
+  carrier := Fin 3
+  rel := fun x y => y.val = x.val + 1
+  op := id
+  distinguished := fun _ => False
+
+/-- Directed cycle `0 → 1 → 2 → 0`. -/
+abbrev directedCycle3 : Presentation where
+  carrier := Fin 3
+  rel := fun x y => y.val = (x.val + 1) % 3
+  op := id
+  distinguished := fun _ => False
+
+/-- Finite analogue of `(ℤ, S)`: cyclic successor on `Fin 3`,
+    no distinguished point.  Not the infinite structure. -/
+abbrev succCycle3 : Presentation where
+  carrier := Fin 3
+  rel := fun _ _ => False
+  op := fun x => x + 1
+  distinguished := fun _ => False
+
+/-- Finite analogue of `(ℤ, S, 0)`: cyclic successor on `Fin 3`
+    with distinguished zero.  Not the infinite structure. -/
+abbrev succCycle3Zero : Presentation where
+  carrier := Fin 3
+  rel := fun _ _ => False
+  op := fun x => x + 1
+  distinguished := fun x => x = 0
+
+/-- The three-element linear order is rigid: an order automorphism
+    preserves `f 0 ≤ f 1 ≤ f 2`, is injective, and three distinct
+    values in `Fin 3` in nondecreasing order are `0, 1, 2`. -/
+theorem linOrder3_rigid : Rigid linOrder3 := by
+  intro f a
+  have h01 : (f.toFun 0).val ≤ (f.toFun 1).val :=
+    (f.preserves_rel 0 1).2 (by decide)
+  have h12 : (f.toFun 1).val ≤ (f.toFun 2).val :=
+    (f.preserves_rel 1 2).2 (by decide)
+  have hinj := iso_injective f
+  have hne01 : (f.toFun 0).val ≠ (f.toFun 1).val := by
+    intro h
+    have : f.toFun 0 = f.toFun 1 := Fin.ext h
+    have := hinj this
+    simp at this
+  have hne12 : (f.toFun 1).val ≠ (f.toFun 2).val := by
+    intro h
+    have : f.toFun 1 = f.toFun 2 := Fin.ext h
+    have := hinj this
+    simp at this
+  have hne02 : (f.toFun 0).val ≠ (f.toFun 2).val := by
+    intro h
+    have : f.toFun 0 = f.toFun 2 := Fin.ext h
+    have := hinj this
+    simp at this
+  have hb0 : (f.toFun 0).val < 3 := (f.toFun 0).isLt
+  have hb1 : (f.toFun 1).val < 3 := (f.toFun 1).isLt
+  have hb2 : (f.toFun 2).val < 3 := (f.toFun 2).isLt
+  have hv0 : (f.toFun 0).val = 0 := by omega
+  have hv1 : (f.toFun 1).val = 1 := by omega
+  have hv2 : (f.toFun 2).val = 2 := by omega
+  cases fin3_cases a with
+  | inl h => subst h; exact Fin.ext hv0
+  | inr hs => cases hs with
+    | inl h => subst h; exact Fin.ext hv1
+    | inr h => subst h; exact Fin.ext hv2
+
+/-- The directed path `0 → 1 → 2` is rigid: the two edges force
+    `f 1 = f 0 + 1` and `f 2 = f 1 + 1` at the level of values,
+    and the `Fin 3` bound leaves only `f 0 = 0`. -/
+theorem directedPath3_rigid : Rigid directedPath3 := by
+  intro f a
+  have h01 : (f.toFun 1).val = (f.toFun 0).val + 1 :=
+    (f.preserves_rel 0 1).2 rfl
+  have h12 : (f.toFun 2).val = (f.toFun 1).val + 1 :=
+    (f.preserves_rel 1 2).2 rfl
+  have hb2 : (f.toFun 2).val < 3 := (f.toFun 2).isLt
+  have hv0 : (f.toFun 0).val = 0 := by omega
+  have hv1 : (f.toFun 1).val = 1 := by omega
+  have hv2 : (f.toFun 2).val = 2 := by omega
+  cases fin3_cases a with
+  | inl h => subst h; exact Fin.ext hv0
+  | inr hs => cases hs with
+    | inl h => subst h; exact Fin.ext hv1
+    | inr h => subst h; exact Fin.ext hv2
+
+/-- Rotation by one step, as a structured automorphism of the
+    directed cycle. -/
+def directedCycle3_shift : Iso directedCycle3 directedCycle3 where
+  toFun := fun x => x + 1
+  invFun := fun x => x + 2
+  left_inv := by decide
+  right_inv := by decide
+  preserves_rel := by decide
+  preserves_op := fun _ => rfl
+  preserves_distinguished := fun _ => Iff.rfl
+
+/-- The directed cycle is not rigid: rotation is a nontrivial
+    structured automorphism (so with the identity there are at
+    least two; the third rotation is not needed for non-rigidity
+    and is not claimed here). -/
+theorem directedCycle3_not_rigid : ¬ Rigid directedCycle3 := by
+  intro h
+  have h0 := h directedCycle3_shift 0
+  simp [directedCycle3_shift] at h0
+
+/-- Rotation by one step, as a structured automorphism of the
+    finite successor analogue. -/
+def succCycle3_shift : Iso succCycle3 succCycle3 where
+  toFun := fun x => x + 1
+  invFun := fun x => x + 2
+  left_inv := by decide
+  right_inv := by decide
+  preserves_rel := fun _ _ => Iff.rfl
+  preserves_op := fun _ => rfl
+  preserves_distinguished := fun _ => Iff.rfl
+
+/-- Finite `(ℤ, S)` analogue is not rigid: cyclic shift is a
+    nontrivial structured automorphism.  Finite analogue only;
+    the infinite statement is `intSucc_not_rigid` below. -/
+theorem succCycle3_not_rigid : ¬ Rigid succCycle3 := by
+  intro h
+  have h0 := h succCycle3_shift 0
+  simp [succCycle3_shift] at h0
+
+/-- Finite `(ℤ, S, 0)` analogue is rigid: the distinguished zero
+    is fixed, and successor preservation then fixes `1` and `2`.
+    Finite analogue only; the infinite statement is
+    `intSuccZero_rigid` below. -/
+theorem succCycle3Zero_rigid : Rigid succCycle3Zero := by
+  intro f a
+  have hf0 : f.toFun 0 = 0 :=
+    (f.preserves_distinguished 0).2 rfl
+  have hf1 : f.toFun 1 = 1 := by
+    have h := f.preserves_op 0
+    rw [hf0] at h
+    exact h.symm
+  have hf2 : f.toFun 2 = 2 := by
+    have h := f.preserves_op 1
+    rw [hf1] at h
+    exact h.symm
+  cases fin3_cases a with
+  | inl h => subst h; exact hf0
+  | inr hs => cases hs with
+    | inl h => subst h; exact hf1
+    | inr h => subst h; exact hf2
+
+/-- `(ℤ, S)`: integers with successor, no distinguished point. -/
+abbrev intSucc : Presentation where
+  carrier := Int
+  rel := fun _ _ => False
+  op := fun x => x + 1
+  distinguished := fun _ => False
+
+/-- `(ℤ, S, 0)`: integers with successor and distinguished zero. -/
+abbrev intSuccZero : Presentation where
+  carrier := Int
+  rel := fun _ _ => False
+  op := fun x => x + 1
+  distinguished := fun x => x = 0
+
+/-- Translation by one, a structured automorphism of `(ℤ, S)`. -/
+def intSucc_translate : Iso intSucc intSucc where
+  toFun := fun x => x + 1
+  invFun := fun x => x - 1
+  left_inv := fun a => Int.add_sub_cancel a 1
+  right_inv := fun a => Int.sub_add_cancel a 1
+  preserves_rel := fun _ _ => Iff.rfl
+  preserves_op := fun _ => rfl
+  preserves_distinguished := fun _ => Iff.rfl
+
+/-- `(ℤ, S)` is not rigid: translation by one is a nontrivial
+    structured automorphism. -/
+theorem intSucc_not_rigid : ¬ Rigid intSucc := by
+  intro h
+  have h0 := h intSucc_translate 0
+  simp [intSucc_translate] at h0
+
+/-- `(ℤ, S, 0)` is rigid: the distinguished zero is fixed,
+    successor preservation propagates the fixed point to every
+    nonnegative integer by induction and to every negative
+    integer by downward induction.  Core-only (`Int` cases and
+    `Nat` induction); no analytic or Mathlib input. -/
+theorem intSuccZero_rigid : Rigid intSuccZero := by
+  intro f a
+  have hf0 : f.toFun 0 = 0 :=
+    (f.preserves_distinguished 0).2 rfl
+  have hpos : ∀ n : Nat, f.toFun (n : Int) = (n : Int) := by
+    intro n
+    induction n with
+    | zero => exact hf0
+    | succ k ih =>
+      have h := f.preserves_op (k : Int)
+      rw [ih] at h
+      have hcast : ((k + 1 : Nat) : Int) = (k : Int) + 1 := by omega
+      rw [hcast]
+      exact h.symm
+  have hneg : ∀ n : Nat, f.toFun (-(n : Int)) = -(n : Int) := by
+    intro n
+    induction n with
+    | zero => simpa using hf0
+    | succ k ih =>
+      have h : (f.toFun (-((k + 1 : Nat) : Int)) : Int) + 1
+          = (f.toFun (-((k + 1 : Nat) : Int) + 1) : Int) :=
+        f.preserves_op _
+      have harg : -((k + 1 : Nat) : Int) + 1 = -(k : Int) := by omega
+      rw [harg, ih] at h
+      -- Rebind the carrier-typed value as an `Int` so the
+      -- integer arithmetic lemmas below apply to it directly.
+      obtain ⟨z, hz, hz2⟩ :
+          ∃ z : Int, z + 1 = -(k : Int)
+            ∧ z = f.toFun (-((k + 1 : Nat) : Int)) :=
+        ⟨_, h, rfl⟩
+      rw [← hz2]
+      clear h hz2 ih
+      have hcast : ((k + 1 : Nat) : Int) = (k : Int) + 1 := by omega
+      rw [hcast]
+      calc z = (z + 1) - 1 := (Int.add_sub_cancel z 1).symm
+        _ = -(k : Int) - 1 := by rw [hz]
+        _ = -((k : Int) + 1) := by grind
+  cases a with
+  | ofNat n => exact hpos n
+  | negSucc n =>
+    have h := hneg (n + 1)
+    have harg : Int.negSucc n = -(((n + 1 : Nat)) : Int) := by omega
+    rw [harg]
+    exact h
+
+/-- Worked uniqueness instance: the three-element linear order
+    has exactly one structured self-isomorphism. -/
+theorem linOrder3_iso_unique :
+    ∃ f : Iso linOrder3 linOrder3,
+      ∀ g : Iso linOrder3 linOrder3, g = f :=
+  structured_iso_unique_exists linOrder3_rigid ⟨Iso.refl linOrder3⟩
+
+
 
 /-! ## Candidate 5 generalized: input insufficiency -/
 
@@ -451,11 +890,12 @@ theorem kerLE_not_decidable_from_A_alone_general {S : Type}
     form: with an unknown surjection `τ`, the pair `(QA, QB ∘ τ)`
     does not determine `KerLE QA QB`.  Witness: `τ` swapping the
     two distinguished states makes a non-including `QB` look
-    aligned.  Owned form Fin 3 (ObserverBridge); here Fin 2 minimal. -/
-theorem fin3_cases (s : Fin 3) : s = 0 ∨ s = 1 ∨ s = 2 := by
-  have h : ∀ s : Fin 3, s = 0 ∨ s = 1 ∨ s = 2 := by decide
-  exact h s
-
+    aligned.  Owned form Fin 3 (ObserverBridge); here Fin 3 as
+    stated, and Fin 3 is where the witness lives: the third point
+    is identified by `QA` with one distinguished point while `QB`
+    separates them, which no two-point carrier admits for this
+    pair (on Fin 2 an injective `QA` makes kernel inclusion hold
+    for every `QB`). -/
 theorem kerLE_not_decidable_misaligned_minimal :
     ¬ ∃ d : (Fin 3 → Bool) → (Fin 3 → Bool) → Bool,
       ∀ (QA QB : Fin 3 → Bool) (τ : Fin 3 → Fin 3),
@@ -518,5 +958,16 @@ end Aleph.Discovery.Cogops.CarrierTransport
 #print axioms Aleph.Discovery.Cogops.CarrierTransport.no_universal_interpretation_general
 #print axioms Aleph.Discovery.Cogops.CarrierTransport.selection_suffices_general
 #print axioms Aleph.Discovery.Cogops.CarrierTransport.rigid_bridge_unique
+#print axioms Aleph.Discovery.Cogops.CarrierTransport.structured_iso_unique
+#print axioms Aleph.Discovery.Cogops.CarrierTransport.structured_iso_unique_exists
+#print axioms Aleph.Discovery.Cogops.CarrierTransport.iso_injective
+#print axioms Aleph.Discovery.Cogops.CarrierTransport.linOrder3_rigid
+#print axioms Aleph.Discovery.Cogops.CarrierTransport.directedPath3_rigid
+#print axioms Aleph.Discovery.Cogops.CarrierTransport.directedCycle3_not_rigid
+#print axioms Aleph.Discovery.Cogops.CarrierTransport.succCycle3_not_rigid
+#print axioms Aleph.Discovery.Cogops.CarrierTransport.succCycle3Zero_rigid
+#print axioms Aleph.Discovery.Cogops.CarrierTransport.intSucc_not_rigid
+#print axioms Aleph.Discovery.Cogops.CarrierTransport.intSuccZero_rigid
+#print axioms Aleph.Discovery.Cogops.CarrierTransport.linOrder3_iso_unique
 #print axioms Aleph.Discovery.Cogops.CarrierTransport.kerLE_not_decidable_from_A_alone_general
 #print axioms Aleph.Discovery.Cogops.CarrierTransport.kerLE_not_decidable_misaligned_minimal

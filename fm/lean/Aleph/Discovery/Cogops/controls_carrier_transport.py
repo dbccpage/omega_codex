@@ -104,8 +104,62 @@ for sh in (1,2):
       if any(accH) and not any(accA):
         chk(not exists); blocked+=1
 chk(lawful>0 and blocked>0,'witness')
-# image-level fixture: accept on image ok, no lawful (positive detection)
-chk(kerLE((0,0),(0,0),2),'sanity')
+# Candidate-map enumeration (fourth review R4-05; replaces a weak
+# kerLE sanity check): every candidate transport map is enumerated
+# and the global lawful predicate (interp + op over the WHOLE
+# semantic domain + acceptance) must accept exactly the lawful
+# maps and reject every violator.  Positive detection: lawful maps
+# are accepted, and image-level conditions holding does not rescue
+# a globally unlawful map.
+def lawful_map(mp,ih,ia,opH,opA,accH,accA):
+    return (all(mp[ih[e]]==ia[e] for e in range(len(ih))) and
+            all(mp[opH[x][y]]==opA[mp[x]][mp[y]]
+                for x in range(len(opH)) for y in range(len(opH))) and
+            all(not accH[x] or accA[mp[x]] for x in range(len(accH))))
+def image_conditions(ih,ia,opH,opA,accH,accA):
+    # kernel inclusion + acceptance on the image + operation
+    # preservation on the image (Lean image_conditions_insufficient
+    # antecedents, R4-03 form)
+    return (kerLE(ih,ia,len(ih)) and
+            all(not accH[ih[e]] or accA[ia[e]] for e in range(len(ih))) and
+            all(opH[ih[e1]][ih[e2]]!=ih[e3] or
+                opA[ia[e1]][ia[e2]]==ia[e3]
+                for e1 in range(len(ih)) for e2 in range(len(ih))
+                for e3 in range(len(ih))))
+# (a) Lean image fixture: KH Bool, interp const 0, op const 0,
+# accept {1}; KA Unit, accept {}.  Image conditions hold, yet the
+# sole candidate map is rejected globally (acceptance at the
+# undenoted element 1).
+ih,ia=(0,),(0,); opH=((0,0),(0,0)); opA=((0,),); accH,accA=(0,1),(0,)
+chk(image_conditions(ih,ia,opH,opA,accH,accA),'witness')
+rejected=accepted=0
+for mp in funcs(2,1):
+    chk(not lawful_map(mp,ih,ia,opH,opA,accH,accA))
+    rejected+=1
+chk((accepted,rejected)==(0,1),'witness')
+# (b) Exactly one lawful map among four: interp forces mp[0]=0,
+# acceptance forces mp[1]=1; the other three maps each violate
+# interp, op, or acceptance and are all rejected.
+opA2=((0,0),(0,0)); accA2=(0,1)
+accepted=rejected=0
+for mp in funcs(2,2):
+    chk(lawful_map(mp,ih,ia,opH,opA2,accH,accA2)==(mp==(0,1)))
+    if mp==(0,1): accepted+=1
+    else: rejected+=1
+chk((accepted,rejected)==(1,3),'witness')
+# (c) Operation-only global violator: opH=max, opA const 0, all
+# accepted, interp const 0.  Map (0,1) satisfies interp, acceptance,
+# and image-level op preservation, but violates op at the undenoted
+# pair (1,1); only (0,0) is lawful.
+opH3=((0,1),(1,1)); accH3,accA3=(1,1),(1,1)
+chk(image_conditions(ih,ia,opH3,opA2,accH3,accA3) and
+    not lawful_map((0,1),ih,ia,opH3,opA2,accH3,accA3),'witness')
+accepted=rejected=0
+for mp in funcs(2,2):
+    chk(lawful_map(mp,ih,ia,opH3,opA2,accH3,accA3)==(mp==(0,0)))
+    if mp==(0,0): accepted+=1
+    else: rejected+=1
+chk((accepted,rejected)==(1,3),'witness')
 
 # 5. Candidate 6 fence: manuscript round protocol not pinned in fetched text;
 # controls check only the refinement-chain bound it would rest on:

@@ -360,3 +360,24 @@ factorization to FiberDescent) — patch state, not duplicated.
 Absence claims bounded to files read + keyword searches, not an
 estate census; `Aleph.Relation` criterion statements search-
 fragment only, unverified.
+
+## Piece 9 owner recovery
+
+- LggrVIII (`fm/lean/Aleph/LggrVIII.lean`, blob 2cc19f21):
+  199 decls; general kernel collision/verdict/telescoping;
+  107/142 fixture tail (audit/codebase names not owners);
+  IsCollision restates Obstruction.O locally (duplicate caution);
+  optional stopping 2-step conservation only. No duplication of
+  223/233/handoff. Atlas copy identity unestablished, LggrVII
+  unchecked, not compiled piece9.
+- TeachingInterface (blob a01084ca, Aleph.Teaching, 19 decls):
+  Comparison/Sameness/obstruction iff; zero span/rank/price;
+  228 general criterion supplied, owned by nobody recovered.
+- Criterion order: `Aleph.Relation.CriterionRefines` +
+  inf/supCriterion + Attainable + no_attainable_common_lower_bound
+  (stronger than Muse003 family form); dyadic nonattainment
+  owned DyadicThreadTopologyPrices. CriterionRetention is a
+  different axis (RetainsAt transport). Remaining extension:
+  RetainsAt x CriterionRefines composite, build vs Relation+
+  CriterionRetention, do not import ANA-005.
+- 227/232: necessity owned profile counting; semantics owed.
