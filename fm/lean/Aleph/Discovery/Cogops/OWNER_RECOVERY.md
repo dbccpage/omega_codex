@@ -244,3 +244,31 @@ enumeration. Underscore identifiers can evade token search.
 Atlas/manuscript prior art not searched; 233 priority open.
 Residue built in `StoppingDisclosure.lean`, extending piece-2
 Price and piece-4 Admission/Optimization comparison classes.
+
+## Piece 6 addendum (darkening 234–246, at main 49e1c47d)
+
+Statement-level search (22 serialized queries + 10 fetches, no
+429; absence bounded by query list/first-30 inspection):
+234–244 are owned, mostly outside Aleph proper.
+`institutional_darkening/lean4/InstitutionalCorrectionModel.lean`
+owns 234 cuts, 235 ticketed/blind retry + append soundness, 237
+transcript indistinguishability (stronger whole-outcome form),
+238 archive separation/protected root/fault taxonomy (Aleph
+LEDGER R6 PENDING — port vs cite is Jeremy's placement call).
+`fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean` owns 239
+`panel_decodes_iff_covers_unresolved` + joint-ban witness, 240
+path cost 2 + support-all-three (no numeric union cost), 241
+disjoint supports/equal full marginals. Aleph
+`InstitutionRecovery.recoverable_iff_fiber_constant` is 234's
+decodability kernel; canonical `FiberDescent`/`FiberWidth` own
+coarsening monotonicity and exact side width
+(`exists_side_fin_recoverable_iff`, width max-not-sum) — checked:
+no panel legality/ban, no tree/path/union bill, collision counts
+≠ publication/scorer counts, so FiberWidth does not duplicate
+239/240. Residue built in `Darkening.lean`: comparison-class
+layer, 234 minimality Lean form, 236 independence, 240 numeric
+bills, 241 distributional extension. 235 grid counts Rust/
+manuscript only; 245/246 manuscript-only not-ported. Staged
+parity witness/carrier erasure already abstract 241/237;
+`profile_counting_bound` vs FiberWidth counting — one citation,
+no third counting lemma added.

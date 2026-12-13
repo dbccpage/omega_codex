@@ -1,10 +1,63 @@
-# Verification receipt — pieces 1–5 + review remediations
+# Verification receipt — pieces 1–6 + review remediations
 
 Base: `main` `cf80c893245e0de65906f4d519d406d766444569`
 (re-verified at remediation; reviewed head
 `218585ba6fe1259becd8275456cc7a305178956e`, branch unmoved
 before push). Additive under `fm/lean/Aleph/Discovery/Cogops/`
 only. AuthorityEffect: None.
+
+## Piece 6 (darkening comparison classes 234–246)
+
+- Head before piece 6: `5446be81` (16 files, +5,340/−0 vs base
+  `cf80c893`), stage sync verified. Main has moved to `49e1c47d`
+  (PR #1274 merged; FiberDescent/FiberWidth canonical at
+  Discovery root, no `Discovery/Cogops/` on main). PR #1275
+  mergeable_state `unstable` (CI failing, not conflict/dirty);
+  additive Cogops paths do not intersect merged paths — checked
+  against main Discovery listing. No rebase/merge of main
+  (Jeremy's call).
+- Owner recovery statement-level at main `49e1c47d` (22 serialized
+  searches + 10 fetches, no 429; OWNER_RECOVERY piece 6):
+  234–244 owned — InstitutionalCorrectionModel (234/235/237/238
+  fixtures, Aleph LEDGER R6 PENDING), ObserverCompletion
+  (239 panel iff/ban, 240 path/support, 241 marginals),
+  InstitutionRecovery decodability, FiberDescent/FiberWidth
+  monotonicity/exact side width (no panel ban, no path/union
+  bill — not duplicates). Residue: 236 publication independence,
+  234 three-case minimality (Rust search only), 235 grid counts
+  (Rust/manuscript), 240 numeric union bill, 241 distributional
+  extension, comparison-class flips. Manuscript fetches: slice A
+  from main `49e1c47d` (ref pin failed; seeds match, base identity
+  unverified), slice B at base `cf80c893`; no 429.
+- `Darkening.lean` 27 thms, Init-only, exit 0 no warnings Lean
+  4.35.0 and repo-pinned 4.33.0 (11 axiom-free, 1 propext,
+  3 propext+Quot, 12 standard Classical trio via Classical
+  recoverable count, disclosed; #print axioms in file).
+- Controls `controls_darkening.py` 2,802 exact (2,781
+  finite-exhaustive, 19 witness, 2 sanity), Python 3.12.3 exit 0:
+  decoder-search vs fibre criterion, coarsening count
+  monotonicity, windows, pins, legality families, bills,
+  marginal weight grid, scorer ranking flips, grid arithmetic.
+- Totals: 160 theorems, 238,023 controls. Ledger 150 rows,
+  14 cols, 0 malformed; COG-117–124/128/129/140 component-split
+  mixed, COG-150 built slice. Relationship: discovery-local 41,
+  joins-owner 24, extends-owner 25, owned-duplicate 19,
+  index-only 13, not-ported 23, unverified-lead 4, refuted 1.
+- Class flips established: multiplicity (duplicate question
+  counts twice), window (leaked coordinate breaks equality),
+  pin (colliding digest accepts wrong band), ban (local legality
+  ≠ legal panel), bill (path 2 / union 3 / occurrences 4;
+  repeat identity union-invariant), marginal (support equal,
+  weights flip marginal), denominator (128/288=4/9 vs 128/289),
+  family (scorer ranking reverses on subfamily), publication
+  (any count admits recovery 2 and 0).
+- Fences: 235 grid enumeration supplied not recomputed (model
+  unfetched); 240 general optimizer/six optima supplied solver
+  contract; 245/246 supplied/not-ported; historical/causal
+  darkening thesis not established; owner files read
+  statement-level, not compiled here; canonical estate build
+  not established; current-head CI not observed, prior failures
+  inherited from base by tree evidence.
 
 ## Piece 5 (stopping/disclosure 223/233)
 

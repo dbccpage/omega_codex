@@ -1,11 +1,11 @@
-# Claim ledger — how to read it (pieces 1–5)
+# Claim ledger — how to read it (pieces 1–6)
 
-`CLAIM_LEDGER.tsv` (149 rows) accounts for every entry in
+`CLAIM_LEDGER.tsv` (150 rows) accounts for every entry in
 `ANA-006-COGOPS/` at base `cf80c893`: 50 numbered dirs, 8 unnumbered
-dirs, 9 top-level files (67 sources), plus 5 built-slice rows
+dirs, 9 top-level files (67 sources), plus 6 built-slice rows
 (COG-145 priced refinement, COG-146 operational classification,
 COG-147 handoff/retention, COG-148 warrant/mandate,
-COG-149 stopping/disclosure).
+COG-149 stopping/disclosure, COG-150 darkening).
 Columns: id, source path, inventory depth, claim, class,
 **proposed Aleph relationship**, **verification status** (separate
 field), evidence class, owner-or-residue, notes/fences, plus
@@ -15,7 +15,7 @@ component fields `kernel_checked_component`,
 (COG-039/104/105/109/111/112/115/132) carry mixed verification
 status with each component classified separately; no compound
 inherits the strongest component. Built-slice rows
-COG-145/146/147/148/149 are atomic. TSV validator: 149 rows, 14 columns,
+COG-145–150 are atomic. TSV validator: 150 rows, 14 columns,
 0 malformed.
 
 ## Inventory depth (per row, honest)
@@ -41,18 +41,19 @@ other upgrades add exact values/scope without contradicting piece 1.
 Superseded headline text is not retained verbatim — correction
 notes state what changed.
 
-## Counts (piece 5)
+## Counts (piece 6)
 
 By relationship: discovery-local 41, joins-owner 24,
-owned-duplicate 20, extends-owner 23, index-only 13,
+owned-duplicate 19, extends-owner 25, index-only 13,
 not-ported-institutional 12, not-ported-analytic-term 7,
 unverified-lead 4, not-ported-empirical 4, refuted-framing 1.
-(Piece 5: 223/233 discovery-local → extends-owner built residue;
-no stopping owner recovered. Piece 4: 242 → owned-duplicate.)
+(Piece 6: 234–244 owned at fixture level — InstitutionalCorrection-
+Model/ObserverCompletion/InstitutionRecovery/FiberWidth; 236
+owned-duplicate → extends-owner residue built; comparison-class
+components split on COG-117–124/128/129/140.)
 
-By verification: supplied-manuscript 126, mixed component rows 16
-(14 prior + COG-106/116 piece 5),
-kernel-checked/recomputed built rows 6 (COG-133/145/146/147/148/149),
+By verification: supplied-manuscript 115, mixed component rows 27,
+kernel-checked/recomputed built rows 7 (COG-133/145–150),
 unchecked-unfetched 1.
 Checking arithmetic around a supplied value was not treated as
 recomputing it; manuscript estates were not rerun.

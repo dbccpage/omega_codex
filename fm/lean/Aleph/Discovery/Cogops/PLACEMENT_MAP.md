@@ -1,4 +1,4 @@
-# Placement map + ordered queue (pieces 1–5)
+# Placement map + ordered queue (pieces 1–6)
 
 Categories: **joins owner** (named), **extends owner**,
 **Discovery/Cogops-local** pending Jeremy review, **not ported**
@@ -41,19 +41,18 @@ GF2/product arguments, not profile counting. Owner
 | Warrant/mandate (150, 230, 231, 242, 243, 244) | **Built piece 4** `WarrantMandate.lean`, Cogops-local; extends `AuthIncompleteness`/`LocalContactWarrant`; 242 transfer **owned** by `BenchmarkWarrant.lean` (withdrawn, restricted-family residue only); Authority None. |
 | Stopping/disclosure (106/223, 116/233, 110) | **Built piece 5** `StoppingDisclosure.lean`, Cogops-local; extends Price/Optimization; no Aleph stopping owner recovered; general-H kernel form + priority open. 110 proxy counts remain supplied. |
 | LP/Bell (020, 040, 160) | **Discovery-local residue / not ported analytic** until Terms priced; values supplied, recompute before citing. |
-| Darkening restatements (234–246, 140) | **Stay with** `institutional_darkening` ledger; port comparison-class cores one per piece. |
+| Darkening (234–246, 140) | **Built piece 6** `Darkening.lean` comparison-class residue, Cogops-local; fixtures **owned** by InstitutionalCorrectionModel/ObserverCompletion (R6 PENDING port decision Jeremy's), decodability/width owned InstitutionRecovery/FiberWidth; 236 independence + 234 minimality + 240 numeric bills residue; 245/246 not ported as bounds. Historical/causal thesis not established. |
 | 120–150 companions, 190–220, 247, unnumbered | Statement-level rows now; placement per row (mostly joins/extends/not-ported); subdir depth owed. |
 | Empirical/institutional | **Not ported** as formal claims; synthetic-fixture status retained. |
 
 ## Ordered queue (next pieces)
 
-1. **Darkening comparison classes**: 234–246 one bounded core each.
-2. **LP/Bell residue**: recompute certificates exact before citing.
-3. **Carrier/transport + 080 residue**: alignment Term, candidates
+1. **LP/Bell residue**: recompute certificates exact before citing.
+2. **Carrier/transport + 080 residue**: alignment Term, candidates
    proved/refuted with minimal counterexamples first.
-4. **Depth repair**: subdirs/sources/receipts for partial rows
+3. **Depth repair**: subdirs/sources/receipts for partial rows
    (120–150, 160–220, 247 applied papers, unnumbered audit dirs);
    `LggrVIII`/`TeachingInterface` statements; criterion-order
    placement (ANA-005); writer-communication 227/232 residue.
-5. **Promotion pass** (Jeremy's call): move settled files beside
+4. **Promotion pass** (Jeremy's call): move settled files beside
    owners, replace restatements with imports. Separate change.

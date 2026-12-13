@@ -1,4 +1,4 @@
-# Discovery/Cogops — pieces 1–5 + review remediations
+# Discovery/Cogops — pieces 1–6 + review remediations
 
 Piece-by-piece expansion of `fm/lean/Aleph/Discovery/` from
 `atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/`, staged entirely
@@ -30,10 +30,10 @@ Nothing here identifies with a canonical two-rule calculus or an
 S^n promotion. Standalone restatements stay fenced Discovery-local
 pending statement-level diff against owners and Jeremy's review.
 
-## What pieces 1–5 deliver
+## What pieces 1–6 deliver
 
-- `CLAIM_LEDGER.tsv` — 149 rows, all 58 dirs + 9 top files + 4 built
-  slices (COG-148 warrant/mandate, COG-149 stopping/disclosure). Relationship and verification are separate columns;
+- `CLAIM_LEDGER.tsv` — 150 rows, all 58 dirs + 9 top files + 6 built
+  slices (COG-145–150; COG-150 darkening comparison classes). Relationship and verification are separate columns;
   compound rows carry `kernel_checked_component` /
   `finite_exhaustive_component` / `supplied_component` /
   `open_component` fields (COG-R2-05) and mixed verification
@@ -100,7 +100,25 @@ pending statement-level diff against owners and Jeremy's review.
   finite-exhaustive incl. lookup-price decision-tree DP,
   15 witness, 1 sanity); `controls_stopping_disclosure.py`
   22,068 checks (22,042 finite-exhaustive, 25 witness, 1 sanity).
-  Total 235,221 exact checks, 133 theorems.
+  `controls_darkening.py` 2,802 checks (2,781 finite-exhaustive,
+  19 witness, 2 sanity).
+  Total 238,023 exact checks, 160 theorems.
+- `Darkening.lean` — piece 6: darkening comparison classes
+  (234–246 + institutional_darkening). Owner recovery found
+  234–244 owned (InstitutionalCorrectionModel fixtures,
+  ObserverCompletion panel/path/marginals, InstitutionRecovery
+  decodability, canonical FiberDescent/FiberWidth width — no
+  panel ban or path/union bill there); fixtures not rebuilt.
+  Residue built: recoverable-count antitonicity under coarsening,
+  three-case minimality for the 2-1-0 drop (Rust search only in
+  estate), multiplicity/window/pin/joint-ban/bill/support-vs-
+  distribution/denominator/family class flips, publication-count
+  independence (236, no formal owner), numeric union bill 3,
+  distributional marginal extension, empty-sample
+  unidentifiability (246). 27 theorems, Init-only, Lean 4.35.0 +
+  4.33.0 (11 axiom-free, 1 propext, 3 propext+Quot, 12 Classical
+  trio via Classical count, disclosed). 245/246 counts remain
+  supplied/not-ported as evaluator/prevalence claims.
 - `PLACEMENT_MAP.md`, `VERIFICATION.md` — placement, queue, receipt
   incl. review remediation item-by-item and CI inheritance evidence.
 
@@ -120,6 +138,9 @@ python3 controls_warrant_mandate.py
 elan run leanprover/lean4:v4.35.0 lean StoppingDisclosure.lean
 elan run leanprover/lean4:v4.33.0 lean StoppingDisclosure.lean
 python3 controls_stopping_disclosure.py
+elan run leanprover/lean4:v4.35.0 lean Darkening.lean
+elan run leanprover/lean4:v4.33.0 lean Darkening.lean
+python3 controls_darkening.py
 ```
 
 ## Fences (read before citing)
@@ -152,7 +173,6 @@ python3 controls_stopping_disclosure.py
 
 ## Queue summary
 
-Next: darkening comparison classes (234–246);
-LP/Bell recompute; carrier/transport; depth repair incl.
+Next: LP/Bell recompute; carrier/transport; depth repair incl.
 `TeachingInterface`; promotion pass (Jeremy's call). Full order
 in `PLACEMENT_MAP.md`.
