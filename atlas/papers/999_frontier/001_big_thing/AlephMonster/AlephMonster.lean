@@ -3,7 +3,7 @@ AlephMonster.lean — root import for the standalone Lean project
 accompanying БОЛЬШАЯ ШТУКА (Lift. Forget. An Aleph Construction of
 the Monster).
 
-Module set (Cycles 1–4, with preserved public compatibility imports):
+Module set (Cycles 1–4):
 
 * `Genesis`    — genesis minimum: irreflexive witness ⇒ two distinct
                  elements; distinction/residual form; unit existence,
@@ -13,7 +13,7 @@ Module set (Cycles 1–4, with preserved public compatibility imports):
                  Pass-1 `LiftForget`): residual, factoring,
                  fiber-constancy, collision blocks factoring,
                  section/retraction, residual-to-refinement, Galois
-                 pairs and closure operators, universal extension among all functions (hence a bijection).
+                 pairs and closure operators, universal free lift.
 * `Unit`       — price of admission: abstract unital algebra over
                  `Rat` with exactly stated laws (Cycle-3 interface:
                  no `mul_assoc` field, so non-associative algebras
@@ -22,7 +22,7 @@ Module set (Cycles 1–4, with preserved public compatibility imports):
                  bare variants); unit uniqueness; automorphisms fix
                  the unit and, if scalar-linear, the scalar line
                  pointwise; empty carrier vs empty generating set.
-* `Scalars`    — preserved compatibility API for the scalar-line image;
+* `Scalars`    — scalar line as commutative associative copy of `Rat`;
                  finite pre-analytic residue (`-1 ≠ 1`, `(-1)² = 1`,
                  inverse uniqueness); conditional Euler transport from
                  a priced `EulerTerm` (analytic `exp`/`ℂ` NOT derived).
@@ -56,11 +56,15 @@ Module set (Cycles 1–4, with preserved public compatibility imports):
                  formalized forms.
 * `Audit`      — `#print axioms` for every principal theorem.
 
-Preserved imports: `LiftForget`, `Scalars`, and `RoundTrip`. Their public
-names remain available through this root and their proofs remain in the
-default build. Canonical new homes are `Engine`, `Unit`, `Arithmetic`,
-and `EulerCore`; `RoundTrip` additionally retains composition and exact
-Sigma-fiber recovery results. No compatibility file is deleted.
+Retired legacy modules `LiftForget`, `RoundTrip`, `Scalars` are
+imported and compiled as part of the retained estate, each with a
+retirement banner naming its successor owner; see
+`MIGRATION_LEDGER.md` for the declaration-level map. Deleting them
+from the repo is Jeremy's change (push path cannot delete).
+`UniversalLift` is the corrected lawful-morphism completion
+interface; `Engine.FreeLift` (unrestricted) is retained with its
+collapse theorem (`freeLift_unit_bijective`) as a labelled
+limitation, not a generative engine.
 
 Discipline: Lean core only, no Mathlib, no dependencies; exact
 integers/rationals only, no floats; no `sorry`/`admit`/`native_decide`/
@@ -81,7 +85,8 @@ import AlephMonster.ToyGriess
 import AlephMonster.Rivals
 import AlephMonster.Moonshine
 import AlephMonster.MetaSynthesis
+import AlephMonster.UniversalLift
 import AlephMonster.LiftForget
-import AlephMonster.Scalars
 import AlephMonster.RoundTrip
+import AlephMonster.Scalars
 import AlephMonster.Audit

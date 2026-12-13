@@ -1,3 +1,5 @@
+/- RETIRED (PR #1285 remediation): superseded by Engine.lean / MetaSynthesis.lean. collision_blocks_uf = MetaSynthesis.collision_no_unique_inverse; fibre-type Residual/pack/unpack have no Engine equivalent and are preserved here verbatim. Orientation note: Edge A B has F : B -> A (forget), U : A -> B (lift); notOnto is the flipped-orientation example. See MIGRATION_LEDGER.md. Retained compiled until Jeremy deletes this file. -/
+
 /- Typed F/U: U is supplied, not inferred. No Monster selection is assumed. -/
 namespace AlephMonster.RoundTrip
 

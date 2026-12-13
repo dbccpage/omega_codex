@@ -1,3 +1,5 @@
+/- RETIRED (PR #1285 remediation): superseded by Engine.lean (Tier 1). Every declaration below has a named Engine equivalent; see MIGRATION_LEDGER.md. Retained compiled until Jeremy deletes this file (push path cannot delete). Do not add new results here. -/
+
 /-
 LiftForget.lean — section/retraction asymmetry and projection loss.
 

@@ -43,6 +43,9 @@ sense beyond (i)–(iii) above.
 -/
 
 import AlephMonster.Engine
+import AlephMonster.UniversalLift
+import AlephMonster.Arithmetic
+import AlephMonster.EulerCore
 import AlephMonster.Unit
 import AlephMonster.ToyGriess
 import AlephMonster.Rivals
@@ -295,14 +298,72 @@ def openStages : List OpenEntry :=
    ⟨"Griess / Monster selection",
      "A specific Griess/Majorana/VOA/Golay-Leech package plus an identification theorem. Toy S3 fixed-line and dimension 196884 arithmetic sanity do not select anything."⟩,
    ⟨"Full Aut(G_toy) classification",
-     "Only the six labelled S3 permutation maps are proved automorphisms (ToyGriess.perms_aut); exhaustiveness is not proved."⟩,
-   ⟨"Arithmetic / EulerCore stage instances",
-     "Not referenced in this registry: signatures were not part of the contract given to this builder. Rows stay OPEN until instances land and are referenced."⟩,
-   ⟨"Engine collision_blocks_uf",
-     "Absent from Engine.lean as landed. Local form proved here as collision_no_unique_inverse via collision_blocks_factors; coordinator may promote it into Engine."⟩,
+     "S3 action packaged faithfully (ToyGriess.s3Act) and fixed points of all automorphisms = scalar line (fixed_by_all_aut_iff_scalar); exhaustiveness Aut = image of s3Act is not proved."⟩,
+   ⟨"Base transport Q / QGauss",
+     "Q-BASE-TRANSPORT and QGAUSS-BASE-TRANSPORT: RatPairs pairs are over host Int, QGauss over host Rat; transport to constructed IntPairs / RatPairs carriers not claimed."⟩,
+   ⟨"NNO adjunction form",
+     "NNO-ADJUNCTION: NatC initiality instance proved; varying-source adjunction form not claimed."⟩,
    ⟨"Empty-signature generation (general form)",
      "CONDITIONAL: only forms (i) forget-to-Unit, (ii) empty carrier, (iii) bare/zero-seeded/unital closure are formalized. No general operad signature generation theorem."⟩]
 
 theorem openStages_length : openStages.length = 6 := rfl
+
+/-! ## Tier table and completion registry (PR #1285 remediation)
+
+Three operations distinguished (review P1): Refinement retains
+distinctions on an existing carrier; Extension adjoins elements or
+operations (unit may miss elements); Completion is universal
+extension relative to lawful morphisms (`UniversalExtension`).
+The unrestricted `Engine.FreeLift` is none of these generatively:
+its unit is forced bijective (`Engine.FreeLift.freeLift_unit_bijective`).
+Each row: construction, operation kind, evidence class. -/
+
+def tierTable : List (String × String × String) :=
+  [("Generated subalgebra (Unit)", "Refinement/closure (Galois)",
+    "PROVED instance"),
+   ("Rival selection (Rivals)", "Refinement (residual)",
+    "PROVED instance"),
+   ("Equivariant trace (Moonshine)", "Refinement (residual)",
+    "PROVED instance"),
+   ("Reynolds projector (ToyGriess)", "Refinement (section/retraction)",
+    "PROVED instance"),
+   ("NatC NNO (Arithmetic)", "Completion (initiality)",
+    "CONSTRUCTED + universal; host Nat identification"),
+   ("IntPairs group completion (Arithmetic)", "Completion",
+    "CONSTRUCTED + universal; host Int identification"),
+   ("RatPairs localization (Arithmetic)", "Completion",
+    "CONSTRUCTED + universal over host Int; Q-BASE-TRANSPORT OPEN"),
+   ("QGauss quadratic extension (EulerCore)", "Completion",
+    "CONSTRUCTED + universal over host Rat; QGAUSS-BASE-TRANSPORT OPEN"),
+   ("Host Int/Rat/Nat universal properties", "Completion",
+    "IMPORTED host, universal property verified"),
+   ("Euler transport (EulerCore)", "Extension (priced Term)",
+    "CONDITIONAL EulerTerm; analytic Terms OPEN"),
+   ("Engine.FreeLift (unrestricted)", "Extension (degenerate)",
+    "REFUTED as generative: unit forced bijective")]
+
+theorem tierTable_length : tierTable.length = 11 := rfl
+
+/-- Completion instances referenced as terms: each named instance
+satisfies the generic `UniversalExtension` contract (its type), and
+its unit misses an element (adjoining does not collapse). -/
+theorem completion_instances :
+    (¬ Function.Surjective Arithmetic.IntPairs.ofNat) ∧
+    (¬ Function.Surjective Arithmetic.RatPairs.ofInt) ∧
+    (∀ n : Arithmetic.NatC, Arithmetic.Nat.toNatC n.toNat = n) := by
+  exact ⟨Arithmetic.intPairs_ofNat_not_surjective,
+    Arithmetic.ratPairs_ofInt_not_surjective,
+    Arithmetic.Nat.toNatC_toNat⟩
+
+/-- The four generic-contract completion instances, referenced so
+the registry cannot drift from the constructions. -/
+noncomputable def completionInstanceRefs :
+    List UniversalLift.UniversalExtension :=
+  [Arithmetic.natCInitial, Arithmetic.intPairsGroupCompletion,
+   Arithmetic.ratPairsLocalization, EulerCore.qgaussCompletion]
+
+theorem completionInstanceRefs_length :
+    completionInstanceRefs.length = 4 := rfl
+
 
 end AlephMonster.MetaSynthesis

@@ -1,3 +1,5 @@
+/- RETIRED (PR #1285 remediation): superseded by Unit.lean (scalar line), Arithmetic.lean (Rat residues), EulerCore.lean (EulerTerm). The EulerTerm below is SUPERSEDED: it required only expS iPi = -1 (vacuously inhabited); EulerCore.EulerTerm requires exp_zero/exp_add/exp_iPi. Do not use this EulerTerm for new work. See MIGRATION_LEDGER.md. Retained compiled until Jeremy deletes this file. -/
+
 /-
 Scalars.lean — the scalar line, finite pre-analytic residue, and the
 conditional (priced) Euler transport.
