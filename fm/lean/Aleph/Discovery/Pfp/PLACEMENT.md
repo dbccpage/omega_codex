@@ -159,11 +159,9 @@ dynamics/hamilton_jacobi/commutators untouched.
 
 ## Ordered queue
 
-1. **Selection/control diagnostics (non006–008):** continuation-
-   stable equivalence (largest), residual inequalities priced.
-2. **Operadic composition interface (018 + operads):** OP-18/C₁₀
+1. **Operadic composition interface (018 + operads):** OP-18/C₁₀
    binding only, licence check first.
-3. **Channels, frontier, workflow mathematics (017/020/021):**
+2. **Channels, frontier, workflow mathematics (017/020/021):**
    statement-level residue; 017 Theorems 1–12 now ledgered,
    empirical assertions not revalidated.
 
@@ -172,3 +170,14 @@ coherence, AF-09 C4 soundness, 016 Appendix S adversarial
 model, native Source-25 target, 01A3/01A5/01A6 owner recovery,
 non004 H² promotion (C15), identifier/anchor authenticity
 Terms, PL-027-1 gate counterfeit catalog.
+
+
+Piece 8 placement: `Diagnostics.lean` Pfp-local pending review;
+promotion homes beside piece-7 Φ (ratio/closure), piece-3
+profile (continuation equivalence — relation-maximality form),
+or Discovery adequacy.  Deletion blindness, ε-ratio masking,
+quotient-vs-raw estimate separation are negative-boundary
+results with no existing owner.  Not established: statistical
+classifier diagnostics (not stated in sources), real
+attainment/operator-norm/LP duality, float-interface
+correctness, convergence, authority of selected proposals.

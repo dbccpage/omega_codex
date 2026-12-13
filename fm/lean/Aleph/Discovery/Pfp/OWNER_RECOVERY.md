@@ -1,4 +1,4 @@
-# Owner recovery — Discovery/Pfp pieces 1, 1.1, 2, 3, 4, 5, 6, 7
+# Owner recovery — Discovery/Pfp pieces 1, 1.1, 2, 3, 4, 5, 6, 7, 8
 
 AuthorityEffect: None. Base `cf80c893245e0de65906f4d519d406d766444569`.
 Name match ≠ equivalence: owners below are marked
@@ -326,3 +326,27 @@ recomputed. Not formalized: LP attainment/strong duality/
 basic-solution sparsity, Lp/Schatten/spectral/thermal/Fock
 analytic claims, general graph gauge sufficiency (path +
 triangle only), DetectorAdequacy (PL-014-2, still OPEN).
+
+
+## Piece 8 — diagnostics (non006–008)
+
+Statement-read owners: piece-7 `FiniteObstruction` (Φ attained
+zero-iff, certificate optimality — non006 CERT bound
+owned-external PARTIAL, not restated), piece-3
+`FutureFaithfulCompression` (future profile/coarsest faithful
+for partial action tables — distinct from Thm 6.1 relation
+maximality for total maps), piece-5 `DetectorCustody`
+(calibration/sharpness/composition — no overlap with
+diagnostic-trace policy), piece-1 clean-scan coverage,
+Discovery adequacy/TransformationDescent (preservation/coarsest
+adequate — partial). `DeclarationOwners.tsv` (1,757) searches:
+diagnostic 0, observer 0, continuation 0, lexicographic 0,
+ranking 0, tolerance 0, calibrat 0, sensitivity 0,
+specificity 0 — no diagnostic-policy owner at declaration
+level. NON006 Prop 4.1 direction re-verified against body
+line 138: same diagnostics + ratio value ⇒ SAME decision
+(piece-1 inversion corrected in fetch-repair, confirmed).
+Residue built in `Diagnostics.lean` (60 theorems, scaled
+integers, no Classical.choice). Analytic Terms: real
+attainment, induced operator norm, LP duality, float
+interfaces, real-descent convergence.

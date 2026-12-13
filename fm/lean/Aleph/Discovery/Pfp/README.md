@@ -1,4 +1,4 @@
-# Discovery/Pfp — Proposal Fidelity Protocol expansion, pieces 1–7
+# Discovery/Pfp — Proposal Fidelity Protocol expansion, pieces 1–8
 
 AuthorityEffect: None. Base: `main` at
 `cf80c893245e0de65906f4d519d406d766444569`. Additive only under
@@ -26,7 +26,7 @@ delegation/revocation calculus).
 
 | File | Contents |
 |---|---|
-| `CLAIM_LEDGER.tsv` | 679 statement-level rows across all of `atlas/papers/008_proposal_fidelity_protocol/` (pfp 000–021 + publication/tools, operads, non_pfp 001–016). Relationship and verification status are separate fields. Piece 2: 573 depth upgrades, 26 rows added, 20 stub-ledger rows reclassified, 4 named corrections; piece 1.1: canonical claim IDs + validator, PFP-SHAPE-01A split into 6 atomic rows, formalization record fields. |
+| `CLAIM_LEDGER.tsv` | 700 statement-level rows across all of `atlas/papers/008_proposal_fidelity_protocol/` (pfp 000–021 + publication/tools, operads, non_pfp 001–016). Relationship and verification status are separate fields. Piece 2: 573 depth upgrades, 26 rows added, 20 stub-ledger rows reclassified, 4 named corrections; piece 1.1: canonical claim IDs + validator, PFP-SHAPE-01A split into 6 atomic rows, formalization record fields. |
 | `ProposalFidelityCore.lean` | Piece-1 kernel-checked finite core (Lean 4.35.0, core-only): terminal-sort separation, partial-step pipeline preservation + violation scan, receipt scope, host-acceptance soundness, authorization countermodels. 20 theorems (piece 1.1: violatesOn_iff, clean-scan coverage, ScopedChecker, authorization projection). |
 | `ReentryScopeFuel.lean` | Piece-2 kernel-checked finite core (014): backward/forward composition, recovery law, shared-fuel bound, soundness≠coverage, antibody transfer, certificate binding (stale parent / changed task / fuel reset refused). 27 theorems; imports `ProposalFidelityCore`. |
 | `controls/test_proposal_fidelity_core.py` | Exact Python controls, piece 1: 1,717 checks by class (exhaustive 1,486 / oracle 216 / witness 11 / boundary 4). |
@@ -41,6 +41,8 @@ delegation/revocation calculus).
 | `controls/test_authority_firewall.py` | Exact Python controls, piece 6: 3,948 checks by class (exhaustive 3,152 / oracle 769 / witness 13 / boundary 14; integers/`Fraction`, no floats). |
 | `FiniteObstruction.lean` | Piece-7 kernel-checked finite core (pfp001/002, non001–003/009): edge-list cost/pairing, weak duality, certificate Φ, exactness iff attained zero, gauge-shift invariance, cycle lower bound/attainment, NSP split uniqueness, dyadic descent, signed gauge parity/path, stoquastic flip, pairing, aggregation monotonicity, plaquette/degree/tolerance/collapsing-detector, Φ distinct from curvature/width. 55 theorems, no Classical.choice; standalone. |
 | `controls/test_finite_obstruction.py` | Exact Python controls, piece 7: 671,582 checks by class (exhaustive 626,734 / oracle 44,780 / witness 57 / boundary 11; integers/`Fraction`, no floats). |
+| `Diagnostics.lean` | Piece-8 kernel-checked finite core (non006–008): ratio/ε-ratio conventions, Prop 4.1 label independence, continuation-stable equivalence largest (Thm 6.1), local≠global exactness, deletion blindness, tolerance ranking, observer quotient-vs-raw estimates, transfer/unobserved blindness, cumulative tolerance. 60 theorems, no Classical.choice; standalone. |
+| `controls/test_diagnostics.py` | Exact Python controls, piece 8: 20,628 checks by class (exhaustive 16,115 / oracle 4,479 / witness 29 / boundary 5; integers/`Fraction`, no floats). |
 | `controls/validate_claim_ledger.py` | Ledger schema validator + self-test (duplicate-ID / missing-locator / old-schema fixtures must fail). |
 | `OWNER_RECOVERY.md` | Canonical owners recovered before building; piece-2 statement-level diffs vs name-only owners. |
 | `PLACEMENT.md` | Where each claim group fits into Aleph, priced Terms, non-establishments, ordered queue. |
@@ -52,6 +54,14 @@ duality/certificate optimality, cycle formula, NSP uniqueness,
 signed-gauge parity, aggregation passivity, degree separation,
 and Φ-vs-curvature/Bell/width separations.
 
-Queue next: diagnostics (non006–008), operadic interface
-(018, licence first), channels/frontier/workflow residue.
+Piece 8 is selection/control diagnostics (non006–008):
+diagnostic-trace policy, ε-ratio masking, continuation-stable
+equivalence, deletion blindness, tolerance ranking, observer
+quotient-vs-raw coordinate estimates.  These are obstruction
+diagnostics, not statistical classifier diagnostics; no
+sensitivity/specificity/base-rate claims are stated in the
+sources.
+
+Queue next: operadic interface (018, licence first),
+channels/frontier/workflow residue.
 See `PLACEMENT.md`.

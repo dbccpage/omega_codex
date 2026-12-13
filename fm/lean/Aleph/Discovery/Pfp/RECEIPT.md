@@ -490,3 +490,48 @@ review requires. Sign conventions differ across sources
 Section defect I(s)=‖d₀s‖₁ (non002 Thm 2.1) is not Φ and is
 not formalized as obstruction. Non009 worked Γ=0 requires a
 declared d₁ annihilating ω₁; module binds Φ=1 only.
+
+
+## Piece 8 — diagnostics non006–008
+
+Fetch (sequential, no 429): non006–008 code/ + lean4/ listings;
+three source core modules.  Bodies in cache, re-read full.
+NON006 Prop 4.1 direction re-verified line 138: SAME decision
+(corrected direction confirmed).  Source rerun: three cores
+import PASS (sys.modules registration); `compute_r_epsilon`
+(1/4000,1/2000,1/1000) = (0, SUB_EPSILON_FLAT),
+`compute_r_exact` = 2, `compute_phi1_cycle_graph` (1,0,0) = 1
+recomputed.  Full source pytest/Lean suites not rerun — fenced.
+
+Ledger: 679 → 700 rows; 8 compound/headline rows retired into
+29 atomic rows (non006 x15, non007 x7, non008 x7), canonical
+IDs unique, validator PASS + --self-test PASS.  Relationship:
+CONDITIONAL 491, EXTERNAL 62, NOT_PORTED 59, COUNTEREXAMPLE
+40, OPEN 40, EXACT 7, GENERALIZATION 1.  Formalization:
+kernel-checked 158, owned-external 13, none 529.
+Values recomputed: eps-ratio example, triangle Phi=1 local-
+global, ranking example, transfer norms 2->1.  Supplied/
+unchecked: analytic operator norm, attainment, LP/float
+claims.
+
+Lean: `Diagnostics.lean`, 60 theorems, core-only, standalone,
+Lean 4.35.0 (`lean Diagnostics.lean` exit 0; two deprecation
+warnings dif_pos/dif_neg).  Axiom audit all 60: 37 axiom-free,
+14 propext-only, 9 propext+Quot.sound, no Classical.choice,
+no sorryAx.  Controls: `python3 controls/test_diagnostics.py`
+(Python 3.12.3) PASS 20,628 by class (exhaustive 16,115 /
+oracle 4,479 / witness 29 / boundary 5; integers/Fraction).
+Positive detection: eps masking, deletion passes, local-global
+Phi=1, unobserved blindness, transfer.
+
+Not established by piece 8: statistical classifier diagnostics
+(sensitivity/specificity/PPV/base-rate — not stated in
+sources), real attainment/compactness, induced operator norm
+value, LP duality, float-interface correctness, convergence/
+termination of selection, feasibility/authority of selected
+proposals, general graph cycle-basis sufficiency beyond
+triangle/path forms.  Aggregate lake/import-boundary not run
+(Pfp unwired, promotion step; base cf80c893 stale, no rebase).
+Isolated lake build: temp project, lean_lib roots eight Pfp
+modules, `lake build Aleph` (4.35.0) Build completed
+successfully (10 jobs).
