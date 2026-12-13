@@ -5,6 +5,15 @@ Checks the frozen pilot evidence TSVs locally and, when a baseline run
 exists, compares reproduced numbers against them.  Every check reports
 PASS / FAIL / SKIP-with-reason; exit code is 1 iff any check FAILs.
 
+Strict mode (MUSE-IR-002 slice D): ``--strict`` or
+``ALEPH_REGRESSION_STRICT=1`` turns every missing-evidence SKIP into a
+FAIL, so absent pilot/baseline evidence exits nonzero instead of
+skipping to success.  ``tests/reproduction_manifest.json`` pins the
+expected raw-byte sha256 of every pilot/baseline artifact; present
+artifacts are digest-checked in both modes, and reproduced TSVs are
+compared to pilot evidence as raw bytes (the byte-identical claim),
+not as parsed rows.
+
 Pilot evidence location: $ALEPH_PILOT_DIR, else ~/workspace/user/files.
 Baseline run location:  $ALEPH_BASELINE_RUN, else
 ~/workspace/aleph_ir/work/baseline/run (decl.jsonl + reproduced TSVs).
@@ -18,6 +27,9 @@ Frozen expectations (Aleph_IR_NF.md section 1 / section 3):
 """
 from __future__ import annotations
 
+import argparse
+import hashlib
+import json
 import os
 import sys
 from collections import Counter
@@ -27,12 +39,57 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from aleph_ir.evaluate import evaluate, load_edges, load_ir, markdown_table  # noqa: E402
 
 RESULTS: list[tuple[str, str, str]] = []
+STRICT = False
+DEFAULT_MANIFEST = Path(__file__).resolve().parent / "reproduction_manifest.json"
 
 
 def check(name: str, ok: bool | None, detail: str = "") -> None:
-    status = "SKIP" if ok is None else ("PASS" if ok else "FAIL")
+    if ok is None and STRICT:
+        # Strict: required evidence missing is a failure, not a skip.
+        status = "FAIL"
+        detail = (detail + " " if detail else "") + \
+            "[strict: required evidence missing]"
+    else:
+        status = "SKIP" if ok is None else ("PASS" if ok else "FAIL")
     RESULTS.append((status, name, detail))
     print(f"{status} {name}" + (f" -- {detail}" if detail else ""))
+
+
+def sha256_bytes(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+
+def check_manifest(manifest_path: Path, pilot: Path, baseline: Path) -> None:
+    """Pin-check every manifest artifact's raw bytes (digest + size)."""
+    if not manifest_path.exists():
+        check("reproduction manifest present", None, f"missing at {manifest_path}")
+        return
+    try:
+        manifest = json.loads(manifest_path.read_text())
+        artifacts = manifest["artifacts"]
+    except Exception as exc:  # malformed manifest is a failure, not a skip
+        check("reproduction manifest parses", False, f"{manifest_path}: {exc}")
+        return
+    check("reproduction manifest parses", True,
+          f"{manifest_path} ({len(artifacts)} artifacts, "
+          f"schema_version={manifest.get('schema_version')})")
+    dirs = {"pilot": pilot, "baseline": baseline}
+    for art in artifacts:
+        name = f"manifest {art.get('dir')}/{art.get('name')} sha256"
+        base = dirs.get(art.get("dir"))
+        path = (base / art["name"]) if base else None
+        if path is None or not path.exists():
+            check(name, None, f"missing at {path} "
+                              f"(expected sha256 {art.get('sha256')}, "
+                              f"status {art.get('status')})")
+            continue
+        data = path.read_bytes()
+        digest = sha256_bytes(data)
+        ok = digest == art.get("sha256") and len(data) == art.get("bytes")
+        check(name, ok, f"{path} sha256={digest} bytes={len(data)}"
+                        + ("" if ok else
+                           f" expected sha256={art.get('sha256')} "
+                           f"bytes={art.get('bytes')}"))
 
 
 def read_tsv(path: Path) -> list[dict]:
@@ -41,7 +98,21 @@ def read_tsv(path: Path) -> list[dict]:
     return [dict(zip(header, l.split("\t"))) for l in lines[1:]]
 
 
-def main() -> int:
+def main(argv=None) -> int:
+    global STRICT
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--strict", action="store_true",
+                    help="fail nonzero when required pilot/baseline "
+                         "evidence is missing (default: SKIP-with-reason)")
+    ap.add_argument("--manifest", default=str(DEFAULT_MANIFEST),
+                    help="pinned reproduction manifest JSON")
+    args = ap.parse_args(argv)
+    STRICT = args.strict or os.environ.get(
+        "ALEPH_REGRESSION_STRICT", "").lower() in ("1", "true", "yes")
+    RESULTS.clear()
+    if STRICT:
+        print("STRICT mode: missing required evidence FAILs")
+
     pilot = Path(os.environ.get("ALEPH_PILOT_DIR",
                                 Path.home() / "workspace/user/files"))
     baseline = Path(os.environ.get(
@@ -53,6 +124,7 @@ def main() -> int:
     for p in (results_p, adj_p, laws_p):
         check(f"pilot file present: {p.name}", p.exists() or None,
               str(p) if p.exists() else f"missing at {p}")
+    check_manifest(Path(args.manifest), pilot, baseline)
     if not all(p.exists() for p in (results_p, adj_p, laws_p)):
         return finish()
 
@@ -132,9 +204,17 @@ def main() -> int:
                 check(f"baseline reproduced {name}", None,
                       f"not present in {baseline}")
             else:
-                same = read_tsv(reproduced) == read_tsv(pilot / name)
-                check(f"baseline reproduced {name} matches pilot evidence", same,
-                      f"{len(read_tsv(reproduced))} rows")
+                # Raw-byte comparison: the claim is byte-identical
+                # reproduction, which parsed-row equality cannot establish
+                # (whitespace/ordering/encoding differences would pass).
+                repro_bytes = reproduced.read_bytes()
+                pilot_bytes = (pilot / name).read_bytes()
+                same = repro_bytes == pilot_bytes
+                check(f"baseline reproduced {name} byte-identical to pilot",
+                      same,
+                      f"sha256 reproduced={sha256_bytes(repro_bytes)} "
+                      f"pilot={sha256_bytes(pilot_bytes)} "
+                      f"bytes={len(repro_bytes)}/{len(pilot_bytes)}")
 
     return finish()
 

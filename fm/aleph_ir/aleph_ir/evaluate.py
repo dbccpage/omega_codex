@@ -7,20 +7,29 @@ promotions, not an authority-bearing act.
 
 Inputs
 ------
-IR JSONL, pilot ``Export.lean`` row format (one JSON array per line)::
+All producer formats are canonicalized through ``aleph_ir.schemas`` (the
+shared versioned declaration/evidence schemas; MUSE-IR-002 slice D), so
+no manual conversion is needed between slices:
 
-    [file, qualified_name, kind, universe_param_count, type_tree, body_or_null]
+* IR JSONL from ``lean/ExportIR.lean`` (``source_file`` / ``level_params``
+  / ``type_tree`` / ``body_tree``, ``schema_version: 1``), pilot
+  ``Export.lean`` list rows ``[file, name, kind, universe_count, type,
+  body]``, or dict rows with ``file/name/kind/universes/type/body``.
+  Source identity, universe count (``len(level_params)``), and corpus are
+  derived by ``schemas.normalize_declaration_row``.
+* Ground-truth / verification evidence as pilot TSV
+  (``Aleph/Math/evidence/owner``, ``id/Aleph/Math/same_body/check``),
+  generic ``left/right/evidence`` TSV/JSONL, or the verifier's JSON
+  *array* of checked-edge rows (``class``/``relation`` such as
+  ``kernel-definitional`` / ``proved-logical-iff``, full toolchain
+  string + label).  ``schemas.normalize_evidence_row`` maps the fine
+  verifier class to the coarse evidence class and normalizes the
+  toolchain to its bare version, preserving both originals.
 
-Dict rows with keys ``file/name/kind/universes/type/body`` (``corpus``
-optional) are also accepted, so other slices' IR can be fed in unchanged.
-
-Ground-truth edges: TSV with header ``Aleph<TAB>Math<TAB>evidence<TAB>owner``
-(the pilot ``adjudicated.tsv``) or generic ``left/right/evidence`` TSV/JSONL.
 Evidence classes: ``RFL`` and ``IFF`` are positive bridges, ``SEPARATED``
 is a negative bridge, ``UNRESOLVED`` is neither (a failed check is not a
-separation).  Verification rows: pilot ``results.tsv``
-(``id/Aleph/Math/same_body/check``) or generic ``left/right/check`` rows,
-optionally carrying a ``toolchain`` field.
+separation; ``conditional`` / ``proved-propositional`` verifier rows also
+map to ``UNRESOLVED`` -- they are not equivalence bridges).
 
 Methods (spec Aleph_IR_NF.md section 4, "Next evaluation")
 ----------------------------------------------------------
@@ -60,20 +69,28 @@ from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from pathlib import Path
 
-POSITIVE = {"RFL", "IFF"}
+try:  # package import (normal); plain import if run as a loose script
+    from . import schemas as _schemas
+except ImportError:  # pragma: no cover
+    import schemas as _schemas  # type: ignore
+
+POSITIVE = set(_schemas.POSITIVE_EVIDENCE)
 DEFAULT_TOOLCHAIN = "4.35.0"  # toolchain-upgraded label; pilot evidence is 4.33.0
 
 
 # ---------------------------------------------------------------- records
 @dataclass(frozen=True)
 class Decl:
-    file: str
+    file: str  # source_file identity (ExportIR) / pilot file
     name: str
     kind: str
-    universes: int
+    universes: int  # len(level_params)
     type_tree: object
     body_tree: object
     corpus: str
+    module: str = ""
+    level_params: tuple = ()
+    schema_version: int = _schemas.DECLARATION_SCHEMA_VERSION
 
     @property
     def last(self) -> str:
@@ -84,57 +101,51 @@ class Decl:
 class Edge:
     left: str
     right: str
-    evidence: str
-    toolchain: str | None = None
+    evidence: str  # coarse class: RFL / IFF / SEPARATED / UNRESOLVED
+    toolchain: str | None = None  # normalized bare version, if known
+    fine_class: str | None = None  # verifier class/relation, verbatim
+    owner: str | None = None
 
 
-def corpus_of(file: str, name: str = "") -> str:
-    f = file.replace("\\", "/")
-    if "/Aleph/" in f or f.startswith("out/Aleph/") or "Aleph" in f.split("/"):
-        return "Aleph"
-    return "Math"
+def corpus_of(file: str, name: str = "", module: str = "") -> str:
+    """Corpus classification; see ``schemas.corpus_of`` (single owner)."""
+    return _schemas.corpus_of(file, module, name)
+
+
+def decl_from_row(row) -> Decl:
+    """Canonical ``Decl`` from any producer row (see ``schemas``)."""
+    r = _schemas.normalize_declaration_row(row)
+    return Decl(r["source_file"], r["name"], r["kind"], r["universe_count"],
+                r["type_tree"], r["body_tree"], r["corpus"],
+                module=r["module"], level_params=tuple(r["level_params"]),
+                schema_version=r["schema_version"])
 
 
 def load_ir(path: str | Path) -> list[Decl]:
-    decls: list[Decl] = []
-    for line in Path(path).read_text().splitlines():
-        line = line.strip()
-        if not line:
-            continue
-        row = json.loads(line)
-        if isinstance(row, list):
-            file, name, kind, universes, type_tree, body = row[:6]
-            corpus = corpus_of(str(file), str(name))
-        else:
-            file = str(row.get("file", ""))
-            name = str(row["name"])
-            kind = str(row.get("kind", "def"))
-            universes = int(row.get("universes", row.get("universe_count", 0)))
-            type_tree = row.get("type", row.get("type_tree"))
-            body = row.get("body", row.get("body_tree"))
-            corpus = str(row.get("corpus") or corpus_of(file, name))
-        decls.append(Decl(str(file), str(name), str(kind), int(universes),
-                          type_tree, body, corpus))
-    return decls
+    """Load IR JSONL in any producer format (ExportIR / pilot / dict)."""
+    return [decl_from_row(r) for r in _schemas.load_declaration_rows(path)]
 
 
-def _rows(path: str | Path) -> list[dict]:
-    text = Path(path).read_text()
-    if str(path).endswith((".jsonl", ".json")):
-        return [json.loads(l) for l in text.splitlines() if l.strip()]
-    lines = [l for l in text.splitlines() if l.strip()]
-    header = lines[0].split("\t")
-    return [dict(zip(header, l.split("\t"))) for l in lines[1:]]
+def edge_from_row(row: dict, *, toolchain: str | None = None) -> Edge:
+    """Canonical ``Edge`` from any producer row (see ``schemas``)."""
+    r = _schemas.normalize_evidence_row(row, toolchain=toolchain)
+    return Edge(r["left"], r["right"], r["evidence"], r["toolchain"],
+                fine_class=r["class"], owner=r["owner"])
 
 
 def load_edges(path: str | Path, *, toolchain: str | None = None,
                evidence_key: str = "evidence") -> list[Edge]:
+    """Load evidence in any producer format: pilot TSV, generic
+    TSV/JSONL, or the verifier's JSON array of checked-edge rows.
+    ``toolchain`` stamps rows that carry none of their own."""
+    rows = _schemas.parse_rows_text(Path(path).read_text(),
+                                    suffix=Path(path).suffix)
     edges = []
-    for r in _rows(path):
-        left = r.get("left") or r.get("Aleph") or ""
-        right = r.get("right") or r.get("Math") or ""
-        ev = str(r.get(evidence_key) or r.get("check") or "UNRESOLVED").upper()
-        edges.append(Edge(left, right, ev, r.get("toolchain") or toolchain))
+    for r in rows:
+        if evidence_key != "evidence" and isinstance(r, dict) \
+                and r.get(evidence_key) is not None:
+            r = {**r, "evidence": r[evidence_key]}
+        edges.append(edge_from_row(r, toolchain=toolchain))
     return edges
 
 
@@ -346,27 +357,35 @@ def method_lean_replay(decls, queries, *, verification=(),
     res = MethodResult("lean-replay")
     res.index_bytes = len(json.dumps(
         [[e.left, e.right, e.evidence, e.toolchain] for e in verification]).encode())
+    # Toolchains compare by normalized bare version, so a verifier row's
+    # full "Lean (version 4.35.0, ...) [toolchain-upgraded]" string
+    # matches expected "4.35.0" while a 4.33.0 record still does not.
+    def toolchain_ok(e: Edge) -> bool:
+        return _schemas.toolchain_matches(e.toolchain, expected_toolchain)
+
     by_left: dict[str, list[Edge]] = defaultdict(list)
     for e in verification:
         by_left[e.left].append(e)
-        by_left[e.right].append(Edge(e.right, e.left, e.evidence, e.toolchain))
+        by_left[e.right].append(Edge(e.right, e.left, e.evidence, e.toolchain,
+                                     e.fine_class, e.owner))
     for q in queries:
         rows = by_left.get(q.name, [])
 
         def rank(e: Edge):
-            ok = e.evidence in POSITIVE and e.toolchain == expected_toolchain
+            ok = e.evidence in POSITIVE and toolchain_ok(e)
             return (0 if ok else 1, e.right)
 
         res.candidates[q.name] = [e.right for e in sorted(rows, key=rank)]
         for e in rows:
-            if e.evidence in POSITIVE and e.toolchain == expected_toolchain:
+            if e.evidence in POSITIVE and toolchain_ok(e):
                 res.promoted.add((q.name, e.right))
     # Flag stale/unknown-toolchain positive records once per verification
     # row (not per query): evidence recorded under another toolchain is
     # distinct evidence; it must be rechecked, not promoted as-is.
     for e in verification:
-        if e.evidence in POSITIVE and e.toolchain != expected_toolchain:
-            key = ("toolchain_unknown_not_promoted" if e.toolchain is None
+        if e.evidence in POSITIVE and not toolchain_ok(e):
+            key = ("toolchain_unknown_not_promoted"
+                   if _schemas.normalize_toolchain(e.toolchain) is None
                    else "toolchain_mismatch_not_promoted")
             res.flags[key] += 1
     res.wall_s = time.perf_counter() - t0
@@ -395,6 +414,7 @@ def evaluate(decls: list[Decl], ground_truth: list[Edge],
     eligible = _eligible_defs(decls)
     out: dict = {
         "decls": len(decls),
+        "corpora": dict(Counter(d.corpus for d in decls)),
         "eligible_defs": len(eligible),
         "ground_truth_edges": len(ground_truth),
         "positive_bridges": len(positives),

@@ -129,7 +129,12 @@ class TestVerifyHarness(unittest.TestCase):
             statement="∃ n, Synth.P n ∧ Synth.Q n",
             proof_term="⟨Classical.choice ⟨0⟩, rfl, rfl⟩"),))
         row = self.verify([pair]).rows[0]
-        self.assertEqual(row["class"], "proved-propositional")
+        # Slice B contract: ∃ n, P n ∧ Q n is not an Eq/Iff between the
+        # declarations, so the proved statement does not promote the
+        # edge; it is kernel-checked-statement evidence only.  Axiom
+        # capture is unchanged.
+        self.assertEqual(row["class"], "kernel-checked-statement")
+        self.assertFalse(row["edge_promoted"])
         self.assertEqual(row["axioms"], ["Classical.choice"])
 
     def test_conditional_records_hypotheses(self):
@@ -182,10 +187,9 @@ class TestVerifyHarness(unittest.TestCase):
                 CheckSpec(kind="iff",
                           statement="∀ x, Synth.P x ↔ Synth.Q x",
                           proof_term="by sorry"),))])
-        with self.assertRaises(ValueError):  # statement not about the pair
-            self.verify([CandidatePair("Synth.P", "Synth.Q", checks=(
-                CheckSpec(kind="iff", statement="True ↔ True",
-                          proof_term="Iff.rfl"),))])
+        # Slice B contract: "True ↔ True" labelled iff is no longer a
+        # validation error; shape classification demotes it to
+        # kernel-checked-statement (see test_remediation_slice_b.py).
         with self.assertRaises(ValueError):  # conditional without hypotheses
             self.verify([CandidatePair("Synth.P", "Synth.Q", checks=(
                 CheckSpec(kind="conditional",

@@ -73,7 +73,9 @@ class TestInventory(unittest.TestCase):
         inv.mark("A.lean", compile_status="ok")
         with open(os.path.join(self.tmp, "A.lean"), "a") as fh: fh.write("-- change\n")
         s = inv.scan(self.tmp, pinned_toolchain="4.35.0", checked_toolchain="4.35.0")
-        self.assertEqual(s["invalidated"], 1)
+        # A changed; C imports A, so C's closure digest changed too and C is
+        # invalidated as well (contract change, MUSE-IR-002 slice C).
+        self.assertEqual(s["invalidated"], 2)
         self.assertEqual(inv.get("A.lean").compile_status, "not_attempted")
         inv.close()
 
@@ -87,6 +89,112 @@ class TestInventory(unittest.TestCase):
         r = inv.get("A.lean")
         self.assertEqual((r.pinned_toolchain, r.checked_toolchain), ("4.33.0", "4.35.0"))
         self.assertTrue(r.import_closure_digest)
+        inv.close()
+
+class TestInventoryResumeKey(unittest.TestCase):
+    """MUSE-IR-002 slice C acceptance: resume key = source digest +
+    revision + package + pinned/checked toolchain + closure digest;
+    two-pass discovery/resolution; quoted-identifier imports."""
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        os.makedirs(os.path.join(self.tmp, "Sub"))
+        for rel, txt in [("A.lean", "import Sub.B\ndef a := 1\n"),
+                         ("Sub/B.lean", "def b := 2\n"),
+                         ("C.lean", "import A\ndef c := 3\n")]:
+            with open(os.path.join(self.tmp, rel), "w") as fh: fh.write(txt)
+        self.db = os.path.join(self.tmp, "inv.db")
+        self.kw = dict(repo_revision="r1", package="aleph",
+                       pinned_toolchain="4.35.0", checked_toolchain="4.35.0")
+
+    def test_toolchain_change_invalidates_ok(self):
+        inv = Inventory(self.db)
+        inv.scan(self.tmp, **self.kw)
+        inv.mark("A.lean", compile_status="ok")
+        s = inv.scan(self.tmp, **self.kw)
+        self.assertEqual((s["processed"], s["skipped"]), (0, 3))  # unchanged skips
+        # pinned/checked mismatch: previously ok must be recomputed
+        s = inv.scan(self.tmp, **{**self.kw, "pinned_toolchain": "4.33.0"})
+        self.assertEqual((s["processed"], s["skipped"]), (3, 0))
+        self.assertEqual(inv.get("A.lean").classification, "unsupported")
+        self.assertEqual(inv.get("A.lean").compile_status, "not_attempted")
+        # toolchain upgrade (still matching) also invalidates
+        s = inv.scan(self.tmp, **{**self.kw, "pinned_toolchain": "4.36.0",
+                                  "checked_toolchain": "4.36.0"})
+        self.assertEqual((s["processed"], s["skipped"]), (3, 0))
+        self.assertEqual(inv.get("A.lean").classification, "ok")
+        # revision and package are part of the resume key too
+        s = inv.scan(self.tmp, **{**self.kw, "pinned_toolchain": "4.36.0",
+                                  "checked_toolchain": "4.36.0",
+                                  "repo_revision": "r2"})
+        self.assertEqual(s["processed"], 3)
+        s = inv.scan(self.tmp, **{**self.kw, "pinned_toolchain": "4.36.0",
+                                  "checked_toolchain": "4.36.0",
+                                  "repo_revision": "r2", "package": "other"})
+        self.assertEqual(s["processed"], 3)
+        inv.close()
+
+    def test_dependency_change_invalidates_importers(self):
+        inv = Inventory(self.db)
+        inv.scan(self.tmp, **self.kw)
+        inv.mark("A.lean", compile_status="ok")
+        before = {p: inv.get(p).import_closure_digest
+                  for p in ("A.lean", "C.lean")}
+        with open(os.path.join(self.tmp, "Sub/B.lean"), "a") as fh:
+            fh.write("-- change\n")
+        s = inv.scan(self.tmp, **self.kw)
+        # B changed; A and C (transitive importers) invalidated via closure
+        self.assertEqual((s["processed"], s["skipped"], s["invalidated"]), (3, 0, 3))
+        for p in ("A.lean", "C.lean"):
+            self.assertNotEqual(inv.get(p).import_closure_digest, before[p])
+        self.assertEqual(inv.get("A.lean").compile_status, "not_attempted")
+        inv.close()
+
+    def test_closure_complete_and_order_independent(self):
+        # A.lean (importer of Sub.B) is walked/classified before its
+        # dependency. Its closure must still be complete: exactly the
+        # hand-computed digest over Sub.B's source digest, not 'Sub.B=?'.
+        import hashlib
+        dep_sha = hashlib.sha256(b"def b := 2\n").hexdigest()
+        expected = hashlib.sha256(f"Sub.B={dep_sha}".encode()).hexdigest()
+        # full scan (DBs kept outside the scanned tree)
+        inv = Inventory(os.path.join(tempfile.mkdtemp(), "inv.db"))
+        inv.scan(self.tmp, **self.kw)
+        self.assertEqual(inv.get("A.lean").import_closure_digest, expected)
+        inv.close()
+        # interrupted/batched scan: batch=1 classifies A first, before
+        # Sub/B is classified; digest identical, and resume completes
+        inv = Inventory(os.path.join(tempfile.mkdtemp(), "inv.db"))
+        s = inv.scan(self.tmp, batch=1, **self.kw)
+        self.assertEqual(s["processed"], 1)
+        self.assertEqual(inv.get("A.lean").import_closure_digest, expected)
+        s = inv.scan(self.tmp, batch=1, **self.kw)
+        self.assertEqual((s["processed"], s["skipped"]), (1, 1))
+        s = inv.scan(self.tmp, **self.kw)
+        self.assertEqual((s["processed"], s["skipped"]), (1, 2))
+        self.assertEqual(inv.get("A.lean").import_closure_digest, expected)
+        inv.close()
+
+    def test_quoted_identifier_imports(self):
+        self.assertEqual(
+            parse_imports("import Aleph.«foo-bar»\nimport «my-mod».Foo\n"
+                          "import Aleph.«a.b».C\nimport Plain.Mod\n"),
+            ["Aleph.«a.b».C", "Aleph.«foo-bar»", "Plain.Mod", "«my-mod».Foo"])
+        # quoted import resolves to the discovered file for closure purposes
+        root = tempfile.mkdtemp()
+        os.makedirs(os.path.join(root, "Aleph"))
+        with open(os.path.join(root, "Aleph/foo-bar.lean"), "w") as fh:
+            fh.write("def x := 1\n")
+        with open(os.path.join(root, "Main.lean"), "w") as fh:
+            fh.write("import Aleph.«foo-bar»\ndef m := 2\n")
+        inv = Inventory(os.path.join(root, "inv.db"))
+        inv.scan(root, **self.kw)
+        self.assertEqual(inv.get("Main.lean").imports, ["Aleph.«foo-bar»"])
+        before = inv.get("Main.lean").import_closure_digest
+        with open(os.path.join(root, "Aleph/foo-bar.lean"), "a") as fh:
+            fh.write("-- change\n")
+        s = inv.scan(root, **self.kw)
+        self.assertEqual(s["invalidated"], 2)  # dep + its quoted importer
+        self.assertNotEqual(inv.get("Main.lean").import_closure_digest, before)
         inv.close()
 
 class TestIndex(unittest.TestCase):

@@ -1,13 +1,16 @@
 """Evaluation + adversarial tests (MUSE-IR-001 slice 5). AuthorityEffect: None.
 
-Self-contained: imports only this slice's ``aleph_ir.evaluate``.  Lean/IR
-checks compile the fixtures under ``tests/fixtures/`` with Lean 4.35.0
-(toolchain-upgraded label; pilot evidence was recorded under 4.33.0) and
-extract trees with a copy of the pilot ``Export.lean`` located via
-``$ALEPH_EXPORT_LEAN``, ``~/workspace/aleph_ir/work/evaluation/Export.lean``
-(scratch copy), or ``~/workspace/user/files/Export.lean``.  If Lean or
-Export.lean is unavailable those tests skip with a stated reason; the
-pure-Python harness tests still run.
+Self-contained: imports only this slice's ``aleph_ir.evaluate`` /
+``aleph_ir.schemas``.  Lean/IR checks compile the fixtures under
+``tests/fixtures/`` with Lean 4.35.0 (toolchain-upgraded label; pilot
+evidence was recorded under 4.33.0) and extract trees with the *shipped*
+``lean/ExportIR.lean`` (MUSE-IR-002 slice D: previously these tests used
+an external pilot ``Export.lean`` copy, so the shipped exporter was
+never exercised here; ``$ALEPH_EXPORT_LEAN`` may still override the
+exporter path, and its output is canonicalized through
+``aleph_ir.schemas`` either way).  If Lean or the exporter is
+unavailable those tests skip with a stated reason; the pure-Python
+harness tests still run.
 
 Run:  python3 -m unittest tests.test_evaluate_adversarial -v
   or: python3 tests/test_evaluate_adversarial.py
@@ -28,10 +31,13 @@ ROOT = HERE.parent
 FIXTURES = HERE / "fixtures"
 sys.path.insert(0, str(ROOT))
 
+from aleph_ir import schemas  # noqa: E402
 from aleph_ir.evaluate import (  # noqa: E402
     Decl, Edge, evaluate, law_roles, method_lean_replay, name_similarity,
     synthetic_corpus,
 )
+
+SHIPPED_EXPORT_IR = ROOT / "lean" / "ExportIR.lean"
 
 PINNED_LEAN = Path.home() / ".elan/toolchains/leanprover--lean4---v4.35.0/bin/lean"
 
@@ -46,12 +52,11 @@ def find_lean() -> str | None:
 
 
 def find_export() -> Path | None:
-    for cand in (os.environ.get("ALEPH_EXPORT_LEAN"),
-                 str(Path.home() / "workspace/aleph_ir/work/evaluation/Export.lean"),
-                 str(Path.home() / "workspace/user/files/Export.lean")):
-        if cand and Path(cand).exists():
-            return Path(cand)
-    return None
+    """The shipped exporter by default; env override only if explicit."""
+    override = os.environ.get("ALEPH_EXPORT_LEAN")
+    if override:
+        return Path(override) if Path(override).exists() else None
+    return SHIPPED_EXPORT_IR if SHIPPED_EXPORT_IR.exists() else None
 
 
 def contains_nat(tree, n: int) -> bool:
@@ -155,17 +160,27 @@ class TestAdversarialLean(unittest.TestCase):
         cls.ir = {}
         export = find_export()
         cls.export_found = export is not None
+        cls.export_path = export
         if export is not None and oleans:
-            shutil.copy(export, cls.tmp / "Export.lean")
-            proc = subprocess.run([cls.lean, "--run", "Export.lean", *oleans],
+            shutil.copy(export, cls.tmp / "ExportIR.lean")
+            proc = subprocess.run([cls.lean, "--run", "ExportIR.lean", *oleans],
                                   cwd=cls.tmp, capture_output=True, text=True,
                                   timeout=600)
             cls.export_proc = proc
             for line in proc.stdout.splitlines():
                 if line.strip():
-                    f, n, k, u, t, b = json.loads(line)
-                    cls.ir[n] = {"file": f, "kind": k, "universes": u,
-                                 "type": t, "body": b}
+                    # Canonicalize through the shared schema: shipped
+                    # ExportIR dict rows (source_file/level_params/...)
+                    # and pilot list rows both land here unchanged in
+                    # meaning, with universe count = len(level_params).
+                    r = schemas.normalize_declaration_row(json.loads(line))
+                    cls.ir[r["name"]] = {
+                        "file": r["source_file"], "kind": r["kind"],
+                        "universes": r["universe_count"],
+                        "level_params": r["level_params"],
+                        "module": r["module"], "corpus": r["corpus"],
+                        "schema_version": r["schema_version"],
+                        "type": r["type_tree"], "body": r["body_tree"]}
 
     @classmethod
     def tearDownClass(cls):
@@ -174,7 +189,7 @@ class TestAdversarialLean(unittest.TestCase):
 
     def row(self, name):
         if not self.export_found:
-            self.skipTest("pilot Export.lean copy not found; IR checks skipped")
+            self.skipTest("shipped lean/ExportIR.lean not found; IR checks skipped")
         self.assertIn(name, self.ir, f"{name} missing from exported IR")
         return self.ir[name]
 
@@ -186,9 +201,17 @@ class TestAdversarialLean(unittest.TestCase):
 
     def test_export_ran(self):
         if not self.export_found:
-            self.skipTest("pilot Export.lean copy not found")
+            self.skipTest("shipped lean/ExportIR.lean not found")
         self.assertEqual(self.export_proc.returncode, 0, self.export_proc.stderr)
         self.assertGreaterEqual(len(self.ir), 40)
+        if not os.environ.get("ALEPH_EXPORT_LEAN"):
+            # The shipped exporter, not an external pilot copy.
+            self.assertEqual(self.export_path, SHIPPED_EXPORT_IR)
+            for name, r in self.ir.items():
+                self.assertEqual(r["schema_version"],
+                                 schemas.DECLARATION_SCHEMA_VERSION, name)
+                self.assertTrue(r["file"].endswith(".olean"), (name, r["file"]))
+                self.assertEqual(r["universes"], len(r["level_params"]), name)
 
     def test_changed_hypothesis_not_same_law(self):
         plain = self.row("Adv.ChangedHypothesis.classifies")

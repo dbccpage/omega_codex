@@ -37,12 +37,20 @@ loses, and whether any permitted use can expose the loss.
    (operation, substitution signature); violations raise `IncompatibleJoin`.
 4. **Lean verification** (`aleph_ir/verify.py`) — generated checks replayed
    in batch (`Trial.lean`, per-attempt error attribution), survivors
-   recompiled clean (`Checked.lean`) with `#print axioms`. Seven classes:
+   recompiled clean (`Checked.lean`) with `#print axioms`. Eight classes:
    exact-structural, kernel-definitional, proved-propositional,
    proved-logical-iff, conditional, verified-separating-counterexample,
-   unresolved. **A failed `rfl` is unresolved, never inequivalence.**
-   `sorryAx` demotes to unresolved. Proof, environment digest, owner and
-   axiom dependencies recorded per accepted edge.
+   kernel-checked-statement, unresolved. A relation-specific class
+   requires the proved statement's shape to match the claimed edge
+   contract (Eq/Iff between the declarations, separating instance, or
+   conditional implication from exactly the recorded hypotheses);
+   otherwise the proof is kernel-checked-statement evidence and the edge
+   stays unresolved. **A failed `rfl` is unresolved, never
+   inequivalence.** `sorryAx` demotes to unresolved. Proof, owner and
+   axiom dependencies recorded per edge, plus `env_digest`: a labelled
+   *partial* replay fingerprint (compiler executable contents, transitive
+   artifact closure, cwd, `LEAN_PATH`), prohibited as a provenance
+   binding; gaps are listed in the environment manifest.
 5. **Obstruction + refinement** (`aleph_ir/obstruction.py`,
    `aleph_ir/refine.py`) — finite search for pairs merged by a report but
    separated by protected observation, reconstruction, transformation,

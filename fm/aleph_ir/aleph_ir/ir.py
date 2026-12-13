@@ -106,20 +106,37 @@ def head_constant(tree: Tree) -> Optional[str]:
     return None
 
 # --- expression DAG interning (hash-consing) ----------------------------
+# Child positions per tag; everything else is scalar payload.
+CHILD_POS = {"@": (1, 2), "lam": (2, 3), "pi": (2, 3),
+             "let": (2, 3, 4), "proj": (3,)}
+
+def node_content_key(tag, scalars, child_pos, child_keys) -> str:
+    """Stable node identity: recursive in child *content* keys.
+
+    Never incorporates interner-local ids, so two independent interners
+    (or a reopened database) assign the same key to the same subtree and
+    different keys to structurally different subtrees.  The version tag
+    keeps these keys disjoint from the pre-remediation local-id hashes.
+    """
+    return _sha(["expr-node-v2", tag, list(scalars), list(child_pos),
+                 list(child_keys)])
+
 class Interner:
-    """One node id per distinct subtree; original tree reconstructible."""
+    """One node id per distinct subtree; original tree reconstructible.
+
+    Local ids are interner-private.  Cross-interner / persistent identity
+    is node_key(), which is recursive over child content keys.
+    """
     def __init__(self):
         self._ids: dict = {}
-        self.nodes: list = []  # id -> (tag, scalars_tuple, child_ids_tuple)
+        self.nodes: list = []  # id -> (tag, scalars, child_ids, child_pos)
+        self._keys: list = []  # id -> node_content_key (children added first)
 
     def intern(self, tree: Tree) -> int:
         if not isinstance(tree, list) or not tree:
-            key = ("invalid", (), ())
-            return self._add(key)
+            return self._add(("invalid", (), (), ()))
         tag = tree[0]
-        # Child positions per tag; everything else is scalar payload.
-        child_pos = {"@": (1, 2), "lam": (2, 3), "pi": (2, 3),
-                     "let": (2, 3, 4), "proj": (3,)}.get(tag, ())
+        child_pos = CHILD_POS.get(tag, ())
         scalars = tuple(_canon(tree[i]) for i in range(1, len(tree)) if i not in child_pos)
         children = tuple(self.intern(tree[i]) for i in child_pos)
         return self._add((tag, scalars, children, child_pos))
@@ -130,6 +147,11 @@ class Interner:
             nid = len(self.nodes)
             self._ids[key] = nid
             self.nodes.append(key)
+            tag, scalars, children, child_pos = key
+            # Children were interned before this node, so their content
+            # keys already exist; identity is built from them, not ids.
+            self._keys.append(node_content_key(
+                tag, scalars, child_pos, [self._keys[c] for c in children]))
         return nid
 
     def reconstruct(self, nid: int) -> Tree:
@@ -149,7 +171,11 @@ class Interner:
         return len(self.nodes)
 
     def node_key(self, nid: int) -> str:
-        return _sha(self.nodes[nid])
+        """Content identity of a node; stable across interners/processes."""
+        return self._keys[nid]
+
+    def child_keys(self, nid: int) -> list:
+        return [self._keys[c] for c in self.nodes[nid][2]]
 
 # --- JSONL streaming ------------------------------------------------------
 def write_jsonl(records: Iterable[DeclRecord], fh) -> int:

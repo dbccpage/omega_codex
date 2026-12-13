@@ -1,4 +1,16 @@
-# Implementation status — MUSE-IR-001
+# Implementation status — MUSE-IR-001 + MUSE-IR-002 remediation
+
+MUSE-IR-002 (PR #1273 review, REQUEST CHANGES): all P0/P1 findings
+verified against code, then fixed — none refuted. Persistent DAG
+identity (recursive content keys, immutable), verification edge
+contracts (kernel-checked-statement ≠ promoted edge), inventory
+resume key + two-pass closure, index schema v2 environment-qualified
+identities + stale propagation, env digest relabelled partial replay
+fingerprint (provenance-binding prohibited), shared versioned schemas
++ end-to-end integration test, strict raw-byte regression with pinned
+manifest. Suite: 133 tests OK; strict regression 27/27. Detail:
+REMEDIATION_LOG.md. CI failures appear unrelated (missing TS/Rust
+paths) but base equivalence unestablished — not claimed.
 
 AuthorityEffect: None. Lean 4.35.0 throughout (toolchain-upgraded vs
 Astra's 4.33.0 pilot; 4.33.0 not used). Python 3.12 stdlib only.
