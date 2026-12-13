@@ -48,15 +48,20 @@ GF2/product arguments, not profile counting. Owner
 
 ## Ordered queue
 
-Promotion pass done 2026-12-13 (Jeremy-authorized); merge
-remains Jeremy's call. Checklist disposition:
+Promotion wiring merged in PR #1282 on 2026-12-13.
+Checklist disposition separates completed source integration from the
+reported closure replay; see VERIFICATION.md for provenance and scope:
 1. DONE merge-main: current main 6205e723 merged clean
    (d700a063), no force/rebase-rewrite.
-2. DONE wiring: 8 Cogops imports Aleph.lean lines 155-162;
-   no lakefile change (roots=["Aleph"]); isolated lake build +
-   joint/co-import PASS both toolchains; aggregate
-   `lake build Aleph` + full-tree import-boundary NOT run
-   (no full checkout; CI pr-fast runs checker, unreadable 403).
+2. DONE wiring; AUTHOR-REPORTED closure replay: 8 Cogops imports Aleph.lean lines 155-162;
+   no lakefile change (roots=["Aleph"]); isolated + joint/
+   co-import PASS both toolchains; aggregate `lake build
+   Aleph` PASS pinned 4.33.0 on fetched closure (745/745
+   modules, 747 jobs, sorryAx 0), 4.35.0 aggregate fails
+   pre-existing base only (MemoryRecall/LearnerRun `recall`
+   reserved; 8 Cogops built); import-boundary CI invocation
+   PASS on closure tree (652 Aleph sources, 93 local deps,
+   0 violations; closure subset, not full repo).
 3. DONE counting consolidation: Handoff alias retired, single
    owner Priced.profile_counting_bound.
 4. PARTIAL owner imports: Obstructed/Factors abbrev owner
@@ -64,6 +69,10 @@ remains Jeremy's call. Checklist disposition:
    Priced.Refines (=FiberDescent.Refines) aliasing fenced
    (import-weight/owner-choice); files stay Discovery annex,
    relocation beside owners not done (Jeremy's call).
-5. DONE CI equivalence by tree evidence at main 6205e723
+5. HISTORICAL CI tree evidence at main 6205e723
    (omega_engine/ absent yet referenced by pr-fast; zip.ts
    moved); unrelated CI not repaired.
+6. NEXT PASS (not this PR): exact-checkout replay with manifest/logs
+   and subsequent consolidation —
+   adequacy/refinement/future-equivalence shared owners;
+   FiberDescent minimal extraction if import-heavy.
