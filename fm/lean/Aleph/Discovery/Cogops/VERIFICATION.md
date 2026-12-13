@@ -1,6 +1,52 @@
 # Verification receipt — pieces 1–9 + promotion pass
 
-## Promotion pass (2026-12-13)
+## Post-merge receipt review (2026-12-13)
+
+**Evidence status:** author-reported replay on a reconstructed import closure,
+not an independently replayed or byte-attested checkout. The closure base
+was `cc4b1c4f40eb7a527091af6bd35452bd9ee9171a` with staged promotion and
+repair overlays. PR #1282 landed at
+`d622aa40ea34fa2def5b9ef361ca3fc12bc3674b`. The full closure's blob manifest,
+exact overlay revision, and raw build/axiom/boundary logs are not supplied
+in this documentation-only PR. In particular, 732 reused files are not
+individually bound to the stated base. Do not infer a current-main clean
+checkout build or a full-tree import-boundary pass from this receipt.
+
+**Independent source-level review:** at main
+`394b59687ad4de31c4ef6dbba7637c3247888197`, the repository pin is 4.33.0,
+all eight Cogops imports are present in `fm/lean/Aleph.lean`, and the
+following source declarations and audit commands match by name (including
+`fin3_cases`). This is a static inventory, not axiom-output verification.
+
+| Module | Theorem declarations | Distinct axiom print commands | Source blob SHA |
+|---|---:|---:|---|
+| RefineOrCreate | 27 | 27 | `aba98cff6ca7d88a023e8e8b091816725bd81111` |
+| PricedRefinement | 20 | 20 | `be2383ad170c3a307c70b7ec0800cf74124011a5` |
+| HandoffRetention | 34 | 34 | `2c8344fd76ec2c2a2bc9a7d0ec6b209a649b9046` |
+| WarrantMandate | 20 | 20 | `580bcf84dcd0be0a902d9903c1d0004c177d4c25` |
+| StoppingDisclosure | 31 | 31 | `0def5af009979b1353c2fbc3a8df4b685eede37b` |
+| Darkening | 27 | 27 | `c278dfa99231fc9fd6efb82ce9c12f13dd0afebc` |
+| LpBell | 42 | 42 | `23166d197fcdf086f99005f2f6ef20f6cdd5fe93` |
+| CarrierTransport | 36 | 36 | `d9ade6e298ea86b7d9303ec05ea118bbfaa7ec47` |
+| Total | 237 | 237 | |
+
+Ledger independently checked: 152 contiguous IDs, 14 columns, zero malformed
+rows, status groups 90 supplied-manuscript / 53 mixed / 9 kernel-tagged.
+These are ledger classifications, not new proof checks. The control sum
+339,156 is internally consistent; the reviewer did not execute controls.
+The PR's pr-fast run 49179974331 failed Route and Development CI; both job
+log requests returned 404. Cause of this particular run is unverified.
+No code or authority changes in this follow-up.
+
+**Remaining gate:** from an exact clean checkout, record full commit SHA,
+toolchain, commands and exits, full closure blob manifest, raw logs and
+hashes; run `cd fm/lean && lake build Aleph`, then run
+`python3 fm/lean/Aleph/check_import_boundary.py` from repository root
+and all eight controls. Keep other targets and 4.35.0 separate. Retain
+historical metrics until this replay exists; do not overwrite them with
+source inventory counts.
+
+## Promotion pass (2026-12-13; author-reported)
 
 Merge-main: update_pull_request_branch clean (expected head
 785d2710 pinned; merge head d700a063). Main moved during
@@ -30,7 +76,7 @@ sorryAx 0. COG-P-01..03 repair (landed pre-merge): explicit
 `#print axioms CarrierTransport.fin3_cases` (237 audit
 commands = 237 decls; fin3_cases [propext]); ledger
 COG-075/076/147/151/152 and README COG-145-152 corrected.
-Aggregate compilation + boundary established post-merge on
+Aggregate compilation + boundary reported post-merge on
 fetched closure tree (PO closure copy + staged Aleph.lean/
 Cogops overlay; missing GenesisAtlas Ch01-04 + checker/
 lakefiles fetched at base cc4b1c4f, no 429; staged
@@ -39,7 +85,8 @@ Aleph.lean = base + exactly 8 Cogops imports): closure
 Aleph PASS pinned Lean 4.33.0 clean .lake (747 jobs,
 745/745 modules incl. root + 8 Cogops, 0 errors,
 0 sorryAx, 66 warning lines 0 in Cogops; Cogops #print
-axioms outputs exactly 237, distribution above). Lean
+axioms outputs exactly 237, per author; the earlier distribution
+above is historical and raw outputs are not attached). Lean
 4.35.0 aggregate FAIL pre-existing base only: 736/745
 built, failures Aleph.0.3.1.0.0.MemoryRecall +
 Aleph.0.3.4.0.0.LearnerRun (`recall` reserved in 4.35),
@@ -54,8 +101,8 @@ boundary scan is closure subset, not full repo; other
 libs/defaultTargets not built. Controls rerun all 8 PASS
 339,156 (338,947 finite-exhaustive/192 witness/17 sanity).
 Ledger 152/14/0, IDs contiguous; verification supplied 90,
-mixed 53, kernel 9, unchecked 0. CI equivalence:
-omega_engine/ absent at main, pr-fast references it;
+mixed 53, kernel 9, unchecked 0. Historical CI tree evidence:
+omega_engine/ absent at the earlier main, pr-fast references it;
 lib/workbench/zip.ts only at anomalon path; pre-existing,
 disjoint from this diff. Totals: 236 principal + 1 helper
 theorems. AuthorityEffect: None. Merge Jeremy's.
@@ -553,7 +600,10 @@ Verdict: failures inherited from base (missing/moved paths at
 `cf80c893`), not introduced by this PR. Repo-wide CI not fixed
 here (outside `Discovery/Cogops/` scope).
 
-## Not run / owed
+## Historical not run / owed (pre-promotion)
+
+This list describes the earlier piece-stage state; see post-merge receipt
+review above for current verification gates.
 
 - Canonical Aleph estate `lake build` / import-boundary with
   Cogops wired in: not run / not wired (isolated lake + pinned

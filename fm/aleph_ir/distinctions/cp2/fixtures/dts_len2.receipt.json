@@ -1,0 +1,490 @@
+{
+  "block_readouts": [
+    {
+      "obs": 0
+    },
+    {
+      "obs": 0
+    },
+    {
+      "obs": 0
+    },
+    {
+      "obs": 1
+    }
+  ],
+  "block_transitions": [
+    {
+      "f": 1
+    },
+    {
+      "f": 3
+    },
+    {
+      "f": 2
+    },
+    {
+      "f": 3
+    }
+  ],
+  "blocks": [
+    [
+      "a"
+    ],
+    [
+      "a1"
+    ],
+    [
+      "b",
+      "b1",
+      "bad"
+    ],
+    [
+      "good"
+    ]
+  ],
+  "budget": 100000,
+  "distinguishing_witnesses": [
+    {
+      "block_a": 0,
+      "block_b": 1,
+      "endpoint_a": {
+        "outcome": "state",
+        "readouts": {
+          "obs": 0
+        },
+        "state": "a1"
+      },
+      "endpoint_b": {
+        "outcome": "state",
+        "readouts": {
+          "obs": 1
+        },
+        "state": "good"
+      },
+      "sequence": [
+        "f"
+      ],
+      "state_a": "a",
+      "state_b": "a1"
+    },
+    {
+      "block_a": 0,
+      "block_b": 2,
+      "endpoint_a": {
+        "outcome": "state",
+        "readouts": {
+          "obs": 1
+        },
+        "state": "good"
+      },
+      "endpoint_b": {
+        "outcome": "state",
+        "readouts": {
+          "obs": 0
+        },
+        "state": "bad"
+      },
+      "sequence": [
+        "f",
+        "f"
+      ],
+      "state_a": "a",
+      "state_b": "b"
+    },
+    {
+      "block_a": 0,
+      "block_b": 3,
+      "endpoint_a": {
+        "outcome": "state",
+        "readouts": {
+          "obs": 0
+        },
+        "state": "a"
+      },
+      "endpoint_b": {
+        "outcome": "state",
+        "readouts": {
+          "obs": 1
+        },
+        "state": "good"
+      },
+      "sequence": [],
+      "state_a": "a",
+      "state_b": "good"
+    },
+    {
+      "block_a": 1,
+      "block_b": 2,
+      "endpoint_a": {
+        "outcome": "state",
+        "readouts": {
+          "obs": 1
+        },
+        "state": "good"
+      },
+      "endpoint_b": {
+        "outcome": "state",
+        "readouts": {
+          "obs": 0
+        },
+        "state": "b1"
+      },
+      "sequence": [
+        "f"
+      ],
+      "state_a": "a1",
+      "state_b": "b"
+    },
+    {
+      "block_a": 1,
+      "block_b": 3,
+      "endpoint_a": {
+        "outcome": "state",
+        "readouts": {
+          "obs": 0
+        },
+        "state": "a1"
+      },
+      "endpoint_b": {
+        "outcome": "state",
+        "readouts": {
+          "obs": 1
+        },
+        "state": "good"
+      },
+      "sequence": [],
+      "state_a": "a1",
+      "state_b": "good"
+    },
+    {
+      "block_a": 2,
+      "block_b": 3,
+      "endpoint_a": {
+        "outcome": "state",
+        "readouts": {
+          "obs": 0
+        },
+        "state": "b"
+      },
+      "endpoint_b": {
+        "outcome": "state",
+        "readouts": {
+          "obs": 1
+        },
+        "state": "good"
+      },
+      "sequence": [],
+      "state_a": "b",
+      "state_b": "good"
+    }
+  ],
+  "input_digest": "sha256:6ffe4ae44895d48cfb1c4529411ecd7a16915139a15f581d01063d2f13fac77e",
+  "kind": "quotient_receipt",
+  "refinement_log": [
+    {
+      "blocks_after": [
+        [
+          "a",
+          "b",
+          "b1",
+          "bad"
+        ],
+        [
+          "a1"
+        ],
+        [
+          "good"
+        ]
+      ],
+      "blocks_before": [
+        [
+          "a",
+          "a1",
+          "b",
+          "b1",
+          "bad"
+        ],
+        [
+          "good"
+        ]
+      ],
+      "iteration": 0,
+      "signatures": {
+        "a": [
+          [
+            0
+          ],
+          [
+            [
+              "f",
+              0
+            ]
+          ]
+        ],
+        "a1": [
+          [
+            0
+          ],
+          [
+            [
+              "f",
+              1
+            ]
+          ]
+        ],
+        "b": [
+          [
+            0
+          ],
+          [
+            [
+              "f",
+              0
+            ]
+          ]
+        ],
+        "b1": [
+          [
+            0
+          ],
+          [
+            [
+              "f",
+              0
+            ]
+          ]
+        ],
+        "bad": [
+          [
+            0
+          ],
+          [
+            [
+              "f",
+              0
+            ]
+          ]
+        ],
+        "good": [
+          [
+            1
+          ],
+          [
+            [
+              "f",
+              1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "blocks_after": [
+        [
+          "a"
+        ],
+        [
+          "a1"
+        ],
+        [
+          "b",
+          "b1",
+          "bad"
+        ],
+        [
+          "good"
+        ]
+      ],
+      "blocks_before": [
+        [
+          "a",
+          "b",
+          "b1",
+          "bad"
+        ],
+        [
+          "a1"
+        ],
+        [
+          "good"
+        ]
+      ],
+      "iteration": 1,
+      "signatures": {
+        "a": [
+          [
+            0
+          ],
+          [
+            [
+              "f",
+              1
+            ]
+          ]
+        ],
+        "a1": [
+          [
+            0
+          ],
+          [
+            [
+              "f",
+              2
+            ]
+          ]
+        ],
+        "b": [
+          [
+            0
+          ],
+          [
+            [
+              "f",
+              0
+            ]
+          ]
+        ],
+        "b1": [
+          [
+            0
+          ],
+          [
+            [
+              "f",
+              0
+            ]
+          ]
+        ],
+        "bad": [
+          [
+            0
+          ],
+          [
+            [
+              "f",
+              0
+            ]
+          ]
+        ],
+        "good": [
+          [
+            1
+          ],
+          [
+            [
+              "f",
+              2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "blocks_after": [
+        [
+          "a"
+        ],
+        [
+          "a1"
+        ],
+        [
+          "b",
+          "b1",
+          "bad"
+        ],
+        [
+          "good"
+        ]
+      ],
+      "blocks_before": [
+        [
+          "a"
+        ],
+        [
+          "a1"
+        ],
+        [
+          "b",
+          "b1",
+          "bad"
+        ],
+        [
+          "good"
+        ]
+      ],
+      "iteration": 2,
+      "signatures": {
+        "a": [
+          [
+            0
+          ],
+          [
+            [
+              "f",
+              1
+            ]
+          ]
+        ],
+        "a1": [
+          [
+            0
+          ],
+          [
+            [
+              "f",
+              3
+            ]
+          ]
+        ],
+        "b": [
+          [
+            0
+          ],
+          [
+            [
+              "f",
+              2
+            ]
+          ]
+        ],
+        "b1": [
+          [
+            0
+          ],
+          [
+            [
+              "f",
+              2
+            ]
+          ]
+        ],
+        "bad": [
+          [
+            0
+          ],
+          [
+            [
+              "f",
+              2
+            ]
+          ]
+        ],
+        "good": [
+          [
+            1
+          ],
+          [
+            [
+              "f",
+              3
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "schema_version": 1,
+  "status": "SUCCESS",
+  "work_used": 28
+}
