@@ -105,6 +105,7 @@ SKIP_PATH_FRAGMENTS = (
     "/target/",
     "/.git/",
     "/.lake/",
+    "/_archive/",
 )
 
 SKIP_DIR_NAMES = {"__pycache__", "target", ".git", ".lake", "node_modules", ".pytest_cache"}
@@ -1285,7 +1286,7 @@ L3_SYSTEM = """You are Layer 3 (Cross-Family Adversarial Auditor with L0 Descent
 You audit a Layer 2 fold using a DIFFERENT model family AND verified original L0 source excerpts retrieved from disk.
 Rules:
 1. Output ONLY valid JSON with the L2 fields (`structure`, `records`, `fold_excluded`, `contradictions`, `slop_exclusions`) PLUS `audit_flags` (list of strings).
-2. Preserve `parent_ids` linking back to incoming L2 record IDs (M-05 accounting).
+2. Set `parent_ids` on each output record to the incoming L2 record ID(s) it audits (M-05 accounting).
 3. Demote to `UNRESOLVED` any claim whose `sources` appear in `DETERMINISTIC_REF_ERRORS`.
 4. Check `L0_SOURCE_EXCERPTS`: flag hype, ungrounded `VERIFIED` tags (M-03), modality conflation (M-07), or erased contradictions."""
 
@@ -2126,7 +2127,13 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
         all_bad_refs: list[str] = []
         used_model = l3_order[0] if l3_order else ""
         for gi, grp in enumerate(groups):
-            sub = {"structure": st, "records": grp, "fold_excluded": [], "contradictions": [], "slop_exclusions": []}
+            sub = {
+                "structure": st,
+                "records": [{k: v for k, v in r.items() if k != "parent_ids"} for r in grp],
+                "fold_excluded": [],
+                "contradictions": [],
+                "slop_exclusions": [],
+            }
             bad_refs, excerpts = gather_l0_descent_excerpts(repo_root, grp, manifest_by_path, loader=loader)
             all_bad_refs.extend(bad_refs)
             fixed = estimate_tokens(L3_SYSTEM) + estimate_tokens(l3_user_prompt(st, sub, bad_refs, [])) + max_output_tokens
@@ -2371,9 +2378,152 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
     print(f"L4 distillation/ written by {used_l4} -> {run_dir / 'distillation' / 'CORE_INVARIANTS.md'}")
 
 
+def _atomic_write_json(path: Path, data: Any) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+    os.replace(tmp, path)
+
+
+def cmd_archive(args: argparse.Namespace, repo_root: Path, moscow_root: Path) -> None:
+    if not getattr(args, "out_dir", ""):
+        raise ValueError("archive requires --out-dir pointing to a completed run directory")
+    run_dir = Path(args.out_dir)
+    if not run_dir.is_absolute():
+        run_dir = repo_root / run_dir
+    if not run_dir.is_dir():
+        raise FileNotFoundError(f"Run directory not found: {run_dir}")
+    if (run_dir / "INCOMPLETE.json").is_file():
+        raise RuntimeError(f"M-02: refusing to archive incomplete run {run_dir} (INCOMPLETE.json present)")
+    dist_dir = run_dir / "distillation"
+    for req in ("freeze.json", "core_invariants.json", "source_manifest.json"):
+        if not (dist_dir / req).is_file():
+            raise FileNotFoundError(f"M-02: refusing to archive {run_dir}; missing distillation/{req}")
+    ci = json.loads((dist_dir / "core_invariants.json").read_text(encoding="utf-8"))
+    meta = ci.get("meta") or {}
+    if meta.get("run_completeness") != "FULL" or meta.get("stop_after") != "l4":
+        raise RuntimeError(
+            f"M-02: refusing to archive {run_dir}; require run_completeness='FULL' and stop_after='l4', got {meta.get('run_completeness')!r}/{meta.get('stop_after')!r}"
+        )
+    manifest_rows = json.loads((dist_dir / "source_manifest.json").read_text(encoding="utf-8"))
+    moscow_prefix = "experiments/anomalon/omega_engine_moscow/"
+    archive_base = moscow_root / "_archive" / run_dir.name
+    plan_items: list[dict[str, Any]] = []
+    for row in manifest_rows:
+        rel = str(row.get("path", "")).replace("\\", "/")
+        expected_sha = str(row.get("sha256", ""))
+        if row.get("origin_is_extra_root") or not rel.startswith(moscow_prefix):
+            plan_items.append({
+                "original_path": rel,
+                "archive_path": "",
+                "sha256": expected_sha,
+                "bytes": int(row.get("bytes", 0) or 0),
+                "status": "SKIPPED_EXTRA_ROOT",
+            })
+            continue
+        moscow_rel = rel[len(moscow_prefix):]
+        src = repo_root / rel
+        dst = archive_base / moscow_rel
+        dst_rel = dst.relative_to(repo_root).as_posix()
+        if src.is_file():
+            actual_sha = sha256_bytes(src.read_bytes())
+            if actual_sha != expected_sha:
+                raise RuntimeError(f"M-02: SHA-256 mismatch for {rel}: expected {expected_sha}, got {actual_sha}")
+            plan_items.append({
+                "original_path": rel,
+                "archive_path": dst_rel,
+                "sha256": expected_sha,
+                "bytes": src.stat().st_size,
+                "status": "ARCHIVE_MOVE",
+            })
+        elif dst.is_file() and sha256_bytes(dst.read_bytes()) == expected_sha:
+            plan_items.append({
+                "original_path": rel,
+                "archive_path": dst_rel,
+                "sha256": expected_sha,
+                "bytes": dst.stat().st_size,
+                "status": "ALREADY_ARCHIVED",
+            })
+        else:
+            raise FileNotFoundError(f"M-02: source file missing on disk and not in _archive: {rel}")
+
+    to_move = [x for x in plan_items if x["status"] == "ARCHIVE_MOVE"]
+    skipped = [x for x in plan_items if x["status"] == "SKIPPED_EXTRA_ROOT"]
+    if not getattr(args, "apply", False):
+        print(f"Archive DRY-RUN for {run_dir.name}: would_move={len(to_move)}, skipped_extra_root={len(skipped)}, already_archived={len(plan_items) - len(to_move) - len(skipped)} -> {archive_base}")
+        return
+
+    for item in plan_items:
+        if item["status"] != "ARCHIVE_MOVE":
+            continue
+        src = repo_root / item["original_path"]
+        dst = repo_root / item["archive_path"]
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        raw = src.read_bytes()
+        if sha256_bytes(raw) != item["sha256"]:
+            raise RuntimeError(f"M-02: source changed during archive: {item['original_path']}")
+        dst.write_bytes(raw)
+        if sha256_bytes(dst.read_bytes()) != item["sha256"]:
+            raise RuntimeError(f"M-02: archive verification failed for {item['archive_path']}")
+        src.unlink()
+        item["status"] = "ARCHIVED"
+
+    _atomic_write_json(dist_dir / "archive_manifest.json", {
+        "authority_effect": "None",
+        "run_id": run_dir.name,
+        "archive_root": archive_base.relative_to(repo_root).as_posix(),
+        "items": plan_items,
+    })
+    print(f"Archived {len(to_move)} file(s) (skipped_extra_root={len(skipped)}) -> {archive_base}")
+
+
+def cmd_restore(args: argparse.Namespace, repo_root: Path, moscow_root: Path) -> None:
+    if not getattr(args, "out_dir", ""):
+        raise ValueError("restore requires --out-dir pointing to a run directory with distillation/archive_manifest.json")
+    run_dir = Path(args.out_dir)
+    if not run_dir.is_absolute():
+        run_dir = repo_root / run_dir
+    am_path = run_dir / "distillation" / "archive_manifest.json"
+    if not am_path.is_file():
+        raise FileNotFoundError(f"M-02: archive_manifest.json not found in {run_dir / 'distillation'}")
+    am = json.loads(am_path.read_text(encoding="utf-8"))
+    items = [x for x in am.get("items", []) if x.get("archive_path")]
+    if not getattr(args, "apply", False):
+        print(f"Restore DRY-RUN for {run_dir.name}: would_restore={len(items)} file(s)")
+        return
+    restored = 0
+    for item in items:
+        src = repo_root / item["archive_path"]
+        dst = repo_root / item["original_path"]
+        expected_sha = item["sha256"]
+        if not src.is_file():
+            if dst.is_file() and sha256_bytes(dst.read_bytes()) == expected_sha:
+                continue
+            raise FileNotFoundError(f"M-02: archived file missing: {item['archive_path']}")
+        raw = src.read_bytes()
+        if sha256_bytes(raw) != expected_sha:
+            raise RuntimeError(f"M-02: archived file SHA-256 mismatch: {item['archive_path']}")
+        if dst.is_file() and sha256_bytes(dst.read_bytes()) != expected_sha:
+            raise RuntimeError(f"M-02: destination already exists with different content: {item['original_path']}")
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        dst.write_bytes(raw)
+        if sha256_bytes(dst.read_bytes()) != expected_sha:
+            raise RuntimeError(f"M-02: restored file SHA-256 verification failed: {item['original_path']}")
+        src.unlink()
+        restored += 1
+    archive_base = repo_root / am.get("archive_root", "")
+    if archive_base.is_dir():
+        for dp, dn, fn in os.walk(archive_base, topdown=False):
+            dp_p = Path(dp)
+            if not any(dp_p.iterdir()):
+                dp_p.rmdir()
+    print(f"Restored {restored} file(s) from {am.get('archive_root')}")
+
+
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=f"Matryoshka-doll {RUNNER_VERSION} invariant distiller")
-    p.add_argument("cmd", choices=["plan", "smoke", "run"], help="Action to execute")
+    p.add_argument("cmd", choices=["plan", "smoke", "run", "archive", "restore"], help="Action to execute")
+    p.add_argument("--apply", action="store_true", help="Apply filesystem move for archive/restore (default is dry-run)")
     p.add_argument("--wave", default="1", choices=["0", "1", "2", "3", "all", "custom"])
     p.add_argument("--structures", default=",".join(WAVE_PRESETS["1"]), help="Used when --wave custom")
     p.add_argument("--relations", default="defines", help="Comma-separated relations")
@@ -2406,6 +2556,12 @@ def main() -> int:
     moscow_root = repo_root / "experiments" / "anomalon" / "omega_engine_moscow"
     if args.cmd == "plan":
         cmd_plan(args, repo_root, moscow_root)
+        return 0
+    if args.cmd == "archive":
+        cmd_archive(args, repo_root, moscow_root)
+        return 0
+    if args.cmd == "restore":
+        cmd_restore(args, repo_root, moscow_root)
         return 0
     env = load_dotenv(repo_root / ".env")
     api_key = env.get("OPENROUTER_API_KEY", "").strip()
