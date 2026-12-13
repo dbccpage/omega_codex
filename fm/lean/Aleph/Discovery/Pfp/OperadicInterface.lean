@@ -323,7 +323,7 @@ theorem plug_eq_of_match {C : Type} [DecidableEq C] {t u : Op C}
       inputs := t.inputs.take i ++ u.inputs ++ t.inputs.drop (i + 1)
       cost := t.cost + u.cost } := by
   unfold plug
-  rw [dite_eq_left hi, ite_eq_left hm]
+  rw [dif_pos hi, if_pos hm]
 
 theorem plug_some_iff {C : Type} [DecidableEq C] (t u : Op C) (i : Nat) :
     (∃ v, plug t u i = some v) ↔
@@ -334,10 +334,10 @@ theorem plug_some_iff {C : Type} [DecidableEq C] (t u : Op C) (i : Nat) :
     · by_cases hm : u.output = t.inputs[i]
       · exact ⟨hi, hm⟩
       · unfold plug at hv
-        rw [dite_eq_left hi, ite_eq_right hm] at hv
+        rw [dif_pos hi, if_neg hm] at hv
         cases hv
     · unfold plug at hv
-      rw [dite_eq_right hi] at hv
+      rw [dif_neg hi] at hv
       cases hv
   · rintro ⟨hi, hm⟩
     exact ⟨_, plug_eq_of_match hi hm⟩
@@ -346,7 +346,7 @@ theorem plug_none_of_out_of_range {C : Type} [DecidableEq C]
     (t u : Op C) (i : Nat) (h : t.inputs.length ≤ i) :
     plug t u i = none := by
   unfold plug
-  rw [dite_eq_right (Nat.not_lt.mpr h)]
+  rw [dif_neg (Nat.not_lt.mpr h)]
 
 theorem plug_fields {C : Type} [DecidableEq C] {t u v : Op C}
     {i : Nat} (h : plug t u i = some v) :
@@ -420,14 +420,14 @@ theorem graftCheck_out_of_range {C : Type} [DecidableEq C]
     (t u : Op C) (i : Nat) (h : t.inputs.length ≤ i) :
     graftCheck t u i = .error .slotOutOfRange := by
   unfold graftCheck
-  rw [dite_eq_right (Nat.not_lt.mpr h)]
+  rw [dif_neg (Nat.not_lt.mpr h)]
 
 theorem graftCheck_mismatch {C : Type} [DecidableEq C]
     (t u : Op C) (i : Nat) (hi : i < t.inputs.length)
     (hm : u.output ≠ t.inputs[i]) :
     graftCheck t u i = .error .colourMismatch := by
   unfold graftCheck
-  rw [dite_eq_left hi, ite_eq_right hm]
+  rw [dif_pos hi, if_neg hm]
 
 theorem graftCheck_ok_iff {C : Type} [DecidableEq C]
     (t u : Op C) (i : Nat) :
@@ -437,18 +437,18 @@ theorem graftCheck_ok_iff {C : Type} [DecidableEq C]
   · intro h
     unfold graftCheck at h
     by_cases hi : i < t.inputs.length
-    · rw [dite_eq_left hi] at h
+    · rw [dif_pos hi] at h
       by_cases hm : u.output = t.inputs[i]
       · exact ⟨hi, hm⟩
-      · rw [ite_eq_right hm] at h
+      · rw [if_neg hm] at h
         obtain ⟨v, hv⟩ := h; cases hv
-    · rw [dite_eq_right hi] at h
+    · rw [dif_neg hi] at h
       obtain ⟨v, hv⟩ := h; cases hv
   · rintro ⟨hi, hm⟩
     obtain ⟨v, hv⟩ := (plug_some_iff t u i).mpr ⟨hi, hm⟩
     refine ⟨v, ?_⟩
     unfold graftCheck
-    rw [dite_eq_left hi, ite_eq_left hm, hv]
+    rw [dif_pos hi, if_pos hm, hv]
 
 /-- Single-colour degenerate case: every in-range plug matches. -/
 theorem single_colour_always_matches (t u : Op Unit) (i : Nat)
@@ -500,7 +500,7 @@ theorem sliceCheck_escape_refused {C : Type} [DecidableEq C]
     (t u : Op C) (i : Nat) (h : t.wing ≠ u.wing) :
     sliceCheck t u i = .error .sliceViolation := by
   unfold sliceCheck
-  rw [ite_eq_right h]
+  rw [if_neg h]
 
 theorem plug_wing {C : Type} [DecidableEq C] {t u v : Op C}
     {i : Nat} (h : plug t u i = some v) : v.wing = t.wing :=
@@ -555,9 +555,9 @@ theorem admission_requires_executed {e : Evidence}
     (h : admissionCheck e = .ok ()) : e.executed = true ∧ e.bound = true := by
   unfold admissionCheck at h
   by_cases hc : e.executed && e.bound
-  · rw [ite_eq_left hc] at h
+  · rw [if_pos hc] at h
     exact ⟨by cases hx : e.executed <;> simp_all, by cases hb : e.bound <;> simp_all⟩
-  · rw [ite_eq_right hc] at h; cases h
+  · rw [if_neg hc] at h; cases h
 
 /-- Discovered and compiled, but unexecuted: refused. -/
 theorem discovered_compiled_not_admitted :
@@ -573,7 +573,7 @@ theorem admission_ok_iff (e : Evidence) :
   · exact admission_requires_executed
   · rintro ⟨h1, h2⟩
     unfold admissionCheck
-    rw [ite_eq_left (by rw [h1, h2]; rfl)]
+    rw [if_pos (by rw [h1, h2]; rfl)]
 
 /-! ## 9. The 018 six-step trace and disposition -/
 

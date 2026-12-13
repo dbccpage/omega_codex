@@ -603,9 +603,75 @@ Final totals (recomputed piece 10): ledger 708 rows,
 relationship CONDITIONAL 488 / EXTERNAL 66 / NOT_PORTED 65 /
 OPEN 41 / COUNTEREXAMPLE 40 / EXACT 7 / GENERALIZATION 1;
 formalization kernel-checked 183, owned-external 13, none 512;
-477 theorems across ten modules (251 axiom-free, 124
-propext-only, 3 Quot-only, 79 propext+Quot, 20 with
-Classical.choice all in piece 3 via Rat); controls
+477 theorems across ten modules (249 axiom-free, 121
+propext-only, 3 Quot-only, 81 propext+Quot, 23 with
+Classical.choice all in piece 3 via Rat; totals corrected
+in wiring pass, see below); controls
 13,666,046 by class across pieces 1–10.  Complete unit
 disposition table and promotion options in PLACEMENT.md.
 Queue exhausted except open carried items listed there.
+
+## Wiring pass — rebase onto current main + Aleph aggregate wiring
+
+Authorized by Jeremy 2026-12-13. Method: GitHub
+`update_pull_request_branch` merged current main into
+`arlo/discovery-pfp-piece1` (head 579f486e -> b7bfe132,
+base cf80c893 -> 6205e723, clean, still 26 files +11,427
+before wiring). Conflict surface: main added
+Discovery/FiberDescent, FiberWidth, ProjectionObstruction/
+and Aleph.lean imports for them; no Pfp path/name overlap
+(search_code Discovery.Pfp / ProposalFidelityCore: 0 hits
+on main). Toolchain pin unchanged: leanprover/lean4:v4.33.0.
+
+Wiring diff outside Discovery/Pfp/: exactly 10 import lines
+in fm/lean/Aleph.lean after Aleph.Discovery.FiberWidth
+(lines 145-154, one per Pfp module). No lakefile change:
+[[lean_lib]] Aleph has srcDir="." roots=["Aleph"], so
+Aleph.lean imports are the aggregate mechanism (416 imports
+before, 426 after). Modules stay Discovery/Pfp annex;
+promotion homes remain Jeremy's call.
+
+Wiring-caused breakage found and fixed (statement-preserving):
+1. OperadicInterface used 4.35-only lemma names
+   (dite_eq_left/right, ite_eq_left/right, 18 occurrences,
+   proof scripts only): renamed to dif_pos/dif_neg/if_pos/
+   if_neg, matching Diagnostics usage. Builds under both
+   toolchains (4.35 deprecation warnings only).
+2. Intra-Pfp name collisions blocked joint import:
+   Aleph.Discovery.Pfp.Packet (ProposalFidelityCore +
+   ChannelsFrontier) and .Edge (FiniteObstruction +
+   ChannelsFrontier). ChannelsFrontier renamed
+   Packet -> ChannelPacket, Edge -> WorkflowEdge.
+   No ledger declaration references affected.
+
+Aggregate verification (local, isolated closure — no full
+checkout available, private repo):
+- Isolated lake build, ten Pfp modules, Lean 4.33.0 (pin):
+  Build completed successfully (12 jobs). Same 4.35.0.
+- Joint import of all ten modules (the Aleph.lean import
+  block): OK under both toolchains. This is the exact
+  failure mode the renames fixed.
+- Axiom audit, all 477 theorems, both toolchains:
+  footprints identical per theorem, sorryAx 0. Totals
+  recomputed 249 axiom-free / 121 propext-only / 3
+  Quot-only / 81 propext+Quot / 23 +Classical.choice
+  (all FutureFaithfulCompression). This corrects piece-10
+  totals (251/124/3/79/20), which were also internally
+  inconsistent with per-piece audits; eight modules matched
+  per-piece claims, ProposalFidelityCore and
+  FutureFaithfulCompression did not.
+- Ledger validator PASS (708 rows) + --self-test PASS.
+- Fast controls rerun PASS with claimed counts:
+  channels_frontier 980, detector_custody 10,694,
+  authority_firewall 3,948, diagnostics 20,628,
+  proposal_fidelity_core 1,717. Multi-million exhaustive
+  suites not rerun in this pass.
+- Full fm/lean aggregate `lake build Aleph` (426 imports)
+  and local check_import_boundary.py NOT run: both need
+  the full tracked tree (checker uses git ls-files);
+  no checkout available. CI pr-fast route job runs
+  check_import_boundary.py on fm/lean diffs — CI result
+  on the wiring head is the aggregate boundary evidence;
+  see PR checks. Pre-existing unrelated CI failures
+  (omega_engine/ paths) were established at old base;
+  re-establish against new main if CI red.

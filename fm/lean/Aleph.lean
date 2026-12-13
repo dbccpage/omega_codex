@@ -142,6 +142,16 @@ import Aleph.Discovery.ObservationalAdequacy
 import Aleph.Discovery.PartitionAppendObstruction
 import Aleph.Discovery.FiberDescent
 import Aleph.Discovery.FiberWidth
+import Aleph.Discovery.Pfp.ProposalFidelityCore
+import Aleph.Discovery.Pfp.ReentryScopeFuel
+import Aleph.Discovery.Pfp.FutureFaithfulCompression
+import Aleph.Discovery.Pfp.Gluing
+import Aleph.Discovery.Pfp.DetectorCustody
+import Aleph.Discovery.Pfp.AuthorityFirewall
+import Aleph.Discovery.Pfp.FiniteObstruction
+import Aleph.Discovery.Pfp.Diagnostics
+import Aleph.Discovery.Pfp.OperadicInterface
+import Aleph.Discovery.Pfp.ChannelsFrontier
 import Aleph.«0.8.2.0.0.PassageCertificates»
 import Aleph.«0.8.2.1.0.QuotientClassifiers»
 import Aleph.«0.8.2.1.1.RepairWitnesses»

@@ -36,14 +36,14 @@ structure Channel where
 deriving DecidableEq
 
 /-- A submitted packet: channel provenance plus raw content. -/
-structure Packet (M : Type) where
+structure ChannelPacket (M : Type) where
   channel : Channel
   raw : M
 
 /-- Host pipeline: decode raw content (partial), then check the
 decoded witness.  Neither step consults the channel. -/
 def hostAccepts {M W : Type} (decode : M → Option W)
-    (check : W → Bool) (p : Packet M) : Bool :=
+    (check : W → Bool) (p : ChannelPacket M) : Bool :=
   match decode p.raw with
   | some w => check w
   | none => false
@@ -63,7 +63,7 @@ theorem channel_independent_soundness {M W : Type}
     (decode : M → Option W) (check : W → Bool)
     (R : W → Prop)
     (sound : ∀ w, check w = true → R w)
-    (p : Packet M) (w : W)
+    (p : ChannelPacket M) (w : W)
     (hdec : decode p.raw = some w)
     (hacc : hostAccepts decode check p = true) : R w := by
   unfold hostAccepts at hacc
@@ -75,7 +75,7 @@ theorem no_accepted_invalid {M W : Type}
     (decode : M → Option W) (check : W → Bool)
     (R : W → Prop)
     (sound : ∀ w, check w = true → R w)
-    (p : Packet M) (w : W)
+    (p : ChannelPacket M) (w : W)
     (hdec : decode p.raw = some w) (hbad : ¬ R w) :
     hostAccepts decode check p = false := by
   unfold hostAccepts
@@ -87,7 +87,7 @@ theorem no_accepted_invalid {M W : Type}
 /-- Malformed content is refused through every channel. -/
 theorem malformed_refused {M W : Type}
     (decode : M → Option W) (check : W → Bool)
-    (p : Packet M) (hdec : decode p.raw = none) :
+    (p : ChannelPacket M) (hdec : decode p.raw = none) :
     hostAccepts decode check p = false := by
   unfold hostAccepts; rw [hdec]
 
@@ -122,7 +122,7 @@ of a content-only host (the tag is evidence metadata, not an
 acceptance input). -/
 theorem retag_preserves_verdict {M W : Type}
     (decode : M → Option W) (check : W → Bool)
-    (p : Packet M) (t : Nat) :
+    (p : ChannelPacket M) (t : Nat) :
     hostAccepts decode check
         ⟨⟨t, p.channel.executed⟩, p.raw⟩ =
       hostAccepts decode check p := rfl
@@ -132,12 +132,12 @@ theorem retag_preserves_verdict {M W : Type}
 /-- Admission to a checked bout requires an executed channel and
 host acceptance. -/
 def channelAdmitted {M W : Type} (decode : M → Option W)
-    (check : W → Bool) (p : Packet M) : Bool :=
+    (check : W → Bool) (p : ChannelPacket M) : Bool :=
   p.channel.executed && hostAccepts decode check p
 
 theorem unexecuted_refused {M W : Type}
     (decode : M → Option W) (check : W → Bool)
-    (p : Packet M) (h : p.channel.executed = false) :
+    (p : ChannelPacket M) (h : p.channel.executed = false) :
     channelAdmitted decode check p = false := by
   unfold channelAdmitted; rw [h]; rfl
 
@@ -149,7 +149,7 @@ theorem unexecuted_refused_even_if_valid :
 
 theorem admitted_requires_executed {M W : Type}
     (decode : M → Option W) (check : W → Bool)
-    (p : Packet M)
+    (p : ChannelPacket M)
     (h : channelAdmitted decode check p = true) :
     p.channel.executed = true ∧
       hostAccepts decode check p = true := by
@@ -162,7 +162,7 @@ theorem admitted_requires_executed {M W : Type}
 
 theorem admitted_iff {M W : Type}
     (decode : M → Option W) (check : W → Bool)
-    (p : Packet M) :
+    (p : ChannelPacket M) :
     channelAdmitted decode check p = true ↔
       p.channel.executed = true ∧
         hostAccepts decode check p = true := by
@@ -181,7 +181,7 @@ theorem executed_valid_admitted :
 admit.  Stated as: admission implies a channel was supplied. -/
 theorem admission_supplies_channel {M W : Type}
     (decode : M → Option W) (check : W → Bool)
-    (p : Packet M)
+    (p : ChannelPacket M)
     (_h : channelAdmitted decode check p = true) :
     ∃ c : Channel, p.channel = c := ⟨p.channel, rfl⟩
 
@@ -296,11 +296,11 @@ theorem mode_dimension_positive {n : Nat} (h : n ≥ 1) :
 /-! ## 5. Workflow DAG and stage discipline (021) -/
 
 /-- A dependency edge `a → b`: `a` must precede `b`. -/
-abbrev Edge := Nat × Nat
+abbrev WorkflowEdge := Nat × Nat
 
 /-- A rank function witnessing acyclicity: ranks strictly
 increase along every dependency edge. -/
-def Ranked (edges : List Edge) (rank : Nat → Nat) : Prop :=
+def Ranked (edges : List WorkflowEdge) (rank : Nat → Nat) : Prop :=
   ∀ e ∈ edges, rank e.1 < rank e.2
 
 /-- A self-loop admits no rank: cyclic workflows are excluded. -/
@@ -311,14 +311,14 @@ theorem self_loop_unranked (a : Nat) (rank : Nat → Nat) :
   exact Nat.lt_irrefl _ this
 
 /-- Ranked edges admit no two-cycle. -/
-theorem ranked_no_two_cycle {edges : List Edge} {rank : Nat → Nat}
+theorem ranked_no_two_cycle {edges : List WorkflowEdge} {rank : Nat → Nat}
     (h : Ranked edges rank) {a b : Nat}
     (hab : (a, b) ∈ edges) (hba : (b, a) ∈ edges) : False :=
   Nat.lt_asymm (h (a, b) hab) (h (b, a) hba)
 
 /-- Dependency precedes dependant in rank order (021 row 6,
 finite form). -/
-theorem dependency_precedes {edges : List Edge} {rank : Nat → Nat}
+theorem dependency_precedes {edges : List WorkflowEdge} {rank : Nat → Nat}
     (h : Ranked edges rank) {a b : Nat}
     (hab : (a, b) ∈ edges) : rank a < rank b :=
   h (a, b) hab

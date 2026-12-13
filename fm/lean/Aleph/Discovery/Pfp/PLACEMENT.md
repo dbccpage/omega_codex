@@ -296,17 +296,16 @@ OP-18 prototype/live convention call (Jeremy's).
 
 ### Promotion decision package (options, not executed)
 
-1. **Rebase onto current main** (base cf80c893 stale; main
-   moved, PR #1274 merged): additive Pfp folder, low conflict
-   risk; consequence — CI reruns on new base, pre-existing
-   unrelated CI failures (missing omega_engine/ paths at base)
-   need re-verification on new main.
-2. **Wire into Aleph.lean + lakefile roots**: enables aggregate
-   `lake build` and import-boundary check (never run; isolated
-   10-module build passes, 12 jobs, 4.35.0); consequence —
-   Pfp becomes canonical-path code, repo toolchain pin 4.33.0
-   vs 4.35.0 checks must be reconciled (piece-3 Rat choice
-   footprint and any 4.35-only lemmas rechecked under 4.33).
+1. **Rebase onto current main — DONE 2026-12-13** (merge-main
+   via update_pull_request_branch, base 6205e723, clean).
+   CI re-verification on new base: see RECEIPT wiring pass.
+2. **Wire into Aleph.lean — DONE 2026-12-13** (10 import lines;
+   no lakefile change, Aleph lib roots=["Aleph"]). 4.33.0 pin
+   reconciled: OperadicInterface lemma renames, ChannelsFrontier
+   Packet/Edge collision renames; joint import + isolated build
+   pass both toolchains; axiom footprints identical both.
+   Full aggregate build/import-boundary: CI route job evidence,
+   local full-tree run fenced (no checkout).
 3. **Module-by-module promotion homes**: ProposalFidelityCore
    near ProposalAdmissionBridge; ReentryScopeFuel new module
    (no owner); FutureFaithfulCompression beside
