@@ -37,26 +37,28 @@
   identify with any canonical two-rule calculus or S^n promotion;
   it is Discovery-local pending review.
 
-  This file is Init-only and restates the owner shapes (`Obstructed`,
-  `Factors`) rather than importing them, so it checks standalone under
-  Lean 4.35.0 core with no Mathlib.  Restatement is a fence, not a new
-  owner: on promotion these should be replaced by imports of
-  `Aleph.Obstruction` / `Aleph.Refinement` (see PLACEMENT_MAP.md).
+  Promotion pass: `Obstructed` / `Factors` are now abbrevs of the
+  owner shapes `Aleph.Obstruction.O` / `Aleph.Obstruction.Factors`
+  (imported below; bodies verified identical, defeq at Type 0).
+  `Adequate` remains local: no Obstruction/Refinement owner; body
+  equals `InstitutionRecovery.FiberConstant`, aliasing fenced in
+  PLACEMENT_MAP.md. No Mathlib.
 
   AuthorityEffect: None.  No sorry / admit / axioms beyond Lean core;
   every declaration is audited with `#print axioms` at the end.
 -/
 
+import Aleph.«0.0.0.0.3.Obstruction»
+
 namespace Aleph.Discovery.Cogops
 
-/-- Restatement of `Aleph.Obstruction.O`: two reports equal, demand differs.
-    Owner: `0.0.0.0.3.Obstruction`. -/
-def Obstructed {S R Q : Type} (report : S → R) (demand : S → Q) (x y : S) : Prop :=
-  report x = report y ∧ demand x ≠ demand y
+/-- Owner shape `Aleph.Obstruction.O`: two reports equal, demand differs. -/
+abbrev Obstructed {S R Q : Type} (report : S → R) (demand : S → Q) (x y : S) : Prop :=
+  Aleph.Obstruction.O report demand x y
 
-/-- Restatement of `Aleph.Obstruction.Factors`: demand decodes from report. -/
-def Factors {S R Q : Type} (report : S → R) (demand : S → Q) : Prop :=
-  ∃ d : R → Q, ∀ x, d (report x) = demand x
+/-- Owner shape `Aleph.Obstruction.Factors`: demand decodes from report. -/
+abbrev Factors {S R Q : Type} (report : S → R) (demand : S → Q) : Prop :=
+  Aleph.Obstruction.Factors report demand
 
 /-- A report is adequate for a demand when the demand is constant on
     report fibres.  This is the fibre form owned, in realized-fibre and
@@ -65,13 +67,12 @@ def Factors {S R Q : Type} (report : S → R) (demand : S → Q) : Prop :=
 def Adequate {S R Q : Type} (report : S → R) (demand : S → Q) : Prop :=
   ∀ x y, report x = report y → demand x = demand y
 
-/-- Restatement of `Aleph.Obstruction.O_blocks_factors` (one direction;
-    the naive converse is false — empty answer type — see
-    OWNER_RECOVERY.md gap G1). -/
+/-- Owner `Aleph.Obstruction.O_blocks_factors`, implicit-binder wrapper
+    (one direction; the naive converse is false — empty answer type —
+    see OWNER_RECOVERY.md gap G1). -/
 theorem obstructed_blocks_factors {S R Q : Type} {report : S → R} {demand : S → Q}
-    {x y : S} (h : Obstructed report demand x y) : ¬ Factors report demand := by
-  rintro ⟨d, hd⟩
-  exact h.2 (by rw [← hd x, ← hd y, h.1])
+    {x y : S} (h : Obstructed report demand x y) : ¬ Factors report demand :=
+  Aleph.Obstruction.O_blocks_factors report demand h
 
 /-- Adequacy is exactly the absence of an obstructed pair.  (The
     decoder-existence iff is the owners' realized-fibre theorem; this

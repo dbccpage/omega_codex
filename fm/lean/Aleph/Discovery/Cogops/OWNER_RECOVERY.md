@@ -166,16 +166,18 @@ G4 owners (digests fetched piece 2; no refetch needed):
   and core `List.Nodup.length_le_of_subset` own the pigeonhole
   step — not reproved. Shared local form
   `Priced.profile_counting_bound` (PricedRefinement, single
-  owner) backs `side_bits_lower_bound` and, via import + alias,
+  owner) backs `side_bits_lower_bound` and, via import (alias
+  retired promotion pass),
   every HandoffRetention §1 bound (assigned + reusable). Teaching (GF2
   span/rank) and capacity (product exchange) are different
   counting arguments, mapped in PLACEMENT_MAP.
-- Integration: `fm/lean/lean-toolchain` pins v4.33.0;
-  `Aleph.lean` imports Discovery ObservationalAdequacy +
-  PartitionAppendObstruction, not Cogops; lakefile roots do not
-  include Cogops. Isolated lake build + pinned-toolchain compile
-  PASS (VERIFICATION); canonical estate integration owed at
-  promotion, not established here.
+- Integration (promotion pass): main 6205e723 merged;
+  `Aleph.lean` imports 8 Cogops modules lines 145-152, no
+  lakefile change; isolated lake + joint/co-import PASS both
+  toolchains; aggregate lake build Aleph + full-tree
+  import-boundary not run (no checkout; CI unreadable 403).
+  Obstructed/Factors now owner abbrevs; Adequate/Refines
+  aliasing fenced. See VERIFICATION promotion section.
 
 ## Piece-4 update (warrant/mandate diff)
 

@@ -1,4 +1,45 @@
-# Verification receipt — pieces 1–9 + review remediations
+# Verification receipt — pieces 1–9 + promotion pass
+
+## Promotion pass (2026-12-13)
+
+Merge-main: main 6205e723 merged into branch clean
+(update_pull_request_branch, expected head 785d2710 pinned;
+new head d700a063, base 6205e723, diff vs main 22 Cogops files
++9,565 before wiring). Wiring: fm/lean/Aleph.lean +8 import
+lines 145-152 after FiberWidth (branch blob pre-edit identical
+to main 9e68f2b3); no lakefile change. Consolidation: Handoff
+profile_counting_bound alias deleted (34 thms), callers
+qualified to Priced owner; RefineOrCreate Obstructed/Factors
+now abbrevs of Aleph.Obstruction.O/Factors + owner import,
+obstructed_blocks_factors wraps owner theorem (identity
+verified Iff.rfl/rfl at main; Adequate/Refines/Joint verdicts
+in PLACEMENT_MAP). Defects found by wiring: none in Cogops
+(no collisions, no toolchain-only names; isolated-project
+olean mismatch was harness artifact, owner chain recompiled
+per toolchain, RefineOrCreate exit 0 both, sorryAx 0).
+Build: isolated lake build 8 modules 10 jobs PASS Lean
+4.33.0 and 4.35.0, 0 warnings; joint import PASS both;
+co-import 8 Cogops + 10 Pfp + 5 Discovery-root (21-module
+closure fetched at main) PASS both, warnings only in extra
+modules. Axiom audit 237/237 decls both: axiom-free 90,
+propext 38, Quot 3, propext+Quot 22->20, Classical trio
+84->86 (Darkening.joint_ban_local_not_global,
+Stopping.public_price_attained gain choice on 4.35.0);
+sorryAx 0. Controls rerun all 8 PASS 339,156 (338,947
+finite-exhaustive/192 witness/17 sanity). Ledger 152/14/0,
+IDs contiguous; verification supplied 90 (piece-9 doc tally
+89 was short by 1; TSV correct), mixed 53, kernel 9,
+unchecked 0. Import boundary: checker at main fb6c3aac read;
+Cogops-only stub exit 0, negative control flags Mathlib +
+unresolved Aleph import; full-tree run + aggregate
+lake build Aleph NOT run (no checkout), CI result unreadable
+(403). CI equivalence: omega_engine/ absent at main,
+pr-fast lines 98/112 reference it; lib/workbench/zip.ts only
+at anomalon path; pre-existing, disjoint from this diff.
+Totals: 236 principal + 1 helper theorems. AuthorityEffect:
+None. Merge Jeremy's.
+
+Historical receipts below (base cf80c893 era) retained.
 
 Base: `main` `cf80c893245e0de65906f4d519d406d766444569`
 (re-verified at remediation; reviewed head
