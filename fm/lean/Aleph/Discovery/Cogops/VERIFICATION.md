@@ -1,10 +1,94 @@
-# Verification receipt — pieces 1–3 + second-review remediation
+# Verification receipt — pieces 1–5 + review remediations
 
 Base: `main` `cf80c893245e0de65906f4d519d406d766444569`
 (re-verified at remediation; reviewed head
 `218585ba6fe1259becd8275456cc7a305178956e`, branch unmoved
 before push). Additive under `fm/lean/Aleph/Discovery/Cogops/`
 only. AuthorityEffect: None.
+
+## Piece 5 (stopping/disclosure 223/233)
+
+- Head before piece 5: `8239dcd1` (14 files, +4,266/−0 vs main
+  `cf80c893`) — main-chat nonblocking-corrections commit landed
+  after piece-4 head `d5188290` and regressed piece-4 doc
+  updates (README/ledger/placement/verification at pieces 1–3
+  state; WarrantMandate + controls intact). Stage was the
+  superset; piece-5 push restores stage docs plus piece 5.
+  Verified by fetching all 14 remote files at `8239dcd1` and
+  diffing against stage before editing.
+- Owner search: no stopping/ski-rental/regret/disclosure owner
+  in Aleph/Math at statement level (OWNER_RECOVERY piece 5;
+  DeclarationOwners zero rows; adjacent FiberMinimax /
+  PricedObservation / JointReportStopping / LggrVIII cited).
+- `StoppingDisclosure.lean` 31 thms, Init-only, exit 0 no
+  warnings Lean 4.35.0 and repo-pinned 4.33.0 (4 axiom-free,
+  2 propext, 6 propext+Quot, 19 standard Classical trio via
+  grind/Rat — disclosed; no native_decide, no sorry/admit).
+  Kernel: regret table, ski correspondence (d≤V) + boundary,
+  deterministic worst 2, primal/dual 8/9, integer-mixture lower
+  bound, public price min(H,V-1) lower+attained, H=1
+  certificate, Rat disclosure upper/dual-lower/plateau/floor/
+  breakpoint/value-bounds, V=3/V=2 values, unequal-rates.
+- Controls `controls_stopping_disclosure.py` 22,068 exact
+  (22,042 finite-exhaustive, 25 witness, 1 sanity), Python
+  3.12.3 exit 0. General-H primal/dual certificates recomputed
+  H=1..8, integer V≤12 (expected regret H·u^H every case);
+  disclosure grid V=2..13, q twentieths + breakpoint, dual
+  identity + policy-grid lower bounds; ski exhaustive.
+- Totals: 133 theorems, 235,221 controls. Ledger 149 rows,
+  14 cols, 0 malformed; COG-106/116 component-split mixed,
+  COG-149 built slice. Relationship: discovery-local 41,
+  joins-owner 24, extends-owner 23, owned-duplicate 20,
+  index-only 13, not-ported 23, unverified-lead 4, refuted 1.
+- Verdicts: 223 regret 2→8/9 recomputed + kernel-checked;
+  general-H value finite-exhaustive in stated class, supplied
+  beyond; 233 disclosure curve kernel-checked over Rat a≥1,
+  real-V beyond Rat supplied, priority open; ski correspondence
+  proved as additive-regret equality on restricted seasons,
+  competitive ratio not claimed.
+- Layer movement: Price/Optimization extended (time-indexed
+  admitted actions vs clairvoyant comparator; information order
+  priced: private 8/9 vs public 2; disclosure plateau).
+  Handoff signal aspect bounded; durability still open.
+- CI: current-head CI not observed via connector; prior
+  import-boundary PASS, repo-wide failures inherited from base
+  by tree evidence below; not fixed here. Canonical estate
+  build not established (Cogops not wired into Aleph.lean).
+
+## Piece 4 (warrant/mandate vs AuthIncompleteness) + concurrent corrections
+
+- Head before piece 4: `37fd0f43` (12 files +3,503/−0, base
+  `cf80c893`), re-verified unmoved. Concurrent nonblocking
+  corrections were present in stage, not yet in head, and are
+  included in this update: (i) `F = d ∘ m` factorization prose
+  (already correct direction; pointwise form), (ii) panel
+  identifier vs occurrence/multiplicity classes (§3 header +
+  controls `[p,p]`; file-top class phrase added piece 4;
+  necessity hypothesis is occurrence count, not exact converse
+  under duplicates), (iii) counting consolidation single owner
+  `Priced.profile_counting_bound`, Handoff imports PricedRefinement,
+  alias retirement is promotion step, (iv) Classical
+  distinguishing-context step removed via funext+decoder, axiom
+  footprints unchanged (core counting lemma carries trio).
+  Handoff controls 15,938 → 15,941; stale counts corrected.
+- Owner diff: 242 transfer owned by `BenchmarkWarrant.lean`
+  (withdrawn, not rebuilt); 150 gates manuscript-owned
+  (restated as admission instance, fenced); Auth/LocalContact
+  own fibre kernel, no counts/prices/admission predicate.
+- `WarrantMandate.lean` 20 thms, Init-only, exit 0 no warnings
+  Lean 4.35.0 and 4.33.0 (6 axiom-free, 9 propext, 2
+  propext+Quot, 3 standard Classical trio). Controls
+  `controls_warrant_mandate.py` 44,077 exact (44,061
+  finite-exhaustive incl. lookup DP N≤6 and transfer-iff
+  α=3, 15 witness, 1 sanity), Python 3.12.3 exit 0.
+- Totals: 102 theorems (27+20+35+20), 213,153 controls.
+  Ledger 148 rows, 14 cols, 0 malformed; mixed rows 14.
+- Admission/Optimization: built local bounded. Who may admit,
+  price correctness, execution/journal/alignment remain Terms.
+  Canonical estate build not established (as before).
+- CI: current-head CI not observed via connector; prior
+  import-boundary PASS, repo-wide failures inherited from base
+  by tree evidence below; not fixed here.
 
 ## Second-review remediation (COG-R2-01..05) — all legitimate, none refuted
 

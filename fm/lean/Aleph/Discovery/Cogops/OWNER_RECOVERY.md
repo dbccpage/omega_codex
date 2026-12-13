@@ -176,3 +176,71 @@ G4 owners (digests fetched piece 2; no refetch needed):
   include Cogops. Isolated lake build + pinned-toolchain compile
   PASS (VERIFICATION); canonical estate integration owed at
   promotion, not established here.
+
+## Piece-4 update (warrant/mandate diff)
+
+Statement-level diff of 150/230/231/242/243/244 against
+`AuthIncompleteness` (0.0.0.0.5: FactorsThrough/Adequate,
+necessity + split-fibre block, no converse, no counts/prices/
+admission predicate), `LocalContactWarrant` (pointwise fibre
+warrant at two grips, copy histories; no counts/prices), and
+`fm/lean/Math/CognitiveWarfare/BenchmarkWarrant.lean`:
+
+- **242 transfer is owned**: `benchmark_adequate_for_all_reports_iff`,
+  `rsi_anchored_chain_preserves_adequacy`,
+  `rsi_kernel_refining_step_preserves_adequacy` duplicate the
+  manuscript claims exactly (Prop scopes vs Bool-scope restatement
+  here). Withdrawn, not rebuilt; residue is the restricted-family
+  witness-omission counterexample, which the owner file does not
+  state. COG-125 → owned-duplicate.
+- **150 gates are manuscript-owned** (`EvaluationSeparation.lean`,
+  12 thms supplied): field-presence Bool conjunctions, unlike
+  AuthIncompleteness report-only authorizer existence. Restated
+  in WarrantMandate §4 only as admission-predicate instance.
+- **Residue built**: admission/optimization predicate layer
+  (admitted minimum, inadmissible cheapest, empty intersection),
+  230 overlap bounds + count identities (lookup price DP in
+  controls, adversary prose supplied), 231 register/rectangle
+  fixtures (DP/exhaustive), 243 grant≠execution, 244 rows.
+- Fibre-constancy skeleton shared: Auth Adequate = 242
+  ScopedWarrant (Bool target, full scope) = 243 criterion =
+  LocalContactWarrant pointwise. Differences are scope,
+  pair-subsumption, copy histories — recorded, not conflated.
+
+## Piece-5 update (stopping/disclosure owner search)
+
+Search at base `cf80c893` (serialized code search, no 429;
+DeclarationOwners.tsv blob `a0fc49a9…`, 1,758 rows, zero rows for
+ski|regret|minimax|stopping|disclosure|clairvoyant|competitive):
+**no owner duplicates 223 or 233 as stated.** Phrase queries
+"ski rental", "optimal stopping", "additive regret", clairvoyant,
+disclosure (Aleph) all zero. Adjacent kernels cited, not rebuilt:
+
+- `Math/CognitiveWarfare/Source/FiberMinimax.lean`,
+  `Math/WitnessedDifference/DecoderMinimax.lean`,
+  `FiberMinimaxAcceptor.lean` — static scalar/decoder minimax
+  error floors; no stopping, regret-vs-clairvoyant, mixture, or
+  disclosure parameter.
+- `Math/InformationTheory/PricedObservation.lean` — deterministic
+  priced adaptive observation (Bellman cost-to-identify); no
+  payoff, expected regret, mixture, or disclosure. Closest
+  priced-adaptive skeleton, different objective.
+- `Math/CognitiveWarfare/Source/JointReportStopping.lean` —
+  stopping-tick existence/bound only; no payoff or optimality.
+- `LggrVIII` optional_stopping_* (local SHA-matched copy) —
+  martingale expectation conservation vs drawdown caps, not
+  regret minimization. Generic finite-minimax separation files
+  (FiniteGame/FiniteSeparation/PrefixBit, fragments only) state
+  no stopping game.
+- Name-only: Aleph stopping/minimax hits (enum tags, comments,
+  scheduler prose), Math EditApproximation regret (edit distance),
+  Gaussian `Disclosure` (coordinate disclosure), ProbeStopping
+  (mesh repair), matroid-secretary competitive-ratio hit (no
+  ratio statement).
+
+Fences: Math `stopping` total 900, first 30 inspected; absence
+rests on targeted phrase queries + DeclarationOwners, not
+enumeration. Underscore identifiers can evade token search.
+Atlas/manuscript prior art not searched; 233 priority open.
+Residue built in `StoppingDisclosure.lean`, extending piece-2
+Price and piece-4 Admission/Optimization comparison classes.

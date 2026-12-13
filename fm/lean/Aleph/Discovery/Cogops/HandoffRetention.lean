@@ -46,7 +46,9 @@
       immutable data, visible erasures, immediate retry, source
       available. Fixed-in-advance panels are §3's class.
     * §3: cost = erasures tolerated f; class = fixed panel,
-      visible erasures only (wrong replies excluded).
+      visible erasures only (wrong replies excluded), identifier
+      class: erasure by identifier (Nodup differing identifiers;
+      occurrence/multiplicity class is §3 header, controls [p,p]).
     * §4: cost = binary response functions selected before the
       label is known; class = registrar/desk protocol of 232.
     * §5: cost = trusted lookups; class = responsive (after
