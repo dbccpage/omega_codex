@@ -1,4 +1,4 @@
-# Placement map — Discovery/Pfp pieces 1, 1.1, 2, 3, 4, 5, 6
+# Placement map — Discovery/Pfp pieces 1, 1.1, 2, 3, 4, 5, 6, 7
 
 AuthorityEffect: None. Base `cf80c893245e0de65906f4d519d406d766444569`.
 Ledger: `CLAIM_LEDGER.tsv`, 679 rows, canonical IDs unique
@@ -10,10 +10,15 @@ here from the ledger itself, piece 3.)
 
 ## Counts
 
-Relationship: CONDITIONAL 491, EXTERNAL 59, NOT_PORTED 48,
-OPEN 42, COUNTEREXAMPLE 31, EXACT 7, GENERALIZATION 1.
-Formalization: kernel-checked 97 rows (EXACT 30, SPECIALIZATION 9,
-PARTIAL 58), owned-external 12 (EXACT 7, PARTIAL 5), none 570.
+Relationship: CONDITIONAL 477, EXTERNAL 62, NOT_PORTED 58,
+OPEN 41, COUNTEREXAMPLE 33, EXACT 7, GENERALIZATION 1.
+Formalization: kernel-checked 131 rows (EXACT 30,
+SPECIALIZATION 11, PARTIAL 90), owned-external 12 (EXACT 7,
+PARTIAL 5), none 536. (Piece 7: 34 rows newly kernel-checked;
+non002 C5 OPEN→COUNTEREXAMPLE and C8/C9/C11/C15 reclassified
+per source ledgers — refuted/withdrawn/continuum/negative
+boundary; pfp001-05 sparse existence and pfp002-03/12 analytic
+rows EXTERNAL; implementation rows NOT_PORTED.)
 (Piece 6: AF-20 and non012 C14 retired into 2+3 atomic rows,
 676 → 679; 33 rows newly kernel-checked.)
 (Piece 5: compounds P3-20/P3-21/AVF-030-C11 retired into
@@ -59,7 +64,9 @@ claims), listing-only 2 (publication/tools). All pfp
   detector composition, bound receipts/BoundChecker, custody
   chain, subset-verify blindness, witness gate), piece-6 core
   (seven guards, role/refusal/descent, NGD counts, eight gates,
-  selector, boundary; grant attenuation/revocation section is a
+  selector, boundary), piece-7 core (finite obstruction Φ,
+  weak duality/certificate, cycle formula, signed gauge,
+  aggregation/degree separations; grant attenuation/revocation section is a
   labelled imported extension bound to no source row — papers
   state no delegation/revocation calculus). Promotion
   homes if accepted: pipeline/
@@ -114,7 +121,7 @@ claims), listing-only 2 (publication/tools). All pfp
   native Source-25 target, non014 gate-minimality counterfeit
   catalog PL-027-1.
 
-## What pieces 1–6 do not establish
+## What pieces 1–7 do not establish
 
 Checker completeness/usefulness (refuse-all is sound), natural-
 language adequacy, producer authentication, operational authority
@@ -142,18 +149,21 @@ soundness, probabilistic NGD beyond finite counts, physical
 authority or family exhaustiveness, metaphysical role
 necessity, or (grant extension) identifier authenticity,
 legal authority, or any source-paper delegation/revocation
-claim — none is stated in non010/012–016. Finite-checkable
+claim — none is stated in non010/012–016; LP attainment/strong
+duality/basic-solution sparsity, analytic Lp/Schatten/spectral/
+thermal/Fock claims (supplied values stay supplied), general
+signed-gauge sufficiency beyond path/triangle, DetectorAdequacy
+(PL-014-2), or that Φ bounds storage width. Finite-checkable
 statements are separate from analytic Terms;
 dynamics/hamilton_jacobi/commutators untouched.
 
 ## Ordered queue
 
-1. **Finite obstruction calculus (pfp001/002 + non001–003,009).**
-2. **Selection/control diagnostics (non006–008):** continuation-
+1. **Selection/control diagnostics (non006–008):** continuation-
    stable equivalence (largest), residual inequalities priced.
-3. **Operadic composition interface (018 + operads):** OP-18/C₁₀
+2. **Operadic composition interface (018 + operads):** OP-18/C₁₀
    binding only, licence check first.
-4. **Channels, frontier, workflow mathematics (017/020/021):**
+3. **Channels, frontier, workflow mathematics (017/020/021):**
    statement-level residue; 017 Theorems 1–12 now ledgered,
    empirical assertions not revalidated.
 

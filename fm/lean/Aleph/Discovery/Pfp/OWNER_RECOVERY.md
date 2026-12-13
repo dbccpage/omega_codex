@@ -1,4 +1,4 @@
-# Owner recovery — Discovery/Pfp pieces 1, 1.1, 2, 3, 4, 5, 6
+# Owner recovery — Discovery/Pfp pieces 1, 1.1, 2, 3, 4, 5, 6, 7
 
 AuthorityEffect: None. Base `cf80c893245e0de65906f4d519d406d766444569`.
 Name match ≠ equivalence: owners below are marked
@@ -289,3 +289,40 @@ evidence-ceiling certificates, dependent `Auth(p)` registry
 issuance, probabilistic NGD, physical authority, metaphysical
 role necessity, signature/identifier authenticity, legal
 authority.
+
+## Piece 7 statement-level diffs (pfp001/002 + non001–003/009)
+
+Owners re-read: `0.4.0.0.0.CyclePeriod` (`exact_iff_period_zero`
+— fixed-triangle period exactness, owned, not restated; piece-7
+Φ is the weighted least-cost generalization, triangle value 3
+certified by dual circulation, not by period alone),
+`0.4.1.0.0.IntegerCochains` (flat triangle `coboundary_nilpotent`
+— owned; plaquette instance built), `Discovery/FiberDescent` +
+`FiberWidth` (merged canonical; fiber obstruction and exact
+side width owned — Φ does not determine width, countermodel
+`phi_not_determine_width`, no storage bound claimed), piece-4
+`Gluing` (curvature `K`, Bell support obstruction — Φ distinct
+from both, `phi_curvature_distinct`; non002 C15 Bell
+product-defect identification refuted at source, supplied
+3/2 value), Compression/SummarySufficiency (static quotient,
+piece 3 — no overlap with Φ). `DeclarationOwners.tsv`
+searches: gauge 0, stoquastic 0, circulation 0, coboundary 0,
+holonomy 0; cochain 1, l1 1 — no signed-gauge or general
+Φ/certificate owner at declaration level.
+
+Verdicts: residue built in `FiniteObstruction.lean` (55
+theorems, scaled integers, no Classical.choice). Zero-iff
+settled in attained form: `IsPhi edges 0` iff exact under
+positive weights; attainment itself and strong duality are
+EXTERNAL LP Terms, so the infimum form (non009 C3a) is not
+promoted. Corrections from source ledgers: non002 C3/C5
+3-step iterator refuted/withdrawn (C5 was OPEN in ledger,
+now COUNTEREXAMPLE), C8/C9 withdrawn, C11 continuum EXTERNAL,
+C15 negative boundary COUNTEREXAMPLE, C18 declared axiom at
+source. Values: triangle 6/3/3, budget trace 010/[2,8),
+Φ=1 tolerance cycle recomputed; Fock 192=96+96 and
+W*=e^-1/384, caps 100,000, Bell defect 3/2 supplied, not
+recomputed. Not formalized: LP attainment/strong duality/
+basic-solution sparsity, Lp/Schatten/spectral/thermal/Fock
+analytic claims, general graph gauge sufficiency (path +
+triangle only), DetectorAdequacy (PL-014-2, still OPEN).

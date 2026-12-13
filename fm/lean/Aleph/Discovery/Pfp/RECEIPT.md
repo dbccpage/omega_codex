@@ -407,3 +407,72 @@ exhaustiveness, metaphysical role necessity, signature/
 identifier authenticity, legal authority, or any source-paper
 delegation/revocation claim. Promotion/merge/retirement are
 Jeremy's calls.
+
+## Piece 7 (finite obstruction pfp001/002 + non001–003/009)
+
+Base note: branch base remains `cf80c893`; main has since moved
+(PR #1274 merged, FiberDescent/FiberWidth canonical).  No rebase
+(per instruction); additive Pfp folder only.  Rebase/promotion
+are Jeremy's calls.
+
+Fetch (sequential, ≥4 s/call, no 429): pfp001 code/ + code/tests/
+listings; `test_manuscript_witnesses.py`, `certificate_gate.py`,
+`symbol_game_governor.py`, `demo1_holonomy.py`.  Paper/monograph
+bodies and owner bodies were in cache and re-read.  Source suites
+rerun: manuscript witness tests (triangle certificate + rational
+descent) PASS via manual harness (pytest not installed; test
+bodies unmodified, capsys test replaced by direct demo run);
+`demo1_holonomy.run_demo1()` PASS 16/16.  Other source suites
+(Rust solver, non001/non002/non009 pytest, Fock) not rerun —
+fenced; Fock counts and caps stay supplied.
+
+Ledger: 679 rows (no split; compounds bound PARTIAL with fences
+in notes), canonical IDs unique, validator PASS + `--self-test`
+PASS.  Relationship: CONDITIONAL 477, EXTERNAL 62, NOT_PORTED
+58, OPEN 41, COUNTEREXAMPLE 33, EXACT 7, GENERALIZATION 1.
+Formalization: kernel-checked 131 (EXACT 30 / SPECIALIZATION
+11 / PARTIAL 90), owned-external 12, none 536; 34 rows newly
+kernel-checked.  Corrections: non002 C5 OPEN→COUNTEREXAMPLE
+(refuted at source), C8/C9 withdrawn→NOT_PORTED, C11→EXTERNAL,
+C15→COUNTEREXAMPLE, pfp001-05/002-03/002-12→EXTERNAL,
+implementation rows→NOT_PORTED.  Values recomputed: triangle
+6/3/3, exactness control Φ=0, budget 010 at index 2 suffix
+[2,8), Φ=1 tolerance cycle, Φ=0 path.  Supplied, not
+recomputed: Fock 192=96+96 / W*=e^-1/384, enumeration caps
+100,000, Bell product defect 3/2, LP optima beyond certificates.
+
+Lean: `FiniteObstruction.lean`, 55 theorems, core-only, no
+Mathlib/sorry/admit/custom axioms, standalone, checked under
+Lean 4.35.0.  Axiom audit (all 55, `#print axioms`): 16
+axiom-free, 6 propext-only, 33 propext+Quot.sound, **no
+Classical.choice, no sorryAx** (scaled integers; `simp at
+hlen` length-mismatch steps replaced by `cases hlen`, the
+choice source).  Zero-iff verdict: attained `IsPhi 0` iff
+exact under positive weights, both directions; infimum
+attainment and strong duality EXTERNAL.  Φ vs curvature K /
+Bell / FiberWidth: distinct invariants, countermodels in
+module; no storage bound from Φ.
+
+Controls: `python3 controls/test_finite_obstruction.py`
+(Python 3.12.3) → PASS 671,582 checks by class (exhaustive
+626,734 / oracle 44,780 / witness 57 / boundary 11; integers/
+`Fraction`, no floats).  Exhaustive: weak duality over all
+triangle reports/weights/circulations/potentials, 4-cycle
+formula construction; oracle: brute-force Φ vs cycle formula
+(all triangles reports [-2,2] weights [1,3]), gauge existence
+vs parity (triangle/square), side-width enumeration, rational
+scaling.  Positive detection: Φ=3 triangle, Φ=1 tolerance
+cycle, odd gauge triangle/self-loop all fire.
+
+Isolated lake build: temp project, lean_lib roots the seven
+Pfp modules, `lake build Aleph` (4.35.0) → Build completed
+successfully (9 jobs).  Aggregate lake build / import-boundary
+still **not run** (Pfp not wired into Aleph.lean/lakefile,
+repo toolchain pins 4.33.0 vs 4.35.0 checks; base stale, above).
+
+Not established by piece 7: LP attainment/strong duality/
+basic-solution sparsity, analytic Lp/Schatten/spectral/
+thermal/Fock claims, general graph signed-gauge sufficiency,
+DetectorAdequacy (PL-014-2), storage/width bounds from Φ,
+authority of any certificate.  Promotion/merge/retirement
+are Jeremy's calls.

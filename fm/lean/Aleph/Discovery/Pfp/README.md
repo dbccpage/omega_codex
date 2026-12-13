@@ -1,4 +1,4 @@
-# Discovery/Pfp — Proposal Fidelity Protocol expansion, pieces 1–6
+# Discovery/Pfp — Proposal Fidelity Protocol expansion, pieces 1–7
 
 AuthorityEffect: None. Base: `main` at
 `cf80c893245e0de65906f4d519d406d766444569`. Additive only under
@@ -39,12 +39,19 @@ delegation/revocation calculus).
 | `controls/test_detector_custody.py` | Exact Python controls, piece 5: 10,694 checks by class (exhaustive 8,774 / oracle 1,898 / witness 19 / boundary 3; integers/`Fraction`, no floats). |
 | `AuthorityFirewall.lean` | Piece-6 kernel-checked finite core (non010/012–016): seven guards + asserted-guard countermodel, role/failure bijection, refusal pipeline, descent adjunction/exactness/mixed-fibre/composition/conjunction/empty-fibre, finite NGD counts, eight-gate stack, selector/plenitude, boundary lift/roles, imported grant attenuation/revocation extension (no source row). 70 theorems; imports ProposalFidelityCore + DetectorCustody. |
 | `controls/test_authority_firewall.py` | Exact Python controls, piece 6: 3,948 checks by class (exhaustive 3,152 / oracle 769 / witness 13 / boundary 14; integers/`Fraction`, no floats). |
+| `FiniteObstruction.lean` | Piece-7 kernel-checked finite core (pfp001/002, non001–003/009): edge-list cost/pairing, weak duality, certificate Φ, exactness iff attained zero, gauge-shift invariance, cycle lower bound/attainment, NSP split uniqueness, dyadic descent, signed gauge parity/path, stoquastic flip, pairing, aggregation monotonicity, plaquette/degree/tolerance/collapsing-detector, Φ distinct from curvature/width. 55 theorems, no Classical.choice; standalone. |
+| `controls/test_finite_obstruction.py` | Exact Python controls, piece 7: 671,582 checks by class (exhaustive 626,734 / oracle 44,780 / witness 57 / boundary 11; integers/`Fraction`, no floats). |
 | `controls/validate_claim_ledger.py` | Ledger schema validator + self-test (duplicate-ID / missing-locator / old-schema fixtures must fail). |
 | `OWNER_RECOVERY.md` | Canonical owners recovered before building; piece-2 statement-level diffs vs name-only owners. |
 | `PLACEMENT.md` | Where each claim group fits into Aleph, priced Terms, non-establishments, ordered queue. |
 | `RECEIPT.md` | Commands, versions, what passed, what was not run, fences, open obligations. |
 
-Queue next: finite obstruction (pfp001/002 + non001–003/009),
-diagnostics (non006–008), operadic interface (018, licence
-first), channels/frontier/workflow residue.
+Piece 7 is the finite obstruction calculus (pfp001/002 +
+non001–003/009): scaled-integer Φ as least attained cost, weak
+duality/certificate optimality, cycle formula, NSP uniqueness,
+signed-gauge parity, aggregation passivity, degree separation,
+and Φ-vs-curvature/Bell/width separations.
+
+Queue next: diagnostics (non006–008), operadic interface
+(018, licence first), channels/frontier/workflow residue.
 See `PLACEMENT.md`.
