@@ -9,7 +9,10 @@ import re
 import subprocess
 from pathlib import Path
 
-from differential_check import ROOT, lean
+if __package__:
+    from .differential_check import ROOT, lean
+else:
+    from differential_check import ROOT, lean
 
 READOUT = "0.8.1.0.4.LastLiteralReportReadout"
 CANONICAL = "0.8.1.0.5.LastLiteralCanonical"
@@ -19,7 +22,7 @@ APPEND = "0.8.1.0.7.LastLiteralAppend"
 
 def lake_paths(*args):
     output = subprocess.check_output(["lake", "env", "lean", *args], cwd=ROOT, text=True)
-    return [Path(line).resolve(strict=True) for line in output.splitlines()]
+    return [(ROOT / line).resolve(strict=True) for line in output.splitlines()]
 
 
 def compiler_sources(entries):

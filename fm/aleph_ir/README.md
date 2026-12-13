@@ -1,9 +1,9 @@
 # aleph_ir — typed declaration IR and normal-form detector
 
 Implementation of Astra's `Aleph_IR_NF.md` design (MUSE-IR-001).
-AuthorityEffect: None. Sibling of `fm/aleph_llr/`; LLR functionality is
-preserved and interfaced, not replaced — the last-literal report checker
-remains the owner for the ordered data it certifies.
+AuthorityEffect: None. The former `fm/aleph_llr/` harness now lives in
+[`llr/`](llr/README.md). Aleph IR is the shared project home; the last-literal
+report checker remains the owner for the ordered data it certifies.
 
 Index a declaration by the operations and laws it supports. Preserve its
 elaborated expression as evidence. Ask which differences a proposed report
@@ -100,6 +100,28 @@ lean --run lean/ExportIR.lean module.olean > decl.jsonl   # trusted, same-versio
 Pilot reproduction (39 files) requires the omega_codex sources listed in
 the pilot `sources.json`; see IMPLEMENTATION_STATUS.md for measured
 results and the exact reproduction record.
+
+## Last-literal report audit lane
+
+The LLR oracle is intentionally independent of generic detection and Lean.
+The migration retains all five audit scripts, fixtures and historical receipts.
+From the repository root (pinned Lean 4.33.0):
+
+```sh
+lake build 'Aleph.«0.8.1.0.4.LastLiteralReportReadout»' 'Aleph.«0.8.1.0.5.LastLiteralCanonical»' 'Aleph.«0.8.1.0.6.OccurrenceSelection»' 'Aleph.«0.8.1.0.7.LastLiteralAppend»'
+python3 -B fm/aleph_ir/llr/reference_sweep.py
+python3 -B fm/aleph_ir/llr/import_audit.py
+python3 -B fm/aleph_ir/llr/differential_check.py
+python3 -B fm/aleph_ir/llr/canonical_check.py
+python3 -B fm/aleph_ir/llr/compiler_audit.py --composition
+```
+
+From `fm/aleph_ir`, `from aleph_ir import llr` exposes `llr.LLR_DIR`
+and `llr.reference_sweep()` returns the independent oracle module.
+The import walk uses the checkout containing the script by default and
+accepts an explicit root as its first argument. It requires no Lake build.
+
+From `fm/aleph_ir`, equivalent module invocations use `python3 -m llr.reference_sweep` (or the other audit module). The shared test suite includes `test_llr_integration.py`: it compares the first-occurrence partition and the last-literal word as equivalence relations (not label equality), and tests the append obstruction and reconstruction using the retained dictionary. This is finite Python evidence, not a new Lean proof or an identity between all normal forms. Historical LLR receipts remain byte-for-byte unchanged; their revision-specific paths are not current path promises. The IR 4.35.0 pilot and LLR 4.33.0 historical receipts remain distinct.
 
 ## Boundaries
 
