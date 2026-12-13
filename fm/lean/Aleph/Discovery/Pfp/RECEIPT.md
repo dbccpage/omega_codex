@@ -1,4 +1,4 @@
-# Verification receipt — Discovery/Pfp pieces 1, 1.1, 2, 3, 4
+# Verification receipt — Discovery/Pfp pieces 1, 1.1, 2, 3, 4, 5, 6
 
 AuthorityEffect: None. Base `main`
 `cf80c893245e0de65906f4d519d406d766444569` (verified still main
@@ -325,3 +325,85 @@ authentication, object-capability non-constructibility
 or learned-detector accuracy, host/package implementation
 conformance, liveness, authority. Promotion/merge/retirement
 are Jeremy's calls.
+
+## Piece 6 (non010 + non012–016 authority series)
+
+Fetch (sequential, ≥4 s/call, no 429): non010/012/013/014/015/016
+directory + `code/` + `lean4/` listings; core modules
+`mod_authority_firewall_core.py`, 012 `proved_rows.py`,
+013 `reproduce_proved.py`/`mod_authority_gap_core.py`/
+`proved_rows.py`, `mod_finite_authority_core.py`,
+`mod_representation_abundance_core.py`,
+`mod_anomalon_boundary_core.py`. Monograph bodies and owner
+bodies (AuthIncompleteness, ScopedAuthorization,
+ProposalAdmissionBridge, ReceiptAdmission, DeclarationOwners)
+were in cache and re-read at statement level. Source suites:
+013 `python3 reproduce_proved.py` → PASS (`ok: true`,
+hidden-bit NGD 1/2, unconditional-red NGD 1, backlog 7,
+verified share 3/10, exactness-fraud refusals); 010/014/015/016
+core modules import PASS (no standalone replay entry point);
+012 `proved_rows.py` not rerun (imports `models.py`, not
+fetched — fenced). Full package/test suites and source Lean
+kernels (ResidualNonCreation, AuthorityDescent, AuthorityGap,
+FiniteAuthority, Representation, FiniteBoundary) not rerun —
+fenced, claims bound only at the finite-core level stated.
+
+Ledger: compounds AF-20 retired into AF-20A/B, non012 C14 into
+C14A/B/C; 676 → 679 rows, canonical IDs unique, validator PASS
++ `--self-test` PASS. Relationship: CONDITIONAL 491, EXTERNAL
+59, NOT_PORTED 48, OPEN 42, COUNTEREXAMPLE 31, EXACT 7,
+GENERALIZATION 1. Formalization: kernel-checked 97 (EXACT 30 /
+SPECIALIZATION 9 / PARTIAL 58), owned-external 12 (EXACT 7 /
+PARTIAL 5), none 570. AF-07/08/09 verdicts recorded in ledger
+notes: all still OPEN with exact missing hypotheses (federation
+adapter; MAJOR-3 coherence/bicategory; C4 verifier soundness).
+Grant attenuation/revocation section binds no ledger row:
+non010/012–016 bodies state no delegation/revocation calculus
+(term searches in OWNER_RECOVERY piece-6 diffs).
+
+Lean: `AuthorityFirewall.lean`, 70 theorems, core-only, no
+Mathlib/sorry/admit/custom axioms, imports
+`ProposalFidelityCore` + `DetectorCustody`, checked under Lean
+4.35.0 (commit eb6cafb7) via isolated lake build below.
+Axiom audit (all 70, `#print axioms`): 48 axiom-free, 19
+propext-only, 3 propext+Quot.sound, **no Classical.choice, no
+sorryAx**. Coverage: escalation refused by bound scope-subset
+checker, unbound delegation undetectable (same child, attenuated
+vs escalated parent), impersonation refused (holder mismatch /
+report does not determine holder), revoked grant authorizes
+nothing now, valid-at-issue ≠ valid-now, expired/budget/empty-
+scope authorize nothing, attenuation transitive and cycle scope
+equality, conjunction intersection vs disjunction union
+escalation. Several boundary theorems are definitional/policy
+extractions exactly as the sources fence them (non016 C2,
+non014 necessity) and are labelled as such.
+
+Controls: `python3 controls/test_authority_firewall.py`
+(Python 3.12.3) → PASS 3,948 checks by class (exhaustive 3,152
+/ oracle 769 / witness 13 / boundary 14; integers/`Fraction`,
+no floats). Exhaustive: 7/8-guard conjunctions, refusal
+pipeline positions, NGD trial lists length ≤3, selector
+families, ten roles, grant scopes over 3 actions; oracle:
+descent adjunction/exactness over X=3/Y=2 all q/A/B, scope
+subset, grant intersection/union.
+
+Isolated lake build: temp project, lean_lib roots
+Aleph.Discovery.Pfp.{ProposalFidelityCore, ReentryScopeFuel,
+FutureFaithfulCompression, Gluing, DetectorCustody,
+AuthorityFirewall}, `lake build Aleph` (4.35.0) → Build
+completed successfully (8 jobs).
+Aggregate lake build / import-boundary still **not run**
+(same fence as pieces 1–5: Pfp not wired into
+Aleph.lean/lakefile, repo toolchain pins 4.33.0 vs 4.35.0
+checks).
+
+Not established by piece 6: guard/replay truth, detector
+adequacy, exhaustion/evidence-ceiling certificates, federation
+adapter (AF-07), MAJOR-3 coherence (AF-08), C4 verifier
+soundness (AF-09), dependent Auth(p) registry issuance,
+probabilistic NGD beyond finite counts, gate-minimality
+counterfeit catalog (PL-027-1), physical authority, family
+exhaustiveness, metaphysical role necessity, signature/
+identifier authenticity, legal authority, or any source-paper
+delegation/revocation claim. Promotion/merge/retirement are
+Jeremy's calls.

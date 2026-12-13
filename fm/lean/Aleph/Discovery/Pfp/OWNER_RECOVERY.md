@@ -1,4 +1,4 @@
-# Owner recovery — Discovery/Pfp pieces 1, 1.1, 2, 3, 4
+# Owner recovery — Discovery/Pfp pieces 1, 1.1, 2, 3, 4, 5, 6
 
 AuthorityEffect: None. Base `cf80c893245e0de65906f4d519d406d766444569`.
 Name match ≠ equivalence: owners below are marked
@@ -231,3 +231,61 @@ non-constructibility (non011 C04 — set-theoretic function
 exists; priced Term), signature authenticity, host/package
 implementation specifics, statistical calibration (P3-17
 Bernoulli bound analytic Term), empirical detector effects.
+
+## Piece 6 statement-level diffs (non010 + non012–016 authority)
+
+Owners re-read at statement level (cached bodies):
+`0.0.0.0.5.AuthIncompleteness` (`FactorsThrough`/`Adequate`,
+`total_authorization_requires_adequacy`,
+`split_fiber_blocks_total_authorization`, toy `Packet`/
+`selfReceipt`/`self_receipt_blocks_authorization`,
+`complete_receipt_decides_toy_contract` — authorization adequacy
+and self-receipt split, not seven/eight-guard predicates, role
+descent, NGD, selector, or boundary lift),
+`1.1.0.0.156.ScopedAuthorization` (`knowsB`/`ScopedSound`/
+`scoped_sound_le_knowsB`, `authorization_not_correctness`,
+`determination_not_truth`, pair-claim outcome/persistence —
+scoped-sound rules, not guard stacks or descent adjunction),
+`1.1.0.0.141.ProposalAdmissionBridge`
+(`factorization_iff_fiber_constancy`,
+`equal_report_opposite_decision_no_decoder`,
+`evaluation_does_not_determine_authorization`, admitted-step
+replay — factorization/no-decoder owner, cited for quotient
+sufficiency and holder non-determination, not reproved),
+`1.1.0.0.143.ReceiptAdmission` (`Licensed` frame+scope+unique
+fibres — receipt licensing, not authority grants).
+`DeclarationOwners.tsv` (1,757 declarations) searches:
+authority 60 hits (all `AuthorityEffect`/receipt-field noise in
+CyclePeriod/BilateralRecordChecker families), grant 0,
+delegate/delegat 0, revoke 0, attenuat 0, escalat 0, warrant 0,
+mandate 0, imperson 0, role 0, capability 0, sovereign 0,
+terminal 0.  Source bodies non010/012–016: delegat* only a
+delegated enumerator (AF-10) and delegated-checking neighbour
+(AF-19); revok*/attenuat*/escalat*/expir* 0 hits.  The papers
+state no delegation/revocation/attenuation grant calculus, so
+`AuthorityFirewall.lean` §8 is a labelled imported finite
+extension bound to no ledger row.  COGOPS warrant/mandate
+(PR #1275 sibling, Discovery/Cogops) not duplicated: no
+warrant/mandate statements here.
+
+Verdicts: residue built — seven-guard conjunction + asserted-
+guard/no-decoder countermodels (AF-20A/B split; guard truth
+priced), role/failure bijection, refusal pipeline, descent
+adjunction/exactness/mixed-fibre/composition/conjunction/
+empty-fibre (non012 C14A/B/C split, EXACT), finite NGD counts
+(non013; probabilistic form priced), eight-gate conjunction
+with necessity-as-policy and sufficiency-refused countermodels
+(non014; gate minimality PL-027-1 still OPEN — conjunction
+load-bearing is definitional, not a counterfeit catalog),
+selector survivor taxonomy/singleton manufacture/plenitude
+(non015), boundary descent policy/lift metric/ten roles
+(non016; definitional/policy forms exactly as source fences).
+AF-07/08/09 verdicts: all still OPEN — federation adapter,
+MAJOR-3 coherence/bicategory data, and C4 verifier soundness
+itself are the exact missing hypotheses (ledger notes);
+finite analogues proved do not close them.  Not formalized:
+guard/replay semantics, detector adequacy, exhaustion and
+evidence-ceiling certificates, dependent `Auth(p)` registry
+issuance, probabilistic NGD, physical authority, metaphysical
+role necessity, signature/identifier authenticity, legal
+authority.

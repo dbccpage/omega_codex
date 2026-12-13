@@ -1,7 +1,7 @@
-# Placement map — Discovery/Pfp pieces 1, 1.1, 2, 3, 4, 5
+# Placement map — Discovery/Pfp pieces 1, 1.1, 2, 3, 4, 5, 6
 
 AuthorityEffect: None. Base `cf80c893245e0de65906f4d519d406d766444569`.
-Ledger: `CLAIM_LEDGER.tsv`, 676 rows, canonical IDs unique
+Ledger: `CLAIM_LEDGER.tsv`, 679 rows, canonical IDs unique
 (`<unit>:<source_claim_id>#<k>`; source IDs preserved verbatim and
 not unique). Relationship, source verification, and formalization
 record are separate fields. (Piece-2 PLACEMENT counts understated
@@ -10,10 +10,12 @@ here from the ledger itself, piece 3.)
 
 ## Counts
 
-Relationship: CONDITIONAL 488, EXTERNAL 59, NOT_PORTED 48,
+Relationship: CONDITIONAL 491, EXTERNAL 59, NOT_PORTED 48,
 OPEN 42, COUNTEREXAMPLE 31, EXACT 7, GENERALIZATION 1.
-Formalization: kernel-checked 64 rows (EXACT 23, SPECIALIZATION 9,
-PARTIAL 32), owned-external 12 (EXACT 7, PARTIAL 5), none 600.
+Formalization: kernel-checked 97 rows (EXACT 30, SPECIALIZATION 9,
+PARTIAL 58), owned-external 12 (EXACT 7, PARTIAL 5), none 570.
+(Piece 6: AF-20 and non012 C14 retired into 2+3 atomic rows,
+676 → 679; 33 rows newly kernel-checked.)
 (Piece 5: compounds P3-20/P3-21/AVF-030-C11 retired into
 3+4+2 atomic rows, 670 → 676; two-signal table, Lemma A, Lemma C
 owned-external EXACT via DetectorAdmissionLemmas, Lemma B
@@ -55,7 +57,11 @@ claims), listing-only 2 (publication/tools). All pfp
   disagreement checker, non004 scalar descent curvature, Bell
   marginal obstruction), piece-5 core (calibration coverage,
   detector composition, bound receipts/BoundChecker, custody
-  chain, subset-verify blindness, witness gate). Promotion
+  chain, subset-verify blindness, witness gate), piece-6 core
+  (seven guards, role/refusal/descent, NGD counts, eight gates,
+  selector, boundary; grant attenuation/revocation section is a
+  labelled imported extension bound to no source row — papers
+  state no delegation/revocation calculus). Promotion
   homes if accepted: pipeline/
   scope near ProposalAdmissionBridge; sort separation near
   AuthIncompleteness; re-entry/fuel has no current owner
@@ -68,20 +74,27 @@ claims), listing-only 2 (publication/tools). All pfp
   its curved generalization; calibration/detector composition
   beside DetectorAdmissionLemmas; bound receipts/custody beside
   ReceiptAdmission or Discovery-local (no custody owner exists
-  at declaration level). Import wiring into
+  at declaration level); descent adjunction beside
+  ProposalAdmissionBridge/AuthIncompleteness or Discovery-local;
+  seven/eight-guard predicates beside AuthIncompleteness
+  (guard truth/authenticity priced); selector beside
+  Compression/SummarySufficiency or Discovery-local; grant
+  extension has no owner and no source claim — promotion only
+  if Jeremy wants a grant calculus in Aleph (COGOPS
+  warrant/mandate sibling not duplicated). Import wiring into
   `Aleph.lean`/lakefile is a promotion step (outside Pfp scope).
 - **GENERALIZATION row settled (piece 3):** 016 stability =
   adequacy for every totalised action plus fibre-constant label,
   enablement, and enabled cost; strictly stronger than Discovery
   adequacy (cost countermodel). Genuine generalization, not an
   instance, not owned. See OWNER_RECOVERY.md piece-3 diffs.
-- **Extends owner (queue):** non010 seven-guard extends
-  AuthIncompleteness (guard Terms priced).  015 gluing done
-  piece 4; 003/004/non011 detectors/custody done piece 5
-  (DetectorAdmissionLemmas/ReceiptAdmission statement-read,
-  owned parts withdrawn, residue built).  ScopedChecker
-  task/witness/checker identity binding settled piece 5
-  (exact-identifier equality; authenticity priced).
+- **Extends owner (done piece 6):** non010 seven-guard and
+  non014 eight-gate extend AuthIncompleteness as asserted-Bool
+  predicates (guard truth priced; all-green does not construct
+  evidence/authority). 015 gluing done piece 4; detectors/
+  custody done piece 5; authority series non010/012–016 done
+  piece 6 (non011 was piece 5). ScopedChecker identity binding
+  settled piece 5 (authenticity priced).
 - **External, owned elsewhere:** operads OP/WOL-OP/SW rows
   (OP-22/23/24 NONCLAIMs NOT_PORTED); S(n)/MSS-N grammar; classical
   Lp/Schatten/spectral analysis (analytic Terms priced; finite
@@ -93,12 +106,15 @@ claims), listing-only 2 (publication/tools). All pfp
   018 six-operation trace (finite test evidence, not a theorem),
   stub-ledger harness rows, 016 bounded-context campaign
   (NOT_RUN; enablement shape only formalized).
-- **Open:** 42 rows, incl. AF-07/08/09, 012 premises F01–F06,
-  014 native adapter, 019 measured effects, 016 Appendix S
-  adversarial model and native Source-25 target. Piece 3 does
-  not close them.
+- **Open:** 42 rows, incl. AF-07/08/09 (piece-6 verdicts: all
+  still OPEN with exact missing hypotheses in ledger notes —
+  federation adapter; MAJOR-3 coherence/bicategory; C4 verifier
+  soundness itself), 012 premises F01–F06, 014 native adapter,
+  019 measured effects, 016 Appendix S adversarial model and
+  native Source-25 target, non014 gate-minimality counterfeit
+  catalog PL-027-1.
 
-## What pieces 1–5 do not establish
+## What pieces 1–6 do not establish
 
 Checker completeness/usefulness (refuse-all is sound), natural-
 language adequacy, producer authentication, operational authority
@@ -119,24 +135,30 @@ glued object, cryptographic unforgeability or signature
 authenticity, producer authentication, object-capability
 non-constructibility, statistical detector error rates, or
 that any CONDITIONAL row's hypotheses match
-its candidate owner's. Finite-checkable
+its candidate owner's, guard truth or replay matching,
+detector adequacy/exhaustion/evidence-ceiling certificates,
+four-encoding federation, MAJOR-3 coherence, C4 verifier
+soundness, probabilistic NGD beyond finite counts, physical
+authority or family exhaustiveness, metaphysical role
+necessity, or (grant extension) identifier authenticity,
+legal authority, or any source-paper delegation/revocation
+claim — none is stated in non010/012–016. Finite-checkable
 statements are separate from analytic Terms;
 dynamics/hamilton_jacobi/commutators untouched.
 
 ## Ordered queue
 
-1. **Authority series (non010–016):** seven-guard predicate,
-   non-impersonation, finite authority (ScopedChecker identity
-   binding settled piece 5; guard/authenticity Terms priced).
-2. **Finite obstruction calculus (pfp001/002 + non001–003,009).**
-3. **Selection/control diagnostics (non006–008):** continuation-
+1. **Finite obstruction calculus (pfp001/002 + non001–003,009).**
+2. **Selection/control diagnostics (non006–008):** continuation-
    stable equivalence (largest), residual inequalities priced.
-4. **Operadic composition interface (018 + operads):** OP-18/C₁₀
+3. **Operadic composition interface (018 + operads):** OP-18/C₁₀
    binding only, licence check first.
-5. **Channels, frontier, workflow mathematics (017/020/021):**
+4. **Channels, frontier, workflow mathematics (017/020/021):**
    statement-level residue; 017 Theorems 1–12 now ledgered,
    empirical assertions not revalidated.
 
-Open, carried: 016 Appendix S adversarial model, native
-Source-25 target, 01A3/01A5/01A6 owner recovery, non004 H²
-promotion (C15), identifier/anchor authenticity Terms.
+Open, carried: AF-07 federation adapter, AF-08 MAJOR-3
+coherence, AF-09 C4 soundness, 016 Appendix S adversarial
+model, native Source-25 target, 01A3/01A5/01A6 owner recovery,
+non004 H² promotion (C15), identifier/anchor authenticity
+Terms, PL-027-1 gate counterfeit catalog.

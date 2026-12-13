@@ -1,4 +1,4 @@
-# Discovery/Pfp — Proposal Fidelity Protocol expansion, pieces 1–5
+# Discovery/Pfp — Proposal Fidelity Protocol expansion, pieces 1–6
 
 AuthorityEffect: None. Base: `main` at
 `cf80c893245e0de65906f4d519d406d766444569`. Additive only under
@@ -16,11 +16,17 @@ marginal obstruction).  Piece 5 is the 003 + 004 + non011
 detectors/custody finite core (calibration coverage/sharpness,
 detector composition, identity-bound receipts settling
 ScopedChecker binding, custody chain tamper classes,
-subset-verification blindness, witness gate).
+subset-verification blindness, witness gate).  Piece 6 is the
+non010 + non012–016 authority series finite core (seven guards,
+role non-impersonation/refusal pipeline, maximal sound descent
+adjunction, finite NGD counts, eight-gate stack with necessity-as-
+policy/sufficiency-refused, terminal selector, anomalon boundary,
+plus a labelled imported grant extension — the papers state no
+delegation/revocation calculus).
 
 | File | Contents |
 |---|---|
-| `CLAIM_LEDGER.tsv` | 676 statement-level rows across all of `atlas/papers/008_proposal_fidelity_protocol/` (pfp 000–021 + publication/tools, operads, non_pfp 001–016). Relationship and verification status are separate fields. Piece 2: 573 depth upgrades, 26 rows added, 20 stub-ledger rows reclassified, 4 named corrections; piece 1.1: canonical claim IDs + validator, PFP-SHAPE-01A split into 6 atomic rows, formalization record fields. |
+| `CLAIM_LEDGER.tsv` | 679 statement-level rows across all of `atlas/papers/008_proposal_fidelity_protocol/` (pfp 000–021 + publication/tools, operads, non_pfp 001–016). Relationship and verification status are separate fields. Piece 2: 573 depth upgrades, 26 rows added, 20 stub-ledger rows reclassified, 4 named corrections; piece 1.1: canonical claim IDs + validator, PFP-SHAPE-01A split into 6 atomic rows, formalization record fields. |
 | `ProposalFidelityCore.lean` | Piece-1 kernel-checked finite core (Lean 4.35.0, core-only): terminal-sort separation, partial-step pipeline preservation + violation scan, receipt scope, host-acceptance soundness, authorization countermodels. 20 theorems (piece 1.1: violatesOn_iff, clean-scan coverage, ScopedChecker, authorization projection). |
 | `ReentryScopeFuel.lean` | Piece-2 kernel-checked finite core (014): backward/forward composition, recovery law, shared-fuel bound, soundness≠coverage, antibody transfer, certificate binding (stale parent / changed task / fuel reset refused). 27 theorems; imports `ProposalFidelityCore`. |
 | `controls/test_proposal_fidelity_core.py` | Exact Python controls, piece 1: 1,717 checks by class (exhaustive 1,486 / oracle 216 / witness 11 / boundary 4). |
@@ -31,13 +37,14 @@ subset-verification blindness, witness gate).
 | `controls/test_gluing.py` | Exact Python controls, piece 4: 1,073,126 checks by class (exhaustive 1,066,604 / oracle 6,501 / witness 12 / boundary 9; integers/`Fraction`, no floats). |
 | `DetectorCustody.lean` | Piece-5 kernel-checked finite core (003/004/non011): calibration completeness + omitted-class sharpness, detector sound/complete composition, bound receipts + BoundChecker identity binding, custody chain (detected vs undetectable tamper), subset-verify blindness, rehash-vs-anchor, fail-closed gate. 47 theorems; imports `ProposalFidelityCore`. |
 | `controls/test_detector_custody.py` | Exact Python controls, piece 5: 10,694 checks by class (exhaustive 8,774 / oracle 1,898 / witness 19 / boundary 3; integers/`Fraction`, no floats). |
+| `AuthorityFirewall.lean` | Piece-6 kernel-checked finite core (non010/012–016): seven guards + asserted-guard countermodel, role/failure bijection, refusal pipeline, descent adjunction/exactness/mixed-fibre/composition/conjunction/empty-fibre, finite NGD counts, eight-gate stack, selector/plenitude, boundary lift/roles, imported grant attenuation/revocation extension (no source row). 70 theorems; imports ProposalFidelityCore + DetectorCustody. |
+| `controls/test_authority_firewall.py` | Exact Python controls, piece 6: 3,948 checks by class (exhaustive 3,152 / oracle 769 / witness 13 / boundary 14; integers/`Fraction`, no floats). |
 | `controls/validate_claim_ledger.py` | Ledger schema validator + self-test (duplicate-ID / missing-locator / old-schema fixtures must fail). |
 | `OWNER_RECOVERY.md` | Canonical owners recovered before building; piece-2 statement-level diffs vs name-only owners. |
 | `PLACEMENT.md` | Where each claim group fits into Aleph, priced Terms, non-establishments, ordered queue. |
 | `RECEIPT.md` | Commands, versions, what passed, what was not run, fences, open obligations. |
 
-Queue next: authority series (non010–016), finite
-obstruction (pfp001/002 + non001–003/009), diagnostics
-(non006–008), operadic interface (018, licence first),
-channels/frontier/workflow residue.
+Queue next: finite obstruction (pfp001/002 + non001–003/009),
+diagnostics (non006–008), operadic interface (018, licence
+first), channels/frontier/workflow residue.
 See `PLACEMENT.md`.
