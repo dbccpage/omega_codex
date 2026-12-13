@@ -17,7 +17,7 @@ import ProjectionObstruction.GaugeCycleBridge
 # Mathlib bridge from the Init Aleph cores
 
 Aleph stays Init-only. This module lives in the Math package and imports both
-sides. It is built by `fm/lean/Math/aleph_mathlib_bridge`, which requires the
+sides. It is built by `fm/lean/Math/AlephMathlibBridge`, which requires the
 same Mathlib pin as `fm/lean/Math/lakefile.lean`. The module is also a root of
 the `projection_obstruction` library there.
 
