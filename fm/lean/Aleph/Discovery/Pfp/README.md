@@ -1,26 +1,25 @@
-# Discovery/Pfp — Proposal Fidelity Protocol expansion, piece 1
+# Discovery/Pfp — Proposal Fidelity Protocol expansion, pieces 1–2
 
 AuthorityEffect: None. Base: `main` at
 `cf80c893245e0de65906f4d519d406d766444569`. Additive only under
 `fm/lean/Aleph/Discovery/Pfp/`; manuscripts untouched; no merge.
 
-Piece 1 is the full map plus the foundational finite-core slice, not
-paper-by-paper transcription:
+Piece 1 was the full map plus the foundational finite-core slice.
+Piece 2 is fetch-repair (all previously unfetched paper/monograph
+bodies fetched sequentially, ledger upgraded and corrected) plus
+the 014 re-entry/scope/fuel finite core.
 
 | File | Contents |
 |---|---|
-| `CLAIM_LEDGER.tsv` | 618 statement-level rows across all of `atlas/papers/008_proposal_fidelity_protocol/` (pfp 000–021 + publication/tools, operads, non_pfp 001–016). Relationship and verification status are separate fields; every source value is `unchecked`/`supplied`, none recomputed by us except the piece-1 slice. |
-| `ProposalFidelityCore.lean` | Kernel-checked finite core (Lean 4.35.0, core-only, no Mathlib, no `sorry`/`admit`/custom axioms): terminal-sort separation, partial-step pipeline preservation + violation scan, receipt scope, host-acceptance soundness, authorization/scope countermodels. |
-| `controls/test_proposal_fidelity_core.py` | Exact Python controls (integers/booleans only, no floats): 1,185 checks. |
-| `OWNER_RECOVERY.md` | Canonical owners recovered before building; what was withdrawn as duplicate. |
-| `PLACEMENT.md` | Where each claim group fits into Aleph, priced Terms, non-establishments, ordered queue for pieces 2..N. |
+| `CLAIM_LEDGER.tsv` | 649 statement-level rows across all of `atlas/papers/008_proposal_fidelity_protocol/` (pfp 000–021 + publication/tools, operads, non_pfp 001–016). Relationship and verification status are separate fields. Piece 2: 573 depth upgrades, 26 rows added, 20 stub-ledger rows reclassified, 4 named corrections; piece 1.1: canonical claim IDs + validator, PFP-SHAPE-01A split into 6 atomic rows, formalization record fields. |
+| `ProposalFidelityCore.lean` | Piece-1 kernel-checked finite core (Lean 4.35.0, core-only): terminal-sort separation, partial-step pipeline preservation + violation scan, receipt scope, host-acceptance soundness, authorization countermodels. 20 theorems (piece 1.1: violatesOn_iff, clean-scan coverage, ScopedChecker, authorization projection). |
+| `ReentryScopeFuel.lean` | Piece-2 kernel-checked finite core (014): backward/forward composition, recovery law, shared-fuel bound, soundness≠coverage, antibody transfer, certificate binding (stale parent / changed task / fuel reset refused). 27 theorems; imports `ProposalFidelityCore`. |
+| `controls/test_proposal_fidelity_core.py` | Exact Python controls, piece 1: 1,717 checks by class (exhaustive 1,486 / oracle 216 / witness 11 / boundary 4). |
+| `controls/test_reentry_scope_fuel.py` | Exact Python controls, piece 2: 182,845 checks by class (exhaustive 182,832 / witness 13; `Fraction` charges, no floats). |
+| `controls/validate_claim_ledger.py` | Ledger schema validator + self-test (duplicate-ID / missing-locator / old-schema fixtures must fail). |
+| `OWNER_RECOVERY.md` | Canonical owners recovered before building; piece-2 statement-level diffs vs name-only owners. |
+| `PLACEMENT.md` | Where each claim group fits into Aleph, priced Terms, non-establishments, ordered queue. |
 | `RECEIPT.md` | Commands, versions, what passed, what was not run, fences, open obligations. |
 
-Why this slice: the inventory shows the corpus's load-bearing finite
-core is PFP-Shape-01 (012 §3) + receipt scope (013 §2) + the
-authority-firewall sort separation (non_pfp/010). Its static part
-(012 §3A) is already owned in Aleph and was not rebuilt; the
-pipeline/scope/authorization binding is the residue every later
-paper (003 detectors, 004 custody, 014 re-entry, 015 gluing,
-016 compression, 018 operadic composition, non_pfp authority series)
-presupposes. See `PLACEMENT.md` for the queue.
+Queue next: 016 future-faithful compression, then 015+non004
+gluing. See `PLACEMENT.md`.

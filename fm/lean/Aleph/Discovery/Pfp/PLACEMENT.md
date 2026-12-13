@@ -1,114 +1,94 @@
-# Placement map — Discovery/Pfp piece 1
+# Placement map — Discovery/Pfp pieces 1, 1.1, 2
 
 AuthorityEffect: None. Base `cf80c893245e0de65906f4d519d406d766444569`.
-Ledger: `CLAIM_LEDGER.tsv`, 618 rows. Relationship (proposed) and
-verification status (source-claimed, unchecked-by-us unless stated)
-are separate fields in every row.
+Ledger: `CLAIM_LEDGER.tsv`, 649 rows, canonical IDs unique
+(`<unit>:<source_claim_id>#<k>`; source IDs preserved verbatim and
+not unique — 579 unique source IDs). Relationship, source
+verification, and formalization record are separate fields.
 
 ## Counts
 
-Relationship: CONDITIONAL 471, EXTERNAL 63, OPEN 38, NOT_PORTED 24,
-COUNTEREXAMPLE 20, EXACT 1, GENERALIZATION 1.
-Verification: all 618 rows are source-claimed/unchecked-by-us except
-the piece-1 slice theorems (kernel-checked, below) — checking a
-ledger's arithmetic or status labels does not promote its claims.
-Values: `unchecked` wherever numeric, else `n-a`; none recomputed
-outside the slice and its controls.
+Relationship: CONDITIONAL 470, EXTERNAL 59, NOT_PORTED 47,
+OPEN 40, COUNTEREXAMPLE 26, EXACT 3, GENERALIZATION 1.
+Formalization: kernel-checked 12 rows (EXACT 8, SPECIALIZATION 2,
+PARTIAL 2), owned-external EXACT 3, none 634. Source claims stay
+unchecked-by-us wherever the Lean residue is weaker (PARTIAL /
+SPECIALIZATION rows); checking a ledger's labels does not promote
+its claims. Values `unchecked` wherever numeric outside the slices.
 
-Inventory depth by unit (rows): pfp 000–010 ledger+collection-README
-(12/10/12/34/22/23/22/14/20/22/48), 011 README-only (1) +
-publication/tools listing-only (1+1), 012–013 ledger+paper (15/9),
-014–016 stub-ledger+paper (5/5/5; stub rows are the shared harness
-extension table, flagged in depth), 017 stub-ledger, paper fetched
-headline-only (4), 018 stub-ledger (4), 019–021 ledger (9/12/8);
-operads ledger+README (32); non_pfp 001–005,009–016 ledger+README
-(20/28/23/27/7/25/24/13/14/18/33/14/18), 006–008 paper-body
-headline rows (2/1/1 — no claim ledger exists at the slug path;
-theorem/proposition headlines only, full statement extraction owed).
+Inventory depth after fetch-repair: ledger+paper 321,
+ledger+monograph 264, full-body 37, ledger(stub)+paper 20
+(stub rows reclassified NOT_PORTED — shared harness table, not
+paper claims), listing-only 2 (publication/tools). All pfp
+000–021 paper bodies, operads paper.md, and non_pfp monographs
+001–016 have now been fetched; depths are recorded per row.
 
 ## Placement by claim group
 
-- **Joins existing owner (do not rebuild):** 012 §3A / SW-01 →
-  ProposalAdmissionBridge; adequacy/coarsest refinement →
+- **Joins existing owner (do not rebuild):** 012 §3A atomic parts
+  01A1/01A2/01A4 → ProposalAdmissionBridge (EXACT, statement
+  verified piece 1.1); adequacy/coarsest refinement →
   TransformationDescent/ObservationalAdequacy; authorization
   adequacy → AuthIncompleteness; scoped authorization →
   ScopedAuthorization; detector admission → DetectorAdmissionLemmas;
-  receipt licensing → ReceiptAdmission. Relationship EXACT is
-  claimed only for 012 §3A (statement compared); the rest are
-  CONDITIONAL pending statement-level diffs in their queue pieces.
-- **New Discovery/Pfp-local, pending Jeremy's review:** piece-1 core
-  (pipeline preservation, receipt scope, sort separation,
-  countermodels). Promotion homes if accepted: pipeline/scope near
-  ProposalAdmissionBridge; sort separation near AuthIncompleteness.
-  Import wiring not done (lake build not run).
-- **Extends owner (queue):** 016 cost/enablement quotient extends
-  Discovery adequacy (GENERALIZATION, proposed/unverified);
-  014 re-entry/fuel extends receipt scope; 015 gluing contract
-  extends JointReports/LGGR; 003 calibration record extends
-  DetectorAdmissionLemmas; non010 seven-guard predicate extends
-  AuthIncompleteness (guard Terms priced: replay hash, freshness,
-  terminalizer are host obligations, not finite-core facts).
-- **External, owned elsewhere:** operads OP-01–OP-21/WOL-OP/SW rows
-  (kernel + Moscow targets; OP-22/23/24 are NONCLAIMs, recorded
-  NOT_PORTED); S(n)/MSS-N grammar; classical Lp/Schatten/spectral
-  analysis in non001/002/005 (analytic Terms: real normed spaces,
-  duality, singular values — finite matrix certificates are the
-  only finite-checkable part, and they are source-claimed).
-- **Not ported, with reason:** empirical/model-pilot rows (incl.
-  010 erratum), practitioner/curriculum guides (005/007), archive
-  audit (011), harness study (019, offline NOT_RUN, zero provider
-  calls claimed), workflow design (021, mathematics unsplit),
-  publication renderings and build tools, unexecuted internal
-  proposal channels (017 glyph/logit/attention).
-- **Open:** 38 rows, incl. AF-07/AF-08/AF-09 (federated encodings,
-  lossy-chi coherence, verifier trust root), 012 host premises
-  F01–F06, and source-marked conjectures. Open means the source
-  itself does not claim closure; piece 1 does not close them.
+  receipt licensing → ReceiptAdmission.
+- **Owner-recovery required (not EXACT):** 01A3 representative
+  construction, 01A5 coarsest partition, 01A6 minimum cardinality.
+- **New Discovery/Pfp-local, pending Jeremy's review:** piece-1
+  core (pipeline/scan/scope/sort separation) and piece-2 core
+  (014 decode/encode/recovery/fuel/antibody/binding). Promotion
+  homes if accepted: pipeline/scope near ProposalAdmissionBridge;
+  sort separation near AuthIncompleteness; re-entry/fuel has no
+  current owner (DeclarationOwners search, 0 hits) — new module
+  or Discovery-local, Jeremy's call. Import wiring into
+  `Aleph.lean`/lakefile is a promotion step (outside Pfp scope).
+- **Extends owner (queue):** 016 quotient extends Discovery
+  adequacy (GENERALIZATION, proposed/unverified; Compression/
+  SummarySufficiency static part owned, statement-read piece 2);
+  015 gluing (JointReports statement-read: readout only, gluing
+  residue stands); 003 calibration extends DetectorAdmissionLemmas;
+  non010 seven-guard extends AuthIncompleteness (guard Terms priced).
+- **External, owned elsewhere:** operads OP/WOL-OP/SW rows
+  (OP-22/23/24 NONCLAIMs NOT_PORTED); S(n)/MSS-N grammar; classical
+  Lp/Schatten/spectral analysis (analytic Terms priced; finite
+  matrix certificates source-claimed). 017 Theorem 3 operad ideal
+  EXTERNAL, licence check before reuse.
+- **Not ported, with reason:** empirical/model-pilot rows, guides,
+  archive audit, harness study (019 NOT_RUN; 019-08/09 nonclaims),
+  workflow design, publication/tools, unexecuted channels,
+  018 six-operation trace (finite test evidence, not a theorem),
+  stub-ledger harness rows.
+- **Open:** 40 rows, incl. AF-07/08/09, 012 premises F01–F06,
+  014 native adapter, 019 measured effects. Piece 2 does not
+  close them.
 
-## What piece 1 does not establish
+## What pieces 1–2 do not establish
 
-Checker completeness or usefulness (refuse-all is sound), natural-
-language adequacy of X/Q, producer authentication from digests,
-operational authority or guard satisfaction, empirical/model
-performance, analytic (Lp/spectral/control) claims, C₁₀/OP-18
-correctness, Woland v013 contract conformance, or that any
-CONDITIONAL row's hypotheses match its candidate owner's. Finite-
-checkable statements are kept separate from analytic Terms
-throughout; dynamics/hamilton_jacobi/commutators are not touched.
+Checker completeness/usefulness (refuse-all is sound), natural-
+language adequacy, producer authentication, operational authority
+or guard satisfaction, empirical/model performance, analytic
+claims, C₁₀/OP-18 correctness, Woland v013 conformance, adapter
+construction, scheduler/wall-clock behaviour, or that any
+CONDITIONAL row's hypotheses match its candidate owner's.
+Finite-checkable statements are separate from analytic Terms;
+dynamics/hamilton_jacobi/commutators untouched.
 
-## Ordered queue, pieces 2..N
+## Ordered queue
 
-1. **Fetch-repair + statement diffs:** paper bodies for pfp
-   000–011/017–021 and non_pfp monographs (006–008 full extraction
-   first); diff CONDITIONAL rows against name-only owners
-   (IntegerCochains, CechToHolonomyBridge, JointReports,
-   TaskBoundReplay, Compression). Depends on: nothing. Throttled,
-   ledger-first (see RECEIPT 429 fence).
-2. **Re-entry, scope, fuel (014 + 013 residue):** backward/forward
-   composition, recovery law, shared-budget bound
-   `floor(B/delta)` exact-rational, antibody-transfer countermodel.
-   Depends on piece-1 scope.
-3. **Future-faithful compression (016):** cost/enablement/successor
+1. **Future-faithful compression (016):** cost/enablement/successor
    quotient iff, coarsest stable refinement with split bound,
-   stated through Discovery adequacy. Depends on piece 1 + owner diff.
-4. **Local-to-global gluing (015 + non004 descent):** pairwise-
-   agreement bijection, uncovered-variable boundaries, LGGR
-   distinction. Depends on queue 1 owner diff.
-5. **Detectors and custody (003 + 004 + non011):** calibration
-   record, sharp coverage bound, packet binding; extends
-   DetectorAdmissionLemmas/ReceiptAdmission.
-6. **Authority series (non010–016):** seven-guard predicate,
-   non-impersonation transport, finite authority, representation
-   abundance; guard/host Terms priced per claim.
-7. **Finite obstruction calculus (pfp001/002 + non001–003,009):**
-   cochain retraction, signed presentations, ℓ¹ finite certificates;
-   analytic companions stay priced Terms.
-8. **Selection/control diagnostics (non006–008):** continuation-
-   stable equivalence (largest, direction verified), residual
-   inequalities with operator-norm Terms priced.
-9. **Operadic composition interface (018 + operads):** binding to
-   OP-18/C₁₀ owners only, licence check before any source reuse;
-   no kernel restatement.
-10. **Channels, frontier, workflow mathematics (017/020/021):**
-    only executed/statement-level residue; braid claim (020) and
-    WF mathematics split from design.
+   through Discovery adequacy. Owner diff done piece 2.
+2. **Local-to-global gluing (015 + non004):** pairwise-agreement
+   bijection, uncovered-variable boundaries, LGGR distinction.
+3. **Detectors and custody (003 + 004 + non011).**
+4. **Authority series (non010–016):** seven-guard predicate,
+   non-impersonation, finite authority; task/witness binding
+   mechanism for ScopedChecker priced here.
+5. **Finite obstruction calculus (pfp001/002 + non001–003,009).**
+6. **Selection/control diagnostics (non006–008):** continuation-
+   stable equivalence (largest), residual inequalities priced.
+7. **Operadic composition interface (018 + operads):** OP-18/C₁₀
+   binding only, licence check first.
+8. **Channels, frontier, workflow mathematics (017/020/021):**
+   statement-level residue; 017 Theorems 1–12 now ledgered,
+   empirical assertions not revalidated.

@@ -151,40 +151,112 @@ theorem violatesOn_fires :
     violatesOn (fun b : Bool => b) (fun b => some (!b)) [] = false := by
   decide
 
+/-- Characterization, both directions: the scan fires iff a listed
+    input is defined and changes `Q`.  (Local Green + Coverage ⇒
+    Global Green is `clean_scan_iff_preserves` below; without
+    coverage a clean scan is only local — see
+    `clean_scan_without_coverage`.) -/
+theorem violatesOn_iff {X Y : Type} [DecidableEq Y] (Q : X → Y)
+    (f : X → Option X) (xs : List X) :
+    violatesOn Q f xs = true ↔
+      ∃ x ∈ xs, ∃ y, f x = some y ∧ Q y ≠ Q x := by
+  constructor
+  · exact violatesOn_sound Q f xs
+  · rintro ⟨x, hx, y, hfy, hne⟩
+    unfold violatesOn
+    rw [List.any_eq_true]
+    exact ⟨x, hx, by rw [hfy]; exact decide_eq_true hne⟩
+
+/-- Clean scan + explicit coverage of every input iff global
+    preservation.  Coverage `∀ x, x ∈ xs` is a hypothesis, not a
+    consequence of the scan returning `false`. -/
+theorem clean_scan_iff_preserves {X Y : Type} [DecidableEq Y] (Q : X → Y)
+    (f : X → Option X) (xs : List X) (hcov : ∀ x, x ∈ xs) :
+    violatesOn Q f xs = false ↔ StepPreserves Q f := by
+  constructor
+  · intro hclean x y hfy
+    if h : Q y = Q x then exact h
+    else
+      have hfire : violatesOn Q f xs = true :=
+        (violatesOn_iff Q f xs).mpr ⟨x, hcov x, y, hfy, h⟩
+      rw [hclean] at hfire
+      exact Bool.noConfusion hfire
+  · intro hpres
+    cases h : violatesOn Q f xs with
+    | false => rfl
+    | true =>
+        obtain ⟨x, -, y, hfy, hne⟩ := (violatesOn_iff Q f xs).mp h
+        exact absurd (hpres x y hfy) hne
+
+/-- Countermodel: without coverage, a clean scan does NOT give
+    global preservation.  The scan list `[true]` is clean for a step
+    fixing `true` and moving `false`; preservation fails at the
+    unlisted input.  Local Green alone is not Global Green. -/
+theorem clean_scan_without_coverage :
+    violatesOn (fun b : Bool => b)
+        (fun _ => some true) [true] = false ∧
+    ¬ StepPreserves (fun b : Bool => b) (fun _ => some true) := by
+  constructor
+  · decide
+  · intro h
+    have := h false true rfl
+    exact Bool.noConfusion this
+
 /-! ## 3. Receipt scope (013 §2)
 
-A receipt records exactly the checked index set.  Sound checkers
-establish the conjunction over checked indices and nothing else. -/
+A scoped checker binds acceptance evidence to claims per index.
+Soundness is a field of the structure, supplied by the host;
+checked acceptance then derives the checked claims and nothing
+else.  Task/witness identity binding is a priced Term (the
+structure is already bound to one task and witness); 013/014
+state the binding obligation but supply no finite identity
+mechanism to formalize here — queued with the authority series. -/
 
-/-- Scope theorem: if every checked index's predicate holds (the
-    conclusion of checker soundness on the bound task/witness,
-    supplied as a hypothesis), the receipt establishes each checked
-    predicate.  Task identity binding is a priced Term: `R` here is
-    already bound to one task and witness. -/
-theorem receipt_scope {J : Type} (R : J → Prop) (checked : List J)
-    (h : ∀ j ∈ checked, R j) : ∀ j ∈ checked, R j := h
+/-- A checker scoped to a declared index list: `accepts j` is the
+    acceptance evidence for index `j`, `claim j` the predicate it
+    licenses, `sound` the supplied soundness implication. -/
+structure ScopedChecker (J : Type) where
+  checked : List J
+  accepts : J → Bool
+  claim : J → Prop
+  sound : ∀ j, accepts j = true → claim j
 
-/-- Countermodel: checked scope does not extend to an unchecked
-    index.  Index `true` is checked and holds; `false` is unchecked
-    and its predicate is false.  An additional checked implication
-    would be a further Term, not a consequence of the receipt. -/
+/-- Checked-scope soundness: acceptance evidence at a checked index
+    derives that index's claim.  This is the finite residue of
+    013 §2; it establishes no unchecked index, other task, or
+    other witness. -/
+theorem checked_scope_sound {J : Type} (c : ScopedChecker J)
+    (j : J) (_hj : j ∈ c.checked) (hacc : c.accepts j = true) :
+    c.claim j :=
+  c.sound j hacc
+
+/-- Receipt form: if every checked index accepts, every checked
+    claim holds — the conjunction over `J_checked` in 013 §2. -/
+theorem receipt_acceptance_sound {J : Type} (c : ScopedChecker J)
+    (h : ∀ j ∈ c.checked, c.accepts j = true) :
+    ∀ j ∈ c.checked, c.claim j :=
+  fun j hj => checked_scope_sound c j hj (h j hj)
+
+/-- Countermodel, restated against `ScopedChecker`: checked scope
+    does not extend to an unchecked index.  Index `true` is checked
+    and accepted; `false` is unchecked, unaccepted, and its claim
+    is false.  An additional checked implication would be a further
+    Term, not a consequence of the receipt. -/
 theorem scope_does_not_extend :
-    (∀ j ∈ [true], (fun j : Bool => j = true) j) ∧
-    ¬ (fun j : Bool => j = true) false := by
-  constructor
-  · intro j hj
-    simp at hj
-    rw [hj]
-  · simp
+    ∃ c : ScopedChecker Bool,
+      c.checked = [true] ∧ c.accepts true = true ∧ c.claim true ∧
+      ¬ c.claim false :=
+  ⟨⟨[true], fun j => j, fun j => j = true,
+    fun j hj => hj⟩, rfl, rfl, rfl, by simp⟩
 
-/-- Degenerate case: an empty checked set establishes no predicate,
+/-- Degenerate case: an empty checked set establishes no claim,
     even a false one is consistent with the empty receipt. -/
 theorem empty_receipt_establishes_nothing :
-    (∀ j ∈ ([] : List Bool), (fun _ : Bool => False) j) ∧
-    ¬ (fun _ : Bool => False) true := by
-  constructor
-  · intro j hj; simp at hj
-  · exact id
+    ∃ c : ScopedChecker Bool,
+      c.checked = [] ∧ (∀ j ∈ c.checked, c.claim j) ∧ ¬ c.claim true :=
+  ⟨⟨[], fun _ => false, fun _ => False,
+    fun _ h => Bool.noConfusion h⟩, rfl,
+   fun _j hj => absurd hj List.not_mem_nil, fun h => h⟩
 
 /-! ## 4. Host acceptance and the authorization countermodel (012 §3C)
 
@@ -218,6 +290,31 @@ theorem receipt_does_not_construct_authorization :
   rintro ⟨decode, h₁, h₂⟩
   rw [h₁] at h₂
   exact Bool.noConfusion h₂
+
+/-- Projection forgetting authorization: `π : P × E × A → P × E`. -/
+def projPE {P E A : Type} (t : P × E × A) : P × E := (t.1, t.2.1)
+
+/-- Authorization independence: if two authorization values differ,
+    no decoder from `(proposal, evidence)` recovers authorization.
+    This is the local form of the canonical owner
+    `WitnessedDifference.ProposalAdmissionBridge.
+    equal_report_opposite_decision_no_decoder` with
+    `report := projPE`, `decision := Prod.snd ∘ Prod.snd`,
+    `x := (p, e, a₀)`, `y := (p, e, a₁)` (same report, opposite
+    decision).  Deriving it by import is fenced as a promotion
+    step: this file is checked standalone core-only, and aggregate
+    import wiring is not yet verified (see RECEIPT lake fence).
+    The statement correspondence is exact; no stronger claim is
+    made here. -/
+theorem no_authorization_decoder {P E A : Type} (p : P) (e : E)
+    {a₀ a₁ : A} (hne : a₀ ≠ a₁) :
+    ¬ ∃ d : P × E → A, ∀ t : P × E × A, d (projPE t) = t.2.2 := by
+  rintro ⟨d, hd⟩
+  apply hne
+  have h0 := hd (p, e, a₀)
+  have h1 := hd (p, e, a₁)
+  simp only [projPE] at h0 h1
+  rw [← h0, ← h1]
 
 /-- Host acceptance, finite core: a sound terminal checker
     (acceptance at the reached state implies the protected query
@@ -255,11 +352,16 @@ theorem refuse_all_sound_but_useless :
 #print axioms preserving_composite_steps_may_violate
 #print axioms violatesOn_sound
 #print axioms violatesOn_fires
-#print axioms receipt_scope
+#print axioms violatesOn_iff
+#print axioms clean_scan_iff_preserves
+#print axioms clean_scan_without_coverage
+#print axioms checked_scope_sound
+#print axioms receipt_acceptance_sound
 #print axioms scope_does_not_extend
 #print axioms empty_receipt_establishes_nothing
 #print axioms authorization_not_determined
 #print axioms receipt_does_not_construct_authorization
+#print axioms no_authorization_decoder
 #print axioms host_acceptance_sound
 #print axioms refuse_all_sound_but_useless
 

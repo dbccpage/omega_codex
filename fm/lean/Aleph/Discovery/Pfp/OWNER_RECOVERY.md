@@ -1,4 +1,4 @@
-# Owner recovery — Discovery/Pfp piece 1
+# Owner recovery — Discovery/Pfp pieces 1, 1.1, 2
 
 AuthorityEffect: None. Base `cf80c893245e0de65906f4d519d406d766444569`.
 Name match ≠ equivalence: owners below are marked
@@ -64,3 +64,37 @@ No overlap verdict is claimed for name-only owners.
 3. C₁₀/OP-18/Woland-recheck were not restated outside their owners.
 4. No parallel runtime: controls implement the Lean constructions
    directly, exact arithmetic only.
+
+## Piece 1.1 / piece 2 statement-level diffs (fetch-repair)
+
+Owners read at statement level in piece 2: `0.8.2.3.0.TaskBoundReplay`
+(priced feature-trace replay; **no overlap** with 013 scope theorem —
+piece-1 owner path `0.8.2.2.3` corrected), `0.4.4.0.17.Compression`
++ `1.2.0.0.46.SummarySufficiency` (static fibre-constant/coarsest
+owned; 016 cost/enablement residue stands), `0.3.2.3.0.JointReports`
+(joint readout equality, **not** the 015 gluing bijection),
+`0.4.1.0.0.IntegerCochains` (triangle cochain only),
+`1.1.0.0.6.CechToHolonomyBridge` (C5/QSqrt2-specific),
+`1.2.0.0.6.BinaryChannel` (stochastic channel, no overlap with
+017 proposal channels), `DeclarationOwners.tsv` (1,757 declarations;
+searches for reentr/fuel/budget/antibody/rejection/charge/parent:
+0 hits — 014 re-entry has no Aleph owner at declaration level).
+
+Authorization independence: `no_authorization_decoder` is the local
+form of canonical owner
+`WitnessedDifference.ProposalAdmissionBridge.equal_report_opposite_decision_no_decoder`
+with report := projPE, decision := authorization projection.
+Import derivation is fenced as a promotion step (standalone
+core-only checking; aggregate wiring unverified), statement
+correspondence exact and named in the Lean doc comment.
+
+Atomic split (piece 1.1): compound PFP-SHAPE-01A retired into
+01A1–01A6. EXACT retained only where the owner statement was
+verified: factorization⇒fibre-constancy and
+fibre-constancy⇒factorization-with-supplied-representatives
+(`factorization_iff_fiber_constancy`), separating-pair obstruction
+(`equal_report_opposite_decision_no_decoder`). Representative
+construction, coarsest partition, and minimum cardinality are
+CONDITIONAL / owner-recovery-required — the owner theorem takes
+representative+chosen as supplied witnesses and does not
+construct them, and states neither coarsest partition nor |Q(X)|.

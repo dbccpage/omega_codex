@@ -1,80 +1,113 @@
-# Verification receipt — Discovery/Pfp piece 1
+# Verification receipt — Discovery/Pfp pieces 1, 1.1, 2
 
 AuthorityEffect: None. Base `main`
-`cf80c893245e0de65906f4d519d406d766444569` (verified head at start;
-recheck before merge — concurrent Discovery expansions are in
-flight). Branch `arlo/discovery-pfp-piece1`. Additive only under
-`fm/lean/Aleph/Discovery/Pfp/` (7 files). No merge, no retirement.
+`cf80c893245e0de65906f4d519d406d766444569` (verified still main
+head and branch head `e2bb77e0` before this push; recheck before
+merge). Branch `arlo/discovery-pfp-piece1`, PR #1276. Additive/
+modifying only under `fm/lean/Aleph/Discovery/Pfp/`. No merge.
+
+## Fetch-repair (piece 2, sequential, ≥4 s/call, no 429)
+
+Fetched at base commit: pfp paper bodies 000–011, 018–021;
+operads `paper.md`; non_pfp monographs 001–005, 009–016
+(006–008 already cached); 014 `code/replay.py` + README;
+`DeclarationOwners.tsv`; owner bodies TaskBoundReplay,
+Compression, RelativeCompressionCompat, SummarySufficiency,
+JointReports, IntegerCochains, CechToHolonomyBridge,
+BinaryChannel; listings for non_pfp dirs, Education, Woland,
+woland_v013, fm/lean, .github/workflows; lakefile.toml,
+lean-toolchain, Aleph.lean, all 8 workflow files.
+Ledger: 618 → 644 rows (26 added: 014 split 8, 017 Theorems
+1–12, 018 contract, 020 identity correction, non006×2,
+non007 deletion, non008 unbounded), 573 depth upgrades,
+20 stub-ledger rows reclassified NOT_PORTED, corrections:
+NON006 Prop 4.1 direction inverted in piece 1; PFP019-06 OPEN
+(NOT_MEASURED), PFP019-08/09 NOT_PORTED (nonclaims); pfp018
+depth mislabelled in piece 1. Remaining listing-only:
+publication/tools (2 rows). Woland v013 bodies not fetched
+(listing only); Education/Woland contents listing only.
+
+## Piece 1.1 integrity corrections (review remediation)
+
+- Ledger schema: canonical_claim_id (`<unit>:<source_claim_id>#<k>`,
+  unique), source_claim_id verbatim, source_path, source_locator
+  (line: 607 rows, unit-row: 42), source_commit, plus
+  source_verification_status / formalization_status /
+  formalization_relationship / lean_declaration / lean_module /
+  verification_receipt. 644 → 649 rows after atomic split;
+  649 unique canonical IDs (579 unique source IDs).
+- Validator `controls/validate_claim_ledger.py`: PASS on repaired
+  ledger (649 rows); --self-test PASS (duplicate-ID,
+  missing-locator, and old-schema fixtures all correctly
+  rejected); old piece-1 ledger correctly FAILs (header mismatch).
+- PFP-SHAPE-01A split into 01A1–01A6; EXACT only for 01A1/01A2/
+  01A4 (owner statements verified); 01A3/01A5/01A6 CONDITIONAL
+  owner-recovery-required.
+- Formalization mapping: AF-01→residual_not_auth EXACT,
+  AF-02→no_residual_extractor EXACT (review guesses verified),
+  PFP-SHAPE-01B→run_preserves et al. SPECIALIZATION,
+  PFP-SHAPE-01C→host_acceptance_sound et al. PARTIAL,
+  PFP013-SCOPE→checked_scope_sound et al. PARTIAL; 014 rows
+  mapped at birth (EXACT ×6, SPECIALIZATION fuel).
 
 ## What was run
 
-- Lean: `~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean
-  ProposalFidelityCore.lean` → exit 0. Lean 4.35.0
-  (commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc), core-only,
-  no imports, no Mathlib, no `sorry`/`admit`/custom axioms.
-  15 theorems; `#print axioms` audit: 10 axiom-free, 5 depend only
-  on standard `propext` (one also `Quot.sound`); no `Classical.choice`,
-  no `sorryAx`. Kernel-checked: `residual_not_auth`,
-  `no_residual_extractor`, `run_preserves`, `run_nil`,
-  `run_failure_terminal`, `preserving_composite_steps_may_violate`
-  (direction: composite ⇏ steps), `violatesOn_sound`,
-  `violatesOn_fires` (positive detection), `receipt_scope`,
-  `scope_does_not_extend`, `empty_receipt_establishes_nothing`,
-  `authorization_not_determined`,
-  `receipt_does_not_construct_authorization`, `host_acceptance_sound`,
-  `refuse_all_sound_but_useless`. Singleton/empty/degenerate cases:
-  empty pipeline, empty checked set, empty scan list, empty-residual
-  hypothesis named, refuse-all checker.
-- Python: `python3 controls/test_proposal_fidelity_core.py`
-  (Python 3.12.3) → `PASS 1185 exact checks`. Evidence classes:
-  finite exhaustive (all 9 partial Bool steps, pipelines ≤3, 4
-  queries; scan soundness/completeness on Bool; authorization
-  decoder exhaustion) + executable construction witness (012
-  demo-002 shape, flipping-step detection). No floats; no arithmetic-
-  sanity-only checks counted.
-- Ledger generation: parsed source claim-ledger tables at the base
-  commit (618 rows) + manual headline rows for 011/publication/
-  tools, 012A/B/C, 013–016 theorems, non006–008 headlines.
-  Relationship/verification kept separate; values unchecked.
+- Lean 4.35.0 (commit eb6cafb7), core-only, no Mathlib/sorry/
+  admit/custom axioms. Note repo `fm/lean/lean-toolchain` pins
+  v4.33.0; checks here are under 4.35.0 per Jeremy's upgrade.
+  - `lean fm/lean/Aleph/Discovery/Pfp/ProposalFidelityCore.lean`
+    → exit 0. 20 theorems (piece 1.1 added violatesOn_iff,
+    clean_scan_iff_preserves, clean_scan_without_coverage,
+    checked_scope_sound, receipt_acceptance_sound,
+    no_authorization_decoder; tautological receipt_scope
+    replaced by ScopedChecker). Axioms: 13 axiom-free, 7 propext
+    (3 also Quot.sound), no Classical.choice/sorryAx.
+  - Piece-2 module compiled against piece-1 olean
+    (`lean -R fm/lean -o /tmp/pfp_build/.../ProposalFidelityCore.olean`,
+    then `LEAN_PATH=/tmp/pfp_build lean .../ReentryScopeFuel.lean`)
+    → exit 0. 27 theorems; 24 axiom-free, 3 propext
+    (2 also Quot.sound).
+  - Isolated lake build: temp project, lean_lib roots
+    Aleph.Discovery.Pfp.{ProposalFidelityCore,ReentryScopeFuel},
+    `lake build` (4.35.0) → Build completed successfully (4 jobs).
+- Python 3.12.3 controls, counts by evidence class (piece-1
+  headline 1,185 mixed classes and included tautologies
+  `ck(True and not False)` etc.; removed/replaced piece 1.1):
+  - `test_proposal_fidelity_core.py` → PASS 1,717
+    (exhaustive 1,486 / oracle 216 / witness 11 / boundary 4).
+  - `test_reentry_scope_fuel.py` → PASS 182,845
+    (exhaustive 182,832 / witness 13; Fraction charges, no floats).
+  - `validate_claim_ledger.py` + `--self-test` → PASS (above).
+- Source replay rerun: 014 `code/replay.py` at base commit →
+  PASS, 11 checks, provider_calls 0. No other 008 source suites
+  rerun; operads witnesses (4.33.0-pinned) not rechecked.
 
-## Fetch record and fences
+## CI base-equivalence (P1d)
 
-- Inventory fanned out to five parallel slices; all five hit
-  GitHub HTTP 429 within ~2 minutes (parallel fetching was the
-  error). Hard stop honoured; slices fenced honestly. Coordinator
-  then resumed **sequentially** (≥4 s between calls) and fetched:
-  all pfp claim ledgers 000–021, papers 012–017, 011 README,
-  publication/tools listings, operads README+ledger, non_pfp
-  READMEs 001–016, claim ledgers for 001–005/009–016 (slug paths),
-  monographs 006–008, and owner bodies TransformationDescent,
-  ObservationalAdequacy, PartitionAppendObstruction,
-  ProposalAdmissionBridge, AuthIncompleteness, ScopedAuthorization,
-  DetectorAdmissionLemmas, ReceiptAdmission, Aleph README.
-- **Not fetched:** pfp paper bodies 000–011, 018–021 (ledger-level
-  only); 017 paper fetched but inventoried headline-only;
-  non_pfp monographs except 006–008 (ledger+README level);
-  operads `paper.md` (ledger statements untruncated);
-  Woland v013 bodies (listing only); `DeclarationOwners.tsv`,
-  Education/Woland/AlephExternal contents. Nothing unfetched was
-  reconstructed; depths are recorded per row.
-- Stub ledgers: pfp 014–018 ledgers are the shared 550-byte harness
-  table, not paper claim ledgers; their rows are flagged by depth
-  and the papers' theorems are manual headline rows (014–016).
-- Licence split (Moscow PolyForm vs standalone MIT/Apache) is
-  supplied from prior work, not verified in fetched text; pfp
-  package licensing (PolyForm Noncommercial code / CC BY 4.0 text)
-  is statement-read from the collection README. No source reused.
+Workflows at base cf80c893 reference `omega_engine/crates_rs/
+Cargo.toml` (pr-fast.yml:112, provider-contracts, release-
+verification), but at cf80c893 `omega_engine/` does not exist
+(tree resolves only `anomalon/omega_engine/` and
+`code/rust/omega_engine/`; get_file_contents for the Cargo.toml
+path fails not-exist at base). The missing-path CI failures are
+therefore pre-existing at base and unrelated to this branch,
+which touches only Discovery/Pfp. Combined-status API returned
+403 (integration access), so run links could not be retrieved;
+equivalence rests on base-tree path absence + workflow text at
+base. Unrelated paths not repaired (out of scope).
 
 ## Not run / open obligations
 
-- `lake build`, import-boundary checker, and Aleph aggregate
-  integration: **not run**. Piece-1 Lean is standalone; module
-  resolution under the lake target is unverified.
-- No source test suites, Lean witnesses, or Rust contracts from
-  008 were rerun; all source verification statuses are
-  source-claimed. Operads ledger witnesses (Lean 4.33.0-pinned)
-  were not rechecked under 4.35.0.
-- Statement-level diffs against name-only owners owed (queue 1).
-- Heterogeneous-carrier pipelines, DAG joins, seven-guard
-  predicate, and task-identity binding are priced Terms, not
-  formalized. Promotion/merge/retirement are Jeremy's calls.
+- Aggregate lake build / import-boundary: **not run**. No full
+  fm/lean checkout; `Aleph.lean` does not import Discovery/Pfp
+  and lakefile has no Pfp root — wiring either is outside the
+  additive-Pfp scope and is a promotion step. Isolated lake
+  build above does not establish aggregate integration.
+- Authorization import derivation from ProposalAdmissionBridge:
+  fenced as promotion step; local proof + exact correspondence
+  named.
+- Representative construction / coarsest partition / minimum
+  cardinality owner recovery owed (01A3/01A5/01A6).
+- Task/witness identity mechanism for ScopedChecker: priced
+  Term, queued with authority series.
+- Promotion/merge/retirement are Jeremy's calls.
