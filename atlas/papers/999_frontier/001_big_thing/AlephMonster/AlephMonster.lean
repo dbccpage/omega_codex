@@ -3,9 +3,7 @@ AlephMonster.lean — root import for the standalone Lean project
 accompanying БОЛЬШАЯ ШТУКА (Lift. Forget. An Aleph Construction of
 the Monster).
 
-Module set (7 modules, chosen over a provisional 12 because the
-mechanizable content separates cleanly into exactly these concerns;
-splitting further would fragment single arguments across files):
+Original module set plus the new RoundTrip module:
 
 * `Genesis`    — genesis minimum: irreflexive witness ⇒ two distinct
                  elements; unit existence and associativity are extra
@@ -30,6 +28,7 @@ splitting further would fragment single arguments across files):
                  dimension sequences, different products, no graded
                  multiplicative map in the stated sense); labelled
                  arithmetic sanity `196884 = 196883 + 1`.
+* `RoundTrip` — typed F/U and exact residual (new; build pending).
 * `Audit`      — `#print axioms` for every principal theorem.
 
 Discipline: Lean core only, no Mathlib, no dependencies; exact
@@ -48,4 +47,5 @@ import AlephMonster.Unit
 import AlephMonster.Scalars
 import AlephMonster.Rivals
 import AlephMonster.Moonshine
+import AlephMonster.RoundTrip
 import AlephMonster.Audit
