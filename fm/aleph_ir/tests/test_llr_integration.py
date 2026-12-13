@@ -1,7 +1,10 @@
 """Finite cross-lane checks; no Lean replay or authority claim."""
 import itertools
-import unittest
 from pathlib import Path
+import sys
+import unittest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from aleph_ir.obstruction import partition_word, llr_append_example
 from llr.reference_sweep import canonical, decode, canonical_scan

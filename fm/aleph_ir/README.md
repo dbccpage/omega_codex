@@ -116,6 +116,11 @@ python3 -B fm/aleph_ir/llr/canonical_check.py
 python3 -B fm/aleph_ir/llr/compiler_audit.py --composition
 ```
 
+From `fm/aleph_ir`, `from aleph_ir import llr` exposes `llr.LLR_DIR`
+and `llr.reference_sweep()` returns the independent oracle module.
+The import walk uses the checkout containing the script by default and
+accepts an explicit root as its first argument. It requires no Lake build.
+
 From `fm/aleph_ir`, equivalent module invocations use `python3 -m llr.reference_sweep` (or the other audit module). The shared test suite includes `test_llr_integration.py`: it compares the first-occurrence partition and the last-literal word as equivalence relations (not label equality), and tests the append obstruction and reconstruction using the retained dictionary. This is finite Python evidence, not a new Lean proof or an identity between all normal forms. Historical LLR receipts remain byte-for-byte unchanged; their revision-specific paths are not current path promises. The IR 4.35.0 pilot and LLR 4.33.0 historical receipts remain distinct.
 
 ## Boundaries

@@ -22,7 +22,7 @@ APPEND = "0.8.1.0.7.LastLiteralAppend"
 
 def lake_paths(*args):
     output = subprocess.check_output(["lake", "env", "lean", *args], cwd=ROOT, text=True)
-    return [Path(line).resolve(strict=True) for line in output.splitlines()]
+    return [(ROOT / line).resolve(strict=True) for line in output.splitlines()]
 
 
 def compiler_sources(entries):

@@ -172,7 +172,7 @@ def build_paper_lean_aleph_connections() -> dict[str, Any]:
             "candidate_lean_declarations": [
                 "Aleph.Discovery.ObservationalAdequacy.induced_iff_factors",
                 "Aleph.Discovery.ObservationalAdequacy.stabilization_implies_adequate",
-                "Aleph.Discovery.PartitionAppendObstruction.partition_append_obstruction",
+                "Aleph.FiniteReport.IR.partition_append_obstruction",
             ],
             "candidate_aleph_representation": "Token-only collapse as O pi need on two histories with identical report [a, a] and unequal freshness count",
             "missing_mathematical_structure": "Locus-addressed write-on-read state transition (a, false) -> (a, true)",
@@ -251,7 +251,7 @@ def build_llr_bqnf_report() -> dict[str, Any]:
         "shared_interface": {
             "kernel_vs_witness": "Both classify inputs against a declared invariant before operating and require an explicit reconstruction theorem.",
             "typed_refusal_and_selection": "LLR uses OccurrenceSelection n m (Fin n indices); BQNF uses declared boundary fingerprints + terminal routes (Preserve/Repair/Recompute/Refuse).",
-            "certificate_composition": "LLR combine (u ++ v) composes certificates iff the ordered literal dictionary is retained; BQNF exactness omega = d0 alpha composes additively on the SPJA fragment (SUM/COUNT/AVG), while MIN/MAX require non-empty extremum cochains.",
+            "certificate_composition": "LLR combine uses ordered literal dictionaries to compose structural certificates for u ++ v. Partition words alone fail for arbitrary append. BQNF exactness omega = d0 alpha composes additively on the SPJA fragment (SUM/COUNT/AVG), while MIN/MAX require non-empty extremum cochains.",
         },
         "mathematical_divergences": [
             "LLR operates on ordered finite columns (List Nat) with exact dictionary-relabeling monoid structure (combine_assoc, combine_empty_left/right).",
@@ -318,7 +318,7 @@ def build_ir_families_and_bridges() -> dict[str, Any]:
             "equivalence_relation": "Exact column equality after canonical last-occurrence dictionary indexing",
             "normalization_laws": ["structural_iff_decode_normalize", "combine_normalizeColumn", "combine_assoc", "combine_empty_left/right"],
             "information_retained": "Exact value at every row index + last-occurrence canonical literal dictionary",
-            "information_lost": "Earlier duplicate occurrence positions (compressed to shared dictionary slot)",
+            "information_lost": "No column positions or values are lost. Source identities require separate row binding.",
             "certificate_types": ["LLR (word, dict) with LLR.Structural proof", "OccurrenceSelection n m"],
             "composition_laws": ["Associative monoid combine(a, b) over structurally valid certificates via dict relabeling"],
             "unsupported_cases": ["Partition-only word K(w) without dictionary (obstructed by K([7])=K([8]) vs K([7,7])!=K([7,8]))"],
@@ -402,7 +402,7 @@ def build_ir_families_and_bridges() -> dict[str, Any]:
             "branch": "Computation",
             "construction": "Deterministic Moore/DFA state minimization & LLR chunk concatenation",
             "terms": ["Finite alphabet/column values", "Retained ordered literal dictionary for LLR"],
-            "interpretation": "pi_n computes k-step behavioral equivalence classes; LLR combine merges columnar chunks iff dictionary is retained.",
+            "interpretation": "pi_n computes k-step behavioral equivalence classes; LLR combine uses the dictionaries to relabel both chunks. Adequacy under every singleton append forces injectivity, without specifying an encoding.",
             "excluded_scope": "Nondeterministic/probabilistic automata without measure-preserving transition terms.",
             "verification_status": "kernel_verified_finite_core",
         },
@@ -652,8 +652,8 @@ def build_sample_woland_packets() -> dict[str, Any]:
             "In no_partition_only_append_decoder, use `change K ([7] ++ [7]) = K ([8] ++ [7])` before rewriting with `hf` and `K_singleton_eq`.",
         ],
         available_certificates=[
-            "lake env lean Aleph/Discovery/PartitionAppendObstruction.lean",
-            "fm/aleph_ir/llr/compiler_audit.py --composition",
+            "lake env lean fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean",
+            "python3 -B fm/aleph_ir/llr/compiler_audit.py --composition",
         ],
         remaining_obligations=[
             "Formalize the shared partial-selection / boundary-adequacy interface between LLR and BQNF without erasing their distinct equivalence relations.",
