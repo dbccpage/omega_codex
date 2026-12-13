@@ -128,6 +128,16 @@ theorem no_pay_without_grant {Report : Type _} (propose : Report → Action)
     exact unpermitted_proposal_noop (fun _ action => action) (fun _ _ => true)
       (fun _ action => permitted grant action) .keep .pay denied
 
+/-- Claimed authority is not an input to the gate: changing only
+`claimedAuthority` cannot change the executed action. Authority comes
+from the grant alone (`no_pay_without_grant`); `Request.fromClaim` is a
+separate, ungated projection and must not be composed into the gate. -/
+theorem claimed_authority_does_not_gate (request : Request)
+    (grant : Option Action) (claimed : Bool) :
+    executeWithGate request.proposed grant =
+      executeWithGate (⟨request.proposed, claimed⟩ : Request).proposed grant :=
+  rfl
+
 #print axioms claim_labels_disjoint
 #print axioms bullshit_can_agree
 #print axioms request_gate_matches_grant

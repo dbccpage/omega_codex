@@ -105,6 +105,9 @@ theorem delta_events_w1_fresh_label_collision :
     the three closeout axes remain independent verdicts (`research_phase` and `alpha_reference`
     do not imply `seedCompletionGate.satisfied`), the `w1` fresh-label collision is reproduced,
     and the recorded census and cross-language agreement populations are preserved. -/
+/- Declared-record preservation: fields of `frozenCloseoutVerdict` are
+checked as declared; compilation counts and cross-language agreement are
+not verified here. -/
 theorem genesis_three_axis_verdict_and_w1_collision_certificate :
     frozenCloseoutVerdict.researchPhase = .closedWithOpenObstructions ∧
     frozenCloseoutVerdict.alphaReference = .readyWithinDeclaredScope ∧
@@ -539,6 +542,9 @@ def history6Rounds : List RungEvent :=
     (`elementCount`, `irreversibility`, `twoNess`) over the 64 LIVE engines, while `history5Rounds`
     and `history6Rounds` reach the identical regime from `baseR2L` in 5 and 6 rounds respectively,
     showing that succession and duration are not functions of the state. -/
+/- The 144/64-engine columns are the declared Boolean tables
+`forcedOverAll144Engines`/`forcedOverLive64Engines`; the proved general
+content is the replay monotonicity conjunct and the two-history fixture. -/
 theorem forced_census_column_twelve_row_verdict_and_countermodel :
     allCensusRows.length = 12 ∧
     (allCensusRows.filter forcedOverAll144Engines) = [.elementCount, .irreversibility] ∧

@@ -41,7 +41,10 @@ This module mechanizes 5 nodes (Batch 8) in the Witnessed Difference Programme
    - `all_branches_terminate_iff_zero_cut_or_open`
 -/
 
-namespace WitnessedDifference.WdpBatch8
+-- Namespace renamed from `WitnessedDifference.WdpBatch8`: the integer port
+-- (`1.1.0.0.187.WdpBatch8`) declares 25 of the same names there, so the two
+-- modules could not be imported into one environment. Statements unchanged.
+namespace WitnessedDifference.WdpBatch8Rat
 
 /-! ## 1. TFQ-0520: S(n) Postnikov Tower Refusal (`PGW-SN-POSTNIKOV-REFUSAL`) -/
 
@@ -294,4 +297,4 @@ theorem all_branches_terminate_iff_zero_cut_or_open (s : BaselineTreeSummary)
   intro ⟨_, hg, hr, ho, _⟩
   omega
 
-end WitnessedDifference.WdpBatch8
+end WitnessedDifference.WdpBatch8Rat

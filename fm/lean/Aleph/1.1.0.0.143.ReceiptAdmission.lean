@@ -14,6 +14,10 @@ open BoundaryReceipt FirstThings
 def UniqueFibers {X : Type} (report : X → Bool) : Prop :=
   ∀ bit, ∃ endPoint, report endPoint = bit ∧ ∀ x, report x = bit → x = endPoint
 
+/-- Two-point licensed report: frame receipt, scope equality, and
+`UniqueFibers` are separate conjuncts. `UniqueFibers` forces the carrier
+to have exactly one element in each Bool fiber; no authenticity or
+scope semantics beyond the stated equalities is claimed. -/
 def Licensed {X : Type} (frame : List UInt8) (receiptScope reportScope : Nat)
     (report : X → Bool) : Prop :=
   receive frame = some .mark ∧ receiptScope = reportScope ∧ UniqueFibers report

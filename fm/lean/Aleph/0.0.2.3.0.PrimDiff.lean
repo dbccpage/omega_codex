@@ -93,7 +93,8 @@ theorem factors_through_point_iff {α : Type} (a b : α) :
 /-! ## The one-point bound and the two-element carriers -/
 
 /-- With irreflexivity admitted, no witnessed pair lives on a subsingleton
-carrier: the two-element carrier is forced. -/
+carrier: at least two distinct elements are necessary. Exactly two are
+not forced; see `witnessed_irrefl_on_every_larger_carrier`. -/
 theorem no_witness_on_subsingleton {α : Type} [Subsingleton α]
     {r : α → α → Prop} (hi : Irrefl r) (a b : α) : ¬ r a b :=
   fun h => irrefl_witness_ne hi h (Subsingleton.elim a b)
@@ -226,7 +227,10 @@ theorem bare_collapse_admissible {α β : Type} {r : α → α → Prop}
 
 /-- Without a protected law the collision never rises to obstruction:
 the one-point self-difference is a legitimate bare-assertion structure,
-so the collided pushforward is admissible in the bare signature. -/
+so the collided pushforward is admissible in the bare signature.
+Boundary: this statement is exactly `selfdiff_consistent`; it contains
+no collapse map, pushforward, or fidelity predicate. The statement with
+those data is `bare_collapse_admissible`. -/
 theorem collapse_unobstructed_without_fidelity :
     ∃ r : Unit → Unit → Prop, r () () := selfdiff_consistent
 
@@ -489,7 +493,9 @@ theorem repetition_new_occurrence (L : List (Nat × Nat))
 
 /-- Constant presentations into any irreflexive target lose every
 asserted pair: unfaithful presentations exist, so preservation of a
-distinction is an external demand on presentations. -/
+distinction is an external demand on presentations.
+Boundary: the formal statement is only `¬ r' v v` for a supplied point
+`v`; no constant presentation or source witness is packaged here. -/
 theorem const_presentation_unfaithful {β : Type} {r' : β → β → Prop}
     (hi : Irrefl r') (v : β) : ¬ r' v v := hi v
 

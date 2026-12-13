@@ -1477,6 +1477,8 @@ using sums around triples. Comparison class: families of ordered triples of dist
 below `n`. Cost: how many of the `rankTarget n` cone coordinates the family forces; full
 rank means all of them. Value: `C(n − 1, 2)`. The cone attains it. Each one-triple deletion
 of the cone is a family whose cost is short of the minimum, and it does not decide.
+Fence: `FullRank`/`rankTarget` are cone-coordinate notions. This file defines no
+matrix/linear-map rank and proves no minimum-cardinality deciding family.
 -/
 theorem rank_is_minimum (n : Nat) :
     Decides n (InCone n) ∧ FullRank n (InCone n) ∧

@@ -62,6 +62,28 @@ theorem phi1Ordered_eq_shiftSum : phi1Ordered = shiftSum 0 0 ∧ phi1Ordered = 2
 theorem shiftSum_three_ge_residual : 2 ≤ shiftSum 0 0 := by
   decide
 
+/-- The zero gauge is a least ordered shift sum over all gauges:
+`phi1Ordered = 2` and every gauge has `shiftSum g1 g2 ≥ 2`. The two
+disjoint triangle bounds are `|1 - g1| + |g1| ≥ 1` and
+`|-1 + g1 - g2| + |g2 - g1| ≥ 1`. -/
+theorem phi1Ordered_le_shiftSum (g1 g2 : Int) :
+    phi1Ordered ≤ shiftSum g1 g2 := by
+  have h1 : 1 ≤ (1 - g1).natAbs + g1.natAbs := by
+    have h := Int.natAbs_add_le (1 - g1) g1
+    simp only [show (1 - g1) + g1 = 1 from by omega] at h
+    simpa using h
+  have h2 : 1 ≤ (-1 + g1 - g2).natAbs + (g2 - g1).natAbs := by
+    have h := Int.natAbs_add_le (-1 + g1 - g2) (g2 - g1)
+    simp only [show (-1 + g1 - g2) + (g2 - g1) = -1 from by omega] at h
+    simpa using h
+  have hsum : shiftSum g1 g2 = (1 - g1).natAbs + g2.natAbs + g1.natAbs +
+      (-1 + g1 - g2).natAbs + g2.natAbs + (g2 - g1).natAbs := by
+    unfold shiftSum excessTri g3 absTerm
+    simp
+  have hphi : phi1Ordered = 2 := by decide
+  rw [hphi, hsum]
+  omega
+
 theorem cost_eq_n_plus_ordered_phi1 : cost3 3 phi1Ordered = 5 := by
   decide
 
@@ -120,6 +142,7 @@ theorem readBack3_none : ReadBack3 arbTwice = none := by
 theorem readBack3_arb : ReadBack3 onceSt = some 1 := by
   decide
 
+/-- Bounds the returned read-back value `c`, not a cost. -/
 theorem readBack3_some_of_cost_le_three (s : St7) (c : Nat)
     (h : ReadBack3 s = some c) : c ≤ 3 := by
   unfold ReadBack3 at h

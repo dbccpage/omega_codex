@@ -46,7 +46,11 @@ theorem joint_eq_iff {X : Type u} {R : Type v} {Q : Type w} (pi : Report X R) (n
   ⟨fun h => ⟨congrArg Prod.fst h, congrArg Prod.snd h⟩,
    fun h => Prod.ext h.1 h.2⟩
 
-/-- A report that keeps both separates every pair `Joint` separates. -/
+/-- A report that keeps both separates every pair `Joint` separates.
+Boundary: this is the separation consequence of leastness. No
+report-kernel preorder or universal-property interface is defined in
+this file, so `joint_least` alone does not package "least" as an
+order-theoretic statement. -/
 theorem joint_least {X : Type u} {R : Type v} {Q : Type w} {R' : Type z} (pi : Report X R) (need : Demand X Q)
     (refined : X → R') (p : R' → R) (hp : ∀ a, p (refined a) = pi a)
     (d : R' → Q) (hd : ∀ a, d (refined a) = need a) {a b : X}
