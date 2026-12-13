@@ -1,115 +1,91 @@
-# ALEPH-LIFT-FORGET Report — "Lift. Forget." as a Generative Engine
+# ALEPH-LIFT-FORGET — reviewed scope
 
-AuthorityEffect: None. Lean 4.35.0, Init/core only, no Mathlib, no
-sorry/admit/custom axiom/native_decide/Float (grep-verified; remaining
-hits are prose). Exact Int/Rat only. Clean `lake build` exit 0, 13 jobs;
-verbatim receipt in `BUILD_RECEIPT.txt`. 289 theorems across 10 modules;
-204 `#print axioms` lines in Audit (90 axiom-free counting build+audit
-duplication; per-module profile below). Every claim tagged
-PROVED / CONDITIONAL / REFUTED / IMPORTED / OPEN.
+AuthorityEffect: None.
 
-## Pass-1 defects repaired (all four, PROVED)
+- **Source:** PR #1285, original head `9743babd59398c57455b43dd72a8780b813dd0ec`; standalone `AlephMonster` package, Lean 4.35.0, core only.
+- **Terms:** the displayed type signatures and structure fields; host Nat/Int/Rat are imported. Structured universal properties restrict their targets and morphisms explicitly.
+- **Result:** conditional algebraic results, finite countermodels, closure and factoring interfaces. The all-functions `FreeLift` interface forces a bijection; it does not construct a proper free algebra extension.
+- **Checks:** historical build/audit transcript preserved in `BUILD_RECEIPT.txt`; 26,649 independent bounded controls passed during review. The revised default import graph has not been replayed in Lean. See `AlephMonster/REVIEW_1285.md` relative to the paper directory.
+- **Limits:** no derivation of analytic Euler identity, the Monster, or mathematics from an empty signature. No algorithm selecting the next invariant is established.
 
-1. **Dead `mul_assoc` killed.** `UnitalAlgebra` has no associativity field;
-   `AssocUnitalAlgebra` is the priced extension. Field audit in Unit header:
-   every field used in a named theorem; `zero_add`/`mul_zero`/`zero_mul`/
-   `smul_zero_elem` are derived theorems, not fields. Scalar line is
-   associative and commutative inside a non-associative, non-commutative
-   unital algebra (`scalar_line_mul_assoc/comm`), with concrete countermodel
-   `nonAssocNonCommAlg` on Rat³ proving ambient assoc/comm are not forced
-   and no associative extension shares its operations. The Griess-shaped
-   algebra is no longer banned by the interface.
-2. **One Engine, fixed orientation.** `LiftForget.lean` absorbed into
-   `Engine.lean` (742 lines, 41 theorems); `forget : Upper → Base`,
-   `lift : Base → Upper` everywhere. Three tiers: (i) section/retraction +
-   fiber residual (`Residual`, `Factors`, `FiberConstant`,
-   `collision_blocks_factors`, `uf_compose_iff`, Residual-to-Refinement);
-   (ii) Galois/closure (`GaloisPair`, `ClosureOp`: Forget∘Lift inflationary/
-   monotone/idempotent, Lift∘Forget deflationary; equality form priced on
-   antisymmetry, preorder form mutual-≤); (iii) universal free lift
-   (`FreeLift`, unit η, forced counit, rigidity, unique iso).
-3. **Engine wired everywhere.** Every downstream module imports Engine and
-   constructs instances: Genesis (distinction), Unit (Generated closure,
-   scalar-line residual), Arithmetic (obstruction→lift per step), EulerCore
-   (quadratic lift), ToyGriess (scalar-coordinate residual), Rivals
-   (`forgetMul` fiber, `refineForget` separation), Moonshine
-   (`forgetToDimSeq`, trace refinement), MetaSynthesis (registry).
-4. **Non-vacuous EulerTerm.** exp_zero/exp_add/exp_iPi = −1/−1≠1 over an
-   abstract comm ring; Pass-1 Rat-valued form was inconsistent over a
-   divisible additive group (documented). Non-vacuity by parity-exponential
-   model on Int×Int. Periodicity exp(iPi+iPi)=1, exp iPi≠1, scalar-line
-   transport (−1)•1+1=0 in any unital algebra: PROVED. Analytic exp, π, ℂ,
-   completeness: OPEN, unpaid Terms, not derived. Header remark (labelled
-   unproved): no EulerTerm over QGauss itself, fourth-root obstruction.
+## Implemented results and boundaries
 
-## The ladder
+| Component | Result represented in the Lean source | Boundary |
+|---|---|---|
+| Genesis | Irreflexive witnessed relation yields distinct elements; constant reports lose that distinction. | Carrier, relation and witness are supplied. |
+| Engine tier 1 | Collision blocks factorization; sections give constructive factoring; refining by a separating datum removes the exhibited collision. | The datum is supplied. General factoring converses need the stated section, surjectivity or nonempty/choice terms. |
+| Engine tier 2 | Galois pairs give closure/interior laws; generated closure gives a predicate-level instance. | Equality-form idempotence requires antisymmetry. This is not a reconstruction inverse. |
+| Engine tier 3 | `FreeLift` gives unique extension of every function and unique comparison isomorphisms. | The all-functions property forces the unit to be bijective. Proper structured free constructions need another interface. |
+| Unit | Bare/zero-seeded/unital empty closures yield respectively the empty predicate, `{zero}`, and the scalar-line image; scalar-line multiplication is commutative and associative. | Ambient multiplication need not be either; the trivial algebra shows that the scalar-line map need not be faithful. |
+| Arithmetic | NNO consequences; host Int group-completion and host Rat localization universal properties. | Host types are imported; quotient reconstructions remain open. Nat→Int and Int→Rat are injective inclusions with empty residual, not lossy forget maps. |
+| EulerCore | Gaussian rational field operations, `i² = -1`, and a ring-hom universal property with a chosen square root in the target. A parity character witnesses consistency of `EulerTerm`. | No analytic exponential or π is constructed. The `euler_transport` theorem conjoins facts in two carriers; no homomorphism between those carriers is supplied. |
+| ToyGriess | A rational three-dimensional commutative, unital, strictly non-associative model, invariant nondegenerate form, six permutation automorphisms and scalar-line fixed points. | Not the Griess algebra. Exhaustiveness of the automorphism group is open. |
+| Rivals | Split/dual and toy/associative examples agree under `forgetMul` but are separated by nilpotent or associator data. | These supplied invariants separate the exhibited pairs, not every algebra in every fiber. |
+| Moonshine | Equal graded-dimension reports can hide different products or different nontrivial Z/2 traces. | Restricted finite models; no Monster module or analytic moonshine theorem. `196884 = 196883 + 1` is arithmetic only. |
+| RoundTrip | Typed composition, collision obstruction, and exact Sigma-fiber packing/unpacking. | Preserved existing public API and default-build coverage. The full fiber witness is exact recovery, not compression. |
 
-| Stage | Base | Upper | Lift | Forget | Price of Admission | Residual lost | Owners |
-|---|---|---|---|---|---|---|---|
-| 1 Engine/Genesis | Base type | Upper type | section/free lift | projection | distinction witness | fiber collisions | Engine, Genesis |
-| 2 Unit | subsets | generated subalgebra | Generated closure | underlying subset | unit in signature | ∅→scalar line | Unit |
-| 3 Arithmetic | ℕ | ℤ, then ℚ | Grothendieck, localization | forget inverses | host Int/Rat IMPORTED; quotient constructions OPEN | additive/multiplicative inverse obstruction | Arithmetic |
-| 4 EulerCore | ℚ | ℚ[i] | adjoin sqrt(−1) | forget i | EulerTerm for analytic identity OPEN | sign of i; analytic data | EulerCore |
-| 5 ToyGriess/Rivals | (one, scalar line) | algebra | adjoin invariants | forgetMul | selection package OPEN | mul in fiber: split/dual, assoc/non-assoc | ToyGriess, Rivals |
-| 6 Moonshine | dim sequence | graded G-module | equivariant trace | plain trace | Moonshine package OPEN | Tr_g for g≠1 | Moonshine |
-| 7 MetaSynthesis | — | registry | — | — | — | empty-signature generation CONDITIONAL | MetaSynthesis |
+## FreeLift correction
 
-Stage highlights, all PROVED unless tagged: NNO universal property forces
-induction, s x≠z, s injective — axiom-free, no choice/funext; Option Nat
-junk countermodel (induction and recursor fail). Three-way empty split
-GeneratedBare ∅=∅, GeneratedZeroSeeded ∅={0}, Generated ∅={a•1}: the unit
-was in the price of admission. QGauss field, i²=−1, universal property.
-ToyGriess: commutative, strictly non-associative (witness
-(0,1,0),(0,1,−1),(0,0,1): left (0,0,2/3) vs right (0,−2/3,0)), associative
-nondegenerate form, six S₃ automorphisms, fixed points exactly scalar line
-𝒢^S₃ = ℚ·1. Rivals: forgetMul fiber separated by nilpotent + associator
-invariants via Engine refinement. Moonshine: Z/2 modules identical dims and
-Tr₁, Tr_g at degree 2 = 1 vs −1, refinement strict. 196884=196883+1 sanity
-only; no Monster/V♮ claimed.
+The `FreeLift` field quantifies over arbitrary functions `B → V` and
+arbitrary extensions `U → V`. Its existing `existsUnique_forget` theorem
+gives `forget ∘ η = id`. Applying its existing `endo_eq_id` to
+`η ∘ forget` gives the other inverse law. Thus the unit is bijective.
+The earlier comment that surjectivity may fail under these same Terms was
+incorrect. The proof declarations are retained; their interpretation is
+restricted to the actual all-functions interface. This argument is a
+source-level derivation from those declarations, not a newly replayed
+Lean theorem.
 
-## Obstacles and resolutions
+The arithmetic and quadratic-extension universal properties quantify over
+additive maps or ring homomorphisms. They are separate structured results;
+no adapter to this `FreeLift` is asserted.
 
-- `∃!` is not core notation: defined `Engine.ExistsUnique`.
-- Galois idempotence as equality needs antisymmetry: priced hypothesis;
-  preorder form proved.
-- Factoring converse needs section (constructive, axiom-free) or
-  default/surjectivity + choice (labelled).
-- Pairs-quotient Int and quotient Rat constructions: OPEN unpaid Terms;
-  host types verified against universal properties, tagged IMPORTED.
-- Classical.choice footprint in many Rat-arithmetic theorems enters through
-  core Rat lemma proofs / grind, not constructions; doc wordings say so.
-  Axiom-free core: collision_blocks_factors, section factoring, FreeLift
-  rigidity, NNO trio, first distinction. [propext, Quot.sound] without
-  choice: Grothendieck universal, parity EulerTerm.
-- `no_graded_mul_map_one_to_zero` is not a collision corollary; direct
-  proof retained, fence documented.
-- Empty-signature negative theorem: CONDITIONAL formalized forms only
-  (forget-to-Unit no inverse on ≥2 elements; empty carrier no unital
-  algebra; closure-from-∅ trichotomy). No general operad generation claimed.
-- Full Aut(𝒢_toy) exhaustiveness: OPEN (six maps proved). Griess/Monster
-  selection package + identification: OPEN.
+## Registry coverage
 
-## Verdict
+`MetaSynthesis.stageRegistry` has six rows: Bool→Unit residual; scalar-line
+factoring; split/dual refinement; toy/associative refinement; graded-product
+loss; equivariant trace refinement. Its row numbers do not enumerate the
+whole arithmetic tower. Arithmetic/EulerCore registry integration remains
+explicitly OPEN in `openStages`. `stageRegistry_all_proved` projects the
+proof field of each registered claim; it does not establish completeness
+of the registry.
 
-PROVED: one Engine interface — residual/factoring, closure, universal
-lift — instantiates every rung built here: genesis distinction, generated
-closure, arithmetic completion, quadratic extension, invariant descent to
-the scalar line, selection refinement, equivariant trace refinement. The
-round-trip residual correctly names, at each rung, the next invariant that
-must be adjoined, and adjoining it strictly separates the fiber.
+A residual records a lost distinction. It neither chooses a separating
+datum nor proves that a particular datum is the unique or minimal repair.
+Empty residuals on the arithmetic inclusions also do not discover the
+missing inverse operations. Those obstructions are separate displayed
+equations and separate universal properties.
 
-REFUTED (as unconditional claims): that Lift/Forget alone generates the
-ladder. At every rung something was paid at the door — a distinction
-witness, the unit in the signature, host Int/Rat or their quotient
-constructions, a square root of −1, an EulerTerm for the analytic identity,
-a selection package for Griess/Monster. Lossy forget with a witnessed
-collision admits no unique inverse without a fiber-separating invariant
-(PROVED); bare pairs do not generate structure from an empty signature in
-the formalized forms (CONDITIONAL).
+## Census and evidence
 
-"Lift. Forget." carries the *grammar* of ascent — closure, obstruction,
-refinement, price — as far as this ladder reaches. It does not carry the
-*content*: each rung's structure is bought, and the ledger above is the
-receipt. That is the thesis surviving contact with the kernel: not a
-free derivation of mathematics, but an exact accounting of what each
-lift costs and what each forget loses.
+Counting theorem declarations after removing Lean comments gives:
+
+| Module | Theorems |
+|---|---:|
+| Arithmetic | 58 |
+| Engine | 41 |
+| EulerCore | 17 |
+| Genesis | 11 |
+| MetaSynthesis | 13 |
+| Moonshine | 25 |
+| Rivals | 51 |
+| ToyGriess | 39 |
+| Unit | 30 |
+| **Core subtotal** | **285** |
+| Preserved LiftForget / Scalars / RoundTrip | 7 / 10 / 12 |
+| **Default-import total after repair** | **314** |
+
+`Audit.lean` has 204 distinct `#print axioms` commands, a selected audit
+rather than full theorem coverage. The historical transcript contains 90
+axiom-free output rows, representing 45 distinct declarations printed
+twice. Other recorded dependencies are subsets of `propext`,
+`Classical.choice`, and `Quot.sound`; zero custom axioms does not mean zero
+core logical dependencies. `RoundTrip` retains its own 12 audit commands.
+
+The historical transcript reports a successful 13-job build and audit at
+the submitted import graph. It is kept unchanged and does not certify the
+restored compatibility imports. This review changed no theorem statements,
+proof bodies or structure fields. The outstanding check is a scoped
+`lake build AlephMonster` from the standalone package using its pinned
+Lean toolchain. Hosted `pr-fast` failed before executing job steps; the
+Vercel success status is not a Lean verification result.

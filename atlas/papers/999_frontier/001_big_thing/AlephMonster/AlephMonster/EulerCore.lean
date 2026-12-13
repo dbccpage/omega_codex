@@ -24,8 +24,9 @@ Remark (labelled, not proved here): no `EulerTerm` exists with
 carrier `QGauss` itself, because `exp iPi = exp (iPi/4)^4` would
 make `-1` a fourth power in `QGauss`, and `z^4 = -1` has no
 solution there (`z^2 = ±i`, and `±i` is not a square in `QGauss`).
-The analytic exponential escapes this by completeness of `ℂ`,
-which is exactly the unpaid Term.
+The complex exponential uses a larger carrier and analytic structure.
+This obstruction does not prove that completeness is necessary; the
+choice of a complex analytic host and its construction remain unpaid.
 
 holds_on Terms: host `Rat` (IMPORTED) for `QGauss`; the
 `EulerTerm` fields for Euler statements.
@@ -544,7 +545,7 @@ theorem exp_iPi_add_one_eq_zero :
     e.ring.add (e.exp e.iPi) e.ring.one = e.ring.zero := by
   rw [e.exp_iPi, e.ring.add_comm, e.ring.add_neg_cancel]
 
-/-- Transport into the scalar line of any unital algebra: given an
+/-- Paired Euler and scalar-line identities: given an
 `EulerTerm` (so the scalar `-1` is attained as `exp iPi` in a ring
 with `-1 ≠ 1`), the identity `(-1) • 1 + 1 = 0` holds in the scalar
 line of every unital algebra over `Rat`, associative or not,
@@ -557,7 +558,9 @@ holds_on Terms: the `EulerTerm` (for the identification
 `smul_one`, `smul_zero_scalar`.
 Does NOT establish: Euler's identity itself, analytic `exp`,
 convergence, `ℂ`, `π`, or `i`. The analytic content is entirely in
-the priced hypothesis; this theorem is the transport step only. -/
+the priced hypothesis. No map from `e.R` into the algebra is supplied: this
+theorem conjoins facts in two carriers and does not transport `e.exp`
+or `e.iPi` between them. -/
 theorem euler_transport {A : Type} (alg : UnitalAlgebra A) :
     e.exp e.iPi = e.ring.neg e.ring.one ∧
     e.ring.neg e.ring.one ≠ e.ring.one ∧

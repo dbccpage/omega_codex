@@ -7,7 +7,8 @@ upper level factors through the base exactly when it is constant on
 fibers; a collision (same base image, different datum) blocks factoring.
 Adjoining the datum to the forgetful map strictly shrinks the residual
 (Residual-to-Refinement). Tier 2 is the Galois/closure form of the same
-asymmetry; Tier 3 is the universal (free) lift.
+asymmetry; Tier 3 is the universal extension among all functions; this last tier forces a
+bijection and is not a proper free algebra construction.
 
 holds_on Terms: none beyond Lean core logic and the hypotheses stated
 per declaration. Where a proof uses classical choice or function
@@ -642,18 +643,27 @@ def ClosureOp.toGaloisPair {α : Type} (C : ClosureOp α) :
     · intro h
       exact C.closure_least_closed h T.2
 
-/-! ## Tier 3: the universal free lift
+/-! ## Tier 3: universal extension among all functions
 
-The free lift of a base `B` is an upper type `U` with a unit
-`η : B → U` such that every map out of `B` extends uniquely along
-`η`. The forgetful map back to `B` is then forced (it is the unique
-extension of the identity), `η` is a section of it, endomorphisms
-fixing `η` are rigid, and any two free lifts are uniquely isomorphic.
-Existence of a free lift for a given `B` is not asserted here; it is
-the priced input each construction must supply. -/
+The retained name `FreeLift` denotes a type `U` with a unit
+`η : B → U` such that every function out of `B` extends uniquely along
+`η`, with no structure-preservation restriction on extensions.
+This forces `η` to be bijective. Indeed, `existsUnique_forget` gives
+`forget ∘ η = id`, and `endo_eq_id` applied to `η ∘ forget` gives
+`η ∘ forget = id`. In particular, `U = B` and `η = id` is a model.
+These are consequences of the existing theorem statements; the
+surjectivity conclusion is not separately packaged below.
 
-/-- A free lift of `B` to `U`: unit `η` with the universal property
-that every `f : B → V` factors uniquely through `η`.
+This interface cannot express a proper free algebra, group completion,
+or localization: those universal properties quantify over specified
+structured targets and structure-preserving morphisms. The arithmetic
+and quadratic-extension modules state their own such properties and
+are not instances of this all-functions interface. The declaration
+name is retained for compatibility; no stronger construction is claimed. -/
+
+/-- Universal extension among all functions: unit `η` with the property
+that every `f : B → V` factors uniquely through `η`. This forces a
+bijection, as explained above; it is not a proper free algebra lift.
 
 holds_on Terms: the `universal` field is the priced Term.
 Does NOT establish: existence of such a `U` for any particular `B`,
@@ -674,7 +684,8 @@ universal property, not assumed.
 
 holds_on Terms: `F.universal` at `f = id`.
 Does NOT establish: a chosen `forget` as data (only existence and
-uniqueness), or `η (forget u) = u`. -/
+uniqueness), a separately named theorem for `η (forget u) = u`; that equality
+follows from `endo_eq_id` applied to `η ∘ forget`. -/
 theorem existsUnique_forget :
     ExistsUnique (fun forget : U → B => ∀ b, forget (F.η b) = b) :=
   F.universal id
@@ -683,8 +694,9 @@ theorem existsUnique_forget :
 a retraction of it.
 
 holds_on Terms: `F.universal`.
-Does NOT establish: surjectivity of `η` (false for genuinely free
-lifts, where the residual of `forget` is the point). -/
+This theorem states injectivity only. Under this all-functions
+interface, surjectivity also follows from `existsUnique_forget` and
+`endo_eq_id`; a proper extension cannot satisfy these Terms. -/
 theorem η_injective : Function.Injective F.η := by
   obtain ⟨forget, hforget, -⟩ := F.existsUnique_forget
   exact injective_of_section ⟨hforget⟩
@@ -705,9 +717,9 @@ theorem endo_eq_id {g : U → U} (hg : ∀ b, g (F.η b) = F.η b) :
   rfl
 
 /-- The counit toward a competing pointed type: for any `ηV : B → V`
-there is a unique comparison map `U → V` sending unit to unit. When
-`V` carries structure and `ηV` is its unit, this is the counit of the
-free/forgetful adjunction at `V`, stated without category machinery.
+there is a unique function `U → V` sending unit to unit. This is an
+extension property in types; no algebraic free/forgetful adjunction
+is supplied by this interface.
 
 holds_on Terms: `F.universal`.
 Does NOT establish: that the comparison map preserves any structure

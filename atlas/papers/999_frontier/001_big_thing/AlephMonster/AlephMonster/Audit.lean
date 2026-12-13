@@ -11,9 +11,12 @@ Cycle 3-4 sources (grep-verified at integration).
 
 Cycle 3-4 note: `LiftForget.lean` is absorbed by `Engine.lean`
 (per Engine's header), so the audit prints the Engine forms instead
-of the Pass-1 LiftForget names. `Arithmetic.lean`/`EulerCore.lean`
-were still landing when this audit was written and are not imported
-here; the coordinator adds their principal theorems at integration.
+of the Pass-1 LiftForget names. `Arithmetic.lean` and `EulerCore.lean` are imported here, with selected
+principal declarations printed below. The 204 prints are a selected
+audit, not a complete census of all 285 core theorem declarations.
+`RoundTrip` retains its own 12 prints and is imported by the root.
+The unchanged BUILD_RECEIPT.txt records the pre-review import graph;
+see REVIEW_1285.md for the scope of the checks actually rerun.
 -/
 
 import AlephMonster.Genesis
