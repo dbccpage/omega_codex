@@ -1,6 +1,13 @@
-# Control counts — fiber + width + six + covering + gauge + higher
+# Control counts — fiber + width + six + covering + gauge + higher + mgauge
 
 
+> **Current (piece 7).** `controls_mgauge.py` **12,349**
+> (E 12,336 / W 13 / S 0) exact int/Fraction: signed-perm iff
+> over parametric families, spike diag-compat + monotonicity
+> failure detection, Pythagorean triples scaled-rotation
+> identity + l1/max failure detection, Prop7.1/Thm3.2
+> algebra, k=1 boundary, S9b witnesses, halving scale-
+> invariance. Prior suites re-run unchanged.
 > **Current (piece 6).** `controls_higher.py` **23,586**
 > (E 23,569 / W 16 / S 1) exact int/Fraction: triangle Hodge
 > exhaustive, graded-square sign, projector algebra,

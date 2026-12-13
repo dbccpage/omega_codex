@@ -1,3 +1,34 @@
+# Piece 7 receipt (2026-12-13) — 030 M-compatible + 040 SO(k) gauge
+
+Manuscripts fetched in full: 030 (74 KB), 040 (39 KB).
+New module Discovery/MCompatibleGauge.lean: 25 theorems,
+5 axiom-free, choice in 5 (grind tactic-induced +
+PlanarRotationGauge owner inheritance; no arbitrary-
+extension choice), footprints identical Lean 4.33.0/4.35.0,
+exit 0, no sorryAx. Combined audit 292 + 25 = 317.
+Controls controls_mgauge.py 12,349 (E 12,336 / W 13 / S 0);
+prior suites re-run unchanged (6,330+172,646+28,029+
+147,542+27,361+23,586). Aleph.lean import wired.
+Owners: MaximalGaugeEndpoint (direction independence,
+orbit weight), PlanarRotationGauge (circle constancy),
+SignedCoordinateGauge (scalar classification) — bridges,
+not rebuilds. Residue: order reversal + strictness,
+signed-perm iff k=2 + non-selection, diag forward +
+integer converse refuted (spike; real division load-
+bearing), S9b necessity P1-P4, Prop 7.1 two-edge,
+Pythagorean scaled rotation separation, k=1 vacuity,
+selection mechanisms distinct (shape vs scale).
+Corrections: 030 S1.3 (P3) CPTP-selects parenthetical
+contradicts Ex 3.6; finite core agrees with 3.6.
+040 C25-C27 withdrawals verified (ledger, excised v2.0.0,
+absent from manuscript), not formalized.
+Lake aggregate not run; CI failures pre-existing.
+Real/SO(k) continuum/Haar/Hahn-Banach/Minkowski priced.
+Next: 080/090 fetch + 100/120 split; analytic Terms
+closure; promotion (Jeremy's call).
+
+---
+
 # Piece 6 receipt (2026-12-13) — 070 higher-cell + 010 Thm 5.16
 
 Manuscripts fetched in full: 070 higher_cell...md (79 KB),

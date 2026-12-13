@@ -239,3 +239,12 @@ exit 0. Combined campaign: 182 theorems.
 Piece 5 GaugeCountermodels: 58 theorems, 11 axiom-free, 0 Classical.choice, rest propext[/Quot.sound]; identical 4.33.0/4.35.0.
 
 Piece 6 HigherCellOnset: 52 theorems, 13 axiom-free, 18 propext+Quot.sound, 3 propext, 18 with Classical.choice (grind/omega/simp tactic-induced matrix/linear identities, classical onset_witness search, Rat cokernel reuse from CoveringDescent; no arbitrary-extension choice); identical 4.33.0/4.35.0, no sorryAx. Combined: 292.
+
+Piece 7 MCompatibleGauge: 25 theorems, 5 axiom-free
+(order_reversal, weighted_not_swap_compat, orbit_weight_bridge,
+l1_not_rotation_invariant, max_not_rotation_invariant),
+Classical.choice in 5 (pyth_rotation_sq, k1_invariance_vacuous,
+thm32_two_edge grind-induced; circle_const_bridge inherited
+from PlanarRotationGauge owner; selection_mechanisms_distinct
+via pyth_rotation_sq), rest propext[/Quot.sound]; identical
+4.33.0/4.35.0, no sorryAx. Combined: 317.

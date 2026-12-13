@@ -1,5 +1,17 @@
 # Projection Obstruction → Discovery expansion
 
+> **Current state (piece 7, 2026-12-13).** 030+040 manuscripts
+> fetched in full; new `../MCompatibleGauge.lean` (25 theorems,
+> 5 axiom-free, choice in 5 classified, both Lean 4.33.0 and
+> 4.35.0): order reversal strict, signed-perm iff + non-
+> selection, diagonal integer converse refuted (spike),
+> S9b necessity, Pythagorean rotation separation, k=1 vacuity.
+> Endpoint/circle cores withdrawn to MaximalGaugeEndpoint /
+> PlanarRotationGauge owners. Controls `controls_mgauge.py`
+> 12,349 exact. Ledger 117 rows, B030/B040 updated in place.
+> 080/090 headline-level still owed. Historical banners below
+> preserved, superseded where they conflict.
+
 > **Current state (piece 4, 2026-12-13).** 060 manuscript
 > fetched in full; new `../CoveringDescent.lean` (31 theorems,
 > 7 axiom-free, choice in 3 via omega/Rat core lemmas, both

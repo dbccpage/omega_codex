@@ -1,6 +1,14 @@
 # Placement map — 003 Projection Obstruction into Aleph.Discovery (piece 1)
 
 AuthorityEffect: None. Base `cf80c893245e0de65906f4d519d406d766444569`.
+
+Piece 7 placement (2026-12-13): 030/040 finite residue in
+Discovery/MCompatibleGauge.lean, Discovery-local pending
+review. Canonical owners recovered: MaximalGaugeEndpoint
+(030 endpoint), PlanarRotationGauge (040 radial step),
+SignedCoordinateGauge (020/030 scalar) — promotion would
+join residue to those owners, not create a parallel gauge
+foundation. Analytic classifications priced Terms.
 Relationship and verification status are separate fields throughout
 (`CLAIM_LEDGER.tsv`); nothing below promotes a proposed relationship to a
 verified one.
