@@ -1,4 +1,4 @@
-# Placement map + ordered queue (pieces 1–6)
+# Placement map + ordered queue (pieces 1–7)
 
 Categories: **joins owner** (named), **extends owner**,
 **Discovery/Cogops-local** pending Jeremy review, **not ported**
@@ -40,19 +40,18 @@ GF2/product arguments, not profile counting. Owner
 | Handoff/retention (221/222/226/228/229/232) | **Built piece 3** `HandoffRetention.lean`, Cogops-local; `SummaryDecidesAll` future-profile model, chain majority attribution. Compound source rows split by component in ledger; 228 span/rank, 226 subset encoding, 229 general optimality supplied/open. |
 | Warrant/mandate (150, 230, 231, 242, 243, 244) | **Built piece 4** `WarrantMandate.lean`, Cogops-local; extends `AuthIncompleteness`/`LocalContactWarrant`; 242 transfer **owned** by `BenchmarkWarrant.lean` (withdrawn, restricted-family residue only); Authority None. |
 | Stopping/disclosure (106/223, 116/233, 110) | **Built piece 5** `StoppingDisclosure.lean`, Cogops-local; extends Price/Optimization; no Aleph stopping owner recovered; general-H kernel form + priority open. 110 proxy counts remain supplied. |
-| LP/Bell (020, 040, 160) | **Discovery-local residue / not ported analytic** until Terms priced; values supplied, recompute before citing. |
+| LP/Bell (020, 040, 160, 010 minimax) | **Built piece 7** `LpBell.lean` residue, Cogops-local; finite optima **owned** (ContextualFractionCertificates/ChshRepairFloor/CfNegativeMassFixtures/DecoderMinimax/RationalRepairMinima), cited not rebuilt; normalization bridges + Rat certificate/Farkas/ray soundness + TV transfer residue; strong duality/integral/Tsirelson/quantum/censuses **not ported analytic**, supplied Terms. Pfp triangle support (PR #1276) cited, not duplicated. |
 | Darkening (234–246, 140) | **Built piece 6** `Darkening.lean` comparison-class residue, Cogops-local; fixtures **owned** by InstitutionalCorrectionModel/ObserverCompletion (R6 PENDING port decision Jeremy's), decodability/width owned InstitutionRecovery/FiberWidth; 236 independence + 234 minimality + 240 numeric bills residue; 245/246 not ported as bounds. Historical/causal thesis not established. |
 | 120–150 companions, 190–220, 247, unnumbered | Statement-level rows now; placement per row (mostly joins/extends/not-ported); subdir depth owed. |
 | Empirical/institutional | **Not ported** as formal claims; synthetic-fixture status retained. |
 
 ## Ordered queue (next pieces)
 
-1. **LP/Bell residue**: recompute certificates exact before citing.
-2. **Carrier/transport + 080 residue**: alignment Term, candidates
+1. **Carrier/transport + 080 residue**: alignment Term, candidates
    proved/refuted with minimal counterexamples first.
-3. **Depth repair**: subdirs/sources/receipts for partial rows
+2. **Depth repair**: subdirs/sources/receipts for partial rows
    (120–150, 160–220, 247 applied papers, unnumbered audit dirs);
    `LggrVIII`/`TeachingInterface` statements; criterion-order
    placement (ANA-005); writer-communication 227/232 residue.
-4. **Promotion pass** (Jeremy's call): move settled files beside
+3. **Promotion pass** (Jeremy's call): move settled files beside
    owners, replace restatements with imports. Separate change.

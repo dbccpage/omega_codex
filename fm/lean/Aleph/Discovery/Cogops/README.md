@@ -1,4 +1,4 @@
-# Discovery/Cogops — pieces 1–6 + review remediations
+# Discovery/Cogops — pieces 1–7 + review remediations
 
 Piece-by-piece expansion of `fm/lean/Aleph/Discovery/` from
 `atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/`, staged entirely
@@ -30,10 +30,10 @@ Nothing here identifies with a canonical two-rule calculus or an
 S^n promotion. Standalone restatements stay fenced Discovery-local
 pending statement-level diff against owners and Jeremy's review.
 
-## What pieces 1–6 deliver
+## What pieces 1–7 deliver
 
-- `CLAIM_LEDGER.tsv` — 150 rows, all 58 dirs + 9 top files + 6 built
-  slices (COG-145–150; COG-150 darkening comparison classes). Relationship and verification are separate columns;
+- `CLAIM_LEDGER.tsv` — 151 rows, all 58 dirs + 9 top files + 7 built
+  slices (COG-145–151; COG-151 LP/Bell residue). Relationship and verification are separate columns;
   compound rows carry `kernel_checked_component` /
   `finite_exhaustive_component` / `supplied_component` /
   `open_component` fields (COG-R2-05) and mixed verification
@@ -101,8 +101,9 @@ pending statement-level diff against owners and Jeremy's review.
   15 witness, 1 sanity); `controls_stopping_disclosure.py`
   22,068 checks (22,042 finite-exhaustive, 25 witness, 1 sanity).
   `controls_darkening.py` 2,802 checks (2,781 finite-exhaustive,
-  19 witness, 2 sanity).
-  Total 238,023 exact checks, 160 theorems.
+  19 witness, 2 sanity); `controls_lp_bell.py` 99,891 checks
+  (99,836 finite-exhaustive, 50 witness, 5 sanity).
+  Total 337,914 exact checks, 202 theorems.
 - `Darkening.lean` — piece 6: darkening comparison classes
   (234–246 + institutional_darkening). Owner recovery found
   234–244 owned (InstitutionalCorrectionModel fixtures,
@@ -119,6 +120,28 @@ pending statement-level diff against owners and Jeremy's review.
   4.33.0 (11 axiom-free, 1 propext, 3 propext+Quot, 12 Classical
   trio via Classical count, disclosed). 245/246 counts remain
   supplied/not-ported as evaluator/prevalence claims.
+- `LpBell.lean` — piece 7: LP/Bell recompute. Owner recovery
+  (main `49e1c47d`) found most finite values already owned in
+  fm/lean (ContextualFractionCertificates five defect fixtures +
+  CF packing/5×5/3×3, ChshRepairFloor repair floor/isotropic line,
+  CfNegativeMassFixtures p*/Q_{5/8}, DecoderMinimax 112/143,
+  RationalRepairMinima annulus 9) — cited, not rebuilt. Residue
+  built: Rat weak duality + certificate optimality, equality-form
+  Farkas/ray soundness (+ base-point-essential counterexample),
+  Bool certificate checker soundness/refusal, normalization
+  bridges d(e) unhalved vs R_π halved (uniform CHSH R=d/8:
+  PR 2↔1/4, near 4/5↔1/10, boundary 1/25000000↔1/200000000),
+  isotropic R/N arithmetic, signed negative-mass identity,
+  full-support 17/40 table, finite TV transfer. Deterministic
+  PR win count is 1 or 3 (always-3 refuted, kernel + controls).
+  42 theorems, Init-only, Lean 4.35.0 + 4.33.0 (1 axiom-free,
+  41 standard Classical trio via grind/Rat, disclosed). Kernel
+  `decide` on Rat sums is blocked by normalization on both
+  toolchains; concrete certificates discharge by `grind`
+  hypotheses + exact Python checker. Strong duality/attainment,
+  integral local model, Tsirelson/POVM, quantum realizability/
+  unboundedness, real-parameter lines, censuses (656/55/60,
+  +75/256, 78 certs) stay supplied analytic Terms.
 - `PLACEMENT_MAP.md`, `VERIFICATION.md` — placement, queue, receipt
   incl. review remediation item-by-item and CI inheritance evidence.
 
@@ -141,6 +164,9 @@ python3 controls_stopping_disclosure.py
 elan run leanprover/lean4:v4.35.0 lean Darkening.lean
 elan run leanprover/lean4:v4.33.0 lean Darkening.lean
 python3 controls_darkening.py
+elan run leanprover/lean4:v4.35.0 lean LpBell.lean
+elan run leanprover/lean4:v4.33.0 lean LpBell.lean
+python3 controls_lp_bell.py
 ```
 
 ## Fences (read before citing)
@@ -173,6 +199,6 @@ python3 controls_darkening.py
 
 ## Queue summary
 
-Next: LP/Bell recompute; carrier/transport; depth repair incl.
+Next: carrier/transport; depth repair incl.
 `TeachingInterface`; promotion pass (Jeremy's call). Full order
 in `PLACEMENT_MAP.md`.

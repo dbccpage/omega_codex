@@ -1,11 +1,11 @@
-# Claim ledger — how to read it (pieces 1–6)
+# Claim ledger — how to read it (pieces 1–7)
 
-`CLAIM_LEDGER.tsv` (150 rows) accounts for every entry in
+`CLAIM_LEDGER.tsv` (151 rows) accounts for every entry in
 `ANA-006-COGOPS/` at base `cf80c893`: 50 numbered dirs, 8 unnumbered
-dirs, 9 top-level files (67 sources), plus 6 built-slice rows
+dirs, 9 top-level files (67 sources), plus 7 built-slice rows
 (COG-145 priced refinement, COG-146 operational classification,
 COG-147 handoff/retention, COG-148 warrant/mandate,
-COG-149 stopping/disclosure, COG-150 darkening).
+COG-149 stopping/disclosure, COG-150 darkening, COG-151 LP/Bell).
 Columns: id, source path, inventory depth, claim, class,
 **proposed Aleph relationship**, **verification status** (separate
 field), evidence class, owner-or-residue, notes/fences, plus
@@ -15,7 +15,7 @@ component fields `kernel_checked_component`,
 (COG-039/104/105/109/111/112/115/132) carry mixed verification
 status with each component classified separately; no compound
 inherits the strongest component. Built-slice rows
-COG-145–150 are atomic. TSV validator: 150 rows, 14 columns,
+COG-145–151 are atomic. TSV validator: 151 rows, 14 columns,
 0 malformed.
 
 ## Inventory depth (per row, honest)
@@ -41,19 +41,20 @@ other upgrades add exact values/scope without contradicting piece 1.
 Superseded headline text is not retained verbatim — correction
 notes state what changed.
 
-## Counts (piece 6)
+## Counts (piece 7)
 
-By relationship: discovery-local 41, joins-owner 24,
-owned-duplicate 19, extends-owner 25, index-only 13,
-not-ported-institutional 12, not-ported-analytic-term 7,
+By relationship: discovery-local 35, joins-owner 28,
+owned-duplicate 19, extends-owner 29, index-only 13,
+not-ported-institutional 12, not-ported-analytic-term 6,
 unverified-lead 4, not-ported-empirical 4, refuted-framing 1.
-(Piece 6: 234–244 owned at fixture level — InstitutionalCorrection-
-Model/ObserverCompletion/InstitutionRecovery/FiberWidth; 236
-owned-duplicate → extends-owner residue built; comparison-class
-components split on COG-117–124/128/129/140.)
+(Piece 7: LP/Bell finite optima owned in fm/lean —
+ContextualFractionCertificates/ChshRepairFloor/
+CfNegativeMassFixtures/DecoderMinimax — stale supplied labels
+split into owned-finite vs supplied-analytic components on
+COG-012/020/024–028/034/035/047–055/097.)
 
-By verification: supplied-manuscript 115, mixed component rows 27,
-kernel-checked/recomputed built rows 7 (COG-133/145–150),
+By verification: supplied-manuscript 99, mixed component rows 43,
+kernel-checked/recomputed built rows 8 (COG-133/145–151),
 unchecked-unfetched 1.
 Checking arithmetic around a supplied value was not treated as
 recomputing it; manuscript estates were not rerun.
@@ -111,3 +112,11 @@ recomputing it; manuscript estates were not rerun.
    different value — silence carries information the average
    erases. Ski correspondence is additive-regret equality on
    restricted seasons, not a competitive ratio.
+
+10. **LP/Bell values were owned, units were the hazard**
+    (piece 7): 020 d(e) is raw unhalved L1, 040 R_π halved
+    π-weighted (uniform CHSH R=d/8), avg-TV is a third unit.
+    Finite optima live in fm/lean owners; residue is bridges +
+    Rat certificate soundness. Deterministic PR win count is
+    1 or 3, not always 3. Analytic halves (strong duality,
+    integral, Tsirelson, quantum, censuses) remain supplied.

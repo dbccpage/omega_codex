@@ -1,10 +1,53 @@
-# Verification receipt — pieces 1–6 + review remediations
+# Verification receipt — pieces 1–7 + review remediations
 
 Base: `main` `cf80c893245e0de65906f4d519d406d766444569`
 (re-verified at remediation; reviewed head
 `218585ba6fe1259becd8275456cc7a305178956e`, branch unmoved
 before push). Additive under `fm/lean/Aleph/Discovery/Cogops/`
 only. AuthorityEffect: None.
+
+## Piece 7 (LP/Bell recompute)
+
+Owner recovery at main `49e1c47d` (OWNER_RECOVERY.md piece 7):
+finite optima already owned in fm/lean, cited not rebuilt.
+Residue `LpBell.lean`: 42 theorems, Init-only Rat, no Mathlib /
+sorry / admit. Compile PASS exit 0 no warnings, Lean 4.35.0 and
+repo-pinned 4.33.0; `#print axioms` all 42, identical output both
+toolchains: 1 axiom-free (`pr_win_count_odd`), 41 standard
+[propext, Classical.choice, Quot.sound] via grind/Rat, disclosed.
+Kernel `decide` on Rat sums/equalities fails both toolchains
+(normalization wf-recursion does not reduce; checked piece 7), so
+concrete certificates discharge by `grind` hypotheses and the
+exact Python checker; Bool checker soundness is generic.
+
+Refuted en route: deterministic PR win count is 1 or 3, not
+always 3 (a=(0,0), b=(1,0) wins once) — kernel + controls
+distribution {1:8, 3:8}.
+
+Controls `controls_lp_bell.py`: 99,891 checks (99,836
+finite-exhaustive, 50 witness, 5 sanity) PASS, Python 3.12.3,
+Fraction only. Exact two-phase Bland simplex + vertex enumeration
++ independent certificate/Farkas/ray checker (separate code
+path); mutations rejected (perturbed x/y, suboptimal, zero/
+negative/scaled dual, bogus/sign-flipped Farkas, zero ray,
+ray without base, L=2 TV, perturbed PR cell); budget exhaustion
+= refusal control; 100 seeded random LPs vertex-vs-simplex
+agreement, all certificate-verified (28 optimal / 39 infeasible /
+33 unbounded). Fixtures from manuscript definitions: classical
+d=0, PR d=2/R=1/4, full-support d=4/5/R=1/10/S=14/5, boundary
+d=1/25000000/R=1/200000000, triangle d=2, isotropic grid,
+p*/5×5/3×3/cycle/envelope arithmetic, TV grid, minimax 112/143,
+short-ray grid. Totals: 202 theorems, 337,914 controls, ledger
+151 rows (supplied-manuscript 115→99, mixed 27→43, built 8).
+
+Fences: owner statements recovered at main, not recompiled here;
+manuscript estates not rerun (vendored Mathlib LFS absent);
+strong duality/attainment, integral model, Tsirelson/POVM,
+quantum realizability/unboundedness, real-parameter lines,
+censuses supplied. Canonical estate build not established
+(Cogops not in Aleph.lean/lakefile). PR base cf80c893, main moved
+(~49e1c47d), mergeable_state unstable = CI failing, not conflict;
+paths disjoint from merged sibling work. No merge/rebase.
 
 ## Piece 6 (darkening comparison classes 234–246)
 

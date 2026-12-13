@@ -272,3 +272,51 @@ manuscript only; 245/246 manuscript-only not-ported. Staged
 parity witness/carrier erasure already abstract 241/237;
 `profile_counting_bound` vs FiberWidth counting — one citation,
 no third counting lemma added.
+
+## Piece 7 addendum (LP/Bell, at main 49e1c47d)
+
+Statement-level search (serialized, no genuine 429; absence bounded
+by query list + first-30 inspection — Bell 1298 / CHSH 568 hits not
+enumerated). Headline: most finite LP/Bell values were already
+owned in fm/lean in core-only scaled-integer form; the ledger's
+"supplied / no Aleph owner recovered" labels were stale. Owners:
+
+- `Math/WitnessedDifference/ContextualFractionCertificates.lean` —
+  `l1_weak_duality`, `l1_optimum_of_certificate`, all five 020
+  defect fixtures (classical 0, PR 2, near 4/5, boundary
+  1/25000000, triangle 2), `packing_from_signed` (primal form of
+  CF ≤ (m−1)N), p*/Q_{5/8} separation + ranking reversal, complete
+  5×5 (698/925, 167/925), 3×3 chained line CF=3v−2=4N at rational
+  v. Fences in file: no strong duality, no real optimality, no
+  real-parameter lines.
+- `Math/WitnessedDifference/ChshRepairFloor.lean` — local bound,
+  repair floor |S|−2 ≤ 8·TV, signed negativity floor, finite
+  stochastic-local iff (finite half of BELL-01, not integral),
+  isotropic line at rational v.
+- `CfNegativeMassFixtures.lean` — packing/N_min certificate optima.
+- `Aleph/1.2.0.0.20.EmpiricalRepair.weak_duality` — Int weak
+  duality. `Math/Optimization/.../Farkas.alternative` — general
+  Farkas alternative, Mathlib, inequality form (020 Thm 1c is
+  equality-form soundness; conversion stated in neither).
+  `LpWeakDuality_legacy` does not elaborate — lead, not owner.
+  No simplex solver owner: 020 Thm 1a/1b supplied.
+- Minimax ×3: `FiberMinimax.attained_minimax`,
+  `DecoderMinimax.decoder_minimax` + `legacy_same_fixture`
+  (112/143), `FibreRadius.finite_fibre_minimax`.
+  `RationalRepairMinima.annulus_rational_minimum` cost 9.
+  `ObserverCompletion` marginals (241). `EmpiricalModel`
+  deterministic CHSH ≤2, PR 4.
+- Pfp PR #1276 Gluing/FiniteObstruction: 3-cycle support
+  obstruction + cochain weak duality, LP distance Γ a priced
+  Term — shape-level overlap only; cite, do not rebuild triangle.
+  MUSE-004: priced-Term discipline only.
+
+Residue built in `LpBell.lean`: Rat equality-form weak duality /
+certificate optimality / Farkas / ray soundness, Bool checker,
+d(e)↔R_π normalization bridges, isotropic R/N arithmetic,
+negative-mass identity, full-support table, finite TV transfer.
+Analytic-supplied: real strong duality/attainment, integral local
+model, Tsirelson/POVM/density, state contraction, tangent cone,
+Euclidean projection, quantum realizability/unboundedness,
+real-parameter CF/N lines, censuses (656/55/60, +75/256, 78
+certificates, 10 LFS archives absent).
