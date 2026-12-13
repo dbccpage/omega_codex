@@ -142,6 +142,16 @@ import Aleph.Discovery.ObservationalAdequacy
 import Aleph.Discovery.PartitionAppendObstruction
 import Aleph.Discovery.FiberDescent
 import Aleph.Discovery.FiberWidth
+import Aleph.Discovery.Pfp.ProposalFidelityCore
+import Aleph.Discovery.Pfp.ReentryScopeFuel
+import Aleph.Discovery.Pfp.FutureFaithfulCompression
+import Aleph.Discovery.Pfp.Gluing
+import Aleph.Discovery.Pfp.DetectorCustody
+import Aleph.Discovery.Pfp.AuthorityFirewall
+import Aleph.Discovery.Pfp.FiniteObstruction
+import Aleph.Discovery.Pfp.Diagnostics
+import Aleph.Discovery.Pfp.OperadicInterface
+import Aleph.Discovery.Pfp.ChannelsFrontier
 import Aleph.Discovery.Cogops.RefineOrCreate
 import Aleph.Discovery.Cogops.PricedRefinement
 import Aleph.Discovery.Cogops.HandoffRetention

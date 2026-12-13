@@ -5,7 +5,7 @@
 Merged current main `6205e723` into branch (clean merge commit,
 no force/rebase-rewrite; head before wiring `d700a063`). Wired
 the 8 Cogops modules into `fm/lean/Aleph.lean` import lines
-145–152, after FiberWidth; no lakefile change (Aleph lib
+155–162, after FiberWidth; no lakefile change (Aleph lib
 `roots=["Aleph"]`); modules stay in the Discovery/Cogops annex,
 no relocation. Counting consolidation: Handoff alias
 `profile_counting_bound` retired, callers use single owner
@@ -71,7 +71,7 @@ pending statement-level diff against owners and Jeremy's review.
 ## What pieces 1–9 deliver
 
 - `CLAIM_LEDGER.tsv` — 152 rows, all 58 dirs + 9 top files + 8 built
-  slices (COG-145–152; COG-152 carrier/transport residue). Relationship and verification are separate columns;
+  slices (COG-155–162; COG-152 carrier/transport residue). Relationship and verification are separate columns;
   compound rows carry `kernel_checked_component` /
   `finite_exhaustive_component` / `supplied_component` /
   `open_component` fields (COG-R2-05) and mixed verification

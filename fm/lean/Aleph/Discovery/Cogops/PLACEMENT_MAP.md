@@ -52,7 +52,7 @@ Promotion pass done 2026-12-13 (Jeremy-authorized); merge
 remains Jeremy's call. Checklist disposition:
 1. DONE merge-main: current main 6205e723 merged clean
    (d700a063), no force/rebase-rewrite.
-2. DONE wiring: 8 Cogops imports Aleph.lean lines 145-152;
+2. DONE wiring: 8 Cogops imports Aleph.lean lines 155-162;
    no lakefile change (roots=["Aleph"]); isolated lake build +
    joint/co-import PASS both toolchains; aggregate
    `lake build Aleph` + full-tree import-boundary NOT run

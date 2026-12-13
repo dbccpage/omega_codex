@@ -6,7 +6,7 @@ Merge-main: main 6205e723 merged into branch clean
 (update_pull_request_branch, expected head 785d2710 pinned;
 new head d700a063, base 6205e723, diff vs main 22 Cogops files
 +9,565 before wiring). Wiring: fm/lean/Aleph.lean +8 import
-lines 145-152 after FiberWidth (branch blob pre-edit identical
+lines 155-162 after FiberWidth (branch blob pre-edit identical
 to main 9e68f2b3); no lakefile change. Consolidation: Handoff
 profile_counting_bound alias deleted (34 thms), callers
 qualified to Priced owner; RefineOrCreate Obstructed/Factors

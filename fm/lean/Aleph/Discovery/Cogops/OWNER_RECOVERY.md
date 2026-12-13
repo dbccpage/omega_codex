@@ -172,7 +172,7 @@ G4 owners (digests fetched piece 2; no refetch needed):
   span/rank) and capacity (product exchange) are different
   counting arguments, mapped in PLACEMENT_MAP.
 - Integration (promotion pass): main 6205e723 merged;
-  `Aleph.lean` imports 8 Cogops modules lines 145-152, no
+  `Aleph.lean` imports 8 Cogops modules lines 155-162, no
   lakefile change; isolated lake + joint/co-import PASS both
   toolchains; aggregate lake build Aleph + full-tree
   import-boundary not run (no checkout; CI unreadable 403).
