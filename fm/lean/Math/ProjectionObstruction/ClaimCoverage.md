@@ -146,7 +146,7 @@ for `existsUnique_directed_orbit_weights`, `orbit_tally_faithful_of_positive`,
 | V6914-CENTER | Written | The general extension-purity ceiling and marginal-distance inequality still need a Lean proof. The paper includes a finite attainment fixture. |
 | V6924-SCALED-CLIFFORD-LGGR | Written and numerical | Observation order and noisy equal-star minimax. The stochastic simulation runs remain finite evidence records. |
 | V6925-COSINE-TAYLOR-WINDOW, V6925-CUT-ENTROPY | Written and exact replay | The continuous error bound, its crossing, and the cut-entropy coefficients use rational certificates in the paper package. |
-| V6926-SIGNED-CYCLE-ONSET | Partial | `agreementBelowShortestChangedCycle` checks a supplied decomposition. Math's `ising_expansion` and `ising_partition_bond_sum` expand classical Gibbs factors. The phase contraction, cut-graph parity argument, existence of a decomposition and the analytic coefficient require separate proofs. [SignedCutProducts][signs] · [Classical bond expansion][bondexpansion] |
+| V6926-SIGNED-CYCLE-ONSET | Partial | Lean derives a graphic-circuit partition from even degrees, compares the surviving moment numerators, and checks the square phase moments and formal coefficient gap. The general real purity identification remains open. [Signed-cut derivation](#v6926-signed-cycle-onset) |
 | V6926-EXACT-RING-CONTROLS | Lean at the square and hexagon endpoint, partial for the full time law | `square_endpoint` and `hexagon_endpoint` verify the required phase divisibility and compute the Gaussian integer reduced-matrix contractions, including the vertex switches. The endpoint gaps equal the rational prefactors. The all-time identity on arbitrary alternating even rings remains written. [IsingRingPurity][ringpurity] · [AlternatingRing][ring] · [Mathlib bridge][mathbridge] |
 | PO-000, P001-G1, P001-L1, P001-D1, P001-R1, P001-DP1, P001-S1 | Terms | Packaging label and aliases for C1, C2, D1–D5, E4, E5 and C3 respectively. [PO-000 ledger][po] |
 | R1 | Partial | `duhamel_observable_bound` is a discrete sum bound. Continuous locality weights and control of the integrated residual remain written. [CAQD Duhamel][duhamel] |
@@ -181,6 +181,102 @@ for `existsUnique_directed_orbit_weights`, `orbit_tally_faithful_of_positive`,
 | GS-000 | Terms | Paper identifier used for packaging. |
 | §3.1 and Remark 3.2 | Partial | `weighted_coarea` proves the natural-valued threshold sum with natural weights and counting multiplicity. The existing `finite_coarea` extracts an unweighted real-potential cut with small boundary-to-cardinality ratio. The real layer-cake identity, constrained binary-minimizer conclusion, graph-flow duality and coordinatewise real corollary remain separate. [WeightedDiscreteCoarea][coarea] · [FiniteCoarea][realcoarea] |
 | §§3.2–3.6 additional interpretations | Terms and written results | Finite counting-measure $L^1$ identification, Kakutani analogy, max-flow/min-cut background and the $SO(k)$ route carry the paper's distinct analytic or imported premises. |
+
+### Descent and observer completion crosswalk
+
+These statements use the discovery sources at
+[a2c2f1b4](https://github.com/dbccpage/omega_codex/tree/a2c2f1b4a79d8e17366a97be9cce8bcc37ae1ebd/fm/lean/Aleph/Discovery)
+and the canonical LLR implementation at
+[aa129acd](https://github.com/dbccpage/omega_codex/tree/aa129acdffe5ef221a889f12daa186d6a3e129ab/fm/lean/Aleph).
+The two campaigns share the obstruction and factorization owners in Aleph.
+`quotientStep` uses `InstitutionalReasoning.Image`, and
+`word_behavior_iff` identifies that campaign's behavioral equivalence with
+`Wd2.RInfinity` on evaluation by finite words of admitted updates.
+
+| Paper surface | Checked declaration | Remaining bridge |
+| --- | --- | --- |
+| §2.1–2.2, retraction and projected composition | `adequate_iff_quotient`, `quotientStep_unique`, `projected_commutes` and `projected_comp`. The latter needs adequacy only for the outer transition. `representative_counterexample` gives composition at every depth on the diagonal section and a one-step fiber obstruction. [TransformationDescent][transformationdescent] · [ProjectedEvolution][evolution] | Instantiate the supplied maps by density states, partial traces, the product section and a Hamiltonian semigroup. |
+| §3.1–3.4, affine criterion and residuals | `nonconstant_fderiv_obstructs_affine_on_open` and `tangent_projection_of_left_inverse` are analytic checks on their stated carriers. `projected_comp` proves the algebraic composition implication. [LocalDifferentiableRetraction][localretraction] · [TransformationDescent][transformationdescent] | Identify the kernel and image of the derivative of the product retraction on the physical carrier and connect the tangent and normal components to the finite-time defects. |
+| §7.5, phase-fiber readouts | `O_blocks_factors` is the general inference from a witnessed collision. `phase_average_dephases` computes a finite Gaussian-integer group average under its phase hypotheses. [Aleph obstruction][obstructionroot] · [ShadowPhaseBlindDescent][phaseblind] | Realize equal-population complex states with the required differing readouts. Prove the full phase interval and its minimax radius on the paper's phase host. |
+| §7.6, Theorem 7.8 and invariant observer completion | `behavioralEquiv_coarsest` gives the coarsest stable refinement. `stabilized_eq_behavioralEquiv` and `finite_stabilization_bound` instantiate this for deterministic iterates on `Fin m`. The bound is `m - c₀` for `c₀` initial report classes. [TransformationDescent][transformationdescent] · [ObservationalAdequacy][observationaladequacy] | Set `V₀ = spanℝ {I, A₁, …, Aₘ}` and use the real-linear Heisenberg generator to form `Vₙ₊₁ = Vₙ + L* Vₙ`. Supply finite-dimensional rank growth, trace duality, the annihilator and the trace-norm/operator-norm minimax identity on actual density states. Class count and dimension are different ranks. |
+| §7.10, protected histories and Bell extensions | `joint_least` gives the common refinement property. [Aleph refinement][refine] | Supply the operational history and positive Bell extension terms from the companion papers. |
+| Appendix A, two-site floor | `hamiltonian_trace_defect_lower_bound` derives a bound on the supplied operator model. [ShortTimeJets][jets] | Supply the physical partial traces, incident coupling bounds, correlation jet and trace-norm Taylor remainder for $D_e(t) \ge \nu_e t-24g^2t^2$. |
+
+`bounded_rank_stabilizes` uses a decidable stable-stage predicate and a
+bounded natural rank that strictly increases at every nonstable step.
+`stable_iterate_least` uses reflexivity, transitivity, inflation and
+monotonicity for the universal property. For the join update
+`S ↦ S ⊔ F(S)`, inflation follows from the join upper-bound law and
+monotonicity follows from the monotonicity of the join and of `F`.
+Use an appropriate rank or a separate ascending-chain argument for each
+algebraic observation closure. The successor chain on `Nat` has no
+stationary step. The three-point counterexample records why inflation
+alone can select a larger fixed point. [TransformationDescent][transformationdescent]
+
+For the partition report, `append_observations_eq_iff` recovers the literal
+at any position by appending it and testing equality against the new last
+position's label. Consequently, `adequate_partition_refinement_injective`
+forces literal retention if the representation preserves the base partition
+and admits every singleton append. This is an injectivity theorem. It has
+no storage or token cost parameter. `combineChecked_spec` checks full
+canonicality, including dictionary uniqueness and numbering. Its named
+controls reject duplicate entries, out-of-range indices and noncanonical
+numbering and accept a valid overlap. `OccurrenceSelection.select_comp`
+uses typed indices and composes independently of append. [Partition append][partitionappend] · [Typed selection][typedselection]
+
+### V6926-SIGNED-CYCLE-ONSET
+
+**Statement** — Signs squaring to one have the same product on a tuple and
+on its odd-multiplicity support. An odd vertex multiplicity gives zero.
+Every distinct even-degree support partitions into graphic circuits,
+represented as minimal nonempty even supports. Agreement on circuits
+up to a given order gives equality of the summed moment numerators at
+that order.
+
+**Holds On (Terms)** — Natural edge and vertex indices, supplied endpoint
+maps, integer magnitudes and the independent local spin difference law
+with multiplicities `1, 2, 1` at `−2, 0, 2`. The supplied vertex list
+covers each endpoint of every tuple. Each tuple has length bounded by
+the compared order. The square phase check uses two two-bit strings for
+each side, unit magnitudes and two signings.
+
+**Discharges / Extends** — `evenDegrees_partition` constructs the
+partition used by `expandedMomentNumerator_eq_of_circuit_agreement`.
+For the square, `phaseMoments_match` compares the two-copy rectangle
+phase moments with the ordered-edge calculation through order four.
+`quarterTurnPhase_matches_contraction` checks the same rectangles
+against the reduced-state contraction at $\pi/8$. The formal rational
+cosine coefficient agrees below order four and differs by 32 at
+order four. [Cycle partition][cyclepartition] · [Square phases][squarephase]
+
+**Counterexamples / Excluded Scope**
+
+countermodel: The all-positive square and the square with one sign flipped
+have equal quadratic moments and a fourth-moment difference of 768.
+
+obstructs: A decoder from the quadratic report to the quartic demand would
+give the same fourth moment for both signings.
+
+The general proof still needs the Lean equivalence between graphic-circuit
+supports and vertex-simple cycles of the paper's simple graph, the
+arbitrary-cut complex phase contraction, the general spin expectation
+identity, and the passage to real Taylor coefficients. The first changed
+order formula and its noncancellation claim depend on those steps.
+
+**Lean / Rust / Receipt Pointers** — `#print axioms` records
+`propext`, `Classical.choice` and `Quot.sound` for the partition and
+its assembled moment theorem. The square phase comparisons use `propext`.
+The formal rational coefficient adds `Classical.choice` and `Quot.sound`.
+AuthorityEffect: None. [Moment parity][momentparity] · [Cycle partition][cyclepartition] · [Square phases][squarephase]
+
+[obstructionroot]: ../../Aleph/0.0.0.0.3.Obstruction.lean
+[phaseblind]: ../../Aleph/1.1.0.0.161.ShadowPhaseBlindDescent.lean
+[transformationdescent]: ../../Aleph/Discovery/TransformationDescent.lean
+[observationaladequacy]: ../../Aleph/Discovery/ObservationalAdequacy.lean
+[partitionappend]: ../../Aleph/Discovery/PartitionAppendObstruction.lean
+[typedselection]: ../../Aleph/0.8.1.0.6.OccurrenceSelection.lean
+[cyclepartition]: ../../Aleph/0.4.2.3.2.SignedCutCyclePartition.lean
+[squarephase]: ../../Aleph/0.4.2.3.3.SignedCutSquarePhase.lean
 
 [po]: ../../../../atlas/papers/003_projection_obstruction/010_projection_obstruction/projection_obstruction_claim_ledger.md
 [pomanuscript]: ../../../../atlas/papers/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md#710-related-foundational-frameworks-protected-histories-and-bell-extensions
@@ -233,3 +329,6 @@ for `existsUnique_directed_orbit_weights`, `orbit_tally_faithful_of_positive`,
 [jordandeposit]: ../../../../atlas/papers/003_projection_obstruction/010_projection_obstruction/lean4/Po000JordanLie.lean
 [tracedeposit]: ../../../../atlas/papers/003_projection_obstruction/010_projection_obstruction/lean4/Po000JordanTrace.lean
 [boundsdeposit]: ../../../../atlas/papers/003_projection_obstruction/010_projection_obstruction/lean4/ProjectionBounds.lean
+
+[paper]: ../../../../atlas/papers/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md#661-shortest-cycle-that-changes-sign
+[momentparity]: ../../Aleph/0.4.2.3.1.SignedCutMomentParity.lean

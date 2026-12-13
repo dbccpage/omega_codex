@@ -35,6 +35,15 @@ abbrev Report (X : Type u) (R : Type v) := Admission X R
 /-- One required answer for each case. -/
 abbrev Demand (X : Type u) (Q : Type w) := X → Q
 
+def SameByReport {X : Type u} {R : Type v} {A : Type w}
+    (report : Report X R) (judge : A → R → R → Prop) (criterion : A) (a b : X) : Prop :=
+  Relation.SameAt (fun x y => (report x, report y))
+    (fun k pair => judge k pair.1 pair.2) criterion a b
+
+theorem sameByReport_eq {X : Type u} {R : Type v} (report : Report X R) (a b : X) :
+    SameByReport report (fun _ x y => x = y) () a b ↔ report a = report b := by
+  simp [SameByReport, Relation.SameAt]
+
 /-- Two supplied cases. The mark presentation does not contain this distinction. -/
 inductive Occasion where
   | alpha
@@ -77,3 +86,4 @@ theorem constant_demand_decodes {H : Type u} {R : Type v} {A : Type w} (report :
 #print axioms constant_demand_decodes
 
 end Aleph.Report
+

@@ -1,0 +1,6 @@
+{
+  "bounds": {"word": [0], "dict": []},
+  "distinct": {"word": [0, 1], "dict": [0, 0]},
+  "coverage": {"word": [], "dict": [0]},
+  "order": {"word": [1, 0], "dict": [0, 1]}
+}

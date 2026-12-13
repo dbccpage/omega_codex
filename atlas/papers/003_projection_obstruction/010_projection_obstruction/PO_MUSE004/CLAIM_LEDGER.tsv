@@ -1,0 +1,16 @@
+id	claim	class	verification_status
+PO4-01	Dec 11 campaign snapshot: PR1264 merged at head 54b1b9e8; 1265/1266 open	—	VERIFIED at campaign snapshot
+PO4-02	PO v6.9.26 lacks Aleph-style report/demand factorization and a nonattainment theorem	—	VERIFIED (recovered text)
+PO4-03	Coulomb Thm1.1/Prop6.1 nonattainment+approximation	shared-mechanism	SUPPLIED (manuscript recovered, proof unverified)
+PO4-04	Monge = a.s. factorization iff Dirac conditional	conditional-bridge	CONDITIONAL (disintegration Term)
+PO4-05	O neither sufficient nor necessary for Monge obstruction	—	VERIFIED finite counterexamples
+PO4-06	P_n schema ∀n Attainable ∧ ¬Attainable(∧P_n)	conditional-bridge	KERNEL-CHECKED conditional on analytic hyps
+PO4-07	Finite conditional-variance identity, Dirac criterion	—	EXACT 104/104 (54 arithmetic, 33 construction, 17 exhaustive)
+PO4-08	Coboundary expanders Thm1.1 F2 bounded-degree	conditional-bridge	SUPPLIED
+PO4-09	h>0 ⟺ uniform quotient observability scaling	conditional-bridge	KERNEL-CHECKED abstract; compactness Term owed
+PO4-10	Direct-sum K=1 dim H1=N; geometric adapter absent	analogy (expansion)	EXACT controls N=1..4
+PO4-11	Coefficient change breaks h (RP2 Q2/F2 0)	—	VERIFIED exact control
+PO4-12	Hyperinvariant ⟺ Factors∀A∈C(T) under Terms	conditional-bridge	KERNEL-CHECKED conditional; bare form refuted
+PO4-13	Least Nat index for a nonempty predicate; feasibility at e_D = ε requires attainment	conditional-bridge	KERNEL-CHECKED least index; analytic boundary example
+PO4-14	Schmidt tail identity	conditional-bridge	SUPPLIED (Eckart–Young), finite controls exact
+PO4-15	289 directed criteria; 365 gauge; 278 ≠ ¬Factors	shared-mechanism	VERIFIED finite models
