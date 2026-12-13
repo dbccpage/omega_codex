@@ -429,7 +429,7 @@ fenced; Fock counts and caps stay supplied.
 Ledger: 679 rows (no split; compounds bound PARTIAL with fences
 in notes), canonical IDs unique, validator PASS + `--self-test`
 PASS.  Relationship: CONDITIONAL 477, EXTERNAL 62, NOT_PORTED
-58, OPEN 41, COUNTEREXAMPLE 33, EXACT 7, GENERALIZATION 1.
+59, OPEN 40, COUNTEREXAMPLE 33, EXACT 7, GENERALIZATION 1.
 Formalization: kernel-checked 131 (EXACT 30 / SPECIALIZATION
 11 / PARTIAL 90), owned-external 12, none 536; 34 rows newly
 kernel-checked.  Corrections: non002 C5 OPEN→COUNTEREXAMPLE
@@ -476,3 +476,17 @@ thermal/Fock claims, general graph signed-gauge sufficiency,
 DetectorAdequacy (PL-014-2), storage/width bounds from Φ,
 authority of any certificate.  Promotion/merge/retirement
 are Jeremy's calls.
+
+Piece-7 inventory reconciliation (child inventories read after
+first push): locator repairs L1C-TG line:22, OBL-1 line:96,
+OBL-1a-opt line:98, non009 C12 line:46, C14 line:48; non009
+C14 OPEN→NOT_PORTED (withdrawn implementation registry).
+non003 C10 / non009 C10a keep COUNTEREXAMPLE as negative-
+boundary claims (proven non-implication / non-derivability),
+reviewed not silent. Compound rows remain bound PARTIAL with
+fences rather than split — explicit fence, split owed if
+review requires. Sign conventions differ across sources
+(r=ω+d₀f vs ω−d₀s); module uses report−potential throughout.
+Section defect I(s)=‖d₀s‖₁ (non002 Thm 2.1) is not Φ and is
+not formalized as obstruction. Non009 worked Γ=0 requires a
+declared d₁ annihilating ω₁; module binds Φ=1 only.

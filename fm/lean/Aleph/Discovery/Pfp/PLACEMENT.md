@@ -10,8 +10,8 @@ here from the ledger itself, piece 3.)
 
 ## Counts
 
-Relationship: CONDITIONAL 477, EXTERNAL 62, NOT_PORTED 58,
-OPEN 41, COUNTEREXAMPLE 33, EXACT 7, GENERALIZATION 1.
+Relationship: CONDITIONAL 477, EXTERNAL 62, NOT_PORTED 59,
+OPEN 40, COUNTEREXAMPLE 33, EXACT 7, GENERALIZATION 1.
 Formalization: kernel-checked 131 rows (EXACT 30,
 SPECIALIZATION 11, PARTIAL 90), owned-external 12 (EXACT 7,
 PARTIAL 5), none 536. (Piece 7: 34 rows newly kernel-checked;
