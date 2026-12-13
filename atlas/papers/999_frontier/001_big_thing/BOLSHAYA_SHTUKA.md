@@ -204,7 +204,7 @@ entry "—" means *genuinely absent*, stated, not omitted.
 | 1 | Record, refuse, re-ask | None claimed; admission is primitive | Report type + admission record |
 | 2 | Identity on reports; pairing | Countermodel: `R` a singleton — no `C` distinguishes anything (`FINITE`, trivial) | Adjoin `C` with stated domain/codomain |
 | 3 | Boolean combination if admitted | `C` alone does not determine `S`: same `C`, two sameness verdicts (countermodel, §5) | Adjoin `S` as predicate or as report-valued |
-| 4 | Negation only if logic admitted | In classical logic `¬S` needs no witness type; in constructive reading it does. Choice is a commitment, not a theorem. | Witness type, or classical negation — inequivalent, both preserved |
+| 4 | Negation only if logic admitted | Constructive negation is a proof of S → False; a proof-relevant or computational witness is an additional commitment. | Witness type, or classical negation — inequivalent, both preserved |
 | 5 | Symmetry/transitivity *not* yet available | Irreflexivity does not imply symmetry or transitivity (`FINITE`: exhaustive relation census in `finite_witness.py` §6 — 3/16 witnessed-irreflexive relations on 2 elements, 63/512 on 3; `KERNEL` `Genesis.ne_of_irrefl_witness`: `R a b → ¬R a a → a ≠ b`) | Adjoin irreflexivity only; symmetry is a later, separate admission |
 
 | Step | Cost | Resolution witness | Preservation | Alternatives | Ambiguity |
@@ -382,9 +382,7 @@ suffice without additional hypotheses; algebra dimension is insufficient, while 
 
 `holds_on`: SUPPLIED package §4.1. Boundary check: R1→R2 — is `M`
 recoverable from the module alone as e.g. the full automorphism group
-of the module? No: module automorphisms include scalars on each
-isotypic component (Schur, SUPPLIED over `ℂ`), already larger/different
-in kind. Does not establish: that R1 package is *minimal* among all
+of the module? Not in general as its centralizer. A retained faithful action itself recovers the acting group as image, not the product. Does not establish: that R1 package is *minimal* among all
 sufficient packages — Majorana axes may compress further (§9, §12);
 minimality is open here, sufficiency is SUPPLIED.
 
@@ -660,9 +658,7 @@ commutative, associative, unital, scalar line `ℂ1`; `Aut ≅ GL(W)`
 `dim W ≥ 1`), fixed space exactly `ℂ1`. Its natural form is **not**
 associating (`⟨w·w', 1⟩ = 0 ≠ ⟨w, w'⟩`), so this rival does not meet a
 Frobenius-form commitment — stated, not hidden; rival (i) does.
-(iii) Generic commutative product / Jordan-type schemas: `Aut` shape
-not verified here and **not relied upon** for the obstruction; listed
-only as further schemas. The Griess algebra itself: `Aut ≅ M`
+(iii) Explicit spin-factor and deformed-coordinate rivals with proved Aut properties are in ROUND_TRIP_CONTRACT.md (algebraic arguments; not kernel-checked). The Griess algebra itself: `Aut ≅ M`
 SUPPLIED.
 
 Conclusion: dimension `196884` + invariant line + unitality +
@@ -747,8 +743,7 @@ compression — not by which route is "true". All four routes are true
   Conway–Norton 1979, "Monstrous moonshine", *Bulletin of the London
   Mathematical Society* — conjectural at statement, proved via
   Borcherds); modular forms / `j` function classical SUPPLIED.
-- Reconstruction: VOA determines `Aut_VOA` (SUPPLIED `≅ M`); character
-  does not determine VOA (§10).
+- Reconstruction: VOA determines `Aut_VOA` (SUPPLIED `≅ M`); character alone is not shown to reconstruct VOA and its specific fibre is not shown nonunique (§10).
 - Compression verdict: VOA axioms are compact; `V♮` existence proof is
   not. Character j-744 is a coarse graded-dimension report; no extremal claim is proved.
 
@@ -799,9 +794,7 @@ Boundary check (honesty fence): whether `V♮` is the *unique* VOA with
 character `j-744` and `V_1 = 0` is a hard uniqueness question in the
 literature (holomorphic VOA classification territory, SUPPLIED);
 this paper does **not** claim a rival VOA with identical character.
-The claim is narrower and sufficient: character data *as a projection*
-does not by itself reconstruct product/OPE/`Aut` without supplementary
-observations + a SUPPLIED uniqueness/identification theorem; finite
+The claim is narrower and sufficient: this paper does not reconstruct product/OPE/Aut from character data; a uniqueness/identification theorem or extra observations would be needed; finite
 countermodels show the projection pattern is lossy in general
 `KERNEL` `Moonshine`: graded products `mulGraded k` on
 `Rat × Rat × Rat` (degrees 0/2/4) share one `dimSeq` while
@@ -814,15 +807,14 @@ bookkeeping only.
 
 ### 10.3 Supplementary observations needed
 
-To ascend from character toward `V♮`/`M`, adjoin at least: graded
+To ascend from character toward `V♮`/`M`, possible additional observations include: graded
 `M`-module structure (McKay–Thompson series for all conjugacy classes,
 not only identity), operator products / fusion rules, automorphism
 group action, and a SUPPLIED identification theorem consuming them.
 Distinguish: graded dimensions (identity trace) vs representation
 characters (class functions) vs McKay–Thompson series (twisted traces
 `Tr(g q^{L0-1})`) vs operator products (algebra) vs automorphism group
-(symmetry). Each is a strictly finer report in general; none is
-definable from the previous without extra commitments.
+(symmetry). Twisted traces refine identity traces on a fixed group. Operator products and actions are different kinds of data; no linear refinement order between all these reports is asserted.
 
 `holds_on`: SUPPLIED moonshine package. Does not establish: moonshine
 conjectures, uniqueness of `V♮`, or any coefficient beyond transcription.
@@ -841,11 +833,14 @@ ROUND_TRIP_CONTRACT.md supplies a commutative nonassociative unital
 complex algebra of dimension 196884 with nondegenerate associating
 form and fixed scalar line but infinite full automorphism group.
 A second nonisomorphic product is separated by left-nuclear idempotents.
-This proves nonselection from these explicit constraints (algebraic
-argument). A rival must satisfy every axiom of a specified T before
-it proves T does not entail Aut ≅ M. The itinerary is not such an
-axiom list; finite full Aut, specified fusion and other admissions
-need separate testing. No all-17-step nonselection theorem is claimed.
+The deformed coordinate algebra in ROUND_TRIP_CONTRACT.md improves this:
+its full Aut is exactly S_196884, finite and nonsimple, and its complement
+of the scalar line is faithful and irreducible. This proves nonselection
+from even these explicit constraints (algebraic argument). A rival must
+satisfy every axiom of a specified T before it proves T does not entail
+Aut ≅ M. The itinerary is not such an axiom list; specified fusion,
+minimum-faithful-dimension requirements and other admissions need separate
+testing. No all-17-step nonselection theorem is claimed.
 
 **Candidate additional commitments for eliminating rivals** (each currently
 does all the selecting; none is Aleph-derived):

@@ -101,6 +101,74 @@ nonselection for these explicit algebra constraints, not for every
 informal step or additional Monster-specific axiom. It does not
 settle VOA uniqueness.
 
+## A finite-full-Aut rival: remove the remaining escape hatch
+
+The preceding spin factor has infinite Aut. We can do better, at the
+actual target dimension, without any external classification theorem.
+
+Let n ≥ 3, K = C, E = K^n, e = (1,...,1), a(x) = sum(x_i)/n,
+P(x) = x - a(x)e, W = ker(a), and B(u,v) = a(u⊙v), where ⊙ is
+coordinatewise product. On E = Ke ⊕ W put, for k ∈ K,
+
+  (ae+u) *_k (be+v) =
+    (ab+B(u,v))e + av+bu+k P(u⊙v).
+
+Take k=2. The unit is e. The product is bilinear and commutative.
+H(x,y)=a(x⊙y) is nondegenerate and associating: expanding H(x*y,z)
+gives abc+cB(u,v)+aB(v,w)+bB(u,w)+k a(u⊙v⊙w),
+which is symmetric in x,y,z.
+
+Actual nonassociativity: for u,v,w in W the associator has scalar
+part zero and vector part
+
+  (1-k²)(B(u,v)w - B(v,w)u).
+
+Indeed at k=1 the product is coordinatewise and associative, so
+the difference of the two iterated P-products is the negative of
+the displayed B-term; each iterated P-product occurs with k².
+Choose u=v=e1-e2 and w=e1+e2-2e3. Then B(u,v)=2/n and B(v,w)=0.
+For k=2 the associator is -(6/n)w ≠ 0.
+
+Aut is exactly S_n, not just a subgroup:
+1. For x=ae+u, trace of multiplication L_x is n a. The W-block
+   is a id_W + k T_u, where T_u(v)=P(u⊙v). The trace of T_u on W
+   is zero: the whole-space P diag(u) has diagonal entries
+   (1-1/n)u_i, sums to zero, and its image lies in W.
+2. Every algebra automorphism fixes the unique unit, and conjugates
+   L_x to L_{g(x)}. It therefore preserves a and W.
+3. For u,v∈W, scalar and W projections of u*_k v recover B(u,v)
+   and P(u⊙v) (divide the W projection by k≠0). An automorphism
+   preserves both. It consequently preserves the reconstructed
+   coordinatewise product *_1, using the same decomposition.
+4. Automorphisms of coordinatewise K^n permute its primitive
+   idempotents: these are exactly the individual coordinate
+   vectors. Every coordinate permutation preserves the original
+   *_k formula. Thus the two Aut groups coincide, S_n.
+
+The common fixed space is Ke. The complementary W is a faithful
+irreducible complex S_n-module: if a nonzero invariant subspace
+contains a vector u∈W, some two coordinates differ; subtract its
+transposed vector to obtain a nonzero multiple of e_i-e_j. Permuting
+indices spans W. A permutation acting trivially on W and e is the
+identity. The full Aut group is finite and, for n≥3, not simple
+(the sign map has proper nontrivial kernel).
+
+At n=196884 this gives a commutative, actually nonassociative,
+unital complex algebra of that dimension with a nondegenerate
+associating form, one-dimensional full-Aut fixed subspace, finite full
+Aut, and faithful irreducible complement of dimension 196883.
+Yet Aut is S_196884, not the supplied finite simple Monster.
+No Monster-specific fusion law or minimum-faithful-dimension
+requirement is claimed. This is a sharper countermodel for the
+explicitly listed generic algebra and representation constraints,
+not a proof about a stronger unformalised theory T. The parameter
+k=2 is an admitted countermodel choice, not a selection rule.
+
+A new U must therefore supply some demand separating the Griess
+package from even this finite, irreducible symmetric-group rival.
+Merely adding finiteness, irreducibility, dimension, the form, the
+unit, or nonassociativity does not do it.
+
 ## Completion gate
 
 For each edge record domain, codomain, equivalence, F, admissible fibre,
