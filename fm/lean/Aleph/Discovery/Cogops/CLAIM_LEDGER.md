@@ -1,9 +1,10 @@
-# Claim ledger — how to read it (pieces 1–2)
+# Claim ledger — how to read it (pieces 1–3)
 
-`CLAIM_LEDGER.tsv` (146 rows) accounts for every entry in
+`CLAIM_LEDGER.tsv` (147 rows) accounts for every entry in
 `ANA-006-COGOPS/` at base `cf80c893`: 50 numbered dirs, 8 unnumbered
-dirs, 9 top-level files (67 sources), plus 2 built-slice rows
-(COG-145 priced refinement, COG-146 operational classification).
+dirs, 9 top-level files (67 sources), plus 3 built-slice rows
+(COG-145 priced refinement, COG-146 operational classification,
+COG-147 handoff/retention).
 Columns: id, source path, inventory depth, claim, class,
 **proposed Aleph relationship**, **verification status** (separate
 field), evidence class, owner-or-residue, notes/fences.
@@ -31,20 +32,20 @@ other upgrades add exact values/scope without contradicting piece 1.
 Superseded headline text is not retained verbatim — correction
 notes state what changed.
 
-## Counts (piece 2)
+## Counts (piece 3)
 
-By relationship: discovery-local 51, joins-owner 24,
-owned-duplicate 19, index-only 13, not-ported-institutional 12,
-extends-owner 11, not-ported-analytic-term 7, unverified-lead 4,
-not-ported-empirical 4, refuted-framing 1. (Piece 1:
-unverified-lead 48, discovery-local 38, joins-owner 15,
-owned-duplicate 12.)
+By relationship: discovery-local 45, joins-owner 24,
+owned-duplicate 19, extends-owner 18, index-only 13,
+not-ported-institutional 12, not-ported-analytic-term 7,
+unverified-lead 4, not-ported-empirical 4, refuted-framing 1.
+(Piece 2: discovery-local 51, extends-owner 11; piece 3 moved
+221/222/226/228/229/232 to extends-owner as built residue.)
 
-By verification: supplied-manuscript 140, kernel-checked /
-recomputed rows 5 (COG-039, 132, 133, 145, 146),
-unchecked-unfetched 1. `supplied-via-index` 41 → 0. Checking
-arithmetic around a supplied value was not treated as recomputing
-it; manuscript estates were not rerun.
+By verification: supplied-manuscript 134, kernel-checked /
+recomputed rows 12 (incl. compound-status rows and piece-3
+COG-104/105/109/111/112/115/147), unchecked-unfetched 1.
+Checking arithmetic around a supplied value was not treated as
+recomputing it; manuscript estates were not rerun.
 
 ## Cross-cutting findings
 
@@ -65,3 +66,14 @@ it; manuscript estates were not rerun.
    comparisons are extensions to diff against them.
 5. Evidence-tag collisions (090 vs 100/110 A0–A5), stale internal
    paths, and the 080 refuted-framing row carry over from piece 1.
+6. **Handoff owners own the kernel, not the counts** (piece 3):
+   ContactHandoff/ReciprocalHandoff/CriterionRetention/
+   LocalContactWarrant/AuthIncompleteness contain no Nat count,
+   width, distance, retry, chain, rank, or inspection budget
+   (statement-level diff, OWNER_RECOVERY.md). 221/226/232-K state
+   counts are instances of the piece-2 priced fibre bound with
+   context free to the decoder; D+f, panel distance, separating
+   families, chain attribution, capacity exchange, and the
+   teaching desk are residue extensions, built in
+   `HandoffRetention.lean`. 228's general span/rank statement
+   remains supplied prose; TeachingInterface unchecked.

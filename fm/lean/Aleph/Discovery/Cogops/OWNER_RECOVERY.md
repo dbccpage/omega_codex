@@ -103,3 +103,47 @@ throughout.
 - Standalone restatements in Cogops remain fenced Discovery-local;
   no promotion language until statement-level diff against the
   owners above (review P2).  `LggrVIII` statements still names-only.
+
+## Piece-3 update (handoff/retention diff)
+
+Statement-level diff of 221/222/226/228/229/232 against the five
+G4 owners (digests fetched piece 2; no refetch needed):
+
+- **No owner duplicates any of the six claim families as stated.**
+  Across ContactHandoff, ReciprocalHandoff, CriterionRetention,
+  LocalContactWarrant, AuthIncompleteness there is no `Nat` count,
+  width, distance, retry, chain, rank/span, majority, or inspection
+  budget. Owners are static, unpriced, single-occasion (Contact/
+  Local: `Bool × Bool` grips; Reciprocal: `E → Option A/B`
+  coverage+consistency; Criterion: judged-sameness transport,
+  two-step composition; Auth: Bool-demand adequacy/factorization,
+  one direction only).
+- Owned kernels to cite, not rebuild: adequacy/factorization and
+  split-fibre block (Auth), fibre separation `with_reading_iff` /
+  `local_warrant_iff` (Local), translator = coverage + consistency
+  `replay_iff` (Reciprocal), judged-vs-exact recovery (Criterion),
+  peer-message separation / own-only failure (Contact), copy-fault
+  pooling at two grips (Local `copied_reading_iff`/`pooled_warrants`
+  — boolean permission over 2 ports, not f faults / distance).
+- Name collisions fenced: Auth `Adequate` is Bool-demand
+  specialization of Cogops adequacy, no converse; Criterion
+  `RetainsAt` (forward preservation of judged sameness) ≠ memory
+  retention bound; Reciprocal `Panel` is one concrete
+  quiet/signal example, not a fixed panel with distance.
+- Bridge to piece 2: 221 reachable width, 226 C(n,k)/window
+  states, and 232 K-state summary are instances of
+  `PricedRefinement.side_bits_lower_bound` with the context
+  (shift sequence / request key / question) supplied free to the
+  decoder and the summary fixed before the context is known —
+  different comparison class from per-reply encoding, same
+  separation mechanism. `HandoffRetention.lean` §1 states it once
+  in summary form; it does not rebuild priced refinement.
+- Residue built piece 3: summary state/width counting, retry
+  D+f (D>0 boundary), panel-distance criterion both directions,
+  separating-family lemma, chain majority/indistinguishability,
+  capacity exchange + masked receipts, teaching-desk separation.
+- Fence: `TeachingInterface` (228) was not among recovered
+  owners; 228 general span/rank stays supplied prose, only the
+  finite desk core + GF2 controls are claimed. Imports
+  `WarrantsAt`/`SameAt`/`SingleValued` shapes are as forced by
+  use in the fetched digests, not read from source.

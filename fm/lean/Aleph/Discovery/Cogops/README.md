@@ -1,4 +1,4 @@
-# Discovery/Cogops — pieces 1–2 + review remediation
+# Discovery/Cogops — pieces 1–3 + review remediation
 
 Piece-by-piece expansion of `fm/lean/Aleph/Discovery/` from
 `atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/`, staged entirely
@@ -7,7 +7,7 @@ and `Discovery/Pfp/`). Additive only; manuscripts untouched.
 **AuthorityEffect: None.** Review/merge stay Jeremy's.
 
 Base: `main` = `cf80c893245e0de65906f4d519d406d766444569`
-(re-verified piece 2; branch head before this update `4f982ce5`).
+(re-verified piece 3; branch head before this update `f3e28ea2`).
 COGOPS at base: **58 directories (50 numbered 010–248 + 8
 unnumbered) + 9 top-level files**.
 
@@ -19,17 +19,17 @@ unnumbered) + 9 top-level files**.
 | Obstruction | **closed**: owned `Aleph.Obstruction.O/Factors`; crosswalk only |
 | Adequacy | **closed**: owned fibre iff; `adequacy_dichotomy` is disjunctive adequacy, not an operational calculus |
 | Transition | **built, Discovery-local**: operational classification separation-only / identification-only / both / neither, carrier-map erasure vs injective embedding (`RefineOrCreate.lean`) |
-| Retention | **partial**: retention corollaries here; owners `CriterionRetention.RetainsAt`, `ContactHandoff`, `LocalContactWarrant` recovered statement-level; priced handoff comparisons (221/226/228/232) still residue |
-| Price | **built, Discovery-local**: `PricedRefinement.lean` under explicit cost functionals + comparison classes; manuscript price comparisons supplied, not recomputed except 030 |
+| Retention | **built, Discovery-local** (piece 3): summary state/width counting, retry D+f, panel distance, chain attribution, capacity exchange, teaching desk (`HandoffRetention.lean`) diffed against recovered owners, which own only the qualitative kernel; atomicity/durability still open |
+| Price | **built, Discovery-local**: `PricedRefinement.lean` + piece-3 handoff prices under explicit cost functionals + comparison classes; 221/222/226/228/229/232 numbers recomputed in controls |
 | Admission | **open**: mandate/admissibility/authorization; owner lead `AuthIncompleteness` (authorization requires adequacy), no mandate calculus recovered; `AuthorityEffect: None` throughout |
 
 Nothing here identifies with a canonical two-rule calculus or an
 S^n promotion. Standalone restatements stay fenced Discovery-local
 pending statement-level diff against owners and Jeremy's review.
 
-## What pieces 1–2 deliver
+## What pieces 1–3 deliver
 
-- `CLAIM_LEDGER.tsv` — 146 rows, all 58 dirs + 9 top files + 2 built
+- `CLAIM_LEDGER.tsv` — 147 rows, all 58 dirs + 9 top files + 3 built
   slices. Relationship and verification are separate columns.
   Fetch-repair (piece 2) fetched listings + principal text/ledger
   for all 47 dirs 120–248 + unnumbered, serialized throttled, no
@@ -52,10 +52,19 @@ pending statement-level diff against owners and Jeremy's review.
   standard `Classical.choice`/`Quot.sound` via core counting lemma,
   disclosed). Cost functionals + comparison classes explicit in
   the header; no quantitative claim without both.
+- `HandoffRetention.lean` — piece 3: summary separation + state/
+  width counting (221/226/232-K as priced-bound instances), retry
+  D+f with D=0 boundary, fixed-panel distance criterion both
+  directions, separating-family lemma, chain majority +
+  indistinguishability (222), capacity exchange + masked receipts
+  (229), teaching-desk separation (228). 24 theorems, Init-only,
+  kernel-checked Lean 4.35.0 (12 axiom-free, 4 propext-only,
+  5 propext+Quot, 3 standard Classical trio via core counting).
 - Controls (exact, evidence-classed): `controls_refine_or_create.py`
-  6,492 checks; `controls_priced_refinement.py` 146,643 checks
-  (030 construction brute-forced, incl. 216-case enumeration
-  recomputed; identity with 030's supplied 216 not claimed).
+  6,492 checks; `controls_priced_refinement.py` 146,643 checks;
+  `controls_handoff_retention.py` 15,259 checks (15,244
+  finite-exhaustive, 12 witness, 3 sanity) recomputing
+  221/222/226/228/229/232 constructions and numbers.
 - `PLACEMENT_MAP.md`, `VERIFICATION.md` — placement, queue, receipt
   incl. review remediation item-by-item and CI inheritance evidence.
 
@@ -64,8 +73,10 @@ pending statement-level diff against owners and Jeremy's review.
 ```sh
 elan run leanprover/lean4:v4.35.0 lean RefineOrCreate.lean
 elan run leanprover/lean4:v4.35.0 lean PricedRefinement.lean
+elan run leanprover/lean4:v4.35.0 lean HandoffRetention.lean
 python3 controls_refine_or_create.py     # Python 3.12.3
 python3 controls_priced_refinement.py
+python3 controls_handoff_retention.py
 ```
 
 ## Fences (read before citing)
@@ -95,8 +106,8 @@ python3 controls_priced_refinement.py
 
 ## Queue summary
 
-Next: handoff/retention finite cores (221/232/228) against
-recovered owners; warrant/mandate (230/242 + 150) vs
-`AuthIncompleteness`; stopping/disclosure (223/233); darkening
-comparison classes; LP/Bell recompute; carrier/transport;
-promotion pass (Jeremy's call). Full order in `PLACEMENT_MAP.md`.
+Next: warrant/mandate (230/242 + 150) vs `AuthIncompleteness`;
+stopping/disclosure (223/233); darkening comparison classes;
+LP/Bell recompute; carrier/transport; depth repair incl.
+`TeachingInterface`; promotion pass (Jeremy's call). Full order
+in `PLACEMENT_MAP.md`.

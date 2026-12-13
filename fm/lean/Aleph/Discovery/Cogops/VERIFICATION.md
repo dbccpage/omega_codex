@@ -1,9 +1,46 @@
-# Verification receipt — pieces 1–2 + review remediation
+# Verification receipt — pieces 1–3 + review remediation
 
 Base: `main` `cf80c893245e0de65906f4d519d406d766444569`
-(re-verified piece 2; branch head before update
-`4f982ce5d4178732f9a0f5242c4b2a37cb81e010`). Additive under
-`fm/lean/Aleph/Discovery/Cogops/` only. AuthorityEffect: None.
+(re-verified piece 3, branch head before update
+`f3e28ea2626cd86bca9e131513dd8d9495616e12`, main unmoved).
+Additive under `fm/lean/Aleph/Discovery/Cogops/` only.
+AuthorityEffect: None.
+
+## Run and passed (piece 3, current staged head)
+
+- Owner diff: 221/222/226/228/229/232 vs ContactHandoff /
+  ReciprocalHandoff / CriterionRetention / LocalContactWarrant /
+  AuthIncompleteness from piece-2 fetched digests (no refetch, no
+  429). Verdict: no family duplicates an owner as stated; owners
+  hold qualitative kernel only (no Nat count/width/distance/
+  retry/chain/rank/inspection). See OWNER_RECOVERY.md piece-3
+  update. TeachingInterface unchecked (fence).
+- Lean 4.35.0 (`elan run leanprover/lean4:v4.35.0 lean
+  HandoffRetention.lean`, exit 0, no warnings): 24 theorems +
+  4 defs, Init-only, no Mathlib/sorry/admit. Axioms: 12
+  axiom-free, 4 propext-only, 5 propext+Quot.sound, 3
+  (`summary_states_lower_bound`, `summary_width_lower_bound`,
+  `panel_distance_survives`) standard propext/Classical.choice/
+  Quot.sound via core `List.Nodup.length_le_of_subset` /
+  byContradiction — disclosed. Evidence: kernel-checked.
+- Python 3.12.3 `controls_handoff_retention.py`: 15,259 exact
+  checks (15,244 finite-exhaustive, 12 witness, 3 sanity), exit 0.
+  Recomputes: 221 reachable widths 1,2,3,3 / 1,3,5,6, profile
+  counts over 64 registers, common-license 4 vs mixed 5;
+  226 C(n,k) + window sums n≤8, 15/4, 4/2, 11/4; 232 retry D+f
+  adversary + all patterns D≤6,f≤4, D=0 boundary, six-word fixed
+  panel 10 vs retry 6, k-cover formula vs brute force, panel
+  distance criterion exhaustive, separating families ≤2 fail /
+  3 singleton tests suffice; 222 all assignments/flips, majority
+  locates desk, entry twins, fixed panels, two-flip/two-desk
+  boundaries; 228 GF2 span iff determines (all panels ≤3, all
+  targets), rank differences, erasure panels 2/4, adaptive 3;
+  229 balanced capacity + exchange, seven-desk 7/4/3, strategy
+  worst-case recursion, masked suffix counts.
+- Ledger 146 → 147 rows (COG-147 built slice); COG-104/105/109/
+  111/112/115 discovery-local → extends-owner, verification
+  supplied → kernel-checked/recomputed-piece3. Relationship:
+  discovery-local 45, extends-owner 18 (rest unchanged).
 
 ## Run and passed (piece 2 + remediation, current staged head)
 
