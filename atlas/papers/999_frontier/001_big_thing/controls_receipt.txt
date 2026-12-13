@@ -1,0 +1,75 @@
+Command: python3 finite_witness.py
+Python 3.12.3
+finite_witness.py -- exact controls, AuthorityEffect: None
+python: 3.12.3
+
+== 1. Rival unital commutative algebras on Q^2 ==
+grid VALUES = ['-2', '-1', '-1/2', '0', '1/2', '1', '2'] ; elements = 49
+[PASS] 1.A_nil.comm (sampled-with-fence) A_nil commutative | scope: all 2401 pairs of grid elements; fence: grid, not all Q^2
+[PASS] 1.A_nil.assoc (sampled-with-fence) A_nil associative | scope: all 117649 triples of grid elements; fence: grid, not all Q^2
+[PASS] 1.A_nil.unit (sampled-with-fence) A_nil unit (1,0) two-sided | scope: all 49 grid elements; fence: grid
+[PASS] 1.A_nil.distrib (sampled-with-fence) A_nil distributive over addition | scope: all 117649 grid triples; fence: grid
+[PASS] 1.A_split.comm (sampled-with-fence) A_split commutative | scope: all 2401 pairs of grid elements; fence: grid, not all Q^2
+[PASS] 1.A_split.assoc (sampled-with-fence) A_split associative | scope: all 117649 triples of grid elements; fence: grid, not all Q^2
+[PASS] 1.A_split.unit (sampled-with-fence) A_split unit (1,0) two-sided | scope: all 49 grid elements; fence: grid
+[PASS] 1.A_split.distrib (sampled-with-fence) A_split distributive over addition | scope: all 117649 grid triples; fence: grid
+[PASS] 1.A_nil.scalar_line (sampled-with-fence) A_nil scalar line closed, product/addition = Q operations | scope: sampled scalars VALUES x VALUES; fence: sampled scalars
+[PASS] 1.A_split.scalar_line (sampled-with-fence) A_split scalar line closed, product/addition = Q operations | scope: sampled scalars VALUES x VALUES; fence: sampled scalars
+[PASS] 1.A_nil_t-1.auto (sampled-with-fence) A_nil_t-1 sampled automorphism phi(a,b)=(a,-1*b): multiplicative, additive, injective on grid, fixes unit | scope: grid pairs; fence: named maps only, no Aut classification
+[PASS] 1.A_nil_t2.auto (sampled-with-fence) A_nil_t2 sampled automorphism phi(a,b)=(a,2*b): multiplicative, additive, injective on grid, fixes unit | scope: grid pairs; fence: named maps only, no Aut classification
+[PASS] 1.A_nil_t1/2.auto (sampled-with-fence) A_nil_t1/2 sampled automorphism phi(a,b)=(a,1/2*b): multiplicative, additive, injective on grid, fixes unit | scope: grid pairs; fence: named maps only, no Aut classification
+[PASS] 1.A_split_swap.auto (sampled-with-fence) A_split_swap sampled automorphism phi(a,b)=(a+b,-b) coordinate swap: multiplicative, additive, injective on grid, fixes unit | scope: grid pairs; fence: named maps only, no Aut classification
+[PASS] 1.A_split.qq_iso (sampled-with-fence) A_split -> QxQ, (a,b)->(a,a+b), multiplicative; e=(0,1)->(0,1) | scope: grid pairs; fence: grid witness of the stated isomorphism
+[PASS] 1.A_nil.square_formula (sampled-with-fence) A_nil square formula matches implemented product | scope: all grid elements; fence: grid
+   A_nil grid nilpotents (nonzero): [(Fraction(0, 1), Fraction(-2, 1)), (Fraction(0, 1), Fraction(-1, 1)), (Fraction(0, 1), Fraction(-1, 2)), (Fraction(0, 1), Fraction(1, 2)), (Fraction(0, 1), Fraction(1, 1)), (Fraction(0, 1), Fraction(2, 1))]
+   A_nil grid idempotents: [(Fraction(0, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1))]
+[PASS] 1.A_split.square_formula (sampled-with-fence) A_split square formula matches implemented product | scope: all grid elements; fence: grid
+   A_split grid nilpotents (nonzero): []
+   A_split grid idempotents: [(Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(1, 1)), (Fraction(1, 1), Fraction(-1, 1)), (Fraction(1, 1), Fraction(0, 1))]
+[PASS] 1.exact_idempotents (finite-exhaustive) exact idempotents over Q: A_nil {(0,0),(1,0)}, A_split {(0,0),(0,1),(1,0),(1,-1)} | scope: finite rational-root enumeration of t^2-t and b^2+(2a-1)b; exact over Q given the square formulas | nil=[(Fraction(0, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1))] split=[(Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(1, 1)), (Fraction(1, 1), Fraction(-1, 1)), (Fraction(1, 1), Fraction(0, 1))]
+[PASS] 1.exact_nilpotents (finite-exhaustive) A_nil has nonzero nilpotent e=(0,1), e^2=0; A_split (0,b)^2=(0,b^2) so no nonzero nilpotent (a^2=0=>a=0, then b^2=0=>b=0) | scope: exact equation solve over Q + implemented product on witnesses; grid census above agrees
+[PASS] 1.nonselection (finite-exhaustive) same dimension 2, same unit (1,0), same scalar line, but non-isomorphic (nilpotent invariant) => those data do not select the algebra | scope: consequence of exact nilpotent census above; dimension is the pair representation, not a computed invariant
+[PASS] 1.mutation_broken_product (finite-exhaustive) mutation: perturbed product (ac+bd, ad) is caught by associativity, unit and commutativity checkers | scope: grid; checker must fire (nonempty failure lists) | assoc witness ((Fraction(-2, 1), Fraction(-2, 1)), (Fraction(-2, 1), Fraction(-2, 1)), (Fraction(-2, 1), Fraction(-2, 1))); unit failures 42; comm failures 2080
+
+== 2. Empty generation (sampled/truncated, fenced) ==
+[PASS] 2.A_nil.unital_empty (sampled-with-fence) A_nil: closure of empty set under {0, sampled scalar line, add, mul} = sampled scalar line | scope: truncated universe of 10 elements; fence: sampled scalars and truncation, not the full Q-algebra statement | closure size 7
+[PASS] 2.A_nil.nonunital_empty (sampled-with-fence) A_nil: closure of empty set under {0, add, mul} (no scalar-line clause) = {0} | scope: same truncated universe; fence as above
+[PASS] 2.A_split.unital_empty (sampled-with-fence) A_split: closure of empty set under {0, sampled scalar line, add, mul} = sampled scalar line | scope: truncated universe of 10 elements; fence: sampled scalars and truncation, not the full Q-algebra statement | closure size 7
+[PASS] 2.A_split.nonunital_empty (sampled-with-fence) A_split: closure of empty set under {0, add, mul} (no scalar-line clause) = {0} | scope: same truncated universe; fence as above
+[PASS] 2.mutation_generator (finite-exhaustive) mutation: adjoining generator (0,1) strictly enlarges closure beyond scalar line | scope: truncated universe as above | closure size 10 vs scalar line 7
+
+== 3. Lift / Forget finite countermodel ==
+[PASS] 3.specific_retract (finite-exhaustive) F o L = id on {0,1} but L o F != id on {0,1,2} | scope: single explicit pair, checked pointwise
+[PASS] 3.two_lifts (finite-exhaustive) projection F=(0,1,0) has exactly two sections (lifts): (0,1) and (2,1) | scope: all 3^2 candidate lifts enumerated | lifts=[(0, 1), (2, 1)]
+[PASS] 3.pair_counts (finite-exhaustive) section/retraction pair counts |X|,|Y| -> pairs: {(1, 2): 2, (1, 3): 3, (2, 2): 2, (2, 3): 12, (3, 2): 0, (3, 3): 6} (nonunique completion whenever |Y|>|X|>=1; none if |Y|<|X|) | scope: all functions enumerated for each size pair | counts={(1, 2): 2, (1, 3): 3, (2, 2): 2, (2, 3): 12, (3, 2): 0, (3, 3): 6}
+[PASS] 3.mutation_nonsection (finite-exhaustive) mutation: L=(2,2) is not a section of F=(0,1,0) and the predicate rejects it | scope: single explicit pair
+
+== 4. Graded-dimension projection loss ==
+[PASS] 4.dimension_map_blind (finite-exhaustive) dimension/character coefficient map equal ([1,0,2]) while degree-2 products differ: e^2=0 (nil) vs e^2=e (split); product checker distinguishes, dimension map does not | scope: toy degree-2 piece = rival algebras of section 1
+[PASS] 4.bookkeeping_196884 (arithmetic-sanity) 196884 = 196883 + 1 (arithmetic sanity only; dimension sequence [1,0,196884] is SUPPLIED bookkeeping, no algebra constructed at that dimension) | scope: integer identity; establishes nothing about representations
+[PASS] 4.mutation_dims (finite-exhaustive) mutation: [1,0,2] != [1,0,3] under the dimension map | scope: tuple comparison
+
+== 5. Euler finite residue ==
+[PASS] 5.supplied_exp (supplied-external) exp(i*pi) = -1 taken as SUPPLIED analytic fact, entered as Fraction(-1); not computed | scope: supplied input only
+[PASS] 5.minus_one (finite-exhaustive) (-1) != 1 in Q and (-1)^2 = 1 (exact Fractions) | scope: rational arithmetic
+[PASS] 5.A_nil.transport (finite-exhaustive) A_nil: (-1).1 + 1 = 0 via implemented scalar action and addition (finite residue of Euler identity) | scope: supplied scalar -1; algebra operations implemented
+[PASS] 5.A_split.transport (finite-exhaustive) A_split: (-1).1 + 1 = 0 via implemented scalar action and addition (finite residue of Euler identity) | scope: supplied scalar -1; algebra operations implemented
+[PASS] 5.mutation_sign (finite-exhaustive) mutation: (+1).1 + 1 = (2,0) != 0 in both rival algebras | scope: implemented scalar action
+
+== 6. Genesis countermodels (finite exhaustive) ==
+   2-element ops: total 16, with two-sided unit 4, without 12, associative 8, commutative 8
+[PASS] 6.unit_census (finite-exhaustive) of 16 binary ops on {0,1}, exactly 4 have a two-sided unit and 12 have none (unit is an extra commitment, not forced) | scope: all 2^4 operation tables enumerated
+[PASS] 6.unit_witnesses (finite-exhaustive) constant-0 op: no unit; AND: unit 1; XOR: unit 0 | scope: explicit tables, checked pointwise
+[PASS] 6.nonassoc_witness (finite-exhaustive) NAND is nonassociative (associativity is an extra commitment); 8 of 16 ops are associative | scope: all triples checked; census over all 16 ops | first witness triple (0, 0, 1)
+[PASS] 6.irreflexive_2 (finite-exhaustive) on 2 elements: every witnessed irreflexive relation (3 of 16 relations) relates only distinct elements | scope: all 2^4 relations enumerated
+[PASS] 6.irreflexive_3 (finite-exhaustive) on 3 elements: every witnessed irreflexive relation (63 of 512 relations) relates only distinct elements | scope: all 2^9 relations enumerated
+[PASS] 6.mutation_reflexive (finite-exhaustive) mutation: relation {(0,0)} is witnessed but reflexive; irreflexivity check rejects it and distinctness fails | scope: explicit relation
+
+== Summary by evidence class ==
+  arithmetic-sanity    1/1 PASS
+  finite-exhaustive    21/21 PASS
+  sampled-with-fence   21/21 PASS
+  supplied-external    1/1 PASS
+  TOTAL                44/44 PASS
+ALL CONTROLS PASS
+exit: 0
