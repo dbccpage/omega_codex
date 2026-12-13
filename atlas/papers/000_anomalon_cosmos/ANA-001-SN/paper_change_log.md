@@ -4,6 +4,27 @@
 
 ---
 
+## 2026-12-12 — Compile & Axiom-Audit `(C, S)` Kernel (`SnKernel.lean`, `Q-10` Discharged) & `Q-08` Narrowing (`ANA-001-SN`)
+
+- **Added [`lean4/SnKernel.lean`](lean4/SnKernel.lean) and registered `` `SnKernel `` in [`lean4/lakefile.lean`](lean4/lakefile.lean):**
+  - Implemented the `(C, S)` comparison/sameness kernel (`Same`, `distinct_of_receipts`, `apart_without_diagonal_no_distinct`), general and equality obstructions (`RelO`, `relO_blocks_respecting_factor`, `EqO`, `eqO_blocks_factor`), certified step kernel (`Stage`, `Demand`, `O`, `Response`, `Preserves`, `Resolves`, `Policy`, `Feasible`, `Step`, `History`, `S_hist`, `S_additive`, `rule_one_blocks_unnecessary_fresh_glyph`), concrete step witnesses (`first_minimal_lift_step`, `zero_glyph_growth_step`, `zero_glyph_growth_gains_distinction`), continuation countermodel (`separated`, `separated_no_obstruction`, `separated_no_step`, `self_containing_repertoire_halts`), `Q-08` renewal investigation against `SnArithmetic.FirstAdmission` (`first_admission_forces_eqO_on_constant_report`, `EndogenousRegime`, `NovelSummary`, `RenewAt`, `minimal_renewal_forces_fresh_report`, `minimal_renewal_forces_obstruction_on_collapse`, `cm_drop_novel_summary_self_containing`, `first_admission_four_term_independence_bundle`), and `Q-09` boundary checks (`surviving`, `retention_branch_additive`, `erasure_breaks_monotonicity`).
+  - Compiled via `lake build SnKernel` under pinned `leanprover/lean4:v4.35.0` (`Init`-only, exit `0`): `18` audited declarations report `does not depend on any axioms` (`[]`) and `first_minimal_lift_step` reports `[propext]` (`0 sorryAx`, `0 Classical.choice`, `0` custom axioms).
+- **Updated [`paper.md`](paper.md) and [`paper_claim_ledger.md`](paper_claim_ledger.md):**
+  - Recorded the `SnKernel.lean` compilation and `#print axioms` receipts, marked `Q-10` as `DISCHARGED`, and recorded the narrowed `Q-08` boundary (`NovelSummary ∧ RenewAt` forces `r_new ∉ L`, while deriving those terms from bare `<>` stays `OPEN`).
+
+---
+
+## 2026-12-12 — Canonical $S^n$ Definition, `(C, S)` Notation, and Continuation Obstruction (`ANA-001-SN`)
+
+- **Updated [`paper.md`](paper.md):**
+  - Integrated the canonical, structure-independent definition of $S^n := g(P_n)$ across §1.1–§1.7 using `(C, S)` comparison-and-sameness notation (replacing `(D, Z)`, with `Pol` for `Policy P` in `Step` and explicit disambiguation between bare `S` / `S_R` / `S_Q` sameness predicates and `S^n` / `S(n)` / `S(h)` / `S_hist` glyph stock).
+  - Added the 7-row foundational commitment table, opaque-inscription and first-admission `(C, S)` non-sameness section (§1.2), first obstruction $O(a, b) := S_R(C_R(r_a, r_b)) \land \neg S_Q(C_Q(q_a, q_b))$ and Rule I / Rule II sufficiency-and-necessity commitments (§1.3), additive law $S^{n+1} = S^n + k_n$ under retention alongside $m_{\mathcal A, c}(P, \nu)$ (§1.4), $\Gamma = \{A\}$ zero-glyph-cost structural growth table and symbol disambiguation (§1.5), proposed certified-step kernel (`Step`, `History`, `S_additive`) marked explicitly as an **uncompiled specification candidate** (§1.6), and the `separated_no_obstruction` two-case countermodel, candidate retained-repertoire renewal, anti-admission erasure equation $g_{\mathrm{surviving}}'$, and complete generative cycle (§1.7).
+  - Added Five-Field Claim Card `ANA001-DEF-01` in §4, added `ANA001-DEF-01` (`SPECIFICATION_CANDIDATE (UNCOMPILED)`) and `Q-08..Q-10` (`OPEN`) in §5, appended priority 5 in §6, and updated §8's Claim-Hygiene Summary while leaving `Q-01..Q-07`, `MSS-2 != S(2)`, §6.1, §7, and archived suite receipt metrics intact.
+- **Updated [`paper_claim_ledger.md`](paper_claim_ledger.md):**
+  - Added the `(C, S)` Notation Fence, §1a (`ANA001-DEF` inventory cross-linking compiled `Aleph` / `SnPresentation` counterparts vs. uncompiled kernel items and metatheoretic modeling notes), and open frontier obligations `Q-08` (endogenous renewal), `Q-09` (general anti-admission / erasure calculus), and `Q-10` (kernel compilation and axiom audit).
+
+---
+
 ## 2026-12-11 — Aleph ownership
 
 - Active arithmetic and grammar minima point at `fm/lean/Aleph`.

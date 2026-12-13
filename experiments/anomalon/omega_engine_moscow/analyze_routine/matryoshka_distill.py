@@ -1,16 +1,18 @@
-"""Matryoshka-doll v1.1 invariant distillation runner (M-01..M-08 compliant).
+"""Matryoshka-doll v1.3 invariant distillation runner (Woland Retinue Amended M-01..M-08).
 
 Implements:
 - M-01: Wave 0 uses strictly the 5 surviving original omega_engine/moscow docs
-  (never 002_first_consolidation.md or 003_kwik_kwio_and_matryoshka_design.md).
-- M-02: Source custody via git_head + per-file sha256 + immutable snapshot copy for
-  dirty/untracked files under run_dir/snapshots/.
-- M-03: Enforces verification authority (strips VERIFIED if `evidence` is empty).
-- M-04: L4 receives L0 source excerpts + parent_ids lineage for descent.
-- M-05: Emits fold_receipts.jsonl auditing X_i = K_i + M_i + C_i + E_i at every fold.
-- M-06: Preserves origin_root and ancestry alongside duplicate_sha256 in exclusions.json.
-- M-07: Tracks source modality (design | implementation | test | receipt).
-- M-08: Enforces strict cross-family separation between L2 and L3 even under overrides.
+  (never 002_first_consolidation.md or 003_kwik_kwio_and_matryoshka_design.md),
+  rejects extra roots, rejects empty extraction, and marks capped runs PARTIAL.
+- M-02: Source custody via git_head + per-file sha256 + runner digest + snapshots for
+  dirty/untracked files; caches bind full canonical record payloads.
+- M-03: Enforces verification authority (rejects docs/example-only/untrusted procedures).
+- M-04: L4 receives L0 source excerpts + parent_ids lineage and requires sourced dicts.
+- M-05: Emits fold_receipts.jsonl auditing X_i = K_i + M_i + C_i + E_i, separating
+  partition_valid, lineage_valid, and has_unresolved_debt, and quarantining orphans.
+- M-06: Preserves origin_root, ancestry, lineage_id, and retained_path on duplicate_sha256.
+- M-07: Classifies source modality (code/test before receipt) and rejects mixed-modality merges.
+- M-08: Excludes the union of all contributing L2 model families from L3 audits.
 - Unified records.jsonl + deterministic JSON/Markdown projections + --stop-after ablation.
 
 AuthorityEffect: None.
@@ -240,15 +242,20 @@ def derived_record_id(kind: str, statement: str, path: str) -> str:
     return f"{kind[:3].upper()}-{digest}"
 
 
+RUNNER_VERSION = "v1.3"
+
+
 def infer_modality(repo_rel: str) -> str:
     low = "/" + repo_rel.lower()
     name = Path(repo_rel).name.lower()
-    if any(t in low for t in ("/receipts/", "/runs/", "/evidence/")) or "receipt" in name:
-        return "receipt"
     if "/tests/" in low or name.startswith("test_") or name.endswith(("_test.rs", "_tests.rs")):
         return "test"
     if name.endswith((".py", ".rs", ".lean", ".toml", ".ts", ".js")):
         return "implementation"
+    if any(t in low for t in ("/receipts/", "/runs/", "/evidence/")) or (
+        "receipt" in name and name.endswith((".json", ".jsonl", ".log", ".txt"))
+    ):
+        return "receipt"
     return "design"
 
 
@@ -287,7 +294,7 @@ def call_openrouter(
     user_prompt: str,
     temperature: float = 0.0,
     max_tokens: int = 8192,
-    timeout_s: float = 150.0,
+    timeout_s: float = 240.0,
 ) -> tuple[dict[str, Any], str]:
     check_prompt_gates(system_prompt, user_prompt, max_tokens)
     payload: dict[str, Any] = {
@@ -333,7 +340,12 @@ def call_openrouter(
     msg = choices[0].get("message") or {}
     content = msg.get("content") or ""
     if not content.strip():
-        raise RuntimeError(f"Empty content from {model}")
+        fr = choices[0].get("finish_reason")
+        usage = raw_json.get("usage") or {}
+        has_reasoning = bool(msg.get("reasoning") or msg.get("reasoning_content"))
+        raise RuntimeError(
+            f"Empty content from {model} (finish_reason={fr!r}, has_reasoning={has_reasoning}, usage={json.dumps(usage)})"
+        )
     return raw_json, content
 
 
@@ -515,7 +527,11 @@ def collect_corpus_candidates(
                     "path": repo_rel,
                     "sha256": digest,
                     "reason": "duplicate_sha256",
+                    "origin_root": origin_root,
                     "ancestry": ancestry,
+                    "lineage_id": lineage_map.get(repo_rel, ""),
+                    "retained_path": kept_path,
+                    "retained_ancestry": kept_anc,
                     "detail": f"Byte-identical to {kept_path} (ancestry={kept_anc})",
                 }
             )
@@ -566,7 +582,7 @@ def collect_corpus_candidates(
                 "git_head": git_head,
                 "dirty_in_worktree": is_dirty,
                 "snapshot_rel": snapshot_rel,
-                "retirement_candidate_after_harvest": retirement_candidate,
+                "origin_is_extra_root": retirement_candidate,
                 "sha256": digest,
                 "bytes": len(raw_bytes),
                 "total_lines": full_line_count,
@@ -628,12 +644,13 @@ def collect_corpus_candidates(
             retirement_candidate=False,
         )
 
+    if wave == "0" and extra_roots:
+        raise ValueError(f"M-01: extra_roots is forbidden on sealed Wave 0: {extra_roots}")
     for er in extra_roots:
         er_norm = er.replace("\\", "/").strip("/")
         er_path = repo_root / er_norm
         if not er_path.is_dir():
-            print(f"WARNING: extra root missing on disk, skipping: {er_norm}")
-            continue
+            raise FileNotFoundError(f"M-02: extra root missing on disk: {er_norm}")
         st = extra_root_structure_name(er_norm)
         for dp, dn, fn in os.walk(er_path):
             dn[:] = sorted(d for d in dn if d not in SKIP_DIR_NAMES)
@@ -911,13 +928,14 @@ def evidence_admissible(
     meta = manifest_by_path.get(p)
     if meta is None:
         return False, "receipt_not_in_manifest"
-    if meta.get("modality") != "receipt":
+    if meta.get("modality") != "receipt" or p.lower().endswith(".md"):
         return False, "not_receipt_modality"
     defect = validate_source({"path": p, "sha256": ev.get("sha256"), "lines": ev.get("lines")}, manifest_by_path)
     if defect:
         return False, defect.split(":")[0]
-    if not str(ev.get("procedure", "")).strip():
-        return False, "no_procedure"
+    proc = str(ev.get("procedure", "")).strip()
+    if not proc or proc.lower() in {"never_run", "none", "example", "demo", "fabricated"}:
+        return False, "untrusted_procedure"
     if str(ev.get("outcome", "")).upper() != "PASS":
         return False, "outcome_not_pass"
     revision = str(ev.get("source_revision", "")).strip()
@@ -928,7 +946,7 @@ def evidence_admissible(
         return False, "receipt_content_unpinned"
     s_ln, e_ln = ev["lines"]
     text = "\n".join(lines[s_ln - 1 : e_ln])
-    if FAIL_RE.search(text) or not PASS_RE.search(text):
+    if "example only" in text.lower() or FAIL_RE.search(text) or not PASS_RE.search(text):
         return False, "receipt_text_not_pass"
     if revision not in text:
         return False, "revision_not_in_receipt"
@@ -1110,6 +1128,7 @@ def compute_fold_receipt(
     unaccounted = [i for i in dict.fromkeys(in_ids) if i not in disp]
     multi = sorted(i for i, d in disp.items() if len(d) > 1)
     conserved = not (unaccounted or multi or foreign or dup_in)
+    lineage_valid = not (orphans or foreign)
     return {
         "layer": layer,
         "structure": structure,
@@ -1126,7 +1145,10 @@ def compute_fold_receipt(
         "orphan_output_ids": orphans,
         "invalid_exclusions": bad_exclusions,
         "carried_forward_ids": [],
-        "complete": conserved,
+        "partition_valid": conserved,
+        "lineage_valid": lineage_valid,
+        "has_unresolved_debt": bool(unaccounted or orphans),
+        "complete": conserved and lineage_valid,
     }
 
 
@@ -1159,14 +1181,27 @@ def conserve_fold(incoming_records: list[dict[str, Any]], out_obj: dict[str, Any
 
 
 def make_fold_validator(incoming_records: list[dict[str, Any]], ctx: dict[str, Any], structural: Any) -> Any:
+    by_id = {r["id"]: r for r in incoming_records if r.get("id")}
+
     def validator(obj: dict[str, Any]) -> None:
         structural(obj)
         enforce_m03_and_normalize_records(obj, ctx["manifest"], None, ctx["loader"])
         apply_citation_gate(obj["records"], ctx["manifest"])
         for rec in obj["records"]:
-            if not rec.get("parent_ids"):
+            pids = rec.get("parent_ids") or []
+            if not pids:
                 rec["status"] = [s for s in rec["status"] if s not in UNPROMOTED_STATUSES] + ["UNRESOLVED"]
                 rec["residual"].append("R05: output record has no parent_ids lineage")
+            elif len(pids) > 1:
+                parents = [by_id[p] for p in pids if p in by_id]
+                mods = {p.get("modality") for p in parents}
+                if len(mods) > 1 or (mods and rec.get("modality") not in mods):
+                    raise FoldRejected(f"M-07 mixed-modality merge rejected for {rec.get('id')}: {sorted(mods)} -> {rec.get('modality')}")
+                out_paths = {s.get("path") for s in rec.get("sources", []) if isinstance(s, dict)}
+                for p in parents:
+                    p_paths = {s.get("path") for s in p.get("sources", []) if isinstance(s, dict)}
+                    if p_paths and not p_paths.issubset(out_paths):
+                        raise FoldRejected(f"M-07 merged record {rec.get('id')} dropped parent {p.get('id')} sources: {sorted(p_paths - out_paths)}")
         rc = compute_fold_receipt("", "", "", incoming_records, obj)
         if rc["multi_disposition_ids"] or rc["foreign_parent_ids"] or rc["duplicate_incoming_ids"]:
             raise FoldRejected(f"R05 fold rejected: {json.dumps({k: rc[k] for k in ('multi_disposition_ids', 'foreign_parent_ids', 'duplicate_incoming_ids')})[:300]}")
@@ -1182,6 +1217,7 @@ def finalize_fold_receipt(
     rc = compute_fold_receipt(layer, structure, fold_id, incoming, out_obj)
     rc["unaccounted_ids"] = pre["unaccounted_ids"]
     rc["carried_forward_ids"] = carried
+    rc["has_unresolved_debt"] = bool(pre["unaccounted_ids"] or rc["orphan_output_ids"])
     return rc
 
 
@@ -1224,14 +1260,14 @@ def gather_l0_descent_excerpts(
 
 
 def select_excerpt_group(excerpts: list[dict[str, Any]], token_budget: int) -> tuple[list[dict[str, Any]], int]:
+    if token_budget <= 0:
+        return [], len(excerpts)
     group: list[dict[str, Any]] = []
-    used = 0
     for ex in excerpts:
-        t = estimate_tokens(json.dumps(ex, indent=1))
-        if used + t > token_budget:
+        cand = group + [ex]
+        if estimate_tokens(json.dumps(cand, indent=1)) > token_budget:
             continue
-        group.append(ex)
-        used += t
+        group = cand
     return group, len(excerpts) - len(group)
 
 
@@ -1324,12 +1360,11 @@ def validate_l4(obj: dict[str, Any]) -> None:
         if not isinstance(v, list):
             raise ValueError(f"L4 {key} must be a list")
         for item in v:
-            if isinstance(item, str):
-                continue
             if not isinstance(item, dict):
-                raise ValueError(f"L4 {key} entries must be dicts with a paths list or strings")
-            if "paths" in item and not isinstance(item["paths"], list):
-                raise ValueError(f"L4 {key} entry paths must be a list")
+                raise ValueError(f"L4 {key} entries must be dicts with a non-empty paths list")
+            paths = item.get("paths")
+            if not isinstance(paths, list) or not paths or not all(isinstance(p, str) and p.strip() for p in paths):
+                raise ValueError(f"L4 {key} entry must carry non-empty string paths")
     v = obj.setdefault("open_decisions", [])
     if not isinstance(v, list):
         raise ValueError("L4 open_decisions must be a list")
@@ -1547,7 +1582,9 @@ def cmd_plan(args: argparse.Namespace, repo_root: Path, moscow_root: Path) -> No
     structures = resolve_structures_arg(args)
     relations = set(r.strip() for r in args.relations.split(",") if r.strip())
     extensions = {e if e.startswith(".") else f".{e}" for e in args.extensions.split(",") if e.strip()}
-    extra_roots = [e.strip() for e in args.extra_roots.split(",") if e.strip()]
+    extra_roots = [e.strip() for e in str(getattr(args, "extra_roots", "") or "").split(",") if e.strip()]
+    if args.wave == "0" and extra_roots:
+        raise ValueError(f"M-01: --extra-roots is forbidden on sealed Wave 0: {extra_roots}")
     candidates, manifest_rows, exclusions, git_head = collect_corpus_candidates(
         repo_root=repo_root,
         moscow_root=moscow_root,
@@ -1560,6 +1597,13 @@ def cmd_plan(args: argparse.Namespace, repo_root: Path, moscow_root: Path) -> No
         max_file_bytes=args.max_file_bytes,
         snapshot_dirty=not args.no_snapshot_dirty,
     )
+    if args.wave == "0":
+        expected_paths = set(WAVE0_PATHS)
+        actual_paths = {str(m.get("path", "")) for m in manifest_rows}
+        if actual_paths != expected_paths:
+            missing = sorted(expected_paths - actual_paths)
+            unexpected = sorted(actual_paths - expected_paths)
+            raise RuntimeError(f"R09 sealed Wave 0 manifest mismatch: missing={missing} unexpected={unexpected}")
     batches = pack_batches(candidates, args.max_batch_tokens)
     write_l0_artifacts(run_dir, batches, manifest_rows, exclusions)
 
@@ -1577,49 +1621,6 @@ def cmd_plan(args: argparse.Namespace, repo_root: Path, moscow_root: Path) -> No
             f"  {st:28s}: batches={len(blist):3d}, files={sum(b['file_count'] for b in blist):4d}, "
             f"est_tokens={sum(b['est_tokens'] for b in blist):9,d}"
         )
-
-
-def authorize_model(model, allowed_free=True, allow_paid_models=None) -> bool:
-    if model is None:
-        raise PermissionError("R12: model is required")
-    model_str = str(model)
-    if allow_paid_models is None:
-        allow_paid_models = globals().get("ALLOWED_PAID_MODELS", set())
-    if isinstance(allow_paid_models, bool):
-        allow_paid_models = set(globals().get("ALLOWED_PAID_MODELS", set())) if allow_paid_models else set()
-    try:
-        if model_str in allow_paid_models:
-            return True
-    except TypeError:
-        pass
-    if isinstance(allowed_free, (list, tuple, set, frozenset)):
-        if model_str in allowed_free:
-            return True
-        if model_str.endswith(":free"):
-            return True
-    elif allowed_free:
-        if model_str.endswith(":free"):
-            return True
-    raise PermissionError(f"R12: model {model_str!r} is not authorized (paid models require --use-final-paid and an explicit allowlist)")
-
-def cache_binding(stage, inputs, git_head, models) -> str:
-    payload = {
-        "stage": stage,
-        "inputs": inputs,
-        "git_head": git_head,
-        "prompt_version": "v1.2",
-        "schema_version": "v1.2",
-        "models": list(models) if isinstance(models, (list, tuple, set, frozenset)) else models,
-    }
-    return sha256_bytes(json.dumps(payload, sort_keys=True, default=str).encode("utf-8"))
-
-def call_openrouter_checked(*args, **kwargs):
-    _model = kwargs.get("model")
-    if _model is None and len(args) >= 2:
-        _model = args[1]
-    if _model is not None:
-        authorize_model(_model, True, globals().get("ALLOWED_PAID_MODELS", set()))
-    return call_openrouter(*args, **kwargs)
 
 
 ALLOWED_PAID_MODELS: set[str] = set()
@@ -1735,13 +1736,22 @@ def dedupe_ids(records, seen=None):
     return records
 
 
+def runner_digest() -> str:
+    try:
+        return sha256_bytes(Path(__file__).read_bytes().replace(b"\r\n", b"\n"))
+    except OSError:
+        return ""
+
+
 def cache_binding(stage, inputs, git_head, models) -> str:
     payload = {
         "stage": stage,
         "inputs": inputs,
         "git_head": git_head,
-        "prompt_version": "v1.2",
-        "schema_version": "v1.2",
+        "runner_version": RUNNER_VERSION,
+        "runner_sha256": runner_digest(),
+        "prompt_version": RUNNER_VERSION,
+        "schema_version": RUNNER_VERSION,
         "models": list(models) if isinstance(models, (list, tuple, set, frozenset)) else models,
     }
     return sha256_bytes(json.dumps(payload, sort_keys=True, default=str).encode("utf-8"))
@@ -1774,6 +1784,14 @@ if _orig_call_openrouter is not None:
 def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_key: str) -> None:
     global CONTEXT_TOKEN_LIMIT, ALLOWED_PAID_MODELS
     CONTEXT_TOKEN_LIMIT = int(getattr(args, "max_context_tokens", 64000) or 64000)
+    raw_max_out = getattr(args, "max_output_tokens", 8192)
+    max_output_tokens = 8192 if raw_max_out is None else int(raw_max_out)
+    raw_max_fold = getattr(args, "max_fold_tokens", 24000)
+    max_fold_tokens = 24000 if raw_max_fold is None else int(raw_max_fold)
+    if max_output_tokens <= 0 or max_output_tokens >= CONTEXT_TOKEN_LIMIT:
+        raise ValueError(f"R07: max_output_tokens ({max_output_tokens}) must be in (0, max_context_tokens={CONTEXT_TOKEN_LIMIT})")
+    if max_fold_tokens <= 0:
+        raise ValueError(f"R07: max_fold_tokens ({max_fold_tokens}) must be positive")
     if getattr(args, "use_final_paid", False):
         ALLOWED_PAID_MODELS = set(getattr(args, "final_models", []) or [])
     else:
@@ -1786,10 +1804,9 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
     structures = resolve_structures_arg(args)
     relations = set(r.strip() for r in str(getattr(args, "relations", "defines") or "").split(",") if r.strip())
     extensions = {e if e.startswith(".") else f".{e}" for e in str(getattr(args, "extensions", ".md") or ".md").split(",") if e.strip()}
-    if getattr(args, "wave", None) == "0":
-        extra_roots: list[str] = []
-    else:
-        extra_roots = [e.strip() for e in str(getattr(args, "extra_roots", "") or "").split(",") if e.strip()]
+    extra_roots = [e.strip() for e in str(getattr(args, "extra_roots", "") or "").split(",") if e.strip()]
+    if getattr(args, "wave", None) == "0" and extra_roots:
+        raise ValueError(f"M-01: --extra-roots is forbidden on sealed Wave 0: {extra_roots}")
     candidates, manifest_rows, exclusions, git_head = collect_corpus_candidates(
         repo_root=repo_root,
         moscow_root=moscow_root,
@@ -1816,19 +1833,33 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
         raise RuntimeError("R01 manifest custody defects: " + "; ".join(custody_defects[:20]) + (f" (+{len(custody_defects) - 20} more)" if len(custody_defects) > 20 else ""))
     loader = PinnedLoader(repo_root, run_dir, manifest_by_path)
     ctx = {"manifest": manifest_by_path, "loader": loader}
-    batches = pack_batches(candidates, int(getattr(args, "max_batch_tokens", 24000) or 24000))
-    if int(getattr(args, "max_batches", 0) or 0) > 0:
+    all_batches = pack_batches(candidates, int(getattr(args, "max_batch_tokens", 24000) or 24000))
+    batches = list(all_batches)
+    is_partial = False
+    if int(getattr(args, "max_batches", 0) or 0) > 0 and len(batches) > int(getattr(args, "max_batches", 0)):
         batches = batches[: int(getattr(args, "max_batches", 0))]
+        is_partial = True
     write_l0_artifacts(run_dir, batches, manifest_rows, exclusions)
+    scheduled_files = len({it["path"] for b in batches for it in b["items"]})
+    scheduled_segments = sum(len(b["items"]) for b in batches)
     meta = {
+        "runner_version": RUNNER_VERSION,
+        "runner_sha256": runner_digest(),
         "timestamp_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "run_id": run_dir.name,
         "git_head": git_head,
         "wave": args.wave,
         "stop_after": args.stop_after,
+        "run_completeness": "PARTIAL" if is_partial else "FULL",
+        "manifest_files": len(manifest_rows),
+        "manifest_segments": len(candidates),
+        "scheduled_files": scheduled_files,
+        "scheduled_segments": scheduled_segments,
         "batch_count": len(batches),
         "models": list(getattr(args, "models", []) or []),
         "max_context_tokens": CONTEXT_TOKEN_LIMIT,
+        "max_output_tokens": max_output_tokens,
+        "max_fold_tokens": max_fold_tokens,
     }
     if args.stop_after == "l0":
         write_distillation_outputs(run_dir, [], [], {}, None, exclusions, meta)
@@ -1863,7 +1894,7 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
             user_prompt=l1_user_prompt(batch),
             validator=validate_l1,
             temperature=0.0,
-            max_tokens=8192,
+            max_tokens=max_output_tokens,
         )
         enforce_m03_and_normalize_records(parsed, manifest_by_path, None, loader)
         apply_citation_gate(parsed.get("records", []), manifest_by_path)
@@ -1892,6 +1923,9 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
         seen_ids: set[str] = set()
         for p_obj in plist:
             dedupe_ids(p_obj.get("records", []), seen_ids)
+    total_l1_recs = sum(len(p.get("records", [])) for plist in l1_by_struct.values() for p in plist)
+    if args.wave == "0" and total_l1_recs == 0:
+        raise RuntimeError("M-01: empty L1 extraction on non-empty Wave 0 calibration corpus")
     if args.stop_after == "l1":
         l1_records = [
             {**r, "structure": st}
@@ -1909,7 +1943,7 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
     final_pool = list(args.final_models) if args.use_final_paid else list(models)
     fold_receipts: list[dict[str, Any]] = []
     l2_map: dict[str, dict[str, Any]] = {}
-    l2_models_used: dict[str, str] = {}
+    l2_models_used: dict[str, set[str]] = collections.defaultdict(set)
     max_fold_calls = int(getattr(args, "max_fold_calls", 40) or 40)
     fold_call_counts: dict[str, int] = {}
 
@@ -1921,8 +1955,11 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
         incoming_ids = [r["id"] for r in incoming_recs if r.get("id")]
         if len(incoming_ids) != len(set(incoming_ids)):
             raise FoldRejected(f"R05 duplicate incoming ids in L2 {structure}: {incoming_ids[:5]}")
+        def _fold_fits(prompt_text: str) -> bool:
+            return prompt_fits(L2_SYSTEM, prompt_text, max_output_tokens) and estimate_tokens(prompt_text) <= max_fold_tokens
+
         user = l2_user_prompt(structure, chunks, incoming_ids)
-        if prompt_fits(L2_SYSTEM, user):
+        if _fold_fits(user):
             fold_call_counts[structure] = fold_call_counts.get(structure, 0) + 1
             if fold_call_counts[structure] > max_fold_calls:
                 raise BudgetObstruction(f"R07: no progress; max_fold_calls exceeded for {structure} ({fold_call_counts[structure]} > {max_fold_calls})")
@@ -1934,8 +1971,9 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
                 user_prompt=user,
                 validator=make_fold_validator(incoming_recs, ctx, validate_l2),
                 temperature=0.0,
-                max_tokens=8192,
+                max_tokens=max_output_tokens,
             )
+            l2_models_used[structure].add(used_m)
             obj.setdefault("fold_excluded", [])
             obj.setdefault("contradictions", [])
             obj.setdefault("slop_exclusions", [])
@@ -1973,7 +2011,7 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
             sub_results.append(sub_obj)
         merged_ids = [r["id"] for sr in sub_results for r in sr.get("records", []) if r.get("id")]
         merged_user = l2_user_prompt(structure, sub_results, merged_ids)
-        if prompt_fits(L2_SYSTEM, merged_user):
+        if _fold_fits(merged_user):
             return recursive_fold_l2(structure, sub_results, l2_pool, depth_tag, depth + 1, True)
         merged_obj: dict[str, Any] = {
             "records": [r for sr in sub_results for r in sr.get("records", [])],
@@ -1989,7 +2027,10 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
         l2_pool = list(dict.fromkeys(l2_pool))
         incoming_cache_recs = [r for p in l1_list for r in p.get("records", [])]
         dedupe_ids(incoming_cache_recs, set())
-        cache_inputs_l2 = [{"id": r.get("id"), "sources": r.get("sources")} for r in incoming_cache_recs]
+        cache_inputs_l2 = [
+            {"id": r.get("id"), "statement": r.get("statement"), "modality": r.get("modality"), "status": r.get("status"), "sources": r.get("sources")}
+            for r in incoming_cache_recs
+        ]
         expected_binding_l2 = cache_binding("L2", cache_inputs_l2, git_head, l2_pool)
         l2_path = l2_dir / f"{st}.json"
         l2_obj = None
@@ -2010,20 +2051,22 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
                 if candidate is not None:
                     l2_obj = candidate
                     used_l2 = cached2.get("model", l2_model)
+                    for cm in (cached2.get("models_used") or [used_l2]):
+                        l2_models_used[st].add(cm)
                     for rcached in cached2.get("fold_receipts", []) or []:
                         fold_receipts.append(rcached)
         if l2_obj is None:
             receipts_before = len(fold_receipts)
             used_l2, l2_obj, raw2 = recursive_fold_l2(st, l1_list, l2_pool)
+            l2_models_used[st].add(used_l2)
             dedupe_ids(l2_obj.get("records", []), set())
             struct_receipts = fold_receipts[receipts_before:]
             try:
-                l2_path.write_text(json.dumps({"structure": st, "model": used_l2, "usage": raw2.get("usage") if isinstance(raw2, dict) else None, "binding": expected_binding_l2, "fold_receipts": struct_receipts, "parsed": l2_obj}, indent=2) + "\n", encoding="utf-8")
+                l2_path.write_text(json.dumps({"structure": st, "model": used_l2, "models_used": sorted(l2_models_used[st]), "usage": raw2.get("usage") if isinstance(raw2, dict) else None, "binding": expected_binding_l2, "fold_receipts": struct_receipts, "parsed": l2_obj}, indent=2) + "\n", encoding="utf-8")
             except Exception:
                 pass
         l2_map[st] = l2_obj
-        l2_models_used[st] = used_l2
-        print(f"  L2 {st} -> {used_l2} (records={len(l2_obj.get('records', []))})")
+        print(f"  L2 {st} -> {sorted(l2_models_used[st])} (records={len(l2_obj.get('records', []))})")
     if args.stop_after == "l2":
         l2_records = [
             {**r, "structure": st}
@@ -2043,8 +2086,8 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
             raise FoldRejected(f"R05 duplicate ids in L3 input {st}: {[i for i in ids_all if ids_all.count(i) > 1][:5]}")
         empty_dossier = {"structure": st, "records": [], "fold_excluded": [], "contradictions": [], "slop_exclusions": []}
         base_prompt = l3_user_prompt(st, empty_dossier, [], [])
-        budget_total = CONTEXT_TOKEN_LIMIT - 8192 - estimate_tokens(L3_SYSTEM) - estimate_tokens(base_prompt)
-        group_budget = budget_total // 2
+        budget_total = CONTEXT_TOKEN_LIMIT - max_output_tokens - estimate_tokens(L3_SYSTEM) - estimate_tokens(base_prompt)
+        group_budget = min(budget_total // 2, max_fold_tokens)
         if group_budget <= 0:
             raise BudgetObstruction(f"R07: L3 budget non-positive for {st}: {group_budget}")
         groups: list[list[dict[str, Any]]] = []
@@ -2076,8 +2119,11 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
             sub = {"structure": st, "records": grp, "fold_excluded": [], "contradictions": [], "slop_exclusions": []}
             bad_refs, excerpts = gather_l0_descent_excerpts(repo_root, grp, manifest_by_path, loader=loader)
             all_bad_refs.extend(bad_refs)
-            fixed = estimate_tokens(L3_SYSTEM) + estimate_tokens(l3_user_prompt(st, sub, bad_refs, [])) + 8192
+            fixed = estimate_tokens(L3_SYSTEM) + estimate_tokens(l3_user_prompt(st, sub, bad_refs, [])) + max_output_tokens
             group_ex, left = select_excerpt_group(excerpts, CONTEXT_TOKEN_LIMIT - fixed)
+            while group_ex and not prompt_fits(L3_SYSTEM, l3_user_prompt(st, sub, bad_refs, group_ex), max_output_tokens):
+                group_ex.pop()
+                left += 1
             base_validator = make_fold_validator(grp, ctx, validate_l3)
 
             def _make_validator(bv=base_validator):
@@ -2096,7 +2142,7 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
                 user_prompt=l3_user_prompt(st, sub, bad_refs, group_ex),
                 validator=_make_validator(),
                 temperature=0.0,
-                max_tokens=8192,
+                max_tokens=max_output_tokens,
             )
             obj.setdefault("fold_excluded", [])
             obj.setdefault("contradictions", [])
@@ -2116,20 +2162,27 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
 
     l3_map: dict[str, dict[str, Any]] = {}
     for st, l2_obj in sorted(l2_map.items()):
-        used_l2 = l2_models_used[st]
+        used_l2_set = sorted(l2_models_used[st])
+        used_l2_fams = {model_family(m) for m in used_l2_set}
         if args.l3_model:
-            if model_family(args.l3_model) == model_family(used_l2):
-                raise RuntimeError(f"M-08 cross-family violation: --l3-model={args.l3_model!r} matches L2 model {used_l2!r} family.")
+            if model_family(args.l3_model) in used_l2_fams:
+                raise RuntimeError(f"M-08 cross-family violation: --l3-model={args.l3_model!r} overlaps L2 model families {sorted(used_l2_fams)}.")
             l3_primary = args.l3_model
         else:
-            l3_primary = pick_different_family(used_l2, final_pool)
-        l3_order = [l3_primary] + [m for m in final_pool if m != l3_primary and model_family(m) != model_family(used_l2)] + [m for m in models if model_family(m) != model_family(used_l2)]
+            eligible_final = [m for m in final_pool if model_family(m) not in used_l2_fams]
+            if not eligible_final:
+                raise RuntimeError(f"M-08 cross-family violation: no model in {final_pool} avoids L2 families {sorted(used_l2_fams)}")
+            l3_primary = eligible_final[0]
+        l3_order = [l3_primary] + [m for m in final_pool if m != l3_primary and model_family(m) not in used_l2_fams] + [m for m in models if model_family(m) not in used_l2_fams]
         l3_order = list(dict.fromkeys(l3_order))
         incoming_l2_recs = list(l2_obj.get("records", []))
         ids_in = [r.get("id") for r in incoming_l2_recs]
         if len(ids_in) != len(set(ids_in)):
             raise FoldRejected(f"R05 duplicate ids in L3 input {st}")
-        cache_inputs_l3 = [{"id": r.get("id"), "sources": r.get("sources")} for r in incoming_l2_recs]
+        cache_inputs_l3 = [
+            {"id": r.get("id"), "statement": r.get("statement"), "modality": r.get("modality"), "status": r.get("status"), "sources": r.get("sources")}
+            for r in incoming_l2_recs
+        ]
         expected_binding_l3 = cache_binding("L3", cache_inputs_l3, git_head, l3_order)
         l3_path = l3_dir / f"{st}.json"
         l3_obj = None
@@ -2180,7 +2233,7 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
         return
     all_bad, _all_ex = gather_l0_descent_excerpts(repo_root, canonical_records, manifest_by_path, loader=loader)
     base_l4_prompt = l4_user_prompt({}, [])
-    l4_budget_total = CONTEXT_TOKEN_LIMIT - 8192 - estimate_tokens(L4_SYSTEM) - estimate_tokens(base_l4_prompt)
+    l4_budget_total = CONTEXT_TOKEN_LIMIT - max_output_tokens - estimate_tokens(L4_SYSTEM) - estimate_tokens(base_l4_prompt)
     group_budget_l4 = (l4_budget_total * 3) // 4
     if group_budget_l4 <= 0:
         raise BudgetObstruction(f"R07: L4 budget non-positive: {group_budget_l4}")
@@ -2214,11 +2267,14 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
         grp_map = {st: l3_map[st] for st in grp_structs}
         grp_records = [r for st in grp_structs for r in l3_map[st].get("records", [])]
         _bad_grp, excerpts_grp = gather_l0_descent_excerpts(repo_root, grp_records, manifest_by_path, loader=loader)
-        fixed_l4 = estimate_tokens(L4_SYSTEM) + estimate_tokens(l4_user_prompt(grp_map, [])) + 8192
+        fixed_l4 = estimate_tokens(L4_SYSTEM) + estimate_tokens(l4_user_prompt(grp_map, [])) + max_output_tokens
         remaining_l4 = CONTEXT_TOKEN_LIMIT - fixed_l4
         if remaining_l4 < 0:
             remaining_l4 = 0
         group_ex_l4, _left_l4 = select_excerpt_group(excerpts_grp, remaining_l4)
+        while group_ex_l4 and not prompt_fits(L4_SYSTEM, l4_user_prompt(grp_map, group_ex_l4), max_output_tokens):
+            group_ex_l4.pop()
+            _left_l4 += 1
         valid_parent_ids = {r.get("id") for r in grp_records if r.get("id")}
 
         def _make_l4_validator(vp=valid_parent_ids):
@@ -2243,7 +2299,7 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
             user_prompt=l4_user_prompt(grp_map, group_ex_l4),
             validator=_make_l4_validator(),
             temperature=0.0,
-            max_tokens=8192,
+            max_tokens=max_output_tokens,
         )
         for inv in l4_obj_grp.get("core_invariants", []):
             inv_copy = dict(inv)
@@ -2258,7 +2314,7 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
             merged_l4["open_decisions"].extend(l4_obj_grp.get("open_decisions", []))
     merged_l4["core_invariants"] = merged_core
     l4_obj = merged_l4
-    meta["models"] = sorted(set(models + list(l2_models_used.values()) + [used_l4]))
+    meta["models"] = sorted(set(models + [m for ms in l2_models_used.values() for m in ms] + [used_l4]))
     write_distillation_outputs(run_dir, canonical_records, fold_receipts, l3_map, l4_obj, exclusions, meta)
     if args.wave == "0":
         write_wave0_calibration_report(repo_root, run_dir, canonical_records, fold_receipts, manifest_rows, l4_obj)
@@ -2266,7 +2322,7 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
 
 
 def parse_args() -> argparse.Namespace:
-    p = argparse.ArgumentParser(description="Matryoshka-doll v1.2 invariant distiller")
+    p = argparse.ArgumentParser(description=f"Matryoshka-doll {RUNNER_VERSION} invariant distiller")
     p.add_argument("cmd", choices=["plan", "smoke", "run"], help="Action to execute")
     p.add_argument("--wave", default="1", choices=["0", "1", "2", "3", "all", "custom"])
     p.add_argument("--structures", default=",".join(WAVE_PRESETS["1"]), help="Used when --wave custom")
@@ -2277,6 +2333,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--no-snapshot-dirty", action="store_true", help="Skip copying dirty worktree files to snapshots/")
     p.add_argument("--max-batch-tokens", type=int, default=24000)
     p.add_argument("--max-fold-tokens", type=int, default=24000)
+    p.add_argument("--max-output-tokens", type=int, default=8192)
     p.add_argument("--max-file-bytes", type=int, default=65536)
     p.add_argument("--max-batches", type=int, default=0)
     p.add_argument("--workers", type=int, default=4)

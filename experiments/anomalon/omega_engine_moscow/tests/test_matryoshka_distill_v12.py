@@ -355,6 +355,73 @@ def test_r07_budget_and_calibration_gates(monkeypatch):
         m.check_prompt_gates("sys", "contains CALIBRATION_CONCEPTS here", 10)
 
 
+def test_r07_fold_and_output_budget_controls(tmp_path, monkeypatch):
+    bad_out = _namespace(wave="0", out_dir=str(tmp_path / "bad_out"), stop_after="l0", max_context_tokens=1000, max_output_tokens=1000)
+    with pytest.raises(ValueError, match="max_output_tokens"):
+        m.cmd_run(bad_out, REPO_ROOT, MOSCOW_ROOT, api_key="")
+
+    bad_fold = _namespace(wave="0", out_dir=str(tmp_path / "bad_fold"), stop_after="l0", max_fold_tokens=0)
+    with pytest.raises(ValueError, match="max_fold_tokens"):
+        m.cmd_run(bad_fold, REPO_ROOT, MOSCOW_ROOT, api_key="")
+
+    seen_l2_tokens = []
+
+    def fake_call_openrouter(api_key=None, model=None, system_prompt=None, user_prompt=None, temperature=0.0, max_tokens=8192, **kwargs):
+        if system_prompt == m.L1_SYSTEM:
+            seen, records = _l1_records_from_prompt(user_prompt)
+            return {"usage": {"total_tokens": 10}}, json.dumps({"batch_id": "B", "structure": "omega_engine", "records": records, "contradictions": [], "slop_exclusions": []})
+        if system_prompt == m.L2_SYSTEM:
+            seen_l2_tokens.append((m.estimate_tokens(user_prompt), max_tokens))
+            data = _extract_after(user_prompt, "INPUT L1/SUB-FOLD DATA:")
+            recs = [r for ch in data for r in ch.get("records", [])]
+            ids = [r["id"] for r in recs]
+            rec = {
+                "id": "fold-" + hashlib.sha1("|".join(ids).encode("utf-8")).hexdigest()[:8],
+                "kind": recs[0]["kind"] if recs else "definition",
+                "modality": "design",
+                "statement": "Consolidated statement",
+                "scope": "wave0",
+                "assumptions": [],
+                "dependencies": [],
+                "sources": [s for r in recs for s in r.get("sources", [])],
+                "evidence": [],
+                "counterexamples": [],
+                "status": ["RECOVERED"],
+                "residual": [],
+                "parent_ids": ids,
+            }
+            return {"usage": {"total_tokens": 10}}, json.dumps({"structure": "omega_engine", "records": [rec], "fold_excluded": [], "contradictions": [], "slop_exclusions": []})
+        raise AssertionError(f"Unexpected prompt in test_r07_fold_and_output_budget_controls: {system_prompt[:60]}")
+
+    monkeypatch.setattr(m, "call_openrouter", fake_call_openrouter)
+    out_dir = tmp_path / "split_l2"
+    ns = _namespace(
+        wave="0",
+        out_dir=str(out_dir),
+        stop_after="l2",
+        max_context_tokens=128000,
+        max_output_tokens=16384,
+        max_fold_tokens=700,
+        max_batch_tokens=2000,
+        workers=1,
+    )
+    m.cmd_run(ns, REPO_ROOT, MOSCOW_ROOT, api_key="k")
+    assert len(seen_l2_tokens) >= 2
+    assert all(tok <= 700 for tok, _ in seen_l2_tokens)
+    assert all(mo == 16384 for _, mo in seen_l2_tokens)
+
+
+def test_select_excerpt_group_respects_array_json_budget():
+    excerpts = [
+        {"path": f"p{i}.md", "lines": [i, i + 2], "excerpt": "\n".join(f"line {k}: alpha beta gamma" for k in range(5))}
+        for i in range(40)
+    ]
+    selected, dropped = m.select_excerpt_group(excerpts, 1200)
+    assert len(selected) + dropped == 40
+    assert m.estimate_tokens(json.dumps(selected, indent=1)) <= 1200
+    assert len(selected) > 0 and dropped > 0
+
+
 def test_end_to_end_mock_provider(tmp_path, monkeypatch):
     calls = []
     dropped_ids = []
@@ -634,8 +701,23 @@ def test_termination_noncompressing_mock(tmp_path, monkeypatch):
 
 
 def test_sealed_wave0(tmp_path, monkeypatch):
+    bad_plan_dir = tmp_path / "plan_bad_extra"
+    ns_bad_plan = _namespace(wave="0", out_dir=str(bad_plan_dir), extra_roots="experiments/anomalon/omega_engine_moscow/woland")
+    with pytest.raises(ValueError, match="M-01|extra_roots|Wave 0"):
+        m.cmd_plan(ns_bad_plan, REPO_ROOT, MOSCOW_ROOT)
+
+    bad_run_dir = tmp_path / "run_bad_extra"
+    ns_bad_run = _namespace(wave="0", out_dir=str(bad_run_dir), stop_after="l0", extra_roots="experiments/anomalon/omega_engine_moscow/woland")
+    with pytest.raises(ValueError, match="M-01|extra_roots|Wave 0"):
+        m.cmd_run(ns_bad_run, REPO_ROOT, MOSCOW_ROOT, api_key="")
+
+    missing_extra_dir = tmp_path / "plan_missing_extra"
+    ns_missing_extra = _namespace(wave="1", out_dir=str(missing_extra_dir), extra_roots="nonexistent_extra_root_xyz")
+    with pytest.raises(FileNotFoundError, match="M-02|missing"):
+        m.cmd_plan(ns_missing_extra, REPO_ROOT, MOSCOW_ROOT)
+
     out_dir = tmp_path / "run_sealed"
-    ns = _namespace(wave="0", out_dir=str(out_dir), stop_after="l0", extra_roots="experiments/anomalon/omega_engine_moscow/woland")
+    ns = _namespace(wave="0", out_dir=str(out_dir), stop_after="l0", extra_roots="")
     m.cmd_run(ns, REPO_ROOT, MOSCOW_ROOT, api_key="")
     manifest_candidates = list(out_dir.rglob("source_manifest.json"))
     assert manifest_candidates
@@ -654,6 +736,6 @@ def test_sealed_wave0(tmp_path, monkeypatch):
         return [], [{"path": "bogus.md", "sha256": "0" * 64, "total_lines": 1, "dirty_in_worktree": False, "snapshot_rel": ""}], [], "head"
     monkeypatch.setattr(m, "collect_corpus_candidates", fake_collect)
     out2 = tmp_path / "run_sealed_bad"
-    ns2 = _namespace(wave="0", out_dir=str(out2), stop_after="l0", extra_roots="something")
+    ns2 = _namespace(wave="0", out_dir=str(out2), stop_after="l0", extra_roots="")
     with pytest.raises(RuntimeError, match="missing|unexpected|sealed"):
         m.cmd_run(ns2, REPO_ROOT, MOSCOW_ROOT, api_key="")

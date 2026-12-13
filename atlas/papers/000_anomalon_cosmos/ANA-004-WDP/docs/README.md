@@ -35,4 +35,4 @@ docs/
 3. **When looking for a chapter, appendix, or companion paper:**
    - Start with the [table of contents](../CONTENTS.md).
 
-Current Lean for the former `fm/lean/Tfqm`, `fm/lean/AnomalonCosmos/WitnessedDifference`, and `fm/lean/AnomalonCosmos/WdpReasoning` sources is `fm/lean/Aleph` (toolchain `leanprover/lean4:v4.33.0`). Mathlib-backed modules live in `fm/lean/Math` (`AlephExternal` and `Tfqm`). The `lean4/` package remains that dated edition. It is not the current Aleph implementation.
+Current Lean for the former `fm/lean/Tfqm`, `fm/lean/AnomalonCosmos/WitnessedDifference`, and `fm/lean/AnomalonCosmos/WdpReasoning` sources is `fm/lean/Aleph` (toolchain `leanprover/lean4:v4.33.0`). The Mathlib-backed `AlephExternal` companions live in `fm/lean/Aleph/Math/AlephExternal`; `Tfqm` remains in `fm/lean/Math/Tfqm`. The `lean4/` package remains that dated edition. It is not the current Aleph implementation.

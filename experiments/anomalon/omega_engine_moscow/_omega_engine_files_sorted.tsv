@@ -46541,7 +46541,7 @@ README.md	symbol_game/workflows/wf56_host_run_operad_candidates	SYMBOL_GAME	symb
 README.md	symbol_game/workflows/wf57_host_tested_patch_repair	SYMBOL_GAME	symbol_game	defines	defining filename README.md
 test_wave0_spine_and_transport.py	tests	PYTHON	unplaced	unplaced	first 30 lines name no structure
 test_wave2_c1_gluing_and_negative_controls.py	tests	PYTHON	unplaced	unplaced	first 30 lines name no structure
-002_first_consolidation.md	woland	WOLAND	symbol_game	unplaced	first 30 lines lack relation declaration
+002_first_consolidation.md	woland	WOLAND	woland	derived_from	woland consolidation note
 __init__.py	woland/anomalon_main	WOLAND	woland	unplaced	first 30 lines lack relation declaration
 context.md	woland/anomalon_main	WOLAND	woland	derived_from	header names audit artifact
 eis_runtime.py	woland/anomalon_main	WOLAND	eis	unplaced	first 30 lines lack relation declaration
@@ -48252,3 +48252,4 @@ decision_01_seat_topology.md	woland/v0001/documentation/decisions	WOLAND	woland	
 decision_02_scheduler.md	woland/v0001/documentation/decisions	WOLAND	woland	unplaced	first 30 lines lack relation declaration
 decision_A_proposal_channel.md	woland/v0001/documentation/decisions	WOLAND	woland	unplaced	first 30 lines lack relation declaration
 decision_B_omega_roles.md	woland/v0001/documentation/decisions	WOLAND	woland	unplaced	first 30 lines lack relation declaration
+003_kwik_kwio_and_matryoshka_design.md	woland	WOLAND	woland	defines	woland design note

@@ -1,31 +1,146 @@
-# ANA-001: S(n) — Reports, Counting, and Arithmetic Extensions
+# ANA-001: $S(n)$ / $S^n$ — Canonical Definition, Reports, Counting, and Arithmetic Extensions
 
 - **Level ID:** `ANA-001`
-- **Status:** `DRAFT / SUITE DOCS & LEAN4 INTEGRATED` ([`lean4/`](lean4/lakefile.lean) houses the integrated 6-module `SnPresentation` Lake package built from former `education/lean4/` + [`SnArithmetic.lean`](lean4/SnArithmetic.lean) under `leanprover/lean4:v4.35.0`, `Init`-only; archived suite modules remain in [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) with `code/` unpacking still pending)
+- **Status:** `DRAFT / SUITE DOCS & LEAN4 INTEGRATED` ([`lean4/`](lean4/lakefile.lean) houses the integrated 7-module `SnPresentation` Lake package built from former `education/lean4/`, [`SnArithmetic.lean`](lean4/SnArithmetic.lean), and [`SnKernel.lean`](lean4/SnKernel.lean) under `leanprover/lean4:v4.35.0`, `Init`-only; archived suite modules remain in [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) with `code/` unpacking still pending)
 - **Depends On:** None as a proof. The previous paper is [`ANA-000-PREGEN`](../ANA-000-PREGEN/paper.md). Reading order is not a proof dependency. `OWE-05` stays `OPEN`. Reusable arithmetic lives in `fm/lean/Aleph`, not in the suite zip.
 - **Canonical Reading Path:** [Cosmos Index](../README.md) · Previous: [`ANA-000-PREGEN`](../ANA-000-PREGEN/paper.md) · Next: [`ANA-002-MSSN`](../ANA-002-MSSN/paper.md) · Ledger: [`paper_claim_ledger.md`](paper_claim_ledger.md)
-- **Holds On (Terms):** The integrated `SnPresentation` library in [`lean4/`](lean4/lakefile.lean) is pinned to `leanprover/lean4:v4.35.0` (`Init`-only for §§1–6; `propext` and `Quot.sound` where noted). The archived suite receipt inside [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) was compiled with Lean `4.33.0`. Value and expression representations are the declared carriers (`Tally`, `BalInt`, `SnGauss`, `SnGaussRat`), together with the declared `(task, allowed reports, comparison class, cost measure)` policies. Section 7's classical analytic appendix separately uses Lean `4.35.0` + Mathlib `56a005855e`.
+- **Holds On (Terms):** The integrated `SnPresentation` library in [`lean4/`](lean4/lakefile.lean) is pinned to `leanprover/lean4:v4.35.0` (`Init`-only for §§1–6; `propext` and `Quot.sound` where noted). The archived suite receipt inside [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) was compiled with Lean `4.33.0`. Value and expression representations are the declared carriers (`Tally`, `BalInt`, `SnGauss`, `SnGaussRat`), together with the declared `(task, allowed reports, comparison class, cost measure)` policies. Comparison and sameness follow the canonical `(C, S)` notation ([`ANA-000-PREGEN`](../ANA-000-PREGEN/paper.md), [`../CANONICAL_ALEPH_ALIGNMENT.md`](../CANONICAL_ALEPH_ALIGNMENT.md)). The certified-step kernel (`Step`, `History`, `S_additive`, `separated_no_obstruction`, `EndogenousRegime`, and erasure boundary controls) is compiled and axiom-audited in [`lean4/SnKernel.lean`](lean4/SnKernel.lean) (`lake build SnKernel`, `leanprover/lean4:v4.35.0`, `18` declarations with `[]` axioms and `first_minimal_lift_step` with `[propext]`; `0 sorryAx`, `0 Classical.choice`). Section 7's classical analytic appendix separately uses Lean `4.35.0` + Mathlib `56a005855e`.
 - **Source Suite Artifacts:** [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) · [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md) · [`docs/sn_definition_and_review_notes.md`](docs/sn_definition_and_review_notes.md) · [`docs/signed_sum_audit.md`](docs/signed_sum_audit.md)
 - **Education Strand:** [`education/`](education/README.md) *(relocated from `education/002_sn/`, `166` files)*
 - **AuthorityEffect:** None.
 
 ---
 
-## 1. Suite Scope, `S(n)` vs. `MSS-N` Boundary, and Four-Layer Separation
+## 1. Canonical Definition of $S^n$, `S(n)` vs. `MSS-N` Boundary, and Four-Layer Separation
 
-`ANA-000` remains Pre-Genesis. **`ANA-001` houses the `S(n)` development**: extending a symbol system across successive reporting demands while keeping three counts strictly separate:
+`ANA-000` remains Pre-Genesis. **`ANA-001` settles the canonical definition of $S^n$ / `S(n)`** independently of any mathematical structure subsequently constructed with it: it does not depend on arithmetic, sets of possible worlds, topology, geometry, probability, cochains, observers, or an ambient space of states, all of which are potential products of construction rather than prerequisites. Across `ANA-001`, every construction keeps three counts strictly separate:
 
 1. **Number of distinct values/distinctions** required by the task.
 2. **Number of glyph types** in the permitted alphabet.
 3. **Number of glyph occurrences** (word length) in an expression.
 
-**Strict Separation from `MSS-N` (`ANA-002-MSSN`):** Inside [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip), `Framework.lean` uses the phrase "MSS-N framework" locally for its single-step `HasCapacity`/`LawfulLift` stage bounds. Across the canonical Cosmos ladder, however, **`S(n)`** (`ANA-001-SN`) and **`MSS-N`** (`ANA-002-MSSN`) are strictly distinct tracks: `S(n)` studies stage-indexed capacity, finite counting, report collisions (`ReportBoundary`), and arithmetic carrier extensions (`Tally -> BalInt -> Z[i] -> Q(i)`), whereas `MSS-N` (`ANA-002-MSSN`) is the externally designed 101-row specification atlas (`TFQ-0528..0535`, Ascent Triad, EBNF grammars, `MssnObstructionDetector`, and finite-horizon `SameReportTree`), with `MSS-2 != S(2)`.
+### 1.1 Foundational Commitments & Scope Independence
 
-### Obstruction-Guided Presentation Formulation (`P_n`, `g_n`, `delta_n`, and `m_{A,c}`)
+We distinguish what is primitive, what is constructed, and what Lean supplies as its metatheory:
+
+| Primitive commitment | Meaning |
+|---|---|
+| Admission | Something is admitted. |
+| Anti-admission | An admission is explicitly prohibited or withdrawn, with these two actions distinguished. |
+| Comparison (`C`) | Admitted presentations can enter into a comparison. |
+| Sameness (`S`) | A comparison can satisfy a criterion of sameness. |
+| Non-sameness (`¬ S`) | A witnessed failure of that criterion. |
+| Demand | A distinction or construction is required. |
+| Obstruction (`O`) | Admitted structure cannot sustain a specified requirement. |
+
+Demand is not treated as an inevitable consequence of admission. There is no primitive observer, clock, location, numerical distance, ambient carrier, or global state.
+
+### 1.2 Before $S^n$: Opaque Inscription, First Admission, and `(C, S)` Non-Sameness
+
+The ground inscription is opaque, not a container possessing an empty interior:
+
+$$
+\boxed{\langle\rangle}
+$$
+
+It is not identified with $0$, $\varnothing$, $\bot$, or `Empty`. Lean's `Empty` can model the absence of admitted data, but it does not establish that this mathematical representation is literal nothingness. The existing Genesis notes separate the opaque inscription, its encoding, and the admitted regime ([`docs/sn.md`](docs/sn.md)).
+
+The first admission is primitive rather than deduced from nothing:
+
+$$
+\langle\rangle \rightsquigarrow \langle A\rangle.
+$$
+
+At this stage, $A$ is an admitted mark—not necessarily a number, object, point, proposition, state, or algebraic generator.
+
+Given appropriately admitted arguments, comparison is written $C(A, B)$, sameness is $S(C(A, B))$, and witnessed non-sameness is $\neg S(C(A, B))$. With the additional diagonal receipt $S(C(A, A))$, we obtain:
+
+$$
+\boxed{S(C(A, A)) \land \neg S(C(A, B)) \Longrightarrow A \neq B.}
+$$
+
+This keeps witnessed non-sameness distinct from carrier distinctness, matching the mirror investigations ([`docs/mirror_erasure_mss_prompts.md`](docs/mirror_erasure_mss_prompts.md)). In Lean (uncompiled candidate form matching compiled `MirrorWitnessTransport.presentation_ne_of_receipts` in [`lean4/MirrorWitnessTransport.lean`](lean4/MirrorWitnessTransport.lean), `Aleph.RelationLabels.ne_of_noSameness`, and `Aleph.Teaching.related` in [`0.0.0.0.6.TeachingInterface.lean`](../../../../fm/lean/Aleph/0.0.0.0.6.TeachingInterface.lean)):
+
+```lean
+def Same {X V : Type}
+    (C : X → X → V)
+    (S : V → Prop)
+    (a b : X) : Prop :=
+  S (C a b)
+
+theorem distinct_of_receipts
+    {X V : Type}
+    (C : X → X → V)
+    (S : V → Prop)
+    {a b : X}
+    (self : Same C S a a)
+    (apart : ¬ Same C S a b) :
+    a ≠ b := by
+  intro h
+  cases h
+  exact apart self
+```
+
+No metric, numerical zero, Boolean comparison, symmetry, or transitivity is required; host equality and negation remain explicit metatheoretic dependencies.
+
+### 1.3 First Obstruction (`O`) and the Two Governing Rules
+
+Difference alone is insufficient; continuation operates from a conflict between what is distinguishable and what is required to be distinguishable. Let $r$ be a report and $q$ a need. Then:
+
+$$
+\boxed{O(a, b) := S_R(C_R(r_a, r_b)) \land \neg S_Q(C_Q(q_a, q_b)).}
+$$
+
+That is, what the presentation treats as the same, the demand requires to be different. Under the equality specialization,
+
+$$
+O(a, b) := r(a) = r(b) \land q(a) \neq q(b), \qquad O(a, b) \Longrightarrow \nexists f : q = f \circ r,
+$$
+
+which is the primitive form of Projection Obstruction (`Aleph.Obstruction.O` and `O_blocks_factors` in [`0.0.0.0.3.Obstruction.lean`](../../../../fm/lean/Aleph/0.0.0.0.3.Obstruction.lean)): not a contradiction in the existence of $a$ and $b$, but a failure to satisfy the demand through that report alone.
+
+Two governing rules govern response to an obstruction:
+
+- **Rule I — Remove obstruction:** Attempt to satisfy the demand through already admitted structure.
+- **Rule II — Construct structure:** If the demand cannot be satisfied using already admitted structure, admit sufficient additional structure at minimum permitted cost.
+
+Every structural lift requires two independent evidential commitments:
+
+$$
+\underbrace{\text{This construction suffices}}_{\text{witness of sufficiency}}
+\qquad
+\underbrace{\text{Every cheaper permitted construction fails}}_{\text{witness of necessity}}
+$$
+
+Failure to discover a cheaper construction is not a witness of necessity.
+
+### 1.4 Canonical Definition of $S^n$, Additive Law Under Retention, and Local Minimum $m_{\mathcal A, c}$
+
+Let $P_n$ denote a locally admitted presentation reached through witnessed construction, and let $g(P_n)$ denote its admitted primitive glyph stock. We reserve:
+
+$$
+\boxed{S^n := g(P_n)}
+$$
+
+for the numerical glyph count. For a demand $\nu$ and a declared class of lawful responses $\mathcal A$, define:
+
+$$
+\mathcal F(P_n, \nu) = \left\{ L \in \mathcal A : L \text{ preserves protected distinctions and satisfies } \nu \right\}.
+$$
+
+For a response $L$, let $\delta_g(L)$ be the number of new primitive glyphs admitted. Then:
+
+$$
+\boxed{k_n = \min_{L \in \mathcal F(P_n, \nu)} \delta_g(L)}
+\qquad\text{and, under glyph retention,}\qquad
+\boxed{S^{n+1} = S^n + k_n.}
+$$
+
+This additive law of $S^n$ is not a single numerical sequence independent of construction history; different demands, response grammars, and prior admissions can produce different sequences. Along a witnessed history $h$, $S(h) = g(\operatorname{end}(h))$, and $S^n$ is shorthand for this quantity along a particular history.
 
 More broadly, **`S(n)` is an obstruction-guided development of presentations** rather than a single unparametrized numerical recurrence (see [`docs/sn_definition_and_review_notes.md`](docs/sn_definition_and_review_notes.md)):
 
-- Separate the stage presentation $P_n$ (its grammar, operations, readout, and retained commitments), its glyph stock $g_n$, and the extension increment $\delta_n$ (so $g_{n+1} = g_n + \delta_n$ under retention; if a convention writes $S(n) = g(P_n)$ for stock, $P_n$ keeps its own symbol).
+- Separate the stage presentation $P_n$ (its grammar, operations, readout, and retained commitments), its glyph stock $g_n = g(P_n)$, and the extension increment $\delta_n = k_n$ (so $g_{n+1} = g_n + \delta_n$ under retention; while $S^n = g(P_n)$ names stock, $P_n$ keeps its own symbol).
 - For a fixed starting presentation $P$, demand $\nu : X \to Y$, permitted response class $\mathcal A$, and cost $c$, define the local minimum $m_{\mathcal A, c}(P, \nu) = \inf \{ c(L) : L : P \rightsquigarrow P',\; L \in \mathcal A,\; P' \text{ resolves } \nu \} \in \mathbb N \cup \{\infty\}$. Fixing $P$ avoids replacing an obstructed report with an unobstructed one of the same budget (`a, b, c` 3-case control in [`docs/sn_definition_and_review_notes.md`](docs/sn_definition_and_review_notes.md#c-minimization-must-fix-the-actual-starting-presentation)), and separating glyph, word-length, observation, and tool costs reflects `one_glyph_words_exceed_identity_capacity` and `zeroCost_can_gain_report_information` in [stage capacity controls](../../../../fm/lean/Aleph/0.1.5.5.1.StageCapacityControls.lean).
 - **Source-version and analytic boundary notes:** The integrated [SnArithmetic module](lean4/SnArithmetic.lean) assigns ANA-001 to S(n) on Lean 4.35.0. The canonical reusable statements are listed in the [Aleph crosswalk](../canonical_aleph_claim_crosswalk.tsv). The [archived suite notes](docs/ANA-001_Sn.md) describe the earlier package. The analytic appendix uses an imported critical-line result. [MirrorWitnessTransport](lean4/MirrorWitnessTransport.lean)
 
@@ -34,6 +149,154 @@ Across `ANA-001` §§1–6, every construction separates four layers:
 2. **Structural obstruction:** `cm_fa_drop_report_only_singleton` and `cm_fa_drop_report_empty` in [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean), `ch03_empty_stage_blocks_zero_cost_to_unit`, `{0, 1, 3}` self-counting counterexample, `ReportBoundary` collision theorems, `snGaussRat_no_sqrt_two`, and `heron_step_residual` at `x = 1/10`.
 3. **Operational specification:** explicit encoders/decoders across §7 of [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md) (delimited 2-glyph vs. fixed-width vs. separator-based policies) and `PacketContracts.LicensedLift`.
 4. **Performed witnessing:** `verify.py` finite Python checks (`7` groups in `verification/receipt.json` inside `ANA-001_Sn_Suite.zip`, including singleton omission and `x = 1/10`), plus the local `Init`-only `SnPresentation` Lake build in [`lean4/`](lean4/lakefile.lean).
+
+### 1.5 Zero Glyph Cost vs. Structural Growth, Symbol Table, and `S(n)` vs. `MSS-N` Boundary
+
+Zero glyph cost does not imply zero structural growth. Consider $\Gamma = \{A\}$:
+
+| Admitted grammar | Distinguishable expressions | Glyph stock |
+|---|---|---:|
+| Atomic marks only | $A$ | 1 |
+| Concatenation | $A, AA, AAA, \ldots$ | 1 |
+| Parenthesized application, with punctuation treated as metanotation | $A,\ A(A),\ A(A(A)),\ \ldots$ | 1 |
+
+The glyph stock is unchanged while expressive capacity changes, so:
+
+$$
+\boxed{k_n = 0 \not\Longrightarrow P_{n+1} = P_n.}
+$$
+
+Nor does $k_n = 0$ imply that the operation used was already admitted; an operation can itself require a structural admission without introducing another primitive glyph (`one_glyph_words_exceed_identity_capacity` and `zeroCost_can_gain_report_information` in [stage capacity controls](../../../../fm/lean/Aleph/0.1.5.5.1.StageCapacityControls.lean)). This yields the following disambiguated notation:
+
+| Symbol | Meaning |
+|---|---|
+| $C$ ($C_R, C_Q$) | Comparison map (`X → X → V`) |
+| $S$ ($S_R, S_Q$) | Sameness predicate (`V → Prop`) |
+| $S^n = S(h) = g_n$ | Primitive glyph stock along witnessed history $h$ (with `Step` / generative rule) |
+| $P_n$ | The admitted presentation |
+| $\Lambda_n$ | Admitted operations |
+| $\mathcal E_n$ | Admitted expressions and constructions |
+| `MSS-N` | The expressive development and its witnessed history, in the foundational sense (distinct from the `ANA-002-MSSN` specification atlas below) |
+
+**Strict Separation from `MSS-N` (`ANA-002-MSSN`):** Inside [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip), `Framework.lean` uses the phrase "MSS-N framework" locally for its single-step `HasCapacity`/`LawfulLift` stage bounds. Across the canonical Cosmos ladder, however, **`S(n)`** (`ANA-001-SN`) and **`MSS-N`** (`ANA-002-MSSN`) are strictly distinct tracks: `S(n)` studies stage-indexed capacity, finite counting, report collisions (`ReportBoundary`), and arithmetic carrier extensions (`Tally -> BalInt -> Z[i] -> Q(i)`), whereas `MSS-N` (`ANA-002-MSSN`) is the externally designed 101-row specification atlas (`TFQ-0528..0535`, Ascent Triad, EBNF grammars, `MssnObstructionDetector`, and finite-horizon `SameReportTree`), with `MSS-2 != S(2)`.
+
+### 1.6 Certified-Step Lean Kernel (`lean4/SnKernel.lean`, Compiled & Axiom-Audited, `Q-10` Discharged)
+
+To bind an obstructed presentation, its demand, the chosen response, and the sufficiency, necessity, and Rule-I-priority proofs into one record, [`lean4/SnKernel.lean`](lean4/SnKernel.lean) (`import SnArithmetic`, namespace `SnKernel`) compiles and axiom-audits the certified-step kernel (`Pol` names `Policy P` so `C` remains reserved for comparison):
+
+```lean
+-- Compiled in lean4/SnKernel.lean (leanprover/lean4:v4.35.0, Init-only)
+structure Step {g : Nat}
+    (P : Stage g)
+    (N : Demand P)
+    (Pol : Policy P) where
+  a : P.Case
+  b : P.Case
+  obstruction : O N a b
+  move : Response P
+  sufficient : Feasible N Pol move
+  necessary : ∀ r, Feasible N Pol r → move.fresh ≤ r.fresh
+  priority : (∃ r, Feasible N Pol r ∧ Pol.internal r) → Pol.internal move
+
+def S_hist {First : Prop} {g : Nat}
+    {P : Stage g}
+    (_ : History First P) : Nat :=
+  g
+
+theorem S_additive
+    {First : Prop}
+    {g : Nat}
+    {P : Stage g}
+    (h : History First P)
+    (N : Demand P)
+    (Pol : Policy P)
+    (s : Step P N Pol) :
+    S_hist (History.advance h N Pol s) = S_hist h + s.move.fresh := rfl
+```
+
+The `priority` field enforces Rule I before Rule II (`rule_one_blocks_unnecessary_fresh_glyph`), preventing introduction of new structure when existing resources suffice. Concrete witnesses include `first_minimal_lift_step` (`g = 1 → 2`, `move.fresh = 1`, `[propext]`) and `zero_glyph_growth_step` (`move.fresh = 0`, `[]` axioms, `zero_glyph_growth_gains_distinction`). No rule asserts that a successor necessarily exists; every successor in a certified history must carry evidence.
+
+In this formalization, histories are indexed externally using `Nat`, glyph slots are counted using `Fin`, the operational obstruction calculus is specialized to equality (`EqO`, alongside general `RelO` and `relO_blocks_respecting_factor`), and grammar/operation-preservation policies remain explicit inputs rather than derived structures. Those are metatheoretic modeling decisions rather than admissions of arithmetic or global identity into the native Cosmos. Compiling [`lean4/SnKernel.lean`](lean4/SnKernel.lean) (`lake build SnKernel`, exit `0`) discharges `Q-10` (`18` audited declarations with `[]` axioms and `first_minimal_lift_step` with `[propext]`; `0 sorryAx`, `0 Classical.choice`) while targeting `Q-01` through `Q-03` without closing them:
+
+| Component | Status |
+|---|---|
+| Comparison (`C`) and witnessed non-sameness (`¬S(C(·,·))`) | Compiled in `SnKernel` (`Same`, `distinct_of_receipts`, `apart_without_diagonal_no_distinct`, `[]`), `MirrorWitnessTransport`, & `Aleph.Teaching` / `Aleph.RelationLabels` |
+| Report obstruction (`RelO`, `EqO`, `O`) and failed descent | Compiled in `SnKernel` (`relO_blocks_respecting_factor`, `eqO_blocks_factor`, `[]`) & `Aleph.Obstruction` (`O`, `RelWitness`, `O_blocks_factors`) |
+| Local presentation, demand, sufficiency/necessity/priority (`Step`), `S_additive`, finite `History` | Compiled in `SnKernel` (`lake build SnKernel`, `[]`; `first_minimal_lift_step` `[propext]`; targets `Q-01..Q-03`, `Q-10` discharged) |
+| Countermodel to necessary continuation (`separated_no_obstruction`, `separated_no_step`) | Compiled in `SnKernel` (`[]` axioms) |
+| Endogenous renewal (`Q-08`) & general anti-admission calculus (`Q-09`) | Narrowed in `SnKernel` (`minimal_renewal_forces_fresh_report`, `cm_drop_novel_summary_self_containing`, `first_admission_forces_eqO_on_constant_report`, `retention_branch_additive`, `erasure_breaks_monotonicity`, `[]`); derivation from `<>` and full erasure calculus remain `OPEN` |
+
+### 1.7 Origin of the Generator, Countermodel to Continuation, Candidate Renewal, and Anti-Admission
+
+Suppose we have admitted two distinguishable presentations $A$ and $B$ and a witnessed irreflexive relation $R(A, B)$. Does $A, B \rightsquigarrow A, B, C$ follow? Consider a two-case presentation:
+
+$$
+X = \{A, B\}, \qquad r = \operatorname{id}_X.
+$$
+
+For every need $q : X \to Q$, $r(a) = r(b) \implies a = b \implies q(a) = q(b)$, so:
+
+$$
+\boxed{\forall q,\quad \nexists a, b : O_{r, q}(a, b).}
+$$
+
+The presentation has witnessed difference yet has no report obstruction for any need on those same cases. In [`lean4/SnKernel.lean`](lean4/SnKernel.lean) (`[]` axioms):
+
+```lean
+-- Compiled in lean4/SnKernel.lean (does not depend on any axioms)
+theorem separated_no_obstruction (N : Demand separated) :
+    ¬ ∃ a b, O N a b := by
+  rintro ⟨a, b, h⟩
+  exact h.2 (congrArg N.need h.1)
+```
+
+Primitive difference does not entail indefinite continuation, nor does removing an obstruction automatically produce another obstruction (`separated_no_step`, `self_containing_repertoire_halts`). Either a further consequence of the primitive commitments is derived or a renewal principle is explicitly admitted.
+
+**Candidate origin of natural numbers & `Q-08` narrowing (reporting the retained repertoire):** Begin with no admitted report, require a report of that absence, admit $A$, and retain $A$. Because the repertoire being reported has changed, require an adequate report of the changed repertoire. Under appropriate retention, distinguishability, and renewal terms:
+
+$$
+\langle\rangle \rightsquigarrow \langle A\rangle \rightsquigarrow \langle A, B\rangle \rightsquigarrow \cdots
+$$
+
+Here the act of reporting changes what must subsequently be reported. Against [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean) (`FirstAdmission`), [`lean4/SnKernel.lean`](lean4/SnKernel.lean) establishes three compiled boundary facts (`[]` axioms): (1) `first_admission_forces_eqO_on_constant_report` shows that any `FirstAdmissionSystem` satisfying `T_report ∧ T_retain ∧ T_distinct ∧ T_renew` induces an `EqO` obstruction against a 1-slot constant report, while `first_admission_four_term_independence_bundle` packages the four single-term omission countermodels (`cm_fa_drop_report_only_singleton`, `cm_fa_drop_retain_external`, `cm_fa_drop_distinct_rebind`, `cm_fa_drop_renew_one_shot`); (2) in an abstract `EndogenousRegime` (with no `Nat` in `R` or `M`), `minimal_renewal_forces_fresh_report` shows that `NovelSummary E L` (`∀ r ∈ L, val r ≠ summary L`) together with `RenewAt E L` (`∃ r_new, val r_new = summary L`) forces `r_new ∉ L`, and `minimal_renewal_forces_obstruction_on_collapse` shows any report collision with `r ∈ L` produces `EqO`; and (3) `cm_drop_novel_summary_self_containing` drops `NovelSummary` on `L = [0, 1, 3]` where `RenewAt` holds at `3 ∈ L` without forcing a fresh report. Deriving `NovelSummary` and `RenewAt` from bare $\langle\rangle$ without extra terms stays open (`Q-08`), and only after justifying indefinite renewal do natural numbers become a candidate constructed structure, followed by demands motivating successor, addition, inverses, multiplication, and factorization.
+
+**Anti-admission and the additive law:** If anti-admission can erase previously admitted glyphs, surviving glyph counts need not be additive; we must distinguish $g_{\mathrm{admitted}}$ from $g_{\mathrm{surviving}}$:
+
+$$
+g_{\mathrm{surviving}}' = g_{\mathrm{surviving}} + g_{\mathrm{new}} - g_{\mathrm{erased}}.
+$$
+
+The additive $S^n$ law above covers the retention-preserving branch. The general admission and erasure calculus (`Q-09`) must determine whether an erased glyph can be readmitted, which dependent admissions disappear with it, and which protected commitments survive; erasing the demand itself cannot automatically count as satisfying it.
+
+**Complete proposed generative cycle:**
+
+$$
+\boxed{
+\begin{gathered}
+\text{Admission}\\
+\downarrow\\
+\text{Comparison } (C)\\
+\downarrow\\
+\text{Witnessed non-sameness } (\neg S(C(\cdot,\cdot)))\\
+\downarrow\\
+\text{Demand and obstruction } (O)\\
+\downarrow\\
+\begin{cases}
+\text{Remove obstruction},\\
+\text{Minimally extend structure},\\
+\text{Stuck}.
+\end{cases}
+\end{gathered}
+}
+$$
+
+Alongside these three outcomes sits the distinct epistemic state **unresolved**: failing to find a lawful response does not establish that none exists. Neither indefinite progression nor an initial numerical sequence is assumed, and the formal construction introduces successive local presentations with witnessed transitions rather than a completed totality.
+
+**Remaining foundational problem (`Q-08`):**
+
+$$
+\boxed{\text{Under what minimal terms does an admission generate an unavoidable new demand?}}
+$$
 
 ---
 
@@ -78,7 +341,17 @@ Every minimum or lower bound in `ANA-001` carries its full quadruple:
 | 2-glyph prefix encoders (`docs/ANA-001_Sn.md` §7 Policies 2, 5, 7, 9) | Injectively encode `Tally`, `BalInt`, `SnGauss`, `SnGaussRat` | Variable-length delimited words | Prefix-free encoders over `{0, 1}` | Alphabet size `2` (word length unbounded) |
 | `SubsetSchedule` (`TowerPolicies.lean`) | Track backlog on subset-naming family | Declared initial seed `S_0` and subset-naming transitions | `SubsetSchedule` family only (fails arbitrary schedules) | Backlog `2^S - S` |
 
-### Five-Field Claim Cards (`ANA001-FR-01`, `ANA001-FRM-01`, `ANA001-CNT-01`, `ANA001-ALG-01`, `ANA001-RB-01`)
+### Five-Field Claim Cards (`ANA001-DEF-01`, `ANA001-FR-01`, `ANA001-FRM-01`, `ANA001-CNT-01`, `ANA001-ALG-01`, `ANA001-RB-01`)
+
+#### Canonical `(C, S)` Obstruction-Guided Definition & Separated-Carrier Countermodel (`ANA001-DEF-01`)
+- **Statement:** Under the `(C, S)` comparison-and-sameness discipline, $S(C(a, a)) \land \neg S(C(a, b)) \Longrightarrow a \neq b$ (`distinct_of_receipts`), and `RelO` / `EqO` block descent (`relO_blocks_respecting_factor`, `eqO_blocks_factor`). Defining $S^n := g(P_n)$ with $S^{n+1} = S^n + k_n$ (`S_additive`) under glyph retention separates glyph stock from structural growth (`zero_glyph_growth_step`, $k_n = 0 \not\Longrightarrow P_{n+1} = P_n$), while $X = \{A, B\}, r = \operatorname{id}_X$ supplies a countermodel showing witnessed difference does not generate an obstruction for every need (`separated_no_obstruction`, `separated_no_step`). Under `EndogenousRegime`, `NovelSummary ∧ RenewAt` forces `r_new ∉ L` (`minimal_renewal_forces_fresh_report`), whereas dropping `NovelSummary` on `[0, 1, 3]` halts without a fresh report (`cm_drop_novel_summary_self_containing`).
+- **Holds On (Terms):** Declared comparison `C`, sameness `S`, report `r`, need `q`, permitted response class $\mathcal A$, protection commitments, and retention-preserving transitions (or explicit $g_{\mathrm{surviving}}' = g_{\mathrm{surviving}} + g_{\mathrm{new}} - g_{\mathrm{erased}}$ under erasure).
+- **Extends / Discharges:** Unifies the `ANA-000` `(C, S)` vocabulary with `ANA-001`'s $(P_n, g_n, \delta_n, m_{\mathcal A, c})$ formulation, discharges `Q-10` via compiled [`lean4/SnKernel.lean`](lean4/SnKernel.lean), and narrows `Q-08` to deriving `NovelSummary` and `RenewAt` from bare `<>`.
+- **Counterexamples / Excluded Scope:** `separated_no_obstruction`, `separated_no_step`, and `cm_drop_novel_summary_self_containing` refute automatic continuation without renewal terms; `apart_without_diagonal_no_distinct` blocks inferring `a ≠ b` without `Same C S a a`; `Q-08` (endogenous renewal from `<>`) and `Q-09` (general erasure calculus) remain `OPEN`.
+- **Proof and Receipt Pointers:** Compiled [`lean4/SnKernel.lean`](lean4/SnKernel.lean) (`lake build SnKernel`, `leanprover/lean4:v4.35.0`, `18` declarations with `[]` axioms, `first_minimal_lift_step` with `[propext]`); [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean) (`FirstAdmission`); [`lean4/MirrorWitnessTransport.lean`](lean4/MirrorWitnessTransport.lean) (`presentation_ne_of_receipts`); `Aleph.Teaching.related` / `Aleph.RelationLabels.ne_of_noSameness`, `Aleph.Obstruction.{O, O_blocks_factors}`, and `StageCapacityControls.{one_glyph_words_exceed_identity_capacity, zeroCost_can_gain_report_information}`; [`paper_claim_ledger.md`](paper_claim_ledger.md) (`ANA001-DEF`).
+
+countermodel: The two-case presentation $X = \{A, B\}$ with $r = \operatorname{id}_X$ admits witnessed difference yet satisfies $\forall q, \nexists a, b : O_{r, q}(a, b)$ (`separated_no_obstruction`, `separated_no_step`). On $\Gamma = \{A\}$ and in `zero_glyph_growth_step`, expressive capacity or report separation grows at $k_n = 0$; on `[0, 1, 3]`, `cm_drop_novel_summary_self_containing` satisfies `RenewAt` without a fresh report.
+obstructs: Inferring unconditional continuation or indefinite generation from witnessed difference alone, or equating zero fresh-glyph cost ($k_n = 0$) with unchanged presentation structure ($P_{n+1} = P_n$).
 
 #### First-Report Separation & Empty-Stage Lift Obstruction (`ANA001-FR-01`)
 - **Statement:** Under all four first-admission terms on a supplied carrier, `first_four_terms_force_second_distinct_report` forces two distinct reports `r1 ≠ r0`, with the retained report still labelled `cZero` and the renewed report labelled `cOne`. The one-element carrier `cm_fa_drop_report_only_singleton` fails only the report term; retain, distinct, and renew hold. The empty carrier `cm_fa_drop_report_empty` fails both the report term and the renew term. The retain omission `cm_fa_drop_retain_external` fails only retain and does not state that `T_report` of the empty carrier equals itself. A zero-cost `LawfulLift` does not carry an empty expression stage to `Unit` (`ch03_empty_stage_blocks_zero_cost_to_unit`).
@@ -143,19 +416,22 @@ obstructs: Recovering dropped distinctions by post-processing `q` or treating `w
 | `heron_step_residual` | `QUALIFIED` | Algebraic identity only; `x = 1/10` witnesses non-contraction. |
 | `neg_one_not_in_tally_image`, `imaginary_unit_not_in_integer_image`, `half_not_in_gaussian_integer_image` | `QUALIFIED` | Renamed to reflect carrier absence rather than general glyph impossibility (2-glyph prefix codes exist). |
 | `cm_fa_drop_report_only_singleton`, `cm_fa_drop_report_empty`, `cm_fa_drop_retain_external` | `PRESERVED` | Integrated in [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean). The one-element carrier fails only the report term. The empty carrier fails both report and renew. The retain omission fails only retain and does not state that `T_report` of the empty carrier equals itself. |
+| `ANA001-DEF-01` certified-step `(C, S)` kernel (`SnKernel.lean`: `Step`, `History`, `S_additive`, `separated_no_obstruction`, `EndogenousRegime`) | `COMPILED / Q-10 DISCHARGED` | Compiled via `lake build SnKernel` (`leanprover/lean4:v4.35.0`, `Init`-only, `18` declarations with `[]` axioms, `first_minimal_lift_step` with `[propext]`; `0 sorryAx`, `0 Classical.choice`). Targets `Q-01`..`Q-03` and narrows `Q-08` without closing them. |
 | `ANA-001` Open Questions `Q-01..Q-07` | `OPEN` | Initial admission from `Empty`, arbitrary-stage transport in `ch03_bridge_tower_exact_obstruction`, multi-stage assembly, rival grammar lower bounds, `bInt_sufficient` vs `I_inv`, realized-report representative selection, and analytic completion (`docs/ANA-001_Sn.md` §11). |
+| `ANA-001` Open Questions `Q-08..Q-09` (`Q-10` discharged) | `OPEN` (`Q-08`, `Q-09`); `DISCHARGED` (`Q-10`) | `Q-08` narrowed to deriving `NovelSummary` and `RenewAt` from bare `<>`; `Q-09` general anti-admission / erasure calculus ($g_{\mathrm{surviving}}'$); `Q-10` discharged by compiled [`lean4/SnKernel.lean`](lean4/SnKernel.lean). |
 
 ---
 
 ## 6. Verification Summary & Next Priorities
 
-Inside [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip), `verification/receipt.json` records a `PASS` run under Lean `4.33.0` (`-DwarningAsError=true`): `14` Lean modules (`12` substantive + `2` aggregates), `416` explicit public theorems (`201` empty axioms, `39` `propext`, `42` `Quot.sound`, `134` both; `0` custom/`sorryAx`/`Classical.choice`), `492` Lean-generated support constants (`908` audited total), and `7` passed finite Python check groups (`verify.py`). Separately, [`lean4/`](lean4/lakefile.lean) integrates the 6-module `SnPresentation` Lake package (`SnSyntax.lean`, `SnCarrier.lean`, `SnTheorems.lean`, `SnOffImage.lean`, `MirrorWitnessTransport.lean`, [`SnArithmetic.lean`](lean4/SnArithmetic.lean)) under `leanprover/lean4:v4.35.0` (`Init`-only, zero `sorryAx`, zero `Classical.choice`, zero custom axioms), while [`code/`](code/.gitkeep) and [`code/test/`](code/test/.gitkeep) await unpacked placement from [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip).
+Inside [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip), `verification/receipt.json` records a `PASS` run under Lean `4.33.0` (`-DwarningAsError=true`): `14` Lean modules (`12` substantive + `2` aggregates), `416` explicit public theorems (`201` empty axioms, `39` `propext`, `42` `Quot.sound`, `134` both; `0` custom/`sorryAx`/`Classical.choice`), `492` Lean-generated support constants (`908` audited total), and `7` passed finite Python check groups (`verify.py`). Separately, [`lean4/`](lean4/lakefile.lean) integrates the 7-module `SnPresentation` Lake package (`SnSyntax.lean`, `SnCarrier.lean`, `SnTheorems.lean`, `SnOffImage.lean`, `MirrorWitnessTransport.lean`, [`SnArithmetic.lean`](lean4/SnArithmetic.lean), and [`SnKernel.lean`](lean4/SnKernel.lean)) under `leanprover/lean4:v4.35.0` (`Init`-only, zero `sorryAx`, zero `Classical.choice`, zero custom axioms). In particular, `lake build SnKernel` exited `0`, auditing `19` declarations (`18` with `[]` axioms, `first_minimal_lift_step` with `[propext]`) and discharging `Q-10`, while [`code/`](code/.gitkeep) and [`code/test/`](code/test/.gitkeep) await unpacked placement from [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip).
 
 **Next Mathematical Slice Targets** ([`docs/sn_definition_and_review_notes.md` §7](docs/sn_definition_and_review_notes.md#7-source-version-drift-and-next-mathematical-slice)):
 1. Keep `(P_n, g_n, delta_n, m_{A,c})` notation aligned with the integrated header of [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean), which assigns `ANA-001` to `S(n)` on `leanprover/lean4:v4.35.0`.
 2. Define a single certified demand-response record (starting presentation, demand, permitted responses, preservation terms, resolving witness, and lower-bound certificate).
 3. Connect obstructed starting stages directly to their canonical repairs (`Q-02`).
 4. Assemble a finite multi-stage development tracking domain transport and retained obligations (`Q-03`), targeting the local optimality form: *"This obstruction, at this presentation, is resolved by this lawful extension, and every cheaper permitted response fails."*
+5. Derive or fence minimal terms forcing `NovelSummary` and `RenewAt` from bare `<>` (`Q-08`), and formalize the general anti-admission / erasure calculus (`Q-09`) extending `SnKernel.lean`.
 
 ---
 
@@ -209,7 +485,7 @@ obstructs: Agreement on finitely many probes cannot identify the genuine weights
 
 ## 8. Claim-Hygiene Summary
 
-1. **What it supports:** The Aleph statements named in [`../canonical_aleph_claim_crosswalk.tsv`](../canonical_aleph_claim_crosswalk.tsv) for empty-expression refusal, one counting lift under `HasCapacity id`, the declared grammar minima, the tally-image gap, and the Heron identity. `MSS-N` stays a different track. §7 stays an external appendix.
-2. **What it does not support:** Derivation of `ANA-000` carriers from emptiness, general positive-glyph lower bounds across unrestricted encodings, `SubsetSchedule` bounds outside its subset-naming family, convergence of Heron iteration, constructive `0 Classical.choice` status for §7, or local unpacked execution inside [`code/`](code/.gitkeep).
-3. **Narrowest defensible claim:** The crosswalk gives the canonical Lean statements and their declared terms. The separate `SnPresentation` package proves the first-report countermodels on Lean 4.35.0. Q-01 through Q-07 remain open, and the identification MSS-2 = S(2) remains refuted.
-4. **Next test needed:** Unpack [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) into `code/`, run `verify.py --lean <lean>` locally, and address `Q-01` (initial admission without unchanged total forgetting) and `Q-02` (stage-to-canonical repair transport).
+1. **What it supports:** The Aleph statements named in [`../canonical_aleph_claim_crosswalk.tsv`](../canonical_aleph_claim_crosswalk.tsv) for empty-expression refusal, one counting lift under `HasCapacity id`, the declared grammar minima, the tally-image gap, and the Heron identity, together with the compiled `(C, S)` certified-step kernel in [`lean4/SnKernel.lean`](lean4/SnKernel.lean) (`lake build SnKernel`, `leanprover/lean4:v4.35.0`, `18` declarations with `[]` axioms, `first_minimal_lift_step` with `[propext]`, discharging `Q-10`), the $k_n = 0$ vs. structural growth distinction (`zero_glyph_growth_step`), the two-case `separated` countermodel (`separated_no_obstruction`, `separated_no_step`), and the `Q-08` renewal boundary (`minimal_renewal_forces_fresh_report` vs. `cm_drop_novel_summary_self_containing`). `MSS-N` stays a different track. §7 stays an external appendix.
+2. **What it does not support:** Derivation of `ANA-000` carriers from emptiness, general positive-glyph lower bounds across unrestricted encodings, `SubsetSchedule` bounds outside its subset-naming family, convergence of Heron iteration, constructive `0 Classical.choice` status for §7, local unpacked execution inside [`code/`](code/.gitkeep), or any derivation of `NovelSummary`, `RenewAt`, unconditional continuation, or general erasure accounting from bare `<>` (`Q-08`, `Q-09`).
+3. **Narrowest defensible claim:** The crosswalk gives the canonical Lean statements and their declared terms. Under `leanprover/lean4:v4.35.0` (`Init`-only), `SnArithmetic.lean` establishes the first-report countermodels and `SnKernel.lean` establishes the `(C, S)` certified-step kernel, `separated` countermodel, and `NovelSummary ∧ RenewAt` renewal boundary (`Q-10` discharged); `Q-01` through `Q-09` remain open, and the identification `MSS-2 = S(2)` remains refuted.
+4. **Next test needed:** Unpack [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) into `code/`, run `verify.py --lean <lean>` locally, and address `Q-01` (initial admission without unchanged total forgetting), `Q-02` (stage-to-canonical repair transport), `Q-08` (minimal terms forcing `NovelSummary` and `RenewAt` from `<>`), and `Q-09` (anti-admission erasure calculus).

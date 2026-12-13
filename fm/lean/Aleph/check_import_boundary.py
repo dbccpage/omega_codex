@@ -62,7 +62,12 @@ def main():
         suffix = Path(*parts[:-1], parts[-1] + ".lean")
         return {root / suffix for root in roots} & files
 
-    seeds = {p for p in files if p == FM / "Aleph.lean" or p.is_relative_to(FM / "Aleph")}
+    external_math = FM / "Aleph" / "Math" / "AlephExternal"
+    seeds = {
+        p for p in files
+        if p == FM / "Aleph.lean"
+        or (p.is_relative_to(FM / "Aleph") and not p.is_relative_to(external_math))
+    }
     visited = set(seeds)
     pending = deque(sorted(seeds))
     missing = set()

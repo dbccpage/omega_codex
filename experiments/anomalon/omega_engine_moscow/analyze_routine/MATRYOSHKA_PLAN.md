@@ -1,44 +1,42 @@
-# Matryoshka Distillation Plan v1.1 — `omega_engine_moscow` + Extra Live Roots
+# Matryoshka Distillation Plan v1.3 — Woland Retinue Amended
 
 **AuthorityEffect:** None.  
+**Decision:** `AMEND` (five-source offline baseline + separate Retinue inventory; model-generated consolidation remains held pending calibration and negative controls).  
 **Primary index:** `experiments/anomalon/omega_engine_moscow/_omega_engine_files_sorted.tsv`  
-**Optional `--extra-roots` (read in place, flagged `retirement_candidate_after_harvest`):** `anomalon/omega_engine`, `src/rust/omega_engine`, `.agents`  
-**Runner:** `experiments/anomalon/omega_engine_moscow/analyze_routine/matryoshka_distill.py`
+**Optional `--extra-roots` (read in place, flagged `origin_is_extra_root`, no automatic retirement):** `anomalon/omega_engine`, `src/rust/omega_engine`, `.agents`  
+**Runner:** `experiments/anomalon/omega_engine_moscow/analyze_routine/matryoshka_distill.py` (`RUNNER_VERSION = "v1.3"`, identified alongside `runner_sha256` and per-input digests).
 
-## Corrections Incorporated (`M-01`–`M-08`)
+## Core Separation Principle
 
-- **M-01 (Calibration separation):** Wave 0 scans only the `5` surviving original `omega_engine/moscow/*` docs; `002_first_consolidation.md` and `003_kwik_kwio_and_matryoshka_design.md` stay outside the extraction corpus and serve only for post-hoc calibration comparison.
-- **M-02 (Immutable source custody):** `source_manifest.json` pins `git_head`, file `sha256`, and snapshots any dirty/untracked files under `runs/<id>/snapshots/`.
-- **M-03 (Verification authority):** L2/L3 strip unbacked `VERIFIED` status tags whenever `evidence` is empty; only `RECOVERED` / `CORROBORATED` / `FORMALIZED` / `CONTESTED` / `SUPERSEDED` / `UNRESOLVED` may be assigned without scoped verification evidence.
-- **M-04 (L4 descent):** L4 receives retrieved `L0_SOURCE_EXCERPTS` plus `parent_ids` lineage from `L3`/`L2`/`L1` and targets minimum faithful description rather than inventing architecture.
-- **M-05 (Accounting partition):** Every L2/L3 fold emits `distillation/fold_receipts.jsonl` tracking $X_i = K_i \dot\cup M_i \dot\cup C_i \dot\cup E_i$ (`retained_K`, `merged_M`, `contested_C`, `excluded_E`, `unaccounted_ids`).
-- **M-06 (Source lineage):** Preserves `origin_root` and `ancestry` alongside `duplicate_sha256` entries in `exclusions.json`.
-- **M-07 (Four recovery modalities):** Classifies every source & record as `design`, `implementation`, `test`, or `receipt`, forbidding conflation across modalities.
-- **M-08 (Dynamic cross-family enforcement):** Rejects same-family `(L2, L3)` pairs even when `--l2-model` or `--l3-model` overrides defaults.
+Report three outcomes separately and never conflate them:
 
-## Unified Record Store & Deterministic Projections
+1. **Source coverage** (`manifest_files`, `manifest_segments`, `scheduled_files`, `scheduled_segments`, `run_completeness: FULL | PARTIAL`).
+2. **Faithful recovery** (citation integrity, modality preservation, dissent/exclusion retention, calibration against held-out baselines).
+3. **Operational readiness** (declared mission profile, observed role participation, bound gate receipts, `NOT_APPLICABLE` exclusions, replay under pinned checkers).
 
-```text
-distillation/
-├── records.jsonl              # Canonical L3-audited atomic records
-├── fold_receipts.jsonl        # Layer-by-layer K/M/C/E accounting receipts
-├── source_manifest.json       # Git HEAD + SHA-256 + modality + lineage
-├── exclusions.json            # Recoverable deduplication & slop exclusions
-├── core_invariants.json       # L4 recovered spine + mechanisms
-├── definitions.json           # Projection of records.jsonl (primitive/definition/law/invariant)
-├── operations.json            # Projection of records.jsonl (operation/fence/design_decision)
-├── dependencies.json          # Projection of records.jsonl (assumptions/dependencies)
-├── obstructions.json          # Projection of records.jsonl (obstruction)
-├── negative_controls.json     # Projection of records.jsonl (negative_control)
-├── contradictions.json        # Contested claims + cross-structure contradictions
-├── unresolved_decisions.json  # Open questions + open decisions
-└── CORE_INVARIANTS.md         # Human-readable narrative projection
-```
+## Wave Order Amendment
 
-## Wave 0 Ablation Controls (`--stop-after {l0,l1,l2,l3,l4}`)
+1. **Wave 0 (Calibration Baseline, `--wave 0`):** Strictly the `5` surviving original `omega_engine/moscow/*` docs, extra roots rejected, `A`–`E` cumulative checkpoints (`--stop-after {l0,l1,l2,l3,l4}`) frozen before scoring. Rejects empty L1 extraction on this non-empty corpus. Compares `002` and `003` only post-hoc (never fed back into L1–L4, and neither are review/register documents).
+2. **Separate Retinue Inventory (before broad Waves 1–3):**
+   - Start directly from `wolands_retinue.yaml` (`22` active IDs matching `src/rust/omega_engine/woland_v013/src/roster.rs`; `26` character/framing sketches; `3` inactive antipatterns + `1` framing label), `gates/gate_register.yaml` (`35` gates: `22` primary, `10` intergates, `3` empirical, all `AuthorityEffect: None`), `scenes/` (`10` v0.5.0 scenes), solver, outline, integration notes, tests, and the three live roots (`origin_is_extra_root` informational only).
+   - Keep generated `/runs/` trees out of extraction; include selected historical receipts by hash in a separate evidence inventory.
+   - Preserve source vs resolved endpoint IDs (`IG-07`/`IG-08` raw `PFP-07-MASTER` -> `retinue_gate_integration.md#L76` `PFP-07-THE-MASTER`) and naming/role profile boundaries (Margarita, Abadonna, Georges/Mikhail Bengalsky).
+   - **First end-to-end acceptance case:** `IG-10` (Bezdomny -> Woland) against `payload_contract.py#L56` with pinned replay + 4 mutation controls (1-byte candidate edit, omitted receipt, `PASS` assertion substitute, dropped summary field).
+3. **Waves 1–3:** Proceed only after Wave 0 calibration and Retinue checks are reviewable.
 
-- **Config A (`--stop-after l0`):** Deterministic SHA-256 deduplication & manifest only
-- **Config B (`--stop-after l1`):** L0 + L1 atomic extraction
-- **Config C (`--stop-after l2`):** L0 + L1 + L2 consolidation
-- **Config D (`--stop-after l3`):** L0 + L1 + L2 + L3 cross-family audit with L0 descent
-- **Config E (`--stop-after l4`, default):** Complete Matryoshka + `wave0_calibration.md`
+## Amended Invariants (`M-01`–`M-08`)
+
+- **M-01 (Isolation):** Shared selection/validation across `cmd_plan` and `cmd_run`; Wave 0 rejects extra roots, requires exact `WAVE0_PATHS` and full segment coverage (`PARTIAL` when `--max-batches` trims work), and rejects empty extraction.
+- **M-02 (Custody):** Manifests and caches pin `git_head`, `runner_version`, `runner_sha256`, `input_sha256`, full canonical records (`id`, `statement`, `modality`, `status`, `sources`), parameters, and model lists; unsnapshotted dirty inputs fail closed.
+- **M-03 (Authority):** Default to `RECOVERED` with unresolved obligation; `VERIFIED` requires a pinned non-`.md` receipt, trusted executed `procedure`, `PASS` outcome (rejecting `"example only"` docs), `source_revision`, and claim/source binding. `CORROBORATED` requires declared independent `lineage_id`s.
+- **M-04 (Descent):** Every L4 invariant requires resolved group `parent_ids` and pinned spans; `high_value_mechanisms` and `cross_structure_contradictions` require sourced dicts with non-empty `paths` lists.
+- **M-05 (Conservation):** Every fold receipt reports `partition_valid`, `lineage_valid`, and `has_unresolved_debt` separately across $X_i = K_i \dot\cup M_i \dot\cup C_i \dot\cup E_i$, quarantining orphans and carrying missing items forward into KWIO.
+- **M-06 (Provenance):** `duplicate_sha256` exclusions record `path`, `origin_root`, `ancestry`, `lineage_id`, `retained_path`, `retained_ancestry`, and `sha256`.
+- **M-07 (Modalities):** `infer_modality` classifies `/tests/` and code extensions (`.py`, `.rs`, `.lean`, `.toml`, `.ts`, `.js`) before receipt patterns; merges reject mixed modalities or dropped parent sources.
+- **M-08 (Independence):** Tracks the set of all contributing L2 models (`models_used`, including recursive subfolds and cache hits) and excludes the union of their families from L3 audits.
+
+## Exit Criteria & Disposition
+
+1. Offline probes (`probe_runner.py`) + unit/regression tests pass with zero external calls.
+2. Calibration freeze + span audit + Retinue inventory disposition closure (`KWIK` vs `KWIO`).
+3. No source retirement, antibody promotion, or authority change follows from distillation.

@@ -51,7 +51,7 @@ From the repository root with the toolchains pinned in each Lake package:
 ```sh
 lake -d fm/lean build +Aleph +ProjectionObstruction.AlephBridge \
   +ProjectionObstruction.Factorization.IsingBond
-lake -d fm/lean/Math/aleph_mathlib_bridge build ProjectionPaperCore \
+lake -d fm/lean/Math/AlephMathlibBridge build ProjectionPaperCore \
   GaugeClassificationMathlib +ProjectionObstruction.GaugeRigidity.DirectedCoordinateAdditivity \
   +ProjectionObstruction.Factorization.LocalDifferentiableRetraction \
   +ProjectionObstruction.GaugeRigidity.PowerGauge

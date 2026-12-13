@@ -1,10 +1,12 @@
 # ANA-001-SN Claim Ledger
 
 - **Level ID:** `ANA-001`
-- **Status:** `ARCHIVE RECEIPT RECORDED / LEAN4 INTEGRATED` ([`lean4/`](lean4/lakefile.lean) integrates the 5 `SnPresentation` modules from former `education/lean4/` and `SnArithmetic.lean`; archived suite modules remain in [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip); cross-linked to [`../CLAIM_LEDGER.md`](../CLAIM_LEDGER.md))
+- **Status:** `ARCHIVE RECEIPT RECORDED / LEAN4 INTEGRATED` ([`lean4/`](lean4/lakefile.lean) integrates the 5 `SnPresentation` modules from former `education/lean4/`, `SnArithmetic.lean`, and [`SnKernel.lean`](lean4/SnKernel.lean); archived suite modules remain in [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip); cross-linked to [`../CLAIM_LEDGER.md`](../CLAIM_LEDGER.md))
 - **AuthorityEffect:** None.
 
-Active mathematical owners are the Aleph rows in [`../canonical_aleph_claim_crosswalk.tsv`](../canonical_aleph_claim_crosswalk.tsv). The zip and `SnPresentation` entries below are historical. `Q-01` through `Q-07` stay `OPEN`. `MSS-2 = S(2)` stays refuted. Reading order is not a proof dependency.
+Active mathematical owners are the Aleph rows in [`../canonical_aleph_claim_crosswalk.tsv`](../canonical_aleph_claim_crosswalk.tsv). The zip and `SnPresentation` entries below are historical. `Q-01` through `Q-09` stay `OPEN`; `Q-10` is `DISCHARGED` by [`lean4/SnKernel.lean`](lean4/SnKernel.lean). `MSS-2 = S(2)` stays refuted. Reading order is not a proof dependency.
+
+**Notation Fence (`C` and `S`):** Comparison and sameness use `C` and `S` (never `D` and `Z`), matching [`../ANA-000-PREGEN/paper.md`](../ANA-000-PREGEN/paper.md) and [`../CANONICAL_ALEPH_ALIGNMENT.md`](../CANONICAL_ALEPH_ALIGNMENT.md). Bare `S`, `S_R`, and `S_Q` denote sameness predicates; `S(n)`, `S^n`, and `S(h)` (`S_hist` in candidate Lean snippets) denote staged glyph stock and development.
 
 ---
 
@@ -25,6 +27,22 @@ Counts below come from `verification/receipt.json` inside [`docs/ANA-001_Sn_Suit
 | `ANA001-CB` | `AC-01-08` | `CarrierBoundary.lean` | `swap_is_S2_automorphism`, `swapInvariant_classifier_cannot_separate` | None | `MISSING: Finite control in ANA-001_Sn_Suite.zip` | Fixes invariant-classifier naming; equivariant maps remain admissible where target carries matching swap. |
 | `ANA001-RB` | `AC-01-09` | `ReportBoundary.lean` | `shadow_collision_blocks_total_decoder`, `shadow_quotient_descent_iff_fiber_invariance`, `shadow_coarsening_cannot_repair_collision`, `shadow_derived_augmentation_cannot_repair_collision` | None / `Quot.sound` | `engine_wdp::genesis_report_runtime::{evaluate, Decision::Collision}`; `engine_wdp::question_preserving_encoding::check` | Replaces legacy wrappers using equality kernel on realized reports (`Q-06`). |
 | `ANA001-OPT` | `AC-01-10` | `PacketContracts.lean`, `TowerProfiles.lean` | `LicensedLift` packet check, `delta_tower_zeta_family_no_authority` (`zetaAt`) | None / `propext` | `MISSING: Optional Lean contracts only` | Isolated under `Anomalon.ANA001.Optional`; establishes no analytic zeta or RH claim (`Postnikov` refutation in `GenesisAtlas.Ch03`). |
+
+---
+
+## 1a. Canonical `(C, S)` Definition & Compiled Certified-Step Kernel (`ANA001-DEF`, `lean4/SnKernel.lean`)
+
+The canonical $S^n$ definition in [`paper.md`](paper.md) §1.1–§1.7 is implemented and axiom-audited in [`lean4/SnKernel.lean`](lean4/SnKernel.lean) (`lake build SnKernel`, `leanprover/lean4:v4.35.0`, `Init`-only, `0 sorryAx`, `0 Classical.choice`, discharging `Q-10`). Metatheoretic modeling choices in `SnKernel`—external `Nat` history indexing, `Fin` glyph-slot counting, equality specialization `EqO` alongside `RelO`, and explicit policy/grammar inputs—are not admissions of arithmetic or global identity into the native Cosmos.
+
+| Claim ID | Topic / Construction | Compiled Owner (`lean4/SnKernel.lean` & Counterparts) | Axiom Footprint (`#print axioms`) | Scope & Open Obligations |
+| --- | --- | --- | --- | --- |
+| `ANA001-DEF-01a` | `(C, S)` comparison, sameness, and `distinct_of_receipts` (`S(C(a, a)) ∧ ¬S(C(a, b)) → a ≠ b`) | [`lean4/SnKernel.lean`](lean4/SnKernel.lean) (`Same`, `distinct_of_receipts`, `apart_without_diagonal_no_distinct`); [`lean4/MirrorWitnessTransport.lean`](lean4/MirrorWitnessTransport.lean) (`presentation_ne_of_receipts`); [`0.0.2.1.4.RelationLabels.lean`](../../../../fm/lean/Aleph/0.0.2.1.4.RelationLabels.lean) (`ne_of_noSameness`); [`0.0.0.0.6.TeachingInterface.lean`](../../../../fm/lean/Aleph/0.0.0.0.6.TeachingInterface.lean) (`related`) | None (`[]`) | No metric, numerical zero, symmetry, or transitivity required; host equality and negation explicit. |
+| `ANA001-DEF-01b` | Report obstruction (`RelO`, `EqO`, `O`) and failed descent | [`lean4/SnKernel.lean`](lean4/SnKernel.lean) (`RelO`, `relO_blocks_respecting_factor`, `EqO`, `eqO_blocks_factor`); [`0.0.0.0.3.Obstruction.lean`](../../../../fm/lean/Aleph/0.0.0.0.3.Obstruction.lean) (`O`, `RelWitness`, `O_blocks_factors`, `relWitness_blocks_decoder`) | None (`[]`) | `EqO r q a b` blocks `f : R → Q`; `RelO` blocks sameness-respecting descent. |
+| `ANA001-DEF-01c` | Certified `Step` record (`Pol : Policy P`, `sufficient`, `necessary`, `priority` for Rule I before Rule II), `History First P`, `S_additive`, and minimal lift | [`lean4/SnKernel.lean`](lean4/SnKernel.lean) (`Step`, `History`, `S_hist`, `S_additive`, `rule_one_blocks_unnecessary_fresh_glyph`, `first_minimal_lift_step`) | None (`[]`) for `S_additive` & `rule_one_blocks_unnecessary_fresh_glyph`; `[propext]` for `first_minimal_lift_step` | `Q-10` discharged; targets `Q-01`..`Q-03` without closing them; no axiom asserts a successor exists. |
+| `ANA001-DEF-01d` | Zero glyph cost vs. structural growth (`k_n = 0 ⊬ P_{n+1} = P_n`) | [`lean4/SnKernel.lean`](lean4/SnKernel.lean) (`zero_glyph_growth_step`, `zero_glyph_growth_gains_distinction`); [`0.1.5.5.1.StageCapacityControls.lean`](../../../../fm/lean/Aleph/0.1.5.5.1.StageCapacityControls.lean) (`one_glyph_words_exceed_identity_capacity`, `zeroCost_can_gain_report_information`) | None (`[]`) | Zero fresh glyphs can still resolve a previously obstructed demand. |
+| `ANA001-DEF-01e` | Countermodel to unconditional continuation from primitive difference (`X = {A, B}`, `r = id_X`) | [`lean4/SnKernel.lean`](lean4/SnKernel.lean) (`separated`, `separated_no_obstruction`, `separated_no_step`, `self_containing_repertoire_halts`) | None (`[]`) | Witnessed difference holds while `∀ q, ¬ ∃ a b, O N a b` and `Step separated N Pol → False`. |
+| `ANA001-DEF-01f` | Endogenous renewal boundary (`EndogenousRegime`, `NovelSummary`, `RenewAt`) & `FirstAdmission` bridge | [`lean4/SnKernel.lean`](lean4/SnKernel.lean) (`first_admission_forces_eqO_on_constant_report`, `minimal_renewal_forces_fresh_report`, `minimal_renewal_forces_obstruction_on_collapse`, `cm_drop_novel_summary_self_containing`, `first_admission_four_term_independence_bundle`); [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean) `FirstAdmission` | None (`[]`) | `NovelSummary ∧ RenewAt` forces `r_new ∉ L`; `[0, 1, 3]` refutes dropping `NovelSummary`; deriving `NovelSummary` / `RenewAt` from `<>` stays `OPEN` (`Q-08`). |
+| `ANA001-DEF-01g` | Anti-admission & erasure accounting (`g_surviving' = g_surviving + g_new - g_erased`) | [`lean4/SnKernel.lean`](lean4/SnKernel.lean) (`surviving`, `retention_branch_additive`, `erasure_breaks_monotonicity`) | None (`[]`) | Retention branch matches `S_additive`; general prohibition/withdrawal/readmission calculus stays `OPEN` (`Q-09`). |
 
 ---
 
@@ -49,6 +67,9 @@ Counts below come from `verification/receipt.json` inside [`docs/ANA-001_Sn_Suit
 6. **`Q-06` Realized-report quotient decoding:** Supply explicit representative/output assumptions on actual realized reports without bundling input witnesses.
 7. **`Q-07` Separated analytic completion (future level):** Formalize seed, norm/order, and convergence bounds separately from the `Q(i)` algebraic identity.
 8. **`SnArithmetic.lean` header:** [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean) assigns `ANA-001` to `S(n)` on the pinned toolchain `leanprover/lean4:v4.35.0`, in agreement with [`paper.md`](paper.md) and [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md). The first-admission theorems named in `ANA001-FR` are proved in that file.
+9. **`Q-08` Endogenous renewal (origin of the generator):** Narrowed by [`lean4/SnKernel.lean`](lean4/SnKernel.lean) (`minimal_renewal_forces_fresh_report`, `cm_drop_novel_summary_self_containing`, `first_admission_forces_eqO_on_constant_report`): `NovelSummary ∧ RenewAt` forces `r_new ∉ L`, while `[0, 1, 3]` fails `NovelSummary`. Deriving `NovelSummary` and `RenewAt` (or minimal terms generating them) from bare `<>` stays `OPEN`.
+10. **`Q-09` General anti-admission / erasure calculus:** Formalize prohibition vs. withdrawal (`g_surviving' = g_surviving + g_new - g_erased`, extending the boundary check `erasure_breaks_monotonicity` in [`lean4/SnKernel.lean`](lean4/SnKernel.lean)), readmission rules, dependent admissions, surviving protected commitments, and the rule excluding demand erasure from automatically counting as demand satisfaction.
+11. **`Q-10` Certified-step kernel compilation & axiom audit (`DISCHARGED`):** Compiled and axiom-audited in [`lean4/SnKernel.lean`](lean4/SnKernel.lean) (`lake build SnKernel` under `leanprover/lean4:v4.35.0`, `Init`-only, `18` declarations with `[]` axioms, `first_minimal_lift_step` with `[propext]`; `0 sorryAx`, `0 Classical.choice`, `0` custom axioms).
 
 ## 3a. Review-Note Bindings (`docs/sn_definition_and_review_notes.md`)
 
