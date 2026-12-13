@@ -45,6 +45,40 @@ class SliceCCase(unittest.TestCase):
 
 
 class TestCheckedEdgePropositionIdentity(SliceCCase):
+    def test_axiom_audits_are_retained_separately(self):
+        a, b = self.two_decls()
+        ids = [idx.add_checked_edge(self.conn, a, b, "iff", "check0", "env",
+                                   axiom_audit=audit)
+               for audit in ([], ["propext"], ["Classical.choice"])]
+        self.assertEqual(len(set(ids)), 3)
+        self.assertEqual([idx.get_checked_edge(self.conn, i)["axiom_audit"]
+                          for i in ids], [[], ["propext"], ["Classical.choice"]])
+
+    def test_superseded_evidence_is_historical(self):
+        a, b = self.two_decls()
+        old = self._check0(a, b, 0)
+        new = self._check0(a, b, 1)
+        ce = idx.add_counterexample(self.conn, a, b, {"x": 0})
+        with self.conn:
+            self.conn.execute("UPDATE checked_edge SET superseded_by=? WHERE id=?", (new, old))
+            self.conn.execute("UPDATE counterexample SET superseded_by=1 WHERE id=?", (ce,))
+        self.assertEqual([e["id"] for e in idx.query_checked_edges(self.conn)], [new])
+        self.assertEqual(idx.get_checked_edge(self.conn, old)["currency"], "historical")
+        with self.assertRaises(idx.EvidenceReferenceError):
+            self._check0(a, b, 0)
+        self.assertEqual(idx.query_counterexamples(self.conn), [])
+        self.assertEqual(idx.query_counterexamples(self.conn, include_stale=True)[0]["currency"], "historical")
+        with self.assertRaises(idx.EvidenceReferenceError):
+            idx.add_counterexample(self.conn, a, b, {"x": 0})
+        law = idx.add_law_candidate(self.conn, a, "classifier")
+        with self.conn:
+            self.conn.execute("UPDATE law_candidate SET superseded_by=1 WHERE id=?", (law,))
+        with self.assertRaises(idx.EvidenceReferenceError):
+            idx.add_law_candidate(self.conn, a, "classifier")
+        with self.conn:
+            self.conn.execute("UPDATE declaration SET superseded_by=? WHERE id=?", (b, a))
+        self.assertEqual([d["id"] for d in idx.query_declarations(self.conn)], [b])
+
     def _check0(self, a, b, n):
         return idx.add_checked_edge(
             self.conn, a, b, "proved-logical-iff", theorem_name="check0",
@@ -126,10 +160,10 @@ class TestCheckedEdgePropositionIdentity(SliceCCase):
         self.assertFalse(idx.get_checked_edge(self.conn, legacy)
                          ["evidence_complete"])
 
-    def test_schema_v3_and_v2_refused_not_migrated(self):
-        self.assertEqual(idx.SCHEMA_VERSION, 3)
+    def test_schema_v4_and_v2_refused_not_migrated(self):
+        self.assertEqual(idx.SCHEMA_VERSION, 4)
         self.assertEqual(
-            self.conn.execute("PRAGMA user_version").fetchone()[0], 3)
+            self.conn.execute("PRAGMA user_version").fetchone()[0], 4)
         old = sqlite3.connect(os.path.join(self.tmp, "v2.db"))
         old.execute("CREATE TABLE expr_node(id INTEGER PRIMARY KEY,"
                     " node_key TEXT UNIQUE)")
@@ -140,6 +174,10 @@ class TestCheckedEdgePropositionIdentity(SliceCCase):
         with self.assertRaises(RuntimeError) as cm:
             idx.init_db(old)
         self.assertIn("recreate", str(cm.exception))
+        old.execute("PRAGMA user_version=3")
+        old.commit()
+        with self.assertRaises(RuntimeError):
+            idx.init_db(old)
         old.close()
 
 

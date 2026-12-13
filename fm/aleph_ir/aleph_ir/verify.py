@@ -1071,6 +1071,14 @@ def classify_elaborated_contract(kind, left, right, same_body,
             return _kernel_verdict(
                 "generated rfl check elaborated to an unexpected shape; "
                 "no promotion", shape=shape)
+        # The candidate hint is untrusted. Structural identity requires
+        # the exported definitions themselves, including types/universes.
+        same_body = (
+            isinstance(left_record.get("body_tree"), list)
+            and left_record["body_tree"] == right_record.get("body_tree")
+            and left_record.get("type_tree") == right_record.get("type_tree")
+            and len(left_record.get("level_params", []))
+            == len(right_record.get("level_params", [])))
         return verdict(
             "declaration-wide-definitional",
             "rfl replayed between the declarations themselves at "
@@ -2006,7 +2014,8 @@ def verify_pairs(pairs, env=None, out_path=None):
                              if shown else ""),
             "environment": env_digest,
             "hypotheses": hypotheses,
-            "same_body": pair.same_body,
+            "same_body": cls == "exact-structural",
+            "claimed_same_body": pair.same_body,
             "universe_count": pair.universe_counts()[0]
                 if pair.universe_counts()[0] == pair.universe_counts()[1]
                 else list(pair.universe_counts()),

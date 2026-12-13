@@ -1,5 +1,18 @@
 # Implementation status — MUSE-IR-001 + MUSE-IR-002 remediation
 
+## Final PR review repair — 2026-12-13
+
+Structural identity now compares exported type/body trees and universe
+counts, independently of the caller hint. Index schema v4 retains
+different axiom audits as separate evidence and excludes superseded
+rows from current queries or deduplication returns. Pre-v4 databases
+are refused and must be recreated and re-ingested.
+
+The review reproduced four regression failures before repairing them.
+Validation uses Lean 4.35.0 and the full Python suite. Missing pilot
+artifacts remain explicitly skipped, without a fresh strict-pilot claim.
+See the final review entry in REMEDIATION_LOG.md for results and CI scope.
+
 MUSE-IR-002 (PR #1273 review, REQUEST CHANGES): all P0/P1 findings
 verified against code, then fixed — none refuted. Persistent DAG
 identity (recursive content keys, immutable), verification edge
@@ -101,11 +114,11 @@ Functionality owners mapped: canonical normalization
   before corpus scale.
 - Parameter signatures compare raw de Bruijn indices: conservative join
   refusal, no false merges, some true joins refused.
-- `exact-structural` class trusts caller's `same_body`; caller-supplied
-  verify statements are replayed and name-checked, semantic adequacy
-  stays with the owner.
-- ExportIR `quot` branch compiles, unexercised. Closure digest is
-  state-DB-bounded (`?` for uninventoried imports).
+- `exact-structural` compares freshly exported normalized declarations.
+  Caller-supplied verify statements are replayed and checked against
+  elaborated contracts; semantic adequacy stays with the owner.
+- ExportIR `quot` branch compiles, unexercised. Closure digest resolves
+  the complete discovered source tree (`?` for imports outside it).
 - Finite-search obstruction claims bounded to their enumeration.
 
 ## Unresolved obligations / next executable slice
@@ -131,6 +144,6 @@ validation, inventory deletion/batch invalidation, schema-v3 evidence
 identity + lifecycle enforcement, evidence levels/recorded-evidence,
 adversarial pack tests (test_ir003_*.py), PR #1274 corpus evaluation
 (PR1274_EVALUATION.md). Fences: vacuity exact False/Empty only;
-partial fingerprint never environment-compatible; v2 DBs refused;
+partial fingerprint never environment-compatible; pre-v4 DBs refused;
 staged FiberDescent import fenced (extracted decls used); CI base
 equivalence unestablished.

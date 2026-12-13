@@ -93,6 +93,15 @@ class TestVerifyHarness(unittest.TestCase):
         self.assertEqual(row["class"], "kernel-definitional")
         self.assertEqual(row["axioms"], [])
 
+    def test_false_same_body_hint_does_not_claim_structural_identity(self):
+        row = self.verify([CandidatePair("Synth.P", "Synth.R", same_body=True)]).rows[0]
+        self.assertEqual(row["class"], "kernel-definitional")
+        self.assertTrue(row["edge_promoted"])
+
+    def test_matching_exported_bodies_override_missing_hint(self):
+        row = self.verify([CandidatePair("Synth.P", "Synth.Q", same_body=False)]).rows[0]
+        self.assertEqual(row["class"], "exact-structural")
+
     def test_separated_predicates_rfl_failure_is_unresolved_not_inequivalent(self):
         result = self.verify([CandidatePair("Synth.P", "Synth.S", same_body=False)])
         row = result.rows[0]
