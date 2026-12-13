@@ -1,0 +1,74 @@
+# Owner recovery (statement level, before building)
+
+Method: GitHub listings for `fm/lean/Aleph/Discovery/` (exactly 3
+files) and `fm/lean/Aleph/` (732 entries: 719 top-level `.lean`,
+subdirs `AlephExternal/ Discovery/ Education/ Woland/`, plus
+`DeclarationOwners.tsv`/`LEDGER.tsv` ~342 KB each), then HTTP 429
+hard stop. Statement-level reading used local workspace copies whose
+**git blob SHA-1 exactly matches the main listing** (42/722 `.lean`
+files; byte-identical to main `cf80c893`). Unmatched files are leads
+(name/size only), never statement claims. Name match ≠ equivalence
+throughout.
+
+## Verdict: the report/demand core is already owned
+
+- `Aleph.Report.Report/Demand` (`0.0.0.0.2.Reports`).
+- `Aleph.Obstruction.O pi need a b := pi a = pi b ∧ need a ≠ need b`
+  — literally 248's obstruction; `Factors pi need := ∃ d, ∀ a,
+  d (pi a) = need a`; `O_blocks_factors` (one direction only).
+- `Aleph.Refinement.Joint pi need a := (pi a, need a)`,
+  `joint_adequate`, `joint_eq_iff`, `joint_least` = **least
+  distinguishing** (coarsest adequate refinement in separation
+  order), *not* least cost; no cost priced, demand itself used as a
+  coordinate (admissibility unpriced).
+- Post-processing cannot remove it:
+  `Teaching.equality_postprocess_is_removal`,
+  `Collision.removal_needs_structure` (`O (g∘pi) need a b` persists).
+- Criterion/sameness: `Obstruction.CriterionO`, `RelWitness`,
+  `Teaching.Sameness R := R → Prop` (no new primitive).
+- Exact iff owned as realized-fibre form
+  (`realized_fiber_decode_iff`); naive `Factors ↔ ¬∃ O` is **false**
+  (empty answer type: `empty_source_no_pair` +
+  `empty_source_no_factors`). Finite/decidable iffs in
+  `ObservationalAdequacy` and `RetentionAndRefusal`
+  (`oq06_history_report_criterion_fin`).
+- Discovery incumbents: `TransformationDescent` (34 decls;
+  `Descends := Factors p (p∘t)`, `behavioralEquiv_coarsest`,
+  `stable_iterate_least` — least fixed point, direction checked),
+  `ObservationalAdequacy` (50 decls; `piN`, finite stabilization
+  bound + sharpness), `PartitionAppendObstruction` (11 decls, ns
+  `Aleph.FiniteReport.IR`; concrete refine-until-differ instance).
+- `JointReports` (Bool-feature crowd pooling) ≠ `Refinement.Joint`
+  (pairing) — do not conflate. `Collision` duplicates `O`'s shape
+  with decidability; iff between them not fetched.
+- `RetentionAndRefusal` (63 decls) is the closest retention/budget
+  owner (mask counts 16/4, finite decode iff, gate-cost worlds) but
+  is a specific model, not a general handoff theorem.
+- `LggrVIII` SHA-matched (199 decls) but names only in this pass;
+  budget/stopping/handoff statements unverified.
+- `CriterionLE`/`InfCriterion`/nonattainment: absent from all 42
+  SHA-matched Aleph files; found only in local unverified copies
+  (MUSE-003 / PO_MUSE004, which restate rather than import the
+  core). Presence on current main unverified — fence.
+
+## Gaps = Cogops residue
+
+- **G1** Exact `Factors ↔ fibre-constant` under priced hypotheses
+  (inhabited codomain / realized image / decidability+enumeration).
+  Owners hold the pieces; no single priced statement recovered.
+- **G2** Refine-or-create dichotomy as exhaustive priced theorem:
+  refine is owned, "change the world / carry elsewhere" is not.
+  **← piece 1 builds this** (`RefineOrCreate.lean`).
+- **G3** Admissible/costed refinement: budget, mandate to refine,
+  warrant for refined report, stopping rule. `Joint` consults the
+  demand for free. (030 side-bit bound, 221–233 prices live here.)
+- **G4** Warrant/mandate/handoff semantics: no `Mandate`/`Warrant`
+  identifier in any SHA-matched file. Leads unfetched (429):
+  `AuthIncompleteness`, `CriterionRetention`, `ContactHandoff`,
+  `ReciprocalHandoff`, `LocalContactWarrant`, `WarrantHistories`,
+  `PartnerNameWarrant`, `QuotientRetention`, `OmegaOneHandoff`.
+  Fetch `DeclarationOwners.tsv` first next pass.
+- **G5** Criterion order in Aleph proper (see above).
+- **G6** Name collisions to fence: `Refinement.Joint` vs
+  `JointReports`; `O` vs `Collision` vs `Teaching.obstruction`;
+  Discovery compatibility abbrevs are not owners.
