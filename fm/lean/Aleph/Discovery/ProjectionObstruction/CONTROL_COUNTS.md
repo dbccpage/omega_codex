@@ -169,3 +169,15 @@ The exhaustive degenerate table additionally verifies, for all
 |Q|=0 contribute no models, since no report/demand functions exist):
 brute force = constructive = fiber-constant ∧ decoder type R→Q
 nonempty (R empty or Q nonempty).
+
+## Round-2 width controls (2026-12-13)
+
+controls_width.py now **64,639** (E 64,610 / W 28 / S 1), exit 0;
+models_enumerated 134,661, assertions 64,639,
+independent_decoder_comparisons 6,937. Delta +5,205 assertions:
+exact-width iff exhaustive over all reports (values in 2) × demands
+(values in 3) on 4-carrier × k=0..3 (5,184, brute-force side
+enumeration vs W≤k closed form, counted as decoder comparisons),
+empty-carrier width-0 (1 E), reuse-across-fibers + Fin1 refusal +
+binary minimality W=0..16 (20 W). controls_fiber.py unchanged
+6,330. Combined assertions 70,969.

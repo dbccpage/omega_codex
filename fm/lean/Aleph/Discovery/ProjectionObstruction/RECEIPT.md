@@ -256,3 +256,59 @@ reconciliation: `CONTROL_COUNTS.md` (sibling).
   [Classical.choice, Quot.sound] 1,
   [propext, Classical.choice, Quot.sound] 15). Verified present
   and recompiled in scratch import layout, exit 0, Lean 4.35.0.
+
+## Round-2 remediation receipt (2026-12-13, incremental review)
+
+AuthorityEffect: None. Base main `cf80c893`; PR #1274 head before
+round 2 `26bd15fa` (verified via pull_request_read; the incremental
+review's `e606f590`/no-remediation premise was stale). Manuscripts
+unchanged; corrections recorded in ledger only.
+
+Findings verified against fetched manuscripts
+(`~/workspace/discovery_po/fetch/.../110.../set_theoretic_fiber_descent.md`,
+`130.../stop_bit_fiber_collisions.md`): 110 Thm 1 quote "unique on
+all of M exactly when p is surjective" — false as stated
+(X=Empty, M=Unit). 130 quote "a sufficient report must be constant
+within each answer class" — implication reversed.
+
+Lean additions: FiberDescent §6 (exists_descent_iff_fiber_law,
+UniqueDescent, descent_unique_iff [Surjective ∨ Subsingleton],
+descent_unique_empty_unit, descent_not_unique_unrealized,
+sufficient_iff_refines, minimally_sufficient_iff_kernel_eq,
+sufficient_not_constant_within_answer_classes); FiberWidth §6
+(fiberDemandCount, sideWidth, idxOf + lemmas,
+exists_side_fin_recoverable_iff, exists_side_binary_recoverable_iff,
+binary_width_minimal, sideWidth_le_one_binary_zero,
+sideWidth_reuse_across_fibers, degenerate width lemmas).
+Owner check: TransformationDescent owns Descends/Adequate/quotient
+form, not total-map uniqueness; FiniteReportWidth owns
+Proper/Faithful/MinimumReportWidth (edge form), not fiber width;
+no chromatic owner recovered, χ=W not asserted.
+Also fixed pre-existing 4.33 incompatibility `dite_eq_left`→`dif_pos`
+in factors_of_fiberConstant (deprecated-warning only under 4.35).
+
+Compile: dependency chain file-by-file in scratch layout, BOTH
+Lean 4.33.0 (repo pin) and 4.35.0 (Jeremy's upgrade): FiberDescent
+and FiberWidth exit 0 both, no sorryAx. Full lake build / Aleph.lean
+aggregate still not run (514-line aggregate, ~500 imports; Discovery
+modules already wired into staged Aleph.lean imports lines 143-144
+in round 1 — that wiring is the build-target step; dedicated lake
+target beyond aggregate import remains promotion scope).
+Axiom audit regenerated: AXIOM_AUDIT.txt (round-2 section).
+
+Controls: controls_width.py 64,639 passed (E 64,610 / W 28 / S 1;
+exact-width exhaustive 5,184 + empty 1, reuse/binary witnesses 20;
+models 134,661, decoder comparisons 6,937). controls_fiber.py
+6,330 passed unchanged. Exact int/Fraction, no floats.
+
+CI base-equivalence (tree evidence at base cf80c893):
+`.github/workflows/pr-fast.yml` at base references
+`omega_engine/crates_rs` (lines 99, 113: cargo fetch
+--manifest-path omega_engine/crates_rs/Cargo.toml), but
+`omega_engine/` does not exist at base (only
+`anomalon/omega_engine/`, `code/rust/omega_engine/` per
+get_file_contents resolved matches); `omega_engine_woland/` also
+absent at base (get_file_contents: path does not exist). So the
+pr-fast fast-gate/web failures are pre-existing at base, not
+introduced by PR #1274. CI green is NOT claimed; repository-
+integrated verification remains owed via CI once infra paths exist.

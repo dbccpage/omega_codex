@@ -96,7 +96,7 @@ theorem factors_of_fiberConstant {X : Type u} {R : Type v} {Q : Type w}
   intro a
   have hr : ∃ b, pi b = pi a := ⟨a, rfl⟩
   dsimp only
-  rw [dite_eq_left hr]
+  rw [dif_pos hr]
   exact h _ a (Classical.choose_spec hr)
 
 /-- The bridge under a sufficient hypothesis: `Nonempty Q` supplies a
@@ -357,9 +357,202 @@ theorem one_bit_side_insufficient (side : Fin 3 → Bool) :
     cases ha : side a <;> cases hb : side b <;> simp_all
   exact hne (hfc a b ((joint_eq_iff _ _ a b).mpr ⟨rfl, hside⟩))
 
+/-! ## 6. Transformation descent (110 Thm 1, corrected) and report
+sufficiency direction (130, corrected)
+
+Round-2 remediation. Owner check: `TransformationDescent` owns
+`Descends p t := Factors p (p ∘ t)`, `Adequate p t := FiberConstant
+p (p ∘ t)`, `descends_implies_adequate`, and the quotient form
+`adequate_iff_quotient`; it does not state the total-map existence
+iff with no inhabitedness hypothesis, nor any uniqueness
+characterization. That residue is built here, in `Factors` /
+`FiberConstant` vocabulary so it bridges to the owner by definition.
+
+Manuscript check (110, fetched): Theorem 1 states existence iff the
+fiber law, and "`T̄` is unique on the image of `p`, and unique on
+all of `M` exactly when `p` is surjective." The existence half is
+correct, including the empty carrier. The uniqueness half is false
+as stated: `X = Empty`, `M = Unit` has a unique descended map
+although `p` is not surjective (`descent_unique_empty_unit` below).
+Correct characterization, assuming the fiber law:
+unique descent ↔ `Surjective p ∨ Subsingleton M`
+(`descent_unique_iff`). The manuscript is not edited; the ledger
+records the correction. -/
+
+/-- Existence half of 110 Theorem 1, no inhabitedness hypothesis:
+a total descended map exists iff the fiber law holds. Unlike general
+demand factorization (`FiberWidth` exact boundary), the codomain
+here is the report type itself, so the identity extends the decoder
+off the realized image and no default value is needed. -/
+theorem exists_descent_iff_fiber_law {X : Type u} {M : Type v}
+    (p : X → M) (T : X → X) :
+    (∃ Tbar : M → M, ∀ x, Tbar (p x) = p (T x))
+      ↔ ∀ a b, p a = p b → p (T a) = p (T b) := by
+  constructor
+  · rintro ⟨Tbar, h⟩ a b hab
+    rw [← h a, ← h b, hab]
+  · intro h
+    classical
+    refine ⟨fun m => if hm : ∃ x, p x = m then p (T (Classical.choose hm))
+      else m, ?_⟩
+    intro x
+    have hx : ∃ y, p y = p x := ⟨x, rfl⟩
+    show (if hm : ∃ y, p y = p x then p (T (Classical.choose hm)) else p x)
+      = p (T x)
+    rw [dif_pos hx]
+    exact h _ x (Classical.choose_spec hx)
+
+/-- Uniqueness of the descended map, as a predicate: any two total
+descended maps are equal. (Existence is separate:
+`exists_descent_iff_fiber_law`.) -/
+def UniqueDescent {X : Type u} {M : Type v} (p : X → M) (T : X → X) :
+    Prop :=
+  ∀ T₁ T₂ : M → M, (∀ x, T₁ (p x) = p (T x)) →
+    (∀ x, T₂ (p x) = p (T x)) → T₁ = T₂
+
+/-- Corrected uniqueness characterization for 110 Theorem 1.
+Assuming the fiber law (so a descended map exists), uniqueness on
+all of `M` holds iff `p` is surjective or `M` is a subsingleton.
+The manuscript's "exactly when `p` is surjective" omits the
+subsingleton case. Forward: if `p` is not surjective and `M` has
+two distinct values, modify a descended map at an unrealized report
+value to a value different from its current one. -/
+theorem descent_unique_iff {X : Type u} {M : Type v}
+    {p : X → M} {T : X → X}
+    (hlaw : ∀ a b, p a = p b → p (T a) = p (T b)) :
+    UniqueDescent p T ↔ Function.Surjective p ∨ Subsingleton M := by
+  classical
+  constructor
+  · intro huniq
+    by_cases hsurj : Function.Surjective p
+    · exact Or.inl hsurj
+    · right
+      obtain ⟨m₀, hm₀⟩ : ∃ m, ∀ x, p x ≠ m := by
+        apply Classical.byContradiction
+        intro hcon
+        apply hsurj
+        intro m
+        apply Classical.byContradiction
+        intro hm
+        exact hcon ⟨m, fun x hpx => hm ⟨x, hpx⟩⟩
+      obtain ⟨Tbar, hTbar⟩ := (exists_descent_iff_fiber_law p T).mpr hlaw
+      constructor
+      intro a b
+      by_cases ha : a = Tbar m₀
+      · -- modify at m₀ to b; uniqueness forces b = Tbar m₀ = a
+        have hmod : (fun m => if m = m₀ then b else Tbar m) = Tbar := by
+          apply huniq
+          · intro x
+            show (if p x = m₀ then b else Tbar (p x)) = p (T x)
+            rw [if_neg (hm₀ x)]
+            exact hTbar x
+          · exact hTbar
+        have := congrFun hmod m₀
+        rw [if_pos rfl] at this
+        rw [ha, this]
+      · -- modify at m₀ to a; uniqueness forces a = Tbar m₀, contradiction
+        -- unless a = b already handled by symmetry of the same argument
+        have hmod : (fun m => if m = m₀ then a else Tbar m) = Tbar := by
+          apply huniq
+          · intro x
+            show (if p x = m₀ then a else Tbar (p x)) = p (T x)
+            rw [if_neg (hm₀ x)]
+            exact hTbar x
+          · exact hTbar
+        have := congrFun hmod m₀
+        rw [if_pos rfl] at this
+        exact absurd this ha
+  · rintro (hsurj | hsub) T₁ T₂ h₁ h₂
+    · funext m
+      obtain ⟨x, hx⟩ := hsurj m
+      rw [← hx, h₁ x, h₂ x]
+    · haveI := hsub
+      funext m
+      exact Subsingleton.elim _ _
+
+/-- Counterexample to the manuscript's uniqueness claim as stated:
+empty carrier, unit report type. The descended map is unique
+(there is one map `Unit → Unit`) although `p` is not surjective.
+This is the degenerate case the corrected characterization
+(`descent_unique_iff`, subsingleton disjunct) accounts for. -/
+theorem descent_unique_empty_unit :
+    UniqueDescent (fun e : Empty => ()) (fun e : Empty => e)
+      ∧ ¬ Function.Surjective (fun _e : Empty => ()) := by
+  constructor
+  · intro T₁ T₂ _ _
+    funext m
+    cases m
+    cases T₁ () <;> cases T₂ () <;> rfl
+  · intro hsurj
+    obtain ⟨x, -⟩ := hsurj ()
+    exact x.elim
+
+/-- Positive-detection companion: with two report values and an
+unrealized one, uniqueness genuinely fails. `X = Unit`,
+`M = Bool`, `p = const true`, `T = id`: descended maps may send
+`false` anywhere. -/
+theorem descent_not_unique_unrealized :
+    ¬ UniqueDescent (fun _ : Unit => true) (id : Unit → Unit) := by
+  intro huniq
+  have h := huniq id (fun _ => true) (fun _ => rfl) (fun _ => rfl)
+  have := congrFun h false
+  cases this
+
+/-! ### Report sufficiency: direction correction (130)
+
+Manuscript check (130, fetched): "the disposition map itself is
+the coarsest sufficient report: a sufficient report must be
+constant within each answer class, and four distinct answers are
+realized." The explanatory condition reverses the implication.
+Sufficiency is `ker p ⊆ ker q` (`p a = p b → q a = q b`, i.e.
+`Refines p q` in §2's vocabulary: `p` finer than `q`); constancy
+within answer classes is `ker q ⊆ ker p`, the no-extra-distinctions
+condition. The minimum-width conclusion for the four-machine
+fixture is unchanged; only the stated reason is corrected. The
+ledger records the correction; the manuscript is not edited. -/
+
+/-- Sufficiency of a report for a demand is exactly refinement:
+`ker p ⊆ ker q`. Direction checked against §2: `Refines p q`
+means `p` distinguishes at least everything `q` does. -/
+theorem sufficient_iff_refines {X : Type u} {R : Type v} {Q : Type w}
+    (p : X → R) (q : X → Q) :
+    FiberConstant p q ↔ Refines p q :=
+  Iff.rfl
+
+/-- Minimally distinguishing sufficient report: sufficient and no
+extra distinctions, i.e. kernel equality. The disposition map in
+130 is coarsest sufficient because its kernel equals the demand
+kernel, not because sufficient reports are constant within answer
+classes. -/
+theorem minimally_sufficient_iff_kernel_eq {X : Type u} {R : Type v}
+    {Q : Type w} (p : X → R) (q : X → Q) :
+    (FiberConstant p q ∧ Refines q p)
+      ↔ ∀ a b, p a = p b ↔ q a = q b :=
+  ⟨fun h a b => ⟨h.1 a b, h.2 a b⟩, fun h => ⟨fun a b => (h a b).mp,
+    fun a b => (h a b).mpr⟩⟩
+
+/-- Counterexample to the manuscript's stated condition: identity
+report on `Fin 3`, demand `q = (0, 0, 1)`. The report is sufficient
+but distinguishes `0` from `1`, which lie in the same answer class;
+so a sufficient report need not be constant within answer classes
+(`¬ Refines q p`). -/
+theorem sufficient_not_constant_within_answer_classes :
+    FiberConstant (id : Fin 3 → Fin 3)
+        (fun x : Fin 3 => if x = 2 then 1 else 0)
+      ∧ ¬ Refines (fun x : Fin 3 => if x = 2 then (1 : Fin 2) else 0)
+          (id : Fin 3 → Fin 3) := by
+  constructor
+  · intro a b hab
+    have h : a = b := hab
+    rw [h]
+  · intro h
+    have := h 0 1 (by decide)
+    cases this
+
+
 /-! ## Axiom audit (complete)
 
-`#print axioms` for every theorem in this file (29 theorems).
+`#print axioms` for every theorem in this file (35 theorems).
 Output captured in `ProjectionObstruction/AXIOM_AUDIT.txt`.
 -/
 
@@ -392,5 +585,19 @@ Output captured in `ProjectionObstruction/AXIOM_AUDIT.txt`.
 #print axioms factors_postcompose_demand
 #print axioms factors_of_postcompose_report
 #print axioms one_bit_side_insufficient
+
+#print axioms exists_descent_iff_fiber_law
+
+#print axioms descent_unique_iff
+
+#print axioms descent_unique_empty_unit
+
+#print axioms descent_not_unique_unrealized
+
+#print axioms sufficient_iff_refines
+
+#print axioms minimally_sufficient_iff_kernel_eq
+
+#print axioms sufficient_not_constant_within_answer_classes
 
 end Aleph.Discovery.FiberDescent

@@ -96,3 +96,12 @@ new lines add no new owner surface. Fence: full `Aleph.lean`
 (514 lines, ~500 imports) was not compiled; the Discovery
 dependency chain was compiled file-by-file in a scratch layout
 mirroring `fm/lean/` (see `AXIOM_AUDIT.txt` header).
+
+Round 2 (2026-12-13): 110 Thm 1 uniqueness corrected
+(Surjective ∨ Subsingleton; Empty/Unit counterexample), 130
+sufficiency direction corrected (ker p ⊆ ker q), general exact
+side-record width proved (listed carrier, W≤k iff, binary form).
+Compiled Lean 4.33.0 (pin) and 4.35.0. CI pr-fast failures
+pre-existing at base (nonexistent omega_engine paths); see
+RECEIPT.md round-2 section. Earlier width-scope/toolchain fences
+above are superseded where they conflict with this paragraph.

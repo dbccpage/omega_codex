@@ -605,9 +605,296 @@ theorem machineCode_injective :
   intro a b h
   cases a <;> cases b <;> simp_all [machineCode]
 
+/-! ## 6. Exact side-record width (general finite sufficiency)
+
+Round-2 remediation: the general necessary-and-sufficient width
+theorem deferred in pieces 1--2. Owner check: `FiniteReportWidth`
+(`0.2.1.3.0`, `Anomalon.FiniteReports`) owns `Proper`/`Faithful`/
+`MinimumReportWidth` for an edge relation, with one-edge and C5
+instances; it does not state a fiber-width characterization for a
+report/demand pair, and no chromatic-number owner was recovered in
+the baseline, so no `χ = W` claim is asserted here (placement note
+only, in PLACEMENT.md). Residue built: listed-carrier width.
+
+Formulation: carrier given by a covering list `l` (every source
+case listed; duplicates harmless), decidable equality on report
+and demand values. `fiberDemandCount p q l r` = number of distinct
+demand values realized in the fiber over `r` within `l`;
+`sideWidth p q l` = maximum over realized report values, `0` when
+`l` is empty. Recoverability is the realized-decoder form
+(`Recoverable`), so no inhabitedness hypothesis: at width `0`
+(empty carrier) a `Fin 0` side record repairs vacuously, while on
+a nonempty carrier `W ≥ 1` (`sideWidth_pos_of_mem`), so `k = 0`
+is refused there. Contrast the total-decoder constant-report
+boundary in §2, where empty demand type obstructs the decoder
+itself. -/
+
+open Aleph.Discovery.ObservationalAdequacy in
+/-- Distinct demand values realized in one fiber, listed form. -/
+def fiberDemandCount {X : Type} {R : Type} {Q : Type}
+    [DecidableEq R] [DecidableEq Q] (p : X → R) (q : X → Q)
+    (l : List X) (r : R) : Nat :=
+  (Aleph.Discovery.ObservationalAdequacy.dedupList ((l.filter (fun y => p y = r)).map q)).length
+
+/-- Exact side-record width: maximum fiber demand count over
+realized report values; `0` for the empty list. -/
+def sideWidth {X : Type} {R : Type} {Q : Type}
+    [DecidableEq R] [DecidableEq Q] (p : X → R) (q : X → Q)
+    (l : List X) : Nat :=
+  (l.map (fun a => fiberDemandCount p q l (p a))).foldr max 0
+
+theorem le_foldr_max {l : List Nat} {n : Nat} (h : n ∈ l) :
+    n ≤ l.foldr max 0 := by
+  induction l with
+  | nil => cases h
+  | cons a t ih =>
+    simp only [List.foldr_cons]
+    cases List.mem_cons.mp h with
+    | inl he => rw [he]; exact Nat.le_max_left _ _
+    | inr ht => exact Nat.le_trans (ih ht) (Nat.le_max_right _ _)
+
+theorem foldr_max_le {l : List Nat} {k : Nat}
+    (h : ∀ n ∈ l, n ≤ k) : l.foldr max 0 ≤ k := by
+  induction l with
+  | nil => exact Nat.zero_le _
+  | cons a t ih =>
+    simp only [List.foldr_cons]
+    exact Nat.max_le.mpr ⟨h a (by simp),
+      ih (fun n hn => h n (List.mem_cons_of_mem a hn))⟩
+
+theorem fiberDemandCount_le_sideWidth {X : Type} {R : Type}
+    {Q : Type} [DecidableEq R] [DecidableEq Q]
+    {p : X → R} {q : X → Q} {l : List X} {a : X} (ha : a ∈ l) :
+    fiberDemandCount p q l (p a) ≤ sideWidth p q l :=
+  le_foldr_max (List.mem_map.mpr ⟨a, ha, rfl⟩)
+
+/-- Empty-carrier width is `0`: no realized fibers, maximum over
+the empty list. -/
+theorem sideWidth_nil {X : Type} {R : Type} {Q : Type}
+    [DecidableEq R] [DecidableEq Q] (p : X → R) (q : X → Q) :
+    sideWidth p q ([] : List X) = 0 :=
+  rfl
+
+/-- Nonempty listed carrier has width at least `1`: the fiber over
+`p a` realizes at least the demand value `q a`. So `k = 0` side
+records exist only in the empty case. -/
+theorem sideWidth_pos_of_mem {X : Type} {R : Type} {Q : Type}
+    [DecidableEq R] [DecidableEq Q] {p : X → R} {q : X → Q}
+    {l : List X} {a : X} (ha : a ∈ l) : 0 < sideWidth p q l := by
+  have hmem : q a ∈ Aleph.Discovery.ObservationalAdequacy.dedupList ((l.filter (fun y => p y = p a)).map q) := by
+    rw [Aleph.Discovery.ObservationalAdequacy.mem_dedupList]
+    exact List.mem_map.mpr ⟨a, List.mem_filter.mpr ⟨ha, by simp⟩, rfl⟩
+  have hpos : 0 < fiberDemandCount p q l (p a) := by
+    unfold fiberDemandCount
+    cases h : Aleph.Discovery.ObservationalAdequacy.dedupList ((l.filter (fun y => p y = p a)).map q) with
+    | nil => rw [h] at hmem; cases hmem
+    | cons b t => simp
+  exact Nat.lt_of_lt_of_le hpos (fiberDemandCount_le_sideWidth ha)
+
+/-- Index of a value in a list (first occurrence), `0` if absent.
+Local construction for the sufficiency direction; no owner
+recovered for list indexing in the baseline subset. -/
+def idxOf {Q : Type} [DecidableEq Q] (a : Q) : List Q → Nat
+  | [] => 0
+  | b :: t => if a = b then 0 else idxOf a t + 1
+
+theorem idxOf_lt_length {Q : Type} [DecidableEq Q] {a : Q} :
+    ∀ {l : List Q}, a ∈ l → idxOf a l < l.length := by
+  intro l
+  induction l with
+  | nil => intro h; cases h
+  | cons b t ih =>
+    intro h
+    by_cases hab : a = b
+    · simp [idxOf, hab]
+    · have ht : a ∈ t := by
+        cases List.mem_cons.mp h with
+        | inl he => exact absurd he hab
+        | inr ht => exact ht
+      simp only [idxOf, if_neg hab, List.length_cons]
+      exact Nat.succ_lt_succ (ih ht)
+
+theorem eq_of_idxOf_eq {Q : Type} [DecidableEq Q] {a b : Q} :
+    ∀ {l : List Q}, a ∈ l → b ∈ l → idxOf a l = idxOf b l → a = b := by
+  intro l
+  induction l with
+  | nil => intro h; cases h
+  | cons c t ih =>
+    intro ha hb hidx
+    by_cases hac : a = c
+    · by_cases hbc : b = c
+      · rw [hac, hbc]
+      · have hbt : b ∈ t := by
+          cases List.mem_cons.mp hb with
+          | inl he => exact absurd he hbc
+          | inr ht => exact ht
+        simp only [idxOf, if_pos hac, if_neg hbc] at hidx
+        cases hidx
+    · by_cases hbc : b = c
+      · have hat : a ∈ t := by
+          cases List.mem_cons.mp ha with
+          | inl he => exact absurd he hac
+          | inr ht => exact ht
+        simp only [idxOf, if_neg hac, if_pos hbc] at hidx
+        cases hidx
+      · have hat : a ∈ t := by
+          cases List.mem_cons.mp ha with
+          | inl he => exact absurd he hac
+          | inr ht => exact ht
+        have hbt : b ∈ t := by
+          cases List.mem_cons.mp hb with
+          | inl he => exact absurd he hbc
+          | inr ht => exact ht
+        simp only [idxOf, if_neg hac, if_neg hbc] at hidx
+        exact ih hat hbt (Nat.succ.inj hidx)
+
+/-- Exact side-record width theorem (listed carrier, covering
+list). A side record into `Fin k` making the demand recoverable
+from the joint report exists iff `sideWidth p q l ≤ k`.
+Necessity: within one fiber, distinct demand values need distinct
+side codes (representatives chosen classically; footprint audited
+below). Sufficiency: index each case by the position of its demand
+value in its fiber's demand list; codes are reused across fibers,
+which is exactly why the width is a maximum, not a sum. -/
+theorem exists_side_fin_recoverable_iff {X : Type} {R : Type}
+    {Q : Type} [DecidableEq R] [DecidableEq Q]
+    (p : X → R) (q : X → Q) (l : List X) (hcover : ∀ x, x ∈ l)
+    (k : Nat) :
+    (∃ side : X → Fin k,
+      Recoverable (Aleph.Refinement.Joint p side) q)
+      ↔ sideWidth p q l ≤ k := by
+  constructor
+  · rintro ⟨side, hrec⟩
+    have hrep : ∀ a b, p a = p b → side a = side b → q a = q b :=
+      (recoverable_joint_iff p side q).mp hrec
+    apply foldr_max_le
+    intro n hn
+    obtain ⟨a, ha, rfl⟩ := List.mem_map.mp hn
+    -- necessity in the fiber over p a
+    obtain ⟨D, hD⟩ : ∃ D : List Q, D = Aleph.Discovery.ObservationalAdequacy.dedupList ((l.filter (fun y => p y = p a)).map q) := ⟨_, rfl⟩
+    have hrepD : ∀ d ∈ D, ∃ x, x ∈ l ∧ p x = p a ∧ q x = d := by
+      intro d hd
+      rw [hD, Aleph.Discovery.ObservationalAdequacy.mem_dedupList] at hd
+      obtain ⟨x, hx, rfl⟩ := List.mem_map.mp hd
+      obtain ⟨hxl, hpx⟩ := List.mem_filter.mp hx
+      exact ⟨x, hxl, of_decide_eq_true hpx, rfl⟩
+    have hchoice : ∀ d : Q, ∃ x : X,
+        d ∈ D → x ∈ l ∧ p x = p a ∧ q x = d := by
+      intro d
+      by_cases hd : d ∈ D
+      · obtain ⟨x, hx⟩ := hrepD d hd
+        exact ⟨x, fun _ => hx⟩
+      · exact ⟨a, fun h => absurd h hd⟩
+    obtain ⟨rep, hrep_spec⟩ : ∃ rep : Q → X, ∀ d, d ∈ D → rep d ∈ l ∧ p (rep d) = p a ∧ q (rep d) = d :=
+      ⟨fun d => Classical.choose (hchoice d), fun d => Classical.choose_spec (hchoice d)⟩
+    have hmap_nodup : (D.map (fun d => side (rep d))).Pairwise (· ≠ ·) := by
+      rw [List.pairwise_map]
+      have hDnodup : D.Pairwise (· ≠ ·) := by
+        rw [hD]
+        exact Aleph.Discovery.ObservationalAdequacy.dedupList_nodup _
+      refine hDnodup.imp_of_mem ?_
+      intro d₁ d₂ hd₁ hd₂ hne hside
+      apply hne
+      have hq := hrep _ _
+        ((hrep_spec d₁ hd₁).2.1.trans (hrep_spec d₂ hd₂).2.1.symm) hside
+      rw [(hrep_spec d₁ hd₁).2.2, (hrep_spec d₂ hd₂).2.2] at hq
+      exact hq
+    have hle := Aleph.Discovery.ObservationalAdequacy.nodup_length_le_of_subset (D.map (fun d => side (rep d)))
+      (List.finRange k) hmap_nodup (List.nodup_finRange k)
+      (fun x _ => List.mem_finRange x)
+    simpa [fiberDemandCount, hD] using hle
+  · intro hW
+    -- sufficiency: index within fiber, reuse codes across fibers
+    have hidx_lt : ∀ x : X,
+        idxOf (q x) (Aleph.Discovery.ObservationalAdequacy.dedupList ((l.filter (fun y => p y = p x)).map q)) < k := by
+      intro x
+      have hmem : q x ∈ Aleph.Discovery.ObservationalAdequacy.dedupList ((l.filter (fun y => p y = p x)).map q) := by
+        rw [Aleph.Discovery.ObservationalAdequacy.mem_dedupList]
+        exact List.mem_map.mpr ⟨x, List.mem_filter.mpr ⟨hcover x, by simp⟩, rfl⟩
+      have h1 := idxOf_lt_length hmem
+      have h2 : (Aleph.Discovery.ObservationalAdequacy.dedupList ((l.filter (fun y => p y = p x)).map q)).length
+          ≤ k :=
+        Nat.le_trans (fiberDemandCount_le_sideWidth (hcover x)) hW
+      exact Nat.lt_of_lt_of_le h1 h2
+    refine ⟨fun x => ⟨idxOf (q x)
+      (Aleph.Discovery.ObservationalAdequacy.dedupList ((l.filter (fun y => p y = p x)).map q)), hidx_lt x⟩, ?_⟩
+    rw [recoverable_joint_iff]
+    intro a b hpab hside
+    have hval : idxOf (q a)
+          (Aleph.Discovery.ObservationalAdequacy.dedupList ((l.filter (fun y => p y = p a)).map q))
+        = idxOf (q b)
+          (Aleph.Discovery.ObservationalAdequacy.dedupList ((l.filter (fun y => p y = p b)).map q)) :=
+      congrArg Fin.val hside
+    rw [hpab] at hval
+    have hmem_a : q a ∈ Aleph.Discovery.ObservationalAdequacy.dedupList ((l.filter (fun y => p y = p b)).map q) := by
+      rw [Aleph.Discovery.ObservationalAdequacy.mem_dedupList]
+      exact List.mem_map.mpr
+        ⟨a, List.mem_filter.mpr ⟨hcover a, by simp [hpab]⟩, rfl⟩
+    have hmem_b : q b ∈ Aleph.Discovery.ObservationalAdequacy.dedupList ((l.filter (fun y => p y = p b)).map q) := by
+      rw [Aleph.Discovery.ObservationalAdequacy.mem_dedupList]
+      exact List.mem_map.mpr
+        ⟨b, List.mem_filter.mpr ⟨hcover b, by simp⟩, rfl⟩
+    exact eq_of_idxOf_eq hmem_a hmem_b hval
+
+/-- Binary form: a fixed-length `b`-bit side record (side type
+`Fin (2^b)`) repairs iff `sideWidth p q l ≤ 2^b`. -/
+theorem exists_side_binary_recoverable_iff {X : Type} {R : Type}
+    {Q : Type} [DecidableEq R] [DecidableEq Q]
+    (p : X → R) (q : X → Q) (l : List X) (hcover : ∀ x, x ∈ l)
+    (b : Nat) :
+    (∃ side : X → Fin (2 ^ b),
+      Recoverable (Aleph.Refinement.Joint p side) q)
+      ↔ sideWidth p q l ≤ 2 ^ b :=
+  exists_side_fin_recoverable_iff p q l hcover (2 ^ b)
+
+/-- Minimal bit count, positive width: for `W ≥ 2`,
+`b = Nat.log2 (W - 1) + 1` satisfies `W ≤ 2^b` and no smaller
+`b` does (this `b` is `⌈log₂ W⌉`). Degenerate cases separate:
+`W = 0` (empty carrier) and `W = 1` (already sufficient report)
+both take `b = 0`, since `2^0 = 1 ≥ W`
+(`sideWidth_le_one_binary_zero`). -/
+theorem binary_width_minimal {W : Nat} (hW : 2 ≤ W) :
+    W ≤ 2 ^ (Nat.log2 (W - 1) + 1)
+      ∧ ∀ b : Nat, W ≤ 2 ^ b → Nat.log2 (W - 1) + 1 ≤ b := by
+  have hne : W - 1 ≠ 0 := by omega
+  constructor
+  · have hlt : W - 1 < 2 ^ (Nat.log2 (W - 1) + 1) :=
+      (Nat.log2_lt hne).mp (Nat.lt_succ_self _)
+    omega
+  · intro b hb
+    apply Classical.byContradiction
+    intro hcon
+    have hb' : b ≤ Nat.log2 (W - 1) := by omega
+    have hpow_le : 2 ^ Nat.log2 (W - 1) ≤ W - 1 := by
+      apply Classical.byContradiction
+      intro hgt
+      have : W - 1 < 2 ^ Nat.log2 (W - 1) := by omega
+      exact absurd ((Nat.log2_lt hne).mpr this) (Nat.lt_irrefl _)
+    have hmono : 2 ^ b ≤ 2 ^ Nat.log2 (W - 1) :=
+      Nat.pow_le_pow_right (by omega) hb'
+    omega
+
+/-- Degenerate binary boundary: width `0` or `1` needs zero bits. -/
+theorem sideWidth_le_one_binary_zero {W : Nat} (hW : W ≤ 1) :
+    W ≤ 2 ^ 0 := by
+  simp
+  omega
+
+/-- Reuse-across-fibers witness (positive detection for the
+maximum, not sum): two fibers each realizing two demand values
+have width `2`, not `4`. Carrier `Fin 4`, report = first bit
+(`x / 2`), demand = second bit (`x % 2`); every fiber realizes
+both demand values, and a `Fin 2` side record (the demand itself)
+repairs. -/
+theorem sideWidth_reuse_across_fibers :
+    sideWidth (fun x : Fin 4 => x.val / 2) (fun x : Fin 4 => x.val % 2)
+        (List.finRange 4) = 2 := by
+  decide
+
+
 /-! ## Axiom audit (complete)
 
-`#print axioms` for every theorem in this file (34 theorems).
+`#print axioms` for every theorem in this file (46 theorems).
 Output captured in `ProjectionObstruction/AXIOM_AUDIT.txt`.
 -/
 
@@ -645,5 +932,29 @@ Output captured in `ProjectionObstruction/AXIOM_AUDIT.txt`.
 #print axioms factors_joint_stopBit_sideBit_disposition
 #print axioms machine_injective_report_fin_width_ge_four
 #print axioms machineCode_injective
+
+#print axioms le_foldr_max
+
+#print axioms foldr_max_le
+
+#print axioms fiberDemandCount_le_sideWidth
+
+#print axioms sideWidth_nil
+
+#print axioms sideWidth_pos_of_mem
+
+#print axioms idxOf_lt_length
+
+#print axioms eq_of_idxOf_eq
+
+#print axioms exists_side_fin_recoverable_iff
+
+#print axioms exists_side_binary_recoverable_iff
+
+#print axioms binary_width_minimal
+
+#print axioms sideWidth_le_one_binary_zero
+
+#print axioms sideWidth_reuse_across_fibers
 
 end Aleph.Discovery.FiberWidth

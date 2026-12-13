@@ -10,9 +10,9 @@ No floats anywhere. This implements the constructions (joint report,
 collision counting, side-code repair, decoder existence) directly; it
 does not assume the reported answers.
 
-Fence: papers 110/130 bodies were not fetched (GitHub 429 hard stop);
-these controls verify the reconstruction statements in FiberWidth.lean,
-not manuscript statements.
+Round 2 adds exact-width controls for FiberWidth §6. Papers 110/130
+bodies were fetched in fetch-repair round 2; controls verify the
+Lean statements, with manuscript corrections recorded in the ledger.
 """
 from collections import Counter
 from fractions import Fraction
@@ -171,6 +171,46 @@ check("W", decoder_exists((), (), range(0), [], []),
 widths = [Fraction(1), Fraction(3)]
 check("W", max(widths) == 3 and sum(widths) / 2 == 2,
       "width is max over fibers, not mean")
+
+# --- E: exact side-record width iff (round-2 general sufficiency) ---
+# W = max over realized report values of distinct demand values in
+# fiber (0 if carrier empty); exists side into Fin k repairing iff
+# W <= k. Brute-force side enumeration vs closed form; independent
+# comparison counted per assertion.
+def side_width(pi, need, carrier):
+    return max((len({need[a] for a in carrier if pi[a] == r})
+                for r in {pi[a] for a in carrier}), default=0)
+
+for pi in product(range(2), repeat=4):
+    for need in product(range(3), repeat=4):
+        w = side_width(pi, need, range(4))
+        for k in range(4):
+            model()
+            exists = any(side_repairs(pi, side, need, range(4))
+                         for side in product(range(k), repeat=4))
+            decoder_comparison()
+            check("E", exists == (w <= k),
+                  f"exact width iff pi={pi} need={need} W={w} k={k}")
+# empty carrier: W=0, Fin 0 side repairs vacuously; nonempty: W>=1
+model()
+check("E", side_width((), (), range(0)) == 0
+      and side_repairs((), (), (), range(0)),
+      "empty carrier width 0, Fin 0 side repairs")
+# --- W: reuse across fibers + binary minimality ---
+check("W", side_width((0, 0, 1, 1), (0, 1, 0, 1), range(4)) == 2,
+      "reuse across fibers: width is max 2, not sum 4")
+check("W", side_repairs((0, 0, 1, 1), (0, 1, 0, 1), (0, 1, 0, 1), range(4)),
+      "Fin 2 side (demand itself) repairs two-fiber example")
+check("W", not any(side_repairs((0, 0, 1, 1), side, (0, 1, 0, 1), range(4))
+                   for side in product(range(1), repeat=4)),
+      "Fin 1 side refused on width-2 example (positive detection)")
+for W in range(17):
+    if W <= 1:
+        bmin = 0
+    else:
+        bmin = (W - 1).bit_length()  # ceil(log2 W) for W>=2, exact int
+    check("W", W <= 2 ** bmin and (bmin == 0 or W > 2 ** (bmin - 1)),
+          f"binary minimal bits W={W} b={bmin}")
 
 # --- S: supplied manuscript constant, arithmetic only ---
 # 130 witness-construction cost fixtures were not fetched; no supplied

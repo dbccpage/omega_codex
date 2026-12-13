@@ -203,3 +203,16 @@ width-iff scope, boundary necessity, toolchain pin unknown):
   PR, pins unchanged in this PR.
 - Axiom audit: complete audit in `AXIOM_AUDIT.txt` (sibling).
   Control counts: RECEIPT.md placeholder, sibling supplies.
+
+## Round-2 placement notes (2026-12-13)
+
+- Descent uniqueness/sufficiency direction (FiberDescent §6):
+  Discovery-local bridge; promotion home TransformationDescent
+  (Descends/Adequate owner) if promoted.
+- Exact side width (FiberWidth §6): Discovery-local; bridge to
+  FiniteReportWidth MinimumReportWidth (edge := obstructed pairs)
+  still owed. Chromatic reading χ(obstruction graph)=W is a
+  placement note only — no coloring owner recovered, not asserted.
+- CI: pr-fast failures pre-existing at base cf80c893 (workflow
+  references nonexistent omega_engine/crates_rs and
+  omega_engine_woland at base); see RECEIPT.md round-2 section.
