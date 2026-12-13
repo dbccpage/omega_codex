@@ -37,10 +37,14 @@ loses, and whether any permitted use can expose the loss.
    (operation, substitution signature); violations raise `IncompatibleJoin`.
 4. **Lean verification** (`aleph_ir/verify.py`) — generated checks replayed
    in batch (`Trial.lean`, per-attempt error attribution), survivors
-   recompiled clean (`Checked.lean`) with `#print axioms`. Eight classes:
+   recompiled clean (`Checked.lean`) with `#print axioms`. Ten classes:
    exact-structural, kernel-definitional, proved-propositional,
    proved-logical-iff, conditional, verified-separating-counterexample,
-   kernel-checked-statement, unresolved. A relation-specific class
+   specialized-agreement, vacuous-no-promotion, kernel-checked-statement,
+   unresolved. Structural identity is recomputed from exported type/body
+   trees and universe counts. The caller's `same_body` hint is retained
+   as `claimed_same_body` and cannot establish structural identity.
+   A relation-specific class
    requires the proved statement's shape to match the claimed edge
    contract (Eq/Iff between the declarations, separating instance, or
    conditional implication from exactly the recorded hypotheses);
@@ -63,7 +67,10 @@ loses, and whether any permitted use can expose the loss.
    `checked_edge`, `counterexample` (+ inventory). Versioned evidence,
    incremental invalidation (stale retained, never deleted), bounded keyset
    queries, dedup, transactional crash recovery, multiple owners per class
-   preserved. Sources are never deleted or rewritten.
+   preserved. Schema v4 includes the axiom audit in edge identity and
+   refuses older databases for re-ingestion. Superseded evidence remains
+   historical and is excluded from current queries.
+   Sources are never deleted or rewritten.
 7. **Evaluation** (`aleph_ir/evaluate.py`) — name search vs normalized
    tree vs typed law vs +Lean replay: coverage, candidates/query, verified
    hits@10, missed bridges, false promotions, unresolved, time, storage.
@@ -81,7 +88,7 @@ Python 3.12, standard library only.
 
 ```sh
 cd fm/aleph_ir
-python3 -m unittest discover -s tests          # 88 tests
+python3 -m unittest discover -s tests          # includes Lean replay tests
 python3 tests/run_regression.py                # pilot evidence checks
 python3 -m aleph_ir.detect decl.jsonl --mode cross --out detect.json
 python3 -m aleph_ir.index init --db ir.db

@@ -5,6 +5,12 @@ executable construction, finite exhaustive, arithmetic/syntactic lead,
 supplied (not recomputed). Toolchain: Lean 4.35.0, toolchain-upgraded
 vs Astra's 4.33.0 pilot unless stated.
 
+Final review adds exported structural comparison independent of caller
+hints, schema-v4 audit-qualified edge identity, and superseded-evidence
+query/deduplication checks. The 196-test suite has 193 passes and three
+explicit missing-pilot skips. See REMEDIATION_LOG.md for reproduced
+failures, repairs, and the inherited hosted-CI failures.
+
 | # | Claim | Class | Evidence | Does not establish |
 |---|---|---|---|---|
 | IR-01 | 39-file pilot pairs/laws/adjudication reproduce byte-identically under 4.35.0 (29 pairs 5/7/1/1/15; 42 hits 18/15/7/1/1; 12 rfl axiom-free). Review: reported, independent replay outstanding. MUSE-IR-002: raw-byte sha256 comparison + pinned manifest; strict regression fails on missing evidence (27/27 strict pass locally) | kernel-checked + executable | baseline outputs; tests/reproduction_manifest.json; run_regression.py --strict | 4.33.0 behaviour; corpus prevalence/recall; independent replay by reviewer |

@@ -1,5 +1,52 @@
 # Remediation log (MUSE-IR-002)
 
+## Final merge review — 2026-12-13
+
+Reviewed head `2f5220df310835fcf32fe1af277930c5f32e7f4c` against
+base `cf80c893245e0de65906f4d519d406d766444569`. All 40 changed
+paths are additions under `fm/aleph_ir/`. No merge conflicts existed.
+
+Three findings were reproduced by four failing regression tests.
+
+- `verify.py` classified a wrapper as exact-structural when the caller
+  supplied `same_body=True`. It also missed actual structural equality
+  when the hint was false. Classification now compares the freshly
+  exported type/body trees and universe counts. The original hint is
+  retained as `claimed_same_body`. Missing bodies cannot establish
+  structural identity. Equality still requires successful Lean replay.
+- `index.py` omitted axiom audits from edge identity and silently kept
+  the first audit. Different audits now produce different immutable
+  rows. The changed identity has schema version 4. Databases with
+  earlier versions are refused for recreation and re-ingestion.
+- Superseded evidence could appear in default current queries, carry
+  `currency=current`, or be returned by deduplication. Default queries
+  now exclude superseded declarations/edges/counterexamples. Historical
+  evidence is labelled accordingly. Reinsertion cannot return historical
+  edges, counterexamples or law candidates as current evidence.
+
+Validation uses Python 3.12 and Lean 4.35.0. The full suite discovers
+196 tests, with 193 passing and three explicitly skipped because frozen
+pilot evidence is absent. All Lean verifier tests execute. The skipped
+tests concern supplied pilot pairs, supplied pilot laws, and strict
+comparison with supplied artifacts. No fresh strict-pilot reproduction
+is claimed. New tests also cover superseded law candidates and refusal
+of schema-v3 databases.
+
+Hosted CI at the reviewed head failed before the new package tests ran.
+The fast job `150979864138` failed fetching the missing
+`omega_engine/crates_rs/Cargo.toml`. The base tree also lacks that path.
+Web job `150979864219` failed on imports from
+`omega_engine_woland/infrastructure/providers` and migrated Rust fixture
+paths. Base revision `cf80c893` already contains the same web import
+files and lacks `anomalon/omega_engine_woland`. The PR changes none of
+these inputs or the workflow. These specific failures are inherited
+path-migration failures. No full base CI rerun or green hosted-CI result
+is claimed. Shared CI migration remains outside this detector repair.
+
+Review and repair were performed by one investigator. AuthorityEffect
+remains None. Passing fixtures establish the implemented contracts and
+their finite examples, without a corpus-scale recall or speed claim.
+
 AuthorityEffect: None. Entries appended per slice; each records finding
 verification, fix, contract changes, and test evidence.
 

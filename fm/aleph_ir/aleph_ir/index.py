@@ -6,7 +6,7 @@ versioned evidence (evidence_version, superseded_by); dedup by unique keys;
 multiple owners per class preserved (no unique constraint on class keys);
 bounded queries only (LIMIT + keyset pagination on id).
 
-Identity (schema v2, MUSE-IR-002 slice A; v3, MUSE-IR-003 slice C):
+Identity (schema v4, extending MUSE-IR-002/003):
 - expr_node identity is the recursive content key (tag + scalar payload +
   child content keys), never interner-local ids.  Nodes are immutable:
   persist is INSERT OR IGNORE plus full structural comparison on a key
@@ -17,10 +17,10 @@ Identity (schema v2, MUSE-IR-002 slice A; v3, MUSE-IR-003 slice C):
   declaration identity is qualified by module_build_id; law_candidate
   identity is per-instance (canonical detail); counterexample identity
   includes canonical witness and enumeration scope.
-- checked_edge identity is content-addressed evidence (v3):
+- checked_edge identity is content-addressed evidence (v4):
   ``evidence_key = H(src identity, dst identity, relation, contract,
   elaborated proposition, scope, hypotheses, substitution, proof
-  artifact, env manifest, owner, evidence_version)``.  The theorem name
+  artifact, env manifest, axiom audit, owner, evidence_version)``. The theorem name
   is an attribute only, never identity: two ``check0`` proofs of
   ``P 0 ↔ Q 0`` and ``P 1 ↔ Q 1`` are distinct rows.  Evidence recorded
   without a proposition (legacy callers) is stored explicitly
@@ -59,7 +59,8 @@ from .schemas import evidence_completeness
 # to migrate, so it cannot be upgraded authoritatively), FKs on derived
 # evidence, and module_build attempt_seq.  Refusal, not migration, is
 # the explicit story, consistent with v1 -> v2.
-SCHEMA_VERSION = 3
+# v4 also binds the axiom audit into checked-edge identity.
+SCHEMA_VERSION = 4
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS inventory(
@@ -524,7 +525,7 @@ def query_declarations(conn, *, type_key_=None, skeleton_key_=None, module=None,
     if type_key_: where.append("type_key=?"); args.append(type_key_)
     if skeleton_key_: where.append("skeleton_key=?"); args.append(skeleton_key_)
     if module: where.append("module=?"); args.append(module)
-    if not include_stale: where.append("stale=0")
+    if not include_stale: where.append("stale=0 AND superseded_by IS NULL")
     cols = ["id", "module", "name", "kind", "owner", "exact_key", "type_key",
             "skeleton_key", "head_constant", "module_build_id",
             "evidence_version", "stale"]
@@ -534,8 +535,12 @@ def query_declarations(conn, *, type_key_=None, skeleton_key_=None, module=None,
 
 # --- derived evidence -------------------------------------------------------
 def _row_id(conn, table: str, where: str, args) -> int:
-    return conn.execute(
-        f"SELECT id FROM {table} WHERE {where}", args).fetchone()[0]
+    row = conn.execute(
+        f"SELECT id,stale,superseded_by FROM {table} WHERE {where}", args).fetchone()
+    if row[1] or row[2] is not None:
+        raise EvidenceReferenceError(
+            f"{table} {row[0]} is historical; use a new evidence version")
+    return row[0]
 
 def _active_decl(conn, decl_id, role: str) -> tuple:
     """Identity tuple of an active declaration, else reject.
@@ -585,21 +590,21 @@ def add_law_candidate(conn, decl_id, law_kind, detail=None, owner="",
 def _evidence_key(src_identity, dst_identity, relation, *, contract,
                   proposition, scope, hypotheses, substitution,
                   proof_artifact, env_manifest, environment,
-                  environment_kind, owner, evidence_version) -> str:
-    """Content address of one checked edge (schema v3).
+                  environment_kind, owner, evidence_version, axiom_audit) -> str:
+    """Content address of one checked edge (schema v4).
 
     H(src identity, dst identity, relation, contract, elaborated
     proposition, scope, hypotheses, substitution, proof artifact, env
-    manifest, owner, evidence_version).  Theorem name and axiom audit
-    are attributes, not identity.  Absent components hash as null, so
+    manifest, axiom audit, owner, evidence_version). The theorem name
+    is an attribute. Absent components hash as null, so
     incomplete evidence dedups only with equally incomplete evidence
     and never collides with a proposition-bearing record.
     """
-    payload = ["checked-edge-v3", list(src_identity), list(dst_identity),
+    payload = ["checked-edge-v4", list(src_identity), list(dst_identity),
                relation, contract, proposition, scope, hypotheses,
                substitution, proof_artifact,
                env_manifest if env_manifest is not None else environment,
-               environment_kind, owner, evidence_version]
+               environment_kind, axiom_audit, owner, evidence_version]
     return hashlib.sha256(_canon_json(payload).encode()).hexdigest()
 
 def add_checked_edge(conn, src, dst, relation, theorem_name="", environment="",
@@ -633,16 +638,16 @@ def add_checked_edge(conn, src, dst, relation, theorem_name="", environment="",
             substitution=substitution, proof_artifact=proof_artifact,
             env_manifest=env_manifest, environment=environment,
             environment_kind=environment_kind, owner=owner,
-            evidence_version=evidence_version)
+            evidence_version=evidence_version, axiom_audit=axiom_audit or [])
         complete, reasons = evidence_completeness(
             proposition=proposition, contract=contract,
             proof_artifact=proof_artifact, environment=environment,
             env_manifest=env_manifest)
         existing = conn.execute(
-            "SELECT id,stale FROM checked_edge WHERE evidence_key=?",
+            "SELECT id,stale,superseded_by FROM checked_edge WHERE evidence_key=?",
             (key,)).fetchone()
         if existing is not None:
-            if existing[1]:
+            if existing[1] or existing[2] is not None:
                 raise EvidenceReferenceError(
                     f"checked_edge {existing[0]} with this evidence_key "
                     "is historical (stale); refusing to return it as "
@@ -684,7 +689,8 @@ def _edge_dict(row) -> dict:
         raw = d.pop(field + "_json")
         d[field] = None if raw is None else json.loads(raw)
     d["evidence_complete"] = bool(d["evidence_complete"])
-    d["currency"] = "historical" if d["stale"] else "current"
+    d["currency"] = ("historical" if d["stale"] or d["superseded_by"] is not None
+                     else "current")
     # Promotable = complete evidence against currently active decls.
     # (Staleness is propagated on invalidation, so stale=0 is the
     # stored witness; incomplete evidence is never promotable.)
@@ -714,7 +720,7 @@ def query_checked_edges(conn, *, src=None, dst=None, include_stale=False,
     where, args = [], []
     if src is not None: where.append("src_decl=?"); args.append(src)
     if dst is not None: where.append("dst_decl=?"); args.append(dst)
-    if not include_stale: where.append("stale=0")
+    if not include_stale: where.append("stale=0 AND superseded_by IS NULL")
     if promotable_only:
         where.append("evidence_complete=1 AND stale=0 "
                      "AND superseded_by IS NULL")
@@ -735,6 +741,14 @@ def add_counterexample(conn, src, dst, witness=None, scope="", owner="",
     with conn:
         _active_decl(conn, src, "src")
         _active_decl(conn, dst, "dst")
+        old = conn.execute(
+            "SELECT id,stale,superseded_by FROM counterexample "
+            "WHERE src_decl=? AND dst_decl=? AND witness_json=? AND scope=? "
+            "AND owner=? AND evidence_version=?",
+            (src, dst, witness_json, scope, owner, evidence_version)).fetchone()
+        if old is not None and (old[1] or old[2] is not None):
+            raise EvidenceReferenceError(
+                f"counterexample {old[0]} is historical; use a new evidence version")
         conn.execute(
             "INSERT OR IGNORE INTO counterexample(src_decl,dst_decl,"
             "witness_json,scope,owner,evidence_version) VALUES(?,?,?,?,?,?)",
@@ -753,7 +767,7 @@ def query_counterexamples(conn, *, src=None, dst=None, include_stale=False,
     where, args = [], []
     if src is not None: where.append("src_decl=?"); args.append(src)
     if dst is not None: where.append("dst_decl=?"); args.append(dst)
-    if not include_stale: where.append("stale=0")
+    if not include_stale: where.append("stale=0 AND superseded_by IS NULL")
     cols = ["id", "src_decl", "dst_decl", "witness_json", "scope", "owner",
             "evidence_version", "superseded_by", "stale"]
     sql = ("SELECT " + ",".join(cols) + " FROM counterexample"
@@ -763,7 +777,8 @@ def query_counterexamples(conn, *, src=None, dst=None, include_stale=False,
     for row in conn.execute(sql, (*args, limit)):
         d = dict(zip(cols, row))
         d["witness"] = json.loads(d.pop("witness_json") or "{}")
-        d["currency"] = "historical" if d["stale"] else "current"
+        d["currency"] = ("historical" if d["stale"] or d["superseded_by"] is not None
+                         else "current")
         out.append(d)
     return out
 
