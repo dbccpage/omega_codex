@@ -350,3 +350,52 @@ Residue built in `Diagnostics.lean` (60 theorems, scaled
 integers, no Classical.choice). Analytic Terms: real
 attainment, induced operator norm, LP duality, float
 interfaces, real-descent convergence.
+
+## Piece 9 licence gate (verified at file level, base cf80c893)
+
+No source code or text was copied or reused in piece 9; the
+Lean module and controls are written from scratch about an
+abstract interface.  Licence facts established from files, not
+memory:
+
+| Item | Licence (file-level evidence) |
+|---|---|
+| Repository root `LICENSE` | Apache-2.0 |
+| Paper 018 package | `LICENSE` = CC BY 4.0 text; **no `LICENSE-CODE` in the package**, despite the pfp collection README stating code PolyForm Noncommercial 1.0.0 (`LICENSE-CODE` in each package) / text CC BY 4.0 — discrepancy recorded, not resolved |
+| Operads paper folder (`atlas/.../operads/`) | **No licence file present** (README, paper, ledger, change log, docs, tests only); licence unspecified at folder level |
+| OP-18 prototype `subcolours.rs` | Lone file at `experiments/anomalon/omega_engine_moscow/operads/pfp_operads/subcolours.rs`; no licence header, no adjacent manifest; the paper-cited path `experiments/pfp/operads/` does not exist at base |
+| Live Moscow operads crate | `code/rust/omega_engine/moscow/operads/Cargo.toml`: `license = "PolyForm-Noncommercial-1.0.0"` — supplied split now verified |
+| Standalone Woland manifests | `src/rust/omega_engine/woland_v013/Cargo.toml`: `license = "MIT OR Apache-2.0"` — verified (13 such manifests found by code search at current main) |
+
+Consequence: statements were formalized from scratch; anything
+requiring reproduction of licensed/unspecified code or text
+beyond statement transcription stays EXTERNAL/NOT_PORTED.
+Source suites were not rerun: the prototype's licence is
+unspecified and the Moscow crate is PolyForm with workspace
+dependencies; OP-18 witnesses remain 4.33.0-pinned in the
+operads paper's Terms and were **not** rechecked under 4.35.0.
+
+## Piece 9 owner diffs (018 + operads)
+
+- DeclarationOwners.tsv (1,757 declarations): operad/colour/
+  color/facet/compose/graft/subcolour all 0 hits; `port` 0
+  word-boundary hits (251 substring hits are all `Report`).
+  No Aleph owner for the operadic interface exists.
+- OP-18/C₁₀ kernel (OP-01–OP-21, SW, WOL-OP rows): EXTERNAL
+  owner, not duplicated.  Piece 9 binds ten rows PARTIAL to an
+  abstract interface residue (checker separation, signature
+  plugging, structural identity, slice/residual shape,
+  quotient-not-strict) — the concrete ten-colour table, tree
+  grafting, evaluation, hashing, and parity vectors are not
+  restated.  The seven Woland v001 response colours are a
+  distinct sort from C₁₀ and are not modelled.
+- Prototype/live mismatches formalized as specification
+  non-equivalence, not resolved by fiat: base-port acceptance
+  (checkers_disagree_on_base), unlisted-subcolour refusal code
+  COLOUR_MISMATCH vs OI2_PORT
+  (settled_conventions_disagree_on_unlisted), facet
+  missing-vs-unknown order (facet_order_disagrees), subcolour
+  swap refusal (swap_passes_base_fails_exact).  Which convention
+  is canonical remains Jeremy's/OP-18's call.
+- Woland v014 OP-18 port binding is roadmap, not built; nothing
+  here binds it.

@@ -535,3 +535,40 @@ triangle/path forms.  Aggregate lake/import-boundary not run
 Isolated lake build: temp project, lean_lib roots eight Pfp
 modules, `lake build Aleph` (4.35.0) Build completed
 successfully (10 jobs).
+
+## Piece 9 — operadic interface (018 + operads paper)
+
+Licence gate first (file-level table in OWNER_RECOVERY.md):
+018 package CC BY 4.0 text, no LICENSE-CODE in package
+(collection README discrepancy recorded); operads folder no
+licence file; prototype subcolours.rs no header/manifest and
+paper-cited experiments/pfp/operads/ absent at base; Moscow
+crate PolyForm-Noncommercial-1.0.0 verified in Cargo.toml;
+woland_v013 MIT OR Apache-2.0 verified; root Apache-2.0.
+No source code/text copied; module written from scratch.
+Source suites NOT rerun (prototype licence unspecified, Moscow
+PolyForm + workspace deps); OP-18 witnesses 4.33.0-pinned per
+operads Terms, not rechecked under 4.35.0 — labelled, not
+promoted.
+
+Lean: `OperadicInterface.lean`, 57 theorems, core-only,
+imports ProposalFidelityCore, Lean 4.35.0
+(`lake env lean Aleph/Discovery/Pfp/OperadicInterface.lean`
+in isolated project, exit 0, no warnings).  Axiom audit all
+57: 38 axiom-free, 14 propext-only, 5 propext+Quot.sound,
+no Classical.choice, no sorryAx.  Controls:
+`python3 controls/test_operadic_interface.py` (Python 3.12.3)
+PASS 102,012 by class (exhaustive 84,698 / oracle 17,295 /
+witness 7 / boundary 12; integers/Fraction, no floats).
+Oracle includes sequential signature-plugging associativity on
+the declared grid (Lean proves unary-match transitivity and
+quotient-not-strict; full tree associativity OP-06/OP-07 stays
+EXTERNAL).  Positive detection: swap, facet order, slice
+escape, unexecuted admission, trace reorder, control
+regression.
+
+Ledger: 700 → 705 rows; PFP018-CONTRACT retired into 6 atomic
+rows; 10 operads rows + 5 018 rows newly kernel-checked
+PARTIAL (173 total); validator PASS + --self-test PASS.
+Aggregate lake/import-boundary not run (Pfp unwired, promotion
+step; base cf80c893 stale, no rebase).

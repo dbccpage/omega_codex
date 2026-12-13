@@ -1,4 +1,4 @@
-# Discovery/Pfp — Proposal Fidelity Protocol expansion, pieces 1–8
+# Discovery/Pfp — Proposal Fidelity Protocol expansion, pieces 1–9
 
 AuthorityEffect: None. Base: `main` at
 `cf80c893245e0de65906f4d519d406d766444569`. Additive only under
@@ -26,7 +26,7 @@ delegation/revocation calculus).
 
 | File | Contents |
 |---|---|
-| `CLAIM_LEDGER.tsv` | 700 statement-level rows across all of `atlas/papers/008_proposal_fidelity_protocol/` (pfp 000–021 + publication/tools, operads, non_pfp 001–016). Relationship and verification status are separate fields. Piece 2: 573 depth upgrades, 26 rows added, 20 stub-ledger rows reclassified, 4 named corrections; piece 1.1: canonical claim IDs + validator, PFP-SHAPE-01A split into 6 atomic rows, formalization record fields. |
+| `CLAIM_LEDGER.tsv` | 705 statement-level rows across all of `atlas/papers/008_proposal_fidelity_protocol/` (pfp 000–021 + publication/tools, operads, non_pfp 001–016). Relationship and verification status are separate fields. Piece 2: 573 depth upgrades, 26 rows added, 20 stub-ledger rows reclassified, 4 named corrections; piece 1.1: canonical claim IDs + validator, PFP-SHAPE-01A split into 6 atomic rows, formalization record fields. |
 | `ProposalFidelityCore.lean` | Piece-1 kernel-checked finite core (Lean 4.35.0, core-only): terminal-sort separation, partial-step pipeline preservation + violation scan, receipt scope, host-acceptance soundness, authorization countermodels. 20 theorems (piece 1.1: violatesOn_iff, clean-scan coverage, ScopedChecker, authorization projection). |
 | `ReentryScopeFuel.lean` | Piece-2 kernel-checked finite core (014): backward/forward composition, recovery law, shared-fuel bound, soundness≠coverage, antibody transfer, certificate binding (stale parent / changed task / fuel reset refused). 27 theorems; imports `ProposalFidelityCore`. |
 | `controls/test_proposal_fidelity_core.py` | Exact Python controls, piece 1: 1,717 checks by class (exhaustive 1,486 / oracle 216 / witness 11 / boundary 4). |
@@ -43,6 +43,8 @@ delegation/revocation calculus).
 | `controls/test_finite_obstruction.py` | Exact Python controls, piece 7: 671,582 checks by class (exhaustive 626,734 / oracle 44,780 / witness 57 / boundary 11; integers/`Fraction`, no floats). |
 | `Diagnostics.lean` | Piece-8 kernel-checked finite core (non006–008): ratio/ε-ratio conventions, Prop 4.1 label independence, continuation-stable equivalence largest (Thm 6.1), local≠global exactness, deletion blindness, tolerance ranking, observer quotient-vs-raw estimates, transfer/unobserved blindness, cumulative tolerance. 60 theorems, no Classical.choice; standalone. |
 | `controls/test_diagnostics.py` | Exact Python controls, piece 8: 20,628 checks by class (exhaustive 16,115 / oracle 4,479 / witness 29 / boundary 5; integers/`Fraction`, no floats). |
+| `OperadicInterface.lean` | Piece-9 kernel-checked finite core (018 + operads): port erasure/refinement order, base-vs-exact checker disagreement (swap, Audit boundary, settled-code and facet-order splits), structural identity, signature plugging + graft checker, quotient-not-strict, slice/residual, match≠fidelity, admission vs discovery/compilation, C/R/E/I/M/T trace + disposition. 57 theorems, no Classical.choice; imports `ProposalFidelityCore`. Licence gate in OWNER_RECOVERY.md; C₁₀ kernel EXTERNAL, not duplicated. |
+| `controls/test_operadic_interface.py` | Exact Python controls, piece 9: 102,012 checks by class (exhaustive 84,698 / oracle 17,295 / witness 7 / boundary 12; integers/`Fraction`, no floats). |
 | `controls/validate_claim_ledger.py` | Ledger schema validator + self-test (duplicate-ID / missing-locator / old-schema fixtures must fail). |
 | `OWNER_RECOVERY.md` | Canonical owners recovered before building; piece-2 statement-level diffs vs name-only owners. |
 | `PLACEMENT.md` | Where each claim group fits into Aleph, priced Terms, non-establishments, ordered queue. |
@@ -62,6 +64,11 @@ diagnostics, not statistical classifier diagnostics; no
 sensitivity/specificity/base-rate claims are stated in the
 sources.
 
-Queue next: operadic interface (018, licence first),
-channels/frontier/workflow residue.
+Piece 9 is the operadic interface (018 + operads paper),
+licence gate first: abstract port/checker/plugging/admission/
+trace residue formalized from scratch; the C₁₀/OP-18 kernel
+stays EXTERNAL and unduplicated.
+
+Queue next: channels/frontier/workflow residue (017/020/021),
+then queue exhausted except open carried items.
 See `PLACEMENT.md`.

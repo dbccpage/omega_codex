@@ -181,3 +181,20 @@ results with no existing owner.  Not established: statistical
 classifier diagnostics (not stated in sources), real
 attainment/operator-norm/LP duality, float-interface
 correctness, convergence, authority of selected proposals.
+
+Piece 9 placement: `OperadicInterface.lean` Pfp-local pending
+review; promotion home beside the external OP-18 kernel as its
+Aleph-side interface specification, or Discovery-local.  Ledger
+700 → 705 rows (PFP018-CONTRACT retired into 6 atomic rows);
+relationship CONDITIONAL 494, EXTERNAL 62, NOT_PORTED 61,
+COUNTEREXAMPLE 40, OPEN 40, EXACT 7, GENERALIZATION 1;
+formalization kernel-checked 173 (EXACT 36, SPECIALIZATION 11,
+PARTIAL 126), owned-external 13, none 519.  Licence gate and
+prototype/live checker non-equivalences in OWNER_RECOVERY.md.
+Not established: C₁₀/OP-18 kernel correctness, tree grafting/
+evaluation/hashing parity, symmetric equivariance (OP-22
+NONCLAIM), empirical executor/LLM behaviour (OP-23), promotion
+authority (OP-24), callback semantic correctness, hash
+properties, Woland v014 binding.  Queue next: channels/
+frontier/workflow residue (017/020/021), then queue exhausted
+except open carried items.
