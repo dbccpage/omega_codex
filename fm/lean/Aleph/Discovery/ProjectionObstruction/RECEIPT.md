@@ -1,3 +1,140 @@
+# Piece 7 receipt (2026-12-13) — 030 M-compatible + 040 SO(k) gauge
+
+## PR #1278 review remediation (2026-12-13)
+
+The previous piece-8 receipts apply to head `fef62991d33bfe0be5977d1e97bcd2aebea12679`, not to the changed proof bodies. No Lean compiler is available in this session; fresh 4.33.0 / 4.35.0 compilation, axiom audit and full aggregate build are outstanding. The theorem count is unchanged; no new analytic claims are promoted.
+
+C3 now states trace-zero projector membership, actual residual norm comparison and sign pairing. C4 compares zero and spike profiles with identical endpoint observations and different exact piecewise-linear integrals. C5 uses a concrete trace-zero diagonal error with zero identity pairing and positive L1 norm. The additive/multiplicative separation is bidirectional, the cosine interpretation requires nonzero legs, splitting specifies zero intersection and unique decomposition, and the sharpJets annihilator is corrected.
+
+Independent targeted Python Fraction calculations passed (C3–C5, both separation witnesses and finite splitting on the 9-element scalar grid). The entire updated Python script and Lean suite were not executed; historical control counts and axiom footprints below are not fresh results. Main imports are preserved alongside all six PO imports. No full campaign theorem-by-theorem audit is claimed.
+
+AuthorityEffect: None.
+
+
+Manuscripts fetched in full: 030 (74 KB), 040 (39 KB).
+New module Discovery/MCompatibleGauge.lean: 25 theorems,
+5 axiom-free, choice in 5 (grind tactic-induced +
+PlanarRotationGauge owner inheritance; no arbitrary-
+extension choice), footprints identical Lean 4.33.0/4.35.0,
+exit 0, no sorryAx. Combined audit 292 + 25 = 317.
+Controls controls_mgauge.py 12,349 (E 12,336 / W 13 / S 0);
+prior suites re-run unchanged (6,330+172,646+28,029+
+147,542+27,361+23,586). Aleph.lean import wired.
+Owners: MaximalGaugeEndpoint (direction independence,
+orbit weight), PlanarRotationGauge (circle constancy),
+SignedCoordinateGauge (scalar classification) — bridges,
+not rebuilds. Residue: order reversal + strictness,
+signed-perm iff k=2 + non-selection, diag forward +
+integer converse refuted (spike; real division load-
+bearing), S9b necessity P1-P4, Prop 7.1 two-edge,
+Pythagorean scaled rotation separation, k=1 vacuity,
+selection mechanisms distinct (shape vs scale).
+Corrections: 030 S1.3 (P3) CPTP-selects parenthetical
+contradicts Ex 3.6; finite core agrees with 3.6.
+040 C25-C27 withdrawals verified (ledger, excised v2.0.0,
+absent from manuscript), not formalized.
+Lake aggregate not run; CI failures pre-existing.
+Real/SO(k) continuum/Haar/Hahn-Banach/Minkowski priced.
+Next: 080/090 fetch + 100/120 split; analytic Terms
+closure; promotion (Jeremy's call).
+
+---
+
+# Piece 6 receipt (2026-12-13) — 070 higher-cell + 010 Thm 5.16
+
+Manuscripts fetched in full: 070 higher_cell...md (79 KB),
+010 projection_obstruction.md (285 KB, sec 5.16).
+New module Discovery/HigherCellOnset.lean: 52 theorems,
+13 axiom-free, choice in 18 (grind/omega/simp-induced,
+classical onset search, Rat cokernel reuse; classified in
+AXIOM_AUDIT.txt), footprints identical Lean 4.33.0/4.35.0,
+exit 0, no sorryAx. Combined audit 240 + 52 = 292.
+Controls controls_higher.py 23,586 (E 23,569 / W 16 / S 1);
+prior suites re-run unchanged (6,330+172,646+28,029+
+147,542+27,361). Aleph.lean import wired.
+Corrections: (1,1,-2) exact not non-exact; C1-NS absent
+from 070 manuscript; Thm 5.16 row omitted load-bearing
+f(m)=0 and lifted kappa; graded-square sign flip
+load-bearing (single-matrix model is anticommutator).
+Lake aggregate not run; CI failures pre-existing.
+Dynamics/Hilbert/trace-norm/exponential priced Terms.
+Next: 030/040 gauge; 080/090 fetch + 100/120 split;
+analytic Terms closure; promotion (Jeremy's call).
+
+---
+
+# Piece 5 receipt (2026-12-13) — 020 CE1-CE5 + 050 fixtures
+
+Manuscripts fetched in full: 020 coordinate_wise_additivity.md
+(62 KB), 050 vector_and_quantum_observer_geometries.md (62 KB).
+New module Discovery/GaugeCountermodels.lean: 58 theorems,
+11 axiom-free, ZERO Classical.choice (simp-induced choice in
+4.35 removed by decide-witness rewrites), footprints identical
+Lean 4.33.0 pin and 4.35.0, exit 0, no sorryAx. Combined audit:
+151 (pieces 1-3) + 31 (piece 4) + 58 = 240 theorems.
+Controls controls_gauge.py 27,361 (E 27,343 / W 18 / S 0);
+prior suites re-run unchanged. Aleph.lean import wired.
+Lake aggregate not run; CI pr-fast failures pre-existing at base.
+Real/Hilbert/CPTP/Helstrom/spectral content priced Terms.
+CE5 real p-power remains OPEN/NOT_VERIFIED (finite carrier settled).
+Swap identity requires projector P^2=P (counterexample without).
+
+---
+
+> **Receipt (piece 4, 2026-12-13).** 060 manuscript
+> fetched in full; new `../CoveringDescent.lean` (31 theorems,
+> 7 axiom-free, choice in 3 via omega/Rat core lemmas, both
+> Lean 4.33.0 and 4.35.0): curvature/flat locus, d1d0=K,
+> diamond path-independence + converse failure, flat coboundary
+> iff, d2K boundary, delta2K=0, Thm3.7 formula + residual-6,
+> normal form + gauge conjugation, cokernel[2] int-vs-rat,
+> weighted-max M>=1/2 attained + LS point scoring 2/3.
+> Controls `controls_covering.py` 147,542 exact. Thm3.5
+> withdrawn to FiberDescent; Thm4.3 LP duality priced external;
+> 4.1 all-degree algebra and general-poset/Banach forms owed.
+> Ledger 117 rows, B060 updated in place.
+
+# Verification receipt — piece 3 (110 six predicates)
+
+AuthorityEffect: None. Branch `arlo/discovery-po-piece3` from
+main `49e1c47d` (PR #1274 merge). Manuscripts untouched.
+
+Built: `Discovery/SixPredicates.lean` (54 theorems) +
+`controls_six.py`; wired into `Aleph.lean` imports.
+- Six predicates as manuscript states them (escape, descent
+  failure, projected motion, composition defect single-map form,
+  literal invariance, observational zero parameterized by a
+  supplied zero relation), section supplied throughout.
+- Graph: exactly 3/30 directed implications hold
+  (CD=>escape [classical search step, classified],
+  CD=>descent failure, LI=>observational zero [reflexive Z]);
+  27 non-implications as explicit BoolxBool model theorems
+  (`sep_*`). LI = negation of escape under DecidableEq:
+  manuscript's six words are five axes plus a negation.
+- Thm 2 selected-map iff fiber law (constructive, axiom-free);
+  Prop 3 quotient surjective/kernel/two-sections (choice
+  classified arbitrary-extension).
+- Compile: dependency chain file-by-file BOTH Lean 4.33.0 (pin)
+  and 4.35.0, exit 0, no sorryAx, identical footprints for the
+  new module (46/54 axiom-free; choice in 5:
+  descentFailure_iff_not_fiber_law,
+  descentFailure_iff_selectedMap_not_descends,
+  compositionDefect_escape, escape_of_not_observationalZero,
+  exists_two_sections_of_identified).
+- Controls exact: controls_six.py 28,029 (E 27,956 / W 73 / S 0)
+  exhaustive 256 maps x 15 zero relations (16 truth patterns),
+  Thm2 over 4 sections x 256 maps, Prop3 over 15 partitions,
+  named models. Prior suites re-run unchanged.
+- Fences: full lake build / Aleph aggregate not run; CI pr-fast
+  failures pre-existing at base (round-2 tree evidence);
+  080/090 headline-level, 020-070 manuscripts owed;
+  composition-defect family form S_uv recorded, single-map form
+  formalized; walk not closed.
+
+Historical receipts below preserved as written, superseded
+where they conflict with this section.
+
+---
 # Verification receipt — piece 1 (003 → Discovery)
 
 ## Round-3 minor remediation receipt (2026-12-13, current)
@@ -369,3 +506,21 @@ absent at base (get_file_contents: path does not exist). So the
 pr-fast fast-gate/web failures are pre-existing at base, not
 introduced by PR #1274. CI green is NOT claimed; repository-
 integrated verification remains owed via CI once infra paths exist.
+
+## Piece 8 (2026-12-13): 080/090 fetch + 100/120 split
+
+080 (24.5KB) + 090 (26.5KB) manuscripts and claim ledgers
+fetched in full from main; headline fence closed, all
+010-130 statement-level. CertifiedHolonomy.lean 34 theorems
+compiled standalone both Lean 4.33.0 and 4.35.0 exit 0, no
+sorryAx, axiom footprints identical (3 axiom-free, 25 choice
+grind-induced classified in AXIOM_AUDIT.txt). Combined 351.
+controls_holonomy.py 67,010 exact (E 66,997/W 13/S 0); prior
+suites re-run unchanged exit 0. 100 e2e_runner.py static audit
+only, not executed (fast mode runs subprocesses; checks/config
+absent in fetched tree). Ledger 117 rows: finite-core 52,
+analytic-Term-priced 51, external 7, open 7 (B020-04 CE5 real,
+B030-02c, B060-05, B080-05 integration enclosure, B080-06
+K=24g^2, B110-02 walk, BX-01 undecidability transport).
+Lake aggregate not run; CI pr-fast failures pre-existing.
+AuthorityEffect: None.

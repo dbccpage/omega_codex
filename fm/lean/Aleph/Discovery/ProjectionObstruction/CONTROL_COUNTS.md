@@ -1,4 +1,58 @@
-# Control counts — controls_fiber.py + controls_width.py
+# Control counts — fiber + width + six + covering + gauge + higher + mgauge + holonomy
+
+## PR #1278 review remediation (2026-12-13)
+
+The previous piece-8 receipts apply to head `fef62991d33bfe0be5977d1e97bcd2aebea12679`, not to the changed proof bodies. No Lean compiler is available in this session; fresh 4.33.0 / 4.35.0 compilation, axiom audit and full aggregate build are outstanding. The theorem count is unchanged; no new analytic claims are promoted.
+
+C3 now states trace-zero projector membership, actual residual norm comparison and sign pairing. C4 compares zero and spike profiles with identical endpoint observations and different exact piecewise-linear integrals. C5 uses a concrete trace-zero diagonal error with zero identity pairing and positive L1 norm. The additive/multiplicative separation is bidirectional, the cosine interpretation requires nonzero legs, splitting specifies zero intersection and unique decomposition, and the sharpJets annihilator is corrected.
+
+Independent targeted Python Fraction calculations passed (C3–C5, both separation witnesses and finite splitting on the 9-element scalar grid). The entire updated Python script and Lean suite were not executed; historical control counts and axiom footprints below are not fresh results. Main imports are preserved alongside all six PO imports. No full campaign theorem-by-theorem audit is claimed.
+
+AuthorityEffect: None.
+
+
+> **Historical (piece 8).** `controls_holonomy.py` **67,010**
+> (E 66,997 / W 13 / S 0) exact int/Fraction: diagonal projector
+> grid marginal/idempotent/kernel-iff, C3 exact example,
+> triangle circ-iff-coboundary + stickiness brute-force value,
+> hexagon/Lorentz/telescoping, diag(1,-1) cone grid. Prior
+> suites re-run unchanged (6,330 + 172,646 + 28,029 + 147,542
+> + 27,361 + 23,586 + 12,349).
+
+
+> **Current (piece 7).** `controls_mgauge.py` **12,349**
+> (E 12,336 / W 13 / S 0) exact int/Fraction: signed-perm iff
+> over parametric families, spike diag-compat + monotonicity
+> failure detection, Pythagorean triples scaled-rotation
+> identity + l1/max failure detection, Prop7.1/Thm3.2
+> algebra, k=1 boundary, S9b witnesses, halving scale-
+> invariance. Prior suites re-run unchanged.
+> **Current (piece 6).** `controls_higher.py` **23,586**
+> (E 23,569 / W 16 / S 1) exact int/Fraction: triangle Hodge
+> exhaustive, graded-square sign, projector algebra,
+> retraction defect, recurrence onset exhaustive k<=3,
+> sharpness, hockey-stick. Prior suites re-run unchanged.
+> **Current (piece 5).** `controls_gauge.py` **27,361**
+> (E 27,343 / W 18 / S 0) exact Int/Fraction: CE1-CE5 exhaustive
+> small gauges + positive detection, swap identity over 6 projector
+> samples x 625 matrices + non-idempotent failure witness, triangle/
+> PhiQ diagonal lower bounds exhaustive, halving monotonicity,
+> stochastic scaled contraction. Prior suites re-run unchanged:
+> 6,330 + 172,646 + 28,029 + 147,542.
+
+> **Current (piece 4).** `controls_covering.py` **147,542**
+> (E 147,535 / W 6 / S 1) exact Int/Fraction: Thm3.2/Cor3.3
+> exhaustive, flat coboundary iff vs brute section search,
+> delta2K/delta2delta1/d2K, normal form/gauge, cokernel
+> parity, weighted-max/LS Fraction grids, residual-6 witness.
+
+> **Current (piece 3, 2026-12-13).** `controls_six.py` **28,029**
+> passed (E 27,956 / W 73 / S 0): exhaustive 256 maps x 15 zero
+> relations on BoolxBool (16 truth patterns; 3 implications hold,
+> 27 refuted), Theorem 2 over 4 sections x 256 maps, Proposition 3
+> over 15 partitions, named manuscript models with positive
+> detection (defect model fires CD; identity clean). Prior suites
+> unchanged: controls_fiber.py 6,330, controls_width.py 172,646.
 
 > **Current (round 3, 2026-12-13).** `controls_fiber.py` 6,330
 > passed (E 6,304 / W 25 / S 1; models 3,796, decoder comparisons

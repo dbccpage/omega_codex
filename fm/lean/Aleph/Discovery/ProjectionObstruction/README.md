@@ -1,5 +1,70 @@
 # Projection Obstruction → Discovery expansion
 
+## PR #1278 review remediation (2026-12-13)
+
+The previous piece-8 receipts apply to head `fef62991d33bfe0be5977d1e97bcd2aebea12679`, not to the changed proof bodies. No Lean compiler is available in this session; fresh 4.33.0 / 4.35.0 compilation, axiom audit and full aggregate build are outstanding. The theorem count is unchanged; no new analytic claims are promoted.
+
+C3 now states trace-zero projector membership, actual residual norm comparison and sign pairing. C4 compares zero and spike profiles with identical endpoint observations and different exact piecewise-linear integrals. C5 uses a concrete trace-zero diagonal error with zero identity pairing and positive L1 norm. The additive/multiplicative separation is bidirectional, the cosine interpretation requires nonzero legs, splitting specifies zero intersection and unique decomposition, and the sharpJets annihilator is corrected.
+
+Independent targeted Python Fraction calculations passed (C3–C5, both separation witnesses and finite splitting on the 9-element scalar grid). The entire updated Python script and Lean suite were not executed; historical control counts and axiom footprints below are not fresh results. Main imports are preserved alongside all six PO imports. No full campaign theorem-by-theorem audit is claimed.
+
+AuthorityEffect: None.
+
+
+> **Current state (piece 8, 2026-12-13).** 080+090 manuscripts
+> fetched in full — every paper 010–130 now statement-level.
+> New `../CertifiedHolonomy.lean` (34 theorems, 3 axiom-free,
+> choice in 25 grind-tactic-induced classified, both Lean
+> 4.33.0/4.35.0, identical footprints): 080 C2 projector algebra
+> exact diagonal, C3 not-best 48/25<2, C4 sampled-estimate
+> countermodel, C5/C6 finite cores; 090 circulation/stickiness
+> exact value |circ| with dual witness, hexagon cosine=1
+> (deficit 2pi not 0), quotient-type corrections; 120 diag(1,-1)
+> null line/cone exact. 100 runner audited static (orchestrator,
+> vacuity gaps, not executed). Controls `controls_holonomy.py`
+> 67,010 exact; prior suites re-run unchanged. Ledger 117 rows
+> (finite-core 52 / analytic-Term 51 / external 7 / open 7).
+> Remaining open: B020-04, B030-02c, B060-05, B080-05, B080-06,
+> B110-02, BX-01. Historical banners below superseded where
+> they conflict.
+
+> **Current state (piece 7, 2026-12-13).** 030+040 manuscripts
+> fetched in full; new `../MCompatibleGauge.lean` (25 theorems,
+> 5 axiom-free, choice in 5 classified, both Lean 4.33.0 and
+> 4.35.0): order reversal strict, signed-perm iff + non-
+> selection, diagonal integer converse refuted (spike),
+> S9b necessity, Pythagorean rotation separation, k=1 vacuity.
+> Endpoint/circle cores withdrawn to MaximalGaugeEndpoint /
+> PlanarRotationGauge owners. Controls `controls_mgauge.py`
+> 12,349 exact. Ledger 117 rows, B030/B040 updated in place.
+> 080/090 headline-level still owed. Historical banners below
+> preserved, superseded where they conflict.
+
+> **Current state (piece 4, 2026-12-13).** 060 manuscript
+> fetched in full; new `../CoveringDescent.lean` (31 theorems,
+> 7 axiom-free, choice in 3 via omega/Rat core lemmas, both
+> Lean 4.33.0 and 4.35.0): curvature/flat locus, d1d0=K,
+> diamond path-independence + converse failure, flat coboundary
+> iff, d2K boundary, delta2K=0, Thm3.7 formula + residual-6,
+> normal form + gauge conjugation, cokernel[2] int-vs-rat,
+> weighted-max M>=1/2 attained + LS point scoring 2/3.
+> Controls `controls_covering.py` 147,542 exact. Thm3.5
+> withdrawn to FiberDescent; Thm4.3 LP duality priced external;
+> 4.1 all-degree algebra and general-poset/Banach forms owed.
+> Ledger 117 rows, B060 updated in place.
+
+> **Current state (piece 3, 2026-12-13).** PR #1274 merged
+> (head `17a7a082`); piece 3 on branch `arlo/discovery-po-piece3`
+> from main `49e1c47d`. New `../SixPredicates.lean`: 110's six
+> predicates formalized with complete implication graph (3 of 30
+> directed implications hold; 27 refuted by explicit models),
+> Theorem 2 selected-map iff, Proposition 3 quotient/sections.
+> 54 new theorems, 46 axiom-free, compiled BOTH Lean 4.33.0 (pin)
+> and 4.35.0. Controls: `controls_six.py` 28,029 exact passed,
+> plus prior suites unchanged. Ledger 117 rows (B110 rows updated
+> in place). Historical sections below preserved, superseded
+> where they conflict with this banner.
+
 > **Current state (round 3, 2026-12-13).** PR #1274, branch
 > `arlo/discovery-po-piece1`, head before round 3 `33411d0f`.
 > 97 theorems audited across `FiberDescent.lean` (36) and
@@ -123,3 +188,7 @@ Compiled Lean 4.33.0 (pin) and 4.35.0. CI pr-fast failures
 pre-existing at base (nonexistent omega_engine paths); see
 RECEIPT.md round-2 section. Earlier width-scope/toolchain fences
 above are superseded where they conflict with this paragraph.
+
+Piece 5 (2026-12-13): 020+050 manuscripts fetched full; GaugeCountermodels.lean Discovery-local (58 thms, 0 choice); CE1-CE4 exact, CE5 finite-settled/real-open, 050 swap/triangle/PhiQ/non-selection/TV/stochastic finite cores, analytic quantum priced. Promotion homes unchanged (gauge/obstruction owners), Jeremy's call.
+
+Piece 6 (2026-12-13): 070+010 manuscripts fetched full; HigherCellOnset.lean Discovery-local (52 thms, 13 axiom-free, choice in 18 grind/omega/simp-induced + classical onset search + Rat cokernel reuse, identical 4.33.0/4.35.0); Hodge triangle, (1,1,-2) exact correction, graded-square sign flip, chain-retraction defect 2-vs-0, cokernel[2] same-as-060 reused, Thm5.16 recurrence onset core with f(m)=0 correction; controls_higher.py 23,586 exact; analytic/dynamics/quantum priced. Combined audit 292 thms.
