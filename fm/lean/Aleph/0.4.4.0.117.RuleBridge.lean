@@ -1,5 +1,6 @@
 import Aleph.«0.4.4.0.102.Progress»
 import Aleph.«0.4.4.0.138.TransitionTransport»
+import Aleph.«0.1.3.1.0.GrammarMinimum»
 
 /-!
 # Aleph.«0.4.4.0.117.RuleBridge»
@@ -12,7 +13,7 @@ Terms are the hypotheses of each declaration.
 This module does not support an inference the source does not prove.
 One example in the source stays one example.
 The reading address is a filing address. It is not a parent, not a value of S(n), and not a dimension.
-`import Imported.GenesisDerivation.Derivation.Minimality` does not resolve in this package. The declarations that needed it are not a proof of that missing target.
+`Minimality` (`separable_of_subrules`) is supplied by `Aleph.«0.1.3.1.0.GrammarMinimum»`.
 -/
 
 /- Imported so that this repository carries its own Lean evidence.

@@ -13,7 +13,7 @@ from tempfile import TemporaryDirectory
 from reference_sweep import canonical, conflicting
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[2]
+ROOT = HERE.parents[1]
 IMPORT = "import Aleph.«0.8.1.0.4.LastLiteralReportReadout»"
 CHECKER = ROOT / "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean"
 

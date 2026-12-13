@@ -440,4 +440,54 @@ theorem guardrail_rejects
   have hnotGinc : ¬ gamma < gamma' := by grind
   simp [admissible, hnotPhi, hnotInc, hnotGamma, hnotGinc, hgate]
 
+/-- Witness that `admissible` bypasses the `rMax < rcl'` guardrail on the primary branch. -/
+theorem admissible_primary_bypasses_guardrail
+    (phi gamma rcl xi phi' gamma' rcl' xi' rMax eps : Rat)
+    (h : phi' < phi - eps) (_hgate : rMax < rcl') :
+    admissible phi gamma rcl xi phi' gamma' rcl' xi' rMax eps = true := by
+  simp [admissible, h]
+
+/-- Witness that `admissible` bypasses the `rMax < rcl'` guardrail on the secondary branch. -/
+theorem admissible_secondary_bypasses_guardrail
+    (phi gamma rcl xi phi' gamma' rcl' xi' rMax eps : Rat)
+    (hlo : phi - eps ≤ phi') (hhi : phi' ≤ phi)
+    (hgamma : gamma' < gamma - eps) (_hgate : rMax < rcl') :
+    admissible phi gamma rcl xi phi' gamma' rcl' xi' rMax eps = true := by
+  have hnotPhi : ¬ phi' < phi - eps := by grind
+  have hnotInc : ¬ phi < phi' := by grind
+  simp [admissible, hnotPhi, hnotInc, hgamma]
+
+/-- Globally guarded variant of `admissible`: enforces `rcl' ≤ rMax` before any branch. -/
+def admissibleGloballyGuarded
+    (phi gamma rcl xi phi' gamma' rcl' xi' rMax eps : Rat) : Bool :=
+  if rMax < rcl' then false else admissible phi gamma rcl xi phi' gamma' rcl' xi' rMax eps
+
+theorem admissibleGloballyGuarded_rejects_guardrail
+    (phi gamma rcl xi phi' gamma' rcl' xi' rMax eps : Rat)
+    (hgate : rMax < rcl') :
+    admissibleGloballyGuarded phi gamma rcl xi phi' gamma' rcl' xi' rMax eps = false := by
+  simp [admissibleGloballyGuarded, hgate]
+
+theorem admissibleGloballyGuarded_eq_admissible_of_le
+    (phi gamma rcl xi phi' gamma' rcl' xi' rMax eps : Rat)
+    (hle : rcl' ≤ rMax) :
+    admissibleGloballyGuarded phi gamma rcl xi phi' gamma' rcl' xi' rMax eps =
+      admissible phi gamma rcl xi phi' gamma' rcl' xi' rMax eps := by
+  have hnot : ¬ rMax < rcl' := by grind
+  simp [admissibleGloballyGuarded, hnot]
+
+theorem admissibleGloballyGuarded_implies_admissible
+    (phi gamma rcl xi phi' gamma' rcl' xi' rMax eps : Rat)
+    (h : admissibleGloballyGuarded phi gamma rcl xi phi' gamma' rcl' xi' rMax eps = true) :
+    rcl' ≤ rMax ∧ admissible phi gamma rcl xi phi' gamma' rcl' xi' rMax eps = true := by
+  by_cases hgate : rMax < rcl'
+  · simp [admissibleGloballyGuarded, hgate] at h
+  · have hle : rcl' ≤ rMax := by grind
+    simp [admissibleGloballyGuarded, hgate] at h
+    exact ⟨hle, h⟩
+
+#print axioms admissibleGloballyGuarded_rejects_guardrail
+#print axioms admissibleGloballyGuarded_eq_admissible_of_le
+#print axioms admissibleGloballyGuarded_implies_admissible
+
 end Aleph.ConditionalDensity

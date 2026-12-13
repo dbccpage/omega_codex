@@ -13,8 +13,10 @@ graph, not the number of voices repeating the claim.
 Terms of this slice (what must hold between the parties for the counts to
 have force): the parties agree on the list of actors, on who observed, and on
 who heard from whom. `reach` walks `heard` with an explicit step budget
-(`fuel`); each count below is stated for the budget it needs. That a budget
-of `size` always suffices is owed (OWE-8035). Whether a hearing record is
+(`fuel`); each count below is stated for the budget it needs. `reach_fuel_size_suffices`
+(with `witnessCount_eq_size_of_ge` and `civWitnessCount_eq_size_of_ge`) below
+discharges the obligation that a budget of `size` always suffices (`OWE-8035`).
+Whether a hearing record is
 accurate, whether two observers are one observer under two names, and
 whether origins make signals independent are not settled here.
 
@@ -379,5 +381,256 @@ theorem no_witness_count_from_voices :
   rw [star2_count] at h1
   rw [threeObservers_count] at h3
   exact absurd (h1.trans h3.symm) (by decide)
+
+/-! ## Fuel sufficiency at `c.size` (OWE-8035) -/
+
+private theorem any_eq_true_iff {α : Type} (p : α → Bool) :
+    ∀ (l : List α), l.any p = true ↔ ∃ x, x ∈ l ∧ p x = true
+  | [] => by
+      constructor
+      · intro h; simp only [List.any] at h; cases h
+      · rintro ⟨x, hx, _⟩; cases hx
+  | a :: l => by
+      simp only [List.any, Bool.or_eq_true, any_eq_true_iff p l]
+      constructor
+      · rintro (ha | ⟨x, hx, hp⟩)
+        · exact ⟨a, List.Mem.head l, ha⟩
+        · exact ⟨x, List.Mem.tail a hx, hp⟩
+      · rintro ⟨x, hx, hp⟩
+        cases hx with
+        | head => exact Or.inl hp
+        | tail _ hx' => exact Or.inr ⟨x, hx', hp⟩
+
+/-- A witness walk from `b` back along `heard` to an observing actor `r`. -/
+inductive HearWalk (c : Civ) (r : Fin c.size) : Fin c.size → List (Fin c.size) → Prop where
+  | here (hobs : c.observes r = true) : HearWalk c r r [r]
+  | step {b a : Fin c.size} {p : List (Fin c.size)}
+      (hmem : a ∈ c.heard b) (hw : HearWalk c r a p) : HearWalk c r b (b :: p)
+
+theorem hearWalk_length_pos {c : Civ} {r b : Fin c.size} {p : List (Fin c.size)}
+    (hw : HearWalk c r b p) : 0 < p.length := by
+  cases hw with
+  | here _ => exact Nat.succ_pos 0
+  | step _ _ => exact Nat.succ_pos _
+
+theorem reach_iff_hearWalk (c : Civ) (f : Nat) (b r : Fin c.size) :
+    reach c f b r = true ↔ ∃ p, HearWalk c r b p ∧ p.length ≤ f := by
+  induction f generalizing b with
+  | zero =>
+      constructor
+      · intro h; simp only [reach] at h; cases h
+      · rintro ⟨p, hw, hlen⟩
+        have hpos := hearWalk_length_pos hw
+        omega
+  | succ f ih =>
+      simp only [reach, Bool.or_eq_true, Bool.and_eq_true, decide_eq_true_eq, any_eq_true_iff]
+      constructor
+      · rintro (⟨rfl, hobs⟩ | ⟨a, hmem, hreach⟩)
+        · exact ⟨[b], HearWalk.here hobs, Nat.succ_le_succ (Nat.zero_le _)⟩
+        · obtain ⟨p, hw, hlen⟩ := (ih a).mp hreach
+          exact ⟨b :: p, HearWalk.step hmem hw, Nat.succ_le_succ hlen⟩
+      · rintro ⟨p, hw, hlen⟩
+        cases hw with
+        | here hobs =>
+            exact Or.inl ⟨rfl, hobs⟩
+        | step hmem hw' =>
+            right
+            refine ⟨_, hmem, (ih _).mpr ⟨_, hw', Nat.le_of_succ_le_succ hlen⟩⟩
+
+theorem reach_mono (c : Civ) {f f' : Nat} (hle : f ≤ f') (b r : Fin c.size)
+    (h : reach c f b r = true) : reach c f' b r = true := by
+  obtain ⟨p, hw, hlen⟩ := (reach_iff_hearWalk c f b r).mp h
+  exact (reach_iff_hearWalk c f' b r).mpr ⟨p, hw, Nat.le_trans hlen hle⟩
+
+def AllDistinct {α : Type} : List α → Prop
+  | [] => True
+  | x :: xs => x ∉ xs ∧ AllDistinct xs
+
+theorem mem_allFin : ∀ {n : Nat} (x : Fin n), x ∈ allFin n
+  | 0, x => x.elim0
+  | n + 1, x => by
+      by_cases h : x.val = n
+      · have hx : x = ⟨n, Nat.lt_succ_self n⟩ := Fin.ext h
+        rw [hx]
+        exact List.Mem.head _
+      · have hlt : x.val < n := Nat.lt_of_le_of_ne (Nat.le_of_lt_succ x.isLt) h
+        have hy : (⟨x.val, hlt⟩ : Fin n) ∈ allFin n := mem_allFin ⟨x.val, hlt⟩
+        have hmap : x ∈ (allFin n).map (fun i => (⟨i.val, Nat.lt_succ_of_lt i.isLt⟩ : Fin (n + 1))) :=
+          List.mem_map.mpr ⟨⟨x.val, hlt⟩, hy, Fin.ext rfl⟩
+        exact List.Mem.tail _ hmap
+
+theorem length_allFin : ∀ (n : Nat), (allFin n).length = n
+  | 0 => rfl
+  | n + 1 => by
+      simp only [allFin, List.length_cons, List.length_map, length_allFin n]
+
+private def eraseFirst {α : Type} [DecidableEq α] (a : α) : List α → List α
+  | [] => []
+  | x :: xs => if x = a then xs else x :: eraseFirst a xs
+
+private theorem length_eraseFirst_of_mem {α : Type} [DecidableEq α] (a : α) :
+    ∀ {u : List α}, a ∈ u → (eraseFirst a u).length + 1 = u.length
+  | x :: xs, h => by
+      dsimp [eraseFirst]
+      by_cases hx : x = a
+      · rw [if_pos hx]
+      · rw [if_neg hx]
+        cases h with
+        | head => exact absurd rfl hx
+        | tail _ h' =>
+            simp only [List.length_cons, length_eraseFirst_of_mem a h']
+
+private theorem mem_eraseFirst_of_ne {α : Type} [DecidableEq α] {a x : α} :
+    ∀ {u : List α}, x ∈ u → x ≠ a → x ∈ eraseFirst a u
+  | y :: ys, h, hne => by
+      dsimp [eraseFirst]
+      by_cases hy : y = a
+      · rw [if_pos hy]
+        cases h with
+        | head => exact absurd hy hne
+        | tail _ h' => exact h'
+      · rw [if_neg hy]
+        cases h with
+        | head => exact List.Mem.head _
+        | tail _ h' => exact List.Mem.tail _ (mem_eraseFirst_of_ne h' hne)
+
+theorem allDistinct_length_le_of_subset {α : Type} [DecidableEq α] :
+    ∀ (l u : List α), AllDistinct l → (∀ x, x ∈ l → x ∈ u) → l.length ≤ u.length
+  | [], _, _, _ => Nat.zero_le _
+  | a :: xs, u, ⟨hnot, hdist⟩, hsub => by
+      have ha : a ∈ u := hsub a (List.Mem.head xs)
+      have hsub' : ∀ x, x ∈ xs → x ∈ eraseFirst a u := by
+        intro x hx
+        have hne : x ≠ a := fun e => hnot (e ▸ hx)
+        exact mem_eraseFirst_of_ne (hsub x (List.Mem.tail a hx)) hne
+      have hlen := allDistinct_length_le_of_subset xs (eraseFirst a u) hdist hsub'
+      have heq := length_eraseFirst_of_mem a ha
+      simp only [List.length_cons]
+      omega
+
+theorem allDistinct_fin_length_le {n : Nat} (l : List (Fin n)) (hd : AllDistinct l) :
+    l.length ≤ n := by
+  have h := allDistinct_length_le_of_subset l (allFin n) hd (fun x _ => mem_allFin x)
+  rw [length_allFin] at h
+  exact h
+
+theorem hearWalk_tail_of_mem {c : Civ} {r b x : Fin c.size} {p : List (Fin c.size)}
+    (hw : HearWalk c r b p) (hx : x ∈ p) :
+    ∃ q, HearWalk c r x q ∧ q.length ≤ p.length := by
+  induction hw with
+  | here hobs =>
+      cases hx with
+      | head => exact ⟨[r], HearWalk.here hobs, Nat.le_refl _⟩
+      | tail _ h => cases h
+  | @step b a p' hmem hw' ih =>
+      cases hx with
+      | head => exact ⟨_, HearWalk.step hmem hw', Nat.le_refl _⟩
+      | tail _ hx' =>
+          obtain ⟨q, hq, hlen⟩ := ih hx'
+          exact ⟨q, hq, Nat.le_trans hlen (Nat.le_succ _)⟩
+
+private def memList {α : Type} [DecidableEq α] (a : α) : List α → Bool
+  | [] => false
+  | x :: xs => decide (x = a) || memList a xs
+
+private theorem memList_eq_true {α : Type} [DecidableEq α] (a : α) :
+    ∀ (l : List α), memList a l = true ↔ a ∈ l
+  | [] => by
+      constructor
+      · intro h; simp only [memList] at h; cases h
+      · intro h; cases h
+  | x :: xs => by
+      simp only [memList, Bool.or_eq_true, decide_eq_true_eq, memList_eq_true a xs]
+      constructor
+      · rintro (rfl | h)
+        · exact List.Mem.head _
+        · exact List.Mem.tail _ h
+      · intro h
+        cases h with
+        | head => exact Or.inl rfl
+        | tail _ h' => exact Or.inr h'
+
+theorem hearWalk_to_allDistinct {c : Civ} {r : Fin c.size} :
+    ∀ (k : Nat) (b : Fin c.size) (p : List (Fin c.size)),
+      p.length ≤ k → HearWalk c r b p →
+      ∃ q, HearWalk c r b q ∧ AllDistinct q ∧ q.length ≤ p.length
+  | 0, _, _, hlen, hw => by
+      have hpos := hearWalk_length_pos hw
+      exact absurd (Nat.lt_of_lt_of_le hpos hlen) (Nat.lt_irrefl 0)
+  | k + 1, b, p, hlen, hw => by
+      cases hw with
+      | here hobs =>
+          refine ⟨[r], HearWalk.here hobs, ?_, Nat.le_refl _⟩
+          constructor
+          · intro h; cases h
+          · trivial
+      | @step _ a p' hmem hw' =>
+          have hlen' : p'.length ≤ k := Nat.le_of_succ_le_succ hlen
+          obtain ⟨q, hq, hq_dist, hq_len⟩ := hearWalk_to_allDistinct k a p' hlen' hw'
+          cases hmemq : memList b q with
+          | true =>
+              have hb : b ∈ q := (memList_eq_true b q).mp hmemq
+              obtain ⟨q', hq', hq'_len⟩ := hearWalk_tail_of_mem hq hb
+              have hq'_k : q'.length ≤ k := Nat.le_trans hq'_len (Nat.le_trans hq_len hlen')
+              obtain ⟨q'', hq'', hq''_dist, hq''_len⟩ := hearWalk_to_allDistinct k b q' hq'_k hq'
+              exact ⟨q'', hq'', hq''_dist,
+                Nat.le_trans hq''_len (Nat.le_trans hq'_len (Nat.le_trans hq_len (Nat.le_succ _)))⟩
+          | false =>
+              have hb : b ∉ q := fun hm => by
+                have ht := (memList_eq_true b q).mpr hm
+                rw [hmemq] at ht
+                cases ht
+              exact ⟨b :: q, HearWalk.step hmem hq, ⟨hb, hq_dist⟩, Nat.succ_le_succ hq_len⟩
+
+/-- Fuel `c.size` suffices for every hearing-graph reachability query (`OWE-8035`). -/
+theorem reach_fuel_size_suffices (c : Civ) (f : Nat) (b r : Fin c.size)
+    (h : reach c f b r = true) : reach c c.size b r = true := by
+  obtain ⟨p, hw, _⟩ := (reach_iff_hearWalk c f b r).mp h
+  obtain ⟨q, hq, hq_dist, _⟩ := hearWalk_to_allDistinct p.length b p (Nat.le_refl _) hw
+  exact (reach_iff_hearWalk c c.size b r).mpr ⟨q, hq, allDistinct_fin_length_le q hq_dist⟩
+
+theorem reach_eq_size_of_ge (c : Civ) {f : Nat} (hf : c.size ≤ f) (b r : Fin c.size) :
+    reach c f b r = reach c c.size b r := by
+  cases h : reach c c.size b r
+  · cases h' : reach c f b r
+    · rfl
+    · have hs := reach_fuel_size_suffices c f b r h'
+      rw [h] at hs
+      cases hs
+  · exact reach_mono c hf b r h
+
+theorem origins_eq_size_of_ge (c : Civ) {f : Nat} (hf : c.size ≤ f) (b : Fin c.size) :
+    origins c f b = origins c c.size b := by
+  unfold origins
+  exact filter_congr_mem _ _ (allFin c.size) (fun r _ => reach_eq_size_of_ge c hf b r)
+
+theorem witnessCount_eq_size_of_ge (c : Civ) {f : Nat} (hf : c.size ≤ f) (b : Fin c.size) :
+    witnessCount c f b = witnessCount c c.size b := by
+  unfold witnessCount
+  rw [origins_eq_size_of_ge c hf b]
+
+theorem civOrigins_eq_size_of_ge (c : Civ) {f : Nat} (hf : c.size ≤ f) :
+    civOrigins c f = civOrigins c c.size := by
+  unfold civOrigins
+  refine filter_congr_mem _ _ (allFin c.size) (fun r _ => ?_)
+  cases h : (allFin c.size).any (fun b => reach c c.size b r)
+  · cases h' : (allFin c.size).any (fun b => reach c f b r)
+    · rfl
+    · obtain ⟨b, hb, hreach⟩ := (any_eq_true_iff _ _).mp h'
+      have hs := reach_fuel_size_suffices c f b r hreach
+      have hall := (any_eq_true_iff (fun b => reach c c.size b r) (allFin c.size)).mpr ⟨b, hb, hs⟩
+      rw [h] at hall
+      cases hall
+  · obtain ⟨b, hb, hreach⟩ := (any_eq_true_iff _ _).mp h
+    exact (any_eq_true_iff (fun b => reach c f b r) (allFin c.size)).mpr
+      ⟨b, hb, reach_mono c hf b r hreach⟩
+
+theorem civWitnessCount_eq_size_of_ge (c : Civ) {f : Nat} (hf : c.size ≤ f) :
+    civWitnessCount c f = civWitnessCount c c.size := by
+  unfold civWitnessCount
+  rw [civOrigins_eq_size_of_ge c hf]
+
+#print axioms reach_fuel_size_suffices
+#print axioms civWitnessCount_eq_size_of_ge
 
 end CognitiveWarfare.TestCiv.WitnessIndependence

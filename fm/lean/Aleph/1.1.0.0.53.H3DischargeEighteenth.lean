@@ -200,4 +200,140 @@ theorem named_round_eq_cost :
         bfsRound 3 cleared = some (costAnchored cleared false) :=
   ⟨rfl, ⟨rfl, rfl⟩⟩
 
+theorem natEq_iff : ∀ (x y : Nat), natEq x y = true ↔ x = y
+  | 0, 0 => ⟨fun _ => rfl, fun _ => rfl⟩
+  | 0, _ + 1 => by constructor <;> intro h <;> cases h
+  | _ + 1, 0 => by constructor <;> intro h <;> cases h
+  | x + 1, y + 1 => by
+      simp only [natEq, natEq_iff x y, Nat.succ.injEq]
+
+theorem natLt_iff : ∀ (x y : Nat), natLt x y = true ↔ x < y
+  | _, 0 => by
+      constructor
+      · intro h; simp only [natLt] at h; cases h
+      · intro h; exact absurd h (Nat.not_lt_zero _)
+  | 0, y + 1 => ⟨fun _ => Nat.succ_pos y, fun _ => rfl⟩
+  | x + 1, y + 1 => by
+      simp only [natLt, natLt_iff x y]
+      exact ⟨Nat.succ_lt_succ, Nat.lt_of_succ_lt_succ⟩
+
+theorem pairEq_iff (p q : Nat × Nat) : pairEq p q = true ↔ p = q := by
+  cases p with
+  | mk p1 p2 =>
+      cases q with
+      | mk q1 q2 =>
+          simp only [pairEq]
+          cases h1 : natEq p1 q1 with
+          | false =>
+              constructor
+              · intro h; cases h
+              · intro hpq
+                cases hpq
+                have ht := (natEq_iff p1 p1).mpr rfl
+                rw [h1] at ht
+                cases ht
+          | true =>
+              have hp1 : p1 = q1 := (natEq_iff p1 q1).mp h1
+              subst hp1
+              rw [natEq_iff p2 q2]
+              exact ⟨fun h => h ▸ rfl, fun h => (Prod.mk.inj h).2⟩
+
+theorem hasPair_iff : ∀ (ps : List (Nat × Nat)) (x y : Nat),
+    hasPair ps x y = true ↔ (x, y) ∈ ps
+  | [], _, _ => by constructor <;> intro h <;> cases h
+  | p :: rest, x, y => by
+      simp only [hasPair]
+      cases hp : pairEq p (x, y) with
+      | true =>
+          have hpeq : p = (x, y) := (pairEq_iff p (x, y)).mp hp
+          subst hpeq
+          exact ⟨fun _ => List.Mem.head _, fun _ => rfl⟩
+      | false =>
+          have hne : p ≠ (x, y) := fun heq => by
+            have ht := (pairEq_iff p (x, y)).mpr heq
+            rw [hp] at ht
+            cases ht
+          rw [if_neg (by decide), hasPair_iff rest x y]
+          constructor
+          · intro hmem; exact List.Mem.tail _ hmem
+          · intro hmem
+            cases hmem with
+            | head => exact absurd rfl hne.symm
+            | tail _ h' => exact h'
+
+theorem pairListEq_iff : ∀ (ps qs : List (Nat × Nat)), pairListEq ps qs = true ↔ ps = qs
+  | [], [] => ⟨fun _ => rfl, fun _ => rfl⟩
+  | [], _ :: _ => by constructor <;> intro h <;> cases h
+  | _ :: _, [] => by constructor <;> intro h <;> cases h
+  | p :: ps, q :: qs => by
+      simp only [pairListEq]
+      cases hp : pairEq p q with
+      | false =>
+          constructor
+          · intro h; cases h
+          · intro heq
+            have hpq : p = q := (List.cons.inj heq).1
+            have ht := (pairEq_iff p q).mpr hpq
+            rw [hp] at ht
+            cases ht
+      | true =>
+          have hpq : p = q := (pairEq_iff p q).mp hp
+          subst hpq
+          simp only [pairListEq_iff ps qs, List.cons.injEq, true_and]
+
+theorem stEq_iff (s t : St) : stEq s t = true ↔ s = t := by
+  cases s with
+  | mk sn sp sa sb =>
+      cases t with
+      | mk tn tp ta tb =>
+          simp only [stEq]
+          cases hn : natEq sn tn with
+          | false =>
+              constructor
+              · intro h; cases h
+              · intro h; cases h; have ht := (natEq_iff sn sn).mpr rfl; rw [hn] at ht; cases ht
+          | true =>
+              have hne : sn = tn := (natEq_iff sn tn).mp hn
+              subst hne
+              cases hp : pairListEq sp tp with
+              | false =>
+                  constructor
+                  · intro h; cases h
+                  · intro h; cases h; have ht := (pairListEq_iff sp sp).mpr rfl; rw [hp] at ht; cases ht
+              | true =>
+                  have hpe : sp = tp := (pairListEq_iff sp tp).mp hp
+                  subst hpe
+                  cases ha : natEq sa ta with
+                  | false =>
+                      constructor
+                      · intro h; cases h
+                      · intro h; cases h; have ht := (natEq_iff sa sa).mpr rfl; rw [ha] at ht; cases ht
+                  | true =>
+                      have hae : sa = ta := (natEq_iff sa ta).mp ha
+                      subst hae
+                      rw [natEq_iff sb tb]
+                      exact ⟨fun h => h ▸ rfl, fun h => (St.mk.inj h).2.2.2⟩
+
+theorem hasSt_iff : ∀ (ss : List St) (s : St), hasSt ss s = true ↔ s ∈ ss
+  | [], _ => by constructor <;> intro h <;> cases h
+  | t :: rest, s => by
+      simp only [hasSt]
+      cases hst : stEq t s with
+      | true =>
+          have hteq : t = s := (stEq_iff t s).mp hst
+          subst hteq
+          exact ⟨fun _ => List.Mem.head _, fun _ => rfl⟩
+      | false =>
+          have hne : t ≠ s := fun heq => by
+            have ht := (stEq_iff t s).mpr heq
+            rw [hst] at ht
+            cases ht
+          rw [if_neg (by decide), hasSt_iff rest s]
+          constructor
+          · intro hmem; exact List.Mem.tail _ hmem
+          · intro hmem
+            cases hmem with
+            | head => exact absurd rfl hne.symm
+            | tail _ h' => exact h'
+
 end WitnessedDifference.H3DischargeEighteenth

@@ -1,3 +1,5 @@
+import Aleph.«0.3.3.0.0.Passage»
+
 /-!
 # Aleph.«0.4.4.0.60.HigherStructure»
 
@@ -9,7 +11,7 @@ Terms are the hypotheses of each declaration.
 This module does not support an inference the source does not prove.
 One example in the source stays one example.
 The reading address is a filing address. It is not a parent, not a value of S(n), and not a dimension.
-`import Imported.GenesisDerivation.Derivation.PrimitivePassage` does not resolve in this package. The declarations that needed it are not a proof of that missing target.
+`PrimitivePassage` is supplied by `Aleph.«0.3.3.0.0.Passage»` (moved from `fm/lean/AnomalonCosmos/PrimitivePassage.lean`).
 -/
 /- Imported so that this repository carries its own Lean evidence.
    Original sha256: 5a14d7c157e19680580cfa2d4d5dc91258273a1a2c78309e2bc071e1bec4cd51 (bytes as found)

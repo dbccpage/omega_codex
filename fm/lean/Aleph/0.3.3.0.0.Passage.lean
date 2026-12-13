@@ -1145,7 +1145,7 @@ theorem refusal_not_terminal (s : PState) (i j : Nat) :
 theorem step_halted (t : PState) (e : PEvent)
     (h : t.halted = true) : step t e = t := by
   cases t with
-  | mk occ wit prot obs budget licensed refusals halted =>
+  | mk occ asserted wit prot obs budget licensed refusals halted =>
       subst h
       cases e <;> rfl
 

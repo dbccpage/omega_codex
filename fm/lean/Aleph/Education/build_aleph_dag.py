@@ -32,6 +32,7 @@ FM_LEAN = REPO_ROOT / "fm" / "lean"
 ALEPH_DIR = FM_LEAN / "Aleph"
 AGGREGATE = FM_LEAN / "Aleph.lean"
 OUT_PATH = Path(__file__).resolve().parent / "aleph_dag.json"
+EXTERNAL_MATH = ALEPH_DIR / "AlephExternal"
 
 RUNGS = [
     ("R0", "No-Thing-Ness <> & Pre-Genesis", "Empty mark <>, ends, d2/oneOcc, UniqueFibers", "#38bdf8"),
@@ -466,7 +467,10 @@ def prose_section_ids() -> dict[str, str]:
 
 
 def lean_files() -> list[Path]:
-    files = [AGGREGATE, *sorted(ALEPH_DIR.rglob("*.lean"))]
+    files = [
+        AGGREGATE,
+        *sorted(p for p in ALEPH_DIR.rglob("*.lean") if not p.is_relative_to(EXTERNAL_MATH)),
+    ]
     return files
 
 

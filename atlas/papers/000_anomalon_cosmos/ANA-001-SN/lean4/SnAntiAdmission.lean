@@ -359,6 +359,7 @@ theorem step_preserves_closed {Sp : Spec G} {L L' : Ledger G} {e : Event G}
     have hdA := hc y hy d hdm
     rcases hs with hs | hs <;> (rw [hdA] at hs; cases hs)
 
+omit [DecidableEq G] in
 theorem init_closed (Sp : Spec G) : DepClosed Sp (Ledger.init (G := G)).status := by
   intro h hh
   cases hh
@@ -547,6 +548,7 @@ theorem step_accounting {Sp : Spec G} {L L' : Ledger G} {e : Event G}
     rw [set_fresh]
     omega
 
+omit [DecidableEq G] in
 theorem countSt_init_zero {s : Status} (hs : s ≠ .absent) :
     ∀ l : List G, countSt (Ledger.init (G := G)).status s l = 0
   | [] => rfl
@@ -559,6 +561,7 @@ theorem countSt_init_zero {s : Status} (hs : s ≠ .absent) :
     | withdrawn => rfl
     | prohibited => rfl
 
+omit [DecidableEq G] in
 theorem init_accounted (Sp : Spec G) : Accounted Sp (Ledger.init (G := G)) := by
   unfold Accounted live retired
   rw [countSt_init_zero (fun e => Status.noConfusion e),
@@ -588,9 +591,11 @@ def withdrawDemand (_ : DemandState G) : DemandState G := .withdrawn
 def satisfyDemand (L : Ledger G) (g : G) : Option (DemandState G) :=
   if L.status g = .admitted then some (.satisfied g) else none
 
+omit [DecidableEq G] in
 theorem demand_erasure_is_not_satisfaction (d : DemandState G) :
     ¬ DemandSatisfied (withdrawDemand d) := fun h => h
 
+omit [DecidableEq G] in
 theorem satisfaction_needs_admitted_witness {L : Ledger G} {g : G} {d : DemandState G}
     (h : satisfyDemand L g = some d) : L.status g = .admitted ∧ d = .satisfied g := by
   unfold satisfyDemand at h

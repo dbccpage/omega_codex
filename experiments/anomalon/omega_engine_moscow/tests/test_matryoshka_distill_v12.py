@@ -411,6 +411,86 @@ def test_r07_fold_and_output_budget_controls(tmp_path, monkeypatch):
     assert all(mo == 16384 for _, mo in seen_l2_tokens)
 
 
+def test_l4_intra_structure_record_splitting(tmp_path, monkeypatch):
+    l4_calls = []
+
+    def fake_call_openrouter(api_key=None, model=None, system_prompt=None, user_prompt=None, temperature=0.0, max_tokens=8192, **kwargs):
+        if system_prompt == m.L1_SYSTEM:
+            seen, base_recs = _l1_records_from_prompt(user_prompt)
+            out_recs = []
+            for path, (sha, a, b) in seen.items():
+                for k in range(3):
+                    out_recs.append({
+                        "id": f"rec-{hashlib.sha1(path.encode()).hexdigest()[:6]}-{a}-{k}",
+                        "kind": "invariant",
+                        "modality": "design",
+                        "statement": f"Statement {k} " + ("detail " * 85),
+                        "scope": "wave0",
+                        "assumptions": [],
+                        "dependencies": [],
+                        "sources": [{"path": path, "sha256": sha, "lines": [a, b]}],
+                        "evidence": [],
+                        "counterexamples": [],
+                        "status": ["RECOVERED"],
+                        "residual": [],
+                        "parent_ids": [],
+                    })
+            return {"usage": {"total_tokens": 10}}, json.dumps({"batch_id": "B", "structure": "omega_engine", "records": out_recs, "contradictions": [], "slop_exclusions": []})
+        if system_prompt == m.L2_SYSTEM:
+            data = _extract_after(user_prompt, "INPUT L1/SUB-FOLD DATA:")
+            recs = [r for ch in data for r in ch.get("records", [])]
+            out_recs = [dict(r, parent_ids=[r["id"]]) for r in recs]
+            return {"usage": {"total_tokens": 10}}, json.dumps({"structure": "omega_engine", "records": out_recs, "fold_excluded": [], "contradictions": [], "slop_exclusions": []})
+        if system_prompt == m.L3_SYSTEM:
+            data = _extract_after(user_prompt, "L2 DOSSIER TO AUDIT:")
+            recs = data.get("records", [])
+            out_recs = [dict(r, parent_ids=[r["id"]]) for r in recs]
+            return {"usage": {"total_tokens": 10}}, json.dumps({"structure": "omega_engine", "records": out_recs, "fold_excluded": [], "contradictions": [], "slop_exclusions": [], "audit_flags": []})
+        if system_prompt == m.L4_SYSTEM:
+            l4_calls.append(m.estimate_tokens(system_prompt) + m.estimate_tokens(user_prompt) + int(max_tokens or 0))
+            data = _extract_after(user_prompt, "AUDITED L3 STRUCTURE DOSSIERS:")
+            st_obj = next(iter(data.values()))
+            recs = st_obj.get("records", [])
+            invs = []
+            if recs:
+                r0 = recs[0]
+                invs.append({
+                    "id": "core",
+                    "kind": "invariant",
+                    "modality": "design",
+                    "statement": "Split core statement",
+                    "structures": ["omega_engine"],
+                    "parent_ids": [r0["id"]],
+                    "sources": r0["sources"],
+                    "status": ["RECOVERED"],
+                    "falsifier": "counterexample",
+                })
+            return {"usage": {"total_tokens": 10}}, json.dumps({"core_invariants": invs, "high_value_mechanisms": [], "cross_structure_contradictions": [], "open_decisions": []})
+        raise AssertionError(f"Unexpected prompt: {system_prompt[:60]}")
+
+    monkeypatch.setattr(m, "call_openrouter", fake_call_openrouter)
+    out_dir = tmp_path / "l4_split"
+    ns = _namespace(
+        wave="0",
+        out_dir=str(out_dir),
+        stop_after="l4",
+        max_context_tokens=16000,
+        max_output_tokens=2048,
+        max_fold_tokens=3000,
+        max_batch_tokens=8000,
+        max_file_bytes=16000,
+        workers=1,
+    )
+    m.cmd_run(ns, REPO_ROOT, MOSCOW_ROOT, api_key="k")
+    assert len(l4_calls) >= 2
+    assert all(tok <= 16000 for tok in l4_calls)
+    ci = json.loads((out_dir / "distillation" / "core_invariants.json").read_text(encoding="utf-8"))
+    l4_groups = ci["meta"]["l4_groups"]
+    assert len(l4_groups) >= 2
+    assert l4_groups[0] == "omega_engine#0" and l4_groups[1] == "omega_engine#1"
+    assert [inv["id"] for inv in ci["core_invariants"]] == [f"G{i}-core" for i in range(len(l4_groups))]
+
+
 def test_select_excerpt_group_respects_array_json_budget():
     excerpts = [
         {"path": f"p{i}.md", "lines": [i, i + 2], "excerpt": "\n".join(f"line {k}: alpha beta gamma" for k in range(5))}

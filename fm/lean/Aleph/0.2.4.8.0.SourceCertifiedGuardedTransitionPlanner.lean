@@ -157,10 +157,144 @@ theorem guarded_policy_reaches_goal {State Action : Type}
         obtain ⟨m, childValue, childBound⟩ := children next possible
         exact ih (budget - cost a) (by omega) next ⟨m, childValue, by omega⟩
 
+structure ExecutionReceipt (State Action : Type) where
+  initial : State
+  final : State
+  word : List Action
+  spentCost : Nat
+  safe_final : Prop
+  achieved : Prop
+  within_budget : Prop
+  executed : Prop
+  cost_exact : Prop
+
+def ExecutionReceipt.toReceipt {State Action : Type}
+    (r : ExecutionReceipt State Action) : Receipt State :=
+  ⟨r.initial, r.final, r.spentCost, r.safe_final, r.achieved, r.within_budget⟩
+
+inductive ExecutionDecision (State Action : Type) where
+  | accepted (receipt : ExecutionReceipt State Action)
+  | refused (reason : RefusalReason) (returned : State)
+
+/-- Execute `word` with `guardedRun` and certify the resulting execution receipt. -/
+def certifyWord {State Action : Type}
+    (step : Action → State → State) (cost : Action → Nat)
+    (initial : State) (budget : Nat)
+    (safe goal : State → Bool) (word : List Action) : ExecutionDecision State Action :=
+  if safe initial = false then
+    .refused .initialUnsafe initial
+  else
+    let final := guardedRun step safe initial word
+    let c := spent cost word
+    if safe final = false then .refused .invariantRejected initial
+    else if c ≤ budget then
+      if goal final = true then
+        .accepted
+          ⟨initial, final, word, c,
+            safe final = true, goal final = true, c ≤ budget,
+            final = guardedRun step safe initial word, c = spent cost word⟩
+      else .refused .goalNotReached initial
+    else .refused .budgetExceeded initial
+
+theorem certifyWord_accepted_contract {State Action : Type}
+    (step : Action → State → State) (cost : Action → Nat)
+    (initial : State) (budget : Nat)
+    (safe goal : State → Bool) (word : List Action)
+    (receipt : ExecutionReceipt State Action)
+    (accepted : certifyWord step cost initial budget safe goal word = .accepted receipt) :
+    receipt.initial = initial ∧
+      receipt.word = word ∧
+      receipt.final = guardedRun step safe initial word ∧
+      receipt.spentCost = spent cost word ∧
+      safe receipt.final = true ∧
+      goal receipt.final = true ∧
+      receipt.spentCost ≤ budget := by
+  by_cases initialUnsafe : safe initial = false
+  · simp [certifyWord, initialUnsafe] at accepted
+  · by_cases finalUnsafe : safe (guardedRun step safe initial word) = false
+    · simp [certifyWord, initialUnsafe, finalUnsafe] at accepted
+    · have hsafe : safe (guardedRun step safe initial word) = true := by
+        cases hs : safe (guardedRun step safe initial word)
+        · exact absurd hs finalUnsafe
+        · rfl
+      by_cases affordable : spent cost word ≤ budget
+      · cases reached : goal (guardedRun step safe initial word)
+        · simp [certifyWord, initialUnsafe, finalUnsafe, affordable, reached] at accepted
+        · simp [certifyWord, initialUnsafe, finalUnsafe, affordable, reached] at accepted
+          cases accepted
+          exact ⟨rfl, rfl, rfl, rfl, hsafe, reached, affordable⟩
+      · simp [certifyWord, initialUnsafe, finalUnsafe, affordable] at accepted
+
+theorem certifyWord_refusal_preserves_state {State Action : Type}
+    (step : Action → State → State) (cost : Action → Nat)
+    (initial : State) (budget : Nat)
+    (safe goal : State → Bool) (word : List Action)
+    (reason : RefusalReason) (returned : State)
+    (refused : certifyWord step cost initial budget safe goal word = .refused reason returned) :
+    returned = initial := by
+  by_cases initialUnsafe : safe initial = false
+  · simp [certifyWord, initialUnsafe] at refused
+    exact refused.2.symm
+  · by_cases finalUnsafe : safe (guardedRun step safe initial word) = false
+    · simp [certifyWord, initialUnsafe, finalUnsafe] at refused
+      exact refused.2.symm
+    · by_cases affordable : spent cost word ≤ budget
+      · cases reached : goal (guardedRun step safe initial word)
+        · simp [certifyWord, initialUnsafe, finalUnsafe, affordable, reached] at refused
+          exact refused.2.symm
+        · simp [certifyWord, initialUnsafe, finalUnsafe, affordable, reached] at refused
+      · simp [certifyWord, initialUnsafe, finalUnsafe, affordable] at refused
+        exact refused.2.symm
+
+theorem certifyWord_agrees_with_certify {State Action : Type}
+    (step : Action → State → State) (cost : Action → Nat)
+    (initial : State) (budget : Nat)
+    (safe goal : State → Bool) (word : List Action) :
+    (∀ r, certifyWord step cost initial budget safe goal word = .accepted r →
+      certify initial budget safe goal (some (guardedRun step safe initial word, spent cost word)) =
+        .accepted r.toReceipt) ∧
+    (∀ reason returned, certifyWord step cost initial budget safe goal word = .refused reason returned →
+      certify initial budget safe goal (some (guardedRun step safe initial word, spent cost word)) =
+        .refused reason returned) := by
+  constructor
+  · intro r hr
+    by_cases initialUnsafe : safe initial = false
+    · simp [certifyWord, initialUnsafe] at hr
+    · by_cases finalUnsafe : safe (guardedRun step safe initial word) = false
+      · simp [certifyWord, initialUnsafe, finalUnsafe] at hr
+      · by_cases affordable : spent cost word ≤ budget
+        · cases reached : goal (guardedRun step safe initial word)
+          · simp [certifyWord, initialUnsafe, finalUnsafe, affordable, reached] at hr
+          · simp [certifyWord, initialUnsafe, finalUnsafe, affordable, reached] at hr
+            cases hr
+            simp [certify, initialUnsafe, finalUnsafe, affordable, reached, ExecutionReceipt.toReceipt]
+        · simp [certifyWord, initialUnsafe, finalUnsafe, affordable] at hr
+  · intro reason returned hr
+    by_cases initialUnsafe : safe initial = false
+    · simp [certifyWord, initialUnsafe] at hr
+      obtain ⟨rfl, rfl⟩ := hr
+      simp [certify, initialUnsafe]
+    · by_cases finalUnsafe : safe (guardedRun step safe initial word) = false
+      · simp [certifyWord, initialUnsafe, finalUnsafe] at hr
+        obtain ⟨rfl, rfl⟩ := hr
+        simp [certify, initialUnsafe, finalUnsafe]
+      · by_cases affordable : spent cost word ≤ budget
+        · cases reached : goal (guardedRun step safe initial word)
+          · simp [certifyWord, initialUnsafe, finalUnsafe, affordable, reached] at hr
+            obtain ⟨rfl, rfl⟩ := hr
+            simp [certify, initialUnsafe, finalUnsafe, affordable, reached]
+          · simp [certifyWord, initialUnsafe, finalUnsafe, affordable, reached] at hr
+        · simp [certifyWord, initialUnsafe, finalUnsafe, affordable] at hr
+          obtain ⟨rfl, rfl⟩ := hr
+          simp [certify, initialUnsafe, finalUnsafe, affordable]
+
 #print axioms guardedRun_safe
 #print axioms spent_within_budget
 #print axioms accepted_contract
 #print axioms refusal_preserves_state
 #print axioms guarded_policy_reaches_goal
+#print axioms certifyWord_accepted_contract
+#print axioms certifyWord_refusal_preserves_state
+#print axioms certifyWord_agrees_with_certify
 
 end CertifiedGuardedTransitionPlanner

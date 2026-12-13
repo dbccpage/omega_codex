@@ -497,6 +497,16 @@ def collect_corpus_candidates(
         if wave != "0" and extensions and ext not in extensions:
             return
         check_path = "/" + repo_rel.lower()
+        if any(fp in repo_rel for fp in CALIBRATION_FORBIDDEN_PATHS):
+            exclusions.append(
+                {
+                    "path": repo_rel,
+                    "sha256": "",
+                    "reason": "calibration_held_out",
+                    "detail": "Excluded held-out manual consolidation baseline (M-01)",
+                }
+            )
+            return
         if wave != "0" and any(frag in check_path for frag in SKIP_PATH_FRAGMENTS):
             exclusions.append(
                 {
@@ -2237,35 +2247,75 @@ def cmd_run(args: argparse.Namespace, repo_root: Path, moscow_root: Path, api_ke
     group_budget_l4 = (l4_budget_total * 3) // 4
     if group_budget_l4 <= 0:
         raise BudgetObstruction(f"R07: L4 budget non-positive: {group_budget_l4}")
-    groups_l4: list[list[str]] = []
-    cur_structs: list[str] = []
+    groups_l4: list[tuple[str, dict[str, dict[str, Any]]]] = []
+    cur_map: dict[str, dict[str, Any]] = {}
     cur_tokens_l4 = 0
     for st in sorted(l3_map.keys()):
-        recs_st = l3_map[st].get("records", [])
+        st_obj = l3_map[st]
+        recs_st = st_obj.get("records", [])
         ids_st = [r.get("id") for r in recs_st]
         if len(ids_st) != len(set(ids_st)):
             raise FoldRejected(f"R05 duplicate ids in L4 input {st}")
-        t_st = estimate_tokens(json.dumps({st: l3_map[st]}, indent=1))
-        if t_st > group_budget_l4:
-            raise BudgetObstruction(f"R07: single L4 structure too large {st} tokens={t_st} budget={group_budget_l4}")
-        if cur_structs and cur_tokens_l4 + t_st > group_budget_l4:
-            groups_l4.append(cur_structs)
-            cur_structs = [st]
-            cur_tokens_l4 = t_st
-        else:
-            cur_structs.append(st)
-            cur_tokens_l4 += t_st
-    if cur_structs or not groups_l4:
-        groups_l4.append(cur_structs)
-    meta["l4_groups"] = groups_l4
+        t_st = estimate_tokens(json.dumps({st: st_obj}, indent=1))
+        if t_st <= group_budget_l4:
+            if cur_map and cur_tokens_l4 + t_st > group_budget_l4:
+                groups_l4.append(("+".join(cur_map.keys()), cur_map))
+                cur_map = {st: st_obj}
+                cur_tokens_l4 = t_st
+            else:
+                cur_map[st] = st_obj
+                cur_tokens_l4 += t_st
+            continue
+        if cur_map:
+            groups_l4.append(("+".join(cur_map.keys()), cur_map))
+            cur_map = {}
+            cur_tokens_l4 = 0
+        base_meta_keys = {
+            "structure": st,
+            "fold_excluded": [],
+            "contradictions": st_obj.get("contradictions", []),
+            "slop_exclusions": st_obj.get("slop_exclusions", []),
+            "audit_flags": st_obj.get("audit_flags", []),
+        }
+
+        def _sub_obj(recs_slice: list[dict[str, Any]], include_meta: bool, sname: str = st, bmeta: dict[str, Any] = base_meta_keys) -> dict[str, dict[str, Any]]:
+            if include_meta:
+                return {sname: {**bmeta, "records": recs_slice}}
+            return {sname: {"structure": sname, "records": recs_slice, "fold_excluded": [], "contradictions": [], "slop_exclusions": [], "audit_flags": []}}
+
+        if estimate_tokens(json.dumps(_sub_obj([], True), indent=1)) > group_budget_l4:
+            raise BudgetObstruction(f"R07: L4 metadata alone exceeds budget for {st} (budget={group_budget_l4})")
+        sub_idx = 0
+        cur_recs: list[dict[str, Any]] = []
+        include_meta = True
+        for r in recs_st:
+            cand = _sub_obj(cur_recs + [r], include_meta)
+            t_cand = estimate_tokens(json.dumps(cand, indent=1))
+            if t_cand > group_budget_l4:
+                if cur_recs or include_meta:
+                    groups_l4.append((f"{st}#{sub_idx}", _sub_obj(cur_recs, include_meta)))
+                    sub_idx += 1
+                    include_meta = False
+                    cur_recs = []
+                if estimate_tokens(json.dumps(_sub_obj([r], False), indent=1)) > group_budget_l4:
+                    raise BudgetObstruction(
+                        f"R07: single L4 record too large {st}:{r.get('id')} budget={group_budget_l4}"
+                    )
+                cur_recs = [r]
+            else:
+                cur_recs.append(r)
+        if cur_recs or sub_idx == 0:
+            groups_l4.append((f"{st}#{sub_idx}", _sub_obj(cur_recs, include_meta)))
+    if cur_map or not groups_l4:
+        groups_l4.append(("+".join(cur_map.keys()), cur_map))
+    meta["l4_groups"] = [lbl for lbl, _ in groups_l4]
     l4_model = args.l4_model or (final_pool[0] if args.use_final_paid else l2_default)
     l4_pool = list(dict.fromkeys([l4_model, *final_pool, *models]))
     merged_core: list[dict[str, Any]] = []
     merged_l4: dict[str, Any] = {"core_invariants": [], "high_value_mechanisms": [], "cross_structure_contradictions": [], "open_decisions": []}
     used_l4 = l4_pool[0] if l4_pool else ""
-    for gi, grp_structs in enumerate(groups_l4):
-        grp_map = {st: l3_map[st] for st in grp_structs}
-        grp_records = [r for st in grp_structs for r in l3_map[st].get("records", [])]
+    for gi, (_lbl_grp, grp_map) in enumerate(groups_l4):
+        grp_records = [r for d in grp_map.values() for r in d.get("records", [])]
         _bad_grp, excerpts_grp = gather_l0_descent_excerpts(repo_root, grp_records, manifest_by_path, loader=loader)
         fixed_l4 = estimate_tokens(L4_SYSTEM) + estimate_tokens(l4_user_prompt(grp_map, [])) + max_output_tokens
         remaining_l4 = CONTEXT_TOKEN_LIMIT - fixed_l4

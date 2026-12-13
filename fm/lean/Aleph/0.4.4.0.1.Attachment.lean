@@ -110,11 +110,12 @@ theorem clamp_rewrote_input :
   · decide
   · decide
 
-/-- Outcome of a checked attachment: the extended state, or a typed
-refusal naming the illegal parent and the position bound. -/
+/-- Outcome of a checked attachment: the extended state, a typed refusal
+naming the illegal parent and the position bound, or a typed halted-state refusal. -/
 inductive AttachOutcome where
   | attached (s : PState)
   | refusedParent (p bound : Nat)
+  | refusedHalted
 deriving Repr, DecidableEq
 
 /-! ## 2. Occurrence identity: tokens, positions, freshness -/
@@ -324,11 +325,14 @@ theorem up_executes (s : PState) (hwf : WFStores s)
       constructor <;> omega
 
 /-- The checked attachment: extend at a represented parent on a
-live state, or return the typed refusal.  Illegal input is refused,
-never rewritten. -/
+live state, refuse an out-of-range parent with `refusedParent`, or refuse
+a halted state with `refusedHalted`.  Illegal input is refused, never rewritten. -/
 def attachChecked (s : PState) (p : Nat) : AttachOutcome :=
-  if (decide (p < s.occ.length)) && !s.halted then
-    .attached (replayP (upBlock s p) s)
+  if decide (p < s.occ.length) then
+    if !s.halted then
+      .attached (replayP (upBlock s p) s)
+    else
+      .refusedHalted
   else
     .refusedParent p s.occ.length
 
@@ -336,10 +340,71 @@ theorem attachChecked_refuses (s : PState) (p : Nat)
     (hp : ¬ (p < s.occ.length)) :
     attachChecked s p = .refusedParent p s.occ.length := by
   unfold attachChecked
-  rw [if_neg (by
-    intro hc
-    simp only [Bool.and_eq_true, decide_eq_true_eq] at hc
-    exact hp hc.1)]
+  rw [if_neg (by intro hc; exact hp (of_decide_eq_true hc))]
+
+theorem attachChecked_refuses_halted (s : PState) (p : Nat)
+    (hp : p < s.occ.length) (hh : s.halted = true) :
+    attachChecked s p = .refusedHalted := by
+  unfold attachChecked
+  rw [if_pos (decide_eq_true hp), hh]
+  rfl
+
+theorem attachChecked_attaches (s : PState) (p : Nat)
+    (hp : p < s.occ.length) (hlive : s.halted = false) :
+    attachChecked s p = .attached (replayP (upBlock s p) s) := by
+  unfold attachChecked
+  rw [if_pos (decide_eq_true hp), hlive]
+  rfl
+
+theorem attachChecked_eq_refusedParent_iff (s : PState) (p : Nat) :
+    attachChecked s p = .refusedParent p s.occ.length ↔ ¬ (p < s.occ.length) := by
+  constructor
+  · intro h hp
+    cases hh : s.halted with
+    | true =>
+        rw [attachChecked_refuses_halted s p hp hh] at h
+        cases h
+    | false =>
+        rw [attachChecked_attaches s p hp hh] at h
+        cases h
+  · exact attachChecked_refuses s p
+
+theorem attachChecked_eq_refusedHalted_iff (s : PState) (p : Nat) :
+    attachChecked s p = .refusedHalted ↔ p < s.occ.length ∧ s.halted = true := by
+  constructor
+  · intro h
+    cases Nat.lt_or_ge p s.occ.length with
+    | inl hp =>
+        cases hh : s.halted with
+        | true => exact ⟨hp, rfl⟩
+        | false =>
+            rw [attachChecked_attaches s p hp hh] at h
+            cases h
+    | inr hge =>
+        have hnp : ¬ (p < s.occ.length) := Nat.not_lt.mpr hge
+        rw [attachChecked_refuses s p hnp] at h
+        cases h
+  · rintro ⟨hp, hh⟩
+    exact attachChecked_refuses_halted s p hp hh
+
+theorem attachChecked_eq_attached_iff (s : PState) (p : Nat) :
+    attachChecked s p = .attached (replayP (upBlock s p) s) ↔
+      p < s.occ.length ∧ s.halted = false := by
+  constructor
+  · intro h
+    cases Nat.lt_or_ge p s.occ.length with
+    | inl hp =>
+        cases hh : s.halted with
+        | false => exact ⟨hp, rfl⟩
+        | true =>
+            rw [attachChecked_refuses_halted s p hp hh] at h
+            cases h
+    | inr hge =>
+        have hnp : ¬ (p < s.occ.length) := Nat.not_lt.mpr hge
+        rw [attachChecked_refuses s p hnp] at h
+        cases h
+  · rintro ⟨hp, hh⟩
+    exact attachChecked_attaches s p hp hh
 
 /-- **Countermodel (illegal unclamped policy)**: at any
 three-occurrence state, the illegal choice for child 2 is parent 9;

@@ -179,7 +179,7 @@ theorem mark_sustains_first_step_only :
       ¬ RenewAt markCountRegime [()] ∧
       ¬ TowerExpressible markCountRegime := by
   have hsep : LengthSeparating markCountRegime := fun _ _ h => h
-  have hT : Tower markCountRegime [()] := Tower.snoc (L := []) (r := ()) Tower.nil rfl
+  have hT : Tower markCountRegime [()] := Tower.snoc (E := markCountRegime) (L := []) (r := ()) Tower.nil rfl
   refine ⟨hsep, hT, tower_novel hsep hT, ?_, ?_⟩
   · rintro ⟨r, hr⟩
     have h01 : (0 : Nat) = 1 := hr
@@ -208,8 +208,8 @@ theorem mark_const_renews_without_novelty :
   · intro h
     have h01 : (0 : Nat) = 1 := h [] [()] rfl
     exact absurd h01 (by decide)
-  · exact Tower.snoc (L := [()]) (r := ())
-      (Tower.snoc (L := []) (r := ()) Tower.nil rfl) rfl
+  · exact Tower.snoc (E := markConstRegime) (L := [()]) (r := ())
+      (Tower.snoc (E := markConstRegime) (L := []) (r := ()) Tower.nil rfl) rfl
   · intro h
     exact h () (List.Mem.head []) rfl
   · intro r _

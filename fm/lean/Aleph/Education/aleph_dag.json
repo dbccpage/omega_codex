@@ -75,10 +75,10 @@
     }
   ],
   "summary": {
-    "total_files": 724,
-    "total_lines": 237587,
-    "total_theorems": 14055,
-    "total_defs": 7877,
+    "total_files": 728,
+    "total_lines": 240263,
+    "total_theorems": 14189,
+    "total_defs": 7906,
     "total_sorry": 0,
     "total_custom_axioms": 0,
     "exact_duplicate_clusters": 0,
@@ -86,9 +86,9 @@
     "drifted_stem_forks": 0,
     "classical_files_count": 8,
     "mathlib_files_count": 0,
-    "formal_internal_import_edges": 1414,
+    "formal_internal_import_edges": 1429,
     "external_import_edges": 207,
-    "internal_section_edges": 971,
+    "internal_section_edges": 984,
     "unresolved_imports": 0,
     "toolchain_imports": 35,
     "outside_aleph_file_imports": 172,
@@ -187,7 +187,11 @@
       "fm/lean/Aleph/1.1.1.0.2.Reports.lean",
       "fm/lean/Aleph/1.1.2.0.0.Obstruction.lean",
       "fm/lean/Aleph/Education/AlephWords.lean",
-      "fm/lean/Aleph/FiniteDistinctionAlephCheck.lean"
+      "fm/lean/Aleph/FiniteDistinctionAlephCheck.lean",
+      "fm/lean/Aleph/Woland/AdditiveRepair.lean",
+      "fm/lean/Aleph/Woland/DirectedSystem.lean",
+      "fm/lean/Aleph/Woland/GradedFactorization.lean",
+      "fm/lean/Aleph/Woland/ProjectionCertificate.lean"
     ],
     "subgroups": {
       "Aggregate": {
@@ -236,21 +240,32 @@
       },
       "Reading addresses": {
         "files": 704,
-        "lines": 227263,
-        "theorems": 13747,
-        "defs": 7698,
+        "lines": 229768,
+        "theorems": 13871,
+        "defs": 7722,
         "sorry": 0,
         "custom_axioms": 0,
         "classical_files": 6,
         "mathlib_files": 0,
         "in_aggregate_closure": 613
+      },
+      "Woland": {
+        "files": 4,
+        "lines": 171,
+        "theorems": 10,
+        "defs": 5,
+        "sorry": 0,
+        "custom_axioms": 0,
+        "classical_files": 0,
+        "mathlib_files": 0,
+        "in_aggregate_closure": 0
       }
     },
     "topological_checks": {
       "file_import_dag": {
         "acyclic": true,
-        "node_count": 724,
-        "visited_count": 724,
+        "node_count": 728,
+        "visited_count": 728,
         "cycle_nodes": []
       },
       "aleph_section_dag": {
@@ -267,9 +282,9 @@
       "name": "No-Thing-Ness <> & Pre-Genesis",
       "focus": "Empty mark <>, ends, d2/oneOcc, UniqueFibers",
       "color": "#38bdf8",
-      "files": 67,
-      "theorems": 1127,
-      "lines": 15443,
+      "files": 71,
+      "theorems": 1142,
+      "lines": 15795,
       "sorry": 0,
       "aleph_sections": [
         "0.0.0.0.0",
@@ -323,7 +338,7 @@
         "1.0.0.0.8",
         "1.0.0.0.9"
       ],
-      "aleph_theorems": 964
+      "aleph_theorems": 969
     },
     {
       "rung": "R1",
@@ -331,8 +346,8 @@
       "focus": "Two rules, Collision, Tally->BalInt->SnGauss->Q[i]",
       "color": "#818cf8",
       "files": 233,
-      "theorems": 6027,
-      "lines": 97381,
+      "theorems": 6066,
+      "lines": 98398,
       "sorry": 0,
       "aleph_sections": [
         "0.1.0.0.0",
@@ -569,7 +584,7 @@
         "1.1.3.0.2",
         "1.1.3.0.3"
       ],
-      "aleph_theorems": 6027
+      "aleph_theorems": 6066
     },
     {
       "rung": "R2",
@@ -577,8 +592,8 @@
       "focus": "4-gate obstP, Aleph/Agent, pool bounds, pricing",
       "color": "#f59e0b",
       "files": 43,
-      "theorems": 682,
-      "lines": 9554,
+      "theorems": 701,
+      "lines": 9807,
       "sorry": 0,
       "aleph_sections": [
         "0.3.0.0.0",
@@ -625,7 +640,7 @@
         "0.3.6.0.0",
         "0.3.6.1.0"
       ],
-      "aleph_theorems": 682
+      "aleph_theorems": 701
     },
     {
       "rung": "R3",
@@ -648,8 +663,8 @@
       "focus": "Co-boundary calculus, DDC, residual chains, 9-layer",
       "color": "#06b6d4",
       "files": 139,
-      "theorems": 2053,
-      "lines": 32578,
+      "theorems": 2061,
+      "lines": 32809,
       "sorry": 0,
       "aleph_sections": [
         "0.2.0.0.0",
@@ -792,7 +807,7 @@
         "1.2.0.0.9",
         "1.2.0.1.0"
       ],
-      "aleph_theorems": 2053
+      "aleph_theorems": 2061
     },
     {
       "rung": "R5",
@@ -800,8 +815,8 @@
       "focus": "zero periods, exact three-edge cochains, finite holonomy and LP duals",
       "color": "#a855f7",
       "files": 194,
-      "theorems": 3425,
-      "lines": 70376,
+      "theorems": 3478,
+      "lines": 71199,
       "sorry": 0,
       "aleph_sections": [
         "0.4.0.0.0",
@@ -997,7 +1012,7 @@
         "0.4.5.0.81",
         "0.4.5.0.82"
       ],
-      "aleph_theorems": 3280
+      "aleph_theorems": 3333
     },
     {
       "rung": "R6",
@@ -1845,7 +1860,7 @@
     "unresolved_imports": []
   },
   "tree": {
-    "name": "Aleph (724 Lean modules)",
+    "name": "Aleph (728 Lean modules)",
     "children": [
       {
         "name": "R0: No-Thing-Ness <> & Pre-Genesis",
@@ -2224,8 +2239,8 @@
               {
                 "name": "0.0.2.3.3.DerivationBasic.lean",
                 "id": "Aleph.«0.0.2.3.3.DerivationBasic»",
-                "lines": 230,
-                "theorems": 7,
+                "lines": 411,
+                "theorems": 12,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/0.0.2.3.3.DerivationBasic.lean",
                 "section_id": "aleph:sec_0.0.2.3.3"
@@ -2456,6 +2471,43 @@
                 "section_id": "aleph:sec_1.0.0.0.9"
               }
             ]
+          },
+          {
+            "name": "Woland (4 files)",
+            "children": [
+              {
+                "name": "AdditiveRepair.lean",
+                "id": "Aleph.Woland.AdditiveRepair",
+                "lines": 58,
+                "theorems": 5,
+                "lifecycle": "active",
+                "path": "fm/lean/Aleph/Woland/AdditiveRepair.lean"
+              },
+              {
+                "name": "DirectedSystem.lean",
+                "id": "Aleph.Woland.DirectedSystem",
+                "lines": 51,
+                "theorems": 1,
+                "lifecycle": "active",
+                "path": "fm/lean/Aleph/Woland/DirectedSystem.lean"
+              },
+              {
+                "name": "GradedFactorization.lean",
+                "id": "Aleph.Woland.GradedFactorization",
+                "lines": 29,
+                "theorems": 2,
+                "lifecycle": "active",
+                "path": "fm/lean/Aleph/Woland/GradedFactorization.lean"
+              },
+              {
+                "name": "ProjectionCertificate.lean",
+                "id": "Aleph.Woland.ProjectionCertificate",
+                "lines": 33,
+                "theorems": 2,
+                "lifecycle": "active",
+                "path": "fm/lean/Aleph/Woland/ProjectionCertificate.lean"
+              }
+            ]
           }
         ]
       },
@@ -2496,8 +2548,8 @@
               {
                 "name": "0.1.1.2.0.SignedDifference.lean",
                 "id": "Aleph.«0.1.1.2.0.SignedDifference»",
-                "lines": 128,
-                "theorems": 14,
+                "lines": 166,
+                "theorems": 18,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/0.1.1.2.0.SignedDifference.lean",
                 "section_id": "aleph:sec_0.1.1.2.0"
@@ -2928,8 +2980,8 @@
               {
                 "name": "1.1.0.0.120.Observer.lean",
                 "id": "Aleph.«1.1.0.0.120.Observer»",
-                "lines": 163,
-                "theorems": 8,
+                "lines": 225,
+                "theorems": 11,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/1.1.0.0.120.Observer.lean",
                 "section_id": "aleph:sec_1.1.0.0.120"
@@ -3009,8 +3061,8 @@
               {
                 "name": "1.1.0.0.129.OmegaOneSubstitution.lean",
                 "id": "Aleph.«1.1.0.0.129.OmegaOneSubstitution»",
-                "lines": 721,
-                "theorems": 43,
+                "lines": 992,
+                "theorems": 49,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/1.1.0.0.129.OmegaOneSubstitution.lean",
                 "section_id": "aleph:sec_1.1.0.0.129"
@@ -3144,8 +3196,8 @@
               {
                 "name": "1.1.0.0.142.ReachCheckerAsReach.lean",
                 "id": "Aleph.«1.1.0.0.142.ReachCheckerAsReach»",
-                "lines": 3340,
-                "theorems": 156,
+                "lines": 3574,
+                "theorems": 164,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/1.1.0.0.142.ReachCheckerAsReach.lean",
                 "section_id": "aleph:sec_1.1.0.0.142"
@@ -3261,8 +3313,8 @@
               {
                 "name": "1.1.0.0.154.RungRoundCounts.lean",
                 "id": "Aleph.«1.1.0.0.154.RungRoundCounts»",
-                "lines": 1199,
-                "theorems": 51,
+                "lines": 1331,
+                "theorems": 55,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/1.1.0.0.154.RungRoundCounts.lean",
                 "section_id": "aleph:sec_1.1.0.0.154"
@@ -3603,8 +3655,8 @@
               {
                 "name": "1.1.0.0.189.WdpBatch9.lean",
                 "id": "Aleph.«1.1.0.0.189.WdpBatch9»",
-                "lines": 687,
-                "theorems": 19,
+                "lines": 760,
+                "theorems": 22,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/1.1.0.0.189.WdpBatch9.lean",
                 "section_id": "aleph:sec_1.1.0.0.189"
@@ -3693,8 +3745,8 @@
               {
                 "name": "1.1.0.0.198.FiniteDistinction.lean",
                 "id": "Aleph.«1.1.0.0.198.FiniteDistinction»",
-                "lines": 769,
-                "theorems": 34,
+                "lines": 840,
+                "theorems": 38,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/1.1.0.0.198.FiniteDistinction.lean",
                 "section_id": "aleph:sec_1.1.0.0.198"
@@ -4035,8 +4087,8 @@
               {
                 "name": "1.1.0.0.53.H3DischargeEighteenth.lean",
                 "id": "Aleph.«1.1.0.0.53.H3DischargeEighteenth»",
-                "lines": 203,
-                "theorems": 3,
+                "lines": 339,
+                "theorems": 10,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/1.1.0.0.53.H3DischargeEighteenth.lean",
                 "section_id": "aleph:sec_1.1.0.0.53"
@@ -4928,8 +4980,8 @@
               {
                 "name": "0.3.5.8.0.TestCivWitnessIndependence.lean",
                 "id": "Aleph.«0.3.5.8.0.TestCivWitnessIndependence»",
-                "lines": 383,
-                "theorems": 36,
+                "lines": 636,
+                "theorems": 55,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/0.3.5.8.0.TestCivWitnessIndependence.lean",
                 "section_id": "aleph:sec_0.3.5.8.0"
@@ -5427,8 +5479,8 @@
               {
                 "name": "0.2.4.8.0.SourceCertifiedGuardedTransitionPlanner.lean",
                 "id": "Aleph.«0.2.4.8.0.SourceCertifiedGuardedTransitionPlanner»",
-                "lines": 166,
-                "theorems": 5,
+                "lines": 300,
+                "theorems": 8,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/0.2.4.8.0.SourceCertifiedGuardedTransitionPlanner.lean",
                 "section_id": "aleph:sec_0.2.4.8.0"
@@ -6129,8 +6181,8 @@
               {
                 "name": "1.2.0.0.5.AutonomousStepping.lean",
                 "id": "Aleph.«1.2.0.0.5.AutonomousStepping»",
-                "lines": 135,
-                "theorems": 5,
+                "lines": 232,
+                "theorems": 10,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/1.2.0.0.5.AutonomousStepping.lean",
                 "section_id": "aleph:sec_1.2.0.0.5:Aleph.«1.2.0.0.5.AutonomousStepping»"
@@ -6323,8 +6375,8 @@
               {
                 "name": "0.4.1.10.0.XiArithmetic.lean",
                 "id": "Aleph.«0.4.1.10.0.XiArithmetic»",
-                "lines": 443,
-                "theorems": 33,
+                "lines": 493,
+                "theorems": 38,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/0.4.1.10.0.XiArithmetic.lean",
                 "section_id": "aleph:sec_0.4.1.10.0"
@@ -6431,8 +6483,8 @@
               {
                 "name": "0.4.1.12.5.AnchoredCycle.lean",
                 "id": "Aleph.«0.4.1.12.5.AnchoredCycle»",
-                "lines": 96,
-                "theorems": 5,
+                "lines": 118,
+                "theorems": 8,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/0.4.1.12.5.AnchoredCycle.lean",
                 "section_id": "aleph:sec_0.4.1.12.5"
@@ -6494,8 +6546,8 @@
               {
                 "name": "0.4.1.7.1.OrbitWeights.lean",
                 "id": "Aleph.«0.4.1.7.1.OrbitWeights»",
-                "lines": 73,
-                "theorems": 3,
+                "lines": 209,
+                "theorems": 7,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/0.4.1.7.1.OrbitWeights.lean",
                 "section_id": "aleph:sec_0.4.1.7.1"
@@ -6692,8 +6744,8 @@
               {
                 "name": "0.4.4.0.1.Attachment.lean",
                 "id": "Aleph.«0.4.4.0.1.Attachment»",
-                "lines": 1195,
-                "theorems": 54,
+                "lines": 1260,
+                "theorems": 59,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/0.4.4.0.1.Attachment.lean",
                 "section_id": "aleph:sec_0.4.4.0.1"
@@ -6854,7 +6906,7 @@
               {
                 "name": "0.4.4.0.117.RuleBridge.lean",
                 "id": "Aleph.«0.4.4.0.117.RuleBridge»",
-                "lines": 291,
+                "lines": 292,
                 "theorems": 8,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/0.4.4.0.117.RuleBridge.lean",
@@ -6935,7 +6987,7 @@
               {
                 "name": "0.4.4.0.126.StableContent.lean",
                 "id": "Aleph.«0.4.4.0.126.StableContent»",
-                "lines": 603,
+                "lines": 605,
                 "theorems": 18,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/0.4.4.0.126.StableContent.lean",
@@ -7142,7 +7194,7 @@
               {
                 "name": "0.4.4.0.19.ContactBridge.lean",
                 "id": "Aleph.«0.4.4.0.19.ContactBridge»",
-                "lines": 733,
+                "lines": 738,
                 "theorems": 35,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/0.4.4.0.19.ContactBridge.lean",
@@ -7160,7 +7212,7 @@
               {
                 "name": "0.4.4.0.20.ContactKernel.lean",
                 "id": "Aleph.«0.4.4.0.20.ContactKernel»",
-                "lines": 1048,
+                "lines": 1049,
                 "theorems": 53,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/0.4.4.0.20.ContactKernel.lean",
@@ -7169,7 +7221,7 @@
               {
                 "name": "0.4.4.0.22.ControllerCategory.lean",
                 "id": "Aleph.«0.4.4.0.22.ControllerCategory»",
-                "lines": 795,
+                "lines": 797,
                 "theorems": 63,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/0.4.4.0.22.ControllerCategory.lean",
@@ -7511,8 +7563,8 @@
               {
                 "name": "0.4.4.0.59.GraphHomology.lean",
                 "id": "Aleph.«0.4.4.0.59.GraphHomology»",
-                "lines": 232,
-                "theorems": 9,
+                "lines": 768,
+                "theorems": 45,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/0.4.4.0.59.GraphHomology.lean",
                 "section_id": "aleph:sec_0.4.4.0.59"
@@ -7529,7 +7581,7 @@
               {
                 "name": "0.4.4.0.60.HigherStructure.lean",
                 "id": "Aleph.«0.4.4.0.60.HigherStructure»",
-                "lines": 836,
+                "lines": 838,
                 "theorems": 39,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/0.4.4.0.60.HigherStructure.lean",
@@ -7574,7 +7626,7 @@
               {
                 "name": "0.4.4.0.65.Initiality.lean",
                 "id": "Aleph.«0.4.4.0.65.Initiality»",
-                "lines": 194,
+                "lines": 195,
                 "theorems": 11,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/0.4.4.0.65.Initiality.lean",
@@ -15166,10 +15218,10 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.0.2.3.3, branch 0.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "a2cafba97cef83c5",
+      "norm_sha16": "f045fd6082adb395",
       "path": "fm/lean/Aleph/0.0.2.3.3.DerivationBasic.lean",
-      "lines": 230,
-      "theorem_count": 7,
+      "lines": 411,
+      "theorem_count": 12,
       "def_count": 15,
       "abbrev_count": 1,
       "opaque_count": 0,
@@ -15377,6 +15429,36 @@
           "name": "R2F_wf",
           "visibility": "public",
           "line": 227
+        },
+        {
+          "kind": "theorem",
+          "name": "getD_append_left",
+          "visibility": "private",
+          "line": 230
+        },
+        {
+          "kind": "theorem",
+          "name": "stepE_preserves_wf",
+          "visibility": "public",
+          "line": 239
+        },
+        {
+          "kind": "theorem",
+          "name": "replayE_preserves_wf",
+          "visibility": "public",
+          "line": 316
+        },
+        {
+          "kind": "theorem",
+          "name": "applyItem_preserves_wf",
+          "visibility": "public",
+          "line": 333
+        },
+        {
+          "kind": "theorem",
+          "name": "applyDelta_preserves_wf",
+          "visibility": "public",
+          "line": 395
         }
       ],
       "in_aggregate_closure": true,
@@ -16148,11 +16230,11 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.1.1.2.0, branch 1.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "6d1a149e0d4b7d3f",
+      "norm_sha16": "24322b1b3c8426c1",
       "path": "fm/lean/Aleph/0.1.1.2.0.SignedDifference.lean",
-      "lines": 128,
-      "theorem_count": 14,
-      "def_count": 4,
+      "lines": 166,
+      "theorem_count": 18,
+      "def_count": 5,
       "abbrev_count": 0,
       "opaque_count": 0,
       "structure_count": 1,
@@ -16168,7 +16250,8 @@
       "uses_mathlib": false,
       "prelude": false,
       "imports": [
-        "Aleph.«0.0.0.0.0.Mark»"
+        "Aleph.«0.0.0.0.0.Mark»",
+        "Aleph.«0.1.1.1.0.TallyArithmetic»"
       ],
       "namespaces": [
         "Aleph.Arithmetic.Signed",
@@ -16187,115 +16270,145 @@
           "kind": "structure",
           "name": "Diff",
           "visibility": "public",
-          "line": 23
+          "line": 24
         },
         {
           "kind": "def",
           "name": "toInt",
           "visibility": "public",
-          "line": 31
+          "line": 32
         },
         {
           "kind": "def",
           "name": "same",
           "visibility": "public",
-          "line": 34
+          "line": 35
         },
         {
           "kind": "def",
           "name": "add",
           "visibility": "public",
-          "line": 38
+          "line": 39
         },
         {
           "kind": "def",
           "name": "ofNat",
           "visibility": "public",
-          "line": 42
+          "line": 43
         },
         {
           "kind": "theorem",
           "name": "nat_no_pred_of_zero",
           "visibility": "public",
-          "line": 50
+          "line": 51
         },
         {
           "kind": "theorem",
           "name": "nat_sub_merges",
           "visibility": "public",
-          "line": 54
+          "line": 55
         },
         {
           "kind": "theorem",
           "name": "nat_sub_witness",
           "visibility": "public",
-          "line": 59
+          "line": 60
         },
         {
           "kind": "theorem",
           "name": "nat_sub_not_right_cancel",
           "visibility": "public",
-          "line": 63
+          "line": 64
         },
         {
           "kind": "theorem",
           "name": "int_sub_add_cancel",
           "visibility": "public",
-          "line": 70
+          "line": 71
         },
         {
           "kind": "theorem",
           "name": "int_sub_right_cancel",
           "visibility": "public",
-          "line": 74
+          "line": 75
         },
         {
           "kind": "theorem",
           "name": "int_sub_separates_witness",
           "visibility": "public",
-          "line": 79
+          "line": 80
         },
         {
           "kind": "theorem",
           "name": "toInt_ofNat",
           "visibility": "public",
-          "line": 86
+          "line": 87
         },
         {
           "kind": "theorem",
           "name": "toInt_add",
           "visibility": "public",
-          "line": 92
+          "line": 93
         },
         {
           "kind": "theorem",
           "name": "same_iff_toInt",
           "visibility": "public",
-          "line": 99
+          "line": 100
         },
         {
           "kind": "theorem",
           "name": "diff_separates_witness",
           "visibility": "public",
-          "line": 105
+          "line": 106
         },
         {
           "kind": "theorem",
           "name": "subtraction_obstruction_removed",
           "visibility": "public",
-          "line": 110
+          "line": 111
         },
         {
           "kind": "theorem",
           "name": "subtraction_obstruction_removed_toInt",
           "visibility": "public",
-          "line": 115
+          "line": 116
         },
         {
           "kind": "theorem",
           "name": "empty_carrier_no_separated_pair",
           "visibility": "public",
-          "line": 123
+          "line": 124
+        },
+        {
+          "kind": "def",
+          "name": "Diff.ofTally",
+          "visibility": "public",
+          "line": 132
+        },
+        {
+          "kind": "theorem",
+          "name": "toInt_ofTally",
+          "visibility": "public",
+          "line": 136
+        },
+        {
+          "kind": "theorem",
+          "name": "ofTally_add",
+          "visibility": "public",
+          "line": 141
+        },
+        {
+          "kind": "theorem",
+          "name": "tally_subtraction_obstruction_removed",
+          "visibility": "public",
+          "line": 147
+        },
+        {
+          "kind": "theorem",
+          "name": "ofTally_right_cancel",
+          "visibility": "public",
+          "line": 153
         }
       ],
       "in_aggregate_closure": true,
@@ -31505,20 +31618,20 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.2.4.8.0, branch 2.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "7a4661783fac5ebc",
+      "norm_sha16": "7543d106b6eae4f0",
       "path": "fm/lean/Aleph/0.2.4.8.0.SourceCertifiedGuardedTransitionPlanner.lean",
-      "lines": 166,
-      "theorem_count": 5,
-      "def_count": 4,
+      "lines": 300,
+      "theorem_count": 8,
+      "def_count": 6,
       "abbrev_count": 0,
       "opaque_count": 0,
-      "structure_count": 1,
+      "structure_count": 2,
       "class_count": 0,
-      "inductive_count": 3,
+      "inductive_count": 4,
       "instance_count": 0,
       "example_count": 0,
       "custom_axiom_count": 0,
-      "print_axioms_count": 5,
+      "print_axioms_count": 8,
       "sorry_count": 0,
       "ctor_admit_count": 0,
       "uses_classical": false,
@@ -31533,7 +31646,8 @@
         "spent_within_budget",
         "accepted_contract",
         "refusal_preserves_state",
-        "guarded_policy_reaches_goal"
+        "guarded_policy_reaches_goal",
+        "certifyWord_accepted_contract"
       ],
       "declarations": [
         {
@@ -31613,6 +31727,48 @@
           "name": "guarded_policy_reaches_goal",
           "visibility": "public",
           "line": 141
+        },
+        {
+          "kind": "structure",
+          "name": "ExecutionReceipt",
+          "visibility": "public",
+          "line": 160
+        },
+        {
+          "kind": "def",
+          "name": "ExecutionReceipt.toReceipt",
+          "visibility": "public",
+          "line": 171
+        },
+        {
+          "kind": "inductive",
+          "name": "ExecutionDecision",
+          "visibility": "public",
+          "line": 175
+        },
+        {
+          "kind": "def",
+          "name": "certifyWord",
+          "visibility": "public",
+          "line": 180
+        },
+        {
+          "kind": "theorem",
+          "name": "certifyWord_accepted_contract",
+          "visibility": "public",
+          "line": 199
+        },
+        {
+          "kind": "theorem",
+          "name": "certifyWord_refusal_preserves_state",
+          "visibility": "public",
+          "line": 228
+        },
+        {
+          "kind": "theorem",
+          "name": "certifyWord_agrees_with_certify",
+          "visibility": "public",
+          "line": 249
         }
       ],
       "in_aggregate_closure": true,
@@ -36873,7 +37029,7 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.3.3.0.0, branch 3.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "b29b801bb07905b3",
+      "norm_sha16": "7f818b2443b77825",
       "path": "fm/lean/Aleph/0.3.3.0.0.Passage.lean",
       "lines": 1406,
       "theorem_count": 65,
@@ -43755,20 +43911,20 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.3.5.8.0, branch 3.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "770739a136eb9199",
+      "norm_sha16": "d1a7de1b80e4fc18",
       "path": "fm/lean/Aleph/0.3.5.8.0.TestCivWitnessIndependence.lean",
-      "lines": 383,
-      "theorem_count": 36,
-      "def_count": 13,
+      "lines": 636,
+      "theorem_count": 55,
+      "def_count": 16,
       "abbrev_count": 0,
       "opaque_count": 0,
       "structure_count": 1,
       "class_count": 0,
-      "inductive_count": 0,
+      "inductive_count": 1,
       "instance_count": 0,
       "example_count": 0,
       "custom_axiom_count": 0,
-      "print_axioms_count": 0,
+      "print_axioms_count": 2,
       "sorry_count": 0,
       "ctor_admit_count": 0,
       "uses_classical": false,
@@ -43791,301 +43947,439 @@
           "kind": "structure",
           "name": "Civ",
           "visibility": "public",
-          "line": 26
+          "line": 28
         },
         {
           "kind": "def",
           "name": "reach",
           "visibility": "public",
-          "line": 34
+          "line": 36
         },
         {
           "kind": "def",
           "name": "upto",
           "visibility": "public",
-          "line": 39
+          "line": 41
         },
         {
           "kind": "def",
           "name": "allFin",
           "visibility": "public",
-          "line": 44
+          "line": 46
         },
         {
           "kind": "def",
           "name": "origins",
           "visibility": "public",
-          "line": 49
+          "line": 51
         },
         {
           "kind": "def",
           "name": "witnessCount",
           "visibility": "public",
-          "line": 53
+          "line": 55
         },
         {
           "kind": "def",
           "name": "civOrigins",
           "visibility": "public",
-          "line": 56
+          "line": 58
         },
         {
           "kind": "def",
           "name": "civWitnessCount",
           "visibility": "public",
-          "line": 59
+          "line": 61
         },
         {
           "kind": "theorem",
           "name": "mem_upto",
           "visibility": "public",
-          "line": 63
+          "line": 65
         },
         {
           "kind": "theorem",
           "name": "length_upto",
           "visibility": "public",
-          "line": 70
+          "line": 72
         },
         {
           "kind": "theorem",
           "name": "any_congr_mem",
           "visibility": "public",
-          "line": 74
+          "line": 76
         },
         {
           "kind": "theorem",
           "name": "filter_congr_mem",
           "visibility": "public",
-          "line": 81
+          "line": 83
         },
         {
           "kind": "theorem",
           "name": "any_false",
           "visibility": "public",
-          "line": 89
+          "line": 91
         },
         {
           "kind": "theorem",
           "name": "filter_false",
           "visibility": "public",
-          "line": 93
+          "line": 95
         },
         {
           "kind": "theorem",
           "name": "any_upto_eq",
           "visibility": "public",
-          "line": 98
+          "line": 100
         },
         {
           "kind": "theorem",
           "name": "filter_upto_zero",
           "visibility": "public",
-          "line": 111
+          "line": 113
         },
         {
           "kind": "theorem",
           "name": "filter_upto_all",
           "visibility": "public",
-          "line": 119
+          "line": 121
         },
         {
           "kind": "theorem",
           "name": "length_filter_upto_lt",
           "visibility": "public",
-          "line": 128
+          "line": 130
         },
         {
           "kind": "theorem",
           "name": "map_map_own",
           "visibility": "public",
-          "line": 143
+          "line": 145
         },
         {
           "kind": "theorem",
           "name": "allFin_val",
           "visibility": "public",
-          "line": 148
+          "line": 150
         },
         {
           "kind": "theorem",
           "name": "any_map_own",
           "visibility": "public",
-          "line": 155
+          "line": 157
         },
         {
           "kind": "theorem",
           "name": "length_filter_map_own",
           "visibility": "public",
-          "line": 160
+          "line": 162
         },
         {
           "kind": "theorem",
           "name": "count_allFin",
           "visibility": "public",
-          "line": 168
+          "line": 170
         },
         {
           "kind": "theorem",
           "name": "decide_fin_eq",
           "visibility": "public",
-          "line": 172
+          "line": 174
         },
         {
           "kind": "theorem",
           "name": "relay_inherits",
           "visibility": "public",
-          "line": 182
+          "line": 184
         },
         {
           "kind": "theorem",
           "name": "unsourced_has_no_origin",
           "visibility": "public",
-          "line": 189
+          "line": 191
         },
         {
           "kind": "theorem",
           "name": "no_observer_no_origin",
           "visibility": "public",
-          "line": 198
+          "line": 200
         },
         {
           "kind": "theorem",
           "name": "no_observer_count_zero",
           "visibility": "public",
-          "line": 207
+          "line": 209
         },
         {
           "kind": "def",
           "name": "ring",
           "visibility": "public",
-          "line": 218
+          "line": 220
         },
         {
           "kind": "theorem",
           "name": "ring_voices_without_witness",
           "visibility": "public",
-          "line": 224
+          "line": 226
         },
         {
           "kind": "theorem",
           "name": "authority_not_counted",
           "visibility": "public",
-          "line": 230
+          "line": 232
         },
         {
           "kind": "theorem",
           "name": "authority_same_origins",
           "visibility": "public",
-          "line": 239
+          "line": 241
         },
         {
           "kind": "def",
           "name": "star",
           "visibility": "public",
-          "line": 247
+          "line": 249
         },
         {
           "kind": "theorem",
           "name": "star_source",
           "visibility": "public",
-          "line": 253
+          "line": 255
         },
         {
           "kind": "theorem",
           "name": "star_repeater",
           "visibility": "public",
-          "line": 264
+          "line": 266
         },
         {
           "kind": "theorem",
           "name": "star_one_witness",
           "visibility": "public",
-          "line": 273
+          "line": 275
         },
         {
           "kind": "def",
           "name": "embed",
           "visibility": "public",
-          "line": 283
+          "line": 285
         },
         {
           "kind": "def",
           "name": "outlet",
           "visibility": "public",
-          "line": 286
+          "line": 288
         },
         {
           "kind": "def",
           "name": "fan",
           "visibility": "public",
-          "line": 292
+          "line": 294
         },
         {
           "kind": "theorem",
           "name": "fan_source",
           "visibility": "public",
-          "line": 298
+          "line": 300
         },
         {
           "kind": "theorem",
           "name": "fan_outlet",
           "visibility": "public",
-          "line": 307
+          "line": 309
         },
         {
           "kind": "theorem",
           "name": "fan_repeater",
           "visibility": "public",
-          "line": 321
+          "line": 323
         },
         {
           "kind": "theorem",
           "name": "fan_count",
           "visibility": "public",
-          "line": 332
+          "line": 334
         },
         {
           "kind": "theorem",
           "name": "fan_k_witnesses",
           "visibility": "public",
-          "line": 339
+          "line": 341
         },
         {
           "kind": "theorem",
           "name": "fan_outlet_k_witnesses",
           "visibility": "public",
-          "line": 347
+          "line": 349
         },
         {
           "kind": "theorem",
           "name": "six_sources_thousand_repeaters",
           "visibility": "public",
-          "line": 355
+          "line": 357
         },
         {
           "kind": "def",
           "name": "threeObservers",
           "visibility": "public",
-          "line": 363
+          "line": 365
         },
         {
           "kind": "theorem",
           "name": "star2_count",
           "visibility": "public",
-          "line": 369
+          "line": 371
         },
         {
           "kind": "theorem",
           "name": "threeObservers_count",
           "visibility": "public",
-          "line": 370
+          "line": 372
         },
         {
           "kind": "theorem",
           "name": "no_witness_count_from_voices",
           "visibility": "public",
-          "line": 374
+          "line": 376
+        },
+        {
+          "kind": "theorem",
+          "name": "any_eq_true_iff",
+          "visibility": "private",
+          "line": 387
+        },
+        {
+          "kind": "inductive",
+          "name": "HearWalk",
+          "visibility": "public",
+          "line": 405
+        },
+        {
+          "kind": "theorem",
+          "name": "hearWalk_length_pos",
+          "visibility": "public",
+          "line": 410
+        },
+        {
+          "kind": "theorem",
+          "name": "reach_iff_hearWalk",
+          "visibility": "public",
+          "line": 416
+        },
+        {
+          "kind": "theorem",
+          "name": "reach_mono",
+          "visibility": "public",
+          "line": 440
+        },
+        {
+          "kind": "def",
+          "name": "AllDistinct",
+          "visibility": "public",
+          "line": 445
+        },
+        {
+          "kind": "theorem",
+          "name": "mem_allFin",
+          "visibility": "public",
+          "line": 449
+        },
+        {
+          "kind": "theorem",
+          "name": "length_allFin",
+          "visibility": "public",
+          "line": 462
+        },
+        {
+          "kind": "def",
+          "name": "eraseFirst",
+          "visibility": "private",
+          "line": 467
+        },
+        {
+          "kind": "theorem",
+          "name": "length_eraseFirst_of_mem",
+          "visibility": "private",
+          "line": 471
+        },
+        {
+          "kind": "theorem",
+          "name": "mem_eraseFirst_of_ne",
+          "visibility": "private",
+          "line": 483
+        },
+        {
+          "kind": "theorem",
+          "name": "allDistinct_length_le_of_subset",
+          "visibility": "public",
+          "line": 497
+        },
+        {
+          "kind": "theorem",
+          "name": "allDistinct_fin_length_le",
+          "visibility": "public",
+          "line": 511
+        },
+        {
+          "kind": "theorem",
+          "name": "hearWalk_tail_of_mem",
+          "visibility": "public",
+          "line": 517
+        },
+        {
+          "kind": "def",
+          "name": "memList",
+          "visibility": "private",
+          "line": 532
+        },
+        {
+          "kind": "theorem",
+          "name": "memList_eq_true",
+          "visibility": "private",
+          "line": 536
+        },
+        {
+          "kind": "theorem",
+          "name": "hearWalk_to_allDistinct",
+          "visibility": "public",
+          "line": 553
+        },
+        {
+          "kind": "theorem",
+          "name": "reach_fuel_size_suffices",
+          "visibility": "public",
+          "line": 586
+        },
+        {
+          "kind": "theorem",
+          "name": "reach_eq_size_of_ge",
+          "visibility": "public",
+          "line": 592
+        },
+        {
+          "kind": "theorem",
+          "name": "origins_eq_size_of_ge",
+          "visibility": "public",
+          "line": 602
+        },
+        {
+          "kind": "theorem",
+          "name": "witnessCount_eq_size_of_ge",
+          "visibility": "public",
+          "line": 607
+        },
+        {
+          "kind": "theorem",
+          "name": "civOrigins_eq_size_of_ge",
+          "visibility": "public",
+          "line": 612
+        },
+        {
+          "kind": "theorem",
+          "name": "civWitnessCount_eq_size_of_ge",
+          "visibility": "public",
+          "line": 628
         }
       ],
       "in_aggregate_closure": true,
@@ -45333,11 +45627,11 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.4.1.10.0, branch 4.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "4001b561aee27acc",
+      "norm_sha16": "cd975c3799196c59",
       "path": "fm/lean/Aleph/0.4.1.10.0.XiArithmetic.lean",
-      "lines": 443,
-      "theorem_count": 33,
-      "def_count": 10,
+      "lines": 493,
+      "theorem_count": 38,
+      "def_count": 11,
       "abbrev_count": 0,
       "opaque_count": 0,
       "structure_count": 0,
@@ -45346,7 +45640,7 @@
       "instance_count": 0,
       "example_count": 0,
       "custom_axiom_count": 0,
-      "print_axioms_count": 0,
+      "print_axioms_count": 3,
       "sorry_count": 0,
       "ctor_admit_count": 0,
       "uses_classical": false,
@@ -45622,6 +45916,42 @@
           "name": "guardrail_rejects",
           "visibility": "public",
           "line": 432
+        },
+        {
+          "kind": "theorem",
+          "name": "admissible_primary_bypasses_guardrail",
+          "visibility": "public",
+          "line": 444
+        },
+        {
+          "kind": "theorem",
+          "name": "admissible_secondary_bypasses_guardrail",
+          "visibility": "public",
+          "line": 451
+        },
+        {
+          "kind": "def",
+          "name": "admissibleGloballyGuarded",
+          "visibility": "public",
+          "line": 461
+        },
+        {
+          "kind": "theorem",
+          "name": "admissibleGloballyGuarded_rejects_guardrail",
+          "visibility": "public",
+          "line": 465
+        },
+        {
+          "kind": "theorem",
+          "name": "admissibleGloballyGuarded_eq_admissible_of_le",
+          "visibility": "public",
+          "line": 471
+        },
+        {
+          "kind": "theorem",
+          "name": "admissibleGloballyGuarded_implies_admissible",
+          "visibility": "public",
+          "line": 479
         }
       ],
       "in_aggregate_closure": true,
@@ -46871,10 +47201,10 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.4.1.12.5, branch 4.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "85aad92c6b096b6a",
+      "norm_sha16": "039af9e204175eae",
       "path": "fm/lean/Aleph/0.4.1.12.5.AnchoredCycle.lean",
-      "lines": 96,
-      "theorem_count": 5,
+      "lines": 118,
+      "theorem_count": 8,
       "def_count": 1,
       "abbrev_count": 0,
       "opaque_count": 0,
@@ -46884,14 +47214,15 @@
       "instance_count": 0,
       "example_count": 0,
       "custom_axiom_count": 0,
-      "print_axioms_count": 4,
+      "print_axioms_count": 7,
       "sorry_count": 0,
       "ctor_admit_count": 0,
       "uses_classical": false,
       "uses_mathlib": false,
       "prelude": false,
       "imports": [
-        "Aleph.«0.4.1.12.2.CycleQuotient»"
+        "Aleph.«0.4.1.12.2.CycleQuotient»",
+        "Aleph.«0.4.0.0.0.CyclePeriod»"
       ],
       "namespaces": [
         "Aleph.AnchoredCycle"
@@ -46901,44 +47232,63 @@
         "cycleCirculation_add",
         "zero_circulation_iff_anchored",
         "same_circulation_iff_difference_anchored",
-        "same_circulation_iff_anchored_coset"
+        "same_circulation_iff_anchored_coset",
+        "finSum_eq_period"
       ],
       "declarations": [
         {
           "kind": "def",
           "name": "anchored",
           "visibility": "public",
-          "line": 28
+          "line": 29
         },
         {
           "kind": "theorem",
           "name": "finSum_anchored",
           "visibility": "public",
-          "line": 31
+          "line": 32
         },
         {
           "kind": "theorem",
           "name": "cycleCirculation_add",
           "visibility": "public",
-          "line": 42
+          "line": 43
         },
         {
           "kind": "theorem",
           "name": "zero_circulation_iff_anchored",
           "visibility": "public",
-          "line": 51
+          "line": 52
         },
         {
           "kind": "theorem",
           "name": "same_circulation_iff_difference_anchored",
           "visibility": "public",
-          "line": 68
+          "line": 69
         },
         {
           "kind": "theorem",
           "name": "same_circulation_iff_anchored_coset",
           "visibility": "public",
-          "line": 74
+          "line": 75
+        },
+        {
+          "kind": "theorem",
+          "name": "finSum_eq_period",
+          "visibility": "public",
+          "line": 93
+        },
+        {
+          "kind": "theorem",
+          "name": "cyclePeriod_isExact_iff_anchored",
+          "visibility": "public",
+          "line": 100
+        },
+        {
+          "kind": "theorem",
+          "name": "cyclePeriod_d0_is_anchored",
+          "visibility": "public",
+          "line": 106
         }
       ],
       "in_aggregate_closure": true,
@@ -48142,20 +48492,20 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.4.1.7.1, branch 4.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "b8d4ca1b44db9e8c",
+      "norm_sha16": "c6ddd13906fda6f1",
       "path": "fm/lean/Aleph/0.4.1.7.1.OrbitWeights.lean",
-      "lines": 73,
-      "theorem_count": 3,
-      "def_count": 2,
+      "lines": 209,
+      "theorem_count": 7,
+      "def_count": 8,
       "abbrev_count": 0,
       "opaque_count": 0,
-      "structure_count": 1,
+      "structure_count": 2,
       "class_count": 0,
       "inductive_count": 0,
       "instance_count": 0,
       "example_count": 0,
       "custom_axiom_count": 0,
-      "print_axioms_count": 0,
+      "print_axioms_count": 3,
       "sorry_count": 0,
       "ctor_admit_count": 0,
       "uses_classical": false,
@@ -48170,7 +48520,10 @@
       "sample_theorems": [
         "graph_invariance_eq_weights",
         "orbit_weighted_total",
-        "transitivity_forces_uniform_total"
+        "transitivity_forces_uniform_total",
+        "edgeRelated_refl",
+        "edgeRelated_trans",
+        "invertibleEdgeRelated_implies_edgeRelated"
       ],
       "declarations": [
         {
@@ -48208,6 +48561,72 @@
           "name": "transitivity_forces_uniform_total",
           "visibility": "public",
           "line": 61
+        },
+        {
+          "kind": "def",
+          "name": "EdgeAutomorphism.id",
+          "visibility": "public",
+          "line": 73
+        },
+        {
+          "kind": "def",
+          "name": "EdgeAutomorphism.comp",
+          "visibility": "public",
+          "line": 83
+        },
+        {
+          "kind": "theorem",
+          "name": "edgeRelated_refl",
+          "visibility": "public",
+          "line": 105
+        },
+        {
+          "kind": "theorem",
+          "name": "edgeRelated_trans",
+          "visibility": "public",
+          "line": 109
+        },
+        {
+          "kind": "structure",
+          "name": "InvertibleEdgeAutomorphism",
+          "visibility": "public",
+          "line": 116
+        },
+        {
+          "kind": "def",
+          "name": "InvertibleEdgeAutomorphism.id",
+          "visibility": "public",
+          "line": 125
+        },
+        {
+          "kind": "def",
+          "name": "InvertibleEdgeAutomorphism.comp",
+          "visibility": "public",
+          "line": 135
+        },
+        {
+          "kind": "def",
+          "name": "InvertibleEdgeAutomorphism.inv",
+          "visibility": "public",
+          "line": 153
+        },
+        {
+          "kind": "def",
+          "name": "invertibleEdgeRelated",
+          "visibility": "public",
+          "line": 186
+        },
+        {
+          "kind": "theorem",
+          "name": "invertibleEdgeRelated_implies_edgeRelated",
+          "visibility": "public",
+          "line": 189
+        },
+        {
+          "kind": "theorem",
+          "name": "invertibleEdgeRelated_equivalence",
+          "visibility": "public",
+          "line": 195
         }
       ],
       "in_aggregate_closure": true,
@@ -52647,10 +53066,10 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.4.4.0.1, branch 4.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "d837787a37a8306f",
+      "norm_sha16": "75d3cb989eb95ce5",
       "path": "fm/lean/Aleph/0.4.4.0.1.Attachment.lean",
-      "lines": 1195,
-      "theorem_count": 54,
+      "lines": 1260,
+      "theorem_count": 59,
       "def_count": 37,
       "abbrev_count": 0,
       "opaque_count": 0,
@@ -52727,529 +53146,559 @@
           "kind": "def",
           "name": "natMax",
           "visibility": "public",
-          "line": 122
+          "line": 123
         },
         {
           "kind": "theorem",
           "name": "le_natMax_of_mem",
           "visibility": "public",
-          "line": 124
+          "line": 125
         },
         {
           "kind": "def",
           "name": "freshTok",
           "visibility": "public",
-          "line": 137
+          "line": 138
         },
         {
           "kind": "theorem",
           "name": "freshTok_fresh",
           "visibility": "public",
-          "line": 142
+          "line": 143
         },
         {
           "kind": "def",
           "name": "upBlock",
           "visibility": "public",
-          "line": 161
+          "line": 162
         },
         {
           "kind": "def",
           "name": "upFamily",
           "visibility": "public",
-          "line": 167
+          "line": 168
         },
         {
           "kind": "def",
           "name": "LegalOneEdgeExtension",
           "visibility": "public",
-          "line": 171
+          "line": 172
         },
         {
           "kind": "theorem",
           "name": "up_iff_legal",
           "visibility": "public",
-          "line": 176
+          "line": 177
         },
         {
           "kind": "def",
           "name": "WFStores",
           "visibility": "public",
-          "line": 187
+          "line": 188
         },
         {
           "kind": "def",
           "name": "upS1",
           "visibility": "public",
-          "line": 195
+          "line": 196
         },
         {
           "kind": "def",
           "name": "upS2",
           "visibility": "public",
-          "line": 198
+          "line": 199
         },
         {
           "kind": "def",
           "name": "upS3",
           "visibility": "public",
-          "line": 201
+          "line": 202
         },
         {
           "kind": "def",
           "name": "upS4",
           "visibility": "public",
-          "line": 204
+          "line": 205
         },
         {
           "kind": "theorem",
           "name": "up_exec_eq",
           "visibility": "public",
-          "line": 210
+          "line": 211
         },
         {
           "kind": "theorem",
           "name": "up_executes",
           "visibility": "public",
-          "line": 275
+          "line": 276
         },
         {
           "kind": "def",
           "name": "attachChecked",
           "visibility": "public",
-          "line": 329
+          "line": 330
         },
         {
           "kind": "theorem",
           "name": "attachChecked_refuses",
           "visibility": "public",
-          "line": 335
+          "line": 339
         },
         {
           "kind": "theorem",
-          "name": "unlawful_refused",
+          "name": "attachChecked_refuses_halted",
           "visibility": "public",
-          "line": 348
-        },
-        {
-          "kind": "def",
-          "name": "s12",
-          "visibility": "public",
-          "line": 357
+          "line": 345
         },
         {
           "kind": "theorem",
-          "name": "length_not_fresh_countermodel",
+          "name": "attachChecked_attaches",
           "visibility": "public",
-          "line": 368
+          "line": 352
         },
         {
           "kind": "theorem",
-          "name": "halted_up_inert",
+          "name": "attachChecked_eq_refusedParent_iff",
           "visibility": "public",
-          "line": 377
+          "line": 359
         },
         {
-          "kind": "structure",
-          "name": "Renaming",
+          "kind": "theorem",
+          "name": "attachChecked_eq_refusedHalted_iff",
+          "visibility": "public",
+          "line": 372
+        },
+        {
+          "kind": "theorem",
+          "name": "attachChecked_eq_attached_iff",
           "visibility": "public",
           "line": 390
         },
         {
           "kind": "theorem",
+          "name": "unlawful_refused",
+          "visibility": "public",
+          "line": 413
+        },
+        {
+          "kind": "def",
+          "name": "s12",
+          "visibility": "public",
+          "line": 422
+        },
+        {
+          "kind": "theorem",
+          "name": "length_not_fresh_countermodel",
+          "visibility": "public",
+          "line": 433
+        },
+        {
+          "kind": "theorem",
+          "name": "halted_up_inert",
+          "visibility": "public",
+          "line": 442
+        },
+        {
+          "kind": "structure",
+          "name": "Renaming",
+          "visibility": "public",
+          "line": 455
+        },
+        {
+          "kind": "theorem",
           "name": "Renaming.f_inj",
           "visibility": "public",
-          "line": 398
+          "line": 463
         },
         {
           "kind": "theorem",
           "name": "Renaming.gbound",
           "visibility": "public",
-          "line": 404
+          "line": 469
         },
         {
           "kind": "theorem",
           "name": "Renaming.gfix",
           "visibility": "public",
-          "line": 414
+          "line": 479
         },
         {
           "kind": "theorem",
           "name": "Renaming.fbound_iff",
           "visibility": "public",
-          "line": 426
+          "line": 491
         },
         {
           "kind": "theorem",
           "name": "getD_lt",
           "visibility": "public",
-          "line": 437
+          "line": 502
         },
         {
           "kind": "theorem",
           "name": "getD_append_lt",
           "visibility": "public",
-          "line": 442
+          "line": 507
         },
         {
           "kind": "def",
           "name": "renPair",
           "visibility": "public",
-          "line": 450
+          "line": 515
         },
         {
           "kind": "def",
           "name": "act",
           "visibility": "public",
-          "line": 456
+          "line": 521
         },
         {
           "kind": "theorem",
           "name": "act_occ_length",
           "visibility": "public",
-          "line": 467
+          "line": 532
         },
         {
           "kind": "theorem",
           "name": "act_occ_mem",
           "visibility": "public",
-          "line": 474
+          "line": 539
         },
         {
           "kind": "theorem",
           "name": "freshTok_act",
           "visibility": "public",
-          "line": 495
+          "line": 560
         },
         {
           "kind": "theorem",
           "name": "upBlock_transport",
           "visibility": "public",
-          "line": 536
+          "line": 601
         },
         {
           "kind": "theorem",
           "name": "upBlock_parent_inj",
           "visibility": "public",
-          "line": 548
+          "line": 613
         },
         {
           "kind": "theorem",
           "name": "upFamily_transport",
           "visibility": "public",
-          "line": 556
+          "line": 621
         },
         {
           "kind": "theorem",
           "name": "act_up_comm",
           "visibility": "public",
-          "line": 584
+          "line": 649
         },
         {
           "kind": "theorem",
           "name": "upFamily_grammar_uniform",
           "visibility": "public",
-          "line": 686
+          "line": 751
         },
         {
           "kind": "def",
           "name": "attachBlock",
           "visibility": "public",
-          "line": 698
+          "line": 763
         },
         {
           "kind": "def",
           "name": "attachHist",
           "visibility": "public",
-          "line": 702
+          "line": 767
         },
         {
           "kind": "def",
           "name": "treeAt",
           "visibility": "public",
-          "line": 707
+          "line": 772
         },
         {
           "kind": "def",
           "name": "treeState",
           "visibility": "public",
-          "line": 712
+          "line": 777
         },
         {
           "kind": "theorem",
           "name": "attach_fresh",
           "visibility": "public",
-          "line": 722
+          "line": 787
         },
         {
           "kind": "theorem",
           "name": "attach_pair_not_mem",
           "visibility": "public",
-          "line": 726
+          "line": 791
         },
         {
           "kind": "def",
           "name": "t1",
           "visibility": "public",
-          "line": 736
+          "line": 801
         },
         {
           "kind": "def",
           "name": "t2",
           "visibility": "public",
-          "line": 739
+          "line": 804
         },
         {
           "kind": "def",
           "name": "t3",
           "visibility": "public",
-          "line": 744
+          "line": 809
         },
         {
           "kind": "theorem",
           "name": "attach_len",
           "visibility": "public",
-          "line": 749
+          "line": 814
         },
         {
           "kind": "theorem",
           "name": "attach_wf_guard",
           "visibility": "public",
-          "line": 753
+          "line": 818
         },
         {
           "kind": "theorem",
           "name": "attach_wit_guard",
           "visibility": "public",
-          "line": 770
+          "line": 835
         },
         {
           "kind": "theorem",
           "name": "attach_prot_guard",
           "visibility": "public",
-          "line": 791
+          "line": 856
         },
         {
           "kind": "theorem",
           "name": "range_map_succ",
           "visibility": "public",
-          "line": 804
+          "line": 869
         },
         {
           "kind": "theorem",
           "name": "treeAt_spec",
           "visibility": "public",
-          "line": 814
+          "line": 879
         },
         {
           "kind": "theorem",
           "name": "natMax_append_singleton",
           "visibility": "public",
-          "line": 860
+          "line": 925
         },
         {
           "kind": "theorem",
           "name": "natMax_range_le",
           "visibility": "public",
-          "line": 871
+          "line": 936
         },
         {
           "kind": "theorem",
           "name": "tree_occ_len",
           "visibility": "public",
-          "line": 878
+          "line": 943
         },
         {
           "kind": "theorem",
           "name": "freshTok_treeState",
           "visibility": "public",
-          "line": 885
+          "line": 950
         },
         {
           "kind": "theorem",
           "name": "attachBlock_is_upBlock",
           "visibility": "public",
-          "line": 902
+          "line": 967
         },
         {
           "kind": "theorem",
           "name": "treeState_wf",
           "visibility": "public",
-          "line": 909
+          "line": 974
         },
         {
           "kind": "theorem",
           "name": "attach_residue",
           "visibility": "public",
-          "line": 926
+          "line": 991
         },
         {
           "kind": "theorem",
           "name": "parent_lt",
           "visibility": "public",
-          "line": 938
+          "line": 1003
         },
         {
           "kind": "theorem",
           "name": "parent_unique",
           "visibility": "public",
-          "line": 948
+          "line": 1013
         },
         {
           "kind": "theorem",
           "name": "parent_exists",
           "visibility": "public",
-          "line": 963
+          "line": 1028
         },
         {
           "kind": "inductive",
           "name": "Reaches",
           "visibility": "public",
-          "line": 978
+          "line": 1043
         },
         {
           "kind": "theorem",
           "name": "all_reach_aux",
           "visibility": "public",
-          "line": 982
+          "line": 1047
         },
         {
           "kind": "theorem",
           "name": "all_reach",
           "visibility": "public",
-          "line": 1007
+          "line": 1072
         },
         {
           "kind": "def",
           "name": "pathPolL",
           "visibility": "public",
-          "line": 1013
+          "line": 1078
         },
         {
           "kind": "def",
           "name": "starPolL",
           "visibility": "public",
-          "line": 1019
+          "line": 1084
         },
         {
           "kind": "def",
           "name": "zigzagL",
           "visibility": "public",
-          "line": 1025
+          "line": 1090
         },
         {
           "kind": "theorem",
           "name": "path_edges",
           "visibility": "public",
-          "line": 1034
+          "line": 1099
         },
         {
           "kind": "theorem",
           "name": "star_edges",
           "visibility": "public",
-          "line": 1046
+          "line": 1111
         },
         {
           "kind": "def",
           "name": "path4E",
           "visibility": "public",
-          "line": 1053
+          "line": 1118
         },
         {
           "kind": "def",
           "name": "star4E",
           "visibility": "public",
-          "line": 1055
+          "line": 1120
         },
         {
           "kind": "theorem",
           "name": "tree4_concrete",
           "visibility": "public",
-          "line": 1057
+          "line": 1122
         },
         {
           "kind": "def",
           "name": "tuples4",
           "visibility": "public",
-          "line": 1063
+          "line": 1128
         },
         {
           "kind": "def",
           "name": "app4",
           "visibility": "public",
-          "line": 1071
+          "line": 1136
         },
         {
           "kind": "def",
           "name": "edgeInU",
           "visibility": "public",
-          "line": 1075
+          "line": 1140
         },
         {
           "kind": "def",
           "name": "isoMatch",
           "visibility": "public",
-          "line": 1078
+          "line": 1143
         },
         {
           "kind": "theorem",
           "name": "path4_star4_not_isomorphic",
           "visibility": "public",
-          "line": 1086
+          "line": 1151
         },
         {
           "kind": "def",
           "name": "swap12",
           "visibility": "public",
-          "line": 1092
+          "line": 1157
         },
         {
           "kind": "def",
           "name": "flip02",
           "visibility": "public",
-          "line": 1095
+          "line": 1160
         },
         {
           "kind": "def",
           "name": "renamePair",
           "visibility": "public",
-          "line": 1098
+          "line": 1163
         },
         {
           "kind": "def",
           "name": "blockAt",
           "visibility": "public",
-          "line": 1101
+          "line": 1166
         },
         {
           "kind": "theorem",
           "name": "star_orbit_swap",
           "visibility": "public",
-          "line": 1108
+          "line": 1173
         },
         {
           "kind": "theorem",
           "name": "path_oriented_rigid",
           "visibility": "public",
-          "line": 1125
+          "line": 1190
         },
         {
           "kind": "theorem",
           "name": "path_center_separate",
           "visibility": "public",
-          "line": 1133
+          "line": 1198
         },
         {
           "kind": "theorem",
           "name": "equal_size_not_renaming_related",
           "visibility": "public",
-          "line": 1153
+          "line": 1218
         },
         {
           "kind": "theorem",
           "name": "equal_cost_non_isomorphic_extensions",
           "visibility": "public",
-          "line": 1183
+          "line": 1248
         }
       ],
       "in_aggregate_closure": false,
@@ -56523,9 +56972,9 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.4.4.0.117, branch 4.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "a6a669d0917c34de",
+      "norm_sha16": "4ad2b4ee02fcd822",
       "path": "fm/lean/Aleph/0.4.4.0.117.RuleBridge.lean",
-      "lines": 291,
+      "lines": 292,
       "theorem_count": 8,
       "def_count": 1,
       "abbrev_count": 0,
@@ -56544,7 +56993,8 @@
       "prelude": false,
       "imports": [
         "Aleph.«0.4.4.0.102.Progress»",
-        "Aleph.«0.4.4.0.138.TransitionTransport»"
+        "Aleph.«0.4.4.0.138.TransitionTransport»",
+        "Aleph.«0.1.3.1.0.GrammarMinimum»"
       ],
       "namespaces": [
         "Derivation"
@@ -56562,55 +57012,55 @@
           "kind": "def",
           "name": "dropRules",
           "visibility": "public",
-          "line": 63
+          "line": 64
         },
         {
           "kind": "theorem",
           "name": "applyItem_rules_mono",
           "visibility": "public",
-          "line": 69
+          "line": 70
         },
         {
           "kind": "theorem",
           "name": "applyDelta_rules_mono",
           "visibility": "public",
-          "line": 98
+          "line": 99
         },
         {
           "kind": "theorem",
           "name": "applyDelta_dropRules",
           "visibility": "public",
-          "line": 123
+          "line": 124
         },
         {
           "kind": "theorem",
           "name": "dropRules_length_le",
           "visibility": "public",
-          "line": 206
+          "line": 207
         },
         {
           "kind": "theorem",
           "name": "dropRules_length_lt",
           "visibility": "public",
-          "line": 218
+          "line": 219
         },
         {
           "kind": "theorem",
           "name": "aritySum_dropRules",
           "visibility": "public",
-          "line": 248
+          "line": 249
         },
         {
           "kind": "theorem",
           "name": "validResponse_dropRules",
           "visibility": "public",
-          "line": 268
+          "line": 269
         },
         {
           "kind": "theorem",
           "name": "rule_item_never_minimal",
           "visibility": "public",
-          "line": 282
+          "line": 283
         }
       ],
       "in_aggregate_closure": false,
@@ -57810,9 +58260,9 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.4.4.0.126, branch 4.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "769d6104fed90f86",
+      "norm_sha16": "bf8971881033d88b",
       "path": "fm/lean/Aleph/0.4.4.0.126.StableContent.lean",
-      "lines": 603,
+      "lines": 605,
       "theorem_count": 18,
       "def_count": 11,
       "abbrev_count": 0,
@@ -57829,7 +58279,9 @@
       "uses_classical": false,
       "uses_mathlib": false,
       "prelude": false,
-      "imports": [],
+      "imports": [
+        "Aleph.«0.3.3.0.0.Passage»"
+      ],
       "namespaces": [
         "StableContent"
       ],
@@ -57846,175 +58298,175 @@
           "kind": "def",
           "name": "protSep",
           "visibility": "public",
-          "line": 85
+          "line": 87
         },
         {
           "kind": "def",
           "name": "SepHere",
           "visibility": "public",
-          "line": 92
+          "line": 94
         },
         {
           "kind": "def",
           "name": "TraceStableSep",
           "visibility": "public",
-          "line": 98
+          "line": 100
         },
         {
           "kind": "def",
           "name": "IsTraceExcludedEvent",
           "visibility": "public",
-          "line": 105
+          "line": 107
         },
         {
           "kind": "def",
           "name": "RestrictedTrace",
           "visibility": "public",
-          "line": 113
+          "line": 115
         },
         {
           "kind": "def",
           "name": "RestrictedStableSep",
           "visibility": "public",
-          "line": 119
+          "line": 121
         },
         {
           "kind": "theorem",
           "name": "sepP_append",
           "visibility": "public",
-          "line": 124
+          "line": 126
         },
         {
           "kind": "theorem",
           "name": "sepP_refine",
           "visibility": "public",
-          "line": 133
+          "line": 135
         },
         {
           "kind": "theorem",
           "name": "prot_mono",
           "visibility": "public",
-          "line": 151
+          "line": 153
         },
         {
           "kind": "theorem",
           "name": "sep_preserved",
           "visibility": "public",
-          "line": 159
+          "line": 161
         },
         {
           "kind": "theorem",
           "name": "protSep_persists",
           "visibility": "public",
-          "line": 257
+          "line": 259
         },
         {
           "kind": "theorem",
           "name": "protSep_replays",
           "visibility": "public",
-          "line": 276
+          "line": 278
         },
         {
           "kind": "theorem",
           "name": "protSep_trace_stable",
           "visibility": "public",
-          "line": 291
+          "line": 293
         },
         {
           "kind": "theorem",
           "name": "trace_stable_restricted_stable",
           "visibility": "public",
-          "line": 310
+          "line": 312
         },
         {
           "kind": "theorem",
           "name": "replay_halted",
           "visibility": "public",
-          "line": 318
+          "line": 320
         },
         {
           "kind": "def",
           "name": "sHalt",
           "visibility": "public",
-          "line": 329
+          "line": 331
         },
         {
           "kind": "theorem",
           "name": "halted_stable_not_protected",
           "visibility": "public",
-          "line": 338
+          "line": 340
         },
         {
           "kind": "theorem",
           "name": "restricted_step_inert_unfunded",
           "visibility": "public",
-          "line": 352
+          "line": 354
         },
         {
           "kind": "theorem",
           "name": "restricted_replay_inert_unfunded",
           "visibility": "public",
-          "line": 429
+          "line": 431
         },
         {
           "kind": "def",
           "name": "sUnfunded",
           "visibility": "public",
-          "line": 448
+          "line": 450
         },
         {
           "kind": "theorem",
           "name": "unfunded_restricted_stable_not_protected",
           "visibility": "public",
-          "line": 459
+          "line": 461
         },
         {
           "kind": "theorem",
           "name": "separation_breakable",
           "visibility": "public",
-          "line": 474
+          "line": 476
         },
         {
           "kind": "def",
           "name": "sUnprot",
           "visibility": "public",
-          "line": 503
+          "line": 505
         },
         {
           "kind": "theorem",
           "name": "unprotected_separation_unstable",
           "visibility": "public",
-          "line": 508
+          "line": 510
         },
         {
           "kind": "def",
           "name": "openExactStabilityCharacterization",
           "visibility": "public",
-          "line": 525
+          "line": 527
         },
         {
           "kind": "def",
           "name": "quiescentP",
           "visibility": "public",
-          "line": 532
+          "line": 534
         },
         {
           "kind": "theorem",
           "name": "quiescent_iff_protected_separated",
           "visibility": "public",
-          "line": 536
+          "line": 538
         },
         {
           "kind": "theorem",
           "name": "quiescence_is_protected_separation",
           "visibility": "public",
-          "line": 572
+          "line": 574
         },
         {
           "kind": "theorem",
           "name": "quiescent_retained_protected_trace_stable",
           "visibility": "public",
-          "line": 594
+          "line": 596
         }
       ],
       "in_aggregate_closure": false,
@@ -67243,9 +67695,9 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.4.4.0.19, branch 4.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "95609af2e10d467e",
+      "norm_sha16": "136ed7f9b6d1fee1",
       "path": "fm/lean/Aleph/0.4.4.0.19.ContactBridge.lean",
-      "lines": 733,
+      "lines": 738,
       "theorem_count": 35,
       "def_count": 8,
       "abbrev_count": 0,
@@ -67263,7 +67715,12 @@
       "uses_mathlib": false,
       "prelude": false,
       "imports": [
-        "Aleph.«0.0.2.3.1.PrimitiveCore»"
+        "Aleph.«0.0.2.3.1.PrimitiveCore»",
+        "Aleph.«0.0.2.3.2.DiffInterface»",
+        "Aleph.«1.2.0.0.8.ObsDescent»",
+        "Aleph.«1.2.0.0.9.PrimitiveCats»",
+        "Aleph.«0.0.2.1.3.PositiveApartness»",
+        "Aleph.«0.3.3.0.0.Passage»"
       ],
       "namespaces": [
         "ContactBridge"
@@ -67281,265 +67738,265 @@
           "kind": "def",
           "name": "obsApart",
           "visibility": "public",
-          "line": 139
+          "line": 144
         },
         {
           "kind": "theorem",
           "name": "obsApart_irrefl",
           "visibility": "public",
-          "line": 142
+          "line": 147
         },
         {
           "kind": "theorem",
           "name": "obsApart_symm",
           "visibility": "public",
-          "line": 147
+          "line": 152
         },
         {
           "kind": "theorem",
           "name": "obsApart_stable",
           "visibility": "public",
-          "line": 153
+          "line": 158
         },
         {
           "kind": "theorem",
           "name": "zeroRel_indist",
           "visibility": "public",
-          "line": 158
+          "line": 163
         },
         {
           "kind": "def",
           "name": "obsSetting",
           "visibility": "public",
-          "line": 166
+          "line": 171
         },
         {
           "kind": "theorem",
           "name": "obsSetting_w",
           "visibility": "public",
-          "line": 179
+          "line": 184
         },
         {
           "kind": "theorem",
           "name": "obsSetting_a",
           "visibility": "public",
-          "line": 184
+          "line": 189
         },
         {
           "kind": "theorem",
           "name": "obsSetting_bs",
           "visibility": "public",
-          "line": 189
+          "line": 194
         },
         {
           "kind": "theorem",
           "name": "obsApart_cotrans",
           "visibility": "public",
-          "line": 198
+          "line": 203
         },
         {
           "kind": "theorem",
           "name": "obsSetting_bc",
           "visibility": "public",
-          "line": 207
+          "line": 212
         },
         {
           "kind": "theorem",
           "name": "obsSetting_bl",
           "visibility": "public",
-          "line": 216
+          "line": 221
         },
         {
           "kind": "theorem",
           "name": "obsSetting_d",
           "visibility": "public",
-          "line": 226
+          "line": 231
         },
         {
           "kind": "theorem",
           "name": "obsSetting_e",
           "visibility": "public",
-          "line": 234
+          "line": 239
         },
         {
           "kind": "def",
           "name": "apartObs",
           "visibility": "public",
-          "line": 247
+          "line": 252
         },
         {
           "kind": "theorem",
           "name": "apartObs_zeroRel",
           "visibility": "public",
-          "line": 259
+          "line": 264
         },
         {
           "kind": "theorem",
           "name": "apartObs_roundtrip",
           "visibility": "public",
-          "line": 267
+          "line": 272
         },
         {
           "kind": "theorem",
           "name": "isApart_repr",
           "visibility": "public",
-          "line": 279
+          "line": 284
         },
         {
           "kind": "theorem",
           "name": "obsApart_isApart",
           "visibility": "public",
-          "line": 288
+          "line": 293
         },
         {
           "kind": "theorem",
           "name": "indist_obsApart_iff",
           "visibility": "public",
-          "line": 297
+          "line": 302
         },
         {
           "kind": "theorem",
           "name": "obsSetting_not_c",
           "visibility": "public",
-          "line": 313
+          "line": 318
         },
         {
           "kind": "theorem",
           "name": "obsSetting_not_f",
           "visibility": "public",
-          "line": 320
+          "line": 325
         },
         {
           "kind": "theorem",
           "name": "kernel_prot_independent",
           "visibility": "public",
-          "line": 327
+          "line": 332
         },
         {
           "kind": "theorem",
           "name": "obsApart_repr_iff",
           "visibility": "public",
-          "line": 342
+          "line": 347
         },
         {
           "kind": "theorem",
           "name": "unit_total_not_repr",
           "visibility": "public",
-          "line": 373
+          "line": 378
         },
         {
           "kind": "theorem",
           "name": "d2_not_obs_complement",
           "visibility": "public",
-          "line": 385
+          "line": 390
         },
         {
           "kind": "theorem",
           "name": "triSym_not_obs_complement",
           "visibility": "public",
-          "line": 400
+          "line": 405
         },
         {
           "kind": "theorem",
           "name": "bool_bs_repr",
           "visibility": "public",
-          "line": 421
+          "line": 426
         },
         {
           "kind": "theorem",
           "name": "d_not_witnessed_repr",
           "visibility": "public",
-          "line": 449
+          "line": 454
         },
         {
           "kind": "inductive",
           "name": "Tri",
           "visibility": "public",
-          "line": 466
+          "line": 471
         },
         {
           "kind": "def",
           "name": "wlemZero",
           "visibility": "public",
-          "line": 477
+          "line": 482
         },
         {
           "kind": "theorem",
           "name": "cotrans_schema_iff_wlem",
           "visibility": "public",
-          "line": 542
+          "line": 547
         },
         {
           "kind": "theorem",
           "name": "stability_schema_iff_dne",
           "visibility": "public",
-          "line": 573
+          "line": 578
         },
         {
           "kind": "theorem",
           "name": "located_schema_implies_wlem",
           "visibility": "public",
-          "line": 601
+          "line": 606
         },
         {
           "kind": "def",
           "name": "open_bridge_cotrans",
           "visibility": "public",
-          "line": 630
+          "line": 635
         },
         {
           "kind": "def",
           "name": "open_bridge_located",
           "visibility": "public",
-          "line": 635
+          "line": 640
         },
         {
           "kind": "def",
           "name": "colView",
           "visibility": "public",
-          "line": 643
+          "line": 648
         },
         {
           "kind": "theorem",
           "name": "declared_zero_as_view",
           "visibility": "public",
-          "line": 651
+          "line": 656
         },
         {
           "kind": "theorem",
           "name": "observation_stage_realizes_observer",
           "visibility": "public",
-          "line": 671
+          "line": 676
         },
         {
           "kind": "def",
           "name": "kernelStage",
           "visibility": "public",
-          "line": 680
+          "line": 685
         },
         {
           "kind": "theorem",
           "name": "kernel_stage_no_obstruction",
           "visibility": "public",
-          "line": 689
+          "line": 694
         },
         {
           "kind": "theorem",
           "name": "pair_blocked_is_collapse_collision",
           "visibility": "public",
-          "line": 701
+          "line": 706
         },
         {
           "kind": "theorem",
           "name": "collapse_collision_is_pair_blocked",
           "visibility": "public",
-          "line": 711
+          "line": 716
         },
         {
           "kind": "theorem",
           "name": "pair_blocked_iff_collapse_collision",
           "visibility": "public",
-          "line": 724
+          "line": 729
         }
       ],
       "in_aggregate_closure": false,
@@ -67607,9 +68064,9 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.4.4.0.20, branch 4.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "d3917d2e78d4ddca",
+      "norm_sha16": "ca52105f5cf3bf0d",
       "path": "fm/lean/Aleph/0.4.4.0.20.ContactKernel.lean",
-      "lines": 1048,
+      "lines": 1049,
       "theorem_count": 53,
       "def_count": 21,
       "abbrev_count": 2,
@@ -67627,7 +68084,8 @@
       "uses_mathlib": false,
       "prelude": false,
       "imports": [
-        "Aleph.«0.4.4.0.19.ContactBridge»"
+        "Aleph.«0.4.4.0.19.ContactBridge»",
+        "Aleph.«1.2.0.0.10.PrimitiveContact»"
       ],
       "namespaces": [
         "ContactKernel"
@@ -67645,469 +68103,469 @@
           "kind": "structure",
           "name": "WitnessedDiff",
           "visibility": "public",
-          "line": 129
+          "line": 130
         },
         {
           "kind": "def",
           "name": "kernelApart",
           "visibility": "public",
-          "line": 138
+          "line": 139
         },
         {
           "kind": "theorem",
           "name": "kernelApart_irrefl",
           "visibility": "public",
-          "line": 143
+          "line": 144
         },
         {
           "kind": "theorem",
           "name": "kernel_endpoints_ne",
           "visibility": "public",
-          "line": 149
+          "line": 150
         },
         {
           "kind": "theorem",
           "name": "no_kernel_on_subsingleton",
           "visibility": "public",
-          "line": 156
+          "line": 157
         },
         {
           "kind": "def",
           "name": "boolKernel",
           "visibility": "public",
-          "line": 163
+          "line": 164
         },
         {
           "kind": "def",
           "name": "toSetting",
           "visibility": "public",
-          "line": 176
+          "line": 177
         },
         {
           "kind": "theorem",
           "name": "toSetting_A",
           "visibility": "public",
-          "line": 187
+          "line": 188
         },
         {
           "kind": "def",
           "name": "toNativeKernel",
           "visibility": "public",
-          "line": 194
+          "line": 195
         },
         {
           "kind": "def",
           "name": "ofSetting",
           "visibility": "public",
-          "line": 202
+          "line": 203
         },
         {
           "kind": "theorem",
           "name": "ofSetting_exact",
           "visibility": "public",
-          "line": 215
+          "line": 216
         },
         {
           "kind": "def",
           "name": "open_kernel_grade",
           "visibility": "public",
-          "line": 227
+          "line": 228
         },
         {
           "kind": "theorem",
           "name": "ofSetting_ret_irrelevant",
           "visibility": "public",
-          "line": 233
+          "line": 234
         },
         {
           "kind": "def",
           "name": "ofDiffObs",
           "visibility": "public",
-          "line": 243
+          "line": 244
         },
         {
           "kind": "theorem",
           "name": "pair_choice_load_bearing",
           "visibility": "public",
-          "line": 263
+          "line": 264
         },
         {
           "kind": "theorem",
           "name": "kernel_from_obs_iff_pair",
           "visibility": "public",
-          "line": 284
+          "line": 285
         },
         {
           "kind": "theorem",
           "name": "eq_ofDiffObs_of_fields",
           "visibility": "public",
-          "line": 299
+          "line": 300
         },
         {
           "kind": "theorem",
           "name": "obs_eq_of_fields",
           "visibility": "public",
-          "line": 318
+          "line": 319
         },
         {
           "kind": "abbrev",
           "name": "NonZeroPair",
           "visibility": "public",
-          "line": 328
+          "line": 329
         },
         {
           "kind": "abbrev",
           "name": "SameDataKernel",
           "visibility": "public",
-          "line": 333
+          "line": 334
         },
         {
           "kind": "def",
           "name": "toPair",
           "visibility": "public",
-          "line": 339
+          "line": 340
         },
         {
           "kind": "def",
           "name": "ofPair",
           "visibility": "public",
-          "line": 347
+          "line": 348
         },
         {
           "kind": "theorem",
           "name": "toPair_ofPair",
           "visibility": "public",
-          "line": 351
+          "line": 352
         },
         {
           "kind": "theorem",
           "name": "ofPair_toPair",
           "visibility": "public",
-          "line": 360
+          "line": 361
         },
         {
           "kind": "theorem",
           "name": "ofPair_injective",
           "visibility": "public",
-          "line": 371
+          "line": 372
         },
         {
           "kind": "theorem",
           "name": "transpose_kernel_ne",
           "visibility": "public",
-          "line": 391
+          "line": 392
         },
         {
           "kind": "theorem",
           "name": "kernel_not_unique_of_pair",
           "visibility": "public",
-          "line": 413
+          "line": 414
         },
         {
           "kind": "def",
           "name": "boolEqObs",
           "visibility": "public",
-          "line": 425
+          "line": 426
         },
         {
           "kind": "theorem",
           "name": "boolEqObs_nonzero_ft",
           "visibility": "public",
-          "line": 439
+          "line": 440
         },
         {
           "kind": "theorem",
           "name": "boolEqObs_nonzero_tf",
           "visibility": "public",
-          "line": 443
+          "line": 444
         },
         {
           "kind": "theorem",
           "name": "two_kernels_from_one_observer",
           "visibility": "public",
-          "line": 450
+          "line": 451
         },
         {
           "kind": "theorem",
           "name": "pair_choice_not_unique",
           "visibility": "public",
-          "line": 461
+          "line": 462
         },
         {
           "kind": "def",
           "name": "swapObs",
           "visibility": "public",
-          "line": 473
+          "line": 474
         },
         {
           "kind": "theorem",
           "name": "swapObs_boolEqObs",
           "visibility": "public",
-          "line": 485
+          "line": 486
         },
         {
           "kind": "theorem",
           "name": "no_equivariant_pair_at_fixed_point",
           "visibility": "public",
-          "line": 498
+          "line": 499
         },
         {
           "kind": "theorem",
           "name": "no_equivariant_pair_valued_map",
           "visibility": "public",
-          "line": 520
+          "line": 521
         },
         {
           "kind": "theorem",
           "name": "kernel_no_witness_from_collapse",
           "visibility": "public",
-          "line": 530
+          "line": 531
         },
         {
           "kind": "def",
           "name": "toDiffObs",
           "visibility": "public",
-          "line": 541
+          "line": 542
         },
         {
           "kind": "theorem",
           "name": "toDiffObs_fields",
           "visibility": "public",
-          "line": 555
+          "line": 556
         },
         {
           "kind": "theorem",
           "name": "toDiffObs_apart",
           "visibility": "public",
-          "line": 566
+          "line": 567
         },
         {
           "kind": "theorem",
           "name": "kernel_not_observer",
           "visibility": "public",
-          "line": 581
+          "line": 582
         },
         {
           "kind": "theorem",
           "name": "kernel_zero_not_trans",
           "visibility": "public",
-          "line": 601
+          "line": 602
         },
         {
           "kind": "theorem",
           "name": "kernel_not_bs",
           "visibility": "public",
-          "line": 612
+          "line": 613
         },
         {
           "kind": "theorem",
           "name": "kernel_not_bc",
           "visibility": "public",
-          "line": 626
+          "line": 627
         },
         {
           "kind": "theorem",
           "name": "kernel_located_of_decidable",
           "visibility": "public",
-          "line": 641
+          "line": 642
         },
         {
           "kind": "def",
           "name": "open_kernel_bl",
           "visibility": "public",
-          "line": 650
+          "line": 651
         },
         {
           "kind": "theorem",
           "name": "kernel_not_c",
           "visibility": "public",
-          "line": 655
+          "line": 656
         },
         {
           "kind": "theorem",
           "name": "kernel_not_f",
           "visibility": "public",
-          "line": 661
+          "line": 662
         },
         {
           "kind": "theorem",
           "name": "kernel_to_w",
           "visibility": "public",
-          "line": 666
+          "line": 667
         },
         {
           "kind": "theorem",
           "name": "kernel_to_d",
           "visibility": "public",
-          "line": 671
+          "line": 672
         },
         {
           "kind": "theorem",
           "name": "kernel_to_e_empty",
           "visibility": "public",
-          "line": 677
+          "line": 678
         },
         {
           "kind": "theorem",
           "name": "kernel_not_e_merged",
           "visibility": "public",
-          "line": 684
+          "line": 685
         },
         {
           "kind": "theorem",
           "name": "no_kernel_over_allzero",
           "visibility": "public",
-          "line": 698
+          "line": 699
         },
         {
           "kind": "def",
           "name": "unitValKernel",
           "visibility": "public",
-          "line": 710
+          "line": 711
         },
         {
           "kind": "def",
           "name": "twoValKernel",
           "visibility": "public",
-          "line": 720
+          "line": 721
         },
         {
           "kind": "theorem",
           "name": "value_presentation_fork",
           "visibility": "public",
-          "line": 732
+          "line": 733
         },
         {
           "kind": "structure",
           "name": "VHom",
           "visibility": "public",
-          "line": 747
+          "line": 748
         },
         {
           "kind": "theorem",
           "name": "vhom_not_unique",
           "visibility": "public",
-          "line": 760
+          "line": 761
         },
         {
           "kind": "def",
           "name": "DeltaOnto",
           "visibility": "public",
-          "line": 778
+          "line": 779
         },
         {
           "kind": "theorem",
           "name": "vhom_unique_of_onto",
           "visibility": "public",
-          "line": 786
+          "line": 787
         },
         {
           "kind": "theorem",
           "name": "boolKernel_apart_iff",
           "visibility": "public",
-          "line": 810
+          "line": 811
         },
         {
           "kind": "def",
           "name": "apartObj",
           "visibility": "public",
-          "line": 817
+          "line": 818
         },
         {
           "kind": "theorem",
           "name": "apartObj_irrefl",
           "visibility": "public",
-          "line": 821
+          "line": 822
         },
         {
           "kind": "theorem",
           "name": "apartObj_sym_of_observer",
           "visibility": "public",
-          "line": 829
+          "line": 830
         },
         {
           "kind": "theorem",
           "name": "kernel_gateway_unique",
           "visibility": "public",
-          "line": 838
+          "line": 839
         },
         {
           "kind": "theorem",
           "name": "kernel_gateway_injective",
           "visibility": "public",
-          "line": 847
+          "line": 848
         },
         {
           "kind": "def",
           "name": "boolKernelSwap",
           "visibility": "public",
-          "line": 854
+          "line": 855
         },
         {
           "kind": "theorem",
           "name": "kernel_gateways_not_identical",
           "visibility": "public",
-          "line": 866
+          "line": 867
         },
         {
           "kind": "def",
           "name": "freeKernel",
           "visibility": "public",
-          "line": 871
+          "line": 872
         },
         {
           "kind": "theorem",
           "name": "kernel_no_terminal",
           "visibility": "public",
-          "line": 883
+          "line": 884
         },
         {
           "kind": "theorem",
           "name": "kernel_no_terminal_collector",
           "visibility": "public",
-          "line": 913
+          "line": 914
         },
         {
           "kind": "def",
           "name": "passageObj",
           "visibility": "public",
-          "line": 927
+          "line": 928
         },
         {
           "kind": "theorem",
           "name": "passage_gateway_unique",
           "visibility": "public",
-          "line": 934
+          "line": 935
         },
         {
           "kind": "theorem",
           "name": "kernel_licenses_entry",
           "visibility": "public",
-          "line": 944
+          "line": 945
         },
         {
           "kind": "theorem",
           "name": "entry_pre_observation",
           "visibility": "public",
-          "line": 959
+          "line": 960
         },
         {
           "kind": "theorem",
           "name": "kernel_two_point_presentation",
           "visibility": "public",
-          "line": 972
+          "line": 973
         },
         {
           "kind": "def",
           "name": "contactCells",
           "visibility": "public",
-          "line": 983
+          "line": 984
         },
         {
           "kind": "theorem",
           "name": "contactCells_length",
           "visibility": "public",
-          "line": 1046
+          "line": 1047
         }
       ],
       "in_aggregate_closure": false,
@@ -68125,9 +68583,9 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.4.4.0.22, branch 4.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "e6d5e3446f8509fb",
+      "norm_sha16": "8c05c41710465b5b",
       "path": "fm/lean/Aleph/0.4.4.0.22.ControllerCategory.lean",
-      "lines": 795,
+      "lines": 797,
       "theorem_count": 63,
       "def_count": 35,
       "abbrev_count": 0,
@@ -68144,7 +68602,9 @@
       "uses_classical": false,
       "uses_mathlib": false,
       "prelude": false,
-      "imports": [],
+      "imports": [
+        "Aleph.«0.3.3.0.0.Passage»"
+      ],
       "namespaces": [
         "ControllerCategory"
       ],
@@ -68161,613 +68621,613 @@
           "kind": "structure",
           "name": "KindDesc",
           "visibility": "public",
-          "line": 105
+          "line": 107
         },
         {
           "kind": "def",
           "name": "enabled",
           "visibility": "public",
-          "line": 119
+          "line": 121
         },
         {
           "kind": "def",
           "name": "interpK",
           "visibility": "public",
-          "line": 138
+          "line": 140
         },
         {
           "kind": "def",
           "name": "replayK",
           "visibility": "public",
-          "line": 141
+          "line": 143
         },
         {
           "kind": "def",
           "name": "bools",
           "visibility": "public",
-          "line": 144
+          "line": 146
         },
         {
           "kind": "def",
           "name": "allKinds",
           "visibility": "public",
-          "line": 147
+          "line": 149
         },
         {
           "kind": "theorem",
           "name": "allKinds_length",
           "visibility": "public",
-          "line": 154
+          "line": 156
         },
         {
           "kind": "theorem",
           "name": "mem_bools",
           "visibility": "public",
-          "line": 156
+          "line": 158
         },
         {
           "kind": "theorem",
           "name": "allKinds_complete",
           "visibility": "public",
-          "line": 160
+          "line": 162
         },
         {
           "kind": "def",
           "name": "fullK",
           "visibility": "public",
-          "line": 174
+          "line": 176
         },
         {
           "kind": "theorem",
           "name": "interpK_full",
           "visibility": "public",
-          "line": 178
+          "line": 180
         },
         {
           "kind": "def",
           "name": "ResponseLiveB",
           "visibility": "public",
-          "line": 186
+          "line": 188
         },
         {
           "kind": "def",
           "name": "ResponseLive",
           "visibility": "public",
-          "line": 189
+          "line": 191
         },
         {
           "kind": "theorem",
           "name": "live_census",
           "visibility": "public",
-          "line": 193
+          "line": 195
         },
         {
           "kind": "theorem",
           "name": "fullK_live",
           "visibility": "public",
-          "line": 196
+          "line": 198
         },
         {
           "kind": "def",
           "name": "OBST5",
           "visibility": "public",
-          "line": 199
+          "line": 201
         },
         {
           "kind": "theorem",
           "name": "obst5_certified",
           "visibility": "public",
-          "line": 204
+          "line": 206
         },
         {
           "kind": "theorem",
           "name": "tworule_executable_of_live",
           "visibility": "public",
-          "line": 211
+          "line": 213
         },
         {
           "kind": "def",
           "name": "noAddK",
           "visibility": "public",
-          "line": 223
+          "line": 225
         },
         {
           "kind": "def",
           "name": "noBudgetK",
           "visibility": "public",
-          "line": 224
+          "line": 226
         },
         {
           "kind": "def",
           "name": "noRefineK",
           "visibility": "public",
-          "line": 225
+          "line": 227
         },
         {
           "kind": "def",
           "name": "OBST0",
           "visibility": "public",
-          "line": 228
+          "line": 230
         },
         {
           "kind": "def",
           "name": "LOBST",
           "visibility": "public",
-          "line": 233
+          "line": 235
         },
         {
           "kind": "theorem",
           "name": "obst0_certified",
           "visibility": "public",
-          "line": 239
+          "line": 241
         },
         {
           "kind": "theorem",
           "name": "lobst_certified",
           "visibility": "public",
-          "line": 240
+          "line": 242
         },
         {
           "kind": "theorem",
           "name": "battery_obst5_nonempty",
           "visibility": "public",
-          "line": 244
+          "line": 246
         },
         {
           "kind": "theorem",
           "name": "battery_obst0_nonempty",
           "visibility": "public",
-          "line": 245
+          "line": 247
         },
         {
           "kind": "theorem",
           "name": "battery_lobst_nonempty",
           "visibility": "public",
-          "line": 246
+          "line": 248
         },
         {
           "kind": "theorem",
           "name": "dead_without_addcol",
           "visibility": "public",
-          "line": 251
+          "line": 253
         },
         {
           "kind": "theorem",
           "name": "full_resolves_obst5",
           "visibility": "public",
-          "line": 257
+          "line": 259
         },
         {
           "kind": "theorem",
           "name": "dead_without_budget",
           "visibility": "public",
-          "line": 264
+          "line": 266
         },
         {
           "kind": "theorem",
           "name": "full_resolves_obst0",
           "visibility": "public",
-          "line": 268
+          "line": 270
         },
         {
           "kind": "theorem",
           "name": "dead_without_refine",
           "visibility": "public",
-          "line": 276
+          "line": 278
         },
         {
           "kind": "theorem",
           "name": "full_resolves_lobst",
           "visibility": "public",
-          "line": 280
+          "line": 282
         },
         {
           "kind": "def",
           "name": "noRefK",
           "visibility": "public",
-          "line": 290
+          "line": 292
         },
         {
           "kind": "theorem",
           "name": "noRefK_live",
           "visibility": "public",
-          "line": 292
+          "line": 294
         },
         {
           "kind": "theorem",
           "name": "noRefK_ne_fullK",
           "visibility": "public",
-          "line": 293
+          "line": 295
         },
         {
           "kind": "def",
           "name": "isRefuse",
           "visibility": "public",
-          "line": 295
+          "line": 297
         },
         {
           "kind": "theorem",
           "name": "nonrefuse_agree",
           "visibility": "public",
-          "line": 301
+          "line": 303
         },
         {
           "kind": "theorem",
           "name": "refuse_distinguishes",
           "visibility": "public",
-          "line": 307
+          "line": 309
         },
         {
           "kind": "structure",
           "name": "Ctrl",
           "visibility": "public",
-          "line": 314
+          "line": 316
         },
         {
           "kind": "structure",
           "name": "Sim",
           "visibility": "public",
-          "line": 319
+          "line": 321
         },
         {
           "kind": "theorem",
           "name": "sim_ext",
           "visibility": "public",
-          "line": 325
+          "line": 327
         },
         {
           "kind": "def",
           "name": "idSim",
           "visibility": "public",
-          "line": 335
+          "line": 337
         },
         {
           "kind": "def",
           "name": "compSim",
           "visibility": "public",
-          "line": 337
+          "line": 339
         },
         {
           "kind": "theorem",
           "name": "comp_id",
           "visibility": "public",
-          "line": 341
+          "line": 343
         },
         {
           "kind": "theorem",
           "name": "id_comp",
           "visibility": "public",
-          "line": 344
+          "line": 346
         },
         {
           "kind": "theorem",
           "name": "comp_assoc",
           "visibility": "public",
-          "line": 347
+          "line": 349
         },
         {
           "kind": "def",
           "name": "fullCtrl",
           "visibility": "public",
-          "line": 353
+          "line": 355
         },
         {
           "kind": "def",
           "name": "noRefCtrl",
           "visibility": "public",
-          "line": 354
+          "line": 356
         },
         {
           "kind": "def",
           "name": "setRef",
           "visibility": "public",
-          "line": 357
+          "line": 359
         },
         {
           "kind": "def",
           "name": "eraseRef",
           "visibility": "public",
-          "line": 360
+          "line": 362
         },
         {
           "kind": "theorem",
           "name": "setRef_occ",
           "visibility": "public",
-          "line": 362
+          "line": 364
         },
         {
           "kind": "theorem",
           "name": "setRef_wit",
           "visibility": "public",
-          "line": 364
+          "line": 366
         },
         {
           "kind": "theorem",
           "name": "setRef_prot",
           "visibility": "public",
-          "line": 366
+          "line": 368
         },
         {
           "kind": "theorem",
           "name": "setRef_obs",
           "visibility": "public",
-          "line": 368
+          "line": 370
         },
         {
           "kind": "theorem",
           "name": "setRef_budget",
           "visibility": "public",
-          "line": 370
+          "line": 372
         },
         {
           "kind": "theorem",
           "name": "setRef_licensed",
           "visibility": "public",
-          "line": 372
+          "line": 374
         },
         {
           "kind": "theorem",
           "name": "setRef_refusals",
           "visibility": "public",
-          "line": 374
+          "line": 376
         },
         {
           "kind": "theorem",
           "name": "setRef_halted",
           "visibility": "public",
-          "line": 376
+          "line": 378
         },
         {
           "kind": "theorem",
           "name": "wfPair_setRef",
           "visibility": "public",
-          "line": 379
+          "line": 381
         },
         {
           "kind": "theorem",
           "name": "obstP_setRef",
           "visibility": "public",
-          "line": 381
+          "line": 383
         },
         {
           "kind": "theorem",
           "name": "refineOk_setRef",
           "visibility": "public",
-          "line": 383
+          "line": 385
         },
         {
           "kind": "theorem",
           "name": "colOk_setRef",
           "visibility": "public",
-          "line": 386
+          "line": 388
         },
         {
           "kind": "theorem",
           "name": "setRef_step_comm",
           "visibility": "public",
-          "line": 392
+          "line": 394
         },
         {
           "kind": "def",
           "name": "eraseSim",
           "visibility": "public",
-          "line": 486
+          "line": 488
         },
         {
           "kind": "theorem",
           "name": "erase_sim",
           "visibility": "public",
-          "line": 510
+          "line": 512
         },
         {
           "kind": "theorem",
           "name": "eraseRef_not_id",
           "visibility": "public",
-          "line": 514
+          "line": 516
         },
         {
           "kind": "def",
           "name": "HALTED0",
           "visibility": "public",
-          "line": 520
+          "line": 522
         },
         {
           "kind": "def",
           "name": "HALTED1",
           "visibility": "public",
-          "line": 521
+          "line": 523
         },
         {
           "kind": "theorem",
           "name": "halted0_ne_halted1",
           "visibility": "public",
-          "line": 523
+          "line": 525
         },
         {
           "kind": "def",
           "name": "constSim",
           "visibility": "public",
-          "line": 528
+          "line": 530
         },
         {
           "kind": "theorem",
           "name": "const_sims_distinct",
           "visibility": "public",
-          "line": 539
+          "line": 541
         },
         {
           "kind": "theorem",
           "name": "two_endo_sims",
           "visibility": "public",
-          "line": 548
+          "line": 550
         },
         {
           "kind": "theorem",
           "name": "every_pair_connected",
           "visibility": "public",
-          "line": 557
+          "line": 559
         },
         {
           "kind": "theorem",
           "name": "sims_never_unique",
           "visibility": "public",
-          "line": 561
+          "line": 563
         },
         {
           "kind": "def",
           "name": "InitialCtrl",
           "visibility": "public",
-          "line": 567
+          "line": 569
         },
         {
           "kind": "theorem",
           "name": "no_initial_ctrl",
           "visibility": "public",
-          "line": 572
+          "line": 574
         },
         {
           "kind": "theorem",
           "name": "no_initial_live_ctrl",
           "visibility": "public",
-          "line": 583
+          "line": 585
         },
         {
           "kind": "structure",
           "name": "StrictSim",
           "visibility": "public",
-          "line": 604
+          "line": 606
         },
         {
           "kind": "theorem",
           "name": "const_not_strict",
           "visibility": "public",
-          "line": 609
+          "line": 611
         },
         {
           "kind": "def",
           "name": "idStrict",
           "visibility": "public",
-          "line": 619
+          "line": 621
         },
         {
           "kind": "def",
           "name": "eraseStrict",
           "visibility": "public",
-          "line": 622
+          "line": 624
         },
         {
           "kind": "def",
           "name": "hasDup",
           "visibility": "public",
-          "line": 628
+          "line": 630
         },
         {
           "kind": "theorem",
           "name": "hasDup_append_fresh",
           "visibility": "public",
-          "line": 632
+          "line": 634
         },
         {
           "kind": "theorem",
           "name": "hasDup_step",
           "visibility": "public",
-          "line": 655
+          "line": 657
         },
         {
           "kind": "def",
           "name": "twistRef",
           "visibility": "public",
-          "line": 665
+          "line": 667
         },
         {
           "kind": "def",
           "name": "twistF",
           "visibility": "public",
-          "line": 668
+          "line": 670
         },
         {
           "kind": "theorem",
           "name": "twistRef_step",
           "visibility": "public",
-          "line": 670
+          "line": 672
         },
         {
           "kind": "theorem",
           "name": "twist_step_comm",
           "visibility": "public",
-          "line": 674
+          "line": 676
         },
         {
           "kind": "def",
           "name": "twistSim",
           "visibility": "public",
-          "line": 682
+          "line": 684
         },
         {
           "kind": "def",
           "name": "twistStrict",
           "visibility": "public",
-          "line": 703
+          "line": 705
         },
         {
           "kind": "def",
           "name": "DUPSTATE",
           "visibility": "public",
-          "line": 708
+          "line": 710
         },
         {
           "kind": "theorem",
           "name": "twist_ne_erase_at_dup",
           "visibility": "public",
-          "line": 713
+          "line": 715
         },
         {
           "kind": "theorem",
           "name": "strict_not_unique",
           "visibility": "public",
-          "line": 719
+          "line": 721
         },
         {
           "kind": "theorem",
           "name": "replay_hasDup",
           "visibility": "public",
-          "line": 729
+          "line": 731
         },
         {
           "kind": "theorem",
           "name": "reachable_no_dup",
           "visibility": "public",
-          "line": 738
+          "line": 740
         },
         {
           "kind": "theorem",
           "name": "twist_eq_erase_of_no_dup",
           "visibility": "public",
-          "line": 742
+          "line": 744
         },
         {
           "kind": "theorem",
           "name": "twist_erase_agree_reachable",
           "visibility": "public",
-          "line": 751
+          "line": 753
         },
         {
           "kind": "theorem",
           "name": "sim_pinned",
           "visibility": "public",
-          "line": 758
+          "line": 760
         },
         {
           "kind": "theorem",
           "name": "genesis_sims_agree_on_reachable",
           "visibility": "public",
-          "line": 782
+          "line": 784
         },
         {
           "kind": "theorem",
           "name": "strict_agree_on_reachable",
           "visibility": "public",
-          "line": 789
+          "line": 791
         }
       ],
       "in_aggregate_closure": false,
@@ -73924,16 +74384,16 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.4.4.0.59, branch 4.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "b048b73224235384",
+      "norm_sha16": "34a565a1124a2962",
       "path": "fm/lean/Aleph/0.4.4.0.59.GraphHomology.lean",
-      "lines": 232,
-      "theorem_count": 9,
-      "def_count": 20,
+      "lines": 768,
+      "theorem_count": 45,
+      "def_count": 25,
       "abbrev_count": 1,
       "opaque_count": 0,
       "structure_count": 1,
       "class_count": 0,
-      "inductive_count": 1,
+      "inductive_count": 2,
       "instance_count": 1,
       "example_count": 0,
       "custom_axiom_count": 0,
@@ -74156,6 +74616,258 @@
           "name": "componentTotals",
           "visibility": "public",
           "line": 227
+        },
+        {
+          "kind": "def",
+          "name": "ValidEndpoints",
+          "visibility": "public",
+          "line": 233
+        },
+        {
+          "kind": "theorem",
+          "name": "int_toNat_lt",
+          "visibility": "private",
+          "line": 238
+        },
+        {
+          "kind": "def",
+          "name": "toGraph",
+          "visibility": "public",
+          "line": 245
+        },
+        {
+          "kind": "theorem",
+          "name": "adjacent_symm",
+          "visibility": "public",
+          "line": 253
+        },
+        {
+          "kind": "theorem",
+          "name": "nat_beq_iff",
+          "visibility": "private",
+          "line": 260
+        },
+        {
+          "kind": "theorem",
+          "name": "int_beq_nat_iff",
+          "visibility": "private",
+          "line": 263
+        },
+        {
+          "kind": "theorem",
+          "name": "adjacent_iff_edge",
+          "visibility": "public",
+          "line": 276
+        },
+        {
+          "kind": "theorem",
+          "name": "mem_reach_lt",
+          "visibility": "public",
+          "line": 313
+        },
+        {
+          "kind": "theorem",
+          "name": "mem_reach_self",
+          "visibility": "public",
+          "line": 323
+        },
+        {
+          "kind": "theorem",
+          "name": "mem_reach_step",
+          "visibility": "public",
+          "line": 332
+        },
+        {
+          "kind": "theorem",
+          "name": "mem_reach_mono",
+          "visibility": "public",
+          "line": 340
+        },
+        {
+          "kind": "theorem",
+          "name": "mem_reach_mono_le",
+          "visibility": "public",
+          "line": 348
+        },
+        {
+          "kind": "theorem",
+          "name": "mem_reach_sound",
+          "visibility": "public",
+          "line": 356
+        },
+        {
+          "kind": "inductive",
+          "name": "AdjWalk",
+          "visibility": "private",
+          "line": 388
+        },
+        {
+          "kind": "theorem",
+          "name": "adjWalk_source_lt",
+          "visibility": "private",
+          "line": 394
+        },
+        {
+          "kind": "theorem",
+          "name": "adjWalk_target_lt",
+          "visibility": "private",
+          "line": 400
+        },
+        {
+          "kind": "theorem",
+          "name": "adjWalk_mem_lt",
+          "visibility": "private",
+          "line": 406
+        },
+        {
+          "kind": "theorem",
+          "name": "adjWalk_nonempty",
+          "visibility": "private",
+          "line": 420
+        },
+        {
+          "kind": "theorem",
+          "name": "adjWalk_append",
+          "visibility": "private",
+          "line": 426
+        },
+        {
+          "kind": "theorem",
+          "name": "adjWalk_symm",
+          "visibility": "private",
+          "line": 435
+        },
+        {
+          "kind": "theorem",
+          "name": "adjWalk_of_connected",
+          "visibility": "private",
+          "line": 446
+        },
+        {
+          "kind": "def",
+          "name": "memNat",
+          "visibility": "private",
+          "line": 467
+        },
+        {
+          "kind": "theorem",
+          "name": "memNat_iff",
+          "visibility": "private",
+          "line": 471
+        },
+        {
+          "kind": "def",
+          "name": "allDistinctNat",
+          "visibility": "private",
+          "line": 489
+        },
+        {
+          "kind": "theorem",
+          "name": "allDistinctNat_append_left",
+          "visibility": "private",
+          "line": 493
+        },
+        {
+          "kind": "theorem",
+          "name": "allDistinctNat_append_singleton",
+          "visibility": "private",
+          "line": 509
+        },
+        {
+          "kind": "theorem",
+          "name": "adjWalk_prefix_of_mem",
+          "visibility": "private",
+          "line": 540
+        },
+        {
+          "kind": "theorem",
+          "name": "adjWalk_to_allDistinct",
+          "visibility": "private",
+          "line": 557
+        },
+        {
+          "kind": "def",
+          "name": "eraseNat",
+          "visibility": "private",
+          "line": 570
+        },
+        {
+          "kind": "theorem",
+          "name": "mem_eraseNat_of_ne",
+          "visibility": "private",
+          "line": 574
+        },
+        {
+          "kind": "theorem",
+          "name": "length_eraseNat_lt",
+          "visibility": "private",
+          "line": 591
+        },
+        {
+          "kind": "theorem",
+          "name": "allDistinctNat_length_le_of_subset",
+          "visibility": "private",
+          "line": 609
+        },
+        {
+          "kind": "theorem",
+          "name": "adjWalk_mem_reach",
+          "visibility": "private",
+          "line": 631
+        },
+        {
+          "kind": "theorem",
+          "name": "mem_reach_complete",
+          "visibility": "public",
+          "line": 644
+        },
+        {
+          "kind": "theorem",
+          "name": "mem_reach_n_iff_connected",
+          "visibility": "public",
+          "line": 659
+        },
+        {
+          "kind": "theorem",
+          "name": "foldl_min_le_init",
+          "visibility": "private",
+          "line": 664
+        },
+        {
+          "kind": "theorem",
+          "name": "foldl_min_le_mem",
+          "visibility": "private",
+          "line": 671
+        },
+        {
+          "kind": "theorem",
+          "name": "foldl_min_mem_or_eq",
+          "visibility": "private",
+          "line": 681
+        },
+        {
+          "kind": "theorem",
+          "name": "root_mem_reach",
+          "visibility": "public",
+          "line": 696
+        },
+        {
+          "kind": "theorem",
+          "name": "root_le_of_mem_reach",
+          "visibility": "public",
+          "line": 704
+        },
+        {
+          "kind": "theorem",
+          "name": "root_eq_iff_connected",
+          "visibility": "public",
+          "line": 710
+        },
+        {
+          "kind": "theorem",
+          "name": "root_eq_iff_component_eq",
+          "visibility": "public",
+          "line": 761
         }
       ],
       "in_aggregate_closure": true,
@@ -74307,9 +75019,9 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.4.4.0.60, branch 4.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "8afe8f63b76734d3",
+      "norm_sha16": "f86412435799d5da",
       "path": "fm/lean/Aleph/0.4.4.0.60.HigherStructure.lean",
-      "lines": 836,
+      "lines": 838,
       "theorem_count": 39,
       "def_count": 32,
       "abbrev_count": 0,
@@ -74326,7 +75038,9 @@
       "uses_classical": false,
       "uses_mathlib": false,
       "prelude": false,
-      "imports": [],
+      "imports": [
+        "Aleph.«0.3.3.0.0.Passage»"
+      ],
       "namespaces": [
         "HigherStructure"
       ],
@@ -74343,439 +75057,439 @@
           "kind": "def",
           "name": "growBlock",
           "visibility": "public",
-          "line": 93
+          "line": 95
         },
         {
           "kind": "def",
           "name": "growHist",
           "visibility": "public",
-          "line": 101
+          "line": 103
         },
         {
           "kind": "def",
           "name": "graphAt",
           "visibility": "public",
-          "line": 106
+          "line": 108
         },
         {
           "kind": "def",
           "name": "pathState",
           "visibility": "public",
-          "line": 112
+          "line": 114
         },
         {
           "kind": "theorem",
           "name": "grow_fresh",
           "visibility": "public",
-          "line": 122
+          "line": 124
         },
         {
           "kind": "theorem",
           "name": "grow_wit_not_mem",
           "visibility": "public",
-          "line": 126
+          "line": 128
         },
         {
           "kind": "theorem",
           "name": "grow_col_not_mem",
           "visibility": "public",
-          "line": 135
+          "line": 137
         },
         {
           "kind": "theorem",
           "name": "grow_cols_blind",
           "visibility": "public",
-          "line": 147
+          "line": 149
         },
         {
           "kind": "theorem",
           "name": "grow_col_separates",
           "visibility": "public",
-          "line": 165
+          "line": 167
         },
         {
           "kind": "theorem",
           "name": "grow_pair_separated",
           "visibility": "public",
-          "line": 177
+          "line": 179
         },
         {
           "kind": "theorem",
           "name": "grow_zero",
           "visibility": "public",
-          "line": 189
+          "line": 191
         },
         {
           "kind": "theorem",
           "name": "pstep_admit",
           "visibility": "public",
-          "line": 208
+          "line": 210
         },
         {
           "kind": "theorem",
           "name": "pstep_assert",
           "visibility": "public",
-          "line": 215
+          "line": 217
         },
         {
           "kind": "theorem",
           "name": "pstep_wit",
           "visibility": "public",
-          "line": 224
+          "line": 226
         },
         {
           "kind": "theorem",
           "name": "pstep_prot",
           "visibility": "public",
-          "line": 232
+          "line": 234
         },
         {
           "kind": "theorem",
           "name": "pstep_budget",
           "visibility": "public",
-          "line": 240
+          "line": 242
         },
         {
           "kind": "theorem",
           "name": "pstep_addCol",
           "visibility": "public",
-          "line": 245
+          "line": 247
         },
         {
           "kind": "theorem",
           "name": "colOk_some",
           "visibility": "public",
-          "line": 257
+          "line": 259
         },
         {
           "kind": "def",
           "name": "g1",
           "visibility": "public",
-          "line": 269
+          "line": 271
         },
         {
           "kind": "def",
           "name": "gA",
           "visibility": "public",
-          "line": 278
+          "line": 280
         },
         {
           "kind": "def",
           "name": "g2",
           "visibility": "public",
-          "line": 284
+          "line": 286
         },
         {
           "kind": "def",
           "name": "preCol",
           "visibility": "public",
-          "line": 292
+          "line": 294
         },
         {
           "kind": "theorem",
           "name": "grow_len",
           "visibility": "public",
-          "line": 303
+          "line": 305
         },
         {
           "kind": "def",
           "name": "g3",
           "visibility": "public",
-          "line": 308
+          "line": 310
         },
         {
           "kind": "theorem",
           "name": "assert_guard",
           "visibility": "public",
-          "line": 319
+          "line": 321
         },
         {
           "kind": "theorem",
           "name": "wit_guard",
           "visibility": "public",
-          "line": 334
+          "line": 336
         },
         {
           "kind": "theorem",
           "name": "prot_guard",
           "visibility": "public",
-          "line": 354
+          "line": 356
         },
         {
           "kind": "theorem",
           "name": "reach_preCol",
           "visibility": "public",
-          "line": 371
+          "line": 373
         },
         {
           "kind": "theorem",
           "name": "round_obstruction",
           "visibility": "public",
-          "line": 402
+          "line": 404
         },
         {
           "kind": "theorem",
           "name": "round_two_rule",
           "visibility": "public",
-          "line": 416
+          "line": 418
         },
         {
           "kind": "theorem",
           "name": "round_resolution",
           "visibility": "public",
-          "line": 427
+          "line": 429
         },
         {
           "kind": "theorem",
           "name": "round_creation_record",
           "visibility": "public",
-          "line": 490
+          "line": 492
         },
         {
           "kind": "theorem",
           "name": "graphAt_spec",
           "visibility": "public",
-          "line": 497
+          "line": 499
         },
         {
           "kind": "theorem",
           "name": "graph_growth",
           "visibility": "public",
-          "line": 516
+          "line": 518
         },
         {
           "kind": "theorem",
           "name": "graphAt_quiescent",
           "visibility": "public",
-          "line": 531
+          "line": 533
         },
         {
           "kind": "theorem",
           "name": "path_connectivity_residue",
           "visibility": "public",
-          "line": 557
+          "line": 559
         },
         {
           "kind": "structure",
           "name": "Complex",
           "visibility": "public",
-          "line": 576
+          "line": 578
         },
         {
           "kind": "def",
           "name": "emptyComplex",
           "visibility": "public",
-          "line": 583
+          "line": 585
         },
         {
           "kind": "def",
           "name": "shell1",
           "visibility": "public",
-          "line": 586
+          "line": 588
         },
         {
           "kind": "def",
           "name": "edgeIn",
           "visibility": "public",
-          "line": 590
+          "line": 592
         },
         {
           "kind": "def",
           "name": "shell2",
           "visibility": "public",
-          "line": 595
+          "line": 597
         },
         {
           "kind": "def",
           "name": "triIn",
           "visibility": "public",
-          "line": 599
+          "line": 601
         },
         {
           "kind": "def",
           "name": "shell3",
           "visibility": "public",
-          "line": 604
+          "line": 606
         },
         {
           "kind": "inductive",
           "name": "CEvent",
           "visibility": "public",
-          "line": 608
+          "line": 610
         },
         {
           "kind": "def",
           "name": "cstep",
           "visibility": "public",
-          "line": 618
+          "line": 620
         },
         {
           "kind": "def",
           "name": "creplay",
           "visibility": "public",
-          "line": 630
+          "line": 632
         },
         {
           "kind": "theorem",
           "name": "ladder_dim2",
           "visibility": "public",
-          "line": 637
+          "line": 639
         },
         {
           "kind": "theorem",
           "name": "ladder_dim3",
           "visibility": "public",
-          "line": 656
+          "line": 658
         },
         {
           "kind": "theorem",
           "name": "shell_guard_load_bearing",
           "visibility": "public",
-          "line": 675
+          "line": 677
         },
         {
           "kind": "def",
           "name": "k4PassageHist",
           "visibility": "public",
-          "line": 685
+          "line": 687
         },
         {
           "kind": "theorem",
           "name": "k4_skeleton_from_passage",
           "visibility": "public",
-          "line": 693
+          "line": 695
         },
         {
           "kind": "def",
           "name": "k4Events",
           "visibility": "public",
-          "line": 705
+          "line": 707
         },
         {
           "kind": "def",
           "name": "k4",
           "visibility": "public",
-          "line": 712
+          "line": 714
         },
         {
           "kind": "def",
           "name": "k4Boundary",
           "visibility": "public",
-          "line": 714
+          "line": 716
         },
         {
           "kind": "theorem",
           "name": "k4_builds",
           "visibility": "public",
-          "line": 720
+          "line": 722
         },
         {
           "kind": "theorem",
           "name": "k4_skeleton_agrees",
           "visibility": "public",
-          "line": 729
+          "line": 731
         },
         {
           "kind": "theorem",
           "name": "filling_not_forced",
           "visibility": "public",
-          "line": 735
+          "line": 737
         },
         {
           "kind": "def",
           "name": "altNum",
           "visibility": "public",
-          "line": 743
+          "line": 745
         },
         {
           "kind": "theorem",
           "name": "altNum_stages",
           "visibility": "public",
-          "line": 751
+          "line": 753
         },
         {
           "kind": "def",
           "name": "subsetsOf",
           "visibility": "public",
-          "line": 758
+          "line": 760
         },
         {
           "kind": "def",
           "name": "cutCensus",
           "visibility": "public",
-          "line": 766
+          "line": 768
         },
         {
           "kind": "theorem",
           "name": "cut_census_growth",
           "visibility": "public",
-          "line": 773
+          "line": 775
         },
         {
           "kind": "def",
           "name": "bd1",
           "visibility": "public",
-          "line": 786
+          "line": 788
         },
         {
           "kind": "def",
           "name": "bd2",
           "visibility": "public",
-          "line": 789
+          "line": 791
         },
         {
           "kind": "def",
           "name": "bd2'",
           "visibility": "public",
-          "line": 793
+          "line": 795
         },
         {
           "kind": "def",
           "name": "bd3",
           "visibility": "public",
-          "line": 796
+          "line": 798
         },
         {
           "kind": "def",
           "name": "push1",
           "visibility": "public",
-          "line": 801
+          "line": 803
         },
         {
           "kind": "def",
           "name": "push2",
           "visibility": "public",
-          "line": 804
+          "line": 806
         },
         {
           "kind": "def",
           "name": "coeffV",
           "visibility": "public",
-          "line": 808
+          "line": 810
         },
         {
           "kind": "def",
           "name": "coeffE",
           "visibility": "public",
-          "line": 811
+          "line": 813
         },
         {
           "kind": "theorem",
           "name": "d2_zero_triangles",
           "visibility": "public",
-          "line": 817
+          "line": 819
         },
         {
           "kind": "theorem",
           "name": "d2_zero_tet",
           "visibility": "public",
-          "line": 822
+          "line": 824
         },
         {
           "kind": "theorem",
           "name": "boundary_not_forced",
           "visibility": "public",
-          "line": 829
+          "line": 831
         }
       ],
       "in_aggregate_closure": false,
@@ -75610,9 +76324,9 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.4.4.0.65, branch 4.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "fe95f2c17e38d1e4",
+      "norm_sha16": "b8bee3ad0961880c",
       "path": "fm/lean/Aleph/0.4.4.0.65.Initiality.lean",
-      "lines": 194,
+      "lines": 195,
       "theorem_count": 11,
       "def_count": 11,
       "abbrev_count": 0,
@@ -75630,7 +76344,8 @@
       "uses_mathlib": false,
       "prelude": false,
       "imports": [
-        "Aleph.«0.4.4.0.18.Constitution»"
+        "Aleph.«0.4.4.0.18.Constitution»",
+        "Aleph.«1.2.0.0.6.NoOutside»"
       ],
       "namespaces": [
         "Initiality"
@@ -75648,133 +76363,133 @@
           "kind": "def",
           "name": "dupWorld",
           "visibility": "public",
-          "line": 75
+          "line": 76
         },
         {
           "kind": "def",
           "name": "satWorld",
           "visibility": "public",
-          "line": 79
+          "line": 80
         },
         {
           "kind": "def",
           "name": "brokeWorld",
           "visibility": "public",
-          "line": 83
+          "line": 84
         },
         {
           "kind": "def",
           "name": "unlicensedWorld",
           "visibility": "public",
-          "line": 87
+          "line": 88
         },
         {
           "kind": "def",
           "name": "probeDedup",
           "visibility": "public",
-          "line": 93
+          "line": 94
         },
         {
           "kind": "def",
           "name": "probeRequire",
           "visibility": "public",
-          "line": 96
+          "line": 97
         },
         {
           "kind": "def",
           "name": "probeAccept",
           "visibility": "public",
-          "line": 99
+          "line": 100
         },
         {
           "kind": "def",
           "name": "probeBudget",
           "visibility": "public",
-          "line": 102
+          "line": 103
         },
         {
           "kind": "def",
           "name": "probeLicense",
           "visibility": "public",
-          "line": 105
+          "line": 106
         },
         {
           "kind": "def",
           "name": "probeRefusal",
           "visibility": "public",
-          "line": 108
+          "line": 109
         },
         {
           "kind": "def",
           "name": "compliantB",
           "visibility": "public",
-          "line": 111
+          "line": 112
         },
         {
           "kind": "theorem",
           "name": "dedup_load_bearing",
           "visibility": "public",
-          "line": 122
+          "line": 123
         },
         {
           "kind": "theorem",
           "name": "require_guard_load_bearing",
           "visibility": "public",
-          "line": 126
+          "line": 127
         },
         {
           "kind": "theorem",
           "name": "accept_guard_load_bearing",
           "visibility": "public",
-          "line": 130
+          "line": 131
         },
         {
           "kind": "theorem",
           "name": "budget_gate_load_bearing",
           "visibility": "public",
-          "line": 134
+          "line": 135
         },
         {
           "kind": "theorem",
           "name": "license_gate_load_bearing",
           "visibility": "public",
-          "line": 138
+          "line": 139
         },
         {
           "kind": "theorem",
           "name": "refusal_certificate_load_bearing",
           "visibility": "public",
-          "line": 142
+          "line": 143
         },
         {
           "kind": "theorem",
           "name": "unique_compliant",
           "visibility": "public",
-          "line": 151
+          "line": 152
         },
         {
           "kind": "theorem",
           "name": "minimum_unique_in_class",
           "visibility": "public",
-          "line": 159
+          "line": 160
         },
         {
           "kind": "theorem",
           "name": "extension_retract",
           "visibility": "public",
-          "line": 177
+          "line": 178
         },
         {
           "kind": "theorem",
           "name": "extension_retract_replay",
           "visibility": "public",
-          "line": 180
+          "line": 181
         },
         {
           "kind": "theorem",
           "name": "retract_section",
           "visibility": "public",
-          "line": 191
+          "line": 192
         }
       ],
       "in_aggregate_closure": false,
@@ -109608,11 +110323,11 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 1.1.0.0.120, branch 1.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "0ed81fcb1ec8a083",
+      "norm_sha16": "73c8e656370bc1a5",
       "path": "fm/lean/Aleph/1.1.0.0.120.Observer.lean",
-      "lines": 163,
-      "theorem_count": 8,
-      "def_count": 5,
+      "lines": 225,
+      "theorem_count": 11,
+      "def_count": 7,
       "abbrev_count": 0,
       "opaque_count": 0,
       "structure_count": 8,
@@ -109777,6 +110492,36 @@
           "name": "presentation_blind_spot",
           "visibility": "public",
           "line": 154
+        },
+        {
+          "kind": "def",
+          "name": "Evaluator.StatusAligned",
+          "visibility": "public",
+          "line": 164
+        },
+        {
+          "kind": "theorem",
+          "name": "AcceptedObservation.acceptedBy_of_aligned",
+          "visibility": "public",
+          "line": 169
+        },
+        {
+          "kind": "theorem",
+          "name": "ObservationReceipt.status_accept_iff_acceptedBy_of_aligned",
+          "visibility": "public",
+          "line": 179
+        },
+        {
+          "kind": "def",
+          "name": "AcceptedObservation.ofAcceptedBy",
+          "visibility": "public",
+          "line": 189
+        },
+        {
+          "kind": "theorem",
+          "name": "acceptedObservation_nonempty_iff_acceptedBy_of_aligned",
+          "visibility": "public",
+          "line": 209
         }
       ],
       "in_aggregate_closure": true,
@@ -112289,10 +113034,10 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 1.1.0.0.129, branch 1.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "b54b01459925cf4a",
+      "norm_sha16": "f91dd85a7b04aced",
       "path": "fm/lean/Aleph/1.1.0.0.129.OmegaOneSubstitution.lean",
-      "lines": 721,
-      "theorem_count": 43,
+      "lines": 992,
+      "theorem_count": 49,
       "def_count": 18,
       "abbrev_count": 1,
       "opaque_count": 0,
@@ -112302,7 +113047,7 @@
       "instance_count": 0,
       "example_count": 0,
       "custom_axiom_count": 0,
-      "print_axioms_count": 21,
+      "print_axioms_count": 25,
       "sorry_count": 0,
       "ctor_admit_count": 0,
       "uses_classical": false,
@@ -112708,6 +113453,42 @@
           "name": "witness_38_to_aa_merge",
           "visibility": "public",
           "line": 690
+        },
+        {
+          "kind": "theorem",
+          "name": "lookupRename_some_mem",
+          "visibility": "public",
+          "line": 699
+        },
+        {
+          "kind": "theorem",
+          "name": "checkStepDistinct_go_isEnd",
+          "visibility": "private",
+          "line": 712
+        },
+        {
+          "kind": "theorem",
+          "name": "checkStepDistinct_isEnd",
+          "visibility": "public",
+          "line": 723
+        },
+        {
+          "kind": "theorem",
+          "name": "checkStepDistinct_go_iff_scanPath_isSome",
+          "visibility": "private",
+          "line": 734
+        },
+        {
+          "kind": "theorem",
+          "name": "checkStepDistinct_iff_readPath_isSome",
+          "visibility": "public",
+          "line": 772
+        },
+        {
+          "kind": "theorem",
+          "name": "diagnoseSubst_none_agrees_with_pathVerdict",
+          "visibility": "public",
+          "line": 792
         }
       ],
       "in_aggregate_closure": true,
@@ -116777,10 +117558,10 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 1.1.0.0.142, branch 1.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "b57a4b00686eb73a",
+      "norm_sha16": "45ced5ee9fd00f60",
       "path": "fm/lean/Aleph/1.1.0.0.142.ReachCheckerAsReach.lean",
-      "lines": 3340,
-      "theorem_count": 156,
+      "lines": 3574,
+      "theorem_count": 164,
       "def_count": 39,
       "abbrev_count": 0,
       "opaque_count": 0,
@@ -117942,57 +118723,105 @@
         },
         {
           "kind": "theorem",
+          "name": "lookupPartner_complete",
+          "visibility": "public",
+          "line": 3241
+        },
+        {
+          "kind": "theorem",
+          "name": "lookupRule2_complete",
+          "visibility": "public",
+          "line": 3268
+        },
+        {
+          "kind": "theorem",
+          "name": "detStepAux_skip_passive",
+          "visibility": "public",
+          "line": 3313
+        },
+        {
+          "kind": "theorem",
+          "name": "detStep_complete",
+          "visibility": "public",
+          "line": 3383
+        },
+        {
+          "kind": "theorem",
+          "name": "detStep_none_iff_irreducible",
+          "visibility": "public",
+          "line": 3425
+        },
+        {
+          "kind": "theorem",
+          "name": "detRun_eq_of_none",
+          "visibility": "public",
+          "line": 3438
+        },
+        {
+          "kind": "theorem",
+          "name": "detRun_eq_of_reachN",
+          "visibility": "public",
+          "line": 3444
+        },
+        {
+          "kind": "theorem",
+          "name": "detRun_complete_of_reach_nf",
+          "visibility": "public",
+          "line": 3466
+        },
+        {
+          "kind": "theorem",
           "name": "reach_accept_not_refuse",
           "visibility": "public",
-          "line": 3240
+          "line": 3474
         },
         {
           "kind": "theorem",
           "name": "reach_refuse_not_accept",
           "visibility": "public",
-          "line": 3247
+          "line": 3481
         },
         {
           "kind": "def",
           "name": "truncatedSwapCertWord",
           "visibility": "public",
-          "line": 3255
+          "line": 3489
         },
         {
           "kind": "def",
           "name": "truncatedRuleIdxCertWord",
           "visibility": "public",
-          "line": 3260
+          "line": 3494
         },
         {
           "kind": "def",
           "name": "appendEmptyLhsRules",
           "visibility": "public",
-          "line": 3265
+          "line": 3499
         },
         {
           "kind": "theorem",
           "name": "length_flatMap_sum",
           "visibility": "private",
-          "line": 3267
+          "line": 3501
         },
         {
           "kind": "theorem",
           "name": "stage10_reach_checker_rule_counts",
           "visibility": "public",
-          "line": 3272
+          "line": 3506
         },
         {
           "kind": "theorem",
           "name": "stage10_reach_checker_decided",
           "visibility": "public",
-          "line": 3280
+          "line": 3514
         },
         {
           "kind": "theorem",
           "name": "stage10_reach_checker_fixtures",
           "visibility": "public",
-          "line": 3290
+          "line": 3524
         }
       ],
       "in_aggregate_closure": true,
@@ -123366,11 +124195,11 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 1.1.0.0.154, branch 1.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "3884b843bfc90063",
+      "norm_sha16": "e7f6cebb2904e673",
       "path": "fm/lean/Aleph/1.1.0.0.154.RungRoundCounts.lean",
-      "lines": 1199,
-      "theorem_count": 51,
-      "def_count": 23,
+      "lines": 1331,
+      "theorem_count": 55,
+      "def_count": 24,
       "abbrev_count": 0,
       "opaque_count": 0,
       "structure_count": 0,
@@ -123843,6 +124672,36 @@
           "name": "no_return_noclean",
           "visibility": "public",
           "line": 1188
+        },
+        {
+          "kind": "theorem",
+          "name": "tally_accepted_prefix_before_refusal",
+          "visibility": "public",
+          "line": 1200
+        },
+        {
+          "kind": "def",
+          "name": "tallyWhole",
+          "visibility": "public",
+          "line": 1233
+        },
+        {
+          "kind": "theorem",
+          "name": "tallyWhole_eq_some_iff",
+          "visibility": "public",
+          "line": 1244
+        },
+        {
+          "kind": "theorem",
+          "name": "tallyWhole_none_iff_replay_none",
+          "visibility": "public",
+          "line": 1291
+        },
+        {
+          "kind": "theorem",
+          "name": "tally_vs_tallyWhole_on_rejected_history",
+          "visibility": "public",
+          "line": 1320
         }
       ],
       "in_aggregate_closure": true,
@@ -135459,11 +136318,11 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 1.1.0.0.189, branch 1.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "6f4474bc571cd252",
+      "norm_sha16": "98d885e6814e917d",
       "path": "fm/lean/Aleph/1.1.0.0.189.WdpBatch9.lean",
-      "lines": 687,
-      "theorem_count": 19,
-      "def_count": 37,
+      "lines": 760,
+      "theorem_count": 22,
+      "def_count": 39,
       "abbrev_count": 0,
       "opaque_count": 0,
       "structure_count": 5,
@@ -135910,6 +136769,36 @@
           "name": "l1_residual_sector_weights_unweighted_and_weighted_characterization",
           "visibility": "public",
           "line": 668
+        },
+        {
+          "kind": "def",
+          "name": "add4",
+          "visibility": "public",
+          "line": 688
+        },
+        {
+          "kind": "def",
+          "name": "sub4",
+          "visibility": "public",
+          "line": 692
+        },
+        {
+          "kind": "theorem",
+          "name": "hol4_add_d0",
+          "visibility": "public",
+          "line": 696
+        },
+        {
+          "kind": "theorem",
+          "name": "singleEdge0_sub_singleEdge1_eq_d0",
+          "visibility": "public",
+          "line": 701
+        },
+        {
+          "kind": "theorem",
+          "name": "weighted_l1_strict_minimal_mass_unique",
+          "visibility": "public",
+          "line": 707
         }
       ],
       "in_aggregate_closure": true,
@@ -137222,10 +138111,10 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 1.1.0.0.198, branch 1.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "f616c8a20f1bb710",
+      "norm_sha16": "1afc5cb3308ecc29",
       "path": "fm/lean/Aleph/1.1.0.0.198.FiniteDistinction.lean",
-      "lines": 769,
-      "theorem_count": 34,
+      "lines": 840,
+      "theorem_count": 38,
       "def_count": 16,
       "abbrev_count": 1,
       "opaque_count": 0,
@@ -137411,154 +138300,178 @@
           "line": 311
         },
         {
+          "kind": "theorem",
+          "name": "wordInAlphabet_singleton_zero",
+          "visibility": "public",
+          "line": 347
+        },
+        {
+          "kind": "theorem",
+          "name": "sharp_chain_not_separated_before",
+          "visibility": "public",
+          "line": 360
+        },
+        {
+          "kind": "theorem",
+          "name": "sharp_chain_separates_all_at",
+          "visibility": "public",
+          "line": 390
+        },
+        {
+          "kind": "theorem",
+          "name": "sharp_chain_exact_stabilization",
+          "visibility": "public",
+          "line": 411
+        },
+        {
           "kind": "def",
           "name": "IsUpdateCongruence",
           "visibility": "public",
-          "line": 352
+          "line": 423
         },
         {
           "kind": "theorem",
           "name": "isUpdateCongruence_iff_r1_eq_r0",
           "visibility": "public",
-          "line": 356
+          "line": 427
         },
         {
           "kind": "theorem",
           "name": "r1_eq_r0_iff_forall_rn_eq_r0",
           "visibility": "public",
-          "line": 371
+          "line": 442
         },
         {
           "kind": "theorem",
           "name": "forall_rn_eq_r0_iff_no_separating_word",
           "visibility": "public",
-          "line": 397
+          "line": 468
         },
         {
           "kind": "theorem",
           "name": "no_escape_equivalence",
           "visibility": "public",
-          "line": 420
+          "line": 491
         },
         {
           "kind": "theorem",
           "name": "exists_of_list_all_eq_false",
           "visibility": "public",
-          "line": 437
+          "line": 508
         },
         {
           "kind": "theorem",
           "name": "related_observe_eq",
           "visibility": "public",
-          "line": 451
+          "line": 522
         },
         {
           "kind": "theorem",
           "name": "shortest_separating_word",
           "visibility": "public",
-          "line": 464
+          "line": 535
         },
         {
           "kind": "def",
           "name": "reportTrace",
           "visibility": "public",
-          "line": 504
+          "line": 575
         },
         {
           "kind": "theorem",
           "name": "factored_report_preserves_polyRelated",
           "visibility": "public",
-          "line": 513
+          "line": 584
         },
         {
           "kind": "theorem",
           "name": "factored_report_preserves_related",
           "visibility": "public",
-          "line": 536
+          "line": 607
         },
         {
           "kind": "theorem",
           "name": "unfactored_report_splits_r0",
           "visibility": "public",
-          "line": 567
+          "line": 638
         },
         {
           "kind": "def",
           "name": "RInfinity",
           "visibility": "public",
-          "line": 590
+          "line": 661
         },
         {
           "kind": "theorem",
           "name": "rInfinity_iff_word_kernel",
           "visibility": "public",
-          "line": 595
+          "line": 666
         },
         {
           "kind": "theorem",
           "name": "rInfinity_coarsest_congruence",
           "visibility": "public",
-          "line": 609
+          "line": 680
         },
         {
           "kind": "theorem",
           "name": "stabilized_polyRelated_iff_rInfinity",
           "visibility": "public",
-          "line": 630
+          "line": 701
         },
         {
           "kind": "def",
           "name": "rInfinitySetoid",
           "visibility": "public",
-          "line": 647
+          "line": 718
         },
         {
           "kind": "abbrev",
           "name": "MinimalQuotient",
           "visibility": "public",
-          "line": 666
+          "line": 737
         },
         {
           "kind": "def",
           "name": "minimalObserve",
           "visibility": "public",
-          "line": 670
+          "line": 741
         },
         {
           "kind": "def",
           "name": "minimalUpdate",
           "visibility": "public",
-          "line": 675
+          "line": 746
         },
         {
           "kind": "def",
           "name": "congruenceObserve",
           "visibility": "public",
-          "line": 684
+          "line": 755
         },
         {
           "kind": "def",
           "name": "congruenceUpdate",
           "visibility": "public",
-          "line": 689
+          "line": 760
         },
         {
           "kind": "def",
           "name": "comparisonMap",
           "visibility": "public",
-          "line": 697
+          "line": 768
         },
         {
           "kind": "theorem",
           "name": "minimal_runWord",
           "visibility": "public",
-          "line": 706
+          "line": 777
         },
         {
           "kind": "theorem",
           "name": "minimal_deterministic_quotient_factorization",
           "visibility": "public",
-          "line": 724
+          "line": 795
         }
       ],
       "in_aggregate_closure": true,
@@ -149062,10 +149975,10 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 1.1.0.0.53, branch 1.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "0d6debbeaef9e385",
+      "norm_sha16": "f5c1300933082f98",
       "path": "fm/lean/Aleph/1.1.0.0.53.H3DischargeEighteenth.lean",
-      "lines": 203,
-      "theorem_count": 3,
+      "lines": 339,
+      "theorem_count": 10,
       "def_count": 27,
       "abbrev_count": 0,
       "opaque_count": 0,
@@ -149088,7 +150001,10 @@
       "sample_theorems": [
         "letter_supply_unbounded",
         "orbit_times_stab_on_two",
-        "named_round_eq_cost"
+        "named_round_eq_cost",
+        "natEq_iff",
+        "natLt_iff",
+        "pairEq_iff"
       ],
       "declarations": [
         {
@@ -149294,6 +150210,48 @@
           "name": "named_round_eq_cost",
           "visibility": "public",
           "line": 197
+        },
+        {
+          "kind": "theorem",
+          "name": "natEq_iff",
+          "visibility": "public",
+          "line": 203
+        },
+        {
+          "kind": "theorem",
+          "name": "natLt_iff",
+          "visibility": "public",
+          "line": 210
+        },
+        {
+          "kind": "theorem",
+          "name": "pairEq_iff",
+          "visibility": "public",
+          "line": 220
+        },
+        {
+          "kind": "theorem",
+          "name": "hasPair_iff",
+          "visibility": "public",
+          "line": 241
+        },
+        {
+          "kind": "theorem",
+          "name": "pairListEq_iff",
+          "visibility": "public",
+          "line": 264
+        },
+        {
+          "kind": "theorem",
+          "name": "stEq_iff",
+          "visibility": "public",
+          "line": 284
+        },
+        {
+          "kind": "theorem",
+          "name": "hasSt_iff",
+          "visibility": "public",
+          "line": 317
         }
       ],
       "in_aggregate_closure": true,
@@ -180149,11 +181107,11 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 1.2.0.0.5, branch 2.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "49227814a60b296e",
+      "norm_sha16": "1e73f6c3e206bbce",
       "path": "fm/lean/Aleph/1.2.0.0.5.AutonomousStepping.lean",
-      "lines": 135,
-      "theorem_count": 5,
-      "def_count": 2,
+      "lines": 232,
+      "theorem_count": 10,
+      "def_count": 3,
       "abbrev_count": 0,
       "opaque_count": 0,
       "structure_count": 2,
@@ -180177,7 +181135,8 @@
         "refusal_preserves_state",
         "resource_conservation",
         "finite_saturation_steps",
-        "finite_saturation_resources"
+        "finite_saturation_resources",
+        "iter_step_demand_discharges"
       ],
       "declarations": [
         {
@@ -180245,6 +181204,42 @@
           "name": "finite_saturation_resources",
           "visibility": "public",
           "line": 125
+        },
+        {
+          "kind": "def",
+          "name": "iter_step_demand",
+          "visibility": "public",
+          "line": 136
+        },
+        {
+          "kind": "theorem",
+          "name": "iter_step_demand_discharges_aux",
+          "visibility": "private",
+          "line": 144
+        },
+        {
+          "kind": "theorem",
+          "name": "iter_step_demand_discharges",
+          "visibility": "public",
+          "line": 169
+        },
+        {
+          "kind": "theorem",
+          "name": "iter_step_demand_eq_run_budget",
+          "visibility": "public",
+          "line": 180
+        },
+        {
+          "kind": "theorem",
+          "name": "iter_step_demand_saturates_aux",
+          "visibility": "private",
+          "line": 189
+        },
+        {
+          "kind": "theorem",
+          "name": "iter_step_demand_saturates",
+          "visibility": "public",
+          "line": 224
         }
       ],
       "in_aggregate_closure": true,
@@ -187216,6 +188211,308 @@
       "in_aggregate_closure": true
     },
     {
+      "id": "Aleph.Woland.AdditiveRepair",
+      "label": "AdditiveRepair.lean",
+      "stem": "AdditiveRepair",
+      "pillar": "Aleph",
+      "subgroup": "Woland",
+      "rung": "R0",
+      "rung_rule": "Lean file under Aleph/Woland. No reading-address branch.",
+      "pkg_scope": "fm/lean",
+      "lifecycle": "active",
+      "norm_sha16": "7ccb30ae6c402ff0",
+      "path": "fm/lean/Aleph/Woland/AdditiveRepair.lean",
+      "lines": 58,
+      "theorem_count": 5,
+      "def_count": 3,
+      "abbrev_count": 0,
+      "opaque_count": 0,
+      "structure_count": 0,
+      "class_count": 0,
+      "inductive_count": 0,
+      "instance_count": 0,
+      "example_count": 0,
+      "custom_axiom_count": 0,
+      "print_axioms_count": 0,
+      "sorry_count": 0,
+      "ctor_admit_count": 0,
+      "uses_classical": false,
+      "uses_mathlib": false,
+      "prelude": false,
+      "imports": [],
+      "namespaces": [
+        "Aleph.Woland"
+      ],
+      "sample_theorems": [
+        "aggregate_replaceFirst",
+        "replacementDelta_self",
+        "replacementDelta_telescopes",
+        "aggregate_replaceFirst_eq_delta",
+        "integer_delta_large_control"
+      ],
+      "declarations": [
+        {
+          "kind": "def",
+          "name": "aggregate",
+          "visibility": "public",
+          "line": 8
+        },
+        {
+          "kind": "def",
+          "name": "replaceFirst",
+          "visibility": "public",
+          "line": 12
+        },
+        {
+          "kind": "theorem",
+          "name": "aggregate_replaceFirst",
+          "visibility": "public",
+          "line": 16
+        },
+        {
+          "kind": "def",
+          "name": "replacementDelta",
+          "visibility": "public",
+          "line": 37
+        },
+        {
+          "kind": "theorem",
+          "name": "replacementDelta_self",
+          "visibility": "public",
+          "line": 40
+        },
+        {
+          "kind": "theorem",
+          "name": "replacementDelta_telescopes",
+          "visibility": "public",
+          "line": 43
+        },
+        {
+          "kind": "theorem",
+          "name": "aggregate_replaceFirst_eq_delta",
+          "visibility": "public",
+          "line": 48
+        },
+        {
+          "kind": "theorem",
+          "name": "integer_delta_large_control",
+          "visibility": "public",
+          "line": 55
+        }
+      ],
+      "in_aggregate_closure": false
+    },
+    {
+      "id": "Aleph.Woland.DirectedSystem",
+      "label": "DirectedSystem.lean",
+      "stem": "DirectedSystem",
+      "pillar": "Aleph",
+      "subgroup": "Woland",
+      "rung": "R0",
+      "rung_rule": "Lean file under Aleph/Woland. No reading-address branch.",
+      "pkg_scope": "fm/lean",
+      "lifecycle": "active",
+      "norm_sha16": "7243b32f234173ac",
+      "path": "fm/lean/Aleph/Woland/DirectedSystem.lean",
+      "lines": 51,
+      "theorem_count": 1,
+      "def_count": 1,
+      "abbrev_count": 0,
+      "opaque_count": 0,
+      "structure_count": 3,
+      "class_count": 0,
+      "inductive_count": 0,
+      "instance_count": 0,
+      "example_count": 0,
+      "custom_axiom_count": 0,
+      "print_axioms_count": 0,
+      "sorry_count": 0,
+      "ctor_admit_count": 0,
+      "uses_classical": false,
+      "uses_mathlib": false,
+      "prelude": false,
+      "imports": [
+        "Aleph.«0.0.0.0.3.Obstruction»"
+      ],
+      "namespaces": [
+        "Aleph.Woland"
+      ],
+      "sample_theorems": [
+        "section_nontrivial_of_witness"
+      ],
+      "declarations": [
+        {
+          "kind": "structure",
+          "name": "DirectedIndex",
+          "visibility": "public",
+          "line": 9
+        },
+        {
+          "kind": "structure",
+          "name": "FiniteSystem",
+          "visibility": "public",
+          "line": 17
+        },
+        {
+          "kind": "structure",
+          "name": "ObstructionSection",
+          "visibility": "public",
+          "line": 32
+        },
+        {
+          "kind": "def",
+          "name": "NontrivialSection",
+          "visibility": "public",
+          "line": 40
+        },
+        {
+          "kind": "theorem",
+          "name": "section_nontrivial_of_witness",
+          "visibility": "public",
+          "line": 45
+        }
+      ],
+      "in_aggregate_closure": false
+    },
+    {
+      "id": "Aleph.Woland.GradedFactorization",
+      "label": "GradedFactorization.lean",
+      "stem": "GradedFactorization",
+      "pillar": "Aleph",
+      "subgroup": "Woland",
+      "rung": "R0",
+      "rung_rule": "Lean file under Aleph/Woland. No reading-address branch.",
+      "pkg_scope": "fm/lean",
+      "lifecycle": "active",
+      "norm_sha16": "49931ffcb676b0dd",
+      "path": "fm/lean/Aleph/Woland/GradedFactorization.lean",
+      "lines": 29,
+      "theorem_count": 2,
+      "def_count": 0,
+      "abbrev_count": 1,
+      "opaque_count": 0,
+      "structure_count": 2,
+      "class_count": 0,
+      "inductive_count": 0,
+      "instance_count": 0,
+      "example_count": 0,
+      "custom_axiom_count": 0,
+      "print_axioms_count": 0,
+      "sorry_count": 0,
+      "ctor_admit_count": 0,
+      "uses_classical": false,
+      "uses_mathlib": false,
+      "prelude": false,
+      "imports": [
+        "Aleph.«0.0.0.0.3.Obstruction»"
+      ],
+      "namespaces": [
+        "Aleph.Woland"
+      ],
+      "sample_theorems": [
+        "depthCert_blocks_factors",
+        "depthReport_depth_add"
+      ],
+      "declarations": [
+        {
+          "kind": "abbrev",
+          "name": "Depth",
+          "visibility": "public",
+          "line": 9
+        },
+        {
+          "kind": "structure",
+          "name": "DepthReport",
+          "visibility": "public",
+          "line": 11
+        },
+        {
+          "kind": "structure",
+          "name": "DepthCert",
+          "visibility": "public",
+          "line": 15
+        },
+        {
+          "kind": "theorem",
+          "name": "depthCert_blocks_factors",
+          "visibility": "public",
+          "line": 22
+        },
+        {
+          "kind": "theorem",
+          "name": "depthReport_depth_add",
+          "visibility": "public",
+          "line": 26
+        }
+      ],
+      "in_aggregate_closure": false
+    },
+    {
+      "id": "Aleph.Woland.ProjectionCertificate",
+      "label": "ProjectionCertificate.lean",
+      "stem": "ProjectionCertificate",
+      "pillar": "Aleph",
+      "subgroup": "Woland",
+      "rung": "R0",
+      "rung_rule": "Lean file under Aleph/Woland. No reading-address branch.",
+      "pkg_scope": "fm/lean",
+      "lifecycle": "active",
+      "norm_sha16": "1c5793f60c45ae66",
+      "path": "fm/lean/Aleph/Woland/ProjectionCertificate.lean",
+      "lines": 33,
+      "theorem_count": 2,
+      "def_count": 1,
+      "abbrev_count": 0,
+      "opaque_count": 0,
+      "structure_count": 1,
+      "class_count": 0,
+      "inductive_count": 0,
+      "instance_count": 0,
+      "example_count": 0,
+      "custom_axiom_count": 0,
+      "print_axioms_count": 0,
+      "sorry_count": 0,
+      "ctor_admit_count": 0,
+      "uses_classical": false,
+      "uses_mathlib": false,
+      "prelude": false,
+      "imports": [],
+      "namespaces": [
+        "Aleph.Woland"
+      ],
+      "sample_theorems": [
+        "projection_certificate_correct",
+        "certificateCorrect_is_not_existence_claim"
+      ],
+      "declarations": [
+        {
+          "kind": "structure",
+          "name": "ProjectionCertificate",
+          "visibility": "public",
+          "line": 7
+        },
+        {
+          "kind": "def",
+          "name": "certificateCorrect",
+          "visibility": "public",
+          "line": 19
+        },
+        {
+          "kind": "theorem",
+          "name": "projection_certificate_correct",
+          "visibility": "public",
+          "line": 25
+        },
+        {
+          "kind": "theorem",
+          "name": "certificateCorrect_is_not_existence_claim",
+          "visibility": "public",
+          "line": 29
+        }
+      ],
+      "in_aggregate_closure": false
+    },
+    {
       "id": "Aleph.WorldLGGRWitness",
       "label": "WorldLGGRWitness.lean",
       "stem": "WorldLGGRWitness",
@@ -187719,11 +189016,11 @@
       "title": "DerivationBasic",
       "file": "fm/lean/Aleph/0.0.2.3.3.DerivationBasic.lean",
       "line_start": 1,
-      "line_end": 230,
+      "line_end": 411,
       "rung": "R0",
       "address_branch": "0",
-      "theorem_count": 7,
-      "lines": 230,
+      "theorem_count": 12,
+      "lines": 411,
       "prose_section_id": null
     },
     {
@@ -187803,11 +189100,11 @@
       "title": "SignedDifference",
       "file": "fm/lean/Aleph/0.1.1.2.0.SignedDifference.lean",
       "line_start": 1,
-      "line_end": 128,
+      "line_end": 166,
       "rung": "R1",
       "address_branch": "1",
-      "theorem_count": 14,
-      "lines": 128,
+      "theorem_count": 18,
+      "lines": 166,
       "prose_section_id": "aleph:sec_3"
     },
     {
@@ -188783,11 +190080,11 @@
       "title": "SourceCertifiedGuardedTransitionPlanner",
       "file": "fm/lean/Aleph/0.2.4.8.0.SourceCertifiedGuardedTransitionPlanner.lean",
       "line_start": 1,
-      "line_end": 166,
+      "line_end": 300,
       "rung": "R4",
       "address_branch": "2",
-      "theorem_count": 5,
-      "lines": 166,
+      "theorem_count": 8,
+      "lines": 300,
       "prose_section_id": null
     },
     {
@@ -189567,11 +190864,11 @@
       "title": "TestCivWitnessIndependence",
       "file": "fm/lean/Aleph/0.3.5.8.0.TestCivWitnessIndependence.lean",
       "line_start": 1,
-      "line_end": 383,
+      "line_end": 636,
       "rung": "R2",
       "address_branch": "3",
-      "theorem_count": 36,
-      "lines": 383,
+      "theorem_count": 55,
+      "lines": 636,
       "prose_section_id": null
     },
     {
@@ -189679,11 +190976,11 @@
       "title": "XiArithmetic",
       "file": "fm/lean/Aleph/0.4.1.10.0.XiArithmetic.lean",
       "line_start": 1,
-      "line_end": 443,
+      "line_end": 493,
       "rung": "R5",
       "address_branch": "4",
-      "theorem_count": 33,
-      "lines": 443,
+      "theorem_count": 38,
+      "lines": 493,
       "prose_section_id": null
     },
     {
@@ -189847,11 +191144,11 @@
       "title": "AnchoredCycle",
       "file": "fm/lean/Aleph/0.4.1.12.5.AnchoredCycle.lean",
       "line_start": 1,
-      "line_end": 96,
+      "line_end": 118,
       "rung": "R5",
       "address_branch": "4",
-      "theorem_count": 5,
-      "lines": 96,
+      "theorem_count": 8,
+      "lines": 118,
       "prose_section_id": null
     },
     {
@@ -189945,11 +191242,11 @@
       "title": "OrbitWeights",
       "file": "fm/lean/Aleph/0.4.1.7.1.OrbitWeights.lean",
       "line_start": 1,
-      "line_end": 73,
+      "line_end": 209,
       "rung": "R5",
       "address_branch": "4",
-      "theorem_count": 3,
-      "lines": 73,
+      "theorem_count": 7,
+      "lines": 209,
       "prose_section_id": null
     },
     {
@@ -190253,11 +191550,11 @@
       "title": "Attachment",
       "file": "fm/lean/Aleph/0.4.4.0.1.Attachment.lean",
       "line_start": 1,
-      "line_end": 1195,
+      "line_end": 1260,
       "rung": "R5",
       "address_branch": "4",
-      "theorem_count": 54,
-      "lines": 1195,
+      "theorem_count": 59,
+      "lines": 1260,
       "prose_section_id": null
     },
     {
@@ -190505,11 +191802,11 @@
       "title": "RuleBridge",
       "file": "fm/lean/Aleph/0.4.4.0.117.RuleBridge.lean",
       "line_start": 1,
-      "line_end": 291,
+      "line_end": 292,
       "rung": "R5",
       "address_branch": "4",
       "theorem_count": 8,
-      "lines": 291,
+      "lines": 292,
       "prose_section_id": null
     },
     {
@@ -190631,11 +191928,11 @@
       "title": "StableContent",
       "file": "fm/lean/Aleph/0.4.4.0.126.StableContent.lean",
       "line_start": 1,
-      "line_end": 603,
+      "line_end": 605,
       "rung": "R5",
       "address_branch": "4",
       "theorem_count": 18,
-      "lines": 603,
+      "lines": 605,
       "prose_section_id": null
     },
     {
@@ -190953,11 +192250,11 @@
       "title": "ContactBridge",
       "file": "fm/lean/Aleph/0.4.4.0.19.ContactBridge.lean",
       "line_start": 1,
-      "line_end": 733,
+      "line_end": 738,
       "rung": "R5",
       "address_branch": "4",
       "theorem_count": 35,
-      "lines": 733,
+      "lines": 738,
       "prose_section_id": null
     },
     {
@@ -190981,11 +192278,11 @@
       "title": "ContactKernel",
       "file": "fm/lean/Aleph/0.4.4.0.20.ContactKernel.lean",
       "line_start": 1,
-      "line_end": 1048,
+      "line_end": 1049,
       "rung": "R5",
       "address_branch": "4",
       "theorem_count": 53,
-      "lines": 1048,
+      "lines": 1049,
       "prose_section_id": null
     },
     {
@@ -190995,11 +192292,11 @@
       "title": "ControllerCategory",
       "file": "fm/lean/Aleph/0.4.4.0.22.ControllerCategory.lean",
       "line_start": 1,
-      "line_end": 795,
+      "line_end": 797,
       "rung": "R5",
       "address_branch": "4",
       "theorem_count": 63,
-      "lines": 795,
+      "lines": 797,
       "prose_section_id": null
     },
     {
@@ -191527,11 +192824,11 @@
       "title": "GraphHomology",
       "file": "fm/lean/Aleph/0.4.4.0.59.GraphHomology.lean",
       "line_start": 1,
-      "line_end": 232,
+      "line_end": 768,
       "rung": "R5",
       "address_branch": "4",
-      "theorem_count": 9,
-      "lines": 232,
+      "theorem_count": 45,
+      "lines": 768,
       "prose_section_id": null
     },
     {
@@ -191555,11 +192852,11 @@
       "title": "HigherStructure",
       "file": "fm/lean/Aleph/0.4.4.0.60.HigherStructure.lean",
       "line_start": 1,
-      "line_end": 836,
+      "line_end": 838,
       "rung": "R5",
       "address_branch": "4",
       "theorem_count": 39,
-      "lines": 836,
+      "lines": 838,
       "prose_section_id": null
     },
     {
@@ -191625,11 +192922,11 @@
       "title": "Initiality",
       "file": "fm/lean/Aleph/0.4.4.0.65.Initiality.lean",
       "line_start": 1,
-      "line_end": 194,
+      "line_end": 195,
       "rung": "R5",
       "address_branch": "4",
       "theorem_count": 11,
-      "lines": 194,
+      "lines": 195,
       "prose_section_id": null
     },
     {
@@ -193697,11 +194994,11 @@
       "title": "Observer",
       "file": "fm/lean/Aleph/1.1.0.0.120.Observer.lean",
       "line_start": 1,
-      "line_end": 163,
+      "line_end": 225,
       "rung": "R1",
       "address_branch": "1",
-      "theorem_count": 8,
-      "lines": 163,
+      "theorem_count": 11,
+      "lines": 225,
       "prose_section_id": null
     },
     {
@@ -193823,11 +195120,11 @@
       "title": "OmegaOneSubstitution",
       "file": "fm/lean/Aleph/1.1.0.0.129.OmegaOneSubstitution.lean",
       "line_start": 1,
-      "line_end": 721,
+      "line_end": 992,
       "rung": "R1",
       "address_branch": "1",
-      "theorem_count": 43,
-      "lines": 721,
+      "theorem_count": 49,
+      "lines": 992,
       "prose_section_id": null
     },
     {
@@ -194033,11 +195330,11 @@
       "title": "ReachCheckerAsReach",
       "file": "fm/lean/Aleph/1.1.0.0.142.ReachCheckerAsReach.lean",
       "line_start": 1,
-      "line_end": 3340,
+      "line_end": 3574,
       "rung": "R1",
       "address_branch": "1",
-      "theorem_count": 156,
-      "lines": 3340,
+      "theorem_count": 164,
+      "lines": 3574,
       "prose_section_id": null
     },
     {
@@ -194215,11 +195512,11 @@
       "title": "RungRoundCounts",
       "file": "fm/lean/Aleph/1.1.0.0.154.RungRoundCounts.lean",
       "line_start": 1,
-      "line_end": 1199,
+      "line_end": 1331,
       "rung": "R1",
       "address_branch": "1",
-      "theorem_count": 51,
-      "lines": 1199,
+      "theorem_count": 55,
+      "lines": 1331,
       "prose_section_id": null
     },
     {
@@ -194747,11 +196044,11 @@
       "title": "WdpBatch9",
       "file": "fm/lean/Aleph/1.1.0.0.189.WdpBatch9.lean",
       "line_start": 1,
-      "line_end": 687,
+      "line_end": 760,
       "rung": "R1",
       "address_branch": "1",
-      "theorem_count": 19,
-      "lines": 687,
+      "theorem_count": 22,
+      "lines": 760,
       "prose_section_id": null
     },
     {
@@ -194887,11 +196184,11 @@
       "title": "FiniteDistinction",
       "file": "fm/lean/Aleph/1.1.0.0.198.FiniteDistinction.lean",
       "line_start": 1,
-      "line_end": 769,
+      "line_end": 840,
       "rung": "R1",
       "address_branch": "1",
-      "theorem_count": 34,
-      "lines": 769,
+      "theorem_count": 38,
+      "lines": 840,
       "prose_section_id": null
     },
     {
@@ -195419,11 +196716,11 @@
       "title": "H3DischargeEighteenth",
       "file": "fm/lean/Aleph/1.1.0.0.53.H3DischargeEighteenth.lean",
       "line_start": 1,
-      "line_end": 203,
+      "line_end": 339,
       "rung": "R1",
       "address_branch": "1",
-      "theorem_count": 3,
-      "lines": 203,
+      "theorem_count": 10,
+      "lines": 339,
       "prose_section_id": null
     },
     {
@@ -197029,11 +198326,11 @@
       "title": "AutonomousStepping",
       "file": "fm/lean/Aleph/1.2.0.0.5.AutonomousStepping.lean",
       "line_start": 1,
-      "line_end": 135,
+      "line_end": 232,
       "rung": "R4",
       "address_branch": "2",
-      "theorem_count": 5,
-      "lines": 135,
+      "theorem_count": 10,
+      "lines": 232,
       "prose_section_id": null
     },
     {
@@ -199864,6 +201161,18 @@
         "import_name": "Aleph.«0.0.2.0.1.OccurrenceSupport»"
       },
       {
+        "from": "Aleph.«0.0.0.0.3.Obstruction»",
+        "to": "Aleph.Woland.DirectedSystem",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.0.0.0.3.Obstruction»"
+      },
+      {
+        "from": "Aleph.«0.0.0.0.3.Obstruction»",
+        "to": "Aleph.Woland.GradedFactorization",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.0.0.0.3.Obstruction»"
+      },
+      {
         "from": "Aleph.«0.0.0.0.0.Mark»",
         "to": "Aleph.«0.0.0.0.1.Relation»",
         "kind": "lean_import",
@@ -200072,6 +201381,12 @@
         "to": "Aleph.«0.1.1.2.0.SignedDifference»",
         "kind": "lean_import",
         "import_name": "Aleph.«0.0.0.0.0.Mark»"
+      },
+      {
+        "from": "Aleph.«0.1.1.1.0.TallyArithmetic»",
+        "to": "Aleph.«0.1.1.2.0.SignedDifference»",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.1.1.1.0.TallyArithmetic»"
       },
       {
         "from": "Aleph.«0.0.0.0.0.Mark»",
@@ -201040,6 +202355,12 @@
         "import_name": "Aleph.«0.4.1.12.2.CycleQuotient»"
       },
       {
+        "from": "Aleph.«0.4.0.0.0.CyclePeriod»",
+        "to": "Aleph.«0.4.1.12.5.AnchoredCycle»",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.4.0.0.0.CyclePeriod»"
+      },
+      {
         "from": "Aleph.«0.4.1.12.2.CycleQuotient»",
         "to": "Aleph.«0.4.1.12.5.AnchoredCycle»",
         "kind": "lean_import",
@@ -201322,6 +202643,12 @@
         "import_name": "Aleph.«0.4.4.0.27.Counting»"
       },
       {
+        "from": "Aleph.«0.1.3.1.0.GrammarMinimum»",
+        "to": "Aleph.«0.4.4.0.117.RuleBridge»",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.1.3.1.0.GrammarMinimum»"
+      },
+      {
         "from": "Aleph.«0.4.4.0.102.Progress»",
         "to": "Aleph.«0.4.4.0.117.RuleBridge»",
         "kind": "lean_import",
@@ -201386,6 +202713,12 @@
         "to": "Aleph.«0.4.4.0.125.SnTheorems»",
         "kind": "lean_import",
         "import_name": "Aleph.«0.4.4.0.124.SnSyntax»"
+      },
+      {
+        "from": "Aleph.«0.3.3.0.0.Passage»",
+        "to": "Aleph.«0.4.4.0.126.StableContent»",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.3.3.0.0.Passage»"
       },
       {
         "from": "Aleph.«0.4.4.0.99.PresentationRelativity»",
@@ -201622,10 +202955,40 @@
         "import_name": "Aleph.«0.4.4.0.16.Completion»"
       },
       {
+        "from": "Aleph.«0.0.2.1.3.PositiveApartness»",
+        "to": "Aleph.«0.4.4.0.19.ContactBridge»",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.0.2.1.3.PositiveApartness»"
+      },
+      {
         "from": "Aleph.«0.0.2.3.1.PrimitiveCore»",
         "to": "Aleph.«0.4.4.0.19.ContactBridge»",
         "kind": "lean_import",
         "import_name": "Aleph.«0.0.2.3.1.PrimitiveCore»"
+      },
+      {
+        "from": "Aleph.«0.0.2.3.2.DiffInterface»",
+        "to": "Aleph.«0.4.4.0.19.ContactBridge»",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.0.2.3.2.DiffInterface»"
+      },
+      {
+        "from": "Aleph.«0.3.3.0.0.Passage»",
+        "to": "Aleph.«0.4.4.0.19.ContactBridge»",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.3.3.0.0.Passage»"
+      },
+      {
+        "from": "Aleph.«1.2.0.0.8.ObsDescent»",
+        "to": "Aleph.«0.4.4.0.19.ContactBridge»",
+        "kind": "lean_import",
+        "import_name": "Aleph.«1.2.0.0.8.ObsDescent»"
+      },
+      {
+        "from": "Aleph.«1.2.0.0.9.PrimitiveCats»",
+        "to": "Aleph.«0.4.4.0.19.ContactBridge»",
+        "kind": "lean_import",
+        "import_name": "Aleph.«1.2.0.0.9.PrimitiveCats»"
       },
       {
         "from": "Aleph.«0.0.0.0.5.AuthIncompleteness»",
@@ -201698,6 +203061,18 @@
         "to": "Aleph.«0.4.4.0.20.ContactKernel»",
         "kind": "lean_import",
         "import_name": "Aleph.«0.4.4.0.19.ContactBridge»"
+      },
+      {
+        "from": "Aleph.«1.2.0.0.10.PrimitiveContact»",
+        "to": "Aleph.«0.4.4.0.20.ContactKernel»",
+        "kind": "lean_import",
+        "import_name": "Aleph.«1.2.0.0.10.PrimitiveContact»"
+      },
+      {
+        "from": "Aleph.«0.3.3.0.0.Passage»",
+        "to": "Aleph.«0.4.4.0.22.ControllerCategory»",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.3.3.0.0.Passage»"
       },
       {
         "from": "Aleph.«0.0.2.3.3.DerivationBasic»",
@@ -202228,6 +203603,12 @@
         "import_name": "Aleph.«0.4.4.0.4.Balance»"
       },
       {
+        "from": "Aleph.«0.3.3.0.0.Passage»",
+        "to": "Aleph.«0.4.4.0.60.HigherStructure»",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.3.3.0.0.Passage»"
+      },
+      {
         "from": "Aleph.«0.4.5.0.82.Paper»",
         "to": "Aleph.«0.4.4.0.62.Homology»",
         "kind": "lean_import",
@@ -202250,6 +203631,12 @@
         "to": "Aleph.«0.4.4.0.65.Initiality»",
         "kind": "lean_import",
         "import_name": "Aleph.«0.4.4.0.18.Constitution»"
+      },
+      {
+        "from": "Aleph.«1.2.0.0.6.NoOutside»",
+        "to": "Aleph.«0.4.4.0.65.Initiality»",
+        "kind": "lean_import",
+        "import_name": "Aleph.«1.2.0.0.6.NoOutside»"
       },
       {
         "from": "Aleph.«0.0.2.3.1.PrimitiveCore»",
@@ -205932,6 +207319,12 @@
         "import_name": "Aleph.«0.0.0.0.0.Mark»"
       },
       {
+        "from": "aleph:sec_0.1.1.1.0",
+        "to": "aleph:sec_0.1.1.2.0",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.1.1.1.0.TallyArithmetic»"
+      },
+      {
         "from": "aleph:sec_0.0.0.0.0",
         "to": "aleph:sec_0.1.1.3.0",
         "kind": "lean_import",
@@ -206892,6 +208285,12 @@
         "import_name": "Aleph.«0.4.1.12.2.CycleQuotient»"
       },
       {
+        "from": "aleph:sec_0.4.0.0.0",
+        "to": "aleph:sec_0.4.1.12.5",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.4.0.0.0.CyclePeriod»"
+      },
+      {
         "from": "aleph:sec_0.4.1.12.2",
         "to": "aleph:sec_0.4.1.12.5",
         "kind": "lean_import",
@@ -207174,6 +208573,12 @@
         "import_name": "Aleph.«0.4.4.0.27.Counting»"
       },
       {
+        "from": "aleph:sec_0.1.3.1.0",
+        "to": "aleph:sec_0.4.4.0.117",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.1.3.1.0.GrammarMinimum»"
+      },
+      {
         "from": "aleph:sec_0.4.4.0.102",
         "to": "aleph:sec_0.4.4.0.117",
         "kind": "lean_import",
@@ -207238,6 +208643,12 @@
         "to": "aleph:sec_0.4.4.0.125",
         "kind": "lean_import",
         "import_name": "Aleph.«0.4.4.0.124.SnSyntax»"
+      },
+      {
+        "from": "aleph:sec_0.3.3.0.0",
+        "to": "aleph:sec_0.4.4.0.126",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.3.3.0.0.Passage»"
       },
       {
         "from": "aleph:sec_0.4.4.0.99",
@@ -207474,10 +208885,40 @@
         "import_name": "Aleph.«0.4.4.0.16.Completion»"
       },
       {
+        "from": "aleph:sec_0.0.2.1.3",
+        "to": "aleph:sec_0.4.4.0.19",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.0.2.1.3.PositiveApartness»"
+      },
+      {
         "from": "aleph:sec_0.0.2.3.1",
         "to": "aleph:sec_0.4.4.0.19",
         "kind": "lean_import",
         "import_name": "Aleph.«0.0.2.3.1.PrimitiveCore»"
+      },
+      {
+        "from": "aleph:sec_0.0.2.3.2",
+        "to": "aleph:sec_0.4.4.0.19",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.0.2.3.2.DiffInterface»"
+      },
+      {
+        "from": "aleph:sec_0.3.3.0.0",
+        "to": "aleph:sec_0.4.4.0.19",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.3.3.0.0.Passage»"
+      },
+      {
+        "from": "aleph:sec_1.2.0.0.8:Aleph.«1.2.0.0.8.ObsDescent»",
+        "to": "aleph:sec_0.4.4.0.19",
+        "kind": "lean_import",
+        "import_name": "Aleph.«1.2.0.0.8.ObsDescent»"
+      },
+      {
+        "from": "aleph:sec_1.2.0.0.9:Aleph.«1.2.0.0.9.PrimitiveCats»",
+        "to": "aleph:sec_0.4.4.0.19",
+        "kind": "lean_import",
+        "import_name": "Aleph.«1.2.0.0.9.PrimitiveCats»"
       },
       {
         "from": "aleph:sec_0.0.0.0.5",
@@ -207550,6 +208991,18 @@
         "to": "aleph:sec_0.4.4.0.20",
         "kind": "lean_import",
         "import_name": "Aleph.«0.4.4.0.19.ContactBridge»"
+      },
+      {
+        "from": "aleph:sec_1.2.0.0.10:Aleph.«1.2.0.0.10.PrimitiveContact»",
+        "to": "aleph:sec_0.4.4.0.20",
+        "kind": "lean_import",
+        "import_name": "Aleph.«1.2.0.0.10.PrimitiveContact»"
+      },
+      {
+        "from": "aleph:sec_0.3.3.0.0",
+        "to": "aleph:sec_0.4.4.0.22",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.3.3.0.0.Passage»"
       },
       {
         "from": "aleph:sec_0.0.2.3.3",
@@ -208080,6 +209533,12 @@
         "import_name": "Aleph.«0.4.4.0.4.Balance»"
       },
       {
+        "from": "aleph:sec_0.3.3.0.0",
+        "to": "aleph:sec_0.4.4.0.60",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.3.3.0.0.Passage»"
+      },
+      {
         "from": "aleph:sec_0.4.5.0.82",
         "to": "aleph:sec_0.4.4.0.62",
         "kind": "lean_import",
@@ -208102,6 +209561,12 @@
         "to": "aleph:sec_0.4.4.0.65",
         "kind": "lean_import",
         "import_name": "Aleph.«0.4.4.0.18.Constitution»"
+      },
+      {
+        "from": "aleph:sec_1.2.0.0.6:Aleph.«1.2.0.0.6.NoOutside»",
+        "to": "aleph:sec_0.4.4.0.65",
+        "kind": "lean_import",
+        "import_name": "Aleph.«1.2.0.0.6.NoOutside»"
       },
       {
         "from": "aleph:sec_0.0.2.3.1",

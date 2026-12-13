@@ -1,4 +1,5 @@
 import Aleph.«0.4.4.0.19.ContactBridge»
+import Aleph.«1.2.0.0.10.PrimitiveContact»
 
 /-!
 # Aleph.«0.4.4.0.20.ContactKernel»
@@ -11,8 +12,8 @@ Terms are the hypotheses of each declaration.
 This module does not support an inference the source does not prove.
 One example in the source stays one example.
 The reading address is a filing address. It is not a parent, not a value of S(n), and not a dimension.
-`import Imported.GenesisDerivation.Derivation.PrimitiveContact` does not resolve in this package. The declarations that needed it are not a proof of that missing target.
-`import Imported.GenesisDerivation.Derivation.PrimitivePassage` does not resolve in this package. The declarations that needed it are not a proof of that missing target.
+`PrimitiveContact` is supplied by `Aleph.«1.2.0.0.10.PrimitiveContact»`.
+`PrimitivePassage` is supplied transitively via `Aleph.«0.4.4.0.19.ContactBridge»`.
 -/
 
 /- Imported so that this repository carries its own Lean evidence.

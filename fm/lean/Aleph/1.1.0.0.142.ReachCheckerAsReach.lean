@@ -3237,6 +3237,240 @@ theorem detRun_sound : ∀ (n : Nat) (w : List Mark),
       | none => exact Reach.refl w
       | some w' => exact Reach.head (detStep_sound hstep) (detRun_sound n w')
 
+/-- Completeness of `lookupPartner` when partner keys in `rs` are distinct. -/
+theorem lookupPartner_complete {x : Mark} {rs : List (Mark × List Mark)} {rhs : List Mark}
+    (hnodup : allDistinct (rs.map Prod.fst) = true)
+    (hmem : (x, rhs) ∈ rs) :
+    lookupPartner x rs = some rhs := by
+  induction rs with
+  | nil => cases hmem
+  | cons q rs ih =>
+      rcases q with ⟨p, r0⟩
+      simp only [List.map_cons, allDistinct, (Bool.and_eq_true _ _), (Bool.not_eq_true' _)] at hnodup
+      unfold lookupPartner
+      by_cases heq : (p == x) = true
+      · rw [if_pos heq]
+        have hp : p = x := beq_iff_eq.mp heq
+        subst hp
+        cases hmem with
+        | head => rfl
+        | tail _ ht =>
+            have hc : (rs.map Prod.fst).contains p = true :=
+              List.contains_iff_mem.mpr (List.mem_map.mpr ⟨(p, rhs), ht, rfl⟩)
+            rw [hc] at hnodup
+            cases hnodup.1
+      · rw [if_neg heq]
+        cases hmem with
+        | head => exact absurd (beq_iff_eq.mpr rfl) heq
+        | tail _ ht => exact ih hnodup.2 ht
+
+/-- Completeness of `lookupRule2`: every rule pair `([a, b], rhs)` in `checkerRules` is found. -/
+theorem lookupRule2_complete {a b : Mark} {rhs : List Mark}
+    (hmem : ([a, b], rhs) ∈ checkerRules) :
+    lookupRule2 a b = some rhs := by
+  obtain ⟨m, hm, hex⟩ := checkerRules_mem_decomp hmem
+  have hok := markRulesOk_of_mem hm
+  unfold markRulesOk at hok
+  simp only [Bool.and_eq_true] at hok
+  obtain ⟨⟨hpol, hnodup⟩, hrules⟩ := hok
+  unfold rulesExpandedFor at hex
+  unfold lookupRule2
+  cases hrm : isRightActive m with
+  | true =>
+      rw [if_pos hrm] at hex
+      rcases List.mem_map.mp hex with ⟨⟨x, r0⟩, hxmem, hpair⟩
+      cases hpair
+      rw [if_pos hrm]
+      exact lookupPartner_complete hnodup hxmem
+  | false =>
+      rw [if_neg (by rw [hrm]; decide)] at hex
+      have hlm : isLeftActive m = true := by
+        cases hlm' : isLeftActive m with
+        | true => rfl
+        | false =>
+            rw [hrm, hlm'] at hpol
+            cases hpol
+      rw [if_pos hlm] at hex
+      rcases List.mem_map.mp hex with ⟨⟨x, r0⟩, hxmem, hpair⟩
+      cases hpair
+      have hxrule := (List.all_eq_true.mp hrules) (x, r0) hxmem
+      simp only [Bool.and_eq_true] at hxrule
+      have hnx : isActive x = false := by
+        cases hxact : isActive x with
+        | false => rfl
+        | true => rw [hxact] at hxrule; cases hxrule.1
+      have hnrx : isRightActive x = false := by
+        cases hrx : isRightActive x with
+        | false => rfl
+        | true =>
+            have hax : isActive x = true := by simp [isActive, hrx]
+            rw [hnx] at hax
+            cases hax
+      rw [if_neg (by rw [hnrx]; decide), if_pos hlm]
+      exact lookupPartner_complete hnodup hxmem
+
+/-- Skipping any passive prefix `u` locates the unique active rule `[a, b] → r` in `detStepAux`. -/
+theorem detStepAux_skip_passive :
+    ∀ (u preRev v : List Mark) {a b : Mark} {r : List Mark},
+      (∀ z ∈ u, isActive z = false) →
+      ([a, b], r) ∈ checkerRules →
+      detStepAux preRev (u ++ [a, b] ++ v) = some (preRev.reverse ++ u ++ r ++ v)
+  | [], preRev, v, a, b, r, _, hm => by
+      have hs := checkerRules_shape_of_mem hm
+      unfold ruleShapeOk at hs
+      have hact : (isRightActive a || isLeftActive b) = true := by
+        have h1 := ((Bool.and_eq_true _ _).mp hs).1
+        rcases (Bool.or_eq_true _ _).mp h1 with hra | hlb
+        · have h' := (Bool.and_eq_true _ _).mp hra
+          simp [h'.1]
+        · have h' := (Bool.and_eq_true _ _).mp hlb
+          simp [h'.2]
+      simp only [List.nil_append, List.cons_append]
+      unfold detStepAux
+      rw [if_pos hact, lookupRule2_complete hm]
+      simp [List.append_assoc]
+  | x :: u', preRev, v, a, b, r, hpass, hm => by
+      have hx : isActive x = false := hpass x (List.Mem.head _)
+      have hnrx : isRightActive x = false := by
+        cases hrx : isRightActive x with
+        | false => rfl
+        | true =>
+            have hax : isActive x = true := by simp [isActive, hrx]
+            rw [hx] at hax
+            cases hax
+      have hu' : ∀ z ∈ u', isActive z = false := fun z hz => hpass z (List.Mem.tail _ hz)
+      cases u' with
+      | nil =>
+          have hs := checkerRules_shape_of_mem hm
+          unfold ruleShapeOk at hs
+          have h1 := ((Bool.and_eq_true _ _).mp hs).1
+          have hnla : isLeftActive a = false := by
+            rcases (Bool.or_eq_true _ _).mp h1 with hra | hlb
+            · have h' := (Bool.and_eq_true _ _).mp hra
+              cases hla : isLeftActive a with
+              | false => rfl
+              | true => exact absurd ⟨h'.1, hla⟩ (right_not_left_active a)
+            · have h' := (Bool.and_eq_true _ _).mp hlb
+              cases hla : isLeftActive a with
+              | false => rfl
+              | true =>
+                  have haa : isActive a = true := by simp [isActive, hla]
+                  rw [haa] at h'
+                  cases h'.1
+          have hskip : (isRightActive x || isLeftActive a) = false := by rw [hnrx, hnla]; rfl
+          simp only [List.cons_append, List.nil_append]
+          unfold detStepAux
+          rw [if_neg (by rw [hskip]; decide)]
+          have ih := detStepAux_skip_passive [] (x :: preRev) v hu' hm
+          simpa [List.reverse_cons, List.append_assoc] using ih
+      | cons y u'' =>
+          have hy : isActive y = false := hpass y (List.Mem.tail _ (List.Mem.head _))
+          have hnly : isLeftActive y = false := by
+            cases hly : isLeftActive y with
+            | false => rfl
+            | true =>
+                have hay : isActive y = true := by simp [isActive, hly]
+                rw [hy] at hay
+                cases hay
+          have hskip : (isRightActive x || isLeftActive y) = false := by rw [hnrx, hnly]; rfl
+          simp only [List.cons_append]
+          unfold detStepAux
+          rw [if_neg (by rw [hskip]; decide)]
+          have ih := detStepAux_skip_passive (y :: u'') (x :: preRev) v hu' hm
+          simpa [List.reverse_cons, List.append_assoc] using ih
+
+/-- Completeness of `detStep` on `activeCount ≤ 1` words: every `Step` is produced by `detStep`. -/
+theorem detStep_complete {w w' : List Mark} (hw : activeCount w ≤ 1)
+    (hs : Step (inRules checkerRules) w w') :
+    detStep w = some w' := by
+  obtain ⟨u, v, l, r, hm, heq, heq'⟩ := hs
+  have hs_ok := checkerRules_shape_of_mem hm
+  unfold ruleShapeOk at hs_ok
+  cases l with
+  | nil => cases hs_ok
+  | cons a l1 =>
+      cases l1 with
+      | nil => cases hs_ok
+      | cons b l2 =>
+          cases l2 with
+          | cons _ _ => cases hs_ok
+          | nil =>
+              have hab_act : activeCount [a, b] = 1 := by
+                have h1 := ((Bool.and_eq_true _ _).mp hs_ok).1
+                rcases (Bool.or_eq_true _ _).mp h1 with hra | hlb
+                · have h' := (Bool.and_eq_true _ _).mp hra
+                  have ha : isActive a = true := by simp [isActive, h'.1]
+                  have hb : isActive b = false := by
+                    cases hb' : isActive b with
+                    | false => rfl
+                    | true => rw [hb'] at h'; cases h'.2
+                  simp [activeCount, ha, hb]
+                · have h' := (Bool.and_eq_true _ _).mp hlb
+                  have ha : isActive a = false := by
+                    cases ha' : isActive a with
+                    | false => rfl
+                    | true => rw [ha'] at h'; cases h'.1
+                  have hb : isActive b = true := by simp [isActive, h'.2]
+                  simp [activeCount, ha, hb]
+              have hu0 : activeCount u = 0 := by
+                rw [heq, activeCount_append, activeCount_append, hab_act] at hw
+                omega
+              have hupass := passive_of_activeCount_zero hu0
+              unfold detStep
+              rw [heq]
+              rw [detStepAux_skip_passive u [] v hupass hm]
+              simp [heq', List.append_assoc]
+
+/-- On `activeCount ≤ 1` words, `detStep` halts (`none`) iff the word is `Irreducible`. -/
+theorem detStep_none_iff_irreducible {w : List Mark} (hw : activeCount w ≤ 1) :
+    detStep w = none ↔ Irreducible (inRules checkerRules) w := by
+  constructor
+  · intro hnone x hstep
+    have hsome := detStep_complete hw hstep
+    rw [hnone] at hsome
+    cases hsome
+  · intro hirr
+    cases h : detStep w with
+    | none => rfl
+    | some w' => exact absurd (detStep_sound h) (hirr w')
+
+/-- If `detStep w = none`, then `detRun` leaves `w` unchanged for any fuel budget. -/
+theorem detRun_eq_of_none {w : List Mark} (hnone : detStep w = none) :
+    ∀ n : Nat, detRun n w = w
+  | 0 => rfl
+  | n + 1 => by simp [detRun, hnone]
+
+/-- Any `m`-step `ReachN` path to an irreducible normal form is matched by `detRun n` whenever `m ≤ n`. -/
+theorem detRun_eq_of_reachN :
+    ∀ {m n : Nat} {w nf : List Mark},
+      m ≤ n → activeCount w ≤ 1 →
+      ReachN (inRules checkerRules) m w nf →
+      Irreducible (inRules checkerRules) nf →
+      detRun n w = nf
+  | 0, n, w, nf, _, hw, hr, hirr => by
+      cases hr
+      have hnone : detStep w = none := (detStep_none_iff_irreducible hw).mpr hirr
+      exact detRun_eq_of_none hnone n
+  | m + 1, 0, _, _, hle, _, _, _ => by cases hle
+  | m + 1, n + 1, w, nf, hle, hw, hr, hirr => by
+      cases hr with
+      | succ hwx hxn =>
+          have hstep := detStep_complete hw hwx
+          unfold detRun
+          rw [hstep]
+          exact detRun_eq_of_reachN (Nat.le_of_succ_le_succ hle)
+            (step_preserves_active_le_one hw hwx) hxn hirr
+
+/-- Completeness of `detRun` on `activeCount ≤ 1` words: every reachable irreducible normal form `nf`
+is produced by `detRun n` for all fuel budgets `n ≥ N`. -/
+theorem detRun_complete_of_reach_nf {w nf : List Mark}
+    (hw : activeCount w ≤ 1)
+    (hr : Reach (inRules checkerRules) w nf)
+    (hirr : Irreducible (inRules checkerRules) nf) :
+    ∃ N : Nat, ∀ n : Nat, N ≤ n → detRun n w = nf := by
+  obtain ⟨m, hm⟩ := reach_to_reachN hr
+  exact ⟨m, fun _ hle => detRun_eq_of_reachN hle hw hm hirr⟩
+
 theorem reach_accept_not_refuse {w : List Mark} (ha : activeCount w ≤ 1)
     (hacc : Reach (inRules checkerRules) w [.acceptMark]) :
     ¬ Reach (inRules checkerRules) w [.refuseMark] := by

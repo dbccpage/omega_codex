@@ -154,7 +154,7 @@ inductive Event where
 deriving Repr, DecidableEq
 
 /-- One admission step.  `none` signals an ill-formed admission.  A bare
-supply provably changes nothing (`supply_no_op`). -/
+supply provably changes nothing (`supply_no_op` in `Aleph.«0.4.4.0.64.Inertia»`). -/
 def stepE (r : Regime) : Event → Option Regime
   | .supply _ => some r
   | .admitDatum => some { r with data := r.data + 1 }
@@ -226,5 +226,186 @@ theorem R2L_wf : R2L.wf := by
 
 theorem R2F_wf : R2F.wf := by
   refine ⟨?_, ?_, ?_, ?_⟩ <;> simp [R2F]
+
+private theorem getD_append_left {α : Type} :
+    ∀ (l r : List α) (d : α) (i : Nat), i < l.length → (l ++ r).getD i d = l.getD i d
+  | [], _, _, _, h => by cases h
+  | _ :: l, r, d, 0, _ => rfl
+  | _ :: l, r, d, i + 1, h => by
+      simp only [List.cons_append, List.getD_cons_succ]
+      exact getD_append_left l r d i (Nat.lt_of_succ_lt_succ h)
+
+/-- Any successful `stepE` preserves regime well-formedness. -/
+theorem stepE_preserves_wf {r r' : Regime} {e : Event}
+    (hwf : r.wf) (hstep : stepE r e = some r') : r'.wf := by
+  obtain ⟨hinst, hrule, hreq, hform⟩ := hwf
+  cases e with
+  | supply _ =>
+      cases hstep
+      exact ⟨hinst, hrule, hreq, hform⟩
+  | admitDatum =>
+      cases hstep
+      refine ⟨?_, hrule, ?_, hform⟩
+      · intro p hp
+        obtain ⟨hf, hl, ha⟩ := hinst p hp
+        exact ⟨hf, hl, fun a ha' => Nat.lt_succ_of_lt (ha a ha')⟩
+      · intro q hq
+        obtain ⟨h1, h2⟩ := hreq q hq
+        exact ⟨h1, Nat.lt_succ_of_lt h2⟩
+  | admitForm a =>
+      simp only [stepE] at hstep
+      split at hstep
+      · rename_i ha
+        cases hstep
+        refine ⟨?_, ?_, hreq, ?_⟩
+        · intro p hp
+          obtain ⟨hf, hl, hd⟩ := hinst p hp
+          refine ⟨?_, ?_, hd⟩
+          · show p.1 < (r.forms ++ [a]).length
+            rw [List.length_append, List.length_singleton]
+            exact Nat.lt_succ_of_lt hf
+          · rw [hl, getD_append_left r.forms [a] 0 p.1 hf]
+        · intro f hf
+          show f < (r.forms ++ [a]).length
+          rw [List.length_append, List.length_singleton]
+          exact Nat.lt_succ_of_lt (hrule f hf)
+        · intro x hx
+          rcases List.mem_append.mp hx with hx | hx
+          · exact hform x hx
+          · cases List.mem_singleton.mp hx
+            exact ha
+      · cases hstep
+  | admitInst f args =>
+      simp only [stepE] at hstep
+      split at hstep
+      · rename_i hok
+        cases hstep
+        refine ⟨?_, hrule, hreq, hform⟩
+        intro p hp
+        rcases mem_insertNew.mp hp with hp | hp
+        · exact hinst p hp
+        · subst hp
+          exact hok
+      · cases hstep
+  | admitRuleAll f =>
+      simp only [stepE] at hstep
+      split at hstep
+      · rename_i hf
+        cases hstep
+        refine ⟨hinst, ?_, hreq, hform⟩
+        intro g hg
+        rcases mem_insertNew.mp hg with hg | hg
+        · exact hrule g hg
+        · subst hg
+          exact hf
+      · cases hstep
+  | impose i j =>
+      simp only [stepE] at hstep
+      split at hstep
+      · rename_i hij
+        cases hstep
+        refine ⟨hinst, hrule, ?_, hform⟩
+        intro q hq
+        rcases mem_insertNew.mp hq with hq | hq
+        · exact hreq q hq
+        · subst hq
+          exact hij
+      · cases hstep
+
+/-- Replay preserves regime well-formedness. -/
+theorem replayE_preserves_wf {h : List Event} {base r : Regime}
+    (hwf : base.wf) (hrep : replayE h base = some r) : r.wf := by
+  induction h generalizing base with
+  | nil =>
+      cases hrep
+      exact hwf
+  | cons e es ih =>
+      simp only [replayE, List.foldlM_cons] at hrep
+      cases hstep : stepE base e with
+      | none =>
+          rw [hstep] at hrep
+          cases hrep
+      | some mid =>
+          rw [hstep] at hrep
+          exact ih (stepE_preserves_wf hwf hstep) hrep
+
+/-- Applying a single candidate item preserves regime well-formedness. -/
+theorem applyItem_preserves_wf {r r' : Regime} {it : Item}
+    (hwf : r.wf) (happ : applyItem r it = some r') : r'.wf := by
+  obtain ⟨hinst, hrule, hreq, hform⟩ := hwf
+  cases it with
+  | newDatum =>
+      cases happ
+      refine ⟨?_, hrule, ?_, hform⟩
+      · intro p hp
+        obtain ⟨hf, hl, ha⟩ := hinst p hp
+        exact ⟨hf, hl, fun a ha' => Nat.lt_succ_of_lt (ha a ha')⟩
+      · intro q hq
+        obtain ⟨h1, h2⟩ := hreq q hq
+        exact ⟨h1, Nat.lt_succ_of_lt h2⟩
+  | newForm a =>
+      simp only [applyItem] at happ
+      split at happ
+      · rename_i ha
+        cases happ
+        refine ⟨?_, ?_, hreq, ?_⟩
+        · intro p hp
+          obtain ⟨hf, hl, hd⟩ := hinst p hp
+          refine ⟨?_, ?_, hd⟩
+          · show p.1 < (r.forms ++ [a]).length
+            rw [List.length_append, List.length_singleton]
+            exact Nat.lt_succ_of_lt hf
+          · rw [hl, getD_append_left r.forms [a] 0 p.1 hf]
+        · intro f hf
+          show f < (r.forms ++ [a]).length
+          rw [List.length_append, List.length_singleton]
+          exact Nat.lt_succ_of_lt (hrule f hf)
+        · intro x hx
+          rcases List.mem_append.mp hx with hx | hx
+          · exact hform x hx
+          · cases List.mem_singleton.mp hx
+            exact ha
+      · cases happ
+  | newInst f args =>
+      simp only [applyItem] at happ
+      split at happ
+      · rename_i hok
+        cases happ
+        refine ⟨?_, hrule, hreq, hform⟩
+        intro p hp
+        rcases mem_insertNew.mp hp with hp | hp
+        · exact hinst p hp
+        · subst hp
+          exact hok
+      · cases happ
+  | newRuleAll f =>
+      simp only [applyItem] at happ
+      split at happ
+      · rename_i hf
+        cases happ
+        refine ⟨hinst, ?_, hreq, hform⟩
+        intro g hg
+        rcases mem_insertNew.mp hg with hg | hg
+        · exact hrule g hg
+        · subst hg
+          exact hf
+      · cases happ
+
+/-- Applying a candidate delta preserves regime well-formedness. -/
+theorem applyDelta_preserves_wf {δ : List Item} {r r' : Regime}
+    (hwf : r.wf) (happ : applyDelta r δ = some r') : r'.wf := by
+  induction δ generalizing r with
+  | nil =>
+      cases happ
+      exact hwf
+  | cons it rest ih =>
+      simp only [applyDelta, List.foldlM_cons] at happ
+      cases hit : applyItem r it with
+      | none =>
+          rw [hit] at happ
+          cases happ
+      | some mid =>
+          rw [hit] at happ
+          exact ih (applyItem_preserves_wf hwf hit) happ
 
 end Derivation
