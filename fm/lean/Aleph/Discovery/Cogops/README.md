@@ -73,7 +73,7 @@ pending statement-level diff against owners and Jeremy's review.
 ## What pieces 1–9 deliver
 
 - `CLAIM_LEDGER.tsv` — 152 rows, all 58 dirs + 9 top files + 8 built
-  slices (COG-155–162; COG-152 carrier/transport residue). Relationship and verification are separate columns;
+  slices (COG-145–152; COG-152 carrier/transport residue). Relationship and verification are separate columns;
   compound rows carry `kernel_checked_component` /
   `finite_exhaustive_component` / `supplied_component` /
   `open_component` fields (COG-R2-05) and mixed verification
@@ -109,8 +109,9 @@ pending statement-level diff against owners and Jeremy's review.
   single flip exactly one exceptional desk (COG-R2-02) +
   indistinguishability (222), capacity exchange + masked
   receipts (229), teaching-desk separation (228). 34 theorems (35 before promotion alias retirement),
-  Init-only, kernel-checked Lean 4.35.0 (18 axiom-free,
-  6 propext-only, 5 propext+Quot, 6 standard Classical trio).
+  kernel-checked Lean 4.35.0 (historical 35-declaration footprint:
+  18 axiom-free, 6 propext-only, 5 propext+Quot, 6 standard Classical trio;
+  the retired alias is excluded from the current count).
 - `WarrantMandate.lean` — piece 4: admission/optimization
   (admitted minimum exists; cheapest adequate may be
   inadmissible; no admitted adequate example), 230 overlap
@@ -205,8 +206,8 @@ pending statement-level diff against owners and Jeremy's review.
   nonconstant partition pairs: 6/6, 84/120, 6/16, 90/196).
   35 principal theorems (36 decls incl. helper; 24 at piece 8,
   +11 structured-rigidity piece 9), Init-only, Lean 4.35.0 + 4.33.0 identical axiom
-  footprints (15 axiom-free, 6 propext, 1 Quot, 1 propext+Quot,
-  1 Classical trio). Manuscripts read at head `131ebb8b`, blobs
+  footprints for the original 24 piece-8 theorems (15 axiom-free,
+  6 propext, 1 Quot, 1 propext+Quot, 1 Classical trio). Manuscripts read at head `131ebb8b`, blobs
   pinned; base identity unverified. Candidate 6 convergence and
   corrected Candidate 11 global-extension criterion open.
 - `PLACEMENT_MAP.md`, `VERIFICATION.md` — placement, queue, receipt

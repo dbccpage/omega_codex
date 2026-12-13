@@ -133,6 +133,8 @@ unverified-lead 3, refuted 1. Verification: supplied 90,
 mixed 53, kernel-checked 9, unchecked 0 (promotion recount;
 piece-9 doc tally 89 corrected). Candidate 7 structured
 rigidity landed piece9 (R4-02); Candidate 6 still
-proposed/open. Promotion pass: no ledger row changes except
-built-slice evidence counts refreshed (COG-147 34 thms,
-COG-151 controls 99,947, COG-152 35 principal/1,186).
+proposed/open. Promotion and follow-up bookkeeping: COG-075 records
+the strengthened image-criterion counterexample, COG-076 distinguishes
+structured rigidity from the bare-type precursor, and COG-147/151/152
+reconcile built-slice evidence counts (34 thms; 99,947 controls;
+35 principal + 1 helper/1,186 controls).

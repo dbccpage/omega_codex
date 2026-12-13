@@ -22,11 +22,14 @@ Build: isolated lake build 8 modules 10 jobs PASS Lean
 4.33.0 and 4.35.0, 0 warnings; joint import PASS both;
 co-import 8 Cogops + 10 Pfp + 5 Discovery-root (21-module
 closure fetched at main) PASS both, warnings only in extra
-modules. Axiom audit 237/237 decls both: axiom-free 90,
+modules. Promotion reported an axiom audit of 237 declarations (236 principal + 1 helper) on both toolchains: axiom-free 90,
 propext 38, Quot 3, propext+Quot 22->20, Classical trio
 84->86 (Darkening.joint_ban_local_not_global,
 Stopping.public_price_attained gain choice on 4.35.0);
-sorryAx 0. Controls rerun all 8 PASS 339,156 (338,947
+sorryAx 0. The checked-in CarrierTransport audit list omitted
+`fin3_cases`; the follow-up repair adds its explicit `#print axioms`.
+The audit and aggregate build have not been independently rerun on
+that repair commit. Controls rerun all 8 PASS 339,156 (338,947
 finite-exhaustive/192 witness/17 sanity). Ledger 152/14/0,
 IDs contiguous; verification supplied 90 (piece-9 doc tally
 89 was short by 1; TSV correct), mixed 53, kernel 9,
