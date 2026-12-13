@@ -26,22 +26,39 @@ modules. Promotion reported an axiom audit of 237 declarations (236 principal + 
 propext 38, Quot 3, propext+Quot 22->20, Classical trio
 84->86 (Darkening.joint_ban_local_not_global,
 Stopping.public_price_attained gain choice on 4.35.0);
-sorryAx 0. The checked-in CarrierTransport audit list omitted
-`fin3_cases`; the follow-up repair adds its explicit `#print axioms`.
-The audit and aggregate build have not been independently rerun on
-that repair commit. Controls rerun all 8 PASS 339,156 (338,947
-finite-exhaustive/192 witness/17 sanity). Ledger 152/14/0,
-IDs contiguous; verification supplied 90 (piece-9 doc tally
-89 was short by 1; TSV correct), mixed 53, kernel 9,
-unchecked 0. Import boundary: checker at main fb6c3aac read;
-Cogops-only stub exit 0, negative control flags Mathlib +
-unresolved Aleph import; full-tree run + aggregate
-lake build Aleph NOT run (no checkout), CI result unreadable
-(403). CI equivalence: omega_engine/ absent at main,
-pr-fast lines 98/112 reference it; lib/workbench/zip.ts only
-at anomalon path; pre-existing, disjoint from this diff.
-Totals: 236 principal + 1 helper theorems. AuthorityEffect:
-None. Merge Jeremy's.
+sorryAx 0. COG-P-01..03 repair (landed pre-merge): explicit
+`#print axioms CarrierTransport.fin3_cases` (237 audit
+commands = 237 decls; fin3_cases [propext]); ledger
+COG-075/076/147/151/152 and README COG-145-152 corrected.
+Aggregate compilation + boundary established post-merge on
+fetched closure tree (PO closure copy + staged Aleph.lean/
+Cogops overlay; missing GenesisAtlas Ch01-04 + checker/
+lakefiles fetched at base cc4b1c4f, no 429; staged
+Aleph.lean = base + exactly 8 Cogops imports): closure
+758 modules = 745 local + 13 core, 0 missing. lake build
+Aleph PASS pinned Lean 4.33.0 clean .lake (747 jobs,
+745/745 modules incl. root + 8 Cogops, 0 errors,
+0 sorryAx, 66 warning lines 0 in Cogops; Cogops #print
+axioms outputs exactly 237, distribution above). Lean
+4.35.0 aggregate FAIL pre-existing base only: 736/745
+built, failures Aleph.0.3.1.0.0.MemoryRecall +
+Aleph.0.3.4.0.0.LearnerRun (`recall` reserved in 4.35),
+9 unbuilt incl. root; all 8 Cogops built, 0 Cogops
+warnings. Import boundary CI invocation
+(python fm/lean/Aleph/check_import_boundary.py) on closure
+tree PASS exit 0: Checked 652 Aleph sources and 93 local
+dependencies, 0 violations/unavailable. Fences: 732 PO
+closure files not individually re-fetched at cc4b1c4f
+(identity verified lakefile/toolchain/Aleph.lean/checker);
+boundary scan is closure subset, not full repo; other
+libs/defaultTargets not built. Controls rerun all 8 PASS
+339,156 (338,947 finite-exhaustive/192 witness/17 sanity).
+Ledger 152/14/0, IDs contiguous; verification supplied 90,
+mixed 53, kernel 9, unchecked 0. CI equivalence:
+omega_engine/ absent at main, pr-fast references it;
+lib/workbench/zip.ts only at anomalon path; pre-existing,
+disjoint from this diff. Totals: 236 principal + 1 helper
+theorems. AuthorityEffect: None. Merge Jeremy's.
 
 Historical receipts below (base cf80c893 era) retained.
 

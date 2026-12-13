@@ -53,10 +53,14 @@ remains Jeremy's call. Checklist disposition:
 1. DONE merge-main: current main 6205e723 merged clean
    (d700a063), no force/rebase-rewrite.
 2. DONE wiring: 8 Cogops imports Aleph.lean lines 155-162;
-   no lakefile change (roots=["Aleph"]); isolated lake build +
-   joint/co-import PASS both toolchains; aggregate
-   `lake build Aleph` + full-tree import-boundary NOT run
-   (no full checkout; CI pr-fast runs checker, unreadable 403).
+   no lakefile change (roots=["Aleph"]); isolated + joint/
+   co-import PASS both toolchains; aggregate `lake build
+   Aleph` PASS pinned 4.33.0 on fetched closure (745/745
+   modules, 747 jobs, sorryAx 0), 4.35.0 aggregate fails
+   pre-existing base only (MemoryRecall/LearnerRun `recall`
+   reserved; 8 Cogops built); import-boundary CI invocation
+   PASS on closure tree (652 Aleph sources, 93 local deps,
+   0 violations; closure subset, not full repo).
 3. DONE counting consolidation: Handoff alias retired, single
    owner Priced.profile_counting_bound.
 4. PARTIAL owner imports: Obstructed/Factors abbrev owner
@@ -67,3 +71,6 @@ remains Jeremy's call. Checklist disposition:
 5. DONE CI equivalence by tree evidence at main 6205e723
    (omega_engine/ absent yet referenced by pr-fast; zip.ts
    moved); unrelated CI not repaired.
+6. NEXT PASS (not this PR): subsequent consolidation —
+   adequacy/refinement/future-equivalence shared owners;
+   FiberDescent minimal extraction if import-heavy.
