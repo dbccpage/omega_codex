@@ -1,3 +1,41 @@
+//! # RETIREMENT / REFERENCE BANNER — UNCOMPILED ORPHAN TREE
+//!
+//! **This `mod.rs` is not declared by `lib.rs` or by any Cargo target, and
+//! must not be wired into the crate without a fresh decision.** Its static
+//! `mod` closure is 73 files / 10,159 lines (this file, 15 other root files,
+//! `chapters/` ×23, `genesis_bridges/` ×25, `standalone_calculi/` ×9) with
+//! zero overlap with the 316 files reachable from `lib.rs` and zero
+//! mirror-internal consumers outside the tree itself. It is the 2026-11-12
+//! port of `code/python/src/wdp/`, retained here only as reference pending
+//! Jeremy's keep-as-reference-or-delete decision; see `DELETION_LIST.md`
+//! in the consolidation workspace for the file-by-file list and evidence.
+//! Nothing in this tree is compiled, tested, or part of the public API of
+//! `engine_wdp`, and no claim in it is checked by the crate's test suite
+//! (its only 2 `#[test]`s, in `linalg.rs`, never run).
+//!
+//! Competing live owners — this tree must not be treated as an owner of
+//! any of these concepts, and re-wiring it would collide with them:
+//! - `cochains.rs` (`FiniteComplex` over `i64`, tetrahedra, d0/d1/d2) vs
+//!   live `engine_cochains.rs`, exposed as `crate::cochains` via `#[path]`
+//!   in `lib.rs` (`FiniteComplex` over named `String` vertices, validated).
+//! - `obstruction.rs` (self-contained LP / obstruction-signature stack) vs
+//!   live `engine_obstruction.rs`, exposed as `crate::obstruction` via
+//!   `#[path]` (exact ℚ quotient delegated to `engine_solvers`).
+//! - `core_types.rs` (`AuthorityEffect`, `rat`/`rint`, `Outcome`/`Refused`,
+//!   `Value`, `GaussianRational`) vs live `types.rs` + `error.rs`
+//!   (`WdpError`).
+//! - `digest.rs` (hand-rolled SHA-256, Python-style canonical JSON) vs
+//!   live `types.rs` digests (`sha2`/`blake3`); do not revive the
+//!   hand-rolled hash.
+//! - `linalg.rs` (exact `Rat` linear algebra) vs the external
+//!   `linear_algebra` crate the live code delegates to.
+//! - `witness.rs` and `standalone_calculi/witnessed_reasoning.rs` vs live
+//!   `witnessed_reasoning.rs` / `witnessed_reasoning_replay.rs` (disjoint
+//!   APIs under the same concept name).
+//!
+//! Deletion, if Jeremy chooses it, is a separate reviewable change; this
+//! banner deletes nothing and grants no authority. AuthorityEffect: None.
+//!
 //! Witnessed Difference Programme (WDP): exact rational and integer finite checks.
 //!
 //! Port of `code/python/src/wdp/` (core modules and `chapters/`), made on 2026-11-12,
