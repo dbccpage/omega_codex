@@ -9,6 +9,7 @@ import json
 import re
 import subprocess
 import sys
+import tomllib
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -36,6 +37,27 @@ COGNITIVE_HOMES = (
     "fm/lean/Aleph/0.6.4.2.5.FiberMinimax.lean",
     "fm/lean/Aleph/0.6.4.3.0.BenchmarkWarrant.lean",
 )
+COGNITIVE_LEGACY = {
+    "fm/lean/Math/CognitiveWarfare/Source/AdaptiveQueries.lean": "fm/lean/Aleph/0.2.4.10.0.AdaptiveQueries.lean",
+    "fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean": "fm/lean/Aleph/0.2.4.11.0.ObserverCompletion.lean",
+    "fm/lean/Math/CognitiveWarfare/Source/CheckedArchive.lean": "fm/lean/Aleph/0.2.4.12.0.CheckedArchive.lean",
+    "fm/lean/Math/CognitiveWarfare/Source/FinitePrefixBudget.lean": "fm/lean/Aleph/0.2.4.13.0.FinitePrefixBudget.lean",
+    "fm/lean/Math/CognitiveWarfare/Source/JointReportStopping.lean": "fm/lean/Aleph/0.2.4.14.0.JointReportStopping.lean",
+    "fm/lean/Math/CognitiveWarfare/Source/LatencyEndpoints.lean": "fm/lean/Aleph/0.2.4.15.0.LatencyEndpoints.lean",
+    "fm/lean/Math/CognitiveWarfare/Source/ReportFibers.lean": "fm/lean/Aleph/0.2.4.16.0.ReportFibers.lean",
+    "fm/lean/Math/CognitiveWarfare/Source/SharedReportRanking.lean": "fm/lean/Aleph/0.2.4.17.0.SharedReportRanking.lean",
+    "fm/lean/Math/CognitiveWarfare/Source/WholeFiberAcceptance.lean": "fm/lean/Aleph/0.2.4.18.0.WholeFiberAcceptance.lean",
+    "fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean": "fm/lean/Aleph/0.2.4.19.0.BoundedLoss.lean",
+    "fm/lean/Math/CognitiveWarfare/CochainBoundary.lean": "fm/lean/Aleph/0.4.1.13.10.CochainBoundary.lean",
+    "fm/lean/Math/CognitiveWarfare/Source/FiniteSupportGluing.lean": "fm/lean/Aleph/0.4.1.13.6.FiniteSupportGluing.lean",
+    "fm/lean/Math/CognitiveWarfare/Source/CapBoundedElimination.lean": "fm/lean/Aleph/0.4.1.13.7.CapBoundedElimination.lean",
+    "fm/lean/Math/CognitiveWarfare/Source/ContextGraphBoundary.lean": "fm/lean/Aleph/0.4.1.13.8.ContextGraphBoundary.lean",
+    "fm/lean/Math/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean": "fm/lean/Aleph/0.4.1.13.9.PairwiseGlobalObstruction.lean",
+    "fm/lean/Math/CognitiveWarfare/Paper003Bell.lean": "fm/lean/Aleph/0.6.4.2.3.Paper003Bell.lean",
+    "fm/lean/Math/CognitiveWarfare/DeficiencyLp.lean": "fm/lean/Aleph/0.6.4.2.4.DeficiencyLp.lean",
+    "fm/lean/Math/CognitiveWarfare/Source/FiberMinimax.lean": "fm/lean/Aleph/0.6.4.2.5.FiberMinimax.lean",
+    "fm/lean/Math/CognitiveWarfare/BenchmarkWarrant.lean": "fm/lean/Aleph/0.6.4.3.0.BenchmarkWarrant.lean",
+}
 sys.path.insert(0, str(ALEPH / "Education"))
 import build_aleph_dag as dag
 sys.path.insert(0, str(HERE / "Pfp/controls"))
@@ -93,26 +115,42 @@ def check_cognitive_homes():
     """Each agreed CognitiveWarfare body has one numbered Aleph home."""
     require(len(COGNITIVE_HOMES) == len(set(COGNITIVE_HOMES)) == 19,
             "CognitiveWarfare home list is not 19 unique paths")
-    aggregate = (ROOT / "fm/lean/Aleph.lean").read_text(encoding="utf-8")
+    require(set(COGNITIVE_LEGACY.values()) == set(COGNITIVE_HOMES)
+            and len(COGNITIVE_LEGACY) == len(COGNITIVE_HOMES),
+            "CognitiveWarfare legacy-to-home mapping is not bijective")
+    aggregate = dag.scan_file(dag.AGGREGATE, {})["imports"]
+    config = tomllib.loads((ROOT / "lakefile.toml").read_text(encoding="utf-8"))
+    libs = {lib["name"]: lib for lib in config["lean_lib"]}
+    source_lib = libs["CognitiveWarfareAlephSources"]
+    require(source_lib["srcDir"] == "fm/lean", "wrong Lake source root")
     aleph_dir = ROOT / "fm/lean/Aleph"
     for rel in COGNITIVE_HOMES:
         path = ROOT / rel
         require(path.is_file(), f"missing CognitiveWarfare home {rel}")
-        hits = list(aleph_dir.glob(path.name))
-        require(hits == [path], f"CognitiveWarfare home is not present once: {rel}")
-        text = path.read_text(encoding="utf-8")
-        require("namespace " in text, f"CognitiveWarfare home has no body: {rel}")
-        token = f"import Aleph.«{path.stem}»"
-        require(aggregate.count(token) == 1, f"aggregate import count for {path.stem}")
-    observer = (aleph_dir / "0.2.4.11.0.ObserverCompletion.lean").read_text(encoding="utf-8")
-    require("import Aleph.«0.2.4.10.0.AdaptiveQueries»" in observer,
+        code = dag.blank_noncode(path.read_text(encoding="utf-8"))
+        require(re.search(r"^namespace\\s+\\S+", code, re.M)
+                and dag.parse_declarations(code),
+                f"CognitiveWarfare home has no declarations: {rel}")
+        module = f"Aleph.«{path.stem}»"
+        require(aggregate.count(module) == 1, f"aggregate import count for {path.stem}")
+        require(source_lib["roots"].count(module) == 1,
+                f"Lake root count for {module}")
+    observer = aleph_dir / "0.2.4.11.0.ObserverCompletion.lean"
+    require("Aleph.«0.2.4.10.0.AdaptiveQueries»" in dag.scan_file(observer, {})["imports"],
             "ObserverCompletion does not import its AdaptiveQueries owner")
     legacy = ROOT / "fm/lean/Math/CognitiveWarfare"
     if legacy.exists():
         for path in legacy.rglob("*.lean"):
+            rel = path.relative_to(ROOT).as_posix()
+            require(rel in COGNITIVE_LEGACY, f"unmapped legacy file {rel}")
+            target = Path(COGNITIVE_LEGACY[rel]).stem
             code = dag.blank_noncode(path.read_text(encoding="utf-8")).strip()
-            require(code.startswith("import Aleph.«") and "\n" not in code,
-                    f"non-forwarder remains at {path}")
+            require(code == f"import Aleph.«{target}»",
+                    f"wrong or non-forwarder legacy file at {path}")
+    for old in COGNITIVE_LEGACY:
+        module = old.removeprefix("fm/lean/Math/").removesuffix(".lean").replace("/", ".")
+        require(not any(module in lib.get("roots", []) for lib in libs.values()),
+                f"stale Lake root {module}")
     return COGNITIVE_HOMES
 
 
