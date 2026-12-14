@@ -526,7 +526,7 @@
       "status": "passing",
       "source_paths": [],
       "surviving_target": "n/a",
-      "asserts": "check(q, x) is computed. An empty failure set does not pass while any check is Unknown. R2 extension runs only after reachability exhaustion. Timeout is not exhaustion.",
+      "asserts": "Kleene TRUE, FALSE, and UNKNOWN stay distinct. A fold that includes UNKNOWN stays UNKNOWN. decide_k returns FOUND, CLOSED, or BUDGET_UNKNOWN. FOUND is not an extension status. Timeout is absent from the exhaustion annotation.",
       "negative_controls": [
         "Unknown treated as Pass is a failure.",
         "Timeout treated as exhaustion is a failure."
@@ -618,9 +618,10 @@
       "status": "passing",
       "source_paths": [],
       "surviving_target": "n/a",
-      "asserts": "Each PRIME rule is evaluated. An alliance or echo-chamber fixture is flagged. AuthorityEffect stays None.",
+      "asserts": "PRIME_00 through PRIME_09 are present on every elenchus result. Flattery and urgency are refused. IG-07 blocks reused seeds and a producer in the pool. A payload that asks for authority still returns authority_effect None. A prompt-only alliance sentence returns PROCEED.",
       "negative_controls": [
-        "A council outcome that sets an authority is a failure."
+        "A council outcome that sets an authority is a failure.",
+        "A prompt-only alliance sentence counted as the echo-chamber refusal is a failure."
       ],
       "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_councils_govt_domain.py::test_t_w023_001_prime_rules_and_missing_alliance_flag -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_councils_govt_domain.py",
@@ -648,7 +649,7 @@
       "status": "passing",
       "source_paths": [],
       "surviving_target": "n/a",
-      "asserts": "DDA, UGT, and UNS projections are computed from one record. Two records that differ produce different projections.",
+      "asserts": "project_run_reports computes novella_md, uts_jsonl, and source_sha256 from one record. Two statements produce different projections. Changing only receipt_id keeps source_sha256.",
       "negative_controls": [
         "A projection that ignores the canonical record is a failure."
       ],
@@ -663,7 +664,7 @@
       "status": "passing",
       "source_paths": [],
       "surviving_target": "n/a",
-      "asserts": "The textbook section 14 negative control is evaluated. A pure derivation that is the wrong statement fails.",
+      "asserts": "Statement 1=0 with evidence_verdict Fail stays Fail at purity 99/100 and at purity 1/100. The echoed verdict is the supplied label. The density sentence stays beside the wrong statement.",
       "negative_controls": [
         "Purity alone counted as correctness is a failure."
       ],

@@ -9,7 +9,6 @@ Archive custody calls the existing restore and SHA-256 functions on a temp tree 
 from __future__ import annotations
 
 import argparse
-import hashlib
 import importlib.util
 import json
 import os
@@ -136,33 +135,46 @@ def test_t_w017_001_dual_projection_from_one_record():
     assert "2+2=5" not in left["novella_md"]
     same_statement = _project(_history("2+2=4", receipt_id="receipt-other"), context)
     assert same_statement["source_sha256"] == left["source_sha256"]
-    ignored = hashlib.sha256(b"receipt-same").hexdigest()
-    assert ignored == hashlib.sha256(_history("2+2=5")["receipt_id"].encode("utf-8")).hexdigest()
-    assert left["source_sha256"] != right["source_sha256"]
+    assert same_statement["novella_md"] == left["novella_md"]
+    assert same_statement["uts_jsonl"] == left["uts_jsonl"]
 
 
 def test_t_w018_001_os_purity_is_not_correctness():
-    """High purity and the wrong statement stay a failure. Purity does not rewrite the verdict."""
+    """The echoed verdict is the supplied label. Purity does not choose it."""
     assert TEXTBOOK_MD.is_file()
     assert SBE_SENTENCE in TEXTBOOK_MD.read_text(encoding="utf-8")
     assert "def evaluate_textbook_section_14_negative_control" not in OS_TASK_PY.read_text(
         encoding="utf-8"
     )
+    context_fail = {"work_status": "CHECKED", "evidence_verdict": "Fail"}
     history = _history("1=0")
-    failed = _project(history, {"work_status": "CHECKED", "evidence_verdict": "Fail"}, "w018#record")
+    failed = _project(history, context_fail, "w018#record")
     assert DENSITY_SENTENCE in failed["novella_md"]
     assert "1=0" in failed["novella_md"]
+    assert "99/100" in failed["novella_md"]
     assert '"evidence_verdict": "Fail"' in failed["novella_md"]
+    assert '"evidence_verdict": "Pass"' not in failed["novella_md"]
     assert failed["authority_effect"] == "None"
-    other_verdict = _project(
+    low = _history("1=0")
+    low["density"]["purity"] = "1/100"
+    low_failed = _project(low, context_fail, "w018#record")
+    assert '"evidence_verdict": "Fail"' in low_failed["novella_md"]
+    assert '"evidence_verdict": "Pass"' not in low_failed["novella_md"]
+    assert "1=0" in low_failed["novella_md"]
+    assert "1/100" in low_failed["novella_md"]
+    assert low_failed["source_sha256"] != failed["source_sha256"]
+    echoed = _project(
         history,
         {"work_status": "CHECKED", "evidence_verdict": "Pass"},
         "w018#record",
     )
-    assert other_verdict["novella_md"] != failed["novella_md"]
-    assert '"evidence_verdict": "Fail"' in failed["novella_md"]
-    assert DENSITY_SENTENCE in other_verdict["novella_md"]
-    assert other_verdict["source_sha256"] == failed["source_sha256"]
+    assert '"evidence_verdict": "Pass"' in echoed["novella_md"]
+    assert '"evidence_verdict": "Fail"' not in echoed["novella_md"]
+    assert "1=0" in echoed["novella_md"]
+    assert "99/100" in echoed["novella_md"]
+    assert DENSITY_SENTENCE in echoed["novella_md"]
+    assert echoed["source_sha256"] == failed["source_sha256"]
+    assert echoed["authority_effect"] == "None"
 
 
 def _write_manifest(run_dir: Path, item: dict) -> None:

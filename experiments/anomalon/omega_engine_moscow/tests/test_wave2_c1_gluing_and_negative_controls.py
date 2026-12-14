@@ -45,6 +45,7 @@ def test_rq_wol_02_adversary_swarm_digest_enforces_omega_canonical_v1() -> None:
     d2 = _digest({"a": [1, True, None, "ok"], "b": 2})
     assert d1 == d2
     assert len(d1) == 64
+    assert _digest({"flag": True}) != _digest({"flag": 1})
 
     with pytest.raises(ValueError, match="CANONICAL_JSON_FLOAT_REFUSED"):
         _digest({"score": 0.1})
