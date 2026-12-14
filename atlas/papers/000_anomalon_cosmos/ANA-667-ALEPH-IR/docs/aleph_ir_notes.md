@@ -2,7 +2,7 @@
 
 AuthorityEffect: None.
 
-This file is the one successor of the notes that were stored as `docs/ir_0.md`, `docs/ir_1.md`, `docs/ir_2.md`, `docs/ideas.md`, and `docs/MUSE-IR-005.md`. Each source is a labeled section below, with its wording kept. `ideas_v001.md`, `ideas_prompts.md`, `ideas_review_plan.md`, and `MUSE_IR_005_oracle.py` stay separate.
+This file is the one successor of [ir_0.md](#source-ir-0), [ir_1.md](#source-ir-1), [ir_2.md](#source-ir-2), [ideas.md](#source-ideas), and [MUSE-IR-005.md](#source-muse-ir-005). Each source is a labeled section below. The wording is kept, except the ir_2 execution-prompt link, which points at the MUSE-IR-005 section of this file. `ideas_v001.md`, `ideas_prompts.md`, `ideas_review_plan.md`, and `MUSE_IR_005_oracle.py` stay separate.
 
 A filename inside a labeled section is the preserved wording of that source. It is not a separate file.
 
@@ -397,11 +397,11 @@ But you now have a way to investigate that question experimentally, rather than 
 
 ## Source: ir_2
 
-The text in this section is the note formerly stored under `docs/` as its own file. Wording below is unchanged.
+The text in this section is the note formerly stored under `docs/` as its own file. Wording below is unchanged, except the execution-prompt link, which now points at the MUSE-IR-005 section of this file.
 
 Jeremy, I would make this the next major Aleph campaign.
 
-**MUSE-IR-005.md[MUSE-IR-005.md](sandbox:/mnt/data/MUSE-IR-005.md)** — the complete execution prompt for Grok.
+**[MUSE-IR-005.md](#source-muse-ir-005)** — the complete execution prompt for Grok.
 
 I built it around one conjectured rule.
 

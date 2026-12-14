@@ -386,4 +386,16 @@ theorem weighted_ls_optimal (x y z : Int) (hsum : x + y + z = 6) :
     rw [Int.sub_mul, Int.mul_sub, Int.mul_sub]; omega
   omega
 
+/-- Explicit data: one integer triangle, transport coefficients
+`(r_ba, r_cb, r_ca) = (1, 1, 0)`. Scalar curvature is 1. A separate
+zero `Nat` cost is not that integer. Gluing of locally exact edge
+data is the distinct statement `Diagnostics.local_exact_not_global`. -/
+private theorem scalar_curvature_not_zero_cost :
+    curvature 1 1 0 = 1 ∧ (0 : Nat) ≠ 1 := by
+  refine ⟨?_, by decide⟩
+  unfold curvature
+  decide
+
+#print axioms scalar_curvature_not_zero_cost
+
 end Aleph.Discovery.CoveringDescent

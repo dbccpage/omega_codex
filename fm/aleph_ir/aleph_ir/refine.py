@@ -340,6 +340,116 @@ def refine_partition(X, readouts=None, transitions=None, *,
         stable=stable)
 
 
+def require_split(packet, left, right):
+    """Raise when ``left`` and ``right`` share a final block.
+
+    Callers use this after deleting a generator. A missing split is a
+    failed descent check, not a coarser success.
+    """
+    index = {}
+    for block in packet["partition"]:
+        marker = id(block)
+        for element in block:
+            index[element] = marker
+    if left not in index or right not in index:
+        raise ValueError(f"{left!r} or {right!r} is outside the carrier")
+    if index[left] == index[right]:
+        raise ValueError(f"{left!r} and {right!r} were not split")
+
+
+def refine_endomorphisms(carrier, report, generators):
+    """Refine one total report by a declared list of total endomorphisms.
+
+    ``generators`` is a list of ``(name, mapping-or-callable)`` pairs in
+    the order that enters each successor signature. ``refine_partition``
+    groups by the old block id followed by those successor block ids.
+    A partial table is refused. The returned projection evaluates the
+    original report. The certificate records a generator word for every
+    new distinction and marks that finite check ``CHECKED``. The check
+    quantifies only over the declared carrier.
+    """
+    if not isinstance(generators, list):
+        raise TypeError("generators must be a list in explicit order")
+    transitions = {}
+    ordered = []
+    for item in generators:
+        if not isinstance(item, tuple) or len(item) != 2:
+            raise ValueError("each generator is a (name, endomorphism) pair")
+        name, fn = item
+        if not isinstance(name, str) or name in transitions:
+            raise ValueError(f"generator name must be a new string: {name!r}")
+        transitions[name] = fn
+        ordered.append(name)
+    result = refine_partition(list(carrier), readouts={"report": report},
+                              transitions=transitions)
+    elements = [x for block in result.initial_partition for x in block]
+    if elements:
+        report_of = _readout_table(elements, report, "report")
+    elif hasattr(report, "items") and list(report):
+        raise ValueError(
+            f"report has keys outside the carrier: {list(report)!r}")
+    else:
+        report_of = {}
+    tables = {}
+    for name in ordered:
+        tables[name], _filled = _transition_table(
+            elements, transitions[name], name, "reject")
+    index = result.block_of
+    quotient = {}
+    for name in ordered:
+        edges = []
+        for block_id, block in enumerate(result.partition):
+            images = {index[tables[name][x]] for x in block}
+            if len(images) != 1:
+                raise AssertionError(
+                    f"generator {name!r} is not constant on block {block_id}")
+            edges.append({"block": block_id, "successor": images.pop()})
+        quotient[name] = edges
+    initial_index = block_index(result.initial_partition)
+    words = []
+    for split in result.splits:
+        for item in split["distinguishing"]:
+            left, right = item["left_rep"], item["right_rep"]
+            for name in item["word"]:
+                left = tables[name][left]
+                right = tables[name][right]
+            separates = initial_index[left] != initial_index[right]
+            words.append({
+                "word": list(item["word"]),
+                "left": item["left_rep"],
+                "right": item["right_rep"],
+                "separates": separates,
+                "status": "CHECKED" if separates else "BLOCKED",
+            })
+    if any(not item["separates"] for item in words):
+        raise AssertionError("a recorded distinction did not separate")
+    certificate = {
+        "stable": bool(result.stable and is_stable(result.partition, tables)),
+        "coarse": refines(result.partition, result.initial_partition),
+        "block_ids": [
+            {"id": i, "members": list(block)}
+            for i, block in enumerate(result.partition)
+        ],
+        "order": ("carrier order; signature is old block id, then "
+                  "successor block ids in generator order"),
+        "words": words,
+        "status": "CHECKED",
+        "quantifier": "declared finite carrier only",
+    }
+    if not certificate["stable"] or not certificate["coarse"]:
+        raise AssertionError("refinement certificate failed")
+    return {
+        "partition": result.partition,
+        "projection": [
+            {"element": element, "report": report_of[element]}
+            for element in elements
+        ],
+        "quotient_transitions": quotient,
+        "splits": result.splits,
+        "certificate": certificate,
+    }
+
+
 def llr_append_refinement(labels=(7, 8), append_label=7):
     """LLR append refinement on the minimal closed test set.
 

@@ -930,4 +930,18 @@ theorem adequacy_not_stable_cost :
 #print axioms fewest_operations_not_cheapest
 #print axioms adequacy_not_stable_cost
 
+/-- On `costTable`, states `0` and `1` share the endpoint label and
+enablement of `finish`, and their enabled costs differ. Erasing the
+cost leaves a different claim from `Stable`. -/
+private theorem label_and_enablement_agree_cost_separates :
+    costTable.label 0 = costTable.label 1 ∧
+      (costTable.step () 0).isSome = (costTable.step () 1).isSome ∧
+      costTable.cost () 0 ≠ costTable.cost () 1 ∧
+      ¬ Stable costTable currentReport := by
+  refine ⟨rfl, ?_, ?_, output_only_not_faithful.2.1⟩
+  · decide
+  · decide
+
+#print axioms label_and_enablement_agree_cost_separates
+
 end Aleph.Discovery.Pfp
