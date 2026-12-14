@@ -17,17 +17,16 @@ description = "The Alpha Engine harness: proposal / evaluation / authorization o
 default = []
 # Opt-in network + web (increment 2). Kept out of the default build.
 web = ["dep:tiny_http"]
-real_api = ["dep:serde_json"]
+real_api = ["dep:omega_woland", "dep:omega_symbol_game_runtime", "dep:serde_json"]
 
 [dependencies]
 # The one kernel: events, regime, replay, separability, isomorphism, candidates.
 omega_wdp = { path = "../omega_wdp" }
 tiny_http = { version = "0.12", optional = true }
-# Optional path deps are omitted here: those crates' manifests do not load in
-# this worktree (they still require math crates that are not on disk). The
-# default alpha_engine build does not enable real_api.
-# omega_woland = { path = "../omega_woland", optional = true }
-# omega_symbol_game_runtime = { path = "../omega_symbol_game_runtime", optional = true }
+# The single OpenRouter client in the repo; no second HTTP stack here.
+omega_woland = { path = "../omega_woland", optional = true }
+# PFP task turns (ar_008): the proposer sends only a prepared turn.
+omega_symbol_game_runtime = { path = "../omega_symbol_game_runtime", optional = true }
 serde_json = { version = "1", features = ["arbitrary_precision", "raw_value"], optional = true }
 
 [lib]

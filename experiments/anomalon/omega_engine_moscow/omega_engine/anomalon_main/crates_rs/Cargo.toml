@@ -1,18 +1,16 @@
 [workspace]
 resolver = "2"
-# Members whose Cargo.toml still loads. The other on-disk crates under this
-# directory stay on disk, but their manifests point at math crates that are
-# not in this worktree (omega_homology, omega_linear_algebra, and the rest),
-# so Cargo cannot load them as workspace members.
+# Archive workspace. The duplicate omega_wdp package is gone; code/rust/wdp
+# is the implementation. Crates that still path-depend on omega_wdp, and
+# crates whose manifests point at math crates missing from this tree, stay
+# on disk and are not members.
 members = [
     "omega_intelligence",
     "omega_kernel",
     "omega_language_census",
     "omega_task_harness",
-    "omega_wdp",
     "omega_wdp_action_host",
     "omega_sandbox",
-    "alpha_engine",
 ]
 
 [workspace.package]
