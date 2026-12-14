@@ -1,4 +1,22 @@
-HISTORICAL AUDIT: the output below predates PR #1278 review remediation. Re-run the changed modules before asserting current footprints.
+Repaired theorem, this head, Lean 4.33.0 only:
+#print axioms identity_pairing_traceless depends on propext,
+Classical.choice, and Quot.sound. The 352-theorem footprint
+below was not recomputed after that proof was reduced to the
+trace identity.
+
+Pre-repair audit (follow-up after PR #1278 merge, main ad61f225):
+352 public theorems (FiberDescent 36, FiberWidth 61,
+SixPredicates 54, CoveringDescent 31, GaugeCountermodels 58,
+HigherCellOnset 52, MCompatibleGauge 25, CertifiedHolonomy 35).
+Lean 4.33.0 and 4.35.0: identical footprints, no sorryAx.
+Totals: 122 axiom-free, 153 propext/Quot.sound-only,
+77 Classical.choice.  Per module (total/free/propext-Quot/choice):
+FiberDescent 36/23/6/7, FiberWidth 61/13/35/13,
+SixPredicates 54/46/3/5, CoveringDescent 31/7/21/3,
+GaugeCountermodels 58/12/46/0, HigherCellOnset 52/13/21/18,
+MCompatibleGauge 25/5/15/5, CertifiedHolonomy 35/3/6/26.
+Historical piece-by-piece audit below (351 theorems at piece 8).
+
 
 Axiom audit — Aleph.Discovery.FiberDescent / FiberWidth / SixPredicates
 AuthorityEffect: None. Piece 3 (110 six predicates), branch

@@ -1,14 +1,45 @@
 # Control counts — fiber + width + six + covering + gauge + higher + mgauge + holonomy
 
-## PR #1278 review remediation (2026-12-13)
+## Follow-up after PR #1278 (reviewed on this head)
 
-The previous piece-8 receipts apply to head `fef62991d33bfe0be5977d1e97bcd2aebea12679`, not to the changed proof bodies. No Lean compiler is available in this session; fresh 4.33.0 / 4.35.0 compilation, axiom audit and full aggregate build are outstanding. The theorem count is unchanged; no new analytic claims are promoted.
+PR #1278 merged at `0a2ec23a`. This branch is based on main
+`ad61f225`.
 
-C3 now states trace-zero projector membership, actual residual norm comparison and sign pairing. C4 compares zero and spike profiles with identical endpoint observations and different exact piecewise-linear integrals. C5 uses a concrete trace-zero diagonal error with zero identity pairing and positive L1 norm. The additive/multiplicative separation is bidirectional, the cosine interpretation requires nonzero legs, splitting specifies zero intersection and unique decomposition, and the sharpJets annihilator is corrected.
+`identity_pairing_traceless` states one fact on `D4`: trace zero
+implies pairing with `⟨1,1,1,1⟩` is zero. The C3 residual stays in
+`c3_residual` and `c3_not_best`. The general operator pairing
+remains a priced Term.
 
-Independent targeted Python Fraction calculations passed (C3–C5, both separation witnesses and finite splitting on the 9-element scalar grid). The entire updated Python script and Lean suite were not executed; historical control counts and axiom footprints below are not fresh results. Main imports are preserved alongside all six PO imports. No full campaign theorem-by-theorem audit is claimed.
+`CLAIM_LEDGER.tsv` has a `formalization_scope` column, 117 rows:
+77 supplied analytic bridge, 29 kernel-checked statement,
+7 executable countermodel, 4 arithmetic fixture. Ten rows with no
+theorem in these modules are supplied analytic bridge. Nine of
+them had been labelled kernel-checked (`B020-03`, `B040-02`,
+`B060-06`, `B070-02`, `B070-04`, `B070-04b`, `B070-05`, `B070-07`,
+`B120-02`). `B070-08` is the tenth: its statement is not
+enumerated, and the hollow/filled algebra is `B070-03`.
+`B110-03` is `model_composition_defect`.
 
-AuthorityEffect: None.
+`fidelity_audit.tsv` has 352 public theorems: 221 kernel-checked
+statements, 38 arithmetic fixtures, 93 executable countermodels,
+0 supplied-analytic-bridge theorems. The class counts and the
+per-row mix are in `fidelity_audit_summary.md`.
+
+The constructed-traceless grid is not in `controls_holonomy.py`.
+It set the fourth coordinate to minus the first three and then
+checked that the sum was zero.
+
+Checked on this repair: `py -3.12 controls_holonomy.py` (67,103
+exact, E 67,087 / W 16) and `lean` 4.33.0 on
+`CertifiedHolonomy.lean`, exit 0. `#print axioms
+identity_pairing_traceless` depends on `propext`,
+`Classical.choice`, and `Quot.sound`. The 352-theorem axiom
+footprint and `lake build Aleph` were not re-run after the
+pairing proof was reduced to the trace identity. AuthorityEffect:
+None. CoveringDescent residual cost, Pfp `Gluing` /
+`FiniteObstruction`, and Phi(e)=inf attained iff exact realization
+remain candidates for a future common owner. No new owner is
+created here.
 
 
 > **Historical (piece 8).** `controls_holonomy.py` **67,010**

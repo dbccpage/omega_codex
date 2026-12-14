@@ -229,6 +229,16 @@ theorem c3_sign_witness :
   rw [hR]
   simp only [d4Pair, d4L1, d4Abs, c3Sign] <;> first | decide | grind
 
+/-- Identity-observable pairing (PO-R1-03): on the diagonal
+carrier, trace zero is pairing with `⟨1,1,1,1⟩`. The concrete
+C3 residual stays in `c3_residual` and `c3_not_best`. The
+general operator pairing remains a priced Term. -/
+theorem identity_pairing_traceless (r : D4)
+    (htr : d4Trace r = 0) :
+    d4Pair ⟨1, 1, 1, 1⟩ r = 0 := by
+  unfold d4Pair d4Trace at *
+  grind
+
 /-! ## 080 C1/C4/C5/C6 finite cores -/
 
 def iabs (a : Int) : Int := if 0 ≤ a then a else -a

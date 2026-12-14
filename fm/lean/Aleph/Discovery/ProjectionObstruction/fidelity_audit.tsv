@@ -1,0 +1,353 @@
+module	theorem	class	ledger_row	note
+FiberDescent	fiberConstant_of_factors	kernel-checked statement	B110-04	
+FiberDescent	factors_of_fiberConstant	kernel-checked statement	B110-04	
+FiberDescent	factors_iff_fiberConstant	kernel-checked statement	B110-04	Nonempty Q hypothesis; exact boundary is FiberWidth factors_iff_recoverable_and_nonempty_of_nonempty_report
+FiberDescent	fiberConstant_not_factors_empty_demand	executable countermodel	B110-04	
+FiberDescent	no_obstruction_iff_fiberConstant	kernel-checked statement	B110-04	
+FiberDescent	refines_refl	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+FiberDescent	refines_trans	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+FiberDescent	refines_postprocess	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+FiberDescent	joint_refines_left	kernel-checked statement	B110-04	
+FiberDescent	joint_refines_right	kernel-checked statement	B110-04	
+FiberDescent	refines_joint_of_refines_both	kernel-checked statement	B110-04	
+FiberDescent	obstruction_of_refines	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+FiberDescent	fiberConstant_of_refines	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+FiberDescent	factors_of_refines	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+FiberDescent	refinement_destroys_obstruction	executable countermodel		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+FiberDescent	factors_joint_demand	kernel-checked statement	B110-04	
+FiberDescent	obstructionIn_sound	kernel-checked statement	B130-03	
+FiberDescent	obstructionIn_complete	kernel-checked statement	B130-03	
+FiberDescent	factors_of_obstructionIn_false	kernel-checked statement	B130-03	
+FiberDescent	obstructionIn_stop_bit	arithmetic fixture	B130-03	
+FiberDescent	obstructionIn_identity_clean	arithmetic fixture	B130-03	
+FiberDescent	exists_collision_of_report_fin_succ	kernel-checked statement	B130-03	owner fin_pigeonhole wrapper (doc fences)
+FiberDescent	stop_bit_obstruction	kernel-checked statement	B130-03	
+FiberDescent	stop_bit_sharp	kernel-checked statement	B130-03	
+FiberDescent	stop_bit_first_collision	executable countermodel	B130-03	
+FiberDescent	joint_eq_iff	kernel-checked statement	B110-04	owner Aleph.Refinement.joint_eq_iff restated (doc fences)
+FiberDescent	factors_postcompose_demand	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+FiberDescent	factors_of_postcompose_report	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+FiberDescent	one_bit_side_insufficient	kernel-checked statement	B130-03	quantified over all side:Fin 3->Bool; finite carrier
+FiberDescent	exists_descent_iff_fiber_law	kernel-checked statement	B110-01	
+FiberDescent	descent_unique_iff	kernel-checked statement	B110-01	fiber law assumed (hlaw); corrected Surjective-or-Subsingleton form
+FiberDescent	descent_unique_empty_unit	executable countermodel	B110-01	
+FiberDescent	descent_not_unique_unrealized	executable countermodel	B110-01	
+FiberDescent	sufficient_iff_refines	kernel-checked statement	B130-03	
+FiberDescent	minimally_sufficient_iff_kernel_eq	kernel-checked statement	B130-01b	
+FiberDescent	sufficient_not_constant_within_answer_classes	executable countermodel	B130-01b	
+FiberWidth	realized_bijective_subtype	kernel-checked statement	B110-04	
+FiberWidth	realized_bijective_image	kernel-checked statement	B110-04	
+FiberWidth	recoverable_iff_realized_decode	kernel-checked statement	B110-04	
+FiberWidth	factors_iff_recoverable_of_nonempty_demand	kernel-checked statement	B110-04	
+FiberWidth	factors_iff_recoverable_of_nonempty_source	kernel-checked statement	B110-04	
+FiberWidth	recoverable_not_factors_empty_demand	executable countermodel	B110-04	
+FiberWidth	factors_empty_report_empty_demand	executable countermodel	B110-04	
+FiberWidth	factors_iff_recoverable_and_nonempty_of_nonempty_report	kernel-checked statement	B110-04	
+FiberWidth	recoverable_joint_iff	kernel-checked statement	B110-04	
+FiberWidth	factors_joint_iff	kernel-checked statement	B110-04	
+FiberWidth	exists_bool_side_separates_pair	kernel-checked statement	B130-03	
+FiberWidth	fiber_list_length_le_of_side_fin	kernel-checked statement	B130-03	
+FiberWidth	exists_side_fin_const_iff	kernel-checked statement	B130-03	
+FiberWidth	side_fin_one_singleton	arithmetic fixture	B130-03	
+FiberWidth	recoverable_joint_empty_carrier	arithmetic fixture	B110-04	
+FiberWidth	collisionOccurrenceCount_eq_zero_iff	kernel-checked statement	B130-03	
+FiberWidth	collisionPairs_eq_zero_iff	kernel-checked statement	B130-03	
+FiberWidth	collisionOccurrenceCount_pos_iff_obstructionIn	kernel-checked statement	B130-03	
+FiberWidth	collisionPairs_pos_iff_obstructionIn	kernel-checked statement	B130-03	
+FiberWidth	collisionOccurrenceCount_le_sq	kernel-checked statement	B130-03	
+FiberWidth	collisionPairs_le_sq	kernel-checked statement	B130-03	
+FiberWidth	collisionOccurrenceCount_stop_bit	arithmetic fixture	B130-03	
+FiberWidth	collisionPairs_stop_bit	arithmetic fixture	B130-03	
+FiberWidth	collisionOccurrenceCount_multiplicity	executable countermodel	B130-03	
+FiberWidth	collisionPairs_identity	arithmetic fixture	B130-03	
+FiberWidth	collisionPairs_nil	arithmetic fixture	B130-03	
+FiberWidth	distinctCollisionCount_eq_occurrence_of_nodup	kernel-checked statement	B130-03	
+FiberWidth	distinctCollisionCount_cons_of_mem	kernel-checked statement	B130-03	
+FiberWidth	collisionOccurrenceCount_perm	kernel-checked statement	B130-03	
+FiberWidth	distinctCollisionCount_perm	kernel-checked statement	B130-03	
+FiberWidth	distinctCollisionCount_eq_zero_iff	kernel-checked statement	B130-03	
+FiberWidth	distinctCollisionCount_pos_iff_obstructionIn	kernel-checked statement	B130-03	
+FiberWidth	distinctCollisionCount_multiplicity_invariant	arithmetic fixture	B130-03	
+FiberWidth	distinctCollisionCount_identity	arithmetic fixture	B130-03	
+FiberWidth	kernel_eq_of_refines_antisymm	kernel-checked statement	B110-04	
+FiberWidth	factors_iff_refines	kernel-checked statement	B110-04	
+FiberWidth	jointFamily_refines	kernel-checked statement	B110-04	
+FiberWidth	refines_jointFamily_of_refines_all	kernel-checked statement	B110-04	
+FiberWidth	jointFamily_empty_kernel	kernel-checked statement	B110-04	
+FiberWidth	factors_jointFamily_empty_iff	kernel-checked statement	B110-04	
+FiberWidth	stopBit_obstructed_completed_refused	executable countermodel	B130-01	
+FiberWidth	stopBit_obstructed_cyclic_productive	executable countermodel	B130-01	
+FiberWidth	not_factors_stopBit_disposition	executable countermodel	B130-01	
+FiberWidth	joint_stopBit_sideBit_injective	arithmetic fixture	B130-01b	
+FiberWidth	factors_joint_stopBit_sideBit_disposition	arithmetic fixture	B130-01b	
+FiberWidth	machine_injective_report_fin_width_ge_four	kernel-checked statement	B130-01b	quantified over reports Machine->Fin k; 4-element carrier
+FiberWidth	machineCode_injective	arithmetic fixture	B130-01b	
+FiberWidth	le_foldr_max	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+FiberWidth	foldr_max_le	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+FiberWidth	fiberDemandCount_le_sideWidth	kernel-checked statement	B130-03	
+FiberWidth	sideWidth_nil	kernel-checked statement	B130-03	
+FiberWidth	sideWidth_pos_of_mem	kernel-checked statement	B130-03	
+FiberWidth	idxOf_lt_length	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+FiberWidth	eq_of_idxOf_eq	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+FiberWidth	exists_side_fin_recoverable_iff	kernel-checked statement	B130-03	
+FiberWidth	exists_side_binary_recoverable_iff	kernel-checked statement	B130-03	
+FiberWidth	binary_width_minimal	kernel-checked statement	B130-03	
+FiberWidth	sideWidth_le_one_binary_zero	kernel-checked statement	B130-03	
+FiberWidth	sideWidth_reuse_across_fibers	arithmetic fixture	B130-03	
+FiberWidth	faithful_obstructionEdge_iff_recoverable_joint	kernel-checked statement	B130-03	
+FiberWidth	minimumReportWidth_obstructionEdge_sideWidth	kernel-checked statement	B130-03	
+SixPredicates	not_escape_of_literalInvariance	kernel-checked statement	B110-01d	
+SixPredicates	not_literalInvariance_of_escape	kernel-checked statement	B110-01d	
+SixPredicates	literalInvariance_iff_not_escape	kernel-checked statement	B110-01d	
+SixPredicates	descentFailure_iff_not_fiber_law	kernel-checked statement	B110-01d	
+SixPredicates	descentFailure_of_pair	kernel-checked statement	B110-01d	
+SixPredicates	selectedMap_descends_iff	kernel-checked statement	B110-01b	section hypothesis hsec assumed
+SixPredicates	descentFailure_iff_selectedMap_not_descends	kernel-checked statement	B110-01b	
+SixPredicates	not_compositionDefect_of_descent	kernel-checked statement	B110-01d	
+SixPredicates	compositionDefect_descentFailure	kernel-checked statement	B110-01d	
+SixPredicates	not_compositionDefect_of_literalInvariance	kernel-checked statement	B110-01d	
+SixPredicates	not_literalInvariance_of_compositionDefect	kernel-checked statement	B110-01d	
+SixPredicates	compositionDefect_escape	kernel-checked statement	B110-01d	
+SixPredicates	observationalZero_of_literalInvariance	kernel-checked statement	B110-01d	
+SixPredicates	observationalZero_of_total	kernel-checked statement	B110-01d	WEAK: total zero relation assumed (hZ: forall x y, Z x y)
+SixPredicates	observationalZero_eq_iff_literalInvariance	kernel-checked statement	B110-01d	
+SixPredicates	escape_of_not_observationalZero	kernel-checked statement	B110-01d	
+SixPredicates	classMap_surjective	kernel-checked statement	B110-01c	core Quotient.mk surjectivity restated; ZeroRel not in statement
+SixPredicates	classMap_eq_iff	kernel-checked statement	B110-01c	core Quotient soundness restated; ZeroRel not in statement
+SixPredicates	exists_two_sections_of_identified	kernel-checked statement	B110-01c	
+SixPredicates	section_p0_i0	arithmetic fixture	B110-01d	
+SixPredicates	model_identity	executable countermodel	B110-01d	
+SixPredicates	model_flip_reported	executable countermodel	B110-01d	
+SixPredicates	model_toggle_hidden	executable countermodel	B110-01d	
+SixPredicates	model_descent_failure	executable countermodel	B110-01d	
+SixPredicates	model_flip_both	executable countermodel	B110-01d	
+SixPredicates	model_composition_defect	executable countermodel	B110-03	manuscript model T(a,b)=(b, not a); also one row of the six-predicate table
+SixPredicates	model_defect_no_motion	executable countermodel	B110-01d	
+SixPredicates	sep_escape_descentFailure	executable countermodel	B110-01d	
+SixPredicates	sep_escape_projectedMotion	executable countermodel	B110-01d	
+SixPredicates	sep_escape_compositionDefect	executable countermodel	B110-01d	
+SixPredicates	sep_escape_literalInvariance	executable countermodel	B110-01d	
+SixPredicates	sep_escape_observationalZero	executable countermodel	B110-01d	
+SixPredicates	sep_descentFailure_escape	executable countermodel	B110-01d	
+SixPredicates	sep_descentFailure_projectedMotion	executable countermodel	B110-01d	
+SixPredicates	sep_descentFailure_compositionDefect	executable countermodel	B110-01d	
+SixPredicates	sep_descentFailure_literalInvariance	executable countermodel	B110-01d	
+SixPredicates	sep_descentFailure_observationalZero	executable countermodel	B110-01d	
+SixPredicates	sep_projectedMotion_escape	executable countermodel	B110-01d	
+SixPredicates	sep_projectedMotion_descentFailure	executable countermodel	B110-01d	
+SixPredicates	sep_projectedMotion_compositionDefect	executable countermodel	B110-01d	
+SixPredicates	sep_projectedMotion_literalInvariance	executable countermodel	B110-01d	
+SixPredicates	sep_projectedMotion_observationalZero	executable countermodel	B110-01d	
+SixPredicates	sep_compositionDefect_projectedMotion	executable countermodel	B110-01d	
+SixPredicates	sep_compositionDefect_literalInvariance	executable countermodel	B110-01d	
+SixPredicates	sep_compositionDefect_observationalZero	executable countermodel	B110-01d	
+SixPredicates	sep_literalInvariance_escape	executable countermodel	B110-01d	
+SixPredicates	sep_literalInvariance_descentFailure	executable countermodel	B110-01d	
+SixPredicates	sep_literalInvariance_projectedMotion	executable countermodel	B110-01d	
+SixPredicates	sep_literalInvariance_compositionDefect	executable countermodel	B110-01d	
+SixPredicates	sep_observationalZero_escape	executable countermodel	B110-01d	
+SixPredicates	sep_observationalZero_descentFailure	executable countermodel	B110-01d	
+SixPredicates	sep_observationalZero_projectedMotion	executable countermodel	B110-01d	
+SixPredicates	sep_observationalZero_compositionDefect	executable countermodel	B110-01d	
+SixPredicates	sep_observationalZero_literalInvariance	executable countermodel	B110-01d	
+CoveringDescent	sq_nonneg_int	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+CoveringDescent	flat_iff	kernel-checked statement	B060-02	
+CoveringDescent	scalar_diamond_curvature	kernel-checked statement	B060-02	
+CoveringDescent	scalar_diamond_flat_iff	kernel-checked statement	B060-02	
+CoveringDescent	diamond_path_independence	kernel-checked statement	B060-01	WEAK: p1=rca, p2=rca |- p1=p2; path-independence hypothesis assumed, not proved
+CoveringDescent	diamond_agreement_not_flat	executable countermodel	B060-04	
+CoveringDescent	diamond_no_flat_extension	arithmetic fixture	B060-04	
+CoveringDescent	d1_d0_eq_curvature	kernel-checked statement	B060-02	
+CoveringDescent	flat_iff_d1_d0_zero	kernel-checked statement	B060-02	
+CoveringDescent	compatible_long_edge	kernel-checked statement	B060-02	
+CoveringDescent	compatible_forces_curvature_kernel	kernel-checked statement	B060-02	
+CoveringDescent	compatible_top_value_refused	executable countermodel	B060-04	
+CoveringDescent	flat_coboundary_iff	kernel-checked statement	B060-02	flatness assumed (hflat); scalar triangle only
+CoveringDescent	d2_curvature_boundary	kernel-checked statement	B060-02	
+CoveringDescent	d2_curvature_zero_of_flat	kernel-checked statement	B060-02	
+CoveringDescent	delta2_curvature_zero	kernel-checked statement	B060-02b	
+CoveringDescent	delta2_delta1_eq	kernel-checked statement	B060-02	
+CoveringDescent	delta2_delta1_residual_six	executable countermodel	B060-05	
+CoveringDescent	delta2_delta1_zero_of_flat	kernel-checked statement	B060-02	
+CoveringDescent	normal_form_curvature	kernel-checked statement	B060-04	
+CoveringDescent	normal_form_cover_pair	kernel-checked statement	B060-04	
+CoveringDescent	normal_form_mixed_terms_essential	executable countermodel	B060-04	
+CoveringDescent	gauge_curvature_conjugation	kernel-checked statement	B060-04	
+CoveringDescent	gauge_flat_iff	kernel-checked statement	B060-04	ga*k*hc=0 iff k=0 over Int; GL gauge orbit not in statement
+CoveringDescent	cokernel_two_int_obstruction	executable countermodel	B060-10	
+CoveringDescent	cokernel_two_class_order_two	executable countermodel	B060-10	
+CoveringDescent	cokernel_two_rat_solvable	arithmetic fixture	B060-10	
+CoveringDescent	weighted_max_lower_bound	kernel-checked statement	B060-08	
+CoveringDescent	weighted_max_attained	arithmetic fixture	B060-08	
+CoveringDescent	weighted_ls_not_max_solver	arithmetic fixture	B060-09	
+CoveringDescent	weighted_ls_optimal	kernel-checked statement	B060-09	Int variables, sum=6 fixed; scaled form
+GaugeCountermodels	iabs_nonneg	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+GaugeCountermodels	iabs_of_nonneg	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+GaugeCountermodels	iabs_of_nonpos	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+GaugeCountermodels	le_iabs	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+GaugeCountermodels	neg_le_iabs	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+GaugeCountermodels	iabs_add_le	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+GaugeCountermodels	iabs_neg	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+GaugeCountermodels	iabs_mul	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+GaugeCountermodels	sepAdd_sym_separable	kernel-checked statement	B020-01	
+GaugeCountermodels	thm1_k2	kernel-checked statement	B020-01	k=2, Int carrier only; general-k/real seminorm priced
+GaugeCountermodels	thm1_weight_nonneg	kernel-checked statement	B020-01	WEAK: Sym/SepAdd/Homog hypotheses unused; only NonnegZero used; w>0 not proved (doc fences)
+GaugeCountermodels	homog_k1	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+GaugeCountermodels	sepAdd_zero_coord	kernel-checked statement	B020-01	"WEAK: nu a 0 = nu a 0 + nu 0 0 does not prove nu 0 0=0; doc ""contributes nothing"" overstates; SepAdd hypothesis unused"
+GaugeCountermodels	maxGauge_sym	kernel-checked statement	B020-02	
+GaugeCountermodels	maxGauge_homog	kernel-checked statement	B020-02	
+GaugeCountermodels	maxGauge_subadd	kernel-checked statement	B020-02	
+GaugeCountermodels	maxGauge_not_sepAdd	executable countermodel	B020-02	
+GaugeCountermodels	maxGauge_not_scalarL1	executable countermodel	B020-02	
+GaugeCountermodels	l2_sq_not_scalarL1	executable countermodel	B020-02	
+GaugeCountermodels	weightedGauge_sepAdd	kernel-checked statement	B020-02	
+GaugeCountermodels	weightedGauge_homog	kernel-checked statement	B020-02	
+GaugeCountermodels	weightedGauge_subadd	kernel-checked statement	B020-02	
+GaugeCountermodels	weightedGauge_not_sym	executable countermodel	B020-02	
+GaugeCountermodels	weightedGauge_not_scalarL1	executable countermodel	B020-02	
+GaugeCountermodels	coupledGauge_homog	kernel-checked statement	B020-02	
+GaugeCountermodels	coupledGauge_subadd	kernel-checked statement	B020-02	
+GaugeCountermodels	coupledGauge_not_edge_local	executable countermodel	B020-02	
+GaugeCountermodels	indGauge_sym	kernel-checked statement	B020-04	
+GaugeCountermodels	indGauge_sepAdd	kernel-checked statement	B020-04	
+GaugeCountermodels	indGauge_subadd	kernel-checked statement	B020-04	
+GaugeCountermodels	indGauge_zero	arithmetic fixture	B020-04	
+GaugeCountermodels	indGauge_not_homog	executable countermodel	B020-04	
+GaugeCountermodels	sq_gauge_not_subadd	executable countermodel	B020-02	
+GaugeCountermodels	indGauge_scaling_gap	arithmetic fixture	B020-04	
+GaugeCountermodels	matMul_assoc	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+GaugeCountermodels	matMul_add_left	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+GaugeCountermodels	matMul_add_right	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+GaugeCountermodels	matMul_neg_left	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+GaugeCountermodels	matMul_neg_right	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+GaugeCountermodels	matSub_eq_add_neg	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+GaugeCountermodels	matAdd_assoc	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+GaugeCountermodels	matAdd_neg_cancel	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+GaugeCountermodels	swap_identity	kernel-checked statement	B050-04	projector hypothesis P^2=P explicit; PSD/infinite-dim priced (doc fences)
+GaugeCountermodels	swap_identity_needs_projector	executable countermodel	B050-04	
+GaugeCountermodels	swap_fixture	arithmetic fixture	B050-04	
+GaugeCountermodels	triangle_l1_lower	kernel-checked statement	B050-02	
+GaugeCountermodels	triangle_l1_attained	arithmetic fixture	B050-02	
+GaugeCountermodels	triangle_gauge_separation	arithmetic fixture	B050-01b	
+GaugeCountermodels	diag_gauge	kernel-checked statement	B050-01b	
+GaugeCountermodels	phiQ_diag_lower	kernel-checked statement	B050-01b	
+GaugeCountermodels	phiQ_diag_attained	arithmetic fixture	B050-01b	
+GaugeCountermodels	phiQ_dual_attains	arithmetic fixture	B050-01b	
+GaugeCountermodels	telescoping_circulation_zero	kernel-checked statement	B050-01b	general telescoping identity; Phi_Q=0 reading not in statement
+GaugeCountermodels	monotone_scale	kernel-checked statement	B050-05	
+GaugeCountermodels	halving_monotone	kernel-checked statement	B050-05	concrete halving map monotonicity; CPTP not in statement
+GaugeCountermodels	doubled_gauge_distinct_monotone	executable countermodel	B050-05	
+GaugeCountermodels	tv_reduction_determines_diag	kernel-checked statement	B050-05	BRIDGE: TV reduction equation assumed for all t; diagonal pairs only (doc fences operator lift)
+GaugeCountermodels	stochastic_l1_contraction_scaled	kernel-checked statement	B050-01b	
+HigherCellOnset	d0cyc_sum	kernel-checked statement	B070-09	
+HigherCellOnset	one_one_neg_two_exact	arithmetic fixture	B070-09	
+HigherCellOnset	one_one_one_not_exact	executable countermodel	B070-09	
+HigherCellOnset	d1_d0_tri	kernel-checked statement	B070-03	
+HigherCellOnset	d1_cycleTri	arithmetic fixture	B070-03	
+HigherCellOnset	cycleTri_not_exact	executable countermodel	B070-03	
+HigherCellOnset	lapHollow_cycleTri	arithmetic fixture	B070-03	
+HigherCellOnset	lapHollow_ker	kernel-checked statement	B070-03	
+HigherCellOnset	lapFilled_eq_three	kernel-checked statement	B070-03	
+HigherCellOnset	lapFilled_ker	kernel-checked statement	B070-03	
+HigherCellOnset	dot_d0tri_cycleTri	kernel-checked statement	B070-03	
+HigherCellOnset	hodge_hollow_scaled	kernel-checked statement	B070-03	
+HigherCellOnset	hodge_components_unique	kernel-checked statement	B070-03	
+HigherCellOnset	d0tri_const	kernel-checked statement	B070-03	
+HigherCellOnset	graded_square	kernel-checked statement	B070-03	
+HigherCellOnset	graded_square_commuting	kernel-checked statement	B070-03	BRIDGE: C=0 (hc) + nilpotency assumed; D^2=0 conclusion restates hypotheses componentwise
+HigherCellOnset	square_sign_example	arithmetic fixture	B070-03	
+HigherCellOnset	q_idempotent	kernel-checked statement	B070-01	
+HigherCellOnset	p_q_zero	kernel-checked statement	B070-01	
+HigherCellOnset	r_idempotent	kernel-checked statement	B070-01	
+HigherCellOnset	proper_support_annihilated	kernel-checked statement	B070-01	BRIDGE: E z = z assumed; R_k/tensor support not in statement
+HigherCellOnset	matVec_idempotent_apply	kernel-checked statement	B070-01	
+HigherCellOnset	semigroup_coeff_tangent	kernel-checked statement	B070-06	BRIDGE: projector + retraction-identity (hh) assumed; C2 retraction/Hessian not in statement
+HigherCellOnset	semigroup_coeff_not_tangent_without_identity	executable countermodel	B070-06	
+HigherCellOnset	rabs_nonneg	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+HigherCellOnset	retDefect_zero_differential	kernel-checked statement	B070-10	
+HigherCellOnset	retDefect_identity_differential	arithmetic fixture	B070-10	
+HigherCellOnset	retDefect_separation	executable countermodel	B070-10	
+HigherCellOnset	epsilon_idempotent	arithmetic fixture	B070-10	
+HigherCellOnset	epsilon_chain_map	kernel-checked statement	B070-10	TAUTOLOGY: statement is dS*y=dS*y (x unused); does not encode chain-map claim in doc
+HigherCellOnset	cokernel_two_same_as_060	executable countermodel	B070-11	
+HigherCellOnset	sumTo_zero_of	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+HigherCellOnset	recurrence_vanishing	kernel-checked statement	Thm 5.16	
+HigherCellOnset	recurrence_vanishing_iff	kernel-checked statement	Thm 5.16	Recurrence relation assumed; polynomial/jets/exponential not in statement
+HigherCellOnset	onset_bound_contrapositive	kernel-checked statement	Thm 5.16	
+HigherCellOnset	onset_witness	kernel-checked statement	Thm 5.16	
+HigherCellOnset	kappa_one_persistent_zero	kernel-checked statement	Thm 5.16	
+HigherCellOnset	onset_zero_without_fm_zero	executable countermodel	Thm 5.16	
+HigherCellOnset	recurrence_at_zero_insufficient	executable countermodel	Thm 5.16	
+HigherCellOnset	sharpJets_values	arithmetic fixture	Thm 5.16	
+HigherCellOnset	sharpJets_recurrence	kernel-checked statement	Thm 5.16	
+HigherCellOnset	onset_kappa_minus_one_attained	executable countermodel	Thm 5.16	
+HigherCellOnset	sumTo_add	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+HigherCellOnset	sumTo_smul	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+HigherCellOnset	sumTo_congr	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+HigherCellOnset	annihilator_readout_recurrence	kernel-checked statement	Thm 5.16	
+HigherCellOnset	output_recurrence_not_certificate	executable countermodel	B070-06	
+HigherCellOnset	binom_zero_right	kernel-checked statement	Thm 5.16	
+HigherCellOnset	binom_succ_succ	kernel-checked statement	Thm 5.16	
+HigherCellOnset	dimWSum_eq_binom	kernel-checked statement	Thm 5.16	dimension sum identity; cyclic-span kappa identification not in statement
+HigherCellOnset	binom_pair_d2	arithmetic fixture	Thm 5.16	
+HigherCellOnset	onset_cutoff_arithmetic	kernel-checked statement	Thm 5.16	kappa<=binom and onset<=kappa-1 both assumed; arithmetic only
+MCompatibleGauge	order_reversal	kernel-checked statement	B030-02	BRIDGE: compatibility for larger monoid assumed; only monotonicity of implication
+MCompatibleGauge	trivial_admits_all	kernel-checked statement	B030-02b	WEAK: j x <= 1*j x only; no monoid/compatibility structure in statement
+MCompatibleGauge	weighted_not_swap_compat	executable countermodel	B030-02	
+MCompatibleGauge	signedPerm_iff	kernel-checked statement	B030-02b	Int carrier Gauge2; real-scalar Thm3.3 converse refuted per ledger B030-02b note
+MCompatibleGauge	signedPerm_not_select	executable countermodel	B030-02b	
+MCompatibleGauge	diagCompat_of_mono	kernel-checked statement	B030-02b	
+MCompatibleGauge	spike_diagCompat	kernel-checked statement	B030-02b	
+MCompatibleGauge	spike_not_mono	executable countermodel	B030-02b	
+MCompatibleGauge	direction_independence_bridge	kernel-checked statement	B030-01	BRIDGE: norming transport (Hahn-Banach output) assumed as h_norming; doc fences as priced
+MCompatibleGauge	orbit_weight_bridge	kernel-checked statement	B030-01	BRIDGE: single-orbit + invariance both assumed; conclusion is instantiation
+MCompatibleGauge	prop71_two_edge	kernel-checked statement	B030-01	two-edge Bool, orbit equality assumed (horbit)
+MCompatibleGauge	p1_necessity	executable countermodel	B030-02c	
+MCompatibleGauge	p2_necessity	executable countermodel	B030-02c	
+MCompatibleGauge	p3_necessity	executable countermodel	B030-02c	
+MCompatibleGauge	p4_necessity	executable countermodel	B030-02c	
+MCompatibleGauge	cptp_monotone_not_select_finite	executable countermodel	B030-01	
+MCompatibleGauge	pyth_rotation_sq	kernel-checked statement	B040-01	scaled 3-4-5 rotation identity over Int; SO(2)/Euclidean norm not in statement
+MCompatibleGauge	l1_not_rotation_invariant	executable countermodel	B040-01	
+MCompatibleGauge	max_not_rotation_invariant	executable countermodel	B040-01	
+MCompatibleGauge	circle_const_bridge	kernel-checked statement	B040-01	BRIDGE: SO2Int invariance + onIntCircle assumed; integer circle only, not SO(k)/R^k (doc fences)
+MCompatibleGauge	k1_invariance_vacuous	executable countermodel	B040-01	k=1 identities + distinctness; no selection content beyond vacuity witness
+MCompatibleGauge	selection_mechanisms_distinct	executable countermodel	B040-01	
+MCompatibleGauge	thm32_two_edge	kernel-checked statement	B040-01b	
+MCompatibleGauge	thm32_unequal_weights_not_scalar	executable countermodel	B040-01b	
+MCompatibleGauge	zero_vector_gauge	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+CertifiedHolonomy	proj_marginal_a	kernel-checked statement	B080-02	
+CertifiedHolonomy	proj_marginal_b	kernel-checked statement	B080-02	
+CertifiedHolonomy	proj_trace	kernel-checked statement	B080-02	
+CertifiedHolonomy	proj_idempotent	kernel-checked statement	B080-02	
+CertifiedHolonomy	proj_kernel_iff	kernel-checked statement	B080-02	diagonal D4 carrier only; partial traces/manifold not in statement
+CertifiedHolonomy	proj_one_local_fixed	kernel-checked statement	B080-02	
+CertifiedHolonomy	proj_three_term_boundary	arithmetic fixture	B080-02	
+CertifiedHolonomy	c3_residual	arithmetic fixture	B080-03	
+CertifiedHolonomy	c3_not_best	executable countermodel	B080-03	concrete competitor c3Competitor: proj fixed point, trace zero, d4L1 residual 48/25<2, sign pairing -4/5 in one statement; diagonal carrier only
+CertifiedHolonomy	c3_sign_witness	executable countermodel	B080-03	sign vector pairs with actual projected residual to its d4L1 norm; general polar existence priced
+CertifiedHolonomy	identity_pairing_traceless	kernel-checked statement	B080-03	trace zero implies identity pairing zero on D4; C3 residual is c3_residual and c3_not_best; general operator pairing not stated
+CertifiedHolonomy	iabs_triangle	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
+CertifiedHolonomy	c1_finite_sum_bound	kernel-checked statement	B080-01	
+CertifiedHolonomy	c4_sampled_estimate_not_bound	executable countermodel	B080-04	
+CertifiedHolonomy	c5_one_step_rate	kernel-checked statement	B080-05	trivial field identity (r0*t)/t=r0; no rate/limit content (doc fences limit)
+CertifiedHolonomy	c5_observable_cancellation	executable countermodel	B080-05	concrete c5Error: trace zero, identity pairing zero, d4L1=2>0
+CertifiedHolonomy	c6_edge_bound_halved	kernel-checked statement	B080-05	BRIDGE: D>=nu*t-K*t^2 assumed as hD; K=24g^2 not proved (doc fences)
+CertifiedHolonomy	c6_matching_fixtures	arithmetic fixture	B080-05	
+CertifiedHolonomy	d1_d0_zero	kernel-checked statement	B090-02	
+CertifiedHolonomy	circ_gauge_invariant	kernel-checked statement	B090-02	
+CertifiedHolonomy	circ_zero_iff_coboundary	kernel-checked statement	B090-02	
+CertifiedHolonomy	circ_positive_detection	executable countermodel	B090-02	
+CertifiedHolonomy	quotient_is_not_h1	executable countermodel	B090-02	concrete cochain witness only; quotient/H^1 type statement not formalized
+CertifiedHolonomy	stickiness_dual_witness	kernel-checked statement	B090-03	
+CertifiedHolonomy	stickiness_value	kernel-checked statement	B090-03	exact triangle min via lower bound + attainment; general LP duality priced (doc fences)
+CertifiedHolonomy	hexagon_cosine_one	kernel-checked statement	B090-02	general algebra identity; arccos/deficit reading not in statement, nonzero-leg condition stated in doc
+CertifiedHolonomy	circulation_vs_curvature	executable countermodel	B090-02	
+CertifiedHolonomy	lorentz_boost_preserves	kernel-checked statement	B090-01	scaled rational boost identity (factor 16); LR/continuum limit not in statement
+CertifiedHolonomy	divergence_telescopes	kernel-checked statement	B090-01	general telescoping identity; continuum reading priced (doc fences)
+CertifiedHolonomy	presentation_not_invariant	executable countermodel	B090-04	concrete pair equality/inequality only
+CertifiedHolonomy	null_line_self_orthogonal	kernel-checked statement	B120-01	
+CertifiedHolonomy	null_line_not_split	executable countermodel	B120-01	
+CertifiedHolonomy	splitting_control	kernel-checked statement	B120-01	
+CertifiedHolonomy	null_cone	kernel-checked statement	B120-01	
+CertifiedHolonomy	indefinite_boundaries	arithmetic fixture	B120-01	

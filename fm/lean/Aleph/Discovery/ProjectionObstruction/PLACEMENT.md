@@ -2,6 +2,14 @@
 
 AuthorityEffect: None. Base `cf80c893245e0de65906f4d519d406d766444569`.
 
+Consolidation note (follow-up, 2026-12-13): CoveringDescent
+residual-cost, Pfp `Gluing` + `FiniteObstruction`, and the
+Phi(e)=inf attained-iff-exact-realization pattern are candidates
+for a future common owner.  Note only; no new module/owner, no
+relocation, modules stay Discovery annex.  Promotion remains
+Jeremy's call.
+
+
 Piece 8 placement (2026-12-13): 080/090/120 finite residue in
 Discovery/CertifiedHolonomy.lean, Discovery-local pending review.
 No holonomy/indefinite owner recovered; COGOPS 080 counts cited
