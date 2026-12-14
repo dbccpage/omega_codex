@@ -1,0 +1,359 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Communication.Randomized
+public import CslibFrontier.Computability.Communication.Rectangle
+public import CslibFrontier.Computability.Communication.ViewProtocol.TwoParty
+public import CslibFrontier.Foundations.BooleanAnalysis.Fourier
+public import Mathlib.Data.Matrix.Mul
+import CslibFrontier.Probability.PMF.UniformEval
+import CslibFrontier.Foundations.BooleanAnalysis.HadamardRectangles
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Positivity
+
+/-!
+# The discrepancy bound and the inner product
+
+The *discrepancy* of `f : X → Y → Bool` under a distribution `ν` on `X × Y` is the largest
+imbalance `|ν(S ∩ f⁻¹ false) - ν(S ∩ f⁻¹ true)|` over rectangles `S = A × B` (`discrepancy`)
+[Kushilevitz and Nisan, Chapter 3][KushilevitzNisan1997]. The output of a protocol is constant on
+each leaf rectangle, so its correlation with `f` under `ν`, which is `1 - 2 ε` for a protocol
+erring with probability `ε` on inputs drawn from `ν`, is at most the number of leaves times the
+discrepancy (`Protocol.abs_sum_mul_signVal_le`, splitting the sum by
+`Protocol.sum_eq_sum_leaves`). Hence a protocol sending `c` bits with error `1 / 2 - γ` under `ν`
+has `2 γ ≤ 2 ^ c disc_ν(f)` (`Protocol.two_mul_le_two_pow_mul_discrepancy`), and by averaging the
+same holds for public-coin protocols with error `1 / 2 - γ` on every input
+(`PublicCoin.two_mul_le_two_pow_mul_discrepancy`).
+
+For the inner product, Lindsey's lemma (`Matrix.sq_sum_bilinear_mul_two_pow_rank_le`) bounds the
+signed sum of the inner product modulo two over a rectangle `A × B` of `n`-bit strings by
+`√(|A| |B| 2 ^ n)` (`BitString.sq_sum_signVal_dotProduct_le`), so under the uniform distribution
+the inner product has discrepancy at most `2 ^ (-n / 2)`
+(`discrepancy_dotProduct_sq_mul_two_pow_le`). So public-coin protocols for the inner product with
+error `1 / 2 - γ` send `c` bits with `(2 γ)² 2 ^ n ≤ 4 ^ c`
+(`PublicCoin.Solves.sq_mul_two_pow_le_four_pow_of_dotProduct`), and with error `1 / 3` at least
+`(n - 3) / 2` bits: `R(IP) = Ω(n)` (`PublicCoin.le_two_mul_ecomplexityFun_dotProduct_add_three`)
+[Chor and Goldreich][ChorGoldreich1988].
+
+## Main definitions
+
+* `Cslib.Communication.discrepancy`: the discrepancy of a Boolean function under a distribution.
+
+## Main results
+
+* `Cslib.Communication.one_div_discrepancy_le_tilingNumber`: the arbitrary tiling bound.
+* `Cslib.Communication.Protocol.two_mul_le_two_pow_mul_discrepancy`,
+  `Cslib.Communication.PublicCoin.two_mul_le_two_pow_mul_discrepancy`,
+  `Cslib.Communication.PublicCoin.two_mul_pow_le_of_discrepancy_le_inv_two_pow`,
+  `Cslib.Communication.PublicCoin.le_ecomplexityFun_of_discrepancy_le_inv_two_pow`: the discrepancy
+  bound and its `2 ^ (-(d + 1))` specialization for `PP^{cc}` and bounded-error protocols.
+* `Cslib.Communication.discrepancy_dotProduct_sq_mul_two_pow_le`: the discrepancy of the inner
+  product.
+* `Cslib.Communication.PublicCoin.le_two_mul_ecomplexityFun_dotProduct_add_three`,
+  `Cslib.Communication.PrivateCoin.le_two_mul_ecomplexityFun_dotProduct_add_three`: randomized
+  protocols for the inner product of `n` bits send `Ω(n)` bits.
+
+## References
+
+* [E. Kushilevitz and N. Nisan, *Communication Complexity*][KushilevitzNisan1997]
+* [B. Chor and O. Goldreich, *Unbiased bits from sources of weak randomness and probabilistic
+  communication complexity*][ChorGoldreich1988]
+* [S. Jukna, *Extremal Combinatorics*, Ch. 14][Jukna2011]
+-/
+
+public section
+
+namespace Cslib.Communication
+
+open Finset BitString Probability
+
+variable {X Y : Type*}
+
+/-! ### Discrepancy -/
+
+/-- The *discrepancy* of `f : X → Y → Bool` under a distribution `ν` on `X × Y`: the largest
+imbalance `|ν(S ∩ f⁻¹ false) - ν(S ∩ f⁻¹ true)|` of `f` on a rectangle `S = A × B`, written as the
+signed sum `|∑_{x ∈ A, y ∈ B} ν(x, y) (-1)^{f x y}|`. The results about it assume that `X` and `Y`
+are finite. -/
+@[expose] noncomputable def discrepancy (ν : PMF (X × Y)) (f : X → Y → Bool) : ℝ :=
+  ⨆ S : Finset X × Finset Y, |∑ x ∈ S.1, ∑ y ∈ S.2, (ν (x, y)).toReal * signVal (f x y)|
+
+variable {ν : PMF (X × Y)} {f : X → Y → Bool}
+
+section Finite
+
+variable [Finite X] [Finite Y]
+
+theorem abs_sum_le_discrepancy (ν : PMF (X × Y)) (f : X → Y → Bool) (A : Finset X)
+    (B : Finset Y) :
+    |∑ x ∈ A, ∑ y ∈ B, (ν (x, y)).toReal * signVal (f x y)| ≤ discrepancy ν f :=
+  le_ciSup (f := fun S : Finset X × Finset Y =>
+    |∑ x ∈ S.1, ∑ y ∈ S.2, (ν (x, y)).toReal * signVal (f x y)|) (Set.finite_range _).bddAbove
+    (A, B)
+
+/-- The discrepancy is attained on some rectangle. -/
+theorem exists_abs_sum_eq_discrepancy (ν : PMF (X × Y)) (f : X → Y → Bool) :
+    ∃ (A : Finset X) (B : Finset Y),
+      |∑ x ∈ A, ∑ y ∈ B, (ν (x, y)).toReal * signVal (f x y)| = discrepancy ν f := by
+  obtain ⟨S, hS⟩ := exists_eq_ciSup_of_finite (f := fun S : Finset X × Finset Y =>
+    |∑ x ∈ S.1, ∑ y ∈ S.2, (ν (x, y)).toReal * signVal (f x y)|)
+  exact ⟨S.1, S.2, hS⟩
+
+theorem discrepancy_nonneg : 0 ≤ discrepancy ν f :=
+  (abs_nonneg _).trans (abs_sum_le_discrepancy ν f ∅ ∅)
+
+/-- Two-party rectangle discrepancy agrees with `ViewProtocol.discrepancy` under `twoPartyView`. -/
+theorem discrepancy_eq_viewProtocol [Fintype X] [Fintype Y] (ν : PMF (X × Y))
+    (f : X → Y → Bool) :
+    discrepancy ν f = ViewProtocol.discrepancy twoPartyView ν (fun q => f q.1 q.2) := by
+  classical
+  refine le_antisymm ?_ ?_
+  · obtain ⟨A, B, hAB⟩ := exists_abs_sum_eq_discrepancy ν f
+    rw [← hAB, sum_rect_eq_sum_viewCylinder_twoPartyView A B
+      fun q => (ν q).toReal * signVal (f q.1 q.2)]
+    exact ViewProtocol.abs_sum_le_discrepancy twoPartyView ν (fun q => f q.1 q.2) _
+  · obtain ⟨φ, hφ⟩ := ViewProtocol.exists_abs_sum_eq_discrepancy twoPartyView ν (fun q => f q.1 q.2)
+    rw [← hφ, sum_viewCylinder_twoPartyView φ fun q => (ν q).toReal * signVal (f q.1 q.2)]
+    exact abs_sum_le_discrepancy ν f _ _
+
+end Finite
+
+/-! ### The discrepancy bound -/
+
+namespace RectanglePartition
+
+/-- **Correlation with a rectangle partition is bounded by discrepancy**: the correlation of `f`
+with the partition labels is at most its number of pieces times the discrepancy of `f`
+under `ν`. -/
+theorem abs_sum_mul_signVal_le [Fintype X] [Fintype Y]
+    (p : RectanglePartition X Y Bool) (ν : PMF (X × Y))
+    (f : X → Y → Bool) :
+    |∑ x, ∑ y, (ν (x, y)).toReal * signVal (f x y) * signVal (p.run x y)| ≤
+      p.size * discrepancy ν f := by
+  classical
+  rw [p.sum_eq_sum_rectangles]
+  calc |∑ i, ∑ x with x ∈ p.alice i, ∑ y with y ∈ p.bob i,
+          (ν (x, y)).toReal * signVal (f x y) * signVal (p.run x y)|
+      = |∑ i, signVal (p.output i) * ∑ x with x ∈ p.alice i,
+          ∑ y with y ∈ p.bob i, (ν (x, y)).toReal * signVal (f x y)| := by
+        congr 1
+        refine sum_congr rfl fun i _ => ?_
+        simp_rw [mul_sum]
+        refine sum_congr rfl fun x hx => sum_congr rfl fun y hy => ?_
+        rw [run_eq_output (mem_filter.mp hx).2 (mem_filter.mp hy).2]
+        ring
+    _ ≤ ∑ i, |signVal (p.output i) * ∑ x with x ∈ p.alice i,
+          ∑ y with y ∈ p.bob i, (ν (x, y)).toReal * signVal (f x y)| :=
+        abs_sum_le_sum_abs _ _
+    _ ≤ ∑ _i : Fin p.size, discrepancy ν f :=
+        sum_le_sum fun i _ => by
+          rw [abs_mul, abs_signVal, one_mul]
+          exact abs_sum_le_discrepancy ν f _ _
+    _ = p.size * discrepancy ν f := by simp
+
+/-- Every monochromatic tiling has size times discrepancy at least one, for any input PMF. -/
+theorem one_le_size_mul_discrepancy [Finite X] [Finite Y]
+    (p : RectanglePartition X Y Bool) {f : X → Y → Bool} (hp : p.run = f)
+    (ν : PMF (X × Y)) : 1 ≤ p.size * discrepancy ν f := by
+  let := Fintype.ofFinite X
+  let := Fintype.ofFinite Y
+  simpa only [hp, mul_assoc, signVal_mul_self, mul_one, ← Fintype.sum_prod_type',
+    PMF.sum_toReal, abs_one] using p.abs_sum_mul_signVal_le ν f
+
+end RectanglePartition
+
+/-- The minimum arbitrary monochromatic tiling satisfies the discrepancy bound, for any PMF. -/
+theorem one_le_tilingNumber_mul_discrepancy [Finite X] [Finite Y]
+    (ν : PMF (X × Y)) (f : X → Y → Bool) :
+    1 ≤ (tilingNumber f).toNat * discrepancy ν f := by
+  obtain ⟨p, hp, hmin⟩ := exists_minimal_tiling f
+  rw [← hmin, ENat.toNat_natCast]
+  exact p.one_le_size_mul_discrepancy hp ν
+
+/-- **The arbitrary-tiling discrepancy bound** [AroraBarak07, Lemma 12.11]. The PMF may be
+nonuniform; on equal bit cubes the uniform PMF gives the draft's normalization. -/
+theorem one_div_discrepancy_le_tilingNumber [Finite X] [Finite Y]
+    (ν : PMF (X × Y)) (f : X → Y → Bool) :
+    1 / discrepancy ν f ≤ (tilingNumber f).toNat := by
+  have h := one_le_tilingNumber_mul_discrepancy ν f
+  have hn : (0 : ℝ) ≤ (tilingNumber f).toNat := Nat.cast_nonneg _
+  exact (div_le_iff₀ (by nlinarith [discrepancy_nonneg (ν := ν) (f := f)])).mpr h
+
+namespace Protocol
+
+/-- **Correlation with a protocol is bounded by discrepancy**: the correlation under `ν` of `f`
+with the output of a protocol is at most the number of its leaves times the discrepancy of `f`
+under `ν`. -/
+theorem abs_sum_mul_signVal_le [Fintype X] [Fintype Y] (p : Protocol X Y Bool) (ν : PMF (X × Y))
+    (f : X → Y → Bool) :
+    |∑ x, ∑ y, (ν (x, y)).toReal * signVal (f x y) * signVal (p.run x y)| ≤
+      p.leafCount * discrepancy ν f := by
+  have h := p.toRectanglePartition.abs_sum_mul_signVal_le ν f
+  rw [run_toRectanglePartition] at h
+  simpa only [toRectanglePartition] using h
+
+/-- The correlation under `ν` of `f` with the output of a protocol is `1 - 2 ε`, where `ε` is the
+probability that the protocol errs on inputs drawn from `ν`. -/
+theorem sum_mul_signVal_eq [Fintype X] [Fintype Y] (p : Protocol X Y Bool) (ν : PMF (X × Y))
+    (f : X → Y → Bool) :
+    ∑ x, ∑ y, (ν (x, y)).toReal * signVal (f x y) * signVal (p.run x y) =
+      1 - 2 * p.distributionalError ν (fun x y b => f x y = b) := by
+  rw [← Fintype.sum_prod_type', ← p.distributionalError_toViewProtocol ν (fun x y b => f x y = b),
+    ← p.toViewProtocol.sum_mul_signVal_eq twoPartyView ν (fun q => f q.1 q.2)]
+  exact sum_congr rfl fun q _ => by simp only [Protocol.run_toViewProtocol]
+
+/-- **The discrepancy bound** for deterministic protocols: a protocol erring with probability at
+most `1 / 2 - γ` on inputs drawn from `ν` has `2 γ ≤ 2 ^ depth · disc_ν(f)`. -/
+theorem two_mul_le_two_pow_mul_discrepancy [Finite X] [Finite Y] (p : Protocol X Y Bool)
+    {γ : ℝ} (hp : p.distributionalError ν (fun x y b => f x y = b) ≤ 1 / 2 - γ) :
+    2 * γ ≤ 2 ^ p.depth * discrepancy ν f := by
+  have := Fintype.ofFinite X
+  have := Fintype.ofFinite Y
+  rw [discrepancy_eq_viewProtocol, ← p.depth_toViewProtocol]
+  exact p.toViewProtocol.two_mul_le_two_pow_mul_discrepancy
+    (by rwa [p.distributionalError_toViewProtocol ν (fun x y b => f x y = b)])
+
+end Protocol
+
+namespace PublicCoin
+
+/-- **The discrepancy bound** for public-coin protocols: a public-coin protocol sending at most
+`c` bits and computing `f` with error at most `1 / 2 - γ` on every input has
+`2 γ ≤ 2 ^ c · disc_ν(f)` for every distribution `ν`. -/
+theorem Solves.two_mul_le_two_pow_mul_discrepancy [Finite X] [Finite Y] {μ : PublicCoin X Y Bool}
+    {γ : ℝ} {c : ℕ} (hμ : μ.Solves (1 / 2 - γ) (fun x y b => f x y = b) Set.univ Set.univ)
+    (hc : μ.depth ≤ c) (ν : PMF (X × Y)) : 2 * γ ≤ 2 ^ c * discrepancy ν f := by
+  obtain ⟨p, hp, herr⟩ := hμ.exists_distributionalError_le ν fun _ _ => ⟨trivial, trivial⟩
+  have hd : p.depth ≤ c := mod_cast (depth_le_depth hp).trans hc
+  exact (p.two_mul_le_two_pow_mul_discrepancy herr).trans
+    (mul_le_mul_of_nonneg_right (pow_le_pow_right₀ one_le_two hd) discrepancy_nonneg)
+
+/-- **The discrepancy bound**: if `f` has public-coin communication complexity at most `c` with
+error `1 / 2 - γ`, then `2 γ ≤ 2 ^ c · disc_ν(f)` for every distribution `ν`. -/
+theorem two_mul_le_two_pow_mul_discrepancy [Finite X] [Finite Y] {γ : ℝ} {c : ℕ}
+    (h : ecomplexityFun (1 / 2 - γ) f ≤ c) (ν : PMF (X × Y)) :
+    2 * γ ≤ 2 ^ c * discrepancy ν f :=
+  let ⟨_, hμ, hc⟩ := ecomplexity_le_iff.mp h
+  hμ.two_mul_le_two_pow_mul_discrepancy hc ν
+
+/-- **`PP^{cc}` public-coin communication bound from discrepancy `≤ 1 / 2 ^ (d + 1)`**: if `f`
+has discrepancy at most `1 / 2 ^ (d + 1)` under some distribution, then every public-coin protocol
+of depth at most `c` computing `f` with error at most `1 / 2 - γ` satisfies
+`2 * γ * 2 ^ (d + 1) ≤ 2 ^ c`. -/
+theorem two_mul_pow_le_of_discrepancy_le_inv_two_pow [Finite X] [Finite Y] {d c : ℕ} {γ : ℝ}
+    {f : X → Y → Bool} (hdisc : ∃ ν : PMF (X × Y), discrepancy ν f ≤ 1 / (2 : ℝ) ^ (d + 1))
+    {μ : PublicCoin X Y Bool}
+    (hsol : μ.Solves (1 / 2 - γ) (fun x y b => f x y = b) Set.univ Set.univ)
+    (hc : μ.depth ≤ c) :
+    2 * γ * (2 : ℝ) ^ (d + 1) ≤ (2 : ℝ) ^ c := by
+  obtain ⟨ν, hν⟩ := hdisc
+  have hle : 2 * γ ≤ (2 : ℝ) ^ c * (1 / (2 : ℝ) ^ (d + 1)) :=
+    (hsol.two_mul_le_two_pow_mul_discrepancy hc ν).trans
+      (mul_le_mul_of_nonneg_left hν (by positivity))
+  rwa [mul_one_div, le_div_iff₀ (by positivity)] at hle
+
+/-- **Bounded-error (`1 / 3`) public-coin communication lower bound `≥ d` from discrepancy
+`≤ 1 / 2 ^ (d + 1)`**. -/
+theorem le_ecomplexityFun_of_discrepancy_le_inv_two_pow [Finite X] [Finite Y] {d : ℕ}
+    {f : X → Y → Bool} (hdisc : ∃ ν : PMF (X × Y), discrepancy ν f ≤ 1 / (2 : ℝ) ^ (d + 1)) :
+    (d : ℕ∞) ≤ PublicCoin.ecomplexityFun (1 / 3) f := by
+  rw [PublicCoin.ecomplexityFun, PublicCoin.le_ecomplexity_iff]
+  intro μ hsol
+  by_cases hfin : μ.depth = ⊤
+  · simp [hfin]
+  · obtain ⟨c, hc⟩ := ENat.ne_top_iff_exists.mp hfin
+    rw [← hc, Nat.cast_le]
+    have hbound := two_mul_pow_le_of_discrepancy_le_inv_two_pow hdisc
+      (hsol.mono (ε' := 1 / 2 - 1 / 6) (by norm_num) subset_rfl subset_rfl) (by rw [hc])
+    have h3 : 2 ^ (d + 1) ≤ 3 * 2 ^ c := by
+      exact_mod_cast (show (2 : ℝ) ^ (d + 1) ≤ 3 * (2 : ℝ) ^ c by linarith)
+    have hnat : 2 ^ (d + 1) < 2 ^ (c + 2) :=
+      calc 2 ^ (d + 1) ≤ 3 * 2 ^ c := h3
+        _ < 4 * 2 ^ c := by have := Nat.two_pow_pos c; omega
+        _ = 2 ^ (c + 2) := by rw [pow_add]; ring
+    have hlt := (Nat.pow_lt_pow_iff_right one_lt_two).mp hnat
+    omega
+
+end PublicCoin
+
+/-! ### The inner product -/
+
+/-- **The inner product has discrepancy at most `2 ^ (-n / 2)`** under the uniform distribution on
+pairs of `n`-bit strings, in the form `disc² · 2 ^ n ≤ 1`. -/
+theorem discrepancy_dotProduct_sq_mul_two_pow_le (n : ℕ) :
+    discrepancy (PMF.uniformOfFintype (BitString n × BitString n)) (fun x y => x ⬝ᵥ y) ^ 2 *
+      2 ^ n ≤ 1 := by
+  obtain ⟨A, B, hAB⟩ := exists_abs_sum_eq_discrepancy
+    (PMF.uniformOfFintype (BitString n × BitString n)) (fun x y => x ⬝ᵥ y)
+  rw [← hAB]
+  simp only [PMF.uniformOfFintype_apply_toReal, Fintype.card_prod, Fintype.card_fun,
+    Fintype.card_fin, Fintype.card_bool, ← mul_sum, abs_mul, mul_pow, sq_abs]
+  push_cast
+  have hS := BitString.sq_sum_signVal_dotProduct_le A B
+  rw [Fintype.card_fin] at hS
+  have hA : (#A : ℝ) ≤ 2 ^ n := mod_cast (card_le_univ A).trans_eq (by simp)
+  have hB : (#B : ℝ) ≤ 2 ^ n := mod_cast (card_le_univ B).trans_eq (by simp)
+  have hAB' : (#A : ℝ) * #B ≤ 2 ^ n * 2 ^ n :=
+    mul_le_mul hA hB (Nat.cast_nonneg _) (by positivity)
+  have hS' := hS.trans (mul_le_mul_of_nonneg_right hAB' (by positivity))
+  rw [inv_pow, mul_assoc, inv_mul_le_iff₀ (by positivity)]
+  nlinarith
+
+/-- **Randomized protocols for the inner product**: a public-coin protocol computing the inner
+product modulo two of two `n`-bit strings with error at most `1 / 2 - γ`, for `γ ≥ 0`, and sending
+at most `c` bits has `(2 γ)² 2 ^ n ≤ 4 ^ c`. -/
+theorem PublicCoin.Solves.sq_mul_two_pow_le_four_pow_of_dotProduct {n c : ℕ} {γ : ℝ}
+    {μ : PublicCoin (BitString n) (BitString n) Bool}
+    (hμ : μ.Solves (1 / 2 - γ) (fun x y b => x ⬝ᵥ y = b) Set.univ Set.univ) (hc : μ.depth ≤ c)
+    (hγ : 0 ≤ γ) : (2 * γ) ^ 2 * 2 ^ n ≤ 4 ^ c := by
+  have h := hμ.two_mul_le_two_pow_mul_discrepancy hc
+    (PMF.uniformOfFintype (BitString n × BitString n))
+  have hsq := pow_le_pow_left₀ (by linarith) h 2
+  have h4 : ((2 : ℝ) ^ c) ^ 2 = 4 ^ c := by
+    rw [← pow_mul, mul_comm, pow_mul]
+    norm_num
+  calc (2 * γ) ^ 2 * 2 ^ n ≤ _ := mul_le_mul_of_nonneg_right hsq (by positivity)
+    _ = 4 ^ c * (_ ^ 2 * 2 ^ n) := by rw [mul_pow, h4, mul_assoc]
+    _ ≤ 4 ^ c :=
+      mul_le_of_le_one_right (by positivity) (discrepancy_dotProduct_sq_mul_two_pow_le n)
+
+/-- **The inner product needs `Ω(n)` bits with public coins**: computing the inner product modulo
+two of two `n`-bit strings with error `1 / 3` needs at least `(n - 3) / 2` bits. -/
+theorem PublicCoin.le_two_mul_ecomplexityFun_dotProduct_add_three (n : ℕ) :
+    (n : ℕ∞) ≤
+      2 * PublicCoin.ecomplexityFun (1 / 3) (fun x y : BitString n => x ⬝ᵥ y) + 3 := by
+  cases h : PublicCoin.ecomplexityFun (1 / 3) (fun x y : BitString n => x ⬝ᵥ y)
+    using ENat.recTopCoe with
+  | top => simp
+  | coe c =>
+    obtain ⟨μ, hμ, hc⟩ := PublicCoin.ecomplexity_le_iff.mp h.le
+    have hbound := (hμ.mono (ε' := 1 / 2 - 1 / 6) (by norm_num) subset_rfl subset_rfl
+      ).sq_mul_two_pow_le_four_pow_of_dotProduct hc (by norm_num)
+    have h2 : 2 ^ n ≤ 9 * 4 ^ c := by
+      exact_mod_cast (show (2 : ℝ) ^ n ≤ 9 * 4 ^ c by nlinarith)
+    have hnat : 2 ^ n < 2 ^ (2 * c + 4) := by
+      calc 2 ^ n ≤ 9 * 4 ^ c := h2
+        _ < 16 * 4 ^ c := by
+          have : 0 < 4 ^ c := by positivity
+          omega
+        _ = 2 ^ (2 * c + 4) := by
+          rw [pow_add, pow_mul, mul_comm]
+          norm_num
+    have hn := (Nat.pow_lt_pow_iff_right one_lt_two).mp hnat
+    exact_mod_cast (by omega : n ≤ 2 * c + 3)
+
+/-- **The inner product needs `Ω(n)` bits with private coins**: computing the inner product modulo
+two of two `n`-bit strings with error `1 / 3` needs at least `(n - 3) / 2` bits. -/
+theorem PrivateCoin.le_two_mul_ecomplexityFun_dotProduct_add_three (n : ℕ) :
+    (n : ℕ∞) ≤
+      2 * PrivateCoin.ecomplexityFun (1 / 3) (fun x y : BitString n => x ⬝ᵥ y) + 3 :=
+  (PublicCoin.le_two_mul_ecomplexityFun_dotProduct_add_three n).trans
+    (by gcongr; exact PublicCoin.ecomplexityFun_le_privateCoin)
+
+end Cslib.Communication

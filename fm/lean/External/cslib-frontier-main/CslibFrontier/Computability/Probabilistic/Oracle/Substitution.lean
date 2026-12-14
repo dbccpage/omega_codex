@@ -1,0 +1,245 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Probabilistic.Oracle.Composition
+import CslibFrontier.Computability.Probabilistic.Realization.OpenOracleSimulation
+import CslibFrontier.Languages.Probabilistic.Oracle.Simulation
+import CslibFrontier.Languages.Probabilistic.Simulation
+import CslibFrontier.Languages.Probabilistic.Sum.Lift
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Nat
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.List
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Plain
+
+/-!
+# Open stateful oracle substitution
+
+A certified oracle program can be interpreted against a stateful handler that is itself a
+certified oracle program: the handler may draw private coins and call an arbitrary external
+stateful oracle, whose replies may be arbitrarily long. The result is again strict oracle PPT,
+returning the original result and the handler's final state, and it preserves the complete joint
+law of the result, the handler's state and the external oracle's state.
+
+A local invariant and an efficiently computed additive allowance bound each reply given to the
+program and the encoded private storage added per call. Individually efficient calls alone do
+not suffice: repeatedly doubling the handler's state is efficient per call but not overall.
+Closed substitution (`Cslib.Probability.IsOraclePPTOn.run_interpret_preprocess`) is the special
+case of a sampled closed handler without external channels.
+
+## Main definitions
+
+* `Cslib.Probability.encHandlerCall`: the encoded input of a stateful handler.
+
+## Main results
+
+* `Cslib.Probability.IsOraclePPTOn.run_interpret_preprocess_open`: open substitution with
+  plain captured-input preparation, a local state invariant and a plain computed resource allowance.
+* `Cslib.Probability.IsOraclePPTOn.run_interpret_preprocess_open_of_polyBounded`: the same with
+  an allowance that is only polynomially bounded, not computed.
+* `Cslib.Probability.IsOraclePPTOn.interpret_preprocess_open'`: stateless substitution with
+  a polynomial-time reply allowance, retaining the arbitrary external oracle's state.
+* `Cslib.Probability.IsOraclePPTOn.interpret_bitQueries`: replace each deterministic word query
+  by a polynomial-time transformed request, keeping only one answer bit.
+
+## References
+
+Extends Computability/Probabilistic/OracleSimulation.lean on the cslib `crypto` branch at
+`5ff69ca93402e7c947208dc56396d6d86203ccd8` from closed to open handlers.
+-/
+
+@[expose] public section
+
+namespace Cslib.Probability
+
+open Turing.MultiTapeTM
+
+/-- The input of a stateful oracle handler: the caller's input, then the request (an operation
+and its word), then the handler's state. Each pair frames its first part, so this is
+`encProd input (encProd (encProd operationEncoding encBits) stateEncoding)`. -/
+abbrev encHandlerCall {Caller Operation State : Type} (input : Caller ↪ List Bool)
+    (operationEncoding : Operation ↪ List Bool) (stateEncoding : State ↪ List Bool) :
+    Caller × (Operation × List Bool) × State ↪ List Bool :=
+  encProd input (encProd (encProd operationEncoding encBits) stateEncoding)
+
+/-- Substitute a stateful handler with its own external calls into an oracle program. The
+substituted program is strict oracle PPT and preserves the joint law of the result, the
+handler's final state and every external oracle's state. The allowance bounds each reply and the
+added encoded state, and is polynomially bounded in the encoded caller and request; it need not
+be computable. One invariant must hold for every possible handler result under every external
+oracle. External replies to the handler need no length bound. -/
+theorem IsOraclePPTOn.run_interpret_preprocess_open_of_polyBounded
+    {Operation External α β Caller State : Type} [DecidableEq Operation]
+    [DecidableEq External]
+    {source : α ↪ List Bool} {input : Caller ↪ List Bool} {output : β ↪ List Bool}
+    {operationEncoding : Operation ↪ List Bool} {stateEncoding : State ↪ List Bool}
+    {program : α → FunctionOracleComp Operation β}
+    {handler : Caller → Operation × List Bool → State →
+      FunctionOracleComp External (List Bool × State)}
+    {prepare : Caller → α} {initial : Caller → State} {resources : Caller → List Bool → ℕ}
+    (hprogram : IsOraclePPTOn source output program)
+    (hprepare : ComputableInPolyTime prepare input source)
+    (hhandler : IsOraclePPTOn (encHandlerCall input operationEncoding stateEncoding)
+      (encProd encBits stateEncoding)
+      (fun ⟨caller, request, state⟩ => handler caller request state))
+    (hinitial : ComputableInPolyTime initial input stateEncoding)
+    (invariant : Caller → State → Prop) (hinit : ∀ a, invariant a (initial a))
+    (hresources : PolyBounded (fun pair => (encProd input encBits pair).length)
+      (fun pair => resources pair.1 pair.2))
+    (hpreserve : ∀ a request state, invariant a state →
+      ∀ result ∈ OracleComp.support (handler a request state),
+        invariant a result.2 ∧ result.1.length ≤ resources a request.2 ∧
+        (stateEncoding result.2).length ≤ (stateEncoding state).length + resources a request.2) :
+    IsOraclePPTOn input (encProd output stateEncoding) (fun a =>
+      (OracleComp.interpret
+        (OracleComp.sumHandler
+          (fun n => StateT.lift (ProbOracleComp.sample (ProbComp.unifFin n))) (handler a))
+          (program (prepare a))).run (initial a)) := by
+  obtain ⟨resourceCoeff, resourceDegree, hbound⟩ := hresources.exists_le
+  let allowance := fun size => resourceCoeff * (2 * size + 2) ^ resourceDegree
+  have hbound' (a : Caller) (query : List Bool) :
+      resources a query ≤ allowance ((input a).length + query.length) := by
+    have h := hbound (a, query)
+    simp only [length_encProd, encBits_apply] at h
+    exact h.trans (Nat.mul_le_mul_left resourceCoeff
+      (Nat.pow_le_pow_left (by lia) resourceDegree))
+  obtain ⟨hfiniteOp, k, Control, hfinite, machine, c, d, hrealize⟩ := hprogram
+  let _ := hfiniteOp
+  let _ := hfinite
+  have hword : ComputableInPolyTime (fun a => source (prepare a)) input encBits :=
+    hprepare.of_enc_eq fun _ => rfl
+  have hcount : ComputableInPolyTime
+      (fun a => c * ((source (prepare a)).length + 1) ^ d) input encUnary :=
+    (by fun_prop : ComputableInPolyTime (fun n => c * (n + 1) ^ d) encUnary encUnary).comp
+      (ComputableInPolyTime.length_bits.comp hword)
+  have hall : PolynomiallyBounded allowance := by
+    unfold allowance
+    fun_prop
+  have hrun := OpenOracleSimulation.isOraclePPTOn_run machine hword hcount hhandler hinitial
+    invariant hinit hall fun a request state hstate result hresult =>
+      let ⟨hstate', hreply, hgrowth⟩ := hpreserve a request state hstate result hresult
+      ⟨hstate', hreply.trans (hbound' a request.2),
+        hgrowth.trans (Nat.add_le_add_left (hbound' a request.2) _)⟩
+  refine IsOraclePPTOn.iff_encoded.mpr
+    ((IsOraclePPTOn.iff_encoded.mp hrun).congr fun a External' oracle e => ?_)
+  have hout : encProd output stateEncoding <$> (OracleComp.interpret
+      (OracleComp.sumHandler
+        (fun n => StateT.lift (ProbOracleComp.sample (ProbComp.unifFin n))) (handler a))
+        (program (prepare a))).run (initial a) =
+      encProd encBits stateEncoding <$> (OracleComp.interpret
+        (OracleComp.sumHandler
+          (fun n => StateT.lift (ProbOracleComp.sample (ProbComp.unifFin n))) (handler a))
+          (output <$> program (prepare a))).run (initial a) := by
+    rw [OracleComp.interpret_map, StateT.run_map, Functor.map_map]; rfl
+  rw [hout, ProbOracleComp.runWith_map, ProbOracleComp.runWith_map,
+    ProbOracleComp.runWith_run_interpret, ProbOracleComp.runWith_run_interpret, hrealize]
+
+
+/-- Substitute a stateful handler with its own external calls into an oracle program. The
+substituted program is strict oracle PPT and preserves the joint law of the result, the
+handler's final state and every external oracle's state. The efficiently computed allowance
+bounds each reply and the added encoded state; one invariant must hold for every possible handler
+result under every external oracle. External replies to the handler need no length bound. -/
+theorem IsOraclePPTOn.run_interpret_preprocess_open
+    {Operation External α β Caller State : Type} [DecidableEq Operation]
+    [DecidableEq External]
+    {source : α ↪ List Bool} {input : Caller ↪ List Bool} {output : β ↪ List Bool}
+    {operationEncoding : Operation ↪ List Bool} {stateEncoding : State ↪ List Bool}
+    {program : α → FunctionOracleComp Operation β}
+    {handler : Caller → Operation × List Bool → State →
+      FunctionOracleComp External (List Bool × State)}
+    {prepare : Caller → α} {initial : Caller → State} {resources : Caller → List Bool → ℕ}
+    (hprogram : IsOraclePPTOn source output program)
+    (hprepare : ComputableInPolyTime prepare input source)
+    (hhandler : IsOraclePPTOn (encHandlerCall input operationEncoding stateEncoding)
+      (encProd encBits stateEncoding)
+      (fun ⟨caller, request, state⟩ => handler caller request state))
+    (hinitial : ComputableInPolyTime initial input stateEncoding)
+    (invariant : Caller → State → Prop) (hinit : ∀ a, invariant a (initial a))
+    (hresources : ComputableInPolyTime (fun pair => resources pair.1 pair.2)
+      (encProd input encBits) encUnary)
+    (hpreserve : ∀ a request state, invariant a state →
+      ∀ result ∈ OracleComp.support (handler a request state),
+        invariant a result.2 ∧ result.1.length ≤ resources a request.2 ∧
+        (stateEncoding result.2).length ≤ (stateEncoding state).length + resources a request.2) :
+    IsOraclePPTOn input (encProd output stateEncoding) (fun a =>
+      (OracleComp.interpret
+        (OracleComp.sumHandler
+          (fun n => StateT.lift (ProbOracleComp.sample (ProbComp.unifFin n))) (handler a))
+          (program (prepare a))).run (initial a)) :=
+  hprogram.run_interpret_preprocess_open_of_polyBounded hprepare hhandler
+    hinitial invariant hinit
+    (by simpa only [encUnary_apply, List.length_replicate] using hresources.polyBounded_length)
+    hpreserve
+
+/-- Stateless open substitution with an explicit polynomial-time bound on the replies given
+back to the original program. This specializes stateful substitution to `Unit`; the external
+oracle may still be stateful and return arbitrarily long answers. -/
+theorem IsOraclePPTOn.interpret_preprocess_open'
+    {Operation External α β Caller : Type} [DecidableEq Operation]
+    [DecidableEq External]
+    {source : α ↪ List Bool} {input : Caller ↪ List Bool} {output : β ↪ List Bool}
+    {operationEncoding : Operation ↪ List Bool}
+    {program : α → FunctionOracleComp Operation β}
+    {handler : Caller → Operation × List Bool → FunctionOracleComp External (List Bool)}
+    {prepare : Caller → α} {resources : Caller → List Bool → ℕ}
+    (hprogram : IsOraclePPTOn source output program)
+    (hprepare : ComputableInPolyTime prepare input source)
+    (hhandler : IsOraclePPTOn (encProd input (encProd operationEncoding encBits)) encBits
+      (fun pair => handler pair.1 pair.2))
+    (hresources : ComputableInPolyTime (fun pair => resources pair.1 pair.2)
+      (encProd input encBits) encUnary)
+    (hbound : ∀ a request reply, reply ∈ OracleComp.support (handler a request) →
+      reply.length ≤ resources a request.2) :
+    IsOraclePPTOn input output (fun a => OracleComp.interpret
+      (OracleComp.sumHandler (fun n => ProbOracleComp.sample (ProbComp.unifFin n)) (handler a))
+      (program (prepare a))) := by
+  let EIn := encProd input (encProd (encProd operationEncoding encBits) (encFinEnum Unit))
+  have hlift : IsOraclePPTOn EIn (encProd encBits (encFinEnum Unit))
+      (fun p : Caller × ((Operation × List Bool) × Unit) =>
+        (fun reply => (reply, p.2.2)) <$> handler p.1 p.2.1) :=
+    (hhandler.preprocess (input := EIn) (prepare := fun p => (p.1, p.2.1))
+      (by dsimp only [EIn]; fun_prop)).map_with
+        (f := fun p reply => (reply, p.2.2)) (by dsimp only [EIn]; fun_prop)
+  convert (hprogram.run_interpret_preprocess_open
+    (handler := fun a request (state : Unit) => (fun reply => (reply, state)) <$> handler a request)
+    hprepare hlift (ComputableInPolyTime.const ()) (fun _ _ => True) (fun _ => trivial) hresources
+    fun a request _ _ _ hresult => by
+      obtain ⟨reply, hreply, rfl⟩ := OracleComp.mem_supportWith_map_iff.mp hresult
+      exact ⟨trivial, hbound a request reply hreply, Nat.le_add_right _ _⟩).map
+    (ComputableInPolyTime.fst output (encFinEnum Unit)) using 1
+  funext a
+  rw [OracleComp.run_interpret_sumHandler_readOnly]
+  simp
+
+/-- Replacing every request by a polynomial-time computed word and reading at most one reply
+bit preserves strict oracle polynomial time. The certificate holds uniformly for every external
+stateful oracle, including oracles with arbitrarily long answers. -/
+theorem IsOraclePPTOn.interpret_bitQueries
+    {α β : Type} {input : α ↪ List Bool} {output : β ↪ List Bool}
+    {program : α → OracleComp (fun _ : Unit × List Bool => List Bool) β}
+    {request : List Bool → List Bool}
+    (hprogram : IsOraclePPTOn input output
+      (fun a => OracleComp.interpret ProbOracleComp.query (program a)))
+    (hrequest : ComputableInPolyTime request encBits encBits) :
+    IsOraclePPTOn input output (fun a => OracleComp.interpret ProbOracleComp.query
+      (OracleComp.interpret (fun q : Unit × List Bool =>
+        List.take 1 <$> OracleComp.query ((), request q.2)) (program a))) := by
+  have h := hprogram.interpret_preprocess_open' (operationEncoding := encFinEnum Unit)
+    (handler := fun _ q => List.take 1 <$> ProbOracleComp.query
+      (spec := fun _ : Unit × List Bool => List Bool) ((), request q.2))
+    (prepare := id) (resources := fun _ _ => 1) ComputableInPolyTime.id'
+    (IsOraclePPTOn.query_take () (hrequest.comp' (by fun_prop))
+      (by fun_prop))
+    (ComputableInPolyTime.const 1) fun _ _ _ hreply => by
+      obtain ⟨r, -, rfl⟩ := OracleComp.mem_supportWith_map_iff.mp hreply
+      exact List.length_take_le _ _
+  convert h using 2 with a
+  simp only [id, OracleComp.interpret_interpret, OracleComp.interpret_map,
+    OracleComp.interpret_query, ProbOracleComp.interpret_query]
+
+end Cslib.Probability

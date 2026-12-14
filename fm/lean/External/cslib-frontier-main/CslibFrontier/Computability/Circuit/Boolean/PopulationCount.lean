@@ -1,0 +1,201 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Circuit.Boolean.CarryLookahead
+public import CslibFrontier.Computability.Circuit.Boolean.ThresholdNC1
+import CslibFrontier.Computability.Circuit.Boolean.AtLeast
+import CslibFrontier.Foundations.Data.BitString.Weight.ZeroExtend
+import CslibFrontier.Tactic.NatLog
+import Mathlib.Tactic.Linarith
+import CslibFrontier.Computability.Circuit.Boolean.Simps
+
+/-!
+# Linear-size population counting and thresholds
+
+The word width at a node of a balanced addition tree is the height of that node plus one.
+Consequently, the existing quadratic-size adder suffices for a linear-size population counter:
+there are exponentially fewer nodes at increasing heights. All gates, including constants,
+are charged. The input is padded with zeros to a power of two, so the construction also handles
+an empty input.
+
+## Main definitions
+
+* `Cslib.Circuits.Boolean.PopulationCount.tree`: the counter on a power-of-two input block.
+* `Cslib.Circuits.Boolean.populationCountCircuit`: the counter on an arbitrary input block.
+* `Cslib.Circuits.Boolean.linearThresholdCircuit`: a threshold circuit of linear size.
+
+## Main results
+
+* `Cslib.Circuits.Boolean.val_eval_populationCountCircuit`: exact binary population count.
+* `Cslib.Circuits.Boolean.size_populationCountCircuit_le`: a linear gate bound.
+* `Cslib.Circuits.Boolean.eval_linearThresholdCircuit`: exact threshold semantics.
+* `Cslib.Circuits.Boolean.size_linearThresholdCircuit_le`: a linear gate bound.
+* `Cslib.Circuits.Boolean.complexity_threshold_pi_le_min_of_le`: threshold composition bound taking
+  the minimum of the quadratic dynamic program and the linear population-count comparator.
+
+## References
+
+Binary addition and threshold circuits are standard; see [Vollmer, Chapter 1][Vollmer1999].
+The concrete adders and their source attribution are in `Boolean.CarryLookahead`.
+-/
+
+public section
+
+namespace Cslib.Circuits.Boolean
+
+open BitString
+
+namespace PopulationCount
+
+/-- Add the counts of the two half blocks, retaining the final carry. A height-`h` tree has
+`2^h` inputs and `h+1` output bits. -/
+@[expose] def tree : (h : ℕ) → Circuit signature (2 ^ h) (h + 1)
+  | 0 => Circuit.id signature 1
+  | h + 1 =>
+    (carryLookahead (h + 1)).comp
+      ((((tree h).comp (Circuit.wiring signature fun i : Fin (2 ^ h) =>
+          (Fin.castAdd (2 ^ h) i).cast (by rw [pow_succ, Nat.mul_two]))).append
+        ((tree h).comp (Circuit.wiring signature fun i : Fin (2 ^ h) =>
+          (Fin.natAdd (2 ^ h) i).cast (by rw [pow_succ, Nat.mul_two])))).append
+        (Circuit.oneGate (.const false) Fin.elim0))
+
+private theorem weight_halves (h : ℕ) (x : BitString (2 ^ (h + 1))) :
+    weight (x ∘ fun i : Fin (2 ^ h) =>
+        (Fin.castAdd (2 ^ h) i).cast (by rw [pow_succ, Nat.mul_two])) +
+      weight (x ∘ fun i : Fin (2 ^ h) =>
+        (Fin.natAdd (2 ^ h) i).cast (by rw [pow_succ, Nat.mul_two])) = weight x := by
+  have he : 2 ^ h + 2 ^ h = 2 ^ (h + 1) := by rw [pow_succ, Nat.mul_two]
+  rw [weight_eq_sum_toNat, weight_eq_sum_toNat, weight_eq_sum_toNat]
+  calc
+    _ = ∑ i : Fin (2 ^ h + 2 ^ h), (x (Fin.cast he i)).toNat := by
+      rw [Fin.sum_univ_add]
+      rfl
+    _ = ∑ i : Fin (2 ^ (h + 1)), (x i).toNat :=
+      Fintype.sum_equiv (finCongr he) _ _ (fun _ => rfl)
+
+/-- The output word is the exact number of true inputs, including the full carry. -/
+theorem val_eval_tree (h : ℕ) (x : BitString (2 ^ h)) :
+    (BitString.equivFin (h + 1) ((tree h).eval interpretation x) : ℕ) = weight x := by
+  induction h with
+  | zero =>
+    change (equivFin 1 x : ℕ) = weight x
+    rw [val_equivFin_eq_sum, weight_eq_sum_toNat]
+    simp
+  | succ h ih =>
+    simp only [circuit_simps, tree]
+    have h0 : (Circuit.oneGate (Op.const false) Fin.elim0).eval interpretation x =
+        fun _ => false := rfl
+    rw [h0, val_eval_carryLookahead, ih, ih, Bool.toNat_false, Nat.add_zero, weight_halves]
+
+private theorem size_tree_succ (h : ℕ) :
+    (tree (h + 1)).size = 2 * (tree h).size + (carryLookahead (h + 1)).size + 1 := by
+  simp [tree, Nat.two_mul, Nat.add_comm, Nat.add_left_comm]
+
+private theorem size_tree_with_slack (h : ℕ) :
+    (tree h).size + 21 * (h ^ 2 + 6 * h + 11) ≤ 231 * 2 ^ h := by
+  induction h with
+  | zero => simp [tree]
+  | succ h ih =>
+    have hadd := size_carryLookahead_le (h + 1)
+    rw [size_tree_succ, pow_succ 2 h]
+    nlinarith
+
+/-- The increasing word widths cost only a constant per leaf in total. -/
+@[circuit_bound]
+theorem size_tree_le (h : ℕ) : (tree h).size ≤ 231 * 2 ^ h := by
+  have := size_tree_with_slack h
+  omega
+
+/-- One shared false gate extends a word with zeros. -/
+@[expose] def pad (n m : ℕ) : Circuit signature n m :=
+  (Circuit.wiring signature (fun i : Fin m =>
+      if hi : i.val < n then Fin.castAdd 1 ⟨i.val, hi⟩ else Fin.natAdd n 0)).comp
+    ((Circuit.id signature n).append (Circuit.oneGate (.const false) Fin.elim0))
+
+/-- Padding agrees with the standard zero extension of a bit string. -/
+@[simp] theorem eval_pad (n m : ℕ) (x : BitString n) :
+    (pad n m).eval interpretation x = zeroExtend x := by
+  funext i
+  simp only [circuit_simps, pad, zeroExtend]
+  split_ifs with hi
+  · exact Fin.append_left x (fun _ => false) ⟨i.val, hi⟩
+  · exact Fin.append_right x (fun _ => false) 0
+
+/-- Zero padding charges exactly one gate. -/
+@[simp] theorem size_pad (n m : ℕ) : (pad n m).size = 1 := by
+  simp [pad]
+
+end PopulationCount
+
+/-- A population count on `n` inputs. Padding to the next power of two uses one shared false
+gate, and the balanced tree returns `⌈log₂(n+1)⌉+1` bits. -/
+@[expose] def populationCountCircuit (n : ℕ) :
+    Circuit signature n (Nat.clog 2 (n + 1) + 1) :=
+  (PopulationCount.tree (Nat.clog 2 (n + 1))).comp
+    (PopulationCount.pad n (2 ^ Nat.clog 2 (n + 1)))
+
+/-- The circuit computes the exact binary numeral of the input's Hamming weight. -/
+theorem val_eval_populationCountCircuit (n : ℕ) (x : BitString n) :
+    (BitString.equivFin (Nat.clog 2 (n + 1) + 1)
+      ((populationCountCircuit n).eval interpretation x) : ℕ) = weight x := by
+  rw [populationCountCircuit, Circuit.eval_comp, PopulationCount.val_eval_tree,
+    PopulationCount.eval_pad]
+  exact weight_zeroExtend (Nat.le_of_succ_le (by nat_log)) x
+
+/-- A uniform linear gate bound, with constants and padding included. -/
+@[circuit_bound]
+theorem size_populationCountCircuit_le (n : ℕ) :
+    (populationCountCircuit n).size ≤ 463 * (n + 1) := by
+  have : 2 ^ Nat.clog 2 (n + 1) ≤ 2 * (n + 1) := by nat_log
+  circuit_bound [populationCountCircuit, PopulationCount.size_pad]
+
+/-- Compare the population count with a cutoff. An impossible cutoff returns false. -/
+@[expose] def linearThresholdCircuit (n q : ℕ) : Circuit signature n 1 :=
+  if hq : q ≤ n then
+    let w := Nat.clog 2 (n + 1) + 1
+    have hb : q < 2 ^ w := by nat_log
+    (leCircuit w).comp
+      ((wordConstCircuit n ((BitString.equivFin w).symm ⟨q, hb⟩)).append
+        (populationCountCircuit n))
+  else Circuit.oneGate (.const false) Fin.elim0
+
+/-- The linear-size threshold circuit accepts precisely when at least `q` inputs are true. -/
+@[simp] theorem eval_linearThresholdCircuit (n q : ℕ) (x : BitString n) :
+    (linearThresholdCircuit n q).eval interpretation x = single (threshold n q) x := by
+  funext o
+  dsimp [linearThresholdCircuit]
+  split_ifs with hq
+  · rw [Circuit.eval_comp, Circuit.eval_append, eval_wordConstCircuit, eval_leCircuit]
+    simp only [threshold, Equiv.apply_symm_apply, Fin.le_iff_val_le_val,
+      val_eval_populationCountCircuit]
+  · simp only [Circuit.eval_oneGate, interpretation, threshold_eq_false_of_lt (not_le.mp hq)]
+
+/-- Linear population counting followed by comparison remains linear in the input count. -/
+@[circuit_bound]
+theorem size_linearThresholdCircuit_le (n q : ℕ) :
+    (linearThresholdCircuit n q).size ≤ 476 * (n + 1) := by
+  have : Nat.clog 2 (n + 1) ≤ n + 1 := Nat.clog_le_of_le_pow Nat.lt_two_pow_self.le
+  circuit_bound [linearThresholdCircuit, size_leCircuit, size_wordConstCircuit]
+
+/-- A threshold of `m` functions with circuits of at most `s` gates has complexity at most
+`m * s + min (2 + m * (2 * (m + 2))) (476 * (m + 1))`, taking the cheaper of the quadratic dynamic
+program (`2 + m * (2 * (m + 2)) = 2 * (m + 1) ^ 2`) and `linearThresholdCircuit`.
+The linear bound is strictly smaller for `m ≥ 238`, and both circuits handle impossible cutoffs. -/
+theorem complexity_threshold_pi_le_min_of_le {n m j s : ℕ} (f : Fin m → BooleanFunction n)
+    (hf : ∀ i, complexity interpretation (single (f i)) ≤ s) :
+    complexity interpretation (single fun x => threshold m j fun i => f i x) ≤
+      m * s + min (2 + m * (2 * (m + 2))) (476 * (m + 1)) := by
+  refine (complexity_comp_le (fun x i => f i x) (single (threshold m j))).trans
+    (add_le_add ((complexity_pi_le f).trans ?_)
+      (le_min (complexity_threshold_le m j)
+        ((complexity_le_of_computes (linearThresholdCircuit m j)
+          (eval_linearThresholdCircuit m j)).trans (size_linearThresholdCircuit_le m j))))
+  simpa using Finset.sum_le_sum fun i (_ : i ∈ Finset.univ) => hf i
+
+end Cslib.Circuits.Boolean

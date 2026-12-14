@@ -1,0 +1,181 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Foundations.FieldTheory.Finite.Coordinates
+public import CslibFrontier.Init
+public import CslibFrontier.Foundations.Combinatorics.AffineDisperser.Bits
+public import CslibFrontier.Foundations.Data.BitString.List
+public import CslibFrontier.Foundations.Data.BitString.List.Operations
+public import CslibFrontier.Foundations.Data.List.OfFn
+public import Mathlib.RingTheory.Trace.Defs
+import CslibFrontier.Foundations.Data.List.Blocks
+import CslibFrontier.Foundations.Data.List.Lookup
+import Mathlib.Data.List.GetD
+
+/-!
+# Ben-Sasson and Kopparty's function in coordinates
+
+Let `B` be a basis of a field `F` over `𝔽₂` indexed by `Fin n`. A bit list `a` stands for the
+element `∑_{u < n} a u • B u` (`Cslib.BinaryField.fieldOfBits`), and a multiplication table
+lists the coordinates of the products `B u * B w` (`Cslib.BinaryField.IsMulTable`). With such a
+table, field arithmetic is a computation on bit lists: a product is the sum of the table entries
+`B u * B w` with `a u = b w = 1` (`Cslib.BinaryField.fieldMul`), the power `y ^ (2 ^ k - 1)`
+follows from `k - 1` steps `z ↦ z ^ 2 * y`, the elementary symmetric polynomial `e_t` from the
+recursion `e_{j + 1}(z, ys) = e_{j + 1}(ys) + z e_j(ys)`, and the trace from the traces
+`Tr (B u) = ∑_v [B u * B v]_v` of the basis vectors, the diagonal of the multiplication matrices.
+
+So `traceSym 1 r t` on blocks of `n` bits is computed from the multiplication table alone
+(`Cslib.AffineDisperser.traceSymCoords_eq`): its value depends on the basis only through the
+table.
+
+## Main definitions
+
+* `Cslib.AffineDisperser.traceSymCoords`: `traceSym 1 r t` in coordinates.
+
+## Main results
+
+* `Cslib.AffineDisperser.fieldOfBits_esymmCoords`: the dynamic program for `e_t`.
+* `Cslib.AffineDisperser.traceSymCoords_eq`: `traceSymCoords` computes `traceSymBits 1 r t`.
+
+## References
+
+* [E. Ben-Sasson, S. Kopparty, *Affine dispersers from subspace polynomials*][BenSassonKopparty2012]
+-/
+
+@[expose] public section
+
+open Cslib.BinaryField
+
+namespace Cslib.AffineDisperser
+
+open Module Cslib.BitString
+
+/-! ### Coordinates -/
+
+section Coordinates
+
+variable {F : Type*} [Field F] [Algebra (ZMod 2) F] {n : ℕ}
+
+/-- The power `y ^ (2 ^ (k + 1) - 1)` in coordinates, by `k` steps `z ↦ z ^ 2 * y` from `y`. -/
+def powerPred (tab : List (List (List Bool))) (y : List Bool) (k : ℕ) : List Bool :=
+  (fun z => fieldMul tab (fieldMul tab z z) y)^[k] y
+
+theorem fieldOfBits_powerPred {B : Basis (Fin n) (ZMod 2) F} {tab : List (List (List Bool))}
+    (htab : IsMulTable B tab) (y : List Bool) (k : ℕ) :
+    fieldOfBits B (powerPred tab y k) = fieldOfBits B y ^ (2 ^ (k + 1) - 1) := by
+  induction k with
+  | zero => simp [powerPred]
+  | succ k ih =>
+    rw [powerPred, Function.iterate_succ_apply', ← powerPred, fieldOfBits_fieldMul htab,
+      fieldOfBits_fieldMul htab, ih, ← pow_add, ← pow_succ]
+    congr 1
+    have := Nat.one_le_two_pow (n := k + 1)
+    rw [pow_succ 2 (k + 1)]
+    omega
+
+/-- One step of the elementary symmetric polynomials `e₁, …, e_t` in coordinates: adding an
+element `z` replaces `e_{j + 1}` by `e_{j + 1} + z e_j`, with `e₀ = 1`. -/
+def esymmStep (tab : List (List (List Bool))) (E : List (List Bool)) (z : List Bool) :
+    List (List Bool) :=
+  (List.range E.length).map fun j =>
+    listXor tab.length [E.getD j [], if j = 0 then z else fieldMul tab z (E.getD (j - 1) [])]
+
+/-- The coordinates of the `t`-th elementary symmetric polynomial `e_t` of the elements with
+coordinates `zs`, for `t ≥ 1`, by dynamic programming over `e₁, …, e_t`. -/
+def esymmCoords (tab : List (List (List Bool))) (t : ℕ) (zs : List (List Bool)) : List Bool :=
+  (zs.foldl (esymmStep tab) (List.replicate t [])).getD (t - 1) []
+
+private theorem esymm_cons_succ {R : Type*} [CommSemiring R] (a : R) (s : Multiset R) (j : ℕ) :
+    (a ::ₘ s).esymm (j + 1) = s.esymm (j + 1) + a * s.esymm j := by
+  simp only [Multiset.esymm, Multiset.powersetCard_cons, Multiset.map_add, Multiset.sum_add,
+    Multiset.map_map, Function.comp_def, Multiset.prod_cons, Multiset.sum_map_mul_left]
+
+private theorem fieldOfBits_foldl_esymmStep {B : Basis (Fin n) (ZMod 2) F}
+    {tab : List (List (List Bool))} (htab : IsMulTable B tab) (zs : List (List Bool))
+    (E : List (List Bool)) (s : Multiset F)
+    (hE : ∀ j < E.length, fieldOfBits B (E.getD j []) = s.esymm (j + 1)) :
+    (zs.foldl (esymmStep tab) E).length = E.length ∧
+      ∀ j < E.length, fieldOfBits B ((zs.foldl (esymmStep tab) E).getD j []) =
+        (↑(zs.map (fieldOfBits B)) + s).esymm (j + 1) := by
+  induction zs generalizing E s with
+  | nil => simpa using hE
+  | cons z zs ih =>
+    have hlen : (esymmStep tab E z).length = E.length := by simp [esymmStep]
+    have hstep : ∀ j < (esymmStep tab E z).length,
+        fieldOfBits B ((esymmStep tab E z).getD j []) = (fieldOfBits B z ::ₘ s).esymm (j + 1) := by
+      intro j hj
+      rw [hlen] at hj
+      rw [List.getD_eq_getElem _ _ (by rw [hlen]; exact hj)]
+      simp only [esymmStep, List.getElem_map, List.getElem_range]
+      rw [htab.1, fieldOfBits_listXor, esymm_cons_succ]
+      split_ifs with hj0
+      · subst hj0
+        simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, add_zero, hE 0 hj,
+          Multiset.esymm_zero, mul_one]
+      · obtain ⟨j, rfl⟩ : ∃ j', j = j' + 1 := ⟨j - 1, by omega⟩
+        rw [List.map_cons, List.map_cons, List.map_nil, List.sum_cons, List.sum_cons,
+          List.sum_nil, add_zero, hE (j + 1) hj, fieldOfBits_fieldMul htab, Nat.add_sub_cancel,
+          hE j (by omega)]
+    obtain ⟨h1, h2⟩ := ih (esymmStep tab E z) (fieldOfBits B z ::ₘ s) hstep
+    refine ⟨h1.trans hlen, fun j hj => ?_⟩
+    rw [List.foldl_cons, h2 j (by rw [hlen]; exact hj), List.map_cons, ← Multiset.cons_coe,
+      Multiset.cons_add, Multiset.add_cons]
+
+/-- **The dynamic program for `e_t`**: with a multiplication table of the basis `B` and `0 < t`,
+`esymmCoords tab t zs` has the coordinates of the `t`-th elementary symmetric polynomial of the
+elements with coordinates `zs`. -/
+theorem fieldOfBits_esymmCoords {B : Basis (Fin n) (ZMod 2) F} {tab : List (List (List Bool))}
+    (htab : IsMulTable B tab) {t : ℕ} (ht : 0 < t) (zs : List (List Bool)) :
+    fieldOfBits B (esymmCoords tab t zs) = (↑(zs.map (fieldOfBits B)) : Multiset F).esymm t := by
+  have h := (fieldOfBits_foldl_esymmStep htab zs (List.replicate t []) 0 (fun j hj => by
+    rw [List.getD_eq_getElem _ _ hj, List.getElem_replicate, fieldOfBits_nil,
+      Multiset.esymm, Multiset.powersetCard_zero_right]; simp)).2 (t - 1) (by simpa using ht)
+  rw [esymmCoords, h, add_zero, Nat.sub_add_cancel ht]
+
+
+/-- Blocks of `n` bits: bit `u` of block `i < r` is input bit `n i + u`, among the first `r n`
+input bits. -/
+def blockPos {r n N : ℕ} (h : r * n ≤ N) (q : Fin r × Fin n) : Fin N :=
+  Fin.castLE h (finProdFinEquiv q)
+
+private theorem readField_blockPos (B : Basis (Fin n) (ZMod 2) F) {r N : ℕ} (h : r * n ≤ N)
+    (x : List Bool) (i : Fin r) :
+    readField B (blockPos h) (ofList N x) i = fieldOfBits B ((x.drop (n * i)).take n) := by
+  rw [readField, fieldOfBits]
+  congr 1 with u : 1
+  rw [List.getD_take_drop x (n * i) u.isLt]
+  simp [blockPos, ofList, finProdFinEquiv_apply_val, add_comm]
+
+/-- **Ben-Sasson and Kopparty's function in coordinates**: `traceSym 1 r t` at the elements with
+coordinates the blocks of `n = tab.length` bits of `x`, computed from the multiplication table
+`tab`: the powers by repeated squaring, the elementary symmetric polynomial by dynamic programming,
+and the trace from the traces of the basis elements. -/
+def traceSymCoords (tab : List (List (List Bool))) (r t : ℕ) (x : List Bool) : Bool :=
+  listDot (traceVector tab) (esymmCoords tab t ((List.range r).map fun i =>
+    powerPred tab ((x.drop (tab.length * i)).take tab.length) (r - i)))
+
+/-- **Correctness of the coordinate computation**: with a multiplication table of the basis `B`,
+`traceSymCoords` computes `traceSymBits 1 r t B` on blocks of `n` bits. -/
+theorem traceSymCoords_eq {B : Basis (Fin n) (ZMod 2) F} {tab : List (List (List Bool))}
+    (htab : IsMulTable B tab) {r t N : ℕ} (ht : 0 < t) (h : r * n ≤ N) (x : List Bool) :
+    traceSymCoords tab r t x = traceSymBits (1 : F) r t B (blockPos h) (ofList N x) := by
+  rw [traceSymBits, traceSym_eq_esymm, one_mul, traceSymCoords, listDot_traceVector htab,
+    fieldOfBits_esymmCoords htab ht, Fin.univ_val_map, htab.1]
+  congr 3
+  congr 1
+  apply List.ext_getElem (by simp)
+  intro i h1 h2
+  simp only [List.length_map, List.length_range] at h1
+  simp only [List.getElem_map, List.getElem_range, List.getElem_ofFn, fieldOfBits_powerPred htab,
+    readField_blockPos B h x ⟨i, h1⟩]
+  rw [show r - i + 1 = r + 1 - i by omega]
+
+end Coordinates
+
+end Cslib.AffineDisperser

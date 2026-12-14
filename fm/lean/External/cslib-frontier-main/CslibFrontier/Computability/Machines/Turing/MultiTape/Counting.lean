@@ -1,0 +1,496 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Machine.Equivalence
+import CslibFrontier.Foundations.Semantics.LTS.RelSeries
+public import Cslib.Foundations.Semantics.LTS.Basic
+public import Mathlib.Data.Finset.Union
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Data.Fintype.Option
+import CslibFrontier.Foundations.Semantics.LTS.PartialStep
+
+/-!
+# Labelled branches of counting machines
+
+`MultiTapeCTM` specializes the shared multi-tape machine to lists of transition occurrences.
+An occurrence is identified by its list index: two equal actions in the list remain two choices.
+Deterministic instructions have singleton lists. Configurations, actions and tape operations are
+the existing `Turing` ones; no new machine storage or instruction model is introduced.
+
+A branch records occurrence indices and stops at its first halted configuration. In contrast to
+the upstream unlabelled step relation, halted configurations have no further labelled steps.
+An empty list at a running configuration is stuck, not a rejecting halt.
+
+## Main definitions
+
+* `Turing.MultiTapeCTM`: the list-choice specialization of the common machine.
+* `Turing.MultiTapeCTM.lts`: labelled transitions, using the existing `Cslib.LTS` interface.
+* `Turing.MultiTapeCTM.runBranch`: replay a list of occurrence indices.
+* `Turing.MultiTapeCTM.branches`: first-halting branches of bounded length.
+* `Turing.MultiTapeCTM.HaltsWithin`: an all-branches time bound excluding stuck states.
+* `Turing.MultiTapeCTM.Nonblocking`: no local view has an empty live transition list.
+* `Turing.MultiTapeCTM.acceptCount`, `Turing.MultiTapeCTM.rejectCount`: terminal branch counts.
+
+## Main results
+
+* `Turing.MultiTapeCTM.mem_branches_iff`: the enumeration is exactly the bounded terminal traces.
+* `Turing.MultiTapeCTM.HaltsWithin.branches_eq`: larger sufficient clocks preserve every branch.
+* `Turing.MultiTapeCTM.haltsWithin_of_paths_of_haltsWithin`: tighten a `HaltsWithin` clock via
+  unlabelled run paths.
+* `Turing.MultiTapeCTM.exists_branchBound`: finite control and alphabet bound occurrence counts.
+
+This is operational counting semantics, without a claimed polynomial-time verifier or a new
+storage/instruction model. Canonical certificates are developed in `MultiTape.Counting.Certificate`.
+
+## References
+
+* [L. Valiant, *The complexity of computing the permanent*][Valiant1979]
+* [S. Fenner, L. Fortnow, S. Kurtz, *Gap-definable counting classes*][FennerFortnowKurtz1994]
+
+The shared machine calculus is adapted from the cslib `crypto` branch; its source and authors are
+credited in `MultiTape.Machine` and `MultiTape.Machine.Equivalence`. The counting layer retains
+the transition identities forgotten by the relation-based nondeterministic interface.
+-/
+
+@[expose] public section
+
+namespace Turing
+
+/-- A shared-core machine with a finite list of transition occurrences at each local view. -/
+abbrev MultiTapeCTM (k : ℕ) (Symbol State : Type*) :=
+  MultiTapeMachine k Symbol State Empty List
+
+namespace MultiTapeCTM
+
+variable {k : ℕ} {Symbol State : Type*} {input : List Symbol}
+
+/-- The ordered transition occurrences at a running local view. -/
+def localActions (machine : MultiTapeCTM k Symbol State) (state : State)
+    (symbol : Option Symbol) (work : Fin k → Option Symbol) :
+    List (Turing.Action k Symbol State) :=
+  (machine.tr state symbol work Empty.elim).map MultiTapeMachine.Action.emptyOracleEquiv
+
+/-- The live transition occurrences, in their specified order. A halted state has no choices. -/
+def actions (machine : MultiTapeCTM k Symbol State) (cfg : Cfg k Symbol State input) :
+    List (Turing.Action k Symbol State) :=
+  match cfg.state with
+  | none => []
+  | some state =>
+    (machine.tr state cfg.inputSymbol cfg.workTapeSymbols Empty.elim).map
+      MultiTapeMachine.Action.emptyOracleEquiv
+
+/-- Forget the multiplicity of transition occurrences for reasoning about reachable configurations.
+Use the original counting machine when counting branches. -/
+def toNTM (M : MultiTapeCTM k Symbol State) : MultiTapeNTM k Symbol State where
+  q₀ := M.initial
+  Tr state symbol work action :=
+    MultiTapeMachine.Action.emptyOracleEquiv.symm action ∈ M.tr state symbol work Empty.elim
+
+/-- Forgetting transition multiplicity preserves the initial configuration. -/
+theorem initCfg_toNTM (machine : MultiTapeCTM k Symbol State) (input : List Symbol) :
+    machine.toNTM.initCfg input = (machine.initialConfig input).tapes := rfl
+
+/-- Every running local view has a transition occurrence. This excludes stuck states even on
+unreachable configurations; a native `HaltsWithin` hypothesis only needs the reachable ones. -/
+def Nonblocking (machine : MultiTapeCTM k Symbol State) : Prop :=
+  ∀ state symbol work, machine.tr state symbol work Empty.elim ≠ []
+
+/-- A nonblocking transition table has an occurrence at every running configuration. -/
+theorem Nonblocking.actions_ne_nil {machine : MultiTapeCTM k Symbol State}
+    (h : machine.Nonblocking) (cfg : Cfg k Symbol State input) (hrun : cfg.state ≠ none) :
+    machine.actions cfg ≠ [] := by
+  cases hs : cfg.state with
+  | none => exact (hrun hs).elim
+  | some state => simpa [actions, hs] using h state cfg.inputSymbol cfg.workTapeSymbols
+
+/-- Execute one occurrence. Invalid indices and attempts to step a halted configuration fail. -/
+def step? (machine : MultiTapeCTM k Symbol State) (cfg : Cfg k Symbol State input) (index : ℕ) :
+    Option (Cfg k Symbol State input) :=
+  ((machine.actions cfg)[index]?).map (fun action => action.apply cfg)
+
+/-- The native labelled transition system; labels identify occurrences, not their effects. -/
+def lts (machine : MultiTapeCTM k Symbol State) (input : List Symbol) :
+    Cslib.LTS (Cfg k Symbol State input) ℕ where
+  Tr cfg index next := machine.step? cfg index = some next
+
+/-- Replay actual transitions, with no implicit padding after halting. -/
+def runBranch (machine : MultiTapeCTM k Symbol State) :
+    Cfg k Symbol State input → List ℕ → Option (Cfg k Symbol State input) :=
+  fun cfg choices => choices.foldlM machine.step? cfg
+
+@[simp]
+theorem runBranch_nil (machine : MultiTapeCTM k Symbol State) (cfg : Cfg k Symbol State input) :
+    machine.runBranch cfg [] = some cfg := rfl
+
+theorem runBranch_cons (machine : MultiTapeCTM k Symbol State) (cfg : Cfg k Symbol State input)
+    (index : ℕ) (rest : List ℕ) :
+    machine.runBranch cfg (index :: rest) =
+      (machine.step? cfg index).bind (fun next => machine.runBranch next rest) := rfl
+
+/-- Replay is exactly the existing LTS multistep relation, with the occurrence labels retained. -/
+theorem runBranch_eq_some_iff (machine : MultiTapeCTM k Symbol State)
+    (cfg final : Cfg k Symbol State input) (choices : List ℕ) :
+    machine.runBranch cfg choices = some final ↔ (machine.lts input).MTr cfg choices final :=
+  Cslib.LTS.foldlM_eq_some_iff_mTr machine.step? cfg final choices
+
+theorem actions_of_halted (machine : MultiTapeCTM k Symbol State)
+    {cfg : Cfg k Symbol State input} (h : cfg.Halted) : machine.actions cfg = [] := by
+  simp [actions, h]
+
+theorem step?_of_halted (machine : MultiTapeCTM k Symbol State)
+    {cfg : Cfg k Symbol State input} (h : cfg.Halted) (index : ℕ) :
+    machine.step? cfg index = none := by
+  simp [step?, machine.actions_of_halted h]
+
+/-- From a halted configuration, only the empty trace can be replayed. -/
+theorem runBranch_of_halted (machine : MultiTapeCTM k Symbol State)
+    {cfg : Cfg k Symbol State input} (h : cfg.Halted) (choices : List ℕ) :
+    machine.runBranch cfg choices = if choices = [] then some cfg else none := by
+  cases choices with
+  | nil => simp
+  | cons index rest => simp [runBranch_cons, machine.step?_of_halted h]
+
+/-- Replaying concatenated traces is sequential replay; a premature halt cannot be crossed. -/
+theorem runBranch_append (machine : MultiTapeCTM k Symbol State)
+    (cfg : Cfg k Symbol State input) (first second : List ℕ) :
+    machine.runBranch cfg (first ++ second) =
+      (machine.runBranch cfg first).bind (fun next => machine.runBranch next second) :=
+  List.foldlM_append
+
+/-- Enumerate first-halting traces of at most the supplied number of actual transitions. -/
+def branches (machine : MultiTapeCTM k Symbol State) :
+    ℕ → Cfg k Symbol State input → Finset (List ℕ)
+  | fuel, cfg => match cfg.state with
+    | none => {[]}
+    | some _ => match fuel with
+      | 0 => ∅
+      | fuel + 1 =>
+        Finset.univ.biUnion fun index : Fin (machine.actions cfg).length =>
+          (machine.branches fuel ((machine.actions cfg)[index].apply cfg)).image
+            (List.cons index.val)
+
+theorem branches_of_halted (machine : MultiTapeCTM k Symbol State)
+    {cfg : Cfg k Symbol State input} (h : cfg.Halted) (fuel : ℕ) :
+    machine.branches fuel cfg = {[]} := by
+  cases fuel <;> simp [branches, h]
+
+/-- A labelled step is exactly an in-range list occurrence, even if other occurrences agree. -/
+theorem step?_eq_some_iff (machine : MultiTapeCTM k Symbol State)
+    (cfg final : Cfg k Symbol State input) (index : ℕ) :
+    machine.step? cfg index = some final ↔
+      ∃ h : index < (machine.actions cfg).length,
+        (machine.actions cfg)[index].apply cfg = final := by
+  simp [step?, Option.map_eq_some_iff, List.getElem?_eq_some_iff]
+
+private theorem runningStep_iff (M : MultiTapeCTM k Symbol State)
+    {cfg next : Cfg k Symbol State input} :
+    (¬cfg.Halted ∧ M.toNTM.Step cfg next) ↔ ∃ i, M.step? cfg i = some next := by
+  cases hstate : cfg.state with
+  | none => simp [Cfg.Halted, hstate, M.step?_of_halted hstate]
+  | some q =>
+    simp only [Cfg.Halted, MultiTapeNTM.Step, hstate, toNTM, step?_eq_some_iff,
+      reduceCtorEq, not_false_eq_true, true_and]
+    refine ⟨?_, ?_⟩
+    · rintro ⟨act, hact, rfl⟩
+      have hm : act ∈ M.actions cfg := by
+        simpa only [actions, hstate] using List.mem_map.mpr ⟨_, hact, Equiv.apply_symm_apply _ _⟩
+      obtain ⟨i, hi, he⟩ := List.mem_iff_getElem.mp hm
+      exact ⟨i, hi, congrArg (Turing.Action.apply · cfg) he⟩
+    · rintro ⟨i, hi, rfl⟩
+      obtain ⟨act, hact, he⟩ := List.mem_map.mp
+        (by simpa only [actions, hstate] using List.getElem_mem hi)
+      exact ⟨_, by simpa only [actions, hstate, ← he, Equiv.symm_apply_apply] using hact, rfl⟩
+
+/-- Before halting, a step of the unlabelled machine is precisely a valid occurrence. -/
+theorem step_toNTM_iff (M : MultiTapeCTM k Symbol State)
+    {cfg next : Cfg k Symbol State input} (hrun : ¬cfg.Halted) :
+    M.toNTM.Step cfg next ↔ ∃ i, M.step? cfg i = some next :=
+  (and_iff_right hrun).symm.trans M.runningStep_iff
+
+@[simp]
+theorem nil_mem_branches (machine : MultiTapeCTM k Symbol State)
+    (cfg : Cfg k Symbol State input) (fuel : ℕ) :
+    [] ∈ machine.branches fuel cfg ↔ cfg.Halted := by
+  cases fuel <;> cases hs : cfg.state <;> simp [branches, hs, Cfg.Halted]
+
+theorem cons_mem_branches (machine : MultiTapeCTM k Symbol State)
+    (cfg : Cfg k Symbol State input) (fuel index : ℕ) (rest : List ℕ) :
+    index :: rest ∈ machine.branches (fuel + 1) cfg ↔
+      ∃ next, machine.step? cfg index = some next ∧ rest ∈ machine.branches fuel next := by
+  cases hs : cfg.state with
+  | none => simp [machine.branches_of_halted hs, machine.step?_of_halted hs]
+  | some state =>
+    simp only [branches, hs, Finset.mem_biUnion, Finset.mem_univ, Finset.mem_image, true_and,
+      List.cons.injEq, step?_eq_some_iff, Fin.exists_iff]
+    exact ⟨by rintro ⟨i, hi, r, hr, rfl, rfl⟩; exact ⟨_, ⟨hi, rfl⟩, hr⟩,
+      fun ⟨_, ⟨hi, rfl⟩, hr⟩ => ⟨index, hi, rest, hr, rfl, rfl⟩⟩
+
+/-- A path containing only running steps can be replayed by occurrence indices. -/
+theorem exists_runBranch_of_runningPath (M : MultiTapeCTM k Symbol State)
+    (p : RelSeries (M.toNTM.runningStepRel input)) :
+    ∃ indices, M.runBranch p.head indices = some p.last ∧
+      indices.length = p.length := by
+  obtain ⟨indices, hr, hlen⟩ := Cslib.LTS.exists_mTr_of_relSeries (lts := M.lts input)
+    (p.ofLE fun _ hs => M.runningStep_iff.mp hs)
+  exact ⟨indices, (M.runBranch_eq_some_iff _ _ _).mpr hr, hlen⟩
+
+/-- A successful occurrence replay gives a path of running steps. -/
+theorem exists_runningPath_of_runBranch (M : MultiTapeCTM k Symbol State)
+    {c d : Cfg k Symbol State input} {indices : List ℕ}
+    (h : M.runBranch c indices = some d) :
+    ∃ p : RelSeries (M.toNTM.runningStepRel input),
+      p.head = c ∧ p.last = d ∧ p.length = indices.length := by
+  obtain ⟨p, hhead, hlast, hlen⟩ := ((M.runBranch_eq_some_iff c d indices).mp h).exists_relSeries
+  exact ⟨p.ofLE (fun _ hs => M.runningStep_iff.mpr hs), hhead, hlast, hlen⟩
+
+/-- The finite enumeration is exactly the first-halting LTS traces within the given clock. -/
+theorem mem_branches_iff (machine : MultiTapeCTM k Symbol State)
+    (cfg : Cfg k Symbol State input) (fuel : ℕ) (choices : List ℕ) :
+    choices ∈ machine.branches fuel cfg ↔ choices.length ≤ fuel ∧
+      ∃ final, machine.runBranch cfg choices = some final ∧ final.Halted := by
+  induction fuel generalizing cfg choices with
+  | zero =>
+    cases choices with
+    | nil => simp
+    | cons index rest => cases hs : cfg.state <;> simp [branches, hs]
+  | succ fuel ih =>
+    cases choices with
+    | nil => simp
+    | cons index rest =>
+      simp only [cons_mem_branches, ih, List.length_cons, Nat.add_le_add_iff_right,
+        runBranch_cons, Option.bind_eq_some_iff]
+      aesop
+
+/-- Every branch halts within this many actual transitions. Running configurations must have
+at least one occurrence, so a stuck branch cannot make a time bound hold vacuously. -/
+inductive HaltsWithin (machine : MultiTapeCTM k Symbol State) :
+    ℕ → Cfg k Symbol State input → Prop
+  | halt {fuel cfg} (halted : cfg.Halted) : HaltsWithin machine fuel cfg
+  | step {fuel cfg} (nonempty : machine.actions cfg ≠ [])
+      (next : ∀ index : Fin (machine.actions cfg).length,
+        HaltsWithin machine fuel ((machine.actions cfg)[index].apply cfg)) :
+      HaltsWithin machine (fuel + 1) cfg
+
+private theorem haltsWithin_of_invariant {M : MultiTapeCTM k Symbol State}
+    (inv : Cfg k Symbol State input → Prop)
+    (hnonempty : ∀ c, inv c → ¬c.Halted → M.actions c ≠ [])
+    (hnext : ∀ c, inv c → ¬c.Halted →
+      ∀ idx : Fin (M.actions c).length, inv ((M.actions c)[idx].apply c))
+    {fuel : ℕ} {cfg : Cfg k Symbol State input} (hinv : inv cfg)
+    (h : ∀ p : M.toNTM.RunPath input, p.head = cfg → fuel ≤ p.length → p.last.Halted) :
+    M.HaltsWithin fuel cfg := by
+  induction fuel generalizing cfg with
+  | zero => exact .halt (h (RelSeries.singleton _ cfg) rfl (Nat.zero_le _))
+  | succ fuel ih =>
+    by_cases hh : cfg.Halted
+    · exact .halt hh
+    refine .step (hnonempty cfg hinv hh) fun idx =>
+      ih (hnext cfg hinv hh idx) fun p hp hlen => ?_
+    have hs : M.toNTM.Step cfg p.head := by
+      rw [hp, M.step_toNTM_iff hh]
+      exact ⟨idx.val, (M.step?_eq_some_iff _ _ _).mpr ⟨idx.isLt, rfl⟩⟩
+    have he := h (p.cons cfg hs) (RelSeries.head_cons _ _ _)
+      (by simpa only [RelSeries.cons_length] using Nat.succ_le_succ hlen)
+    simpa only [RelSeries.last_cons] using he
+
+/-- An unlabelled time bound certifies termination of a nonblocking counting machine. -/
+theorem haltsWithin_of_paths {M : MultiTapeCTM k Symbol State} (hM : M.Nonblocking)
+    {fuel : ℕ} {cfg : Cfg k Symbol State input}
+    (h : ∀ p : M.toNTM.RunPath input, p.head = cfg → fuel ≤ p.length → p.last.Halted) :
+    M.HaltsWithin fuel cfg :=
+  haltsWithin_of_invariant (fun _ => True) (fun c _ hh => hM.actions_ne_nil c hh)
+    (fun _ _ _ _ => trivial) trivial h
+
+/-- If a `MultiTapeCTM` already satisfies `HaltsWithin` at some clock `t₁` (ruling out stuck
+reachable configurations) and every unlabelled run path of length at least `t₂` halts, then it
+also satisfies `HaltsWithin` at clock `t₂`. -/
+theorem haltsWithin_of_paths_of_haltsWithin {M : MultiTapeCTM k Symbol State} {t₁ t₂ : ℕ}
+    {cfg : Cfg k Symbol State input} (h₁ : M.HaltsWithin t₁ cfg)
+    (h₂ : ∀ p : M.toNTM.RunPath input, p.head = cfg → t₂ ≤ p.length → p.last.Halted) :
+    M.HaltsWithin t₂ cfg :=
+  haltsWithin_of_invariant (fun c => ∃ t, M.HaltsWithin t c)
+    (fun _ ⟨_, ht⟩ hh => by
+      cases ht with
+      | halt h => exact absurd h hh
+      | step hn _ => exact hn)
+    (fun _ ⟨_, ht⟩ hh idx => by
+      cases ht with
+      | halt h => exact absurd h hh
+      | @step t' _ _ next => exact ⟨t', next idx⟩)
+    ⟨t₁, h₁⟩ h₂
+
+/-- A counting-machine clock also bounds its unlabelled paths. Erasing the occurrence indices
+preserves the halting configuration of every path of at least that length. -/
+theorem HaltsWithin.paths_halted {M : MultiTapeCTM k Symbol State}
+    {fuel : ℕ} {cfg : Cfg k Symbol State input} (h : M.HaltsWithin fuel cfg) :
+    ∀ p : M.toNTM.RunPath input, p.head = cfg → fuel ≤ p.length → p.last.Halted := by
+  induction h with
+  | halt hh =>
+    intro p hp _
+    have hhead : p.head.Halted := by rwa [hp]
+    exact (p.last_eq_of_halted ⟨0, by omega⟩ hhead) ▸ hhead
+  | @step fuel cfg nonempty next ih =>
+    intro p hp hlen
+    have hnext : 1 < p.length + 1 := by omega
+    have hstep := p.step ⟨0, by omega⟩
+    change M.toNTM.Step p.head (p ⟨1, hnext⟩) at hstep
+    rw [hp] at hstep
+    have hlive : ¬cfg.Halted := fun hh => nonempty (M.actions_of_halted hh)
+    obtain ⟨index, hstep⟩ := (M.step_toNTM_iff hlive).mp hstep
+    obtain ⟨hi, heq⟩ := (M.step?_eq_some_iff _ _ _).mp hstep
+    have htail := ih ⟨index, hi⟩ (p.drop ⟨1, hnext⟩)
+      (by simpa using heq.symm) (by simp only [RelSeries.drop_length]; omega)
+    simpa using htail
+
+/-- Enlarging a sufficient clock does not add transitions after a branch halts. -/
+theorem HaltsWithin.mono {machine : MultiTapeCTM k Symbol State}
+    {cfg : Cfg k Symbol State input} {fuel larger : ℕ}
+    (h : machine.HaltsWithin fuel cfg) (hle : fuel ≤ larger) :
+    machine.HaltsWithin larger cfg := by
+  induction h generalizing larger with
+  | halt halted => exact .halt halted
+  | @step fuel cfg nonempty next ih =>
+    obtain ⟨rest, rfl⟩ := Nat.exists_eq_add_of_le hle
+    rw [show fuel + 1 + rest = (fuel + rest) + 1 by lia]
+    exact .step nonempty (fun index => ih index (Nat.le_add_right fuel rest))
+
+/-- A successful replay cannot pass the all-branches halting bound. -/
+theorem HaltsWithin.length_le {machine : MultiTapeCTM k Symbol State}
+    {cfg final : Cfg k Symbol State input} {fuel : ℕ} (h : machine.HaltsWithin fuel cfg)
+    {choices : List ℕ} (hrun : machine.runBranch cfg choices = some final) :
+    choices.length ≤ fuel := by
+  induction h generalizing choices final with
+  | halt halted =>
+    cases choices with
+    | nil => simp
+    | cons index rest => simp [runBranch_cons, machine.step?_of_halted halted] at hrun
+  | @step fuel cfg nonempty next ih =>
+    cases choices with
+    | nil => simp
+    | cons index rest =>
+      obtain ⟨nextCfg, hstep, hrest⟩ := Option.bind_eq_some_iff.mp hrun
+      obtain ⟨hi, rfl⟩ := (machine.step?_eq_some_iff cfg nextCfg index).mp hstep
+      simpa only [List.length_cons, Nat.add_le_add_iff_right] using ih ⟨index, hi⟩ hrest
+
+/-- A sufficient clock can be increased without changing any terminal branch multiplicity. -/
+theorem HaltsWithin.branches_eq {machine : MultiTapeCTM k Symbol State}
+    {cfg : Cfg k Symbol State input} {fuel larger : ℕ}
+    (h : machine.HaltsWithin fuel cfg) (hle : fuel ≤ larger) :
+    machine.branches larger cfg = machine.branches fuel cfg := by
+  ext choices
+  simp only [mem_branches_iff]
+  exact ⟨fun ⟨_, f, hr, hh⟩ => ⟨h.length_le hr, f, hr, hh⟩,
+    fun ⟨hlen, hrun⟩ => ⟨hlen.trans hle, hrun⟩⟩
+
+/-- The no-stuck condition guarantees at least one terminal branch. -/
+theorem HaltsWithin.branches_nonempty {machine : MultiTapeCTM k Symbol State}
+    {cfg : Cfg k Symbol State input} {fuel : ℕ} (h : machine.HaltsWithin fuel cfg) :
+    (machine.branches fuel cfg).Nonempty := by
+  induction h with
+  | halt halted => simp [machine.branches_of_halted halted]
+  | @step fuel cfg nonempty next ih =>
+    have hlen : 0 < (machine.actions cfg).length := List.length_pos_iff.mpr nonempty
+    obtain ⟨rest, hrest⟩ := ih ⟨0, hlen⟩
+    refine ⟨0 :: rest, (machine.cons_mem_branches cfg fuel 0 rest).mpr ⟨_, ?_, hrest⟩⟩
+    exact (machine.step?_eq_some_iff cfg _ 0).mpr ⟨hlen, rfl⟩
+
+/-- Count terminal branches whose output satisfies a Boolean verdict. A failed replay is never
+counted, even for the complementary verdict. -/
+def branchCount (machine : MultiTapeCTM k Symbol State) (verdict : List Symbol → Bool)
+    (fuel : ℕ) (cfg : Cfg k Symbol State input) : ℕ :=
+  ((machine.branches fuel cfg).filter fun choices =>
+    (machine.runBranch cfg choices).any (fun final => verdict final.output)).card
+
+/-- A terminal verdict occurs within a sufficient clock exactly when a halted unlabelled
+path realizes it. -/
+theorem HaltsWithin.branchCount_pos_iff {M : MultiTapeCTM k Symbol State}
+    {fuel : ℕ} {cfg : Cfg k Symbol State input} (h : M.HaltsWithin fuel cfg)
+    (verdict : List Symbol → Bool) :
+    0 < M.branchCount verdict fuel cfg ↔
+      ∃ p : M.toNTM.RunPath input, p.head = cfg ∧ p.last.Halted ∧ verdict p.last.output := by
+  constructor
+  · intro hpos
+    obtain ⟨indices, hmem⟩ := Finset.card_pos.mp hpos
+    obtain ⟨hmem, hv⟩ := Finset.mem_filter.mp hmem
+    obtain ⟨_, final, hrun, hh⟩ := (M.mem_branches_iff _ _ _).mp hmem
+    obtain ⟨q, hhead, hlast, _⟩ := M.exists_runningPath_of_runBranch hrun
+    let p : M.toNTM.RunPath input := q.map ⟨id, fun hs => hs.2⟩
+    have hp : p.head = cfg := by simpa [p] using hhead
+    have hlast : p.last = final := by simpa [p] using hlast
+    exact ⟨p, hp, hlast ▸ hh, by simpa [hlast, hrun] using hv⟩
+  · rintro ⟨p, hp, hh, hv⟩
+    obtain ⟨q, hhead, hlast, _, _⟩ := p.exists_running hh
+    obtain ⟨indices, hi, _⟩ := M.exists_runBranch_of_runningPath q
+    rw [hhead, hp, hlast] at hi
+    refine Finset.card_pos.mpr ⟨indices, Finset.mem_filter.mpr ⟨?_, by simpa [hi] using hv⟩⟩
+    exact (M.mem_branches_iff _ _ _).mpr ⟨h.length_le hi, _, hi, hh⟩
+
+/-- Acceptance and rejection partition the terminal branches, without counting stuck states. -/
+theorem branchCount_add_not (machine : MultiTapeCTM k Symbol State)
+    (verdict : List Symbol → Bool) (fuel : ℕ) (cfg : Cfg k Symbol State input) :
+    machine.branchCount verdict fuel cfg + machine.branchCount (fun out => !verdict out) fuel cfg =
+      (machine.branches fuel cfg).card := by
+  unfold branchCount
+  have hfilter :
+      (machine.branches fuel cfg).filter (fun choices =>
+        (machine.runBranch cfg choices).any (fun final => !verdict final.output)) =
+      (machine.branches fuel cfg).filter (fun choices =>
+        ¬(machine.runBranch cfg choices).any (fun final => verdict final.output)) :=
+    Finset.filter_congr fun choices hchoices => by
+      obtain ⟨_, _, hrun, _⟩ := (machine.mem_branches_iff cfg fuel choices).mp hchoices
+      simp [hrun]
+  rw [hfilter]
+  exact Finset.card_filter_add_card_filter_not _
+
+/-- The accepting terminal count uses the standard one-bit `true` output convention. -/
+def acceptCount (machine : MultiTapeCTM k Bool State)
+    {input : List Bool} (fuel : ℕ) (cfg : Cfg k Bool State input) : ℕ :=
+  machine.branchCount (· == [true]) fuel cfg
+
+/-- Every terminal output other than the one-bit `true` word rejects. Invalid or stuck traces
+are not rejecting branches. -/
+def rejectCount (machine : MultiTapeCTM k Bool State)
+    {input : List Bool} (fuel : ℕ) (cfg : Cfg k Bool State input) : ℕ :=
+  machine.branchCount (fun out => !(out == [true])) fuel cfg
+
+theorem acceptCount_add_rejectCount (machine : MultiTapeCTM k Bool State)
+    {input : List Bool} (fuel : ℕ) (cfg : Cfg k Bool State input) :
+    machine.acceptCount fuel cfg + machine.rejectCount fuel cfg =
+      (machine.branches fuel cfg).card :=
+  machine.branchCount_add_not _ _ _
+
+theorem HaltsWithin.branchCount_eq {machine : MultiTapeCTM k Symbol State}
+    {cfg : Cfg k Symbol State input} {fuel larger : ℕ}
+    (h : machine.HaltsWithin fuel cfg) (hle : fuel ≤ larger) (verdict : List Symbol → Bool) :
+    machine.branchCount verdict larger cfg = machine.branchCount verdict fuel cfg := by
+  simp only [branchCount, h.branches_eq hle]
+
+/-- Finite control and a fixed finite alphabet give one fixed bound on transition occurrences.
+Repeated actions are counted separately; their multiplicity is not bounded by `Nat.card Action`.
+-/
+theorem exists_branchBound (machine : MultiTapeCTM k Symbol State)
+    [Finite State] [Finite Symbol] :
+    ∃ bound : ℕ, ∀ (input : List Symbol) (cfg : Cfg k Symbol State input),
+      (machine.actions cfg).length ≤ bound := by
+  classical
+  let := Fintype.ofFinite State
+  let := Fintype.ofFinite Symbol
+  let size : State × Option Symbol × (Fin k → Option Symbol) → ℕ
+    | (state, symbol, work) => (machine.tr state symbol work Empty.elim).length
+  refine ⟨Finset.univ.sup size, fun input cfg => ?_⟩
+  cases hs : cfg.state with
+  | none => simp [actions, hs]
+  | some state =>
+    simpa only [actions, hs, List.length_map] using
+      (Finset.le_sup (f := size) (Finset.mem_univ (state, cfg.inputSymbol, cfg.workTapeSymbols)))
+
+end MultiTapeCTM
+
+end Turing

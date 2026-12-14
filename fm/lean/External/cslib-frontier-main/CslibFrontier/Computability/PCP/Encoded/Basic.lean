@@ -1,0 +1,222 @@
+/-
+Copyright (c) 2026 Bolton Bailey, Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Bolton Bailey, Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.PCP.ConstraintGraph
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.List
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Encodings.Structure
+public import CslibFrontier.Foundations.Data.List.Equiv
+import Mathlib.Data.List.GetD
+
+/-!
+# Executable constraint graphs
+
+An edge list gives concrete indices to vertices and edges while keeping constraints as data.
+The interpretation uses an explicit Boolean evaluator; in particular, it does not decide an
+arbitrary proposition-valued relation. A separate `WellFormed` predicate says that endpoints
+are below the declared vertex count. None of the algorithms requires or computes that proof.
+
+The natural-number interpretation is convenient for proving transformations correct. On
+well-formed inputs its vertices are the images of `Fin vertices`, with all other vertices
+isolated, and `toFiniteGraph` recovers the corresponding finite constraint graph.
+
+## Main definitions
+
+* `Cslib.PCP.Encoded.Edge`, `Cslib.PCP.Encoded.Graph`: executable edge records and edge lists.
+* `Cslib.PCP.Encoded.encEvalInput`: the encoded input of a constraint evaluator.
+* `Cslib.PCP.Encoded.Graph.toGraph`, `Cslib.PCP.Encoded.Graph.toFiniteGraph`: interpretations.
+* `Cslib.PCP.Encoded.Graph.isWellFormed`: an executable endpoint-bounds check.
+* `Cslib.PCP.Encoded.Graph.checkEdge`: check a constraint against a list of vertex labels.
+
+## Main results
+
+* `Cslib.PCP.Encoded.Graph.checkEdge_eq_true_iff`: exact agreement with graph satisfaction.
+* `Cslib.PCP.Encoded.Graph.satisfiable_toFiniteGraph_iff`,
+  `Cslib.PCP.Encoded.Graph.unsatVal_toFiniteGraph`: finite interpretations preserve the value.
+* `Cslib.PCP.Encoded.Graph.isPolyTime_checkEdge`: a uniform machine-backed certificate,
+  including edge lookup, label lookup and constraint evaluation.
+
+## References
+
+* [I. Dinur, *The PCP theorem by gap amplification*][Dinur2007]
+* [I. Dinur, *The PCP theorem by gap amplification*, ECCC TR05-046, revision 1][Dinur2005]
+-/
+
+@[expose] public section
+
+namespace Cslib.PCP.Encoded
+
+open Turing.MultiTapeTM
+
+/-- An edge with numbered endpoints and an executable constraint descriptor. -/
+@[ext]
+structure Edge (Constraint : Type) where
+  /-- The first endpoint. -/
+  src : ℕ
+  /-- The second endpoint. -/
+  dst : ℕ
+  /-- The data interpreted by the constraint evaluator. -/
+  constraint : Constraint
+  deriving DecidableEq, Repr
+
+namespace Edge
+
+variable {C : Type}
+
+/-- An edge is encoded as framed unary `src`, framed unary `dst`, and unframed `constraint`. -/
+enc_structure encoding (enc : C ↪ List Bool) : Edge C where
+  src : encUnary, dst : encUnary, constraint : enc
+
+attribute [fun_prop] encoding_src_polyTime encoding_dst_polyTime encoding_constraint_polyTime
+  encoding_mk_polyTime
+
+end Edge
+
+/-- The encoded input of a constraint evaluator `eval : C → α → α → Bool`, on the triple
+`(c, a, b)` of a constraint descriptor and the labels of the two ends of an edge. It is
+`encProd enc (encProd alphabet alphabet)`: the framed descriptor `delimit (enc c)`, then the
+framed first label `delimit (alphabet a)`, then the unframed second label `alphabet b`. -/
+abbrev encEvalInput {C α : Type} (enc : C ↪ List Bool) (alphabet : α ↪ List Bool) :
+    C × α × α ↪ List Bool :=
+  encProd enc (encProd alphabet alphabet)
+
+/-- A finite graph represented by its vertex count and ordered list of edges.
+The ordering distinguishes parallel edges. -/
+@[ext]
+structure Graph (Constraint : Type) where
+  /-- The number of vertices. -/
+  vertices : ℕ
+  /-- The ordered edges, including parallel edges and loops. -/
+  edges : List (Edge Constraint)
+  deriving DecidableEq, Repr
+
+namespace Graph
+
+variable {C : Type}
+
+/-- A graph is encoded as framed unary `vertices` and a framed list of encoded edges. -/
+enc_structure encoding (enc : C ↪ List Bool) : Graph C where
+  vertices : encUnary, edges : (encList (Edge.encoding enc))
+
+attribute [fun_prop] encoding_vertices_polyTime encoding_edges_polyTime encoding_mk_polyTime
+
+variable {α Input : Type} {input : Input ↪ List Bool} {enc : C ↪ List Bool}
+
+/-- All listed endpoints are among the declared vertices. -/
+def WellFormed (g : Graph C) : Prop :=
+  ∀ e ∈ g.edges, e.src < g.vertices ∧ e.dst < g.vertices
+
+/-- Check the endpoint bounds by a scan through the edge records. -/
+def isWellFormed (g : Graph C) : Bool :=
+  g.edges.all fun e => decide (e.src < g.vertices ∧ e.dst < g.vertices)
+
+/-- The executable endpoint check is exact. -/
+@[simp]
+theorem isWellFormed_eq_true (g : Graph C) : g.isWellFormed = true ↔ g.WellFormed := by
+  simp only [isWellFormed, WellFormed, List.all_eq_true, decide_eq_true_eq]
+
+/-- Checking all endpoint bounds is uniformly polynomial-time. -/
+@[fun_prop]
+theorem isPolyTime_isWellFormed (enc : C ↪ List Bool) :
+    ComputableInPolyTime (isWellFormed (C := C)) (encoding enc) encBool := by
+  unfold isWellFormed
+  fun_prop
+
+/-- Read an edge by its natural-number index, returning a specified fallback if it is absent. -/
+def edgeAt (fallback : C) (g : Graph C) (i : ℕ) : Edge C :=
+  g.edges.getD i ⟨0, 0, fallback⟩
+
+/-- A computed graph determines the edge encoding before the index is checked. -/
+@[fun_prop]
+theorem isPolyTime_edgeAt {graph : Input → Graph C} {index : Input → ℕ}
+    (hgraph : ComputableInPolyTime graph input (encoding enc))
+    (hindex : ComputableInPolyTime index input encUnary) (fallback : C) :
+    ComputableInPolyTime (fun x => (graph x).edgeAt fallback (index x))
+      input (Edge.encoding enc) :=
+  (ComputableInPolyTime.listGetD (encA := Edge.encoding enc)
+    (Edge.mk 0 0 fallback)).comp ((encoding_edges_polyTime enc hgraph).prod hindex)
+
+/-- Check a numbered edge against a list of labels. Both lookups are total, with explicit
+fallbacks; the correctness theorem applies to valid edge indices. -/
+def checkEdge (eval : C → α → α → Bool) (fallback : C) (label : α)
+    (g : Graph C) (labels : List α) (i : ℕ) : Bool :=
+  let e := g.edgeAt fallback i
+  eval e.constraint (labels.getD e.src label) (labels.getD e.dst label)
+
+/-- Edge and label lookup, and the constraint evaluation, are all charged to the certificate. -/
+@[fun_prop]
+theorem isPolyTime_checkEdge {alphabet : α ↪ List Bool}
+    {graph : Input → Graph C} {labels : Input → List α} {index : Input → ℕ}
+    {eval : C → α → α → Bool} (fallback : C) (label : α)
+    (hgraph : ComputableInPolyTime graph input (encoding enc))
+    (heval : ComputableInPolyTime (fun p : C × α × α => eval p.1 p.2.1 p.2.2)
+      (encEvalInput enc alphabet) encBool)
+    (hlabels : ComputableInPolyTime labels input (encList alphabet))
+    (hindex : ComputableInPolyTime index input encUnary) :
+    ComputableInPolyTime
+      (fun x => checkEdge eval fallback label (graph x) (labels x) (index x)) input encBool := by
+  fun_prop [checkEdge]
+
+/-- Interpret the explicit edge list on natural-number vertices. Unlisted vertices are isolated. -/
+def toGraph (g : Graph C) (eval : C → α → α → Bool) :
+    ConstraintGraph ℕ (Fin g.edges.length) α where
+  src i := (g.edges.get i).src
+  dst i := (g.edges.get i).dst
+  rel i a b := eval (g.edges.get i).constraint a b = true
+
+/-- An occurrence enumeration and pointwise edge semantics identify the entire graph.
+No injectivity of the stored edge values is required, so loops and parallel edges are retained. -/
+theorem toGraph_eq_comap {V ι : Type*} (g : Graph C) (eval : C → α → α → Bool)
+    {edge : ι → Edge C} (enumeration : List.Enumeration g.edges edge)
+    (G : ConstraintGraph V ι α) (number : V → ℕ)
+    (hsrc : ∀ i, (edge i).src = number (G.src i))
+    (hdst : ∀ i, (edge i).dst = number (G.dst i))
+    (hrel : ∀ i a b, eval (edge i).constraint a b = true ↔ G.rel i a b) :
+    g.toGraph eval = (G.map number).comap enumeration.equiv := by
+  ext i a b
+  · exact (congrArg Edge.src (enumeration.get_eq i)).trans (hsrc _)
+  · exact (congrArg Edge.dst (enumeration.get_eq i)).trans (hdst _)
+  · exact (congrArg (fun e => eval e.constraint a b = true)
+      (enumeration.get_eq i)).to_iff.trans (hrel _ a b)
+
+/-- On an existing edge, the executable check is exactly satisfaction by the list's labelling. -/
+theorem checkEdge_eq_true_iff (g : Graph C) (eval : C → α → α → Bool)
+    (fallback : C) (label : α) (labels : List α) (i : Fin g.edges.length) :
+    g.checkEdge eval fallback label labels i = true ↔
+      (g.toGraph eval).Satisfies (fun v => labels.getD v label) i := by
+  simp [checkEdge, edgeAt, toGraph, ConstraintGraph.Satisfies]
+
+/-- Interpret a well-formed edge list using exactly its declared finite vertex set. -/
+def toFiniteGraph (g : Graph C) (eval : C → α → α → Bool) (hg : g.WellFormed) :
+    ConstraintGraph (Fin g.vertices) (Fin g.edges.length) α where
+  src i := ⟨(g.edges.get i).src, (hg _ (List.get_mem ..)).1⟩
+  dst i := ⟨(g.edges.get i).dst, (hg _ (List.get_mem ..)).2⟩
+  rel i a b := eval (g.edges.get i).constraint a b = true
+
+/-- The natural-number interpretation only adds isolated vertices. -/
+theorem toFiniteGraph_map (g : Graph C) (eval : C → α → α → Bool) (hg : g.WellFormed) :
+    (g.toFiniteGraph eval hg).map Fin.val = g.toGraph eval :=
+  rfl
+
+/-- The finite and natural-number interpretations have the same satisfiability. -/
+theorem satisfiable_toFiniteGraph_iff [Nonempty α] (g : Graph C)
+    (eval : C → α → α → Bool) (hg : g.WellFormed) :
+    (g.toFiniteGraph eval hg).Satisfiable ↔ (g.toGraph eval).Satisfiable := by
+  rw [← toFiniteGraph_map g eval hg]
+  exact ((g.toFiniteGraph eval hg).satisfiable_map Fin.val_injective).symm
+
+/-- The finite and natural-number interpretations have the same unsatisfiability value. -/
+theorem unsatVal_toFiniteGraph [Nonempty α] (g : Graph C)
+    (eval : C → α → α → Bool) (hg : g.WellFormed) :
+    (g.toFiniteGraph eval hg).unsatVal = (g.toGraph eval).unsatVal := by
+  rw [← toFiniteGraph_map g eval hg]
+  exact ((g.toFiniteGraph eval hg).unsatVal_map Fin.val_injective).symm
+
+end Graph
+
+end Cslib.PCP.Encoded

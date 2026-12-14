@@ -1,0 +1,361 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Languages.Probabilistic.QueryCount
+public import CslibFrontier.Languages.Probabilistic.Semantics
+public import CslibFrontier.Languages.Probabilistic.Vector
+public import CslibFrontier.Probability.Uniform
+import CslibFrontier.Languages.Probabilistic.QueryCount.Uniform
+import CslibFrontier.Tactic.UniformRelabel
+
+/-!
+# Additive Secret Sharing over Finite Commutative Groups
+
+This file defines generic additive secret sharing over any finite commutative group `G`
+(`[AddCommGroup G] [Fintype G]`):
+- `ProbComp.completeShares`: deterministically completes `m - 1` shares `init : Fin (m - 1) → G`
+  to an `m`-tuple summing to `target : G` by setting the last coordinate (`(⊤ : Fin m)`) to
+  `target - ∑ j : Fin (m - 1), init j`.
+- `ProbComp.sampleAdditiveShares`: samples `m - 1` uniform coordinates in `G` and completes the
+  last coordinate so that `∑ i : Fin m, s i = target`.
+- `ProbComp.eval_restrict_sampleAdditiveShares`: for any proper coalition `I ≠ Finset.univ`, the
+  marginal distribution of `I`'s shares is uniform on `(i : I) → G` and independent of `target`.
+- `ProbComp.eval_restrict_maskedAdditiveShares`: pairing uniform per-party masks
+  `mask : Fin m → Mask` with additive shares of `target mask` through `e : Mask × G ≃ Share`
+  yields the uniform distribution on `(i : I) → Share` for every proper coalition
+  `I ≠ Finset.univ`.
+- `ProbComp.completeSharesErase` and `ProbComp.eq_eval_sampleAdditiveShares_of_sum_of_map_erase`:
+  recovering all `m` shares from the `m - 1` coordinates outside any single party `j₀ : Fin m`,
+  used when simulating protocols in which an honest party `j₀` sets its share from the remaining
+  `m - 1` shares.
+
+## Main definitions
+
+- `Cslib.ProbComp.initOfShares`
+- `Cslib.ProbComp.completeShares`
+- `Cslib.ProbComp.sampleAdditiveShares`
+- `Cslib.ProbComp.completeSharesErase`
+
+## Main results
+
+- `Cslib.ProbComp.sum_completeShares`
+- `Cslib.ProbComp.completeShares_initOfShares`
+- `Cslib.ProbComp.completeShares_add`
+- `Cslib.ProbComp.sum_sampleAdditiveShares`
+- `Cslib.ProbComp.isCostBounded_sampleAdditiveShares_iff`
+- `Cslib.ProbComp.mem_support_sampleAdditiveShares_iff`
+- `Cslib.ProbComp.eq_eval_sampleAdditiveShares_of_sum_of_map_init`
+- `Cslib.ProbComp.uniformOfFintype_map_restrict_completeShares`
+- `Cslib.ProbComp.eval_restrict_sampleAdditiveShares`
+- `Cslib.ProbComp.eval_restrict_maskedAdditiveShares`
+- `Cslib.ProbComp.eval_sampleAdditiveShares_two`
+- `Cslib.ProbComp.eval_uniform_pi_sum_eq_bind_sampleAdditiveShares`
+- `Cslib.ProbComp.eval_sampleAdditiveShares_eq_map_completeSharesErase`
+- `Cslib.ProbComp.eq_eval_sampleAdditiveShares_of_sum_of_map_erase`
+
+## References
+
+* [O. Goldreich, *Foundations of Cryptography, Volume 2: Basic Applications*][Goldreich2004],
+  Section 7.5.2.3 (Construction 7.5.10, Step 1), print pp. 705–706.
+-/
+
+@[expose] public section
+
+open Cslib.Probability
+
+namespace Cslib.ProbComp
+
+/-- Extract the first `m - 1` coordinates of an `m`-tuple via `Fin.castLE (Nat.sub_le m 1)`. -/
+def initOfShares (m : ℕ) {G : Type*} (s : Fin m → G) : Fin (m - 1) → G :=
+  fun k => s (Fin.castLE (Nat.sub_le m 1) k)
+
+/-- Deterministically complete `m - 1` shares `init : Fin (m - 1) → G` to `Fin m → G` summing
+to `target`, setting the last coordinate to `target - ∑ j : Fin (m - 1), init j`. -/
+def completeShares (m : ℕ) {G : Type*} [AddCommGroup G]
+    (target : G) (init : Fin (m - 1) → G) : Fin m → G :=
+  fun i =>
+    if h : i.val < m - 1 then
+      init ⟨i.val, h⟩
+    else
+      target - ∑ j : Fin (m - 1), init j
+
+@[simp] theorem completeShares_castLE (m : ℕ) {G : Type*} [AddCommGroup G]
+    (target : G) (init : Fin (m - 1) → G) (k : Fin (m - 1)) :
+    completeShares m target init (Fin.castLE (Nat.sub_le m 1) k) = init k := by
+  simp [completeShares, k.isLt]
+
+@[simp] theorem initOfShares_completeShares (m : ℕ) {G : Type*} [AddCommGroup G]
+    (target : G) (init : Fin (m - 1) → G) :
+    initOfShares m (completeShares m target init) = init := by
+  ext k
+  exact completeShares_castLE m target init k
+
+@[simp] theorem completeShares_top (m : ℕ) [NeZero m] {G : Type*} [AddCommGroup G]
+    (target : G) (init : Fin (m - 1) → G) :
+    completeShares m target init (⊤ : Fin m) = target - ∑ j : Fin (m - 1), init j := by
+  simp [completeShares, Fin.val_top]
+
+private theorem sum_univ_eq_add_top (m : ℕ) [NeZero m] {G : Type*} [AddCommMonoid G]
+    (f : Fin m → G) :
+    ∑ i : Fin m, f i =
+      (∑ k : Fin (m - 1), f (Fin.castLE (Nat.sub_le m 1) k)) + f (⊤ : Fin m) := by
+  rw [← Finset.sum_erase_add _ _ (Finset.mem_univ (⊤ : Fin m))]
+  refine congrArg (· + _) (Finset.sum_bij (fun (k : Fin (m - 1)) _ => Fin.castLE (Nat.sub_le m 1) k)
+    ?_ ?_ ?_ fun _ _ => rfl).symm
+  · exact fun k _ =>
+      Finset.mem_erase.mpr ⟨fun h => k.isLt.ne (congrArg Fin.val h), Finset.mem_univ _⟩
+  · exact fun _ _ _ _ h => Fin.castLE_injective _ h
+  · intro i hi
+    have hlt : i.val < m - 1 := Nat.lt_of_le_of_ne (Nat.le_sub_one_of_lt i.isLt)
+      fun h => (Finset.mem_erase.mp hi).1 (Fin.ext h)
+    exact ⟨⟨i.val, hlt⟩, Finset.mem_univ _, rfl⟩
+
+@[simp] theorem sum_completeShares (m : ℕ) [NeZero m] {G : Type*} [AddCommGroup G]
+    (target : G) (init : Fin (m - 1) → G) :
+    ∑ i : Fin m, completeShares m target init i = target := by
+  rw [sum_univ_eq_add_top m (completeShares m target init)]
+  simp [add_sub_cancel]
+
+/-- Any `m`-tuple `s` summing to `target` is recovered from its first `m - 1` coordinates by
+`completeShares m target`. -/
+theorem completeShares_initOfShares (m : ℕ) [NeZero m] {G : Type*} [AddCommGroup G]
+    {target : G} {s : Fin m → G} (hs : ∑ i : Fin m, s i = target) :
+    completeShares m target (initOfShares m s) = s := by
+  ext i
+  by_cases h : i.val < m - 1
+  · simp [completeShares, h, initOfShares]
+  · obtain rfl : i = (⊤ : Fin m) := Fin.ext (by simp only [Fin.val_top]; omega)
+    rw [completeShares_top, sub_eq_iff_eq_add', ← hs]
+    exact sum_univ_eq_add_top m s
+
+theorem completeShares_add (m : ℕ) {G : Type*} [AddCommGroup G]
+    (target₁ target₂ : G) (init₁ init₂ : Fin (m - 1) → G) :
+    completeShares m (target₁ + target₂) (init₁ + init₂) =
+      completeShares m target₁ init₁ + completeShares m target₂ init₂ := by
+  ext i
+  by_cases h : i.val < m - 1
+  · simp [completeShares, h]
+  · simp [completeShares, h, Finset.sum_add_distrib, add_sub_add_comm]
+
+/-- For any proper coalition `I ≠ Finset.univ` over a finite commutative group `G`, pushing
+uniform pads on `Fin (m - 1) → G` forward through `I.restrict ∘ completeShares m target` gives
+the uniform distribution on `(i : I) → G`. -/
+theorem uniformOfFintype_map_restrict_completeShares {m : ℕ} [NeZero m]
+    {G : Type*} [AddCommGroup G] [Fintype G]
+    (I : Finset (Fin m)) (hI : I ≠ Finset.univ) (target : G) :
+    (PMF.uniformOfFintype (Fin (m - 1) → G)).map (I.restrict ∘ completeShares m target) =
+      PMF.uniformOfFintype ((i : I) → G) := by
+  classical
+  apply Cslib.Probability.PMF.uniformOfFintype_map_of_shift
+  intro c
+  obtain ⟨j₀, hj₀⟩ : ∃ j₀ : Fin m, j₀ ∉ I := by
+    by_contra! h
+    exact hI (Finset.eq_univ_iff_forall.mpr h)
+  let full : Fin m → G := fun i =>
+    if hi : i ∈ I then c ⟨i, hi⟩
+    else if i = j₀ then -∑ k : I, c k
+    else 0
+  have hsum : ∑ i : Fin m, full i = 0 := by
+    have hzero (i) (_ : i ∈ Finset.univ) (hi : i ∉ insert j₀ I) : full i = 0 := by
+      simp only [Finset.mem_insert, not_or] at hi
+      simp [full, hi.1, hi.2]
+    rw [← Finset.sum_subset (Finset.subset_univ (insert j₀ I)) hzero, Finset.sum_insert hj₀,
+      ← Finset.sum_attach I, Finset.sum_congr rfl fun k _ => dite_eq_left k.property]
+    simp [full, hj₀]
+  refine ⟨Equiv.addRight (initOfShares m full), fun init => ?_⟩
+  ext ⟨i, hi⟩
+  have hadd := congrFun (completeShares_add m target 0 init (initOfShares m full)) i
+  change completeShares m target (init + initOfShares m full) i =
+    completeShares m target init i + c ⟨i, hi⟩
+  rw [add_zero] at hadd
+  rw [hadd, Pi.add_apply, completeShares_initOfShares m hsum]
+  simp [full, hi]
+
+/-- Sample uniform additive shares `s : Fin m → G` conditioned on `∑ i, s i = target`. -/
+noncomputable def sampleAdditiveShares (m : ℕ)
+    {G : Type} [AddCommGroup G] [Fintype G] (target : G) : ProbComp (Fin m → G) :=
+  completeShares m target <$> ProbComp.uniform (Fin (m - 1) → G)
+
+/-- Generalized cost budget for `sampleAdditiveShares m target`: drawing `m - 1` group elements
+costs `cost (Fintype.card G ^ (m - 1) - 1)`. -/
+theorem isCostBounded_sampleAdditiveShares_iff (cost : ℕ → ℕ) (m : ℕ)
+    {G : Type} [AddCommGroup G] [Fintype G] (target : G) (n : ℕ) :
+    OracleComp.IsCostBounded cost (sampleAdditiveShares m target) n ↔
+      cost (Fintype.card G ^ (m - 1) - 1) ≤ n := by
+  rw [sampleAdditiveShares, OracleComp.isCostBounded_map_iff, isCostBounded_uniform_iff]
+  simp only [Fintype.card_fun, Fintype.card_fin]
+
+theorem sum_sampleAdditiveShares {m : ℕ} [NeZero m]
+    {G : Type} [AddCommGroup G] [Fintype G] (target : G)
+    {s : Fin m → G} (hs : s ∈ (ProbComp.eval (sampleAdditiveShares m target)).support) :
+    ∑ i : Fin m, s i = target := by
+  simp only [sampleAdditiveShares, eval_map, PMF.mem_support_map_iff] at hs
+  obtain ⟨init, _, rfl⟩ := hs
+  exact sum_completeShares m target init
+
+theorem mem_support_sampleAdditiveShares_iff {m : ℕ} [NeZero m]
+    {G : Type} [AddCommGroup G] [Fintype G] (target : G) (s : Fin m → G) :
+    s ∈ (ProbComp.eval (sampleAdditiveShares m target)).support ↔ ∑ i : Fin m, s i = target := by
+  constructor
+  · exact sum_sampleAdditiveShares target
+  · intro hs
+    simp only [sampleAdditiveShares, eval_map, eval_uniform, PMF.mem_support_map_iff]
+    refine ⟨initOfShares m s, ?_, completeShares_initOfShares m hs⟩
+    simp [PMF.mem_support_iff]
+
+/-- Any distribution `p` on `Fin m → G` supported on tuples summing to `target` whose first
+`m - 1` coordinates are uniformly distributed equals `eval (sampleAdditiveShares m target)`. -/
+theorem eq_eval_sampleAdditiveShares_of_sum_of_map_init {m : ℕ} [NeZero m]
+    {G : Type} [AddCommGroup G] [Fintype G] {target : G} {p : PMF (Fin m → G)}
+    (hsum : ∀ s ∈ p.support, ∑ i : Fin m, s i = target)
+    (hinit : p.map (initOfShares m) = PMF.uniformOfFintype (Fin (m - 1) → G)) :
+    p = eval (sampleAdditiveShares m target) := by
+  calc p = p.map id := (PMF.map_id p).symm
+    _ = p.map (completeShares m target ∘ initOfShares m) := by
+      refine PMF.map_congr_on_support p _ _ fun s hs => ?_
+      exact (completeShares_initOfShares m (hsum s hs)).symm
+    _ = (p.map (initOfShares m)).map (completeShares m target) := (PMF.map_comp _ _ _).symm
+    _ = eval (sampleAdditiveShares m target) := by
+      rw [hinit, sampleAdditiveShares, eval_map, eval_uniform]
+
+/-- For any proper coalition `I ≠ Finset.univ`, the marginal distribution of `I`'s shares is
+uniform on `(i : I) → G` and independent of `target`. -/
+theorem eval_restrict_sampleAdditiveShares {m : ℕ} [NeZero m]
+    {G : Type} [AddCommGroup G] [Fintype G]
+    (I : Finset (Fin m)) (hI : I ≠ Finset.univ) (target : G) :
+    (ProbComp.eval (sampleAdditiveShares m target)).map I.restrict =
+      PMF.uniformOfFintype ((i : I) → G) := by
+  rw [sampleAdditiveShares, eval_map, eval_uniform, PMF.map_comp]
+  exact uniformOfFintype_map_restrict_completeShares I hI target
+
+/-- For every proper coalition `I ≠ Finset.univ`, sampling uniform per-party masks
+`mask : Fin m → Mask` and additive shares `s` of `target mask` in a finite commutative group `G`,
+and packing each party's pair `(mask i, s i)` through an equivalence `e : Mask × G ≃ Share`, yields
+the uniform distribution on `(i : I) → Share` after restricting to `I`. -/
+theorem eval_restrict_maskedAdditiveShares {m : ℕ}
+    {Mask G Share : Type} [Fintype Mask] [Nonempty Mask] [AddCommGroup G] [Fintype G]
+    [Fintype Share] [Nonempty Share] (I : Finset (Fin m)) (hI : I ≠ Finset.univ)
+    (target : (Fin m → Mask) → G) (e : Mask × G ≃ Share) :
+    ((PMF.uniformOfFintype (Fin m → Mask)).bind fun mask =>
+      (ProbComp.eval (sampleAdditiveShares m (target mask))).map fun s i =>
+        e (mask i, s i)).map I.restrict =
+      PMF.uniformOfFintype ((i : I) → Share) := by
+  obtain ⟨j₀, _⟩ := not_forall.mp (mt Finset.eq_univ_iff_forall.mpr hI)
+  have : NeZero m := ⟨Nat.ne_of_gt j₀.pos⟩
+  rw [PMF.map_bind]
+  have hs : ∀ mask : Fin m → Mask,
+      ((ProbComp.eval (sampleAdditiveShares m (target mask))).map fun s i =>
+        e (mask i, s i)).map I.restrict =
+      (PMF.uniformOfFintype ((i : I) → G)).map fun sI i => e (I.restrict mask i, sI i) := by
+    intro mask
+    rw [PMF.map_comp, ← eval_restrict_sampleAdditiveShares I hI (target mask), PMF.map_comp]
+    rfl
+  simp_rw [hs]
+  rw [PMF.uniformOfFintype_pi_bind_restrict (π := fun _ => Mask) I (fun maskI =>
+    (PMF.uniformOfFintype ((i : I) → G)).map fun sI i => e (maskI i, sI i))]
+  relabel_uniform
+    ((Equiv.arrowProdEquivProdArrow I (fun _ => Mask) (fun _ => G)).symm.trans
+      (Equiv.piCongrRight fun _ => e))
+
+/-- For two parties, `sampleAdditiveShares 2 target` samples a uniform first share `u₀` and sets
+the second share to `target - u₀`. -/
+theorem eval_sampleAdditiveShares_two {G : Type} [AddCommGroup G] [Fintype G]
+    (target : G) :
+    eval (sampleAdditiveShares 2 target) =
+      (PMF.uniformOfFintype G).map fun u₀ => Fin.cases u₀ (fun _ => target - u₀) := by
+  simp only [sampleAdditiveShares, eval_map, eval_uniform]
+  relabel_uniform (Equiv.funUnique (Fin 1) G).symm with u₀
+  ext i
+  fin_cases i
+  · exact (completeShares_castLE 2 target (fun _ => u₀) 0).symm
+  · change target - u₀ = completeShares 2 target (fun _ => u₀) (⊤ : Fin 2)
+    simp
+
+/-- For `[NeZero k]` and a finite commutative group `G`, sampling a uniform `k`-tuple
+`r : Fin k → G` together with its sum `∑ i, r i` has the exact same joint distribution as
+sampling a uniform sum `u : G` and then sampling `r ← sampleAdditiveShares k u`. -/
+theorem eval_uniform_pi_sum_eq_bind_sampleAdditiveShares (k : ℕ) [NeZero k]
+    {G : Type} [AddCommGroup G] [Fintype G] :
+    (eval (uniform (Fin k → G))).map (fun r => (r, ∑ i : Fin k, r i)) =
+      (eval (uniform G)).bind fun u =>
+        (eval (sampleAdditiveShares k u)).map (fun r => (r, u)) := by
+  let e : (G × (Fin (k - 1) → G)) ≃ (Fin k → G) :=
+    { toFun := fun ⟨u, init⟩ => completeShares k u init
+      invFun := fun r => (∑ i : Fin k, r i, initOfShares k r)
+      left_inv := fun ⟨u, init⟩ =>
+        Prod.ext (sum_completeShares k u init) (initOfShares_completeShares k u init)
+      right_inv := fun r => completeShares_initOfShares k rfl }
+  simp only [sampleAdditiveShares, eval_map, eval_uniform]
+  relabel_uniform e with p
+  exact Prod.ext rfl (sum_completeShares k p.1 p.2).symm
+
+/-- Deterministically complete shares on `Finset.univ.erase j₀` to `Fin m → G` summing to `target`,
+setting coordinate `j₀` to `target - ∑ k : Finset.univ.erase j₀, sub k`. -/
+def completeSharesErase {m : ℕ} {G : Type} [AddCommGroup G]
+    (j₀ : Fin m) (target : G) (sub : (i : Finset.univ.erase j₀) → G) : Fin m → G :=
+  fun i =>
+    if h : i = j₀ then
+      target - ∑ k : Finset.univ.erase j₀, sub k
+    else
+      sub ⟨i, Finset.mem_erase.mpr ⟨h, Finset.mem_univ i⟩⟩
+
+@[simp] theorem restrict_erase_completeSharesErase {m : ℕ} {G : Type} [AddCommGroup G]
+    (j₀ : Fin m) (target : G) (sub : (i : Finset.univ.erase j₀) → G) :
+    (Finset.univ.erase j₀).restrict (completeSharesErase j₀ target sub) = sub := by
+  ext ⟨i, hi⟩
+  have hne : i ≠ j₀ := (Finset.mem_erase.mp hi).1
+  simp [completeSharesErase, hne]
+
+@[simp] theorem sum_completeSharesErase {m : ℕ} {G : Type} [AddCommGroup G]
+    (j₀ : Fin m) (target : G) (sub : (i : Finset.univ.erase j₀) → G) :
+    ∑ i : Fin m, completeSharesErase j₀ target sub i = target := by
+  rw [← Finset.add_sum_erase _ _ (Finset.mem_univ j₀), ← Finset.sum_attach,
+    Finset.sum_congr rfl fun ⟨i, hi⟩ _ => dite_eq_right (Finset.mem_erase.mp hi).1]
+  simp [completeSharesErase]
+
+theorem completeSharesErase_restrict_erase {m : ℕ} {G : Type} [AddCommGroup G]
+    (j₀ : Fin m) {target : G} {s : Fin m → G} (hs : ∑ i : Fin m, s i = target) :
+    completeSharesErase j₀ target ((Finset.univ.erase j₀).restrict s) = s := by
+  ext i
+  by_cases h : i = j₀
+  · subst h
+    simp only [completeSharesErase, ↓reduceDIte]
+    rw [sub_eq_iff_eq_add, ← hs, ← Finset.add_sum_erase _ _ (Finset.mem_univ i),
+      ← Finset.sum_attach]
+    rfl
+  · simp [completeSharesErase, h]
+
+/-- For any party `j₀ : Fin m`, `eval (sampleAdditiveShares m target)` is the image of the
+uniform distribution on `(i : Finset.univ.erase j₀) → G` under `completeSharesErase j₀ target`. -/
+theorem eval_sampleAdditiveShares_eq_map_completeSharesErase {m : ℕ} [NeZero m]
+    {G : Type} [AddCommGroup G] [Fintype G] (j₀ : Fin m) (target : G) :
+    eval (sampleAdditiveShares m target) =
+      (PMF.uniformOfFintype ((i : Finset.univ.erase j₀) → G)).map
+        (completeSharesErase j₀ target) := by
+  have hI : Finset.univ.erase j₀ ≠ Finset.univ :=
+    fun h => Finset.notMem_erase j₀ _ (h.symm ▸ Finset.mem_univ j₀)
+  rw [← eval_restrict_sampleAdditiveShares (Finset.univ.erase j₀) hI target, PMF.map_comp]
+  conv_lhs => rw [← PMF.map_id (eval (sampleAdditiveShares m target))]
+  exact PMF.map_congr_on_support _ _ _ fun s hs =>
+    (completeSharesErase_restrict_erase j₀ (sum_sampleAdditiveShares target hs)).symm
+
+/-- Any distribution `p` on `Fin m → G` supported on tuples summing to `target` whose marginal on
+`Finset.univ.erase j₀` is uniform equals `eval (sampleAdditiveShares m target)`. -/
+theorem eq_eval_sampleAdditiveShares_of_sum_of_map_erase {m : ℕ} [NeZero m]
+    {G : Type} [AddCommGroup G] [Fintype G] (j₀ : Fin m) {target : G} {p : PMF (Fin m → G)}
+    (hsum : ∀ s ∈ p.support, ∑ i : Fin m, s i = target)
+    (herase : p.map (Finset.univ.erase j₀).restrict =
+      PMF.uniformOfFintype ((i : Finset.univ.erase j₀) → G)) :
+    p = eval (sampleAdditiveShares m target) := by
+  rw [eval_sampleAdditiveShares_eq_map_completeSharesErase j₀ target, ← herase, PMF.map_comp]
+  conv_lhs => rw [← PMF.map_id p]
+  refine PMF.map_congr_on_support p _ _ fun s hs => ?_
+  exact (completeSharesErase_restrict_erase j₀ (hsum s hs)).symm
+
+end Cslib.ProbComp

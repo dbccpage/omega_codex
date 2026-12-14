@@ -1,0 +1,256 @@
+/-
+Copyright (c) 2020 Patrick Stevens, 2026 Anthropic, PBC. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Patrick Stevens, Bolton Bailey, Anthropic, PBC
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Init
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.NumberTheory.PrimeCounting
+import CslibFrontier.Foundations.NumberTheory.CentralBinomPrimes
+import CslibFrontier.Tactic.LinarithCast
+import CslibFrontier.Tactic.RealLog
+import Mathlib.Analysis.Complex.ExponentialBounds
+import Mathlib.NumberTheory.Bertrand
+import Mathlib.Analysis.Convex.SpecificFunctions.Deriv
+
+/-!
+# Explicit prime counts in a window of ratio two
+
+For every real `x ≥ 4`, the half-open window `[x/2, x)` contains at least `c * x / log x` primes
+for one universal positive constant `c`. The proof counts prime factors of a central binomial
+coefficient, so no prime-number-theorem hypothesis is assumed.
+
+## Main results
+
+* `Nat.exists_prime_half_le_and_lt`: a prime exists in every such window.
+* `Nat.exists_forall_mul_div_log_le_card_primes`: the uniform counting bound.
+* `Nat.exists_forall_mul_sqrt_div_log_le_card_primes`: the bound at `x = sqrt D`, for all `D ≥
+  16`.
+
+## References
+
+Adapted from [Anthropic's
+PrimesInWindow.lean](https://github.com/anthropics/formal-math/blob/16a5ce41304fcdaea4e0be7c132e1c361dc26da5/3sum-apsp/ThreeSumApsp/Util/PrimesInWindow.lean).
+Its concavity estimate adapts `Mathlib/NumberTheory/Bertrand.lean`, originally by Patrick Stevens
+and Bolton Bailey; that source credit is retained. Erdős's bound on the central binomial
+coefficient is `Nat.centralBinom_le_pow_card_primes_Ioc`, in
+`CslibFrontier/Foundations/NumberTheory/CentralBinomPrimes.lean`.
+-/
+
+public section
+
+open Finset
+
+namespace Nat
+
+private theorem one_le_log_of_three_le {x : ℝ} (hx : 3 ≤ x) : 1 ≤ Real.log x :=
+  (Real.le_log_iff_exp_le (by linarith)).2 (Real.exp_one_lt_three.le.trans hx)
+
+/-- The primes `p` with `n < p ≤ 2n`: the primes that Bertrand's postulate is about. -/
+private def bertrandPrimes (n : ℕ) : Finset ℕ := (Ioc n (2 * n)).filter Nat.Prime
+
+/-- Membership in `bertrandPrimes`, spelled out. -/
+private theorem mem_bertrandPrimes {n p : ℕ} :
+    p ∈ bertrandPrimes n ↔ (n < p ∧ p ≤ 2 * n) ∧ p.Prime := by
+  simp only [bertrandPrimes, mem_filter, mem_Ioc]
+
+/-!
+## 1. The elementary estimate `n^6 · (2n)^(6√(2n)) ≤ 2^n` for `n ≥ 16562` -/
+
+/-- For `a ≥ 0` the function `log x + √(2x) · log (2x) - a x` is concave for `x > 1/2`. Adapted from
+Mathlib, Mathlib/NumberTheory/Bertrand.lean, Apache 2.0 (there inside
+`Bertrand.real_main_inequality`, for `a = log 4 / 3`).
+-/
+private theorem concaveOn_log_add_sqrt_mul_log_sub (a : ℝ) (ha : 0 ≤ a) :
+    ConcaveOn ℝ (Set.Ioi (1 / 2 : ℝ))
+    (fun x : ℝ => Real.log x + √(2 * x) * Real.log (2 * x) - a * x) := by
+  refine ((strictConcaveOn_log_Ioi.concaveOn.subset (Set.Ioi_subset_Ioi (by norm_num))
+    (convex_Ioi _)).add ?_).sub (ConvexOn.smul ha (convexOn_id (convex_Ioi _)))
+  have h := strictConcaveOn_sqrt_mul_log_Ioi.concaveOn.comp_linearMap
+    ((2 : ℝ) • (LinearMap.id : ℝ →ₗ[ℝ] ℝ))
+  suffices (⇑((2 : ℝ) • (LinearMap.id : ℝ →ₗ[ℝ] ℝ))) ⁻¹' Set.Ioi 1 = Set.Ioi (1 / 2) from
+    this ▸ h
+  ext x
+  simp only [Set.mem_Ioi, Set.mem_preimage, LinearMap.smul_apply, LinearMap.id_coe, id_eq,
+    smul_eq_mul]
+  exact ⟨fun hx => by linarith, fun hx => by linarith⟩
+
+/-- `log x + √(2x) · log (2x) ≤ (log 2 / 6) · x` for `x ≥ 16562`.  The difference of the two sides
+is concave, it is nonnegative at `x = 2` and nonpositive at `x = 16562 = 2 · 91²` (where `√(2x)
+= 182`; the only numerical input is `91^13 ≤ 2^85`), so it is nonpositive from there on. Adapted
+from Mathlib, Mathlib/NumberTheory/Bertrand.lean, Apache 2.0 (the same argument proves
+`Bertrand.real_main_inequality` there, with other numbers).
+-/
+private theorem log_add_sqrt_mul_log_le {x : ℝ} (hx : 16562 ≤ x) :
+    Real.log x + √(2 * x) * Real.log (2 * x) ≤ Real.log 2 / 6 * x := by
+  have hat2 : (0 : ℝ) ≤
+      Real.log 2 + √(2 * 2) * Real.log (2 * 2) - Real.log 2 / 6 * 2 := by
+    rw [Real.sqrt_mul_self (by norm_num)]
+    real_log
+  have hat16562 : Real.log 16562 + √(2 * 16562) * Real.log (2 * 16562)
+      - Real.log 2 / 6 * 16562 ≤ 0 := by
+    have hlog91 : 13 * Real.log 91 ≤ 85 * Real.log 2 := by
+      real_log [show (91 : ℝ) ^ 13 ≤ 2 ^ 85 by norm_num]
+    have hlogx : Real.log 16562 = Real.log 2 + 2 * Real.log 91 := by real_log
+    have hlog2x : Real.log (2 * 16562) = 2 * Real.log 2 + 2 * Real.log 91 := by real_log
+    have hsq : √(2 * 16562 : ℝ) = 182 := by real_log
+    have hlog2 : 0 < Real.log 2 := Real.log_pos (by norm_num)
+    rw [hsq, hlogx, hlog2x]
+    linarith only [hlog91, hlog2]
+  have hconcave := concaveOn_log_add_sqrt_mul_log_sub (Real.log 2 / 6) (by positivity)
+  have hatx := hconcave.right_le_of_le_left'' (x := 2) (y := 16562) (z := x)
+    (by norm_num [Set.mem_Ioi])
+    (Set.mem_Ioi.mpr (by linarith))
+    (by norm_num) hx (hat16562.trans hat2)
+  linarith only [hatx, hat16562]
+
+/-- The same estimate for natural numbers, without logarithms. -/
+private theorem pow_mul_pow_sqrt_le_two_pow {n : ℕ} (hn : 16562 ≤ n) :
+    n ^ 6 * (2 * n) ^ (6 * Nat.sqrt (2 * n)) ≤ 2 ^ n := by
+  have hx : (16562 : ℝ) ≤ n := by exact_mod_cast hn
+  have hsqrt : (Nat.sqrt (2 * n) : ℝ) ≤ √(2 * n) := by
+    exact_mod_cast Real.nat_sqrt_le_real_sqrt (a := 2 * n)
+  have hpos : (0 : ℝ) < n := by linarith
+  rw [← Nat.cast_le (α := ℝ)]
+  push_cast
+  have hlin : (Nat.sqrt (2 * n) : ℝ) * Real.log (2 * n) ≤ √(2 * n) * Real.log (2 * n) :=
+    mul_le_mul_of_nonneg_right hsqrt (Real.log_nonneg (by linarith : (1 : ℝ) ≤ 2 * n))
+  real_log [log_add_sqrt_mul_log_le hx, hlin]
+
+/-!
+## 2. The count for `n ≥ 16562` -/
+
+/-- `2^n ≤ (2n)^(2k)` for `n ≥ 16562`.  If it failed, the sixth power of `4^n < n · (2n)^√(2n) ·
+4^(2n/3) · (2n)^k` would give `2^(12n) < (n^6 (2n)^(6√(2n))) · 2^(8n) · 2^(3n) ≤ 2^(12n)`.
+-/
+private theorem two_pow_le_of_large {n : ℕ} (hn : 16562 ≤ n) :
+    2 ^ n ≤ (2 * n) ^ (2 * (bertrandPrimes n).card) := by
+  by_contra hcon
+  have hfew : (2 * n) ^ (2 * (bertrandPrimes n).card) ≤ 2 ^ n := (not_le.mp hcon).le
+  have herdos : 4 ^ n < n * ((2 * n) ^ Nat.sqrt (2 * n) * 4 ^ (2 * n / 3)
+      * (2 * n) ^ (bertrandPrimes n).card) :=
+    (Nat.four_pow_lt_mul_centralBinom n (by omega)).trans_le
+      (Nat.mul_le_mul_left _ (centralBinom_le_pow_card_primes_Ioc n (by omega)))
+  have hsmall := pow_mul_pow_sqrt_le_two_pow hn
+  have hmiddle : 4 ^ (6 * (2 * n / 3)) ≤ 4 ^ (4 * n) :=
+    Nat.pow_le_pow_right (by norm_num) (by omega)
+  refine lt_irrefl ((4 ^ n) ^ 6) ?_
+  calc (4 ^ n) ^ 6
+      < (n * ((2 * n) ^ Nat.sqrt (2 * n) * 4 ^ (2 * n / 3)
+          * (2 * n) ^ (bertrandPrimes n).card)) ^ 6 := Nat.pow_lt_pow_left herdos (by norm_num)
+    _ = (n ^ 6 * (2 * n) ^ (6 * Nat.sqrt (2 * n))) * 4 ^ (6 * (2 * n / 3))
+          * ((2 * n) ^ (2 * (bertrandPrimes n).card)) ^ 3 := by ring
+    _ ≤ 2 ^ n * 4 ^ (4 * n) * (2 ^ n) ^ 3 := by gcongr
+    _ = (4 ^ n) ^ 6 := by
+        rw [mul_comm 4 n, pow_mul 4 n 4, show (4 : ℕ) ^ n = 2 ^ n * 2 ^ n by rw [← mul_pow]; rfl]
+        ring
+
+/-- The count of step 2 with natural logarithms: `n log 2 ≤ 2 k log (2n)`. -/
+private theorem mul_log_two_le_card_bertrandPrimes_mul_log {n : ℕ} (hn : 16562 ≤ n) :
+    (n : ℝ) * Real.log 2 ≤ 2 * (bertrandPrimes n).card * Real.log (2 * n) := by
+  have hpow : (2 : ℝ) ^ n ≤ (2 * (n : ℝ)) ^ (2 * (bertrandPrimes n).card) := by
+    exact_mod_cast two_pow_le_of_large hn
+  real_log [hpow]
+
+/-!
+## 3. Half-open windows `[x/2, x)` with real endpoints -/
+
+/-- For a real `x ≥ 4` the natural number `n = ⌈x/2⌉ - 1`, written below as `(⌈x⌉ - 1) / 2`,
+satisfies `n ≥ 1`, `n ≥ x/4` and `2n < x`, and every natural number in `(n, 2n]` lies in `[x/2,
+x)`.
+-/
+private theorem exists_nat_window {x : ℝ} (hx : 4 ≤ x) :
+    ∃ n : ℕ, 1 ≤ n ∧ x / 4 ≤ (n : ℝ) ∧ 2 * (n : ℝ) < x ∧
+      ∀ p : ℕ, n < p → p ≤ 2 * n → x / 2 ≤ (p : ℝ) ∧ (p : ℝ) < x := by
+  have hle : x ≤ (⌈x⌉₊ : ℝ) := Nat.le_ceil x
+  have hlt : (⌈x⌉₊ : ℝ) < x + 1 := Nat.ceil_lt_add_one (by linarith)
+  have hceil : 4 ≤ ⌈x⌉₊ := by exact_mod_cast hx.trans hle
+  obtain ⟨n, hn⟩ : ∃ n, n = (⌈x⌉₊ - 1) / 2 := ⟨_, rfl⟩
+  have hlow : ⌈x⌉₊ ≤ 2 * n + 2 := by omega
+  have hhigh : 2 * n + 1 ≤ ⌈x⌉₊ := by omega
+  refine ⟨n, by omega, by cast_linarith, by cast_linarith, fun p hnp hp2n => ?_⟩
+  refine ⟨?_, ?_⟩
+  · cast_linarith [hp2n, hnp]
+  · cast_linarith
+
+/-- For every real `x ≥ 4` there is a prime `p` with `x/2 ≤ p < x`, by Bertrand's postulate. -/
+theorem exists_prime_half_le_and_lt (x : ℝ) (hx : 4 ≤ x) :
+    ∃ p : ℕ, p.Prime ∧ x / 2 ≤ (p : ℝ) ∧ (p : ℝ) < x := by
+  obtain ⟨n, hn1, -, -, hwindow⟩ := exists_nat_window hx
+  obtain ⟨p, hprime, hnp, hp2n⟩ := Nat.exists_prime_lt_and_le_two_mul n (by omega)
+  exact ⟨p, hprime, hwindow p hnp hp2n⟩
+
+/-- If `(n, 2n]` lies in the window and `n ≥ x/4` is large, the window has at least `x / (12 log x)`
+primes: `(x/4) log 2 ≤ n log 2 ≤ 2 k log (2n) ≤ 2 k log x`, and `log 2 ≥ 2/3`.
+-/
+private theorem div_log_le_card_of_large {x : ℝ} {n : ℕ} {S : Finset ℕ} (hx : 4 ≤ x)
+    (hn : 16562 ≤ n) (hn4 : x / 4 ≤ (n : ℝ)) (h2n : 2 * (n : ℝ) < x) (hsub : bertrandPrimes n ⊆ S) :
+    x / (12 * Real.log x) ≤ (S.card : ℝ) := by
+  have hlog : Real.log (2 * n) ≤ Real.log x := Real.log_le_log (by cast_linarith) h2n.le
+  have hlog0 : 0 ≤ Real.log (2 * n) := Real.log_nonneg (by cast_linarith)
+  have hlog2 : 2 / 3 ≤ Real.log 2 := by linarith [Real.log_two_gt_d9]
+  have hcard : ((bertrandPrimes n).card : ℝ) ≤ S.card := Nat.cast_le.2 (card_le_card hsub)
+  rw [div_le_iff₀ (mul_pos (by norm_num) (Real.log_pos (by linarith)))]
+  calc x = 6 * (x / 4 * (2 / 3)) := by ring
+    _ ≤ 6 * (n * Real.log 2) := by gcongr
+    _ ≤ 6 * (2 * (bertrandPrimes n).card * Real.log (2 * n)) :=
+        mul_le_mul_of_nonneg_left (mul_log_two_le_card_bertrandPrimes_mul_log hn) (by norm_num)
+    _ ≤ 6 * (2 * S.card * Real.log x) := by gcongr
+    _ = S.card * (12 * Real.log x) := by ring
+
+/-- There is a `c > 0` such that, for every real `x ≥ 4`, every finite set of natural numbers that
+contains all primes `p` with `x/2 ≤ p < x` has at least `c · x / log x` elements.  (This form
+applies to the set of those primes however it is written down.)
+-/
+theorem exists_forall_mul_div_log_le_card_primes :
+    ∃ c : ℝ, 0 < c ∧ ∀ x : ℝ, 4 ≤ x → ∀ S : Finset ℕ,
+      (∀ p : ℕ, p.Prime → x / 2 ≤ (p : ℝ) → (p : ℝ) < x → p ∈ S) →
+      c * (x / Real.log x) ≤ (S.card : ℝ) := by
+  -- `66248 = 4 · 16562`: for `x` below it one prime is enough
+  refine ⟨1 / 66248, by norm_num, fun x hx S hS => ?_⟩
+  obtain ⟨n, hn1, hn4, h2n, hwindow⟩ := exists_nat_window hx
+  have hlogx : 1 ≤ Real.log x := one_le_log_of_three_le (by linarith)
+  rcases le_or_gt 16562 n with hlarge | hsmall
+  · -- The primes of `(n, 2n]` lie in the window.
+    have hsub : bertrandPrimes n ⊆ S := fun p hp => by
+      obtain ⟨⟨hnp, hp2n⟩, hprime⟩ := mem_bertrandPrimes.1 hp
+      exact hS p hprime (hwindow p hnp hp2n).1 (hwindow p hnp hp2n).2
+    calc 1 / 66248 * (x / Real.log x) ≤ 1 / 12 * (x / Real.log x) := by
+          gcongr
+          norm_num
+      _ = x / (12 * Real.log x) := by field_simp
+      _ ≤ (S.card : ℝ) := div_log_le_card_of_large hx hlarge hn4 h2n hsub
+  · -- Here `x ≤ 4n < 66248`, and one prime is enough.
+    obtain ⟨p, hprime, hlow, hhigh⟩ := exists_prime_half_le_and_lt x hx
+    have hone : (1 : ℝ) ≤ S.card := by
+      exact_mod_cast Finset.card_pos.mpr ⟨p, hS p hprime hlow hhigh⟩
+    calc 1 / 66248 * (x / Real.log x) ≤ 1 / 66248 * (x / 1) := by gcongr
+      _ ≤ 1 := by cast_linarith [hsmall.le]
+      _ ≤ (S.card : ℝ) := hone
+
+/-!
+## 4. The window `[√D/2, √D)` used in the modular reduction -/
+
+/-- There is a `c > 0` such that, for every natural number `D ≥ 16`, every finite set of natural
+numbers that contains all primes `p` with `√D/2 ≤ p < √D` has at least `c · √D / log D`
+elements.
+-/
+theorem exists_forall_mul_sqrt_div_log_le_card_primes :
+    ∃ c : ℝ, 0 < c ∧ ∀ D : ℕ, 16 ≤ D → ∀ S : Finset ℕ,
+      (∀ p : ℕ, p.Prime → √D / 2 ≤ (p : ℝ) → (p : ℝ) < √D → p ∈ S) →
+      c * (√D / Real.log D) ≤ (S.card : ℝ) := by
+  obtain ⟨c, hc, hcount⟩ := exists_forall_mul_div_log_le_card_primes
+  refine ⟨c, hc, fun D hD S hS => ?_⟩
+  have hlog : 0 < Real.log D := Real.log_pos (by exact_mod_cast (by omega : 1 < D))
+  calc c * (√D / Real.log D) ≤ c * (√D / (Real.log D / 2)) := by
+        gcongr
+        linarith
+    _ = c * (√D / Real.log (√D)) := by rw [Real.log_sqrt (Nat.cast_nonneg D)]
+    _ ≤ (S.card : ℝ) := hcount _ (Real.le_sqrt_of_sq_le (by cast_linarith [hD])) S hS
+
+end Nat

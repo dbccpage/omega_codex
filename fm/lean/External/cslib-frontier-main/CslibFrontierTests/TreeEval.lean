@@ -1,0 +1,194 @@
+/-
+Copyright (c) 2026 Christian Reitwiessner, Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Christian Reitwiessner, Samuel Schlesinger
+-/
+
+import CslibFrontier.Computability.TreeEval.Reader.Correct
+import CslibFrontier.Computability.TreeEval.Space
+
+/-!
+# Tree Evaluation
+
+A small instance evaluated directly, and the Cook–Mertz procedure over `ZMod 7` on two-bit values:
+the field-size hypothesis `2ℓ < |K| - 1` holds, as `4 < 6`, so the correctness theorem is not
+vacuous. The read machine computes the same value.
+-/
+
+namespace CslibFrontierTests.TreeEval
+
+open Cslib.TreeEval
+
+instance : Fact (Nat.Prime 7) := ⟨by decide⟩
+
+/-- Bitwise exclusive or of two two-bit values. -/
+def xorGate : Ary.Gate 2 2 := fun v i => v 0 i ^^ v 1 i
+
+/-- Bitwise conjunction of two two-bit values. -/
+def andGate : Ary.Gate 2 2 := fun v i => v 0 i && v 1 i
+
+/-- A height-two instance: `(10 ⊕ 11) ∧ (01 ⊕ 00) = 01 ∧ 01`. -/
+def sample : Ary.Tree 2 2 2 :=
+  .node andGate ![
+    .node xorGate ![.leaf ![true, false], .leaf ![true, true]],
+    .node xorGate ![.leaf ![false, true], .leaf ![false, false]]]
+
+example : sample.eval = ![false, true] := by decide
+
+/-- Computable equality on `Ary.Tree` distinguishes distinct instances. -/
+example : decide (sample = sample) = true := by decide
+
+example :
+    decide (sample = .node xorGate ![
+      .node xorGate ![.leaf ![true, false], .leaf ![true, true]],
+      .node xorGate ![.leaf ![false, true], .leaf ![false, false]]]) = false := by decide
+
+/-- The Cook–Mertz procedure over `ZMod 7` computes the value of the sample instance. -/
+example : Ary.proc (Finset.univ : Finset (ZMod 7)ˣ).toList sample 1 2 0 2 =
+    embed ![false, true] := by
+  rw [← Ary.embed_eval_eq_proc (by simp) sample 2]
+  congr 1
+  decide
+
+/-- Any two-bit instance over `ZMod 7` is computed by the procedure, for every target register. -/
+example {h : ℕ} (T : Ary.Tree 2 2 h) (t : Fin 3) :
+    embed T.eval = Ary.proc (Finset.univ : Finset (ZMod 7)ˣ).toList T 1 t 0 t :=
+  Ary.embed_eval_eq_proc (by simp) T t
+
+/-- The encoding of the sample instance starts with the header `11 0 11 0`. -/
+example : sample.encode.take 6 = [true, true, false, true, true, false] := by decide
+
+/-- The read machine halts on the encoding of the sample instance with its value. -/
+example : ∃ n s, Reader.machine.run sample.encode n = ⟨s, [false, true]⟩ ∧
+    Reader.machine.halt s = true := by
+  obtain ⟨n, s, h, hs⟩ := Reader.exists_run_eq sample
+  exact ⟨n, s, by rw [h]; congr 1, hs⟩
+
+open Reader in
+/-- The reader's space parameter on `sample` (`ℓ = 2`, `H = 2`) is `(2 + 2 + 1) * (2 + 1) = 15`. -/
+example : spaceBound 2 2 = 15 := by decide
+
+open Reader in
+/-- Along the run on `sample`, the reader state's encoded bit budget never exceeds
+`2 ^ 12 * spaceBound 2 2 = 61440`. -/
+example (step : ℕ) :
+    stateBudget (machine.run sample.encode step).state ≤ 61440 := by
+  calc stateBudget (machine.run sample.encode step).state
+    _ ≤ 2 ^ 12 * spaceBound 2 2 :=
+      stateBudget_le (bounds_of_inv (inv_run (T := sample) step))
+    _ = 61440 := by decide
+
+/-- The encoding of instances tells the sample instance apart from a leaf with its value. -/
+example : encInstance ⟨2, 2, sample⟩ ≠ encInstance ⟨2, 0, .leaf ![false, true]⟩ :=
+  encInstance.injective.ne (by simp)
+
+open Turing MultiTapeTM Reader in
+/-- **Tree Evaluation in small space**: `O((ℓ + H + 1) · log (ℓ + 2) + log (n + 2))`. -/
+example : ∃ t, ComputableInBigO (fun I : Instance => List.ofFn I.tree.eval) encInstance
+    encBits t fun I => spaceBound I.ell I.height + (encNat ((encInstance I).length + 1)).length :=
+  computableInSpace_eval
+
+open Turing MultiTapeTM Reader in
+/-- Instantiating `computableInSpace_eval` on `sample` (`spaceBound 2 2 + 7 = 22`) yields a
+finite-state multi-tape machine that computes `[false, true]` from
+`encInstance ⟨2, 2, sample⟩` within `c * 23` space cells. -/
+example : ∃ (t c k : ℕ) (State : Type) (_ : Finite State) (tm : MultiTapeTM k Bool State),
+    tm.ComputesInTimeAndSpace (encInstance ⟨2, 2, sample⟩) [false, true]
+      (c * (t + 1)) (c * 23) := by
+  obtain ⟨t, c, k, State, hfinite, tm, htm⟩ := computableInSpace_eval
+  have h := htm ⟨2, 2, sample⟩
+  have hval : List.ofFn sample.eval = [false, true] := by decide
+  have hspace : spaceBound 2 2 + (encNat ((encInstance ⟨2, 2, sample⟩).length + 1)).length + 1 =
+      23 := by decide
+  simp only [encBits_apply, hval, hspace] at h
+  exact ⟨t ⟨2, 2, sample⟩, c, k, State, hfinite, tm, h⟩
+
+/-- The sample instance packaged as a nontrivial instance (`1 ≤ ℓ` and `1 ≤ H`). -/
+def sampleNontrivial : NontrivialInstance := ⟨⟨2, 2, sample⟩, by decide, by decide⟩
+
+/-- The encoded sample instance has `110` bits (`6` header bits, `3 * 32` gate bits, `4 * 2` leaf
+bits). -/
+example : (encInstance sampleNontrivial.val).length = 110 := by decide
+
+open Turing MultiTapeTM in
+example : sampleNontrivial.val.ell < (encNat (encInstance sampleNontrivial.val).length).length :=
+  ell_lt_length_encNat_length_encInstance sampleNontrivial.property.2
+
+open Turing MultiTapeTM in
+example : sampleNontrivial.val.height < (encNat (encInstance sampleNontrivial.val).length).length :=
+  height_lt_length_encNat_length_encInstance sampleNontrivial.property.1
+
+open Turing MultiTapeTM Reader in
+/-- On `sampleNontrivial`, the raw space bound is `15 + 7 = 22` and the `6 · log n · log log n`
+upper bound is `6 * (7 * 3) = 126`. -/
+example : spaceBound sampleNontrivial.val.ell sampleNontrivial.val.height +
+      (encNat ((encInstance sampleNontrivial.val).length + 1)).length = 22 ∧
+    6 * ((encNat (encInstance sampleNontrivial.val).length).length *
+      (encNat (encNat (encInstance sampleNontrivial.val).length).length).length) = 126 := by
+  decide
+
+open Turing MultiTapeTM Reader in
+example : spaceBound sampleNontrivial.val.ell sampleNontrivial.val.height +
+      (encNat ((encInstance sampleNontrivial.val).length + 1)).length ≤
+    6 * ((encNat (encInstance sampleNontrivial.val).length).length *
+      (encNat (encNat (encInstance sampleNontrivial.val).length).length).length) :=
+  spaceBound_add_length_le_log_mul_log_log sampleNontrivial.property.1 sampleNontrivial.property.2
+
+open Turing MultiTapeTM in
+/-- **Tree Evaluation in space `O(log n · log log n)`** on nontrivial instances. -/
+example : ∃ t, ComputableInBigO
+    (fun I : NontrivialInstance => List.ofFn I.val.tree.eval) encNontrivialInstance encBits t
+    fun I => (encNat (encNontrivialInstance I).length).length *
+      (encNat (encNat (encNontrivialInstance I).length).length).length :=
+  computableInSpace_eval_log_mul_log_log
+
+open Turing MultiTapeTM in
+/-- Instantiating `computableInSpace_eval_log_mul_log_log` on `sampleNontrivial`
+(`7 * 3 = 21`) yields a finite-state multi-tape machine that computes `[false, true]` from
+`encNontrivialInstance sampleNontrivial` within `c * 22` space cells. -/
+example : ∃ (t c k : ℕ) (State : Type) (_ : Finite State) (tm : MultiTapeTM k Bool State),
+    tm.ComputesInTimeAndSpace (encNontrivialInstance sampleNontrivial) [false, true]
+      (c * (t + 1)) (c * 22) := by
+  obtain ⟨t, c, k, State, hfinite, tm, htm⟩ := computableInSpace_eval_log_mul_log_log
+  have h : tm.ComputesInTimeAndSpace (encNontrivialInstance sampleNontrivial)
+      (List.ofFn sampleNontrivial.val.tree.eval) (c * (t sampleNontrivial + 1))
+      (c * ((encNat (encNontrivialInstance sampleNontrivial).length).length *
+        (encNat (encNat (encNontrivialInstance sampleNontrivial).length).length).length + 1)) :=
+    htm sampleNontrivial
+  have hval : List.ofFn sampleNontrivial.val.tree.eval = [false, true] := by decide
+  have hspace : (encNat (encNontrivialInstance sampleNontrivial).length).length *
+      (encNat (encNat (encNontrivialInstance sampleNontrivial).length).length).length + 1 =
+      22 := by decide
+  rw [hval, hspace] at h
+  exact ⟨t sampleNontrivial, c, k, State, hfinite, tm, h⟩
+
+open Turing MultiTapeTM Reader Iter in
+/-- `Reader.encCtlTuple` preserves the right-nested 4-tuple wire layout `(tag, n₁, n₂, acc)`. -/
+example (tag : Fin 7) (n₁ n₂ : ℕ) (acc : List ℕ) :
+    encCtlTuple ⟨tag, n₁, n₂, acc⟩ =
+      encProd (encFinEnum (Fin 7)) (encProd encNat (encProd encNat (encList encNat)))
+        (tag, n₁, n₂, acc) :=
+  rfl
+
+open Turing MultiTapeTM Reader in
+/-- `Reader.encRegs` preserves the right-nested 3-tuple wire layout `(r0, r1, r2)`. -/
+example (r0 r1 r2 : List ℕ) :
+    encRegs ⟨r0, r1, r2⟩ =
+      encProd (encList encNat) (encProd (encList encNat) (encList encNat)) (r0, r1, r2) :=
+  rfl
+
+open Turing MultiTapeTM Reader Iter in
+/-- `Reader.encTuple` preserves the grouped product wire layout
+`(((ell, height, p), (r0, r1, r2)), (stack, mode), (tag, n₁, n₂, acc))`. -/
+example (ell height p : ℕ) (r0 r1 r2 : List ℕ) (stack : List Frame) (mode : Mode)
+    (tag : Fin 7) (n₁ n₂ : ℕ) (acc : List ℕ) :
+    encTuple ⟨ell, height, p, ⟨r0, r1, r2⟩, stack, mode, ⟨tag, n₁, n₂, acc⟩⟩ =
+      encProd
+        (encProd (encProd encNat (encProd encNat encNat))
+          (encProd (encList encNat) (encProd (encList encNat) (encList encNat))))
+        (encProd (encProd (encList encFrame) encMode)
+          (encProd (encFinEnum (Fin 7)) (encProd encNat (encProd encNat (encList encNat)))))
+        (((ell, height, p), (r0, r1, r2)), (stack, mode), (tag, n₁, n₂, acc)) :=
+  rfl
+
+end CslibFrontierTests.TreeEval

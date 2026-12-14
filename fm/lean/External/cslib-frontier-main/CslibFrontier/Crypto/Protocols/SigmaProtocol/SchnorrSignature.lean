@@ -1,0 +1,95 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Crypto.Protocols.SigmaProtocol.FiatShamir
+public import CslibFrontier.Crypto.Protocols.SigmaProtocol.SchnorrIdentification
+import CslibFrontier.Probability.PMF.Uniform
+import CslibFrontier.Probability.PMF
+
+/-!
+# Schnorr signatures
+
+Schnorr signatures ([BonehShoup2023], Section 19.2) are the Fiat–Shamir signatures of Schnorr's
+Sigma protocol. Over a vector space of prime order `q` with a nonzero base `g`, the commitment
+`r • g` of a uniform `r` takes each value with probability at most `1 / q`
+(`schnorr_commit_map_fst_le`). The generic typed Fiat–Shamir bound is
+`succProbability_eufCmaGame_le` in `CslibFrontier.Crypto.Protocols.SigmaProtocol.FiatShamir`.
+EUF-CMA security of the native strict-PPT Schnorr signature scheme under the discrete-logarithm
+assumption ([BonehShoup2023], Theorem 19.7) is
+`PrimeOrderGroupFamily.DiscreteLog.eufCma_schnorrNativeROMScheme` in
+`CslibFrontier.Crypto.Computational.SchnorrSignature.Security`.
+
+## Main definitions
+
+* `Cslib.Crypto.Protocols.SigmaProtocol.schnorrROMScheme`: the Schnorr random-oracle signature
+  scheme `fiatShamir (Function.Embedding.refl _) (schnorr ι g) (schnorrKeyGen g)`.
+
+## Main results
+
+* `Cslib.Crypto.Protocols.SigmaProtocol.schnorrROMScheme_correct`: honest Schnorr signatures verify.
+* `Cslib.Crypto.Protocols.SigmaProtocol.schnorr_commit_map_fst_le`: Schnorr commitments are
+  `1 / q`-unpredictable.
+
+## References
+
+* [D. Boneh, V. Shoup, *A Graduate Course in Applied Cryptography*,
+  Version 0.6][BonehShoup2023], Section 19.2.
+* [C.-P. Schnorr, *Efficient Signature Generation by Smart Cards*][Schnorr1991]
+-/
+
+@[expose] public section
+
+namespace Cslib.Crypto.Protocols.SigmaProtocol
+
+open Probability ROMSignature
+open scoped ENNReal
+
+variable {q : ℕ} [Fact q.Prime] {G C : Type} [AddCommGroup G] [Module (ZMod q) G] [DecidableEq G]
+  {ι : C ↪ ZMod q} {g : G}
+
+/-- **Unpredictable Schnorr commitments** ([BonehShoup2023], Definition 19.7): with a nonzero base,
+the commitment `r • g` of a uniform `r` takes each value with probability at most `1 / q`. -/
+theorem schnorr_commit_map_fst_le (hg : g ≠ 0) (x : ZMod q) (y t : G) :
+    ((schnorr ι g).commit x y).map Prod.fst t ≤ (q : ℝ≥0∞)⁻¹ := by
+  classical
+  have hinj : Function.Injective fun r : ZMod q => r • g := fun r r' h => by
+    have h' : (r - r') • g = 0 := by rw [sub_smul]; exact sub_eq_zero.mpr h
+    exact sub_eq_zero.mp ((smul_eq_zero.mp h').resolve_right hg)
+  have hmap : ((schnorr ι g).commit x y).map Prod.fst =
+      (PMF.uniformOfFintype (ZMod q)).map fun r => r • g := by
+    simp only [schnorr, linear, PMF.map_comp]
+    rfl
+  rw [hmap, ← PMF.toOuterMeasure_apply_singleton, PMF.toOuterMeasure_map_apply,
+    Probability.PMF.toOuterMeasure_uniformOfFintype, ZMod.card]
+  calc ((Finset.univ.filter (· ∈ (fun r : ZMod q => r • g) ⁻¹' {t})).card : ℝ≥0∞) *
+        (q : ℝ≥0∞)⁻¹
+      ≤ 1 * (q : ℝ≥0∞)⁻¹ := by
+        gcongr
+        exact_mod_cast Finset.card_le_one.mpr fun a ha b hb =>
+          hinj (by simp_all)
+    _ = (q : ℝ≥0∞)⁻¹ := one_mul _
+
+variable {M : Type}
+
+/-- The Schnorr signature scheme in the random-oracle model ([BonehShoup2023], Section 19.2): the
+Fiat–Shamir transform of `schnorr ι g` with key generator `schnorrKeyGen g`. -/
+noncomputable abbrev schnorrROMScheme (ι : C ↪ ZMod q) (g : G) :
+    Scheme G (ZMod q × G) M (G × ZMod q) (M × G) C :=
+  fiatShamir (Function.Embedding.refl _) (schnorr ι g) (schnorrKeyGen g)
+
+variable [Fintype C] [Nonempty C] [DecidableEq M]
+
+/-- **Completeness of Schnorr signatures**: every honest signature produced by
+`schnorrROMScheme ι g` verifies under the shared random oracle. -/
+theorem schnorrROMScheme_correct (ι : C ↪ ZMod q) (g : G) :
+    (schnorrROMScheme (M := M) ι g).Correct :=
+  fiatShamir_correct (Function.Embedding.refl _) schnorr_complete fun _ h =>
+    mem_support_schnorrKeyGen h
+
+end Cslib.Crypto.Protocols.SigmaProtocol

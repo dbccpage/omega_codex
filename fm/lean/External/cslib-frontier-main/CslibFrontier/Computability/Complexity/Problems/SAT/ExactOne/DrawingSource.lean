@@ -1,0 +1,188 @@
+/-
+Copyright (c) 2026 Erik Demaine. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Erik Demaine
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Complexity.Problems.Graph.OrthogonalDrawing.Routes
+import Mathlib.Data.List.GetD
+import Mathlib.Data.List.Nodup
+
+/-!
+# Exterior routes for clause-box replacement
+
+An incidence edge is normalized from its second endpoint (the clause vertex) to its first
+endpoint (the variable vertex), independently of the supplied route orientation. Dilation and
+initial trimming provide an exterior route with a single contact with its clause box. The
+normalization changes neither route support nor geometric costs.
+
+## Main definitions
+
+* `exteriorRoute`, `exteriorPort`: the scaled, trimmed incidence and its designated box port.
+
+## Main results
+
+* `exteriorRoute_box_contact`: the exterior route meets its own closed box only at the port.
+* `exteriorRoute_avoids_box`: nonincident source vertices have disjoint replacement boxes.
+
+## References
+
+The source normalization and geometric assembly proofs are original.
+-/
+
+@[expose] public section
+
+namespace Cslib.Complexity.SAT.ExactOne
+
+open Graph.OrthogonalDrawing
+
+open Orthogonal
+
+/-- Scale and trim the clause end of a normalized source incidence. -/
+def exteriorRoute (k radius : ℕ) (G : Graph) (d : Graph.OrthogonalDrawing) (i : ℕ) : Route :=
+  cutStart k radius (sourceRoute G d i)
+
+/-- The designated contact with the boundary of the local clause box. -/
+def exteriorPort (k radius : ℕ) (G : Graph) (d : Graph.OrthogonalDrawing) (i : ℕ) : Point :=
+  k • sourceStart G d i + radius • sourceDirection G d i
+
+/-- The trimmed exterior incidence is proper and continuously simple. -/
+theorem exteriorRoute_regular {G : Graph} {d : Graph.OrthogonalDrawing}
+    (hd : Graph.IsPlanarOrthogonalDrawing G d) {i : ℕ} (hi : i < G.edges.length)
+    {k radius : ℕ} (hr : radius < k) :
+    IsOrthogonal (exteriorRoute k radius G d i) ∧ IsSimple (exteriorRoute k radius G d i) :=
+  ⟨isOrthogonal_cutStart (sourceRoute_regular hd hi).1 hr,
+    isSimple_cutStart (sourceRoute_regular hd hi).1 (sourceRoute_regular hd hi).2 hr⟩
+
+/-- The exterior incidence has its designated box port and the original scaled variable endpoint. -/
+theorem exteriorRoute_endpoints {G : Graph} {d : Graph.OrthogonalDrawing}
+    (hd : Graph.IsPlanarOrthogonalDrawing G d) {i : ℕ} (hi : i < G.edges.length)
+    (k radius : ℕ) :
+    (exteriorRoute k radius G d i).head? = some (exteriorPort k radius G d i) ∧
+      (exteriorRoute k radius G d i).getLast? = some (k • sourceFinish G d i) := by
+  obtain ⟨b, r, hr⟩ := sourceRoute_shape hd hi
+  have hlast := (sourceRoute_endpoints hd hi).2
+  rw [hr, List.getLast?_cons_cons] at hlast
+  refine ⟨by simp [exteriorRoute, exteriorPort, sourceDirection, hr, cutStart, cutPoint,
+    List.getD], ?_⟩
+  rw [exteriorRoute, hr]
+  change (cutPoint k radius (sourceStart G d i) b :: k • b :: r.map (k • ·)).getLast? = _
+  rw [List.getLast?_cons_cons, ← List.map_cons, List.getLast?_map, hlast, Option.map_some]
+
+/-- Cutting removes exactly the radius from the scaled Manhattan cost. -/
+theorem exteriorRoute_wireLength {G : Graph} {d : Graph.OrthogonalDrawing}
+    (hd : Graph.IsPlanarOrthogonalDrawing G d) {i : ℕ} (hi : i < G.edges.length)
+    {k radius : ℕ} (hr : radius < k) :
+    wireLength (exteriorRoute k radius G d i) + radius =
+      k * wireLength (d.routes.getD i []) := by
+  rw [← wireLength_sourceRoute G d i]
+  exact wireLength_cutStart (sourceRoute_regular hd hi).1 (sourceRoute_length_ge_two hd hi) hr
+
+/-- Exterior incidence routes keep the original number of listed segments. -/
+theorem exteriorRoute_segmentCount (k radius : ℕ) (G : Graph) (d : Graph.OrthogonalDrawing)
+    (i : ℕ) :
+    (exteriorRoute k radius G d i).consecutivePairs.length =
+      (d.routes.getD i []).consecutivePairs.length := by
+  rw [exteriorRoute, consecutivePairs_length_cutStart, consecutivePairs_length_sourceRoute]
+
+/-- The exterior route meets its own closed clause box only at the designated port. -/
+theorem exteriorRoute_box_contact {G : Graph} {d : Graph.OrthogonalDrawing}
+    (hd : Graph.IsPlanarOrthogonalDrawing G d) {i : ℕ} (hi : i < G.edges.length)
+    {k radius : ℕ} (hr : radius < k) {p : ℝ × ℝ}
+    (hp : p ∈ support (exteriorRoute k radius G d i))
+    (hb : inPointBox (k • sourceStart G d i) radius p) :
+    p = realPoint (exteriorPort k radius G d i) := by
+  obtain ⟨b, r, he⟩ := sourceRoute_shape hd hi
+  obtain ⟨ho, hs⟩ := sourceRoute_regular hd hi
+  rw [exteriorRoute, he] at hp
+  rw [he] at ho hs
+  simpa [exteriorPort, sourceDirection, he, cutPoint, List.getD] using
+    cutStart_box_contact ho hs hr hp hb
+
+/-- A nonincident declared vertex has a closed replacement box disjoint from an exterior route. -/
+theorem exteriorRoute_avoids_box {G : Graph} {d : Graph.OrthogonalDrawing}
+    (hd : Graph.IsPlanarOrthogonalDrawing G d) {i : ℕ} (hi : i < G.edges.length)
+    {v : ℕ} (hv : v ∈ G.vertices) (hv₁ : v ≠ G.edges[i].1) (hv₂ : v ≠ G.edges[i].2)
+    {k radius : ℕ} (hr : radius < k) {p : ℝ × ℝ}
+    (hp : p ∈ support (exteriorRoute k radius G d i)) :
+    ¬ inPointBox (k • Graph.drawingPosition G d v) radius p := by
+  intro hb
+  obtain ⟨q, hq, rfl⟩ := support_dilateRoute k (sourceRoute G d i) ▸
+    support_cutStart_subset (sourceRoute_regular hd hi).1 hr hp
+  have hvertex := support_sourceRoute G d i ▸
+    gridPoint_mem_support_of_near (sourceRoute_regular hd hi).1 hq (near_of_scaled_box hr hb)
+  exact (hd.avoidsVertices i hi v hv hvertex).elim hv₁ hv₂
+
+/-- The exit direction is one of the four cardinal unit vectors. -/
+theorem sourceDirection_unit (G : Graph) (d : Graph.OrthogonalDrawing) (i : ℕ) :
+    UnitVector (sourceDirection G d i) := direction_unit _ _
+
+/-- A positive-radius port is different from the removed source clause center. -/
+theorem exteriorPort_ne_center (k radius : ℕ) (hr : 0 < radius) (G : Graph)
+    (d : Graph.OrthogonalDrawing) (i : ℕ) :
+    exteriorPort k radius G d i ≠ k • sourceStart G d i := by
+  intro he
+  have hz : radius • sourceDirection G d i = (0, 0) :=
+    add_left_cancel (he.trans (add_zero _).symm)
+  rcases sourceDirection_unit G d i with hd | hd | hd | hd <;>
+    simp only [hd, Prod.smul_mk, Int.nsmul_eq_mul, Prod.mk.injEq,
+      mul_one, mul_zero, mul_neg_one] at hz <;> omega
+
+/-- A trimmed incidence no longer contains the scaled source clause vertex. -/
+theorem exteriorRoute_not_mem_center {G : Graph} {d : Graph.OrthogonalDrawing}
+    (hd : Graph.IsPlanarOrthogonalDrawing G d) {i : ℕ} (hi : i < G.edges.length)
+    {k radius : ℕ} (hr₀ : 0 < radius) (hr : radius < k) :
+    realPoint (k • sourceStart G d i) ∉ support (exteriorRoute k radius G d i) := by
+  intro hp
+  have hb : inPointBox (k • sourceStart G d i) radius
+      (realPoint (k • sourceStart G d i)) := by
+    simp only [inPointBox, realPoint]
+    have : (0 : ℝ) ≤ radius := Nat.cast_nonneg _
+    exact ⟨by linarith, by linarith, by linarith, by linarith⟩
+  exact exteriorPort_ne_center k radius hr₀ G d i
+    (realPoint_injective (exteriorRoute_box_contact hd hi hr hp hb).symm)
+
+/-- Different exterior incidences can meet only at their shared scaled variable endpoint.
+The common source clause endpoint has been removed by the positive-radius cut. -/
+theorem exteriorRoute_contacts {G : Graph} {d : Graph.OrthogonalDrawing}
+    (hd : Graph.IsPlanarOrthogonalDrawing G d) {i j : ℕ}
+    (hi : i < G.edges.length) (hj : j < G.edges.length) (hij : i ≠ j)
+    {k radius : ℕ} (hr₀ : 0 < radius) (hr : radius < k) {p : ℝ × ℝ}
+    (hp : p ∈ support (exteriorRoute k radius G d i))
+    (hq : p ∈ support (exteriorRoute k radius G d j)) :
+    G.edges[i].1 = G.edges[j].1 ∧ p = realPoint (k • sourceFinish G d i) := by
+  obtain ⟨q, hq₁, he₁⟩ := support_dilateRoute k (sourceRoute G d i) ▸
+    support_cutStart_subset (sourceRoute_regular hd hi).1 hr hp
+  obtain ⟨r, hr₁, he₂⟩ := support_dilateRoute k (sourceRoute G d j) ▸
+    support_cutStart_subset (sourceRoute_regular hd hj).1 hr hq
+  obtain rfl : q = r := smul_right_injective (ℝ × ℝ)
+    (Nat.cast_ne_zero.mpr (by omega) : (k : ℝ) ≠ 0) (he₁.trans he₂.symm)
+  rw [support_sourceRoute] at hq₁ hr₁
+  obtain ⟨v, _, hvi, hvj, hv⟩ := hd.contacts i hi j hj hij q hq₁ hr₁
+  have hpv : p = realPoint (k • Graph.drawingPosition G d v) := by
+    rw [← he₁, hv, realPoint_nsmul]
+  have hnot2 {m : ℕ} (hm : m < G.edges.length)
+      (hpm : p ∈ support (exteriorRoute k radius G d m)) : v ≠ G.edges[m].2 := fun he => by
+    have hs : sourceStart G d m = Graph.drawingPosition G d v := by
+      rw [sourceStart, List.getD_eq_getElem _ _ hm, ← he]
+    exact exteriorRoute_not_mem_center hd hm hr₀ hr (by simpa only [hs, hpv] using hpm)
+  have hvi₁ := hvi.resolve_right (hnot2 hi hp)
+  refine ⟨hvi₁.symm.trans (hvj.resolve_right (hnot2 hj hq)), ?_⟩
+  rw [hpv, sourceFinish, List.getD_eq_getElem _ _ hi, ← hvi₁]
+
+/-- A different source vertex center lies outside the closed local replacement box. -/
+theorem sourceVertex_not_mem_box {G : Graph} {d : Graph.OrthogonalDrawing}
+    (hd : Graph.IsPlanarOrthogonalDrawing G d) {v w : ℕ}
+    (hv : v ∈ G.vertices) (hw : w ∈ G.vertices)
+    (hvw : v ≠ w) {k radius : ℕ} (hr : radius < k) :
+    ¬ inPointBox (k • Graph.drawingPosition G d v) radius
+      (realPoint (k • Graph.drawingPosition G d w)) := by
+  intro hb
+  rw [realPoint_nsmul] at hb
+  have he := eq_of_nearGridPoint (near_of_scaled_box hr hb)
+  exact hvw (drawingPosition_injOn hd hv hw he.symm)
+
+end Cslib.Complexity.SAT.ExactOne

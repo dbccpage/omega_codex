@@ -1,0 +1,382 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Karn Seth
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Circuit.Boolean.Braverman.Gates
+public import Mathlib.Probability.ProbabilityMassFunction.Basic
+import CslibFrontier.Computability.Circuit.Boolean.PolyApprox
+import CslibFrontier.Computability.Circuit.CompositionDepth
+import CslibFrontier.Computability.Circuit.Formula
+import CslibFrontier.Computability.Circuit.Simps
+import CslibFrontier.Foundations.Data.Finset.SumSubadd
+import CslibFrontier.Probability.PMF
+
+/-!
+# Braverman's approximation of circuits with an AC⁰ witness
+
+For every distribution `ν` on the inputs, a circuit `C` of the unbounded fan-in basis, of depth `d`
+and fan-in less than `2 ^ ℓ`, agrees with a real function `f` of degree at most `(ℓ s) ^ d` except
+where a witness circuit `W` outputs `1`, and `W` outputs `1` with `ν`-probability at most
+`(41 / 50) ^ s · size C` (`exists_lowDegree_approx`) [Braverman, Lemma 8][Braverman2010]. The
+function `f` is bounded by `2 ^ (2 (ℓ + 1) ((ℓ s) ^ d - 1))` everywhere, which plays the role of
+[Braverman, Proposition 9][Braverman2010], and `W` has depth at most `d + 6` and an explicit size.
+
+As in Smolensky's approximation (`Smolensky.exists_lowDegree_approx`), the circuit is evaluated on
+pairs of a true function and its approximant. An operation applied to pairs computes the true
+function of its arguments and applies the approximator of `exists_sum_gateMiss_le`, with sets
+chosen for `ν` and for these true arguments, to their approximants. The approximants are exact at
+every input where no gate of depth at most `d` misses on its true arguments. Whether a gate misses
+is decided from the values of the wires it reads by a formula of depth `5`
+(no set contains exactly one zero, and some argument is zero), so the witness is the disjunction of
+these formulas, fed by the wires of `C`.
+
+The sup-norm bound, the witness's size `size C · ((ℓ s + 1) (r + 1) ^ 2 + 3) + 1` for fan-in at
+most `r`, and its depth `d + 6`, where depth counts negations as in `Circuit.depth`, are our own;
+Braverman states size `O(m² r)` and depth `< d + 3` for his witness, in a model where negations
+are free. Only the gates of depth at most `d` are checked, so that gates that do not feed the
+output cannot make the witness deeper.
+
+## Main results
+
+* `Cslib.Circuits.Boolean.Braverman.exists_lowDegree_approx`: Braverman's approximation with a
+  witness circuit.
+
+## References
+
+* [M. Braverman, *Polylogarithmic independence fools AC⁰ circuits*][Braverman2010]
+-/
+
+public section
+
+namespace Cslib.Circuits.Boolean.Braverman
+
+open Finset BitString
+
+variable {n g ℓ s : ℕ}
+
+/-! ### Approximants on pairs -/
+
+section Pairs
+
+variable (ℓ s) (ν : PMF (BitString n))
+
+/-- The sets chosen by `exists_sum_gateMiss_le` for an operation whose arguments depend on the
+input as `u`, when its fan-in is less than `2 ^ ℓ`. -/
+private noncomputable def gateSets (op : Unbounded.Op) (u : BitString n → Fin op.arity → Bool) :
+    Fin (ℓ * s) → Fin op.arity → Bool :=
+  if h : op.arity < 2 ^ ℓ then
+    Classical.choose (exists_sum_gateMiss_le (s := s) (fun x => (ν x).toReal)
+      (fun _ => ENNReal.toReal_nonneg) op h u)
+  else fun _ _ => false
+
+private theorem sum_gateMiss_gateSets_le (op : Unbounded.Op) (h : op.arity < 2 ^ ℓ)
+    (u : BitString n → Fin op.arity → Bool) :
+    ∑ x with GateMiss op (gateSets ℓ s ν op u) (u x), (ν x).toReal ≤ (41 / 50) ^ s := by
+  have hspec := Classical.choose_spec (exists_sum_gateMiss_le (s := s) (fun x => (ν x).toReal)
+    (fun _ => ENNReal.toReal_nonneg) op h u)
+  rw [gateSets, dite_eq_left h]
+  exact hspec.trans_eq (by rw [Cslib.Probability.PMF.sum_toReal, mul_one])
+
+/-- The interpretation on pairs of a true function and its real approximant. -/
+private noncomputable def pairInterpretation :
+    Interpretation Unbounded.signature ((BitString n → Bool) × (BitString n → ℝ)) :=
+  approxPairInterpretation Unbounded.interpretation fun op u =>
+    gateApprox op (gateSets ℓ s ν op u)
+
+variable (P : Program Unbounded.signature n g)
+
+/-- The pair carried by a wire. -/
+private noncomputable abbrev tr (w : Wire n g) : (BitString n → Bool) × (BitString n → ℝ) :=
+  P.trace (pairInterpretation ℓ s ν) inputPair w
+
+/-- The true arguments of gate `k`, as functions of the input. -/
+private abbrev args (k : Fin g) : BitString n → Fin (P.lines k).op.arity → Bool :=
+  fun x a => P.trace Unbounded.interpretation x ((P.lines k).wires a)
+
+/-- The sets chosen for gate `k`. -/
+private noncomputable abbrev sets (k : Fin g) : Fin (ℓ * s) → Fin (P.lines k).op.arity → Bool :=
+  gateSets ℓ s ν (P.lines k).op (args P k)
+
+/-- **Degrees of the approximants**: at most `(ℓ s) ^ depth`. -/
+private theorem snd_tr_mem (h : 1 ≤ ℓ * s) (w : Wire n g) :
+    (tr ℓ s ν P w).2 ∈ lowDegree ℝ (Fin n) ((ℓ * s) ^ P.wireDepths w) :=
+  snd_trace_approxPair_mem_lowDegree _ _ (fun op u D _ hv => by
+    simpa only [Fintype.card_fin] using
+      gateApprox_mem_lowDegree (by simpa only [Fintype.card_fin] using h) op
+        (gateSets ℓ s ν op u) (D := D) hv) P w
+
+/-- The exponent of the sup-norm bound at depth `d`. -/
+private theorem exp_step {ℓ t d : ℕ} (ht : 2 ≤ t) (hd : 1 ≤ d) :
+    t * (2 * (ℓ + 1) * (t ^ (d - 1) - 1) + ℓ + 1) ≤ 2 * (ℓ + 1) * (t ^ d - 1) := by
+  obtain ⟨T, hT⟩ : ∃ T, t ^ (d - 1) = T + 1 :=
+    ⟨t ^ (d - 1) - 1, (Nat.sub_add_cancel (Nat.one_le_pow _ _ (by omega))).symm⟩
+  have hd' : t ^ d - 1 = t * T + (t - 1) := by
+    rw [← Nat.sub_add_cancel hd, pow_succ', hT, mul_add, mul_one, Nat.add_sub_assoc (by omega)]
+  rw [hT, hd', Nat.add_sub_cancel]
+  calc t * (2 * (ℓ + 1) * T + ℓ + 1) = (ℓ + 1) * (2 * t * T + t) := by ring
+    _ ≤ (ℓ + 1) * (2 * t * T + 2 * (t - 1)) := Nat.mul_le_mul_left _ (by omega)
+    _ = 2 * (ℓ + 1) * (t * T + (t - 1)) := by ring
+
+/-- **Sup-norm bound for the approximants**: at most `2 ^ (2 (ℓ + 1) ((ℓ s) ^ depth - 1))`. -/
+private theorem abs_snd_tr_le (h : 2 ≤ ℓ * s) (hfan : ∀ k, (P.lines k).op.arity < 2 ^ ℓ)
+    (x : BitString n) (w : Wire n g) :
+    |(tr ℓ s ν P w).2 x| ≤ 2 ^ (2 * (ℓ + 1) * ((ℓ * s) ^ P.wireDepths w - 1)) := by
+  refine P.wire_induction (P := fun w => |(tr ℓ s ν P w).2 x| ≤
+    2 ^ (2 * (ℓ + 1) * ((ℓ * s) ^ P.wireDepths w - 1))) (fun i => ?_) (fun k ih => ?_) w
+  · dsimp only [tr, Program.trace_input, inputPair]
+    cases x i <;> simp [Program.wireDepths_input]
+  · simp only [tr, Program.wireDepths_gateWire, Program.trace_gate, pairInterpretation,
+      approxPairInterpretation, fst_trace_approxPair]
+    have hargs (a : Fin (P.lines k).op.arity) : |(tr ℓ s ν P ((P.lines k).wires a)).2 x| ≤
+        2 ^ (2 * (ℓ + 1) * ((ℓ * s) ^ (P.depths k - 1) - 1)) :=
+      (ih a).trans (pow_le_pow_right₀ (by norm_num) (Nat.mul_le_mul_left _ (Nat.sub_le_sub_right
+        (Nat.pow_le_pow_right (by omega) (Nat.le_sub_one_of_lt (P.wireDepths_lines_lt k a))) 1)))
+    refine (abs_gateApprox_le (by simpa using (by omega : 1 ≤ ℓ * s)) (P.lines k).op (hfan k)
+      (sets ℓ s ν P k) hargs).trans (pow_le_pow_right₀ (by norm_num) ?_)
+    simpa using exp_step (ℓ := ℓ) h (P.depths_pos k)
+
+/-- Whether gate `k` misses at `x` on its true arguments. -/
+private abbrev Miss (k : Fin g) (x : BitString n) : Prop :=
+  GateMiss (P.lines k).op (sets ℓ s ν P k) (args P k x)
+
+end Pairs
+
+/-! ### The witness formula -/
+
+section Witness
+
+variable {N : ℕ}
+
+local notation "F" => Formula Unbounded.signature N
+
+/-- The constant `false`, the disjunction of nothing. -/
+private def falseF : F := .gate (.or 0) Fin.elim0
+
+/-- The constant `true`, the conjunction of nothing. -/
+private def trueF : F := .gate (.and 0) Fin.elim0
+
+/-- The literal of input `i` that is true when the input is `v`. -/
+private def lit (i : Fin N) (v : Bool) : F :=
+  if v then .input i else .gate .not fun _ => .input i
+
+@[simp] private theorem eval_falseF (y : Fin N → Bool) :
+    (falseF : F).eval Unbounded.interpretation y = false := by
+  simp [falseF]
+
+@[simp] private theorem eval_trueF (y : Fin N → Bool) :
+    (trueF : F).eval Unbounded.interpretation y = true := by
+  simp [trueF]
+
+@[simp] private theorem eval_lit (i : Fin N) (v : Bool) (y : Fin N → Bool) :
+    (lit i v).eval Unbounded.interpretation y = true ↔ y i = v := by
+  cases v <;> simp [lit]
+
+@[circuit_bound]
+private theorem size_lit (i : Fin N) (v : Bool) : (lit i v).size ≤ 1 := by
+  circuit_bound [lit]
+
+@[circuit_bound]
+private theorem depth_lit (i : Fin N) (v : Bool) : (lit i v).depth ≤ 1 := by
+  circuit_bound [lit]
+
+/-- A set has a size other than one exactly when each of its elements has a distinct companion. -/
+private theorem card_ne_one_iff {α : Type*} (A : Finset α) :
+    #A ≠ 1 ↔ ∀ j ∈ A, ∃ j' ∈ A, j' ≠ j := by
+  rw [Ne, card_eq_one]
+  exact ⟨fun h j hj => by_contra fun hno => h ⟨j, eq_singleton_iff_unique_mem.2
+    ⟨hj, fun x hx => by_contra fun hxj => hno ⟨x, hx, hxj⟩⟩⟩,
+    fun h ⟨a, ha⟩ => by simpa [ha] using h a (eq_singleton_iff_unique_mem.1 ha).1⟩
+
+variable {t K : ℕ}
+
+/-- The clause for set `c` and argument `j`: if `j` is a zero of `S c`, then `S c` has another
+zero. The zeros are the arguments equal to `pol`. -/
+private def clause (S : Fin t → Fin K → Bool) (w : Fin K → Fin N) (pol : Bool) (c : Fin t)
+    (j : Fin K) : F :=
+  if S c j then
+    .gate (.or K) fun j' => if j' = j then lit (w j') (!pol) else if S c j' then lit (w j') pol
+      else falseF
+  else trueF
+
+/-- The formula deciding whether the AND approximator for `S` misses at the bits
+`y (w j) xor pol`. -/
+private def andMissFormula (S : Fin t → Fin K → Bool) (w : Fin K → Fin N) (pol : Bool) : F :=
+  .gate (.and 2) ![.gate (.or K) fun j => lit (w j) pol,
+    .gate (.and t) fun c => .gate (.and K) fun j => clause S w pol c j]
+
+private theorem eval_andMissFormula (S : Fin t → Fin K → Bool) (w : Fin K → Fin N) (pol : Bool)
+    (y : Fin N → Bool) :
+    (andMissFormula S w pol).eval Unbounded.interpretation y =
+      decide (AndMiss S fun j => xor (y (w j)) pol) := by
+  have h0 (j : Fin K) : xor (y (w j)) pol = false ↔ y (w j) = pol := by
+    cases pol <;> cases y (w j) <;> simp
+  have hclause (c : Fin t) (j : Fin K) :
+      (clause S w pol c j).eval Unbounded.interpretation y = true ↔
+        (S c j = true ∧ y (w j) = pol →
+          ∃ j', (S c j' = true ∧ y (w j') = pol) ∧ j' ≠ j) := by
+    unfold clause
+    split_ifs with hS
+    · simp only [Formula.eval_gate, Unbounded.interpretation_or, decide_eq_true_eq]
+      refine ⟨?_, fun h => ?_⟩
+      · rintro ⟨j', hj'⟩ ⟨-, hz⟩
+        split_ifs at hj' with hjj hS'
+        · simp_all
+        · exact ⟨j', ⟨hS', (eval_lit ..).1 hj'⟩, hjj⟩
+        · simp at hj'
+      · by_cases hz : y (w j) = pol
+        · obtain ⟨j', ⟨hS', hy'⟩, hne⟩ := h ⟨hS, hz⟩
+          exact ⟨j', by simp [hne, hS', hy']⟩
+        · exact ⟨j, by cases pol <;> cases h' : y (w j) <;> simp_all⟩
+    · simp [hS]
+  rw [Bool.eq_iff_iff, decide_eq_true_iff, AndMiss]
+  simp only [circuit_simps, andMissFormula, Unbounded.interpretation_and,
+    Unbounded.interpretation_or, decide_eq_true_eq, Fin.forall_fin_two, eval_lit, hclause,
+    card_ne_one_iff, mem_filter, mem_univ, true_and, h0]
+
+@[circuit_bound]
+private theorem size_clause (S : Fin t → Fin K → Bool) (w : Fin K → Fin N) (pol : Bool)
+    (c : Fin t) (j : Fin K) : (clause S w pol c j).size ≤ K + 1 := by
+  circuit_bound [clause, falseF, trueF, Unbounded.Op.arity, zero_add, max_self, mul_one]
+
+private theorem size_andMissFormula (S : Fin t → Fin K → Bool) (w : Fin K → Fin N)
+    (pol : Bool) : (andMissFormula S w pol).size ≤ (t + 1) * (K + 1) ^ 2 + 2 := by
+  have h : (andMissFormula S w pol).size ≤ K + 1 + (t * (K * (K + 1) + 1) + 1) + 1 := by
+    circuit_bound [andMissFormula, Unbounded.Op.arity]
+  nlinarith
+
+private theorem depth_andMissFormula (S : Fin t → Fin K → Bool) (w : Fin K → Fin N)
+    (pol : Bool) : (andMissFormula S w pol).depth ≤ 5 := by
+  have hclause (c : Fin t) (j : Fin K) : (clause S w pol c j).depth ≤ 2 := by
+    circuit_bound [clause, falseF, trueF]
+  circuit_bound [andMissFormula]
+
+/-- The formula deciding whether the approximator of a gate misses at the bits `y (w a)`. -/
+private def missFormula :
+    (op : Unbounded.Op) → (Fin t → Fin op.arity → Bool) → (Fin op.arity → Fin N) → F
+  | .not, _, _ => falseF
+  | .and _, S, w => andMissFormula S w false
+  | .or _, S, w => andMissFormula S w true
+
+private theorem eval_missFormula (op : Unbounded.Op) (S : Fin t → Fin op.arity → Bool)
+    (w : Fin op.arity → Fin N) (y : Fin N → Bool) :
+    (missFormula op S w).eval Unbounded.interpretation y =
+      decide (GateMiss op S fun a => y (w a)) :=
+  match op, S, w with
+  | .not, _, _ => by simp [missFormula, GateMiss]
+  | .and _, S, w => (eval_andMissFormula S w false y).trans
+      (decide_eq_decide.2 (by simp only [GateMiss, Bool.xor_false]))
+  | .or _, S, w => (eval_andMissFormula S w true y).trans
+      (decide_eq_decide.2 (by simp only [GateMiss, Bool.xor_true]))
+
+@[circuit_bound]
+private theorem size_missFormula (op : Unbounded.Op) (S : Fin t → Fin op.arity → Bool)
+    (w : Fin op.arity → Fin N) : (missFormula op S w).size ≤ (t + 1) * (op.arity + 1) ^ 2 + 2 :=
+  match op, S, w with
+  | .not, _, _ => by simp [missFormula, falseF]
+  | .and _, S, w => size_andMissFormula S w false
+  | .or _, S, w => size_andMissFormula S w true
+
+@[circuit_bound]
+private theorem depth_missFormula (op : Unbounded.Op) (S : Fin t → Fin op.arity → Bool)
+    (w : Fin op.arity → Fin N) : (missFormula op S w).depth ≤ 5 :=
+  match op, S, w with
+  | .not, _, _ => by simp [missFormula, falseF]
+  | .and _, S, w => depth_andMissFormula S w false
+  | .or _, S, w => depth_andMissFormula S w true
+
+end Witness
+
+/-! ### The witness circuit -/
+
+/-- The wires of a program, numbered. -/
+private def wireEquiv (n g : ℕ) : Wire n g ≃ Fin (n + g) :=
+  (Wire.equiv n g).trans finSumFinEquiv
+
+/-- **Braverman's approximation** [Braverman, Lemma 8][Braverman2010]. Let `ν` be a distribution
+on the inputs and `C` a circuit of the unbounded fan-in basis of fan-in at most `r < 2 ^ ℓ`, and
+let `2 ≤ ℓ s`. Some real function `f` of degree at most `(ℓ s) ^ depth C`, bounded by
+`2 ^ (2 (ℓ + 1) ((ℓ s) ^ depth C - 1))`, agrees with `C` wherever a witness circuit `W`
+outputs `false`, and `W` outputs `true` with `ν`-probability at most `(41 / 50) ^ s · size C`.
+The witness has depth at most `depth C + 6` and size at most
+`size C · ((ℓ s + 1) (r + 1) ^ 2 + 3) + 1`.
+
+The sup-norm bound replaces [Braverman, Proposition 9][Braverman2010], and the size and depth of
+the witness are our own count, in the model of `Circuit.depth`, where negations count. -/
+theorem exists_lowDegree_approx (ν : PMF (BitString n)) {ℓ s r : ℕ} (hℓs : 2 ≤ ℓ * s)
+    (hr : r < 2 ^ ℓ) (C : Circuit Unbounded.signature n 1) (hC : C.FanInAtMost r) :
+    ∃ f ∈ lowDegree ℝ (Fin n) ((ℓ * s) ^ C.depth),
+      (∀ x, |f x| ≤ 2 ^ (2 * (ℓ + 1) * ((ℓ * s) ^ C.depth - 1))) ∧
+      ∃ W : Circuit Unbounded.signature n 1,
+        W.size ≤ C.size * ((ℓ * s + 1) * (r + 1) ^ 2 + 3) + 1 ∧ W.depth ≤ C.depth + 6 ∧
+        ∑ x with W.eval Unbounded.interpretation x 0 = true, (ν x).toReal ≤
+          (41 / 50) ^ s * C.size ∧
+        ∀ x, W.eval Unbounded.interpretation x 0 = false →
+          f x = bitVal ℝ (C.eval Unbounded.interpretation x 0) := by
+  classical
+  set P := C.program
+  set D := C.depth
+  have hfan : ∀ k, (P.lines k).op.arity ≤ r := Program.fanInAtMost_iff.1 hC
+  have h1 : 1 ≤ ℓ * s := by omega
+  -- the circuit exposing every wire of depth at most `D`, and the output wire otherwise
+  let e := wireEquiv n C.size
+  let Cw : Circuit Unbounded.signature n (n + C.size) :=
+    ⟨P, fun i => if P.wireDepths (e.symm i) ≤ D then e.symm i else C.outputs 0⟩
+  have hCw_depth : Cw.depth ≤ D := (Circuit.depth_le_iff Cw).2 fun i => by
+    dsimp only [Cw, Circuit.outputDepths, Function.comp_apply]
+    split_ifs with h
+    exacts [h, C.outputDepths_le_depth 0]
+  have hCw_eval (x : BitString n) (w : Wire n C.size) (hw : P.wireDepths w ≤ D) :
+      Cw.eval Unbounded.interpretation x (e w) = P.trace Unbounded.interpretation x w := by
+    simp [Cw, Circuit.eval, hw]
+  -- the witness formula: some gate of depth at most `D` misses
+  let wf : Formula Unbounded.signature (n + C.size) :=
+    .gate (.or C.size) fun k => if P.depths k ≤ D then
+      missFormula (P.lines k).op (sets ℓ s ν P k) (fun a => e ((P.lines k).wires a)) else falseF
+  let W := wf.toCircuit.comp Cw
+  have hW (x : BitString n) : W.eval Unbounded.interpretation x 0 = true ↔
+      ∃ k, P.depths k ≤ D ∧ Miss ℓ s ν P k x := by
+    simp only [circuit_simps, W, wf, Unbounded.interpretation_or, decide_eq_true_eq]
+    refine exists_congr fun k => ?_
+    split_ifs with hk
+    · simp only [eval_missFormula, decide_eq_true_iff, hk, true_and, funext fun a =>
+        hCw_eval x _ ((P.wireDepths_lines_lt k a).le.trans hk)]
+    · simp [hk]
+  refine ⟨(tr ℓ s ν P (C.outputs 0)).2,
+    lowDegree_mono (Nat.pow_le_pow_right h1 (C.outputDepths_le_depth 0)) (snd_tr_mem ℓ s ν P h1 _),
+    fun x => (abs_snd_tr_le ℓ s ν P hℓs (fun k => (hfan k).trans_lt hr) x _).trans
+      (pow_le_pow_right₀ (by norm_num) (Nat.mul_le_mul_left _ (Nat.sub_le_sub_right
+        (Nat.pow_le_pow_right h1 (C.outputDepths_le_depth 0)) 1))),
+    W, ?_, ?_, ?_, fun x hx => ?_⟩
+  · -- size
+    have hwf : wf.size ≤ C.size * max ((ℓ * s + 1) * (r + 1) ^ 2 + 2) 1 + 1 := by
+      circuit_bound [wf, falseF, Unbounded.Op.arity, zero_add]
+    rw [Nat.max_eq_left (by omega)] at hwf
+    calc W.size = C.size + wf.size := by simp [W, Cw, Formula.size_toCircuit]
+      _ ≤ C.size + (C.size * ((ℓ * s + 1) * (r + 1) ^ 2 + 2) + 1) := by omega
+      _ = C.size * ((ℓ * s + 1) * (r + 1) ^ 2 + 3) + 1 := by ring
+  · -- depth
+    circuit_bound [W, wf, falseF]
+  · -- the probability of a miss
+    calc ∑ x with W.eval Unbounded.interpretation x 0 = true, (ν x).toReal
+        ≤ ∑ x ∈ univ.biUnion fun k : Fin C.size => {x | Miss ℓ s ν P k x}, (ν x).toReal :=
+          sum_le_sum_of_subset_of_nonneg (fun x hx => by
+            obtain ⟨k, -, hk⟩ := (hW x).1 (mem_filter.1 hx).2
+            exact mem_biUnion.2 ⟨k, mem_univ k, mem_filter.2 ⟨mem_univ x, hk⟩⟩)
+            fun _ _ _ => ENNReal.toReal_nonneg
+      _ ≤ ∑ k, ∑ x with Miss ℓ s ν P k x, (ν x).toReal :=
+          sum_biUnion_le_of_nonneg _ _ fun _ _ => ENNReal.toReal_nonneg
+      _ ≤ ∑ _k : Fin C.size, (41 / 50 : ℝ) ^ s := sum_le_sum fun k _ =>
+          sum_gateMiss_gateSets_le ℓ s ν _ ((hfan k).trans_lt hr) (args P k)
+      _ = (41 / 50) ^ s * C.size := by simp [mul_comm]
+  · -- exactness where the witness is false
+    exact snd_trace_approxPair_eq_of_forall_depth_le Unbounded.interpretation
+      (fun op u => gateApprox op (gateSets ℓ s ν op u)) P (fun k hk =>
+        gateApprox_bitVal fun hm => Bool.false_ne_true (hx.symm.trans ((hW x).2 ⟨k, hk, hm⟩)))
+      (C.outputDepths_le_depth 0)
+
+end Cslib.Circuits.Boolean.Braverman

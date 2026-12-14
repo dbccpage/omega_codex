@@ -1,0 +1,169 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Algorithms.WordRAM.NatGcd
+public import Mathlib.Data.Nat.Totient
+
+import CslibFrontier.Computability.WordRAM.SymbolicExec.Call
+import CslibFrontier.Computability.WordRAM.SymbolicExec.Havoc
+
+/-!
+# Step 3 of the AKS algorithm and Euler's totient on the word RAM
+
+Step 3 of the AKS algorithm [Agrawal, Kayal, Saxena, Section 4][AKS2004] outputs COMPOSITE if
+`1 < gcd(a, n) < n` for some `a ≤ r`, and step 5 needs `φ(r)`. One loop over `0 ≤ a ≤ r` does
+both, with two runs of Euclid's algorithm (`Cslib.Algorithms.WordRAM.NatGcd.program`) per `a`: it
+clears a flag when `gcd(n, a)` is neither `1` nor `n`, and counts the `a` with `gcd(r, a) = 1`.
+The index `a = 0` is harmless (`gcd(n, 0) = n`), and for `r ≥ 2` neither `0` nor `r` is coprime
+to `r`, so the count is `φ(r)`.
+
+## Main definitions
+
+* `Cslib.Algorithms.WordRAM.AKS.GcdTotient.program`: the loop.
+* `Cslib.Algorithms.WordRAM.AKS.GcdTotient.time`: its instruction bound.
+
+## Main results
+
+* `Cslib.Algorithms.WordRAM.AKS.GcdTotient.exec`: the flag records step 3 and the count is `φ(r)`,
+  within `time r` instructions.
+
+## References
+
+* [M. Agrawal, N. Kayal, N. Saxena, *PRIMES is in P*][AKS2004]
+-/
+
+@[expose] public section
+
+namespace Cslib.Algorithms.WordRAM.AKS.GcdTotient
+
+open Cslib.WordRAM
+
+/-- The number `n`, preserved. -/
+abbrev n : Fin 11 := 0
+/-- The modulus `r`, preserved. -/
+abbrev r : Fin 11 := 1
+/-- The loop index `a`. -/
+abbrev a : Fin 11 := 2
+/-- The loop end `r + 1`. -/
+abbrev lim : Fin 11 := 3
+/-- `1` while every `gcd(n, a)` seen is `1` or `n`. -/
+abbrev ok : Fin 11 := 4
+/-- The number of `a` seen with `gcd(r, a) = 1`. -/
+abbrev phi : Fin 11 := 5
+/-- Constant one. -/
+abbrev one : Fin 11 := 6
+/-- First argument of the gcd, and its result. -/
+abbrev ga : Fin 11 := 7
+/-- Second argument of the gcd. -/
+abbrev gb : Fin 11 := 8
+
+/-- Euclid's algorithm runs on `ga`, `gb` and two scratch registers. -/
+def gcdMap : Fin 4 → Fin 11 := ![ga, gb, 9, 10]
+
+theorem gcdMap_injective : gcdMap.Injective := by decide
+
+@[local wram_simps] private theorem gcdMap_regs :
+    gcdMap NatGcd.a = ga ∧ gcdMap NatGcd.b = gb := ⟨rfl, rfl⟩
+
+/-- The gcd on `ga` and `gb`. -/
+def gcd : Code .standard 11 := NatGcd.program.rename gcdMap
+
+/-- Test `gcd(n, a)`, count `gcd(r, a) = 1`, and advance `a`. -/
+def body : Code .standard 11 :=
+  .seq (ram[ ga ← n; gb ← a ]) (.seq gcd
+    (.seq (ram[ if ga = one then [ ok ← ok ] else [ if ga = n then [ ok ← ok ] else [ ok ← #0 ] ];
+      ga ← r; gb ← a ]) (.seq gcd
+    (ram[ if ga = one then [ phi ← phi + one ] else [ phi ← phi ]; a ← a + one ]))))
+
+/-- Run the body for `a = 0, 1, …, r`. -/
+def program : Code .standard 11 :=
+  .seq (ram[ one ← #1; lim ← r + one; a ← #0; ok ← #1; phi ← #0 ]) (.loop (.lt a lim) body)
+
+/-- The instruction bound of `program`. -/
+def time (r : ℕ) : ℕ := (r + 1) * (10 * r + 21) + 7
+
+/-- Counting the residues coprime to `r ≥ 2` up to `r` inclusive gives `φ(r)`. -/
+private theorem card_filter_coprime_range_succ {R : ℕ} (hR : 2 ≤ R) :
+    ((Finset.range (R + 1)).filter R.Coprime).card = Nat.totient R := by
+  rw [Finset.range_add_one, Finset.filter_insert]
+  simp [Nat.coprime_self, show R ≠ 1 by omega, Nat.totient_eq_card_coprime]
+
+/-- The semantic prefix of the gcd/totient scan after processing `j` values. -/
+private def Inv (N R j : ℕ) (y : Data 11) : Prop :=
+  y.regs ok ≤ 1 ∧ (y.regs ok = 1 ↔ ∀ b < j, Nat.gcd N b = 1 ∨ Nat.gcd N b = N) ∧
+    y.regs phi = ((Finset.range j).filter R.Coprime).card
+
+private theorem body_step {w N R A : ℕ} (hfN : Fits w N) (hfR : Fits w (R + 1)) (hAR : A < R + 1)
+    (y : Data 11) (hyn : y.regs n = N) (hyr : y.regs r = R) (hy1 : y.regs one = 1)
+    (hA : y.regs a = A) (hy : Inv N R A y) :
+    WP w body y fun z t => t ≤ 10 * R + 19 ∧ z.regs a = A + 1 ∧ Inv N R (A + 1) z := by
+  classical
+  obtain ⟨hyok, hyiff, hyphi⟩ := hy
+  unfold body gcd
+  wram_exec * [hyn, hA]
+  wram_call (NatGcd.exec (w := w)) renamed [hfN] with y₂ ⟨⟨hg₂, -⟩, hout₂⟩
+  wram_simp at hg₂
+  let o := if Nat.gcd N A = 1 ∨ Nat.gcd N A = N then y.regs ok else 0
+  refine WP.seq ?_
+  refine WP.cut (fun y₃ T₃ => T₃ ≤ 7 ∧ y₃.regs ga = R ∧ y₃.regs gb = A ∧ y₃.regs n = N ∧
+      y₃.regs r = R ∧ y₃.regs a = A ∧ y₃.regs ok = o ∧
+      y₃.regs phi = ((Finset.range A).filter R.Coprime).card ∧ y₃.regs one = 1) ?_ ?_
+  · wram_exec * [hg₂] <;>
+    · wram_simp *
+      dsimp [o]
+      simp_all
+  · rintro y₃ T₃ ⟨hT₃, hy₃ga, hy₃gb, hy₃n, hy₃r, hy₃a, hy₃ok, hy₃p, hy₃1⟩
+    wram_call (NatGcd.exec (w := w)) renamed [hy₃ga, hy₃gb] with y₄ ⟨⟨hg₄, -⟩, hout₄⟩
+    wram_simp [hy₃ga, hy₃gb] at hg₄
+    have hy₄1 : y₄.regs one = 1 := by regs_frame
+    have hy₄p : y₄.regs phi = ((Finset.range A).filter R.Coprime).card := by regs_frame
+    have hy₄a : y₄.regs a = A := by regs_frame
+    have hphiA : ((Finset.range A).filter R.Coprime).card ≤ A :=
+      (Finset.card_filter_le _ _).trans (Finset.card_range A).le
+    have ho_le : o ≤ 1 := by
+      dsimp [o]
+      split_ifs <;> omega
+    have ho_iff : o = 1 ↔ ∀ b < A + 1, Nat.gcd N b = 1 ∨ Nat.gcd N b = N := by
+      rw [Nat.forall_lt_succ_right, ← hyiff]
+      dsimp [o]
+      split_ifs with h <;> simp [h]
+    have hcard : ((Finset.range (A + 1)).filter R.Coprime).card =
+        ((Finset.range A).filter R.Coprime).card + (if R.Coprime A then 1 else 0) := by
+      rw [Finset.range_add_one, Finset.filter_insert]
+      split_ifs <;> simp
+    wram_exec * [hg₄, hy₄1, hy₄p, hy₄a] <;>
+    · dsimp only [Inv]
+      wram_simp [hy₄p, hcard, ho_le, ho_iff, show y₄.regs ok = o by regs_frame]
+      simp [Nat.Coprime, hc]
+
+/-- **Step 3 and the totient.** For `r ≥ 2`, with the word size holding `n` and `r + 1`, within
+`time r` instructions the flag `ok` is `1` exactly when every `1 ≤ a ≤ r` has `gcd(a, n) = 1` or
+`gcd(a, n) = n`, and `phi` is `φ(r)`. For `n ≥ 1` the flag condition says that no `1 ≤ a ≤ r` has
+`1 < gcd(a, n) < n`; for `n = 0` it is stronger, since `gcd(a, 0) = a`. -/
+theorem exec {w : ℕ} (x : Data 11) {N R : ℕ} (hn : x.regs n = N) (hr : x.regs r = R)
+    (hR : 2 ≤ R) (hfN : Fits w N) (hfR : Fits w (R + 1)) :
+    ∃ y, ExecWithin w program x y (time R) ∧ y.regs ok ≤ 1 ∧
+      (y.regs ok = 1 ↔ ∀ b, 1 ≤ b → b ≤ R → b.gcd N = 1 ∨ b.gcd N = N) ∧
+      y.regs phi = Nat.totient R ∧ y.regs n = N ∧ y.regs r = R := by
+  wram_exec * [program, hr]
+  refine WP.loop_count (N := R + 1) (T := 10 * R + 19) (Inv N R)
+    (by decide) (by wram_simp) (by wram_simp) (by dsimp only [Inv]; wram_simp; simp)
+    (fun A hAR v mem hA hy => body_step hfN hfR hAR _ (by wram_simp [hn]) (by wram_simp [hr])
+      (by wram_simp) hA hy) ?_
+  rintro v mem _ ⟨hyok, hyiff, hyphi⟩
+  wram_simp [hn, hr] at hyok hyiff hyphi ⊢
+  refine ⟨by unfold time; rw [show 10 * R + 19 + 2 = 10 * R + 21 by omega], hyok, ?_,
+    by rw [hyphi, card_filter_coprime_range_succ hR]⟩
+  rw [hyiff]
+  refine ⟨fun h b hb1 hbR => Nat.gcd_comm _ _ ▸ h b (by omega), fun h b hb => ?_⟩
+  rcases Nat.eq_zero_or_pos b with rfl | hb0
+  · exact Or.inr (Nat.gcd_zero_right N)
+  · exact Nat.gcd_comm _ _ ▸ h b hb0 (by omega)
+
+end Cslib.Algorithms.WordRAM.AKS.GcdTotient

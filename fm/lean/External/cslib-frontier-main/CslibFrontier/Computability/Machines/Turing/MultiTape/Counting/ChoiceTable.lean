@@ -1,0 +1,469 @@
+/-
+Copyright (c) 2026 Christian Reitwiessner. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Christian Reitwiessner
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Counting.Execution
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Counting.Binary
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Probabilistic.AcceptCount
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.OutputSummary
+import CslibFrontier.Tactic.FinIndex
+
+/-!
+# Parsimonious binary replay of list-choice machines
+
+A transition occurrence is selected by a fixed-width binary block. The native input and work
+tapes remain still while the block is read; its last bit performs the selected native action.
+Out-of-range indices reject. After the original machine halts, only zero bits are permitted.
+The finite control tracks the original output until the first original halt, so a running
+output prefix is never accepted. Equal transition occurrences remain separate binary codes.
+
+## Main definitions
+
+* `CountingChoice.table`: the fixed finite binary replay table.
+
+## Main results
+
+* `CountingChoice.acceptCount_table_div`: exact counts at every binary horizon.
+* `CountingChoice.acceptCount_table_of_halts`: stable exact counts after all native branches halt.
+-/
+
+public section
+
+namespace Turing.MultiTapeCTM
+
+namespace CountingChoice
+
+open Cslib
+
+variable {k : ℕ} {State : Type}
+
+/-- The finite scanner remembers one unfinished binary index and the original output track. -/
+structure ScanState (width : ℕ) (State : Type) where
+  /-- The original control, with `none` denoting canonical terminal padding. -/
+  original : Option State
+  /-- Empty, accepting, or other original output. -/
+  track : OutputSummary
+  /-- The number of digits already read in this block. -/
+  cursor : Fin width
+  /-- The binary prefix. -/
+  value : Fin (2 ^ width)
+  deriving Fintype
+
+instance {width : ℕ} [Finite State] : Finite (ScanState width State) := by
+  let := Fintype.ofFinite State
+  infer_instance
+
+private def startState {width : ℕ} (hw : 0 < width) (original : Option State)
+    (track : OutputSummary) : ScanState width State :=
+  ⟨original, track, ⟨0, hw⟩, ⟨0, by positivity⟩⟩
+
+/-- Permanently reject, including when an accepting terminal marker was already emitted. -/
+private def reject {width : ℕ} : Turing.Action k Bool (ScanState width State) :=
+  ⟨0, fun _ => (none, 0), some false, none⟩
+
+private def perform {width : ℕ} (hw : 0 < width) (track : OutputSummary)
+    (action : Turing.Action k Bool State) : Turing.Action k Bool (ScanState width State) :=
+  let track' := track.append action.output
+  ⟨action.inputTape, action.workTapes,
+    if action.state = none ∧ track' = .accept then some true else none,
+    some (startState hw action.state track')⟩
+
+private def advance {width : ℕ} (hw : 0 < width) (s : ScanState width State) (bit : Bool) :
+    ScanState width State :=
+  { s with
+    cursor := ⟨min (s.cursor.val + 1) (width - 1), by omega⟩
+    value := ⟨min (2 * s.value.val + bit.toNat) (2 ^ width - 1), by
+      have : 0 < 2 ^ width := by positivity
+      omega⟩ }
+
+private def scan {width : ℕ} (hw : 0 < width) (machine : MultiTapeCTM k Bool State)
+    (s : ScanState width State) (symbol : Option Bool) (work : Fin k → Option Bool)
+    (bit : Bool) : Turing.Action k Bool (ScanState width State) :=
+  match s.original with
+  | none => if bit then reject else Action.idle (some s)
+  | some state =>
+    if s.cursor.val + 1 = width then
+      match (machine.localActions state symbol work)[2 * s.value.val + bit.toNat]? with
+      | none => reject
+      | some action => perform hw s.track action
+    else Action.idle (some (advance hw s bit))
+
+/-- The binary table preserves each list occurrence and rejects noncanonical terminal padding. -/
+def table {width : ℕ} (hw : 0 < width) (machine : MultiTapeCTM k Bool State) :
+    MultiTapePTM k Bool (ScanState width State) where
+  initial := startState hw (some machine.initial) .empty
+  tr s symbol work _ bit := .step (scan hw machine s symbol work bit) Empty.elim Empty.elim
+
+variable {input : List Bool}
+
+private def bufferCfg {width : ℕ} (cfg : Cfg k Bool State input) (state : State)
+    (cursor : Fin width) (value : Fin (2 ^ width)) : Cfg k Bool (ScanState width State) input :=
+  ⟨some ⟨some state, OutputSummary.ofList cfg.output, cursor, value⟩,
+    cfg.inputPos, cfg.workTapes, cfg.workTapePos, []⟩
+
+private def simCfg {width : ℕ} (hw : 0 < width) (cfg : Cfg k Bool State input) :
+    Cfg k Bool (ScanState width State) input :=
+  ⟨some (startState hw cfg.state (OutputSummary.ofList cfg.output)),
+    cfg.inputPos, cfg.workTapes, cfg.workTapePos,
+    if cfg.state = none ∧ cfg.output = [true] then [true] else []⟩
+
+private theorem step_table {width : ℕ} (hw : 0 < width)
+    (machine : MultiTapeCTM k Bool State) {cfg : Cfg k Bool (ScanState width State) input}
+    {s : ScanState width State} (hs : cfg.state = some s) (bit : Bool) :
+    ((table hw machine).withCoin bit).toTM.step cfg =
+      (scan hw machine s cfg.inputSymbol cfg.workTapeSymbols bit).apply cfg := by
+  rw [MultiTapeTM.step_of_state hs, MultiTapeMachine.toTM, MultiTapeTM.tr_ofTr]
+  rfl
+
+private theorem simCfg_of_running {width : ℕ} (hw : 0 < width)
+    (cfg : Cfg k Bool State input) (state : State) (hs : cfg.state = some state) :
+    simCfg hw cfg = bufferCfg cfg state ⟨0, hw⟩ ⟨0, by positivity⟩ := by
+  simp only [simCfg, startState, hs, reduceCtorEq, false_and, ↓reduceIte, bufferCfg]
+
+private theorem apply_perform {width : ℕ} (hw : 0 < width)
+    (cfg : Cfg k Bool State input) (state : State) (cursor : Fin width)
+    (value : Fin (2 ^ width)) (action : Turing.Action k Bool State) :
+    (perform hw (OutputSummary.ofList cfg.output) action).apply (bufferCfg cfg state cursor value) =
+      simCfg hw (action.apply cfg) := by
+  have hacc : (OutputSummary.ofList cfg.output).append action.output = .accept ↔
+      cfg.output ++ action.output.toList = [true] := by
+    rw [← OutputSummary.ofList_append, OutputSummary.ofList_eq_accept_iff]
+  simp only [perform, simCfg, Action.apply, bufferCfg, startState, Cfg.mk.injEq,
+    List.nil_append, OutputSummary.ofList_append, true_and, hacc]
+  split_ifs with h <;> simp [h]
+
+private theorem step_buffer_before_end {width : ℕ} (hw : 0 < width)
+    (machine : MultiTapeCTM k Bool State) (cfg : Cfg k Bool State input) (state : State)
+    (cursor : Fin width) (value : Fin (2 ^ width)) (bit : Bool)
+    (hcursor : cursor.val + 1 < width) (hvalue : 2 * value.val + bit.toNat < 2 ^ width) :
+    ((table hw machine).withCoin bit).toTM.step (bufferCfg cfg state cursor value) =
+      bufferCfg cfg state ⟨cursor.val + 1, hcursor⟩
+        ⟨2 * value.val + bit.toNat, hvalue⟩ := by
+  rw [step_table hw machine rfl]
+  simp only [scan, bufferCfg, ite_eq_right (by omega : cursor.val + 1 ≠ width),
+    Action.apply_idle, Cfg.withState, advance, Cfg.mk.injEq, Option.some.injEq,
+    ScanState.mk.injEq, and_true, true_and]
+  constructor <;> fin_index
+
+private theorem step_buffer_at_end {width : ℕ} (hw : 0 < width)
+    (machine : MultiTapeCTM k Bool State) (cfg : Cfg k Bool State input) (state : State)
+    (cursor : Fin width) (value : Fin (2 ^ width)) (bit : Bool)
+    (hcursor : cursor.val + 1 = width) (hs : cfg.state = some state)
+    {action : Turing.Action k Bool State}
+    (hact : (machine.actions cfg)[2 * value.val + bit.toNat]? = some action) :
+    ((table hw machine).withCoin bit).toTM.step (bufferCfg cfg state cursor value) =
+      simCfg hw (action.apply cfg) := by
+  rw [step_table hw machine rfl]
+  have hact' : (machine.localActions state cfg.inputSymbol cfg.workTapeSymbols)[
+      2 * value.val + bit.toNat]? = some action := by
+    simpa only [actions, localActions, hs] using hact
+  change (scan hw machine _ cfg.inputSymbol cfg.workTapeSymbols bit).apply _ = _
+  simpa only [scan, bufferCfg, hcursor, ↓reduceIte, hact'] using
+    apply_perform hw cfg state cursor value action
+
+private theorem stepCoins_prefix {width : ℕ} (hw : 0 < width)
+    (machine : MultiTapeCTM k Bool State) (cfg : Cfg k Bool State input) (state : State)
+    (hs : cfg.state = some state) (bits : List Bool) (hlen : bits.length < width) :
+    (table hw machine).stepCoins bits (simCfg hw cfg) =
+      bufferCfg cfg state ⟨bits.length, hlen⟩
+        ⟨BitString.binaryValue bits, (BitString.binaryValue_lt_two_pow bits).trans_le
+          (Nat.pow_le_pow_right (by norm_num) hlen.le)⟩ := by
+  induction bits using List.reverseRecOn with
+  | nil => rw [MultiTapePTM.stepCoins_nil, simCfg_of_running hw cfg state hs]; rfl
+  | append_singleton bits bit ih =>
+    have hvalue : 2 * BitString.binaryValue bits + bit.toNat < 2 ^ width :=
+      BitString.binaryValue_snoc bits bit ▸ (BitString.binaryValue_lt_two_pow _).trans_le
+        (Nat.pow_le_pow_right (by norm_num) hlen.le)
+    rw [MultiTapePTM.stepCoins_append, ih (by grind), MultiTapePTM.stepCoins_cons,
+      MultiTapePTM.stepCoins_nil,
+      step_buffer_before_end hw machine cfg state _ _ bit (by simpa using hlen) hvalue]
+    simp only [List.length_append, List.length_singleton, BitString.binaryValue_snoc]
+
+private theorem stepCoins_block_of_valid {width : ℕ} (hw : 0 < width)
+    (machine : MultiTapeCTM k Bool State) (cfg : Cfg k Bool State input) (state : State)
+    (hs : cfg.state = some state) (bits : List Bool) (hlen : bits.length = width)
+    {action : Turing.Action k Bool State}
+    (hact : (machine.actions cfg)[BitString.binaryValue bits]? = some action) :
+    (table hw machine).stepCoins bits (simCfg hw cfg) = simCfg hw (action.apply cfg) := by
+  rcases List.eq_nil_or_concat bits with rfl | ⟨bits, bit, rfl⟩
+  · simp only [List.length_nil] at hlen; omega
+  · simp only [List.concat_eq_append, List.length_append, List.length_singleton] at hlen ⊢
+    rw [MultiTapePTM.stepCoins_append, stepCoins_prefix hw machine cfg state hs bits (by omega),
+      MultiTapePTM.stepCoins_cons, MultiTapePTM.stepCoins_nil]
+    exact step_buffer_at_end hw machine cfg state _ _ bit hlen hs
+      (by simpa only [List.concat_eq_append, BitString.binaryValue_snoc] using hact)
+
+private theorem reject_ne_accept {width : ℕ}
+    (cfg : Cfg k Bool (ScanState width State) input) :
+    (reject.apply cfg).output ≠ [true] :=
+  fun h => by simpa [reject, Action.apply] using congrArg List.getLast? h
+
+private theorem reject_continuation {width : ℕ} (hw : 0 < width)
+    (machine : MultiTapeCTM k Bool State) (cfg : Cfg k Bool (ScanState width State) input)
+    (bits : List Bool) :
+    ((table hw machine).stepCoins bits (reject.apply cfg)).output ≠ [true] := by
+  simpa only [MultiTapePTM.stepCoins_of_halted (table hw machine) (c := reject.apply cfg) rfl] using
+    reject_ne_accept cfg
+
+private theorem stepCoins_block_of_invalid {width : ℕ} (hw : 0 < width)
+    (machine : MultiTapeCTM k Bool State) (cfg : Cfg k Bool State input) (state : State)
+    (hs : cfg.state = some state) (bits : List Bool) (hlen : bits.length = width)
+    (hact : (machine.actions cfg)[BitString.binaryValue bits]? = none)
+    (rest : List Bool) :
+    ((table hw machine).stepCoins (bits ++ rest) (simCfg hw cfg)).output ≠ [true] := by
+  rcases List.eq_nil_or_concat bits with rfl | ⟨bits, bit, rfl⟩
+  · simp only [List.length_nil] at hlen; omega
+  · simp only [List.concat_eq_append] at hlen hact ⊢
+    have hcursor : bits.length + 1 = width := by simpa using hlen
+    rw [MultiTapePTM.stepCoins_append, MultiTapePTM.stepCoins_append,
+      stepCoins_prefix hw machine cfg state hs bits (by omega), MultiTapePTM.stepCoins_cons,
+      MultiTapePTM.stepCoins_nil, step_table hw machine rfl]
+    have hact' : (machine.localActions state cfg.inputSymbol cfg.workTapeSymbols)[
+        2 * BitString.binaryValue bits + bit.toNat]? = none := by
+      simpa only [actions, localActions, hs, BitString.binaryValue_snoc] using hact
+    change ((table hw machine).stepCoins rest
+      ((scan hw machine _ cfg.inputSymbol cfg.workTapeSymbols bit).apply _)).output ≠ _
+    simp only [scan, bufferCfg, hcursor, ↓reduceIte, hact']
+    exact reject_continuation hw machine _ rest
+
+private theorem stepCoins_padding {width : ℕ} (hw : 0 < width)
+    (machine : MultiTapeCTM k Bool State) (cfg : Cfg k Bool State input)
+    (hs : cfg.state = none) (bits : List Bool) :
+    ((table hw machine).stepCoins bits (simCfg hw cfg)).output = [true] ↔
+      cfg.output = [true] ∧ bits = List.replicate bits.length false := by
+  induction bits with
+  | nil =>
+    simp only [MultiTapePTM.stepCoins_nil, simCfg, hs, true_and, List.length_nil,
+      List.replicate_zero, and_true]
+    split_ifs with h
+    · exact iff_of_true rfl h
+    · exact iff_of_false (by decide) h
+  | cons bit bits ih =>
+    rw [MultiTapePTM.stepCoins_cons, step_table hw machine rfl]
+    cases bit with
+    | false =>
+      simp only [scan, simCfg, startState, hs, Bool.false_eq_true, ↓reduceIte] at ih ⊢
+      rw [Action.apply_idle, Cfg.withState, ih]
+      simp only [List.length_cons, List.replicate_succ, List.cons.injEq, true_and]
+    | true =>
+      have hreject := reject_continuation hw machine (simCfg hw cfg) bits
+      simp only [scan, simCfg, startState, hs, ↓reduceIte] at hreject ⊢
+      exact iff_of_false hreject fun ⟨_, h⟩ => by simp [List.replicate_succ] at h
+
+
+private theorem binaryCertificate_zeros (width count : ℕ) :
+    binaryCertificate width (List.replicate count 0) = List.replicate (count * width) false := by
+  induction count with
+  | zero => simp only [List.replicate_zero, binaryCertificate, List.flatMap_nil, Nat.zero_mul]
+  | succ count ih =>
+    change BitString.binaryWord width 0 ++ binaryCertificate width (List.replicate count 0) = _
+    rw [ih]
+    simp only [BitString.binaryWord, Nat.zero_bits, List.length_nil, Nat.sub_zero,
+      List.reverse_nil, List.append_nil, ← List.replicate_add, Nat.succ_mul, Nat.add_comm]
+
+private theorem binaryCertificate_eq_zeros {width : ℕ} {indices : List ℕ}
+    (hsmall : ∀ index ∈ indices, index < 2 ^ width) :
+    binaryCertificate width indices =
+        List.replicate (binaryCertificate width indices).length false ↔
+      indices = List.replicate indices.length 0 := by
+  rw [length_binaryCertificate hsmall, ← binaryCertificate_zeros]
+  refine ⟨fun h => ?_, congrArg (binaryCertificate width)⟩
+  have hzero : binaryIndices indices.length width
+      (binaryCertificate width (List.replicate indices.length 0)) =
+      List.replicate indices.length 0 := by
+    simpa only [List.length_replicate] using binaryIndices_binaryCertificate
+      (indices := List.replicate indices.length 0) fun _ hi => by
+        rw [(List.mem_replicate.mp hi).2]; positivity
+  simpa only [binaryIndices_binaryCertificate hsmall, hzero] using
+    congrArg (binaryIndices indices.length width) h
+
+private theorem append_eq_zeros (left right : List Bool) :
+    left ++ right = List.replicate (left ++ right).length false ↔
+      left = List.replicate left.length false ∧ right = List.replicate right.length false := by
+  simp only [List.eq_replicate_iff, List.mem_append, true_and, or_imp, forall_and]
+
+private theorem stepCoins_certificate_suffix {width : ℕ} (hw : 0 < width)
+    (machine : MultiTapeCTM k Bool State) (cfg : Cfg k Bool State input)
+    (suffix : List Bool) (hshort : suffix.length < width)
+    (indices : List ℕ) (hsmall : ∀ index ∈ indices, index < 2 ^ width) :
+    ((table hw machine).stepCoins
+      (binaryCertificate width indices ++ suffix) (simCfg hw cfg)).output =
+      [true] ↔
+    (machine.decodeCertificate cfg indices).any (fun r => r.2.output == [true]) = true ∧
+      suffix = List.replicate suffix.length false := by
+  induction indices generalizing cfg with
+  | nil =>
+    simp only [binaryCertificate, List.flatMap_nil, List.nil_append]
+    cases hs : cfg.state with
+    | none =>
+      rw [stepCoins_padding hw machine cfg hs]
+      simp only [decodeCertificate, hs, List.length_nil, List.replicate_zero, ↓reduceIte,
+        Option.any_some, beq_iff_eq]
+    | some state =>
+      rw [stepCoins_prefix hw machine cfg state hs suffix hshort]
+      simp only [bufferCfg, reduceCtorEq, decodeCertificate, hs, Option.any_none,
+        Bool.false_eq_true, false_and]
+  | cons index indices ih =>
+    cases hs : cfg.state with
+    | none =>
+      rw [stepCoins_padding hw machine cfg hs, append_eq_zeros,
+        binaryCertificate_eq_zeros hsmall, machine.decodeCertificate_of_halted hs]
+      split_ifs <;>
+        simp only [Option.any_some, Option.any_none, beq_iff_eq, Bool.false_eq_true, false_and] <;>
+        tauto
+    | some state =>
+      have hindex := hsmall index (List.mem_cons_self ..)
+      have hrest : ∀ i ∈ indices, i < 2 ^ width :=
+        fun i hi => hsmall i (List.mem_cons_of_mem index hi)
+      simp only [binaryCertificate, List.flatMap_cons, List.append_assoc]
+      change ((table hw machine).stepCoins
+        (BitString.binaryWord width index ++ (binaryCertificate width indices ++ suffix))
+        (simCfg hw cfg)).output = [true] ↔ _
+      cases hact : (machine.actions cfg)[index]? with
+      | none =>
+        simpa only [decodeCertificate, hs, step?, hact, Option.map_none, bind, Option.bind_none,
+          Option.any_none, Bool.false_eq_true, false_and, iff_false] using
+          stepCoins_block_of_invalid hw machine cfg state hs
+            (BitString.binaryWord width index) (BitString.length_binaryWord hindex)
+            (by simpa only [BitString.binaryValue_binaryWord] using hact)
+            (binaryCertificate width indices ++ suffix)
+      | some action =>
+        rw [MultiTapePTM.stepCoins_append, stepCoins_block_of_valid hw machine cfg state hs
+          (BitString.binaryWord width index) (BitString.length_binaryWord hindex)
+          (by simpa only [BitString.binaryValue_binaryWord] using hact), ih _ hrest]
+        simp only [decodeCertificate, hs, step?, hact, Option.map_some, bind, Option.bind_some,
+          Option.any_map]
+
+
+private theorem stepCoins_certificate {width : ℕ} (hw : 0 < width)
+    (machine : MultiTapeCTM k Bool State) (cfg : Cfg k Bool State input)
+    (indices : List ℕ) (hsmall : ∀ index ∈ indices, index < 2 ^ width) :
+    ((table hw machine).stepCoins (binaryCertificate width indices) (simCfg hw cfg)).output =
+      [true] ↔
+    (machine.decodeCertificate cfg indices).any (fun r => r.2.output == [true]) = true := by
+  simpa only [List.append_nil, List.length_nil, List.replicate_zero, and_true] using
+    stepCoins_certificate_suffix hw machine cfg [] hw indices hsmall
+
+private theorem binaryIndices_lt_two_pow {count width : ℕ} {word : List Bool} :
+    ∀ i ∈ binaryIndices count width word, i < 2 ^ width := by
+  intro i hi
+  obtain ⟨row, hrow, rfl⟩ := List.mem_map.mp hi
+  simpa only [BitString.length_of_mem_listRows hrow] using BitString.binaryValue_lt_two_pow row
+
+private theorem stepCoins_full {width : ℕ} (hw : 0 < width)
+    (machine : MultiTapeCTM k Bool State) (cfg : Cfg k Bool State input)
+    (count : ℕ) (word : List Bool) (hlen : word.length = count * width) :
+    ((table hw machine).stepCoins word (simCfg hw cfg)).output = [true] ↔
+      machine.certificateAccepts (fun out => out == [true]) cfg
+        (binaryIndices count width word) = true := by
+  simpa only [binaryCertificate_binaryIndices hlen, certificateAccepts] using
+    stepCoins_certificate hw machine cfg (binaryIndices count width word) binaryIndices_lt_two_pow
+
+private theorem stepCoins_full_suffix {width : ℕ} (hw : 0 < width)
+    (machine : MultiTapeCTM k Bool State) (cfg : Cfg k Bool State input)
+    (count : ℕ) (word suffix : List Bool) (hlen : word.length = count * width)
+    (hshort : suffix.length < width) :
+    ((table hw machine).stepCoins (word ++ suffix) (simCfg hw cfg)).output = [true] ↔
+      ((table hw machine).stepCoins word (simCfg hw cfg)).output = [true] ∧
+      suffix = List.replicate suffix.length false := by
+  have h := stepCoins_certificate_suffix hw machine cfg suffix hshort
+    (binaryIndices count width word) binaryIndices_lt_two_pow
+  rw [binaryCertificate_binaryIndices hlen] at h
+  rwa [stepCoins_full hw machine cfg count word hlen]
+
+private theorem acceptCount_partial {width : ℕ} (hw : 0 < width)
+    (machine : MultiTapeCTM k Bool State) (input : List Bool) (count rest : ℕ)
+    (hrest : rest < width) :
+    (table hw machine).acceptCount input (count * width + rest) =
+      (table hw machine).acceptCount input (count * width) := by
+  unfold MultiTapePTM.acceptCount Complexity.acceptCount
+  let prefWord (word : Fin (count * width + rest) → Bool) : Fin (count * width) → Bool :=
+    fun i => word ⟨i.val, by omega⟩
+  have hp (word : Fin (count * width + rest) → Bool) :
+      List.ofFn (prefWord word) = (List.ofFn word).take (count * width) :=
+    List.ext_getElem (by simp)
+      fun _ _ _ => by simp only [List.getElem_ofFn, List.getElem_take, prefWord]
+  have haccept (word : Fin (count * width + rest) → Bool) :
+      (table hw machine).runClosedCoins (List.ofFn word) input = [true] ↔
+        (table hw machine).runClosedCoins (List.ofFn (prefWord word)) input = [true] ∧
+          (List.ofFn word).drop (count * width) = List.replicate rest false := by
+    simp only [MultiTapePTM.runClosedCoins_eq_output_stepCoins]
+    change ((table hw machine).stepCoins (List.ofFn word)
+      (simCfg hw (Cfg.init machine.initial input))).output = [true] ↔ _
+    have ht : ((List.ofFn word).take (count * width)).length = count * width := by grind
+    have h := stepCoins_full_suffix hw machine (Cfg.init machine.initial input) count
+      ((List.ofFn word).take (count * width)) ((List.ofFn word).drop (count * width))
+      ht (by simp [hrest])
+    rwa [List.take_append_drop, List.length_drop, List.length_ofFn,
+      Nat.add_sub_cancel_left, ← hp word] at h
+  have mem_acc {m : ℕ} {f : Fin m → Bool} :
+      f ∈ Finset.univ.filter (fun w =>
+          decide ((table hw machine).runClosedCoins (List.ofFn w) input = [true])) ↔
+        (table hw machine).runClosedCoins (List.ofFn f) input = [true] := by
+    simp only [Finset.mem_filter, Finset.mem_univ, true_and, decide_eq_true_eq]
+  refine Finset.card_bij (fun word _ => prefWord word)
+    (fun word hw' => mem_acc.mpr ((haccept word).mp (mem_acc.mp hw')).left) ?_ ?_
+  · intro left hl right hr heq
+    apply List.ofFn_injective
+    rw [← List.take_append_drop (count * width) (List.ofFn left),
+      ← List.take_append_drop (count * width) (List.ofFn right),
+      ((haccept left).mp (mem_acc.mp hl)).right, ((haccept right).mp (mem_acc.mp hr)).right,
+      ← hp left, ← hp right, heq]
+  · intro word hword
+    let extended := BitString.ofList (count * width + rest)
+      (List.ofFn word ++ List.replicate rest false)
+    have hext : List.ofFn extended = List.ofFn word ++ List.replicate rest false :=
+      BitString.ofFn_ofList (by simp)
+    have hprefWord : prefWord extended = word :=
+      List.ofFn_injective (by rw [hp, hext, List.take_left' (by simp)])
+    exact ⟨extended, mem_acc.mpr ((haccept extended).mpr
+      ⟨hprefWord.symm ▸ mem_acc.mp hword, by rw [hext, List.drop_left' (by simp)]⟩), hprefWord⟩
+
+/-- Each occurrence-labelled terminal accepting branch corresponds to exactly one binary word.
+Repeated actions retain their multiplicity, while early halts have a unique zero continuation. -/
+theorem acceptCount_table {width : ℕ} (hw : 0 < width)
+    (machine : MultiTapeCTM k Bool State) (input : List Bool)
+    (hbound : ∀ cfg : Cfg k Bool State input, (machine.actions cfg).length ≤ 2 ^ width)
+    (count : ℕ) :
+    (table hw machine).acceptCount input (count * width) =
+      machine.acceptCount count (Cfg.init machine.initial input) := by
+  rw [acceptCount, ← machine.card_binaryCertificateAccepts
+    (Cfg.init machine.initial input) hbound count (fun out => out == [true]),
+    MultiTapePTM.acceptCount, Complexity.acceptCount]
+  refine congrArg Finset.card (Finset.filter_congr fun word _ => ?_)
+  rw [decide_eq_true_eq, MultiTapePTM.runClosedCoins_eq_output_stepCoins]
+  exact stepCoins_full hw machine (Cfg.init machine.initial input) count
+    (List.ofFn word) List.length_ofFn
+
+/-- At every horizon, complete binary blocks count native terminal branches; the remaining
+partial block has a unique accepting all-zero continuation after a native halt. -/
+theorem acceptCount_table_div {width : ℕ} (hw : 0 < width)
+    (machine : MultiTapeCTM k Bool State) (input : List Bool)
+    (hbound : ∀ cfg : Cfg k Bool State input, (machine.actions cfg).length ≤ 2 ^ width)
+    (horizon : ℕ) :
+    (table hw machine).acceptCount input horizon =
+      machine.acceptCount (horizon / width) (Cfg.init machine.initial input) := by
+  conv_lhs => rw [(Nat.div_add_mod' horizon width).symm]
+  rw [acceptCount_partial hw machine input _ _ (Nat.mod_lt _ hw),
+    acceptCount_table hw machine input hbound]
+
+/-- Once every native branch has halted, the exact count is stable at every sufficiently large
+binary horizon, including horizons that are not multiples of the fixed block width. -/
+theorem acceptCount_table_of_halts {width : ℕ} (hw : 0 < width)
+    (machine : MultiTapeCTM k Bool State) (input : List Bool)
+    (hbound : ∀ cfg : Cfg k Bool State input, (machine.actions cfg).length ≤ 2 ^ width)
+    {time horizon : ℕ} (hhalt : machine.HaltsWithin time (Cfg.init machine.initial input))
+    (hle : time * width ≤ horizon) :
+    (table hw machine).acceptCount input horizon =
+      machine.acceptCount time (Cfg.init machine.initial input) := by
+  rw [acceptCount_table_div hw machine input hbound]
+  exact hhalt.branchCount_eq ((Nat.le_div_iff_mul_le hw).mpr hle) _
+
+end CountingChoice
+
+end Turing.MultiTapeCTM

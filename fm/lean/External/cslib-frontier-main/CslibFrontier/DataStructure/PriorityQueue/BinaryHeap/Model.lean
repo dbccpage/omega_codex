@@ -1,0 +1,374 @@
+/-
+Copyright (c) 2026 Renfei Zhou, Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Renfei Zhou, Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.DataStructure.PriorityQueue.Spec
+public import CslibFrontier.Computability.WordRAM.Heap
+import Mathlib.Order.Interval.Finset.Nat
+public import CslibFrontier.Tactic.WramOmega.Init
+import CslibFrontier.Tactic.UpdateSimp
+import CslibFrontier.Tactic.WramOmega
+
+/-!
+# Indexed Binary Min-Heap: Memory Model and Invariant
+
+This file defines the flat memory layout and structural/ordering invariants of the standalone
+word-RAM indexed binary min-heap on `N` handles `0, …, N - 1` placed at base address `base`
+with footprint `space N = 3 * N + 1`:
+
+* `mem (base + v)` (`v < N`): current key of handle `v` (arbitrary word in `0 .. K_max`, including
+  `0`).
+* `mem (base + N + i)` (`1 ≤ i ≤ sz`): handle stored at 1-based heap position `i` (`base + N` is
+  unused).
+* `mem (base + 2 * N + 1 + v)` (`v < N`): 1-based heap position of handle `v`, or `0` when `v` is
+  absent from the priority queue.
+
+Heap entries are ordered by `Cslib.DataStructure.PriorityQueue.IndexedMinPQ.PrioLE` on
+`(handle, key)`,
+breaking equal-key ties toward smaller handle indices so `extractMin` deterministically implements
+`Cslib.DataStructure.PriorityQueue.IndexedMinPQ.findMin`.
+
+## Main definitions
+
+* `Cslib.DataStructure.PriorityQueue.BinaryHeap.space`: footprint size `3 * N + 1`.
+* `Cslib.DataStructure.PriorityQueue.BinaryHeap.stateOfMem`: abstract `IndexedMinPQ.State N`
+  represented in memory.
+* `Cslib.DataStructure.PriorityQueue.BinaryHeap.HeapShape`,
+  `Cslib.DataStructure.PriorityQueue.BinaryHeap.HeapInv`: structural and lexicographic heap
+  invariants.
+* `Cslib.DataStructure.PriorityQueue.BinaryHeap.UpOrdered`,
+  `Cslib.DataStructure.PriorityQueue.BinaryHeap.DownOrdered`: single-defect invariants
+  during
+  `siftUp` and `siftDown`.
+
+## References
+
+* [T. H. Cormen, C. E. Leiserson, R. L. Rivest and C. Stein, *Introduction to
+  Algorithms*][CLRS2009]
+-/
+
+@[expose] public section
+
+namespace Cslib.DataStructure.PriorityQueue.BinaryHeap
+
+open Cslib.WordRAM Cslib.DataStructure Cslib.DataStructure.PriorityQueue
+
+/-- Memory footprint size (`3 * N + 1` words) of an indexed binary heap over `N` handles. -/
+@[wram_arith]
+def space (N : ℕ) : ℕ := 3 * N + 1
+
+/-- The binary-heap footprint on `N` handles is at least `N + 1` words. -/
+theorem space_lower (N : ℕ) : N + 1 ≤ space N := by wram_omega
+
+/-- Decreasing a handle's key improves its priority under `IndexedMinPQ.RawPrioLE`. -/
+theorem entryLE_of_key_le {u k₁ k₂ : ℕ} (h : k₁ ≤ k₂) :
+    IndexedMinPQ.RawPrioLE (u, k₁) (u, k₂) := by
+  dsimp only [IndexedMinPQ.RawPrioLE]; omega
+
+/-- The `(handle, key)` pair stored at 1-based heap position `i`. -/
+def heapEntry (N base : ℕ) (mem : ℕ → ℕ) (i : ℕ) : ℕ × ℕ :=
+  (mem (base + N + i), mem (base + mem (base + N + i)))
+
+/-- Abstract `IndexedMinPQ.State N` decoded from the `key` and `pos` arrays at `base`. -/
+def stateOfMem (N base : ℕ) (mem : ℕ → ℕ) : IndexedMinPQ.State N :=
+  fun v => if mem (base + 2 * N + 1 + v.val) = 0 then none else some (mem (base + v.val))
+
+/-- `stateOfMem` depends only on memory cells inside `(Block.mk base (space N)).footprint`. -/
+theorem stateOfMem_congr {N base : ℕ} {m₁ m₂ : ℕ → ℕ}
+    (h : ∀ a ∈ (Block.mk base (space N)).footprint, m₁ a = m₂ a) :
+    stateOfMem N base m₁ = stateOfMem N base m₂ := by
+  funext ⟨v, hv⟩
+  simp only [stateOfMem]
+  rw [h _ (Block.mem_footprint.2 (by wram_omega))]
+  rw [h _ (Block.mem_footprint.2 (by wram_omega))]
+
+/-- **Structural binary-heap invariant**: positions `1, …, sz` store handles `< N`, and the `pos`
+array at `base + 2 * N + 1` is the partial inverse of `heap` at `base + N`. -/
+structure HeapShape (N base sz : ℕ) (mem : ℕ → ℕ) : Prop where
+  /-- Heap size never exceeds `N`. -/
+  size_le : sz ≤ N
+  /-- Every occupied heap slot holds a valid handle `< N`. -/
+  vertex_lt : ∀ i, 1 ≤ i → i ≤ sz → mem (base + N + i) < N
+  /-- `pos[heap[i]] = i` for `1 ≤ i ≤ sz`. -/
+  pos_vertex : ∀ i, 1 ≤ i → i ≤ sz → mem (base + 2 * N + 1 + mem (base + N + i)) = i
+  /-- Every handle's position is at most `sz`. -/
+  pos_le : ∀ v < N, mem (base + 2 * N + 1 + v) ≤ sz
+  /-- Every handle with nonzero position `p` sits at `heap[p]`. -/
+  vertex_pos : ∀ v < N, mem (base + 2 * N + 1 + v) ≠ 0 →
+    mem (base + N + mem (base + 2 * N + 1 + v)) = v
+
+/-- Heap order under `IndexedMinPQ.RawPrioLE`: every child `2 ≤ i ≤ sz` has priority at least that
+of its parent `i / 2`. -/
+def Ordered (f : ℕ → ℕ × ℕ) (sz : ℕ) : Prop :=
+  ∀ i, 2 ≤ i → i ≤ sz → IndexedMinPQ.RawPrioLE (f (i / 2)) (f i)
+
+/-- Heap order except possibly between `k` and its parent `k / 2` (`siftUp` invariant). -/
+def UpOrdered (f : ℕ → ℕ × ℕ) (sz k : ℕ) : Prop :=
+  ∀ i, 2 ≤ i → i ≤ sz →
+    (i ≠ k → IndexedMinPQ.RawPrioLE (f (i / 2)) (f i)) ∧
+    (i / 2 = k → 2 ≤ k → IndexedMinPQ.RawPrioLE (f (k / 2)) (f i))
+
+/-- Heap order except possibly between `k` and its children (`siftDown` invariant). -/
+def DownOrdered (f : ℕ → ℕ × ℕ) (sz k : ℕ) : Prop :=
+  ∀ i, 2 ≤ i → i ≤ sz →
+    (i / 2 ≠ k → IndexedMinPQ.RawPrioLE (f (i / 2)) (f i)) ∧
+    (i / 2 = k → 2 ≤ k → IndexedMinPQ.RawPrioLE (f (k / 2)) (f i))
+
+/-- **Full binary-heap invariant**: structural bijection plus lexicographic heap order. -/
+structure HeapInv (N base sz : ℕ) (mem : ℕ → ℕ) : Prop extends HeapShape N base sz mem where
+  /-- Lexicographic min-heap order on `(handle, key)`. -/
+  ordered : Ordered (heapEntry N base mem) sz
+
+section InvariantLemmas
+
+variable {N base S : ℕ} {mem : ℕ → ℕ}
+
+/-- Equality on the array block except its unused heap position zero preserves `HeapInv`.
+The cell at `base + N` may change, for example when it stores the size field. -/
+theorem HeapInv.congr_mem {m₂ : ℕ → ℕ} (h : HeapInv N base S mem)
+    (hm : ∀ a ∈ (Block.mk base (space N)).footprint, a ≠ base + N → m₂ a = mem a) :
+    HeapInv N base S m₂ := by
+  have hSN := h.size_le
+  have hk (v : ℕ) (hv : v < N) : m₂ (base + v) = mem (base + v) :=
+    hm _ (by rw [Block.mem_footprint]; wram_omega) (by omega)
+  have hh (i : ℕ) (h1 : 1 ≤ i) (h2 : i ≤ S) : m₂ (base + N + i) = mem (base + N + i) :=
+    hm _ (by rw [Block.mem_footprint]; wram_omega) (by omega)
+  have hp (v : ℕ) (hv : v < N) : m₂ (base + 2 * N + 1 + v) = mem (base + 2 * N + 1 + v) :=
+    hm _ (by rw [Block.mem_footprint]; wram_omega) (by omega)
+  have hent (i : ℕ) (h1 : 1 ≤ i) (h2 : i ≤ S) :
+      heapEntry N base m₂ i = heapEntry N base mem i := by
+    have hv := h.vertex_lt i h1 h2
+    simp only [heapEntry, hh i h1 h2, hk _ hv]
+  refine ⟨⟨hSN, fun i h1 h2 => hh i h1 h2 ▸ h.vertex_lt i h1 h2,
+    fun i h1 h2 => by rw [hh i h1 h2, hp _ (h.vertex_lt i h1 h2), h.pos_vertex i h1 h2],
+    fun v hv => hp v hv ▸ h.pos_le v hv, fun v hv hv0 => ?_⟩, fun i h1 h2 => ?_⟩
+  · rw [hp v hv] at hv0 ⊢
+    rw [hh _ (Nat.one_le_iff_ne_zero.2 hv0) (h.pos_le v hv), h.vertex_pos v hv hv0]
+  · rw [hent (i / 2) (by omega) (by omega), hent i (by omega) h2]
+    exact h.ordered i h1 h2
+
+/-- A heap missing handle `v < N` has size strictly below `N`. -/
+theorem HeapShape.size_lt (h : HeapShape N base S mem) {v : ℕ} (hv : v < N)
+    (hp : mem (base + 2 * N + 1 + v) = 0) : S < N := by
+  have hcard := Finset.card_le_card_of_injOn (fun i => mem (base + N + i))
+    (s := Finset.Icc 1 S) (t := (Finset.range N).erase v) (fun i hi => ?_)
+    (fun i hi j hj he => ?_)
+  · rw [Nat.card_Icc, Finset.card_erase_of_mem (Finset.mem_range.2 hv), Finset.card_range]
+      at hcard
+    omega
+  · rw [Finset.mem_coe, Finset.mem_Icc] at hi
+    exact Finset.mem_coe.2 (Finset.mem_erase.2
+      ⟨fun (he : mem (base + N + i) = v) =>
+        by have := he ▸ h.pos_vertex i hi.1 hi.2; omega,
+        Finset.mem_range.2 (h.vertex_lt i hi.1 hi.2)⟩)
+  · rw [Finset.mem_coe, Finset.mem_Icc] at hi hj
+    rw [← h.pos_vertex i hi.1 hi.2, ← h.pos_vertex j hj.1 hj.2]
+    exact congrArg (fun x => mem (base + 2 * N + 1 + x)) he
+
+/-- When `sz = 0`, the represented `IndexedMinPQ.State N` is `empty N`. -/
+theorem HeapShape.stateOfMem_zero (h : HeapShape N base 0 mem) :
+    stateOfMem N base mem = IndexedMinPQ.empty N := by
+  funext ⟨v, hv⟩
+  have hp : mem (base + 2 * N + 1 + v) = 0 := Nat.eq_zero_of_le_zero (h.pos_le v hv)
+  simp only [stateOfMem, hp, ↓reduceIte, IndexedMinPQ.empty]
+
+/-- Size `S = 0` iff the represented `dom` is empty. -/
+theorem HeapShape.size_eq_zero_iff (h : HeapShape N base S mem) :
+    S = 0 ↔ IndexedMinPQ.dom (stateOfMem N base mem) = ∅ := by
+  refine ⟨fun h0 => (congrArg IndexedMinPQ.dom (h0 ▸ h).stateOfMem_zero).trans
+    (IndexedMinPQ.dom_empty N), fun hdom => ?_⟩
+  · by_contra h0
+    have h1 : 1 ≤ S := Nat.pos_of_ne_zero h0
+    have hu_mem : (⟨mem (base + N + 1), h.vertex_lt 1 le_rfl h1⟩ : Fin N) ∈
+        IndexedMinPQ.dom (stateOfMem N base mem) := by
+      simp [IndexedMinPQ.mem_dom_iff, stateOfMem, h.pos_vertex 1 le_rfl h1]
+    exact Finset.notMem_empty _ (hdom ▸ hu_mem)
+
+/-- **Root optimality**: the root at position `1` has lexicographically minimum `(handle, key)`
+among all handles present in the heap, so `IndexedMinPQ.findMin` equals the root entry. -/
+theorem HeapInv.findMin_eq_root (h : HeapInv N base S mem) (hS : 1 ≤ S) :
+    IndexedMinPQ.findMin (stateOfMem N base mem) =
+      some (⟨mem (base + N + 1), h.vertex_lt 1 le_rfl hS⟩, mem (base + mem (base + N + 1))) := by
+  have key (i : ℕ) : 1 ≤ i → i ≤ S →
+      IndexedMinPQ.RawPrioLE (heapEntry N base mem 1) (heapEntry N base mem i) := by
+    induction i using Nat.strong_induction_on with
+    | _ i ih =>
+      intro h1 h2
+      rcases Nat.lt_or_ge i 2 with hi | hi
+      · obtain rfl : i = 1 := by omega
+        exact IndexedMinPQ.RawPrioLE.refl _
+      · exact (ih (i / 2) (by omega) (by omega) (by omega)).trans (h.ordered i hi h2)
+  rw [IndexedMinPQ.findMin_eq_some_iff]
+  refine ⟨?_, fun v k' hsv => ?_⟩
+  · simp only [stateOfMem, h.pos_vertex 1 le_rfl hS, one_ne_zero, ↓reduceIte]
+  · simp only [stateOfMem] at hsv
+    split_ifs at hsv with hp
+    obtain ⟨rfl⟩ := hsv
+    simpa only [heapEntry, h.vertex_pos v.val v.isLt hp] using
+      key _ (Nat.one_le_iff_ne_zero.2 hp) (h.pos_le v.val v.isLt)
+
+/-- **Insertion**: storing key `c` for an absent handle `v < N` and appending `v` at `S + 1`
+produces `HeapShape` and `UpOrdered` at `S + 1`. -/
+theorem HeapInv.push (h : HeapInv N base S mem) {v c : ℕ} (hv : v < N)
+    (hp : mem (base + 2 * N + 1 + v) = 0) :
+    let m' := Function.update (Function.update (Function.update mem (base + v) c)
+      (base + N + (S + 1)) v) (base + 2 * N + 1 + v) (S + 1)
+    HeapShape N base (S + 1) m' ∧ UpOrdered (heapEntry N base m') (S + 1) (S + 1) := by
+  intro m'
+  have hSN := h.size_lt hv hp
+  have hne : ∀ i, 1 ≤ i → i ≤ S → mem (base + N + i) ≠ v := fun i h1 h2 he => by
+    have := h.pos_vertex i h1 h2
+    rw [he, hp] at this
+    omega
+  have hent (i : ℕ) (h1 : 1 ≤ i) (h2 : i ≤ S) : heapEntry N base m' i = heapEntry N base mem i := by
+    have := hne i h1 h2
+    have := h.vertex_lt i h1 h2
+    simp only [heapEntry]
+    update_simp [m']
+  refine ⟨⟨by omega, fun i h1 h2 => ?_, fun i h1 h2 => ?_, fun w hw => ?_,
+    fun w hw hw0 => ?_⟩, fun i h1 h2 => ⟨fun hi => ?_, fun hi _ => by omega⟩⟩
+  · rcases h2.eq_or_lt with rfl | hi <;> update_simp [m']
+    exacts [hv, h.vertex_lt i h1 (by omega)]
+  · rcases h2.eq_or_lt with rfl | hi
+    · update_simp [m']
+    · have := h.vertex_lt i h1 (by omega)
+      have := hne i h1 (by omega)
+      update_simp [m'] using h.pos_vertex i h1 (by omega)
+  · rcases eq_or_ne w v with rfl | hwv <;> update_simp [m']
+    exacts [le_rfl, (h.pos_le w hw).trans (Nat.le_succ S)]
+  · rcases eq_or_ne w v with rfl | hwv
+    · update_simp [m']
+    · update_simp [m'] at hw0 ⊢
+      have := h.pos_le w hw
+      update_simp [m'] using h.vertex_pos w hw hw0
+  · rw [hent i (by omega) (by omega), hent (i / 2) (by omega) (by omega)]
+    exact h.ordered i h1 (by omega)
+
+/-- **Decrease-key**: lowering the key of a present handle `v < N` from `mem (base + v)` to `c`
+produces `HeapShape` and `UpOrdered` at `pos[v]`. -/
+theorem HeapInv.decrease (h : HeapInv N base S mem) {v c : ℕ} (hv : v < N)
+    (_hp : mem (base + 2 * N + 1 + v) ≠ 0) (hle : c ≤ mem (base + v)) :
+    let m' := Function.update mem (base + v) c
+    HeapShape N base S m' ∧
+      UpOrdered (heapEntry N base m') S (mem (base + 2 * N + 1 + v)) := by
+  intro m'
+  have hkS := h.pos_le v hv
+  have hm_hi : ∀ a, base + N ≤ a → m' a = mem a := fun a _ => by update_simp [m']
+  have hval (j : ℕ) : heapEntry N base m' j =
+      if mem (base + N + j) = v then (v, c) else heapEntry N base mem j := by
+    simp only [heapEntry, hm_hi (base + N + j) (by omega), m', Function.update_apply, add_right_inj]
+    split_ifs with he <;> simp [he]
+  have hle' (j : ℕ) : IndexedMinPQ.RawPrioLE (heapEntry N base m' j) (heapEntry N base mem j) := by
+    rw [hval]
+    split_ifs with h1
+    · simp only [heapEntry, h1]
+      exact entryLE_of_key_le hle
+    · exact IndexedMinPQ.RawPrioLE.refl _
+  have heq (j : ℕ) (h1 : 1 ≤ j) (h2 : j ≤ S) (hj : j ≠ mem (base + 2 * N + 1 + v)) :
+      heapEntry N base m' j = heapEntry N base mem j := by
+    rw [hval, ite_eq_right fun he => hj (he ▸ h.pos_vertex j h1 h2).symm]
+  refine ⟨⟨h.size_le,
+      fun i h1 h2 => (hm_hi (base + N + i) (by omega)).symm ▸ h.vertex_lt i h1 h2,
+      fun i h1 h2 => by rw [hm_hi _ (by omega), hm_hi _ (by omega), h.pos_vertex i h1 h2],
+      fun w hw => (hm_hi (base + 2 * N + 1 + w) (by omega)).symm ▸ h.pos_le w hw,
+      fun w hw hw0 => by
+        rw [hm_hi _ (by omega)] at hw0 ⊢
+        rw [hm_hi _ (by omega), h.vertex_pos w hw hw0]⟩,
+    fun i h1 h2 => ⟨fun hi => ?_, fun hi h2k => ?_⟩⟩
+  · rw [heq i (by omega) h2 hi]
+    exact (hle' _).trans (h.ordered i h1 h2)
+  · rw [heq i (by omega) h2 (by omega)]
+    exact (hle' _).trans ((h.ordered _ h2k hkS).trans (hi ▸ h.ordered i h1 h2))
+
+/-- **Root removal** (`2 ≤ S`): clearing the root's position and moving the last entry to `1`
+produces `HeapShape` of size `S - 1` and `DownOrdered` at `1`. -/
+theorem HeapInv.extract (h : HeapInv N base S mem) (hS : 2 ≤ S) :
+    let m' := Function.update (Function.update
+      (Function.update mem (base + 2 * N + 1 + mem (base + N + 1)) 0)
+      (base + N + 1) (mem (base + N + S))) (base + 2 * N + 1 + mem (base + N + S)) 1
+    HeapShape N base (S - 1) m' ∧ DownOrdered (heapEntry N base m') (S - 1) 1 ∧
+      ∀ v < N, (m' (base + 2 * N + 1 + v) = 0 ↔
+        mem (base + 2 * N + 1 + v) = 0 ∨ v = mem (base + N + 1)) := by
+  intro m'
+  have hSN := h.size_le
+  have hU := h.vertex_lt 1 le_rfl (by omega)
+  have hL := h.vertex_lt S (by omega) le_rfl
+  have hPU := h.pos_vertex 1 le_rfl (by omega)
+  have hPL := h.pos_vertex S (by omega) le_rfl
+  have hUL : mem (base + N + 1) ≠ mem (base + N + S) := fun e => by
+    rw [e, hPL] at hPU; omega
+  have hmid : ∀ j, 2 ≤ j → j ≤ S - 1 → mem (base + N + j) ≠ mem (base + N + 1) ∧
+      mem (base + N + j) ≠ mem (base + N + S) ∧ mem (base + N + j) < N ∧
+      mem (base + 2 * N + 1 + mem (base + N + j)) = j := by
+    intro j h1 h2
+    have hj := h.pos_vertex j (by omega) (by omega)
+    refine ⟨fun e => ?_, fun e => ?_, h.vertex_lt j (by omega) (by omega), hj⟩
+    · rw [e, hPU] at hj; omega
+    · rw [e, hPL] at hj; omega
+  have hother : ∀ w < N, w ≠ mem (base + N + 1) → w ≠ mem (base + N + S) →
+      mem (base + 2 * N + 1 + w) ≤ S - 1 ∧ mem (base + 2 * N + 1 + w) ≠ 1 := by
+    intro w hw h1 h2
+    by_cases h0 : mem (base + 2 * N + 1 + w) = 0
+    · omega
+    have hv := h.vertex_pos w hw h0
+    have hltS : mem (base + 2 * N + 1 + w) < S :=
+      (h.pos_le w hw).lt_of_ne fun hs => h2 (hs ▸ hv).symm
+    exact ⟨by omega, fun e => h1 (e ▸ hv).symm⟩
+  have hpos (w : ℕ) (hw : w < N) : m' (base + 2 * N + 1 + w) = if w = mem (base + N + S) then 1
+      else if w = mem (base + N + 1) then 0 else mem (base + 2 * N + 1 + w) := by
+    split_ifs <;> update_simp [m']
+  have hent (j : ℕ) (h1 : 2 ≤ j) (h2 : j ≤ S - 1) :
+      heapEntry N base m' j = heapEntry N base mem j := by
+    have := hmid j h1 h2
+    simp only [heapEntry]
+    update_simp [m']
+  refine ⟨⟨by omega, fun i h1 h2 => ?_, fun i h1 h2 => ?_, fun w hw => ?_,
+    fun w hw hw0 => ?_⟩, fun i h1 h2 => ⟨fun _ => ?_, fun _ h => by omega⟩, fun w hw => ?_⟩
+  · rcases eq_or_ne i 1 with rfl | hi1 <;> update_simp [m']
+    exacts [hL, h.vertex_lt i h1 (by omega)]
+  · rcases Nat.lt_or_ge i 2 with hi | hi
+    · obtain rfl : i = 1 := by omega
+      update_simp [m']
+    · have := hmid i hi h2
+      update_simp [m'] using this.2.2.2
+  · rw [hpos w hw]
+    split_ifs with h1 h2
+    exacts [by omega, by omega, (hother w hw h2 h1).1]
+  · rw [hpos w hw] at hw0 ⊢
+    split_ifs at hw0 ⊢ with h1 h2
+    · update_simp [m'] using h1.symm
+    · exact absurd rfl hw0
+    · have := hother w hw h2 h1
+      update_simp [m'] using h.vertex_pos w hw hw0
+  · rw [hent i h1 h2, hent (i / 2) (by omega) (by omega)]
+    exact h.ordered i h1 (by omega)
+  · rw [hpos w hw]
+    split_ifs with h1 h2
+    · subst h1
+      exact iff_of_false id fun h0 => h0.elim (by omega) hUL.symm
+    all_goals omega
+
+/-- **Singleton root removal**: clearing the root's position on a 1-element heap leaves the empty
+heap invariant. -/
+theorem HeapInv.extract_one (h : HeapInv N base 1 mem) :
+    HeapInv N base 0 (Function.update mem (base + 2 * N + 1 + mem (base + N + 1)) 0) := by
+  have hz (w : ℕ) (hw : w < N) : Function.update mem (base + 2 * N + 1 + mem (base + N + 1)) 0
+      (base + 2 * N + 1 + w) = 0 := by
+    rw [Function.update_apply]
+    split_ifs with he
+    · rfl
+    · by_contra h0
+      have hp1 : mem (base + 2 * N + 1 + w) = 1 :=
+        le_antisymm (h.pos_le w hw) (Nat.pos_of_ne_zero h0)
+      exact he (congrArg (base + 2 * N + 1 + ·) (hp1 ▸ h.vertex_pos w hw h0).symm)
+  exact ⟨⟨Nat.zero_le _, fun _ h1 h2 => by omega, fun _ h1 h2 => by omega,
+    fun w hw => (hz w hw).le, fun w hw hw0 => absurd (hz w hw) hw0⟩, fun _ h1 h2 => by omega⟩
+
+end InvariantLemmas
+
+end Cslib.DataStructure.PriorityQueue.BinaryHeap

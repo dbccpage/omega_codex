@@ -1,0 +1,322 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Complexity.Problems.SubsetSum
+public import CslibFrontier.Computability.Complexity.Classes.NP.Witness
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Encodings.Structure
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.List
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Nat
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Nat.Binary
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Plain
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Encodings.Decoder
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Encodings.Length
+
+/-!
+# Sequencing with deadlines and penalties
+
+`JobSequencing` is Karp's problem JOB SEQUENCING [Karp1972], the problem SEQUENCING TO MINIMIZE
+TARDY TASK WEIGHT of [Garey and Johnson, Problem SS3][GareyJohnson1979]: given jobs with
+`(time, deadline, penalty)` (`Cslib.Complexity.JobSequencing.Job`) and a bound
+(`Cslib.Complexity.JobSequencingInstance`), some order of the jobs, run one after another from
+time `0` without idle time, has total penalty at most `bound`, where a job pays its penalty when
+it completes after its deadline.
+All numbers are natural numbers in binary (`encNat`); orders are permutations (`List.Perm`) of the
+list of jobs, so repeated jobs are scheduled with multiplicity.
+
+Karp's reduction from `SubsetSum` (his KNAPSACK) maps the numbers `a` and target `t` to jobs of
+time and penalty `a` and common deadline `t`, with penalty bound `a.sum - t`
+(`SubsetSum.toJobSequencing`). The jobs completed on time in an order hold numbers of total at
+most `t`, and the others pay their whole time as penalty, so the bound is met exactly when the
+jobs on time sum to `t`. A target above `a.sum` is mapped to a fixed instance without a feasible
+order, since then the subtraction would truncate.
+
+`NP` membership uses the order itself as the witness (`Turing.MultiTapeTM.Decoder.list`): the
+verifier checks that it is a permutation of the jobs by counting occurrences, and computes its
+total penalty in closed form from prefix sums.
+
+## Main definitions
+
+* `Cslib.Complexity.JobSequencing.Job`, `Cslib.Complexity.JobSequencing.encJob`:
+  jobs with processing time, deadline, and penalty, and their binary encoding.
+* `Cslib.Complexity.JobSequencing.penaltyFrom`, `Cslib.Complexity.JobSequencing.totalPenalty`:
+  the total penalty of an order.
+* `Cslib.Complexity.JobSequencingInstance`, `Cslib.Complexity.JobSequencing`,
+  `Cslib.Complexity.encJobSequencing`.
+* `Cslib.Complexity.SubsetSum.toJobSequencing`: Karp's reduction.
+
+## Main results
+
+* `Cslib.Complexity.JobSequencing.penaltyFrom_append`: penalties of consecutive runs add up.
+* `Cslib.Complexity.JobSequencing.computableInPolyTime_totalPenalty`: the total penalty of an
+  order is polynomial-time.
+* `Cslib.Complexity.JobSequencing.mem_NP`: `JobSequencing ∈ NP encJobSequencing`.
+* `Cslib.Complexity.SubsetSum.toJobSequencing_mem_iff`: correctness of the reduction.
+* `Cslib.Complexity.polyTimeReducible_SubsetSum_JobSequencing`,
+  `Cslib.Complexity.JobSequencing_npHard`, `Cslib.Complexity.JobSequencing_npComplete`:
+  `JobSequencing` is `NP`-complete.
+
+## References
+
+* [M. R. Garey and D. S. Johnson, *Computers and Intractability*][GareyJohnson1979]
+* [R. M. Karp, *Reducibility among combinatorial problems*][Karp1972]
+-/
+
+public section
+
+namespace Cslib.Complexity
+
+open Turing.MultiTapeTM ComputableInPolyTime
+open scoped List
+
+namespace JobSequencing
+
+/-- A job in `JobSequencing`, with processing time, deadline, and tardiness penalty. -/
+@[ext]
+structure Job where
+  /-- The processing time required by the job. -/
+  time : ℕ
+  /-- The deadline by which the job must complete to avoid paying its penalty. -/
+  deadline : ℕ
+  /-- The penalty incurred if the job completes strictly after its deadline. -/
+  penalty : ℕ
+deriving DecidableEq, Repr
+
+/-- Binary encoding of a job as `(time, (deadline, penalty))`. -/
+enc_structure encJob : Job where time : encNat, deadline : encNat, penalty : encNat
+
+attribute [fun_prop] encJob_time_polyTime encJob_deadline_polyTime encJob_penalty_polyTime
+  encJob_mk_polyTime
+
+/-- The total penalty of the jobs run in the given order, one after another without idle time,
+from time `s`: a job pays its penalty when it completes after its deadline. -/
+@[expose] def penaltyFrom : ℕ → List Job → ℕ
+  | _, [] => 0
+  | s, j :: σ =>
+    (if j.deadline < s + j.time then j.penalty else 0) + penaltyFrom (s + j.time) σ
+
+/-- The total penalty of the jobs run in the given order from time `0`. -/
+@[expose] def totalPenalty (σ : List Job) : ℕ := penaltyFrom 0 σ
+
+/-- The penalties of two consecutive runs add up; the second starts when the first ends. -/
+theorem penaltyFrom_append (s : ℕ) (σ τ : List Job) :
+    penaltyFrom s (σ ++ τ) = penaltyFrom s σ + penaltyFrom (s + (σ.map Job.time).sum) τ := by
+  induction σ generalizing s with
+  | nil => simp only [List.nil_append, penaltyFrom, List.map_nil, List.sum_nil, Nat.add_zero,
+      Nat.zero_add]
+  | cons j σ ih =>
+    simp only [List.cons_append, penaltyFrom, ih, List.map_cons, List.sum_cons, Nat.add_assoc]
+
+end JobSequencing
+
+/-- An instance of `JobSequencing`: a list of jobs to schedule and a penalty bound. -/
+@[ext]
+structure JobSequencingInstance where
+  /-- The jobs to schedule consecutively without idle time starting at time `0`. -/
+  jobs : List JobSequencing.Job
+  /-- The maximum allowed total tardiness penalty. -/
+  bound : ℕ
+deriving DecidableEq, Repr
+
+/-- Instances of `JobSequencing` are encoded as a list of jobs and a penalty bound, all in
+binary. -/
+enc_structure encJobSequencing : JobSequencingInstance where
+  jobs : (encList JobSequencing.encJob), bound : encNat
+
+attribute [fun_prop] encJobSequencing_jobs_polyTime encJobSequencing_bound_polyTime
+  encJobSequencing_mk_polyTime
+
+/-- **Sequencing with deadlines and penalties** [Karp1972]: some order of the jobs has total
+penalty at most the bound. -/
+@[expose] def JobSequencing : Set JobSequencingInstance :=
+  {x | ∃ σ, σ ~ x.jobs ∧ JobSequencing.totalPenalty σ ≤ x.bound}
+
+namespace JobSequencing
+
+/-- The total penalty in closed form: the `i`-th job completes at the sum of the times of the
+first `i + 1` jobs. -/
+private theorem penaltyFrom_eq (s : ℕ) (σ : List Job) :
+    penaltyFrom s σ = ((List.range σ.length).map fun i =>
+      if (σ.getD i ⟨0, 0, 0⟩).deadline < s + ((σ.take (i + 1)).map Job.time).sum then
+        (σ.getD i ⟨0, 0, 0⟩).penalty else 0).sum := by
+  induction σ generalizing s with
+  | nil => rfl
+  | cons j σ ih =>
+    rw [penaltyFrom, ih, List.length_cons, List.range_succ_eq_map, List.map_cons,
+      List.sum_cons, List.map_map]
+    congr 2
+    exact List.map_congr_left fun i _ => by
+      simp only [Function.comp_apply, List.getD_cons_succ, List.take_succ_cons, List.map_cons,
+        List.sum_cons, Nat.add_assoc]
+
+/-- The total penalty of an order is polynomial-time computable. -/
+@[fun_prop]
+theorem computableInPolyTime_totalPenalty :
+    ComputableInPolyTime totalPenalty (encList encJob) encNat := by
+  have heq : totalPenalty = fun σ : List Job => ((List.range σ.length).map fun i =>
+      if (σ.getD i ⟨0, 0, 0⟩).deadline < ((σ.take (i + 1)).map Job.time).sum then
+        (σ.getD i ⟨0, 0, 0⟩).penalty else 0).sum :=
+    funext fun σ => by simpa only [totalPenalty, Nat.zero_add] using penaltyFrom_eq 0 σ
+  rw [heq]
+  fun_prop
+
+/-- The check of an order against an instance: it is a permutation of the jobs, by counting
+occurrences, and its total penalty is within the bound. -/
+private def check (y : JobSequencingInstance × List Job) : Bool :=
+  ((y.2 ++ y.1.jobs).all fun j => decide (y.2.count j = y.1.jobs.count j)) &&
+    decide (totalPenalty y.2 ≤ y.1.bound)
+
+private theorem check_iff (x : JobSequencingInstance) (σ : List Job) :
+    check (x, σ) = true ↔ σ ~ x.jobs ∧ totalPenalty σ ≤ x.bound := by
+  simp only [check, Bool.and_eq_true, List.all_eq_true, decide_eq_true_eq, List.mem_append]
+  refine and_congr_left fun _ => ⟨fun h => List.perm_iff_count.2 fun j => ?_,
+    fun h j _ => List.perm_iff_count.1 h j⟩
+  by_cases hj : j ∈ σ ∨ j ∈ x.jobs
+  · exact h j hj
+  · rw [not_or] at hj
+    rw [List.count_eq_zero_of_not_mem hj.1, List.count_eq_zero_of_not_mem hj.2]
+
+private theorem computableInPolyTime_check :
+    ComputableInPolyTime check (encProd encJobSequencing (encList encJob)) encBool := by
+  fun_prop [check]
+
+/-- A total decoder for `Job` induced by `encJob`'s binary triple layout. -/
+private def decoderJob : Decoder encJob :=
+  (Decoder.pair .nat (.pair .nat .nat)).map
+    (fun t => ⟨t.1, t.2.1, t.2.2⟩)
+    (fun j => (j.time, j.deadline, j.penalty))
+    (fun _ => rfl)
+    (fun _ => rfl)
+
+/-- `JobSequencing` belongs to `NP`, with the order as the witness; a permutation of the jobs is
+encoded with the length of the encoded list of jobs. -/
+theorem mem_NP : JobSequencing ∈ NP encJobSequencing :=
+  mem_NP_of_witness (p := Polynomial.X) (Decoder.list decoderJob)
+    computableInPolyTime_check check_iff fun x σ hσ => ⟨σ, hσ, by
+      rw [Polynomial.eval_X, encJobSequencing_apply, length_encProd, length_encList,
+        (hσ.1.map _).sum_eq, ← length_encList]
+      dsimp only; omega⟩
+
+/-- A job of time and penalty `a` with deadline `t`. -/
+private def job (t a : ℕ) : Job := ⟨a, t, a⟩
+
+private theorem penaltyFrom_le (s t : ℕ) (l : List ℕ) :
+    penaltyFrom s (l.map (job t)) ≤ l.sum := by
+  induction l generalizing s with
+  | nil => exact le_refl _
+  | cons a l ih =>
+    simp only [List.map_cons, job, penaltyFrom, List.sum_cons]
+    have := ih (s + a)
+    split <;> omega
+
+private theorem penaltyFrom_eq_zero (s t : ℕ) (l : List ℕ) (h : s + l.sum ≤ t) :
+    penaltyFrom s (l.map (job t)) = 0 := by
+  induction l generalizing s with
+  | nil => rfl
+  | cons a l ih =>
+    simp only [List.map_cons, job, penaltyFrom, List.sum_cons] at h ⊢
+    rw [ih (s + a) (by omega), ite_eq_right (by omega)]
+
+/-- In an order of the jobs `job t a` started at time `s`, the jobs completed on time hold a
+sublist `O` of the numbers such that the total penalty and `O.sum` add up to the total time, and
+`O` is empty or fits before the deadline. -/
+private theorem exists_onTime (t : ℕ) (l : List ℕ) (s : ℕ) :
+    ∃ O, O <+ l ∧ penaltyFrom s (l.map (job t)) + O.sum = l.sum ∧ (s + O.sum ≤ t ∨ O = []) := by
+  induction l generalizing s with
+  | nil => exact ⟨[], List.Sublist.slnil, rfl, Or.inr rfl⟩
+  | cons a l ih =>
+    simp only [List.map_cons, job, penaltyFrom, List.sum_cons]
+    obtain ⟨O, hO, hsum, hle⟩ := ih (s + a)
+    by_cases ha : t < s + a
+    · exact ⟨O, hO.cons a, by rw [ite_eq_left ha]; omega,
+        hle.imp (fun _ => by omega) id⟩
+    · exact ⟨a :: O, hO.cons_cons a, by rw [ite_eq_right ha, List.sum_cons]; omega,
+        Or.inl <| hle.elim (fun _ => by rw [List.sum_cons]; omega)
+          fun h => by simp only [h, List.sum_cons, List.sum_nil]; omega⟩
+
+end JobSequencing
+
+namespace SubsetSum
+
+/-- **Karp's reduction from `SubsetSum` to `JobSequencing`** [Karp1972]: each number `a` becomes a
+job of time and penalty `a` with the target `t` as deadline, and the penalty bound is
+`a.sum - t`. A target above the total is mapped to a single job that is always late. -/
+@[expose] def toJobSequencing (x : SubsetSumInstance) : JobSequencingInstance :=
+  if x.target ≤ x.numbers.sum then
+    ⟨x.numbers.map fun a => ⟨a, x.target, a⟩, x.numbers.sum - x.target⟩
+  else ⟨[⟨1, 0, 1⟩], 0⟩
+
+open JobSequencing in
+/-- **Correctness of the reduction to `JobSequencing`.** -/
+theorem toJobSequencing_mem_iff (x : SubsetSumInstance) :
+    toJobSequencing x ∈ JobSequencing ↔ x ∈ SubsetSum := by
+  obtain ⟨l, t⟩ := x
+  rw [mem_SubsetSum_iff_sublist]
+  dsimp only [toJobSequencing]
+  split_ifs with ht
+  · refine ⟨fun ⟨σ, hσ, hpen⟩ => ?_, fun ⟨s, hs, hsum⟩ => ?_⟩
+    · dsimp only [totalPenalty] at hσ hpen
+      have hσ' : σ = (σ.map Job.time).map (job t) := by
+        conv_lhs => rw [← List.map_id σ]
+        rw [List.map_map]
+        refine List.map_congr_left fun j hj => ?_
+        obtain ⟨_, _, rfl⟩ := List.mem_map.1 (hσ.subset hj)
+        rfl
+      have hperm : σ.map Job.time ~ l := by
+        simpa only [List.map_map, Function.comp_def, List.map_id'] using hσ.map Job.time
+      obtain ⟨O, hO, hsum, hle⟩ := exists_onTime t (σ.map Job.time) 0
+      rw [← hσ'] at hsum
+      have htot : (σ.map Job.time).sum = l.sum := hperm.sum_eq
+      have hOt : O.sum = t := hle.elim (fun _ => by omega)
+        fun h => by simp only [h, List.sum_nil] at hsum ⊢; omega
+      obtain ⟨O', hO'perm, hO'l⟩ := hO.subperm.trans hperm.subperm
+      exact ⟨O', hO'l, hO'perm.sum_eq.trans hOt⟩
+    · obtain ⟨r, hr⟩ := hs.exists_perm_append
+      refine ⟨(s ++ r).map (job t), (hr.map _).symm, ?_⟩
+      have htot := hr.sum_eq
+      rw [List.sum_append] at htot
+      have := penaltyFrom_le (0 + ((s.map (job t)).map Job.time).sum) t r
+      simp only [totalPenalty, List.map_append, penaltyFrom_append,
+        penaltyFrom_eq_zero 0 t s (by omega)]
+      omega
+  · exact ⟨fun ⟨σ, hσ, hpen⟩ => by
+        dsimp only at hσ hpen
+        rw [List.perm_singleton] at hσ
+        subst hσ
+        simp [totalPenalty, penaltyFrom] at hpen,
+      fun ⟨s, hs, hsum⟩ => by
+        obtain ⟨r, hr⟩ := hs.exists_perm_append
+        have := hr.sum_eq
+        rw [List.sum_append] at this; omega⟩
+
+/-- The reduction `toJobSequencing` is computable in polynomial time. -/
+@[fun_prop]
+theorem computableInPolyTime_toJobSequencing :
+    ComputableInPolyTime toJobSequencing encSubsetSum encJobSequencing := by
+  unfold toJobSequencing
+  fun_prop
+
+end SubsetSum
+
+/-- `SubsetSum` reduces to `JobSequencing` in polynomial time. -/
+theorem polyTimeReducible_SubsetSum_JobSequencing :
+    PolyTimeReducible encSubsetSum encJobSequencing SubsetSum
+      JobSequencing :=
+  ⟨SubsetSum.toJobSequencing, SubsetSum.computableInPolyTime_toJobSequencing,
+    fun x => (SubsetSum.toJobSequencing_mem_iff x).symm⟩
+
+/-- `JobSequencing` is `NP`-hard. -/
+theorem JobSequencing_npHard : NPHard encJobSequencing JobSequencing :=
+  SubsetSum_npHard.trans polyTimeReducible_SubsetSum_JobSequencing
+
+/-- **Sequencing with deadlines and penalties is NP-complete**, with the numbers in binary
+[Karp1972]. -/
+theorem JobSequencing_npComplete : NPComplete encJobSequencing JobSequencing :=
+  ⟨JobSequencing.mem_NP, JobSequencing_npHard⟩
+
+end Cslib.Complexity

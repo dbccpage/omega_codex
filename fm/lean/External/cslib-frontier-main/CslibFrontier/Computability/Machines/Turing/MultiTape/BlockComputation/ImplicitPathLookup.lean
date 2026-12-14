@@ -1,0 +1,114 @@
+/-
+Copyright (c) 2026 Christian Reitwiessner. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Christian Reitwiessner
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.BlockComputation.ImplicitPathSpace
+public import CslibFrontier.Computability.TreeEval.Ary.Descending
+import CslibFrontier.Tactic.EncLen
+import CslibFrontier.Tactic.Space
+
+/-!
+# Checked implicit block-tree addresses
+
+A raw path is accepted only if its depth is at most the supplied horizon and every child
+number is in the fixed fan-in. Accepted paths resolve to the existing descending tree's node
+index. Rejected paths are reported as absent rather than silently becoming the padded source.
+Both validation and navigation use native space linear in the stored binary path and metadata.
+-/
+
+public section
+
+namespace Turing.MultiTapePTM.BlockComputation.ImplicitPath
+
+open MultiTapeTM MultiTapeTM.ComputableInSpace
+open Cslib.TreeEval.Ary
+
+/-- Valid depth and in-range child numbers for a raw stored path. -/
+@[expose] def valid (k : ℕ) (a : WalkArgs) : Bool :=
+  decide (a.path.length ≤ a.horizon) && a.path.all (fun j => decide (j < k * 3 + 1))
+
+/-- Resolve only well-formed raw addresses; absence remains distinct from the source index. -/
+@[expose] def lookupIndex (k : ℕ) (a : WalkArgs) : Option ℕ :=
+  if valid k a then some (walk k a) else none
+
+private theorem fold_check (k : ℕ) (path : List ℕ) (ok : Bool) :
+    path.foldl (fun good j => good && decide (j < k * 3 + 1)) ok =
+      (ok && path.all (fun j => decide (j < k * 3 + 1))) := by
+  induction path generalizing ok with
+  | nil => simp
+  | cons j path ih =>
+    simp only [List.foldl_cons, ih, List.all_cons, Bool.and_assoc]
+
+private theorem all_inSpace (k : ℕ) :
+    ComputableInSpace (fun a : WalkArgs => a.path.all (fun j => decide (j < k * 3 + 1)))
+      encWalkArgs encBool (fun a => (encWalkArgs a).length) := by
+  have hpath := encWalkArgs_path_budget (budget_id (.refl _))
+  have hinit : ComputableInSpace (fun _ : WalkArgs => true) encWalkArgs encBool
+      (fun a => (encWalkArgs a).length) := budget_const true
+  have hstep : ComputableInSpace (fun p : Bool × ℕ => p.1 && decide (p.2 < k * 3 + 1))
+      (encProd encBool encNat) encBool (fun p => (encProd encBool encNat p).length) := by
+    space
+  have hspace (a : WalkArgs) (i : ℕ) (hi : i < a.path.length) :
+      (encProd encBool encNat
+        ((a.path.take i).foldl (fun good j => good && decide (j < k * 3 + 1)) true,
+          a.path[i])).length ≤ 4 * ((encWalkArgs a).length + 1) := by
+    have hm := length_le_encList_of_mem encNat (List.getElem_mem hi)
+    enc_len [encWalkArgs_apply, encWalkArgsFields, List.length_singleton] at *
+  have hstates (a : WalkArgs) (i : ℕ) (_hi : i ≤ a.path.length) :
+      (encBool ((a.path.take i).foldl
+        (fun good j => good && decide (j < k * 3 + 1)) true)).length ≤
+          4 * ((encWalkArgs a).length + 1) := by
+    enc_len [List.length_singleton]
+  have hfold := ComputableInSpace.foldl
+    (encIn := encWalkArgs) (encA := encNat) (encL := encList encNat) (encB := encBool)
+    (list := fun a : WalkArgs => a.path) (init := fun _ : WalkArgs => true)
+    (step := fun good j => good && decide (j < k * 3 + 1))
+    (Sl := fun a => (encWalkArgs a).length) (Si := fun a => (encWalkArgs a).length)
+    (Q := fun a => 4 * ((encWalkArgs a).length + 1))
+    (B := fun a => 4 * ((encWalkArgs a).length + 1))
+    hpath hinit hstep hspace hstates
+  exact (hfold.weaken (.of_le_linear 16 16 fun a => by
+    enc_len [encWalkArgs_apply, encWalkArgsFields])).of_enc_eq
+    fun a => by simp only [fold_check, Bool.true_and]
+
+/-- Raw-address validation is native and charges only stored path and metadata. -/
+theorem valid_inSpace (k : ℕ) :
+    ComputableInSpace (valid k) encWalkArgs encBool (fun a => (encWalkArgs a).length) := by
+  have := all_inSpace k
+  space [valid]
+
+/-- Native lookup preserves malformed-address rejection, including excess path depth. -/
+theorem lookupIndex_inSpace (k : ℕ) :
+    ComputableInSpace (lookupIndex k) encWalkArgs (encSilentOption encNat)
+      (fun a => (encWalkArgs a).length) := by
+  have := valid_inSpace k
+  have := walk_inSpace k
+  space [lookupIndex]
+
+private theorem next_eq_child {k q : ℕ} (σ : ℕ) :
+    Descending.next (BlockComputation.child (scheduleOfNat k q σ)) =
+      BlockComputation.child (scheduleOfNat k q σ) := by
+  funext n j
+  cases n with
+  | zero => rfl
+  | succ n => simp [Descending.next]
+
+/-- Typed paths pass the raw child-number guard and resolve to the existing descending model;
+only the exact horizon-depth guard remains. -/
+theorem lookupIndex_eq_resolve {k q : ℕ} (σ : ℕ) (path : List (Fin (k * 3 + 1))) :
+    lookupIndex k ⟨σ, q, path.map Fin.val⟩ =
+      if path.length ≤ q then
+        some (Descending.resolve (BlockComputation.child (scheduleOfNat k q σ)) q path)
+      else none := by
+  have hall : (path.map Fin.val).all (fun j => decide (j < k * 3 + 1)) = true := by
+    simp only [List.all_map, List.all_eq_true, Function.comp_apply, decide_eq_true_eq]
+    exact fun p _ => p.isLt
+  simp only [lookupIndex, valid, List.length_map, hall, Bool.and_true, decide_eq_true_eq,
+    walk_eq, Descending.resolve, next_eq_child]
+
+end Turing.MultiTapePTM.BlockComputation.ImplicitPath

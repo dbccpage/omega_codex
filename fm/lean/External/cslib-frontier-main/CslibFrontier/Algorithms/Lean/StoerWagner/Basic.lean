@@ -1,0 +1,270 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Foundations.Combinatorics.WeightedCut.Contraction
+public import CslibFrontier.Foundations.Combinatorics.WeightedCut.MAOrdering
+
+/-!
+# The Stoer–Wagner minimum cut algorithm
+
+The Stoer–Wagner algorithm [StoerWagner1997] computes a global minimum cut of a weighted
+multigraph `W : Fin n → Fin n → ℕ` (`Cslib.WeightedCut.IsMultigraph`) deterministically. Each
+*phase* computes a maximum adjacency ordering of the current supervertices by maximum adjacency
+search (`Cslib.WeightedCut.maSearch`), records the *cut of the phase*, the cut `{t}` of its last
+vertex `t`, and merges `t` into the second to last vertex `s`. After `n - 1` phases one supervertex
+is left, and the lightest cut of the phase is a global minimum cut.
+
+Correctness has two parts. By the MA-ordering lemma
+(`Cslib.WeightedCut.cutWeight_singleton_le_of_isMAOrdering`), the cut of the phase weighs at most
+every cut separating `s` and `t`. A cut not separating `s` and `t` survives merging them with the
+same weight (`Cslib.WeightedCut.cutWeight_contractCut`), so the minimum cut weight is the smaller of
+the weight of the cut of the phase and the minimum cut weight after the merge
+(`minCut_eq_min_contractMatrix`, the phase recursion of [StoerWagner1997]). Contraction is that of
+`CslibFrontier.Foundations.Combinatorics.WeightedCut.Contraction` (`contractMatrix`,
+`contractPart`),
+which keeps the supervertices as `Fin m` and moves the last one into the freed slot; it is shared
+with Karger's algorithm and needs no probability.
+
+A machine-checked `O(n³)` running-time certificate for the dense array implementation lives in
+`CslibFrontier.Algorithms.WordRAM.StoerWagner`.
+
+## Main definitions
+
+* `Cslib.Algorithms.Lean.StoerWagner.maOrder`: a maximum adjacency ordering of `Fin k`.
+* `Cslib.Algorithms.Lean.StoerWagner.CutResult`: one side of a cut and its weight.
+* `Cslib.Algorithms.Lean.StoerWagner.run`: the phases on the supervertices of a contraction.
+* `Cslib.Algorithms.Lean.StoerWagner.stoerWagner`: the algorithm, answering one side of a minimum
+  cut and its weight.
+
+## Main results
+
+* `Cslib.Algorithms.Lean.StoerWagner.perm_maOrder`,
+  `Cslib.Algorithms.Lean.StoerWagner.isMAOrdering_maOrder`: `maOrder` lists every vertex once in
+  maximum adjacency order.
+* `Cslib.Algorithms.Lean.StoerWagner.minCut_eq_min_contractMatrix`,
+  `Cslib.Algorithms.Lean.StoerWagner.minCut_eq_min_minCutBetween`: the phase recursion.
+* `Cslib.Algorithms.Lean.StoerWagner.minCut_eq_min_of_isMAOrdering`: one phase.
+* `Cslib.Algorithms.Lean.StoerWagner.run_spec`,
+  `Cslib.Algorithms.Lean.StoerWagner.stoerWagner_spec`: the algorithm answers a non-trivial cut of
+  minimum weight, and its weight.
+
+## Limitations
+
+Weights are natural numbers, as in `Cslib.WeightedCut`; rational weights can be scaled to natural
+numbers, real weights are not covered. The algorithm answers one minimum cut, not all of them. The
+`O(n m + n² log n)` Fibonacci-heap variant of [StoerWagner1997] is not formalized here.
+
+## References
+
+* [M. Stoer and F. Wagner, *A Simple Min-Cut Algorithm*][StoerWagner1997]
+* [H. Nagamochi and T. Ibaraki, *Computing Edge-Connectivity in Multigraphs and Capacitated
+  Graphs*][NagamochiIbaraki1992]
+-/
+
+public section
+
+namespace Cslib.Algorithms.Lean.StoerWagner
+
+open Cslib.WeightedCut
+
+/-! ### The algorithm -/
+
+/-- A maximum adjacency ordering of `Fin k`, by maximum adjacency search starting from vertex `0`
+(ties broken towards smaller vertices). -/
+@[expose] def maOrder {k : ℕ} (W : Fin k → Fin k → ℕ) : List (Fin k) :=
+  maSearch W k (fun _ => 0) (List.finRange k)
+
+private theorem maOrder_spec {k : ℕ} (W : Fin k → Fin k → ℕ) :
+    (maOrder W).Perm (List.finRange k) ∧ IsMAOrderingFrom W ∅ (maOrder W) :=
+  maSearch_spec W k (fun _ => 0) ∅ (List.finRange k)
+    (List.nodup_finRange k) (by simp) (fun y => by simp) (by simp)
+
+/-- `maOrder W` lists every vertex once. -/
+theorem perm_maOrder {k : ℕ} (W : Fin k → Fin k → ℕ) : (maOrder W).Perm (List.finRange k) :=
+  (maOrder_spec W).1
+
+/-- `maOrder W` is a maximum adjacency ordering. -/
+theorem isMAOrdering_maOrder {k : ℕ} (W : Fin k → Fin k → ℕ) : IsMAOrdering W (maOrder W) :=
+  ⟨(perm_maOrder W).nodup_iff.mpr (List.nodup_finRange k),
+    fun v => (perm_maOrder W).mem_iff.mpr (List.mem_finRange v), (maOrder_spec W).2⟩
+
+/-- The last two entries `(s, t)` of a list, and `(d, d)` for shorter lists. -/
+private def lastTwo {α : Type*} (d : α) (l : List α) : α × α :=
+  match l.reverse with
+  | t :: s :: _ => (s, t)
+  | _ => (d, d)
+
+/-- A list of length at least two ends with the two entries of `lastTwo`. -/
+private theorem exists_eq_append_lastTwo {α : Type*} (d : α) {l : List α} (hl : 2 ≤ l.length) :
+    ∃ p, l = p ++ [(lastTwo d l).1, (lastTwo d l).2] := by
+  unfold lastTwo
+  rcases h : l.reverse with _ | ⟨t, _ | ⟨s, r⟩⟩
+  · simp [List.reverse_eq_nil_iff.mp h] at hl
+  · have := congrArg List.length h
+    simp only [List.length_reverse, List.length_singleton] at this
+    omega
+  · refine ⟨r.reverse, ?_⟩
+    rw [← List.reverse_reverse l, h]
+    simp
+
+/-- The answer of the algorithm: one side of a cut, and the weight of the cut. -/
+structure CutResult (n : ℕ) where
+  /-- One side of the cut. -/
+  side : Finset (Fin n)
+  /-- The weight of the cut. -/
+  weight : ℕ
+  deriving DecidableEq
+
+/-- The phases of the algorithm on the supervertices `Fin (k + 2)` of the contraction
+`part : Fin n → Fin (k + 2)` of the input. A phase computes a maximum adjacency ordering, ending
+with `s, t`, and merges `t` into `s`; the answer is the cut of the phase, the original vertices
+mapped to `t`, unless the phases after the merge find a cut at most as heavy. With two
+supervertices left the cut of the single phase is that of supervertex `1`. -/
+def run {n : ℕ} : (k : ℕ) → (Fin (k + 2) → Fin (k + 2) → ℕ) → (Fin n → Fin (k + 2)) →
+    CutResult n
+  | 0, W, part => ⟨pullbackCut part {1}, rowDeg W 1⟩
+  | k + 1, W, part =>
+    let st := lastTwo 0 (maOrder W)
+    let phase : CutResult n := ⟨pullbackCut part {st.2}, rowDeg W st.2⟩
+    if hst : st.1 = st.2 then phase else
+      let rest := run k (contractMatrix W st.1 st.2) (contractPart part st.1 st.2 hst)
+      if rest.weight ≤ phase.weight then rest else phase
+
+/-- On two supervertices, `run` returns the cut of supervertex `1`. -/
+theorem run_zero {n : ℕ} (W : Fin 2 → Fin 2 → ℕ) (part : Fin n → Fin 2) :
+    run 0 W part = ⟨pullbackCut part {1}, rowDeg W 1⟩ := by rfl
+
+/-- Step equation for `run` when `maOrder W` ends with distinct vertices `s, t`. -/
+theorem run_succ {n k : ℕ} (W : Fin (k + 3) → Fin (k + 3) → ℕ) (part : Fin n → Fin (k + 3))
+    {p : List (Fin (k + 3))} {s t : Fin (k + 3)} (hp : maOrder W = p ++ [s, t]) (hst : s ≠ t) :
+    run (k + 1) W part =
+      let phase : CutResult n := ⟨pullbackCut part {t}, rowDeg W t⟩
+      let rest := run k (contractMatrix W s t) (contractPart part s t hst)
+      if rest.weight ≤ phase.weight then rest else phase := by
+  have hlast : lastTwo 0 (maOrder W) = (s, t) := by
+    simp [lastTwo, hp]
+  rw [run]
+  dsimp only
+  rw [hlast]
+  simp only [hst, ↓reduceDIte]
+
+/-- **The Stoer–Wagner algorithm** [StoerWagner1997]: one side of a minimum cut of the multigraph
+`W` on `Fin n`, and its weight. With fewer than two vertices there is no non-trivial cut, and the
+answer is `(∅, 0)`. -/
+@[expose] def stoerWagner : {n : ℕ} → (Fin n → Fin n → ℕ) → CutResult n
+  | 0, _ => ⟨∅, 0⟩
+  | 1, _ => ⟨∅, 0⟩
+  | n + 2, W => run n W id
+
+/-! ### Correctness -/
+
+/-- **The phase recursion** of [StoerWagner1997]: if `X` is a minimum cut separating `s` and `t`,
+the global minimum cut weight is the smaller of the weight of `X` and the global minimum cut weight
+after merging `t` into `s`. -/
+theorem minCut_eq_min_contractMatrix {k : ℕ} {W : Fin (k + 3) → Fin (k + 3) → ℕ}
+    (hW : IsMultigraph W) {s t : Fin (k + 3)} (hst : s ≠ t) {X : Finset (Fin (k + 3))}
+    (hX : s ∈ X ↔ t ∉ X) (hmin : ∀ Y, (s ∈ Y ↔ t ∉ Y) → cutWeight W X ≤ cutWeight W Y) :
+    minCut W = min ↑(cutWeight W X) (minCut (contractMatrix W s t)) := by
+  have hc := isContractionOf_contract (isContractionOf_id hW) hst
+  have hXnt : IsNonTrivialCut X := by
+    by_cases hs : s ∈ X
+    · exact ⟨⟨s, hs⟩, fun h => hX.mp hs (h ▸ Finset.mem_univ t)⟩
+    · exact ⟨⟨t, by tauto⟩, fun h => hs (h ▸ Finset.mem_univ s)⟩
+  refine le_antisymm (le_min (minCut_le_cutWeight W hXnt) (minCut_le_of_isContractionOf hc)) ?_
+  obtain ⟨C, hCnt, hCw⟩ := exists_minCut_achiever (by simp) W
+  rw [← hCw]
+  by_cases hsep : s ∈ C ↔ t ∉ C
+  · exact (min_le_left _ _).trans (ENat.natCast_le_natCast.mpr (hmin C hsep))
+  · have hsame : s ∈ C ↔ t ∈ C := by tauto
+    have hBnt : IsNonTrivialCut (contractCut t C) := isNonTrivialCut_of_pullbackCut
+      (contractPart id s t hst) (by rwa [pullbackCut_contractCut id hst hsame, pullbackCut_id])
+    exact (min_le_right _ _).trans
+      ((minCut_le_cutWeight _ hBnt).trans_eq
+        (congrArg Nat.cast (cutWeight_contractCut hW hst hsame)))
+
+/-- **The phase recursion** in terms of the minimum `s`–`t` cut weight `λ(s, t)`
+(`Cslib.WeightedCut.minCutBetween`): for distinct `s` and `t`, the global minimum cut weight is
+`min (λ(s, t)) (minCut (contractMatrix W s t))`. -/
+theorem minCut_eq_min_minCutBetween {k : ℕ} {W : Fin (k + 3) → Fin (k + 3) → ℕ}
+    (hW : IsMultigraph W) {s t : Fin (k + 3)} (hst : s ≠ t) :
+    minCut W = min (minCutBetween W s t) (minCut (contractMatrix W s t)) := by
+  obtain ⟨X, hs, ht, hX⟩ := exists_cutWeight_eq_minCutBetween W hst
+  rw [← hX]
+  refine minCut_eq_min_contractMatrix hW hst (by tauto) fun Y hY => ?_
+  rw [← ENat.natCast_le_natCast, hX]
+  by_cases hsY : s ∈ Y
+  · exact minCutBetween_le_cutWeight W hsY (hY.mp hsY)
+  · rw [minCutBetween_comm hW]
+    exact minCutBetween_le_cutWeight W (by tauto) hsY
+
+/-- **One phase**: for the last two vertices `s, t` of a maximum adjacency ordering, the global
+minimum cut weight is the smaller of the weight of the cut of the phase `{t}` and the global
+minimum cut weight after merging `t` into `s`. -/
+theorem minCut_eq_min_of_isMAOrdering {k : ℕ} {W : Fin (k + 3) → Fin (k + 3) → ℕ}
+    (hW : IsMultigraph W) {p : List (Fin (k + 3))} {s t : Fin (k + 3)}
+    (hl : IsMAOrdering W (p ++ [s, t])) :
+    minCut W = min ↑(cutWeight W {t}) (minCut (contractMatrix W s t)) := by
+  have hst : s ≠ t := by simpa using (List.nodup_append.mp hl.nodup).2.1
+  exact minCut_eq_min_contractMatrix hW hst (by simp [hst])
+    fun Y hY => cutWeight_singleton_le_of_isMAOrdering hW hl hY
+
+/-- The phases on a contraction of `W₀` answer a non-trivial cut of `W₀` with its weight, and that
+weight is the global minimum cut weight of the contraction. -/
+theorem run_spec {n : ℕ} {W₀ : Fin n → Fin n → ℕ} :
+    ∀ (k : ℕ) {W : Fin (k + 2) → Fin (k + 2) → ℕ} {part : Fin n → Fin (k + 2)},
+      IsContractionOf W₀ part W →
+      IsNonTrivialCut (run k W part).side ∧ cutWeight W₀ (run k W part).side =
+        (run k W part).weight ∧ ↑(run k W part).weight = minCut W
+  | 0, W, part, hC => by
+    have hW := hC.multigraph
+    refine ⟨isNonTrivialCut_pullbackCut hC.surj (isNonTrivialCut_singleton (by simp) 1), ?_, ?_⟩
+    · simp only [run]
+      rw [cutWeight_pullbackCut hC, cutWeight_singleton hW]
+    · simp only [run]
+      refine le_antisymm ?_ (minCut_le_rowDeg (by simp) hW 1)
+      rw [le_minCut_iff]
+      intro B hB
+      rw [cutWeight_fin_two hW hB, ← cutWeight_singleton hW,
+        ← cutWeight_fin_two hW (isNonTrivialCut_singleton (by simp) 1)]
+  | k + 1, W, part, hC => by
+    have hW := hC.multigraph
+    have hl := isMAOrdering_maOrder W
+    have hlen : 2 ≤ (maOrder W).length := by
+      rw [(perm_maOrder W).length_eq]
+      simp
+    obtain ⟨p, hp⟩ := exists_eq_append_lastTwo 0 hlen
+    rw [hp] at hl
+    have hst : (lastTwo 0 (maOrder W)).1 ≠ (lastTwo 0 (maOrder W)).2 := by
+      simpa using (List.nodup_append.mp hl.nodup).2.1
+    have hphase := minCut_eq_min_of_isMAOrdering hW hl
+    rw [cutWeight_singleton hW] at hphase
+    obtain ⟨ih1, ih2, ih3⟩ := run_spec k (isContractionOf_contract hC hst)
+    have hpt : cutWeight W₀ (pullbackCut part {(lastTwo 0 (maOrder W)).2}) =
+        rowDeg W (lastTwo 0 (maOrder W)).2 := by
+      rw [cutWeight_pullbackCut hC, cutWeight_singleton hW]
+    have hpnt : IsNonTrivialCut (pullbackCut part {(lastTwo 0 (maOrder W)).2}) :=
+      isNonTrivialCut_pullbackCut hC.surj (isNonTrivialCut_singleton (by simp) _)
+    simp only [run, dite_eq_right hst]
+    split_ifs with hle
+    · refine ⟨ih1, ih2, ?_⟩
+      rw [hphase, ← ih3, min_eq_right (ENat.natCast_le_natCast.mpr hle)]
+    · refine ⟨hpnt, hpt, ?_⟩
+      dsimp only at hle ⊢
+      rw [hphase, ← ih3, min_eq_left (ENat.natCast_le_natCast.mpr (by omega))]
+
+/-- **Correctness of the Stoer–Wagner algorithm** [StoerWagner1997]: on a multigraph with at least
+two vertices it answers a non-trivial cut of minimum weight, and the weight of that cut. -/
+theorem stoerWagner_spec {n : ℕ} (hn : 2 ≤ n) {W : Fin n → Fin n → ℕ} (hW : IsMultigraph W) :
+    IsNonTrivialCut (stoerWagner W).side ∧ ↑(cutWeight W (stoerWagner W).side) = minCut W ∧
+      ↑(stoerWagner W).weight = minCut W := by
+  obtain _ | _ | n := n <;> try omega
+  obtain ⟨h1, h2, h3⟩ := run_spec n (isContractionOf_id hW)
+  exact ⟨h1, (congrArg Nat.cast h2).trans h3, h3⟩
+
+end Cslib.Algorithms.Lean.StoerWagner

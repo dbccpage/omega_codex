@@ -1,0 +1,558 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Foundations.BooleanAnalysis.MultilinearExtension
+public import Mathlib.Algebra.BigOperators.Expect
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.InformationTheory.Hamming
+public import Mathlib.LinearAlgebra.AffineSpace.AffineMap
+import CslibFrontier.Foundations.Data.Fin.Counting
+import CslibFrontier.Foundations.Data.Finset.ApplyUpdate
+import Mathlib.Algebra.BigOperators.Field
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.LinearCombination
+
+/-!
+# Multilinearity testing
+
+A function `f : (ι → F) → F` on the points of `F ^ ι` over a field `F` is *multilinear* when its
+restriction to every axis-parallel line, `t ↦ f (update x i t)`, is affine
+(`Cslib.Code.IsMultilinear`) [Babai, Fortnow, Lund, Definition 5.1][BabaiFortnowLund1991].
+Equivalently, `f` evaluates the multilinear extension of its values on the cube `{0, 1} ^ ι`
+(`Cslib.Code.isMultilinear_iff_eq_eval_multilinearExtension`), or evaluates some polynomial of
+degree at most one in each variable (`Cslib.Code.isMultilinear_iff_exists_mem_restrictDegree`).
+The proof of uniqueness pushes zeros off the cube one coordinate at a time: an affine function of
+one variable vanishing at `0` and `1` vanishes everywhere.
+
+The *multilinearity test* picks a uniformly random direction `i` and a uniformly random point `x`,
+reads `f` on the whole axis-parallel line through `x` in direction `i`, and accepts when that
+restriction is affine. Its rejection probability `Cslib.Code.multilinearityTestRejection` is the
+average, over the directions, of the proportion of lines in that direction on which `f` is not
+affine. In the terms of [Babai, Fortnow, Lund, Definition 5.3][BabaiFortnowLund1991], it accepts
+exactly the *correct* lines, those on which `f` is linear; `wrongPoints f i` collects the points
+of the lines in direction `i` that are not correct. Their `δ`-wrong lines are those on which `f`
+is not `δ`-approximately linear, and since their `δ`-approximation is strict (fewer than `δ |X|`
+disagreements, Definition 3.4), for every `δ ∈ (0, 1]` a `δ`-wrong line is not correct. So the
+proportion of lines in direction `i` that are not correct bounds their proportion of wrong lines
+for every such `δ`. Our test differs from theirs (Section 5.1) in reading whole lines, where their
+subtest samples `m₁ + 2` points of a line, and in sampling one random direction, where their test
+samples lines in every direction.
+
+* **Completeness and zero-error soundness**: the test rejects with probability zero exactly when
+  `f` is multilinear (`Cslib.Code.multilinearityTestRejection_eq_zero_iff`).
+* **Quantitative soundness** (`Cslib.Code.exists_isMultilinear_hammingDist_le`): over
+  `F ^ n`, some multilinear `g` differs from `f` on at most `∑ i, 2 ^ i * #(wrongPoints f i)`
+  points, where `wrongPoints f i` is the set of points whose line in direction `i` is not affine.
+  So `f` is within relative distance `n * 2 ^ (n - 1) * ρ` of a multilinear function, where `ρ` is
+  the rejection probability (`Cslib.Code.exists_isMultilinear_hammingDist_div_le`).
+
+The quantitative bound is original, and it is weaker than the literature's: its constant is
+exponential in the dimension. Its proof adapts the interpolation step in the proof of
+[Babai, Fortnow, Lund, Lemma 5.11][BabaiFortnowLund1991] and inducts on the dimension, without
+their self-improvement lemma: interpolating multilinear approximations of the two best
+slices `x 0 = t₁` and `x 0 = t₂` gives a multilinear function that agrees with `f` on every
+direction-`0` line that is affine and on which both slices are correct. Babai, Fortnow and Lund
+prove a bound polynomial in the dimension: if in every direction the proportion of `δ`-wrong
+lines is less than `ε`, then `f` is `3 n ^ 2 (ε + δ + 1 / N)`-approximately multilinear when
+`N ≥ 40 n ^ 2`, `δ ≤ 1 / (400 n ^ 2)` and `ε ≤ 1 / (800 n ^ 3)` [Babai, Fortnow, Lund, Theorem 5.13]
+[BabaiFortnowLund1991]. That bound, for the whole-line test, is
+`Cslib.Code.exists_isMultilinear_hammingDist_lt`, in the module
+`CslibFrontier.Foundations.Data.Code.MultilinearitySoundness`.
+
+## Main definitions
+
+* `Cslib.Code.lineRestrict`: the restriction of a function to an axis-parallel line.
+* `Cslib.Code.IsAffineFun`: a function of one variable is affine.
+* `Cslib.Code.IsMultilinear`: every axis-parallel restriction is affine.
+* `Cslib.Code.wrongPoints`: the points whose line in a given direction is not affine.
+* `Cslib.Code.multilinearityTestRejection`: the rejection probability of the multilinearity test.
+
+## Main results
+
+* `Cslib.Code.IsAffineFun.eq_of_eq_of_eq`: affine functions agreeing at two points are equal.
+* `Cslib.Code.IsMultilinear.eq_zero_of_forall_bitPoint`: a multilinear function vanishing on the
+  cube vanishes.
+* `Cslib.Code.isMultilinear_eval_multilinearExtension`,
+  `Cslib.Code.isMultilinear_iff_eq_eval_multilinearExtension`: multilinear functions are the
+  multilinear extensions of functions on the cube.
+* `Cslib.Code.isAffineFun_iff_exists_affineMap`: affine functions of one variable are affine maps.
+* `Cslib.Code.isMultilinear_eval_of_mem_restrictDegree`,
+  `Cslib.Code.isMultilinear_iff_exists_mem_restrictDegree`: multilinear functions are the
+  evaluations of polynomials of degree at most one in each variable.
+* `Cslib.Code.multilinearityTestRejection_eq_zero_iff`: completeness and zero-error soundness.
+* `Cslib.Code.card_wrongPoints_succ`: the wrong points in direction `j.succ` are those of the
+  slices in direction `j`.
+* `Cslib.Code.exists_isMultilinear_hammingDist_le_of_slices`: interpolating multilinear
+  approximations of two slices.
+* `Cslib.Code.exists_isMultilinear_hammingDist_le`,
+  `Cslib.Code.exists_isMultilinear_hammingDist_div_le`: quantitative soundness with a constant
+  exponential in the dimension.
+
+## References
+
+* [L. Babai, L. Fortnow, C. Lund, *Non-deterministic exponential time has two-prover interactive
+  protocols*][BabaiFortnowLund1991], Section 5
+-/
+
+@[expose] public section
+
+namespace Cslib.Code
+
+open Finset Function MvPolynomial Cslib.BitString
+open scoped BigOperators
+
+variable {F ι : Type*} [Field F]
+
+/-! ### Affine functions of one variable -/
+
+/-- A function of one variable over a field is *affine* when it is `t ↦ a * t + b` for some `a`
+and `b`, that is, the underlying function of an affine map `F →ᵃ[F] F`
+(`Cslib.Code.isAffineFun_iff_exists_affineMap`). Babai, Fortnow and Lund call such functions
+linear. This is not `Cslib.BitString.IsAffine`, which asks that a map preserve sums of three
+points. -/
+def IsAffineFun (g : F → F) : Prop :=
+  ∃ a b : F, ∀ t, g t = a * t + b
+
+instance [Fintype F] [DecidableEq F] : DecidablePred (IsAffineFun (F := F)) :=
+  fun g => inferInstanceAs (Decidable (∃ a b : F, ∀ t, g t = a * t + b))
+
+/-- An affine function is determined by its values at `0` and `1`. -/
+theorem isAffineFun_iff {g : F → F} : IsAffineFun g ↔ ∀ t, g t = (g 1 - g 0) * t + g 0 := by
+  refine ⟨fun ⟨a, b, h⟩ t => ?_, fun h => ⟨_, _, h⟩⟩
+  rw [h t, h 1, h 0]; ring
+
+/-- Affine functions of one variable are the underlying functions of Mathlib's affine maps. -/
+theorem isAffineFun_iff_exists_affineMap {g : F → F} :
+    IsAffineFun g ↔ ∃ φ : F →ᵃ[F] F, ⇑φ = g := by
+  refine ⟨fun ⟨a, b, h⟩ =>
+    ⟨a • AffineMap.id F F + AffineMap.const F F b, funext fun t => by simp [h t]⟩, ?_⟩
+  rintro ⟨φ, rfl⟩
+  refine ⟨φ.linear 1, φ 0, fun t => ?_⟩
+  have hl : φ.linear t = φ.linear 1 * t := by simpa [mul_comm] using φ.linear.map_smul t (1 : F)
+  exact hl ▸ congrFun φ.decomp t
+
+/-- A constant function is affine. -/
+theorem isAffineFun_const (c : F) : IsAffineFun fun _ : F => c :=
+  ⟨0, c, fun t => by ring⟩
+
+/-- The identity is affine. -/
+theorem isAffineFun_id : IsAffineFun fun t : F => t :=
+  ⟨1, 0, fun t => by ring⟩
+
+/-- `t ↦ 1 - t` is affine. -/
+theorem isAffineFun_one_sub : IsAffineFun fun t : F => 1 - t :=
+  ⟨-1, 1, fun t => by ring⟩
+
+/-- The sum of affine functions is affine. -/
+theorem IsAffineFun.add {g h : F → F} (hg : IsAffineFun g) (hh : IsAffineFun h) :
+    IsAffineFun fun t => g t + h t := by
+  rcases hg, hh with ⟨⟨a, b, hg⟩, ⟨c, d, hh⟩⟩
+  exact ⟨a + c, b + d, fun t => by simp only [hg, hh]; ring⟩
+
+/-- The difference of affine functions is affine. -/
+theorem IsAffineFun.sub {g h : F → F} (hg : IsAffineFun g) (hh : IsAffineFun h) :
+    IsAffineFun fun t => g t - h t := by
+  rcases hg, hh with ⟨⟨a, b, hg⟩, ⟨c, d, hh⟩⟩
+  exact ⟨a - c, b - d, fun t => by simp only [hg, hh]; ring⟩
+
+/-- A constant multiple of an affine function is affine. -/
+theorem IsAffineFun.const_mul {g : F → F} (hg : IsAffineFun g) (c : F) :
+    IsAffineFun fun t => c * g t := by
+  obtain ⟨a, b, hg⟩ := hg
+  exact ⟨c * a, c * b, fun t => by simp only [hg]; ring⟩
+
+/-- An affine function times a constant is affine. -/
+theorem IsAffineFun.mul_const {g : F → F} (hg : IsAffineFun g) (c : F) :
+    IsAffineFun fun t => g t * c := by
+  simpa only [mul_comm _ c] using hg.const_mul c
+
+/-- A finite sum of affine functions is affine. -/
+theorem isAffineFun_sum {κ : Type*} (s : Finset κ) {g : κ → F → F}
+    (hg : ∀ k ∈ s, IsAffineFun (g k)) :
+    IsAffineFun fun t => ∑ k ∈ s, g k t := by
+  classical
+  induction s using Finset.induction_on with
+  | empty => simpa using isAffineFun_const (0 : F)
+  | insert k s hk ih =>
+    simp only [Finset.sum_insert hk]
+    exact (hg k (mem_insert_self k s)).add (ih fun k' hk' => hg k' (mem_insert_of_mem hk'))
+
+/-- **Affine functions agreeing at two points are equal.** -/
+theorem IsAffineFun.eq_of_eq_of_eq {g h : F → F} (hg : IsAffineFun g) (hh : IsAffineFun h) {s u : F}
+    (hsu : s ≠ u) (hs : g s = h s) (hu : g u = h u) : g = h := by
+  rcases hg, hh with ⟨⟨a, b, hg⟩, ⟨c, d, hh⟩⟩
+  rw [hg, hh] at hs hu
+  obtain rfl : a = c := sub_eq_zero.mp
+    ((mul_eq_zero.mp (by linear_combination hs - hu : (a - c) * (s - u) = 0)).resolve_right
+      (sub_ne_zero.mpr hsu))
+  obtain rfl : b = d := by linear_combination hs
+  exact funext fun t => (hg t).trans (hh t).symm
+
+/-! ### Multilinear functions -/
+
+section Multilinear
+
+variable [DecidableEq ι]
+
+/-- The restriction of `f` to the axis-parallel line through `x` in direction `i`:
+`t ↦ f (update x i t)`. -/
+def lineRestrict (f : (ι → F) → F) (x : ι → F) (i : ι) (t : F) : F :=
+  f (update x i t)
+
+/-- A function on `F ^ ι` is *multilinear* when its restriction to every axis-parallel line is
+affine [Babai, Fortnow, Lund, Definition 5.1][BabaiFortnowLund1991]. -/
+def IsMultilinear (f : (ι → F) → F) : Prop :=
+  ∀ x i, IsAffineFun (lineRestrict f x i)
+
+omit [Field F] in
+/-- The restriction of `f` to a line, read at the point where the line passes through `x`, is
+`f x`. -/
+@[simp] theorem lineRestrict_self (f : (ι → F) → F) (x : ι → F) (i : ι) :
+    lineRestrict f x i (x i) = f x := by
+  simp [lineRestrict]
+
+/-- The difference of multilinear functions is multilinear. -/
+theorem IsMultilinear.sub {f g : (ι → F) → F} (hf : IsMultilinear f) (hg : IsMultilinear g) :
+    IsMultilinear (f - g) :=
+  fun x i => (hf x i).sub (hg x i)
+
+open Classical in
+/-- A function vanishing at every point all of whose coordinates are `0` or `1`, and multilinear,
+vanishes at every point: induction on the number of coordinates that are not `0` or `1`. -/
+private theorem IsMultilinear.eq_zero_aux [Fintype ι] {h : (ι → F) → F} (hh : IsMultilinear h)
+    (h0 : ∀ x : ι → F, (∀ i, x i = 0 ∨ x i = 1) → h x = 0) (k : ℕ) :
+    ∀ x : ι → F, #{i | x i ≠ 0 ∧ x i ≠ 1} ≤ k → h x = 0 := by
+  induction k with
+  | zero =>
+    intro x hx
+    refine h0 x fun i => Classical.or_iff_not_imp_left.2 fun h0i => by_contra fun h1i => ?_
+    exact Nat.not_lt_zero _ ((card_pos.2 ⟨i, by simp [h0i, h1i]⟩).trans_le hx)
+  | succ k ih =>
+    intro x hx
+    by_cases hb : ∃ i, x i ≠ 0 ∧ x i ≠ 1
+    · obtain ⟨i, hi⟩ := hb
+      have hc (c : F) (hc : c = 0 ∨ c = 1) : h (update x i c) = 0 := by
+        refine ih _ ?_
+        have hsub : ({j | update x i c j ≠ 0 ∧ update x i c j ≠ 1} : Finset ι) ⊆
+            ({j | x j ≠ 0 ∧ x j ≠ 1} : Finset ι).erase i := fun j hj => by
+          simp only [mem_filter, mem_univ, true_and] at hj
+          rcases eq_or_ne j i with rfl | hji
+          · rcases hc with rfl | rfl <;> simp at hj
+          · simpa [hji] using hj
+        have := (card_le_card hsub).trans_eq (card_erase_of_mem (by simp [hi]))
+        omega
+      have hline := (hh x i).eq_of_eq_of_eq (isAffineFun_const 0) zero_ne_one
+        (hc 0 (Or.inl rfl)) (hc 1 (Or.inr rfl))
+      simpa using congrFun hline (x i)
+    · push Not at hb
+      exact h0 x fun i => if h0i : x i = 0 then Or.inl h0i else Or.inr (hb i h0i)
+
+/-- **Uniqueness**: a multilinear function vanishing on the cube `{0, 1} ^ ι` vanishes. -/
+theorem IsMultilinear.eq_zero_of_forall_bitPoint [Finite ι] {h : (ι → F) → F}
+    (hh : IsMultilinear h) (h0 : ∀ b : ι → Bool, h (bitPoint b) = 0) : h = 0 := by
+  classical
+  have := Fintype.ofFinite ι
+  funext x
+  refine hh.eq_zero_aux (fun y hy => ?_) _ x le_rfl
+  exact (congrArg h (funext fun i => by
+    rcases hy i with hi | hi <;> simp [hi, bitPoint, bitVal])).trans
+    (h0 fun i => decide (y i = 1))
+
+/-- The multilinear extension of a function on the cube is multilinear. -/
+theorem isMultilinear_eval_multilinearExtension [Fintype ι] (g : (ι → Bool) → F) :
+    IsMultilinear fun x => eval x (multilinearExtension g) := by
+  intro x i
+  have key (a : ι → Bool) (t : F) :
+      (∏ j, if a j then update x i t j else 1 - update x i t j) =
+        (if a i then t else 1 - t) * ∏ j ∈ univ.erase i, if a j then x j else 1 - x j :=
+    prod_apply_update_of_mem (mem_univ i) (fun j (s : F) => if a j then s else 1 - s) x t
+  unfold lineRestrict
+  simp only [eval_multilinearExtension_eq_sum, eval_indicatorPoly_apply, key]
+  refine isAffineFun_sum _ fun a _ => (IsAffineFun.mul_const ?_ _).const_mul (g a)
+  split_ifs
+  exacts [isAffineFun_id, isAffineFun_one_sub]
+
+/-- **Multilinear functions are multilinear extensions**: a function on `F ^ ι` is multilinear
+exactly when it evaluates the multilinear extension of its values on the cube. -/
+theorem isMultilinear_iff_eq_eval_multilinearExtension [Fintype ι] {f : (ι → F) → F} :
+    IsMultilinear f ↔ f = fun x => eval x (multilinearExtension fun b => f (bitPoint b)) := by
+  refine ⟨fun hf => funext fun x => sub_eq_zero.mp ?_,
+    fun h => h ▸ isMultilinear_eval_multilinearExtension _⟩
+  exact congrFun (IsMultilinear.eq_zero_of_forall_bitPoint
+    (hf.sub (isMultilinear_eval_multilinearExtension _))
+    fun b => by simp [eval_multilinearExtension]) x
+
+/-- The evaluation of a polynomial of degree at most one in each variable is multilinear. -/
+theorem isMultilinear_eval_of_mem_restrictDegree [Finite ι] {P : MvPolynomial ι F}
+    (hP : P ∈ restrictDegree ι F 1) : IsMultilinear fun x => eval x P := by
+  have := Fintype.ofFinite ι
+  intro x i
+  unfold lineRestrict
+  simp only [eval_eq']
+  refine isAffineFun_sum _ fun s hs => IsAffineFun.const_mul ?_ _
+  simp only [prod_apply_update_of_mem (mem_univ i) (fun j (y : F) => y ^ s j) x]
+  refine IsAffineFun.mul_const ?_ _
+  rcases Nat.le_one_iff_eq_zero_or_eq_one.mp ((mem_restrictDegree ι P 1).mp hP s hs i) with h | h
+  · simpa [h] using isAffineFun_const (1 : F)
+  · simpa [h] using isAffineFun_id
+
+/-- **Multilinear functions are polynomials of degree at most one in each variable.** -/
+theorem isMultilinear_iff_exists_mem_restrictDegree [Finite ι] {f : (ι → F) → F} :
+    IsMultilinear f ↔ ∃ P ∈ restrictDegree ι F 1, f = fun x => eval x P := by
+  have := Fintype.ofFinite ι
+  exact ⟨fun hf => ⟨_, multilinearExtension_mem_restrictDegree _,
+      isMultilinear_iff_eq_eval_multilinearExtension.mp hf⟩,
+    fun ⟨_, hP, h⟩ => h ▸ isMultilinear_eval_of_mem_restrictDegree hP⟩
+
+end Multilinear
+
+/-! ### The multilinearity test -/
+
+section Test
+
+variable [DecidableEq ι] [Fintype ι] [Fintype F] [DecidableEq F]
+
+/-- The points whose axis-parallel line in direction `i` carries a restriction of `f` that is not
+affine. Each wrong line contributes all of its `|F|` points. -/
+def wrongPoints (f : (ι → F) → F) (i : ι) : Finset (ι → F) :=
+  {x | ¬IsAffineFun (lineRestrict f x i)}
+
+/-- The rejection probability of the multilinearity test on `f`: the probability, over a uniformly
+random direction `i` and a uniformly random point `x`, that the restriction of `f` to the
+axis-parallel line through `x` in direction `i` is not affine. The test reads `f` on the whole
+line. -/
+noncomputable def multilinearityTestRejection (f : (ι → F) → F) : ℝ :=
+  𝔼 i, 𝔼 x, if IsAffineFun (lineRestrict f x i) then 0 else 1
+
+/-- The rejection probability averages, over the directions, the proportion of wrong points. -/
+theorem multilinearityTestRejection_eq (f : (ι → F) → F) :
+    multilinearityTestRejection f =
+      𝔼 i, (#(wrongPoints f i) : ℝ) / Fintype.card (ι → F) := by
+  refine expect_congr rfl fun i _ => ?_
+  simp [Fintype.expect_eq_sum_div_card, wrongPoints, Finset.natCast_card_filter, ite_not]
+
+/-- The rejection probability is nonnegative. -/
+theorem multilinearityTestRejection_nonneg (f : (ι → F) → F) :
+    0 ≤ multilinearityTestRejection f :=
+  expect_nonneg fun _ _ => expect_nonneg fun _ _ => by split_ifs <;> norm_num
+
+/-- **Completeness and zero-error soundness of the multilinearity test**: it rejects with
+probability zero exactly when `f` is multilinear. -/
+theorem multilinearityTestRejection_eq_zero_iff {f : (ι → F) → F} :
+    multilinearityTestRejection f = 0 ↔ IsMultilinear f := by
+  have h01 (x : ι → F) (i : ι) : 0 ≤ (if IsAffineFun (lineRestrict f x i) then (0 : ℝ) else 1) := by
+    split_ifs <;> norm_num
+  rw [multilinearityTestRejection, expect_eq_zero_iff_of_nonneg fun i _ =>
+    expect_nonneg fun x _ => h01 x i]
+  simp only [expect_eq_zero_iff_of_nonneg fun x _ => h01 x _, mem_univ, true_implies,
+    ite_eq_left_iff, one_ne_zero, imp_false, not_not]
+  exact forall_comm
+
+/-- **Completeness of the multilinearity test**: a multilinear function is never rejected. -/
+theorem IsMultilinear.multilinearityTestRejection_eq_zero {f : (ι → F) → F}
+    (hf : IsMultilinear f) : multilinearityTestRejection f = 0 :=
+  multilinearityTestRejection_eq_zero_iff.mpr hf
+
+end Test
+
+/-! ### Quantitative soundness -/
+
+/-- Linear interpolation of `g₁, g₂ : (Fin n → F) → F` along the first coordinate through `t₁` and
+`t₂`. -/
+def sliceInterpolant {n : ℕ} (t₁ t₂ : F) (g₁ g₂ : (Fin n → F) → F) (x : Fin (n + 1) → F) : F :=
+  g₁ (Fin.tail x) + (x 0 - t₁) / (t₂ - t₁) * (g₂ (Fin.tail x) - g₁ (Fin.tail x))
+
+/-- Restricting `sliceInterpolant t₁ t₂ g₁ g₂` along direction `0` gives the affine line through
+`(t₁, g₁ (Fin.tail x))` and `(t₂, g₂ (Fin.tail x))` when `t₁ ≠ t₂`. -/
+theorem lineRestrict_sliceInterpolant_zero {n : ℕ} (t₁ t₂ : F) (g₁ g₂ : (Fin n → F) → F)
+    (x : Fin (n + 1) → F) :
+    lineRestrict (sliceInterpolant t₁ t₂ g₁ g₂) x 0 = fun t =>
+      g₁ (Fin.tail x) + (t - t₁) / (t₂ - t₁) * (g₂ (Fin.tail x) - g₁ (Fin.tail x)) := by
+  classical
+  funext t
+  simp only [sliceInterpolant, lineRestrict, Fin.tail_update_zero, update_self]
+
+/-- Interpolating two multilinear functions on `F ^ n` along the first coordinate yields a
+multilinear function on `F ^ (n + 1)`. -/
+theorem isMultilinear_sliceInterpolant {n : ℕ} (t₁ t₂ : F) {g₁ g₂ : (Fin n → F) → F}
+    (hg₁ : IsMultilinear g₁) (hg₂ : IsMultilinear g₂) :
+    IsMultilinear (sliceInterpolant t₁ t₂ g₁ g₂) := by
+  classical
+  intro x i
+  induction i using Fin.cases with
+  | zero =>
+    rw [lineRestrict_sliceInterpolant_zero]
+    exact ⟨(g₂ (Fin.tail x) - g₁ (Fin.tail x)) / (t₂ - t₁),
+      g₁ (Fin.tail x) - t₁ * ((g₂ (Fin.tail x) - g₁ (Fin.tail x)) / (t₂ - t₁)),
+      fun t => by ring⟩
+  | succ j =>
+    unfold lineRestrict
+    simpa only [sliceInterpolant, lineRestrict, Fin.tail_update_succ,
+      update_of_ne (Fin.succ_ne_zero j).symm] using
+      (hg₁ (Fin.tail x) j).add (((hg₂ (Fin.tail x) j).sub (hg₁ (Fin.tail x) j)).const_mul
+        ((x 0 - t₁) / (t₂ - t₁)))
+
+section Soundness
+
+variable [Fintype F] [DecidableEq F] {n : ℕ}
+
+omit [Field F] [Fintype F] [DecidableEq F] in
+/-- The lines of `f` in direction `j.succ` are the lines of its slices `x 0 = t` in direction
+`j`. -/
+private theorem lineRestrict_succ (f : (Fin (n + 1) → F) → F) (x : Fin (n + 1) → F) (j : Fin n) :
+    lineRestrict f x j.succ = lineRestrict (fun y => f (Fin.cons (x 0) y)) (Fin.tail x) j := by
+  funext t
+  simp only [lineRestrict, Fin.cons_update, Fin.cons_self_tail]
+
+/-- The wrong points of `f` in direction `j.succ` are those of its slices `x 0 = t` in direction
+`j`. -/
+theorem card_wrongPoints_succ (f : (Fin (n + 1) → F) → F) (j : Fin n) :
+    #(wrongPoints f j.succ) = ∑ t, #(wrongPoints (fun y => f (Fin.cons t y)) j) := by
+  simpa only [wrongPoints, lineRestrict_succ] using Fin.card_filter_zero_tail
+    (fun t y => ¬IsAffineFun (lineRestrict (fun y => f (Fin.cons t y)) y j))
+
+omit [DecidableEq F] in
+/-- The sum of the two smallest of `q ≥ 2` natural numbers, times `q`, is at most twice their
+total. -/
+private theorem exists_two_mul_le_sum (D : F → ℕ) :
+    ∃ t₁ t₂, t₁ ≠ t₂ ∧ Fintype.card F * (D t₁ + D t₂) ≤ 2 * ∑ t, D t := by
+  classical
+  obtain ⟨t₁, h₁⟩ := Finite.exists_min D
+  have hne : (univ.erase t₁).Nonempty := ⟨if t₁ = 0 then 1 else 0, by
+    split_ifs with h <;> simp [h, eq_comm]⟩
+  obtain ⟨t₂, ht₂, h₂⟩ := exists_min_image _ D hne
+  refine ⟨t₁, t₂, (ne_of_mem_erase ht₂).symm, ?_⟩
+  have hsum : D t₁ + (Fintype.card F - 1) * D t₂ ≤ ∑ t, D t := by
+    rw [← add_sum_erase _ _ (mem_univ t₁)]
+    exact Nat.add_le_add_left
+      (by simpa [card_erase_of_mem (mem_univ t₁)] using card_nsmul_le_sum _ D (D t₂) h₂) _
+  obtain ⟨m, hm⟩ := Nat.exists_eq_add_of_le' (Fintype.one_lt_card (α := F))
+  rw [hm] at hsum ⊢
+  have h12 : D t₁ ≤ D t₂ := h₁ t₂
+  calc (m + 2) * (D t₁ + D t₂)
+      = 2 * D t₁ + m * D t₁ + (m + 2) * D t₂ := by ring
+    _ ≤ 2 * D t₁ + m * D t₂ + (m + 2) * D t₂ := by gcongr
+    _ = 2 * (D t₁ + (m + 1) * D t₂) := by ring
+    _ ≤ 2 * ∑ t, D t := Nat.mul_le_mul_left 2 hsum
+
+/-- General slice-interpolation Hamming bound: if outside a point set `W` and slice sets `B₁`,
+`B₂`, every `x` lies on an affine direction-`0` line agreeing with `f` at `x 0` and with `g₁`,
+`g₂` at `t₁ ≠ t₂`, then `sliceInterpolant t₁ t₂ g₁ g₂` differs from `f` on at most
+`#W + |F| * (#B₁ + #B₂)` points. -/
+theorem hammingDist_sliceInterpolant_le (f : (Fin (n + 1) → F) → F) {t₁ t₂ : F} (h12 : t₁ ≠ t₂)
+    (g₁ g₂ : (Fin n → F) → F)
+    (W : Finset (Fin (n + 1) → F)) (B₁ B₂ : Finset (Fin n → F))
+    (hline : ∀ x : Fin (n + 1) → F, x ∉ W → Fin.tail x ∉ B₁ → Fin.tail x ∉ B₂ →
+      ∃ l : F → F, IsAffineFun l ∧ l (x 0) = f x ∧
+        l t₁ = g₁ (Fin.tail x) ∧ l t₂ = g₂ (Fin.tail x)) :
+    hammingDist f (sliceInterpolant t₁ t₂ g₁ g₂) ≤ #W + Fintype.card F * (#B₁ + #B₂) := by
+  have hd : t₂ - t₁ ≠ 0 := sub_ne_zero.mpr h12.symm
+  let g := sliceInterpolant t₁ t₂ g₁ g₂
+  have hg0 := lineRestrict_sliceInterpolant_zero t₁ t₂ g₁ g₂
+  let lift (B : Finset (Fin n → F)) : Finset (Fin (n + 1) → F) := {x | Fin.tail x ∈ B}
+  have hsub : ({x | f x ≠ g x} : Finset (Fin (n + 1) → F)) ⊆ W ∪ (lift B₁ ∪ lift B₂) := by
+    intro x hx
+    simp only [lift, mem_filter, mem_univ, true_and, mem_union] at hx ⊢
+    by_contra! hc
+    obtain ⟨hW, h1, h2⟩ := hc
+    obtain ⟨l, hl, hfx, ht1, ht2⟩ := hline x hW h1 h2
+    have hg0_aff : IsAffineFun (lineRestrict g x 0) := by
+      rw [hg0]
+      exact ⟨(g₂ (Fin.tail x) - g₁ (Fin.tail x)) / (t₂ - t₁),
+        g₁ (Fin.tail x) - t₁ * ((g₂ (Fin.tail x) - g₁ (Fin.tail x)) / (t₂ - t₁)),
+        fun t => by ring⟩
+    have hlineEq := hl.eq_of_eq_of_eq hg0_aff h12
+      (by rw [hg0, ht1]; simp only [sub_self, zero_div, zero_mul, add_zero])
+      (by rw [hg0, ht2]; simp only [div_self hd, one_mul, add_sub_cancel])
+    exact hx (hfx.symm.trans (by simpa using congrFun hlineEq (x 0)))
+  have hcard (B : Finset (Fin n → F)) : #(lift B) = Fintype.card F * #B := by
+    rw [Fin.card_filter_zero_tail (fun _ y => y ∈ B), sum_const, card_univ, smul_eq_mul]
+    simp
+  calc hammingDist f g = #({x | f x ≠ g x} : Finset (Fin (n + 1) → F)) := rfl
+    _ ≤ #W + (#(lift B₁) + #(lift B₂)) :=
+      (card_le_card hsub).trans ((card_union_le _ _).trans
+        (Nat.add_le_add_left (card_union_le _ _) _))
+    _ = #W + Fintype.card F * (#B₁ + #B₂) := by rw [hcard, hcard, mul_add]
+
+/-- **Interpolating two slices**: if `g₁` and `g₂` are multilinear functions on `F ^ n` and
+`t₁ ≠ t₂`, then interpolating them in the first coordinate gives a multilinear function on
+`F ^ (n + 1)` that differs from `f` only at points that are wrong in direction `0` or that lie
+over a point where one of the slices `x 0 = t₁`, `x 0 = t₂` of `f` differs from `g₁`, `g₂`. This is
+the interpolation step in the proof of [Babai, Fortnow, Lund, Lemma 5.11][BabaiFortnowLund1991],
+for lines that are exactly affine. -/
+theorem exists_isMultilinear_hammingDist_le_of_slices (f : (Fin (n + 1) → F) → F) {t₁ t₂ : F}
+    (h12 : t₁ ≠ t₂) {g₁ g₂ : (Fin n → F) → F} (hg₁ : IsMultilinear g₁) (hg₂ : IsMultilinear g₂) :
+    ∃ g, IsMultilinear g ∧ hammingDist f g ≤ #(wrongPoints f 0) +
+      Fintype.card F * (hammingDist (fun y => f (Fin.cons t₁ y)) g₁ +
+        hammingDist (fun y => f (Fin.cons t₂ y)) g₂) := by
+  refine ⟨sliceInterpolant t₁ t₂ g₁ g₂, isMultilinear_sliceInterpolant t₁ t₂ hg₁ hg₂, ?_⟩
+  refine hammingDist_sliceInterpolant_le f h12 g₁ g₂ (wrongPoints f 0)
+    {y | f (Fin.cons t₁ y) ≠ g₁ y} {y | f (Fin.cons t₂ y) ≠ g₂ y} fun x hW h1 h2 => ?_
+  simp only [wrongPoints, mem_filter, mem_univ, true_and, not_not] at hW h1 h2
+  have hcons (t : F) : update x 0 t = Fin.cons t (Fin.tail x) := by
+    rw [← Fin.update_cons_zero (x 0) (Fin.tail x) t, Fin.cons_self_tail]
+  exact ⟨lineRestrict f x 0, hW, by simp [lineRestrict],
+    by simp only [lineRestrict, hcons, h1], by simp only [lineRestrict, hcons, h2]⟩
+
+/-- **Quantitative soundness of the multilinearity test**, with a constant exponential in the
+dimension (an original bound): some multilinear `g` differs from `f` on at most
+`∑ i, 2 ^ i * #(wrongPoints f i)` points of `F ^ n`. The proof interpolates multilinear
+approximations of the two best slices `x 0 = t₁` and `x 0 = t₂` and inducts on the dimension.
+This adapts the interpolation step in the proof of
+[Babai, Fortnow, Lund, Lemma 5.11][BabaiFortnowLund1991], without their self-improvement lemma. -/
+theorem exists_isMultilinear_hammingDist_le (f : (Fin n → F) → F) :
+    ∃ g, IsMultilinear g ∧ hammingDist f g ≤ ∑ i : Fin n, 2 ^ (i : ℕ) * #(wrongPoints f i) := by
+  induction n with
+  | zero => exact ⟨f, fun _ i => i.elim0, by simp⟩
+  | succ n ih =>
+    choose gs hgs hdist using fun t : F => ih fun y => f (Fin.cons t y)
+    obtain ⟨t₁, t₂, h12, hD⟩ :=
+      exists_two_mul_le_sum fun t => hammingDist (fun y => f (Fin.cons t y)) (gs t)
+    obtain ⟨g, hg, hfg⟩ := exists_isMultilinear_hammingDist_le_of_slices f h12 (hgs t₁) (hgs t₂)
+    refine ⟨g, hg, ?_⟩
+    calc hammingDist f g ≤ #(wrongPoints f 0) +
+          2 * ∑ t, hammingDist (fun y => f (Fin.cons t y)) (gs t) :=
+        hfg.trans (Nat.add_le_add_left hD _)
+      _ ≤ #(wrongPoints f 0) + 2 * ∑ t, ∑ j : Fin n,
+            2 ^ (j : ℕ) * #(wrongPoints (fun y => f (Fin.cons t y)) j) :=
+        Nat.add_le_add_left (Nat.mul_le_mul_left _ (sum_le_sum fun t _ => hdist t)) _
+      _ = ∑ i : Fin (n + 1), 2 ^ (i : ℕ) * #(wrongPoints f i) := by
+        rw [Fin.sum_univ_succ, sum_comm]
+        simp only [card_wrongPoints_succ, mul_sum, Fin.val_zero, pow_zero, one_mul,
+          Fin.val_succ, pow_succ', mul_assoc]
+
+/-- **Quantitative soundness of the multilinearity test**, as a probability: some multilinear `g`
+is within relative distance `n * 2 ^ (n - 1) * ρ` of `f`, where `ρ` is the rejection probability
+of the test. The constant is exponential in the dimension; the polynomial bound of
+[Babai, Fortnow, Lund, Theorem 5.13][BabaiFortnowLund1991] is
+`Cslib.Code.exists_isMultilinear_hammingDist_lt`. -/
+theorem exists_isMultilinear_hammingDist_div_le (f : (Fin n → F) → F) :
+    ∃ g, IsMultilinear g ∧ (hammingDist f g : ℝ) / Fintype.card (Fin n → F) ≤
+      n * 2 ^ (n - 1) * multilinearityTestRejection f := by
+  obtain ⟨g, hg, hdist⟩ := exists_isMultilinear_hammingDist_le f
+  refine ⟨g, hg, ?_⟩
+  have hcard : (0 : ℝ) < Fintype.card (Fin n → F) := by exact_mod_cast Fintype.card_pos
+  rcases Nat.eq_zero_or_pos n with rfl | hn
+  · have h0 : hammingDist f g = 0 := by simpa [Finset.univ_eq_empty] using hdist
+    simp [h0]
+  rw [multilinearityTestRejection_eq, Fintype.expect_eq_sum_div_card, Fintype.card_fin,
+    ← sum_div, div_le_iff₀ hcard]
+  calc (hammingDist f g : ℝ)
+      ≤ ∑ i : Fin n, (2 : ℝ) ^ (i : ℕ) * #(wrongPoints f i) := by exact_mod_cast hdist
+    _ ≤ ∑ i : Fin n, (2 : ℝ) ^ (n - 1) * #(wrongPoints f i) :=
+        sum_le_sum fun i _ => mul_le_mul_of_nonneg_right
+          (pow_le_pow_right₀ (by norm_num) (by omega)) (by positivity)
+    _ = 2 ^ (n - 1) * ∑ i : Fin n, (#(wrongPoints f i) : ℝ) := by rw [mul_sum]
+    _ = n * 2 ^ (n - 1) * ((∑ i : Fin n, (#(wrongPoints f i) : ℝ)) /
+          Fintype.card (Fin n → F) / n) * Fintype.card (Fin n → F) := by field_simp
+
+end Soundness
+
+end Cslib.Code

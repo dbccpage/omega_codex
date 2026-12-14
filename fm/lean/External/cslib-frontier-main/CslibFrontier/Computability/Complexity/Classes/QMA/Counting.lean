@@ -1,0 +1,324 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Complexity.Classes.QMA
+public import CslibFrontier.Computability.Complexity.Classes.A0PP
+public import CslibFrontier.Computability.Circuit.Quantum.AcceptOperator
+import CslibFrontier.Computability.Complexity.Classes.BQP.Counting
+import CslibFrontier.Computability.Complexity.Classes.PP.Characterization
+import CslibFrontier.Computability.Complexity.Classes.SharpP.Aggregation
+import CslibFrontier.Computability.Complexity.Classes.SharpP.Products
+import CslibFrontier.Computability.Complexity.Classes.SharpP.PolyTime
+import CslibFrontier.Foundations.Analysis.BernoulliInequality
+import CslibFrontier.Foundations.Data.BitString.Block
+import CslibFrontier.Tactic.PolyTime
+
+/-!
+# `QMA ⊆ A₀PP ⊆ PP`
+
+For a quantum verifier with `m` witness qubits and `h` Hadamard gates, the trace of the `d`-th
+power of its acceptance operator `Q_x` is the integer `traceGap x d` divided by `2^{hd}`
+(`Cslib.Quantum.UniformVerifierFamily.re_trace_acceptOp_pow`). That integer is a sum over closed
+paths of `d` steps through the `2^m` basis witnesses of products of pair gaps, so for `d`
+computed in polynomial time it is a `GapP` function of the instance
+(`Cslib.Complexity.traceGap_mem_GapP`). Since `Q_x` is positive, its largest eigenvalue `λ` is the
+maximum acceptance probability and `λ^d ≤ tr(Q_x^d) ≤ 2^m λ^d`. With completeness `c` and soundness
+`s < c`, a power `d` linear in `m` separates the two cases: for positive naturals `B, D` with
+`s ≤ B / D` and `(B + 1) / D < c` and `d = B (m + 1)`,
+
+* on yes-instances, `tr(Q_x^d) ≥ c^d > ((B + 1) / D)^d`;
+* on no-instances, `tr(Q_x^d) ≤ 2^m s^d ≤ 2^m (B / D)^d ≤ ((B + 1) / D)^d / 2`, by Bernoulli's
+  inequality `(B + 1)^B ≥ 2 B^B`.
+
+After clearing denominators, this gives a nonnegative GapP count `g` and a binary FP threshold
+`T` with `T < g` on yes-instances and `2 g ≤ T` on no-instances. Replacing them with
+`2 g` and `2 T + 1` gives both strict inequalities of A₀PP on languages
+(`Cslib.Complexity.QMA_subset_A0PP`). Comparing the count with its threshold also gives
+a PP separator for promise problems, even when the count takes intermediate values off the promise.
+
+The same argument works when `c` and `s` depend on the input length `n`, provided `B` and `D` are
+computed in polynomial time (in unary), so that the power `d` stays polynomial. A grid point
+`σ n / D n` with `s n ≤ σ n / D n` and `(σ n + 1) / D n ≤ c n` suffices
+(`Cslib.Complexity.PromiseQMA_subset_promiseClass_PP_of_grid`). For an inverse-polynomial gap
+`c n - s n ≥ 1 / q n`, such a point exists with `D n = 2 q n` whenever `s` is computable to
+precision `1 / (2 q n)` (`Cslib.Complexity.PromiseQMA_subset_promiseClass_PP_of_gap`). This gives
+`QMA(c, s) ⊆ PP` for all constants `s < c` (`Cslib.Complexity.PromiseQMA_subset_promiseClass_PP`)
+and for inverse-polynomial gaps, with no error reduction, and `QMA ⊆ PP`
+(`Cslib.Complexity.QMA_subset_PP`).
+
+`QMA ⊆ PP` was noted without proof by Kitaev and Watrous [Kitaev, Watrous][KitaevWatrous2000] and
+proved by Vyalyi [Vyalyi][Vyalyi2003], Theorem 1, through the stronger `QMA ⊆ A₀PP`.
+The argument here follows his trace-power proof. The acceptance operator is positive, its
+quadratic form is the acceptance probability, and its entries are `GapP` functions over a power of
+two. In [Marriott, Watrous][MarriottWatrous2005], Theorem 3.4, the authors first reduce the
+error below `2^{-m-2}` without lengthening the witness and then compare `tr(Q_x)` with `1/2`.
+The path sums follow [Fortnow, Rogers][FortnowRogers1999], Lemma 3.2, as in
+`Cslib.Complexity.BQP_subset_AWPP`.
+
+## Main results
+
+* `Cslib.Complexity.traceGap_mem_GapP`: the trace gap of a verifier is a `GapP` function.
+* `Cslib.Complexity.PromiseQMA_subset_promiseClass_PP_of_grid`: `QMA(c, s) ⊆ PP` when a grid
+  point of polynomial mesh separates `s` from `c`.
+* `Cslib.Complexity.PromiseQMA_subset_promiseClass_PP_of_gap`: `QMA(c, s) ⊆ PP` for an
+  inverse-polynomial gap.
+* `Cslib.Complexity.PromiseQMA_subset_promiseClass_PP`: `QMA(c, s) ⊆ PP` for constants `s < c`.
+* `Cslib.Complexity.QMA_subset_A0PP`, `Cslib.Complexity.QMA_subset_PP`: `QMA ⊆ A₀PP ⊆ PP`.
+
+## References
+
+* [A. Kitaev, J. Watrous, *Parallelization, amplification, and exponential time simulation of
+  quantum interactive proof systems*][KitaevWatrous2000]
+* [M. Vyalyi, *QMA = PP implies that PP contains PH*][Vyalyi2003]
+* [C. Marriott, J. Watrous, *Quantum Arthur–Merlin games*][MarriottWatrous2005]
+* [L. Fortnow, J. Rogers, *Complexity limitations on quantum computation*][FortnowRogers1999]
+-/
+
+public section
+
+namespace Cslib.Complexity
+
+open Quantum Turing.MultiTapeTM
+
+variable {α : Type} {enc : α ↪ List Bool}
+
+/-- **The trace gap of a verifier is a `GapP` function** of the instance, for a power computed in
+polynomial time. Reindexing the closed paths through the basis witnesses as words of `(d + 1) m`
+bits, each step is the pair gap of two registers cut out of the word in polynomial time. -/
+theorem traceGap_mem_GapP (V : UniformVerifierFamily) {d : α → ℕ}
+    (hd : ComputableInPolyTime d enc encUnary) :
+    (fun a => V.traceGap (enc a) (d a)) ∈ GapP enc := by
+  have hgates := V.computableInPolyTime_gates
+  have hwidth := V.computableInPolyTime_width
+  have hwit := V.computableInPolyTime_witnessLength
+  let m : α → ℕ := fun a => V.witnessLength (enc a).length
+  have hm : ComputableInPolyTime m enc encUnary := by dsimp only [m]; fun_prop
+  -- the register holding the instance and the `i`-th block of the path `w`
+  let reg : (α × List Bool) × ℕ → List Bool := fun x =>
+    enc x.1.1 ++ BitString.listBlock (m x.1.1) x.1.2 x.2 ++
+      List.replicate (V.width (enc x.1.1).length - ((enc x.1.1).length + m x.1.1)) false
+  have hreg : ComputableInPolyTime reg (encProd (encProd enc encBits) encUnary) encBits := by
+    polytime [reg, BitString.listBlock]
+  let gs : (α × List Bool) × ℕ → List GateCode := fun x => V.gates (enc x.1.1).length
+  have hgs : ComputableInPolyTime gs (encProd (encProd enc encBits) encUnary)
+      (encList encGateCode) := by polytime [gs]
+  let reg' : (α × List Bool) × ℕ → List Bool := fun x => reg (x.1, x.2 + 1)
+  have hreg' : ComputableInPolyTime reg' (encProd (encProd enc encBits) encUnary) encBits :=
+    hreg.comp (by polytime)
+  have hprod := GapP.prod_range_mem (onesPairGap_mem_GapP [0] hgs hreg hreg')
+    (r := fun x : α × List Bool => d x.1) (by polytime)
+  let closed : α × List Bool → Bool := fun x =>
+    decide (BitString.listBlock (m x.1) x.2 0 = BitString.listBlock (m x.1) x.2 (d x.1))
+  have hclosed : ComputableInPolyTime closed (encProd enc encBits) encBool := by
+    polytime [closed, BitString.listBlock]
+  have hsum := GapP.sum_bits_mem (GapP.ite_mem hclosed hprod GapP.zero_mem)
+    (r := fun a => (d a + 1) * m a) (by fun_prop)
+  convert hsum using 2 with a
+  rw [UniformVerifierFamily.traceGap]
+  refine (Fintype.sum_equiv BitString.blocksEquiv _ _ fun w => ?_).symm
+  have hblock (i : ℕ) (hi : i < d a + 1) :
+      BitString.listBlock (m a) (List.ofFn w) i = List.ofFn (BitString.block w ⟨i, hi⟩) :=
+    BitString.listBlock_ofFn w ⟨i, hi⟩
+  have hlen (u : Fin (m a) → Bool) : (enc a ++ List.ofFn u).length ≤ V.width (enc a).length := by
+    rw [List.length_append, List.length_ofFn]
+    exact V.add_witnessLength_le _
+  rw [BitString.blocksEquiv_apply]
+  refine if_congr ?_ ?_ rfl
+  · change decide (_ = _) = true ↔ _
+    rw [decide_eq_true_iff, hblock 0 (by omega), hblock (d a) (by omega), List.ofFn_inj]
+    exact Iff.rfl
+  · rw [← Fin.prod_univ_eq_prod_range]
+    refine Finset.prod_congr rfl fun i _ => ?_
+    dsimp only [gs, reg, reg']
+    rw [hblock i (Nat.lt_succ_of_lt i.isLt), hblock (i + 1) (Nat.succ_lt_succ i.isLt),
+      ofFn_inputState (hlen _), ofFn_inputState (hlen _)]
+    simp only [List.length_append, List.length_ofFn]
+    rfl
+
+/-- A trace-power count and a polynomial-time threshold with a factor-two gap on the promise. -/
+private theorem exists_trace_gap_threshold {c s : ℕ → ℝ} {B D : ℕ → ℕ}
+    (hBp : ComputableInPolyTime B encUnary encUnary)
+    (hDp : ComputableInPolyTime D encUnary encUnary) (hB : ∀ n, 1 ≤ B n)
+    (hsB : ∀ n, s n * D n ≤ B n) (hBc : ∀ n, (B n + 1 : ℝ) < c n * D n)
+    {Q : PromiseProblem α} (hQ : Q ∈ PromiseQMA c s enc) :
+    ∃ g ∈ GapP enc, ∃ T : α → ℤ, ComputableInPolyTime T enc encIntBin ∧
+      ∀ a, (a ∈ Q.yes → T a < g a) ∧ (a ∈ Q.no → 0 ≤ g a ∧ 2 * g a ≤ T a) := by
+  obtain ⟨V, hV⟩ := hQ
+  have hgates := V.computableInPolyTime_gates
+  have hwit := V.computableInPolyTime_witnessLength
+  let b : α → ℕ := fun a => B (enc a).length
+  let e : α → ℕ := fun a => D (enc a).length
+  let m : α → ℕ := fun a => V.witnessLength (enc a).length
+  let h : α → ℕ := fun a => hadamardCount (V.gates (enc a).length)
+  let J : α → ℕ := fun a => b a * (m a + 1)
+  have hb : ComputableInPolyTime b enc encUnary := by polytime [b]
+  have he : ComputableInPolyTime e enc encUnary := by polytime [e]
+  have hh : ComputableInPolyTime h enc encUnary := by
+    simp only [h, hadamardCount_eq_countP]
+    polytime
+  have hJ : ComputableInPolyTime J enc encUnary := by polytime [J, m]
+  let g : α → ℤ := fun a => (e a : ℤ) ^ J a * V.traceGap (enc a) (J a)
+  let T : α → ℤ := fun a => (((b a : ℤ) + 1) * 2 ^ h a) ^ J a
+  have hg : g ∈ GapP enc :=
+    GapP.mul_mem (GapP.pow_mem_polyTime (mem_GapP_of_polyTime (by polytime)) hJ)
+      (traceGap_mem_GapP V hJ)
+  have hT : ComputableInPolyTime T enc encIntBin := by polytime [T]
+  refine ⟨g, hg, T, hT, fun a => ⟨fun ha => ?_, fun hno => ?_⟩⟩
+  all_goals
+    have hTr : (T a : ℝ) = ((b a : ℝ) + 1) ^ J a * 2 ^ (h a * J a) := by
+      simp only [T]
+      push_cast
+      rw [mul_pow, ← pow_mul]
+    have hX : (0 : ℝ) < 2 ^ (h a * J a) := by positivity
+    have hBc' : (b a + 1 : ℝ) < c (enc a).length * e a := hBc _
+    have hsB' : s (enc a).length * e a ≤ b a := hsB _
+    have hb1 : 1 ≤ b a := hB _
+  · -- yes-instances: `((B + 1) / D)^J < c^J ≤ tr(Q^J)`
+    have hepos : (0 : ℝ) < e a := (Nat.cast_nonneg _).lt_of_ne fun h0 => by
+      rw [← h0, mul_zero] at hBc'
+      linarith [(Nat.cast_nonneg (α := ℝ) (b a))]
+    have hc : 0 < c (enc a).length :=
+      lt_of_mul_lt_mul_right (by rw [zero_mul]; linarith [(Nat.cast_nonneg (α := ℝ) (b a))])
+        hepos.le
+    have hJpos : J a ≠ 0 := Nat.mul_ne_zero (by omega) (by omega)
+    have hDJ : (0 : ℝ) < (e a : ℝ) ^ J a := by positivity
+    have hT := V.pow_mul_le_traceGap (enc a) hc.le ((hV a).1 ha) (J a)
+    have hlt : ((b a : ℝ) + 1) ^ J a < (c (enc a).length * e a) ^ J a :=
+      pow_lt_pow_left₀ hBc' (by positivity) hJpos
+    rw [mul_pow] at hlt
+    have : (T a : ℝ) < (e a : ℝ) ^ J a * V.traceGap (enc a) (J a) := by
+      rw [hTr]
+      calc ((b a : ℝ) + 1) ^ J a * 2 ^ (h a * J a)
+          < c (enc a).length ^ J a * (e a : ℝ) ^ J a * 2 ^ (h a * J a) := by gcongr
+        _ = (e a : ℝ) ^ J a * (c (enc a).length ^ J a * 2 ^ (h a * J a)) := by ring
+        _ ≤ (e a : ℝ) ^ J a * V.traceGap (enc a) (J a) := mul_le_mul_of_nonneg_left hT hDJ.le
+    exact_mod_cast this
+  · -- no-instances: `tr(Q^J) ≤ 2^m s^J ≤ ((B + 1) / D)^J / 2`
+    have hs : 0 ≤ s (enc a).length :=
+      (V.acceptProb_nonneg (enc a) (ket 0)).trans ((hV a).2 hno (ket 0) (norm_ket _))
+    have hT := V.traceGap_le (enc a) ((hV a).2 hno) (J a)
+    have hsD : (s (enc a).length * e a) ^ J a ≤ (b a : ℝ) ^ J a := by gcongr
+    have hbern := Real.two_pow_mul_pow_le hb1 (m a)
+    have : 2 * (e a : ℝ) ^ J a * V.traceGap (enc a) (J a) ≤ (T a : ℝ) := by
+      rw [hTr]
+      calc 2 * (e a : ℝ) ^ J a * V.traceGap (enc a) (J a)
+          ≤ 2 * (e a : ℝ) ^ J a * (2 ^ m a * s (enc a).length ^ J a * 2 ^ (h a * J a)) := by gcongr
+        _ = 2 ^ (m a + 1) * (s (enc a).length * e a) ^ J a * 2 ^ (h a * J a) := by ring
+        _ ≤ 2 ^ (m a + 1) * (b a : ℝ) ^ J a * 2 ^ (h a * J a) := by gcongr
+        _ ≤ ((b a : ℝ) + 1) ^ J a * 2 ^ (h a * J a) := by gcongr
+    have hnonneg := V.pow_mul_le_traceGap (enc a) (c := 0) le_rfl
+      ⟨ket 0, norm_ket _, V.acceptProb_nonneg _ _⟩ (J a)
+    have htrace : (0 : ℝ) ≤ V.traceGap (enc a) (J a) :=
+      (mul_nonneg (pow_nonneg le_rfl _) hX.le).trans hnonneg
+    change 0 ≤ (e a : ℤ) ^ J a * _ ∧ 2 * ((e a : ℤ) ^ J a * _) ≤ _
+    constructor
+    · exact mul_nonneg (pow_nonneg (by positivity) _) (by exact_mod_cast htrace)
+    · rw [← mul_assoc]
+      exact_mod_cast this
+
+/-- **`QMA(c, s) ⊆ PP` across a grid step**: if naturals `σ n` and `D n`, computed in polynomial
+time, satisfy `s n ≤ σ n / D n` and `(σ n + 1) / D n ≤ c n` for every `n`, then every promise
+problem with a quantum verifier of completeness `c` and soundness `s` is separated by a problem in
+`PP`. The trace of a power of the acceptance operator separates the two cases without error
+reduction (compare [Marriott, Watrous][MarriottWatrous2005], proof of Theorem 3.4). -/
+theorem PromiseQMA_subset_promiseClass_PP_of_grid {c s : ℕ → ℝ} {σ D : ℕ → ℕ}
+    (hσp : ComputableInPolyTime σ encUnary encUnary)
+    (hDp : ComputableInPolyTime D encUnary encUnary)
+    (hsσ : ∀ n, s n * D n ≤ σ n) (hσc : ∀ n, (σ n + 1 : ℝ) ≤ c n * D n) :
+    PromiseQMA c s enc ⊆ promiseClass (PP enc) := by
+  intro Q hQ
+  obtain ⟨g, hg, T, hT, h⟩ := exists_trace_gap_threshold (B := fun n => 3 * σ n + 1)
+    (D := fun n => 3 * D n) (by fun_prop) (by fun_prop) (fun _ => by omega)
+    (fun n => by have := hsσ n; push_cast; linarith)
+    (fun n => by have := hσc n; push_cast; linarith) hQ
+  refine ⟨{a | T a < g a}, mem_PP_iff_exists_GapP.mpr
+    ⟨_, GapP.sub_mem' hg (mem_GapP_of_polyTime hT), fun a =>
+      show T a < g a ↔ 0 < g a - T a from sub_pos.symm⟩,
+    fun a => (h a).1, Set.disjoint_left.mpr fun a ha hno => ?_⟩
+  obtain ⟨hpos, hle⟩ := (h a).2 hno
+  change T a < g a at ha
+  omega
+
+/-- **`QMA(c, s) ⊆ PP` for an inverse-polynomial gap**: if `c n - s n ≥ 1 / q n` for a function `q`
+computed in polynomial time, and the soundness is computable to precision `1 / (2 q n)` from above,
+in the sense that some `σ n`, computed in polynomial time, satisfies
+`2 q n s n ≤ σ n ≤ 2 q n s n + 1`, then every promise problem with a quantum verifier of
+completeness `c` and soundness `s` is separated by a problem in `PP`. This is the gap convention of
+[Marriott, Watrous][MarriottWatrous2005], Definition 3.1 and Theorem 3.3, where `QMA(a, b) ⊆ PP`
+follows from strong error reduction and Theorem 3.4; here no error reduction is used. -/
+theorem PromiseQMA_subset_promiseClass_PP_of_gap {c s : ℕ → ℝ} {q σ : ℕ → ℕ}
+    (hqp : ComputableInPolyTime q encUnary encUnary)
+    (hσp : ComputableInPolyTime σ encUnary encUnary)
+    (hgap : ∀ n, 1 ≤ (c n - s n) * q n)
+    (hsσ : ∀ n, 2 * q n * s n ≤ σ n) (hσs : ∀ n, (σ n : ℝ) ≤ 2 * q n * s n + 1) :
+    PromiseQMA c s enc ⊆ promiseClass (PP enc) :=
+  PromiseQMA_subset_promiseClass_PP_of_grid (D := fun n => 2 * q n) hσp (by fun_prop)
+    (fun n => by have := hsσ n; push_cast; linarith)
+    (fun n => by have := hgap n; have := hσs n; push_cast; linarith)
+
+/-- Naturals `B` and `D` with `s D ≤ B` and `B + 1 ≤ c D`, for `0 ≤ s < c`. -/
+private theorem exists_threshold {c s : ℝ} (hs : 0 ≤ s) (hcs : s < c) :
+    ∃ B D : ℕ, s * D ≤ B ∧ (B + 1 : ℝ) ≤ c * D := by
+  obtain ⟨D, hD⟩ := exists_nat_gt (2 / (c - s))
+  have hcs' : 0 < c - s := sub_pos.mpr hcs
+  have hD2 : 2 < (c - s) * D := by
+    rwa [div_lt_iff₀ hcs', mul_comm] at hD
+  have hDpos : (0 : ℝ) < D := by nlinarith
+  refine ⟨⌊s * D⌋₊ + 1, D, ?_, ?_⟩
+  · push_cast
+    exact (Nat.lt_floor_add_one _).le
+  · push_cast
+    have := Nat.floor_le (mul_nonneg hs hDpos.le)
+    linarith
+
+/-- **`QMA(c, s) ⊆ PP`** for all constants `s < c`: every promise problem with a quantum verifier of
+completeness `c` and soundness `s` is separated by a problem in `PP`. The trace of a power of the
+acceptance operator separates the two cases without error reduction (compare
+[Marriott, Watrous][MarriottWatrous2005], proof of Theorem 3.4). -/
+theorem PromiseQMA_subset_promiseClass_PP {c s : ℝ} (hcs : s < c) :
+    PromiseQMA (fun _ => c) (fun _ => s) enc ⊆ promiseClass (PP enc) := by
+  rcases lt_or_ge 0 c with hc | hc
+  · obtain ⟨B, D, hsB, hBc⟩ := exists_threshold (le_max_right s 0) (max_lt hcs hc)
+    exact PromiseQMA_subset_promiseClass_PP_of_grid (σ := fun _ => B) (D := fun _ => D)
+      (ComputableInPolyTime.const _) (ComputableInPolyTime.const _)
+      (fun _ => (mul_le_mul_of_nonneg_right (le_max_left s 0) (Nat.cast_nonneg _)).trans hsB)
+      (fun _ => hBc)
+  -- with nonpositive completeness the soundness is negative, so there are no no-instances
+  rintro Q ⟨V, hV⟩
+  refine ⟨Set.univ, (mem_PP_iff_exists_GapP).2 ⟨1, GapP.one_mem, fun _ => by simp⟩,
+    Set.subset_univ _, Set.disjoint_left.2 fun a _ hno => ?_⟩
+  have := (hV a).2 hno (ket 0) (norm_ket _)
+  linarith [V.acceptProb_nonneg (enc a) (ket 0)]
+
+/-- **`QMA ⊆ A₀PP`** [Vyalyi][Vyalyi2003], Theorem 1 (ECCC TR03-021). For the library's
+length-uniform Hadamard/NOT/CNOT/Toffoli circuits with encoded input and pure witnesses,
+completeness at least `2/3` and soundness at most `1/3` suffice. Vyalyi uses input-uniform
+Shor-basis circuits and strict bounds. The trace-power count meets his Definition 2. -/
+theorem QMA_subset_A0PP : QMA enc ⊆ A0PP enc := by
+  intro A hA
+  obtain ⟨g, hg, T, hT, h⟩ := exists_trace_gap_threshold (B := fun _ => 2) (D := fun _ => 6)
+    (.const _) (.const _) (fun _ => by decide) (fun _ => by norm_num) (fun _ => by norm_num)
+    (show PromiseProblem.ofSet A ∈ PromiseQMA (fun _ => 2 / 3) (fun _ => 1 / 3) enc from hA)
+  refine ⟨g + g, GapP.add_mem hg hg, fun a => 2 * T a + 1, by fun_prop, fun a => ?_⟩
+  obtain ⟨hyes, hno⟩ := h a
+  change (a ∈ A → 2 * T a + 1 < g a + g a) ∧
+    (a ∉ A → 0 ≤ g a + g a ∧ 2 * (g a + g a) < 2 * T a + 1)
+  constructor
+  · intro ha
+    have := hyes ha
+    omega
+  · intro ha
+    obtain ⟨_, _⟩ := hno ha
+    omega
+
+/-- **`QMA ⊆ PP`** [Kitaev, Watrous][KitaevWatrous2000]; [Vyalyi][Vyalyi2003];
+[Marriott, Watrous][MarriottWatrous2005], Theorem 3.4. -/
+theorem QMA_subset_PP : QMA enc ⊆ PP enc := QMA_subset_A0PP.trans A0PP_subset_PP
+
+end Cslib.Complexity

@@ -1,0 +1,167 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Complexity.Classes.SharpP
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolySpace
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Encodings.IntBinary
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.BigO
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Internal.OCountedIteration
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Combinators.IterateWhile
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Int.Binary
+import CslibFrontier.Foundations.Data.List.OfFnGetD
+import CslibFrontier.Foundations.Data.Nat.PolynomialBound.Closure
+import Mathlib.Data.Nat.Size
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolySpace.Plain
+import CslibFrontier.Computability.Machines.Turing.MultiTape.ResourceBounds.Polynomial.Automation
+import CslibFrontier.Tactic.EncLen
+import CslibFrontier.Tactic.PolyTime
+
+/-!
+# Exact counting in polynomial space
+
+Enumerate certificates with a fixed-width binary counter and keep the number accepted in a
+binary accumulator. The exponentially many iterations reuse their workspace: a certificate of
+length `m` needs `m` counter cells and its acceptance count has at most `m + 1` bits.
+This is additional counting storage; each verifier call also uses its certified workspace.
+This is the usual
+polynomial-space simulation of counting [AroraBarak09]. The interactive-proof simulation counts
+its accepting coins with the same counter (`Cslib.Complexity.Interaction.countAccepts`).
+
+## Main definitions
+
+* `Cslib.Complexity.acceptCountStep`: one round of the count: test, accumulate, advance the counter.
+* `Cslib.Complexity.streamAcceptCount`: the count obtained by running every value of the counter.
+
+## Main results
+
+* `Cslib.Complexity.streamAcceptCount_eq_acceptCount`: the streaming count is `acceptCount`.
+* `Cslib.Complexity.computableInPolySpace_acceptCount`: count accepted certificates of a
+  polynomial-time unary length, with binary output.
+* `Cslib.Complexity.SharpP.computableInPolySpace`: every #P function is computable within
+  polynomial space, with binary output.
+* `Cslib.Complexity.GapP.computableInPolySpace`: evaluate integer gaps in binary.
+
+## References
+
+* [S. Arora, B. Barak, *Computational Complexity: A Modern Approach*][AroraBarak09]
+-/
+
+@[expose] public section
+
+namespace Cslib.Complexity
+
+open _root_.Turing _root_.Turing.MultiTapeTM
+open Cslib.BitString (increment lsbValue)
+
+variable {α : Type} {enc : α ↪ List Bool}
+
+/-- One round of the streaming count of the certificates that `V` accepts: test the current
+certificate, add the verdict to the accumulator and advance the binary counter. -/
+def acceptCountStep (V : α × List Bool → Bool) (s : α × List Bool × ℕ) : α × List Bool × ℕ :=
+  let ⟨a, w, acc⟩ := s
+  (a, increment w, acc + if V (a, w) then 1 else 0)
+
+/-- The number of certificates of length `t` that `V` accepts together with `a`, counted by running
+`acceptCountStep` over all `2 ^ t` values of a `t`-bit binary counter. It equals `acceptCount V a t`
+(`streamAcceptCount_eq_acceptCount`). The counter and accumulator are the additional storage
+used between calls to `V`. -/
+def streamAcceptCount (V : α × List Bool → Bool) (a : α) (t : ℕ) : ℕ :=
+  let ⟨_, _, acc⟩ := (acceptCountStep V)^[2 ^ t] (a, List.replicate t false, 0)
+  acc
+
+private theorem iterate_acceptCountStep (V : α × List Bool → Bool) (a : α) (m j : ℕ) :
+    (acceptCountStep V)^[j] (a, List.replicate m false, 0) =
+      (a, increment^[j] (List.replicate m false),
+        ((Finset.range j).filter fun i => V (a, increment^[i] (List.replicate m false))).card) := by
+  induction j with
+  | zero => simp
+  | succ j ih =>
+    rw [Function.iterate_succ_apply', ih]
+    simp only [acceptCountStep, Function.iterate_succ_apply', Prod.mk.injEq, true_and,
+      Finset.range_add_one, Finset.filter_insert]
+    split_ifs <;> simp
+
+/-- The streaming count of accepted certificates is `acceptCount`. -/
+theorem streamAcceptCount_eq_acceptCount (V : α × List Bool → Bool) (a : α) (t : ℕ) :
+    streamAcceptCount V a t = acceptCount V a t := by
+  rw [streamAcceptCount, iterate_acceptCountStep, acceptCount]
+  dsimp only
+  have hinc (f : Fin t → Bool) :
+      increment^[lsbValue (List.ofFn f)] (List.replicate t false) = List.ofFn f := by
+    simpa using BitString.iterate_increment_lsbValue (List.ofFn f)
+  refine Finset.card_bij'
+    (fun i _ (j : Fin t) => (increment^[i] (List.replicate t false)).getD j false)
+    (fun f _ => lsbValue (List.ofFn f)) (fun i hi => ?_) (fun f hf => ?_) (fun i hi => ?_)
+    fun f _ => funext fun j => ?_
+  · simp only [Finset.mem_filter, Finset.mem_range, Finset.mem_univ, true_and] at hi ⊢
+    rw [List.ofFn_getD_eq_of_length false (BitString.iterate_increment t i hi.1).2]
+    exact hi.2
+  · simp only [Finset.mem_filter, Finset.mem_range, Finset.mem_univ, true_and] at hf ⊢
+    refine ⟨by simpa using BitString.lsbValue_lt (List.ofFn f), ?_⟩
+    rwa [hinc]
+  · obtain ⟨hv, hl⟩ := BitString.iterate_increment t i
+      (Finset.mem_range.mp (Finset.mem_filter.mp hi).1)
+    rw [List.ofFn_getD_eq_of_length false hl, hv]
+  · simp [hinc]
+
+/-- Count certificates accepted by a polynomial-space verifier, at a polynomial-time unary length.
+The binary counter reuses the verifier workspace; no polynomial bound on its time is needed.
+The result uses binary output, including when the certificate length is zero. -/
+theorem computableInPolySpace_acceptCount {V : α × List Bool → Bool} {r : α → ℕ}
+    (hV : Turing.MultiTapeTM.ComputableInPolySpace V (encProd enc encBits) encBool)
+    (hr : Turing.MultiTapeTM.ComputableInPolyTime r enc encUnary) :
+    Turing.MultiTapeTM.ComputableInPolySpace (fun a => acceptCount V a (r a)) enc encNat := by
+  classical
+  rcases isEmpty_or_nonempty α with hα | hα
+  · exact (ComputableInPolySpace.of_polyTime
+      (ComputableInPolyTime.const 0)).congr fun a => isEmptyElim a
+  let _ : Inhabited α := Classical.inhabited_of_nonempty hα
+  have hfirst : ComputableInPolySpace (fun s : α × List Bool × ℕ => s.1)
+      (encProd enc (encProd encBits encNat)) enc := .of_polyTime (by polytime)
+  have hword : ComputableInPolySpace (fun s : α × List Bool × ℕ => s.2.1)
+      (encProd enc (encProd encBits encNat)) encBits := .of_polyTime (by polytime)
+  have hacc : ComputableInPolySpace (fun s : α × List Bool × ℕ => s.2.2)
+      (encProd enc (encProd encBits encNat)) encNat := .of_polyTime (by polytime)
+  have hinc := ComputableInPolySpace.of_polyTime ComputableInPolyTime.increment
+  have hadd := ComputableInPolySpace.of_polyTime ComputableInPolyTime.binary_add
+  have hstep : ComputableInPolySpace (acceptCountStep V)
+      (encProd enc (encProd encBits encNat)) (encProd enc (encProd encBits encNat)) := by
+    unfold acceptCountStep
+    fun_prop
+  refine ((ComputableInPolySpace.of_polyTime
+      (f := fun s : α × List Bool × ℕ => s.2.2) (by polytime)).comp
+    (ComputableInPolySpace.iterate (n := fun a => 2 ^ r a) (by polytime)
+      (.of_polyTime (f := fun a => (a, List.replicate (r a) false, 0)) (by polytime)) hstep
+      (B := fun a => 2 * (enc a).length + 3 * r a + 5) (by growth_poly)
+      fun a j hj => ?_)).congr fun a => streamAcceptCount_eq_acceptCount V a (r a)
+  rw [iterate_acceptCountStep]
+  have hsize : (encNat ((Finset.range j).filter fun i =>
+      V (a, increment^[i] (List.replicate (r a) false))).card).length ≤ r a + 1 := by
+    rw [encNat_apply, Nat.size_eq_bits_len]
+    exact Nat.size_le.mpr (((Finset.card_filter_le _ _).trans (by simpa using hj)).trans_lt
+      (Nat.pow_lt_pow_right Nat.one_lt_two (Nat.lt_add_one _)))
+  enc_len [BitString.length_iterate_increment] at hsize ⊢
+
+/-- Every #P function is computable in polynomial space when its output is written in binary. -/
+theorem SharpP.computableInPolySpace {f : α → ℕ} (hf : f ∈ SharpP enc) :
+    Turing.MultiTapeTM.ComputableInPolySpace f enc encNat := by
+  obtain ⟨p, V, hV, hf⟩ := mem_SharpP.mp hf
+  exact (computableInPolySpace_acceptCount (.of_polyTime hV) (by fun_prop)).congr fun a =>
+    (hf a).symm
+
+/-- Every GapP function is computable in polynomial space with binary sign-magnitude output. -/
+theorem GapP.computableInPolySpace {g : α → ℤ} (hg : g ∈ GapP enc) :
+    Turing.MultiTapeTM.ComputableInPolySpace g enc encIntBin := by
+  obtain ⟨f₁, h₁, f₂, h₂, hg⟩ := hg
+  have hcast := ComputableInPolySpace.of_polyTime ComputableInPolyTime.intBin_natCast
+  exact ((ComputableInPolySpace.of_polyTime ComputableInPolyTime.intBin_sub).comp
+    ((hcast.comp (SharpP.computableInPolySpace h₁)).prod
+      (hcast.comp (SharpP.computableInPolySpace h₂)))).congr fun a => (hg a).symm
+
+end Cslib.Complexity

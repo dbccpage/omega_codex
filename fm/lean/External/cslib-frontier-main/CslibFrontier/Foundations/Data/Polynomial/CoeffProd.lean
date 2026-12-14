@@ -1,0 +1,83 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Init
+public import Mathlib.Algebra.Polynomial.Coeff
+public import Mathlib.Algebra.Polynomial.Degree.Defs
+import Mathlib.Algebra.Polynomial.BigOperators
+import Mathlib.Tactic.Ring
+
+/-!
+# Graded vanishing of the coefficients of a product
+
+Give each factor `Q i` of a finite product of polynomials a weight `d i`, and suppose that the
+`X ^ j` coefficient of `Q i` vanishes whenever `k (1 + 2 j) < d i`. Then the `X ^ t` coefficient of
+`∏ i ∈ s, Q i` vanishes whenever `k (#s + 2 t) < ∑ i ∈ s, d i`. A coefficient `X ^ t` of the
+product is a sum of products of coefficients `X ^ (j i)` with `∑ i, j i = t`, and each nonzero
+factor coefficient has weight at most `k (1 + 2 j i)`.
+
+This is the counting step behind the bound (D.1) in the proof of Lemma D.2 of [OpenAI2026ETH]
+(p. 55), where `d i` counts the incidences of test `i` and `X` is the truncation variable `V`.
+
+## Main results
+
+* `Polynomial.coeff_prod_eq_zero_of_lt`: the graded vanishing of the coefficients of a product.
+* `Polynomial.coeff_prod_sum_of_natDegree_le`: the top-degree-bound coefficient of a finite product
+  of polynomials factors as the product of the corresponding factor coefficients.
+
+## References
+
+* [OpenAI, *The Exponential Time Hypothesis is False*][OpenAI2026ETH], proof of Lemma D.2, p. 55.
+-/
+
+public section
+
+namespace Polynomial
+
+open Finset
+
+variable {κ A : Type*} [CommSemiring A]
+
+/-- **Graded vanishing of the coefficients of a product.** Suppose the `X ^ j` coefficient of
+`Q i` vanishes whenever `k (1 + 2 j) < d i`. Then the `X ^ t` coefficient of `∏ i ∈ s, Q i`
+vanishes whenever `k (#s + 2 t) < ∑ i ∈ s, d i`. -/
+theorem coeff_prod_eq_zero_of_lt (s : Finset κ) (Q : κ → A[X]) (d : κ → ℕ) (k : ℕ)
+    (hQ : ∀ i ∈ s, ∀ j, k * (1 + 2 * j) < d i → (Q i).coeff j = 0) {t : ℕ}
+    (ht : k * (#s + 2 * t) < ∑ i ∈ s, d i) : (∏ i ∈ s, Q i).coeff t = 0 := by
+  classical
+  induction s using Finset.induction_on generalizing t with
+  | empty => simp only [card_empty, zero_add, sum_empty, Nat.not_lt_zero] at ht
+  | insert a s ha ih =>
+    rw [prod_insert ha, coeff_mul]
+    refine sum_eq_zero fun p hp => ?_
+    rw [mem_antidiagonal] at hp
+    rw [sum_insert ha, card_insert_of_notMem ha, ← hp] at ht
+    by_cases hu : k * (1 + 2 * p.1) < d a
+    · rw [hQ a (mem_insert_self a s) p.1 hu, zero_mul]
+    · refine mul_eq_zero_of_right _ (ih (fun i hi => hQ i (mem_insert_of_mem hi)) ?_)
+      have h : k * (#s + 1 + 2 * (p.1 + p.2)) = k * (1 + 2 * p.1) + k * (#s + 2 * p.2) := by ring
+      omega
+
+/-- If every factor `f i` in a finite product of polynomials has `natDegree ≤ d i`, then the
+coefficient of `∏ i ∈ s, f i` at degree `∑ i ∈ s, d i` equals the product of the coefficients
+`(f i).coeff (d i)`. -/
+theorem coeff_prod_sum_of_natDegree_le (s : Finset κ) (f : κ → A[X]) (d : κ → ℕ)
+    (hf : ∀ i ∈ s, (f i).natDegree ≤ d i) :
+    (∏ i ∈ s, f i).coeff (∑ i ∈ s, d i) = ∏ i ∈ s, (f i).coeff (d i) := by
+  classical
+  induction s using Finset.induction_on with
+  | empty => simp
+  | insert a s ha ih =>
+    rw [prod_insert ha, sum_insert ha, prod_insert ha]
+    have hdeg_s : (∏ i ∈ s, f i).natDegree ≤ ∑ i ∈ s, d i :=
+      (natDegree_prod_le s f).trans (sum_le_sum fun i hi => hf i (mem_insert_of_mem hi))
+    rw [coeff_mul_add_eq_of_natDegree_le (hf a (mem_insert_self a s)) hdeg_s,
+      ih fun i hi => hf i (mem_insert_of_mem hi)]
+
+end Polynomial

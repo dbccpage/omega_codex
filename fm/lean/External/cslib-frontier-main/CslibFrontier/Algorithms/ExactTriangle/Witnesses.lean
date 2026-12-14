@@ -1,0 +1,378 @@
+/-
+Copyright (c) 2026 Anthropic, PBC, Erik Demaine. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Anthropic, PBC, Erik Demaine
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Algorithms.ExactTriangle.Splitting
+public import Mathlib.Combinatorics.Enumerative.DoubleCounting
+import CslibFrontier.Foundations.Data.List.Finset
+import CslibFrontier.Tactic.LinarithCast
+import Mathlib.Analysis.Complex.ExponentialBounds
+
+/-!
+# Finite witness recovery from modular lopsided answers
+
+Correct finite answers are ordinary `Set.EqOn` premises on the actual lopsided graphs.
+The recovery scans each accepted piece until it finds an exact zero. Distinct failed scans
+contain distinct modular false positives. No solver, native program or time oracle is assumed.
+
+## Main definitions
+
+* `scanPiece`, `runScans`: finite witness search and number of scans.
+* `AnswersCorrect`, `IsScanOrder`: correctness on queried pairs and a duplicate-free scan order.
+
+## Main results
+
+* `recovery_correct`: sound and complete recovery with at most `falsePositiveCount + 1` scans.
+* `card_failedScans_le`: false-positive accounting.
+* `falsePositiveCount_add_one_mul_pieceSize_le`: bound on the number of vertices scanned.
+
+## References
+
+Adapted from [Witnesses.lean](https://github.com/anthropics/formal-math/blob/16a5ce41304fcdaea4e0be7c132e1c361dc26da5/3sum-apsp/ThreeSumApsp/Sec3/Theorem17/Witnesses.lean) and the minimal scan definitions in
+`PaperStatements.lean` at `anthropics/formal-math@16a5ce41304fcdaea4e0be7c132e1c361dc26da5`.
+Context: [AlmanWilliams2026, Section 3]. Quoted docstring fragments reproduce comments in the pinned
+formal source; other prose describes the local Lean API.
+-/
+
+@[expose] public section
+
+namespace Cslib.Algorithms.ExactTriangle
+
+open Cslib.Matrix
+
+/-- A finite search result returns a zero triangle, or certifies that no zero triangle exists.
+This specifies mathematical correctness only. -/
+def IsSearchAnswer {n : ℕ} (wAB wBC wAC : Fin n → Fin n → ℤ)
+    (r : Option (Triangle n)) : Prop :=
+  (∀ t, r = some t → weightSum wAB wBC wAC t.a t.b t.c = 0) ∧
+    (r = none → ¬ HasZeroTriangle wAB wBC wAC)
+
+/-- Proof of Theorem 17: "scan the piece C_k of its instance for a c with S(a,b,c) = 0".  The
+vertices of the piece are tried in increasing order; the result is the first `c` found, or `none` if
+the scan fails. -/
+def scanPiece {n : ℕ} (wAB wBC wAC : Fin n → Fin n → ℤ) (D g k : ℕ) (a b : Fin n) :
+    Option (Fin n) :=
+  ((List.finRange n).filter fun c => c ∈ piece n D g k).find? fun c =>
+    weightSum wAB wBC wAC a b c = 0
+
+/-- Proof of Theorem 17: "For every query pair that the oracle accepts".  `ans ι` is the oracle's
+answer to the instance with index `ι`.  The result is the set of all (instance, query pair of that
+instance) that the oracle accepts; each of them calls for one scan. -/
+def acceptedPairs {n : ℕ} (wAB wBC wAC : Fin n → Fin n → ℤ) (D g p : ℕ)
+    (ans : InstanceIndex p → Fin n × Fin n → Bool) : Finset (InstanceIndex p × (Fin n × Fin n)) :=
+  ((instanceIndices wAB D g p) ×ˢ Finset.univ).filter fun (ι, q) =>
+    q ∈ (lopInstance wAB wBC wAC D g p ι).W ∧ ans ι q = true
+
+/-- Proof of Theorem 17: the scans, one after the other, over a list of accepted pairs: "We stop as
+soon as a zero triangle is found."  The result is the triangle found (or `none`) together with the
+number of scans that were carried out. -/
+def runScans {n : ℕ} (wAB wBC wAC : Fin n → Fin n → ℤ) (D g : ℕ) {p : ℕ} :
+    List (InstanceIndex p × (Fin n × Fin n)) → Option (Triangle n) × ℕ
+  | [] => (none, 0)
+  | (ι, a, b) :: rest =>
+    match scanPiece wAB wBC wAC D g ι.piece a b with
+    | some c => (some ⟨a, b, c⟩, 1)
+    | none => ((runScans wAB wBC wAC D g rest).1, (runScans wAB wBC wAC D g rest).2 + 1)
+
+/-- Proof of Theorem 17: "For every query pair that the oracle accepts, scan [...]".  The paper does
+not say in which order.  `L` is an order of the scans: a list in which every accepted pair occurs
+exactly once. -/
+def IsScanOrder {n : ℕ} (wAB wBC wAC : Fin n → Fin n → ℤ) (D g p : ℕ)
+    (ans : InstanceIndex p → Fin n × Fin n → Bool) (L : List (InstanceIndex p × (Fin n × Fin n))) :
+    Prop :=
+  L.Nodup ∧ ∀ x, x ∈ L ↔ x ∈ acceptedPairs wAB wBC wAC D g p ans
+
+
+variable {n D g p : ℕ}
+
+section Matrices
+
+variable {wAB wBC wAC : Fin n → Fin n → ℤ}
+
+/-! ### Scans and accepted pairs -/
+
+/-- Proof of Theorem 17, "scan the piece C_k of its instance for a c with S(a,b,c) = 0": a `c` that
+a scan returns lies in the piece and has `S(a,b,c) = 0`. -/
+theorem scanPiece_eq_some {k : ℕ} {a b c : Fin n} (h : scanPiece wAB wBC wAC D g k a b = some c) :
+    c ∈ piece n D g k ∧ weightSum wAB wBC wAC a b c = 0 :=
+  ⟨by simpa using (List.mem_filter.mp (List.mem_of_find?_eq_some h)).2,
+    by simpa using List.find?_some h⟩
+
+/-- A scan fails exactly if the piece has no `c` with `S(a,b,c) = 0`. -/
+theorem scanPiece_eq_none_iff {k : ℕ} {a b : Fin n} :
+    scanPiece wAB wBC wAC D g k a b = none ↔
+      ∀ c ∈ piece n D g k, weightSum wAB wBC wAC a b c ≠ 0 := by
+  simp [scanPiece, List.find?_eq_none]
+
+variable (wAB wBC wAC) (D g)
+
+/-- The scan that belongs to `x = (ι, (a, b))`, a query pair `(a, b)` of the instance with
+index `ι = ⟨ϱ, j, k⟩`: the piece `C_k` is scanned for the pair `(a, b)`. -/
+abbrev scanOf (wAB wBC wAC : Fin n → Fin n → ℤ) (D g : ℕ)
+    (x : InstanceIndex p × (Fin n × Fin n)) : Option (Fin n) :=
+  let (ι, a, b) := x
+  scanPiece wAB wBC wAC D g ι.piece a b
+
+/-- What the scans over a list of pairs return: a triangle that is returned is a zero triangle; if
+none is returned, then every scan failed; and all the scans that are carried out, except possibly
+the last one, fail. -/
+private theorem runScans_spec (wAB wBC wAC : Fin n → Fin n → ℤ) (D g : ℕ)
+    (l : List (InstanceIndex p × (Fin n × Fin n))) :
+    (∀ t, (runScans wAB wBC wAC D g l).1 = some t → weightSum wAB wBC wAC t.a t.b t.c = 0) ∧
+    ((runScans wAB wBC wAC D g l).1 = none → ∀ x ∈ l, scanOf wAB wBC wAC D g x = none) ∧
+    (runScans wAB wBC wAC D g l).2 ≤
+      (l.filter fun x => decide (scanOf wAB wBC wAC D g x = none)).length + 1 := by
+  induction l with
+  | nil => simp [runScans]
+  | cons x rest ih =>
+    obtain ⟨ihzero, ihnone, ihcount⟩ := ih
+    obtain ⟨ι, a, b⟩ := x
+    cases hscan : scanOf wAB wBC wAC D g (ι, a, b) with
+    | some c =>
+      -- The first scan finds `c`, and the scans stop.
+      simp only [runScans, hscan]
+      exact ⟨fun _ h => Option.some.inj h ▸ (scanPiece_eq_some hscan).2,
+        fun h => by simp at h,
+        by simp⟩
+    | none =>
+      -- The first scan fails, and the scans go on with the rest of the list.
+      simp only [runScans, hscan]
+      rw [List.filter_cons_of_pos (by simpa using hscan), List.length_cons]
+      exact ⟨ihzero, fun h y hy => (List.mem_cons.mp hy).elim (· ▸ hscan) (ihnone h y), by omega⟩
+
+variable (p) (ans : InstanceIndex p → Fin n × Fin n → Bool)
+
+/-- The hypothesis on the oracle: `ans ι` is a correct answer to the instance with index `ι`, for
+every instance of the reduction. -/
+def AnswersCorrect (wAB wBC wAC : Fin n → Fin n → ℤ) (D g p : ℕ)
+    (ans : InstanceIndex p → Fin n × Fin n → Bool) : Prop :=
+  ∀ ι ∈ instanceIndices wAB D g p, Set.EqOn (fun q => ans ι q = true)
+      (fun q => (lopInstance wAB wBC wAC D g p ι).HasCommonNeighbor q.1 q.2)
+      ((lopInstance wAB wBC wAC D g p ι).W : Set _)
+
+/-- Proof of Theorem 17: a "failed scan, of a piece C_k for a pair (a,b)": the oracle accepted the
+pair in the instance, and the piece contains no `c` with `S(a,b,c) = 0`. -/
+def failedScans (wAB wBC wAC : Fin n → Fin n → ℤ) (D g p : ℕ)
+    (ans : InstanceIndex p → Fin n × Fin n → Bool) : Finset (InstanceIndex p × (Fin n × Fin n)) :=
+  (acceptedPairs wAB wBC wAC D g p ans).filter fun x => scanOf wAB wBC wAC D g x = none
+
+variable {wAB wBC wAC D g p ans}
+
+/-- The accepted pairs: an index of an instance, a query pair of that instance, and the answer
+"yes". -/
+theorem mem_acceptedPairs {ι : InstanceIndex p} {q : Fin n × Fin n} :
+    (ι, q) ∈ acceptedPairs wAB wBC wAC D g p ans ↔
+      ι ∈ instanceIndices wAB D g p ∧ q ∈ (lopInstance wAB wBC wAC D g p ι).W ∧ ans ι q = true := by
+  simp [acceptedPairs]
+
+/-! ### The sentences of the paragraph "Witnesses" -/
+
+/-- Proof of Theorem 17: "A zero triangle is always found, since its c lies in some piece and makes
+the oracle accept its pair." -/
+theorem exists_mem_acceptedPairs (hD : 16 ≤ D) (hDn : D ≤ n) (hg1 : 1 ≤ g) (hp : p ≠ 0)
+    (hans : AnswersCorrect wAB wBC wAC D g p ans) {a b c : Fin n}
+    (h0 : weightSum wAB wBC wAC a b c = 0) :
+    ∃ ι : InstanceIndex p,
+      (ι, (a, b)) ∈ acceptedPairs wAB wBC wAC D g p ans ∧ c ∈ piece n D g ι.piece := by
+  -- The piece of `c`, the residue class of `(a, b)` and the chunk of `(a, b)` in it.
+  obtain ⟨k, ⟨hk, hck⟩, -⟩ := existsUnique_mem_piece hD hg1 c
+  obtain ⟨ϱ, hab, -⟩ := existsUnique_mem_residueClass wAB hp (a, b)
+  obtain ⟨j, hj, hW⟩ := Finset.mem_biUnion.mp
+    ((biUnion_chunk (residueClass wAB p ϱ) (one_le_queryCap (by omega) hDn)).symm ▸ hab)
+  let ι : InstanceIndex p := ⟨ϱ, j, k⟩
+  have hι : ι ∈ instanceIndices wAB D g p :=
+    (mem_instanceIndices wAB _).mpr ⟨Finset.mem_range.mp hj, hk⟩
+  have hquery : (a, b) ∈ (lopInstance wAB wBC wAC D g p ι).W := hW
+  refine ⟨ι, mem_acceptedPairs.mpr ⟨hι, hquery, (Iff.of_eq (hans _ hι hquery)).mpr ?_⟩, hck⟩
+  -- The vertex `c` makes the oracle accept the pair.
+  exact (hasCommonNeighbor_lopInstance_iff wAB wBC wAC hp hquery).mpr ⟨c, hck, by simp [h0]⟩
+
+/-- Proof of Theorem 17: "A failed scan, of a piece C_k for a pair (a,b), contains a c ∈ C_k with
+S(a,b,c) ≡ 0 (mod p) but S(a,b,c) ≠ 0, that is, a false positive (a,b,c) of p". -/
+theorem exists_isFalsePositive_of_mem_failedScans (hp : p ≠ 0)
+    (hans : AnswersCorrect wAB wBC wAC D g p ans)
+    {ι : InstanceIndex p} {a b : Fin n}
+    (hx : (ι, (a, b)) ∈ failedScans wAB wBC wAC D g p ans) :
+    ∃ c ∈ piece n D g ι.piece, IsFalsePositive wAB wBC wAC p ⟨a, b, c⟩ := by
+  obtain ⟨hacc, hnone⟩ := Finset.mem_filter.mp hx
+  obtain ⟨hι, hquery, htrue⟩ := mem_acceptedPairs.mp hacc
+  obtain ⟨c, hc, hS⟩ := (hasCommonNeighbor_lopInstance_iff wAB wBC wAC hp hquery).mp
+    ((Iff.of_eq (hans _ hι hquery)).mp htrue)
+  exact ⟨c, hc, scanPiece_eq_none_iff.mp hnone c hc, Int.modEq_zero_iff_dvd.mp hS⟩
+
+/-- Proof of Theorem 17: "distinct scans contain distinct false positives": a triple `(a,b,c)`
+belongs to the scan of at most one accepted pair. -/
+theorem eq_of_mem_acceptedPairs {ι ι' : InstanceIndex p} {q : Fin n × Fin n}
+    (hx : (ι, q) ∈ acceptedPairs wAB wBC wAC D g p ans)
+    (hy : (ι', q) ∈ acceptedPairs wAB wBC wAC D g p ans) {c : Fin n}
+    (hc : c ∈ piece n D g ι.piece)
+    (hc' : c ∈ piece n D g ι'.piece) : ι = ι' := by
+  have hp : p ≠ 0 := fun h => (h ▸ ι.residue).elim0
+  obtain ⟨hclass, hchunk⟩ := mem_lopInstance_W (mem_acceptedPairs.mp hx).2.1
+  obtain ⟨hclass', hchunk'⟩ := mem_lopInstance_W (mem_acceptedPairs.mp hy).2.1
+  -- The pair determines its residue class, then its chunk; the vertex `c` determines the piece.
+  have hresidue := (existsUnique_mem_residueClass wAB hp q).unique hclass hclass'
+  exact InstanceIndex.ext hresidue ((hresidue ▸ hchunk).symm.trans hchunk')
+    (((mem_piece c).mp hc).symm.trans ((mem_piece c).mp hc'))
+
+/-- Proof of Theorem 17: "distinct scans contain distinct false positives, so there are at most F(p)
+failed scans", for any finite family `s` of scans and any notion "the scan `x` contains the triple
+`t`".  This applies to the accepted-pair scans in `card_failedScans_le`. -/
+theorem card_le_falsePositiveCount_of_distinct_scans
+    (wAB wBC wAC : Fin n → Fin n → ℤ) {σ : Type*} (s : Finset σ)
+    (contains : σ → Triangle n → Prop)
+    (hfalse : ∀ x ∈ s, ∃ t, contains x t ∧ IsFalsePositive wAB wBC wAC p t)
+    (hdistinct : ∀ t, ∀ x ∈ s, ∀ y ∈ s, contains x t → contains y t → x = y) :
+    s.card ≤ falsePositiveCount wAB wBC wAC p := by
+  classical
+  refine Finset.card_le_card_of_forall_subsingleton contains
+    (fun x hx => let ⟨t, ht, hfp⟩ := hfalse x hx
+      ⟨t, Finset.mem_filter.mpr ⟨Finset.mem_univ _, hfp⟩, ht⟩)
+    fun t _ x hx y hy => hdistinct t x hx.1 y hy.1 hx.2 hy.2
+
+/-- Proof of Theorem 17: "so there are at most F(p) failed scans". -/
+theorem card_failedScans_le (hp : p ≠ 0)
+    (hans : AnswersCorrect wAB wBC wAC D g p ans) :
+    (failedScans wAB wBC wAC D g p ans).card ≤ falsePositiveCount wAB wBC wAC p := by
+  -- The scan of the piece `C_k` for the pair `(a, b)` contains the triples `(a, b, c)`, `c ∈ C_k`.
+  refine card_le_falsePositiveCount_of_distinct_scans wAB wBC wAC _
+    (fun x t => x.2 = (t.a, t.b) ∧ t.c ∈ piece n D g x.1.piece)
+    (fun ⟨_, a, b⟩ hx => let ⟨c, hc, hfp⟩ := exists_isFalsePositive_of_mem_failedScans hp hans hx
+      ⟨⟨a, b, c⟩, ⟨rfl, hc⟩, hfp⟩) ?_
+  rintro ⟨a, b, c⟩ ⟨ι, q⟩ hx ⟨ι', q'⟩ hy ⟨rfl, hc⟩ ⟨rfl, hc'⟩
+  rw [eq_of_mem_acceptedPairs (Finset.mem_filter.mp hx).1 (Finset.mem_filter.mp hy).1 hc hc']
+
+end Matrices
+
+/-- Proof of Theorem 17: the length of a scan, the `O(√D/g)` in "the scans cost O((F(p) + 1)√D/g)":
+a piece has at most `⌈s/g⌉ ≤ 2√D/g` vertices. -/
+theorem pieceSize_le_two_mul_sqrt_div (hg1 : 1 ≤ g) (hg : (g : ℝ) ≤ Real.sqrt D) :
+    (pieceSize D g : ℝ) ≤ 2 * Real.sqrt D / (g : ℝ) := by
+  have hg0 : (0 : ℝ) < g := by exact_mod_cast hg1
+  calc (pieceSize D g : ℝ) ≤ (sOf D : ℝ) / (g : ℝ) + 1 :=
+        pieceSize_eq_ceil D g ▸ (Nat.ceil_lt_add_one (by positivity)).le
+    _ ≤ Real.sqrt D / (g : ℝ) + Real.sqrt D / (g : ℝ) :=
+        add_le_add (div_le_div_of_nonneg_right (sOf_le_sqrt D) hg0.le)
+          ((one_le_div hg0).mpr hg)
+    _ = 2 * Real.sqrt D / (g : ℝ) := by ring
+
+/-- For `16 ≤ D ≤ n`, `1 ≤ g ≤ sqrt D`, `κ ≥ 1` and edge weights bounded by `n^κ`, bound
+`(falsePositiveCount + 1) * pieceSize` at any selected prime by
+`(2 * falsePositiveConst + 2) * κ * n^3 * log n / g`.
+This arithmetic estimate counts candidate vertices rather than native instructions. -/
+theorem falsePositiveCount_add_one_mul_pieceSize_le {κ : ℝ} (wAB wBC wAC : Fin n → Fin n → ℤ)
+    (hD : 16 ≤ D) (hDn : D ≤ n) (hg1 : 1 ≤ g) (hg : (g : ℝ) ≤ Real.sqrt D) (hκ : 1 ≤ κ)
+    (hT : WeightsBoundedBy wAB wBC wAC ((n : ℝ) ^ κ)) (hp : IsSelectedPrime wAB wBC wAC D p) :
+    ((falsePositiveCount wAB wBC wAC p : ℝ) + 1) * (pieceSize D g : ℝ)
+      ≤ (2 * falsePositiveConst + 2) * (κ * (n : ℝ) ^ 3 * Real.log n / (g : ℝ)) := by
+  have hsqrt : 4 ≤ Real.sqrt (D : ℝ) := Real.four_le_sqrt_natCast hD
+  have hlog : 1 ≤ Real.log n := (Real.le_log_iff_exp_le (by cast_linarith)).2
+    (Real.exp_one_lt_three.le.trans (by cast_linarith))
+  set B := κ * (n : ℝ) ^ 3 * Real.log n
+  -- The two terms: `F(p) √D = O(B)` by the bound on `F(p)`, and `√D ≤ n ≤ n³ ≤ B`.
+  have hfalse : (falsePositiveCount wAB wBC wAC p : ℝ) * Real.sqrt D ≤
+      falsePositiveConst * B := by
+    have hF := falsePositiveCount_le_const_mul hD hDn hκ wAB wBC wAC hT hp
+    rwa [← mul_div_assoc, le_div_iff₀ (by linarith)] at hF
+  have hone : Real.sqrt D ≤ B :=
+    calc Real.sqrt D ≤ n := Real.sqrt_le_iff.mpr ⟨by positivity, by cast_nlinarith⟩
+      _ ≤ (n : ℝ) ^ 3 := le_self_pow₀ (by cast_linarith) (by norm_num)
+      _ ≤ κ * (n : ℝ) ^ 3 := le_mul_of_one_le_left (by positivity) hκ
+      _ ≤ B := le_mul_of_one_le_right (by positivity) hlog
+  calc ((falsePositiveCount wAB wBC wAC p : ℝ) + 1) * (pieceSize D g : ℝ)
+      ≤ ((falsePositiveCount wAB wBC wAC p : ℝ) + 1) * (2 * Real.sqrt D / (g : ℝ)) := by
+        gcongr
+        exact pieceSize_le_two_mul_sqrt_div hg1 hg
+    _ = (2 * ((falsePositiveCount wAB wBC wAC p : ℝ) * Real.sqrt D) +
+        2 * Real.sqrt D) / (g : ℝ) := by ring
+    _ ≤ (2 * (falsePositiveConst * B) + 2 * B) / (g : ℝ) := by gcongr
+    _ = (2 * falsePositiveConst + 2) * (B / (g : ℝ)) := by ring
+
+/-! ### The output of the reduction -/
+
+/-- **Theorem 17, correctness.**  Given any correct answers of an oracle for
+Lop-AE-SparseTri to the instances of the reduction, and whatever the order `L` of the scans, the
+reduction's output is correct: it is a zero triangle if one exists, and `none` otherwise.  It
+carries out at most `F(p) + 1` scans ("We stop as soon as a zero triangle is found"). -/
+theorem recovery_correct (hD : 16 ≤ D) (hDn : D ≤ n) (hg1 : 1 ≤ g)
+    (wAB wBC wAC : Fin n → Fin n → ℤ) (hp : IsSelectedPrime wAB wBC wAC D p)
+    {ans : InstanceIndex p → Fin n × Fin n → Bool} (hans : AnswersCorrect wAB wBC wAC D g p ans)
+    {L : List (InstanceIndex p × (Fin n × Fin n))} (hL : IsScanOrder wAB wBC wAC D g p ans L) :
+    IsSearchAnswer wAB wBC wAC (runScans wAB wBC wAC D g L).1 ∧
+      (runScans wAB wBC wAC D g L).2 ≤ falsePositiveCount wAB wBC wAC p + 1 := by
+  have hp0 : p ≠ 0 := (Nat.mem_sqrtPrimeWindow.mp hp.1).1.ne_zero
+  obtain ⟨hzero, hnone, hcount⟩ := runScans_spec wAB wBC wAC D g L
+  refine ⟨⟨hzero, fun hout ⟨a, b, c, h0⟩ => ?_⟩, ?_⟩
+  · -- "A zero triangle is always found": its scan cannot have failed.
+    obtain ⟨ι, hx, hc⟩ := exists_mem_acceptedPairs hD hDn hg1 hp0 hans h0
+    exact scanPiece_eq_none_iff.mp (hnone hout _ ((hL.2 _).mpr hx)) c hc h0
+  · -- All the scans except possibly the last one fail, and there are at most `F(p)` failed scans.
+    have hfailed : (L.filter fun x => decide (scanOf wAB wBC wAC D g x = none)).length
+        ≤ (failedScans wAB wBC wAC D g p ans).card :=
+      (hL.1.filter _).length_le_card_of_subset fun x hx => Finset.mem_filter.mpr
+        ⟨(hL.2 x).mp (List.mem_filter.mp hx).1, by simpa using (List.mem_filter.mp hx).2⟩
+    have hF := card_failedScans_le hp0 hans
+    omega
+
+
+/-- Every finite set of accepted queries admits a duplicate-free scan order. -/
+theorem exists_isScanOrder (wAB wBC wAC : Fin n → Fin n → ℤ) (D g p : ℕ)
+    (ans : InstanceIndex p → Fin n × Fin n → Bool) :
+    ∃ L, IsScanOrder wAB wBC wAC D g p ans L :=
+  ⟨(acceptedPairs wAB wBC wAC D g p ans).toList,
+    Finset.nodup_toList _, fun _ => Finset.mem_toList⟩
+
+/-- Correct finite answer tables exist. This is a finite specification, with no solver or
+complexity claim. Values outside the queried edges remain unconstrained. -/
+theorem exists_answersCorrect (wAB wBC wAC : Fin n → Fin n → ℤ) (D g p : ℕ) :
+    ∃ ans, AnswersCorrect wAB wBC wAC D g p ans := by
+  classical
+  exact ⟨fun ι q => decide ((lopInstance wAB wBC wAC D g p ι).HasCommonNeighbor q.1 q.2),
+    fun _ _ _ _ => by simp⟩
+
+/-- Correct finite common-neighbor counts supply the Boolean answers used by recovery.
+This connects directly to the lopsided matrix/counting interface. -/
+theorem answersCorrect_of_counting (wAB wBC wAC : Fin n → Fin n → ℤ) (D g p : ℕ)
+    (counts : InstanceIndex p → Fin n × Fin n → ℕ)
+    (hcounts : ∀ ι ∈ instanceIndices wAB D g p,
+      Set.EqOn (counts ι) (fun q => (lopInstance wAB wBC wAC D g p ι).commonNeighborCount q.1 q.2)
+        ((lopInstance wAB wBC wAC D g p ι).W : Set _)) :
+    AnswersCorrect wAB wBC wAC D g p (fun ι q => decide (counts ι q ≠ 0)) :=
+  fun ι hι q hq => propext <| Iff.trans (by simp)
+    ((lopInstance wAB wBC wAC D g p ι).detection_iff_of_counting (counts ι) (hcounts ι hι) q hq)
+
+/-- The recovery scan examines at most the uniform false-positive bound times the piece size.
+This counts candidate vertices only; it is not a charged native running-time theorem. -/
+theorem recovery_vertexBound {κ : ℝ} (hD : 16 ≤ D) (hDn : D ≤ n) (hg1 : 1 ≤ g)
+    (hg : (g : ℝ) ≤ Real.sqrt D) (hκ : 1 ≤ κ)
+    (wAB wBC wAC : Fin n → Fin n → ℤ)
+    (hw : WeightsBoundedBy wAB wBC wAC ((n : ℝ) ^ κ))
+    (hp : IsSelectedPrime wAB wBC wAC D p)
+    {ans : InstanceIndex p → Fin n × Fin n → Bool} (hans : AnswersCorrect wAB wBC wAC D g p ans)
+    {L : List (InstanceIndex p × (Fin n × Fin n))} (hL : IsScanOrder wAB wBC wAC D g p ans L) :
+    IsSearchAnswer wAB wBC wAC (runScans wAB wBC wAC D g L).1 ∧
+      ((runScans wAB wBC wAC D g L).2 : ℝ) * pieceSize D g ≤
+        (2 * falsePositiveConst + 2) * (κ * (n : ℝ) ^ 3 * Real.log n / (g : ℝ)) := by
+  obtain ⟨hcorrect, hcount⟩ := recovery_correct hD hDn hg1 wAB wBC wAC hp hans hL
+  refine ⟨hcorrect, (?_ : _ ≤ ((falsePositiveCount wAB wBC wAC p : ℝ) + 1) * _).trans
+    (falsePositiveCount_add_one_mul_pieceSize_le wAB wBC wAC hD hDn hg1 hg hκ hw hp)⟩
+  gcongr
+  exact_mod_cast hcount
+
+/-- Finite reduction equivalence: scanning all accepted queries returns `none` exactly when the
+original three matrices have no zero triangle. Any duplicate-free scan order works. -/
+theorem recovery_eq_none_iff (hD : 16 ≤ D) (hDn : D ≤ n) (hg1 : 1 ≤ g)
+    (wAB wBC wAC : Fin n → Fin n → ℤ) (hp : IsSelectedPrime wAB wBC wAC D p)
+    {ans : InstanceIndex p → Fin n × Fin n → Bool} (hans : AnswersCorrect wAB wBC wAC D g p ans)
+    {L : List (InstanceIndex p × (Fin n × Fin n))} (hL : IsScanOrder wAB wBC wAC D g p ans L) :
+    (runScans wAB wBC wAC D g L).1 = none ↔ ¬ HasZeroTriangle wAB wBC wAC := by
+  obtain ⟨hsound, hcomplete⟩ := (recovery_correct hD hDn hg1 wAB wBC wAC hp hans hL).1
+  exact ⟨hcomplete, fun hn => Option.eq_none_iff_forall_not_mem.mpr fun t h =>
+    hn ⟨t.a, t.b, t.c, hsound t h⟩⟩
+
+end Cslib.Algorithms.ExactTriangle

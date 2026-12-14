@@ -1,0 +1,243 @@
+/-
+Copyright (c) 2026 Erik Demaine. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Erik Demaine
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Algorithms.WordRAM.ExactTriangle.ParameterSelecting.Prefix
+import CslibFrontier.Algorithms.WordRAM.ExactTriangle.CallableFixedPrime.Width
+import CslibFrontier.Foundations.Data.Nat.ClogPow
+
+/-!
+# Original-input logarithmic admission for the assembled program
+
+One common scalar base bounds the original dimension, weights and placement. The bounds
+include the actual maximum candidate counter padding, signed recursion magnitude, computed
+callable window, parameter preparation and small-input arithmetic. They concern numerical
+admission and prefix support, not a global running-time exponent.
+-/
+
+public section
+
+namespace Cslib.Algorithms.WordRAM.ExactTriangle.ParameterSelecting
+
+open Cslib.WordRAM Cslib.Algorithms.ExactTriangle
+
+private theorem le_pow_of_le_two_pow {B c k : ℕ} (hB : 2 ≤ B) (hc : c ≤ 2 ^ k) : c ≤ B ^ k :=
+  hc.trans (Nat.pow_le_pow_left hB k)
+
+private theorem clog_le_mul_clog {x B e : ℕ} (h : x ≤ B ^ e) :
+    Nat.clog 2 x ≤ Nat.clog 2 B * e :=
+  Nat.clog_le_of_le_pow (h.trans ((Nat.pow_le_pow_left (Nat.le_pow_clog one_lt_two B) e).trans_eq
+    (pow_mul 2 _ e).symm))
+
+private theorem window_le_pow {n F B κ : ℕ} (values : List ℤ)
+    (hlen : values.length = 3 * (n * n)) (hv : ∀ z ∈ values, z.natAbs ≤ F)
+    (hn : n + 2 ≤ B) (hF : F ≤ B ^ κ) :
+    CallableFixedPrime.windowSize n (ParameterChoice.window n) (ParameterChoice.groups n)
+      (Nat.sqrt (ParameterChoice.window n)) (CallableFixedPrime.rawTotal n values) ≤
+      B ^ (12332 * (κ + 9)) :=
+  have hd : ParameterChoice.window n ≤ B := (ParameterChoice.powers_le n).2.trans (by omega)
+  CallableFixedPrime.windowSize_le_pow_of_le values hlen hv hn hd
+    ((ParameterChoice.powers_le n).1.trans (by omega)) ((Nat.sqrt_le_self _).trans hd) hF
+
+/-- Polynomial original scalars and placement bound every intermediate numerical admission.
+The common base also permits direct use with a host's address-plus-magnitude logarithm. -/
+theorem envelope_le_pow {n F b ap bp cp B κ β : ℕ} (values : List ℤ)
+    (hlen : values.length = 3 * (n * n)) (hv : ∀ z ∈ values, z.natAbs ≤ F)
+    (hn : n + 2 ≤ B) (hF : F ≤ B ^ κ) (hb : b ≤ B ^ β)
+    (ha : ap ≤ B ^ β) (hc : bp ≤ B ^ β) (hd : cp ≤ B ^ β) :
+    envelope n F b ap bp cp values ≤ B ^ (12332 * (κ + 9) + β + 33) := by
+  let k := Nat.clog 2 n
+  let e := 12332 * (κ + 9) + β + 20
+  have hB : 2 ≤ B := by omega
+  have hB1 : 1 ≤ B := by omega
+  have hnB : n ≤ B := by omega
+  have hk : k ≤ n := Nat.clog_le_of_le_pow (Nat.lt_two_pow_self.le)
+  have htwo : 2 ^ k ≤ B ^ 2 :=
+    (Nat.pow_le_pow_right (by decide) (Nat.clog_mono_right 2 hnB)).trans
+      (Nat.two_pow_clog_le_sq (by omega))
+  have hfour : 4 ^ k ≤ B ^ 4 := by
+    calc
+      _ = (2 ^ k) ^ 2 := by rw [pow_two, ← mul_pow]; rfl
+      _ ≤ (B ^ 2) ^ 2 := Nat.pow_le_pow_left htwo _
+      _ = _ := by rw [← pow_mul]
+  have hsixteen : 16 ^ k ≤ B ^ 8 := by
+    change (2 ^ 4) ^ k ≤ B ^ 8
+    rw [← pow_mul, Nat.mul_comm 4 k, pow_mul]
+    exact (Nat.pow_le_pow_left htwo 4).trans_eq (by rw [← pow_mul])
+  have small (q : ℕ) (hq : q ≤ e) : B ^ q ≤ B ^ e := Nat.pow_le_pow_right hB1 hq
+  have hnE : n ≤ B ^ e := hnB.trans (Nat.le_self_pow (by dsimp only [e]; omega) B)
+  have hkE : k ≤ B ^ e := hk.trans hnE
+  have hN2 : n * n ≤ B ^ e :=
+    ((Nat.mul_le_mul hnB hnB).trans_eq (by ring : B * B = B ^ 2)).trans
+      (small 2 (by dsimp only [e]; omega))
+  have hN3 : n * n * n ≤ B ^ e := by
+    calc
+      _ ≤ B * B * B := Nat.mul_le_mul (Nat.mul_le_mul hnB hnB) hnB
+      _ = B ^ 3 := by ring
+      _ ≤ B ^ e := small 3 (by dsimp only [e]; omega)
+  have hscalar : B ^ β ≤ B ^ e := small β (by dsimp only [e]; omega)
+  have hFE := hF.trans (small κ (by dsimp only [e]; omega))
+  have hconst : 2048 ≤ B ^ e := (le_pow_of_le_two_pow hB (by decide : 2048 ≤ 2 ^ 20)).trans
+    (small 20 (by dsimp only [e]; omega))
+  have hcap : Nat.sqrt (ParameterChoice.window n) ≤ B :=
+    (Nat.sqrt_le_self _).trans ((ParameterChoice.powers_le n).2.trans (by omega))
+  have hcapE : Nat.sqrt (ParameterChoice.window n) ≤ B ^ e :=
+    hcap.trans (Nat.le_self_pow (by dsimp only [e]; omega) B)
+  have harea : 4 ^ k * Nat.sqrt (ParameterChoice.window n) ≤ B ^ e := by
+    calc
+      _ ≤ B ^ 4 * B := Nat.mul_le_mul hfour hcap
+      _ = B ^ 5 := by ring
+      _ ≤ B ^ e := small 5 (by dsimp only [e]; omega)
+  have hfourE := hfour.trans (small 4 (by dsimp only [e]; omega))
+  have htwoE := htwo.trans (small 2 (by dsimp only [e]; omega))
+  have haddress : CountPrime.addressBudget n (Nat.sqrt (ParameterChoice.window n)) k b ap bp cp ≤
+      512 * B ^ e := by
+    unfold CountPrime.addressBudget
+    have hb' := hb.trans hscalar
+    have ha' := ha.trans hscalar
+    have hc' := hc.trans hscalar
+    have hd' := hd.trans hscalar
+    omega
+  have hmagproduct : 2 * (Nat.sqrt (ParameterChoice.window n) + 4) * 16 ^ k ≤ B ^ e := by
+    have hf : 2 * (Nat.sqrt (ParameterChoice.window n) + 4) ≤ 10 * B := by omega
+    calc
+      _ ≤ 10 * B * B ^ 8 := Nat.mul_le_mul hf hsixteen
+      _ = 10 * B ^ 9 := by ring
+      _ ≤ B ^ 4 * B ^ 9 := Nat.mul_le_mul_right _ (le_pow_of_le_two_pow hB (by decide))
+      _ = B ^ 13 := by rw [← pow_add]
+      _ ≤ B ^ e := small 13 (by dsimp only [e]; omega)
+  have hwindow := (window_le_pow values hlen hv hn hF).trans
+    (small (12332 * (κ + 9)) (by dsimp only [e]; omega))
+  have hcontrol : 4 * (ParameterChoice.window n + 2) * (ParameterChoice.window n + 2) + 4 ≤
+      40 * B ^ e := by
+    have hw := (ParameterChoice.powers_le n).2
+    have hsq : ParameterChoice.window n + 2 ≤ 3 * B := by omega
+    have hprod := Nat.mul_le_mul (Nat.mul_le_mul_left 4 hsq) hsq
+    have hB2 := small 2 (by dsimp only [e]; omega)
+    nlinarith only [hprod, hB2, hconst]
+  have henv : envelope n F b ap bp cp values ≤ 6000 * B ^ e := by
+    have hb' := hb.trans hscalar
+    dsimp only [k] at haddress hmagproduct
+    dsimp only [envelope]
+    change b + 4 * _ + 1024 + _ + (F + _ + _ + 1) + _ +
+      (2394 + 32 * (n + 1)) + (b + n * (n * n) + 6 * F + 10) + 1 ≤ _
+    have hN3' : n * (n * n) ≤ B ^ e := by simpa only [Nat.mul_assoc] using hN3
+    omega
+  calc
+    _ ≤ 6000 * B ^ e := henv
+    _ ≤ B ^ 13 * B ^ e := Nat.mul_le_mul_right _ (le_pow_of_le_two_pow hB (by decide))
+    _ = _ := by rw [← pow_add]; congr 1; dsimp only [e]; omega
+
+/-- Logarithmic semantic admission from one common original scalar base. -/
+theorem executionWidth_le_base_log {n F b ap bp cp B κ β : ℕ} (values : List ℤ)
+    (hlen : values.length = 3 * (n * n)) (hv : ∀ z ∈ values, z.natAbs ≤ F)
+    (hn : n + 2 ≤ B) (hF : F ≤ B ^ κ) (hb : b ≤ B ^ β)
+    (ha : ap ≤ B ^ β) (hc : bp ≤ B ^ β) (hd : cp ≤ B ^ β) :
+    executionWidth n F b ap bp cp values ≤
+      (12332 * (κ + 9) + β + 36) * Nat.clog 2 B := by
+  have hl := clog_le_mul_clog (envelope_le_pow values hlen hv hn hF hb ha hc hd)
+  have hp : 1 ≤ Nat.clog 2 B := Nat.clog_pos (by decide) (by omega)
+  unfold executionWidth
+  nlinarith only [hl, hp]
+
+/-- A fixed coefficient suffices for the host's original address/magnitude logarithm;
+no old unused register or memory bound is required for this execution admission. -/
+theorem executionWidth_le_host_log {n F b ap bp cp : ℕ} (values : List ℤ)
+    (hlen : values.length = 3 * (n * n)) (hv : ∀ z ∈ values, z.natAbs ≤ F)
+    (ha : ap ≤ b) (hc : bp ≤ b) (hd : cp ≤ b) :
+    executionWidth n F b ap bp cp values ≤ 123357 * Nat.clog 2 (b + F + n + 2) :=
+  executionWidth_le_base_log (B := b + F + n + 2) (κ := 1) (β := 1) values hlen hv (by omega)
+    (by rw [pow_one]; omega) (by rw [pow_one]; omega) (by rw [pow_one]; omega)
+    (by rw [pow_one]; omega) (by rw [pow_one]; omega)
+
+/-- Positive logarithmic resource admission from polynomial original weights, placement
+and raw old words. The old-word exponent is an explicit numerical resource hypothesis. -/
+theorem admissionWidth_le_log {n F b ap bp cp P κ β : ℕ} (values : List ℤ)
+    (hlen : values.length = 3 * (n * n)) (hv : ∀ z ∈ values, z.natAbs ≤ F)
+    (hF : F ≤ (n + 2) ^ κ) (hb : b ≤ (n + 2) ^ β)
+    (ha : ap ≤ (n + 2) ^ β) (hc : bp ≤ (n + 2) ^ β) (hd : cp ≤ (n + 2) ^ β)
+    (hP : P ≤ (n + 2) ^ β) :
+    admissionWidth n F b ap bp cp P values ≤
+      (12332 * (κ + 9) + β + 38) * Nat.clog 2 (n + 2) := by
+  let B := n + 2
+  let e := 12332 * (κ + 9) + β + 33
+  have hb1 : 1 ≤ B := by dsimp only [B]; omega
+  have he : envelope n F b ap bp cp values ≤ B ^ e :=
+    envelope_le_pow values hlen hv le_rfl hF hb ha hc hd
+  have hP' := hP.trans (Nat.pow_le_pow_right (j := e) hb1 (by dsimp only [e]; omega))
+  have hunit : 1 ≤ B ^ e := Nat.one_le_pow _ _ hb1
+  have h3 : 3 ≤ B ^ 2 := le_pow_of_le_two_pow (by dsimp only [B]; omega) (by decide)
+  have hsum : envelope n F b ap bp cp values + P + 1 ≤ B ^ (e + 2) := by
+    calc
+      _ ≤ 3 * B ^ e := by omega
+      _ ≤ B ^ 2 * B ^ e := Nat.mul_le_mul_right _ h3
+      _ = _ := by rw [← pow_add, Nat.add_comm]
+  have hl := clog_le_mul_clog hsum
+  have hp : 1 ≤ Nat.clog 2 B := Nat.clog_pos (by decide) (by dsimp only [B]; omega)
+  dsimp only [admissionWidth, e, B] at hl hp ⊢
+  nlinarith only [hl, hp]
+
+/-- Original polynomial hypotheses give a polynomial word/support envelope, independent of W. -/
+theorem wordBound_le_pow {n F b ap bp cp P κ β : ℕ} (values : List ℤ)
+    (hlen : values.length = 3 * (n * n)) (hv : ∀ z ∈ values, z.natAbs ≤ F)
+    (hF : F ≤ (n + 2) ^ κ) (hb : b ≤ (n + 2) ^ β)
+    (ha : ap ≤ (n + 2) ^ β) (hc : bp ≤ (n + 2) ^ β) (hd : cp ≤ (n + 2) ^ β)
+    (hP : P ≤ (n + 2) ^ β) :
+    wordBound n F b ap bp cp P values ≤ (n + 2) ^ (12332 * (κ + 9) + β + 39) := by
+  let B := n + 2
+  let e := 12332 * (κ + 9) + β + 33
+  have hb2 : 2 ≤ B := by dsimp only [B]; omega
+  have he : envelope n F b ap bp cp values ≤ B ^ e :=
+    envelope_le_pow values hlen hv le_rfl hF hb ha hc hd
+  have hP' := hP.trans
+    (Nat.pow_le_pow_right (j := e) (Nat.one_le_of_lt hb2) (by dsimp only [e]; omega))
+  have hunit : 1 ≤ B ^ e := Nat.one_le_pow _ _ (by omega)
+  have h48 : 48 ≤ B ^ 6 := le_pow_of_le_two_pow hb2 (by decide)
+  calc
+    _ ≤ 48 * B ^ e := by dsimp only [wordBound]; omega
+    _ ≤ B ^ 6 * B ^ e := Nat.mul_le_mul_right _ h48
+    _ = _ := by rw [← pow_add]; congr 1; dsimp only [e]; omega
+
+private theorem initialized_placement (n : ℕ) : 3 + 3 * (n * n) ≤ (n + 2) ^ 4 := by
+  nlinarith [sq_nonneg (n * n)]
+
+/-- Complete initialized execution admits a positive logarithmic original-input threshold. -/
+theorem inputWidth_le_log {n F κ : ℕ} (values : List ℤ)
+    (hlen : values.length = 3 * (n * n)) (hv : ∀ z ∈ values, z.natAbs ≤ F)
+    (hF : F ≤ (n + 2) ^ κ) :
+    inputWidth n F values ≤ (12332 * (κ + 9) + 40) * Nat.clog 2 (n + 2) := by
+  have h := initialized_placement n
+  exact executionWidth_le_base_log (β := 4) values hlen hv le_rfl hF h (by omega) (by omega)
+    (by omega)
+
+/-- Every admitted initialized prefix uses polynomial words and address support, with no
+dependence on the physical word width. Empty matrices and the whole small branch are included. -/
+theorem bounded_reachable_polynomial {W n F κ k : ℕ} (values : List ℤ)
+    (hlen : values.length = 3 * (n * n)) (hv : ∀ z ∈ values, z.natAbs ≤ F)
+    (hF : F ≤ (n + 2) ^ κ)
+    (hW : (12332 * (κ + 9) + 40) * Nat.clog 2 (n + 2) ≤ W)
+    {s : State 640} (hr : Runs W (entryProgram.program Reg.result)
+      (State.init (CountPrime.inputWords n F values)) s k) :
+    (∀ i, s.data.regs i < (n + 2) ^ (12332 * (κ + 9) + 41)) ∧
+      (∀ q, s.data.mem q < (n + 2) ^ (12332 * (κ + 9) + 41)) ∧
+      ∀ q, (n + 2) ^ (12332 * (κ + 9) + 41) ≤ q → s.data.mem q = 0 := by
+  obtain ⟨regs, memory, support⟩ := bounded_reachable_input values hlen hv
+    ((inputWidth_le_log values hlen hv hF).trans hW) hr
+  have h := initialized_placement n
+  have he := envelope_le_pow (β := 4) (ap := 3) (bp := 3 + n * n)
+    (cp := 3 + 2 * (n * n)) values hlen hv le_rfl hF h (by omega) (by omega) (by omega)
+  have hc : 16 ≤ (n + 2) ^ 4 := le_pow_of_le_two_pow (by omega) (by decide)
+  have bound : 16 * envelope n F (3 + 3 * (n * n)) 3 (3 + n * n)
+      (3 + 2 * (n * n)) values ≤ (n + 2) ^ (12332 * (κ + 9) + 41) := by
+    calc
+      _ ≤ (n + 2) ^ 4 * (n + 2) ^ (12332 * (κ + 9) + 4 + 33) := Nat.mul_le_mul hc he
+      _ = _ := (pow_add (n + 2) 4 _).symm.trans (congrArg ((n + 2) ^ ·) (by omega))
+  exact ⟨fun i => (regs i).trans_le bound, fun q => (memory q).trans_le bound,
+    fun q hq => support q (bound.trans hq)⟩
+
+end Cslib.Algorithms.WordRAM.ExactTriangle.ParameterSelecting

@@ -1,0 +1,130 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Probabilistic.Oracle.Parameter
+public import CslibFrontier.Languages.Probabilistic.Presample
+import CslibFrontier.Tactic.RealizePPT
+
+/-!
+# Efficient oracle substitution with saved samples
+
+A supplied list replaces fresh draws in a closed external handler. Its local contract covers
+every supplied value and the fallback used on short lists. The sample list only shrinks, so no
+additional storage invariant is needed. The certificate retains the output, ordinary private
+state and unused suffix; only the separate distribution law forgets that suffix.
+
+## Main results
+
+* `Cslib.Probability.IsOraclePPTOn.run_interpret_withSampleList`: arbitrary encoded callers and
+  saved values, with all sample consumption and storage charged.
+* `Cslib.Probability.IsOraclePPT.run_interpret_withSampleList`: security-parameter specialization.
+
+## References
+
+Adapted from Computability/Probabilistic/Presample.lean on the cslib `crypto` branch at
+`5ff69ca93402e7c947208dc56396d6d86203ccd8`, using the common stateful substitution theorem.
+-/
+
+public section
+
+namespace Cslib.Probability
+
+open Turing.MultiTapeTM
+
+/-- Supply saved samples to a closed external handler. Bounds hold for every supplied value,
+including the fallback on an exhausted list. The certificate retains the complete final state. -/
+theorem IsOraclePPTOn.run_interpret_withSampleList
+    {Operation α β Caller State Value : Type} [DecidableEq Operation]
+    {source : α ↪ List Bool} {input : Caller ↪ List Bool} {output : β ↪ List Bool}
+    {operationEncoding : Operation ↪ List Bool}
+    {stateEncoding : State ↪ List Bool} {valueEncoding : Value ↪ List Bool}
+    {program : α → FunctionOracleComp Operation β}
+    {oracle : Caller → Value → Operation × List Bool → State → ProbComp (List Bool × State)}
+    {prepare : Caller → α} {initial : Caller → State} {values : Caller → List Value}
+    {resources : Caller → List Bool → ℕ} (hprogram : IsOraclePPTOn source output program)
+    (fallback : Value) (hprepare : ComputableInPolyTime prepare input source)
+    (horacle : IsPPTOn
+      (encProd (encProd input valueEncoding)
+        (encProd (encProd operationEncoding encBits) stateEncoding))
+      (encProd encBits stateEncoding)
+      (fun ⟨⟨caller, value⟩, ⟨request, state⟩⟩ => oracle caller value request state))
+    (hinitial : ComputableInPolyTime initial input stateEncoding)
+    (hvalues : ComputableInPolyTime values input (encList valueEncoding))
+    (invariant : Caller → State → Prop) (hinit : ∀ a, invariant a (initial a))
+    (hresources : ComputableInPolyTime (fun pair => resources pair.1 pair.2)
+      (encProd input encBits) encUnary)
+    (hpreserve : ∀ a value request state, invariant a state →
+      ∀ result ∈ (ProbComp.eval (oracle a value request state)).support,
+        invariant a result.2 ∧ result.1.length ≤ resources a request.2 ∧
+        (stateEncoding result.2).length ≤ (stateEncoding state).length + resources a request.2) :
+    IsPPTOn input (encProd output (encProd stateEncoding (encList valueEncoding))) (fun a =>
+      (OracleComp.interpret (OracleComp.sumHandler
+        (fun n => StateT.lift (ProbComp.unifFin n))
+        (OracleComp.withSampleList fallback (oracle a))) (program (prepare a))).run
+          (initial a, values a)) := by
+  let storage := encProd stateEncoding (encList valueEncoding)
+  refine hprogram.run_interpret_preprocess (operationEncoding := operationEncoding)
+    hprepare (by
+      have _ := horacle.preprocess
+        (input := encProd input (encProd (encProd operationEncoding encBits) storage))
+        (prepare := fun pair : Caller × ((Operation × List Bool) × (State × List Value)) =>
+          ((pair.1, pair.2.2.2.headD fallback), (pair.2.1, pair.2.2.1)))
+        (by realize_ppt [storage])
+      realize_ppt [OracleComp.withSampleList, storage])
+    (by realize_ppt) (fun a state => invariant a state.1) hinit
+    (resources := fun a query => 2 * resources a query) (by realize_ppt) ?_
+  intro a request state hstate result hresult
+  simp only [OracleComp.withSampleList, ProbComp.eval_map, PMF.mem_support_map_iff] at hresult
+  obtain ⟨⟨answer, next⟩, hresult, rfl⟩ := hresult
+  obtain ⟨hnext, hreply, hgrowth⟩ :=
+    hpreserve a (state.2.headD fallback) request state.1 hstate (answer, next) hresult
+  have htail := SizedListEncoding.length_drop_le (encA := valueEncoding)
+    (encL := encList valueEncoding) state.2 1
+  simp only [List.drop_one] at htail
+  refine ⟨hnext, by dsimp at hreply ⊢; lia, ?_⟩
+  simp only [length_encProd]
+  dsimp at hgrowth ⊢
+  lia
+
+/-- Security-parameter specialization of saved-sample substitution, retaining the complete
+ordinary state and unused suffix under the same local resource contract. -/
+theorem IsOraclePPT.run_interpret_withSampleList
+    {Operation β Caller State Value : Type} [DecidableEq Operation]
+    {input : Caller ↪ List Bool} {output : β ↪ List Bool}
+    {operationEncoding : Operation ↪ List Bool}
+    {stateEncoding : State ↪ List Bool} {valueEncoding : Value ↪ List Bool}
+    {program : ℕ → List Bool → FunctionOracleComp Operation β}
+    {oracle : Caller → Value → Operation × List Bool → State → ProbComp (List Bool × State)}
+    {prepare : Caller → ℕ × List Bool} {initial : Caller → State} {values : Caller → List Value}
+    {resources : Caller → List Bool → ℕ} (hprogram : IsOraclePPT output program)
+    (fallback : Value)
+    (hprepare : ComputableInPolyTime prepare input (encProd encUnary encBits))
+    (horacle : IsPPTOn
+      (encProd (encProd input valueEncoding)
+        (encProd (encProd operationEncoding encBits) stateEncoding))
+      (encProd encBits stateEncoding)
+      (fun ⟨⟨caller, value⟩, ⟨request, state⟩⟩ => oracle caller value request state))
+    (hinitial : ComputableInPolyTime initial input stateEncoding)
+    (hvalues : ComputableInPolyTime values input (encList valueEncoding))
+    (invariant : Caller → State → Prop) (hinit : ∀ a, invariant a (initial a))
+    (hresources : ComputableInPolyTime (fun pair => resources pair.1 pair.2)
+      (encProd input encBits) encUnary)
+    (hpreserve : ∀ a value request state, invariant a state →
+      ∀ result ∈ (ProbComp.eval (oracle a value request state)).support,
+        invariant a result.2 ∧ result.1.length ≤ resources a request.2 ∧
+        (stateEncoding result.2).length ≤ (stateEncoding state).length + resources a request.2) :
+    IsPPTOn input (encProd output (encProd stateEncoding (encList valueEncoding))) (fun a =>
+      (OracleComp.interpret (OracleComp.sumHandler
+        (fun n => StateT.lift (ProbComp.unifFin n))
+        (OracleComp.withSampleList fallback (oracle a)))
+          (program (prepare a).1 (prepare a).2)).run (initial a, values a)) :=
+  hprogram.on.run_interpret_withSampleList fallback hprepare horacle hinitial hvalues
+    invariant hinit hresources hpreserve
+
+end Cslib.Probability

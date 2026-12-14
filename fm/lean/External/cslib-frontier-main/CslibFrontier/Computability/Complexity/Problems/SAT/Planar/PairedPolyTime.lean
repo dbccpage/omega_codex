@@ -1,0 +1,292 @@
+/-
+Copyright (c) 2026 Erik Demaine. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Erik Demaine
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Complexity.Problems.SAT.Planar.PairedCompile
+public import CslibFrontier.Computability.Complexity.Problems.SAT.Planar.PathPolyTime
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Encodings.Structure
+import CslibFrontier.Computability.Geometry.Orthogonal.PointPolyTime
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Int.Binary
+import CslibFrontier.Tactic.PolyTime
+
+/-!
+# Native polynomial-time computation of the paired-port compiler
+
+Original variable names and all integer coordinates use binary encodings. List positions and
+compact ranks use unary counters. The paths, crossing-site selection, and occurrence lookup reuse
+the original compiler's native polynomial-time implementations. Ordinary cells are selected from
+the retained path points by filtering and first-occurrence selection.
+
+Only the local port tag has a fixed finite encoding: an ordinary side/lane pair or a paired
+crossover variable. Template tables and all finite dispatches are fixed independently of the
+input formula. Neither the input formulas nor their coordinate or variable domains are finite.
+
+## Main definitions
+
+* `encVariable`: binary cell coordinates and a fixed finite local tag.
+* `encPlacedClause`: the emitted clause, position, and literal incidence routes.
+
+## Main results
+
+* `computableInPolyTime_ordinaryCells`: polynomial-time selection of occupied ordinary cells.
+* `computableInPolyTime_placedClauses`, `computableInPolyTime_rawFormula`: actual compiler records.
+* `computableInPolyTime_formula`: the compact formula under binary CNF encodings.
+* `computableInPolyTime_positions`, `computableInPolyTime_routes`: its binary geometric data.
+
+## References
+
+The compiler is the construction defined in `PairedCompile`.
+-/
+
+@[expose] public section
+
+namespace Cslib.Complexity.SAT.ParsimoniousPlanar
+
+open Cslib.Logic.PL Cslib.Logic.PL.CNF Orthogonal Turing.MultiTapeTM
+
+/-- Explicit constructive enumeration of the eight split internal crossover variables. -/
+local instance : FinEnum Crossover.Internal :=
+  FinEnum.ofList [.aInnerLeft, .upperLeft, .lowerLeft, .bInnerTop, .bInnerBottom,
+    .upperRight, .lowerRight, .aInnerRight] fun v => by cases v <;> decide
+
+/-- Explicit constructive enumeration of the 57 paired-crossover variables. -/
+instance : FinEnum PairedCrossover.Variable :=
+  FinEnum.ofEquiv ((Fin 4 × Fin 2) ⊕ Unit ⊕ (Crossover.Internal × Fin 6))
+    { toFun := fun
+        | .port s l => .inl (s, l)
+        | .center => .inr (.inl ())
+        | .copy v i => .inr (.inr (v, i))
+      invFun := fun
+        | .inl (s, l) => .port s l
+        | .inr (.inl ()) => .center
+        | .inr (.inr (v, i)) => .copy v i
+      left_inv := fun
+        | .port _ _ | .center | .copy _ _ => rfl
+      right_inv := fun
+        | .inl (_, _) | .inr (.inl ()) | .inr (.inr (_, _)) => rfl }
+
+/-- Binary cell coordinates together with a fixed finite ordinary-port or crossover tag. -/
+def encVariable : Variable ↪ List Bool :=
+  encProd encPoint (encFinEnum ((Fin 4 × Fin 2) ⊕ PairedCrossover.Variable))
+
+/-- A clause and its binary position and incidence-route data. -/
+enc_structure encPlacedClause : PlacedClause where
+  clause : (encList (encProd encVariable encBool)),
+  position : encPoint,
+  routes : (encList encRoute)
+
+private enc_structure encPlacedLiteral : PlacedLiteral where
+  lit : (encProd encVariable encBool),
+  route : encRoute
+
+attribute [local fun_prop] PlanarCompile.computable_layoutCenter
+
+private theorem computable_side :
+    ComputableInPolyTime (fun p : Point × Point => side p.1 p.2)
+      (encProd encPoint encPoint) (encFinEnum (Fin 4)) := by
+  polytime [side, PlanarCompile.side, encPoint]
+
+private theorem computable_cellOrigin :
+    ComputableInPolyTime (cellOrigin 120) encPoint encPoint := by
+  polytime [cellOrigin, encPoint]
+
+private theorem computable_center : ComputableInPolyTime center encPoint encPoint := by
+  change ComputableInPolyTime (fun p : Point =>
+    (240 * p.1 + 120, 240 * p.2 + 120)) encPoint encPoint
+  polytime [encPoint]
+
+private theorem computable_dropLast :
+    ComputableInPolyTime (List.dropLast (α := Point)) encRoute encRoute := by
+  change ComputableInPolyTime (fun r : Route => r.dropLast) encRoute encRoute
+  simp only [List.dropLast_eq_take]
+  polytime [encRoute]
+
+attribute [local fun_prop] computable_side computable_cellOrigin computable_center
+  computableInPolyTime_translate computableInPolyTime_pointAdd computable_dropLast
+
+open PlanarCompile (computable_distinctPoints)
+
+attribute [local fun_prop] PlanarCompile.computableInPolyTime_paths
+  PlanarCompile.computableInPolyTime_crossingSites computable_distinctPoints in
+/-- Ordinary cells are selected from polynomial-size retained paths, without enumerating a
+coordinate box or a domain depending on the numeric magnitude of an input label. -/
+@[fun_prop]
+theorem computableInPolyTime_ordinaryCells :
+    ComputableInPolyTime ordinaryCells encCNF encRoute := by
+  polytime [ordinaryCells, encRoute]
+
+private theorem computable_port :
+    ComputableInPolyTime (fun p : List Point × Point × Fin 4 × Fin 2 =>
+      port p.1 p.2.1 p.2.2.1 p.2.2.2)
+      (encProd encRoute (encProd encPoint
+        (encProd (encFinEnum (Fin 4)) (encFinEnum (Fin 2))))) encVariable := by
+  have : ComputableInPolyTime (fun p : Fin 4 × Fin 2 =>
+      (Sum.inl p : (Fin 4 × Fin 2) ⊕ PairedCrossover.Variable))
+      (encProd (encFinEnum (Fin 4)) (encFinEnum (Fin 2)))
+      (encFinEnum ((Fin 4 × Fin 2) ⊕ PairedCrossover.Variable)) := .of_finite _
+  have : ComputableInPolyTime (fun p : Fin 4 × Fin 2 =>
+      (Sum.inr (PairedCrossover.terminal p.1 p.2) : (Fin 4 × Fin 2) ⊕ PairedCrossover.Variable))
+      (encProd (encFinEnum (Fin 4)) (encFinEnum (Fin 2)))
+      (encFinEnum ((Fin 4 × Fin 2) ⊕ PairedCrossover.Variable)) := .of_finite _
+  polytime [port, encRoute, encVariable]
+
+attribute [local fun_prop] computable_port
+
+private theorem computable_signal :
+    ComputableInPolyTime (fun p : List Point × Point × Point × Fin 2 =>
+      signal p.1 p.2.1 p.2.2.1 p.2.2.2)
+      (encProd encRoute (encProd encPoint (encProd encPoint (encFinEnum (Fin 2)))))
+      encVariable := by
+  polytime [signal]
+
+private theorem computable_variablePosition :
+    ComputableInPolyTime variablePosition encVariable encPoint := by
+  have hl : ComputableInPolyTime
+      (fun v : (Fin 4 × Fin 2) ⊕ PairedCrossover.Variable =>
+        v.elim (fun p => PairedPorts.variablePosition p.1 p.2) PairedCrossover.variablePosition)
+      (encFinEnum ((Fin 4 × Fin 2) ⊕ PairedCrossover.Variable)) encPoint := .of_finite _
+  polytime [variablePosition, encVariable]
+
+private theorem computable_boundary :
+    ComputableInPolyTime (fun p : Point × Fin 4 × Fin 2 => boundary p.1 p.2.1 p.2.2)
+      (encProd encPoint (encProd (encFinEnum (Fin 4)) (encFinEnum (Fin 2)))) encPoint := by
+  have hb : ComputableInPolyTime
+      (fun p : Fin 4 × Fin 2 => PairedPorts.boundaryPort p.1 p.2)
+      (encProd (encFinEnum (Fin 4)) (encFinEnum (Fin 2))) encPoint := .of_finite _
+  polytime [boundary]
+
+attribute [local fun_prop] computable_signal computable_variablePosition computable_boundary
+
+private theorem computable_access :
+    ComputableInPolyTime (fun p : List Point × Point × Point × Fin 2 =>
+      access p.1 p.2.1 p.2.2.1 p.2.2.2)
+      (encProd encRoute (encProd encPoint (encProd encPoint (encFinEnum (Fin 2))))) encRoute := by
+  polytime [access, encRoute]
+
+attribute [local fun_prop] computable_access
+
+private theorem computable_link :
+    ComputableInPolyTime (fun p : List Point × Point × Point × Fin 2 =>
+      link p.1 p.2.1 p.2.2.1 p.2.2.2)
+      (encProd encRoute (encProd encPoint (encProd encPoint (encFinEnum (Fin 2)))))
+      encPlacedClause := by
+  dsimp only [link]
+  fun_prop
+
+attribute [local fun_prop] computable_link
+
+private theorem computable_links :
+    ComputableInPolyTime (fun p : List Point × Route => links p.1 p.2)
+      (encProd encRoute encRoute) (encList encPlacedClause) := by
+  polytime [links, List.consecutivePairs, encRoute]
+
+private theorem computable_lastLiteral :
+    ComputableInPolyTime (fun p : List Point × Route × Bool => lastLiteral p.1 p.2.1 p.2.2)
+      (encProd encRoute (encProd encRoute encBool))
+      encPlacedLiteral := by
+  have : ComputableInPolyTime PairedPorts.spokeLane
+      (encFinEnum (Fin 4)) (encFinEnum (Fin 2)) := .of_finite _
+  have : ComputableInPolyTime PairedPorts.spokeElbow
+      (encFinEnum (Fin 4)) encPoint := .of_finite _
+  dsimp only [lastLiteral]
+  simp only [List.getLastD_eq_getLast?, List.getLast?_eq_head?_reverse, ← List.headD_eq_head?_getD]
+  unfold encRoute
+  fun_prop
+
+attribute [local fun_prop] computable_links computable_lastLiteral
+
+private theorem computable_originalClauses :
+    ComputableInPolyTime (fun p : CNF ℕ × List Point => originalClauses p.1 p.2)
+      (encProd encCNF encRoute) (encList encPlacedClause) := by
+  have := PlanarCompile.computableInPolyTime_occurrencePath
+  have := CNF.computableInPolyTime_distinctVars encNat
+  polytime [originalClauses, encCNF]
+
+private theorem computable_templateClauses {A : Type} [FinEnum A]
+    (tag : A → (Fin 4 × Fin 2) ⊕ PairedCrossover.Variable) (ψ : CNF A)
+    (clausePositions : List Point) (incidenceRoutes : List (IncidenceRoute A)) :
+    ComputableInPolyTime (fun p : Point => ψ.zipIdx.map fun (c, i) =>
+      (⟨c.relabel (fun v => (p, tag v)),
+        cellOrigin 120 p + clausePositions.getD i (0, 0),
+        (incidenceRoutes.filter fun e => e.clause == i).map fun e =>
+          translate (cellOrigin 120 p) e.route⟩ : PlacedClause))
+      encPoint (encList encPlacedClause) := by
+  let rowEncoding := encProd (encList (encProd (encFinEnum A) encBool)) encUnary
+  let routesByClause : List (ℕ × Route) := incidenceRoutes.map fun e => (e.clause, e.route)
+  have hroutes_eq (p : Point) (i : ℕ) :
+      ((incidenceRoutes.filter fun e => e.clause == i).map fun e =>
+        translate (cellOrigin 120 p) e.route) =
+      (routesByClause.filter fun e => e.1 == i).map fun e =>
+        translate (cellOrigin 120 p) e.2 := by
+    simp only [routesByClause, List.filter_map, List.map_map, Function.comp_def]
+  simp_rw [hroutes_eq]
+  have _ : ComputableInPolyTime tag (encFinEnum A)
+      (encFinEnum ((Fin 4 × Fin 2) ⊕ PairedCrossover.Variable)) := .of_finite _
+  have _ : ComputableInPolyTime (fun p : Point × (Clause A × ℕ) =>
+      p.2.1.relabel (fun v => (p.1, tag v)))
+      (encProd encPoint rowEncoding) (encList (encProd encVariable encBool)) := by
+    polytime [rowEncoding, Clause.relabel, encVariable, Prod.map]
+  exact ComputableInPolyTime.mapWithInput (encA := rowEncoding) (.const _) (by
+    have _ : ComputableInPolyTime (fun p : Point × (Clause A × ℕ) =>
+        routesByClause.filter fun e => e.1 == p.2.2)
+        (encProd encPoint rowEncoding) (encList (encProd encUnary encRoute)) := by
+      polytime [rowEncoding]
+    polytime [rowEncoding])
+
+private theorem computable_ordinaryClauses :
+    ComputableInPolyTime ordinaryClauses encPoint (encList encPlacedClause) := by
+  exact computable_templateClauses Sum.inl OrdinaryRing.formula
+    OrdinaryRing.clausePositions OrdinaryRing.incidenceRoutes
+
+private theorem computable_crossingClauses :
+    ComputableInPolyTime crossingClauses encPoint (encList encPlacedClause) := by
+  exact computable_templateClauses Sum.inr PairedCrossover.formula
+    PairedCrossover.clausePositions PairedCrossover.incidenceRoutes
+
+attribute [local fun_prop] computable_originalClauses computable_ordinaryClauses
+  computable_crossingClauses
+
+/-- The complete actual list of emitted clauses and drawing records is native polynomial-time. -/
+@[fun_prop]
+theorem computableInPolyTime_placedClauses :
+    ComputableInPolyTime placedClauses encCNF (encList encPlacedClause) := by
+  have _ := PlanarCompile.computableInPolyTime_crossingSites
+  have _ := PlanarCompile.computableInPolyTime_occurrencePath
+  have _ := Cslib.Logic.PL.computableInPolyTime_occurrences encNat
+  polytime [placedClauses, encCNF]
+
+/-- Projecting the actual records computes the structured output formula. -/
+@[fun_prop]
+theorem computableInPolyTime_rawFormula :
+    ComputableInPolyTime rawFormula encCNF (encList (encList (encProd encVariable encBool))) := by
+  polytime [rawFormula]
+
+/-- The actual compact formula compiler is native polynomial-time under binary CNF encodings.
+Compact ranks are computed as unary counters and then encoded in binary. -/
+@[fun_prop]
+theorem computableInPolyTime_formula : ComputableInPolyTime formula encCNF encCNF := by
+  have hr := (CNF.computableInPolyTime_relabel ComputableInPolyTime.unary_to_binary).comp
+    ((CNF.isPolyTime_compact encVariable).comp computableInPolyTime_rawFormula)
+  have he (ψ : CNF ℕ) : ψ.relabel (fun n : ℕ => n) = ψ := CNF.relabel_id ψ
+  change ComputableInPolyTime (fun φ => (rawFormula φ).compact) _ _
+  simpa only [Function.comp_def, he, encCNF] using hr
+
+/-- All actual output vertex positions are computed in polynomial time with binary coordinates. -/
+@[fun_prop]
+theorem computableInPolyTime_positions : ComputableInPolyTime positions encCNF encRoute := by
+  have _ := CNF.computableInPolyTime_distinctVars encVariable
+  polytime [positions, encRoute]
+
+/-- All actual clause-to-variable incidence routes are computed in polynomial time with binary
+coordinates. -/
+@[fun_prop]
+theorem computableInPolyTime_routes :
+    ComputableInPolyTime routes encCNF (encList encRoute) := by
+  polytime [routes]
+
+end Cslib.Complexity.SAT.ParsimoniousPlanar

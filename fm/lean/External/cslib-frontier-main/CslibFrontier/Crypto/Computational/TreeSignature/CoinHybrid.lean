@@ -1,0 +1,955 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Encodings.Finite
+import Mathlib.Data.List.GetD
+public import CslibFrontier.Computability.Probabilistic.Oracle.ReplayParameter
+public import CslibFrontier.Crypto.Computational.PseudorandomFunction.Coins
+public import CslibFrontier.Crypto.Computational.Signature.Bridge
+public import CslibFrontier.Crypto.Computational.TreeSignature
+public import CslibFrontier.Languages.Probabilistic.Iteration
+public import Mathlib.Data.Nat.Pairing
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.List
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Nat
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Nat.Eq
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Nat.Search
+import CslibFrontier.Computability.Machines.Turing.MultiTape.ResourceBounds.Polynomial.Automation
+import CslibFrontier.Computability.Probabilistic.Oracle.StatefulSubstitution
+import CslibFrontier.Computability.Probabilistic.Sampling
+import CslibFrontier.Crypto.Game.Order
+import CslibFrontier.Crypto.Negligible.Basic
+import CslibFrontier.Crypto.Negligible.Dyadic
+import CslibFrontier.Languages.Probabilistic.Norm
+import CslibFrontier.Probability.PMF.Bind
+import CslibFrontier.Tactic.SuppCases
+import CslibFrontier.Tactic.EncLen
+import CslibFrontier.Tactic.RealizePPT
+
+/-!
+# Tree signatures: from pseudorandom to random coins
+
+The first step of the security proof of stateless tree signatures ([BonehShoup2023],
+Section 14.6.3, proof of Theorem 14.6, "we first replace the PRF `F` with a random function").
+The tree scheme over an indexed scheme `S` at parameter `n` draws its node coins from a
+pseudorandom function `F` keyed at `N n` bits (`prfCoins F`). The EUF-CMA game against it
+(`treeGame`, the typed `eufCmaExperiment` of the certificate-free `treeScheme`, which has the law of
+`eufCmaGame` of `TreeSignature.scheme`) is compared with the same game where the coins come from a
+uniform random function on `N n` bits (`treeIdealGame`).
+
+The coin adversary `treeCoinAdversary` runs the forger inside `coinRealGame` and `coinIdealGame`:
+it derives the root key and every node key and signature by
+coin requests, so under the real coin oracle it plays `treeGame` and under the ideal one
+`treeIdealGame`, exactly (`eval_coinRealGame_treeCoinAdversary`,
+`eval_coinIdealGame_treeCoinAdversary`). Its parameter is the PRF's, `N n`, so it recovers `n`
+with an inverse `inv` of `N` and plays nothing at parameters outside the range of `N`. Pairing `n`
+with any polynomial-time budget (`coinParam`) supplies an injective schedule `N` strictly above the
+budget together with a polynomial-time bounded-search left inverse (`coinParamInv`).
+
+## Main definitions
+
+* `Cslib.Crypto.TreeSignature.treeScheme`: the typed tree scheme at `n` with a coin function and
+  a key distribution, without certificates.
+* `Cslib.Crypto.TreeSignature.treeGame`, `Cslib.Crypto.TreeSignature.treeGameWith`,
+  `Cslib.Crypto.TreeSignature.tableCoins`, `Cslib.Crypto.TreeSignature.treeIdealGame`: the forging
+  experiments with pseudorandom and random coins.
+* `Cslib.Crypto.TreeSignature.coinRequest`, `Cslib.Crypto.TreeSignature.nodeKeyO`,
+  `Cslib.Crypto.TreeSignature.signAtO`, `Cslib.Crypto.TreeSignature.certifyO`,
+  `Cslib.Crypto.TreeSignature.signO`, `Cslib.Crypto.TreeSignature.simulateTreeGame`,
+  `Cslib.Crypto.TreeSignature.treeCoinAdversary`: the tree algorithms with coins from an oracle,
+  and the coin adversary.
+* `Cslib.Crypto.TreeSignature.coinParam`, `Cslib.Crypto.TreeSignature.coinParamInv`: injective
+  polynomial-time PRF parameter schedule strictly above a given budget, and its bounded-search
+  left inverse.
+
+## Main results
+
+* `Cslib.Crypto.TreeSignature.eufCmaGame_scheme`: the scheme's game has the law of `treeGame`.
+* `Cslib.Crypto.TreeSignature.evalDet_simulateTreeGame`: with deterministic coins (`evalDet`),
+  the simulated game is the tree game under any secret (`treeGameWith`), which depends on the
+  coins at that secret only (`treeGameWith_congr`).
+* `Cslib.Crypto.TreeSignature.eval_coinRealGame_treeCoinAdversary`,
+  `Cslib.Crypto.TreeSignature.eval_coinIdealGame_treeCoinAdversary`: the exact simulation.
+* `Cslib.Crypto.TreeSignature.succProbability_treeGame_le`,
+  `Cslib.Crypto.TreeSignature.succProbability_treeGame_le_prf`: the hybrid bound by the coin-game
+  and PRF advantages at `N n`.
+* `Cslib.Crypto.TreeSignature.isOraclePPT_treeCoinAdversary`: the coin adversary is strict oracle
+  PPT, built from `isOraclePPTOn_certifyO`, `isOraclePPTOn_signO`, `isOraclePPTOn_simulateTreeGame`,
+  and the output bounds `savedCoinBudget` and `sigBound`.
+* `Cslib.Crypto.TreeSignature.exists_negligible_treeGame_le`,
+  `Cslib.Crypto.TreeSignature.exists_negligible_treeGame_coinParam_le`: for a pseudorandom function,
+  the forging probability with pseudorandom coins exceeds that with random coins by a negligible
+  function.
+
+## References
+
+* [D. Boneh, V. Shoup, *A Graduate Course in Applied Cryptography*][BonehShoup2023],
+  Section 14.6.3.
+-/
+
+public section
+
+namespace Cslib.Crypto
+
+open Probability Turing.MultiTapeTM
+open scoped NNReal
+
+namespace TreeSignature
+
+variable (S : IndexedSignatureScheme) (T : S.Seeded) (depth keyLen : ℕ → ℕ)
+
+/-! ### The forging games -/
+
+/-- The tree algorithms with the coin function `coins` at parameter `n`, keys drawn from `keys`
+and verification restricted to `n`-bit messages: the typed scheme of `TreeSignature.scheme` at
+`n`, stated without certificates so that random coins may be substituted. -/
+@[expose] noncomputable def treeScheme (coins : List Bool → List Bool → ℕ → List Bool) (n : ℕ)
+    (keys : ProbComp (List Bool × List Bool)) :
+    Signature.Scheme (List Bool) (List Bool) (List Bool) (List Bool) :=
+  Signature.Scheme.restrict ⟨keys, sign S T coins depth, verify S depth⟩ (·.length == n)
+
+/-- The EUF-CMA experiment of the tree scheme with a coin function, played by the word forger at
+`n`. -/
+@[expose] noncomputable def treeGame (coins : List Bool → List Bool → ℕ → List Bool)
+    (adversary : Forger) (n : ℕ) : Experiment :=
+  (treeScheme S T depth coins n (keyGen S T coins keyLen n)).eufCmaExperiment (adversary.toTyped n)
+
+/-- The tree game with a fixed secret `k`. -/
+@[expose] noncomputable def treeGameWith (coins : List Bool → List Bool → ℕ → List Bool)
+    (k : List Bool) (adversary : Forger) (n : ℕ) : Experiment :=
+  (treeScheme S T depth coins n (pure (encProd encUnary encBits (n, (nodeKey S T coins n k []).1),
+    encProd encUnary encBits (n, k)))).eufCmaExperiment (adversary.toTyped n)
+
+/-- The tree game samples the secret and plays `treeGameWith`. -/
+theorem eval_treeGame (coins : List Bool → List Bool → ℕ → List Bool) (adversary : Forger)
+    (n : ℕ) :
+    ProbComp.eval (treeGame S T depth keyLen coins adversary n) =
+      (BitString.uniformList (keyLen n)).bind fun k =>
+        ProbComp.eval (treeGameWith S T depth coins k adversary n) := by
+  simp only [pmf_norm, treeGame, treeGameWith, treeScheme, Signature.Scheme.restrict, keyGen,
+    forgeExperiment, BitString.eval_sampleList]
+
+/-- The scheme's EUF-CMA game is `treeGame`. -/
+theorem eufCmaGame_scheme {coins : List Bool → List Bool → ℕ → List Bool}
+    (hcoins : ComputableInPolyTime
+      (fun ((k, input, length) : List Bool × List Bool × ℕ) => coins k input length)
+      (encProd encBits (encProd encBits encUnary)) encBits)
+    (hkeyLen : ComputableInPolyTime keyLen encUnary encUnary)
+    (hdepth : ComputableInPolyTime depth encUnary encUnary)
+    (hcap : ∀ n, 2 ≤ S.capacity n) (hdepth_pos : ∀ n, 1 ≤ depth n) (adversary : Forger) (n : ℕ) :
+    ProbComp.eval
+        ((scheme S T coins keyLen depth hcoins hkeyLen hdepth hcap hdepth_pos).eufCmaGame
+          adversary n) =
+      ProbComp.eval (treeGame S T depth keyLen coins adversary n) :=
+  SignatureScheme.eufCmaGame_eq_eufCmaExperiment _ adversary n
+
+/-- Coins read from a random function on `N` bits at the padded request, ignoring the key. -/
+@[expose] def tableCoins (N : ℕ) (table : BitString N → BitString N) (_k x : List Bool) (L : ℕ) :
+    List Bool :=
+  (randomFunctionOracle N table (padRequest N x)).take L
+
+variable (N : ℕ → ℕ)
+
+/-- The tree game with coins from a uniform random function on `N n` bits. -/
+@[expose] noncomputable def treeIdealGame (adversary : Forger) (n : ℕ) : ProbComp Bool := do
+  let table ← ProbComp.uniform (BitString (N n) → BitString (N n))
+  treeGameWith S T depth (tableCoins (N n) table) [] adversary n
+
+/-! ### The tree algorithms with coins from an oracle -/
+
+/-- Request `L` coins for `x` from the coin oracle, keeping at most `L` bits. -/
+@[expose] def coinRequest (x : List Bool) (L : ℕ) : FunctionOracleComp Unit (List Bool) :=
+  List.take L <$> ProbOracleComp.query ((), encProd encBits encUnary (x, L))
+
+/-- The key pair of node `path`, from requested coins. -/
+@[expose] def nodeKeyO (n : ℕ) (path : List Bool) : FunctionOracleComp Unit
+    (List Bool × List Bool) :=
+  T.keyGenWith n <$> coinRequest (keyInput path) (T.keyGenBudget n)
+
+/-- The signature of `msg` at index `u` by node `path` holding `sk`, from requested coins. -/
+@[expose] def signAtO (path sk : List Bool) (u : ℕ) (msg : List Bool) :
+    FunctionOracleComp Unit (List Bool) :=
+  T.signWith sk u msg <$> coinRequest (signInput path u) (T.signBudget sk u msg)
+
+/-- One step of the chain along `leaf`: the next bit is the one after the current path. -/
+@[expose] def certifyStepO (n : ℕ) (leaf : List Bool) (state : CertState) :
+    FunctionOracleComp Unit CertState := do
+  let ⟨node, (_, sk), certs⟩ := state
+  let bit := leaf.getD node.length false
+  let child ← nodeKeyO S T n (node ++ [bit])
+  let σ ← signAtO S T node sk bit.toNat child.1
+  return ⟨node ++ [bit], child, certs ++ [(child.1, σ)]⟩
+
+/-- Certify the path to the parent of `leaf`, a leaf of depth `depth n`. -/
+@[expose] def certifyO (n : ℕ) (leaf : List Bool) : FunctionOracleComp Unit CertState := do
+  let root ← nodeKeyO S T n []
+  OracleComp.iterate (depth n - 1) (certifyStepO S T n leaf) ⟨[], root, []⟩
+
+/-- Sign `msg`: when `msg` has length `n`, sample a uniform leaf, certify the chain to its parent,
+and sign `msg` there; otherwise return `[]`. -/
+@[expose] noncomputable def signO (n : ℕ) (msg : List Bool) : FunctionOracleComp Unit (List Bool) :=
+  if msg.length = n then do
+    let leaf ← ProbOracleComp.sample (BitString.sampleList (depth n))
+    let ⟨node, (_, sk), certs⟩ ← certifyO S T depth n leaf
+    let σ ← signAtO S T node sk (leaf.getLastD false).toNat msg
+    return encodeSignature leaf certs σ
+  else
+    pure []
+
+/-- The signing handler of the simulated game: sign through the coin oracle and log the
+message. -/
+@[expose] noncomputable def signHandler (n : ℕ) (request : Unit × List Bool) :
+    StateT (List (List Bool)) (FunctionOracleComp Unit) (List Bool) := fun queried => do
+  let sig ← signO S T depth n request.2
+  return (sig, request.2 :: queried)
+
+/-- The tree game at parameter `n`, played against the coin oracle. -/
+@[expose] noncomputable def simulateTreeGame (adversary : Forger) (n : ℕ) :
+    FunctionOracleComp Unit Bool := do
+  let root ← nodeKeyO S T n []
+  let pk := encProd encUnary encBits (n, root.1)
+  let out ← (OracleComp.interpret
+    (OracleComp.sumHandler (fun k => StateT.lift (ProbOracleComp.sample (ProbComp.unifFin k)))
+      (signHandler S T depth n)) (adversary n pk)).run []
+  let ⟨⟨msg, sig⟩, queried⟩ := out
+  return (msg.length == n) && !queried.contains msg && verify S depth pk msg sig
+
+/-- The coin adversary: at the PRF's parameter `M`, recover `n` with `inv` and simulate the tree
+game there; outside the range of `N`, output `false`. -/
+noncomputable def treeCoinAdversary (inv : ℕ → ℕ) (adversary : Forger) : OracleDistinguisher :=
+  fun M _ => if N (inv M) = M then simulateTreeGame S T depth adversary (inv M) else pure false
+
+/-! ### Exact simulation with deterministic coins -/
+
+section Deterministic
+
+variable {S T depth}
+
+/-- The coin function read off a deterministic coin oracle on request words. -/
+@[expose] def coinsOf (c : List Bool → List Bool) (_k x : List Bool) (L : ℕ) : List Bool :=
+  c (encProd encBits encUnary (x, L))
+
+/-- The law of an oracle program whose coin requests are answered by the deterministic function
+`c` on request words, with fresh private coins. -/
+noncomputable def evalDet (c : List Bool → List Bool) {α : Type}
+    (program : FunctionOracleComp Unit α) :
+    PMF α :=
+  OracleComp.evalWith (OracleComp.sumHandler ProbComp.unifOracle
+    (fun r : Unit × List Bool => PMF.pure (c r.2))) program
+
+variable (c : List Bool → List Bool)
+
+@[simp] theorem evalDet_pure {α : Type} (a : α) :
+    evalDet c (pure a : FunctionOracleComp Unit α) = PMF.pure a := by rfl
+
+@[simp] theorem evalDet_bind {α β : Type} (program : FunctionOracleComp Unit α)
+    (next : α → FunctionOracleComp Unit β) :
+    evalDet c (program >>= next) = (evalDet c program).bind fun a => evalDet c (next a) :=
+  OracleComp.evalWith_bind _ _ _
+
+@[simp] theorem evalDet_map {α β : Type} (f : α → β) (program : FunctionOracleComp Unit α) :
+    evalDet c (f <$> program) = (evalDet c program).map f :=
+  OracleComp.evalWith_map _ _ _
+
+@[simp] theorem evalDet_query (request : Unit × List Bool) :
+    evalDet c (ProbOracleComp.query request) = PMF.pure (c request.2) :=
+  OracleComp.evalWith_query _ _
+
+@[simp] theorem evalDet_sample {α : Type} (program : ProbComp α) :
+    evalDet c (ProbOracleComp.sample program) = ProbComp.eval program := by
+  rw [evalDet, OracleComp.evalWith_eq_interpret, ProbOracleComp.interpret_sample]
+  exact (OracleComp.evalWith_eq_interpret ProbComp.unifOracle program).symm
+
+variable {c} (hc : ∀ x L, (c (encProd encBits encUnary (x, L))).length ≤ L)
+
+include hc in
+theorem evalDet_coinRequest (x : List Bool) (L : ℕ) :
+    evalDet c (coinRequest x L) = PMF.pure (coinsOf c [] x L) := by
+  simp only [coinRequest, evalDet_map, evalDet_query, PMF.pure_map, coinsOf,
+    List.take_of_length_le (hc x L)]
+
+include hc in
+theorem evalDet_nodeKeyO (n : ℕ) (k path : List Bool) :
+    evalDet c (nodeKeyO S T n path) = PMF.pure (nodeKey S T (coinsOf c) n k path) := by
+  simp only [nodeKeyO, evalDet_map, evalDet_coinRequest hc, PMF.pure_map, nodeKey, coinsOf]
+
+include hc in
+theorem evalDet_signAtO (k path sk : List Bool) (u : ℕ) (msg : List Bool) :
+    evalDet c (signAtO S T path sk u msg) = PMF.pure (signAt S T (coinsOf c) k path sk u msg) := by
+  simp only [signAtO, evalDet_map, evalDet_coinRequest hc, PMF.pure_map, signAt, coinsOf]
+
+include hc in
+private theorem evalDet_certifyStepO (n : ℕ) (k leaf : List Bool) (state : CertState) :
+    evalDet c (certifyStepO S T n leaf state) =
+      PMF.pure (certifyStep S T (coinsOf c) n k state (leaf.getD state.node.length false)) := by
+  simp only [certifyStepO, evalDet_bind, evalDet_pure, evalDet_nodeKeyO hc n k,
+    evalDet_signAtO hc k, PMF.pure_bind, certifyStep]
+
+/-- A loop of deterministic steps is the iterate of the step. -/
+private theorem evalDet_iterate {σ : Type} (m : ℕ) (step : σ → FunctionOracleComp Unit σ)
+    (f : σ → σ)
+    (hstep : ∀ s, evalDet c (step s) = PMF.pure (f s)) (init : σ) :
+    evalDet c (OracleComp.iterate m step init) = PMF.pure (f^[m] init) := by
+  induction m with
+  | zero => rfl
+  | succ m ih =>
+    rw [OracleComp.iterate_succ, evalDet_bind, ih, PMF.pure_bind, hstep,
+      Function.iterate_succ_apply']
+
+/-- The chain's path is the certified prefix. -/
+private theorem node_certify (coins : List Bool → List Bool → ℕ → List Bool) (n : ℕ)
+    (k bits : List Bool) :
+    (certify S T coins n k bits).node = bits := by
+  induction bits using List.reverseRecOn with
+  | nil => rfl
+  | append_singleton bits a ih => rw [certify_append]; simp only [certifyStep, ih]
+
+/-- Reading the next bit by the current depth, the chain along the first `m` bits of a leaf is
+the iterate of the step, for `m` at most the leaf's length. -/
+private theorem certify_take_eq_iterate (coins : List Bool → List Bool → ℕ → List Bool) (n : ℕ)
+    (k leaf : List Bool) {m : ℕ} (hm : m ≤ leaf.length) :
+    certify S T coins n k (leaf.take m) =
+      (fun s : CertState => certifyStep S T coins n k s (leaf.getD s.node.length false))^[m]
+        ⟨[], nodeKey S T coins n k [], []⟩ := by
+  induction m with
+  | zero => rfl
+  | succ m ih =>
+    rw [Function.iterate_succ_apply', ← ih (by omega), List.take_succ_eq_append_getElem (by omega),
+      certify_append, node_certify, List.length_take, Nat.min_eq_left (by omega),
+      List.getD_eq_getElem _ _ (by omega)]
+
+include hc in
+private theorem evalDet_certifyO (n : ℕ) (k leaf : List Bool) (hleaf : depth n - 1 ≤ leaf.length) :
+    evalDet c (certifyO S T depth n leaf) =
+      PMF.pure (certify S T (coinsOf c) n k (leaf.take (depth n - 1))) := by
+  rw [certifyO, evalDet_bind, evalDet_nodeKeyO hc n k, PMF.pure_bind,
+    evalDet_iterate _ _ _ (evalDet_certifyStepO hc n k leaf),
+    certify_take_eq_iterate _ n k leaf hleaf]
+
+include hc in
+/-- With deterministic coins, the oracle signer is the signer of the tree scheme under any secret
+key word `(n, k)`: the coins do not depend on `k`. -/
+theorem evalDet_signO (n : ℕ) (k msg : List Bool) :
+    evalDet c (signO S T depth n msg) =
+      ProbComp.eval (sign S T (coinsOf c) depth (encProd encUnary encBits (n, k)) msg) := by
+  by_cases hmsg : msg.length = n
+  · simp only [signO, sign, keyDecoder.decode_enc, hmsg, ↓reduceIte, evalDet_bind, evalDet_pure,
+      evalDet_sample, ProbComp.eval_bind, ProbComp.eval_pure, BitString.eval_sampleList]
+    refine PMF.bind_congr_on_support _ _ _ fun leaf hleaf => ?_
+    have hlen := BitString.length_of_mem_support_uniformList hleaf
+    rw [evalDet_certifyO hc n k leaf (by omega), PMF.pure_bind, evalDet_signAtO hc k, PMF.pure_bind,
+      signWithLeaf, List.dropLast_eq_take, hlen]
+  · simp only [signO, sign, keyDecoder.decode_enc, hmsg, ↓reduceIte, evalDet_pure,
+      ProbComp.eval_pure]
+
+include hc in
+/-- With deterministic coins, the simulated game is the tree game under any secret `k`. -/
+theorem evalDet_simulateTreeGame (adversary : Forger) (n : ℕ) (k : List Bool) :
+    evalDet c (simulateTreeGame S T depth adversary n) =
+      ProbComp.eval (treeGameWith S T depth (coinsOf c) k adversary n) := by
+  rw [treeGameWith, Forger.eval_eufCmaExperiment_toTyped]
+  simp only [pmf_norm, simulateTreeGame, evalDet_bind, evalDet_pure,
+    evalDet_nodeKeyO hc n k, ProbOracleComp.eval_run_interpret, treeScheme,
+    Signature.Scheme.restrict_keyGen, Signature.Scheme.restrict_verify]
+  refine congrArg₂ PMF.bind ?_ (funext fun ⟨⟨msg, _⟩, _⟩ => ?_)
+  · rw [evalDet, OracleComp.map_run_interpret (OracleComp.isMonadHom_evalWith
+      (OracleComp.sumHandler ProbComp.unifOracle (fun r : Unit × List Bool => PMF.pure (c r.2))))]
+    refine congrArg (fun h => (OracleComp.interpret (m := StateT (List (List Bool)) PMF) h
+      (adversary n _)).run []) ?_
+    funext q state
+    cases q with
+    | inl m => rfl
+    | inr request =>
+      change OracleComp.evalWith _ ((signHandler S T depth n request).run state) = _
+      simp only [signHandler, StateT.run, OracleComp.evalWith_bind, OracleComp.evalWith_pure]
+      rw [← evalDet, evalDet_signO hc n k]
+      -- The tree signer already answers `[]` off the `n`-bit words, as the restricted scheme does.
+      by_cases hmsg : request.2.length = n
+      · simp only [OracleComp.sumHandler, SignatureScheme.signingOracleOf,
+          SignatureScheme.signingOracleOn, Signature.Scheme.restrict, hmsg, beq_self_eq_true,
+          ↓reduceIte, ProbComp.eval_bind, ProbComp.eval_pure]
+      · simp only [OracleComp.sumHandler, SignatureScheme.signingOracleOf,
+          SignatureScheme.signingOracleOn, Signature.Scheme.restrict, sign, keyDecoder.decode_enc,
+          hmsg, beq_iff_eq, ↓reduceIte, ProbComp.eval_bind, ProbComp.eval_pure]
+        rfl
+  · cases msg.length == n <;> simp
+
+end Deterministic
+
+/-! ### The tree game depends on the coins at the secret only -/
+
+section Congr
+
+variable {S T depth}
+variable {coins coins' : List Bool → List Bool → ℕ → List Bool} {k k' : List Bool}
+  (h : ∀ x L, coins k x L = coins' k' x L)
+
+include h in
+theorem nodeKey_congr (n : ℕ) (path : List Bool) :
+    nodeKey S T coins n k path = nodeKey S T coins' n k' path := by
+  simp only [nodeKey, h]
+
+include h in
+theorem signAt_congr (path sk : List Bool) (u : ℕ) (msg : List Bool) :
+    signAt S T coins k path sk u msg = signAt S T coins' k' path sk u msg := by
+  simp only [signAt, h]
+
+include h in
+theorem certify_congr (n : ℕ) (bits : List Bool) :
+    certify S T coins n k bits = certify S T coins' n k' bits := by
+  have hstep : certifyStep S T coins n k = certifyStep S T coins' n k' := by
+    funext state a
+    simp only [certifyStep, nodeKey_congr h, signAt_congr h]
+  simp only [certify, nodeKey_congr h, hstep]
+
+include h in
+theorem signWithLeaf_congr (n : ℕ) (leaf msg : List Bool) :
+    signWithLeaf S T coins n k leaf msg = signWithLeaf S T coins' n k' leaf msg := by
+  simp only [signWithLeaf, certify_congr h, signAt_congr h]
+
+include h in
+theorem sign_congr (n : ℕ) (msg : List Bool) :
+    sign S T coins depth (encProd encUnary encBits (n, k)) msg =
+      sign S T coins' depth (encProd encUnary encBits (n, k')) msg := by
+  simp only [sign, keyDecoder.decode_enc, signWithLeaf_congr h]
+
+include h in
+/-- The tree game under a secret depends on the coins at that secret only. -/
+theorem treeGameWith_congr (adversary : Forger) (n : ℕ) :
+    ProbComp.eval (treeGameWith S T depth coins k adversary n) =
+      ProbComp.eval (treeGameWith S T depth coins' k' adversary n) := by
+  have horacle :
+      SignatureScheme.signingOracleOf
+          (fun sk m => if (m.length == n) = true then sign S T coins depth sk m else pure default)
+          (encProd encUnary encBits (n, k)) =
+        SignatureScheme.signingOracleOf
+          (fun sk m => if (m.length == n) = true then sign S T coins' depth sk m else pure default)
+          (encProd encUnary encBits (n, k')) := by
+    funext request queried
+    simp only [SignatureScheme.signingOracleOf, SignatureScheme.signingOracleOn, sign_congr h]
+  simp only [treeGameWith, treeScheme, Forger.eval_eufCmaExperiment_toTyped,
+    Signature.Scheme.restrict, pure_bind, nodeKey_congr h, horacle]
+
+omit h in
+/-- Since `tableCoins` ignores the secret key, `treeGame` with `tableCoins` has the same law as
+`treeGameWith` at `[]` for any key-length schedule. -/
+theorem eval_treeGame_tableCoins (keyLen : ℕ → ℕ) (M : ℕ) (table : BitString M → BitString M)
+    (adversary : Forger) (n : ℕ) :
+    ProbComp.eval (treeGame S T depth keyLen (tableCoins M table) adversary n) =
+      ProbComp.eval (treeGameWith S T depth (tableCoins M table) [] adversary n) := by
+  rw [eval_treeGame]
+  refine (congrArg (PMF.bind _) (funext fun k =>
+    treeGameWith_congr (coins := tableCoins M table) (coins' := tableCoins M table)
+      (k := k) (k' := []) (fun _ _ => rfl) adversary n)).trans (PMF.bind_const _ _)
+
+end Congr
+
+/-! ### The coin games of the coin adversary -/
+
+section Games
+
+variable {S T depth N}
+variable (family : List Bool → List Bool → List Bool) {inv : ℕ → ℕ} (hinv : ∀ n, inv (N n) = n)
+
+include hinv in
+/-- The coin adversary at `N n` plays the simulated game at `n`. -/
+theorem treeCoinAdversary_apply (adversary : Forger) (n : ℕ) (aux : List Bool) :
+    treeCoinAdversary S T depth N inv adversary (N n) aux =
+      simulateTreeGame S T depth adversary n := by
+  simp only [treeCoinAdversary, hinv n, ite_true]
+
+/-- Evaluating against a stateless deterministic coin oracle is `evalDet`. -/
+theorem eval_interpret_eq_evalDet (c : List Bool → List Bool) {α : Type}
+    (program : FunctionOracleComp Unit α) :
+    ProbComp.eval (OracleComp.interpret
+      (OracleComp.sumHandler ProbComp.unifFin (fun request : Unit × List Bool =>
+        pure (c request.2))) program) = evalDet c program := by
+  rw [ProbOracleComp.eval_interpret, evalDet, OracleComp.evalWith_eq_interpret]
+  rfl
+
+include hinv in
+/-- **Real coins**: the coin adversary in the real coin game at `N n` plays the tree game with
+coins `prfCoins family`. -/
+theorem eval_coinRealGame_treeCoinAdversary (adversary : Forger) (n : ℕ) :
+    ProbComp.eval (coinRealGame family (treeCoinAdversary S T depth N inv adversary) (N n)) =
+      ProbComp.eval (treeGame S T depth N (prfCoins family) adversary n) := by
+  simp only [coinRealGame, ProbOracleComp.run, ProbComp.eval_bind, BitString.eval_sampleList,
+    treeCoinAdversary_apply hinv adversary, eval_interpret_eq_evalDet, eval_treeGame]
+  refine PMF.bind_congr_on_support _ _ _ fun key _ => ?_
+  have hc : ∀ x L, (coinOracle family key (encProd encBits encUnary (x, L))).length ≤ L := by
+    intro x L
+    simp only [coinOracle, coinRequestDecoder.decode_enc, prfCoins]
+    exact List.length_take_le _ _
+  rw [evalDet_simulateTreeGame hc adversary n key]
+  refine treeGameWith_congr (fun x L => ?_) adversary n
+  simp only [coinsOf, coinOracle, coinRequestDecoder.decode_enc]
+
+include hinv in
+/-- **Random coins**: the coin adversary in the ideal coin game at `N n` plays the tree game with
+coins from a uniform random function on `N n` bits. -/
+theorem eval_coinIdealGame_treeCoinAdversary (adversary : Forger) (n : ℕ) :
+    ProbComp.eval (coinIdealGame (treeCoinAdversary S T depth N inv adversary) (N n)) =
+      ProbComp.eval (treeIdealGame S T depth N adversary n) := by
+  simp only [coinIdealGame, ProbOracleComp.run, treeIdealGame, ProbComp.eval_bind,
+    treeCoinAdversary_apply hinv adversary, eval_interpret_eq_evalDet]
+  refine PMF.bind_congr_on_support _ _ _ fun table _ => ?_
+  have hc : ∀ x L, (randomCoinOracle (N n) table (encProd encBits encUnary (x, L))).length ≤ L := by
+    intro x L
+    simp only [randomCoinOracle, coinRequestDecoder.decode_enc]
+    exact List.length_take_le _ _
+  rw [evalDet_simulateTreeGame hc adversary n []]
+  have hcoins : coinsOf (randomCoinOracle (N n) table) = tableCoins (N n) table := by
+    funext k x L
+    simp only [coinsOf, randomCoinOracle, coinRequestDecoder.decode_enc, tableCoins]
+  rw [hcoins]
+
+end Games
+
+/-! ### The hybrid bound -/
+
+section Bound
+
+variable {S T depth N}
+
+variable (family : List Bool → List Bool → List Bool) {inv : ℕ → ℕ} (hinv : ∀ n, inv (N n) = n)
+
+include hinv in
+/-- **From pseudorandom to random coins**: the forging probability against the tree scheme with
+coins from `family` is at most the forging probability with coins from a random function, plus the
+coin-game advantage of `treeCoinAdversary` at the PRF's parameter `N n`. -/
+theorem succProbability_treeGame_le (adversary : Forger) (n : ℕ) :
+    Game.succProbability (ProbComp.eval (treeGame S T depth N (prfCoins family) adversary n)) ≤
+      Game.succProbability (ProbComp.eval (treeIdealGame S T depth N adversary n)) +
+        Game.advantage
+          (ProbComp.eval (coinRealGame family (treeCoinAdversary S T depth N inv adversary) (N n)))
+          (ProbComp.eval (coinIdealGame (treeCoinAdversary S T depth N inv adversary) (N n))) := by
+  rw [eval_coinRealGame_treeCoinAdversary family hinv, eval_coinIdealGame_treeCoinAdversary hinv]
+  exact Game.succProbability_le_add_of_advantage_le le_rfl
+
+include hinv in
+/-- **From pseudorandom to random coins, in PRF advantage**: the hybrid loss equals the PRF
+distinguishing advantage of `coinDistinguisher (treeCoinAdversary …)` at `N n`. -/
+theorem succProbability_treeGame_le_prf (adversary : Forger) (n : ℕ) :
+    Game.succProbability (ProbComp.eval (treeGame S T depth N (prfCoins family) adversary n)) ≤
+      Game.succProbability (ProbComp.eval (treeIdealGame S T depth N adversary n)) +
+        Game.advantage
+          (ProbComp.eval (prfRealGame id family
+            (coinDistinguisher (treeCoinAdversary S T depth N inv adversary)) (N n)))
+          (ProbComp.eval (prfIdealGame id id
+            (coinDistinguisher (treeCoinAdversary S T depth N inv adversary)) (N n))) := by
+  rw [← eval_coinRealGame, ← eval_coinIdealGame]
+  exact succProbability_treeGame_le family hinv adversary n
+
+omit hinv in
+/-- The coin-game advantage of the coin adversary, read at `N n`, is negligible in `n` for a
+pseudorandom function and `n ≤ N n`, *provided* that the coin adversary is oracle-PPT (`hB`).
+This is an algebraic helper: `exists_negligible_treeGame_le` discharges `hB` with
+`isOraclePPT_treeCoinAdversary`. -/
+theorem negligible_advantage_treeCoinAdversary_of_isOraclePPT (hF : PseudorandomFunction family)
+    (hN : ∀ n, n ≤ N n) {adversary : Forger}
+    (hB : IsOraclePPT encBool (treeCoinAdversary S T depth N inv adversary)) :
+    Negligible (fun n => Game.advantage
+      (ProbComp.eval (coinRealGame family (treeCoinAdversary S T depth N inv adversary) (N n)))
+      (ProbComp.eval (coinIdealGame (treeCoinAdversary S T depth N inv adversary) (N n)))) :=
+  (hF.coinIndistinguishable _ hB).comp_polynomiallyLowerBounded (.mono_of_le .id hN)
+
+end Bound
+
+/-! ### Efficiency of the coin adversary -/
+
+section Efficiency
+
+variable {S T depth N}
+
+/-- A coin request with efficiently computed request and count is strict oracle PPT. -/
+theorem isOraclePPTOn_coinRequest {γ : Type} {enc : γ ↪ List Bool} {x : γ → List Bool}
+    {L : γ → ℕ} (hx : ComputableInPolyTime x enc encBits)
+    (hL : ComputableInPolyTime L enc encUnary) :
+    IsOraclePPTOn enc encBits (fun a => coinRequest (x a) (L a)) :=
+  IsOraclePPTOn.query_take () (hx.prod hL).encoding_comp hL
+
+/-- Deriving a node key is strict oracle PPT. -/
+theorem isOraclePPTOn_nodeKeyO {γ : Type} {enc : γ ↪ List Bool} {n : γ → ℕ}
+    {path : γ → List Bool} (hn : ComputableInPolyTime n enc encUnary)
+    (hpath : ComputableInPolyTime path enc encBits) :
+    IsOraclePPTOn enc (encProd encBits encBits) (fun a => nodeKeyO S T (n a) (path a)) := by
+  have _ := T.keyGenBudget_polyTime
+  have _ := T.keyGenWith_polyTime
+  realize_ppt [nodeKeyO, coinRequest, keyInput]
+
+/-- Deriving a node signature is strict oracle PPT. -/
+theorem isOraclePPTOn_signAtO {γ : Type} {enc : γ ↪ List Bool} {path sk msg : γ → List Bool}
+    {u : γ → ℕ} (hpath : ComputableInPolyTime path enc encBits)
+    (hsk : ComputableInPolyTime sk enc encBits) (hu : ComputableInPolyTime u enc encUnary)
+    (hmsg : ComputableInPolyTime msg enc encBits) :
+    IsOraclePPTOn enc encBits (fun a => signAtO S T (path a) (sk a) (u a) (msg a)) := by
+  have _ := T.signBudget_polyTime
+  have _ := T.signWith_polyTime
+  realize_ppt [signAtO, coinRequest, signInput]
+
+attribute [local fun_prop] isOraclePPTOn_coinRequest isOraclePPTOn_nodeKeyO isOraclePPTOn_signAtO
+
+/-- One chain step is strict oracle PPT in the parameter, the leaf and the state. -/
+private theorem isOraclePPTOn_certifyStepO :
+    IsOraclePPTOn (encProd (encProd encUnary encBits) encCertState) encCertState
+      (fun (((n, leaf), state) : (ℕ × List Bool) × CertState) =>
+        certifyStepO S T n leaf state) := by
+  realize_ppt [certifyStepO]
+
+/-! #### Polynomial bounds on derived keys and signatures -/
+
+section Bounds
+
+-- Constants of the polynomial bounds on the seeded algorithms: output lengths of `keyGenWith`
+-- and `signWith`, and the budgets.
+variable {ck dk cb db cs ds cB dB : ℕ}
+  (hkg : ∀ n coins, (encProd encBits encBits (T.keyGenWith n coins)).length ≤
+    ck * ((encProd encUnary encBits (n, coins)).length + 1) ^ dk)
+  (hkb : ∀ n, T.keyGenBudget n ≤ cb * (n + 1) ^ db)
+  (hsg : ∀ sk u msg coins, (T.signWith sk u msg coins).length ≤
+    cs * ((encProd (encProd encBits (encProd encUnary encBits)) encBits
+      ((sk, u, msg), coins)).length + 1) ^ ds)
+  (hsb : ∀ sk u msg, T.signBudget sk u msg ≤
+    cB * ((encProd encBits (encProd encUnary encBits) (sk, u, msg)).length + 1) ^ dB)
+
+/-- A bound on a derived signature by a node whose secret key has length at most `K`, at an index
+at most `1`, on a message of length at most `L`. -/
+@[expose] def sigBound (cs ds cB dB K L : ℕ) : ℕ :=
+  cs * (2 * (2 * K + L + 4) + cB * (2 * K + L + 5) ^ dB + 2) ^ ds
+
+theorem computableInPolyTime_sigBound (cs ds cB dB : ℕ) :
+    ComputableInPolyTime (fun p : ℕ × ℕ => sigBound cs ds cB dB p.1 p.2)
+      (encProd encUnary encUnary) encUnary := by
+  unfold sigBound
+  fun_prop
+
+@[local fun_prop]
+private theorem sigBound_funProp {α : Type} {enc : α ↪ List Bool} {K L : α → ℕ}
+    (cs ds cB dB : ℕ) (hK : ComputableInPolyTime K enc encUnary)
+    (hL : ComputableInPolyTime L enc encUnary) :
+    ComputableInPolyTime (fun a => sigBound cs ds cB dB (K a) (L a)) enc encUnary :=
+  ((computableInPolyTime_sigBound cs ds cB dB).comp' (hK.prod hL)).of_enc_eq fun _ => rfl
+
+/-- A reply to a coin request has at most the requested length. -/
+theorem length_le_of_mem_support_coinRequest {x : List Bool} {L : ℕ} {coins : List Bool}
+    (h : coins ∈ OracleComp.support (coinRequest x L)) : coins.length ≤ L := by
+  obtain ⟨raw, -, rfl⟩ := OracleComp.mem_supportWith_map_iff.mp h
+  exact List.length_take_le _ _
+
+include hkg hkb in
+/-- Both components of a derived node key are bounded by `savedCoinBudget`. -/
+theorem length_le_of_mem_support_nodeKeyO {n : ℕ} {path : List Bool} {key : List Bool × List Bool}
+    (h : key ∈ OracleComp.support (nodeKeyO S T n path)) :
+    let (pk, sk) := key
+    pk.length ≤ savedCoinBudget ck dk cb db n ∧ sk.length ≤ savedCoinBudget ck dk cb db n := by
+  obtain ⟨coins, hcoins, rfl⟩ := OracleComp.mem_supportWith_map_iff.mp h
+  have hlen := (length_le_of_mem_support_coinRequest hcoins).trans (hkb n)
+  have hbound := (hkg n coins).trans (clock_le_savedCoinBudget ck dk cb db n hlen)
+  exact ⟨(length_le_encProd_left encBits encBits _).trans hbound,
+    (length_le_encProd_right encBits encBits _).trans hbound⟩
+
+include hsg hsb in
+/-- A derived signature is bounded by `sigBound`. -/
+theorem length_le_of_mem_support_signAtO {path sk msg σ : List Bool} {u K L : ℕ}
+    (hsk : sk.length ≤ K) (hu : u ≤ 1) (hmsg : msg.length ≤ L)
+    (h : σ ∈ OracleComp.support (signAtO S T path sk u msg)) :
+    σ.length ≤ sigBound cs ds cB dB K L := by
+  obtain ⟨coins, hcoins, rfl⟩ := OracleComp.mem_supportWith_map_iff.mp h
+  have hlen := (length_le_of_mem_support_coinRequest hcoins).trans (hsb sk u msg)
+  refine (hsg sk u msg coins).trans (Nat.mul_le_mul_left cs (Nat.pow_le_pow_left ?_ ds))
+  have hpow : cB * (2 * sk.length + 1 + (2 * u + 1 + msg.length) + 1) ^ dB ≤
+      cB * (2 * K + L + 5) ^ dB :=
+    Nat.mul_le_mul_left cB (Nat.pow_le_pow_left (by omega) dB)
+  enc_len at hlen ⊢
+
+variable (hdepth : ComputableInPolyTime depth encUnary encUnary)
+
+/-- Parameter and target leaf bundled for the chain loop in `certifyO`. -/
+private structure ParamLeaf where
+  parameter : ℕ
+  leaf : List Bool
+
+private enc_structure encParamLeaf : ParamLeaf where
+  parameter : encUnary,
+  leaf : encBits
+
+/-- Loop input for `certifyO`: parameter/leaf paired with the root key pair. -/
+private structure ChainLoopIn where
+  target : ParamLeaf
+  root : List Bool × List Bool
+
+private enc_structure encChainLoopIn : ChainLoopIn where
+  target : encParamLeaf,
+  root : (encProd encBits encBits)
+
+/-- The key bound of a loop input: `savedCoinBudget ck dk cb db n`, covering also the root. -/
+private def loopKeyBound (ck dk cb db : ℕ) (a : ChainLoopIn) : ℕ :=
+  savedCoinBudget ck dk cb db a.target.parameter + a.root.1.length + a.root.2.length
+
+/-- The invariant of the chain loop after `i` steps: the path has `i` bits, the current key and
+every certified key are bounded by the loop's key bound, and every certified signature by the
+corresponding `sigBound`. -/
+private def chainInvariant (ck dk cb db cs ds cB dB : ℕ)
+    (a : ChainLoopIn) (i : ℕ) (state : CertState) : Prop :=
+  state.node.length = i ∧ state.keyPair.1.length ≤ loopKeyBound ck dk cb db a ∧
+    state.keyPair.2.length ≤ loopKeyBound ck dk cb db a ∧ state.certificates.length = i ∧
+    ∀ e ∈ state.certificates, e.1.length ≤ loopKeyBound ck dk cb db a ∧
+      e.2.length ≤ sigBound cs ds cB dB (loopKeyBound ck dk cb db a) (loopKeyBound ck dk cb db a)
+
+include hkg hkb hsg hsb in
+/-- One chain step preserves the invariant, whatever the oracle answers. -/
+private theorem chainInvariant_step (a : ChainLoopIn) (i : ℕ)
+    (state : CertState) (hinv : chainInvariant ck dk cb db cs ds cB dB a i state)
+    (next : CertState)
+    (hnext : next ∈ OracleComp.support
+      (certifyStepO S T a.target.parameter a.target.leaf state)) :
+    chainInvariant ck dk cb db cs ds cB dB a (i + 1) next := by
+  obtain ⟨hpath, hpk, hsk, hlen, hcerts⟩ := hinv
+  supp_cases hnext [certifyStepO] with ⟨child, hchild, σ, hσ, rfl⟩
+  have hchild' := length_le_of_mem_support_nodeKeyO hkg hkb hchild
+  have hK : savedCoinBudget ck dk cb db a.target.parameter ≤ loopKeyBound ck dk cb db a := by
+    simp only [loopKeyBound]; omega
+  have hσ' := length_le_of_mem_support_signAtO hsg hsb hsk
+    (show (a.target.leaf.getD state.node.length false).toNat ≤ 1 from Bool.toNat_le _)
+    (hchild'.1.trans hK) hσ
+  refine ⟨by simp only [List.length_append, List.length_singleton, hpath],
+    hchild'.1.trans hK, hchild'.2.trans hK,
+    by simp only [List.length_append, List.length_singleton, hlen], ?_⟩
+  intro e he
+  simp only [List.mem_append, List.mem_singleton] at he
+  rcases he with he | rfl
+  · exact hcerts e he
+  · exact ⟨hchild'.1.trans hK, hσ'⟩
+
+include hkg hkb hsg hsb hdepth in
+/-- The chain loop is strict oracle PPT in `ChainLoopIn`, and every possible final state
+satisfies the invariant at `depth n - 1`. -/
+private theorem isOraclePPTOn_chain :
+    IsOraclePPTOn encChainLoopIn encCertState
+      (fun a : ChainLoopIn =>
+        OracleComp.iterate (depth a.target.parameter - 1)
+          (certifyStepO S T a.target.parameter a.target.leaf) ⟨[], a.root, []⟩) ∧
+    ∀ a : ChainLoopIn, ∀ state ∈ OracleComp.support
+      (OracleComp.iterate (depth a.target.parameter - 1)
+        (certifyStepO S T a.target.parameter a.target.leaf) ⟨[], a.root, []⟩),
+      chainInvariant ck dk cb db cs ds cB dB a (depth a.target.parameter - 1) state := by
+  let K := loopKeyBound ck dk cb db
+  let B (a : ChainLoopIn) := sigBound cs ds cB dB (K a) (K a)
+  have hK : ComputableInPolyTime K encChainLoopIn encUnary := by
+    unfold K loopKeyBound; fun_prop
+  have hB : ComputableInPolyTime B encChainLoopIn encUnary :=
+    sigBound_funProp cs ds cB dB hK hK
+  have hsize : ComputableInPolyTime
+      (fun a : ChainLoopIn => 2 * depth a.target.parameter + 1 + (2 * (2 * K a + 1 + K a) + 1 +
+        depth a.target.parameter * (2 * (2 * K a + 1 + B a) + 1))) encChainLoopIn encUnary := by
+    fun_prop
+  refine IsOraclePPTOn.iterateWith_spec
+    (by fun_prop)
+    (by fun_prop)
+    (isOraclePPTOn_certifyStepO.preprocess
+      (prepare := fun pair : ChainLoopIn × CertState =>
+        ((pair.1.target.parameter, pair.1.target.leaf), pair.2))
+      (by fun_prop))
+    (chainInvariant ck dk cb db cs ds cB dB)
+    (fun a => ⟨rfl, by change a.root.1.length ≤ _; unfold loopKeyBound; omega,
+      by change a.root.2.length ≤ _; unfold loopKeyBound; omega, rfl, by rintro _ ⟨⟩⟩)
+    (fun a i state _ => chainInvariant_step hkg hkb hsg hsb a i state)
+    hsize.polyBounded ?_
+  rintro a i ⟨path, key, certs⟩ hi ⟨hpath, hpk, hsk, hlen, hcerts⟩
+  have hlist := length_encList_le (encProd encBits encBits) certs
+    (b := 2 * K a + 1 + B a) fun e he =>
+      match hcerts e he with | ⟨_, _⟩ => by enc_len [K, B]
+  have hmul := Nat.mul_le_mul_right (2 * (2 * K a + 1 + B a) + 1) (hi.trans (Nat.sub_le _ _))
+  enc_len [encCertState_apply, hpath, hlen, K, B] at hpk hsk hlist hmul ⊢
+
+include hkg hkb hsg hsb hdepth in
+private theorem isOraclePPTOn_certifyO_aux :
+    IsOraclePPTOn (encProd encUnary encBits) encCertState
+      (fun p : ℕ × List Bool => certifyO S T depth p.1 p.2) := by
+  have hchain := (isOraclePPTOn_chain hkg hkb hsg hsb hdepth).1
+  have hchainPair := hchain.preprocess
+    (input := encProd (encProd encUnary encBits) (encProd encBits encBits))
+    (prepare := fun p : (ℕ × List Bool) × (List Bool × List Bool) =>
+      (⟨⟨p.1.1, p.1.2⟩, p.2⟩ : ChainLoopIn))
+    (by fun_prop)
+  exact (isOraclePPTOn_nodeKeyO (ComputableInPolyTime.fst _ _) (.const [])).bind_with hchainPair
+
+include hkg hkb hsg hsb hdepth in
+private theorem isOraclePPTOn_signO_aux :
+    IsOraclePPTOn (encProd encUnary encBits) encBits
+      (fun p : ℕ × List Bool => signO S T depth p.1 p.2) := by
+  have hcert := isOraclePPTOn_certifyO_aux hkg hkb hsg hsb hdepth
+  unfold signO
+  refine IsOraclePPTOn.ite (by fun_prop) ?_ ((ComputableInPolyTime.const []).isOraclePPTOn)
+  simp only [List.getLastD_eq_getLast?, List.getLast?_eq_getElem?, ← List.getD_eq_getElem?_getD]
+  realize_ppt [encodeSignature]
+
+include hkg hkb hsg hsb hdepth in
+private theorem isOraclePPTOn_simulateTreeGame_aux {adversary : Forger}
+    (hA : IsOraclePPT (encProd encBits encBits) adversary) :
+    IsOraclePPTOn encUnary encBool (fun n => simulateTreeGame S T depth adversary n) := by
+  have hsign := isOraclePPTOn_signO_aux hkg hkb hsg hsb hdepth
+  let encCaller := encProd encUnary (encProd encBits encBits)
+  let encHandlerIn :=
+    encProd encCaller (encProd (encProd (encFinEnum Unit) encBits) (encList encBits))
+  have hhandler : IsOraclePPTOn encHandlerIn (encProd encBits (encList encBits))
+      (fun pair : (ℕ × (List Bool × List Bool)) × ((Unit × List Bool) × List (List Bool)) =>
+        signHandler S T depth pair.1.1 pair.2.1 pair.2.2) := by
+    realize_ppt [signHandler]
+  have hrun := hA.on.run_interpret_preprocess_open_of_cons_le (External := Unit)
+    (handler := fun c : ℕ × (List Bool × List Bool) => signHandler S T depth c.1)
+    (prepare := fun c : ℕ × (List Bool × List Bool) =>
+      (c.1, encProd encUnary encBits (c.1, c.2.1)))
+    (initial := fun _ => ([] : List (List Bool)))
+    (entryBound := fun _ w => w.length)
+    (by fun_prop) hhandler (ComputableInPolyTime.const []) (by growth_poly)
+    fun c request queried result hresult => by
+      supp_cases hresult [signHandler] with ⟨sig, _, rfl⟩
+      exact Or.inr ⟨request.2, rfl, le_rfl⟩
+  have := computableInPolyTime_verify (S := S) (depth := depth) hdepth
+  realize_ppt [simulateTreeGame]
+
+end Bounds
+
+private theorem exists_seeded_bounds :
+    ∃ ck dk cb db cs ds cB dB : ℕ,
+      (∀ n coins, (encProd encBits encBits (T.keyGenWith n coins)).length ≤
+        ck * ((encProd encUnary encBits (n, coins)).length + 1) ^ dk) ∧
+      (∀ n, T.keyGenBudget n ≤ cb * (n + 1) ^ db) ∧
+      (∀ sk u msg coins, (T.signWith sk u msg coins).length ≤
+        cs * ((encProd (encProd encBits (encProd encUnary encBits)) encBits
+          ((sk, u, msg), coins)).length + 1) ^ ds) ∧
+      (∀ sk u msg, T.signBudget sk u msg ≤
+        cB * ((encProd encBits (encProd encUnary encBits) (sk, u, msg)).length + 1) ^ dB) := by
+  obtain ⟨ck, dk, hkg⟩ := T.keyGenWith_polyTime.polyBounded_length.exists_le
+  obtain ⟨cb, db, hkb⟩ := T.keyGenBudget_polyTime.polyBounded_length.exists_le
+  obtain ⟨cs, ds, hsg⟩ := T.signWith_polyTime.polyBounded_length.exists_le
+  obtain ⟨cB, dB, hsb⟩ := T.signBudget_polyTime.polyBounded_length.exists_le
+  simp only [encUnary_apply, List.length_replicate] at hkb hsb
+  exact ⟨ck, dk, cb, db, cs, ds, cB, dB, fun n coins => hkg (n, coins), hkb,
+    fun sk u msg coins => hsg ((sk, u, msg), coins), fun sk u msg => hsb (sk, u, msg)⟩
+
+/-- Certifying the chain to a leaf's parent is uniformly strict oracle PPT in `(n, leaf)`. -/
+theorem isOraclePPTOn_certifyO (hdepth : ComputableInPolyTime depth encUnary encUnary) :
+    IsOraclePPTOn (encProd encUnary encBits) encCertState
+      (fun p : ℕ × List Bool => certifyO S T depth p.1 p.2) := by
+  obtain ⟨_, _, _, _, _, _, _, _, hkg, hkb, hsg, hsb⟩ := exists_seeded_bounds (T := T)
+  exact isOraclePPTOn_certifyO_aux hkg hkb hsg hsb hdepth
+
+/-- The oracle signer is uniformly strict oracle PPT in `(n, msg)`. -/
+theorem isOraclePPTOn_signO (hdepth : ComputableInPolyTime depth encUnary encUnary) :
+    IsOraclePPTOn (encProd encUnary encBits) encBits
+      (fun p : ℕ × List Bool => signO S T depth p.1 p.2) := by
+  obtain ⟨_, _, _, _, _, _, _, _, hkg, hkb, hsg, hsb⟩ := exists_seeded_bounds (T := T)
+  exact isOraclePPTOn_signO_aux hkg hkb hsg hsb hdepth
+
+/-- The simulated tree game is uniformly strict oracle PPT in the unary parameter for every
+oracle-PPT forger. -/
+theorem isOraclePPTOn_simulateTreeGame (hdepth : ComputableInPolyTime depth encUnary encUnary)
+    {adversary : Forger} (hA : IsOraclePPT (encProd encBits encBits) adversary) :
+    IsOraclePPTOn encUnary encBool (fun n => simulateTreeGame S T depth adversary n) := by
+  obtain ⟨_, _, _, _, _, _, _, _, hkg, hkb, hsg, hsb⟩ := exists_seeded_bounds (T := T)
+  exact isOraclePPTOn_simulateTreeGame_aux hkg hkb hsg hsb hdepth hA
+
+/-- The coin adversary is uniformly strict oracle PPT: the seeded algorithms' certificates supply
+the polynomial bounds. -/
+theorem isOraclePPT_treeCoinAdversary (hdepth : ComputableInPolyTime depth encUnary encUnary)
+    (hN : ComputableInPolyTime N encUnary encUnary) {inv : ℕ → ℕ}
+    (hinvPoly : ComputableInPolyTime inv encUnary encUnary) {adversary : Forger}
+    (hA : IsOraclePPT (encProd encBits encBits) adversary) :
+    IsOraclePPT encBool (treeCoinAdversary S T depth N inv adversary) := by
+  have _ := isOraclePPTOn_simulateTreeGame (S := S) (T := T) hdepth hA
+  exact IsOraclePPTOn.isOraclePPT (by realize_ppt [treeCoinAdversary])
+
+end Efficiency
+
+/-! ### Injective parameter schedule above any coin budget -/
+
+/-- Pair `n` with `budget n + 1` to obtain an injective PRF parameter schedule satisfying
+`n ≤ coinParam budget n` and `budget n < coinParam budget n`, without assuming `budget` is
+monotone. -/
+@[expose] def coinParam (budget : ℕ → ℕ) (n : ℕ) : ℕ :=
+  Nat.pair n (budget n + 1)
+
+/-- Bounded-search left inverse of `coinParam budget`. -/
+@[expose] def coinParamInv (budget : ℕ → ℕ) (M : ℕ) : ℕ :=
+  Nat.findGreatest (fun k => coinParam budget k = M) M
+
+theorem le_coinParam (budget : ℕ → ℕ) (n : ℕ) : n ≤ coinParam budget n :=
+  Nat.left_le_pair n (budget n + 1)
+
+theorem lt_coinParam (budget : ℕ → ℕ) (n : ℕ) : budget n < coinParam budget n :=
+  Nat.lt_of_lt_of_le (Nat.lt_succ_self (budget n)) (Nat.right_le_pair n (budget n + 1))
+
+theorem coinParam_injective (budget : ℕ → ℕ) : Function.Injective (coinParam budget) := by
+  intro n m h
+  have hpair := congrArg (Prod.fst ∘ Nat.unpair) h
+  simpa only [Function.comp_apply, coinParam, Nat.unpair_pair] using hpair
+
+@[simp]
+theorem coinParamInv_coinParam (budget : ℕ → ℕ) (n : ℕ) :
+    coinParamInv budget (coinParam budget n) = n := by
+  apply le_antisymm
+  · by_contra! hlt
+    have hspec : coinParam budget (coinParamInv budget (coinParam budget n)) =
+        coinParam budget n :=
+      Nat.findGreatest_spec (P := fun k => coinParam budget k = coinParam budget n)
+        (le_coinParam budget n) rfl
+    exact hlt.ne' (coinParam_injective budget hspec)
+  · exact Nat.le_findGreatest (le_coinParam budget n) rfl
+
+theorem computableInPolyTime_coinParam {budget : ℕ → ℕ}
+    (hbudget : ComputableInPolyTime budget encUnary encUnary) :
+    ComputableInPolyTime (coinParam budget) encUnary encUnary := by
+  unfold coinParam
+  fun_prop
+
+theorem computableInPolyTime_coinParamInv {budget : ℕ → ℕ}
+    (hbudget : ComputableInPolyTime budget encUnary encUnary) :
+    ComputableInPolyTime (coinParamInv budget) encUnary encUnary := by
+  have := computableInPolyTime_coinParam hbudget
+  unfold coinParamInv
+  fun_prop
+
+/-! ### The hybrid, with a negligible error -/
+
+/-- **Pseudorandom coins may be replaced by random coins**: for a pseudorandom function, an
+oracle-PPT forger, polynomial-time `depth`, `N` with `n ≤ N n` and a polynomial-time left
+inverse `inv` of `N`, the forging probability against the tree scheme with coins `prfCoins family`
+exceeds the forging probability with random coins by a negligible function. -/
+theorem exists_negligible_treeGame_le {family : List Bool → List Bool → List Bool}
+    (hF : PseudorandomFunction family) (hdepth : ComputableInPolyTime depth encUnary encUnary)
+    (hN : ComputableInPolyTime N encUnary encUnary) (hNge : ∀ n, n ≤ N n) {inv : ℕ → ℕ}
+    (hinvPoly : ComputableInPolyTime inv encUnary encUnary) (hinv : ∀ n, inv (N n) = n)
+    {adversary : Forger} (hA : IsOraclePPT (encProd encBits encBits) adversary) :
+    ∃ ε : ℕ → ℝ≥0, Negligible ε ∧ ∀ n,
+      Game.succProbability (ProbComp.eval (treeGame S T depth N (prfCoins family) adversary n)) ≤
+        Game.succProbability (ProbComp.eval (treeIdealGame S T depth N adversary n)) + ε n :=
+  ⟨_, negligible_advantage_treeCoinAdversary_of_isOraclePPT family hF hNge
+    (isOraclePPT_treeCoinAdversary hdepth hN hinvPoly hA),
+    fun n => succProbability_treeGame_le family hinv adversary n⟩
+
+/-- **Pseudorandom coins at `coinParam budget`**: for any polynomial-time unary `budget`,
+instantiating the PRF parameter at `coinParam budget` replaces `prfCoins family` with random
+function coins up to a negligible error, with no separate left-inverse hypothesis. -/
+theorem exists_negligible_treeGame_coinParam_le {family : List Bool → List Bool → List Bool}
+    (hF : PseudorandomFunction family) (hdepth : ComputableInPolyTime depth encUnary encUnary)
+    {budget : ℕ → ℕ} (hbudget : ComputableInPolyTime budget encUnary encUnary)
+    {adversary : Forger} (hA : IsOraclePPT (encProd encBits encBits) adversary) :
+    ∃ ε : ℕ → ℝ≥0, Negligible ε ∧ ∀ n,
+      Game.succProbability (ProbComp.eval
+        (treeGame S T depth (coinParam budget) (prfCoins family) adversary n)) ≤
+        Game.succProbability (ProbComp.eval
+          (treeIdealGame S T depth (coinParam budget) adversary n)) + ε n :=
+  exists_negligible_treeGame_le S T depth (coinParam budget) hF hdepth
+    (computableInPolyTime_coinParam hbudget) (le_coinParam budget)
+    (computableInPolyTime_coinParamInv hbudget) (coinParamInv_coinParam budget) hA
+
+end TreeSignature
+
+end Cslib.Crypto

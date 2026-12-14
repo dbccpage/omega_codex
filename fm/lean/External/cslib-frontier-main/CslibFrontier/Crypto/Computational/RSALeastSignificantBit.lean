@@ -1,0 +1,339 @@
+/-
+Copyright (c) 2026 Karn Seth. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Karn Seth
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Crypto.Computational.RSATrapdoor
+public import CslibFrontier.Foundations.Data.BitString.List.Binary
+import CslibFrontier.Computability.Probabilistic.Traverse
+import CslibFrontier.Foundations.Control.Monad.MapM
+import CslibFrontier.Languages.Probabilistic.Traverse
+import CslibFrontier.Probability.PMF.Bind
+import CslibFrontier.Tactic.RealizePPT
+import Mathlib.Data.Nat.Size
+
+/-!
+# The least significant bit of RSA
+
+The RSA least-significant-bit experiment, together with the exact inversion of RSA from a perfect
+least-significant-bit predictor.
+
+For odd `N` and `k ≥ 1`, the parity of `2 ^ k * x % N` is the parity of `⌊2 ^ k * x / N⌋`
+(`two_pow_mul_mod_mod_two`), and `2 ^ k * x % N` is the RSA preimage of `2 ^ (k * e) * y % N`
+when `y = x ^ e % N`. So the parities answered on the `m` public queries `2 ^ (k * e) * y % N`,
+`k = 1, …, m`, are the most-significant-first binary digits (`BitString.binaryValue`) of
+`⌊2 ^ m * x / N⌋` (`binaryValue_testBit_two_pow_mul_mod`), which determines `x` once
+`N ≤ 2 ^ m` (`lsbRecover`). The inverter `lsbInverter` runs a predictor on these queries and
+recovers `x` exactly whenever the predictor is always correct on the modulus (`eval_lsbInverter`).
+
+## Main definitions
+
+* `Cslib.Crypto.RSAPredictor`, `Cslib.Crypto.RSAPredictor.IsPPT`, `Cslib.Crypto.rsaLSBGame`:
+  one-bit predictors and the least-significant-bit prediction experiment.
+* `Cslib.Crypto.lsbQueries`, `Cslib.Crypto.lsbRecover`: the doubling queries, and the final
+  rounding of the most-significant-first value of the answered parities.
+* `Cslib.Crypto.lsbInverter`: the inverter that queries a predictor on the `N.size` doubling
+  queries.
+
+## Main results
+
+* `Cslib.Crypto.two_pow_mul_mod_mod_two`: parity of a doubled residue modulo an odd modulus.
+* `Cslib.Crypto.lsbRecover_lsbQueries`: a correct parity oracle determines the RSA preimage.
+* `Cslib.Crypto.eval_lsbInverter`, `Cslib.Crypto.succProbability_rsaInversionGame_lsbInverter`:
+  a perfect predictor inverts RSA with certainty.
+* `Cslib.Crypto.computableInPolyTime_lsbQueries`, `Cslib.Crypto.computableInPolyTime_lsbRecover`,
+  `Cslib.Crypto.isPPT_lsbInverter`: uniform polynomial-time and strict-PPT efficiency
+  certificates for the query generator, recovery arithmetic, and doubling inverter.
+* `Cslib.Crypto.RSAOneWay.not_frequently_alwaysCorrect_lsbPredictor`: under `RSAOneWay` on
+  eventually odd moduli, no strict-PPT predictor is always correct on infinitely many parameters.
+
+## Implementation notes
+
+`rsaLSBGame` runs `Cslib.Crypto.predictionExperiment` on `x` drawn uniformly from `Fin N`, as
+`rsaInversionGame` does, rather than from `(ZMod N)ˣ`. An `RSAPredictor` receives the public key
+and a challenge residue; `RSAPredictor.IsPPT` reads `encRSAInput`, like `RSAInverter.IsPPT`, and
+writes a bit.
+
+[GoldwasserBellare2008], Section 2.4.1 Definition 2.50 (p. 34) and Section 2.4.3 Theorem 2.56 and
+Corollary 2.57 (p. 36, citing Alexi, Chor, Goldreich, and Schnorr), state that the least
+significant bit is a hard-core predicate for RSA whenever RSA is one-way (stated there on
+`(ZMod N)ˣ` under the Section 2.3.2 strong one-wayness RSA assumption, p. 27, with
+expected-polynomial-time inversion in Theorem 2.56): under `RSAOneWay gen`, every PPT predictor
+has negligible `Game.guessingAdvantage` in `rsaLSBGame gen`. Its proof must handle predictors that
+are only noticeably better than a fair guess; that reconstruction is not formalized here, and the
+theorem is not stated as an assumption either, since a premise would stand in for its proof
+(#5578).
+`RSAOneWay.not_frequently_alwaysCorrect_lsbPredictor` establishes only the noiseless consequence
+(`isPPT_lsbInverter` plus `succProbability_rsaInversionGame_lsbInverter`) for predictors that are
+always correct on every residue modulo `N`.
+`HardCore` in `CslibFrontier.Crypto.Computational.HardCore` covers unkeyed functions on uniform bit
+strings, so it cannot express a predicate of a uniform residue under generated RSA keys;
+`rsaLSBGame` is a separate keyed game that reuses `Game.guessingAdvantage`.
+
+## References
+
+* [S. Goldwasser, M. Bellare, *Lecture Notes on Cryptography*][GoldwasserBellare2008],
+  Section 2.3.2, p. 27 (RSA one-wayness assumption), Section 2.4.1, Definition 2.50, p. 34
+  (hard-core predicates for one-way function collections), and Section 2.4.3, Theorem 2.56 and
+  Corollary 2.57, p. 36 (least significant bit of RSA is hard-core under RSA one-wayness, citing
+  Alexi, Chor, Goldreich, and Schnorr).
+* [D. Boneh, V. Shoup, *A Graduate Course in Applied Cryptography*, Version 0.6][BonehShoup2023],
+  Section 12.11, Exercise 12.21, pp. 519–520 (exact doubling-query binary search for RSA via the
+  half predicate on `ℤ_n`, bridged through `lsbRecover` and `lsbInverter` in
+  `CslibFrontier.Crypto.Computational.RSAHalfPredicate`).
+* [J. Katz, Y. Lindell, *Introduction to Modern Cryptography*][KatzLindell2020], context only:
+  Section 12.5.3 ("CPA-Secure Encryption without Random Oracles", pp. 443–446; section title and
+  page range confirmed from the authors' 3rd-edition TOC; internal theorem and subsection page
+  locators in the closed-access body text are not asserted here; open RSA LSB formalization
+  tracked in #5578).
+-/
+
+public section
+
+namespace Cslib.Crypto
+
+open Probability Turing.MultiTapeTM
+
+/-! ### The prediction experiment -/
+
+/-- A one-bit predictor for RSA: given the security parameter, a public key `(N, e)` and a residue
+modulo `N`, it outputs a bit, whose meaning is fixed by the experiment (the least significant bit
+of the preimage in `rsaLSBGame`) or by a correctness hypothesis. `RSAPredictor.IsPPT` states its
+efficiency on encodings. -/
+abbrev RSAPredictor : Type :=
+  ℕ → (pk : RSAPublicKey) → Fin pk.N → ProbComp Bool
+
+/-- An RSA predictor is PPT when one uniform strict PPT machine reads `encRSAInput` and writes the
+predicted bit. -/
+@[expose] def RSAPredictor.IsPPT (predictor : RSAPredictor) : Prop :=
+  IsPPTOn encRSAInput encBool fun x => predictor x.secParam x.publicKey x.challenge
+
+/-- The RSA least-significant-bit experiment: sample `desc ← gen n` and run
+`Cslib.Crypto.predictionExperiment` on a uniform residue `x` modulo `N`. The predictor receives
+`(pk, x ^ e % N)` and wins when it returns the least significant bit `x.testBit 0` of `x`. That
+every PPT predictor has negligible `Game.guessingAdvantage` here under `RSAOneWay gen` is the
+hard-core theorem described in the module documentation, which is not formalized. -/
+@[expose] noncomputable def rsaLSBGame (gen : RSAGen) (predictor : RSAPredictor) (n : ℕ) :
+    Game := do
+  let desc ← gen n
+  ProbComp.eval (predictionExperiment (ProbComp.uniform (Fin desc.modulus)) desc.publicKey.eval
+    (fun x => (x : ℕ).testBit 0) (predictor n desc.publicKey))
+
+/-- `rsaLSBGame` written out: the predictor sees the RSA image of a uniform residue `x`. -/
+theorem rsaLSBGame_eq (gen : RSAGen) (predictor : RSAPredictor) (n : ℕ) :
+    rsaLSBGame gen predictor n = (do
+      let desc ← gen n
+      let x ← PMF.uniformOfFintype (Fin desc.modulus)
+      let guess ← ProbComp.eval (predictor n desc.publicKey (desc.publicKey.eval x))
+      return guess == (x : ℕ).testBit 0) := by
+  simp only [rsaLSBGame, predictionExperiment, ProbComp.eval_bind, ProbComp.eval_uniform,
+    ProbComp.eval_pure]
+  rfl
+
+/-! ### Doubling and parity -/
+
+/-- For odd `N` and `k ≠ 0`, the residue `2 ^ k * x % N` has the parity of the quotient
+`⌊2 ^ k * x / N⌋`. -/
+theorem two_pow_mul_mod_mod_two {N : ℕ} (hN : Odd N) {k : ℕ} (hk : k ≠ 0) (x : ℕ) :
+    2 ^ k * x % N % 2 = 2 ^ k * x / N % 2 := by
+  obtain ⟨t, rfl⟩ := hN
+  obtain ⟨j, rfl⟩ := Nat.exists_eq_succ_of_ne_zero hk
+  have hdiv := Nat.div_add_mod (2 ^ (j + 1) * x) (2 * t + 1)
+  rw [pow_succ', mul_assoc] at hdiv ⊢
+  rw [add_one_mul, mul_assoc] at hdiv
+  omega
+
+/-- The doubling query `2 ^ (k * e) * y % N` is the RSA image of `2 ^ k * x % N` when
+`y = x ^ e % N`. -/
+theorem two_pow_mul_rsaEval (N e k x : ℕ) :
+    2 ^ (k * e) * rsaEval N e x % N = rsaEval N e (2 ^ k * x % N) := by
+  rw [rsaEval, rsaEval, ← Nat.pow_mod, mul_pow, ← pow_mul, Nat.mul_mod_mod]
+
+/-- The public doubling queries `2 ^ (k * e) * y % N` for `k = 1, …, m`. -/
+@[expose] def lsbQueries (N e y m : ℕ) : List ℕ :=
+  (List.range m).map fun k => 2 ^ ((k + 1) * e) * y % N
+
+/-- Recover `x` from the most-significant-first digits `bits` of `q = ⌊2 ^ m * x / N⌋` as
+`⌈q * N / 2 ^ m⌉`. -/
+@[expose] def lsbRecover (N m : ℕ) (bits : List Bool) : ℕ :=
+  (BitString.binaryValue bits * N + 2 ^ m - 1) / 2 ^ m
+
+private theorem toNat_decide_mod_two (v : ℕ) : (decide (v % 2 = 1)).toNat = v % 2 := by
+  rcases Nat.mod_two_eq_zero_or_one v with h | h <;> simp [h]
+
+/-- The parities of the doubled residues are the binary digits of `⌊2 ^ m * x / N⌋`. -/
+theorem binaryValue_testBit_two_pow_mul_mod {N x : ℕ} (hN : Odd N) (hx : x < N) (m : ℕ) :
+    BitString.binaryValue ((List.range m).map fun k => (2 ^ (k + 1) * x % N).testBit 0) =
+      2 ^ m * x / N := by
+  induction m with
+  | zero => simp [BitString.binaryValue, Nat.div_eq_of_lt hx]
+  | succ m ih =>
+    rw [List.range_succ, List.map_append, List.map_singleton, BitString.binaryValue_snoc, ih]
+    simp only [Nat.testBit_zero, toNat_decide_mod_two,
+      two_pow_mul_mod_mod_two hN (k := m + 1) (by omega)]
+    have hhalf : 2 ^ (m + 1) * x / N / 2 = 2 ^ m * x / N := by
+      rw [Nat.div_div_eq_div_mul, pow_succ, mul_comm (2 ^ m) 2, mul_assoc, mul_comm N 2,
+        Nat.mul_div_mul_left _ _ two_pos]
+    have := Nat.div_add_mod (2 ^ (m + 1) * x / N) 2
+    omega
+
+/-- Rounding `⌊2 ^ m * x / N⌋ * N / 2 ^ m` up recovers `x` once `N ≤ 2 ^ m`. -/
+theorem lsbRecover_eq {N x m : ℕ} (hx : x < N) (hm : N ≤ 2 ^ m) (bits : List Bool)
+    (hbits : BitString.binaryValue bits = 2 ^ m * x / N) : lsbRecover N m bits = x := by
+  rw [lsbRecover, hbits]
+  have hlo := Nat.div_mul_le_self (2 ^ m * x) N
+  have hhi := Nat.lt_div_mul_add (a := 2 ^ m * x) (Nat.zero_lt_of_lt hx)
+  refine Nat.div_eq_of_lt_le ?_ ?_
+  · rw [mul_comm x]
+    omega
+  · rw [add_mul, one_mul, mul_comm x]
+    omega
+
+/-- A parity oracle that is correct on all RSA images modulo an odd `N` determines the preimage
+from the `m` doubling queries, once `N ≤ 2 ^ m`. -/
+theorem lsbRecover_lsbQueries {N e x m : ℕ} (hN : Odd N) (hx : x < N) (hm : N ≤ 2 ^ m)
+    (oracle : ℕ → Bool) (horacle : ∀ z < N, oracle (rsaEval N e z) = z.testBit 0) :
+    lsbRecover N m ((lsbQueries N e (rsaEval N e x) m).map oracle) = x := by
+  refine lsbRecover_eq hx hm _ (by
+    rw [← binaryValue_testBit_two_pow_mul_mod hN hx m, lsbQueries, List.map_map]
+    exact congrArg _ (List.map_congr_left fun k _ => by
+      rw [Function.comp_apply, two_pow_mul_rsaEval, horacle _ (Nat.mod_lt _ (by omega))]))
+
+/-! ### The inverter -/
+
+/-- The inverter built from a least-significant-bit predictor `P`: on `(pk, y)` with
+`pk = (N, e)`, run `P` on the `N.size` doubling queries and round the value of the answers. -/
+@[expose] noncomputable def lsbInverter (P : RSAPredictor) : RSAInverter := fun n pk y => do
+  let bits ← (lsbQueries pk.N pk.e y pk.N.size).mapM
+    fun query => P n pk ⟨query % pk.N, Nat.mod_lt _ y.pos⟩
+  return ⟨lsbRecover pk.N pk.N.size bits % pk.N, Nat.mod_lt _ y.pos⟩
+
+private theorem eval_mapM_of_pure {α β : Type} (f : α → ProbComp β) (g : α → β) :
+    ∀ list : List α, (∀ a ∈ list, ProbComp.eval (f a) = PMF.pure (g a)) →
+      ProbComp.eval (list.mapM f) = PMF.pure (list.map g) := by
+  intro list h
+  rw [ProbComp.eval_mapM, List.mapM_congr_left (f := ProbComp.eval ∘ f)
+    (g := fun a => (pure (g a) : PMF β)) h]
+  exact List.mapM_pure
+
+/-- If `P` predicts the least significant bit correctly with certainty on every RSA image modulo
+an odd `N`, then `lsbInverter P` returns the preimage of every `y = x ^ e % N` with certainty. -/
+theorem eval_lsbInverter {P : RSAPredictor} {n : ℕ} {pk : RSAPublicKey} (hN : Odd pk.N)
+    (hP : ∀ z : Fin pk.N, ProbComp.eval (P n pk (pk.eval z)) = PMF.pure ((z : ℕ).testBit 0))
+    (x : Fin pk.N) : ProbComp.eval (lsbInverter P n pk (pk.eval x)) = PMF.pure x := by
+  have hpos : 0 < pk.N := x.pos
+  have hqueries : ∀ k ∈ List.range pk.N.size,
+      ProbComp.eval (P n pk ⟨2 ^ ((k + 1) * pk.e) * (pk.eval x : ℕ) % pk.N % pk.N,
+        Nat.mod_lt _ (pk.eval x).pos⟩) = PMF.pure ((2 ^ (k + 1) * x % pk.N).testBit 0) := by
+    intro k _
+    have hpoint : (⟨2 ^ ((k + 1) * pk.e) * (pk.eval x : ℕ) % pk.N % pk.N,
+        Nat.mod_lt _ (pk.eval x).pos⟩ : Fin pk.N) =
+        pk.eval ⟨2 ^ (k + 1) * x % pk.N, Nat.mod_lt _ hpos⟩ :=
+      Fin.ext ((Nat.mod_mod _ _).trans (by simp only [RSAPublicKey.val_eval, two_pow_mul_rsaEval]))
+    rw [hpoint, hP]
+  simp only [lsbInverter, lsbQueries, List.mapM_map, Function.comp_def, ProbComp.eval_bind,
+    ProbComp.eval_pure, eval_mapM_of_pure _ _ _ hqueries, PMF.pure_bind]
+  congr 1
+  exact Fin.ext ((congrArg (· % pk.N) (lsbRecover_eq x.isLt (Nat.lt_size_self pk.N).le _
+    (binaryValue_testBit_two_pow_mul_mod hN x.isLt pk.N.size))).trans (Nat.mod_eq_of_lt x.isLt))
+
+/-- A predictor that is always correct on the odd moduli produced by `gen n` yields an inverter
+that wins the RSA inversion experiment with probability one. -/
+theorem succProbability_rsaInversionGame_lsbInverter {gen : RSAGen} {P : RSAPredictor} {n : ℕ}
+    (hodd : ∀ desc ∈ (gen n).support, Odd desc.modulus)
+    (hP : ∀ desc ∈ (gen n).support, ∀ z : Fin desc.modulus,
+      ProbComp.eval (P n desc.publicKey (desc.publicKey.eval z)) = PMF.pure ((z : ℕ).testBit 0)) :
+    Game.succProbability (rsaInversionGame gen (lsbInverter P) n) = 1 := by
+  have hgame : rsaInversionGame gen (lsbInverter P) n = PMF.pure true := by
+    rw [rsaInversionGame_eq, ← PMF.bind_const (gen n) (PMF.pure true)]
+    refine PMF.bind_congr_on_support _ _ _ fun desc hdesc => ?_
+    rw [← PMF.bind_const (PMF.uniformOfFintype (Fin desc.modulus)) (PMF.pure true)]
+    refine PMF.bind_congr_on_support _ _ _ fun x _ => ?_
+    simp only [PMF.monad_bind_eq_bind, PMF.monad_pure_eq_pure]
+    rw [eval_lsbInverter (pk := desc.publicKey) (hodd desc hdesc) (hP desc hdesc) x,
+      PMF.pure_bind, decide_eq_true rfl]
+  rw [hgame]
+  simp [Game.succProbability]
+
+/-! ### Efficiency certificates and noiseless impossibility -/
+
+/-- Generating the `m` doubling queries `2 ^ ((k + 1) * e) * y % N` is computable in polynomial
+time when `N`, `e`, and `y` are binary, `m` is unary, and `0 < N`. -/
+theorem computableInPolyTime_lsbQueries {α : Type} {enc : α ↪ List Bool} {N e y m : α → ℕ}
+    (hN : ComputableInPolyTime N enc encNat) (he : ComputableInPolyTime e enc encNat)
+    (hy : ComputableInPolyTime y enc encNat) (hm : ComputableInPolyTime m enc encUnary)
+    (hpos : ∀ a, 0 < N a) :
+    ComputableInPolyTime (fun a => lsbQueries (N a) (e a) (y a) (m a)) enc (encList encNat) := by
+  have _ : ComputableInPolyTime (fun p : α × ℕ => 2 ^ ((p.2 + 1) * e p.1) % N p.1)
+      (encProd enc encUnary) encNat :=
+    ComputableInPolyTime.binary_powMod (by realize_ppt) (by realize_ppt) (by realize_ppt)
+      fun p => hpos p.1
+  refine (by realize_ppt : ComputableInPolyTime
+    (fun a => (List.range (m a)).map fun i => (2 ^ ((i + 1) * e a) % N a) * y a % N a)
+    enc (encList encNat)).of_enc_eq fun a => ?_
+  simp only [lsbQueries, Nat.mod_mul_mod]
+
+/-- Computing `lsbRecover N m bits = (BitString.binaryValue bits * N + 2 ^ m - 1) / 2 ^ m` is
+computable in polynomial time when `N` is binary and `m` is unary. -/
+theorem computableInPolyTime_lsbRecover {α : Type} {enc : α ↪ List Bool}
+    {N m : α → ℕ} {bits : α → List Bool}
+    (hN : ComputableInPolyTime N enc encNat) (hm : ComputableInPolyTime m enc encUnary)
+    (hbits : ComputableInPolyTime bits enc (encList encBool)) :
+    ComputableInPolyTime (fun a => lsbRecover (N a) (m a) (bits a)) enc encNat := by
+  have _ : ComputableInPolyTime bits enc encBits := ComputableInPolyTime.listToBits.comp hbits
+  have _ := ComputableInPolyTime.binary_two_pow
+  realize_ppt [lsbRecover]
+
+/-- `lsbInverter P` runs in uniform strict polynomial time whenever the predictor `P` is PPT. -/
+theorem isPPT_lsbInverter {P : RSAPredictor} (hP : P.IsPPT) : (lsbInverter P).IsPPT := by
+  have hqueries : ComputableInPolyTime
+      (fun x : RSAInput => lsbQueries x.publicKey.N x.publicKey.e x.challenge x.publicKey.N.size)
+      encRSAInput (encList encNat) :=
+    computableInPolyTime_lsbQueries (by realize_ppt) (by realize_ppt)
+      (RSAInput.computableInPolyTime_challenge_val (by realize_ppt))
+      (by realize_ppt) (fun x => x.challenge.pos)
+  have hprepare : ComputableInPolyTime
+      (fun p : RSAInput × ℕ =>
+        ({ secParam := p.1.secParam, publicKey := p.1.publicKey,
+           challenge := ⟨p.2 % p.1.publicKey.N, Nat.mod_lt _ p.1.challenge.pos⟩ } : RSAInput))
+      (encProd encRSAInput encNat) encRSAInput :=
+    (by realize_ppt : ComputableInPolyTime
+      (fun p : RSAInput × ℕ => (p.1.secParam, p.1.publicKey, p.2 % p.1.publicKey.N))
+      (encProd encRSAInput encNat) (encProd encUnary (encProd encRSAPublicKey encNat))).of_enc_eq
+      fun _ => rfl
+  have _ : IsPPTOn encRSAInput (encList encBool)
+      (fun x : RSAInput =>
+        (lsbQueries x.publicKey.N x.publicKey.e x.challenge x.publicKey.N.size).mapM
+          fun query => P x.secParam x.publicKey
+            ⟨query % x.publicKey.N, Nat.mod_lt _ x.challenge.pos⟩) :=
+    IsPPTOn.mapMWith (hP.preprocess hprepare) hqueries
+  have _ := @computableInPolyTime_lsbRecover
+  simp only [RSAInverter.IsPPT, lsbInverter, map_bind, map_pure]
+  realize_ppt
+
+/-- Under `RSAOneWay gen` and eventually odd moduli, no uniform strict-PPT predictor can predict
+`x.testBit 0` with certainty on every residue modulo `N` for infinitely many security parameters
+(the noiseless corollary of `isPPT_lsbInverter` and
+`succProbability_rsaInversionGame_lsbInverter`). -/
+theorem RSAOneWay.not_frequently_alwaysCorrect_lsbPredictor {gen : RSAGen}
+    (hRSA : RSAOneWay gen)
+    (hodd : ∀ᶠ n in Filter.atTop, ∀ desc ∈ (gen n).support, Odd desc.modulus)
+    {P : RSAPredictor} (hP : P.IsPPT) :
+    ¬ ∃ᶠ n in Filter.atTop, ∀ desc ∈ (gen n).support, ∀ z : Fin desc.modulus,
+      ProbComp.eval (P n desc.publicKey (desc.publicKey.eval z)) =
+        PMF.pure ((z : ℕ).testBit 0) := by
+  intro hfreq
+  have hneg := hRSA (lsbInverter P) (isPPT_lsbInverter hP)
+  obtain ⟨m, hm⟩ := (negligible_iff _).mp hneg 0 1 zero_lt_one
+  obtain ⟨n, hnm, hodd_n, hcorr_n⟩ :=
+    Filter.frequently_atTop.mp (hodd.and_frequently hfreq) m
+  have h1 := succProbability_rsaInversionGame_lsbInverter hodd_n hcorr_n
+  have hlt := hm n hnm
+  simp only [pow_zero, one_mul, h1] at hlt
+  exact lt_irrefl _ hlt
+
+end Cslib.Crypto
