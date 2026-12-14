@@ -14,8 +14,8 @@ claims:
     tests:
     - code/tests/test_gauges_and_sok.py
     lean:
-    - lean4/gs002_l003_02_s_ok_local_gauge.lean
-    - lean4/gs002_l003_04_edge_decomposition.lean
+    - lean4/SOkLocalGauge.lean
+    - lean4/EdgeDecomposition.lean
     evidence_scope: Partial Lean kernels; finite Python examples
     boundary: General-k group-to-Euclidean Lean bridge
   GS002-C2:
@@ -62,7 +62,7 @@ claims:
     tests:
     - code/tests/test_gauges_and_sok.py
     lean:
-    - lean4/gs002_l003_02_s_ok_local_gauge.lean
+    - lean4/SOkLocalGauge.lean
     evidence_scope: Generic radial Lean kernel; finite numerical probes
     boundary: Group-action and Euclidean instantiation remain explicit
   GS002-C6:
@@ -114,7 +114,7 @@ claims:
     - code/tests/test_gauges_and_sok.py
     - code/tests/test_publication_review_regressions.py
     lean:
-    - lean4/gs002_l003_02_s_ok_local_gauge.lean
+    - lean4/SOkLocalGauge.lean
     evidence_scope: Generic radial and separate planar transitivity Lean kernels;
       finite audits
     boundary: General-k transitivity and full Euclidean bridge not mechanized
@@ -129,7 +129,7 @@ claims:
     tests:
     - code/tests/test_carrier_and_complex.py
     lean:
-    - lean4/gs002_l003_04_edge_decomposition.lean
+    - lean4/EdgeDecomposition.lean
     evidence_scope: Python cost definition; separate Lean disjoint-support splitting
       lemma
     boundary: Outer sum does not follow from local rotations
@@ -159,7 +159,7 @@ claims:
     - code/tests/test_primal_dual_duality.py
     - code/tests/test_publication_review_regressions.py
     lean:
-    - lean4/gs002_l003_06_mixed_duality_weak.lean
+    - lean4/MixedDualityWeak.lean
     evidence_scope: Lean weak-duality kernels; tolerance-qualified Python witnesses
     boundary: Full strong duality/attainment not mechanized
   GS002-C13:
@@ -173,7 +173,7 @@ claims:
     tests:
     - code/tests/test_triangle_and_extensions.py
     lean:
-    - lean4/gs002_l003_07_cycle_exactness.lean
+    - lean4/CycleExactness.lean
     evidence_scope: Anchored finite Lean kernel; floating-point examples
     boundary: Graph-incidence instantiation remains prose
   GS002-C14:
@@ -187,7 +187,7 @@ claims:
     tests:
     - code/tests/test_triangle_and_extensions.py
     lean:
-    - lean4/gs002_l003_03_weighted_cycle_quotient.lean
+    - lean4/WeightedCycleQuotient.lean
     evidence_scope: Lean native-norm cost kernel; floating-point formula evaluation
     boundary: General gauge/native-norm and graph identification in prose
   GS002-C15:
@@ -203,7 +203,7 @@ claims:
     - code/tests/test_fault_injections_fi008.py
     - code/tests/test_publication_review_regressions.py
     lean:
-    - lean4/gs002_l003_03_weighted_cycle_quotient.lean
+    - lean4/WeightedCycleQuotient.lean
     evidence_scope: Lean native-norm weighted cost kernel; floating-point witnesses
     boundary: General gauge/native-norm and graph identification in prose
   GS002-C16:
@@ -217,7 +217,7 @@ claims:
     tests:
     - code/tests/test_triangle_and_extensions.py
     lean:
-    - lean4/gs002_l003_01_triangle_separation.lean
+    - lean4/TriangleSeparation.lean
     evidence_scope: Lean rational squared-cost separation; Python examples
     boundary: Geometric cost interpretation in prose
   GS002-C17:
@@ -245,7 +245,7 @@ claims:
     - code/tests/test_closure_bound_and_operator_norm.py
     - code/tests/test_publication_review_regressions.py
     lean:
-    - lean4/gs002_l003_05_mixed_closure_bound.lean
+    - lean4/MixedClosureBound.lean
     evidence_scope: Abstract Lean invariance/infimum kernel; numerical operator calculation
     boundary: Concrete norm instantiation not mechanized
   GS002-C19:

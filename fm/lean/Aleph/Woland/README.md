@@ -1,7 +1,15 @@
 # Woland
 
-Woland-only Lean lives in this directory.  The repair modules below are
-deliberately small, core-Lean kernels:
+Woland-only Lean lives in this directory. The paper is
+[`ANA-998-WOLAND-RETINUE`](../../../../atlas/papers/000_anomalon_cosmos/ANA-998-WOLAND-RETINUE/paper.md).
+
+`RetinueRun.lean` records the decisions the finished `W-RUN` wave checks:
+exact archive admission, recorded model ids compared by string equality, a refused live mode,
+the missing `FUGU_BASE_URL` error string, the two held-out extraction paths,
+and an empty `W-RUN` archive list. It does not open a later wave.
+
+The other modules are deliberately small, core-Lean repair kernels.
+`W-RUN` does not execute them:
 
 - `AdditiveRepair.lean` proves exact integer aggregate replacement and delta
   telescoping.  It does not certify rounded floating-point arithmetic.
@@ -12,7 +20,8 @@ deliberately small, core-Lean kernels:
 - `GradedFactorization.lean` records a depth-indexed report and a concrete
   obstruction certificate; it intentionally does not pretend to define an
   iterated `Joint` without fixing its changing codomain.
-- `Operads.lean` and `Operads/` are the operad kernel moved from
+
+- `Operads.lean` and `Operads/` contain the operad kernel moved from
   `OmegaEngine/Moscow/Operads`. The module path is `Aleph.Woland.Operads`.
 
 The modules have no Mathlib dependency.  Analytic, physical, and runtime

@@ -78,10 +78,15 @@ fn write_json(profile: Profile, value: &serde_json::Value) -> ExitCode {
 }
 
 fn fail(profile: Profile, message: &str) -> ExitCode {
-    let payload = if profile.refusal_has_row() {
-        serde_json::json!({"ok": false, "error": message, "row": null})
-    } else {
-        serde_json::json!({"ok": false, "error": message})
+    // v009 refusals also carry authorized_by. Other row-null profiles do not.
+    let payload = match profile {
+        Profile::V001 | Profile::V002 | Profile::V003 | Profile::V004 => {
+            serde_json::json!({"ok": false, "error": message})
+        }
+        Profile::V009 => {
+            serde_json::json!({"ok": false, "error": message, "row": null, "authorized_by": null})
+        }
+        _ => serde_json::json!({"ok": false, "error": message, "row": null}),
     };
     if let Ok(text) = serde_json::to_string(&payload) {
         let _ = writeln!(io::stdout(), "{text}");

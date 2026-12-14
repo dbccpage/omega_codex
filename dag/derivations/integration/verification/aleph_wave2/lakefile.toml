@@ -21,7 +21,7 @@ roots = [
 name = "HistoryCompression"
 srcDir = "fm/lean"
 roots = [
-  "Aleph.«1.1.0.0.201.GenerativeHistoryCompression»",
+  "Aleph.«1.1.0.0.205.GenerativeHistoryCompression»",
 ]
 
 [[lean_lib]]

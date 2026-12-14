@@ -25,6 +25,10 @@ The words mark, relation, comparison (`C`), sameness (`S`), report (`π`), need 
 - `receive_exact` and the abbrev `O` are the only `EXACT` rows. A matching name is not `EXACT`.
 - Chapter files and the 255-theorem GenesisAtlas census are `HISTORICAL`, not one exact theorem and not automatic Aleph owners.
 
+## Woland W-RUN
+
+`ANA-998` rows record the finished `W-RUN` string gates in `fm/lean/Aleph/Woland/RetinueRun.lean`. They are not ANA-000 through ANA-003 teaching vocabulary. `modelFamily` classifies the recorded model ids by whole-string equality. The general prefix split stays in Python `model_family`.
+
 ## Dispositions
 
 `EXACT`, `SPECIALIZATION`, `GENERALIZATION`, `CONDITIONAL`, `COUNTEREXAMPLE`, `HISTORICAL`, `EXTERNAL`, `NOT_PORTED`, `REFUTED`, `WITHDRAWN`, `OPEN`.

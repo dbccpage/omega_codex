@@ -25,7 +25,7 @@ This paper does not claim finite-structural $\ell^1$ geometry, physical norm sel
 
 ```
 
-**Lean status.** The local `PaperGS003` Lean module ([`lean4/gs003_coordinate_l1.lean`](lean4/gs003_coordinate_l1.lean)) machine-checks CE1–CE4 arithmetic witnesses, an exact scoped helper named `ce5_lp_not_homogeneous`, Theorem 1 finite real scalar-witness/norm-positive cores, Theorem 2 declared-orbit aggregation cores, Theorem 3 orbit-uniform and edge-uniform collapse bridges, and finite `Nat`-valued primitive-difference quotient helpers. The CE5 helper does not verify the full prose counterexample, and the finite quotient helpers do not verify the real-cochain LGGR reading in §3.5. Both broader claims remain `OPEN / NOT_VERIFIED`. The global proof ledger marks PL-004-2 discharged only for the declared finite orbit-action formulation; the prose theorem still retains H1–H5 plus edge-transitivity or explicit uniformity as hypotheses.
+**Lean status.** The local `PaperGS003` Lean module ([`lean4/CoordinateL1.lean`](lean4/CoordinateL1.lean)) machine-checks CE1–CE4 arithmetic witnesses, an exact scoped helper named `ce5_lp_not_homogeneous`, Theorem 1 finite real scalar-witness/norm-positive cores, Theorem 2 declared-orbit aggregation cores, Theorem 3 orbit-uniform and edge-uniform collapse bridges, and finite `Nat`-valued primitive-difference quotient helpers. The CE5 helper does not verify the full prose counterexample, and the finite quotient helpers do not verify the real-cochain LGGR reading in §3.5. Both broader claims remain `OPEN / NOT_VERIFIED`. The global proof ledger marks PL-004-2 discharged only for the declared finite orbit-action formulation; the prose theorem still retains H1–H5 plus edge-transitivity or explicit uniformity as hypotheses.
 
 **Read "cores" and "bridges" strictly.** Each Lean artifact supports only the exact finite statement it mechanizes. Theorem 1's real core is genuinely derived — $\nu$ is an opaque field, not assumed to be $w\lVert x\rVert_1$ — but the Theorem 2 and Theorem 3 artifacts **assume** their load-bearing steps (fiber isometry, weight factorization, uniformity) rather than deriving them, H2 is not modelled as a permutation action, and no graph, automorphism group, or derived orbit appears in the Lean at all. Per-theorem mechanization scope, and what "declared finite orbit-action formulation" excludes, are itemized in the Claim-Type Ledger and the GTOC / GTLA Compliance Note.
 
@@ -34,7 +34,7 @@ Lean reproducibility:
 * `lake build PaperGS003` — green (exit 0) from a clean, short-path replay on 2026-09-28.
 * The refreshed [`lean4/axiom_report.txt`](lean4/axiom_report.txt) covers all 43 declared `#print axioms` targets. Each exact Lean declaration depends only on subsets of `{propext, Classical.choice, Quot.sound}`.
 * A clean build and axiom census establish only compilation and the dependency set of the exact Lean declarations. They do not promote CE5 or the manuscript-level §3.5 LGGR reading from `OPEN / NOT_VERIFIED`.
-* File path: [`lean4/gs003_coordinate_l1.lean`](lean4/gs003_coordinate_l1.lean).
+* File path: [`lean4/CoordinateL1.lean`](lean4/CoordinateL1.lean).
 * The receipt is bound to the source digests listed in [`lean4/PROVENANCE.md`](lean4/PROVENANCE.md) and to the release manifest.
 
 ## Abstract
@@ -1013,7 +1013,7 @@ No external funding. No conflicts of interest.
 6. Carroll, J. H. (2026). *Projection Obstruction for Factorized States: Nonlinear Dynamics, Conditional ℓ1 Diagnostics, and Finite-Time Defect Bounds* Zenodo. <https://zenodo.org/records/20650922>
 7. Carroll, J. H. (2026). *M-Compatible Gauge Classification for Banach Presheaf Coboundaries: The ℓ¹ Maximal-Symmetry Endpoint* Zenodo. <https://zenodo.org/records/20564214>
 8. Carroll, J. H. (2026). *Primitive Axiomatics of Finite Obstruction Calculus* Zenodo. <https://zenodo.org/records/20651224>
-9. Carroll, J. H. (2026). *Representation Abundance Is Not Physical Authority*. Programme reference; no verified record identifier is supplied here. The exact imported finite quotient code is packaged as [`lean4/primitive_difference.lean`](lean4/primitive_difference.lean), with provenance in [`lean4/PROVENANCE.md`](lean4/PROVENANCE.md).
+9. Carroll, J. H. (2026). *Representation Abundance Is Not Physical Authority*. Programme reference; no verified record identifier is supplied here. The exact imported finite quotient code is packaged as [`lean4/PrimitiveDifference.lean`](lean4/PrimitiveDifference.lean), with provenance in [`lean4/PROVENANCE.md`](lean4/PROVENANCE.md).
 10. van Gennip, Y., Guillen, N., Osting, B., & Bertozzi, A. L. (2013). *Mean curvature, threshold dynamics, and phase field theory on finite graphs*. Author manuscript, Appendix B. <https://www.math.ucla.edu/~bertozzi/papers/graph_curve.pdf>.
 
 ---

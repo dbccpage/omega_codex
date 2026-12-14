@@ -7,7 +7,7 @@ name = "CosmosCheckpoint"
 roots = [
   "Aleph.«1.2.0.0.4.AttestationControls»",
   "Aleph.«1.2.0.0.7.BinaryCoordinates»",
-  "Aleph.«1.2.0.0.54.Checkpoint»",
+  "Aleph.«1.2.0.0.72.Checkpoint»",
   "Aleph.«0.4.4.0.17.Compression»",
   "Aleph.«1.2.0.0.13.CorrectionCensus»",
   "Aleph.«1.2.0.0.14.CorrectionOrigins»",
@@ -87,7 +87,7 @@ defaultFacets = ["extraDep"]
 [[lean_lib]]
 name = "SpineReplays"
 roots = [
-  "AdditiveTensorCompletion",
+  "Aleph.«1.1.0.0.203.AdditiveTensorCompletion»",
   "DaggerObserverPairing",
   "WitnessedDifference.FiniteHermitianization",
   "FiniteStateEffectReadout",
@@ -95,7 +95,7 @@ roots = [
   "MatrixAdapter",
   "PatchInterval",
   "RawFractionArithmetic",
-  "RegimeAndColon",
+  "Aleph.«1.2.0.0.40.RegimeAndColon»",
   "ThreeIsNotARationalNorm",
   "TriangleFactor",
   "WeightSplitting",
@@ -666,6 +666,7 @@ roots = [
   "Aleph.«1.2.0.0.0.LGGR»",
   "Aleph.«1.2.0.0.1.LggrNonFactorization»",
   "Aleph.«1.2.0.0.15.TriangleSpineChecks»",
+  "Aleph.«1.2.0.0.56.CosmosSpineChecks»",
   "Aleph.«1.2.0.0.8.ObsDescent»",
   "Aleph.«1.2.0.0.6.NoOutside»",
   "Aleph.«1.2.0.0.13.ObservationIdentity»",
@@ -766,7 +767,7 @@ roots = [
 [[lean_lib]]
 name = "AnomalonCosmosArchive"
 srcDir = "."
-roots = ["Aleph.«1.1.0.0.200.BehavioralQuotient»", "Aleph.«1.1.0.0.198.FiniteDistinction»", "Aleph.«1.1.0.0.199.AdditiveTensorCompletion»", "Aleph.«1.1.0.0.201.GenerativeHistoryCompression»"]
+roots = ["Aleph.«1.1.0.0.204.BehavioralQuotient»", "Aleph.«1.1.0.0.198.FiniteDistinction»", "Aleph.«1.1.0.0.203.AdditiveTensorCompletion»", "Aleph.«1.1.0.0.205.GenerativeHistoryCompression»"]
 
 [[lean_lib]]
 name = "AnomalonCosmosStudies"
@@ -940,7 +941,7 @@ roots = ["DerivationDagQMClosure"]
 
 [[lean_lib]]
 name = "AnomalonBoundaryLaws"
-srcDir = "../../atlas/papers/008_proposal_fidelity_protocol/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
+srcDir = "../../atlas/papers/008_proposal_fidelity_protocol/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
 roots = ["Derivation.Attachment", "Derivation.BoundaryCancellation", "Derivation.Compression", "Derivation.HigherStructure", "Derivation.LadderGeneral", "Derivation.PrimDiff", "Derivation.PrimitiveCore", "Derivation.PrimitivePassage", "Derivation.RenamingStructure", "Derivation.TraceAlgebra", "Derivation.TransitionAlphabet", "Derivation.WeightProfile"]
 
 [[lean_lib]]
@@ -986,7 +987,7 @@ roots = ["Aleph.«0.8.4.1.1.GrammarDepthCeiling»"]
 
 [[lean_lib]]
 name = "EschatonInterpreterSources"
-srcDir = "../../atlas/papers/008_proposal_fidelity_protocol/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
+srcDir = "../../atlas/papers/008_proposal_fidelity_protocol/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
 roots = [
   "Derivation.Basic",
   "Derivation.Bridge",
@@ -1033,3 +1034,8 @@ roots = ["EmbeddedLimits"]
 name = "GenesisAtlasMssnCrosswalk"
 srcDir = "../../atlas/papers/000_anomalon_cosmos/ANA-003-GEN/lean4"
 roots = ["GenesisAtlas.Ch01_GroundAndDiff", "GenesisAtlas.Ch02_FibersAndU1", "GenesisAtlas.Ch03_SnMssnCapacity", "GenesisAtlas.Ch04_HorizonAndEndogenous"]
+
+[[lean_lib]]
+name = "AnomalonRelationEvidence"
+srcDir = "ProofChecks"
+roots = ["Research.UnnamedStructure.C1.Mutants", "Research.UnnamedStructure.C2.Mutants", "Research.UnnamedStructure.C3.Mutants", "Research.UnnamedStructure.C4.Mutants", "Research.UnnamedStructure.C5.Mutants", "Research.UnnamedStructure.C6.Mutants", "Research.UnnamedStructure.C6.ReviewMutants"]

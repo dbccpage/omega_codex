@@ -2,13 +2,15 @@
 
 **AuthorityEffect:** None.
 
-The working manuscript is [paper.md](paper.md), version v0.0.0.4. On the terms stated there, nothing further follows from the saying "There is simply One." The host checks are [lean4/One.lean](lean4/One.lean) and [code/one](code/one). They classify twelve encodings and record that no consequence constructor is entered. They do not give the saying a denotation.
+The working manuscript is [paper.md](paper.md), version v0.0.0.5. On the terms stated there, nothing further follows from the saying "There is simply One." The host checks are [lean4/One.lean](lean4/One.lean) and [code/one](code/one). They classify twelve encodings and record that no consequence constructor is entered. They do not give the saying a denotation.
 
 ## Carried external statements
 
 The Lift. Forget. notes were copied into `paper.md`, section Carried external statements, and then removed. The copy lists 52 Lean declarations, all written with the keyword `theorem`, the prose headings that restate them, and two citations (Zorn's Lemma, Lambek's lemma). Status `UNCOMPILED_EXTERNAL`. They are not premises of the reading. The ledger is [paper_claim_ledger.md](paper_claim_ledger.md).
 
 A later query, [docs/fugu_one_residue_prompt.md](docs/fugu_one_residue_prompt.md), asked what remains of those seven shapes after every refused clause is deleted. The reply, [docs/fugu_one_residue_reply.md](docs/fugu_one_residue_reply.md), is `EMPTY` for each shape and for the common remainder. Status `MODEL_REPLY`. It is not a host check.
+
+`paper.md` section ONE-EXT-RING keeps the prompt's obstruction list, the review's dispute among three formulations, and the open problems from `_ow/one_ring_to_rule_them_all.md`. That file was removed after the copy. The label Lift. Forget. Refuse. is not the saying.
 
 ## Checks
 

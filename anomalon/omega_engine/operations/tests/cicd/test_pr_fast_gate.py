@@ -207,7 +207,7 @@ def test_planning_only_change_needs_no_native_build(monkeypatch, tmp_path):
 
 
 def test_woland_v003_crate_selects_its_own_lane(monkeypatch, tmp_path):
-    plan = _plan(monkeypatch, tmp_path, ["src/rust/omega_engine/woland_v003/src/tape.rs"])
+    plan = _plan(monkeypatch, tmp_path, ["experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v003/src/tape.rs"])
     assert plan["woland_v003"] is True
     assert plan["woland_v004"] is False
     assert plan["woland_v004_connect"] is True
@@ -218,7 +218,7 @@ def test_woland_v003_crate_selects_its_own_lane(monkeypatch, tmp_path):
 
 
 def test_woland_v004_crate_selects_its_own_lane(monkeypatch, tmp_path):
-    plan = _plan(monkeypatch, tmp_path, ["src/rust/omega_engine/woland_v004/src/quarantine.rs"])
+    plan = _plan(monkeypatch, tmp_path, ["experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v004/src/quarantine.rs"])
     assert plan["woland_v004"] is True
     assert plan["woland_v003"] is False
     assert plan["woland_v004_connect"] is True
@@ -229,12 +229,12 @@ def test_woland_v004_crate_selects_its_own_lane(monkeypatch, tmp_path):
 
 
 @pytest.mark.parametrize("path", [
-    "anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect.py",
-    "anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect_manifest.json",
-    "anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json",
-    "anomalon/omega_engine/woland_v003/runs/NEXT-W-1/attachment_trace.json",
-    "src/rust/omega_engine/woland_v001/src/lib.rs",
-    "src/rust/omega_engine/woland_v002/src/lib.rs",
+    "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect.py",
+    "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect_manifest.json",
+    "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json",
+    "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v003/runs/NEXT-W-1/attachment_trace.json",
+    "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001/src/lib.rs",
+    "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v002/src/lib.rs",
 ])
 def test_woland_v004_connect_replay_selects_its_lane(monkeypatch, tmp_path, path):
     plan = _plan(monkeypatch, tmp_path, [path])
@@ -423,12 +423,12 @@ def test_evidence_gate_selects_lean_and_checker_dependencies(tmp_path: Path, mon
 
 
 @pytest.mark.parametrize(("path", "unit", "connect"), [
-    ("src/rust/omega_engine/woland_v005/src/lib.rs", True, True),
-    ("src/rust/omega_engine/woland_v005/Cargo.lock", True, True),
-    ("anomalon/omega_engine/woland_v005/runs/NEXT-W-1/connect.py", False, True),
-    ("anomalon/omega_engine/woland_v005/runs/NEXT-W-1/connect_manifest.json", False, True),
-    ("src/rust/omega_engine/woland_v004/src/lib.rs", False, True),
-    ("anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v005/src/lib.rs", True, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v005/Cargo.lock", True, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005/runs/NEXT-W-1/connect.py", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005/runs/NEXT-W-1/connect_manifest.json", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v004/src/lib.rs", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py", False, True),
     ("anomalon/omega_engine/ppo/plans/proposal.md", False, False),
 ])
 def test_woland_v005_routes(monkeypatch, tmp_path, path, unit, connect):
@@ -438,12 +438,12 @@ def test_woland_v005_routes(monkeypatch, tmp_path, path, unit, connect):
 
 
 @pytest.mark.parametrize(("path", "unit", "connect"), [
-    ("src/rust/omega_engine/woland_v006/src/lib.rs", True, True),
-    ("src/rust/omega_engine/woland_v006/Cargo.lock", True, True),
-    ("anomalon/omega_engine/woland_v006/runs/NEXT-W-1/connect.py", False, True),
-    ("anomalon/omega_engine/woland_v006/runs/NEXT-W-1/connect_manifest.json", False, True),
-    ("src/rust/omega_engine/woland_v005/src/lib.rs", False, True),
-    ("anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v006/src/lib.rs", True, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v006/Cargo.lock", True, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v006/runs/NEXT-W-1/connect.py", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v006/runs/NEXT-W-1/connect_manifest.json", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v005/src/lib.rs", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py", False, True),
     ("anomalon/omega_engine/ppo/plans/proposal.md", False, False),
 ])
 def test_woland_v006_routes(monkeypatch, tmp_path, path, unit, connect):
@@ -453,12 +453,12 @@ def test_woland_v006_routes(monkeypatch, tmp_path, path, unit, connect):
 
 
 @pytest.mark.parametrize(("path", "unit", "connect"), [
-    ("src/rust/omega_engine/woland_v007/src/lib.rs", True, True),
-    ("src/rust/omega_engine/woland_v007/Cargo.lock", True, True),
-    ("anomalon/omega_engine/woland_v007/runs/NEXT-W-1/connect.py", False, True),
-    ("anomalon/omega_engine/woland_v007/runs/NEXT-W-1/connect_manifest.json", False, True),
-    ("src/rust/omega_engine/woland_v006/src/lib.rs", False, True),
-    ("anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v007/src/lib.rs", True, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v007/Cargo.lock", True, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v007/runs/NEXT-W-1/connect.py", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v007/runs/NEXT-W-1/connect_manifest.json", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v006/src/lib.rs", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py", False, True),
     ("anomalon/omega_engine/ppo/plans/proposal.md", False, False),
 ])
 def test_woland_v007_routes(monkeypatch, tmp_path, path, unit, connect):
@@ -468,12 +468,12 @@ def test_woland_v007_routes(monkeypatch, tmp_path, path, unit, connect):
 
 
 @pytest.mark.parametrize(("path", "unit", "connect"), [
-    ("src/rust/omega_engine/woland_v008/src/lib.rs", True, True),
-    ("src/rust/omega_engine/woland_v008/Cargo.lock", True, True),
-    ("anomalon/omega_engine/woland_v008/runs/NEXT-W-1/connect.py", False, True),
-    ("anomalon/omega_engine/woland_v008/runs/NEXT-W-1/connect_manifest.json", False, True),
-    ("src/rust/omega_engine/woland_v007/src/lib.rs", False, True),
-    ("anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v008/src/lib.rs", True, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v008/Cargo.lock", True, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v008/runs/NEXT-W-1/connect.py", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v008/runs/NEXT-W-1/connect_manifest.json", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v007/src/lib.rs", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py", False, True),
     ("anomalon/omega_engine/ppo/plans/proposal.md", False, False),
 ])
 def test_woland_v008_routes(monkeypatch, tmp_path, path, unit, connect):
@@ -483,12 +483,12 @@ def test_woland_v008_routes(monkeypatch, tmp_path, path, unit, connect):
 
 
 @pytest.mark.parametrize(("path", "unit", "connect"), [
-    ("src/rust/omega_engine/woland_v009/src/lib.rs", True, True),
-    ("src/rust/omega_engine/woland_v009/Cargo.lock", True, True),
-    ("anomalon/omega_engine/woland_v009/runs/NEXT-W-1/connect.py", False, True),
-    ("anomalon/omega_engine/woland_v009/runs/NEXT-W-1/connect_manifest.json", False, True),
-    ("src/rust/omega_engine/woland_v008/src/lib.rs", False, True),
-    ("anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v009/src/lib.rs", True, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v009/Cargo.lock", True, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v009/runs/NEXT-W-1/connect.py", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v009/runs/NEXT-W-1/connect_manifest.json", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v008/src/lib.rs", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py", False, True),
     ("anomalon/omega_engine/ppo/plans/proposal.md", False, False),
 ])
 def test_woland_v009_routes(monkeypatch, tmp_path, path, unit, connect):
@@ -498,15 +498,15 @@ def test_woland_v009_routes(monkeypatch, tmp_path, path, unit, connect):
 
 
 @pytest.mark.parametrize(("path", "unit", "connect"), [
-    ("src/rust/omega_engine/woland_v010/src/lib.rs", True, True),
-    ("src/rust/omega_engine/woland_v010/Cargo.lock", True, True),
-    ("anomalon/omega_engine/woland_v010/runs/NEXT-W-1/connect.py", False, True),
-    ("anomalon/omega_engine/woland_v010/runs/NEXT-W-1/connect_manifest.json", False, True),
-    ("src/rust/omega_engine/woland_v009/src/lib.rs", False, True),
-    ("anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010/src/lib.rs", True, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010/Cargo.lock", True, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v010/runs/NEXT-W-1/connect.py", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v010/runs/NEXT-W-1/connect_manifest.json", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v009/src/lib.rs", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py", False, True),
     ("anomalon/omega_engine/ppo/plans/proposal.md", False, False),
-    ("anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json", False, True),
-    ("src/rust/omega_engine/woland_v001/src/mine.rs", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001/src/mine.rs", False, True),
 ])
 def test_woland_v010_routes(monkeypatch, tmp_path, path, unit, connect):
     plan = _plan(monkeypatch, tmp_path, [path])
@@ -515,15 +515,15 @@ def test_woland_v010_routes(monkeypatch, tmp_path, path, unit, connect):
 
 
 @pytest.mark.parametrize(("path", "unit", "connect"), [
-    ("src/rust/omega_engine/woland_v011/src/lib.rs", True, True),
-    ("src/rust/omega_engine/woland_v011/Cargo.lock", True, True),
-    ("anomalon/omega_engine/woland_v011/runs/NEXT-W-1/connect.py", False, True),
-    ("anomalon/omega_engine/woland_v011/runs/NEXT-W-1/connect_manifest.json", False, True),
-    ("src/rust/omega_engine/woland_v010/src/lib.rs", False, True),
-    ("anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v011/src/lib.rs", True, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v011/Cargo.lock", True, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v011/runs/NEXT-W-1/connect.py", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v011/runs/NEXT-W-1/connect_manifest.json", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010/src/lib.rs", False, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py", False, True),
     ("anomalon/omega_engine/ppo/plans/proposal.md", False, False),
-    ("src/rust/omega_engine/woland_v001/src/mine.rs", True, True),
-    ("anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json", False, False),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001/src/mine.rs", True, True),
+    ("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json", False, False),
 ])
 def test_woland_v011_routes(monkeypatch, tmp_path, path, unit, connect):
     plan = _plan(monkeypatch, tmp_path, [path])

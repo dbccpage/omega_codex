@@ -4,7 +4,7 @@
 
 AuthorityEffect: None.
 
-Cosmos register: [`ANA-008-PROJ-OBS`](../000_anomalon_cosmos/ANA-008-PROJ-OBS/README.md). The manuscripts stay in this band.
+Cosmos register: [`ANA-008-PROJ-OBS`](../000_anomalon_cosmos/ANA-008-PROJ-OBS/README.md). Paper 000 lives in [`000_projection_obstruction`](../000_anomalon_cosmos/ANA-008-PROJ-OBS/000_projection_obstruction/README.md). The other manuscripts stay in this band.
 
 The manuscripts in this band keep their own folders. The [proposal fidelity archive](../008_proposal_fidelity_protocol/README.md) links here from its reading guide and does not rewrite them.
 

@@ -85,14 +85,14 @@ integrity result, not a proof of the paper's claims or publication readiness.
 
 Formalization is provided in the `lean4/` directory under Lean toolchain `leanprover/lean4:v4.34.0-rc1` and Lake package `gs002` (target `GS002`):
 
-- `gs002_core.lean`: Master module importing all formalization components.
-- `gs002_l003_01_triangle_separation.lean`: Rational squaring proof certifying $2^2 \ne 2$ ($4 \ne 2$) in $\mathbb{Q}$.
-- `gs002_l003_02_s_ok_local_gauge.lean`: Constructive $\mathrm{SO}(2)$ circle transitivity (`so2_transitive_on_circle`) and native-norm radial constancy (`so_k_local_gauge_simplified`).
-- `gs002_l003_03_weighted_cycle_quotient.lean`: Closed-form single-cycle quotient minimization.
-- `gs002_l003_04_edge_decomposition.lean`: Disjoint-support finite edge splitting.
-- `gs002_l003_05_mixed_closure_bound.lean`: Submultiplicative operator norm closure bound under $d_1 d_0 = 0$.
-- `gs002_l003_06_mixed_duality_weak.lean`: Weak duality theorem for mixed $(1, 2)$ cochains.
-- `gs002_l003_07_cycle_exactness.lean`: Coboundary exactness on tree-spanning cycle complexes.
+- `Core.lean`: Master module importing all formalization components.
+- `TriangleSeparation.lean`: Rational squaring proof certifying $2^2 \ne 2$ ($4 \ne 2$) in $\mathbb{Q}$.
+- `SOkLocalGauge.lean`: Constructive $\mathrm{SO}(2)$ circle transitivity (`so2_transitive_on_circle`) and native-norm radial constancy (`so_k_local_gauge_simplified`).
+- `WeightedCycleQuotient.lean`: Closed-form single-cycle quotient minimization.
+- `EdgeDecomposition.lean`: Disjoint-support finite edge splitting.
+- `MixedClosureBound.lean`: Submultiplicative operator norm closure bound under $d_1 d_0 = 0$.
+- `MixedDualityWeak.lean`: Weak duality theorem for mixed $(1, 2)$ cochains.
+- `CycleExactness.lean`: Coboundary exactness on tree-spanning cycle complexes.
 
 The retained 2026-09-28 receipt records a completed build with **zero sorries**
 and **zero admits**. The sources and receipt have not been changed in this

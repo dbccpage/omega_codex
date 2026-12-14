@@ -1,5 +1,5 @@
 import Aleph.«0.0.0.0.3.Obstruction»
-/-! Finite directed obstruction sections.  Compatibility is always explicit. -/
+/-! Finite directed obstruction sections. Compatibility is always explicit. W-RUN does not execute this section. -/
 
 set_option autoImplicit false
 namespace Aleph.Woland

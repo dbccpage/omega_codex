@@ -197,9 +197,9 @@ jobs:
           rustup toolchain install 1.97.0 --profile minimal
           echo "RUSTUP_TOOLCHAIN=1.97.0" >> "$GITHUB_ENV"
       - name: Fetch locked woland_v003 dependencies
-        run: cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v003/Cargo.toml
+        run: cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v003/Cargo.toml
       - name: Test woland_v003
-        run: cargo test --offline --locked --manifest-path src/rust/omega_engine/woland_v003/Cargo.toml
+        run: cargo test --offline --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v003/Cargo.toml
   woland-v004:
     name: woland v004 quarantine tests
     needs: route
@@ -219,9 +219,9 @@ jobs:
           rustup toolchain install 1.97.0 --profile minimal
           echo "RUSTUP_TOOLCHAIN=1.97.0" >> "$GITHUB_ENV"
       - name: Fetch locked woland_v004 dependencies
-        run: cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v004/Cargo.toml
+        run: cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v004/Cargo.toml
       - name: Test woland_v004
-        run: cargo test --offline --locked --manifest-path src/rust/omega_engine/woland_v004/Cargo.toml
+        run: cargo test --offline --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v004/Cargo.toml
   woland-v004-connect:
     name: woland v004 connection replay
     needs: route
@@ -245,12 +245,12 @@ jobs:
           echo "RUSTUP_TOOLCHAIN=1.97.0" >> "$GITHUB_ENV"
       - name: Fetch locked woland dependencies
         run: |
-          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v001/Cargo.toml
-          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v002/Cargo.toml
-          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v003/Cargo.toml
-          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v004/Cargo.toml
+          cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001/Cargo.toml
+          cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v002/Cargo.toml
+          cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v003/Cargo.toml
+          cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v004/Cargo.toml
       - name: Replay the v004 connection
-        run: python anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect.py
+        run: python experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect.py
   woland-v005:
     name: woland v005 genome tests
     needs: route
@@ -270,9 +270,9 @@ jobs:
           rustup toolchain install 1.97.0 --profile minimal
           echo "RUSTUP_TOOLCHAIN=1.97.0" >> "$GITHUB_ENV"
       - name: Fetch locked woland_v005 dependencies
-        run: cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v005/Cargo.toml
+        run: cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v005/Cargo.toml
       - name: Test woland_v005
-        run: cargo test --offline --locked --manifest-path src/rust/omega_engine/woland_v005/Cargo.toml
+        run: cargo test --offline --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v005/Cargo.toml
   woland-v005-connect:
     name: woland v005 connection replay
     needs: route
@@ -296,10 +296,10 @@ jobs:
           echo "RUSTUP_TOOLCHAIN=1.97.0" >> "$GITHUB_ENV"
       - name: Fetch locked woland dependencies
         run: |
-          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v004/Cargo.toml
-          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v005/Cargo.toml
+          cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v004/Cargo.toml
+          cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v005/Cargo.toml
       - name: Replay the v005 connection
-        run: python anomalon/omega_engine/woland_v005/runs/NEXT-W-1/connect.py
+        run: python experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005/runs/NEXT-W-1/connect.py
   woland-v006:
     name: woland v006 lean tests
     needs: route
@@ -319,9 +319,9 @@ jobs:
           rustup toolchain install 1.97.0 --profile minimal
           echo "RUSTUP_TOOLCHAIN=1.97.0" >> "$GITHUB_ENV"
       - name: Fetch locked woland_v006 dependencies
-        run: cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v006/Cargo.toml
+        run: cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v006/Cargo.toml
       - name: Test woland_v006
-        run: cargo test --offline --locked --manifest-path src/rust/omega_engine/woland_v006/Cargo.toml
+        run: cargo test --offline --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v006/Cargo.toml
   woland-v006-connect:
     name: woland v006 connection replay
     needs: route
@@ -345,10 +345,10 @@ jobs:
           echo "RUSTUP_TOOLCHAIN=1.97.0" >> "$GITHUB_ENV"
       - name: Fetch locked woland dependencies
         run: |
-          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v005/Cargo.toml
-          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v006/Cargo.toml
+          cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v005/Cargo.toml
+          cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v006/Cargo.toml
       - name: Replay without the pinned compiler
-        run: python anomalon/omega_engine/woland_v006/runs/NEXT-W-1/connect.py --require-profile lean-unavailable
+        run: python experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v006/runs/NEXT-W-1/connect.py --require-profile lean-unavailable
       - name: Install the pinned Lean compiler for the live fixtures
         run: |
           archive="$RUNNER_TEMP/lean-4.33.0-linux.tar.zst"
@@ -359,7 +359,7 @@ jobs:
           tar --zstd -xf "$archive" --strip-components=1 -C "$toolchain"
           echo "$toolchain/bin" >> "$GITHUB_PATH"
       - name: Replay with Lean 4.33.0
-        run: python anomalon/omega_engine/woland_v006/runs/NEXT-W-1/connect.py --require-profile lean-4.33.0
+        run: python experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v006/runs/NEXT-W-1/connect.py --require-profile lean-4.33.0
   woland-v007:
     name: woland v007 symbol tests
     needs: route
@@ -379,9 +379,9 @@ jobs:
           rustup toolchain install 1.97.0 --profile minimal
           echo "RUSTUP_TOOLCHAIN=1.97.0" >> "$GITHUB_ENV"
       - name: Fetch locked woland_v007 dependencies
-        run: cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v007/Cargo.toml
+        run: cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v007/Cargo.toml
       - name: Test woland_v007
-        run: cargo test --offline --locked --manifest-path src/rust/omega_engine/woland_v007/Cargo.toml
+        run: cargo test --offline --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v007/Cargo.toml
   woland-v007-connect:
     name: woland v007 connection replay
     needs: route
@@ -405,10 +405,10 @@ jobs:
           echo "RUSTUP_TOOLCHAIN=1.97.0" >> "$GITHUB_ENV"
       - name: Fetch locked woland dependencies
         run: |
-          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v006/Cargo.toml
-          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v007/Cargo.toml
+          cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v006/Cargo.toml
+          cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v007/Cargo.toml
       - name: Replay the v007 connection
-        run: python anomalon/omega_engine/woland_v007/runs/NEXT-W-1/connect.py
+        run: python experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v007/runs/NEXT-W-1/connect.py
   woland-v008:
     name: woland v008 roster tests
     needs: route
@@ -428,9 +428,9 @@ jobs:
           rustup toolchain install 1.97.0 --profile minimal
           echo "RUSTUP_TOOLCHAIN=1.97.0" >> "$GITHUB_ENV"
       - name: Fetch locked woland_v008 dependencies
-        run: cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v008/Cargo.toml
+        run: cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v008/Cargo.toml
       - name: Test woland_v008
-        run: cargo test --offline --locked --manifest-path src/rust/omega_engine/woland_v008/Cargo.toml
+        run: cargo test --offline --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v008/Cargo.toml
   woland-v008-connect:
     name: woland v008 connection replay
     needs: route
@@ -454,10 +454,10 @@ jobs:
           echo "RUSTUP_TOOLCHAIN=1.97.0" >> "$GITHUB_ENV"
       - name: Fetch locked woland dependencies
         run: |
-          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v007/Cargo.toml
-          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v008/Cargo.toml
+          cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v007/Cargo.toml
+          cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v008/Cargo.toml
       - name: Replay the v008 connection
-        run: python anomalon/omega_engine/woland_v008/runs/NEXT-W-1/connect.py
+        run: python experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v008/runs/NEXT-W-1/connect.py
   woland-v009:
     name: woland v009 tower tests
     needs: route
@@ -477,9 +477,9 @@ jobs:
           rustup toolchain install 1.97.0 --profile minimal
           echo "RUSTUP_TOOLCHAIN=1.97.0" >> "$GITHUB_ENV"
       - name: Fetch locked woland_v009 dependencies
-        run: cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v009/Cargo.toml
+        run: cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v009/Cargo.toml
       - name: Test woland_v009
-        run: cargo test --offline --locked --manifest-path src/rust/omega_engine/woland_v009/Cargo.toml
+        run: cargo test --offline --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v009/Cargo.toml
   woland-v009-connect:
     name: woland v009 connection replay
     needs: route
@@ -503,10 +503,10 @@ jobs:
           echo "RUSTUP_TOOLCHAIN=1.97.0" >> "$GITHUB_ENV"
       - name: Fetch locked woland dependencies
         run: |
-          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v008/Cargo.toml
-          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v009/Cargo.toml
+          cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v008/Cargo.toml
+          cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v009/Cargo.toml
       - name: Replay the v009 connection
-        run: python anomalon/omega_engine/woland_v009/runs/NEXT-W-1/connect.py
+        run: python experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v009/runs/NEXT-W-1/connect.py
   woland-v010:
     name: woland v010 collapse tests
     needs: route
@@ -526,9 +526,9 @@ jobs:
           rustup toolchain install 1.97.0 --profile minimal
           echo "RUSTUP_TOOLCHAIN=1.97.0" >> "$GITHUB_ENV"
       - name: Fetch locked woland_v010 dependencies
-        run: cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v010/Cargo.toml
+        run: cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010/Cargo.toml
       - name: Test woland_v010
-        run: cargo test --offline --locked --manifest-path src/rust/omega_engine/woland_v010/Cargo.toml
+        run: cargo test --offline --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010/Cargo.toml
   woland-v010-connect:
     name: woland v010 connection replay
     needs: route
@@ -552,11 +552,11 @@ jobs:
           echo "RUSTUP_TOOLCHAIN=1.97.0" >> "$GITHUB_ENV"
       - name: Fetch locked woland dependencies
         run: |
-          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v001/Cargo.toml
-          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v009/Cargo.toml
-          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v010/Cargo.toml
+          cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001/Cargo.toml
+          cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v009/Cargo.toml
+          cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010/Cargo.toml
       - name: Replay the v010 connection
-        run: python anomalon/omega_engine/woland_v010/runs/NEXT-W-1/connect.py
+        run: python experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v010/runs/NEXT-W-1/connect.py
   woland-v011:
     name: woland v011 template tests
     needs: route
@@ -576,9 +576,9 @@ jobs:
           rustup toolchain install 1.97.0 --profile minimal
           echo "RUSTUP_TOOLCHAIN=1.97.0" >> "$GITHUB_ENV"
       - name: Fetch locked woland_v011 dependencies
-        run: cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v011/Cargo.toml
+        run: cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v011/Cargo.toml
       - name: Test woland_v011
-        run: cargo test --offline --locked --manifest-path src/rust/omega_engine/woland_v011/Cargo.toml
+        run: cargo test --offline --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v011/Cargo.toml
   woland-v011-connect:
     name: woland v011 connection replay
     needs: route
@@ -602,11 +602,11 @@ jobs:
           echo "RUSTUP_TOOLCHAIN=1.97.0" >> "$GITHUB_ENV"
       - name: Fetch locked woland dependencies
         run: |
-          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v001/Cargo.toml
-          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v010/Cargo.toml
-          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v011/Cargo.toml
+          cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001/Cargo.toml
+          cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010/Cargo.toml
+          cargo fetch --locked --manifest-path experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v011/Cargo.toml
       - name: Replay the v011 connection
-        run: python anomalon/omega_engine/woland_v011/runs/NEXT-W-1/connect.py
+        run: python experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v011/runs/NEXT-W-1/connect.py
   development:
     name: Development CI
     if: always()

@@ -1,3 +1,5 @@
+import Aleph.«0.2.3.1.1.TransformationDescent»
+
 /-!
 # Selection/control diagnostics (Discovery/Pfp, piece 8)
 
@@ -576,5 +578,199 @@ separation: same acceptance, arbitrary authority tag. -/
 theorem acceptance_not_authority :
     policyAccept "p" 1 ⟨2, 0, 0⟩ ⟨1, 0, 0⟩ = true ∧
     (0 : Nat) ≠ 1 := by decide
+
+/-! ## 10. Generator closure and continuation equivalence
+
+`ContEq` quantifies over finite words in the declared family, including
+the empty word. `BehavioralEquiv` quantifies over maps. The generated
+family is exactly the maps realized by those words, in application
+order: `applyWord` sends the head of the list to the state first.
+No finiteness, nonempty, choice, or decidability hypothesis is used.
+-/
+
+open Aleph.Discovery.TransformationDescent
+
+/-- Maps obtained by evaluating finite generator lists, including `[]`.
+
+These declarations stay private. The public census of this owner is the
+migration census. The statements are still elaborated with the module. -/
+private def Generated {X : Type} (G : (X → X) → Prop) (t : X → X) : Prop :=
+  ∃ w : List (X → X), (∀ T ∈ w, G T) ∧ ∀ x, t x = applyWord w x
+
+private theorem applyWord_append {X : Type} (w₁ w₂ : List (X → X)) (x : X) :
+    applyWord (w₁ ++ w₂) x = applyWord w₂ (applyWord w₁ x) := by
+  induction w₁ generalizing x with
+  | nil => rfl
+  | cons T w ih =>
+    simpa [applyWord] using ih (T x)
+
+private theorem generated_holds_id {X : Type} (G : (X → X) → Prop) :
+    Generated G (id : X → X) :=
+  ⟨[], fun _ h => by cases h, fun _ => rfl⟩
+
+/-- Composition follows application order: `f` runs before `g`. -/
+private theorem generated_comp {X : Type} {G : (X → X) → Prop} {f g : X → X}
+    (hf : Generated G f) (hg : Generated G g) :
+    Generated G (fun x => g (f x)) := by
+  rcases hf with ⟨w₁, hw₁, hf⟩
+  rcases hg with ⟨w₂, hw₂, hg⟩
+  refine ⟨w₁ ++ w₂, ?_, ?_⟩
+  · intro T hT
+    rcases List.mem_append.mp hT with h | h
+    · exact hw₁ T h
+    · exact hw₂ T h
+  · intro x
+    rw [hg (f x), hf x, ← applyWord_append]
+
+private theorem contEq_iff_behavioral_generated {X Y : Type} (d : X → Y)
+    (G : (X → X) → Prop) (x y : X) :
+    ContEq d G x y ↔ BehavioralEquiv d (Generated G) x y := by
+  constructor
+  · intro h t ⟨w, hw, hpt⟩
+    rw [hpt x, hpt y]
+    exact h w hw
+  · intro h w hw
+    exact h (applyWord w) ⟨w, hw, fun _ => rfl⟩
+
+/-- Preservation of the generated relation, by `contEq_preserved`. -/
+private theorem generated_behavioral_preserved {X Y : Type} {d : X → Y}
+    {G : (X → X) → Prop} {x y : X}
+    (h : BehavioralEquiv d (Generated G) x y) {T : X → X} (hT : G T) :
+    BehavioralEquiv d (Generated G) (T x) (T y) := by
+  have hcont : ContEq d G x y :=
+    (contEq_iff_behavioral_generated d G x y).mpr h
+  exact (contEq_iff_behavioral_generated d G (T x) (T y)).mp
+    (contEq_preserved hcont hT)
+
+/-- Largest relation inside `ker d` that one admitted step preserves,
+reused from `contEq_largest` through the generated equivalence. -/
+private theorem generated_behavioral_largest {X Y : Type} {d : X → Y}
+    {G : (X → X) → Prop} {R : X → X → Prop}
+    (hker : ∀ x y, R x y → d x = d y)
+    (hpres : ∀ x y, R x y → ∀ T, G T → R (T x) (T y))
+    {x y : X} (hxy : R x y) :
+    BehavioralEquiv d (Generated G) x y :=
+  (contEq_iff_behavioral_generated d G x y).mp
+    (contEq_largest hker hpres hxy)
+
+private theorem applyWord_replicate {X : Type} (T : X → X) :
+    ∀ n x, applyWord (List.replicate n T) x = iter T n x
+  | 0, _ => rfl
+  | n + 1, x => by
+    simpa [List.replicate, applyWord, iter] using
+      applyWord_replicate T n (T x)
+
+private theorem applyWord_const {X : Type} {T : X → X} {w : List (X → X)}
+    (hw : ∀ S ∈ w, S = T) (x : X) :
+    applyWord w x = iter T w.length x := by
+  induction w generalizing x with
+  | nil => rfl
+  | cons S w ih =>
+    have hS : S = T := hw S (List.mem_cons.mpr (Or.inl rfl))
+    subst S
+    simpa [applyWord, iter] using
+      ih (fun U hU => hw U (List.Mem.tail _ hU)) (T x)
+
+private theorem replicate_mem_eq {α : Type} {a b : α} {n : Nat}
+    (h : a ∈ List.replicate n b) : a = b := by
+  induction n with
+  | zero =>
+    simp [List.replicate] at h
+  | succ n ih =>
+    change a ∈ b :: List.replicate n b at h
+    rcases List.mem_cons.mp h with hab | h
+    · exact hab
+    · exact ih h
+
+private theorem generated_singleton_iff_iterFamily {X : Type} (T f : X → X) :
+    Generated (fun S => S = T) f ↔ IterFamily T f := by
+  constructor
+  · intro ⟨w, hw, hpt⟩
+    refine ⟨w.length, ?_⟩
+    funext x
+    rw [hpt x]
+    exact applyWord_const hw x
+  · intro ⟨n, rfl⟩
+    refine ⟨List.replicate n T, ?_, ?_⟩
+    · intro S hS
+      exact replicate_mem_eq hS
+    · intro x
+      exact (applyWord_replicate T n x).symm
+
+/-- One generator: continuation equivalence is the iterate family
+already identified with a stabilized trace by
+`ObservationalAdequacy.stabilized_eq_behavioralEquiv`. -/
+private theorem contEq_singleton_iff_iter_behavioral {X Y : Type}
+    (d : X → Y) (T : X → X) (x y : X) :
+    ContEq d (fun S => S = T) x y ↔
+      BehavioralEquiv d (IterFamily T) x y := by
+  constructor
+  · intro h f hf
+    exact (contEq_iff_behavioral_generated d (fun S => S = T) x y).mp h f
+      ((generated_singleton_iff_iterFamily T f).mpr hf)
+  · intro h
+    exact (contEq_iff_behavioral_generated d (fun S => S = T) x y).mpr
+      (fun f hg => h f ((generated_singleton_iff_iterFamily T f).mp hg))
+
+/-- Six-point carrier. `step` agrees on `{a,b}` now and after one
+application, and separates them after two. -/
+private inductive Step6
+  | a | b | a1 | b1 | c | d
+  deriving DecidableEq
+
+namespace Step6
+
+private def step : Step6 → Step6
+  | a => a1
+  | b => b1
+  | a1 => c
+  | b1 => d
+  | c => c
+  | d => d
+
+private def obs : Step6 → Nat
+  | a => 0
+  | b => 0
+  | a1 => 0
+  | b1 => 0
+  | c => 1
+  | d => 2
+
+end Step6
+
+#guard Step6.obs Step6.a = Step6.obs Step6.b
+#guard Step6.obs (Step6.step Step6.a) = Step6.obs (Step6.step Step6.b)
+#guard Step6.obs (Step6.step (Step6.step Step6.a)) = 1
+#guard Step6.obs (Step6.step (Step6.step Step6.b)) = 2
+
+private theorem two_step_raw_family_not_closure :
+    let G : (Step6 → Step6) → Prop := fun S => S = Step6.step
+    Step6.obs Step6.a = Step6.obs Step6.b ∧
+    BehavioralEquiv Step6.obs G Step6.a Step6.b ∧
+    Step6.obs (Step6.step (Step6.step Step6.a)) ≠
+      Step6.obs (Step6.step (Step6.step Step6.b)) ∧
+    ¬ ContEq Step6.obs G Step6.a Step6.b := by
+  let G : (Step6 → Step6) → Prop := fun S => S = Step6.step
+  refine ⟨rfl, ?_, ?_, ?_⟩
+  · intro T hT
+    cases hT
+    rfl
+  · decide
+  · intro h
+    have hword := h [Step6.step, Step6.step] (by
+      intro S hS
+      cases hS with
+      | head => rfl
+      | tail _ hS =>
+        cases hS with
+        | head => rfl
+        | tail _ hS => cases hS)
+    exact (by decide : (1 : Nat) ≠ 2) hword
+
+#print axioms contEq_iff_behavioral_generated
+#print axioms generated_behavioral_preserved
+#print axioms generated_behavioral_largest
+#print axioms contEq_singleton_iff_iter_behavioral
+#print axioms two_step_raw_family_not_closure
 
 end Aleph.Discovery.Pfp

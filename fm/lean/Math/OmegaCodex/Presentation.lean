@@ -1,4 +1,4 @@
-import Aleph.«1.1.0.0.200.BehavioralQuotient»
+import Aleph.«1.1.0.0.204.BehavioralQuotient»
 import Aleph.«1.2.0.0.33.LocalToGlobalConfluence»
 import Aleph.«1.1.0.0.198.FiniteDistinction»
 

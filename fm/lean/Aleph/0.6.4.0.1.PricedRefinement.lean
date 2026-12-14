@@ -526,6 +526,28 @@ theorem three_bit_sum_two_bits_suffice :
   · rintro ⟨a, b, c⟩
     cases a <;> cases b <;> cases c <;> decide
 
+/-- Both reports are constant, so each has one value. Storage prices
+are 1 and 9. The operation price 4 is neither storage price. Class
+count does not determine storage cost or operation price. -/
+private def constReport (c : Nat) : Fin 2 → Nat := fun _ => c
+
+private def storagePrice (r : Fin 2 → Nat) : Nat :=
+  if r 0 = 0 ∧ r 1 = 0 then 1 else 9
+
+private def operationPrice : Nat := 4
+
+private theorem class_count_not_storage_or_operation_price :
+    (∃ v, ∀ x : Fin 2, constReport 0 x = v) ∧
+    (∃ v, ∀ x : Fin 2, constReport 1 x = v) ∧
+    storagePrice (constReport 0) = 1 ∧
+    storagePrice (constReport 1) = 9 ∧
+    storagePrice (constReport 0) ≠ storagePrice (constReport 1) ∧
+    operationPrice ≠ storagePrice (constReport 0) ∧
+    operationPrice ≠ storagePrice (constReport 1) := by
+  refine ⟨⟨0, fun _ => rfl⟩, ⟨1, fun _ => rfl⟩, ?_, ?_, ?_, ?_, ?_⟩ <;> decide
+
+#print axioms class_count_not_storage_or_operation_price
+
 end Aleph.Discovery.Cogops.Priced
 
 #print axioms Aleph.Discovery.Cogops.Priced.profile_counting_bound

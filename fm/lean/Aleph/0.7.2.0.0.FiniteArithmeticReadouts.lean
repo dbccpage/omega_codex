@@ -844,7 +844,7 @@ theorem rsb06_loops_coboundary_invariant :
         (torusZeroSyndrome (e ^^^ torusCoboundary v) == torusZeroSyndrome e)) 4 0) 8 0 = true := by
   decide
 
-/-- Distinct closed torus classes (`e = 0` vs `e = 3`, i.e., `h(0,0) = h(1,0) = 1`)
+/-- Distinct closed torus classes (`e = 0` vs `e = 5`, i.e., `h(0,0) = h(1,0) = 1`)
 have identical all-zero face syndromes while carrying distinct loop parities `(0,0)` vs `(1,0)`.
 (Check indices: edges 0,2 both equal 1 gives zero face syndrome on faces 00,01,10,11 and horizontal
 loop parity `1 ⊕ 0 = 1`.) -/

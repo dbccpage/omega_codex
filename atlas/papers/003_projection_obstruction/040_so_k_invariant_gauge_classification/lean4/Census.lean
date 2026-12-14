@@ -6,14 +6,14 @@ Standalone replay: lake env lean Census.lean
 Compare the replay with axiom_report.txt.
 Repository check: python ../../tools/replay_lean_axiom_census.py --check 008_so_k_invariant_gauge_classification
 -/
-import gs002_core
-import gs002_l003_01_triangle_separation
-import gs002_l003_02_s_ok_local_gauge
-import gs002_l003_03_weighted_cycle_quotient
-import gs002_l003_04_edge_decomposition
-import gs002_l003_05_mixed_closure_bound
-import gs002_l003_06_mixed_duality_weak
-import gs002_l003_07_cycle_exactness
+import Core
+import TriangleSeparation
+import SOkLocalGauge
+import WeightedCycleQuotient
+import EdgeDecomposition
+import MixedClosureBound
+import MixedDualityWeak
+import CycleExactness
 
 #print axioms coordinate_separable_triangle_cost
 #print axioms euclidean_triangle_squared_cost

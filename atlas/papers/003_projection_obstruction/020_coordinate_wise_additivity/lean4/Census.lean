@@ -6,11 +6,11 @@ Standalone replay: lake env lean Census.lean
 Compare the replay with axiom_report.txt.
 Repository check: python ../../tools/replay_lean_axiom_census.py --check 009_coordinate_wise_additivity
 -/
-import primitive_difference
-import gs003_core
-import gs003_coordinate_l1
-import gs003_su2_curvature
-import gs003_schatten_orthogonal
+import PrimitiveDifference
+import Core
+import CoordinateL1
+import Su2Curvature
+import SchattenOrthogonal
 
 #print axioms SU2GaugeTheory.Quat.mul_one
 #print axioms SU2GaugeTheory.Quat.non_abelian_witness

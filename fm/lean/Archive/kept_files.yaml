@@ -1,9 +1,9 @@
 # The seven Archive Lean sources now live under fm/lean/Aleph.
 # This note is not a catalogue. It only records where those files went.
-AdditiveTensorCompletion: fm/lean/Aleph/1.1.0.0.199.AdditiveTensorCompletion.lean
-BehavioralQuotient: fm/lean/Aleph/1.1.0.0.200.BehavioralQuotient.lean
+AdditiveTensorCompletion: fm/lean/Aleph/1.1.0.0.203.AdditiveTensorCompletion.lean
+BehavioralQuotient: fm/lean/Aleph/1.1.0.0.204.BehavioralQuotient.lean
 FiniteDistinction: fm/lean/Aleph/1.1.0.0.198.FiniteDistinction.lean
-GenerativeHistoryCompression: fm/lean/Aleph/1.1.0.0.201.GenerativeHistoryCompression.lean
+GenerativeHistoryCompression: fm/lean/Aleph/1.1.0.0.205.GenerativeHistoryCompression.lean
 GrammarDepthCeiling: fm/lean/Aleph/0.8.4.1.1.GrammarDepthCeiling.lean
 Passage: fm/lean/Aleph/0.4.4.0.148.Passage.lean
 Path: fm/lean/Aleph/0.4.4.0.147.Path.lean

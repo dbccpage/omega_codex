@@ -1,4 +1,4 @@
-/-! Exact integer repair laws for Woland. -/
+/-! Exact integer repair laws for Woland. W-RUN does not execute these laws. -/
 set_option autoImplicit false
 namespace Aleph.Woland
 

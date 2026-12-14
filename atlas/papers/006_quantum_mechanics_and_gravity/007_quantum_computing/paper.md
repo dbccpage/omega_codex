@@ -23,3 +23,4 @@ authority_effect: "None"
 2. **What it does not support:** Any mathematical, algorithmic, or empirical claims (none authored yet).
 3. **Narrowest defensible claim:** Directory and stub documentation structure for `007_quantum_computing` are present on disk.
 4. **Next test needed:** Populate `paper.md`, `paper_claim_ledger.md`, `code/`, and `lean4/`, then run targeted checks on the added artifacts.
+
