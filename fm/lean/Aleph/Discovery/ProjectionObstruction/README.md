@@ -1,41 +1,9 @@
 # Projection Obstruction → Discovery expansion
 
-## Follow-up verification after PR #1278 merge (2026-12-13)
+## Follow-up after PR #1278
 
-PR #1278 merged at head `0a2ec23a` before this verification pass
-landed; this follow-up is based on main `ad61f225`.  The merged
-remediation already states C3/C4/C5 at object level
-(`c3_not_best`, `c3_sign_witness`, `c4_sampled_estimate_not_bound`,
-`c5_observable_cancellation`), bidirectional
-`circulation_vs_curvature`, unique-decomposition
-`splitting_control`, nonzero-leg hexagon doc, and corrected
-`sharpJets_recurrence` annihilator `s(s-1)(s-2)`.  This pass adds
-the quantified `identity_pairing_traceless` (PO-R1-03), the ledger
-`formalization_scope` column, and the theorem-by-theorem fidelity
-audit (`fidelity_audit.tsv`, 352 rows: 221 kernel-checked
-statements, 38 arithmetic fixtures, 93 executable countermodels,
-0 supplied-analytic-bridge theorems; ledger scope counts 76
-supplied analytic bridge / 29 kernel-checked / 8 countermodel /
-4 arithmetic fixture after reclassifying 9 overclaimed rows).
-
-Verification (assembled import closure fetched from main; exact
-main tree not claimed): all eight PO modules co-import and
-`CertifiedHolonomy` compiles exit 0 under Lean 4.33.0 and 4.35.0;
-axiom audit 352/352, identical footprints both toolchains, no
-`sorryAx` (122 axiom-free, 153 propext/Quot-only, 77
-Classical.choice); `lake build Aleph` exit 0 under pinned 4.33.0
-(753 jobs, current `Aleph.lean` import surface incl. Pfp + Cogops
-+ six PO modules); import-boundary checker exit 0 (658 Aleph
-sources, 93 local dependencies, no forbidden imports).
-Aggregate 4.35.0 is fenced: it fails outside Discovery at
-`Aleph/0.3.1.0.0.MemoryRecall.lean` (`recall` token), unrelated to
-these modules, which compile under 4.35.0 individually.
-Controls: `controls_holonomy.py` 67,352 exact (E 67,336 / W 16);
-prior suites unchanged.  No analytic claim is promoted;
-AuthorityEffect: None.  Consolidation note only: CoveringDescent
-residual cost, Pfp `Gluing`/`FiniteObstruction`, and
-Phi(e)=inf attained iff exact realization are candidates for a
-future common owner; no new owner is created here.
+Counts, scope, and what was re-run are in `CONTROL_COUNTS.md`.
+This file does not restate them.
 
 
 > **Current state (piece 8, 2026-12-13).** 080+090 manuscripts

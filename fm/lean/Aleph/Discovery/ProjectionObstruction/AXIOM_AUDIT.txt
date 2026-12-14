@@ -1,4 +1,10 @@
-Current audit (follow-up after PR #1278 merge, main ad61f225):
+Repaired theorem, this head, Lean 4.33.0 only:
+#print axioms identity_pairing_traceless depends on propext,
+Classical.choice, and Quot.sound. The 352-theorem footprint
+below was not recomputed after that proof was reduced to the
+trace identity.
+
+Pre-repair audit (follow-up after PR #1278 merge, main ad61f225):
 352 public theorems (FiberDescent 36, FiberWidth 61,
 SixPredicates 54, CoveringDescent 31, GaugeCountermodels 58,
 HigherCellOnset 52, MCompatibleGauge 25, CertifiedHolonomy 35).

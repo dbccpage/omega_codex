@@ -14,8 +14,8 @@ MCompatibleGauge 25, CertifiedHolonomy 35 (incl.
 `identity_pairing_traceless`; the merged `c3_not_best` is already the
 object-level competitor statement). Plus 7 private theorems (2 FiberDescent,
 5 FiberWidth), not audited. Ledger: 117 rows; formalization_scope =
-supplied analytic bridge 76, kernel-checked statement 29,
-executable countermodel 8, arithmetic fixture 4 (after the
+supplied analytic bridge 77, kernel-checked statement 29,
+executable countermodel 7, arithmetic fixture 4 (after the
 reclassifications below).
 
 ## Classification rules
@@ -104,6 +104,15 @@ The audit found 9 such rows; all 9 are reclassified
 - `B120-02` — duplicate of B120-01 by its own notes; theorems mapped once
   to B120-01. Do not double-count.
 
+`B070-08` was labelled executable countermodel with no theorem in
+this audit. Its notes say the statement is not enumerated and that
+the hollow/filled triangle is not the C5 claim. That algebra is
+`B070-03`. The row is supplied analytic bridge.
+
+`B110-03` names `T(a,b)=(b, ¬a)`. That model is
+`model_composition_defect`, so the audit row points there. The
+scope stays executable countermodel.
+
 Kernel-checked rows with only partial/residue support (theorem weaker than
 row claim — carrier restricted, hypotheses added, or conclusion weaker):
 `Thm 5.16` (recurrence algebra only; polynomial/jets/`e^{tA}`/κ=dim cyclic
@@ -128,13 +137,16 @@ ledger alone — kernel-checked label rests on the module, not the row.
 Full-strength rows: `B060-02` (scalar), `B080-02` (diagonal), `B090-03`
 (triangle), `B110-01`, `B110-01b`, `B120-01`.
 
-Scope mislabels in the other direction, also corrected in the
-ledger: rows `B110-04`, `B130-03`, `B110-01d` were classified
-executable countermodel but their mapped theorems
-are mostly kernel-checked statements (B110-04: 27 mapped, incl. exact iff
-boundary; B130-03: 44 mapped, incl. general width iff; B110-01d: 49 mapped,
-19 general implications + 30 countermodels). Arithmetic-fixture rows
-`Thm 5.10.A`, `B100-01`, `B100-01b` have no theorem in these modules.
+Scope mix, counted from `fidelity_audit.tsv`: `B110-04` has 27
+mapped theorems (23 kernel-checked statements, 3 countermodels,
+1 fixture). `B130-03` has 44 (32 kernel-checked statements,
+2 countermodels, 10 fixtures). `B110-01d` has 48 after
+`model_composition_defect` is linked to `B110-03` (14
+kernel-checked statements, 33 countermodels, 1 fixture). The
+`B110-01d` row label stays kernel-checked statement because the
+row states the surviving implications; it is not mostly
+kernel-checked. Arithmetic-fixture rows `Thm 5.10.A`, `B100-01`,
+`B100-01b` have no theorem in these modules.
 
 ## Statement-vs-claim mismatches / doc overclaims (exact names)
 

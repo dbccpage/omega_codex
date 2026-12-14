@@ -72,15 +72,6 @@ error = tuple(F(x-y) for x,y in zip((1,0,0,0),(0,1,0,0)))
 check('W', sum(error) == 0
       and sum(o*e for o,e in zip((1,1,1,1), error)) == 0
       and sum(abs(e) for e in error) == 2)
-# Identity pairing on constructed traceless residuals: the
-# fourth coordinate is forced by trace zero, not assumed away.
-for a in vals:
-    for b in vals:
-        for c in vals:
-            r = (a, b, c, -a-b-c)
-            check('E', sum(o*x for o, x in zip((1,1,1,1), r)) == 0)
-            if any(x != 0 for x in r):
-                check('E', sum(abs(x) for x in r) > 0)
 # C6 halving exhaustive small ints
 for nu in range(0, 9):
     for k in range(0, 5):

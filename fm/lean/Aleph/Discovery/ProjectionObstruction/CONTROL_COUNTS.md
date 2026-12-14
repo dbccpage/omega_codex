@@ -1,41 +1,45 @@
 # Control counts — fiber + width + six + covering + gauge + higher + mgauge + holonomy
 
-## Follow-up verification after PR #1278 merge (2026-12-13)
+## Follow-up after PR #1278 (reviewed on this head)
 
-PR #1278 merged at head `0a2ec23a` before this verification pass
-landed; this follow-up is based on main `ad61f225`.  The merged
-remediation already states C3/C4/C5 at object level
-(`c3_not_best`, `c3_sign_witness`, `c4_sampled_estimate_not_bound`,
-`c5_observable_cancellation`), bidirectional
-`circulation_vs_curvature`, unique-decomposition
-`splitting_control`, nonzero-leg hexagon doc, and corrected
-`sharpJets_recurrence` annihilator `s(s-1)(s-2)`.  This pass adds
-the quantified `identity_pairing_traceless` (PO-R1-03), the ledger
-`formalization_scope` column, and the theorem-by-theorem fidelity
-audit (`fidelity_audit.tsv`, 352 rows: 221 kernel-checked
+PR #1278 merged at `0a2ec23a`. This branch is based on main
+`ad61f225`.
+
+`identity_pairing_traceless` states one fact on `D4`: trace zero
+implies pairing with `⟨1,1,1,1⟩` is zero. The C3 residual stays in
+`c3_residual` and `c3_not_best`. The general operator pairing
+remains a priced Term.
+
+`CLAIM_LEDGER.tsv` has a `formalization_scope` column, 117 rows:
+77 supplied analytic bridge, 29 kernel-checked statement,
+7 executable countermodel, 4 arithmetic fixture. Ten rows with no
+theorem in these modules are supplied analytic bridge. Nine of
+them had been labelled kernel-checked (`B020-03`, `B040-02`,
+`B060-06`, `B070-02`, `B070-04`, `B070-04b`, `B070-05`, `B070-07`,
+`B120-02`). `B070-08` is the tenth: its statement is not
+enumerated, and the hollow/filled algebra is `B070-03`.
+`B110-03` is `model_composition_defect`.
+
+`fidelity_audit.tsv` has 352 public theorems: 221 kernel-checked
 statements, 38 arithmetic fixtures, 93 executable countermodels,
-0 supplied-analytic-bridge theorems; ledger scope counts 76
-supplied analytic bridge / 29 kernel-checked / 8 countermodel /
-4 arithmetic fixture after reclassifying 9 overclaimed rows).
+0 supplied-analytic-bridge theorems. The class counts and the
+per-row mix are in `fidelity_audit_summary.md`.
 
-Verification (assembled import closure fetched from main; exact
-main tree not claimed): all eight PO modules co-import and
-`CertifiedHolonomy` compiles exit 0 under Lean 4.33.0 and 4.35.0;
-axiom audit 352/352, identical footprints both toolchains, no
-`sorryAx` (122 axiom-free, 153 propext/Quot-only, 77
-Classical.choice); `lake build Aleph` exit 0 under pinned 4.33.0
-(753 jobs, current `Aleph.lean` import surface incl. Pfp + Cogops
-+ six PO modules); import-boundary checker exit 0 (658 Aleph
-sources, 93 local dependencies, no forbidden imports).
-Aggregate 4.35.0 is fenced: it fails outside Discovery at
-`Aleph/0.3.1.0.0.MemoryRecall.lean` (`recall` token), unrelated to
-these modules, which compile under 4.35.0 individually.
-Controls: `controls_holonomy.py` 67,352 exact (E 67,336 / W 16);
-prior suites unchanged.  No analytic claim is promoted;
-AuthorityEffect: None.  Consolidation note only: CoveringDescent
-residual cost, Pfp `Gluing`/`FiniteObstruction`, and
-Phi(e)=inf attained iff exact realization are candidates for a
-future common owner; no new owner is created here.
+The constructed-traceless grid is not in `controls_holonomy.py`.
+It set the fourth coordinate to minus the first three and then
+checked that the sum was zero.
+
+Checked on this repair: `py -3.12 controls_holonomy.py` (67,103
+exact, E 67,087 / W 16) and `lean` 4.33.0 on
+`CertifiedHolonomy.lean`, exit 0. `#print axioms
+identity_pairing_traceless` depends on `propext`,
+`Classical.choice`, and `Quot.sound`. The 352-theorem axiom
+footprint and `lake build Aleph` were not re-run after the
+pairing proof was reduced to the trace identity. AuthorityEffect:
+None. CoveringDescent residual cost, Pfp `Gluing` /
+`FiniteObstruction`, and Phi(e)=inf attained iff exact realization
+remain candidates for a future common owner. No new owner is
+created here.
 
 
 > **Historical (piece 8).** `controls_holonomy.py` **67,010**

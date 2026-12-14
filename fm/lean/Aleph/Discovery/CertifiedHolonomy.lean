@@ -229,31 +229,15 @@ theorem c3_sign_witness :
   rw [hR]
   simp only [d4Pair, d4L1, d4Abs, c3Sign] <;> first | decide | grind
 
-/-- Identity-observable pairing (PO-R1-03): every traceless
-diagonal residual pairs to zero with the identity observable,
-while the C3 residual is a nonzero traceless witness with
-positive diagonal L1 norm.  This is the diagonal carrier only;
-the general operator pairing remains a priced Term. -/
+/-- Identity-observable pairing (PO-R1-03): on the diagonal
+carrier, trace zero is pairing with `⟨1,1,1,1⟩`. The concrete
+C3 residual stays in `c3_residual` and `c3_not_best`. The
+general operator pairing remains a priced Term. -/
 theorem identity_pairing_traceless (r : D4)
     (htr : d4Trace r = 0) :
-    d4Pair ⟨1, 1, 1, 1⟩ r = 0 ∧
-    d4Trace (d4Sub c3Z (proj (4/5) (7/10) c3Z)) = 0 ∧
-    d4Pair ⟨1, 1, 1, 1⟩
-      (d4Sub c3Z (proj (4/5) (7/10) c3Z)) = 0 ∧
-    (0 : Rat) < d4L1 (d4Sub c3Z (proj (4/5) (7/10) c3Z)) := by
-  have hR : d4Sub c3Z (proj (4/5) (7/10) c3Z) =
-      ⟨-1/2, 1/2, 1/2, -1/2⟩ := by
-    simp only [d4Sub, c3Z, D4.mk.injEq]
-    exact c3_residual
-  refine ⟨?_, ?_, ?_, ?_⟩
-  · unfold d4Pair d4Trace at *
-    grind
-  · rw [hR]
-    simp only [d4Trace] <;> grind
-  · rw [hR]
-    simp only [d4Pair] <;> grind
-  · rw [hR]
-    simp only [d4L1, d4Abs] <;> grind
+    d4Pair ⟨1, 1, 1, 1⟩ r = 0 := by
+  unfold d4Pair d4Trace at *
+  grind
 
 /-! ## 080 C1/C4/C5/C6 finite cores -/
 

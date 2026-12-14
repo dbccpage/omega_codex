@@ -121,7 +121,7 @@ SixPredicates	model_flip_reported	executable countermodel	B110-01d
 SixPredicates	model_toggle_hidden	executable countermodel	B110-01d	
 SixPredicates	model_descent_failure	executable countermodel	B110-01d	
 SixPredicates	model_flip_both	executable countermodel	B110-01d	
-SixPredicates	model_composition_defect	executable countermodel	B110-01d	
+SixPredicates	model_composition_defect	executable countermodel	B110-03	manuscript model T(a,b)=(b, not a); also one row of the six-predicate table
 SixPredicates	model_defect_no_motion	executable countermodel	B110-01d	
 SixPredicates	sep_escape_descentFailure	executable countermodel	B110-01d	
 SixPredicates	sep_escape_projectedMotion	executable countermodel	B110-01d	
@@ -326,7 +326,7 @@ CertifiedHolonomy	proj_three_term_boundary	arithmetic fixture	B080-02
 CertifiedHolonomy	c3_residual	arithmetic fixture	B080-03	
 CertifiedHolonomy	c3_not_best	executable countermodel	B080-03	concrete competitor c3Competitor: proj fixed point, trace zero, d4L1 residual 48/25<2, sign pairing -4/5 in one statement; diagonal carrier only
 CertifiedHolonomy	c3_sign_witness	executable countermodel	B080-03	sign vector pairs with actual projected residual to its d4L1 norm; general polar existence priced
-CertifiedHolonomy	identity_pairing_traceless	kernel-checked statement	B080-03	quantified traceless diagonal r plus C3 residual witness; general (non-diagonal) pairing not stated
+CertifiedHolonomy	identity_pairing_traceless	kernel-checked statement	B080-03	trace zero implies identity pairing zero on D4; C3 residual is c3_residual and c3_not_best; general operator pairing not stated
 CertifiedHolonomy	iabs_triangle	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
 CertifiedHolonomy	c1_finite_sum_bound	kernel-checked statement	B080-01	
 CertifiedHolonomy	c4_sampled_estimate_not_bound	executable countermodel	B080-04	
