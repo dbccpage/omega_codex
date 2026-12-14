@@ -1,0 +1,11 @@
+# ANA-667-ALEPH-IR Change Log
+
+**AuthorityEffect:** None.  
+**Disposition:** SLICE 0.
+
+| Date | Change | Author / Source |
+| --- | --- | --- |
+| `2026-12-13` | Initialized `ANA-667-ALEPH-IR` layout (`code/`, `code/tests/`, `docs/`, `lean4/`, `paper.md`, `paper_claim_ledger.md`, `paper_change_log.md`). | Antigravity |
+| `2026-12-13` | Replaced `paper.md` from `_ow/paper.md` (*When must Aleph remember a distinction? — Aleph IR research plan and decisions B1–B6*) and moved 8 supporting files (`ideas.md`, `ideas_prompts.md`, `ideas_review_plan.md`, `ir_0.md`, `ir_1.md`, `ir_2.md`, `MUSE-IR-005.md`, `MUSE_IR_005_oracle.py`) from `_ow/ir/` into `docs/`. | Antigravity |
+| `2026-12-13` | Aligned `paper_claim_ledger.md` (`AIR-C01`–`AIR-C06`) and `paper_change_log.md` to the moved `paper.md` and `docs/` contents. | Antigravity |
+| `2026-12-13` | Slice 0: five-path component boundary in `lean4/ComponentBoundary.lean`, `fm/aleph_ir/aleph_ir/component_boundary.py`, and `src/aleph/ir`. `canon_module` is unchanged. The sealed answer key `docs/MUSE_IR_005_oracle.py` stays out of the commit. | Jeremy, via this session |
