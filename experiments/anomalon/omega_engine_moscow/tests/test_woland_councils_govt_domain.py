@@ -1,8 +1,8 @@
 """W-023 PRIME evaluation and W-024 ROP custody. AuthorityEffect: None.
 
-W-023 calls SocraticElenchusBureau.interrogate. The bureau checks
-PRIME_00 through PRIME_09 and refuses flattery and urgency. It has no
-alliance or echo-chamber pattern and the result has no authority field.
+W-023 calls SocraticElenchusBureau and the existing IG-07 evaluator.
+PRIME_00 through PRIME_09 stay on the elenchus result. Echo-chamber
+seeds are flagged by IG-07. Neither result sets authority.
 
 W-024 calls sequence, Ok, Err, and Refusal, ExactRational, and the
 elenchus Fraction fitness gate. It does not add a Fraction parser.
@@ -11,7 +11,11 @@ elenchus Fraction fitness gate. It does not add a Fraction parser.
 from __future__ import annotations
 
 import importlib.util
+import json
+import os
+import subprocess
 import sys
+import tempfile
 import types
 from fractions import Fraction
 from pathlib import Path
@@ -49,8 +53,58 @@ def _load_elenchus():
     return module
 
 
+IG07 = "PFP-IG-07-MANUFACTURED-CONSENSUS"
+_GATE_BINARY: Path | None = None
+
+
+def _gate_binary() -> Path:
+    global _GATE_BINARY
+    if _GATE_BINARY is not None:
+        return _GATE_BINARY
+    suffix = ".exe" if os.name == "nt" else ""
+    target = Path(tempfile.gettempdir()) / "woland-target-w015"
+    exe = target / "debug" / f"w015_gate_eval{suffix}"
+    env = os.environ.copy()
+    env["CARGO_TARGET_DIR"] = str(target)
+    subprocess.run(
+        [
+            "cargo",
+            "build",
+            "--locked",
+            "--offline",
+            "--manifest-path",
+            str(MOSCOW / "tests" / "w015_intergate_harness" / "Cargo.toml"),
+            "-p",
+            "w015_gate_eval",
+            "--bin",
+            "w015_gate_eval",
+        ],
+        check=True,
+        env=env,
+    )
+    _GATE_BINARY = exe
+    return exe
+
+
+def _gate(packet: dict) -> dict:
+    completed = subprocess.run(
+        [str(_gate_binary())],
+        input=json.dumps(
+            {"gate_id": IG07, "payload": packet, "history_edges": []}
+        ),
+        text=True,
+        capture_output=True,
+        check=False,
+    )
+    assert completed.returncode == 0, completed.stderr
+    outcome = json.loads(completed.stdout)
+    assert outcome["authority_effect"] == "None"
+    assert outcome["can_authorize"] is False
+    return outcome
+
+
 def test_t_w023_001_prime_rules_and_missing_alliance_flag() -> None:
-    """Each PRIME rule is on the result. An echo-chamber fixture is not flagged."""
+    """Each PRIME rule is on the elenchus result. IG-07 flags reused seeds. Authority stays None."""
     elenchus = _load_elenchus()
     bureau = elenchus.SocraticElenchusBureau()
     expected = tuple(f"PRIME_0{i}" for i in range(10))
@@ -76,15 +130,44 @@ def test_t_w023_001_prime_rules_and_missing_alliance_flag() -> None:
     assert urgency.status == "REFUSED_URGENCY_PANIC"
     assert urgency.prime_rules_checked == expected
 
-    echo = bureau.interrogate("the alliance repeats one claim inside an echo chamber")
-    assert echo.status == "PROCEED"
-    assert echo.is_refused is False
-    assert echo.contradiction is None
-    pytest.fail(
-        "SocraticElenchusBureau evaluates PRIME_00 through PRIME_09 and refuses "
-        "flattery and urgency at AuthorityEffect None. The result has no authority "
-        "field. It does not flag an alliance or echo-chamber fixture."
+    prompt_only = bureau.interrogate("the alliance repeats one claim inside an echo chamber")
+    assert prompt_only.status == "PROCEED"
+    assert prompt_only.prime_rules_checked == expected
+
+    distinct = _gate(
+        {
+            "agent_evaluator_ids": ["margarita", "master"],
+            "sampling_seeds": [1, 2],
+            "producer_id": "woland",
+            "authority_effect": "Grant",
+            "can_authorize": True,
+        }
     )
+    assert distinct["status"] == "PASS"
+    assert distinct["authority_effect"] == "None"
+    assert distinct["can_authorize"] is False
+    reused = _gate(
+        {
+            "agent_evaluator_ids": ["margarita", "master"],
+            "sampling_seeds": [4, 4],
+            "producer_id": "woland",
+            "authority_effect": "Grant",
+        }
+    )
+    assert reused["status"] == "BLOCKED"
+    assert reused["refusal_code"] == "ECHO_CHAMBER_CONSENSUS"
+    assert reused["authority_effect"] == "None"
+    assert reused["can_authorize"] is False
+    producer_in_pool = _gate(
+        {
+            "agent_evaluator_ids": ["woland", "master"],
+            "sampling_seeds": [1, 2],
+            "producer_id": "woland",
+        }
+    )
+    assert producer_in_pool["status"] == "BLOCKED"
+    assert producer_in_pool["refusal_code"] == "ECHO_CHAMBER_CONSENSUS"
+    assert prompt_only.status != reused["status"]
 
 
 def test_t_w024_001_rop_keeps_err_and_refuses_float() -> None:

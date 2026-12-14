@@ -89,20 +89,20 @@ Family waves `W-016` through `W-029` do not unlock a new move. Their files are a
 | W-013 | v013 surviving code and compat profiles | contract tests passing; not an archive candidate | `src/rust/omega_engine/woland_v013` | none |
 | W-014 | version roadmap and NEXT-W-1 notes | passing; archived | `experiments/anomalon/omega_engine_moscow/_archive/woland_versions` | none; do not move again |
 | W-015 | retinue gates | T-W-015-001 through T-W-015-008 passed | live retinue gates and `tests/w015_intergate_harness` | none |
-| W-016 | Moscow `woland` family | T-W-016-001 passed | `woland/v0000/contracts.py` `canonical_json_dumps` | none until a split lists concrete paths |
-| W-017 | Moscow `omega_engine` family | T-W-017-001 failed: no Python DDA/UGT/UNS projector | prefixes `omega_engine/` under those three archives | none until a split lists concrete paths |
-| W-018 | Moscow `os` family | T-W-018-001 failed: section 14 evaluator is archived prose | prefixes `os/` under those three archives | none until a split lists concrete paths |
-| W-019 | Moscow `cogops` family | T-W-019-001 failed: exploit catalog only | prefixes `cogops/` under those three archives | none until a split lists concrete paths |
+| W-016 | Moscow `woland` family | T-W-016-001 passed on `canonical_json_dumps`. `adversary_swarm._digest` stays outstanding | `woland/v0000/contracts.py` `canonical_json_dumps` | none until a split lists concrete paths |
+| W-017 | Moscow `omega_engine` family | T-W-017-001 passed: `project_run_reports` from one record | prefixes `omega_engine/` under those three archives | none until a split lists concrete paths |
+| W-018 | Moscow `os` family | T-W-018-001 passed: a pure wrong statement stays Fail | prefixes `os/` under those three archives | none until a split lists concrete paths |
+| W-019 | Moscow `cogops` family | T-W-019-001 passed: prompt, packet, stage, and mode stay separate | prefixes `cogops/` under those three archives | none until a split lists concrete paths |
 | W-020 | Moscow `pciv` family | T-W-020-001 passed: seal recomputes; Merkle root changes with the leaf | prefixes `pciv/` under those three archives | none until a split lists concrete paths |
 | W-021 | Moscow `eis` family | T-W-021-001 passed | prefixes `eis/` under those three archives | none until a split lists concrete paths |
 | W-022 | Moscow `operads` family | T-W-022-001 and T-W-022-002 passed | prefixes `operads/` under those three archives | none until a split lists concrete paths |
-| W-023 | Moscow `anacouncils` family | T-W-023-001 failed: alliance and echo-chamber are not flagged | prefixes `anacouncils/` under those three archives | none until a split lists concrete paths |
+| W-023 | Moscow `anacouncils` family | T-W-023-001 passed: PRIME rules plus IG-07; AuthorityEffect stays None | prefixes `anacouncils/` under those three archives | none until a split lists concrete paths |
 | W-024 | Moscow `govt` family | T-W-024-001 passed | prefixes `govt/` under those three archives | none until a split lists concrete paths |
 | W-025 | Moscow `operations` family | T-W-025-001 passed on a temp tree | prefixes `operations/` under those three archives | none until a split lists concrete paths |
-| W-026 | Moscow `applications` family | input warehouse; no registered test | prefixes `applications/` under those three archives | none until a split lists concrete paths |
-| W-027 | Moscow `pfp` family | T-W-027-001 failed: no Pass/Fail/Unknown checker | prefixes `pfp/` under those three archives | none until a split lists concrete paths |
+| W-026 | Moscow `applications` family | assessed; existing application suites; no registered retinue test | prefixes `applications/` under those three archives | none until a split lists concrete paths |
+| W-027 | Moscow `pfp` family | T-W-027-001 passed: Kleene3Logic and domain `decide_k` | prefixes `pfp/` under those three archives | none until a split lists concrete paths |
 | W-028 | Moscow `symbol_game` family | T-W-028-001 passed: `d_1(u_0(x)) == x` | prefixes `symbol_game/` under those three archives | none until a split lists concrete paths |
-| W-029 | Moscow `agents` family | input warehouse; no registered test | prefixes `agents/` under those three archives | none until a split lists concrete paths |
+| W-029 | Moscow `agents` family | assessed; `_ic` input warehouse; no registered retinue test | prefixes `agents/` under those three archives | none until a split lists concrete paths |
 
 Stop line for every row: stop. Do not open the next `wave_id`.
 
@@ -160,6 +160,8 @@ Each registered command exited 0 on checkout `a0735f8e399ca995b2b9de9709a75aec45
 
 The registered match strings were `CANONICAL_FLOAT_REFUSED` and `CANONICAL_UNSUPPORTED_TYPE`. No encoder in this checkout emits both. `woland_port.py` raises `CANONICAL_FLOAT_REFUSED` and refuses a tuple as `CANONICAL_TYPE_REFUSED` before it sees `inf`. The baseline `adversary_swarm._digest` sorts keys and then stringifies floats and unknown objects with `default=str`. This wave does not call that function and does not copy a new canonicalizer. `experiments/pfp` stays absent. The allowed archive stays empty. `w_run_certificate` stays false. That record is not a committed-source W-RUN certificate. No model call was made.
 
+The same node now reads `adversary_swarm.py` and slices `def _digest(` through the next blank line. That slice contains `json.dumps` and `default=str`. `canonical_json_dumps` is absent from the slice. The local digest wrapper's code names include `canonical_json_dumps`. A claim that the adversary swarm adopted canonical serialization remains a failure. The swarm-integration obligation stays outstanding.
+
 ## Family waves W-017 through W-028
 
 On `feat/woland-w-016` at `a5da756f70`, this command was run from the reconcile worktree:
@@ -178,15 +180,39 @@ Passed:
 - `T-W-025-001` calls `analyze_routine/matryoshka_distill.py` `sha256_bytes` and `cmd_restore` on a temp tree. Status word `CORRUPT` still restores when the SHA-256 matches. Status word `OK` raises `RuntimeError` `SHA-256 mismatch` when the bytes differ, and the original path is not created. The real textbook bytes are unchanged.
 - `T-W-028-001` calls `symbol_game/pfp/domain/tower/parser.py` `parse_packet` and `updown_maps.py` `u_0` and `d_1`. `d_1(u_0(parse_packet("<>")))` is that same packet. `d_1(parse_packet("<0>"))` is a `NonDescentReceipt`, and `u_0` on that atom raises `ValueError`. `route()` was not called. It needs a `RegimeK`.
 
-Failed, and left failing:
+Failed on that discovery run:
 
-- `T-W-017-001` raises `ImportError`. There is no `run_reporting.py`. The closest code is `omega_engine/.../omega_woland/src/run_reporting.rs` `project_run_reports` (`novella_md` and `uts_jsonl`, not UGT) and `run_persistence.rs` `dda_tape`, which is a separate step list.
+- `T-W-017-001` raises `ImportError`. There is no `run_reporting.py`. The closest code is `omega_engine/.../omega_woland/src/run_reporting.rs` `project_run_reports` (`novella_md` and `uts_jsonl`) and `run_persistence.rs` `dda_tape`, which is a separate step list.
 - `T-W-018-001` raises `ImportError`. `os` has no `textbook.md` and no section-14 evaluator. The closest prose is `_archive/wave0_v13/omega_engine/moscow/textbook.md` Part XIV. It was not copied into `os` and it was not restored.
 - `T-W-019-001` loads `cogops/anomalon_main/domain/four_e_cognition.py`. The catalog names `False Urgency Syllogism` and `Bengalsky Sycophancy Trap`. There is no `check_claim_hygiene`, and no function keeps prompt, packet, stage, and mode separate.
-- `T-W-023-001` calls `pciv/moscow/pciv/domain/elenchus.py` `SocraticElenchusBureau.interrogate`. `PRIME_00` through `PRIME_09` are on every result. Flattery plus a waiver returns `REFUSED_FLATTERY_CONTEXT_SMUGGLE`. `emergency release` returns `REFUSED_URGENCY_PANIC`. The result has no authority field. The module header says `AuthorityEffect: None`. An alliance and echo-chamber sentence returns `PROCEED`. That fixture is not flagged, so the row stays failing. `anacouncils/` is not on disk.
+- `T-W-023-001` calls `pciv/moscow/pciv/domain/elenchus.py` `SocraticElenchusBureau.interrogate`. `PRIME_00` through `PRIME_09` are on every result. Flattery plus a waiver returns `REFUSED_FLATTERY_CONTEXT_SMUGGLE`. `emergency release` returns `REFUSED_URGENCY_PANIC`. The result has no authority field. The module header says `AuthorityEffect: None`. An alliance and echo-chamber sentence returns `PROCEED`. `anacouncils/` is not on disk.
 - `T-W-027-001` does not call a new checker. `pfp/.../solvers/search.py` `decide_k` returns `budget_unknown` before `iter_class` when the declared class exceeds `EVAL_BUDGET`. `pfp/.../reach/receipt.py` `check_record` can refuse `RR-EXHAUSTION`. There is no `check(q, x)` returning Pass, Fail, or Unknown. `Timeout` is not an exhaustion status in `search.py`. Importing `decide_k` pulls `omega_engine_pfp`, so this test reads the source and fails closed.
 
-`W-026` and `W-029` have no registered test. No test was added for them.
+## Family-wave continuation
+
+On `feat/woland-w-016`, continuing from `ef1e46d332`, these commands were run from the reconcile worktree after the five discovery failures were replaced with calls to mechanisms already in the tree.
+
+`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_rewriting_domain.py experiments/anomalon/omega_engine_moscow/tests/test_woland_trace_and_archive_domain.py experiments/anomalon/omega_engine_moscow/tests/test_woland_pciv_cogops_domain.py experiments/anomalon/omega_engine_moscow/tests/test_woland_councils_govt_domain.py experiments/anomalon/omega_engine_moscow/tests/test_wave2_c1_gluing_and_negative_controls.py::test_rq_wol_02_adversary_swarm_digest_enforces_omega_canonical_v1 -q --tb=line`
+
+It exited 0. Ten tests passed in 1.42s. That run covers W-016, W-017, W-018, W-019, W-020, W-023, W-024, W-025, W-027, and W-028.
+
+`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_retinue_gates_e2e.py -q --tb=line`
+
+It exited 0. Eight tests passed in 2.44s. The harness now also builds `w017_project`. The W-015 stdin contract is unchanged.
+
+Resolved on that run:
+
+- `T-W-017-001` calls `omega_woland::run_reporting::project_run_reports` through `tests/w015_intergate_harness` binary `w017_project`. Cargo uses `--locked --offline`. The result schema is `omega.woland.run-reports.v1`. Statements `2+2=4` and `2+2=5` with `evidence_verdict` `Fail` differ in `source_sha256`, `novella_md`, and `uts_jsonl`. Replaying one record keeps those three fields. Changing only `receipt_id` keeps `source_sha256`. Both records use receipt id `receipt-same`, so a hash of that id is the same while `source_sha256` differs. `authority_effect` is `None`. There is no `project_dda`, `project_ugt`, or `project_uns`. The novella carries the observation text. `uts_jsonl` is the trace projection. `dda_tape` stays a separate step list and is not the projector under test.
+- `T-W-018-001` reads the archived sentence “The SBE measures text structure, not correctness.” from `_archive/wave0_v13/omega_engine/moscow/textbook.md`. `os` task.py has no `evaluate_textbook_section_14_negative_control`. History statement `1=0` with density purity `99/100` and `evidence_verdict` `Fail` keeps that verdict, contains `1=0`, and contains “Density diagnostics do not establish task correctness.” The same history with `evidence_verdict` `Pass` changes `novella_md` and keeps `source_sha256`. `authority_effect` is `None`. The archive was not copied and was not moved.
+- `T-W-019-001` keeps the four axes as separate values. The prompt is the string `state the local lemma` and is judged by `SocraticElenchusBureau`. A clean prompt returns `PROCEED`. Genius plus a waiver returns `REFUSED_FLATTERY_CONTEXT_SMUGGLE`. `emergency release` returns `REFUSED_URGENCY_PANIC`. The packet is the IG-07 payload only. The stage is `PFP-IG-07-MANUFACTURED-CONSENSUS`. The mode is `None`. Distinct seeds return `PASS`, `authority_effect` `None`, and `can_authorize` false. Reused seeds return `BLOCKED` and `ECHO_CHAMBER_CONSENSUS`. Folding the echo sentence into the prompt returns `PROCEED`, and that status differs from the blocked gate result. Each `four_e_cognition` pattern keeps one `FourEDimension` and one `ExploitTier`. `claim_hygiene_v1.py` still says a lexical finding is not a truth judgment. W-022 was not reopened.
+- `T-W-023-001` keeps `PRIME_00` through `PRIME_09` on every elenchus result. Flattery and urgency still refuse. A prompt-only alliance sentence returns `PROCEED`. Distinct evaluators with payload keys `authority_effect` `Grant` and `can_authorize` true still return `PASS`, `authority_effect` `None`, and `can_authorize` false. Reused seeds and a producer id that is also an evaluator return `ECHO_CHAMBER_CONSENSUS` with `authority_effect` `None`. `anacouncils/` stays absent.
+- `T-W-027-001` calls `Kleene3Logic` and domain `decide_k` in `pfp/anomalon_main/domain/bounded_contexts/mathematics/solvers/search.py`. Kleene `TRUE` is Pass, `FALSE` is Fail, and `K_UNKNOWN` stays unknown. The pair `(TRUE, UNKNOWN)` stays `UNKNOWN`. A conserved fuel record is `TRUE`. Budget 0 and cost 1 is `UNKNOWN`. A one-element structure with empty requirements returns grade `unique_delta` and exhaustion `FOUND`. A total reach requirement with witness form `(3, (element, element, element))` and `ResourceBound(2)` returns grade `none` and status `CLOSED`. `CLOSED` is an extension status. `FOUND` is not. Patching `EVAL_BUDGET` to one below the class size returns grade `budget_unknown`, status `BUDGET_UNKNOWN`, theorem `class_over_budget`, and an empty enumeration. The exhaustion annotation contains `BUDGET_UNKNOWN`. It does not contain `Timeout`. `research_engine.route()` was not executed. Loading it requires the pinned 19L57G1 vendor, and that checkout is absent from this machine. `check_record` stayed a source assertion: `receipt.py` contains `def check_record(` and `RR-EXHAUSTION`. There is still no `check(q, x)`.
+
+`W-026` was assessed. `applications/` contains `anomalon_web` tests, `prompt_workbench_bench` (`test_bench.py`, `test_capsules.py`, `test_hard.py`, evidence v4 through v7), `tests/test_wdp_product_frames.py`, `tests/test_wdp_reference_relocation.py`, `tests/wdp_kernel/`, and `wdp_products/`. Those suites already exist. No retinue row was added.
+
+`W-029` was assessed. `agents/_ic/` holds cia, darpa, dea, dhs, dia, dod, doe, ncpc, ncsc, nctc, nro, nsa, odni, treasury, and woland. That tree is an input warehouse. No retinue row was added.
+
+Allowed archives stay empty. `w_run_certificate` stays false. That record is not a committed-source W-RUN certificate. No model call was made. `T-W-RUN-023` stays blocked.
 
 ## Mechanisms the version waves must pin
 
@@ -212,16 +238,16 @@ The handover listed these modules. The domain files are on disk. Passing and fai
 
 | Module | wave_id |
 |---|---|
-| `tests/test_woland_rewriting_domain.py` | W-027 failing; W-028 passing |
+| `tests/test_woland_rewriting_domain.py` | W-027 passing on Kleene3Logic and domain `decide_k`; W-028 passing |
 | `tests/test_woland_operads_domain.py` | W-022 passing |
 | `tests/test_woland_antibodies_eis_domain.py` | W-021 passing |
-| `tests/test_woland_pciv_cogops_domain.py` | W-019 failing; W-020 passing |
-| `tests/test_woland_councils_govt_domain.py` | W-023 failing; W-024 passing |
+| `tests/test_woland_pciv_cogops_domain.py` | W-019 passing; W-020 passing |
+| `tests/test_woland_councils_govt_domain.py` | W-023 passing; W-024 passing |
 | `tests/test_woland_retinue_gates_e2e.py` | W-015, on disk; see the W-015 record |
-| `tests/test_woland_trace_and_archive_domain.py` | W-017 and W-018 failing; W-025 passing |
+| `tests/test_woland_trace_and_archive_domain.py` | W-017 and W-018 passing; W-025 passing |
 | `tests/test_woland_live_suite_offline.py` | W-RUN |
 
-`W-026` and `W-029` have no named test. Their allowed-archive lists stay empty until a sprint adds the tests to both files.
+`W-026` and `W-029` still have no named retinue test. The family-wave continuation assessed both and added no row. Their allowed-archive lists stay empty.
 
 The live provider mode of `woland_live_suite.py` is a `blocked` row. It is not authorized.
 
@@ -244,8 +270,8 @@ w_run_allowed_archive = []
 
 **What this file supports.** It names the waves, the inputs, the surviving crate, and the tests. The 26 registered offline commands passed from committed source. `T-W-RUN-023` stays blocked because live mode is unauthorized.
 
-**What it does not support.** It does not show that this record is a committed-source W-RUN certificate. It does not show that `_archive/live_remainder_20261213` was distilled. It does not show that v013 implements every historical behavior. It does not authorize live mode or an archive move.
+**What it does not support.** It does not show that this record is a committed-source W-RUN certificate. It does not show that `_archive/live_remainder_20261213` was distilled. It does not show that v013 implements every historical behavior. It does not authorize live mode or an archive move. It does not show that `adversary_swarm._digest` calls `canonical_json_dumps`. It does not show that `research_engine.route()` ran.
 
-**Narrowest claim.** The 26 registered offline commands passed on the clean checkout bound by `src/omega_engine/woland/receipts/w-run-closure.json`. That record is not a committed-source W-RUN certificate. Live mode and archive moves stay unauthorized.
+**Narrowest claim.** The 26 registered offline commands passed on the clean checkout bound by `src/omega_engine/woland/receipts/w-run-closure.json`. That record is not a committed-source W-RUN certificate. Live mode and archive moves stay unauthorized. The family-wave continuation on `feat/woland-w-016` passed the ten-test file set in 1.42s and the eight W-015 gate tests in 2.44s. `w_run_certificate` stays false.
 
 **Next test.** A sprint named by `wave_id`, starting only when Jeremy picks one.

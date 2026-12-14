@@ -31,6 +31,7 @@ def _load_module(alias: str, path: pathlib.Path):
 
 
 def test_rq_wol_02_adversary_swarm_digest_enforces_omega_canonical_v1() -> None:
+    """The encoder is canonical_json_dumps. adversary_swarm._digest is not under test."""
     contracts = _load_module(
         "w016_woland_v0000_contracts",
         MOSCOW / "woland" / "v0000" / "contracts.py",
@@ -56,6 +57,28 @@ def test_rq_wol_02_adversary_swarm_digest_enforces_omega_canonical_v1() -> None:
 
     with pytest.raises(ValueError, match="CANONICAL_JSON_TYPE_REFUSED"):
         _digest({"opaque": object()})
+
+    swarm = (
+        MOSCOW
+        / "symbol_game"
+        / "operads"
+        / "receipts"
+        / "oewas009_20261011"
+        / "defect_hunter"
+        / "baseline_bytes"
+        / "adversary"
+        / "use_cases"
+        / "base_swarm"
+        / "adversary_swarm.py"
+    ).read_text(encoding="utf-8")
+    start = swarm.index("def _digest(")
+    snippet = swarm[start : swarm.index("\n\n", start)]
+    assert "json.dumps" in snippet
+    assert "default=str" in snippet
+    assert "canonical_json_dumps" not in snippet
+    local = _digest.__code__.co_names
+    assert "canonical_json_dumps" in local
+    assert "adversary_swarm" not in local
 
 
 def test_rq_op_02_pfp_operads_immune_port_isolation_and_45_families() -> None:

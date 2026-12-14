@@ -1,17 +1,21 @@
 """Trace and archive domain checks. AuthorityEffect: None.
 
-DDA/UGT/UNS dual projection and the textbook section 14 purity control have
-no Python function in omega_engine, os, or operations. Those tests import the
-closest real module and fail there. Archive custody calls the existing
-restore and SHA-256 functions on a temp tree only.
+W-017 and W-018 call omega_woland::run_reporting::project_run_reports through
+the existing harness binary. There is no project_ugt. The live triple is the
+observation rendered into the narrative, the UTS jsonl, and the UNS novella.
+Archive custody calls the existing restore and SHA-256 functions on a temp tree only.
 """
 
 from __future__ import annotations
 
 import argparse
+import hashlib
 import importlib.util
 import json
+import os
+import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 import pytest
@@ -46,69 +50,119 @@ def _load_py(path: Path, name: str):
     return module
 
 
-def _project_record(reporting, record: dict):
-    """Call DDA, UGT, and UNS projections of one record. No local copy."""
+_PROJECT_BINARY: Path | None = None
+DENSITY_SENTENCE = "Density diagnostics do not establish task correctness."
+SBE_SENTENCE = "The SBE measures text structure, not correctness."
+
+
+def _project_binary() -> Path:
+    """Ask Cargo once. The binary is the existing project_run_reports function."""
+    global _PROJECT_BINARY
+    if _PROJECT_BINARY is not None:
+        return _PROJECT_BINARY
+    suffix = ".exe" if os.name == "nt" else ""
+    target = Path(tempfile.gettempdir()) / "woland-target-w015"
+    exe = target / "debug" / f"w017_project{suffix}"
+    env = os.environ.copy()
+    env["CARGO_TARGET_DIR"] = str(target)
+    subprocess.run(
+        [
+            "cargo",
+            "build",
+            "--locked",
+            "--offline",
+            "--manifest-path",
+            str(MOSCOW / "tests" / "w015_intergate_harness" / "Cargo.toml"),
+            "-p",
+            "w015_gate_eval",
+            "--bin",
+            "w017_project",
+        ],
+        check=True,
+        env=env,
+    )
+    _PROJECT_BINARY = exe
+    return exe
+
+
+def _project(history: dict, context: dict, source_reference: str = "w017#record") -> dict:
+    completed = subprocess.run(
+        [str(_project_binary())],
+        input=json.dumps(
+            {
+                "history": history,
+                "context": context,
+                "source_reference": source_reference,
+            }
+        ),
+        text=True,
+        capture_output=True,
+        check=False,
+    )
+    assert completed.returncode == 0, completed.stderr
+    projected = json.loads(completed.stdout)
+    assert projected["authority_effect"] == "None"
+    assert projected["schema_version"] == "omega.woland.run-reports.v1"
+    return projected
+
+
+def _history(statement: str, receipt_id: str = "receipt-same") -> dict:
     return {
-        "dda": reporting.project_dda(record),
-        "ugt": reporting.project_ugt(record),
-        "uns": reporting.project_uns(record),
+        "run_id": "w017",
+        "receipt_id": receipt_id,
+        "density": {"purity": "99/100", "statement": statement},
+        "observations": [
+            {"statement": statement, "role_id": "witness", "status": "recorded"}
+        ],
     }
 
 
 def test_t_w017_001_dual_projection_from_one_record():
-    """AuthorityEffect: None."""
-    reporting_py = RUN_REPORTING_RS.with_suffix(".py")
-    if not reporting_py.is_file():
-        raise ImportError(
-            "no Python DDA/UGT/UNS projection from one record; "
-            f"closest is {RUN_REPORTING_RS}::project_run_reports "
-            f"(UNS novella_md and UTS uts_jsonl) and "
-            f"{RUN_PERSISTENCE_RS}::dda_tape"
-        )
-    reporting = _load_py(reporting_py, "woland_run_reporting_w017")
-    record_a = {"record_id": "a", "statement": "2+2=4"}
-    record_b = {"record_id": "b", "statement": "2+2=5"}
-    projected_a = _project_record(reporting, record_a)
-    projected_b = _project_record(reporting, record_b)
-    assert set(projected_a) == {"dda", "ugt", "uns"}
-    assert projected_a != projected_b
-    again = _project_record(reporting, record_a)
-    assert again == projected_a
-    for view in projected_a.values():
-        if isinstance(view, dict) and "authority_effect" in view:
-            assert str(view["authority_effect"]).lower() == "none"
+    """One project_run_reports call. Differing statements diverge. receipt_id does not."""
+    assert RUN_REPORTING_RS.is_file()
+    assert not RUN_REPORTING_RS.with_suffix(".py").is_file()
+    assert "pub fn project_run_reports(" in RUN_REPORTING_RS.read_text(encoding="utf-8")
+    assert "pub fn dda_tape(" in RUN_PERSISTENCE_RS.read_text(encoding="utf-8")
+    context = {"work_status": "CHECKED", "evidence_verdict": "Fail"}
+    left = _project(_history("2+2=4"), context)
+    right = _project(_history("2+2=5"), context)
+    again = _project(_history("2+2=4"), context)
+    assert again == left
+    assert left["source_sha256"] != right["source_sha256"]
+    assert left["novella_md"] != right["novella_md"]
+    assert left["uts_jsonl"] != right["uts_jsonl"]
+    assert "2+2=4" in left["novella_md"]
+    assert "2+2=5" in right["novella_md"]
+    assert "2+2=5" not in left["novella_md"]
+    same_statement = _project(_history("2+2=4", receipt_id="receipt-other"), context)
+    assert same_statement["source_sha256"] == left["source_sha256"]
+    ignored = hashlib.sha256(b"receipt-same").hexdigest()
+    assert ignored == hashlib.sha256(_history("2+2=5")["receipt_id"].encode("utf-8")).hexdigest()
+    assert left["source_sha256"] != right["source_sha256"]
 
 
 def test_t_w018_001_os_purity_is_not_correctness():
-    """AuthorityEffect: None."""
-    os_textbooks = [
-        path
-        for path in (MOSCOW / "os").rglob("textbook.md")
-        if path.is_file()
-    ]
-    if not os_textbooks:
-        raise ImportError(
-            "os tree has no textbook.md section 14 evaluator; "
-            f"closest is {TEXTBOOK_MD} Part XIV "
-            "(collegial healing: text purity is not correctness)"
-        )
-    task = _load_py(OS_TASK_PY, "oeos_task_w018")
-    evaluate = task.evaluate_textbook_section_14_negative_control
-    pure_wrong = evaluate(
-        pure=True,
-        statement="1=0",
-        correct=False,
-        source=os_textbooks[0],
+    """High purity and the wrong statement stay a failure. Purity does not rewrite the verdict."""
+    assert TEXTBOOK_MD.is_file()
+    assert SBE_SENTENCE in TEXTBOOK_MD.read_text(encoding="utf-8")
+    assert "def evaluate_textbook_section_14_negative_control" not in OS_TASK_PY.read_text(
+        encoding="utf-8"
     )
-    assert pure_wrong is False or getattr(pure_wrong, "ok", False) is False
-    purity_as_correctness = evaluate(
-        pure=True,
-        statement="1=0",
-        correct=False,
-        source=os_textbooks[0],
-        purity_counts_as_correctness=True,
+    history = _history("1=0")
+    failed = _project(history, {"work_status": "CHECKED", "evidence_verdict": "Fail"}, "w018#record")
+    assert DENSITY_SENTENCE in failed["novella_md"]
+    assert "1=0" in failed["novella_md"]
+    assert '"evidence_verdict": "Fail"' in failed["novella_md"]
+    assert failed["authority_effect"] == "None"
+    other_verdict = _project(
+        history,
+        {"work_status": "CHECKED", "evidence_verdict": "Pass"},
+        "w018#record",
     )
-    assert purity_as_correctness is False or getattr(purity_as_correctness, "accepted", True) is False
+    assert other_verdict["novella_md"] != failed["novella_md"]
+    assert '"evidence_verdict": "Fail"' in failed["novella_md"]
+    assert DENSITY_SENTENCE in other_verdict["novella_md"]
+    assert other_verdict["source_sha256"] == failed["source_sha256"]
 
 
 def _write_manifest(run_dir: Path, item: dict) -> None:

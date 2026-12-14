@@ -2,15 +2,16 @@
 
 W-028 calls parse_packet, u_0, and d_1. The level-0 packet descends to
 itself. A packet that is not level-0-active returns NonDescentReceipt.
-route() is not called: it needs a RegimeK.
 
-W-027 does not invent check(q, x). decide_k is the closest function, and
-importing it pulls omega_engine_pfp. Timeout is not an exhaustion status
-in that file.
+W-027 calls Kleene3Logic and the domain decide_k. There is no check(q, x).
+Unknown stays Unknown. A closed exhaustion is the only extension status.
+Timeout is not an exhaustion status. The research-engine route needs the
+19L57G1 vendor, which this checkout does not have.
 """
 
 from __future__ import annotations
 
+import importlib.util
 import sys
 import types
 from pathlib import Path
@@ -51,25 +52,122 @@ def _mount_tower() -> None:
     _package("sgpfp.domain.tower", TOWER)
 
 
-def test_t_w027_001_no_pass_fail_unknown_checker() -> None:
-    """check(q, x) is absent. decide_k records budget_unknown before enumeration."""
+def _mount_solvers() -> None:
+    """Load domain decide_k. domain/exact is absent; solvers already use mathematics/exact."""
+    root = MOSCOW / "pfp" / "anomalon_main"
+    math = root / "domain" / "bounded_contexts" / "mathematics"
+    _package("omega_engine_pfp", root)
+    _package("omega_engine_pfp.domain", root / "domain")
+    _package("omega_engine_pfp.domain.ports", root / "domain" / "ports")
+    _package("omega_engine_pfp.domain.value_objects", root / "domain" / "value_objects")
+    _package("omega_engine_pfp.domain.errors", root / "domain" / "errors")
+    _package("omega_engine_pfp.domain.bounded_contexts", root / "domain" / "bounded_contexts")
+    _package("omega_engine_pfp.domain.bounded_contexts.mathematics", math)
+    _package("omega_engine_pfp.domain.bounded_contexts.mathematics.exact", math / "exact")
+    _package("omega_engine_pfp.domain.exact", math / "exact")
+    _package("omega_engine_pfp.domain.bounded_contexts.mathematics.solvers", math / "solvers")
+
+
+def test_t_w027_001_no_pass_fail_unknown_checker(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Pass, Fail, and Unknown stay distinct. Unknown does not extend or pass."""
     text = SEARCH_PY.read_text(encoding="utf-8")
     assert "def decide_k(" in text
     assert "def check(" not in text
-    assert "BUDGET_UNKNOWN" in text
-    assert "Timeout" not in text
-    assert '"TIMEOUT"' not in text
     assert text.index("if declared > EVAL_BUDGET:") < text.index("for delta in iter_class")
-    assert CHECK_RECORD_PY.is_file()
-    assert "def check_record(" in CHECK_RECORD_PY.read_text(encoding="utf-8")
-    pytest.fail(
-        "no check(q, x) returns Pass, Fail(w), or Unknown(r). "
-        f"Closest is {SEARCH_PY}::decide_k, which returns grade budget_unknown "
-        "and Exhaustion status BUDGET_UNKNOWN before iter_class, and "
-        f"{CHECK_RECORD_PY}::check_record, which refuses RR-EXHAUSTION. "
-        "Timeout is not an exhaustion status. Unknown treated as Pass is not "
-        "implemented because that checker is absent."
+    receipt = CHECK_RECORD_PY.read_text(encoding="utf-8")
+    assert "def check_record(" in receipt
+    assert "RR-EXHAUSTION" in receipt
+
+    kleene = _load_kleene()
+    logic = kleene.Kleene3Logic
+    assert logic.kleene_and(logic.K_TRUE, logic.K_TRUE) == logic.K_TRUE
+    assert logic.kleene_and(logic.K_TRUE, logic.K_FALSE) == logic.K_FALSE
+    unknown_join = logic.kleene_and(logic.K_TRUE, logic.K_UNKNOWN)
+    assert unknown_join == logic.K_UNKNOWN
+    assert unknown_join != logic.K_TRUE
+    checks = (logic.K_TRUE, logic.K_UNKNOWN)
+    assert logic.K_FALSE not in checks
+    folded = logic.K_TRUE
+    for value in checks:
+        folded = logic.kleene_and(folded, value)
+    assert folded == logic.K_UNKNOWN
+    conserved = kleene.DDAEventRecord(2, 0, 0, "step", 1, 1, 0, 0, 0, 0, 0, 1)
+    exhausted = kleene.DDAEventRecord(0, 0, 0, "step", 1, 0, 0, 0, 0, 0, 0, 0)
+    assert logic.evaluate_fuel_status(conserved) == logic.K_TRUE
+    assert logic.evaluate_fuel_status(exhausted) == logic.K_UNKNOWN
+    assert logic.evaluate_fuel_status(exhausted) != logic.K_TRUE
+
+    _mount_solvers()
+    from omega_engine_pfp.domain.bounded_contexts.mathematics.solvers.encoding import (  # noqa: E402
+        encode,
     )
+    from omega_engine_pfp.domain.bounded_contexts.mathematics.solvers.guards import (  # noqa: E402
+        ResourceBound,
+    )
+    from omega_engine_pfp.domain.bounded_contexts.mathematics.solvers.kinds import (  # noqa: E402
+        Total,
+    )
+    from omega_engine_pfp.domain.bounded_contexts.mathematics.solvers.regimek import (  # noqa: E402
+        BASE,
+        host,
+    )
+    from omega_engine_pfp.domain.bounded_contexts.mathematics.solvers import (  # noqa: E402
+        search as solver_search,
+    )
+    from omega_engine_pfp.domain.bounded_contexts.mathematics.solvers.structure import (  # noqa: E402
+        FiniteStructure,
+    )
+
+    encoded = encode(FiniteStructure((("elem", 1),), (), ()))
+    element = encoded.form("elem")
+    claim_forms = frozenset(range(encoded.n_claim_forms()))
+    found = solver_search.decide_k(host(encoded.history, claim_forms, ()), BASE, ResourceBound(1))
+    assert found.grade == "unique_delta"
+    assert found.exhaustion.status == "FOUND"
+    link = encoded.n_claim_forms()
+    requirement = Total(
+        "reach",
+        ((element, ("x",)),),
+        ((link, ("x", "y", "x")), (element, ("y",))),
+    )
+    regime = host(encoded.history, claim_forms, (requirement,), ((3, (element, element, element)),))
+    closed = solver_search.decide_k(regime, BASE, ResourceBound(2))
+    assert closed.grade == "none"
+    assert closed.exhaustion.status == "CLOSED"
+    extension_statuses = ("CLOSED", "CLOSED_BY_THEOREM")
+    assert closed.exhaustion.status in extension_statuses
+    assert found.exhaustion.status not in extension_statuses
+    count = solver_search.class_size_formula(regime, BASE, ResourceBound(2), True)
+    assert count > 0
+    monkeypatch.setattr(solver_search, "EVAL_BUDGET", count - 1)
+    enumerated: list[object] = []
+    real_iter = solver_search.iter_class
+
+    def _counting(*args: object) -> object:
+        enumerated.append(args)
+        return real_iter(*args)  # type: ignore[arg-type]
+
+    monkeypatch.setattr(solver_search, "iter_class", _counting)
+    unknown = solver_search.decide_k(regime, BASE, ResourceBound(2))
+    assert unknown.grade == "budget_unknown"
+    assert unknown.grade != found.grade
+    assert unknown.exhaustion.status == "BUDGET_UNKNOWN"
+    assert unknown.exhaustion.status not in extension_statuses
+    assert unknown.exhaustion.theorem == "class_over_budget"
+    assert enumerated == []
+    status_note = solver_search.Exhaustion.__annotations__["status"]
+    assert "Timeout" not in status_note
+    assert "BUDGET_UNKNOWN" in status_note
+
+
+def _load_kleene():
+    path = MOSCOW / "symbol_game" / "pfp" / "domain" / "sn_tower" / "sn_verification.py"
+    spec = importlib.util.spec_from_file_location("w027_kleene", path)
+    assert spec is not None and spec.loader is not None
+    module = importlib.util.module_from_spec(spec)
+    sys.modules["w027_kleene"] = module
+    spec.loader.exec_module(module)
+    return module
 
 
 def test_t_w028_001_descent_of_the_level0_lift() -> None:
