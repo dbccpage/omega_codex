@@ -53,6 +53,7 @@ import Aleph.«0.2.1.1.0.FiniteDecoder»
 import Aleph.«0.2.1.2.0.FeatureReports»
 import Aleph.«0.2.1.3.0.FiniteReportWidth»
 import Aleph.«0.2.1.3.1.FiberWidth»
+import Aleph.«0.2.1.3.2.ImageFactorBridge»
 import Aleph.«0.2.2.0.0.ObserverResolution»
 import Aleph.«0.2.2.0.1.FiniteReportNormalForm»
 import Aleph.«0.2.3.0.0.ObserverBridge»
@@ -120,6 +121,7 @@ import Aleph.«0.4.1.13.1.HigherCellOnset»
 import Aleph.«0.4.1.13.2.CertifiedHolonomy»
 import Aleph.«0.4.1.13.3.Gluing»
 import Aleph.«0.4.1.13.4.FiniteObstruction»
+import Aleph.«0.4.1.13.5.ResidualDistance»
 import Aleph.«0.4.2.0.0.FiniteGenesisExamples»
 import Aleph.«0.4.2.1.0.LicensedFrames»
 import Aleph.«0.4.2.1.1.FiniteLadderReadings»

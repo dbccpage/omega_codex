@@ -21,8 +21,8 @@
     "9": "R7"
   },
   "counts": {
-    "address_files": 747,
-    "address_nodes": 732,
+    "address_files": 749,
+    "address_nodes": 734,
     "shared_addresses": 15,
     "named_root_modules": 1,
     "discovery_redirects": 29
@@ -967,6 +967,16 @@
                         {
                           "stem": "FiberWidth",
                           "file": "fm/lean/Aleph/0.2.1.3.1.FiberWidth.lean"
+                        }
+                      ]
+                    },
+                    "2": {
+                      "address": "0.2.1.3.2",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "ImageFactorBridge",
+                          "file": "fm/lean/Aleph/0.2.1.3.2.ImageFactorBridge.lean"
                         }
                       ]
                     }
@@ -2653,6 +2663,16 @@
                         {
                           "stem": "FiniteObstruction",
                           "file": "fm/lean/Aleph/0.4.1.13.4.FiniteObstruction.lean"
+                        }
+                      ]
+                    },
+                    "5": {
+                      "address": "0.4.1.13.5",
+                      "rung": "R5",
+                      "files": [
+                        {
+                          "stem": "ResidualDistance",
+                          "file": "fm/lean/Aleph/0.4.1.13.5.ResidualDistance.lean"
                         }
                       ]
                     }
