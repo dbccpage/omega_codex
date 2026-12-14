@@ -21,10 +21,10 @@
     "9": "R7"
   },
   "counts": {
-    "address_files": 749,
-    "address_nodes": 734,
+    "address_files": 796,
+    "address_nodes": 781,
     "shared_addresses": 15,
-    "named_root_modules": 1,
+    "named_root_modules": 2,
     "discovery_redirects": 29
   },
   "tree": {
@@ -1503,6 +1503,146 @@
                       ]
                     }
                   }
+                },
+                "10": {
+                  "children": {
+                    "0": {
+                      "address": "0.2.4.10.0",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "AdaptiveQueries",
+                          "file": "fm/lean/Aleph/0.2.4.10.0.AdaptiveQueries.lean"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "11": {
+                  "children": {
+                    "0": {
+                      "address": "0.2.4.11.0",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "ObserverCompletion",
+                          "file": "fm/lean/Aleph/0.2.4.11.0.ObserverCompletion.lean"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "12": {
+                  "children": {
+                    "0": {
+                      "address": "0.2.4.12.0",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "CheckedArchive",
+                          "file": "fm/lean/Aleph/0.2.4.12.0.CheckedArchive.lean"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "13": {
+                  "children": {
+                    "0": {
+                      "address": "0.2.4.13.0",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "FinitePrefixBudget",
+                          "file": "fm/lean/Aleph/0.2.4.13.0.FinitePrefixBudget.lean"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "14": {
+                  "children": {
+                    "0": {
+                      "address": "0.2.4.14.0",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "JointReportStopping",
+                          "file": "fm/lean/Aleph/0.2.4.14.0.JointReportStopping.lean"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "15": {
+                  "children": {
+                    "0": {
+                      "address": "0.2.4.15.0",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "LatencyEndpoints",
+                          "file": "fm/lean/Aleph/0.2.4.15.0.LatencyEndpoints.lean"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "16": {
+                  "children": {
+                    "0": {
+                      "address": "0.2.4.16.0",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "ReportFibers",
+                          "file": "fm/lean/Aleph/0.2.4.16.0.ReportFibers.lean"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "17": {
+                  "children": {
+                    "0": {
+                      "address": "0.2.4.17.0",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "SharedReportRanking",
+                          "file": "fm/lean/Aleph/0.2.4.17.0.SharedReportRanking.lean"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "18": {
+                  "children": {
+                    "0": {
+                      "address": "0.2.4.18.0",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "WholeFiberAcceptance",
+                          "file": "fm/lean/Aleph/0.2.4.18.0.WholeFiberAcceptance.lean"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "19": {
+                  "children": {
+                    "0": {
+                      "address": "0.2.4.19.0",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "BoundedLoss",
+                          "file": "fm/lean/Aleph/0.2.4.19.0.BoundedLoss.lean"
+                        }
+                      ]
+                    }
+                  }
                 }
               }
             },
@@ -2673,6 +2813,56 @@
                         {
                           "stem": "ResidualDistance",
                           "file": "fm/lean/Aleph/0.4.1.13.5.ResidualDistance.lean"
+                        }
+                      ]
+                    },
+                    "6": {
+                      "address": "0.4.1.13.6",
+                      "rung": "R5",
+                      "files": [
+                        {
+                          "stem": "FiniteSupportGluing",
+                          "file": "fm/lean/Aleph/0.4.1.13.6.FiniteSupportGluing.lean"
+                        }
+                      ]
+                    },
+                    "7": {
+                      "address": "0.4.1.13.7",
+                      "rung": "R5",
+                      "files": [
+                        {
+                          "stem": "CapBoundedElimination",
+                          "file": "fm/lean/Aleph/0.4.1.13.7.CapBoundedElimination.lean"
+                        }
+                      ]
+                    },
+                    "8": {
+                      "address": "0.4.1.13.8",
+                      "rung": "R5",
+                      "files": [
+                        {
+                          "stem": "ContextGraphBoundary",
+                          "file": "fm/lean/Aleph/0.4.1.13.8.ContextGraphBoundary.lean"
+                        }
+                      ]
+                    },
+                    "9": {
+                      "address": "0.4.1.13.9",
+                      "rung": "R5",
+                      "files": [
+                        {
+                          "stem": "PairwiseGlobalObstruction",
+                          "file": "fm/lean/Aleph/0.4.1.13.9.PairwiseGlobalObstruction.lean"
+                        }
+                      ]
+                    },
+                    "10": {
+                      "address": "0.4.1.13.10",
+                      "rung": "R5",
+                      "files": [
+                        {
+                          "stem": "CochainBoundary",
+                          "file": "fm/lean/Aleph/0.4.1.13.10.CochainBoundary.lean"
                         }
                       ]
                     }
@@ -4259,6 +4449,36 @@
                           "file": "fm/lean/Aleph/0.4.4.0.145.WitnessedPackageComposition.lean"
                         }
                       ]
+                    },
+                    "147": {
+                      "address": "0.4.4.0.147",
+                      "rung": "R5",
+                      "files": [
+                        {
+                          "stem": "Path",
+                          "file": "fm/lean/Aleph/0.4.4.0.147.Path.lean"
+                        }
+                      ]
+                    },
+                    "148": {
+                      "address": "0.4.4.0.148",
+                      "rung": "R5",
+                      "files": [
+                        {
+                          "stem": "Passage",
+                          "file": "fm/lean/Aleph/0.4.4.0.148.Passage.lean"
+                        }
+                      ]
+                    },
+                    "149": {
+                      "address": "0.4.4.0.149",
+                      "rung": "R5",
+                      "files": [
+                        {
+                          "stem": "NoOutsideFidelity",
+                          "file": "fm/lean/Aleph/0.4.4.0.149.NoOutsideFidelity.lean"
+                        }
+                      ]
                     }
                   }
                 }
@@ -4533,6 +4753,16 @@
                           "file": "fm/lean/Aleph/0.6.3.0.2.SingleCrossing.lean"
                         }
                       ]
+                    },
+                    "3": {
+                      "address": "0.6.3.0.3",
+                      "rung": "R6",
+                      "files": [
+                        {
+                          "stem": "ActivationReal",
+                          "file": "fm/lean/Aleph/0.6.3.0.3.ActivationReal.lean"
+                        }
+                      ]
                     }
                   }
                 }
@@ -4627,6 +4857,50 @@
                         {
                           "stem": "CarrierTransport",
                           "file": "fm/lean/Aleph/0.6.4.2.2.CarrierTransport.lean"
+                        }
+                      ]
+                    },
+                    "3": {
+                      "address": "0.6.4.2.3",
+                      "rung": "R6",
+                      "files": [
+                        {
+                          "stem": "Paper003Bell",
+                          "file": "fm/lean/Aleph/0.6.4.2.3.Paper003Bell.lean"
+                        }
+                      ]
+                    },
+                    "4": {
+                      "address": "0.6.4.2.4",
+                      "rung": "R6",
+                      "files": [
+                        {
+                          "stem": "DeficiencyLp",
+                          "file": "fm/lean/Aleph/0.6.4.2.4.DeficiencyLp.lean"
+                        }
+                      ]
+                    },
+                    "5": {
+                      "address": "0.6.4.2.5",
+                      "rung": "R6",
+                      "files": [
+                        {
+                          "stem": "FiberMinimax",
+                          "file": "fm/lean/Aleph/0.6.4.2.5.FiberMinimax.lean"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "3": {
+                  "children": {
+                    "0": {
+                      "address": "0.6.4.3.0",
+                      "rung": "R6",
+                      "files": [
+                        {
+                          "stem": "BenchmarkWarrant",
+                          "file": "fm/lean/Aleph/0.6.4.3.0.BenchmarkWarrant.lean"
                         }
                       ]
                     }
@@ -5033,6 +5307,16 @@
                           "file": "fm/lean/Aleph/0.8.4.0.1.KleeneEvaluationCertificates.lean"
                         }
                       ]
+                    },
+                    "2": {
+                      "address": "0.8.4.0.2",
+                      "rung": "R7",
+                      "files": [
+                        {
+                          "stem": "FixedInterpreter",
+                          "file": "fm/lean/Aleph/0.8.4.0.2.FixedInterpreter.lean"
+                        }
+                      ]
                     }
                   }
                 },
@@ -5045,6 +5329,16 @@
                         {
                           "stem": "UnaryGrammarWords",
                           "file": "fm/lean/Aleph/0.8.4.1.0.UnaryGrammarWords.lean"
+                        }
+                      ]
+                    },
+                    "1": {
+                      "address": "0.8.4.1.1",
+                      "rung": "R7",
+                      "files": [
+                        {
+                          "stem": "GrammarDepthCeiling",
+                          "file": "fm/lean/Aleph/0.8.4.1.1.GrammarDepthCeiling.lean"
                         }
                       ]
                     }
@@ -5561,6 +5855,16 @@
                         {
                           "stem": "WorldPresentation",
                           "file": "fm/lean/Aleph/1.0.0.0.39.WorldPresentation.lean"
+                        }
+                      ]
+                    },
+                    "40": {
+                      "address": "1.0.0.0.40",
+                      "rung": "R0",
+                      "files": [
+                        {
+                          "stem": "WorldObserverDirectedColimitNoGo",
+                          "file": "fm/lean/Aleph/1.0.0.0.40.WorldObserverDirectedColimitNoGo.lean"
                         }
                       ]
                     }
@@ -7605,6 +7909,36 @@
                           "file": "fm/lean/Aleph/1.1.0.0.202.WorldLGGRWitness.lean"
                         }
                       ]
+                    },
+                    "203": {
+                      "address": "1.1.0.0.203",
+                      "rung": "R1",
+                      "files": [
+                        {
+                          "stem": "AdditiveTensorCompletion",
+                          "file": "fm/lean/Aleph/1.1.0.0.203.AdditiveTensorCompletion.lean"
+                        }
+                      ]
+                    },
+                    "204": {
+                      "address": "1.1.0.0.204",
+                      "rung": "R1",
+                      "files": [
+                        {
+                          "stem": "BehavioralQuotient",
+                          "file": "fm/lean/Aleph/1.1.0.0.204.BehavioralQuotient.lean"
+                        }
+                      ]
+                    },
+                    "205": {
+                      "address": "1.1.0.0.205",
+                      "rung": "R1",
+                      "files": [
+                        {
+                          "stem": "GenerativeHistoryCompression",
+                          "file": "fm/lean/Aleph/1.1.0.0.205.GenerativeHistoryCompression.lean"
+                        }
+                      ]
                     }
                   }
                 }
@@ -8331,6 +8665,186 @@
                           "file": "fm/lean/Aleph/1.2.0.0.54.LocalDifference.lean"
                         }
                       ]
+                    },
+                    "55": {
+                      "address": "1.2.0.0.55",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "CoherentPreparations",
+                          "file": "fm/lean/Aleph/1.2.0.0.55.CoherentPreparations.lean"
+                        }
+                      ]
+                    },
+                    "56": {
+                      "address": "1.2.0.0.56",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "CosmosSpineChecks",
+                          "file": "fm/lean/Aleph/1.2.0.0.56.CosmosSpineChecks.lean"
+                        }
+                      ]
+                    },
+                    "57": {
+                      "address": "1.2.0.0.57",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "DiagonalErasure",
+                          "file": "fm/lean/Aleph/1.2.0.0.57.DiagonalErasure.lean"
+                        }
+                      ]
+                    },
+                    "58": {
+                      "address": "1.2.0.0.58",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "DiagonalTrace",
+                          "file": "fm/lean/Aleph/1.2.0.0.58.DiagonalTrace.lean"
+                        }
+                      ]
+                    },
+                    "59": {
+                      "address": "1.2.0.0.59",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "FiniteConsequences",
+                          "file": "fm/lean/Aleph/1.2.0.0.59.FiniteConsequences.lean"
+                        }
+                      ]
+                    },
+                    "60": {
+                      "address": "1.2.0.0.60",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "Lib",
+                          "file": "fm/lean/Aleph/1.2.0.0.60.Lib.lean"
+                        }
+                      ]
+                    },
+                    "61": {
+                      "address": "1.2.0.0.61",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "LiftPatchSemantics",
+                          "file": "fm/lean/Aleph/1.2.0.0.61.LiftPatchSemantics.lean"
+                        }
+                      ]
+                    },
+                    "62": {
+                      "address": "1.2.0.0.62",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "LpWeakDuality_legacy",
+                          "file": "fm/lean/Aleph/1.2.0.0.62.LpWeakDuality_legacy.lean"
+                        }
+                      ]
+                    },
+                    "63": {
+                      "address": "1.2.0.0.63",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "OccurrenceLadder",
+                          "file": "fm/lean/Aleph/1.2.0.0.63.OccurrenceLadder.lean"
+                        }
+                      ]
+                    },
+                    "64": {
+                      "address": "1.2.0.0.64",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "OperationTreeFold",
+                          "file": "fm/lean/Aleph/1.2.0.0.64.OperationTreeFold.lean"
+                        }
+                      ]
+                    },
+                    "65": {
+                      "address": "1.2.0.0.65",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "PencilReleaseTest",
+                          "file": "fm/lean/Aleph/1.2.0.0.65.PencilReleaseTest.lean"
+                        }
+                      ]
+                    },
+                    "66": {
+                      "address": "1.2.0.0.66",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "RuntimeLimits",
+                          "file": "fm/lean/Aleph/1.2.0.0.66.RuntimeLimits.lean"
+                        }
+                      ]
+                    },
+                    "67": {
+                      "address": "1.2.0.0.67",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "StagingBridge",
+                          "file": "fm/lean/Aleph/1.2.0.0.67.StagingBridge.lean"
+                        }
+                      ]
+                    },
+                    "68": {
+                      "address": "1.2.0.0.68",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "StagingRecovery",
+                          "file": "fm/lean/Aleph/1.2.0.0.68.StagingRecovery.lean"
+                        }
+                      ]
+                    },
+                    "69": {
+                      "address": "1.2.0.0.69",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "Sweeper",
+                          "file": "fm/lean/Aleph/1.2.0.0.69.Sweeper.lean"
+                        }
+                      ]
+                    },
+                    "70": {
+                      "address": "1.2.0.0.70",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "TriggerNotLicense",
+                          "file": "fm/lean/Aleph/1.2.0.0.70.TriggerNotLicense.lean"
+                        }
+                      ]
+                    },
+                    "71": {
+                      "address": "1.2.0.0.71",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "TypedPacketShadow",
+                          "file": "fm/lean/Aleph/1.2.0.0.71.TypedPacketShadow.lean"
+                        }
+                      ]
+                    },
+                    "72": {
+                      "address": "1.2.0.0.72",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "Checkpoint",
+                          "file": "fm/lean/Aleph/1.2.0.0.72.Checkpoint.lean"
+                        }
+                      ]
                     }
                   }
                 },
@@ -8378,7 +8892,8 @@
     }
   },
   "named_root_modules": [
-    "fm/lean/Aleph/FiniteDistinctionAlephCheck.lean"
+    "fm/lean/Aleph/FiniteDistinctionAlephCheck.lean",
+    "fm/lean/Aleph/LGGRPrimitiveDifference.lean"
   ],
   "discovery_redirects": [
     {

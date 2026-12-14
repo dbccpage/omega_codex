@@ -24,7 +24,7 @@ def git(*args):
 def local_imports(path):
     """Read the import header, respecting nested block comments."""
     full_path = ROOT / path
-    stream = full_path.open(encoding="utf-8") if full_path.is_file() else StringIO(git("show", f":{path}"))
+    stream = full_path.open(encoding="utf-8") if full_path.is_file() else StringIO(git("show", f":{path.as_posix()}"))
     depth = 0
     names = []
     with stream:
