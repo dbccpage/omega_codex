@@ -1,5 +1,0 @@
-{
-  "issue": "Running the archived verifier without -B generated unlisted __pycache__ members, and verification refused them.",
-  "repair": "Corrected the documented caller to Python -B; preserved generated cache outside the capsule; frozen verifier and primary grades unchanged.",
-  "frozen_verifier_bytes_changed": false
-}

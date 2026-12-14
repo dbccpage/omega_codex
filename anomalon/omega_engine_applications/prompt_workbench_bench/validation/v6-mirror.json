@@ -1,1 +1,0 @@
-{"accounting_states_equal":true,"ledger":{"calls":540,"ledger_charged_microusd":128509,"reported_usd":"0.128235376","scope":"Host ledger and provider-reported usage; not an independent provider billing audit or hard provider spend cap.","settled_attempts":540,"total_allowance_microusd":450000},"reply_and_wire_pairs_equal":540}
