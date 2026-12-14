@@ -6,18 +6,18 @@ Standalone replay: lake env lean Census.lean
 Compare the replay with axiom_report.txt.
 Repository check: python ../../tools/replay_lean_axiom_census.py --check 006_vector_and_quantum_observer_geometries
 -/
-import po000_core
-import projection_transfer
-import replica_hierarchy
-import affine_obstruction
-import double_commutator_rate
-import schatten_orthogonal
-import su2_curvature
-import cptp_monotonicity
-import mixed_vector_duality
-import strong_vector_duality
-import quantum_trace_duality
-import po000_axiom_audit
+import Core
+import ProjectionTransfer
+import ReplicaHierarchy
+import AffineObstruction
+import DoubleCommutatorRate
+import SchattenOrthogonal
+import Su2Curvature
+import CptpMonotonicity
+import MixedVectorDuality
+import StrongVectorDuality
+import QuantumTraceDuality
+import AxiomAudit
 
 #print axioms ProjectionTransfer.transfer
 #print axioms ProjectionTransfer.transfer_of_lipschitz

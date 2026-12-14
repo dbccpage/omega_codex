@@ -1,0 +1,37 @@
+Primitive Axiomatics (FOC-006) — theorem-level Lean axiom report
+Date: 2026-09-21
+Toolchain: Lean (version 4.34.0-rc1, commit 3447a668783dbce1a8fdb97101dd067687b2b418, Release)
+Build command: lake build
+Census command: lake env lean <modules>
+Axiom report count: 29
+Allowed dependencies: Classical.choice, Quot.sound, choice, propext
+
+'triangle_replay_closure_constant' depends on axioms: [propext, Quot.sound]
+'triangle_d1_d0_eq_zero' depends on axioms: [propext, Quot.sound]
+'triangle_d1_delta_eq_two' does not depend on any axioms
+'triangle_gamma2_eq_two' does not depend on any axioms
+'triangle_dual_witness_linf_eq_one' does not depend on any axioms
+'triangle_rcl_eq_one' does not depend on any axioms
+'triangle_l1_dominates_closure' depends on axioms: [propext]
+'triangle_dual_witness_divergence_free' depends on axioms: [propext, Quot.sound]
+'triangle_dual_witness_linf_le_one' does not depend on any axioms
+'triangle_defect_lower_bound' depends on axioms: [propext, Quot.sound]
+'triangle_replay_certificate' depends on axioms: [propext, Quot.sound]
+'kappa_well_defined' does not depend on any axioms
+'kernel_range_exact_by_construction' does not depend on any axioms
+'closure_ratio_bound' depends on axioms: [propext]
+'observer_passivity' does not depend on any axioms
+'observer_kernel_preorder' does not depend on any axioms
+'observer_same_kernel_equivalence' does not depend on any axioms
+'grammar_bound' does not depend on any axioms
+'grammar_cardinality_bound' does not depend on any axioms
+'grammar_no_injective_visible_count_if_over_capacity' does not depend on any axioms
+'not_injective_fin_of_lt' depends on axioms: [propext, Quot.sound]
+'fin_collision_of_lt' depends on axioms: [propext, choice, Quot.sound]
+'fin_pigeonhole_collision' depends on axioms: [propext, choice, Quot.sound]
+'pigeonhole_resolution_limit' depends on axioms: [propext, choice, Quot.sound]
+'not_injective_of_card_lt' depends on axioms: [propext, Quot.sound]
+'grammar_collision_of_card_lt' depends on axioms: [propext, choice, Quot.sound]
+'confluent_increment_initiality' depends on axioms: [Classical.choice, Quot.sound]
+'confluent_system_hom_factorization' depends on axioms: [Classical.choice, Quot.sound]
+'unconstrained_initiality_fails' does not depend on any axioms
