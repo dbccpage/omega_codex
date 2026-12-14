@@ -138,4 +138,8 @@ From `fm/aleph_ir`, equivalent module invocations use `python3 -m llr.reference_
 - `aleph_ir/component_boundary.py` is the five-path display/parent check.
   Production Rust is `src/aleph/ir` (`aleph-ir`). The Lean statement is
   `atlas/papers/000_anomalon_cosmos/ANA-667-ALEPH-IR/lean4/ComponentBoundary.lean`.
-  `canon_module` is unchanged.
+  `canon_module` keeps a quoted component that contains `.` as one
+  component. `A.«B.C»` and `A.B.C` are different identities.
+  `component_boundary.display` still drops that distinction.
+  Inventory closure lookup uses `canon_module`, relative to
+  `--module-root`. The `package` field does not add a prefix.

@@ -38,6 +38,15 @@ only to absent records of the scanned root (legacy records without a
 are out of scope and left untouched for the index layer to distinguish
 by ``root_id``. Do not share one DB across roots: paths are root-relative.
 
+The scan root is the tree that is walked. The Lean module root may be an
+ancestor of that tree. Module identity is the path from the module root,
+with each directory and the filename stem as one component. A stem that
+contains ``.`` stays one component (``Aleph/0.8.1.0.0.FiniteReportIR.lean``
+is ``Aleph.«0.8.1.0.0.FiniteReportIR»``). ``package`` is resume-key
+metadata. It is not a module prefix. ``component_boundary.display`` still
+joins component text and drops quoting; closure lookup does not use that
+display.
+
 Resume key: a stored record is skipped only if ALL of source sha256,
 repository revision, package, pinned toolchain, checked toolchain, parsed
 imports, import closure digest, module, and root match the current scan,
@@ -62,8 +71,6 @@ _IMPORT = re.compile(
     r"^\s*(?:public\s+|private\s+)?import\s+("
     + _COMPONENT + r"(?:\." + _COMPONENT + r")*)",
     re.M)
-_COMPONENT_SPLIT = re.compile(r"«([^»]*)»|([^.]+)")
-
 _TERMINAL = ("ok", "unsupported")
 
 @dataclass
@@ -92,9 +99,54 @@ class SourceRecord:
 def git_blob_digest(data: bytes) -> str:
     return hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
 
+_PLAIN_COMPONENT = re.compile(r"[\w']+\Z")
+
+def components_from_relpath(relpath: str) -> tuple:
+    """Path components of a module file. Dots inside a filename stay in
+    that component. Only a trailing ``.lean`` suffix is removed."""
+    norm = relpath.replace("\\", "/")
+    if norm.endswith(".lean"):
+        norm = norm[:-5]
+    return tuple(part for part in norm.split("/") if part not in ("", "."))
+
+def module_components(name: str) -> tuple:
+    """Split a Lean module name on dots outside «quoted» components.
+
+    ``A.«B.C»`` is ``("A", "B.C")``. ``A.B.C`` is ``("A", "B", "C")``.
+    Optional quotes around a plain identifier are not a separate component.
+    """
+    parts, current, quoted = [], [], False
+    for char in name:
+        if char == "«" and not quoted:
+            quoted = True
+            continue
+        if char == "»" and quoted:
+            quoted = False
+            continue
+        if char == "." and not quoted:
+            if current:
+                parts.append("".join(current))
+            current = []
+            continue
+        current.append(char)
+    if current:
+        parts.append("".join(current))
+    return tuple(parts)
+
+def display_module(components: tuple) -> str:
+    """Canonical display. Plain identifiers stay bare. Any other component
+    is quoted, so the display parses back to the same components."""
+    shown = []
+    for part in components:
+        if _PLAIN_COMPONENT.fullmatch(part):
+            shown.append(part)
+        else:
+            shown.append("«" + part + "»")
+    return ".".join(shown)
+
 def module_of(relpath: str) -> str:
-    p = relpath[:-5] if relpath.endswith(".lean") else relpath
-    return p.replace(os.sep, ".").replace("/", ".")
+    """Module display for a path relative to the Lean module root."""
+    return display_module(components_from_relpath(relpath))
 
 def parse_imports(text: str) -> list:
     """Imported module names as written, quoted components preserved,
@@ -102,14 +154,29 @@ def parse_imports(text: str) -> list:
     return sorted(set(_IMPORT.findall(text)))
 
 def canon_module(name: str) -> str:
-    """Canonical form for matching imports to discovered modules and for
-    closure digests: quoted components unquoted, so import
-    Aleph.«foo-bar» matches the module derived from Aleph/foo-bar.lean
-    ('Aleph.foo-bar'), and the digest is quoting-style independent."""
-    parts = []
-    for quoted, plain in _COMPONENT_SPLIT.findall(name):
-        parts.append(quoted if quoted else plain)
-    return ".".join(parts)
+    """Identity key for closure lookup. This is the canonical display of
+    structured components, not a flatten-and-unquote. ``A.«B.C»`` and
+    ``A.B.C`` stay distinct. ``A.«B»`` and ``A.B`` are the same name.
+    ``Aleph.«foo-bar»`` matches ``Aleph/foo-bar.lean``."""
+    return display_module(module_components(name))
+
+def module_root_pair(scan_root: str, module_root: str = "") -> tuple:
+    """Real paths ``(scan_root, module_root)``. The module root contains
+    the scan root. An empty module root means the scan root itself."""
+    scan_real = os.path.realpath(scan_root)
+    mod_real = os.path.realpath(module_root) if module_root else scan_real
+    try:
+        common = os.path.normcase(os.path.commonpath([
+            os.path.normcase(scan_real), os.path.normcase(mod_real)]))
+    except ValueError as exc:
+        raise ValueError(
+            "module_root must contain the scan root; "
+            f"{scan_real} is not under {mod_real}") from exc
+    if common != os.path.normcase(mod_real):
+        raise ValueError(
+            "module_root must contain the scan root; "
+            f"{scan_real} is not under {mod_real}")
+    return scan_real, mod_real
 
 def root_id_of(root: str) -> str:
     return hashlib.sha256(os.path.realpath(root).encode()).hexdigest()
@@ -215,31 +282,70 @@ class Inventory:
         return dict(self.conn.execute(
             "SELECT classification, COUNT(*) FROM inventory_state GROUP BY 1"))
 
-    def _discover(self, root: str) -> int:
+    def resolution_counts(self) -> dict:
+        """Import edges resolved against the latest discovery snapshot.
+
+        An edge is resolved when ``canon_module`` of the import equals
+        ``module_canon`` of some discovered Lean source file. ``package`` is not
+        consulted. Requires ``scan`` to have completed discovery on this
+        connection."""
+        resolved = unresolved = 0
+        unresolved_names = set()
+        for (imports_json,) in self.conn.execute(
+                "SELECT imports_json FROM discovery"):
+            for raw in json.loads(imports_json):
+                key = canon_module(raw)
+                hit = self.conn.execute(
+                    "SELECT 1 FROM discovery WHERE module_canon=? "
+                    "AND substr(path, -5)='.lean' LIMIT 1",
+                    (key,)).fetchone()
+                if hit:
+                    resolved += 1
+                else:
+                    unresolved += 1
+                    unresolved_names.add(key)
+        duplicates = self.conn.execute(
+            "SELECT COUNT(*) FROM ("
+            "SELECT module_canon FROM discovery "
+            "WHERE substr(path, -5)='.lean' GROUP BY module_canon "
+            "HAVING COUNT(*) > 1)").fetchone()[0]
+        return {
+            "resolved_import_edges": resolved,
+            "unresolved_import_edges": unresolved,
+            "unresolved_module_names": len(unresolved_names),
+            "duplicate_module_identities": duplicates,
+        }
+
+    def _discover(self, root: str, module_root: str = "") -> int:
         """Pass 1: record every source's digest/module/imports in a temp
         table. Makes no classification or resume decisions, so later
         passes see the complete dependency graph and the complete path
         set regardless of walk order or batch. Raises on any walk/read
-        error: an incomplete snapshot must never reconcile deletions."""
+        error: an incomplete snapshot must never reconcile deletions.
+
+        ``module`` is the path from ``module_root`` (default: the scan
+        root), not a prefix taken from ``package``."""
         self.conn.execute("DROP TABLE IF EXISTS temp.discovery")
         self.conn.execute("""CREATE TEMP TABLE discovery(
             path TEXT PRIMARY KEY, sha256 TEXT, git_blob TEXT, module TEXT,
             module_canon TEXT, imports_json TEXT, size INTEGER)""")
         seen = 0
-        root_real = os.path.realpath(root)
+        scan_real, mod_real = module_root_pair(root, module_root)
         db_real = os.path.realpath(self.db_path)
         own_state = {db_real, db_real + "-wal", db_real + "-shm"}
         for rel in self._walk(root):
-            if os.path.join(root_real, rel) in own_state:
+            if os.path.join(scan_real, rel) in own_state:
                 continue  # never inventory our own state DB
             with open(os.path.join(root, rel), "rb") as fh:
                 data = fh.read()
-            module = module_of(rel)
+            mod_rel = os.path.relpath(os.path.join(scan_real, rel), mod_real)
+            module = module_of(mod_rel)
             self.conn.execute(
                 "INSERT INTO discovery VALUES(?,?,?,?,?,?,?)",
                 (rel, hashlib.sha256(data).hexdigest(), git_blob_digest(data),
                  module, canon_module(module),
-                 json.dumps(parse_imports(data.decode("utf-8", "replace"))),
+                 json.dumps(parse_imports(data.decode("utf-8", "replace"))
+                            if rel.endswith(".lean") else []),
                  len(data)))
             seen += 1
         self.conn.execute(
@@ -249,10 +355,11 @@ class Inventory:
 
     def _closure_digest(self, imports: list) -> str:
         """Transitive import digest resolved against the complete pass-1
-        discovery set (bounded, cycle-safe). Unknown/external imports
-        contribute their canonical name only (marked '?'); if such a
-        dependency later appears in the tree, the digest changes and the
-        importer is invalidated."""
+        discovery set (bounded, cycle-safe). The lookup key is
+        ``canon_module``: structured components, not a flattened name.
+        Unknown/external imports contribute that key only (marked '?');
+        if such a dependency later appears in the tree, the digest
+        changes and the importer is invalidated."""
         seen, frontier, parts = set(), [canon_module(m) for m in imports], []
         while frontier and len(seen) < 100000:
             mod = frontier.pop()
@@ -261,7 +368,8 @@ class Inventory:
             seen.add(mod)
             row = self.conn.execute(
                 "SELECT sha256, imports_json FROM discovery "
-                "WHERE module_canon=? ORDER BY path LIMIT 1", (mod,)).fetchone()
+                "WHERE module_canon=? AND substr(path, -5)='.lean' "
+                "ORDER BY path LIMIT 1", (mod,)).fetchone()
             if row:
                 parts.append(f"{mod}={row[0]}")
                 frontier.extend(canon_module(m) for m in json.loads(row[1]))
@@ -323,6 +431,7 @@ class Inventory:
 
     def scan(self, root: str, *, repo_revision="", package="",
              pinned_toolchain="", checked_toolchain="",
+             module_root: str = "",
              batch: Optional[int] = None, expected: Optional[list] = None) -> dict:
         """One pass: complete discovery, unbounded immediate invalidation
         and deletion reconciliation, then at most ``batch`` records
@@ -344,6 +453,12 @@ class Inventory:
             raise FileNotFoundError(root)
         if not os.path.isdir(root):
             raise NotADirectoryError(root)
+        scan_real, mod_real = module_root_pair(root, module_root)
+
+        def module_at(rel: str) -> str:
+            return module_of(os.path.relpath(
+                os.path.join(scan_real, rel), mod_real))
+
         rid = root_id_of(root)
         stats = dict(seen=0, processed=0, skipped=0, invalidated=0,
                      missing=0, deleted=0, unsupported=0,
@@ -351,7 +466,7 @@ class Inventory:
                      discovery_complete=True, root_id=rid)
         toolchain_mismatch = bool(pinned_toolchain and checked_toolchain
                                   and pinned_toolchain != checked_toolchain)
-        stats["seen"] = self._discover(root)
+        stats["seen"] = self._discover(root, module_root)
 
         def snapshot(rel, sha, blob, module, imports, closure, size,
                      classification, stale, reason):
@@ -452,7 +567,7 @@ class Inventory:
                 if self._was_current(known, col_class):
                     stats["invalidated"] += 1
             if not known:  # corrupt record for a vanished path
-                rec = SourceRecord(path=rel, module=module_of(rel),
+                rec = SourceRecord(path=rel, module=module_at(rel),
                                    root_id=rid, classification="missing",
                                    stale=True, stale_reason="deleted")
             else:
@@ -489,7 +604,7 @@ class Inventory:
                     stats["invalidated"] += 1
             self._store(SourceRecord(
                 path=rel, repo_revision=repo_revision, package=package,
-                module=module_of(rel), pinned_toolchain=pinned_toolchain,
+                module=module_at(rel), pinned_toolchain=pinned_toolchain,
                 checked_toolchain=checked_toolchain,
                 classification="missing", root_id=rid, stale=True,
                 stale_reason="expected_missing"))
@@ -533,14 +648,19 @@ def main(argv=None) -> int:
     ap.add_argument("root"); ap.add_argument("--db", required=True)
     ap.add_argument("--batch", type=int, default=None)
     ap.add_argument("--revision", default=""); ap.add_argument("--package", default="")
+    ap.add_argument("--module-root", default="",
+                    help="Lean module root containing the scan root. "
+                         "Default: the scan root. package is not a prefix.")
     ap.add_argument("--pinned-toolchain", default="")
     ap.add_argument("--checked-toolchain", default="")
     a = ap.parse_args(argv)
     inv = Inventory(a.db)
     stats = inv.scan(a.root, repo_revision=a.revision, package=a.package,
                      pinned_toolchain=a.pinned_toolchain,
-                     checked_toolchain=a.checked_toolchain, batch=a.batch)
-    print(json.dumps({"stats": stats, "counts": inv.counts()}, sort_keys=True))
+                     checked_toolchain=a.checked_toolchain,
+                     module_root=a.module_root, batch=a.batch)
+    print(json.dumps({"stats": stats, "counts": inv.counts(),
+                      "resolution": inv.resolution_counts()}, sort_keys=True))
     inv.close()
     return 0
 
