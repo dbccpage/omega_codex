@@ -3,19 +3,20 @@
 AuthorityEffect: None.
 
 Runs src/rust/omega_engine/woland_v013/tests/w003_contract.rs. Cargo writes
-only to C:\\Users\\a343o\\AppData\\Local\\Temp\\woland-target-w003.
+only to the process temporary directory.
 """
 
 from __future__ import annotations
 
 import os
+import tempfile
 import pathlib
 import subprocess
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parents[4]
 CRATE = REPO_ROOT / "src" / "rust" / "omega_engine" / "woland_v013"
 MANIFEST = CRATE / "Cargo.toml"
-TARGET_DIR = pathlib.Path(r"C:\Users\a343o\AppData\Local\Temp\woland-target-w003")
+TARGET_DIR = pathlib.Path(tempfile.gettempdir()) / "woland-target-w003"
 
 PASSED = (
     "test v003_command_is_tape_and_authority_effect_stays_none ... ok",

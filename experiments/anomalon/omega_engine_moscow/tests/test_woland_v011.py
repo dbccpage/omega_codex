@@ -4,18 +4,19 @@ AuthorityEffect: None.
 
 Runs src/rust/omega_engine/woland_v013/tests/w011_contract.rs through
 dispatch_profile(Profile::V011, "mine-operads", ...). Cargo writes only to
-C:\\Users\\a343o\\AppData\\Local\\Temp\\woland-target-w011.
+the process temporary directory.
 """
 
 from __future__ import annotations
 
 import os
+import tempfile
 import pathlib
 import subprocess
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parents[4]
 CRATE = REPO_ROOT / "src" / "rust" / "omega_engine" / "woland_v013"
-TARGET_DIR = pathlib.Path(r"C:\Users\a343o\AppData\Local\Temp\woland-target-w011")
+TARGET_DIR = pathlib.Path(tempfile.gettempdir()) / "woland-target-w011"
 PASSED = (
     "test mine_body_carries_traces_and_each_named_template_id ... ok",
     "test missing_or_other_string_is_refused_before_an_operad_id ... ok",

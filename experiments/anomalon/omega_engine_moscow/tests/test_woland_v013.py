@@ -4,18 +4,19 @@ AuthorityEffect: None.
 
 Runs src/rust/omega_engine/woland_v013/tests/w013_contract.rs. The default
 profile tests call woland_v013::dispatch. Cargo writes only to
-C:\\Users\\a343o\\AppData\\Local\\Temp\\woland-target-w013.
+the process temporary directory.
 """
 
 from __future__ import annotations
 
 import os
+import tempfile
 import subprocess
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
 MANIFEST = REPO_ROOT / "src" / "rust" / "omega_engine" / "woland_v013" / "Cargo.toml"
-TARGET_DIR = Path(r"C:\Users\a343o\AppData\Local\Temp\woland-target-w013")
+TARGET_DIR = Path(tempfile.gettempdir()) / "woland-target-w013"
 CONTRACT_TESTS = (
     "t_w013_001_default_mine_refusal_shape",
     "t_w013_002_default_refuses_traces_only_body_v001_accepts",

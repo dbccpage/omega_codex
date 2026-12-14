@@ -9,12 +9,13 @@ that test. It does not open a socket, read an env file, or call a model.
 from __future__ import annotations
 
 import os
+import tempfile
 import pathlib
 import subprocess
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parents[4]
 CRATE = REPO_ROOT / "src" / "rust" / "omega_engine" / "woland_v013"
-TARGET_DIR = pathlib.Path(r"C:\Users\a343o\AppData\Local\Temp\woland-target-w002")
+TARGET_DIR = pathlib.Path(tempfile.gettempdir()) / "woland-target-w002"
 PASSED = (
     "test three_budget_states_at_integer_spend_zero ... ok",
     "test near_miss_refund_nonzero_settled_and_paid_dispatch ... ok",

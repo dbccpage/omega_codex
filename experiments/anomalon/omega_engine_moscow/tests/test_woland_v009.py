@@ -5,18 +5,19 @@ AuthorityEffect: None.
 Runs src/rust/omega_engine/woland_v013/tests/w009_contract.rs through
 dispatch_profile(Profile::V009, "tower", ...). Moves are discharge, build,
 enlarge, and refuse. authorized_by stays null. Cargo writes only to
-C:\\Users\\a343o\\AppData\\Local\\Temp\\woland-target-w009.
+the process temporary directory.
 """
 
 from __future__ import annotations
 
 import os
+import tempfile
 import subprocess
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
 MANIFEST = REPO_ROOT / "src" / "rust" / "omega_engine" / "woland_v013" / "Cargo.toml"
-TARGET_DIR = Path(r"C:\Users\a343o\AppData\Local\Temp\woland-target-w009")
+TARGET_DIR = Path(tempfile.gettempdir()) / "woland-target-w009"
 CONTRACT_TESTS = (
     "four_moves_discharge_build_enlarge_refuse_and_authority_effect_stays_none",
     "unknown_move_and_authorized_by_injection_are_refused",

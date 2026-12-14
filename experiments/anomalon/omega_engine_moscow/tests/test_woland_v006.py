@@ -11,12 +11,13 @@ downloaded.
 from __future__ import annotations
 
 import os
+import tempfile
 import subprocess
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
 MANIFEST = REPO_ROOT / "src" / "rust" / "omega_engine" / "woland_v013" / "Cargo.toml"
-TARGET_DIR = Path(r"C:\Users\a343o\AppData\Local\Temp\woland-target-w006")
+TARGET_DIR = Path(tempfile.gettempdir()) / "woland-target-w006"
 CONTRACT_TESTS = (
     "import_init_records_snippet_and_checker_exit_code",
     "different_snippet_is_refused_before_a_checker_exit",

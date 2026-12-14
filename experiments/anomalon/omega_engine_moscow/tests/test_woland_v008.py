@@ -4,18 +4,19 @@ AuthorityEffect: None.
 
 Runs src/rust/omega_engine/woland_v013/tests/w008_contract.rs through
 dispatch_profile(Profile::V008, "roster", ...). Cargo writes only to
-C:\\Users\\a343o\\AppData\\Local\\Temp\\woland-target-w008.
+the process temporary directory.
 """
 
 from __future__ import annotations
 
 import os
+import tempfile
 import subprocess
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
 MANIFEST = REPO_ROOT / "src" / "rust" / "omega_engine" / "woland_v013" / "Cargo.toml"
-TARGET_DIR = Path(r"C:\Users\a343o\AppData\Local\Temp\woland-target-w008")
+TARGET_DIR = Path(tempfile.gettempdir()) / "woland-target-w008"
 CONTRACT_TESTS = (
     "ordered_22_primary_seats_bind_and_authority_effect_stays_none",
     "extra_name_is_refused",

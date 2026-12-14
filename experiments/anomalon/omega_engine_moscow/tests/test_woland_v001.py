@@ -6,12 +6,13 @@ AuthorityEffect: None.
 from __future__ import annotations
 
 import os
+import tempfile
 import subprocess
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
 MANIFEST = REPO_ROOT / "src" / "rust" / "omega_engine" / "woland_v013" / "Cargo.toml"
-TARGET_DIR = Path(r"C:\Users\a343o\AppData\Local\Temp\woland-target-w001")
+TARGET_DIR = Path(tempfile.gettempdir()) / "woland-target-w001"
 EXPECTED_OK = (
     "test traces_only_body_returns_the_seven_stage_names ... ok",
     "test near_miss_refuses_prompt_template_id ... ok",

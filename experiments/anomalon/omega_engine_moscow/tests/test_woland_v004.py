@@ -11,12 +11,13 @@ command is quarantine.
 from __future__ import annotations
 
 import os
+import tempfile
 import subprocess
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
 MANIFEST = REPO_ROOT / "src" / "rust" / "omega_engine" / "woland_v013" / "Cargo.toml"
-TARGET_DIR = Path(r"C:\Users\a343o\AppData\Local\Temp\woland-target-w004")
+TARGET_DIR = Path(tempfile.gettempdir()) / "woland-target-w004"
 CONTRACT_TESTS = (
     "two_signals_write_a_candidate_row_and_signal_2_alone_does_not_lock_down",
     "signal_2_alone_selecting_a_lockdown_is_refused",

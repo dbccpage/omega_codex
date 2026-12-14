@@ -160,7 +160,7 @@ fn historical_binary(version: &str) -> PathBuf {
         .join("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine")
         .join(format!("woland_{version}"));
     let manifest = crate_dir.join("Cargo.toml");
-    let target = PathBuf::from(r"C:\Users\a343o\AppData\Local\Temp\woland-target-w013-hist");
+    let target = std::env::temp_dir().join("woland-target-w013-hist");
     let output = Command::new("cargo")
         .args([
             "build",

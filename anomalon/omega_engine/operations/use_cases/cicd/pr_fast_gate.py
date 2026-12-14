@@ -474,18 +474,29 @@ WOLAND_CONNECT_PREFIXES = (
 )
 
 
+WOLAND_VERSION_ROOT = "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/"
+
+
+def woland_crate(version: str) -> str:
+    return f"{WOLAND_VERSION_ROOT}src/rust/omega_engine/woland_{version}/"
+
+
+def woland_run(version: str) -> str:
+    return f"{WOLAND_VERSION_ROOT}anomalon/omega_engine/woland_{version}/runs/NEXT-W-1/"
+
+
 def woland_version_lanes(files: Sequence[str], version: str, inputs: Sequence[str],
                          *, unit_dependencies: Sequence[str] = ()) -> dict[str, bool]:
-    crate = f"src/rust/omega_engine/woland_{version}/"
-    run = f"anomalon/omega_engine/woland_{version}/runs/NEXT-W-1/"
+    crate = woland_crate(version)
+    run = woland_run(version)
     exact_files = {
         run + "connect.py", run + "connect_manifest.json",
-        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py",
+        woland_run("v005") + "replay.py",
     }
     if version == "v010":
-        exact_files.add("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json")
+        exact_files.add(woland_run("v001") + "traces.json")
     def source_input(path: str, name: str) -> bool:
-        relative = path.removeprefix(f"src/rust/omega_engine/woland_{name}/")
+        relative = path.removeprefix(woland_crate(name))
         return relative != path and (relative in ("Cargo.toml", "Cargo.lock")
                                      or (relative.startswith("src/") and relative.endswith(".rs")))
     return {

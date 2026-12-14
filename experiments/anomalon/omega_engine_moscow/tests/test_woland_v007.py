@@ -4,18 +4,19 @@ AuthorityEffect: None.
 
 Runs src/rust/omega_engine/woland_v013/tests/w007_contract.rs through
 dispatch_profile(Profile::V007, "symbol", ...). Cargo writes only to
-C:\\Users\\a343o\\AppData\\Local\\Temp\\woland-target-w007.
+the process temporary directory.
 """
 
 from __future__ import annotations
 
 import os
+import tempfile
 import pathlib
 import subprocess
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parents[4]
 CRATE = REPO_ROOT / "src" / "rust" / "omega_engine" / "woland_v013"
-TARGET_DIR = pathlib.Path(r"C:\Users\a343o\AppData\Local\Temp\woland-target-w007")
+TARGET_DIR = pathlib.Path(tempfile.gettempdir()) / "woland-target-w007"
 PASSED = (
     "test typed_refusal_or_replay_id_and_authority_effect_stays_none ... ok",
     "test symbol_sources_have_no_symbol_host_runtime_path ... ok",

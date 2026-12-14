@@ -4,18 +4,19 @@ AuthorityEffect: None.
 
 Runs src/rust/omega_engine/woland_v013/tests/w012_contract.rs through
 dispatch_profile(Profile::V012, "catalog", ...). Cargo writes only to
-C:\\Users\\a343o\\AppData\\Local\\Temp\\woland-target-w012.
+the process temporary directory.
 """
 
 from __future__ import annotations
 
 import os
+import tempfile
 import subprocess
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
 MANIFEST = REPO_ROOT / "src" / "rust" / "omega_engine" / "woland_v013" / "Cargo.toml"
-TARGET_DIR = Path(r"C:\Users\a343o\AppData\Local\Temp\woland-target-w012")
+TARGET_DIR = Path(tempfile.gettempdir()) / "woland-target-w012"
 CONTRACT_TESTS = (
     "stage_2_ideation_and_mode_2_return_one_registered_row",
     "pipeline_dispatch_execution_and_mode_title_are_refused",

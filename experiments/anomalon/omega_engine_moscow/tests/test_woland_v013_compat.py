@@ -5,18 +5,19 @@ AuthorityEffect: None.
 Runs src/rust/omega_engine/woland_v013/tests/w013_contract.rs. Each compat
 test calls woland_v013::dispatch_profile and compares that wire with the
 historical woland_v00N binary. Cargo writes the v013 test to
-C:\\Users\\a343o\\AppData\\Local\\Temp\\woland-target-w013.
+the process temporary directory.
 """
 
 from __future__ import annotations
 
 import os
+import tempfile
 import subprocess
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
 MANIFEST = REPO_ROOT / "src" / "rust" / "omega_engine" / "woland_v013" / "Cargo.toml"
-TARGET_DIR = Path(r"C:\Users\a343o\AppData\Local\Temp\woland-target-w013")
+TARGET_DIR = Path(tempfile.gettempdir()) / "woland-target-w013"
 CONTRACT_TESTS = tuple(
     f"t_w013_c{index:03d}_compat_v{index:03d}_wire_shape" for index in range(1, 13)
 )
