@@ -1,0 +1,123 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "fm/lean/Math/Computation/DifferencePatchAlgebra.lean",
+      "kind": "lean_decl",
+      "module": "Computation.DifferencePatchAlgebra",
+      "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_difference_patch_algebra_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
+      "theorems": [
+        "mixed_flip",
+        "allMixed_flip",
+        "boundaryRealized_poleFlip_invariant",
+        "splitNae_nil",
+        "splitNae_one",
+        "splitNae_two",
+        "splitNae_three",
+        "splitNae_cons4",
+        "splitNae_mono",
+        "splitNae_vars_lt",
+        "val_congr_lt",
+        "holds_nae_iff",
+        "holds_nae_pair_iff",
+        "splitNae_spec",
+        "antipodalLits_maxVarLt",
+        "litMixed_antipodalLits_iff",
+        "chainSplits_spec",
+        "decode_encodeMonoPort",
+        "vec_mem_allBits",
+        "evalFin_list",
+        "allBits_len_eq",
+        "poleFlip_invariant_boundaryRealized",
+        "boundary_relation_classification",
+        "eq2NonLinear_boundary_iff",
+        "eq2NonLinear_count",
+        "twoEdgeTree_boundary_iff",
+        "twoEdgeTree_count_histogram"
+      ]
+    },
+    {
+      "content_sha256": "121766c33fc43e76fa333419d79984eab37fce82c7a62a4345c8d65ac796c2fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/29_computation/der_44978_difference_patch_algebra.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0712df2dcb0823e4b1cdd9f8f6f7bed47f03cfc300d3afadf157f25faf70e761",
+      "kind": "local_disk",
+      "path": "atlas/papers/007_computation_and_information/000_aleph_to_computation/papers/witnessed_difference_erasure_paper.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "COMP-DIFFERENCE-PATCH-ALGEBRA",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-44978",
+  "incoming_edge_ids": [
+    "EDGE::DER-44977::derives::DER-44978",
+    "EDGE::OWE-01::supplies_terms::DER-44978"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-44978::derives::DER-44979",
+    "EDGE::DER-44978::derives::DER-44980",
+    "EDGE::DER-44978::derives::DER-44982",
+    "EDGE::DER-44978::motivates_bridge::OWE-51"
+  ],
+  "research_map_refs": [
+    "N01",
+    "N21"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/Computation/DifferencePatchAlgebra.lean (core-only Lean 4.33.0, 15 public theorems, 4 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): a decidable k-ary Boolean relation R is boundary-realizable by a finite monotone 3-occurrence witnessed-difference patch (BoundaryRealized, permitting repeated ports) iff R is invariant under global pole flip b -> !b (mixed_flip, allMixed_flip, boundaryRealized_poleFlip_invariant, splitNae_spec, chainSplits_spec, poleFlip_invariant_boundaryRealized, boundary_relation_classification). Concrete multiplicity contrasts show a 5-vertex non-linear patch forcing binary equality EQ_2 with interior multiplicity 4 (eq2NonLinear_boundary_iff, eq2NonLinear_count) and a 2-edge tree on 4 boundary ports forbidding (0,0,1,1) and (1,1,0,0) with non-uniform multiplicity histogram 0:2, 1:10, 2:4 (twoEdgeTree_boundary_iff, twoEdgeTree_count_histogram). The baseline Fano-gadget ternary census classifies 9 constructions as linear and 7 as non-linear (upgraded to all 16 strictly linear x1 and arbitrary arity k in DER-44982). Scope: characterizes realizable relations without claiming patch-size minimality; OWE-51 stays open.",
+  "statement_sha256": "89f7259bd1827da1a12c5ac4e9dac229c43dd7f15dec515aa02c3f6c98af1dee",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "monotone-patch-boundaries-characterized-by-global-flip-invariance",
+      "role": "primary",
+      "statement_sha256": "89f7259bd1827da1a12c5ac4e9dac229c43dd7f15dec515aa02c3f6c98af1dee",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "monotone-patch-boundaries-characterized-by-global-flip-invariance",
+      "role": "secondary",
+      "statement_sha256": "89f7259bd1827da1a12c5ac4e9dac229c43dd7f15dec515aa02c3f6c98af1dee",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "monotone-patch-boundaries-characterized-by-global-flip-invariance",
+      "role": "secondary",
+      "statement_sha256": "89f7259bd1827da1a12c5ac4e9dac229c43dd7f15dec515aa02c3f6c98af1dee",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The realizable decidable Boolean boundary relations are exactly those invariant under switching both poles globally, with repeated ports permitted.",
+    "reviewed_statement_sha256": "89f7259bd1827da1a12c5ac4e9dac229c43dd7f15dec515aa02c3f6c98af1dee",
+    "slug": "monotone-patch-boundaries-characterized-by-global-flip-invariance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact Classification of Boundary Relations Realized by Witnessed-Difference Patches"
+}
