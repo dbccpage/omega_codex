@@ -97,9 +97,11 @@ python3 -m aleph_ir.index query --db ir.db --limit 10
 lean --run lean/ExportIR.lean module.olean > decl.jsonl   # trusted, same-version artifacts only
 ```
 
-Pilot reproduction (39 files) requires the omega_codex sources listed in
-the pilot `sources.json`; see IMPLEMENTATION_STATUS.md for measured
-results and the exact reproduction record.
+Pilot reproduction (39 files) uses `pilot/sources.json` and the design
+note `pilot/Aleph_IR_NF.md`. Frozen receipts are in `pilot/evidence/`.
+See IMPLEMENTATION_STATUS.md for measured results and the exact
+reproduction record. `pilot/CUSTODY.md` names the prototype runners
+that this package replaced.
 
 ## Last-literal report audit lane
 
