@@ -118,9 +118,9 @@ Each signature generates a search for existing implementations, proofs, counterm
 
 Your repository already contains much of the mathematical foundation.
 
-- [TransformationDescent.lean](https://github.com/dbccpage/omega_codex/blob/main/fm/lean/Aleph/Discovery/TransformationDescent.lean)
-- [ObservationalAdequacy.lean](https://github.com/dbccpage/omega_codex/blob/main/fm/lean/Aleph/Discovery/ObservationalAdequacy.lean)
-- [PartitionAppendObstruction.lean](https://github.com/dbccpage/omega_codex/blob/main/fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean)
+- `fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean`
+- `fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean`
+- `fm/lean/Aleph/0.8.1.0.8.PartitionAppendObstruction.lean`
 
 The detector itself can operate according to your two rules.
 

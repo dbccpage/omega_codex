@@ -1,7 +1,7 @@
 # ANA-668-ALEPH Claim Ledger
 
 **AuthorityEffect:** None.  
-**Scope:** Claims begun in `paper.md` at survey revision `42607a7a8c6c53acd568642aa23d3c509e53c6df`. No `lake build` in this pass. `OPENED` means the declaration text was read. `PAPER_READING` means a consequence read off a definition in the manuscript. `LOWER_LAYER` means a seat under the Aleph aggregate. `NOTE` means the moved development record. `OPEN` means the alignment register already leaves the row open.
+**Scope:** Claims in `paper.md` `v0.0.0.3`. Parent `a8a887c41cb19c5aa84b4ee763b4c85d0dbfa831`. No `lake build` of the library. `OPENED` means the declaration text was read. `PAPER_READING` means a consequence read off a definition in the manuscript. `LOWER_LAYER` means a seat under the Aleph aggregate. `NOTE` means the moved development record. `OPEN` means the alignment register already leaves the row open. `ELABORATED` means the pinned `lean` binary accepted the file.
 
 | Claim ID | Statement | Status | Evidence / Witness | Unresolved Obligation |
 | --- | --- | --- | --- | --- |
@@ -17,3 +17,4 @@
 | `ALEPH-C10` | `[10, 9]` and `[10, 2]` are an `O` witness for `maxL` and one deletion. The two-deletion pair is a different pair. | `LOWER_LAYER` | `fm/lean/NormalForms/NormalFormsCore.lean` | Outside the Aleph aggregate. No Lake replay. Other normal-form theorems in that file were not reviewed |
 | `ALEPH-C11` | K1 with K7, as written, is list equality. K7 is `x = y` as host lists. Symmetry, transitivity, and distinctiveness have separate countermodels. | `NOTE` | `docs/aleph_developed.md` §2; archived witness `docs/archive/archive_aleph/src-20261213-015-wit-aleph-canonical.lean` | Not in `fm/lean/Aleph`. Witness not typechecked here |
 | `ALEPH-C12` | `OWE-05`, `Q-01`–`Q-07`, MSS-N depth `D = 0`, and `GCA-C8-06` stay open. The register's refuted and `NOT_PORTED` rows stay as registered. | `OPEN` | `CANONICAL_ALEPH_ALIGNMENT.md` | Alignment gate not run. No row promoted |
+| `ALEPH-C13` | One-step `Adequate` is definitionally `FiberConstant` of `p ∘ t`. The loop sum of `twistedOneCochain` is the integer 1, and that cochain is not exact. The integer is not a cohomology class. | `ELABORATED` | `fm/lean/Aleph/DescentRelation.lean`: `adequate_iff_fiberConstant`, `twisted_period_is_one` | `Stable`, total `Factors`, the six predicates, and ANA-110 `H¹` stay separate |
