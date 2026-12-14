@@ -90,19 +90,19 @@ Family waves `W-016` through `W-029` do not unlock a new move. Their files are a
 | W-014 | version roadmap and NEXT-W-1 notes | passing; archived | `experiments/anomalon/omega_engine_moscow/_archive/woland_versions` | none; do not move again |
 | W-015 | retinue gates | T-W-015-001 through T-W-015-008 passed | live retinue gates and `tests/w015_intergate_harness` | none |
 | W-016 | Moscow `woland` family | T-W-016-001 passed | `woland/v0000/contracts.py` `canonical_json_dumps` | none until a split lists concrete paths |
-| W-017 | Moscow `omega_engine` family | input warehouse | prefixes `omega_engine/` under those three archives | none until a split lists concrete paths |
-| W-018 | Moscow `os` family | input warehouse | prefixes `os/` under those three archives | none until a split lists concrete paths |
-| W-019 | Moscow `cogops` family | input warehouse | prefixes `cogops/` under those three archives | none until a split lists concrete paths |
-| W-020 | Moscow `pciv` family | input warehouse | prefixes `pciv/` under those three archives | none until a split lists concrete paths |
-| W-021 | Moscow `eis` family | input warehouse | prefixes `eis/` under those three archives | none until a split lists concrete paths |
-| W-022 | Moscow `operads` family | input warehouse | prefixes `operads/` under those three archives | none until a split lists concrete paths |
-| W-023 | Moscow `anacouncils` family | input warehouse | prefixes `anacouncils/` under those three archives | none until a split lists concrete paths |
-| W-024 | Moscow `govt` family | input warehouse | prefixes `govt/` under those three archives | none until a split lists concrete paths |
-| W-025 | Moscow `operations` family | input warehouse | prefixes `operations/` under those three archives | none until a split lists concrete paths |
-| W-026 | Moscow `applications` family | input warehouse | prefixes `applications/` under those three archives | none until a split lists concrete paths |
-| W-027 | Moscow `pfp` family | input warehouse; no distillation | prefixes `pfp/` under those three archives | none until a split lists concrete paths |
-| W-028 | Moscow `symbol_game` family | input warehouse; no distillation | prefixes `symbol_game/` under those three archives | none until a split lists concrete paths |
-| W-029 | Moscow `agents` family | input warehouse; no distillation | prefixes `agents/` under those three archives | none until a split lists concrete paths |
+| W-017 | Moscow `omega_engine` family | T-W-017-001 failed: no Python DDA/UGT/UNS projector | prefixes `omega_engine/` under those three archives | none until a split lists concrete paths |
+| W-018 | Moscow `os` family | T-W-018-001 failed: section 14 evaluator is archived prose | prefixes `os/` under those three archives | none until a split lists concrete paths |
+| W-019 | Moscow `cogops` family | T-W-019-001 failed: exploit catalog only | prefixes `cogops/` under those three archives | none until a split lists concrete paths |
+| W-020 | Moscow `pciv` family | T-W-020-001 passed: seal recomputes; Merkle root changes with the leaf | prefixes `pciv/` under those three archives | none until a split lists concrete paths |
+| W-021 | Moscow `eis` family | T-W-021-001 passed | prefixes `eis/` under those three archives | none until a split lists concrete paths |
+| W-022 | Moscow `operads` family | T-W-022-001 and T-W-022-002 passed | prefixes `operads/` under those three archives | none until a split lists concrete paths |
+| W-023 | Moscow `anacouncils` family | T-W-023-001 failed: alliance and echo-chamber are not flagged | prefixes `anacouncils/` under those three archives | none until a split lists concrete paths |
+| W-024 | Moscow `govt` family | T-W-024-001 passed | prefixes `govt/` under those three archives | none until a split lists concrete paths |
+| W-025 | Moscow `operations` family | T-W-025-001 passed on a temp tree | prefixes `operations/` under those three archives | none until a split lists concrete paths |
+| W-026 | Moscow `applications` family | input warehouse; no registered test | prefixes `applications/` under those three archives | none until a split lists concrete paths |
+| W-027 | Moscow `pfp` family | T-W-027-001 failed: no Pass/Fail/Unknown checker | prefixes `pfp/` under those three archives | none until a split lists concrete paths |
+| W-028 | Moscow `symbol_game` family | T-W-028-001 passed: `d_1(u_0(x)) == x` | prefixes `symbol_game/` under those three archives | none until a split lists concrete paths |
+| W-029 | Moscow `agents` family | input warehouse; no registered test | prefixes `agents/` under those three archives | none until a split lists concrete paths |
 
 Stop line for every row: stop. Do not open the next `wave_id`.
 
@@ -160,9 +160,33 @@ Each registered command exited 0 on checkout `a0735f8e399ca995b2b9de9709a75aec45
 
 The registered match strings were `CANONICAL_FLOAT_REFUSED` and `CANONICAL_UNSUPPORTED_TYPE`. No encoder in this checkout emits both. `woland_port.py` raises `CANONICAL_FLOAT_REFUSED` and refuses a tuple as `CANONICAL_TYPE_REFUSED` before it sees `inf`. The baseline `adversary_swarm._digest` sorts keys and then stringifies floats and unknown objects with `default=str`. This wave does not call that function and does not copy a new canonicalizer. `experiments/pfp` stays absent. The allowed archive stays empty. `w_run_certificate` stays false. That record is not a committed-source W-RUN certificate. No model call was made.
 
-## W-017 prepared
+## Family waves W-017 through W-028
 
-`T-W-017-001` stays `planned`. `tests/test_woland_trace_and_archive_domain.py` is not on disk. The obligation is that DDA, UGT, and UNS projections come from one canonical record, that two records that differ produce different projections, and that a projection which ignores the canonical record is a failure. Its allowed archive stays empty until a split lists concrete paths. This note does not run that test.
+On `feat/woland-w-016` at `a5da756f70`, this command was run from the reconcile worktree:
+
+`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_antibodies_eis_domain.py experiments/anomalon/omega_engine_moscow/tests/test_woland_operads_domain.py experiments/anomalon/omega_engine_moscow/tests/test_woland_pciv_cogops_domain.py experiments/anomalon/omega_engine_moscow/tests/test_woland_trace_and_archive_domain.py experiments/anomalon/omega_engine_moscow/tests/test_woland_councils_govt_domain.py experiments/anomalon/omega_engine_moscow/tests/test_woland_rewriting_domain.py experiments/anomalon/omega_engine_moscow/tests/test_wave2_c1_gluing_and_negative_controls.py::test_rq_op_02_pfp_operads_immune_port_isolation_and_45_families -q --tb=short`
+
+It exited 1. Seven tests passed and five failed in 4.08s. A failed row is not a passing wave. Allowed archives stay empty. `w_run_certificate` stays false. That record is not a committed-source W-RUN certificate. No model call was made. `T-W-RUN-023` stays blocked.
+
+Passed:
+
+- `T-W-021-001` calls `eis/moscow/eis/code/pfp_eis` `check_kill_condition`. A self-reactive detector on a clean panel returns `PURGED_SELF_REACTIVE`. `KillConditionReceipt(status="PROMOTED")` raises `ValueError`. The production source has no `PROMOTED` string. `authority_effect` stays `None`.
+- `T-W-022-001` calls the existing operad isolation test. It passed in this run.
+- `T-W-022-002` calls `omega_engine_operads.domain.planar_substitution`. Ordered substitution keeps `("Paper", "Code", "Proof", "Ledger")`. A partial composition at the arity is `INDEX_OUT_OF_RANGE`. `Audit.hype_hits` and `Audit.verdict` refine to `Audit` and not to each other. Collapsing hype into verdict is `COLOUR_MISMATCH`. `PortColour` rejects `authority_effect` `EvidenceOnly`.
+- `T-W-020-001` calls `pciv/moscow/pciv/domain/causal_witness.py` `seal_causal_witness`. `SealedCausalWitness` recomputes the digest and raises `CAUSAL_WITNESS_REQUIRED` for a changed body and for `PLACEHOLDER_WITNESS`. `operads/anomalon_main/domain/autopoiesis/harvest_record.py` `compute_merkle_root_v2` changes when a leaf changes. There is no separate reveal-gate function. The recomputed seal is the matching-digest refusal.
+- `T-W-024-001` calls `operations/domain/rop/result.py` `sequence`. The first `Err` is returned and `unwrap` raises `cannot unwrap Err`. `Refusal` is not a `Result`. `ExactRational` raises `FloatForbiddenError` for a float and for `True`. `ElenchusResult.fitness_score` is a `Fraction`, and a float fitness raises `TypeError`. `Ok` stores its value and does not parse it as a `Fraction`.
+- `T-W-025-001` calls `analyze_routine/matryoshka_distill.py` `sha256_bytes` and `cmd_restore` on a temp tree. Status word `CORRUPT` still restores when the SHA-256 matches. Status word `OK` raises `RuntimeError` `SHA-256 mismatch` when the bytes differ, and the original path is not created. The real textbook bytes are unchanged.
+- `T-W-028-001` calls `symbol_game/pfp/domain/tower/parser.py` `parse_packet` and `updown_maps.py` `u_0` and `d_1`. `d_1(u_0(parse_packet("<>")))` is that same packet. `d_1(parse_packet("<0>"))` is a `NonDescentReceipt`, and `u_0` on that atom raises `ValueError`. `route()` was not called. It needs a `RegimeK`.
+
+Failed, and left failing:
+
+- `T-W-017-001` raises `ImportError`. There is no `run_reporting.py`. The closest code is `omega_engine/.../omega_woland/src/run_reporting.rs` `project_run_reports` (`novella_md` and `uts_jsonl`, not UGT) and `run_persistence.rs` `dda_tape`, which is a separate step list.
+- `T-W-018-001` raises `ImportError`. `os` has no `textbook.md` and no section-14 evaluator. The closest prose is `_archive/wave0_v13/omega_engine/moscow/textbook.md` Part XIV. It was not copied into `os` and it was not restored.
+- `T-W-019-001` loads `cogops/anomalon_main/domain/four_e_cognition.py`. The catalog names `False Urgency Syllogism` and `Bengalsky Sycophancy Trap`. There is no `check_claim_hygiene`, and no function keeps prompt, packet, stage, and mode separate.
+- `T-W-023-001` calls `pciv/moscow/pciv/domain/elenchus.py` `SocraticElenchusBureau.interrogate`. `PRIME_00` through `PRIME_09` are on every result. Flattery plus a waiver returns `REFUSED_FLATTERY_CONTEXT_SMUGGLE`. `emergency release` returns `REFUSED_URGENCY_PANIC`. The result has no authority field. The module header says `AuthorityEffect: None`. An alliance and echo-chamber sentence returns `PROCEED`. That fixture is not flagged, so the row stays failing. `anacouncils/` is not on disk.
+- `T-W-027-001` does not call a new checker. `pfp/.../solvers/search.py` `decide_k` returns `budget_unknown` before `iter_class` when the declared class exceeds `EVAL_BUDGET`. `pfp/.../reach/receipt.py` `check_record` can refuse `RR-EXHAUSTION`. There is no `check(q, x)` returning Pass, Fail, or Unknown. `Timeout` is not an exhaustion status in `search.py`. Importing `decide_k` pulls `omega_engine_pfp`, so this test reads the source and fails closed.
+
+`W-026` and `W-029` have no registered test. No test was added for them.
 
 ## Mechanisms the version waves must pin
 
@@ -184,20 +208,20 @@ The wording comes from the crate comments and from `woland_versions/roadmap_v004
 
 ## Tests already named, not yet written
 
-The handover listed these modules. They are `planned` rows in the JSON, not files on disk, except `tests/test_woland_retinue_gates_e2e.py`, which is on disk.
+The handover listed these modules. The domain files are on disk. Passing and failing rows are in the family-wave record above. `tests/test_woland_retinue_gates_e2e.py` is the W-015 file.
 
 | Module | wave_id |
 |---|---|
-| `tests/test_woland_rewriting_domain.py` | W-027 and W-028 |
-| `tests/test_woland_operads_domain.py` | W-022 |
-| `tests/test_woland_antibodies_eis_domain.py` | W-021 |
-| `tests/test_woland_pciv_cogops_domain.py` | W-019 and W-020 |
-| `tests/test_woland_councils_govt_domain.py` | W-023 and W-024 |
+| `tests/test_woland_rewriting_domain.py` | W-027 failing; W-028 passing |
+| `tests/test_woland_operads_domain.py` | W-022 passing |
+| `tests/test_woland_antibodies_eis_domain.py` | W-021 passing |
+| `tests/test_woland_pciv_cogops_domain.py` | W-019 failing; W-020 passing |
+| `tests/test_woland_councils_govt_domain.py` | W-023 failing; W-024 passing |
 | `tests/test_woland_retinue_gates_e2e.py` | W-015, on disk; see the W-015 record |
-| `tests/test_woland_trace_and_archive_domain.py` | W-017, W-018, and W-025 |
+| `tests/test_woland_trace_and_archive_domain.py` | W-017 and W-018 failing; W-025 passing |
 | `tests/test_woland_live_suite_offline.py` | W-RUN |
 
-`W-026` and `W-029` have no named test yet. Their allowed-archive lists stay empty until a sprint adds the tests to both files.
+`W-026` and `W-029` have no named test. Their allowed-archive lists stay empty until a sprint adds the tests to both files.
 
 The live provider mode of `woland_live_suite.py` is a `blocked` row. It is not authorized.
 
