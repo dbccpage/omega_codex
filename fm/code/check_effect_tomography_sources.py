@@ -14,7 +14,7 @@ import subprocess
 from pathlib import Path
 
 
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[2]
 SCIENCE = Path("fm/lean/Sciences/Physics/Quantum")
 PAPER = Path("atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/lean4")
 RECEIPTS = Path("dag/derivations/evidence/lean_receipts")

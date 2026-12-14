@@ -7,7 +7,7 @@ import Lean
 The examples instantiate the thirteen superseded declarations on their original
 domains. The command at the end emits elaborated types, including constructor,
 recursor and instance types. Pipe its output through
-`python3 verification/check_repair_contracts.py` from the Lean package root.
+`lake env lean verification/RepairContracts.lean | python3 ../code/check_repair_contracts.py` from the Lean package root.
 -/
 
 namespace ObstructionCore
