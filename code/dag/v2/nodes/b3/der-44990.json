@@ -1,0 +1,145 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "fm/lean/Math/Computation/ShortcutsAndQuantitativeErasure.lean",
+      "kind": "lean_decl",
+      "module": "Computation.ShortcutsAndQuantitativeErasure",
+      "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_shortcuts_and_quantitative_erasure_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "af8e41151d60d8c4ceda05945d92cba35ce8baea64c73bb4287053934c643926",
+      "theorems": [
+        "compRep_idem",
+        "compRep_edge_eq",
+        "compRep_universal",
+        "nodup_filter_fin",
+        "compRoots_nodup",
+        "compRep_mem_compRoots",
+        "allMixed_edgeBlockReports_iff",
+        "allMixed_graphAssembly_iff",
+        "getD_rootIdx_of_mem",
+        "allBoolLists_length",
+        "allBoolLists_elem_len",
+        "mem_allBoolLists",
+        "allBoolLists_nodup",
+        "graphAssembly_models_count_eq_two_pow_components",
+        "numComponents_eq_one_of_positive_cuts",
+        "connected_graphAssembly_two_models",
+        "expanderG_shortcut_beside_contraction",
+        "ten_port4_neg",
+        "triangleParityConflict_unsat",
+        "parallel_eq_compact_and_bit_flip_sensitive",
+        "marked_iff_edge_neq",
+        "partiallyMarkedSat_iff_exists_completion",
+        "buildAdjLists_work",
+        "mem_buildAdjLists_iff",
+        "sum_adj_lengths_eq",
+        "uncolored_sum_remove",
+        "not_xor_of_ne",
+        "xor_ne_of_ne",
+        "scanAdjNeighbors_spec",
+        "bfsQueueLoop_spec",
+        "scanAdjNeighbors_witness",
+        "bfsQueueLoop_witness",
+        "bfsSweepVertices_spec",
+        "bipartiteAdjCheck_spec",
+        "solvePartialErasure_spec",
+        "quantitative_erasure_regimes",
+        "functional_closure_lookup_depth_counterexample",
+        "SizedArr.replicate_toFn",
+        "SizedArr.set_toFn",
+        "buildAdjArr_spec",
+        "scanAdjNeighborsArr_refines",
+        "bfsQueueLoopArr_refines",
+        "bfsSweepVerticesArr_refines",
+        "checkEdgesArr_spec",
+        "bipartiteAdjCheckArr_spec",
+        "buildSuppliedEdges_spec",
+        "dfsPartialErasureArr_spec",
+        "solvePartialErasureArr_spec",
+        "quantitative_erasure_regimes_arr"
+      ]
+    },
+    {
+      "content_sha256": "879cb8e9d546f65c455923f6544af646e41da3bac8fc43a02e781d1c13d158b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/29_computation/der_44990_shortcuts_and_quantitative_erasure.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0712df2dcb0823e4b1cdd9f8f6f7bed47f03cfc300d3afadf157f25faf70e761",
+      "kind": "local_disk",
+      "path": "atlas/papers/007_computation_and_information/000_aleph_to_computation/papers/witnessed_difference_erasure_paper.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "COMP-SHORTCUTS-AND-QUANTITATIVE-ERASURE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-44990",
+  "incoming_edge_ids": [
+    "EDGE::DER-192::derives::DER-44990",
+    "EDGE::DER-44982::derives::DER-44990",
+    "EDGE::DER-44988::derives::DER-44990",
+    "EDGE::DER-44989::derives::DER-44990",
+    "EDGE::OWE-01::supplies_terms::DER-44990"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-44990::motivates_bridge::OWE-51"
+  ],
+  "research_map_refs": [
+    "N01",
+    "N21"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/Computation/ShortcutsAndQuantitativeErasure.lean (core-only Lean 4.33.0, 36 public theorems, 3 with zero axioms, 49 receipt-checked theorems, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): (1) constructs the duplicate-free exhaustive model list allGraphAssemblyModels edges of exact cardinality 2 ^ numComponents n edges (graphAssembly_models_count_eq_two_pow_components) and deduces expanderG_shortcut_beside_contraction (exact model count 2 via numComponents = 1 on expanderG t right beside ContractionDeriv's >= 2^(N_t / 43) lower bound), contrasted with unsatisfiable parity-frustrated triangleParityConflict_unsat; (2) establishes parallel_eq_compact_and_bit_flip_sensitive (k comparisons and 2k-wire single-bit sensitivity beside full-table 2^(2k)); and (3) separates the abstract graph-visit counter (solvePartialErasure_spec, paired with functional_closure_lookup_depth_counterexample exhibiting quadratic nested-closure lookup comparisons) from the linearly-threaded SizedArr indexed-array solver (bipartiteAdjCheckArr_spec, solvePartialErasureArr_spec, quantitative_erasure_regimes_arr), which charges every Array.replicate cell initialization, indexed Array read, Array.set write, frontier stack push/pop, edge check, and DFS cons step in <= 2^r * (13n + 21m + 7) store operations under unit-cost indexed-array access. Scope: separates representation-specific lower bounds from relation shortcuts; OWE-51 stays OPEN.",
+  "statement_sha256": "e1b10fa7c7ed52bb904ee7c7c42b587e2e0bf0d73e2185ca23152b01325072b5",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "component-count-shortcuts-and-indexed-array-partial-erasure-solver",
+      "role": "primary",
+      "statement_sha256": "e1b10fa7c7ed52bb904ee7c7c42b587e2e0bf0d73e2185ca23152b01325072b5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "component-count-shortcuts-and-indexed-array-partial-erasure-solver",
+      "role": "secondary",
+      "statement_sha256": "e1b10fa7c7ed52bb904ee7c7c42b587e2e0bf0d73e2185ca23152b01325072b5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "component-count-shortcuts-and-indexed-array-partial-erasure-solver",
+      "role": "secondary",
+      "statement_sha256": "e1b10fa7c7ed52bb904ee7c7c42b587e2e0bf0d73e2185ca23152b01325072b5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Equality assemblies have model count two to the number of connected components beside the read-once contraction table-entry lower bound on expanders. The threaded array-store solver bounds partial witness erasure in the unit-cost indexed-array model.",
+    "reviewed_statement_sha256": "e1b10fa7c7ed52bb904ee7c7c42b587e2e0bf0d73e2185ca23152b01325072b5",
+    "slug": "component-count-shortcuts-and-indexed-array-partial-erasure-solver",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Connected-Component Equality-Assembly Shortcut, Factored Parallel Equality, and Quantitative r-Erased-Mark Solver"
+}
