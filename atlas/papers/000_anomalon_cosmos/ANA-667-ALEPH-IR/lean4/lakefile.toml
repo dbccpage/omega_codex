@@ -1,0 +1,7 @@
+name = "AlephIR"
+version = "0.1.0"
+defaultTargets = ["ComponentBoundary"]
+
+[[lean_lib]]
+name = "ComponentBoundary"
+roots = ["ComponentBoundary"]
