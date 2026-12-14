@@ -60,8 +60,32 @@ pub enum DdcOp {
 pub type DdaOp = DdcOp;
 
 impl DdcOp {
+    /// The full declared alphabet, in spine order. This is the single
+    /// in-crate letter-list owner: `parser`, `agent_contract`, and (via the
+    /// census test below) the std-only `tape_rules` mirror derive or pin
+    /// their accept sets to this list instead of re-declaring it.
+    pub const ALPHABET: [DdcOp; 8] = [
+        DdcOp::ExactRepair,
+        DdcOp::ResidualProjection,
+        DdcOp::ContextExposure,
+        DdcOp::Integration,
+        DdcOp::Lift,
+        DdcOp::Descent,
+        DdcOp::Refusal,
+        DdcOp::Terminalize,
+    ];
+
+    /// Declared non-canonical spellings of [`DdcOp::Lift`], accepted by
+    /// [`DdcOp::from_letter`] in addition to the canonical `Λ`. No other op
+    /// has aliases; in particular `"L"` and `"P"` are not letters.
+    pub const LIFT_ALIASES: [&'static str; 3] = ["\\Lambda", "Lambda", "Meta"];
+
+    /// The canonical spine letters, in spine order, derived from
+    /// [`DdcOp::ALPHABET`] via [`DdcOp::letter`].
+    pub const LETTERS: [&'static str; 8] = Self::letters();
+
     /// The spine letter.
-    pub fn letter(self) -> &'static str {
+    pub const fn letter(self) -> &'static str {
         match self {
             DdcOp::ExactRepair => "E",
             DdcOp::ResidualProjection => "R",
@@ -74,33 +98,31 @@ impl DdcOp {
         }
     }
 
-    /// Parse a spine letter into a DDC operation.
+    /// Parse a spine letter into a DDC operation. Accepts exactly the
+    /// canonical letters ([`DdcOp::LETTERS`]) plus [`DdcOp::LIFT_ALIASES`]
+    /// for [`DdcOp::Lift`]; derived from [`DdcOp::ALPHABET`] so the accept
+    /// set cannot drift from the declared alphabet.
     pub fn from_letter(s: &str) -> Option<DdcOp> {
-        match s {
-            "E" => Some(DdcOp::ExactRepair),
-            "R" => Some(DdcOp::ResidualProjection),
-            "C" => Some(DdcOp::ContextExposure),
-            "I" => Some(DdcOp::Integration),
-            "Λ" | "\\Lambda" | "Lambda" | "Meta" => Some(DdcOp::Lift),
-            "D" => Some(DdcOp::Descent),
-            "M" => Some(DdcOp::Refusal),
-            "T" => Some(DdcOp::Terminalize),
-            _ => None,
+        if DdcOp::LIFT_ALIASES.contains(&s) {
+            return Some(DdcOp::Lift);
         }
+        DdcOp::ALPHABET.into_iter().find(|op| op.letter() == s)
     }
 
     /// The full declared alphabet, in spine order.
-    pub fn alphabet() -> [DdcOp; 8] {
-        [
-            DdcOp::ExactRepair,
-            DdcOp::ResidualProjection,
-            DdcOp::ContextExposure,
-            DdcOp::Integration,
-            DdcOp::Lift,
-            DdcOp::Descent,
-            DdcOp::Refusal,
-            DdcOp::Terminalize,
-        ]
+    pub const fn alphabet() -> [DdcOp; 8] {
+        DdcOp::ALPHABET
+    }
+
+    /// The canonical spine letters, in spine order.
+    pub const fn letters() -> [&'static str; 8] {
+        let mut out = [""; 8];
+        let mut i = 0;
+        while i < DdcOp::ALPHABET.len() {
+            out[i] = DdcOp::ALPHABET[i].letter();
+            i += 1;
+        }
+        out
     }
 }
 
@@ -402,6 +424,44 @@ mod tests {
     fn alphabet_is_the_eight_spine_letters() {
         let letters: Vec<&str> = DdcOp::alphabet().iter().map(|o| o.letter()).collect();
         assert_eq!(letters, ["E", "R", "C", "I", "Λ", "D", "M", "T"]);
+        assert_eq!(DdcOp::LETTERS, ["E", "R", "C", "I", "Λ", "D", "M", "T"]);
+    }
+
+    #[test]
+    fn from_letter_accept_set_is_canonical_plus_lift_aliases() {
+        for op in DdcOp::ALPHABET {
+            assert_eq!(DdcOp::from_letter(op.letter()), Some(op));
+        }
+        for alias in DdcOp::LIFT_ALIASES {
+            assert_eq!(DdcOp::from_letter(alias), Some(DdcOp::Lift), "{alias}");
+        }
+        // "L" is the parser's recorded legacy drift, not a canonical letter;
+        // "P" (hence the "CP" motif) is not a letter at all.
+        for refused in ["L", "P", "CP", "e", "", "Lambda ", " lambda"] {
+            assert_eq!(DdcOp::from_letter(refused), None, "{refused:?}");
+        }
+    }
+
+    #[test]
+    fn tape_rules_mirror_is_pinned_to_the_owner() {
+        // `tape_rules` is std-only by design (`rustc --test tape_rules.rs`),
+        // so it cannot derive from this module without breaking its
+        // standalone check. This census pins its mirror to the owner
+        // instead: same letters, same alias accept set, same refusals.
+        use crate::ddc::tape_rules::{canonical_letter, canonical_letter_strict, CANONICAL_LETTERS};
+        assert_eq!(CANONICAL_LETTERS, DdcOp::LETTERS);
+        for op in DdcOp::ALPHABET {
+            assert_eq!(canonical_letter(op.letter()), Some(op.letter()));
+            assert_eq!(canonical_letter_strict(op.letter()), Some(op.letter()));
+        }
+        for alias in DdcOp::LIFT_ALIASES {
+            assert_eq!(canonical_letter(alias), Some(DdcOp::Lift.letter()));
+            assert_eq!(canonical_letter_strict(alias), None);
+        }
+        for refused in ["L", "P", "CP", "e", ""] {
+            assert_eq!(canonical_letter(refused), None, "{refused:?}");
+            assert_eq!(canonical_letter_strict(refused), None, "{refused:?}");
+        }
     }
 
     #[test]

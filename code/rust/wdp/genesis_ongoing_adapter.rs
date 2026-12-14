@@ -260,16 +260,6 @@ impl GenesisOngoingAdapter {
             self.presentation.report_map().clone(),
         )?)
     }
-    fn canonical_marked_triple(x: usize, y: usize, z: usize) -> MarkedTriple {
-        if x < y && x < z {
-            MarkedTriple { x, y, z }
-        } else if y < z {
-            MarkedTriple { x: y, y: z, z: x }
-        } else {
-            MarkedTriple { x: z, y: x, z: y }
-        }
-    }
-
     fn select_restricted_triples(
         &self,
         inverse: &[Option<usize>],
@@ -281,7 +271,10 @@ impl GenesisOngoingAdapter {
             let x = inverse[t.x].ok_or(GenesisBridgeError::InvalidRestriction)?;
             let y = inverse[t.y].ok_or(GenesisBridgeError::InvalidRestriction)?;
             let z = inverse[t.z].ok_or(GenesisBridgeError::InvalidRestriction)?;
-            selected.push((Self::canonical_marked_triple(x, y, z), old));
+            selected.push((
+                crate::genesis_source_execution::canonical_triple(x, y, z),
+                old,
+            ));
         }
         selected.sort_by_key(|&(t, _)| t);
         Ok(selected)
