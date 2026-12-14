@@ -1,0 +1,24 @@
+[workspace]
+resolver = "2"
+members = ["."]
+
+[package]
+name = "woland"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.90"
+publish = false
+license = "MIT OR Apache-2.0"
+description = "Woland W-RUN gates. AuthorityEffect None. Not a version after v013."
+
+[dependencies]
+serde_json = { version = "=1.0.151", features = ["arbitrary_precision"] }
+sha2 = "=0.10.9"
+
+[lib]
+name = "woland"
+path = "src/lib.rs"
+
+[[bin]]
+name = "woland"
+path = "src/main.rs"

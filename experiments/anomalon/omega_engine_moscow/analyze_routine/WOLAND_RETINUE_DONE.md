@@ -70,7 +70,7 @@ Family waves `W-016` through `W-029` do not unlock a new move. Their files are a
 
 | wave_id | Title | Status | Inputs | Allowed archive after every test on the wave is `passing` |
 |---|---|---|---|---|
-| W-RUN | Distillation runner already on disk | W-RUN finished this session; next wave_id stays closed | `analyze_routine/matryoshka_distill.py`, `tests/test_matryoshka_distill_v12.py` | none |
+| W-RUN | Distillation runner already on disk | offline scope is not a clean-checkout certificate; live unauthorized; archive unauthorized; next wave_id stays closed | `src/omega_engine/woland`, `analyze_routine/matryoshka_distill.py`, `tests/test_matryoshka_distill_v12.py` | none |
 | W-000 | Wave 0 calibration docs | custody done; re-test only | `_archive/wave0_v13` | none; do not move again |
 | W-001 | v001 canon, mine, pattern, receipt | not started | `anomalon/omega_engine/woland_v001`, `src/rust/omega_engine/woland_v001` | those two directories |
 | W-002 | v002 integer budget at spend 0 | not started | `anomalon/omega_engine/woland_v002`, `src/rust/omega_engine/woland_v002` | those two directories |
@@ -140,6 +140,19 @@ The handover listed these modules. They are `planned` rows in the JSON, not file
 `W-026` and `W-029` have no named test yet. Their allowed-archive lists stay empty until a sprint adds the tests to both files.
 
 The live provider mode of `woland_live_suite.py` is a `blocked` row. It is not authorized.
+
+## W-RUN scope
+
+The executable schedule is `src/omega_engine/woland`. That crate is not a version after v013. v013 remains the maintained v001–v012 implementation. Required offline tests are not certified from a clean checkout: the five historical contracts named by T-W-RUN-021 are not in the committed tree. `T-W-RUN-023` is blocked because live mode is unauthorized. That block is not an unresolved defect. A complete distillation run is not authorization to move files.
+
+```
+required_tests_complete = false
+offline_scope_complete = false
+live_scope_authorized = false
+live_scope_complete = false
+archive_authorized = false
+w_run_allowed_archive = []
+```
 
 ## Claim hygiene
 
