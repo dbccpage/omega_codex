@@ -12,7 +12,7 @@ pinned, and requiring the full crate, whose sibling crates are absent from
 the mirror). This stdlib-only Python checker runs standalone against any
 copy of the directory:
 
-    python3 scaffold_census.py [DIR]     # default: the mirror src/ tree
+    python3 scaffold_census.py [DIR]     # default: mirror src/ tree, else this file's directory
     python3 scaffold_census.py --json [DIR]
 
 Exit 0 = census matches the pin exactly (known-defect warnings may print).
@@ -923,16 +923,28 @@ def default_root():
     here = Path(__file__).resolve()
     # stage/code/rust/wdp/tests/derivation_controls/<this file>
     #   -> <wdp_consolidation>/src/code/rust/wdp/tests/derivation_controls
-    candidate = (here.parents[6] / "src" / "code" / "rust" / "wdp"
-                 / "tests" / "derivation_controls")
-    if candidate.is_dir():
-        return candidate
+    # A short path must fail closed, not raise IndexError.
+    mirror = None
+    if len(here.parents) > 6:
+        mirror = (here.parents[6] / "src" / "code" / "rust" / "wdp"
+                  / "tests" / "derivation_controls")
+        if mirror.is_dir():
+            return mirror
     cwd_candidate = Path.cwd() / "src" / "code" / "rust" / "wdp" / "tests" / "derivation_controls"
     if cwd_candidate.is_dir():
         return cwd_candidate
+    # This repo commits the checker beside the .rs census. *.rs ignores
+    # this file, so the pin is the same set an explicit DIR would read.
+    own = here.parent
+    if own.is_dir() and any(own.glob("*.rs")):
+        return own
+    tried = [str(cwd_candidate), str(own)]
+    if mirror is not None:
+        tried.insert(0, str(mirror))
     raise CensusError(
-        f"cannot locate derivation_controls; tried {candidate} and "
-        f"{cwd_candidate}; pass DIR explicitly")
+        "cannot locate derivation_controls; tried "
+        + " and ".join(tried)
+        + "; pass DIR explicitly")
 
 
 def main(argv):
