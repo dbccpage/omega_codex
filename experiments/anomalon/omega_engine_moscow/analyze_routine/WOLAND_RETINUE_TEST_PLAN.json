@@ -398,14 +398,14 @@
       "id": "T-W-015-001",
       "wave_id": "W-015",
       "title": "test_mandatory_six_negative_and_null_controls_retained",
-      "status": "written",
+      "status": "passing",
       "source_paths": [
         "experiments/anomalon/omega_engine_moscow/tests/test_wave2_c1_gluing_and_negative_controls.py"
       ],
       "surviving_target": "n/a",
       "asserts": "The existing function computes its own result. This registry does not copy that result.",
       "negative_controls": [],
-      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_wave2_c1_gluing_and_negative_controls.py::test_mandatory_six_negative_and_null_controls_retained",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_wave2_c1_gluing_and_negative_controls.py::test_mandatory_six_negative_and_null_controls_retained -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_wave2_c1_gluing_and_negative_controls.py",
       "archive_unlocks": []
     },

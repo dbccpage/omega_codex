@@ -13,10 +13,13 @@ from fractions import Fraction
 
 import pytest
 
-REPO_ROOT = pathlib.Path(__file__).resolve().parents[3]
+REPO_ROOT = pathlib.Path(__file__).resolve().parents[4]
 ANOMALON_DIR = REPO_ROOT / "experiments" / "anomalon"
+MOSCOW = ANOMALON_DIR / "omega_engine_moscow"
 PFP_ROOT = REPO_ROOT / "experiments" / "pfp"
 OPS_ROOT = PFP_ROOT / "ops"
+# Historical experiments/pfp/workflows now live under symbol_game.
+SYMBOL_WORKFLOWS = MOSCOW / "symbol_game" / "workflows"
 
 
 def _load_module(alias: str, path: pathlib.Path):
@@ -83,27 +86,27 @@ def test_rq_op_02_pfp_operads_immune_port_isolation_and_45_families() -> None:
 
 def test_mandatory_six_negative_and_null_controls_retained() -> None:
     # 1. WF52 negative control (0/24 attempts + recorded baseline)
-    wf52 = (PFP_ROOT / "workflows" / "wf52_finite_qm_benchmark" / "README.md").read_text(encoding="utf-8")
+    wf52 = (SYMBOL_WORKFLOWS / "wf52_finite_qm_benchmark" / "README.md").read_text(encoding="utf-8")
     assert "no fully correct answer yet" in wf52
 
     # 2. WF53 zero offline delta negative control
-    wf53 = (PFP_ROOT / "workflows" / "wf53_industry_replacement_benchmark" / "README.md").read_text(
+    wf53 = (SYMBOL_WORKFLOWS / "wf53_industry_replacement_benchmark" / "README.md").read_text(
         encoding="utf-8"
     )
     assert "direct_with_public_checks" in wf53
 
     # 3. GUEST_SHOWCASE_V1RC zero holdout delta & absent showcase deploy workflow / PfpKernel.lean
-    showcase = (ANOMALON_DIR / "omega_engine_moscow" / "docs" / "guest_showcase_v1rc.md").read_text(encoding="utf-8")
+    showcase = (MOSCOW / "guest_showcase_v1rc.md").read_text(encoding="utf-8")
     assert "zero holdout delta" in showcase
     assert not (REPO_ROOT / ".github" / "workflows" / "deploy_showcase_v1rc.yml").exists()
     assert not (PFP_ROOT / "lean4" / "PfpKernel.lean").exists()
 
     # 4. R2-R4 negative control retained in Phase 2 doc
-    p2 = (ANOMALON_DIR / "PHASE2_RESEARCH_DESIGN.md").read_text(encoding="utf-8")
+    p2 = (MOSCOW / "phase2_research_design.md").read_text(encoding="utf-8")
     assert "-0.001` in-prompt" in p2 and "+0.268`" in p2
 
     # 5. 14.30x / non-semantic empty output refused under W-02 + StimulusProjectionV1
-    pfp_contracts = _load_module("w2_pfp_contracts", ANOMALON_DIR / "omega_engine_moscow" / "pfp_symbol_game" / "pfp" / "contracts.py")
+    pfp_contracts = _load_module("w2_pfp_contracts", MOSCOW / "symbol_game" / "contracts.py")
     proj = pfp_contracts.StimulusProjectionV1(
         task_id="pilot_008",
         attempt_id="a1",

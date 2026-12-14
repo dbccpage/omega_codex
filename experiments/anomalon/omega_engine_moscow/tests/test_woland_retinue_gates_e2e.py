@@ -127,10 +127,16 @@ def _edge_cell(intergate_id: str) -> str:
     raise AssertionError(f"missing integration edge for {intergate_id}")
 
 
+_GATE_BINARY: Path | None = None
+
+
 def _gate_binary() -> Path:
-    exe = TARGET_DIR / "debug" / "w015_gate_eval.exe"
-    if exe.is_file():
-        return exe
+    """Ask Cargo once per pytest session. Cargo decides whether to rebuild."""
+    global _GATE_BINARY
+    if _GATE_BINARY is not None:
+        return _GATE_BINARY
+    suffix = ".exe" if os.name == "nt" else ""
+    exe = TARGET_DIR / "debug" / f"w015_gate_eval{suffix}"
     harness = MOSCOW / "tests" / "w015_intergate_harness" / "Cargo.toml"
     env = os.environ.copy()
     env["CARGO_TARGET_DIR"] = str(TARGET_DIR)
@@ -138,6 +144,8 @@ def _gate_binary() -> Path:
         [
             "cargo",
             "build",
+            "--locked",
+            "--offline",
             "--manifest-path",
             str(harness),
             "-p",
@@ -148,7 +156,13 @@ def _gate_binary() -> Path:
         check=True,
         env=env,
     )
+    _GATE_BINARY = exe
     return exe
+
+
+@pytest.fixture(scope="session", autouse=True)
+def _w015_gate_session() -> Path:
+    return _gate_binary()
 
 
 class _KernelPort:
