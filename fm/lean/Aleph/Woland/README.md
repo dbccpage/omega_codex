@@ -1,7 +1,15 @@
 # Woland
 
-Woland-only Lean lives in this directory.  These modules are deliberately
-small, core-Lean repair kernels:
+Woland-only Lean lives in this directory. The paper is
+[`ANA-998-WOLAND-RETINUE`](../../../../atlas/papers/000_anomalon_cosmos/ANA-998-WOLAND-RETINUE/paper.md).
+
+`RetinueRun.lean` records the decisions the finished `W-RUN` wave checks:
+exact archive admission, recorded model ids compared by string equality, a refused live mode,
+the missing `FUGU_BASE_URL` error string, the two held-out extraction paths,
+and an empty `W-RUN` archive list. It does not open a later wave.
+
+The other modules are deliberately small, core-Lean repair kernels.
+`W-RUN` does not execute them:
 
 - `AdditiveRepair.lean` proves exact integer aggregate replacement and delta
   telescoping.  It does not certify rounded floating-point arithmetic.

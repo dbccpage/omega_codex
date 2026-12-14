@@ -1,4 +1,4 @@
-/-! A Woland projection certificate: consequences of supplied finite laws. -/
+/-! A Woland projection certificate: consequences of supplied finite laws. W-RUN does not execute this certificate. -/
 set_option autoImplicit false
 namespace Aleph.Woland
 

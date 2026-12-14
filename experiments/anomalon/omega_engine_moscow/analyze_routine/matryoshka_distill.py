@@ -226,6 +226,16 @@ def model_family(model_id: str) -> str:
     return model_id.split("/", 1)[0].strip().lower()
 
 
+def wave0_feeds_extraction(repo_rel: str) -> bool:
+    """Wave 0 extraction is the exact ``WAVE0_PATHS`` set."""
+    return repo_rel in WAVE0_PATHS
+
+
+def archive_gate_admitted(run_completeness: object, stop_after: object) -> bool:
+    """Archive moves only when both fields match exactly. A trailing space is a refusal."""
+    return run_completeness == "FULL" and stop_after == "l4"
+
+
 def pick_different_family(avoid_model: str, pool: list[str]) -> str:
     avoid_fam = model_family(avoid_model)
     for m in pool:
@@ -637,7 +647,7 @@ def collect_corpus_candidates(
         moscow_rel = f"{loc}/{nm}" if loc else nm
         repo_rel = f"experiments/anomalon/omega_engine_moscow/{moscow_rel}"
         if wave == "0":
-            if repo_rel not in WAVE0_PATHS:
+            if not wave0_feeds_extraction(repo_rel):
                 continue
         else:
             if structures and st not in structures:
@@ -2401,7 +2411,7 @@ def cmd_archive(args: argparse.Namespace, repo_root: Path, moscow_root: Path) ->
             raise FileNotFoundError(f"M-02: refusing to archive {run_dir}; missing distillation/{req}")
     ci = json.loads((dist_dir / "core_invariants.json").read_text(encoding="utf-8"))
     meta = ci.get("meta") or {}
-    if meta.get("run_completeness") != "FULL" or meta.get("stop_after") != "l4":
+    if not archive_gate_admitted(meta.get("run_completeness"), meta.get("stop_after")):
         raise RuntimeError(
             f"M-02: refusing to archive {run_dir}; require run_completeness='FULL' and stop_after='l4', got {meta.get('run_completeness')!r}/{meta.get('stop_after')!r}"
         )

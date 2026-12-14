@@ -1,5 +1,5 @@
 import Aleph.«0.0.0.0.3.Obstruction»
-/-! Honest depth-indexed factorization certificates. -/
+/-! Honest depth-indexed factorization certificates. W-RUN does not execute this certificate. -/
 
 set_option autoImplicit false
 namespace Aleph.Woland

@@ -39,6 +39,11 @@ def _fugu_entry():
     raise RuntimeError("fugu-ultra-v2.0 is missing from the llm_call registry")
 
 
+def live_mode_authorized(mode: str) -> bool:
+    """Only offline mode is authorized. Live mode is a refusal."""
+    return mode == "offline"
+
+
 def resolve_fugu_base(env: dict[str, str]) -> str:
     """Return ``FUGU_BASE_URL`` with no default. An empty value raises the shipped ``llm_call`` error before any socket."""
     entry = _fugu_entry()
@@ -144,7 +149,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--env-file", default="")
     parser.add_argument("--fallback-url", default="")
     args = parser.parse_args(argv)
-    if args.mode == "live":
+    if not live_mode_authorized(args.mode):
         print("ERROR: --mode live is not authorized", file=sys.stderr)
         return 2
     receipt = run_offline(

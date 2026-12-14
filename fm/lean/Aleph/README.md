@@ -137,6 +137,14 @@ and imports Mathlib, so Aleph does not import it. The Init bridge is
 | `Aleph.«0.4.1.7.0.GraphAutomorphisms»` | The path `0 → 1 → 2` has a vertex flip that swaps the edges. Invariance under that flip equates the edge weights and yields one absolute-value sum. |
 | `Aleph.«0.4.1.8.0.AlternatingRing»` | The square has no 3-cycle. Face signs are `±1`. The rational prefactors are `1/8` and `-1/32`. |
 | `Aleph.«0.4.1.9.0.QuotientDistance»` | The quotient distance of `(1, -1)` is 2. |
+
+## Woland
+
+[`Woland`](Woland/README.md) is imported by the Aleph aggregate.
+[`RetinueRun.lean`](Woland/RetinueRun.lean) records the finished `W-RUN` gates.
+The repair kernels in that directory are not that wave.
+The paper is [`ANA-998-WOLAND-RETINUE`](../../../atlas/papers/000_anomalon_cosmos/ANA-998-WOLAND-RETINUE/paper.md).
+Reading order is not a proof dependency.
 | `Aleph.«0.4.2.3.0.SignedCutProducts»` | Agreement of integer sign products on the supplied pieces gives agreement on their concatenation. |
 | [SignedCutMomentParity](0.4.2.3.1.SignedCutMomentParity.lean) | Repeated edge pairs cancel from the sign and preserve vertex parity. Odd vertex multiplicity gives a zero local moment. Supplied cycle partitions give agreement of the summed moment numerators below the first changed cycle. |
 | [SignedCutCyclePartition](0.4.2.3.2.SignedCutCyclePartition.lean) | Every distinct even-degree edge support partitions into graphic circuits. Endpoint coverage suffices to apply the partition to every surviving moment term. |
