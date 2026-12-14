@@ -126,11 +126,47 @@ def test_mandatory_six_negative_and_null_controls_retained() -> None:
 
 
 def test_cross_pillar_c1_contract_gluing() -> None:
-    cog = _load_module("w2_cog_ops_contracts", ANOMALON_DIR / "omega_engine_moscow" / "cogops" / "contracts.py")
-    wol = _load_module("w2_woland_contracts", ANOMALON_DIR / "omega_engine_moscow" / "woland_v0001" / "contracts.py")
-    op = _load_module("w2_operads_contracts", ANOMALON_DIR / "omega_engine_moscow" / "operads" / "contracts.py")
-    eis = _load_module("w2_eis_contracts", ANOMALON_DIR / "omega_engine_moscow" / "eis" / "contracts.py")
-    os_mod = _load_module("w2_os_contracts", ANOMALON_DIR / "omega_engine_os" / "contracts.py")
+    repo = pathlib.Path(__file__).resolve().parents[4]
+    moscow = repo / "experiments" / "anomalon" / "omega_engine_moscow"
+    archive = moscow / "_archive"
+
+    def resolve(live: pathlib.Path, *fallbacks: pathlib.Path) -> pathlib.Path:
+        if live.is_file():
+            return live
+        for item in fallbacks:
+            if item.is_file():
+                return item
+        raise FileNotFoundError(live)
+
+    cog = _load_module(
+        "w2_cog_ops_contracts",
+        resolve(moscow / "cogops" / "contracts.py", archive / "wave1_v13" / "cogops" / "moscow" / "contracts.py"),
+    )
+    wol = _load_module(
+        "w2_woland_contracts",
+        resolve(
+            moscow / "woland_v0001" / "contracts.py",
+            archive / "wave1_v13" / "woland" / "v0000" / "contracts.py",
+        ),
+    )
+    op = _load_module(
+        "w2_operads_contracts",
+        resolve(
+            moscow / "operads" / "contracts.py",
+            archive / "live_remainder_20261213" / "symbol_game" / "operads" / "contracts.py",
+        ),
+    )
+    eis = _load_module(
+        "w2_eis_contracts",
+        resolve(moscow / "eis" / "contracts.py", archive / "wave1_v13" / "eis" / "moscow" / "contracts.py"),
+    )
+    os_mod = _load_module(
+        "w2_os_contracts",
+        resolve(
+            repo / "experiments" / "anomalon" / "omega_engine_os" / "contracts.py",
+            archive / "wave1_v13" / "os" / "moscow" / "contracts.py",
+        ),
+    )
 
     # cog_ops -> woland bout payload gluing
     env = cog.CogOpsProbeEnvelopeV1(
