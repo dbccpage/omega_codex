@@ -1,0 +1,25 @@
+{
+  "schema": "omega.operations.historical_receipt_custody.v1",
+  "authority_effect": "None",
+  "source_commit": "32454fda2b42454792f6d49ec22e7304a4e30ba6",
+  "source_tree": "685fa6878df4340c5e90c285f20a63f4461b0457",
+  "source_path": "omega_engine_operations/evidence",
+  "custody_path": "omega_engine_operations/receipts/historical_evidence_20261011",
+  "tracked_file_count": 2594,
+  "tracked_byte_count": 76329528,
+  "disposition": "relocated_exact_bytes",
+  "resolution": {
+    "command": "git ls-tree -r <source_commit>:omega_engine_operations/evidence",
+    "meaning": "The pinned Git tree resolves every retained historical path and blob."
+  },
+  "operational_policy": {
+    "historical_corpus": "read-only custody material",
+    "live_receipts": "caller-selected output paths only",
+    "automatic_runtime_input": false
+  },
+  "nonclaims": [
+    "The retained receipts do not establish the state of the current source tree.",
+    "Relocation does not replay, refresh, or endorse any historical command result.",
+    "This manifest is a custody record, not a release, test, security, or promotion receipt."
+  ]
+}

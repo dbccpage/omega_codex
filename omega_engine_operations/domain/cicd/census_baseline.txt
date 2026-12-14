@@ -1,0 +1,9 @@
+# Census literals recorded at the time this gate was installed.
+# Shrink-only: entries may be removed as they are repaired, and a
+# new literal not listed here fails the gate. Adding an entry by
+# hand widens the hole this file exists to close.
+
+omega_engine_governance/tests/test_attribution_receipt.py::test_the_graph_and_the_dossiers_hold_the_same_number_of_actors::len(dossier_actor_ids(...))
+omega_engine_governance/tests/test_attribution_receipt.py::test_the_graph_and_the_dossiers_hold_the_same_number_of_actors::len(graph_actor_ids(...))
+omega_engine_operations/tests/test_was_shadow_replay_harness.py::test_was_consolidation_replay_end_to_end::...total_skills
+omega_engine_operations/tests/unit/test_epic_claim_gate.py::test_the_planning_corpus_is_the_size_we_think::len(documents)
