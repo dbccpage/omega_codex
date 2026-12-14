@@ -22,12 +22,12 @@ The source comparison retained 1,506 public declaration names and kinds, includi
 
 ## Replay from the repository root
 
-Use an ordinary Python interpreter with assertions enabled. The owner check includes the graph addresses and aggregate imports. The graph check independently compares the generated file with the sources.
+Use an ordinary Python interpreter with assertions enabled. The owner check includes the graph addresses and aggregate imports. The graph check independently compares the generated file with the sources. With the baseline commit available in local Git history, `--check-history` also verifies each original blob at its original path and the retention of public declaration names and kinds; this is not a type or proof equivalence check.
 
 ```bash
 set -e
 D=fm/lean/Aleph/Discovery
-python3 -B "$D/check_owners.py"
+python3 -B "$D/check_owners.py" --check-history
 python3 -B fm/lean/Aleph/Education/build_aleph_dag.py --check
 python3 -B fm/lean/Aleph/check_import_boundary.py
 for f in "$D"/Cogops/controls_*.py "$D"/ProjectionObstruction/controls_*.py "$D"/Pfp/controls/test_*.py
@@ -49,6 +49,8 @@ lake build Aleph
 lake env lean "$audit/Audit.lean" > "$audit/axioms.log"
 for f in Aleph/Discovery/*.lean Aleph/Discovery/Cogops/*.lean Aleph/Discovery/Pfp/*.lean
 do
+  module=${f%.lean}
+  lake build "+${module//\//.}"
   lake env lean "$f"
 done
 echo "$audit"
