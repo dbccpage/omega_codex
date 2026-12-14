@@ -1,0 +1,293 @@
+import Aleph.«0.0.0.0.0.Mark»
+
+/-!
+# Aleph.Relation — one relational interface
+
+AuthorityEffect: None.
+
+`ofComparison` builds a relation from a supplied comparison and a supplied
+criterion. `trivialOnMark` is the instance on the mark presentation: the
+comparison returns the token, and the criterion holds of that token.
+Comparison and the criterion are data for that instance, not further carriers.
+
+`Irrefl` is the diagonal condition. `Witnessed` stores an irreflexive relation
+and a related pair. The pair is data. `irrefl_witness_ne` states that the
+stored endpoints differ.
+
+An irreflexive relation on a subsingleton has no related pair. The mark
+presentation is a subsingleton, so it has no `Witnessed` value. Relations on
+the empty carrier are irreflexive and symmetric because there is no element
+to relate.
+
+The reading address `0.0.0.0.1` is not a parent, not a value of S(n), and not
+a dimension.
+
+Terms: the relation, or the comparison and criterion, are supplied. An
+arbitrary comparison is not given symmetry or transitivity.
+-/
+
+namespace Aleph.Relation
+
+universe u v w
+
+/-- A binary relation on a carrier. -/
+abbrev On (X : Type u) : Type u := X → X → Prop
+
+/-- Apply a comparison, then a criterion. -/
+def ofComparison {X : Type u} {R : Type v} (c : X → X → R) (s : R → Prop) : On X :=
+  fun a b => s (c a b)
+
+/-- Criterion-indexed judgment of sameness over a supplied comparison. -/
+def SameAt {X : Type u} {R : Type v} {A : Type w}
+    (c : X → X → R) (judge : A → R → Prop) (criterion : A) (a b : X) : Prop :=
+  judge criterion (c a b)
+
+theorem sameAt_ofComparison {X : Type u} {R : Type v} {A : Type w}
+    (c : X → X → R) (judge : A → R → Prop) (criterion : A) (a b : X) :
+    SameAt c judge criterion a b ↔ ofComparison c (judge criterion) a b := Iff.rfl
+
+/-- A map preserves a supplied relation. -/
+def Preserves {X : Type u} {Y : Type v}
+    (P : X → X → Prop) (Q : Y → Y → Prop) (f : X → Y) : Prop :=
+  ∀ a b, P a b → Q (f a) (f b)
+
+/-- A map reflects a supplied relation. -/
+def Reflects {X : Type u} {Y : Type v}
+    (P : X → X → Prop) (Q : Y → Y → Prop) (f : X → Y) : Prop :=
+  ∀ a b, Q (f a) (f b) → P a b
+
+/-- One criterion refines another when every result it accepts is accepted by the latter. -/
+def CriterionRefines {R : Type v} {A : Type w}
+    (judge : A → R → Prop) (strong weak : A) : Prop :=
+  ∀ result, judge strong result → judge weak result
+
+/-- Criteria are equivalent when they make the same judgment on every result. -/
+def CriterionEquivalent {R : Type v} {A : Type w}
+    (judge : A → R → Prop) (left right : A) : Prop :=
+  CriterionRefines judge left right ∧ CriterionRefines judge right left
+
+theorem criterionRefines_refl {R : Type v} {A : Type w}
+    (judge : A → R → Prop) (criterion : A) : CriterionRefines judge criterion criterion :=
+  fun _ h => h
+
+theorem criterionRefines_trans {R : Type v} {A : Type w}
+    {judge : A → R → Prop} {first middle last : A}
+    (h₁ : CriterionRefines judge first middle) (h₂ : CriterionRefines judge middle last) :
+    CriterionRefines judge first last :=
+  fun result h => h₂ result (h₁ result h)
+
+theorem criterionEquivalent_iff {R : Type v} {A : Type w}
+    {judge : A → R → Prop} {left right : A} :
+    CriterionEquivalent judge left right ↔ ∀ result, judge left result ↔ judge right result := by
+  constructor
+  · intro h result
+    exact ⟨h.1 result, h.2 result⟩
+  · intro h
+    exact ⟨fun result hr => (h result).mp hr, fun result hr => (h result).mpr hr⟩
+
+theorem criterion_disagreement_no_unindexed {R : Type v} {A : Type w}
+    (judge : A → R → Prop) {left right : A} {result : R}
+    (accepted : judge left result) (refused : ¬ judge right result) :
+    ¬ ∃ unindexed : R → Prop,
+      (unindexed result ↔ judge left result) ∧ (unindexed result ↔ judge right result) := by
+  rintro ⟨unindexed, hleft, hright⟩
+  exact refused (hright.mp (hleft.mpr accepted))
+
+theorem sameAt_need_not_be_reflexive :
+    ¬ ∀ a : Unit,
+      SameAt (fun _ _ : Unit => false) (fun (_ : Unit) (_ : Bool) => False) () a a := by
+  intro h
+  exact h ()
+
+/-- The greatest common lower bound requires every supplied criterion.
+Use a pair as the result to combine relations. -/
+def infCriterion {R : Type v} {I : Type w} (P : I → R → Prop) : R → Prop :=
+  fun result => ∀ i, P i result
+
+/-- The least common upper bound accepts any witnessed alternative. -/
+def supCriterion {R : Type v} {I : Type w} (P : I → R → Prop) : R → Prop :=
+  fun result => ∃ i, P i result
+
+theorem infCriterion_refines {R : Type v} {I : Type w} (P : I → R → Prop) (i : I) :
+    CriterionRefines id (infCriterion P) (P i) :=
+  fun _ h => h i
+
+theorem refines_infCriterion {R : Type v} {I : Type w} {P : I → R → Prop}
+    {Q : R → Prop} (h : ∀ i, CriterionRefines id Q (P i)) :
+    CriterionRefines id Q (infCriterion P) :=
+  fun result hQ i => h i result hQ
+
+theorem refines_supCriterion {R : Type v} {I : Type w} (P : I → R → Prop) (i : I) :
+    CriterionRefines id (P i) (supCriterion P) :=
+  fun _ h => ⟨i, h⟩
+
+theorem supCriterion_refines {R : Type v} {I : Type w} {P : I → R → Prop}
+    {Q : R → Prop} (h : ∀ i, CriterionRefines id (P i) Q) :
+    CriterionRefines id (supCriterion P) Q :=
+  fun result ⟨i, hP⟩ => h i result hP
+
+/-- A family of two singleton criteria contains neither its infimum nor its supremum,
+even up to criterion equivalence. -/
+theorem criterion_bounds_need_not_be_represented :
+    let P := fun (i b : Bool) => b = i
+    (¬ ∃ i, CriterionEquivalent id (P i) (infCriterion P)) ∧
+    (¬ ∃ i, CriterionEquivalent id (P i) (supCriterion P)) := by
+  dsimp only
+  constructor
+  · rintro ⟨i, hi, _⟩
+    have bad := hi i rfl (!i)
+    cases i <;> cases bad
+  · rintro ⟨i, _, hi⟩
+    have bad := hi (!i) ⟨!i, rfl⟩
+    cases i <;> cases bad
+
+/-- Successive refinement implies refinement across any finite interval. -/
+theorem criterionRefines_of_succ {R : Type v} {P : Nat → R → Prop}
+    (step : ∀ n, CriterionRefines P (n + 1) n) {m n : Nat} (hmn : m ≤ n) :
+    CriterionRefines P n m := by
+  induction hmn with
+  | refl => exact criterionRefines_refl P _
+  | step _ ih => exact criterionRefines_trans (step _) ih
+
+/-- Attainment requires a witness meeting both the supplied terms and the criterion. -/
+def Attainable {R : Type v} (terms P : R → Prop) : Prop :=
+  ∃ result, terms result ∧ P result
+
+/-- An unattainable conjunction rules out every attainable common lower bound.
+This implication holds whether or not each member is attainable or the family is nested. -/
+theorem no_attainable_common_lower_bound {R : Type v} {I : Type w}
+    {terms : R → Prop} {P : I → R → Prop}
+    (h : ¬ Attainable terms (infCriterion P)) :
+    ¬ ∃ Q : R → Prop, Attainable terms Q ∧ ∀ i, CriterionRefines id Q (P i) := by
+  rintro ⟨Q, ⟨result, hterms, hQ⟩, hlower⟩
+  exact h ⟨result, hterms, refines_infCriterion hlower result hQ⟩
+
+/-- Classically, nonempty survival at each stage on a fixed finite list
+supplies a survivor of all nested stages. The proof gives no stopping-time bound. -/
+theorem finite_nested_attains_infCriterion {R : Type v}
+    (candidates : List R) {P : Nat → R → Prop}
+    (step : ∀ n, CriterionRefines P (n + 1) n)
+    (stage : ∀ n, Attainable (· ∈ candidates) (P n)) :
+    Attainable (· ∈ candidates) (infCriterion P) := by
+  classical
+  apply Classical.byContradiction
+  intro absent
+  have eventual_failure : ∀ x ∈ candidates, ∃ n, ¬ P n x := by
+    intro x hx
+    exact Classical.not_forall.mp (fun hall => absent ⟨x, hx, hall⟩)
+  have uniform_failure (xs : List R) (bad : ∀ x ∈ xs, ∃ n, ¬ P n x) :
+      ∃ n, ∀ x ∈ xs, ¬ P n x := by
+    induction xs with
+    | nil => exact ⟨0, fun _ hx => nomatch hx⟩
+    | cons x xs ih =>
+      obtain ⟨m, hm⟩ := bad x List.mem_cons_self
+      obtain ⟨n, hn⟩ := ih (fun y hy => bad y (List.mem_cons_of_mem x hy))
+      refine ⟨max m n, fun y hy hP => ?_⟩
+      rcases List.mem_cons.mp hy with rfl | hy
+      · exact hm (criterionRefines_of_succ step (Nat.le_max_left ..) y hP)
+      · exact hn y hy (criterionRefines_of_succ step (Nat.le_max_right ..) y hP)
+  obtain ⟨n, hn⟩ := uniform_failure candidates eventual_failure
+  obtain ⟨x, hx, hP⟩ := stage n
+  exact hn x hx hP
+
+/-- Mark comparison. Both arguments are discarded. The result is the token. -/
+def markComparison (_ _ : Aleph.Mark.Presentation) : Aleph.Mark.Presentation :=
+  Aleph.Mark.token
+
+/-- Criterion for the mark comparison. It holds of the token. -/
+def markCriterion (_ : Aleph.Mark.Presentation) : Prop := True
+
+/-- Trivial relation on the mark presentation. -/
+def trivialOnMark : On Aleph.Mark.Presentation :=
+  ofComparison markComparison markCriterion
+
+/-- The trivial mark relation holds of every supplied pair of tokens. -/
+theorem trivialOnMark_holds (a b : Aleph.Mark.Presentation) : trivialOnMark a b :=
+  True.intro
+
+/-- The mark comparison returns the token. Both arguments are discarded. -/
+theorem markComparison_const (a b : Aleph.Mark.Presentation) :
+    markComparison a b = Aleph.Mark.token :=
+  rfl
+
+/-- No element is related to itself. -/
+def Irrefl {α : Type u} (r : On α) : Prop := ∀ x, ¬ r x x
+
+/-- The relation reads the same in both directions. -/
+def Symm {α : Type u} (r : On α) : Prop := ∀ x y, r x y → r y x
+
+/-- The endpoints of a related pair of an irreflexive relation differ. -/
+theorem irrefl_witness_ne {α : Type u} {r : On α} (h : Irrefl r) {a b : α}
+    (hab : r a b) : a ≠ b := by
+  intro e
+  subst e
+  exact h a hab
+
+/-- Irreflexive relation with a related pair stored as data. -/
+structure Witnessed (α : Type u) where
+  r : On α
+  irrefl : Irrefl r
+  left : α
+  right : α
+  holds : r left right
+
+/-- The stored endpoints of a witnessed irreflexive relation differ. -/
+theorem witnessed_endpoints_ne {α : Type u} (w : Witnessed α) : w.left ≠ w.right :=
+  irrefl_witness_ne w.irrefl w.holds
+
+/-- An irreflexive relation on a subsingleton has no related pair. -/
+theorem subsingleton_irrefl_no_pair {α : Type u} [Subsingleton α] (r : On α)
+    (h : Irrefl r) : ¬ ∃ a b, r a b :=
+  fun ⟨a, b, hab⟩ => irrefl_witness_ne h hab (Subsingleton.elim a b)
+
+/-- The mark presentation has no witnessed irreflexive relation. -/
+theorem mark_no_witnessed : ¬ Nonempty (Witnessed Aleph.Mark.Presentation) := by
+  intro ⟨w⟩
+  exact subsingleton_irrefl_no_pair w.r w.irrefl ⟨w.left, w.right, w.holds⟩
+
+/-- Every relation on the empty carrier is irreflexive. -/
+theorem empty_irrefl (r : On Aleph.EmptyCarrier.Presentation) : Irrefl r :=
+  fun x => nomatch x
+
+/-- Every relation on the empty carrier is symmetric. -/
+theorem empty_symm (r : On Aleph.EmptyCarrier.Presentation) : Symm r :=
+  fun x => nomatch x
+
+/-- Directed pair on `Bool`: `false` relates to `true`, and not the reverse. -/
+def directed (x y : Bool) : Prop := x = false ∧ y = true
+
+theorem directed_irrefl : Irrefl directed := by
+  intro x hx
+  cases x with
+  | false => cases hx.2
+  | true => cases hx.1
+
+theorem directed_holds : directed false true := ⟨rfl, rfl⟩
+
+#print axioms trivialOnMark_holds
+#print axioms sameAt_ofComparison
+#print axioms markComparison_const
+#print axioms irrefl_witness_ne
+#print axioms witnessed_endpoints_ne
+#print axioms subsingleton_irrefl_no_pair
+#print axioms mark_no_witnessed
+#print axioms empty_irrefl
+#print axioms empty_symm
+#print axioms directed_irrefl
+#print axioms directed_holds
+
+#print axioms criterionRefines_refl
+#print axioms criterionRefines_trans
+#print axioms criterionEquivalent_iff
+#print axioms criterion_disagreement_no_unindexed
+#print axioms sameAt_need_not_be_reflexive
+#print axioms infCriterion_refines
+#print axioms refines_infCriterion
+#print axioms refines_supCriterion
+#print axioms supCriterion_refines
+#print axioms criterion_bounds_need_not_be_represented
+#print axioms criterionRefines_of_succ
+#print axioms no_attainable_common_lower_bound
+#print axioms finite_nested_attains_infCriterion
+
+end Aleph.Relation

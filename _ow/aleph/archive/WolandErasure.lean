@@ -1,0 +1,52 @@
+import WolandErasure.Retention
+import WolandErasure.Run
+import WolandErasure.Boundary
+
+#print axioms Erasure.Boundary.five
+#print axioms Erasure.Boundary.noScalar
+#print axioms Erasure.Boundary.replaceWitness
+#print axioms Erasure.Prices.exhaustive
+#print axioms Erasure.Prices.sourceMin
+#print axioms Erasure.Prices.tradeoff
+#print axioms Erasure.Prices.impossible
+#print axioms Erasure.Prices.exact
+#print axioms Erasure.Prices.link
+#print axioms Erasure.Prices.ruleOnly
+#print axioms Erasure.restoration
+#print axioms Erasure.retainedExactly
+#print axioms Erasure.uniqueFromClosure
+#print axioms Erasure.greatestTest
+#print axioms Erasure.Run.certified
+#print axioms Erasure.Run.covers
+#print axioms Erasure.Run.choiceSound
+#print axioms Erasure.Run.noStep
+#print axioms Erasure.Run.trace
+#print axioms Erasure.Run.audit
+#print axioms Erasure.Run.terminal
+#print axioms Erasure.Run.requiredGrowth
+#print axioms Erasure.Run.discipline
+#print axioms Erasure.Run.tie
+#print axioms Erasure.Run.safetyMeaning
+#print axioms Erasure.Run.twoOrders
+#print axioms Erasure.optimal
+#print axioms Erasure.refused
+#print axioms Erasure.changed
+#print axioms Erasure.persistent
+#print axioms Erasure.sound
+#print axioms Erasure.collect
+#print axioms Erasure.complete
+#print axioms Erasure.least
+#print axioms Erasure.completion
+#print axioms Erasure.greatestNegative
+#print axioms Erasure.survives
+#print axioms Erasure.replay
+#print axioms Erasure.hitting
+#print axioms Erasure.lawful
+#print axioms Erasure.mono
+#print axioms Erasure.mandatory
+#print axioms Erasure.cycle
+#print axioms Erasure.unboundedTrees
+#print axioms Erasure.identified
+#print axioms Erasure.outside
+#print axioms Erasure.coreTest
+#print axioms Erasure.trimSafe
