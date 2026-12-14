@@ -196,18 +196,18 @@ srcDir = "fm/lean/AnomalonCosmos"
 name = "UnnamedStructureC2"
 srcDir = "fm/lean"
 roots = [
-  "Aleph.ResearchUnnamedStructure",
-  "Aleph.ResearchYardstick",
-  "Aleph.ResearchPresentations",
-  "Aleph.ResearchApartFirst",
-  "Aleph.ResearchApartnessFibres",
-  "Aleph.ResearchLocalDifference",
-  "Aleph.ResearchQuantumFork",
-  "Aleph.ResearchHalfExchangeExtension",
-  "Aleph.ResearchReflective",
-  "Aleph.ResearchReflectionBridges",
-  "Aleph.ResearchRebuild",
-  "Aleph.ResearchOrientationPrice",
+  "Aleph.«0.0.2.5.0.UnnamedStructure»",
+  "Aleph.«0.0.2.5.6.Yardstick»",
+  "Aleph.«0.0.2.5.3.Presentations»",
+  "Aleph.«0.0.2.5.1.ApartFirst»",
+  "Aleph.«0.0.2.5.2.ApartnessFibres»",
+  "Aleph.«1.2.0.0.54.LocalDifference»",
+  "Aleph.«1.1.0.0.199.QuantumFork»",
+  "Aleph.«1.1.0.0.200.HalfExchangeExtension»",
+  "Aleph.«0.0.2.5.4.Reflective»",
+  "Aleph.«0.0.2.5.5.ReflectionBridges»",
+  "Aleph.«0.0.2.5.7.Rebuild»",
+  "Aleph.«0.0.2.5.8.OrientationPrice»",
 ]
 
 [[lean_lib]]
@@ -1307,7 +1307,7 @@ roots = ["LGGR.PrimitiveDifference"]
 [[lean_lib]]
 name = "LggrStreamingSource"
 srcDir = "fm/lean"
-roots = ["Aleph.LggrVIII"]
+roots = ["Aleph.«1.1.0.0.201.LggrVIII»"]
 
 [[lean_lib]]
 name = "RecoveredFiniteProjectors"
