@@ -128,7 +128,7 @@ def check_cognitive_homes():
         path = ROOT / rel
         require(path.is_file(), f"missing CognitiveWarfare home {rel}")
         code = dag.blank_noncode(path.read_text(encoding="utf-8"))
-        require(re.search(r"^namespace\\s+\\S+", code, re.M)
+        require(re.search(r"^namespace\s+\S+", code, re.M)
                 and dag.parse_declarations(code),
                 f"CognitiveWarfare home has no declarations: {rel}")
         module = f"Aleph.«{path.stem}»"
