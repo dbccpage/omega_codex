@@ -8,7 +8,7 @@
 
 ## Scope and Terms
 
-This working paper synthesizes the double-slit reading line in `experiments/ana_001_to_double_slit/`. It starts from the declared `U0` comparison pair (`D: X → X → R`, `Z: R → Prop`, zero test `N(x, y) := Z(D(x, y))` in [virtual work from primitive difference](../../../../../../../experiments/ana_001_to_dynamics/virtual_work_from_difference.md)) and records what enters as supplied standard quantum formalism rather than claiming any derivation from marks alone.
+This working paper synthesizes the double-slit reading line in `experiments/ana_001_to_double_slit/`. It starts from the declared `U0` comparison pair (`D: X → X → R`, `Z: R → Prop`, zero test `N(x, y) := Z(D(x, y))` in [virtual work from primitive difference](../../../../../../../experiments/aleph_to_dynamics/virtual_work_from_difference.md)) and records what enters as supplied standard quantum formalism rather than claiming any derivation from marks alone.
 
 Every result below holds strictly on named **terms** (`holds_on`):
 - Complex amplitudes $a, b \in \mathbb{C}$ and the squared-modulus probability rule $P = |a + b|^2$.

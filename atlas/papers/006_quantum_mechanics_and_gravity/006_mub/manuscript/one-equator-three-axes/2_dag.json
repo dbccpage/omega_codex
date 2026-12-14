@@ -1,0 +1,280 @@
+{
+  "paper": "Noah Erlwein, One equator, three axes",
+  "source": {
+    "revision": "db62c36ccd60012ff346a007d430b50f1bc080ac",
+    "directory_tree": "987da4f9cf4c4f149e036b2dd514f77e207392d7",
+    "sha256": {
+      "One_equator_three_axes.pdf": "bcd7ce537bf3f9a515a0c80355c1628bd8941c46d54e1a4acbb8eca2dcf464ad",
+      "One_equator_three_axes_sources/appendix-certificate.tex": "626966ddffcfed5dc0b82a63ba0e3f096c5b832cefe555d8c62184451dcde0b1",
+      "One_equator_three_axes_sources/appendix-no-third.tex": "2b43b4637373c184f65ea74f1f706f09b9b5767bd073c6d231ff764bf615cfc6",
+      "One_equator_three_axes_sources/appendix-pair.tex": "cf30e5705b3fb39aeeaa7d505638126f5349d7146a2af10ccea393e91d565f58",
+      "One_equator_three_axes_sources/appendix-witness.tex": "3159fd0c4e889cbbda9546cf4cb0f42f3f0a00b372f94caa2afe280654718d32",
+      "One_equator_three_axes_sources/checker-guide.tex": "634143519887c2ed4156409789196b3d23892070e511fd765599a2efd65eee08",
+      "One_equator_three_axes_sources/context.tex": "c36140ba4881c5b9fa46b52a932edde31762b1df2f13e03eb8c52a5f79b1e1fe",
+      "One_equator_three_axes_sources/family.tex": "0d58e8bb6ae8344c24c4b1fe50e322477ea69b55a2d0f0b3592e50c159214728",
+      "One_equator_three_axes_sources/interpretation.tex": "6da4ae9764cc04614fe5fb4e839f6de5ceeb57108b9316920203e2dee81e64be",
+      "One_equator_three_axes_sources/isolated-orbit.tex": "dc14c9fd845413c78247f3d8f7965319476bd9f44f62f8b5da7c18408b1c8381",
+      "One_equator_three_axes_sources/manuscript.tex": "2be70f94e289baed94cd6e3f8f6fcdfdaa25dcc78e18c98c04654779e68983be",
+      "One_equator_three_axes_sources/opening.tex": "13c0805401a8f2096e6b18f10bf6c4cecb51c65a0e8bd042b2fe6ea8d834e3c1",
+      "One_equator_three_axes_sources/quaternion-extension.tex": "b22b08035e65289ddce1f131374e26ecf2b53ab9946262e590a03d681ec56f65",
+      "One_equator_three_axes_sources/refs.bib": "26ef729cd31a5cc3d5039a9fe9f6dd54a172b04a08c8a3fc014e1e34b1fa563e",
+      "One_equator_three_axes_sources/manuscript.bbl": "0f1665e533bec58f2a372cdd4abd7c9527b58b9deea27419c49cfed23186bd20",
+      "One_equator_three_axes_verification/manifest.json": "6cd5b1ae3828c71562f78e80f06db7b179d7b6b27aaa0f1ddb66fea5cdab8f9d",
+      "One_equator_three_axes_verification/verify.py": "c36f1995e9f89bc4a1a6036ce11383a02e127ad90d72ded49831fd31989e7d04",
+      "One_equator_three_axes_verification/README.md": "8901e9de087986eeb1f8f0d4a631163a7dbe48e1ae098b677d47b5ba65033919"
+    }
+  },
+  "receipts": {
+    "evidence/center-integer.json": "fef3ab58a32268f687ac0c17b4614d59deff095b67bc4229070014174c77b767",
+    "evidence/full-replay.txt": "f30cf332f315be93b2da4d259c8390c59a3b7f8d03edddd058aa02ad054af318",
+    "evidence/quartet-lean.txt": "07c632b56ce4365e54a273902473298af76da50d5bb30f8084de65410ad7d0fc",
+    "evidence/integrity.json": "6ecac31ba51e8c1a5192d2b0a5c8284103c394cab15405541f0fcd7557252251"
+  },
+  "reading": "Fourteen numbered results and one supplied classification node, stored in dependency order. Each tag describes the decisive step. Jobs list relevant executions, including upstream evidence used by derived claims.",
+  "claims": [
+    {
+      "id": "T3.1",
+      "statement": "The floors of the stated family fill [E−, E+] with 12 and 24 minimizing rays at its two unique sector endpoints.",
+      "terms": "Pure normalized complex states modulo phase. First minimize over the state at fixed triple, then vary the family parameter. Coordinate equivalences use Jaswal’s analytic family lemmas.",
+      "source": "family.tex",
+      "anchor": "\\label{family:spectrum}",
+      "lines": "15–35, 46–96, 134–355",
+      "tag": "witnessed",
+      "evidence": "Coverage in the fundamental sector, strict and local minimum cells, one trial state per maximum exterior cell, all-state lower bound at the tip. Connectedness supplies intermediate values. See the full replay and §3 of the paper.",
+      "depends_on": [],
+      "jobs": [
+        "minimum",
+        "maximum",
+        "boundary"
+      ],
+      "reopen": "An uncovered parameter, uncertified local cap, missed minimizing ray, or an inequivalent ordering at a repeated root."
+    },
+    {
+      "id": "T3.2",
+      "statement": "The center has floor (861−38√3)/4554 and exactly 36 minimizing rays.",
+      "terms": "The central product triple T₁ and all normalized complex pure states modulo phase.",
+      "source": "family.tex",
+      "anchor": "\\label{thm:center}",
+      "lines": "97–132, 356–463",
+      "tag": "witnessed",
+      "evidence": "Orbit attains the value. Corrected Gram certificate bounds every state. Cubic evaluations and quartic rank exclude an extra ray. Both conditioning paths returned the same correction.",
+      "depends_on": [],
+      "jobs": [
+        "center"
+      ],
+      "reopen": "A nonpositive corrected Gram block or a failure in the evaluation-rank argument."
+    },
+    {
+      "id": "T4.1",
+      "statement": "At the isolated triple the sharp maximum of f is (88+3√6)/100, attained by an entangled state with identical outcome multisets in the three settings.",
+      "terms": "The three specified complex bases and a normalized pure state.",
+      "source": "manuscript.tex",
+      "anchor": "\\label{j:wall}",
+      "lines": "133–157, 267–352",
+      "tag": "witnessed",
+      "evidence": "The v1.3 exact witness supplies attainment. The polynomial identity, kernel and positive Gram complement supply the bound over all states.",
+      "depends_on": [],
+      "jobs": [
+        "published"
+      ],
+      "reopen": "An incorrect coefficient, loss of positivity, or a witness which fails the claimed equality."
+    },
+    {
+      "id": "C4.2",
+      "statement": "The isolated-triple agreement lies between (24−√6)/120 and 4/9, with both endpoints attained.",
+      "terms": "Two independent copies with the same pure preparation. Choose one uniformly random setting for both.",
+      "source": "manuscript.tex",
+      "anchor": "\\label{j:agreement}",
+      "lines": "159–177",
+      "tag": "derived",
+      "evidence": "f=(8−18C)/5 gives the lower endpoint. The MUB collision inequality gives the upper endpoint. A basis vector attains it. The review also checked the printed probability profile.",
+      "depends_on": [
+        "T4.1"
+      ],
+      "jobs": [
+        "published"
+      ],
+      "reopen": "Loss of purity or independence changes the experiment. A wrong normalization would invalidate the conversion."
+    },
+    {
+      "id": "P5.1",
+      "statement": "Uniform qutrit marginal readings in Z₃, Q₀ and Q₁ give agreement exactly 2/9, at every Schmidt weight.",
+      "terms": "A pure qubit–qutrit state and the isolated product settings.",
+      "source": "manuscript.tex",
+      "anchor": "\\label{prop:qutrit-agreement}",
+      "lines": "203–263",
+      "tag": "derived",
+      "evidence": "The four qutrit diagonal subspaces span traceless observables. Purity gives a rank-at-most-two marginal in Q₂. Conditional qubit probabilities give the stated score.",
+      "depends_on": [],
+      "jobs": [],
+      "reopen": "An omitted marginal or a mixed joint state defeats the rank and conditional-purity argument."
+    },
+    {
+      "id": "T7.1",
+      "statement": "Exactly 72 projective rays attain equality for the isolated triple.",
+      "terms": "The physical complex equality rays of T4.1, counting global phases once.",
+      "source": "isolated-orbit.tex",
+      "anchor": "\\label{thm:isolated-orbit}",
+      "lines": "7–81",
+      "tag": "witnessed",
+      "evidence": "Seventy-two distinct symmetry images give the lower count. Two modular rank bounds propagate an upper bound on the dimensions of the evaluation spaces. Interpolating distinct points gives the upper count.",
+      "depends_on": [
+        "T4.1"
+      ],
+      "jobs": [
+        "isolated"
+      ],
+      "reopen": "A repeated orbit image, bad modular denominator, or failure of higher-degree propagation."
+    },
+    {
+      "id": "CLASS",
+      "statement": "Every complex MUB triple in dimension six is equivalent to a member of the displayed family or to the isolated class.",
+      "terms": "Accept either cited computer-assisted classification with its own hypotheses and the identification of the displayed representatives.",
+      "source": "family.tex",
+      "anchor": "\\label{family:all}",
+      "lines": "465–484",
+      "tag": "supplied",
+      "evidence": "Cárdenes Wuttig–Tindall Theorem 3(3) and Proposition S.7. Alternative route via Jaswal Theorems 1.2 and 9.8 under Appendix A.1. Both statements inspected. Neither external classification replayed.",
+      "depends_on": [],
+      "jobs": [],
+      "reopen": "A triple outside the two classes or a gap in both external coverage routes."
+    },
+    {
+      "id": "C7.2",
+      "statement": "Over all complex triples the floor spectrum is [E−, E+] together with the isolated floor. The largest floor has 72 minimizers.",
+      "terms": "Dimension six, complex pure states, full equivalence classification, and agreement invariant under its equivalences.",
+      "source": "family.tex",
+      "anchor": "\\label{family:all}",
+      "lines": "465–484",
+      "tag": "derived",
+      "evidence": "Take the union of the two classified cases. Comparing the numerical enclosures orders the isolated value above E+.",
+      "depends_on": [
+        "T3.1",
+        "C4.2",
+        "T7.1",
+        "CLASS"
+      ],
+      "jobs": [],
+      "reopen": "An additional class could enlarge the range while leaving the named-family results intact."
+    },
+    {
+      "id": "P8.1",
+      "statement": "Four explicit bases are mutually unbiased in right quaternionic dimension six.",
+      "terms": "Right quaternionic inner product, with multiplication in the stated order.",
+      "source": "manuscript.tex",
+      "anchor": "\\label{prop:h6}",
+      "lines": "354–395",
+      "tag": "witnessed",
+      "evidence": "Finite exact Gram checks in v1.3. Lean verifies positive squared lengths, the diagonal within-basis Gram and the cross-basis squared norm.",
+      "depends_on": [],
+      "jobs": [
+        "published"
+      ],
+      "reopen": "Changing the last quaternionic axis to the repeated scalar axis fails one of the norm equalities."
+    },
+    {
+      "id": "P8.2",
+      "statement": "There is an orthogonal pair of rays unbiased to all four bases.",
+      "terms": "The displayed quartet, specified gauge and contraction box, plus the coordinate sign flip.",
+      "source": "manuscript.tex",
+      "anchor": "\\label{prop:pair}",
+      "lines": "398–434",
+      "tag": "witnessed",
+      "evidence": "Inward mapping and contraction certify a zero. The parity mate preserves unbiasedness and the equal coordinate norms give orthogonality.",
+      "depends_on": [
+        "P8.1"
+      ],
+      "jobs": [
+        "fixed-pair"
+      ],
+      "reopen": "A failed contraction inclusion or a sign flip that does not exchange the indicated columns."
+    },
+    {
+      "id": "P8.3",
+      "statement": "No third unit ray unbiased to the quartet is orthogonal to both members of the exhibited pair.",
+      "terms": "The particular pair in P8.2, with the third ray unrestricted.",
+      "source": "manuscript.tex",
+      "anchor": "\\label{prop:no-third}",
+      "lines": "435–452",
+      "tag": "witnessed",
+      "evidence": "Two surviving choices of phase axes each give a full-rank linear system. The interval determinants exclude a unit solution.",
+      "depends_on": [
+        "P8.2"
+      ],
+      "jobs": [
+        "fixed-pair"
+      ],
+      "reopen": "An additional phase-axis branch or a determinant enclosure containing zero."
+    },
+    {
+      "id": "L9.2",
+      "statement": "The stated strict error inequalities exclude a normalized physical trace-one candidate.",
+      "terms": "Trace one, coordinate norm below two, exact quadratic constraints and the stated approximation bounds.",
+      "source": "quaternion-extension.tex",
+      "anchor": "\\label{lem:quat-physical-trace}",
+      "lines": "82–150",
+      "tag": "derived",
+      "evidence": "The trace lower bound gives |Tz|³ > 1/8. Bounds on the cubic residual and multiplier error give |Tz|³ < 1/8.",
+      "depends_on": [],
+      "jobs": [
+        "pairs",
+        "circles"
+      ],
+      "reopen": "Equality at the cubic threshold would defeat this strict comparison."
+    },
+    {
+      "id": "T9.1",
+      "statement": "No two of the 384 certified isolated rays can belong to an orthogonal triple unbiased to the quartet.",
+      "terms": "The first two rays belong to the 384 isolated boxes. A prospective third ray may lie anywhere.",
+      "source": "quaternion-extension.tex",
+      "anchor": "\\label{thm:quat-isolated-pairs}",
+      "lines": "23–81",
+      "tag": "witnessed",
+      "evidence": "All 73,536 pairs screened. Each of 816 candidates has a third-ray exclusion, 624 by quadratic rank and 192 by physical trace. The 192 sign-flip checks form a subset of the rank cases.",
+      "depends_on": [
+        "P8.1",
+        "L9.2"
+      ],
+      "jobs": [
+        "regular",
+        "pairs"
+      ],
+      "reopen": "A missed candidate edge, an uncovered third-ray branch or a non-strict certificate threshold."
+    },
+    {
+      "id": "C9.3",
+      "statement": "The maximum orthogonal set size is two on the eight displayed circles, and also on their union with the 384 isolated rays.",
+      "terms": "Restrict every member to the specified union. Eight circles are represented by 32 labels.",
+      "source": "quaternion-extension.tex",
+      "anchor": "\\label{cor:circle-max}",
+      "lines": "151–204",
+      "tag": "derived",
+      "evidence": "Same-m overlaps, an explicit orthogonal pair, the isolated-pair exclusion and the box-to-circle overlap bound >1/20 cover all choices.",
+      "depends_on": [
+        "T9.1"
+      ],
+      "jobs": [
+        "regular"
+      ],
+      "reopen": "An omitted member of the stated union or a mixed overlap crossing zero. An unclassified ray lies outside these terms."
+    },
+    {
+      "id": "P9.4",
+      "statement": "On each of eight phase tori, pairs admitting a third ray lie in a real algebraic set of dimension at most one. A separate check excludes 96 specified phase pairs.",
+      "terms": "The specified circle families. The 96 points use 24 phases on each of four components v=iu.",
+      "source": "quaternion-extension.tex",
+      "anchor": "\\label{prop:quat-circle-pairs}",
+      "lines": "206–251",
+      "tag": "witnessed",
+      "evidence": "Nonzero modular pivot at (1,1) produces a nonzero Laurent polynomial. Each of the 96 listed phase pairs separately meets the trace bound.",
+      "depends_on": [
+        "P8.1",
+        "L9.2"
+      ],
+      "jobs": [
+        "circles"
+      ],
+      "reopen": "The exceptional locus and the untested phases on the four curves remain open. A fifth unbiased basis remains open."
+    }
+  ]
+}

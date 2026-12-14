@@ -17,7 +17,7 @@
     954
   ],
   "related_dags": [
-    "experiments/product_paper_ripper/mub6_classification/2_dag.json",
+    "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/2_dag.json",
     "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/mub6_roadmap.md",
     "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/_dag/dag_nodes.tsv"
   ],
@@ -400,7 +400,7 @@
         "fm/lean/Math/MUB/CenterGramBridge.lean",
         "code/rust/math/mub/src/t1_center_gram.rs",
         "code/rust/math/mub/src/family_bounds.rs",
-        "experiments/product_paper_ripper/one_equator_three_axes/evidence/center-integer.json",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/one-equator-three-axes/evidence/center-integer.json",
         "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/rust/t1_center_gram.rs",
         "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/lean4/CenterGramBridge.lean"
       ],
@@ -448,7 +448,7 @@
       "evidence_paths": [
         "fm/lean/Math/MUB/ExceptionalCorners.lean",
         "code/rust/math/mub/src/exceptional_corners.rs",
-        "experiments/product_paper_ripper/mub6_classification/8_checks.py"
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/8_checks.py"
       ],
       "depends_on": [],
       "source_interfaces": [
@@ -571,10 +571,10 @@
         "Retained balls.tsv, seed-summary.json, and fourier-shell.json digests at NoFourMUBS commit ab10f340db18562797139a8e8cd2abc72aaf9fb4"
       ],
       "evidence_paths": [
-        "experiments/product_paper_ripper/mub6_classification/8_checks.py",
-        "experiments/product_paper_ripper/mub6_classification/evidence/balls.tsv",
-        "experiments/product_paper_ripper/mub6_classification/evidence/seed-summary.json",
-        "experiments/product_paper_ripper/mub6_classification/evidence/fourier-shell.json"
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/8_checks.py",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/balls.tsv",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/seed-summary.json",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/fourier-shell.json"
       ],
       "depends_on": [],
       "verification": "The deposited input audit checks seed IDs, scope and Fourier shell accounting. The continuous enclosure and every shell leaf inequality are separate verification tasks."
@@ -595,8 +595,8 @@
         "Negative control mutating a valid leaf and confirming verifier refusal"
       ],
       "evidence_paths": [
-        "experiments/product_paper_ripper/mub6_classification/evidence/b2312-replay.json",
-        "experiments/product_paper_ripper/mub6_classification/evidence/b2312/geometry.md",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/b2312-replay.json",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/b2312/geometry.md",
         "code/rust/math/mub/src/ct_seed_geometry.rs",
         "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/ct_seed_geometry.py",
         "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/kits/seed-2312-fixed-cap/side-bridge.json",
@@ -674,8 +674,8 @@
         "Deposited jaswal-assembly-lists.zip under CC BY 4.0"
       ],
       "evidence_paths": [
-        "experiments/product_paper_ripper/mub6_classification/8_checks.py",
-        "experiments/product_paper_ripper/mub6_classification/evidence/jaswal-assembly-lists.zip"
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/8_checks.py",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/jaswal-assembly-lists.zip"
       ],
       "depends_on": [],
       "boundary": "The disjoint survivor ID lists establish the finite inventory. They supply neither the local cover geometry nor a proof of completeness of the survivor list."
@@ -1152,7 +1152,7 @@
       "evidence_paths": [
         "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/literature_radar_2026_12.md",
         "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/literature/web-leads.jsonl",
-        "experiments/product_paper_ripper/mub6_classification/evidence/b2312/LICENSE"
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/b2312/LICENSE"
       ],
       "depends_on": []
     },
@@ -1984,7 +1984,7 @@
         "Q6-REDUCE"
       ],
       "evidence_paths": [
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/sun_2610.12180v1.pdf",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/literature/sun_2610.12180v1.pdf",
         "fm/lean/Math/MUB/QuantGapTriples.lean"
       ],
       "source_interfaces": [
@@ -2098,7 +2098,7 @@
       ],
       "boundary": "Forces ROUTE-POLYNOMIAL-GAP SoS/Positivstellensatz formulations to use degree >= 6, projector-space coordinates, or exact symmetry reductions.",
       "evidence_paths": [
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/arxiv-2606.13903.pdf",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/literature/arxiv-2606.13903.pdf",
         "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/literature_year_2025-12-08_to_2026-12-08.md"
       ]
     },
@@ -2286,7 +2286,7 @@
         "DAG-08"
       ],
       "evidence_paths": [
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/no-szollosi-quadruplet-zenodo-23051062.pdf",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/literature/no-szollosi-quadruplet-zenodo-23051062.pdf",
         "code/rust/math/mub/src/n6_cover.rs"
       ]
     },
@@ -2313,7 +2313,7 @@
       "evidence_paths": [
         "fm/lean/Math/MUB/Conjecture2GeneralMechanization.lean",
         "fm/lean/Math/MUB/TargetG1OrbitExhaustiveness.lean",
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/no-szollosi-quadruplet-zenodo-23051062.pdf"
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/literature/no-szollosi-quadruplet-zenodo-23051062.pdf"
       ]
     },
     {
@@ -2331,7 +2331,7 @@
         "DAG-06"
       ],
       "evidence_paths": [
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/jaswal-triplets-zenodo-23991331.pdf"
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/literature/jaswal-triplets-zenodo-23991331.pdf"
       ]
     },
     {
@@ -2351,8 +2351,8 @@
         "DAG-08"
       ],
       "evidence_paths": [
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/openai-maximum-number-mub-dimension-six.pdf",
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/jaswal-excluding-four-zenodo-23533384.pdf"
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/literature/openai-maximum-number-mub-dimension-six.pdf",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/literature/jaswal-excluding-four-zenodo-23533384.pdf"
       ]
     },
     {
@@ -2377,8 +2377,8 @@
         "RAY-REFINED-MIN"
       ],
       "evidence_paths": [
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/openai-maximum-number-mub-dimension-six.pdf",
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/jaswal-excluding-four-zenodo-23533384.pdf"
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/literature/openai-maximum-number-mub-dimension-six.pdf",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/literature/jaswal-excluding-four-zenodo-23533384.pdf"
       ]
     },
     {
@@ -2398,8 +2398,8 @@
         "OAI-EXACT-QUARTET-EXCLUSION"
       ],
       "evidence_paths": [
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/openai-maximum-number-mub-dimension-six.pdf",
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/jaswal-excluding-four-zenodo-23533384.pdf"
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/literature/openai-maximum-number-mub-dimension-six.pdf",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/literature/jaswal-excluding-four-zenodo-23533384.pdf"
       ]
     }
   ],
@@ -2485,7 +2485,7 @@
       945
     ],
     "related_dags": [
-      "experiments/product_paper_ripper/mub6_classification/2_dag.json",
+      "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/2_dag.json",
       "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/mub6_roadmap.md",
       "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/_dag/dag_nodes.tsv"
     ],
@@ -2690,7 +2690,7 @@
           "fm/lean/MUB/CenterGramBridge.lean",
           "code/rust/math/mub/t1_center_gram.rs",
           "code/rust/math/mub/family_bounds.rs",
-          "experiments/product_paper_ripper/one_equator_three_axes/evidence/center-integer.json"
+          "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/one-equator-three-axes/evidence/center-integer.json"
         ],
         "depends_on": [
           "DAG-01"
@@ -2711,7 +2711,7 @@
         "evidence_paths": [
           "fm/lean/MUB/ExceptionalCorners.lean",
           "code/rust/math/mub/exceptional_corners.rs",
-          "experiments/product_paper_ripper/mub6_classification/8_checks.py"
+          "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/8_checks.py"
         ],
         "depends_on": []
       },
@@ -2799,10 +2799,10 @@
           "Retained balls.tsv, seed-summary.json, and fourier-shell.json digests at NoFourMUBS commit ab10f340db18562797139a8e8cd2abc72aaf9fb4"
         ],
         "evidence_paths": [
-          "experiments/product_paper_ripper/mub6_classification/8_checks.py",
-          "experiments/product_paper_ripper/mub6_classification/evidence/balls.tsv",
-          "experiments/product_paper_ripper/mub6_classification/evidence/seed-summary.json",
-          "experiments/product_paper_ripper/mub6_classification/evidence/fourier-shell.json"
+          "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/8_checks.py",
+          "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/balls.tsv",
+          "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/seed-summary.json",
+          "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/fourier-shell.json"
         ],
         "depends_on": [
           "DAG-05"
@@ -2824,8 +2824,8 @@
           "Negative control mutating a valid leaf and confirming verifier refusal"
         ],
         "evidence_paths": [
-          "experiments/product_paper_ripper/mub6_classification/evidence/b2312-replay.json",
-          "experiments/product_paper_ripper/mub6_classification/evidence/b2312/geometry.md",
+          "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/b2312-replay.json",
+          "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/b2312/geometry.md",
           "code/rust/math/mub/ct_seed_geometry.rs",
           "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/ct_seed_geometry.py",
           "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/kits/seed-2312-fixed-cap/side-bridge.json"
@@ -2891,8 +2891,8 @@
           "Deposited jaswal-assembly-lists.zip under CC BY 4.0"
         ],
         "evidence_paths": [
-          "experiments/product_paper_ripper/mub6_classification/8_checks.py",
-          "experiments/product_paper_ripper/mub6_classification/evidence/jaswal-assembly-lists.zip"
+          "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/8_checks.py",
+          "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/jaswal-assembly-lists.zip"
         ],
         "depends_on": [
           "DAG-06"

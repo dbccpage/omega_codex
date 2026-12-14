@@ -186,7 +186,7 @@ Lean verifies 1/512 − 1/1000 = 61/64000 and derives strict positivity on the p
 
 The standalone Rust entry points check the authenticated center certificate. `verify_positive_blocks`, `certify_t1_center_gram`. [t1_center_gram.rs](../code/rust/t1_center_gram.rs)
 
-**Evidence** [CenterLocus.lean](../../../../../fm/lean/Math/MUB/CenterLocus.lean) · [CenterGramBridge.lean](../../../../../fm/lean/Math/MUB/CenterGramBridge.lean) · [t1_center_gram.rs](../../../../../code/rust/math/mub/src/t1_center_gram.rs) · [family_bounds.rs](../../../../../code/rust/math/mub/src/family_bounds.rs) · [center-integer.json](../../../../../experiments/product_paper_ripper/one_equator_three_axes/evidence/center-integer.json) · [t1_center_gram.rs](../code/rust/t1_center_gram.rs) · [CenterGramBridge.lean](../lean4/CenterGramBridge.lean)
+**Evidence** [CenterLocus.lean](../../../../../fm/lean/Math/MUB/CenterLocus.lean) · [CenterGramBridge.lean](../../../../../fm/lean/Math/MUB/CenterGramBridge.lean) · [t1_center_gram.rs](../../../../../code/rust/math/mub/src/t1_center_gram.rs) · [family_bounds.rs](../../../../../code/rust/math/mub/src/family_bounds.rs) · [center-integer.json](../manuscript/one-equator-three-axes/evidence/center-integer.json) · [t1_center_gram.rs](../code/rust/t1_center_gram.rs) · [CenterGramBridge.lean](../lean4/CenterGramBridge.lean)
 
 ## DAG-05
 
@@ -200,7 +200,7 @@ The standalone Rust entry points check the authenticated center certificate. `ve
 
 The three finite spectra use the displayed matrices and their fixed orientation. `tao_cross_ratio_spectrum`, `two_circulant_cross_ratio_spectrum`, `f6_cross_ratio_spectrum`. [ExceptionalCorners.lean](../../../../../fm/lean/Math/MUB/ExceptionalCorners.lean)
 
-**Evidence** [ExceptionalCorners.lean](../../../../../fm/lean/Math/MUB/ExceptionalCorners.lean) · [exceptional_corners.rs](../../../../../code/rust/math/mub/src/exceptional_corners.rs) · [8_checks.py](../../../../../experiments/product_paper_ripper/mub6_classification/8_checks.py)
+**Evidence** [ExceptionalCorners.lean](../../../../../fm/lean/Math/MUB/ExceptionalCorners.lean) · [exceptional_corners.rs](../../../../../code/rust/math/mub/src/exceptional_corners.rs) · [8_checks.py](../../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/8_checks.py)
 
 ## DAG-06
 
@@ -260,7 +260,7 @@ Cardenes Wuttig-Tindall 2,775 seed-ID scope audit and 383,829-cell Fourier-shell
 
 The deposited input audit checks seed IDs, scope and Fourier shell accounting. The continuous enclosure and every shell leaf inequality are separate verification tasks.
 
-**Evidence** [8_checks.py](../../../../../experiments/product_paper_ripper/mub6_classification/8_checks.py) · [balls.tsv](../../../../../experiments/product_paper_ripper/mub6_classification/evidence/balls.tsv) · [seed-summary.json](../../../../../experiments/product_paper_ripper/mub6_classification/evidence/seed-summary.json) · [fourier-shell.json](../../../../../experiments/product_paper_ripper/mub6_classification/evidence/fourier-shell.json)
+**Evidence** [8_checks.py](../../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/8_checks.py) · [balls.tsv](../../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/balls.tsv) · [seed-summary.json](../../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/seed-summary.json) · [fourier-shell.json](../../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/fourier-shell.json)
 
 ## NEXT-CT-1
 
@@ -280,7 +280,7 @@ Whole-cell corner flatness uses the published weighted-defect theorem. The bin c
 
 Independently certify the Stage C bin cover, the common-matrix pair bounds used for 101 graph exclusions and the analytic enclosures used for 23 symmetry classifications.
 
-**Evidence** [b2312-replay.json](../../../../../experiments/product_paper_ripper/mub6_classification/evidence/b2312-replay.json) · [geometry.md](../../../../../experiments/product_paper_ripper/mub6_classification/evidence/b2312/geometry.md) · [ct_seed_geometry.rs](../../../../../code/rust/math/mub/src/ct_seed_geometry.rs) · [ct_seed_geometry.py](../code/python/ct_seed_geometry.py) · [side-bridge.json](../kits/seed-2312-fixed-cap/side-bridge.json) · [pattern-derivation.md](../kits/seed-2312-fixed-cap/pattern-derivation.md) · [check_patterns.py](../kits/seed-2312-fixed-cap/check_patterns.py) · [pattern_geometry.py](../kits/seed-2312-fixed-cap/pattern_geometry.py) · [pattern_symmetry.py](../kits/seed-2312-fixed-cap/pattern_symmetry.py) · [check_pattern_evidence.py](../kits/seed-2312-fixed-cap/check_pattern_evidence.py) · [pattern-domains.json.gz](../kits/seed-2312-fixed-cap/pattern-domains.json.gz) · [row-separators.json](../kits/seed-2312-fixed-cap/row-separators.json) · [pattern-replay.json](../kits/seed-2312-fixed-cap/pattern-replay.json)
+**Evidence** [b2312-replay.json](../../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/b2312-replay.json) · [geometry.md](../../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/b2312/geometry.md) · [ct_seed_geometry.rs](../../../../../code/rust/math/mub/src/ct_seed_geometry.rs) · [ct_seed_geometry.py](../code/python/ct_seed_geometry.py) · [side-bridge.json](../kits/seed-2312-fixed-cap/side-bridge.json) · [pattern-derivation.md](../kits/seed-2312-fixed-cap/pattern-derivation.md) · [check_patterns.py](../kits/seed-2312-fixed-cap/check_patterns.py) · [pattern_geometry.py](../kits/seed-2312-fixed-cap/pattern_geometry.py) · [pattern_symmetry.py](../kits/seed-2312-fixed-cap/pattern_symmetry.py) · [check_pattern_evidence.py](../kits/seed-2312-fixed-cap/check_pattern_evidence.py) · [pattern-domains.json.gz](../kits/seed-2312-fixed-cap/pattern-domains.json.gz) · [row-separators.json](../kits/seed-2312-fixed-cap/row-separators.json) · [pattern-replay.json](../kits/seed-2312-fixed-cap/pattern-replay.json)
 
 ## NEXT-CT-2
 
@@ -318,7 +318,7 @@ Jaswal 1,565 surviving ID partition across 9 deposited lists
 
 The disjoint survivor ID lists establish the finite inventory. They supply neither the local cover geometry nor a proof of completeness of the survivor list.
 
-**Evidence** [8_checks.py](../../../../../experiments/product_paper_ripper/mub6_classification/8_checks.py) · [jaswal-assembly-lists.zip](../../../../../experiments/product_paper_ripper/mub6_classification/evidence/jaswal-assembly-lists.zip)
+**Evidence** [8_checks.py](../../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/8_checks.py) · [jaswal-assembly-lists.zip](../../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/jaswal-assembly-lists.zip)
 
 ## OPT-J-1
 
@@ -572,7 +572,7 @@ Recent web literature search (Nov-Dec 2026) and retention of the NoFourMUBS MIT 
 
 **Holds On (Terms)** Retain the upstream MIT copyright and permission notice with the distributed verification materials
 
-**Evidence** [literature_radar_2026_12.md](../documentation/literature_radar_2026_12.md) · [web-leads.jsonl](../documentation/literature/web-leads.jsonl) · [LICENSE](../../../../../experiments/product_paper_ripper/mub6_classification/evidence/b2312/LICENSE)
+**Evidence** [literature_radar_2026_12.md](../documentation/literature_radar_2026_12.md) · [web-leads.jsonl](../documentation/literature/web-leads.jsonl) · [LICENSE](../../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/b2312/LICENSE)
 
 ## RAY-SEED-GAP
 
@@ -970,7 +970,7 @@ Mechanize Sun Theorem 8.2 single-ray obstruction on clock-invariant MUB(6) tripl
 
 Lean defines sunK and types SunTheorem82Terms as an explicit open theorem target. `sunK`, `SunTheorem82Terms`. [QuantGapTriples.lean](../../../../../fm/lean/Math/MUB/QuantGapTriples.lean)
 
-**Evidence** [sun_2610.12180v1.pdf](../literature/sun_2610.12180v1.pdf) · [QuantGapTriples.lean](../../../../../fm/lean/Math/MUB/QuantGapTriples.lean)
+**Evidence** [sun_2610.12180v1.pdf](../documentation/literature/sun_2610.12180v1.pdf) · [QuantGapTriples.lean](../../../../../fm/lean/Math/MUB/QuantGapTriples.lean)
 
 ## Q6-ONE-RAY-TORUS
 
@@ -1030,7 +1030,7 @@ Degree-4 vector-coordinate SoS cannot detect any MUB upper bound (Sarkar arXiv:2
 
 Forces ROUTE-POLYNOMIAL-GAP SoS/Positivstellensatz formulations to use degree >= 6, projector-space coordinates, or exact symmetry reductions.
 
-**Evidence** [arxiv-2606.13903.pdf](../literature/arxiv-2606.13903.pdf) · [literature_year_2025-12-08_to_2026-12-08.md](../documentation/literature_year_2025-12-08_to_2026-12-08.md)
+**Evidence** [arxiv-2606.13903.pdf](../documentation/literature/arxiv-2606.13903.pdf) · [literature_year_2025-12-08_to_2026-12-08.md](../documentation/literature_year_2025-12-08_to_2026-12-08.md)
 
 ## POLY-POSITIVSTELLENSATZ-HIGHER
 
@@ -1124,7 +1124,7 @@ Zero-float exact-rational nonextension certificate across the closed Szollosi tw
 
 **Dependencies** All listed terms. [DAG-04](#dag-04), [W-01](#w-01), [DAG-08](#dag-08)
 
-**Evidence** [no-szollosi-quadruplet-zenodo-23051062.pdf](../literature/no-szollosi-quadruplet-zenodo-23051062.pdf) · [n6_cover.rs](../../../../../code/rust/math/mub/src/n6_cover.rs)
+**Evidence** [no-szollosi-quadruplet-zenodo-23051062.pdf](../documentation/literature/no-szollosi-quadruplet-zenodo-23051062.pdf) · [n6_cover.rs](../../../../../code/rust/math/mub/src/n6_cover.rs)
 
 ## GOAL-MMVW-CHAIN
 
@@ -1138,7 +1138,7 @@ Complete zero-import MMVW route excluding four MUBs in C^6
 
 **Dependencies** All listed terms. [MMVW-CONJ2-LOCAL](#mmvw-conj2-local), [MMVW-CONJ3-SZOLLOSI](#mmvw-conj3-szollosi), [FOURIER-TRANSPORT](#fourier-transport), [FOURIER-INDEX-GAP](#fourier-index-gap), [DAG-03](#dag-03)
 
-**Evidence** [Conjecture2GeneralMechanization.lean](../../../../../fm/lean/Math/MUB/Conjecture2GeneralMechanization.lean) · [TargetG1OrbitExhaustiveness.lean](../../../../../fm/lean/Math/MUB/TargetG1OrbitExhaustiveness.lean) · [no-szollosi-quadruplet-zenodo-23051062.pdf](../literature/no-szollosi-quadruplet-zenodo-23051062.pdf)
+**Evidence** [Conjecture2GeneralMechanization.lean](../../../../../fm/lean/Math/MUB/Conjecture2GeneralMechanization.lean) · [TargetG1OrbitExhaustiveness.lean](../../../../../fm/lean/Math/MUB/TargetG1OrbitExhaustiveness.lean) · [no-szollosi-quadruplet-zenodo-23051062.pdf](../documentation/literature/no-szollosi-quadruplet-zenodo-23051062.pdf)
 
 ## J-CLOCK-ANALYTIC
 
@@ -1152,7 +1152,7 @@ Formalize Jaswal Theorem 1.3 analytic clock characterization of MUB(6) triplets
 
 **Dependencies** All listed terms. [DAG-06](#dag-06)
 
-**Evidence** [jaswal-triplets-zenodo-23991331.pdf](../literature/jaswal-triplets-zenodo-23991331.pdf)
+**Evidence** [jaswal-triplets-zenodo-23991331.pdf](../documentation/literature/jaswal-triplets-zenodo-23991331.pdf)
 
 ## OAI-EXACT-SEED-COVER
 
@@ -1166,7 +1166,7 @@ Zero-float exact-rational finite cover of the full order-six Hadamard quotient
 
 **Dependencies** All listed terms. [W-01](#w-01), [DAG-08](#dag-08)
 
-**Evidence** [openai-maximum-number-mub-dimension-six.pdf](../literature/openai-maximum-number-mub-dimension-six.pdf) · [jaswal-excluding-four-zenodo-23533384.pdf](../literature/jaswal-excluding-four-zenodo-23533384.pdf)
+**Evidence** [openai-maximum-number-mub-dimension-six.pdf](../documentation/literature/openai-maximum-number-mub-dimension-six.pdf) · [jaswal-excluding-four-zenodo-23533384.pdf](../documentation/literature/jaswal-excluding-four-zenodo-23533384.pdf)
 
 ## OAI-EXACT-QUARTET-EXCLUSION
 
@@ -1180,7 +1180,7 @@ Zero-float exact-rational quartet exclusion across every covered Hadamard ball
 
 **Dependencies** All listed terms. [OAI-EXACT-SEED-COVER](#oai-exact-seed-cover), [RAY-SEED-GAP](#ray-seed-gap), [RAY-FOURIER](#ray-fourier), [RAY-TILES](#ray-tiles), [RAY-REFINED-MIN](#ray-refined-min)
 
-**Evidence** [openai-maximum-number-mub-dimension-six.pdf](../literature/openai-maximum-number-mub-dimension-six.pdf) · [jaswal-excluding-four-zenodo-23533384.pdf](../literature/jaswal-excluding-four-zenodo-23533384.pdf)
+**Evidence** [openai-maximum-number-mub-dimension-six.pdf](../documentation/literature/openai-maximum-number-mub-dimension-six.pdf) · [jaswal-excluding-four-zenodo-23533384.pdf](../documentation/literature/jaswal-excluding-four-zenodo-23533384.pdf)
 
 ## GOAL-OAI-DIRECT-CHAIN
 
@@ -1194,7 +1194,7 @@ Complete zero-float, zero-import direct quartet exclusion over H_6
 
 **Dependencies** All listed terms. [OAI-EXACT-SEED-COVER](#oai-exact-seed-cover), [OAI-EXACT-QUARTET-EXCLUSION](#oai-exact-quartet-exclusion)
 
-**Evidence** [openai-maximum-number-mub-dimension-six.pdf](../literature/openai-maximum-number-mub-dimension-six.pdf) · [jaswal-excluding-four-zenodo-23533384.pdf](../literature/jaswal-excluding-four-zenodo-23533384.pdf)
+**Evidence** [openai-maximum-number-mub-dimension-six.pdf](../documentation/literature/openai-maximum-number-mub-dimension-six.pdf) · [jaswal-excluding-four-zenodo-23533384.pdf](../documentation/literature/jaswal-excluding-four-zenodo-23533384.pdf)
 
 ## Six zero-import routes to N(6) = 3
 
@@ -1208,7 +1208,7 @@ Target [GOAL-N6-EQ-3](#goal-n6-eq-3) via [GOAL-EXH](#goal-exh). Zero IMPORTED, I
 
 AuthorityEffect is None. The program is `atlas/papers/006_quantum_mechanics_and_gravity/006_mub`. Merged pull requests: 848, 881, 892, 900, 901, 903, 943, 945.
 
-**Related records** [2_dag.json](../../../../../experiments/product_paper_ripper/mub6_classification/2_dag.json) · [mub6_roadmap.md](../documentation/research/mub6_roadmap.md) · [dag_nodes.tsv](dag_nodes.tsv).
+**Related records** [2_dag.json](../../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/2_dag.json) · [mub6_roadmap.md](../documentation/research/mub6_roadmap.md) · [dag_nodes.tsv](dag_nodes.tsv).
 
 Every node of the earlier edition keeps its ID in nodes, and the current entries govern. Status and dependency changes are listed below. The earlier titles, terms and evidence paths are kept verbatim in nodes here. Those evidence paths use retired prefixes (fm/lean/MUB/ and code/rust/math/mub/<file>.rs). They are history, not checked evidence.
 
@@ -1279,7 +1279,7 @@ Szollosi center T_1 Bareiss Gram proof and continuous family floor m(T) >= E_- >
 
 **Dependencies** All listed terms. [DAG-01](#dag-01)
 
-**Evidence** `fm/lean/MUB/CenterLocus.lean` · `fm/lean/MUB/CenterGramBridge.lean` · `code/rust/math/mub/t1_center_gram.rs` · `code/rust/math/mub/family_bounds.rs` · `experiments/product_paper_ripper/one_equator_three_axes/evidence/center-integer.json`
+**Evidence** `fm/lean/MUB/CenterLocus.lean` · `fm/lean/MUB/CenterGramBridge.lean` · `code/rust/math/mub/t1_center_gram.rs` · `code/rust/math/mub/family_bounds.rs` · `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/one-equator-three-axes/evidence/center-integer.json`
 
 ### Earlier DAG-05
 
@@ -1291,7 +1291,7 @@ Szollosi center T_1 Bareiss Gram proof and continuous family floor m(T) >= E_- >
 
 **Paper claims** `MUB-06`.
 
-**Evidence** `fm/lean/MUB/ExceptionalCorners.lean` · `code/rust/math/mub/exceptional_corners.rs` · `experiments/product_paper_ripper/mub6_classification/8_checks.py`
+**Evidence** `fm/lean/MUB/ExceptionalCorners.lean` · `code/rust/math/mub/exceptional_corners.rs` · `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/8_checks.py`
 
 ### Earlier DAG-06
 
@@ -1343,7 +1343,7 @@ Cardenes Wuttig-Tindall 2,775 seed-ID scope audit and 383,829-cell Fourier-shell
 
 **Dependencies** All listed terms. [DAG-05](#dag-05)
 
-**Evidence** `experiments/product_paper_ripper/mub6_classification/8_checks.py` · `experiments/product_paper_ripper/mub6_classification/evidence/balls.tsv` · `experiments/product_paper_ripper/mub6_classification/evidence/seed-summary.json` · `experiments/product_paper_ripper/mub6_classification/evidence/fourier-shell.json`
+**Evidence** `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/8_checks.py` · `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/balls.tsv` · `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/seed-summary.json` · `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/fourier-shell.json`
 
 ### Earlier NEXT-CT-1
 
@@ -1359,7 +1359,7 @@ Seed 2312 has independent exact cell geometry, 32 oriented center-side roots and
 
 **Dependencies** All listed terms. [CT-01](#ct-01)
 
-**Evidence** `experiments/product_paper_ripper/mub6_classification/evidence/b2312-replay.json` · `experiments/product_paper_ripper/mub6_classification/evidence/b2312/geometry.md` · `code/rust/math/mub/ct_seed_geometry.rs` · `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/ct_seed_geometry.py` · `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/kits/seed-2312-fixed-cap/side-bridge.json`
+**Evidence** `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/b2312-replay.json` · `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/b2312/geometry.md` · `code/rust/math/mub/ct_seed_geometry.rs` · `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/ct_seed_geometry.py` · `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/kits/seed-2312-fixed-cap/side-bridge.json`
 
 ### Earlier NEXT-CT-2
 
@@ -1403,7 +1403,7 @@ Jaswal 1,565 surviving ID partition across 9 deposited lists
 
 **Dependencies** All listed terms. [DAG-06](#dag-06)
 
-**Evidence** `experiments/product_paper_ripper/mub6_classification/8_checks.py` · `experiments/product_paper_ripper/mub6_classification/evidence/jaswal-assembly-lists.zip`
+**Evidence** `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/8_checks.py` · `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/jaswal-assembly-lists.zip`
 
 ### Earlier OPT-J-1
 
