@@ -89,7 +89,7 @@ Family waves `W-016` through `W-029` do not unlock a new move. Their files are a
 | W-013 | v013 surviving code and compat profiles | contract tests passing; not an archive candidate | `src/rust/omega_engine/woland_v013` | none |
 | W-014 | version roadmap and NEXT-W-1 notes | passing; archived | `experiments/anomalon/omega_engine_moscow/_archive/woland_versions` | none; do not move again |
 | W-015 | retinue gates | T-W-015-001 through T-W-015-008 passed | live retinue gates and `tests/w015_intergate_harness` | none |
-| W-016 | Moscow `woland` family | next planned wave; not started | prefixes `woland/` under `_archive/wave1_v13`, `_archive/wave2_v13`, and `_archive/live_remainder_20261213` | none until a split lists concrete paths |
+| W-016 | Moscow `woland` family | T-W-016-001 passed | `woland/v0000/contracts.py` `canonical_json_dumps` | none until a split lists concrete paths |
 | W-017 | Moscow `omega_engine` family | input warehouse | prefixes `omega_engine/` under those three archives | none until a split lists concrete paths |
 | W-018 | Moscow `os` family | input warehouse | prefixes `os/` under those three archives | none until a split lists concrete paths |
 | W-019 | Moscow `cogops` family | input warehouse | prefixes `cogops/` under those three archives | none until a split lists concrete paths |
@@ -154,7 +154,15 @@ Each registered command exited 0 on checkout `a0735f8e399ca995b2b9de9709a75aec45
 
 `py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_wave2_c1_gluing_and_negative_controls.py::test_mandatory_six_negative_and_null_controls_retained -q --tb=short` exited 0. `T-W-015-001` is `passing`. The repository root is `parents[4]`. WF52 and WF53 are under `symbol_game/workflows`. The showcase note is `guest_showcase_v1rc.md`. The phase-2 note is `phase2_research_design.md`. The canonical profile is `symbol_game/contracts.py`. The six assertion strings were not rewritten. `deploy_showcase_v1rc.yml` and `experiments/pfp/lean4/PfpKernel.lean` stay absent.
 
-W-016 is the next planned wave. `T-W-016-001` stays `written`. It was not run. Its allowed archive stays empty.
+## W-016 record
+
+`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_wave2_c1_gluing_and_negative_controls.py::test_rq_wol_02_adversary_swarm_digest_enforces_omega_canonical_v1 experiments/anomalon/omega_engine_moscow/tests/test_wave2_c1_gluing_and_negative_controls.py::test_mandatory_six_negative_and_null_controls_retained -q --tb=short` exited 0. Both tests passed in 3.22s. `T-W-016-001` calls `canonical_json_dumps` in `woland/v0000/contracts.py` and hashes those bytes with SHA-256. Key order does not change the digest. `True` stays distinct from `1`. A finite float, `nan`, and `inf` inside a tuple raise `CANONICAL_JSON_FLOAT_REFUSED`. `object()` raises `CANONICAL_JSON_TYPE_REFUSED`.
+
+The registered match strings were `CANONICAL_FLOAT_REFUSED` and `CANONICAL_UNSUPPORTED_TYPE`. No encoder in this checkout emits both. `woland_port.py` raises `CANONICAL_FLOAT_REFUSED` and refuses a tuple as `CANONICAL_TYPE_REFUSED` before it sees `inf`. The baseline `adversary_swarm._digest` sorts keys and then stringifies floats and unknown objects with `default=str`. This wave does not call that function and does not copy a new canonicalizer. `experiments/pfp` stays absent. The allowed archive stays empty. `w_run_certificate` stays false. That record is not a committed-source W-RUN certificate. No model call was made.
+
+## W-017 prepared
+
+`T-W-017-001` stays `planned`. `tests/test_woland_trace_and_archive_domain.py` is not on disk. The obligation is that DDA, UGT, and UNS projections come from one canonical record, that two records that differ produce different projections, and that a projection which ignores the canonical record is a failure. Its allowed archive stays empty until a split lists concrete paths. This note does not run that test.
 
 ## Mechanisms the version waves must pin
 
