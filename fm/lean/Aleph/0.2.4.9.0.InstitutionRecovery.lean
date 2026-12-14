@@ -5,11 +5,41 @@ namespace InstitutionalReasoning
 
 universe u v w t
 
-/-- The image of `C`, presented as the source modulo equal summaries. This is
-in bijection with the set of attained values, and a decoder on it is built by
-`Quot.lift` rather than by picking a preimage. -/
+/-- The image of `C`, presented as the source modulo equal summaries.
+`toAttained` is injective and surjective onto `{y // ∃ x, C x = y}`
+(`toAttained_injective`, `toAttained_surjective`). A decoder on the
+quotient is built by `Quot.lift` rather than by picking a preimage. -/
 def Image {X : Type u} {Y : Type v} (C : X → Y) :=
   Quot (fun x x' : X => C x = C x')
+
+/-- Send a summary-class to the attained value of any representative. -/
+def toAttained {X : Type u} {Y : Type v} (C : X → Y) :
+    Image C → { y : Y // ∃ x : X, C x = y } :=
+  Quot.lift (fun x => ⟨C x, ⟨x, rfl⟩⟩) (fun _ _ h => Subtype.ext h)
+
+theorem toAttained_mk {X : Type u} {Y : Type v} (C : X → Y) (x : X) :
+    toAttained C (Quot.mk _ x) = ⟨C x, ⟨x, rfl⟩⟩ :=
+  rfl
+
+theorem toAttained_injective {X : Type u} {Y : Type v} (C : X → Y) :
+    Function.Injective (toAttained C) := by
+  intro q q' h
+  unfold Image at q q'
+  obtain ⟨x, rfl⟩ := Quot.exists_rep q
+  obtain ⟨x', rfl⟩ := Quot.exists_rep q'
+  apply Quot.sound
+  have hval := congrArg Subtype.val h
+  rw [toAttained_mk, toAttained_mk] at hval
+  exact hval
+
+theorem toAttained_surjective {X : Type u} {Y : Type v} (C : X → Y) :
+    Function.Surjective (toAttained C) := by
+  intro z
+  obtain ⟨x, hx⟩ := z.2
+  refine ⟨Quot.mk _ x, ?_⟩
+  apply Subtype.ext
+  rw [toAttained_mk]
+  exact hx
 
 def compress {X : Type u} {Y : Type v} (C : X → Y) (x : X) : Image C :=
   Quot.mk _ x
