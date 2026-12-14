@@ -1,0 +1,8 @@
+'Owe350.xor_loops_distinct' depends on axioms: [propext]
+'Owe350.xor_aut_classify' depends on axioms: [propext]
+'Owe350.no_surj_prop_valued' depends on axioms: [propext]
+'Owe350.eq_not_surj_xor' depends on axioms: [propext]
+'Owe350.no_surj_factor_subsingleton' does not depend on any axioms
+'Owe350.bijOfBijectiveDecode' does not depend on any axioms
+'Owe350.surj_forces_two_loops' depends on axioms: [propext]
+'Owe350.comp_inv_car' depends on axioms: [propext]
