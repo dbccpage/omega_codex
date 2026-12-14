@@ -40,10 +40,7 @@ def source_hashes(paths):
     keys = {}
     for path in sorted(paths):
         resolved = path.resolve()
-        try:
-            key = resolved.relative_to(PROJECT).as_posix()
-        except ValueError:
-            key = resolved.relative_to(REPO).as_posix()
+        key = resolved.relative_to(REPO).as_posix()
         keys[key] = hashlib.sha256(resolved.read_bytes()).hexdigest()
     return keys
 
