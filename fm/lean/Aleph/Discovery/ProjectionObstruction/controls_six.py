@@ -15,6 +15,9 @@ finite graph, truth patterns, and named models match the formalization.
 """
 from itertools import product
 
+if not __debug__:
+    raise SystemExit("Checks require assertions. Disable Python optimization.")
+
 X = [(a, b) for a in (0, 1) for b in (0, 1)]
 NAMES = ["E", "D", "PM", "CD", "LI", "OZ"]
 COUNTS = {"E": 0, "W": 0, "S": 0}

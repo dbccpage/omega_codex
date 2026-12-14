@@ -15,6 +15,9 @@ every checker that can return clean is shown firing first.
 from fractions import Fraction
 from itertools import product
 
+if not __debug__:
+    raise SystemExit("Checks require assertions. Disable Python optimization.")
+
 RESULTS = []
 
 # Receipt semantics (see CONTROL_COUNTS.md for definitions):

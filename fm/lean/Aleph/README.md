@@ -1,6 +1,6 @@
 # Aleph
 
-Active modules are flat. Import a dotted stem as a single component, for example `import Aleph.«0.0.0.0.4.Refinement»`. The aggregate is `Aleph`.
+Active modules are flat. Import a dotted stem as a single component, for example `import Aleph.«0.0.0.0.4.Refinement»`. The aggregate is `Aleph`. See [Discovery](Discovery/README.md) for the [29 numbered implementations](Discovery/OWNERS.tsv). Old Discovery module paths forward to the flat owners.
 
 ## Module graph
 

@@ -2,6 +2,9 @@
 Classes: finite-exhaustive / witness / sanity. Positive detection:
 checkers must fire on obstructed/misaligned/blocked fixtures."""
 import itertools
+if not __debug__:
+    raise SystemExit("Checks require assertions. Disable Python optimization.")
+
 counts={'finite-exhaustive':0,'witness':0,'sanity':0}
 def chk(cond,cls='finite-exhaustive'):
     assert cond

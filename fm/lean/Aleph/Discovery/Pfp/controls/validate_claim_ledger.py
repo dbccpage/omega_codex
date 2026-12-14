@@ -2,7 +2,7 @@
 """Validator for CLAIM_LEDGER.tsv (piece 1.1 schema).
 
 Canonical claim identity scheme: `<unit>:<source_claim_id>#<k>`
-where unit is the source unit (pfpNNN / nonNNN / operads) and k is
+where unit is the source unit (pfpNNN / nonNNN / operads / pfp-misc) and k is
 the 1-based occurrence ordinal of that source_claim_id within the
 unit, in ledger row order.  source_claim_id is preserved verbatim
 from the source and is NOT unique; canonical_claim_id must be.
@@ -27,8 +27,12 @@ missing-locator fixture; both must FAIL (positive detection).
 import csv
 import io
 import os
+import re
 import sys
 import collections
+
+if not __debug__:
+    raise SystemExit("Checks require assertions. Disable Python optimization.")
 
 HEADER = ["canonical_claim_id", "source_claim_id", "source_path",
           "source_locator", "source_commit", "statement", "relationship",
@@ -42,9 +46,31 @@ FSTAT = {"none", "kernel-checked", "owned-external"}
 FREL = {"EXACT", "SPECIALIZATION", "PARTIAL", "NONE"}
 
 
+def source_unit(path):
+    """Get the expected unit independently of the claimed canonical ID."""
+    root = "atlas/papers/008_proposal_fidelity_protocol/"
+    if not path.startswith(root):
+        return None
+    parts = path[len(root):].split("/")
+    if len(parts) < 2:
+        return None
+    family, directory = parts[:2]
+    if family == "operads":
+        return "operads"
+    if family == "pfp" and directory in {"publication", "tools"}:
+        return "pfp-misc"
+    match = re.match(r"([0-9]{3})_", directory)
+    if not match or family not in {"pfp", "non_pfp"}:
+        return None
+    return ("pfp" if family == "pfp" else "non") + match[1]
+
+
 def validate(text):
     errors = []
-    rows = list(csv.reader(io.StringIO(text), delimiter="\t"))
+    try:
+        rows = list(csv.reader(io.StringIO(text), delimiter="\t", strict=True))
+    except csv.Error as exc:
+        return [f"invalid TSV: {exc}"]
     if not rows or rows[0] != HEADER:
         return [f"header mismatch: {rows[0] if rows else 'empty file'}"]
     body = []
@@ -57,6 +83,8 @@ def validate(text):
                 f"expected {len(HEADER)}")
             continue
         body.append(dict(zip(HEADER, fields)))
+    if not body:
+        errors.append("ledger has no claims")
     ids = collections.Counter(r["canonical_claim_id"] for r in body)
     for cid, n in ids.items():
         if n > 1:
@@ -69,6 +97,9 @@ def validate(text):
     for i, r in enumerate(body, 2):
         cid = r["canonical_claim_id"]
         unit = cid.split(":", 1)[0] if ":" in cid else ""
+        expected_unit = source_unit(r["source_path"])
+        if not unit or unit != expected_unit:
+            errors.append(f"row {i}: unit {unit!r} disagrees with source path ({expected_unit!r})")
         seen[(unit, r["source_claim_id"])] += 1
         expected = f"{unit}:{r['source_claim_id']}#{seen[(unit, r['source_claim_id'])]}"
         if cid != expected:
@@ -111,7 +142,7 @@ def validate(text):
 def row(**kw):
     base = {h: "x" for h in HEADER}
     base.update(canonical_claim_id="pfp000:C1#1", source_claim_id="C1",
-                source_path="atlas/x/paper_claim_ledger.md",
+                source_path="atlas/papers/008_proposal_fidelity_protocol/pfp/000_intro/paper_claim_ledger.md",
                 source_locator="line:1", statement="A claim.",
                 relationship="CONDITIONAL", formalization_status="none",
                 formalization_relationship="NONE", lean_declaration="",
@@ -122,6 +153,11 @@ def row(**kw):
 
 def self_test():
     head = "\t".join(HEADER)
+    assert validate(head + "\n") == ["ledger has no claims"]
+    for prefix in ("", "pfp001", "unknown"):
+        errors = validate(head + "\n" + row(canonical_claim_id=f"{prefix}:C1#1"))
+        assert any("disagrees with source path" in e for e in errors), errors
+    assert validate(head + '\n"unclosed')[0].startswith("invalid TSV")
     dup = head + "\n" + row() + "\n" + row() + "\n"
     errs = validate(dup)
     assert any("duplicate canonical_claim_id" in e for e in errs), errs
@@ -167,7 +203,8 @@ if __name__ == "__main__":
         sys.exit(0)
     path = sys.argv[1] if len(sys.argv) > 1 else os.path.join(
         os.path.dirname(os.path.abspath(__file__)), "..", "CLAIM_LEDGER.tsv")
-    text = open(path).read()
+    with open(path, encoding="utf-8", newline="") as handle:
+        text = handle.read()
     errors = validate(text)
     n = len(text.strip().splitlines()) - 1
     if errors:

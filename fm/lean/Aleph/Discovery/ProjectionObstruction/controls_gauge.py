@@ -3,6 +3,9 @@ Classes: E exhaustive finite, W named witness/positive detection, S sanity.
 """
 from fractions import Fraction
 import itertools
+if not __debug__:
+    raise SystemExit("Checks require assertions. Disable Python optimization.")
+
 E=W=S=0
 def ck(cond, cls='E'):
     global E,W,S

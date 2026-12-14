@@ -193,7 +193,7 @@ GaugeCountermodels	sepAdd_sym_separable	kernel-checked statement	B020-01
 GaugeCountermodels	thm1_k2	kernel-checked statement	B020-01	k=2, Int carrier only; general-k/real seminorm priced
 GaugeCountermodels	thm1_weight_nonneg	kernel-checked statement	B020-01	WEAK: Sym/SepAdd/Homog hypotheses unused; only NonnegZero used; w>0 not proved (doc fences)
 GaugeCountermodels	homog_k1	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
-GaugeCountermodels	sepAdd_zero_coord	kernel-checked statement	B020-01	"WEAK: nu a 0 = nu a 0 + nu 0 0 does not prove nu 0 0=0; doc ""contributes nothing"" overstates; SepAdd hypothesis unused"
+GaugeCountermodels	sepAdd_zero_coord	kernel-checked statement	B020-01	H3 at (a, 0) gives the equality directly. Integer cancellation implies nu 0 0 = 0. NonnegZero retained for compatibility. Replay pending.
 GaugeCountermodels	maxGauge_sym	kernel-checked statement	B020-02	
 GaugeCountermodels	maxGauge_homog	kernel-checked statement	B020-02	
 GaugeCountermodels	maxGauge_subadd	kernel-checked statement	B020-02	
@@ -268,7 +268,7 @@ HigherCellOnset	retDefect_zero_differential	kernel-checked statement	B070-10
 HigherCellOnset	retDefect_identity_differential	arithmetic fixture	B070-10	
 HigherCellOnset	retDefect_separation	executable countermodel	B070-10	
 HigherCellOnset	epsilon_idempotent	arithmetic fixture	B070-10	
-HigherCellOnset	epsilon_chain_map	kernel-checked statement	B070-10	TAUTOLOGY: statement is dS*y=dS*y (x unused); does not encode chain-map claim in doc
+HigherCellOnset	epsilon_chain_map	kernel-checked statement	B070-10	Commutation of named maps on the split integer complex by definitional equality only. Replay pending.
 HigherCellOnset	cokernel_two_same_as_060	executable countermodel	B070-11	
 HigherCellOnset	sumTo_zero_of	kernel-checked statement		no ledger row names or clearly covers it (substrate/helper or duplicate restatement)
 HigherCellOnset	recurrence_vanishing	kernel-checked statement	Thm 5.16	
