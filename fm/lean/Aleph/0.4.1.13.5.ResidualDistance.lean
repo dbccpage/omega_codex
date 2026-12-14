@@ -7,10 +7,12 @@ AuthorityEffect: None. A zero residual is not a grant.
 
 `IsResidualDistance x M c` is the attained value
 `inf { l1 (addList x m) | m ∈ M, m.length = x.length }`, attained by some
-equal-length `m`, not an unattained infimum. `addList` returns `[]` when the
-lists differ in length and `l1 [] = 0`, so a shorter member is not a witness.
-`IsWeightedResidual` uses the same length guard. `dx` in the raw and repair
-lemmas is a supplied list. This file does not construct `d₁`.
+equal-length `m`, not an unattained infimum. `addList` keeps the common prefix
+when the lengths differ (`addList [1, 2] [3] = [4]`), so a shorter or longer
+member is excluded by the length conjunct, not by the value of `l1`.
+`cancels` requires that same length. `IsWeightedResidual` uses the same length
+guard on `m` and `x`. `dx` in the raw and repair lemmas is a supplied list.
+This file does not construct `d₁`.
 
 `IsPhi` stays the edge-list owner. Strong duality stays external.
 `zero_weight_invisible` and `edgeCost_eq_zero` are not rewritten.
@@ -20,6 +22,8 @@ namespace Aleph.ResidualDistance
 
 open Aleph.Discovery.Pfp
 
+/-- Componentwise prefix sum. A length mismatch keeps the shared prefix and
+drops the leftover tail. `addList [1, 2] [3] = [4]`, not `[]`. -/
 def addList : List Int → List Int → List Int
   | x :: xs, y :: ys => (x + y) :: addList xs ys
   | _, _ => []
@@ -39,6 +43,7 @@ def l1 : List Int → Nat
   | [] => 0
   | x :: xs => x.natAbs + l1 xs
 
+/-- Weighted ℓ¹ of the shared prefix. A missing weight or coordinate contributes `0`. -/
 def weightedL1 : List Nat → List Int → Nat
   | w :: ws, x :: xs => w * x.natAbs + weightedL1 ws xs
   | _, _ => 0
@@ -171,8 +176,7 @@ theorem addList_eq_negList {x m : List Int} (hlen : m.length = x.length) :
 
 /-- Attained residual distance to equal-length members:
 `inf { l1 (addList x m) | m ∈ M, m.length = x.length }`.
-A shorter `m` is not a witness. `addList` returns `[]` on a length mismatch
-and `l1 [] = 0`, so that branch is excluded here. -/
+Both conjuncts require `m.length = x.length`. A shorter or longer list is not a witness. -/
 def IsResidualDistance (x : List Int) (M : List Int → Prop) (c : Nat) : Prop :=
   (∃ m, M m ∧ m.length = x.length ∧ l1 (addList x m) = c) ∧
     ∀ m, M m → m.length = x.length → c ≤ l1 (addList x m)
@@ -208,15 +212,17 @@ theorem gammaRepair_le_gammaRaw {dx : List Int} {M : List Int → Prop} {g : Nat
   rw [addList_zero_right] at h
   exact h
 
+/-- Equal-length cancellation. A longer list whose prefix is `-x` is not a witness:
+`addList` would drop that tail and could still sum to zero. -/
 def cancels (M : List Int → Prop) (x : List Int) : Prop :=
-  ∃ m, M m ∧ addList x m = zeroList x.length
+  ∃ m, M m ∧ m.length = x.length ∧ addList x m = zeroList x.length
 
 def NegClosed (M : List Int → Prop) : Prop :=
   ∀ m, M m → M (negList m)
 
 /-- An attained residual of `0` is membership of `-x`.
-`IsResidualDistance` already requires `m.length = x.length`, so a shorter
-member cannot witness residual 0. -/
+`IsResidualDistance` requires `m.length = x.length`, so a member of another
+length cannot witness residual 0. -/
 theorem residual_zero_iff_neg_mem (x : List Int) (M : List Int → Prop) :
     IsResidualDistance x M 0 ↔ M (negList x) := by
   constructor
@@ -233,68 +239,61 @@ theorem residual_zero_iff_neg_mem (x : List Int) (M : List Int → Prop) :
     rw [addList_negList]
     exact l1_zeroList x.length
 
-theorem cancels_iff_neg_mem (x : List Int) (M : List Int → Prop)
-    (hlen : ∀ m, M m → m.length = x.length) :
+theorem cancels_iff_neg_mem (x : List Int) (M : List Int → Prop) :
     cancels M x ↔ M (negList x) := by
   constructor
-  · rintro ⟨m, hm, heq⟩
-    have hmneg : m = negList x := (addList_eq_negList (hlen m hm)).mp heq
+  · rintro ⟨m, hm, hlen, heq⟩
+    have hmneg : m = negList x := (addList_eq_negList hlen).mp heq
     exact hmneg ▸ hm
   · intro hm
-    exact ⟨negList x, hm, addList_negList x⟩
+    exact ⟨negList x, hm, negList_length x, addList_negList x⟩
 
 theorem cancels_iff_mem_of_negClosed {y : List Int} {M : List Int → Prop}
-    (hlen : ∀ m, M m → m.length = y.length) (hneg : NegClosed M) :
+    (hneg : NegClosed M) :
     cancels M y ↔ M y := by
   constructor
   · intro h
-    have hm : M (negList y) := (cancels_iff_neg_mem y M hlen).mp h
+    have hm : M (negList y) := (cancels_iff_neg_mem y M).mp h
     have hmy : M (negList (negList y)) := hneg _ hm
     rw [negList_negList] at hmy
     exact hmy
   · intro hy
-    exact (cancels_iff_neg_mem y M hlen).mpr (hneg _ hy)
+    exact (cancels_iff_neg_mem y M).mpr (hneg _ hy)
 
 def InImage (d1 : List Int → List Int) (v : List Int) : Prop :=
   ∃ x, d1 x = v
 
 /-- Zero tests on a supplied `d1` of constant output length.
-Left: cancellation by `M` agrees with `l1 (d1 x) = 0`.
+Left: equal-length cancellation by `M` agrees with `l1 (d1 x) = 0`.
 Right: `im d1 ∩ M ⊆ { zeroList n }`.
-Hypotheses: output length `n`, `zeroList n ∈ M`, `M` negation-closed, members of `M` have length `n`.
-This is not a finite-dimensional real norm, and it is not FOC-T1. -/
+Hypotheses: output length `n`, `zeroList n ∈ M`, and `M` negation-closed.
+`cancels` already requires the witness length. This is not a finite-dimensional real norm, and it is not FOC-T1. -/
 theorem zero_tests_on_image_iff (d1 : List Int → List Int) (n : Nat)
     (M : List Int → Prop) (hout : ∀ x, (d1 x).length = n) (h0 : M (zeroList n))
-    (hneg : NegClosed M) (hlenM : ∀ v, M v → v.length = n) :
+    (hneg : NegClosed M) :
     (∀ x, cancels M (d1 x) ↔ l1 (d1 x) = 0) ↔
       (∀ v, InImage d1 v → M v → v = zeroList n) := by
   constructor
   · intro hL v hv hMv
     obtain ⟨x, hx⟩ := hv
     have hMd : M (d1 x) := hx ▸ hMv
-    have hlenx : ∀ m, M m → m.length = (d1 x).length := by
-      intro m hm
-      exact (hlenM m hm).trans (hout x).symm
     have hcan : cancels M (d1 x) :=
-      (cancels_iff_mem_of_negClosed hlenx hneg).mpr hMd
+      (cancels_iff_mem_of_negClosed (y := d1 x) hneg).mpr hMd
     have hz : l1 (d1 x) = 0 := (hL x).mp hcan
     have hzero : d1 x = zeroList n := by
       rw [(l1_eq_zero_iff (d1 x)).mp hz, hout x]
     exact hx.symm.trans hzero
   · intro hR x
-    have hlenx : ∀ m, M m → m.length = (d1 x).length := by
-      intro m hm
-      exact (hlenM m hm).trans (hout x).symm
     constructor
     · intro hcan
-      have hmem : M (d1 x) := (cancels_iff_mem_of_negClosed hlenx hneg).mp hcan
+      have hmem : M (d1 x) := (cancels_iff_mem_of_negClosed (y := d1 x) hneg).mp hcan
       have hz : d1 x = zeroList n := hR (d1 x) ⟨x, rfl⟩ hmem
       rw [hz]
       exact l1_zeroList n
     · intro hz
       have hx0 : d1 x = zeroList n := by
         rw [(l1_eq_zero_iff (d1 x)).mp hz, hout x]
-      refine ⟨zeroList n, h0, ?_⟩
+      refine ⟨zeroList n, h0, (zeroList_length n).trans (hout x).symm, ?_⟩
       rw [hx0]
       have hsum := addList_zero_right (zeroList n)
       rw [zeroList_length] at hsum

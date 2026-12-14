@@ -159,9 +159,7 @@ theorem O_blocks_subtype_decoder {X : Type u} {R : Type v} {Q : Type w}
     {pi : X → R} {need : X → Q} {a b : X} (h : O pi need a b) :
     ¬ ∃ d : SubtypeImage pi → Q, ∀ x, d ⟨pi x, ⟨x, rfl⟩⟩ = need x := by
   intro ⟨d, hd⟩
-  have hpt : (⟨pi a, ⟨a, rfl⟩⟩ : SubtypeImage pi) = ⟨pi b, ⟨b, rfl⟩⟩ :=
-    Subtype.ext h.1
-  exact h.2 ((hd a).symm.trans ((congrArg d hpt).trans (hd b)))
+  exact h.2 (fiber_constant_of_subtype_decoder d hd a b h.1)
 
 /-- No `O` pair at `emptyReport` / `emptyAnswer`, and still no total decoder.
 `no_obstruction_iff_fiberConstant` equates absence of every `O` pair with
