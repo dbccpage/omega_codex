@@ -34,6 +34,7 @@ Starting from the raw two-byte mark `<>` (`[0x3C, 0x3E]`), **what must parties s
    - Cognitive Operations & Limits of Knowing (contextual prediction, institutional warrant, bounded correction, and embedded observers): [`ANA-006-COGOPS`](ANA-006-COGOPS/README.md).
    - Finite obstruction calculus (repair and certification of a supplied finite record, kept apart from the action a supplied authority allows). Paper 080 lives in [`ANA-007-FIN-OBS-CALC`](ANA-007-FIN-OBS-CALC/README.md); the other manuscripts stay in band 002.
    - Projection obstruction (a supplied map descends through a supplied report exactly when it carries each report fiber into one report fiber). Paper 000 lives in [`ANA-008-PROJ-OBS`](ANA-008-PROJ-OBS/README.md); the other manuscripts stay in band 003.
+   - Woland retinue `W-RUN` (exact archive admission, family split, refused live mode, held-out Wave 0 notes, empty archive list). Later waves stay closed: [`ANA-998-WOLAND-RETINUE`](ANA-998-WOLAND-RETINUE/paper.md). Lean owner: [`fm/lean/Aleph/Woland`](../../../fm/lean/Aleph/Woland/README.md).
    - Early Cosmos proofs, finite checks and pinned editions: [Cosmos proofs in Aleph](../../../fm/lean/Aleph/README.md#cosmos-provenance).
    - Active runtime/swarm engineering companion track (Moscow 7-component architecture & Woland swarm replay): [`experiments/anomalon/`](../../../experiments/anomalon/README.md).
 
@@ -102,9 +103,14 @@ atlas/papers/000_anomalon_cosmos/
 │   └── README.md
 ├── ANA-007-FIN-OBS-CALC/        # Register for band 002; manuscripts stay there
 │   └── README.md
-└── ANA-008-PROJ-OBS/            # Paper 000 lives here; the other band 003 manuscripts stay in place
-    ├── README.md
-    └── 000_projection_obstruction/
+├── ANA-008-PROJ-OBS/            # Paper 000 lives here; the other band 003 manuscripts stay in place
+│   ├── README.md
+│   └── 000_projection_obstruction/
+└── ANA-998-WOLAND-RETINUE/      # Finished W-RUN record; later waves stay closed
+    ├── paper.md
+    ├── paper_claim_ledger.md
+    ├── paper_change_log.md
+    └── code/check_retinue_run.py
 ```
 
 ### Hard Compression & Lean Rules
@@ -130,6 +136,7 @@ Follow this single indexed reading path from `<>` through `ANA-006-COGOPS`, then
 | **7** | [`ANA-006-COGOPS/README.md`](ANA-006-COGOPS/README.md) | **Cognitive Operations & Limits of Knowing (`010`–`247`):** embedded observers (`EmbeddedLimits.lean`), contextual prediction, institutional warrant (`institutional_darkening/`, `institutional_knowledge_transfer/`), and assertion auditing. | [CogOps Reader Guide](ANA-006-COGOPS/reading_guide.md) | `MERGED_LIBRARY` (`1,657` files; frozen SHA-256 `reading_edition.json` predates current `110_.../paper.md`) |
 | **8** | [`ANA-007-FIN-OBS-CALC/README.md`](ANA-007-FIN-OBS-CALC/README.md) | Finite obstruction calculus. Paper 080, the conditional density lift, lives in this folder. A finite check can settle an evidence question while a supplied authority term leaves the action open. | [Band 002](../002_finite_obstruction_calculus/README.md) | `MOVED` for paper 080; the other band 002 manuscripts remain in place. `ANA-007-COSMOS-LADDER` keeps bare `ANA-007`. |
 | **9** | [`ANA-008-PROJ-OBS/README.md`](ANA-008-PROJ-OBS/README.md) | Projection obstruction. Paper 000, the anchor manuscript, lives in this folder. Descent through a supplied report holds exactly when the supplied map carries each report fiber into one report fiber. | [Band 003](../003_projection_obstruction/README.md) | `MOVED` for paper 000; the other band 003 manuscripts remain in place. |
+| **10** | [`ANA-998-WOLAND-RETINUE/paper.md`](ANA-998-WOLAND-RETINUE/paper.md) | Finished `W-RUN` gates: exact `FULL`/`l4` archive admission, recorded model-id families, refused live mode, missing `FUGU_BASE_URL`, two held-out notes, empty archive list. | [`fm/lean/Aleph/Woland`](../../../fm/lean/Aleph/Woland/README.md) | `W-RUN` finished. Later `wave_id` values stay closed. |
 
 Cross-estate pointers: [`COSMOS_ASSEMBLY.md`](COSMOS_ASSEMBLY.md) (first working `engine_wdp --bin cosmos_assembly` route & 4-label Star Map summary) · [`CLAIM_LEDGER.md`](CLAIM_LEDGER.md) (unified `Claim ID -> Terms -> Lean 4 -> Rust` map) · [`ESTATE_INVENTORY.md`](ESTATE_INVENTORY.md) (provenance, crate retirement, and copy grouping) · [`dag/derivations/owe_05_occurrence_license/README.md`](../../../dag/derivations/owe_05_occurrence_license/README.md) (`OWE-05` dossier).
 

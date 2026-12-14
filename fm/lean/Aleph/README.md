@@ -160,6 +160,15 @@ and imports Mathlib, so Aleph does not import it. The Init bridge is
 | `Aleph.«0.4.2.8.0.ShortTimeFactors»` | The factors `2kg` and `4k(k+1)g²` specialise to `2g`, `4g`, `8g²`, and `24g²`. The product-rule sum is 48. |
 | `Aleph.«0.4.2.9.0.JordanQuaternion»` | On integer quaternions, `ij ≠ ji`, and the commutator loop has curvature defect 2. |
 
+## Woland
+
+[`Woland`](Woland/README.md) is imported by the Aleph aggregate.
+[`RetinueRun.lean`](Woland/RetinueRun.lean) records the W-RUN string gates.
+The repair kernels in that directory are not that wave.
+The paper is [`ANA-998-WOLAND-RETINUE`](../../../atlas/papers/000_anomalon_cosmos/ANA-998-WOLAND-RETINUE/paper.md).
+Reading order is not a proof dependency.
+The executable schedule is `src/omega_engine/woland`.
+
 ## M-compatible and SO(k) gauge classification (papers 030 and 040)
 
 Papers `030_m_compatible_gauge_classification` and

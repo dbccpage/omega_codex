@@ -1,5 +1,7 @@
 # Matryoshka Distillation Plan v1.3 — Woland Retinue Amended
 
+> **Execution schedule:** [`WOLAND_RETINUE_DONE.md`](WOLAND_RETINUE_DONE.md) is the only wave schedule. This file remains the invariant source. It does not authorize a sprint or an archive move.
+
 **AuthorityEffect:** None.  
 **Decision:** `AMEND` (five-source offline baseline + separate Retinue inventory; model-generated consolidation remains held pending calibration and negative controls).  
 **Primary index:** `experiments/anomalon/omega_engine_moscow/_omega_engine_files_sorted.tsv`  
