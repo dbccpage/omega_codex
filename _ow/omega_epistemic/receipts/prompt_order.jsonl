@@ -1,0 +1,7 @@
+{"seq":1,"event":"proposed","subject":"prompt-order.set-model","detail":"classical order-insensitive explanation tested first"}
+{"seq":2,"event":"evaluated","subject":"prompt-order.set-model","detail":"set-only model REFUTED: l1 distance 0.500 exceeds the noise floor"}
+{"seq":3,"event":"accepted-exact","subject":"prompt-order.set-model-check","detail":"discrete exhaustive check passed over 4 cases"}
+{"seq":4,"event":"diagnostic","subject":"prompt-order.delta-clean","detail":"0.134400 [order divergence Delta_AB, diagnostic] (diagnostic; not a verdict)"}
+{"seq":5,"event":"diagnostic","subject":"prompt-order.delta-noisy","detail":"0.065856 [order divergence under depolarizing noise, diagnostic] (diagnostic; not a verdict)"}
+{"seq":6,"event":"diagnostic","subject":"prompt-order.qubit-mub","detail":"0.000000 [order divergence Delta_AB, diagnostic] (diagnostic; not a verdict)"}
+{"seq":7,"event":"diagnostic","subject":"holonomy.rotation","detail":"1.000000 [holonomy residual 1/2||E_gamma(rho) - rho||_1, diagnostic] (diagnostic; not a verdict)"}

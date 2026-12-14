@@ -6,6 +6,8 @@ Scale: 5 keep, 4 lift, 3 history, 2 weak, 1 shit. Counts: 3 keep, 137 lift, 333 
 
 A 5 means the file states a concrete contract or calculation the live checkout can still mine. The file's own header is not a certificate. `orbit_reduction.rs` marks itself `Goo`. `scheme_detector.py` marks itself `Prototype`. `temporal_monitor.py` imports `anomalon_kernel`, so it does not run inside this archive as it sits.
 
+The file rating answers whether a file still holds a mineable definition or algorithm. `recovery.md` asks a second question: which mechanisms connect those files. The 140 keep and lift files are not a migration list. Priorities are P0 through archive in that note. Ratings below are unchanged.
+
 ## Keep
 
 - `application/services/scheme_detector.py` (5, score_scheme). Walks a Python function AST into a recursion skeleton and scores it against cata, ana, hylo, para, histo, apo, and related signatures. Forbidden signals zero the score; required signals take a minimum; bonuses take a maximum. Live use: code/rust/math

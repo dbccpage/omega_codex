@@ -1,0 +1,22 @@
+=== Quantum disagreement: local green, global red ===
+
+Three commitments: x1^x2 = 1, x2^x3 = 1, x3^x1 = 1
+
+drop constraint 0: satisfiable, e.g. [1, 1, 0]
+drop constraint 1: satisfiable, e.g. [1, 0, 0]
+drop constraint 2: satisfiable, e.g. [0, 1, 0]
+all three together: UNSATISFIABLE; verified core (clause indices) [0, 1, 2, 3, 4, 5]
+F2 cohomological certificate: equations [0, 1, 2] XOR to variables=0, rhs=1 (verified: true)
+sheaf gluing: no global section over contexts [0, 1, 2] (every pair of contexts admits local sections)
+
+=== KCBS pentagon: locally reasonable judgments, jointly impossible ===
+
+five yes/no judgments; adjacent judgments are mutually exclusive;
+classical joint assignments (exhaustive over 32 cases): at most 2 'yes' answers
+coherent epistemic state |z>: sum of yes-probabilities = 2.236068 (sqrt(5) = 2.236068)
+adjacent orthogonality verified: true
+violation: 2.236068 > 2 — the disagreement is witnessed, not averaged away
+
+Reading: each judgment is individually admissible and pairwise consistent (local green);
+no classical global assignment explains the statistics (global red); a coherent state
+carries the incompatibility as structure rather than noise.

@@ -1,0 +1,23 @@
+[package]
+name = "omega_epistemic"
+version = "0.1.0"
+edition = "2021"
+description = "Renormalization over epistemic fibre bundles: an experimental reasoning engine built from quantum mathematics, obstruction calculus, and exact discrete verification. AuthorityEffect: None."
+license = "MIT OR Apache-2.0"
+publish = false
+
+# Zero external dependencies: the crate builds offline and every numerical
+# experiment is reproducible from a recorded seed. Diagnostics are floating
+# point; every acceptance verdict is produced by exact discrete arithmetic.
+
+[lib]
+name = "omega_epistemic"
+path = "src/lib.rs"
+
+[[bin]]
+name = "omega_epistemic"
+path = "src/main.rs"
+
+[profile.release]
+debug = false
+lto = true
