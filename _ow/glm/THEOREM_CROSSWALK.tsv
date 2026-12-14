@@ -1,0 +1,52 @@
+synthesis_declaration	synthesis_role	aleph_owner_declaration	corpus_claim_id	relationship	verification	notes
+AlephSynthesis.FiberConstant	definition: fiber constancy	InstitutionalReasoning.FiberConstant (0.2.4.9.0); Aleph.Discovery.FiberDescent uses it	ALIAS	verified (definitional match)	same predicate, different namespace
+AlephSynthesis.fiberConstant_of_factors	decoder implies fiber constancy	Aleph.Discovery.FiberDescent.fiberConstant_of_factors	EXACT_RESTATEMENT	lake build; 0 axioms	constructive direction
+AlephSynthesis.factors_of_fiberConstant	fiber constancy implies decoder (Nonempty Q)	Aleph.Discovery.FiberDescent.factors_of_fiberConstant	EXACT_RESTATEMENT	lake build; [propext, Classical.choice, Quot.sound]	classical direction; empty-demand counterexample owned by FiberDescent.fiberConstant_not_factors_empty_demand
+AlephSynthesis.factors_iff_fiberConstant	descent theorem (unpriced)	Aleph.Discovery.FiberDescent.factors_iff_fiberConstant; statement-level: Aleph.Obstruction.realized_fiber_decode_iff	ALEPH-O (crosswalk, EXACT)	verified (re-proved)	owner cross-referenced; claim ALEPH-O is the O abbrev row
+AlephSynthesis.no_O_iff_fiberConstant	no witness iff fiber constancy	Aleph.Discovery.FiberDescent.no_obstruction_iff_fiberConstant	EXACT_RESTATEMENT	lake build; [propext, Classical.choice, Quot.sound]	footprint from by_cases at arbitrary Prop; FiberDescent's own proof carries the same law
+AlephSynthesis.KernelRel	definition: kernel relation	Aleph.Obstruction.ReportKernel	ALIAS	verified	definitional role match
+AlephSynthesis.kernelPattern	definition: kernel normal form	Aleph.FiniteReport.canonicalLabels (0.2.2.0.1); Reasoning.ObserverResolution.canonicalLabels	COMPRESSION_OBLIGATION	lake build	defined; equivalence to label word stated as obligation #1
+AlephSynthesis.kernelPattern_eq_iff	completeness of kernel normal form	Aleph.FiniteReport.canonicalLabels_eq_iff	NEW (companion)	lake build; [propext, Quot.sound]	new: functional (non-serialized) completeness theorem; compression equivalence to owner is obligation #1
+AlephSynthesis.factors_congr_kernel	decoding is kernel-determined	none found in read corpus	NEW	lake build; [propext, Classical.choice, Quot.sound]	the demand-side calculus is a function of ker alone
+AlephSynthesis.Refines	definition: refinement order	Aleph.Discovery.FiberDescent.Refines	ALIAS	verified	same predicate
+AlephSynthesis.postprocess_coarsens	postprocessing coarsens	Aleph.Discovery.FiberDescent.refines_postprocess	EXACT_RESTATEMENT	lake build; 0 axioms	
+AlephSynthesis.obstruction_persists_coarsening	obstruction survives coarsening	Aleph.Discovery.FiberDescent.obstruction_of_refines	EXACT_RESTATEMENT	lake build; 0 axioms	
+AlephSynthesis.joint_repair	Joint always decodes the demand	Aleph.Refinement.joint_adequate (.2); FiberDescent.factors_joint_demand	EXACT_RESTATEMENT	lake build; 0 axioms	
+AlephSynthesis.joint_coarsest	Joint is coarsest common refinement	Aleph.Discovery.FiberDescent.refines_joint_of_refines_both; Aleph.Refinement.joint_least	EXACT_RESTATEMENT	lake build; 0 axioms	Refines-form proved here
+AlephSynthesis.Observer	definition: difference observer	Aleph.«1.2.0.0.8.ObsDescent».DiffObs (not vendored)	OBLIGATION_INTERFACE	lake build	statement-level match claimed; port is obligation #2
+AlephSynthesis.Observer.ZeroRel	definition: zero relation	OmegaCore difference layer (ZeroRel)	OBLIGATION_INTERFACE	lake build	
+AlephSynthesis.Observer.classReport	U: class report	ObsQuotient (ObsDescent)	OBLIGATION_INTERFACE	lake build	
+AlephSynthesis.Observer.classReport_decode_iff	observer-quotient descent	Aleph.QuotientDescent.factors_iff_class_constant	EXACT (statement-level)	lake build; [Quot.sound]	proved against minimal interface; owner not vendored
+AlephSynthesis.Observer.ofReport	L: report to observer	implicit in pair constructions (Reports/Observers)	NEW (as named construction)	lake build	
+AlephSynthesis.Observer.ofReport_zeroRel	L preserves kernel	pair-observer folklore	NEW	lake build; 0 axioms	Iff.rfl
+AlephSynthesis.UL_factors	U∘L preserves decoding	none found in read corpus	NEW	lake build; [propext, Classical.choice, Quot.sound]	round trip F∘L of brief §9, demand side
+AlephSynthesis.LU_same_decode	same zero relation = same class problems	none found in read corpus	NEW	lake build; [propext, Quot.sound]	round trip L∘F of brief §9, quotient side
+AlephSynthesis.LU_not_injective	L∘U collapses arithmetic (obsId vs obsDouble)	none found in read corpus	NEW	lake build; [propext, Classical.choice, Quot.sound]	the precise content of "difference layer > kernel layer"
+AlephSynthesis.d0twice	definition: doubled difference report	none	NEW	lake build	witness construction
+AlephSynthesis.d0_d0twice_same_kernel	same kernel relation	none	NEW	lake build; [propext, Quot.sound]	
+AlephSynthesis.d0_d0twice_same_demand_content	identical demand-side content	none	NEW	lake build; [propext, Classical.choice, Quot.sound]	corollary of factors_congr_kernel
+AlephSynthesis.witnessG_lifts_through_d0	lifting witness	none (mechanism kin to Aleph.Arithmetic.Ratio.division_obstruction)	NEW	lake build; [propext]	g = d0(id); cf. 2*x=1 division obstruction
+AlephSynthesis.witnessG_not_through_d0twice	parity detector	none	NEW	lake build; [propext, Quot.sound]	
+AlephSynthesis.ir1_does_not_determine_ir2	SEPARATING WITNESS between IR-1 and IR-2	none found in read corpus	NEW (principal result)	lake build; [propext, Classical.choice, Quot.sound]	kernel-identical reports, divergent point-lifting
+AlephSynthesis.lifts_iff_period_zero	exactness = detector vanishing	Aleph.CyclePeriod.exact_iff_period_zero	ANA002-CYCLE / ANA002-FLUX (crosswalk, SPECIALIZATION)	EXACT_RESTATEMENT (bridge)	lake build; [propext, Quot.sound]	names the source-side dual
+AlephSynthesis.d0_eq_iff_const_shift	equal differences = constant shift	Aleph.«0.4.1.12.5.AnchoredCycle» (not vendored)	SPECIALIZATION (triangle)	lake build; [propext, Quot.sound]	general owner cited; bridge obligation #4
+AlephSynthesis.unanchored_nonunique	kernel ambiguity without anchor	AnchoredCycle (equal circulation = anchored difference)	SPECIALIZATION	lake build; [propext, Quot.sound]	
+AlephSynthesis.anchor_unique	anchor kills ambiguity	AnchoredCycle (anchored tail/exactness)	SPECIALIZATION	lake build; [propext, Quot.sound]	WDP C0-anchor f(0) formalized at the triangle
+AlephSynthesis.auth_incompleteness_is_DOC	authorization core = DOC at Bool	AuthorizationIncompleteness.split_fiber_blocks_total_authorization	EXACT_BRIDGE (proved)	lake build; 0 axioms	their FactorsThrough is Factors; their Adequate is FiberConstant
+AlephSynthesis.auth_adequate_is_fiberConstant	adequacy is fiber constancy	AuthorizationIncompleteness.total_authorization_requires_adequacy	EXACT_BRIDGE	lake build; 0 axioms	Iff.rfl
+AlephSynthesis.resolves_is_fiberConstant	stage resolution = fiber constancy	Aleph.ReportCapacity.Resolves	ANA001-EMPTY family (crosswalk)	EXACT (definitional)	lake build; 0 axioms	Iff.rfl
+AlephSynthesis.capacity_obstruction_is_O	capacity obstruction = O pair	Aleph.ReportCapacity.obstruction_iff_witness	EXACT_BRIDGE	lake build; 0 axioms	
+AlephSynthesis.ch03_counting_gives_O	pigeonhole obstruction as ExistsPair	Aleph.ReportCapacity.ch03_counting_obstruction_at_stage	ANA001-COUNT (crosswalk, SPECIALIZATION)	SPECIALIZATION_BRIDGE	lake build; [propext]	derived ExistsPair form of the owner theorem
+AlephSynthesis.teaching_obstruction_is_O	teaching interface = O	Aleph.Teaching.equality_obstruction_iff_O	ANA000-TEACH (crosswalk, SPECIALIZATION)	EXACT_BRIDGE	lake build; 0 axioms	redirect to owner
+AlephSynthesis.quotient_welldefined_iff_no_O	pushed apartness irreflexive iff no O	Aleph.push_irrefl_iff_no_collision	EXACT_RESTATEMENT	lake build; 0 axioms	redirect to owner
+AlephSynthesis.woland_depthCert_is_O	Woland depth certificate stores O	Aleph.Woland.depthCert_blocks_factors	SPECIALIZATION_BRIDGE	lake build; 0 axioms	c.obstructs is definitionally O
+AlephSynthesis.free_or_paid	generator dichotomy (unpriced)	Aleph.ReportCapacity.EvolutionStep (eliminate|minimalLift|stuck)	NEW (dichotomy form)	lake build; [propext, Classical.choice, Quot.sound]	pricing the dichotomy is obligation #6
+Aleph.Obstruction.O (vendored)	core obstruction	Aleph.Obstruction.O	ALEPH-O (crosswalk, EXACT)	VENDORED	lake build; 0 axioms	statement-quantifiers audit token in crosswalk
+Aleph.Obstruction.realized_fiber_decode_iff (vendored)	quotient descent	Aleph.Obstruction.realized_fiber_decode_iff	ALEPH-O family	VENDORED	lake build; Quot.sound	
+Aleph.CyclePeriod.exact_iff_period_zero (vendored)	exactness criterion	Aleph.CyclePeriod.exact_iff_period_zero	ANA002-CYCLE (crosswalk, SPECIALIZATION)	VENDORED	lake build; [propext, Quot.sound]	
+Aleph.ReportCapacity.ch03_counting_forces_minimal_lift (vendored)	counting forces minimal lift 1	Aleph.ReportCapacity.ch03_counting_forces_minimal_lift	ANA001-COUNT (crosswalk, SPECIALIZATION)	VENDORED	lake build; [propext]	
+AuthorizationIncompleteness.self_receipt_blocks_authorization (vendored)	toy contract refusal	same	authorization_incompleteness_theory	VENDORED	lake build; 0 axioms	
+Aleph.QubitReadout.z_obstruction (read only)	quantum O	Aleph.QubitReadout.z_obstruction	0.5.x family	READ_CITED (not vendored: FiniteQM dependency)	build belongs to corpus CI	z_obstruction : O zReport xNeed .plus .minus
+Aleph.FiniteReport.canonicalLabels_eq_iff (read only)	kernel normal form	companion owner	0.2.2.0.1	READ_CITED	compression obligation #1
+Aleph.Discovery.FiberDescent.factors_iff_fiberConstant (read only)	the corpus's own bridge	companion owner	Discovery/PO-000 expansion	READ_CITED	statement matched by synthesis
+ROUND_TRIP_CONTRACT.md law (read only)	FU/UF decoder law	cross-references FiberDescent explicitly	999_frontier/001_big_thing	READ_CITED	"Same law, stronger hypothesis... not a new owner" (corpus's own words)
