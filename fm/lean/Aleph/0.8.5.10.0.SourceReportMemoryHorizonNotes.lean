@@ -239,13 +239,15 @@ theorem first_in_cover [DecidableEq R] (m : Model S R) (s : Nat → S)
   · exact (finite_horizon m s n c hl hc hall).elim
   · exact hf
 
+/-- `first_in_cover` already returns a failure index strictly below `n`.
+The name is unchanged. The bound is that index, not `n + 1`. -/
 theorem n_plus_one_steps [DecidableEq R] (m : Model S R) (s : Nat → S)
     (d : ∀ k, Decidable (Step m s k)) (n : Nat) (c : List R)
     (hl : c.length = n) (hc : ∀ i, i ≤ n+1 → m.report (s i) ∈ c) :
-    ∃ k, k < n+1 ∧ FirstFail (Step m s) k := by
+    ∃ k, k < n ∧ FirstFail (Step m s) k := by
   obtain ⟨k, hk, hf⟩ := first_in_cover m s d n c hl
     (fun i hi => hc i (Nat.le_trans hi (Nat.le_succ n)))
-  exact ⟨k, Nat.lt_trans hk (Nat.lt_succ_self n), hf⟩
+  exact ⟨k, hk, hf⟩
 
 def natModel : Model Nat Nat where
   report := fun x => x
