@@ -14,7 +14,7 @@ The executable check is [`code/check_retinue_run.py`](code/check_retinue_run.py)
 
 ## 1. What W-RUN built
 
-`W-RUN` exercises the distillation runner offline. The ledger cell does not call the wave finished. The file-level status of that ledger remains `plan_only`. The allowed-archive cell for `W-RUN` is `none`. Live mode and archive moves stay unauthorized. Those permissions are not part of offline completion.
+`W-RUN` exercises the distillation runner offline. The ledger records `required_tests_complete = true` and `offline_scope_complete = true` because the registered offline commands passed. That record is not a committed-source W-RUN certificate. The allowed-archive cell for `W-RUN` is `none`. Live mode and archive moves stay unauthorized. Those permissions are not part of offline completion.
 
 The Rust receipt at `src/omega_engine/woland/receipts/w-run-closure.json` records the clean checkout and keeps `w_run_certificate` false. That record is not a committed-source W-RUN certificate. `T-W-RUN-023` stays `blocked` because live mode is not run. `--mode live` returns 2 and does not call a provider. Held-out `woland/002_first_consolidation.md` and `woland/003_kwik_kwio_and_matryoshka_design.md` are not Wave 0 extraction inputs when they are presented. A path that is not presented stays not encountered.
 

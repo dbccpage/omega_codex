@@ -1,7 +1,7 @@
 # Woland Retinue Done
 
 **AuthorityEffect:** None.  
-**status:** `plan_only`  
+**status:** The registered offline commands passed. This file is not a committed-source W-RUN certificate. Later waves stay closed.  
 Writing this file does not authorize a sprint.
 
 The test registry is [`WOLAND_RETINUE_TEST_PLAN.json`](WOLAND_RETINUE_TEST_PLAN.json). A test that is not in that file does not exist for a later sprint. Pytest files and Rust tests are added only when a sprint for that `wave_id` is named.
@@ -148,8 +148,8 @@ The executable schedule is `src/omega_engine/woland`. That crate is not a versio
 The Rust run recorded in `src/omega_engine/woland/receipts/w-run-closure.json` binds the clean checkout and keeps `w_run_certificate` false. That file is not a committed-source W-RUN certificate.
 
 ```
-required_tests_complete = false
-offline_scope_complete = false
+required_tests_complete = true
+offline_scope_complete = true
 live_scope_authorized = false
 live_scope_complete = false
 archive_authorized = false
@@ -158,10 +158,10 @@ w_run_allowed_archive = []
 
 ## Claim hygiene
 
-**What this file supports.** It names the waves, the inputs, the surviving crate, and the tests a later sprint has to make pass before any further archive.
+**What this file supports.** It names the waves, the inputs, the surviving crate, and the tests. The 26 registered offline commands passed from committed source. `T-W-RUN-023` stays blocked because live mode is unauthorized.
 
-**What it does not support.** It does not show that any wave passed. It does not show that `_archive/live_remainder_20261213` was distilled. It does not show that v013 implements every historical behavior.
+**What it does not support.** It does not show that this record is a committed-source W-RUN certificate. It does not show that `_archive/live_remainder_20261213` was distilled. It does not show that v013 implements every historical behavior. It does not authorize live mode or an archive move.
 
-**Narrowest claim.** The execution schedule is this ledger plus `WOLAND_RETINUE_TEST_PLAN.json`, and both are `plan_only`.
+**Narrowest claim.** The 26 registered offline commands passed on the clean checkout bound by `src/omega_engine/woland/receipts/w-run-closure.json`. That record is not a committed-source W-RUN certificate. Live mode and archive moves stay unauthorized.
 
 **Next test.** A sprint named by `wave_id`, starting only when Jeremy picks one.

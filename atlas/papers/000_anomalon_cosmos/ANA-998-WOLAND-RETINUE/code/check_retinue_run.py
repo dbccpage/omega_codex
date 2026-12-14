@@ -305,9 +305,9 @@ def main() -> int:
         check(f"ledger_key:{key}", key in record)
     check("ledger_archive_false", record.get("archive_authorized") == "false")
     check("ledger_allow_empty", record.get("w_run_allowed_archive") == "[]")
+    check("ledger_required_tests_complete", record.get("required_tests_complete") == "true")
+    check("ledger_offline_scope_complete", record.get("offline_scope_complete") == "true")
     for key in (
-        "required_tests_complete",
-        "offline_scope_complete",
         "live_scope_authorized",
         "live_scope_complete",
     ):
