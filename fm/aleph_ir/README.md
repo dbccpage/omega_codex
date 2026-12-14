@@ -143,3 +143,6 @@ From `fm/aleph_ir`, equivalent module invocations use `python3 -m llr.reference_
   `component_boundary.display` still drops that distinction.
   Inventory closure lookup uses `canon_module`, relative to
   `--module-root`. The `package` field does not add a prefix.
+  An import resolves only when one `.lean` file has that identity.
+  A unique path suffix is not a match. Ambiguous, external, missing,
+  and unsupported imports leave `closure_certificate` empty.
