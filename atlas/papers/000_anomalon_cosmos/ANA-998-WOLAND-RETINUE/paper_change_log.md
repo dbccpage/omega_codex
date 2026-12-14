@@ -4,4 +4,4 @@
 
 Recorded the `W-RUN` gates in `fm/lean/Aleph/Woland/RetinueRun.lean` and in `code/check_retinue_run.py`. The runner now names `archive_gate_admitted` and `wave0_feeds_extraction`. The live suite names `live_mode_authorized`. The four repair kernels stay on disk and are not `W-RUN` results. Later waves stay closed.
 
-The Rust run at a dirty worktree is a reported local execution, not a committed-source W-RUN certificate. Offline completion does not require live or archive authorization. A non-empty fallback, including `" "`, is compared with Lean `fallback != ""` and is not marked EXACT.
+The clean-checkout receipt keeps `w_run_certificate` false. That record is not a committed-source W-RUN certificate. Offline completion does not require live or archive authorization. A non-empty fallback, including `" "`, is compared with Lean `fallback != ""` and is not marked EXACT.
