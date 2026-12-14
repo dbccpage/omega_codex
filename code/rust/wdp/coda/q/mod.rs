@@ -85,16 +85,21 @@ pub use zeta::{
     ZetaRhCandidate, ZetaRhClaimKind, ZetaRhDecision, ZetaRhFirewall, ZetaTransportDirection,
 };
 
+/// Shared `#[cfg(test)]` fixtures for this module's and `admission`'s tests.
+///
+/// The two test modules formerly carried identical copies of these builders,
+/// differing only in the id literals (`"q:test"` / `"candidate:test"` here,
+/// `"q:admission:test"` / `"candidate:admission:test"` in `admission`).
+/// The id is now a parameter; each test module keeps a thin wrapper passing
+/// its original literal, so every constructed fixture is unchanged.
 #[cfg(test)]
-mod tests {
-    use super::*;
-    use engine_types::q_continuum::{
-        AuthorityScope, AuthorityStrength, DescentResult, ObstructionKind, QContinuumLedger,
-        Residual, TerminalStatus, Witness,
-    };
+pub(crate) mod test_fixtures {
+    use super::admission::{CandidateKind, QAdmissionRequest};
+    use super::packet::{QPacket, QTerminal, ResidualSpec, TransportSpec};
+    use engine_types::q_continuum::ObstructionKind;
 
-    fn valid_packet(terminal_request: QTerminal) -> QPacket {
-        QPacket::new("q:test")
+    pub(crate) fn valid_packet(id: &str, terminal_request: QTerminal) -> QPacket {
+        QPacket::new(id)
             .with_carrier("finite carrier")
             .with_composition("declared composition rule")
             .with_observer("declared observer")
@@ -107,13 +112,30 @@ mod tests {
             .with_terminal_request(terminal_request)
     }
 
-    fn valid_qheld_request() -> QAdmissionRequest {
-        QAdmissionRequest::new("candidate:test", CandidateKind::Representation)
+    pub(crate) fn valid_qheld_request(candidate_id: &str) -> QAdmissionRequest {
+        QAdmissionRequest::new(candidate_id, CandidateKind::Representation)
             .with_finite_shadow("finite shadow")
             .with_refinement_relation("refinement route")
             .with_declared_topology("finite-discrete topology")
             .with_convergence_certificate_route("certificate route")
             .with_descent_trigger("next finite replay")
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use engine_types::q_continuum::{
+        AuthorityScope, AuthorityStrength, DescentResult, ObstructionKind, QContinuumLedger,
+        Residual, TerminalStatus, Witness,
+    };
+
+    fn valid_packet(terminal_request: QTerminal) -> QPacket {
+        super::test_fixtures::valid_packet("q:test", terminal_request)
+    }
+
+    fn valid_qheld_request() -> QAdmissionRequest {
+        super::test_fixtures::valid_qheld_request("candidate:test")
     }
 
     #[test]
