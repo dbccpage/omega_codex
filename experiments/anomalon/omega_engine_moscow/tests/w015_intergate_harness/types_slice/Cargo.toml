@@ -1,0 +1,11 @@
+[package]
+name = "omega_types"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "Compile slice of existing omega_types modules named by the intergate evaluator. Not a replacement crate."
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["arbitrary_precision", "raw_value"] }
+sha2 = "0.10"

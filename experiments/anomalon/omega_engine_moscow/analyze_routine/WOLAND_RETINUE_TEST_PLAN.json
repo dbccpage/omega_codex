@@ -398,14 +398,14 @@
       "id": "T-W-015-001",
       "wave_id": "W-015",
       "title": "test_mandatory_six_negative_and_null_controls_retained",
-      "status": "written",
+      "status": "passing",
       "source_paths": [
         "experiments/anomalon/omega_engine_moscow/tests/test_wave2_c1_gluing_and_negative_controls.py"
       ],
       "surviving_target": "n/a",
       "asserts": "The existing function computes its own result. This registry does not copy that result.",
       "negative_controls": [],
-      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_wave2_c1_gluing_and_negative_controls.py::test_mandatory_six_negative_and_null_controls_retained",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_wave2_c1_gluing_and_negative_controls.py::test_mandatory_six_negative_and_null_controls_retained -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_wave2_c1_gluing_and_negative_controls.py",
       "archive_unlocks": []
     },
@@ -413,7 +413,7 @@
       "id": "T-W-015-002",
       "wave_id": "W-015",
       "title": "22-role roster and 35-gate register stay AuthorityEffect None.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
         "wolands_retinue.yaml",
         "gates/gate_register.yaml"
@@ -423,7 +423,7 @@
       "negative_controls": [
         "A gate whose AuthorityEffect is not None is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_retinue_gates_e2e.py::test_t_w015_002_roster_and_gates_stay_authority_effect_none -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_retinue_gates_e2e.py",
       "archive_unlocks": []
     },
@@ -431,14 +431,14 @@
       "id": "T-W-015-003",
       "wave_id": "W-015",
       "title": "IG-10 Bezdomny to Woland matches payload_contract.py.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
         "payload_contract.py"
       ],
       "surviving_target": "n/a",
       "asserts": "Replay the pinned IG-10 transition and compare the computed payload with payload_contract.py.",
       "negative_controls": [],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_retinue_gates_e2e.py::test_t_w015_003_ig10_bezdomny_to_woland_matches_payload_contract -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_retinue_gates_e2e.py",
       "archive_unlocks": []
     },
@@ -446,14 +446,14 @@
       "id": "T-W-015-004",
       "wave_id": "W-015",
       "title": "IG-10 rejects a one-byte candidate edit.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [],
       "surviving_target": "n/a",
       "asserts": "The checker recomputes the receipt. A one-byte edit of the candidate fails the replay.",
       "negative_controls": [
         "The edited candidate is the mutation."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_retinue_gates_e2e.py::test_t_w015_004_ig10_rejects_one_byte_candidate_edit -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_retinue_gates_e2e.py",
       "archive_unlocks": []
     },
@@ -461,14 +461,14 @@
       "id": "T-W-015-005",
       "wave_id": "W-015",
       "title": "IG-10 rejects an omitted receipt.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [],
       "surviving_target": "n/a",
       "asserts": "A replay with the receipt field removed fails closed.",
       "negative_controls": [
         "The omitted receipt is the mutation."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_retinue_gates_e2e.py::test_t_w015_005_ig10_rejects_omitted_receipt -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_retinue_gates_e2e.py",
       "archive_unlocks": []
     },
@@ -476,14 +476,14 @@
       "id": "T-W-015-006",
       "wave_id": "W-015",
       "title": "IG-10 rejects a PASS assertion substitute.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [],
       "surviving_target": "n/a",
       "asserts": "A stored PASS string is not accepted in place of the recomputed receipt.",
       "negative_controls": [
         "The PASS substitute is the mutation."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_retinue_gates_e2e.py::test_t_w015_006_ig10_rejects_pass_string_in_place_of_receipt -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_retinue_gates_e2e.py",
       "archive_unlocks": []
     },
@@ -491,14 +491,14 @@
       "id": "T-W-015-007",
       "wave_id": "W-015",
       "title": "IG-10 rejects a dropped summary field.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [],
       "surviving_target": "n/a",
       "asserts": "A payload missing the summary field fails the contract check.",
       "negative_controls": [
         "The dropped summary is the mutation."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_retinue_gates_e2e.py::test_t_w015_007_ig10_rejects_dropped_summary -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_retinue_gates_e2e.py",
       "archive_unlocks": []
     },
@@ -506,14 +506,14 @@
       "id": "T-W-015-008",
       "wave_id": "W-015",
       "title": "IG-07 and IG-08 keep the PFP-07-MASTER to PFP-07-THE-MASTER tie-out.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [],
       "surviving_target": "n/a",
       "asserts": "The raw endpoint id and the resolved retinue_gate_integration.md endpoint are both recorded, and a repeated-edge Stravinsky diversion does not descend.",
       "negative_controls": [
         "A descent on the repeated edge is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_retinue_gates_e2e.py::test_t_w015_008_master_tie_out_and_repeated_edge_does_not_descend -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_retinue_gates_e2e.py",
       "archive_unlocks": []
     },
