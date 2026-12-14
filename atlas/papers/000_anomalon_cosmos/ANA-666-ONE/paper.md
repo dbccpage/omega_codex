@@ -1,14 +1,14 @@
 ---
 title: "One"
 author: "Jeremy H. Carroll"
-version: "v0.0.0.4"
+version: "v0.0.0.5"
 authority_effect: "None"
 ---
 
 # One
 
 **Author:** Jeremy H. Carroll  
-**Version:** v0.0.0.4  
+**Version:** v0.0.0.5  
 **AuthorityEffect:** None.
 
 Nothing further follows.
@@ -325,7 +325,7 @@ Aliases: Muse T1, Fugu §3.2, Gemini Theorem 3.
 
 ### Sentence I — initial objects and an extra predicate
 
-The V4.1 sketch states: two initial objects have arrows both ways; if Hom is antisymmetric, those objects are equal; if no object is `Good`, no object is initial; in a vacuous resolution, neither Boolean value is initial. It states that one resolution has `true` initial, another has `false` initial, and \(\mathsf{true} \neq \mathsf{false}\). The predicate `Good` is an input of the sketch.
+The V4.1 sketch states: two initial objects have arrows both ways; if Hom is antisymmetric, those objects are equal; if no object is `Good`, no object is initial. In its `Rvac`, the carrier is `Bool`, comparison is equality, and `Good` holds of both values. `vacuous_has_no_canonical` says neither value is initial, because equality does not compare `true` with `false`. The same sketch states that one resolution has `true` initial, another has `false` initial, and \(\mathsf{true} \neq \mathsf{false}\). The predicate `Good` is an input of the sketch.
 
 The Fugu note states two further failures of an initial object. A category with one object and two endomorphisms \(1\) and \(e\), with \(e \circ e = e\), has no initial object. A discrete category with two objects has two candidates and no arrow between them.
 
@@ -477,6 +477,94 @@ Every Lean name from the two notes appears once. Shape `lemma-shaped` means the 
 | Zorn's Lemma | citation | N, cited, not derived |
 | Lambek's lemma | citation | N, cited, not derived |
 
+## Prompt and review, beyond the seven shapes
+
+The same notes open with a label, ONE, and the line Lift. Forget. Refuse. That label is not the saying. The file repeats the 52 declarations already indexed. It adds the prompt those declarations were answering, and a review of three of the answers.
+
+The review says the Gemini section is empty. The file contains that section, and the index above already lists Gemini Theorems 1–4 and counterexamples 1–5. The empty-Gemini sentence is not carried.
+
+# ONE-EXT-RING: The prompt's question and the review's dispute
+
+**Statement.** The prompt asks whether one rule generates successive mathematical structure and the mathematical structure of physical theories. It lists seven obstruction shapes, warns that a shared vocabulary is not one theorem, and separates a representation, a derivation, a prediction, and an empirical law. The review states three formulations of the rule, three accounts of the first failure, a table of failure kinds, and six open problems. None of this is elaborated in this package. None of it follows from the saying.
+
+**Holds On (Terms).** The refusals in the saying. The decision to copy these distinctions before removing the source file. The seven shapes already indexed, which this section does not enlarge.
+
+**Discharges / Extends.** Discharges nothing. Does not discharge ONE-SAY-01 or ONE-EXT-00. Does not adopt Lift. Forget. as a reading of the saying.
+
+**Counterexamples / Excluded Scope.** countermodel: each obstruction shape in the prompt uses a carrier, a map, a witness, a symmetry, or a relation. obstructs: reading the label Lift. Forget. Refuse. as the saying, and reading the review's selection verdict as a host theorem.
+
+**Lean / Rust / Receipt Pointers.** No new Lean name. No Rust test. The 52 names remain `UNCOMPILED_EXTERNAL`.
+
+### Seven shapes the prompt asked to unify
+
+The prompt names these obstructions. The right column is where the notes' answers already sit. The prompt says not to treat the shared words as one theorem.
+
+| Prompt shape | Where the notes answer it |
+| --- | --- |
+| Collision: the report agrees and a required distinction does not | Sentence D |
+| Missing image: a point lies outside the image of the report | The review calls this the smallest counterexample to refinement alone. Quotienting does not adjoin that point. Theorem C answers with a free algebra. |
+| Composition: a section exists and does not preserve the operation | Sentence N, the mod-2 section |
+| Selection: lifts exist and none respects the symmetry | Sentence N, the two-point symmetry |
+| Joint preservation: each commitment is nonempty and the intersection is empty | Sentence N, the three inequalities |
+| Erasure: deleting a witness can remove one obstruction and break another demand | Sentence Q, reports that survive an erasure |
+| Diagonalization: the operations generate a map the presentation does not represent | Sentence N, the evaluator and the fixed-point-free diagonal |
+
+### Three formulations the review keeps apart
+
+The review says the answers agree on Sentence S and do not state one rule.
+
+- DeepSeek V4: take the extremal solution of the preservation problem, or refuse. The quotient direction is the largest stable subequivalence of the kernel. The free-algebra direction is a different extremal solution.
+- DeepSeek V4.1: a resolution is an initial object in a category of admissible resolutions. `Good` is an input. The review locates the first failure at that input.
+- Muse: replace the kernel by its largest stable subequivalence, and close a demanded relation to the least stable congruence. The review locates the smallest failure at a missing image, the deepest at diagonalization, and the general failure at the absence of a theorem that selects one physical doctrine.
+
+A fourth answer, the Gemini section, is in the file and in the index. The review was written as if that section were absent, so the review does not adjudicate it.
+
+The review's closing line is that the rule, relative to an admitted doctrine, selects and does not generate the doctrine. That line is the review's verdict. It is not a theorem of this paper, and it is not a reading of the saying.
+
+### What the review leaves open
+
+No answer in the file constructs these.
+
+1. A 2-category whose objects are resolutions, whose 1-cells are refinements, and whose 2-cells are changes of the admissible class.
+2. A stable kernel that keeps paths apart up to homotopy when the set quotient would identify them.
+3. A theorem selecting one physical doctrine.
+4. A rule for what `Good` is at the next stage. The sketches fix `Good` and then select.
+5. Conditions under which the loop from presentation to obstruction to refinement branches, cycles, or does not terminate. The Muse note says a finite lattice of congruences stabilizes, and says the other behaviors are open.
+6. A formal account of a protected distinction that a forced identification would erase.
+
+### Muse's failure table
+
+The Muse note pairs a failure with a kind of extension. The table is a taxonomy in that note. It is not a construction carried out here, and it is not a next step for the saying.
+
+| Failure named in the note | Extension named in the note |
+| --- | --- |
+| Collision under operations | Stable refinement of the report |
+| Forced equalities | Congruence closure |
+| Missing witness | Adjoin a point, or a pushout |
+| No global section | Base change, torsor, or descent data |
+| Missing limit | Completion under a declared uniformity |
+| Diagonal self-encoding | Stratify, or restrict the doctrine |
+| Undecidable demand | Branch, an oracle, or an unresolved state |
+| Loss of higher coherence | A quotient that keeps homotopy |
+
+### Representation, derivation, prediction, law
+
+The prompt separates four levels: a mathematical representation of a physical theory, a derivation of that structure, a physical prediction, and an empirical law. The review says the notes reach the first, with conditional remarks on the second. No note in the file supplies a prediction or a law.
+
+One note reads Sentence S, with the report as observables and the action as a symmetry group, as the form of a gauge quotient, and reads a collision as the form of an anomaly. The note does not select the group, the observables, or a constant.
+
+### What the Muse note would count as evidence
+
+The prompt describes a loop over a corpus it numbers at more than 180,000 Lean files. That number is the prompt's figure. It was not checked here. The Muse note says evidence for discovery inside a fixed doctrine would require all five of the following, and says that meeting them would still not select one foundation:
+
+1. New normal forms stated without encoding the target corpus.
+2. A Lean check of the forced refinement.
+3. A shorter description of axioms plus normal forms than the baseline.
+4. Held-out theorems that become provable, or shorter.
+5. Failed branches and nonunique extensions kept as receipts.
+
+None of the five was run for this paper.
+
 ## Model reply on the residue
 
 The prompt in [`docs/fugu_one_residue_prompt.md`](docs/fugu_one_residue_prompt.md) asks, for each of the seven shapes, which refused items the shape uses, what remains after those clauses are deleted, and whether that remainder follows from the saying. It asks once whether any remainder is common to all seven. It asks for no repair and no next construction. `AuthorityEffect` on the prompt is None.
@@ -508,10 +596,11 @@ The verbatim reply is [`docs/fugu_one_residue_reply.md`](docs/fugu_one_residue_r
 9. No distance, duration, measure, or speaker is defined. Their absence is an inspection of the file, not a further theorem.
 10. The statements in Carried external statements were copied from the two Lift. Forget. notes and are not premises of the reading. They use carriers, monoids, quotients, and categories. Those are outside the present terms. Removing the notes does not change that status.
 11. ONE-EXT-RES records a model reply. The reply is not a premise of the reading and not a check of the sketches.
+12. ONE-EXT-RING records the prompt's obstruction list, the review's three formulations, and the open problems. The file's label is not the saying. The review's claim that the Gemini section is empty is false of the file and is not used.
 
 ## What this does not say
 
-The manuscript does not identify the saying with a thing, with `Unit`, or with the empty type. It does not produce a place, a time, a numeral, a set, a type, or a speaker from the saying. It does not continue into \(S(n)\) or an observer. The carried external statements are not a denotation of the saying. `AuthorityEffect` stays None.
+The manuscript does not identify the saying with a thing, with `Unit`, or with the empty type. It does not produce a place, a time, a numeral, a set, a type, or a speaker from the saying. It does not continue into \(S(n)\) or an observer. The carried external statements are not a denotation of the saying. The label Lift. Forget. Refuse. is not the saying. The review's verdict that a rule selects relative to a doctrine is not a host theorem. `AuthorityEffect` stays None.
 
 The saying stands. The host stops where a constructor would have to be entered in order to go on.
 
