@@ -1,0 +1,159 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "fm/lean/Math/Computation/SparseCountingCompiler.lean",
+      "kind": "lean_decl",
+      "module": "Computation.SparseCountingCompiler",
+      "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_sparse_counting_compiler_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2db250455cfed462fc2a1876140f9d8e5e34c1cf133552e24e920cad0193dba8",
+      "theorems": [
+        "nodup_filter",
+        "updFn_self",
+        "updFn_ne",
+        "allAssigns_outside_false",
+        "mem_allAssigns_of_supp",
+        "mem_allAssigns_total",
+        "nodup_map_on",
+        "allAssigns_nodup",
+        "eraseFirstBy_spec",
+        "nodup_length_le_of_eqb",
+        "filter_length_eq_of_bij_eqb",
+        "filter_length_eq_two_mul_of_pole_bij",
+        "fnEqOn_iff_on_supp",
+        "checkMono_iff_allMixed",
+        "mixedBit_xor_pole",
+        "unpinned_count_even_on_nonempty",
+        "unpinned_count_empty_le_one",
+        "x_or_y_three_models_unpinned_impossible",
+        "finLinWire_unused_flag_doubles_witness",
+        "mem_allSparseWires",
+        "flatMap_length_sum_local",
+        "sum_finRange_clause_exact",
+        "allSparseWires_length",
+        "nodup_flatMap_disjoint",
+        "allSparseWires_nodup",
+        "sparseRefEqClauses_distinct",
+        "sparseRefEqClauses_iff",
+        "sparseClauseDetClauses_distinct",
+        "sparseClauseDetClauses_length",
+        "take_succ_any",
+        "evalSignedLit_input_eq_xor",
+        "relOr3_xor_pole",
+        "sparseClauseDetClauses_iff",
+        "cnfToSparseDetSigned_distinct",
+        "cnfToSparseDetSigned_length",
+        "cnfToSparseDetSigned_iff",
+        "occIndices_nodup",
+        "mem_occIndices_iff",
+        "findPos_get",
+        "occRank_inj",
+        "link_inj_same_var",
+        "mem_allSparseChainPorts",
+        "allSparseChainPorts_nodup",
+        "sparseChainPortMap_injective",
+        "clauseUses_v1",
+        "clauseUses_v2",
+        "clauseUses_v3",
+        "mem_sparseBlock_portVar",
+        "compileLinearSparse_strictlyLinear",
+        "occIndices_length_eq_count",
+        "compileLinearSparse_length",
+        "compileLinearSparse_allMixed_iff",
+        "sparse_counting_compiler_main",
+        "or2Formula_sparse_counts",
+        "allBoundedTableauVars_nodup",
+        "local_machine_sparse_counting",
+        "eth_linear_vs_quadratic_exponent_transfer",
+        "encodePosBin_length_le",
+        "encodeReportBin_length_le",
+        "encodeHypergraphBin_length_le",
+        "encodeReportBin_unit_example",
+        "verifyColoringLinear_spec",
+        "clock_value_vs_bitlength"
+      ]
+    },
+    {
+      "content_sha256": "4c6c36c3dd5af16c8599dd5dce331412350c0b7f64062f58c10fcdacfde0d26b",
+      "kind": "local_disk",
+      "path": "dag/derivations/29_computation/der_44991_sparse_counting_compiler.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0712df2dcb0823e4b1cdd9f8f6f7bed47f03cfc300d3afadf157f25faf70e761",
+      "kind": "local_disk",
+      "path": "atlas/papers/007_computation_and_information/000_aleph_to_computation/papers/witnessed_difference_erasure_paper.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "COMP-SPARSE-COUNTING-COMPILER",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-44991",
+  "incoming_edge_ids": [
+    "EDGE::DER-16200::derives::DER-44991",
+    "EDGE::DER-44980::derives::DER-44991",
+    "EDGE::DER-44982::derives::DER-44991",
+    "EDGE::DER-44986::derives::DER-44991",
+    "EDGE::OWE-01::supplies_terms::DER-44991"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-44991::motivates_bridge::OWE-51"
+  ],
+  "research_map_refs": [
+    "N01",
+    "N21"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/Computation/SparseCountingCompiler.lean (core-only Lean 4.33.0, 41 public theorems, 63 receipt-checked theorems, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): (1) establishes unpinned_count_even_on_nonempty, x_or_y_three_models_unpinned_impossible (x OR y has 3 models, obstructing raw unpinned x1 compilation), and finLinWire_unused_flag_doubles_witness (2^U unused-flag factor on (y OR NOT x) AND x); (2) constructs SparseWire V f allocating one deterministic prefix-OR flag .flag cIdx s per literal position s < |c| (|W| = |V| + sum |c| + 3, U = 0 unused padding flags, allSparseWires_length) with cnfToSparseDetSigned and occurrence-indexed compileLinearSparse / cnfToSparseLinearMonotone emitting 31 * cs.length <= 31 * (4 + |f| + 3 * sum |c|) strictly 3-uniform, strictly linear monotone reports satisfying pinnedSparseModelCount = #F and unpinnedSparseModelCount = 2 * #F (sparse_counting_compiler_main, or2Formula_sparse_counts, local_machine_sparse_counting); and (3) establishes elementary size/exponent arithmetic scaling eth_linear_vs_quadratic_exponent_transfer (not quantifying algorithms or ETH), self-delimiting binary report encoding bounds <= 6 * d + 6 per report when port + 1 < 2^d and <= m * (6 * d + 6) overall (encodeReportBin_length_le, encodeHypergraphBin_length_le, encodeReportBin_unit_example: 16 <= 18 bits on (0, 1, 2) at d = 2), array-backed coloring verification in |rs| report steps (verifyColoringLinear_spec), and unary vs binary clock bit-length accounting (clock_value_vs_bitlength). Scope: OWE-51 stays OPEN.",
+  "statement_sha256": "826012239ecbee75be54e25fae8fcbe4ef3a9c741845182e2d4f15fbaf87cb21",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "sparse-symmetry-normalized-monotone-ternary-counting-compiler",
+      "role": "primary",
+      "statement_sha256": "826012239ecbee75be54e25fae8fcbe4ef3a9c741845182e2d4f15fbaf87cb21",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "sparse-symmetry-normalized-monotone-ternary-counting-compiler",
+      "role": "secondary",
+      "statement_sha256": "826012239ecbee75be54e25fae8fcbe4ef3a9c741845182e2d4f15fbaf87cb21",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "sparse-symmetry-normalized-monotone-ternary-counting-compiler",
+      "role": "secondary",
+      "statement_sha256": "826012239ecbee75be54e25fae8fcbe4ef3a9c741845182e2d4f15fbaf87cb21",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Clause-sized prefix flags remove unused padding variables and occurrence-indexed equality chains compile formulas in linear report count. Reference-pole pinning preserves exact witness counts and unpinned evaluation doubles them.",
+    "reviewed_statement_sha256": "826012239ecbee75be54e25fae8fcbe4ef3a9c741845182e2d4f15fbaf87cb21",
+    "slug": "sparse-symmetry-normalized-monotone-ternary-counting-compiler",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Sparse Symmetry-Normalized #P Counting Compiler and Encoded Runtime Accounting"
+}
