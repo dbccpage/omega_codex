@@ -1,7 +1,9 @@
 # Woland Retinue Done
 
 **AuthorityEffect:** None.  
-**status:** The registered offline commands passed. This file is not a committed-source W-RUN certificate. Later waves stay closed.  
+**status:** The registered offline commands passed. This file is not a committed-source W-RUN certificate. Later waves stay closed.
+
+W-000's three registered commands passed on the re-test in [`w-000-receipt.json`](w-000-receipt.json). W-001 through W-013 contract tests passed. The v001–v012 directories are archived under `_archive/woland_v001_v012`. `woland_v013` stays the live crate. W-014 is archived.  
 Writing this file does not authorize a sprint.
 
 The test registry is [`WOLAND_RETINUE_TEST_PLAN.json`](WOLAND_RETINUE_TEST_PLAN.json). A test that is not in that file does not exist for a later sprint. Pytest files and Rust tests are added only when a sprint for that `wave_id` is named.
@@ -71,21 +73,21 @@ Family waves `W-016` through `W-029` do not unlock a new move. Their files are a
 | wave_id | Title | Status | Inputs | Allowed archive after every test on the wave is `passing` |
 |---|---|---|---|---|
 | W-RUN | Distillation runner already on disk | offline scope is not a clean-checkout certificate; live unauthorized; archive unauthorized; next wave_id stays closed | `src/omega_engine/woland`, `analyze_routine/matryoshka_distill.py`, `tests/test_matryoshka_distill_v12.py` | none |
-| W-000 | Wave 0 calibration docs | custody done; re-test only | `_archive/wave0_v13` | none; do not move again |
-| W-001 | v001 canon, mine, pattern, receipt | not started | `anomalon/omega_engine/woland_v001`, `src/rust/omega_engine/woland_v001` | those two directories |
-| W-002 | v002 integer budget at spend 0 | not started | `anomalon/omega_engine/woland_v002`, `src/rust/omega_engine/woland_v002` | those two directories |
-| W-003 | v003 eight-letter tape | not started | `anomalon/omega_engine/woland_v003`, `src/rust/omega_engine/woland_v003` | those two directories |
-| W-004 | v004 two-signal quarantine | not started | `anomalon/omega_engine/woland_v004`, `src/rust/omega_engine/woland_v004` | those two directories |
-| W-005 | v005 genome id | not started | `anomalon/omega_engine/woland_v005`, `src/rust/omega_engine/woland_v005` | those two directories |
-| W-006 | v006 one Lean `import Init` snippet | not started | `anomalon/omega_engine/woland_v006`, `src/rust/omega_engine/woland_v006` | those two directories |
-| W-007 | v007 local Symbol Game shell | not started | `anomalon/omega_engine/woland_v007`, `src/rust/omega_engine/woland_v007` | those two directories |
-| W-008 | v008 twenty-two ordered seats | not started | `anomalon/omega_engine/woland_v008`, `src/rust/omega_engine/woland_v008` | those two directories |
-| W-009 | v009 discharge, build, enlarge, refuse | not started | `anomalon/omega_engine/woland_v009`, `src/rust/omega_engine/woland_v009` | those two directories |
-| W-010 | v010 adjacent label collapse | not started | `anomalon/omega_engine/woland_v010`, `src/rust/omega_engine/woland_v010` | those two directories |
-| W-011 | v011 template-aware mine | not started | `anomalon/omega_engine/woland_v011`, `src/rust/omega_engine/woland_v011` | those two directories |
-| W-012 | v012 catalog registration | not started | `anomalon/omega_engine/woland_v012`, `src/rust/omega_engine/woland_v012` | those two directories |
-| W-013 | v013 surviving code and compat profiles | not an archive candidate | `src/rust/omega_engine/woland_v013` | none |
-| W-014 | version roadmap and NEXT-W-1 notes | not started | `anomalon/omega_engine/woland_versions` | that directory |
+| W-000 | Wave 0 calibration docs | re-tested; T-W-000-001, T-W-000-002, and T-W-000-003 passing | `_archive/wave0_v13` | none; do not move again |
+| W-001 | v001 canon, mine, pattern, receipt | contract tests passing; archived under `_archive/woland_v001_v012` | `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v001`, `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001` | none; do not move again |
+| W-002 | v002 integer budget at spend 0 | contract tests passing; archived under `_archive/woland_v001_v012` | `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v002`, `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v002` | none; do not move again |
+| W-003 | v003 eight-letter tape | contract tests passing; archived under `_archive/woland_v001_v012` | `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v003`, `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v003` | none; do not move again |
+| W-004 | v004 two-signal quarantine | contract tests passing; archived under `_archive/woland_v001_v012` | `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v004`, `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v004` | none; do not move again |
+| W-005 | v005 genome id | contract tests passing; archived under `_archive/woland_v001_v012` | `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005`, `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v005` | none; do not move again |
+| W-006 | v006 one Lean `import Init` snippet | contract tests passing; archived under `_archive/woland_v001_v012` | `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v006`, `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v006` | none; do not move again |
+| W-007 | v007 local Symbol Game shell | contract tests passing; archived under `_archive/woland_v001_v012` | `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v007`, `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v007` | none; do not move again |
+| W-008 | v008 twenty-two ordered seats | contract tests passing; archived under `_archive/woland_v001_v012` | `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v008`, `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v008` | none; do not move again |
+| W-009 | v009 discharge, build, enlarge, refuse | contract tests passing; archived under `_archive/woland_v001_v012` | `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v009`, `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v009` | none; do not move again |
+| W-010 | v010 adjacent label collapse | contract tests passing; archived under `_archive/woland_v001_v012` | `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v010`, `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010` | none; do not move again |
+| W-011 | v011 template-aware mine | contract tests passing; archived under `_archive/woland_v001_v012` | `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v011`, `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v011` | none; do not move again |
+| W-012 | v012 catalog registration | contract tests passing; archived under `_archive/woland_v001_v012` | `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v012`, `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v012` | none; do not move again |
+| W-013 | v013 surviving code and compat profiles | contract tests passing; not an archive candidate | `src/rust/omega_engine/woland_v013` | none |
+| W-014 | version roadmap and NEXT-W-1 notes | passing; archived | `experiments/anomalon/omega_engine_moscow/_archive/woland_versions` | none; do not move again |
 | W-015 | retinue inventory | archived ahead of its tests | `wolands_retinue.yaml`, `gates/gate_register.yaml`, `scenes/`, `_archive/retinue_woland_v13` | none until the tests exist and pass; no further move in this plan |
 | W-016 | Moscow `woland` family | input warehouse | prefixes `woland/` under `_archive/wave1_v13`, `_archive/wave2_v13`, and `_archive/live_remainder_20261213` | none until a split lists concrete paths |
 | W-017 | Moscow `omega_engine` family | input warehouse | prefixes `omega_engine/` under those three archives | none until a split lists concrete paths |
@@ -103,6 +105,48 @@ Family waves `W-016` through `W-029` do not unlock a new move. Their files are a
 | W-029 | Moscow `agents` family | input warehouse; no distillation | prefixes `agents/` under those three archives | none until a split lists concrete paths |
 
 Stop line for every row: stop. Do not open the next `wave_id`.
+
+## W-000 record
+
+Each registered command exited 0 on checkout `a0735f8e399ca995b2b9de9709a75aec459a37c7` with the local test retarget. The receipt is [`w-000-receipt.json`](w-000-receipt.json).
+
+`w_run_certificate` stays false. That record is not a committed-source W-RUN certificate. Aleph aggregate certification stays deferred. The design map still names 53 historical locations, and 37 of those locations have no live file. `code/rust/anomalon/inventory.tsv` stays absent. The lock still records `rust_copy_inventory_files` 1232. This wave left the archives in place and made no model call.
+
+## W-001 through W-003 record
+
+`dispatch_profile` for `V001`, `V002`, and `V003` already implemented the registered contracts. Production code in those crates stayed unchanged. The new files are the contract tests. Archives stayed in place. `w_run_certificate` stays false. That record is not a committed-source W-RUN certificate.
+
+`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v001.py` exited 0. The Rust test `w001_contract` passed 4 tests: traces-only stage names, `prompt_template_id` refused, seven colours distinct, `authority_effect` `None`.
+
+`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v002.py` exited 0. The Rust test `w002_contract` passed 2 tests: the three budget states at spend 0, and the refund, nonzero settle, and paid-dispatch refusals.
+
+`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v003.py` exited 0. The Rust test `w003_contract` passed 3 tests: the command `tape`, the eight-letter alphabet with glyph `Λ`, and the `CP`, stage, seat, and gate refusals before a tape id.
+
+`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v004.py` exited 0. The Rust test `w004_contract` passed 2 tests: two signals write a `CANDIDATE` row, and signal 2 alone selects no lockdown.
+
+`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v007.py` exited 0. The Rust test `w007_contract` passed 2 tests: a typed refusal or a replay id, and no `symbol_host_runtime` path.
+
+`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v008.py` exited 0. The Rust test `w008_contract` passed 4 tests: the ordered 22 seats bind, and an extra, missing, or reordered name is refused.
+
+`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v005.py` exited 0. The Rust test `w005_contract` passed 2 tests: one genome id, no self-edge, precedent weight zero, and the near misses refused.
+
+`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v006.py` exited 0. The Rust test `w006_contract` passed 2 tests: `import Init` recorded with checker exit 0, and a different snippet refused before an exit code.
+
+`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v009.py` exited 0. The Rust test `w009_contract` passed 2 tests: discharge, build, enlarge, and refuse, with `authorized_by` null.
+
+`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v010.py` exited 0. The Rust test `w010_contract` passed 4 tests: adjacent identical labels collapse, distinct labels keep order, separated repeats stay, and a global simplifier is refused.
+
+`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v011.py` exited 0. The Rust test `w011_contract` passed 2 tests: the twelve roadmap slugs and `omega.pfp.finite-qm.prompt-template.v2` are accepted with no model call, and a missing or unknown id is refused before an operad id.
+
+`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v012.py` exited 0. The Rust test `w012_contract` passed 2 tests: `stage_2_ideation.yaml` returns requires `1`, executor `model`, and seat `seat_begemot`, and the lookup does not run the pipeline or dispatch the seat.
+
+## W-013 record
+
+`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v013.py` exited 0. `py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py` exited 0. The Rust test `w013_contract` passed the 2 default-profile tests and the 12 compat wire tests. The default profile refuses a traces-only mine body and emits `ok`, `error`, and `row` null. `--compat v009` refusals also emit `authorized_by` null, matching `woland_v009`. That is the only production change, in `src/rust/omega_engine/woland_v013/src/main.rs`. `woland_v013` stays live. `w_run_certificate` stays false. That record is not a committed-source W-RUN certificate.
+
+## W-014 record
+
+`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_versions_roadmap.py` exited 0. Four tests passed after the directory moved. `anomalon/omega_engine/woland_versions` is now `experiments/anomalon/omega_engine_moscow/_archive/woland_versions`. The roadmap text was not edited. It assigns no version after v012. `w_run_certificate` stays false. That record is not a committed-source W-RUN certificate.
 
 ## Mechanisms the version waves must pin
 

@@ -1,0 +1,13 @@
+{
+  "schema": "woland.v001_v012.archive.v1",
+  "authority_effect": null,
+  "authorized_by": null,
+  "wave_ids": ["W-001", "W-002", "W-003", "W-004", "W-005", "W-006", "W-007", "W-008", "W-009", "W-010", "W-011", "W-012"],
+  "w_run_certificate": false,
+  "note": "Directory move after the v013 compat wire tests passed. This file is not a committed-source W-RUN certificate.",
+  "to": "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012",
+  "kept_live": "src/rust/omega_engine/woland_v013",
+  "compat_command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
+  "compat_exit": 0,
+  "compat_rust_tests_passed": 12
+}

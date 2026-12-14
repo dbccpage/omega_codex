@@ -323,7 +323,7 @@
       "id": "T-W-000-001",
       "wave_id": "W-000",
       "title": "test_wave0_spine_lock_schema_and_inventory",
-      "status": "written",
+      "status": "passing",
       "source_paths": [
         "experiments/anomalon/omega_engine_moscow/tests/test_wave0_spine_and_transport.py"
       ],
@@ -338,7 +338,7 @@
       "id": "T-W-000-002",
       "wave_id": "W-000",
       "title": "test_live_openrouter_transport_static_import_target_exists_on_disk",
-      "status": "written",
+      "status": "passing",
       "source_paths": [
         "experiments/anomalon/omega_engine_moscow/tests/test_wave0_spine_and_transport.py"
       ],
@@ -353,7 +353,7 @@
       "id": "T-W-000-003",
       "wave_id": "W-000",
       "title": "test_live_openrouter_transport_import_and_fail_closed_guards",
-      "status": "written",
+      "status": "passing",
       "source_paths": [
         "experiments/anomalon/omega_engine_moscow/tests/test_wave0_spine_and_transport.py"
       ],
@@ -708,20 +708,18 @@
       "id": "T-W014-001",
       "wave_id": "W-014",
       "title": "The v004-v100 roadmap assigns no version after v012.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_versions/roadmap_v004_v100.md"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_versions/roadmap_v004_v100.md"
       ],
       "surviving_target": "n/a",
       "asserts": "The roadmap states that versions after v012 are not assigned, that a later milestone needs the four questions, and that authority_effect stays None and authorized_by stays null.",
       "negative_controls": [
         "Reading the roadmap as a receipt, as a V1.0RC, or as an assignment of v014 through v100 is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_versions_roadmap.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_versions_roadmap.py",
-      "archive_unlocks": [
-        "anomalon/omega_engine/woland_versions"
-      ]
+      "archive_unlocks": []
     },
     {
       "id": "T-W-RUN-023",
@@ -742,36 +740,33 @@
       "id": "T-W-001-001",
       "wave_id": "W-001",
       "title": "v001 mine-operads accepts traces alone and keeps the seven stage names.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v001",
-        "src/rust/omega_engine/woland_v001"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v001",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v001",
       "asserts": "The original crate accepts a traces-only mine body and returns the seven stage names INTAKE, PROPOSE, CHECK, CRITIQUE, INTEGRATE, MINE, SEAL.",
       "negative_controls": [],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v001.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v001.py",
-      "archive_unlocks": [
-        "anomalon/omega_engine/woland_v001",
-        "src/rust/omega_engine/woland_v001"
-      ]
+      "archive_unlocks": []
     },
     {
       "id": "T-W-001-002",
       "wave_id": "W-001",
       "title": "v001 near miss.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v001",
-        "src/rust/omega_engine/woland_v001"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v001",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v001",
       "asserts": "A body that includes prompt_template_id is refused, and the seven response colours stay distinct from one another.",
       "negative_controls": [
         "A body that includes prompt_template_id is refused, and the seven response colours stay distinct from one another."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v001.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v001.py",
       "archive_unlocks": []
     },
@@ -779,36 +774,33 @@
       "id": "T-W-002-001",
       "wave_id": "W-002",
       "title": "v002 budget states stay at integer spend 0.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v002",
-        "src/rust/omega_engine/woland_v002"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v002",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v002"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v002",
       "asserts": "PreflightRefused spends 0 and releases the reservation. OutcomeUnknown keeps the reservation. Settled records spend 0.",
       "negative_controls": [],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v002.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v002.py",
-      "archive_unlocks": [
-        "anomalon/omega_engine/woland_v002",
-        "src/rust/omega_engine/woland_v002"
-      ]
+      "archive_unlocks": []
     },
     {
       "id": "T-W-002-002",
       "wave_id": "W-002",
       "title": "v002 near miss.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v002",
-        "src/rust/omega_engine/woland_v002"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v002",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v002"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v002",
       "asserts": "A refund after OutcomeUnknown, a nonzero Settled spend, or a paid dispatch is refused.",
       "negative_controls": [
         "A refund after OutcomeUnknown, a nonzero Settled spend, or a paid dispatch is refused."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v002.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v002.py",
       "archive_unlocks": []
     },
@@ -816,36 +808,33 @@
       "id": "T-W-003-001",
       "wave_id": "W-003",
       "title": "v003 tape uses the eight-letter alphabet.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v003",
-        "src/rust/omega_engine/woland_v003"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v003",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v003"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v003",
       "asserts": "A word on E, R, C, I, Lambda, D, M, T is accepted as a tape. The crate stores the glyph Lambda.",
       "negative_controls": [],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v003.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v003.py",
-      "archive_unlocks": [
-        "anomalon/omega_engine/woland_v003",
-        "src/rust/omega_engine/woland_v003"
-      ]
+      "archive_unlocks": []
     },
     {
       "id": "T-W-003-002",
       "wave_id": "W-003",
       "title": "v003 near miss.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v003",
-        "src/rust/omega_engine/woland_v003"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v003",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v003"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v003",
       "asserts": "The string CP, a stage name, a seat, and a gate id are refused before a tape id is made.",
       "negative_controls": [
         "The string CP, a stage name, a seat, and a gate id are refused before a tape id is made."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v003.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v003.py",
       "archive_unlocks": []
     },
@@ -853,36 +842,33 @@
       "id": "T-W-004-001",
       "wave_id": "W-004",
       "title": "v004 quarantine does not lock down on signal 2 alone.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v004",
-        "src/rust/omega_engine/woland_v004"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v004",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v004"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v004",
       "asserts": "Two signals together follow the quarantine rule. Signal 2 alone leaves status CANDIDATE.",
       "negative_controls": [],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v004.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v004.py",
-      "archive_unlocks": [
-        "anomalon/omega_engine/woland_v004",
-        "src/rust/omega_engine/woland_v004"
-      ]
+      "archive_unlocks": []
     },
     {
       "id": "T-W-004-002",
       "wave_id": "W-004",
       "title": "v004 near miss.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v004",
-        "src/rust/omega_engine/woland_v004"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v004",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v004"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v004",
       "asserts": "Signal 2 alone selecting a lockdown is refused.",
       "negative_controls": [
         "Signal 2 alone selecting a lockdown is refused."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v004.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v004.py",
       "archive_unlocks": []
     },
@@ -890,36 +876,33 @@
       "id": "T-W-005-001",
       "wave_id": "W-005",
       "title": "v005 keeps one genome id and gives precedent causal weight zero.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v005",
-        "src/rust/omega_engine/woland_v005"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v005"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v005",
       "asserts": "One genome id is accepted, a retrieved precedent is recorded at causal weight zero, and the record has no self-edge.",
       "negative_controls": [],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v005.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v005.py",
-      "archive_unlocks": [
-        "anomalon/omega_engine/woland_v005",
-        "src/rust/omega_engine/woland_v005"
-      ]
+      "archive_unlocks": []
     },
     {
       "id": "T-W-005-002",
       "wave_id": "W-005",
       "title": "v005 near miss.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v005",
-        "src/rust/omega_engine/woland_v005"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v005"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v005",
       "asserts": "A second genome id, a self-edge, or a nonzero causal weight on retrieved precedent is refused.",
       "negative_controls": [
         "A second genome id, a self-edge, or a nonzero causal weight on retrieved precedent is refused."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v005.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v005.py",
       "archive_unlocks": []
     },
@@ -927,36 +910,33 @@
       "id": "T-W-006-001",
       "wave_id": "W-006",
       "title": "v006 checks one import Init Lean snippet by its exit code.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v006",
-        "src/rust/omega_engine/woland_v006"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v006",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v006"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v006",
       "asserts": "The pinned import Init snippet is elaborated and the recorded exit code is the result.",
       "negative_controls": [],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v006.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v006.py",
-      "archive_unlocks": [
-        "anomalon/omega_engine/woland_v006",
-        "src/rust/omega_engine/woland_v006"
-      ]
+      "archive_unlocks": []
     },
     {
       "id": "T-W-006-002",
       "wave_id": "W-006",
       "title": "v006 near miss.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v006",
-        "src/rust/omega_engine/woland_v006"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v006",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v006"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v006",
       "asserts": "A different snippet, or a missing exit code, is refused.",
       "negative_controls": [
         "A different snippet, or a missing exit code, is refused."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v006.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v006.py",
       "archive_unlocks": []
     },
@@ -964,36 +944,33 @@
       "id": "T-W-007-001",
       "wave_id": "W-007",
       "title": "v007 Symbol Game shell returns a typed refusal or a replay id.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v007",
-        "src/rust/omega_engine/woland_v007"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v007",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v007"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v007",
       "asserts": "The shell returns either a typed refusal or a replay id, and the computation does not read symbol_host_runtime.",
       "negative_controls": [],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v007.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v007.py",
-      "archive_unlocks": [
-        "anomalon/omega_engine/woland_v007",
-        "src/rust/omega_engine/woland_v007"
-      ]
+      "archive_unlocks": []
     },
     {
       "id": "T-W-007-002",
       "wave_id": "W-007",
       "title": "v007 near miss.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v007",
-        "src/rust/omega_engine/woland_v007"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v007",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v007"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v007",
       "asserts": "A path that depends on symbol_host_runtime is refused.",
       "negative_controls": [
         "A path that depends on symbol_host_runtime is refused."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v007.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v007.py",
       "archive_unlocks": []
     },
@@ -1001,36 +978,33 @@
       "id": "T-W-008-001",
       "wave_id": "W-008",
       "title": "v008 binds the 22 ordered primary seats.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v008",
-        "src/rust/omega_engine/woland_v008"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v008",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v008"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v008",
       "asserts": "The 22 primary Teamwork seats are accepted in the recorded order.",
       "negative_controls": [],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v008.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v008.py",
-      "archive_unlocks": [
-        "anomalon/omega_engine/woland_v008",
-        "src/rust/omega_engine/woland_v008"
-      ]
+      "archive_unlocks": []
     },
     {
       "id": "T-W-008-002",
       "wave_id": "W-008",
       "title": "v008 near miss.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v008",
-        "src/rust/omega_engine/woland_v008"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v008",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v008"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v008",
       "asserts": "An extra name, a missing name, or a reordered name is refused.",
       "negative_controls": [
         "An extra name, a missing name, or a reordered name is refused."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v008.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v008.py",
       "archive_unlocks": []
     },
@@ -1038,36 +1012,33 @@
       "id": "T-W-009-001",
       "wave_id": "W-009",
       "title": "v009 moves are discharge, build, enlarge, and refuse.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v009",
-        "src/rust/omega_engine/woland_v009"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v009",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v009"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v009",
       "asserts": "Each of the four moves is accepted, and authorized_by stays null.",
       "negative_controls": [],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v009.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v009.py",
-      "archive_unlocks": [
-        "anomalon/omega_engine/woland_v009",
-        "src/rust/omega_engine/woland_v009"
-      ]
+      "archive_unlocks": []
     },
     {
       "id": "T-W-009-002",
       "wave_id": "W-009",
       "title": "v009 near miss.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v009",
-        "src/rust/omega_engine/woland_v009"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v009",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v009"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v009",
       "asserts": "A fifth move, or a non-null authorized_by, is refused.",
       "negative_controls": [
         "A fifth move, or a non-null authorized_by, is refused."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v009.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v009.py",
       "archive_unlocks": []
     },
@@ -1075,36 +1046,33 @@
       "id": "T-W-010-001",
       "wave_id": "W-010",
       "title": "v010 collapses only adjacent identical labels.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v010",
-        "src/rust/omega_engine/woland_v010"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v010",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v010",
       "asserts": "A run of equal neighboring labels contributes one label. Distinct neighbors and separated repeats stay in order.",
       "negative_controls": [],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v010.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v010.py",
-      "archive_unlocks": [
-        "anomalon/omega_engine/woland_v010",
-        "src/rust/omega_engine/woland_v010"
-      ]
+      "archive_unlocks": []
     },
     {
       "id": "T-W-010-002",
       "wave_id": "W-010",
       "title": "v010 near miss.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v010",
-        "src/rust/omega_engine/woland_v010"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v010",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v010",
       "asserts": "Collapsing non-adjacent repeats, or treating the command as a global operad simplifier, is refused.",
       "negative_controls": [
         "Collapsing non-adjacent repeats, or treating the command as a global operad simplifier, is refused."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v010.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v010.py",
       "archive_unlocks": []
     },
@@ -1112,36 +1080,33 @@
       "id": "T-W-011-001",
       "wave_id": "W-011",
       "title": "v011 mine requires traces and an allowed prompt_template_id.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v011",
-        "src/rust/omega_engine/woland_v011"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v011",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v011"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v011",
       "asserts": "traces plus one of the twelve roadmap slugs, or omega.pfp.finite-qm.prompt-template.v2, passes the gate and does not call a model.",
       "negative_controls": [],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v011.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v011.py",
-      "archive_unlocks": [
-        "anomalon/omega_engine/woland_v011",
-        "src/rust/omega_engine/woland_v011"
-      ]
+      "archive_unlocks": []
     },
     {
       "id": "T-W-011-002",
       "wave_id": "W-011",
       "title": "v011 near miss.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v011",
-        "src/rust/omega_engine/woland_v011"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v011",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v011"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v011",
       "asserts": "traces alone, a missing id, or a slug outside that list is refused before an operad id is made.",
       "negative_controls": [
         "traces alone, a missing id, or a slug outside that list is refused before an operad id is made."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v011.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v011.py",
       "archive_unlocks": []
     },
@@ -1149,36 +1114,33 @@
       "id": "T-W-012-001",
       "wave_id": "W-012",
       "title": "v012 catalog lookup returns one pinned row and does not run it.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v012",
-        "src/rust/omega_engine/woland_v012"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v012",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v012"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v012",
       "asserts": "A request for stage_2_ideation.yaml returns requires 1, executor model, and inactive seat label seat_begemot. A request for mode 2 returns mode_02_packets_and_sealed_envelopes/contract.yaml.",
       "negative_controls": [],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v012.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v012.py",
-      "archive_unlocks": [
-        "anomalon/omega_engine/woland_v012",
-        "src/rust/omega_engine/woland_v012"
-      ]
+      "archive_unlocks": []
     },
     {
       "id": "T-W-012-002",
       "wave_id": "W-012",
       "title": "v012 near miss.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v012",
-        "src/rust/omega_engine/woland_v012"
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v012",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v012"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v012",
       "asserts": "Accepting a PFP file name as a v001 stage token, dispatching an inactive seat, executing a mode contract, or changing NEXT-W-1 because mode 18 was named, is refused.",
       "negative_controls": [
         "Accepting a PFP file name as a v001 stage token, dispatching an inactive seat, executing a mode contract, or changing NEXT-W-1 because mode 18 was named, is refused."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v012.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v012.py",
       "archive_unlocks": []
     },
@@ -1186,14 +1148,14 @@
       "id": "T-W013-001",
       "wave_id": "W-013",
       "title": "v013 default route requires traces and prompt_template_id.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
         "src/rust/omega_engine/woland_v013"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013",
       "asserts": "With no --compat, a mine body missing either traces or prompt_template_id is refused. A refusal body is ok false, an error, and row null, with exit status 1.",
       "negative_controls": [],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v013.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v013.py",
       "archive_unlocks": []
     },
@@ -1201,7 +1163,7 @@
       "id": "T-W013-002",
       "wave_id": "W-013",
       "title": "v013 default does not accept a v001 traces-only mine body.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
         "src/rust/omega_engine/woland_v013"
       ],
@@ -1210,7 +1172,7 @@
       "negative_controls": [
         "Treating the default profile as --compat v001 is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v013.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v013.py",
       "archive_unlocks": []
     },
@@ -1218,10 +1180,10 @@
       "id": "T-W013-C001",
       "wave_id": "W-013",
       "title": "v013 --compat v001 matches the v001 wire shape.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v001",
-        "src/rust/omega_engine/woland_v001",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v001",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001",
         "src/rust/omega_engine/woland_v013"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v001",
@@ -1229,7 +1191,7 @@
       "negative_controls": [
         "A v001 refusal shape used as the result of a different profile is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "archive_unlocks": []
     },
@@ -1237,10 +1199,10 @@
       "id": "T-W013-C002",
       "wave_id": "W-013",
       "title": "v013 --compat v002 matches the v002 wire shape.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v002",
-        "src/rust/omega_engine/woland_v002",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v002",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v002",
         "src/rust/omega_engine/woland_v013"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v002",
@@ -1248,7 +1210,7 @@
       "negative_controls": [
         "A v002 refusal shape used as the result of a different profile is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "archive_unlocks": []
     },
@@ -1256,10 +1218,10 @@
       "id": "T-W013-C003",
       "wave_id": "W-013",
       "title": "v013 --compat v003 matches the v003 wire shape.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v003",
-        "src/rust/omega_engine/woland_v003",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v003",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v003",
         "src/rust/omega_engine/woland_v013"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v003",
@@ -1267,7 +1229,7 @@
       "negative_controls": [
         "A v003 refusal shape used as the result of a different profile is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "archive_unlocks": []
     },
@@ -1275,10 +1237,10 @@
       "id": "T-W013-C004",
       "wave_id": "W-013",
       "title": "v013 --compat v004 matches the v004 wire shape.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v004",
-        "src/rust/omega_engine/woland_v004",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v004",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v004",
         "src/rust/omega_engine/woland_v013"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v004",
@@ -1286,7 +1248,7 @@
       "negative_controls": [
         "A v004 refusal shape used as the result of a different profile is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "archive_unlocks": []
     },
@@ -1294,10 +1256,10 @@
       "id": "T-W013-C005",
       "wave_id": "W-013",
       "title": "v013 --compat v005 matches the v005 wire shape.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v005",
-        "src/rust/omega_engine/woland_v005",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v005",
         "src/rust/omega_engine/woland_v013"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v005",
@@ -1305,7 +1267,7 @@
       "negative_controls": [
         "A v005 refusal shape used as the result of a different profile is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "archive_unlocks": []
     },
@@ -1313,10 +1275,10 @@
       "id": "T-W013-C006",
       "wave_id": "W-013",
       "title": "v013 --compat v006 matches the v006 wire shape.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v006",
-        "src/rust/omega_engine/woland_v006",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v006",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v006",
         "src/rust/omega_engine/woland_v013"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v006",
@@ -1324,7 +1286,7 @@
       "negative_controls": [
         "A v006 refusal shape used as the result of a different profile is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "archive_unlocks": []
     },
@@ -1332,10 +1294,10 @@
       "id": "T-W013-C007",
       "wave_id": "W-013",
       "title": "v013 --compat v007 matches the v007 wire shape.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v007",
-        "src/rust/omega_engine/woland_v007",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v007",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v007",
         "src/rust/omega_engine/woland_v013"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v007",
@@ -1343,7 +1305,7 @@
       "negative_controls": [
         "A v007 refusal shape used as the result of a different profile is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "archive_unlocks": []
     },
@@ -1351,10 +1313,10 @@
       "id": "T-W013-C008",
       "wave_id": "W-013",
       "title": "v013 --compat v008 matches the v008 wire shape.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v008",
-        "src/rust/omega_engine/woland_v008",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v008",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v008",
         "src/rust/omega_engine/woland_v013"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v008",
@@ -1362,7 +1324,7 @@
       "negative_controls": [
         "A v008 refusal shape used as the result of a different profile is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "archive_unlocks": []
     },
@@ -1370,10 +1332,10 @@
       "id": "T-W013-C009",
       "wave_id": "W-013",
       "title": "v013 --compat v009 matches the v009 wire shape.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v009",
-        "src/rust/omega_engine/woland_v009",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v009",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v009",
         "src/rust/omega_engine/woland_v013"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v009",
@@ -1381,7 +1343,7 @@
       "negative_controls": [
         "A v009 refusal shape used as the result of a different profile is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "archive_unlocks": []
     },
@@ -1389,10 +1351,10 @@
       "id": "T-W013-C010",
       "wave_id": "W-013",
       "title": "v013 --compat v010 matches the v010 wire shape.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v010",
-        "src/rust/omega_engine/woland_v010",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v010",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010",
         "src/rust/omega_engine/woland_v013"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v010",
@@ -1400,7 +1362,7 @@
       "negative_controls": [
         "A v010 refusal shape used as the result of a different profile is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "archive_unlocks": []
     },
@@ -1408,10 +1370,10 @@
       "id": "T-W013-C011",
       "wave_id": "W-013",
       "title": "v013 --compat v011 matches the v011 wire shape.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v011",
-        "src/rust/omega_engine/woland_v011",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v011",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v011",
         "src/rust/omega_engine/woland_v013"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v011",
@@ -1419,7 +1381,7 @@
       "negative_controls": [
         "A v011 refusal shape used as the result of a different profile is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "archive_unlocks": []
     },
@@ -1427,10 +1389,10 @@
       "id": "T-W013-C012",
       "wave_id": "W-013",
       "title": "v013 --compat v012 matches the v012 wire shape.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [
-        "anomalon/omega_engine/woland_v012",
-        "src/rust/omega_engine/woland_v012",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v012",
+        "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v012",
         "src/rust/omega_engine/woland_v013"
       ],
       "surviving_target": "src/rust/omega_engine/woland_v013 --compat v012",
@@ -1438,7 +1400,7 @@
       "negative_controls": [
         "A v012 refusal shape used as the result of a different profile is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py",
       "archive_unlocks": []
     },

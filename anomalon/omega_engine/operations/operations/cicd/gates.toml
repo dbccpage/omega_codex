@@ -15,24 +15,24 @@ why = "The Rust kernels and every check crate (code/rust/checks/*) must compile.
 [[gate]]
 id = "woland_v003_tape_tests"
 disposition = "REQUIRED"
-run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "src/rust/omega_engine/woland_v003/Cargo.toml"]
-paths = ["src/rust/omega_engine/woland_v003/**"]
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v003/Cargo.toml"]
+paths = ["experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v003/**"]
 timeout = 1200
 why = "woland_v003 is a standalone crate outside code/rust. This runs its tape tests when that tree changes. A clean machine runs cargo fetch --locked on the same manifest before --offline."
 
 [[gate]]
 id = "woland_v004_quarantine_tests"
 disposition = "REQUIRED"
-run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "src/rust/omega_engine/woland_v004/Cargo.toml"]
-paths = ["src/rust/omega_engine/woland_v004/**"]
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v004/Cargo.toml"]
+paths = ["experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v004/**"]
 timeout = 1200
 why = "woland_v004 is a standalone crate outside code/rust. This runs its quarantine tests when that tree changes. A clean machine runs cargo fetch --locked on the same manifest before --offline."
 
 [[gate]]
 id = "woland_v004_connect_replay"
 disposition = "REQUIRED"
-run = ["python", "anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect.py"]
-paths = ["src/rust/omega_engine/woland_v001/**", "src/rust/omega_engine/woland_v002/**", "src/rust/omega_engine/woland_v003/**", "src/rust/omega_engine/woland_v004/**", "anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect.py", "anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect_manifest.json", "anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json", "anomalon/omega_engine/woland_v003/runs/NEXT-W-1/attachment_trace.json"]
+run = ["python", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect.py"]
+paths = ["experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001/**", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v002/**", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v003/**", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v004/**", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect.py", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect_manifest.json", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v003/runs/NEXT-W-1/attachment_trace.json"]
 timeout = 1200
 why = "The replay builds the four CLI executables and runs connect.py. cargo test is not a substitute. A clean machine runs cargo fetch --locked on each of the four manifests before this offline replay."
 
@@ -222,111 +222,111 @@ why = "DER-10568..10574 and DER-10581..10586 Rust checks under code/rust/src/cog
 [[gate]]
 id = "woland_v005_genome_tests"
 disposition = "REQUIRED"
-run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "src/rust/omega_engine/woland_v005/Cargo.toml"]
-paths = ["src/rust/omega_engine/woland_v005/**"]
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v005/Cargo.toml"]
+paths = ["experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v005/**"]
 timeout = 1200
 why = "Run the standalone v005 tests. A clean machine fetches locked dependencies before offline execution."
 
 [[gate]]
 id = "woland_v005_connect_replay"
 disposition = "REQUIRED"
-run = ["python", "anomalon/omega_engine/woland_v005/runs/NEXT-W-1/connect.py"]
-paths = ["src/rust/omega_engine/woland_v004/Cargo.toml", "src/rust/omega_engine/woland_v004/Cargo.lock", "src/rust/omega_engine/woland_v004/src/**/*.rs", "src/rust/omega_engine/woland_v004/src/*.rs", "src/rust/omega_engine/woland_v005/Cargo.toml", "src/rust/omega_engine/woland_v005/Cargo.lock", "src/rust/omega_engine/woland_v005/src/**/*.rs", "src/rust/omega_engine/woland_v005/src/*.rs", "anomalon/omega_engine/woland_v005/runs/NEXT-W-1/connect.py", "anomalon/omega_engine/woland_v005/runs/NEXT-W-1/connect_manifest.json", "anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py"]
+run = ["python", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005/runs/NEXT-W-1/connect.py"]
+paths = ["experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v004/Cargo.toml", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v004/Cargo.lock", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v004/src/**/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v004/src/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v005/Cargo.toml", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v005/Cargo.lock", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v005/src/**/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v005/src/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005/runs/NEXT-W-1/connect.py", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005/runs/NEXT-W-1/connect_manifest.json", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py"]
 timeout = 1200
 why = "Build and run the command fixtures. Fetch the locked dependencies of each participating crate on a clean machine."
 
 [[gate]]
 id = "woland_v006_lean_tests"
 disposition = "REQUIRED"
-run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "src/rust/omega_engine/woland_v006/Cargo.toml"]
-paths = ["src/rust/omega_engine/woland_v006/**"]
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v006/Cargo.toml"]
+paths = ["experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v006/**"]
 timeout = 1200
 why = "Run the standalone v006 tests. A clean machine fetches locked dependencies before offline execution."
 
 [[gate]]
 id = "woland_v006_connect_replay"
 disposition = "REQUIRED"
-run = ["python", "anomalon/omega_engine/woland_v006/runs/NEXT-W-1/connect.py"]
-paths = ["src/rust/omega_engine/woland_v005/Cargo.toml", "src/rust/omega_engine/woland_v005/Cargo.lock", "src/rust/omega_engine/woland_v005/src/**/*.rs", "src/rust/omega_engine/woland_v005/src/*.rs", "src/rust/omega_engine/woland_v006/Cargo.toml", "src/rust/omega_engine/woland_v006/Cargo.lock", "src/rust/omega_engine/woland_v006/src/**/*.rs", "src/rust/omega_engine/woland_v006/src/*.rs", "anomalon/omega_engine/woland_v006/runs/NEXT-W-1/connect.py", "anomalon/omega_engine/woland_v006/runs/NEXT-W-1/connect_manifest.json", "anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py"]
+run = ["python", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v006/runs/NEXT-W-1/connect.py"]
+paths = ["experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v005/Cargo.toml", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v005/Cargo.lock", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v005/src/**/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v005/src/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v006/Cargo.toml", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v006/Cargo.lock", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v006/src/**/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v006/src/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v006/runs/NEXT-W-1/connect.py", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v006/runs/NEXT-W-1/connect_manifest.json", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py"]
 timeout = 1200
 why = "Build and run the command fixtures. Fetch the locked dependencies of each participating crate on a clean machine."
 
 [[gate]]
 id = "woland_v007_symbol_tests"
 disposition = "REQUIRED"
-run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "src/rust/omega_engine/woland_v007/Cargo.toml"]
-paths = ["src/rust/omega_engine/woland_v007/**"]
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v007/Cargo.toml"]
+paths = ["experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v007/**"]
 timeout = 1200
 why = "Run the standalone v007 tests. A clean machine fetches locked dependencies before offline execution."
 
 [[gate]]
 id = "woland_v007_connect_replay"
 disposition = "REQUIRED"
-run = ["python", "anomalon/omega_engine/woland_v007/runs/NEXT-W-1/connect.py"]
-paths = ["src/rust/omega_engine/woland_v006/Cargo.toml", "src/rust/omega_engine/woland_v006/Cargo.lock", "src/rust/omega_engine/woland_v006/src/**/*.rs", "src/rust/omega_engine/woland_v006/src/*.rs", "src/rust/omega_engine/woland_v007/Cargo.toml", "src/rust/omega_engine/woland_v007/Cargo.lock", "src/rust/omega_engine/woland_v007/src/**/*.rs", "src/rust/omega_engine/woland_v007/src/*.rs", "anomalon/omega_engine/woland_v007/runs/NEXT-W-1/connect.py", "anomalon/omega_engine/woland_v007/runs/NEXT-W-1/connect_manifest.json", "anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py"]
+run = ["python", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v007/runs/NEXT-W-1/connect.py"]
+paths = ["experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v006/Cargo.toml", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v006/Cargo.lock", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v006/src/**/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v006/src/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v007/Cargo.toml", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v007/Cargo.lock", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v007/src/**/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v007/src/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v007/runs/NEXT-W-1/connect.py", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v007/runs/NEXT-W-1/connect_manifest.json", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py"]
 timeout = 1200
 why = "Build and run the command fixtures. Fetch the locked dependencies of each participating crate on a clean machine."
 
 [[gate]]
 id = "woland_v008_roster_tests"
 disposition = "REQUIRED"
-run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "src/rust/omega_engine/woland_v008/Cargo.toml"]
-paths = ["src/rust/omega_engine/woland_v008/**"]
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v008/Cargo.toml"]
+paths = ["experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v008/**"]
 timeout = 1200
 why = "Run the standalone v008 tests. A clean machine fetches locked dependencies before offline execution."
 
 [[gate]]
 id = "woland_v008_connect_replay"
 disposition = "REQUIRED"
-run = ["python", "anomalon/omega_engine/woland_v008/runs/NEXT-W-1/connect.py"]
-paths = ["src/rust/omega_engine/woland_v007/Cargo.toml", "src/rust/omega_engine/woland_v007/Cargo.lock", "src/rust/omega_engine/woland_v007/src/**/*.rs", "src/rust/omega_engine/woland_v007/src/*.rs", "src/rust/omega_engine/woland_v008/Cargo.toml", "src/rust/omega_engine/woland_v008/Cargo.lock", "src/rust/omega_engine/woland_v008/src/**/*.rs", "src/rust/omega_engine/woland_v008/src/*.rs", "anomalon/omega_engine/woland_v008/runs/NEXT-W-1/connect.py", "anomalon/omega_engine/woland_v008/runs/NEXT-W-1/connect_manifest.json", "anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py"]
+run = ["python", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v008/runs/NEXT-W-1/connect.py"]
+paths = ["experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v007/Cargo.toml", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v007/Cargo.lock", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v007/src/**/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v007/src/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v008/Cargo.toml", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v008/Cargo.lock", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v008/src/**/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v008/src/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v008/runs/NEXT-W-1/connect.py", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v008/runs/NEXT-W-1/connect_manifest.json", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py"]
 timeout = 1200
 why = "Build and run the command fixtures. Fetch the locked dependencies of each participating crate on a clean machine."
 
 [[gate]]
 id = "woland_v009_tower_tests"
 disposition = "REQUIRED"
-run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "src/rust/omega_engine/woland_v009/Cargo.toml"]
-paths = ["src/rust/omega_engine/woland_v009/**"]
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v009/Cargo.toml"]
+paths = ["experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v009/**"]
 timeout = 1200
 why = "Run the standalone v009 tests. A clean machine fetches locked dependencies before offline execution."
 
 [[gate]]
 id = "woland_v009_connect_replay"
 disposition = "REQUIRED"
-run = ["python", "anomalon/omega_engine/woland_v009/runs/NEXT-W-1/connect.py"]
-paths = ["src/rust/omega_engine/woland_v008/Cargo.toml", "src/rust/omega_engine/woland_v008/Cargo.lock", "src/rust/omega_engine/woland_v008/src/**/*.rs", "src/rust/omega_engine/woland_v008/src/*.rs", "src/rust/omega_engine/woland_v009/Cargo.toml", "src/rust/omega_engine/woland_v009/Cargo.lock", "src/rust/omega_engine/woland_v009/src/**/*.rs", "src/rust/omega_engine/woland_v009/src/*.rs", "anomalon/omega_engine/woland_v009/runs/NEXT-W-1/connect.py", "anomalon/omega_engine/woland_v009/runs/NEXT-W-1/connect_manifest.json", "anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py"]
+run = ["python", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v009/runs/NEXT-W-1/connect.py"]
+paths = ["experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v008/Cargo.toml", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v008/Cargo.lock", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v008/src/**/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v008/src/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v009/Cargo.toml", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v009/Cargo.lock", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v009/src/**/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v009/src/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v009/runs/NEXT-W-1/connect.py", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v009/runs/NEXT-W-1/connect_manifest.json", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py"]
 timeout = 1200
 why = "Build and run the command fixtures. Fetch the locked dependencies of each participating crate on a clean machine."
 
 [[gate]]
 id = "woland_v010_collapse_tests"
 disposition = "REQUIRED"
-run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "src/rust/omega_engine/woland_v010/Cargo.toml"]
-paths = ["src/rust/omega_engine/woland_v010/**"]
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010/Cargo.toml"]
+paths = ["experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010/**"]
 timeout = 1200
 why = "Run the standalone v010 tests. A clean machine fetches locked dependencies before offline execution."
 
 [[gate]]
 id = "woland_v010_connect_replay"
 disposition = "REQUIRED"
-run = ["python", "anomalon/omega_engine/woland_v010/runs/NEXT-W-1/connect.py"]
-paths = ["src/rust/omega_engine/woland_v001/Cargo.toml", "src/rust/omega_engine/woland_v001/Cargo.lock", "src/rust/omega_engine/woland_v001/src/**/*.rs", "src/rust/omega_engine/woland_v001/src/*.rs", "src/rust/omega_engine/woland_v009/Cargo.toml", "src/rust/omega_engine/woland_v009/Cargo.lock", "src/rust/omega_engine/woland_v009/src/**/*.rs", "src/rust/omega_engine/woland_v009/src/*.rs", "src/rust/omega_engine/woland_v010/Cargo.toml", "src/rust/omega_engine/woland_v010/Cargo.lock", "src/rust/omega_engine/woland_v010/src/**/*.rs", "src/rust/omega_engine/woland_v010/src/*.rs", "anomalon/omega_engine/woland_v010/runs/NEXT-W-1/connect.py", "anomalon/omega_engine/woland_v010/runs/NEXT-W-1/connect_manifest.json", "anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py", "anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json"]
+run = ["python", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v010/runs/NEXT-W-1/connect.py"]
+paths = ["experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001/Cargo.toml", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001/Cargo.lock", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001/src/**/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001/src/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v009/Cargo.toml", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v009/Cargo.lock", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v009/src/**/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v009/src/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010/Cargo.toml", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010/Cargo.lock", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010/src/**/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010/src/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v010/runs/NEXT-W-1/connect.py", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v010/runs/NEXT-W-1/connect_manifest.json", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json"]
 timeout = 1200
 why = "Build and run the command fixtures. Fetch the locked dependencies of each participating crate on a clean machine."
 
 [[gate]]
 id = "woland_v011_template_tests"
 disposition = "REQUIRED"
-run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "src/rust/omega_engine/woland_v011/Cargo.toml"]
-paths = ["src/rust/omega_engine/woland_v011/**", "src/rust/omega_engine/woland_v001/Cargo.toml", "src/rust/omega_engine/woland_v001/Cargo.lock", "src/rust/omega_engine/woland_v001/src/**/*.rs", "src/rust/omega_engine/woland_v001/src/*.rs"]
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v011/Cargo.toml"]
+paths = ["experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v011/**", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001/Cargo.toml", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001/Cargo.lock", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001/src/**/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001/src/*.rs"]
 timeout = 1200
 why = "Run the standalone v011 tests. A clean machine fetches locked dependencies before offline execution."
 
 [[gate]]
 id = "woland_v011_connect_replay"
 disposition = "REQUIRED"
-run = ["python", "anomalon/omega_engine/woland_v011/runs/NEXT-W-1/connect.py"]
-paths = ["src/rust/omega_engine/woland_v001/Cargo.toml", "src/rust/omega_engine/woland_v001/Cargo.lock", "src/rust/omega_engine/woland_v001/src/**/*.rs", "src/rust/omega_engine/woland_v001/src/*.rs", "src/rust/omega_engine/woland_v010/Cargo.toml", "src/rust/omega_engine/woland_v010/Cargo.lock", "src/rust/omega_engine/woland_v010/src/**/*.rs", "src/rust/omega_engine/woland_v010/src/*.rs", "src/rust/omega_engine/woland_v011/Cargo.toml", "src/rust/omega_engine/woland_v011/Cargo.lock", "src/rust/omega_engine/woland_v011/src/**/*.rs", "src/rust/omega_engine/woland_v011/src/*.rs", "anomalon/omega_engine/woland_v011/runs/NEXT-W-1/connect.py", "anomalon/omega_engine/woland_v011/runs/NEXT-W-1/connect_manifest.json", "anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py"]
+run = ["python", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v011/runs/NEXT-W-1/connect.py"]
+paths = ["experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001/Cargo.toml", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001/Cargo.lock", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001/src/**/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001/src/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010/Cargo.toml", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010/Cargo.lock", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010/src/**/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010/src/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v011/Cargo.toml", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v011/Cargo.lock", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v011/src/**/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v011/src/*.rs", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v011/runs/NEXT-W-1/connect.py", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v011/runs/NEXT-W-1/connect_manifest.json", "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py"]
 timeout = 1200
 why = "Build and run the command fixtures. Fetch the locked dependencies of each participating crate on a clean machine."
