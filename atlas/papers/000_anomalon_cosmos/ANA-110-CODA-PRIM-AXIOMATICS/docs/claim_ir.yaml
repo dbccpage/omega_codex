@@ -1,0 +1,136 @@
+# Claim-IR Mapping: Paper 006
+# Anchor Tag: sealed-derivation-v1 (3100c4e)
+
+paper_id: "001_finite_obstruction_calculus/006_primitive_axiomatics"
+series: "001_finite_obstruction_calculus"
+version: "v2.10.0"
+historical_anchor: "sealed-derivation-v1 (3100c4e)"
+
+claims:
+  - id: "A1"
+    statement: "Obstruction is quotient residual; closure failure is d1 closure charge; measured magnitude is observer-selected"
+    claim_type: "[PROVEN, CONDITIONAL + A0-A9]"
+    lean4_file: "lean4/ExactSequence.lean"
+    lean4_decl: "ExactSequence.ses_exact_at_middle"
+    python_file: "code/l000_replay.py"
+    python_component: "run_triangle_replay"
+    python_test: "code/test_l000_replay.py::TestL000Replay::test_primal_optimality"
+
+  - id: "A2"
+    statement: "What this paper does NOT claim: no universal l1, no quantum mechanics, no Born rule, no physical gauge groups, no authority from signature alone"
+    claim_type: "[SCOPE FENCE]"
+    lean4_file: null
+    lean4_decl: null
+    python_file: null
+    python_component: null
+    python_test: null
+
+  - id: "A5"
+    statement: "Falsifiability criterion: implementations on the same declared carrier and gauge must return identical signatures"
+    claim_type: "[FALSIFIABILITY CRITERION]"
+    lean4_file: "lean4/TriangleReplay.lean"
+    lean4_decl: "TriangleReplay.triangle_duality_gap_zero"
+    python_file: "code/l000_replay.py"
+    python_component: "L000ExactReplay"
+    python_test: "code/test_l000_replay.py::TestL000Replay::test_duality_gap_zero"
+
+  - id: "A8"
+    statement: "Formal-core certification boundary: finite degree-1 core is EMBED-strength and Lean-backed"
+    claim_type: "[CERTIFICATION SUMMARY]"
+    lean4_file: "lean4/Core.lean"
+    lean4_decl: "all"
+    python_file: "code/l000_replay.py"
+    python_component: "L000ExactReplay"
+    python_test: "code/test_l000_replay.py"
+
+  - id: "E2"
+    statement: "Nilpotence d1 o d0 = 0"
+    claim_type: "[PROVEN, CONDITIONAL]"
+    lean4_file: "lean4/TriangleReplay.lean"
+    lean4_decl: "TriangleReplay.d1_d0_nilpotent"
+    python_file: "code/l000_replay.py"
+    python_component: "L000ExactReplay.verify_nilpotence"
+    python_test: "code/test_l000_replay.py::TestL000Replay::test_nilpotence_d1_d0"
+
+  - id: "E4"
+    statement: "Descended closure map kappa^1([h]) = d1 h is well-defined on Q^1 = C^1 / im(d0)"
+    claim_type: "[PROVEN]"
+    lean4_file: "lean4/KappaWellDefined.lean"
+    lean4_decl: "KappaWellDefined.kappa_descends_well_defined"
+    python_file: "code/l000_replay.py"
+    python_component: "L000ExactReplay.closure_charge"
+    python_test: "code/test_l000_replay.py::TestL000Replay::test_primal_optimality"
+
+  - id: "E5"
+    statement: "Short exact sequence 0 -> H^1(P) -> Q^1(P) -> im(d1) -> 0"
+    claim_type: "[PROVEN]"
+    lean4_file: "lean4/ExactSequence.lean"
+    lean4_decl: "ExactSequence.ses_exact_at_middle"
+    python_file: "code/l000_replay.py"
+    python_component: "L000ExactReplay"
+    python_test: "code/test_l000_replay.py::TestL000Replay::test_primal_optimality"
+
+  - id: "E7"
+    statement: "Closure Ratio Bound 0 <= R_cl([h]) <= ||d1||_{1->1}"
+    claim_type: "[PROVEN, CONDITIONAL]"
+    lean4_file: "lean4/ClosureRatioBound.lean"
+    lean4_decl: "ClosureRatioBound.closure_ratio_le_operator_norm"
+    python_file: "code/l000_replay.py"
+    python_component: "L000ExactReplay.closure_ratio"
+    python_test: "code/test_l000_replay.py::TestL000Replay::test_primal_optimality"
+
+  # Section H: Dual observability and worked example
+  - id: "H1"
+    statement: "Primal-dual cohomological duality: Phi_1([delta]) = inf ||delta - d0 f||_1 = max <psi, delta> s.t. ||psi||_inf <= 1, d0^* psi = 0"
+    claim_type: "[STANDARD + PROVEN finite application]"
+    lean4_file: "lean4/TriangleReplay.lean"
+    lean4_decl: "TriangleReplay.triangle_duality_gap_zero"
+    python_file: "code/l000_replay.py"
+    python_component: "L000ExactReplay.duality_gap"
+    python_test: "code/test_l000_replay.py::TestL000Replay::test_duality_gap_zero"
+
+  - id: "H3"
+    statement: "Worked example filled triangle: delta=(1,1,0), Gamma_2=2, Phi_1=2, R_cl=1, saturating ||d1||_{1->1}=1"
+    claim_type: "[WORKED EXAMPLE]"
+    lean4_file: "lean4/TriangleReplay.lean"
+    lean4_decl: "TriangleReplay.bound_saturating"
+    python_file: "code/l000_replay.py"
+    python_component: "run_triangle_replay"
+    python_test: "code/test_l000_replay.py::TestL000Replay::test_valid_dual_witness"
+
+  # Section I: Observer passivity and epistemic quotients
+  - id: "I2"
+    statement: "Lemma O1 (Observer passivity): Phi_O(O(q)) <= Phi(q)"
+    claim_type: "[PROVEN, CONDITIONAL]"
+    lean4_file: "lean4/ObserverPassivity.lean"
+    lean4_decl: "ObserverPassivity.observer_passivity"
+    python_file: "code/l000_replay.py"
+    python_component: "L000ExactReplay"
+    python_test: "code/test_l000_replay.py::TestL000Replay::test_scaled_defect_invariance"
+
+  - id: "I5"
+    statement: "Theorem O4 (Observer poset): declared finite observer family forms a finite poset"
+    claim_type: "[PROVEN, CONDITIONAL]"
+    lean4_file: "lean4/ObserverFamilyPoset.lean"
+    lean4_decl: "FiniteObserverFamilyPoset.finite_observer_poset"
+    python_file: null
+    python_component: null
+    python_test: null
+
+  - id: "I7"
+    statement: "Proposition O6 (Grammar cardinality bound): |Q^1_G| <= |im(r)| <= |G| <= sum_{l<=L} |Sigma|^l"
+    claim_type: "[PROVEN]"
+    lean4_file: "lean4/GrammarBound.lean"
+    lean4_decl: "GrammarBound.pigeonhole_resolution_limit"
+    python_file: null
+    python_component: null
+    python_test: null
+
+  - id: "S6"
+    statement: "Minimal Constructor Increment Lemma (PL-000-1): unique constructor factorization on confluent subcategory; reflection fails on unconstrained category"
+    claim_type: "[PROVEN, SUBCATEGORY-RESTRICTED]"
+    lean4_file: "lean4/ConstructorIncrement.lean"
+    lean4_decl: "ConstructorIncrement.confluent_increment_initiality"
+    python_file: "code/search_s6_countermodel.py"
+    python_component: "find_s6_counterexample"
+    python_test: "code/search_s6_countermodel.py"

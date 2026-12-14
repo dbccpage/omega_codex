@@ -30,9 +30,9 @@ This monograph also marks the honest boundary between a gauge selected by a symm
 ## Formal Verification and Computational Artifacts
 
 - Lean 4 Mechanization (`lean4/`):
-  - `mixed_vector_duality.lean`, `strong_vector_duality.lean`: Vector gauge duality, Hahn-Banach separation, and minimax attainment.
-  - `quantum_trace_duality.lean`: Quantum Helstrom observable bounds, slack nonnegativity, and single-cycle qubit fixture attainment.
-  - `cptp_monotonicity.lean`: Scale-invariance of monotonicity, halving contraction, and column-stochastic $\ell^1$ contraction.
+  - `MixedVectorDuality.lean`, `StrongVectorDuality.lean`: Vector gauge duality, Hahn-Banach separation, and minimax attainment.
+  - `QuantumTraceDuality.lean`: Quantum Helstrom observable bounds, slack nonnegativity, and single-cycle qubit fixture attainment.
+  - `CptpMonotonicity.lean`: Scale-invariance of monotonicity, halving contraction, and column-stochastic $\ell^1$ contraction.
   - Axiom report (`lean4/axiom_report.txt`): Audited census certifying strict standard Lean 4 axioms (`propext`, `Quot.sound`, `Classical.choice`).
 - Python Engine (`code/`):
   - `classical_geometry.py`: Classical quotient solvers, mixed $\ell^p$ vector metrics, and dual circulation extractors.

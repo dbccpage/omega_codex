@@ -14,8 +14,8 @@ def test_canonical_reader_targets_exist() -> None:
         "coordinate_wise_additivity.tex",
         "coordinate_wise_additivity_claim_ledger.md",
         "docs/quick_start.md",
-        "lean4/gs003_core.lean",
-        "lean4/gs003_coordinate_l1.lean",
+        "lean4/Core.lean",
+        "lean4/CoordinateL1.lean",
         "jupyter_notebooks/reviewer_coordinate_additivity.ipynb",
         "jupyter_notebooks/refutation_sandbox.ipynb",
     )
@@ -61,8 +61,8 @@ def test_active_reader_docs_do_not_use_obsolete_routes() -> None:
     obsolete = (
         "jupyter_notebooks/001_reviewer_coordinate_additivity.ipynb",
         "jupyter_notebooks/002_refutation_sandbox.ipynb",
-        "000_gs003_core.lean",
-        "000_gs003_coordinate_l1.lean",
+        "000_Core.lean",
+        "000_CoordinateL1.lean",
         "docs/000_quick_start.md",
         "docs/GS000_ZENODO_METADATA.json",
         "lean4/research_programs/004_projection_obstruction/coordinate_wise_additivity/",

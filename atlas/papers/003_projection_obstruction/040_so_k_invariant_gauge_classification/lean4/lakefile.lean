@@ -13,12 +13,12 @@ require mathlib from git
 lean_lib «GS002» where
   srcDir := "."
   roots := #[
-    `gs002_core,
-    `gs002_l003_01_triangle_separation,
-    `gs002_l003_02_s_ok_local_gauge,
-    `gs002_l003_03_weighted_cycle_quotient,
-    `gs002_l003_04_edge_decomposition,
-    `gs002_l003_05_mixed_closure_bound,
-    `gs002_l003_06_mixed_duality_weak,
-    `gs002_l003_07_cycle_exactness
+    `Core,
+    `TriangleSeparation,
+    `SOkLocalGauge,
+    `WeightedCycleQuotient,
+    `EdgeDecomposition,
+    `MixedClosureBound,
+    `MixedDualityWeak,
+    `CycleExactness
   ]

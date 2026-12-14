@@ -164,7 +164,7 @@ The radial argument itself uses only invariance, nonnegativity, faithfulness, an
 >
 > The theorem's mathematical force is real and is **not** withdrawn: among all faithful absolutely homogeneous convex gauges on $\mathbb R^k$, the $\mathrm{SO}(k)$-invariant ones are exactly the positive multiples of $\|\cdot\|_2$ — a genuine, non-vacuous restriction of the gauge class. What is priced here is the *direction of supply*, not the validity of the implication.
 >
-> The paper's own mechanization exhibits this boundary rather than hiding it. In `lean4/gs002_l003_02_s_ok_local_gauge.lean`, while an explicit constructive $\mathrm{SO}(2)$ circle-transitivity theorem (`so2_transitive_on_circle`) is formalized for $\mathbb{R}^2$, the general $k$-dimensional theorem `so_k_local_gauge_simplified` is stated over an arbitrary `NormedAddCommGroup V`: it *assumes* unit-sphere constancy rather than constructing a general Lie group $\mathrm{SO}(k)$ action on $\mathbb{R}^k$, and concludes $j=c\|\cdot\|$ for **the declared ambient norm** — instantiated at $(\mathbb R^2,\ell^1)$ it returns $j=c\|\cdot\|_1$. The Euclidean content for general $k$ is carried entirely by the choice of ambient norm, i.e. by the import. This note records what it costs.
+> The paper's own mechanization exhibits this boundary rather than hiding it. In `lean4/SOkLocalGauge.lean`, while an explicit constructive $\mathrm{SO}(2)$ circle-transitivity theorem (`so2_transitive_on_circle`) is formalized for $\mathbb{R}^2$, the general $k$-dimensional theorem `so_k_local_gauge_simplified` is stated over an arbitrary `NormedAddCommGroup V`: it *assumes* unit-sphere constancy rather than constructing a general Lie group $\mathrm{SO}(k)$ action on $\mathbb{R}^k$, and concludes $j=c\|\cdot\|$ for **the declared ambient norm** — instantiated at $(\mathbb R^2,\ell^1)$ it returns $j=c\|\cdot\|_1$. The Euclidean content for general $k$ is carried entirely by the choice of ambient norm, i.e. by the import. This note records what it costs.
 >
 ### 3.3 Edge Aggregation and Normalization
 
@@ -344,7 +344,7 @@ Hence coordinate-separable scalar observers and $\mathrm{SO}(2)$-invariant vecto
 >
 > The two magnitudes are on distinct scalar footings. $\Phi_{1,1} = 2$ is a rational scalar obtained by summing integer-valued cochain components. $\Phi_{2,1} = \sqrt{2}$ is irrational and requires at minimum the quadratic field extension $\mathbb{Q}(\sqrt{2})$ over the rationals.
 >
-> In the formalization in `lean4/gs002_l003_01_triangle_separation.lean`, this boundary is verified rationally by proving the squared inequality $2^2 \ne 2$ (that is, $4 \ne 2$) in $\mathbb{Q}$, certifying that the coordinate $\ell^1$ cost and $\mathrm{SO}(2)$ Euclidean cost are separated without requiring the non-constructive continuum square root.
+> In the formalization in `lean4/TriangleSeparation.lean`, this boundary is verified rationally by proving the squared inequality $2^2 \ne 2$ (that is, $4 \ne 2$) in $\mathbb{Q}$, certifying that the coordinate $\ell^1$ cost and $\mathrm{SO}(2)$ Euclidean cost are separated without requiring the non-constructive continuum square root.
 >
 Minimal replay:
 

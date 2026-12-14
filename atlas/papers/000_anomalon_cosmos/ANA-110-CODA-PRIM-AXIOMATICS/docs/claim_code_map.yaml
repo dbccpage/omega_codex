@@ -1,0 +1,146 @@
+# Claim-to-Code and Claim-to-Proof Mapping: Paper 006
+# Anchor Tag: sealed-derivation-v1 (3100c4e)
+
+paper_id: "001_finite_obstruction_calculus/006_primitive_axiomatics"
+series: "001_finite_obstruction_calculus"
+version: "v2.10.0"
+historical_anchor: "sealed-derivation-v1 (3100c4e)"
+
+claims:
+  # Section A: Front-matter, abstract, and scope
+  - id: "A1"
+    statement: "Obstruction is quotient residual; closure failure is d1 closure charge; measured magnitude is observer-selected"
+    claim_type: "[PROVEN, CONDITIONAL + A0-A9]"
+    lean4_file: "lean4/ExactSequence.lean"
+    lean4_decl: "kernel_range_exact_by_construction"
+    python_file: "code/l000_replay.py"
+    python_component: "compute_worked_triangle"
+    python_test: "code/test_l000_replay.py::TestWorkedTriangleReplay::test_primal_evaluation_and_suboptimality"
+
+  - id: "A2"
+    statement: "What this paper does NOT claim: no universal l1, no quantum mechanics, no Born rule, no physical gauge groups, no authority from signature alone"
+    claim_type: "[SCOPE FENCE]"
+    lean4_file: null
+    lean4_decl: null
+    python_file: null
+    python_component: null
+    python_test: null
+
+  - id: "A5"
+    statement: "Falsifiability criterion: implementations on the same declared carrier and gauge must return identical signatures"
+    claim_type: "[FALSIFIABILITY CRITERION]"
+    lean4_file: "lean4/TriangleReplay.lean"
+    lean4_decl: "triangle_replay_certificate"
+    python_file: "code/l000_replay.py"
+    python_component: "compute_worked_triangle"
+    python_test: "code/test_l000_replay.py::TestWorkedTriangleReplay::test_duality_gap_zero_and_signature"
+
+  - id: "A8"
+    statement: "Formal-core certification boundary: finite degree-1 core is EMBED-strength and Lean-backed"
+    claim_type: "[CERTIFICATION SUMMARY]"
+    lean4_file: "lean4/Core.lean"
+    lean4_decl:
+      - "triangle_replay_certificate"
+      - "kappa_well_defined"
+      - "kernel_range_exact_by_construction"
+      - "closure_ratio_bound"
+      - "observer_passivity"
+      - "observer_kernel_preorder"
+      - "pigeonhole_resolution_limit"
+      - "confluent_increment_initiality"
+    python_file: "code/l000_replay.py"
+    python_component: "L000ExactReplay"
+    python_test: "code/test_l000_replay.py::TestWorkedTriangleReplay::test_duality_gap_zero_and_signature"
+
+  # Section E: Cohomological split and Phi-Gamma-R signature
+  - id: "E2"
+    statement: "Nilpotence d1 o d0 = 0"
+    claim_type: "[PROVEN, CONDITIONAL]"
+    lean4_file: "lean4/TriangleReplay.lean"
+    lean4_decl: "triangle_d1_d0_eq_zero"
+    python_file: "code/l000_replay.py"
+    python_component: "d1"
+    python_test: "code/test_l000_replay.py::TestWorkedTriangleReplay::test_d1_d0_nilpotency_arbitrary_potentials"
+
+  - id: "E4"
+    statement: "Descended closure map kappa^1([h]) = d1 h is well-defined on Q^1 = C^1 / im(d0)"
+    claim_type: "[PROVEN]"
+    lean4_file: "lean4/KappaWellDefined.lean"
+    lean4_decl: "kappa_well_defined"
+    python_file: "code/l000_replay.py"
+    python_component: "compute_worked_triangle"
+    python_test: "code/test_l000_replay.py::TestWorkedTriangleReplay::test_duality_holds_for_scaled_defects"
+
+  - id: "E5"
+    statement: "Short exact sequence 0 -> H^1(P) -> Q^1(P) -> im(d1) -> 0 (kernel/range construction)"
+    claim_type: "[CONDITIONAL LEMMA]"
+    lean4_file: "lean4/ExactSequence.lean"
+    lean4_decl: "kernel_range_exact_by_construction"
+    python_file: "code/l000_replay.py"
+    python_component: "compute_worked_triangle"
+    python_test: "code/test_l000_replay.py::TestWorkedTriangleReplay::test_primal_evaluation_and_suboptimality"
+
+  - id: "E7"
+    statement: "Closure Ratio Bound 0 <= R_cl([h]) <= ||d1||_{1->1} (division bound model)"
+    claim_type: "[ILLUSTRATIVE MODEL]"
+    lean4_file: "lean4/ClosureRatioBound.lean"
+    lean4_decl: "closure_ratio_bound"
+    python_file: "code/l000_replay.py"
+    python_component: "compute_worked_triangle"
+    python_test: "code/test_l000_replay.py::TestWorkedTriangleReplay::test_duality_gap_zero_and_signature"
+
+  # Section H: Dual observability and worked example
+  - id: "H1"
+    statement: "Primal-dual cohomological duality: Phi_1([delta]) = inf ||delta - d0 f||_1 = max <psi, delta> s.t. ||psi||_inf <= 1, d0^* psi = 0"
+    claim_type: "[STANDARD + PROVEN finite application]"
+    lean4_file: "lean4/TriangleReplay.lean"
+    lean4_decl: "triangle_replay_certificate"
+    python_file: "code/l000_replay.py"
+    python_component: "compute_worked_triangle"
+    python_test: "code/test_l000_replay.py::TestWorkedTriangleReplay::test_duality_gap_zero_and_signature"
+
+  - id: "H3"
+    statement: "Worked example filled triangle: delta=(1,1,0), Gamma_2=2, Phi_1=2, R_cl=1, saturating ||d1||_{1->1}=1"
+    claim_type: "[WORKED EXAMPLE]"
+    lean4_file: "lean4/TriangleReplay.lean"
+    lean4_decl: "triangle_rcl_eq_one"
+    python_file: "code/l000_replay.py"
+    python_component: "compute_worked_triangle"
+    python_test: "code/test_l000_replay.py::TestWorkedTriangleReplay::test_dual_witness_validity"
+
+  # Section I: Observer passivity and epistemic quotients
+  - id: "I2"
+    statement: "Lemma O1 (Observer passivity): Phi_O(O(q)) <= Phi(q) under contraction premise"
+    claim_type: "[CONDITIONAL LEMMA]"
+    lean4_file: "lean4/ObserverPassivity.lean"
+    lean4_decl: "observer_passivity"
+    python_file: "code/l000_replay.py"
+    python_component: "QuantumChannel.verify_observer_passivity"
+    python_test: "code/test_l000_replay.py::TestFaultClassD_QuantumStateAndOperators::test_cptp_channel_evolution_and_observer_passivity"
+
+  - id: "I5"
+    statement: "Theorem O4 (Observer poset): observer kernel preorder and equivalence relation"
+    claim_type: "[CONDITIONAL LEMMA]"
+    lean4_file: "lean4/ObserverFamilyPoset.lean"
+    lean4_decl: "observer_kernel_preorder"
+    python_file: null
+    python_component: null
+    python_test: null
+
+  - id: "I7"
+    statement: "Proposition O6 (Grammar cardinality bound): |Q^1_G| <= |im(r)| <= |G| <= sum_{l<=L} |Sigma|^l"
+    claim_type: "[PROVEN]"
+    lean4_file: "lean4/GrammarBound.lean"
+    lean4_decl: "pigeonhole_resolution_limit"
+    python_file: null
+    python_component: null
+    python_test: null
+
+  - id: "S6"
+    statement: "Minimal Constructor Increment Lemma (PL-000-1): unique constructor factorization on confluent subcategory; unconstrained initiality countermodel; algorithmic search inconclusive"
+    claim_type: "[CONDITIONAL LEMMA / INCONCLUSIVE SEARCH]"
+    lean4_file: "lean4/ConstructorIncrement.lean"
+    lean4_decl: "confluent_increment_initiality"
+    python_file: "code/search_s6_countermodel.py"
+    python_component: "search_s6_countermodels"
+    python_test: "code/test_l000_replay.py::TestS6CountermodelSearch::test_countermodel_search_execution"
