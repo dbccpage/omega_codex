@@ -1,0 +1,66 @@
+# Product frame. AuthorityEffect: None.
+schema_id: omega.wdp_products.frame.v1
+product_id: P1
+name: Abstention and impossibility governor
+one_line: Wraps an agent loop and ends it with exactly one checked termination label instead of an unbounded
+  retry.
+stage: frame
+authority_effect: None
+depends_on:
+- KERNEL
+mechanisms:
+- wdp_id: WDP-CHS-D01
+  role: finite belief arena the loop is declared as
+- wdp_id: WDP-CHS-D03
+  role: the report labels and their evidence rules
+- wdp_id: WDP-CHS-P19
+  role: 'changed-task controls: adding options or guards'
+wdp_sections:
+- heading: '## Appendix S — Certified progress in a finite belief arena'
+- heading: '### S.4 Submitted certificates'
+- heading: '### S.7 Optional actions and restrictive guards'
+- heading: '### S.10 Acceptance and open boundaries'
+reference_code:
+- path: certified_progress/reporting.py
+  symbol: report_termination
+  role: label assignment
+- path: certified_progress/checker.py
+  symbol: check_certificate
+  role: certificate replay
+- path: certified_progress/producer.py
+  symbol: solve_progress
+  role: certificate producer (never called by the checker)
+contracts_module: omega_engine_applications.wdp_products.p1_abstention_governor.contracts
+buyer:
+- Operators of autonomous agents billed per step
+- Safety and compliance owners who must show why an agent stopped
+wedge: Turn 'the agent gave up' into a typed, replayable label with a budget and a certificate.
+defensibility: Impossible and LosingInDeclaredArena are separated by an explicit task policy, so the governor
+  cannot overclaim impossibility.
+risks:
+- Arena declarations may be too coarse to be useful, or too large to solve.
+- Users may read Impossible as a claim about the world rather than the declared arena.
+kill_conditions:
+- Arenas for real tasks exceed the solver's practical size.
+- Labels do not change any operator decision in a pilot.
+fences:
+- wdp_id: WDP-CH00-N03
+  text: No proof, test run, receipt or dashboard is operational authority.
+- wdp_id: WDP-CH15-N01
+  text: The product assigns no authorization and changes no jurisdiction.
+- wdp_id: WDP-CHS-N07
+  text: Losing infinity, finite budget exhaustion and bounded search are different reports and are not
+    merged.
+- text: Impossible is relative to the declared arena and task policy only.
+open_obligations:
+- wdp_id: WDP-CHS-O01
+  text: Full parity and alternating objectives need their own certificate.
+- wdp_id: WDP-CHS-O02
+  text: Original-world validation soundness and completeness remain open.
+review_corrections:
+- Source review is model-written; its per-claim summaries were not verified against the proofs.
+- The review speaks of six labels. The D03 table has six; an invalid certificate gives RefusedCertificate,
+  and the reference reporter also emits ResolvedWithinBudget, which the manuscript does not name.
+next_steps:
+- Implement AbstentionGovernor over report_termination and test that every label round-trips through GovernorReport.
+- 'Add negative controls: Impossible without the task policy, and a forged certificate, must both be rejected.'

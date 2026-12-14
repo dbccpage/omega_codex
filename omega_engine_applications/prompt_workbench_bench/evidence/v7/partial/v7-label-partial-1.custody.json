@@ -1,0 +1,13 @@
+{
+  "state": "STOPPED_AT_ACCOUNTING_BOUNDARY",
+  "reason": "Complete level-0 pilot showed a label confound and floor; source drift deliberately halts the old collection at a shard boundary. No response repair or replacement calls.",
+  "completed_calls": 60,
+  "planned_calls": 120,
+  "unsettled_or_unreceipted": 0,
+  "reported_usd": "0.020463186",
+  "ledger_microusd": 20503,
+  "manifest_sha256": "225bc7aa4602b52ec987329a387f686b66914f67945fc829306fa4d72aec0aa7",
+  "mirror_states_and_receipts_equal": true,
+  "scope": "Custody-only partial pilot; not a completed task-level efficacy result.",
+  "archive_sha256": "65825174b609b270fda8e06cbf04940f8861e70fd43772fe1626a12bd56fc1d1"
+}

@@ -1,5 +1,7 @@
 # Null-cone quantization of gravity — clock domains and closed-gluing convergence
 
+The joined reading notes are in [`../docs/null_cone_bundle.md`](../docs/null_cone_bundle.md). This file stays here because the replay reads it by name.
+
 This bundle reviews Venkatesa Chandrasekaran, *"An algebraic quantization of gravity from the null cone"*, manuscript dated November 23, 2026; `arXiv:2611.34924v1 [hep-th]` submitted November 25, 2026 (83 pages; copied unchanged to `3_paper.pdf`).
 
 What turns cancellation on each completed row of the AdS cut into convergence over arbitrary finite subsets? Section 4.7 of the review gives an example where those conclusions differ. Section 4.5 credits the limiting clock and asks how much of the incoming Gaussian lies on its support. [Read the review](5_dissection.md) · [Reader PDF](5_dissection.pdf)

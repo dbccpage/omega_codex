@@ -1,0 +1,394 @@
+{
+  "authority_effect": "None",
+  "build_environment": {
+    "CARGO_PROFILE_DEV_DEBUG": "0",
+    "CARGO_PROFILE_TEST_DEBUG": "0",
+    "CARGO_TARGET_DIR": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build",
+    "RUSTUP_TOOLCHAIN": "stable-x86_64-pc-windows-msvc"
+  },
+  "commands": [
+    {
+      "argv": [
+        "rustup",
+        "toolchain",
+        "list"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-04T23:42:46.505057+00:00",
+      "name": "installed-toolchains",
+      "started_utc": "2026-09-04T23:42:46.460499+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "866881e4e8971b2f877b62966cb4f0ea3d2826913ca123aba05bc1a09b927f55"
+    },
+    {
+      "argv": [
+        "rustc",
+        "-vV"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-04T23:42:46.623096+00:00",
+      "name": "rustc-version",
+      "started_utc": "2026-09-04T23:42:46.505126+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "1fb10dcd2dd67ff767f95bad0b2d205e34c03d0a346f60593f2cbc35abf4bf52"
+    },
+    {
+      "argv": [
+        "cargo",
+        "--version"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-04T23:42:46.700237+00:00",
+      "name": "cargo-version",
+      "started_utc": "2026-09-04T23:42:46.623153+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "fb3f25aefd6d5441842d285f5a9b125b3f0f0b0bf2013d9a32677f9e99c6c854"
+    },
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_contracts",
+        "--test",
+        "source_bindings"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-04T23:43:08.230856+00:00",
+      "name": "positive-bindings",
+      "started_utc": "2026-09-04T23:42:46.700289+00:00",
+      "stderr_sha256": "1f1ce07a76bebca854296074025b88981831fbd8202d8d3e7ff8680cc537aed2",
+      "stdin_sha256": null,
+      "stdout_sha256": "f165dbab96fadf2812efbc113e02f987cf352a013a0a043f4f84e8c5d7d3c6d2"
+    },
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_contracts",
+        "--test",
+        "source_bindings"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 101,
+      "failure": null,
+      "finished_utc": "2026-09-04T23:43:12.160848+00:00",
+      "name": "M1-BINDING-DROP-EMPTY",
+      "started_utc": "2026-09-04T23:43:08.239164+00:00",
+      "stderr_sha256": "dfdb62446feb1d2c9040eb8d8fd2fd032784417507f768deaef1ac34fdbc479a",
+      "stdin_sha256": null,
+      "stdout_sha256": "daa027e3ff72d9b2ff84abfac682f6037320d106b1859640a9b963fe4bcae791"
+    },
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_contracts",
+        "--test",
+        "source_bindings"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 101,
+      "failure": null,
+      "finished_utc": "2026-09-04T23:43:16.947521+00:00",
+      "name": "M1-BINDING-DROP-SOURCE-PIN",
+      "started_utc": "2026-09-04T23:43:12.167979+00:00",
+      "stderr_sha256": "3b30e9c05755f6708293383297048201b09e64367fa656be622ea0156e0cde5f",
+      "stdin_sha256": null,
+      "stdout_sha256": "79eb2a75c0fcaca641bb71947e9fc9dfb424c829d9d9e95f32e2df9f5281648d"
+    },
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_contracts",
+        "--test",
+        "source_bindings"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 101,
+      "failure": null,
+      "finished_utc": "2026-09-04T23:43:20.625538+00:00",
+      "name": "M1-BINDING-DROP-UNCOVERED",
+      "started_utc": "2026-09-04T23:43:16.955492+00:00",
+      "stderr_sha256": "83ac89fcd7ada69b645065092e31f459feca33b00d56a96c9e205faebe7030a3",
+      "stdin_sha256": null,
+      "stdout_sha256": "f066201bd4d785a2ae8ae809562aa7eb74f990c127ce487818256743fddb5ac0"
+    },
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_contracts",
+        "--test",
+        "source_bindings"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 101,
+      "failure": null,
+      "finished_utc": "2026-09-04T23:43:24.315347+00:00",
+      "name": "M1-BINDING-DROP-OBLIGATIONS",
+      "started_utc": "2026-09-04T23:43:20.632813+00:00",
+      "stderr_sha256": "66f4765af1302bb247ccffbc01b696f028e6476fa8c34cbaeb2f0af3db292664",
+      "stdin_sha256": null,
+      "stdout_sha256": "2c9f517efb1fabcb470fe6daa2cfb9df3d39e2b2507eab93340f76d4151901bf"
+    },
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_contracts",
+        "--test",
+        "source_bindings"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-04T23:43:27.442832+00:00",
+      "name": "restored-bindings",
+      "started_utc": "2026-09-04T23:43:24.321776+00:00",
+      "stderr_sha256": "593da8b36cf29565e0a02f740882e212b7f1e553e0fd7e2eb917320d83977300",
+      "stdin_sha256": null,
+      "stdout_sha256": "87ff95a08742c5c27f8c824cc477d34e065e982fa188e4a8c11ee2d391fdca6a"
+    }
+  ],
+  "finished_utc": "2026-09-04T23:43:27.589202+00:00",
+  "host": "Windows-11-10.0.26200-SP0",
+  "lockfiles": {
+    "omega_engine/crates_rs/Cargo.lock": "83f3ad935e32dc8c4f7db488ecc0c6ba5d1b33ea42de894227011f97a279bdee"
+  },
+  "mutations": [
+    {
+      "anchor": "        if empty {",
+      "applied": "        if false { // deliberately discard empty-scope refusal",
+      "before_sha256": "b2b6408b8c9bb448435180dfc2ca46433a1f79a3b34d7428fcdf3d04d13ba1fe",
+      "byte_identical_restore": true,
+      "expected_failure": "empty_population_cannot_pass_zero_over_zero",
+      "failing_tests": [
+        "every_supplied_document_and_source_requires_a_binding",
+        "empty_population_cannot_pass_zero_over_zero",
+        "retired_label_cannot_hide_missing_source_or_binding",
+        "published_binding_scope_matches_reviewed_governance_bytes"
+      ],
+      "identity": "M1-BINDING-DROP-EMPTY",
+      "mutated_sha256": "49f701d1fc664bb9882b2bb97a8b926952bfb1d57e930d447e7df5de10728065",
+      "restore_sha256": "b2b6408b8c9bb448435180dfc2ca46433a1f79a3b34d7428fcdf3d04d13ba1fe",
+      "status": "KILLED",
+      "target": "omega_engine/crates_rs/omega_contracts/src/validation/source_bindings.rs"
+    },
+    {
+      "anchor": "        if source_digest != binding.source_sha256 {",
+      "applied": "        if false { // deliberately discard source-digest mismatch",
+      "before_sha256": "b2b6408b8c9bb448435180dfc2ca46433a1f79a3b34d7428fcdf3d04d13ba1fe",
+      "byte_identical_restore": true,
+      "expected_failure": "raw_document_and_source_digest_pins_both_bite",
+      "failing_tests": [
+        "raw_document_and_source_digest_pins_both_bite"
+      ],
+      "identity": "M1-BINDING-DROP-SOURCE-PIN",
+      "mutated_sha256": "c10ce306d9b6ba611ec89cfda90448f9f0582e01009f19a6e1cd6997f8b227c2",
+      "restore_sha256": "b2b6408b8c9bb448435180dfc2ca46433a1f79a3b34d7428fcdf3d04d13ba1fe",
+      "status": "KILLED",
+      "target": "omega_engine/crates_rs/omega_contracts/src/validation/source_bindings.rs"
+    },
+    {
+      "anchor": "        if !bound_sources.contains(path) {",
+      "applied": "        if false { // deliberately discard uncovered source",
+      "before_sha256": "b2b6408b8c9bb448435180dfc2ca46433a1f79a3b34d7428fcdf3d04d13ba1fe",
+      "byte_identical_restore": true,
+      "expected_failure": "extra_source_is_a_coverage_failure_not_a_percentage_tolerance",
+      "failing_tests": [
+        "every_supplied_document_and_source_requires_a_binding",
+        "dangling_document_and_source_are_independent_findings",
+        "extra_source_is_a_coverage_failure_not_a_percentage_tolerance",
+        "published_binding_scope_matches_reviewed_governance_bytes"
+      ],
+      "identity": "M1-BINDING-DROP-UNCOVERED",
+      "mutated_sha256": "f53a948c6b702ed099630e5b6d1ee27104082151ad7687e6629ef09f1af536ae",
+      "restore_sha256": "b2b6408b8c9bb448435180dfc2ca46433a1f79a3b34d7428fcdf3d04d13ba1fe",
+      "status": "KILLED",
+      "target": "omega_engine/crates_rs/omega_contracts/src/validation/source_bindings.rs"
+    },
+    {
+      "anchor": "            for test in &contract.required_tests {",
+      "applied": "            for test in &Vec::<String>::new() { // deliberately discard test obligations",
+      "before_sha256": "b2b6408b8c9bb448435180dfc2ca46433a1f79a3b34d7428fcdf3d04d13ba1fe",
+      "byte_identical_restore": true,
+      "expected_failure": "obligations_survive_unbound_missing_or_invalid_sources_without_binding_duplicates",
+      "failing_tests": [
+        "every_input_is_accounted_even_if_invalid_duplicate_or_unbound",
+        "obligations_survive_unbound_missing_or_invalid_sources_without_binding_duplicates",
+        "comment_only_test_anchor_never_mints_execution_credit",
+        "forbidden_and_required_lexical_anchors_have_negative_witnesses",
+        "reviewed_mapping_has_exact_static_coverage_but_unexecuted_behavior",
+        "published_binding_scope_matches_reviewed_governance_bytes"
+      ],
+      "identity": "M1-BINDING-DROP-OBLIGATIONS",
+      "mutated_sha256": "409f05170e1759c304f54c5cdccb4bb65f0524120685bf36bca7b78d39f45acb",
+      "restore_sha256": "b2b6408b8c9bb448435180dfc2ca46433a1f79a3b34d7428fcdf3d04d13ba1fe",
+      "status": "KILLED",
+      "target": "omega_engine/crates_rs/omega_contracts/src/validation/source_bindings.rs"
+    }
+  ],
+  "native_host": "NOT_USED: these are compiled Rust contract tests",
+  "nonclaims": [
+    "operational contract completeness",
+    "v2 validation",
+    "file binding enforcement",
+    "full Rust workspace coverage",
+    "Linux portability",
+    "live providers"
+  ],
+  "python": "3.14.2 (main, Jan 27 2026, 23:46:05) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\a343o\\source\\repos\\anomalonpy\\.codex_test_envs\\anomalonpy-pr248\\Scripts\\python.exe",
+  "runner_sha256": "a8c6007419719d15ef3eb2ec4ee2293ab3d474504c65e783f268f2a987b82564",
+  "schema": "omega.windows-contract-dispatch.probe.v1",
+  "source_commit": "d14b551dd1f0348f2ed577bfd3e4249836a815b5",
+  "source_tree": "e29659542945c39353e10bc6f1fc8911119eb60b",
+  "started_utc": "2026-09-04T23:42:46.459118+00:00",
+  "status": "PASS",
+  "suite": "source-bindings",
+  "test_binaries": {
+    "M1-BINDING-DROP-EMPTY": {
+      "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\deps\\source_bindings-a3f77f701c7dab74.exe",
+      "sha256": "821f2d05dfd01aac31938b02eb7947e48b8bc089d36cae05ee5774467ffde8bd"
+    },
+    "M1-BINDING-DROP-OBLIGATIONS": {
+      "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\deps\\source_bindings-a3f77f701c7dab74.exe",
+      "sha256": "ccf39e3013cb4c9c15dc8bea8d8a3c2e621befc23e512f39313b6803544134ad"
+    },
+    "M1-BINDING-DROP-SOURCE-PIN": {
+      "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\deps\\source_bindings-a3f77f701c7dab74.exe",
+      "sha256": "ce081a44201935ed8381cabbb63e1812d226b1216628df86b6a310ba33050292"
+    },
+    "M1-BINDING-DROP-UNCOVERED": {
+      "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\deps\\source_bindings-a3f77f701c7dab74.exe",
+      "sha256": "ec746ccac1712f1456e5854e310d607b23246ac2c5ffe5b745e7185a999934f8"
+    },
+    "positive-bindings": {
+      "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\deps\\source_bindings-a3f77f701c7dab74.exe",
+      "sha256": "8a73752273d4b7dc821dca83afc9590c2f71a5b4a089b4238e4325ba62378ac3"
+    },
+    "restored-bindings": {
+      "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\deps\\source_bindings-a3f77f701c7dab74.exe",
+      "sha256": "80b017d09a12552b7203725cf515786c0d8a328874fbe247ca522e8778fa8c0e"
+    }
+  },
+  "tests": {
+    "M1-BINDING-DROP-EMPTY": {
+      "collected": 22,
+      "executed": 22,
+      "failed": 4,
+      "failing_tests": [
+        "every_supplied_document_and_source_requires_a_binding",
+        "empty_population_cannot_pass_zero_over_zero",
+        "retired_label_cannot_hide_missing_source_or_binding",
+        "published_binding_scope_matches_reviewed_governance_bytes"
+      ],
+      "filtered_out": 0,
+      "ignored": 0,
+      "passed": 18
+    },
+    "M1-BINDING-DROP-OBLIGATIONS": {
+      "collected": 22,
+      "executed": 22,
+      "failed": 6,
+      "failing_tests": [
+        "every_input_is_accounted_even_if_invalid_duplicate_or_unbound",
+        "obligations_survive_unbound_missing_or_invalid_sources_without_binding_duplicates",
+        "comment_only_test_anchor_never_mints_execution_credit",
+        "forbidden_and_required_lexical_anchors_have_negative_witnesses",
+        "reviewed_mapping_has_exact_static_coverage_but_unexecuted_behavior",
+        "published_binding_scope_matches_reviewed_governance_bytes"
+      ],
+      "filtered_out": 0,
+      "ignored": 0,
+      "passed": 16
+    },
+    "M1-BINDING-DROP-SOURCE-PIN": {
+      "collected": 22,
+      "executed": 22,
+      "failed": 1,
+      "failing_tests": [
+        "raw_document_and_source_digest_pins_both_bite"
+      ],
+      "filtered_out": 0,
+      "ignored": 0,
+      "passed": 21
+    },
+    "M1-BINDING-DROP-UNCOVERED": {
+      "collected": 22,
+      "executed": 22,
+      "failed": 4,
+      "failing_tests": [
+        "every_supplied_document_and_source_requires_a_binding",
+        "dangling_document_and_source_are_independent_findings",
+        "extra_source_is_a_coverage_failure_not_a_percentage_tolerance",
+        "published_binding_scope_matches_reviewed_governance_bytes"
+      ],
+      "filtered_out": 0,
+      "ignored": 0,
+      "passed": 18
+    },
+    "positive-bindings": {
+      "collected": 22,
+      "executed": 22,
+      "failed": 0,
+      "failing_tests": [],
+      "filtered_out": 0,
+      "ignored": 0,
+      "passed": 22
+    },
+    "restored-bindings": {
+      "collected": 22,
+      "executed": 22,
+      "failed": 0,
+      "failing_tests": [],
+      "filtered_out": 0,
+      "ignored": 0,
+      "passed": 22
+    }
+  },
+  "tracked_dirty": false,
+  "untracked_paths": []
+}

@@ -1,0 +1,103 @@
+{
+  "schema": "omega.quotient-l1-seminorm.migration.v1",
+  "authority_effect": "None",
+  "source_commit_before_changes": "2c5e3611dda3fdccf803eeae7f070ae51993e57e",
+  "source": "omega_engine/crates_rs/omega_functional/src/l1_seminorm.rs",
+  "file_contract": "omega_engine_governance/contracts/contracts_omega_engine_crates/functional/quotient_l1_seminorm.contract.yaml",
+  "mathematical_declaration": {
+    "source": "omega_engine_governance/contracts/contracts_omega_engine_crates/mathematics/functional_analysis/l1_seminorm.contract.yaml",
+    "projection": "omega_engine/crates_rs/omega_contracts/src/contract_canonical_definitions/math/l1_seminorm.contract.yaml",
+    "historical_commit": "f7da93d649abcecf72b133211bd98849d7c8e5a6",
+    "historical_blob_oid": "abc3e392dc3b7fef50391e71c582fc43d69ee49f",
+    "historical_sha256": "734ac264c6031c62fc6eb331eddb8c4db2a491f570b3be076bbd696ff2cad817",
+    "source_sha256": "b825e481c24533313f8f358543c4f08f5af03b030f96687375585067a013be85",
+    "review_decision": "GOVERNANCE_ADDS_DEPENDENCIES",
+    "added_dependencies": [
+      "urn:omega:math:phi1:v1.0.0"
+    ],
+    "nonclaim": "Structural reconciliation does not change the ShapeOnly declaration into operational evidence."
+  },
+  "legacy": {
+    "path": "omega_engine/crates/functional/l1_seminorm.py",
+    "literal_absolute_importers": [
+      "omega_engine/_tests_unit/test_omega_functional_audit.py"
+    ],
+    "literal_relative_importers": [],
+    "relative_name_matches": [
+      {
+        "caller": "omega_engine/crates/linear_algebra_theory/dual_certificate.py",
+        "resolved_source": "omega_engine/crates/linear_algebra_theory/l1_seminorm.py",
+        "baseline_blob_oid": "8ebc5ecdab7ccf6a41493dff38b9f0e9198fdfd2",
+        "disposition": "DISTINCT_SAME_NAMED_LEGACY_MODULE_NOT_AN_IMPORT_OF_FUNCTIONAL_L1"
+      }
+    ],
+    "disposition": "RETAIN_UNCHANGED_PENDING_CALLER_MIGRATION",
+    "semantic_mismatch": "The legacy EdgeCochain wrapper explicitly reports the raw unminimized L1 mass. The new quotient evaluator requires a verified primal-dual certificate; no float or old module API parity is claimed."
+  },
+  "independent_axis": {
+    "boundary": [
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "weights": [
+      2,
+      3
+    ],
+    "formula": "min_a 2|x-a| + 3|y| = 3|y|, attained at a=x; independent of native implementation.",
+    "cases": [
+      {
+        "x": 3,
+        "y": -4,
+        "expected_quotient": 12,
+        "raw_mass": 18
+      },
+      {
+        "x": 8,
+        "y": -4,
+        "expected_quotient": 12,
+        "raw_mass": 28
+      },
+      {
+        "x": -11,
+        "y": -4,
+        "expected_quotient": 12,
+        "raw_mass": 34
+      },
+      {
+        "x": 5,
+        "y": 0,
+        "expected_quotient": 0,
+        "raw_mass": 10
+      }
+    ]
+  },
+  "population_delta": {
+    "rust_files": 1,
+    "source_bindings": 1,
+    "native_functional_unit_tests": 10,
+    "native_projection_tests": 1,
+    "documentation_witnesses": 1,
+    "projection_review_python_cases": 15,
+    "reviewed_projections": 1,
+    "unreconciled_projections": -1
+  },
+  "nonclaims": [
+    "ambient graded-complex or graph authentication",
+    "basis-change transport license",
+    "optimizer or certificate generation",
+    "actor licensing or task completion",
+    "complete legacy reflection and entrypoint inventory",
+    "Linux",
+    "live providers"
+  ],
+  "open_obligations": [
+    "six other native functional declarations",
+    "Gamma2/Phi1 lifecycle reconciliation",
+    "256 unreconciled projections",
+    "full M1-M5 acceptance"
+  ]
+}

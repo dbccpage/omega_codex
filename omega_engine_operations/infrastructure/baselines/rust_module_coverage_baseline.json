@@ -1,0 +1,4 @@
+{
+  "_comment": "Accepted orphan backlog for scripts/rust_module_coverage.py. A `.rs` file listed here is on disk but reachable from no `mod` chain, so cargo never compiles it. This is a RATCHET: entries may be REMOVED (by declaring or deleting the module) but adding one requires a deliberate edit. Shrink it; do not grow it.",
+  "orphans": []
+}

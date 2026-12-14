@@ -1,0 +1,41 @@
+{
+  "schema": "omega.contract-source-restoration.v1",
+  "authority_effect": "None",
+  "source_commit_before_changes": "e97e4d3ea1c1d9a6b43485bb9b91c03451ce1fab",
+  "historical_source_commit": "f7da93d649abcecf72b133211bd98849d7c8e5a6",
+  "deletion_commit": "900f7e99680dc15f6c04158a9bf519387beb0754",
+  "projection_population_before": 315,
+  "projection_population_after": 317,
+  "reviewed_before": 57,
+  "reviewed_after": 59,
+  "unreconciled_before": 258,
+  "unreconciled_after": 258,
+  "entries": [
+    {
+      "name": "closed_sector",
+      "source": "omega_engine_governance/contracts/contracts_omega_engine_crates/mathematics/cohomology/closed_sector.contract.yaml",
+      "projection": "omega_engine/crates_rs/omega_contracts/src/contract_canonical_definitions/math/closed_sector.contract.yaml",
+      "source_sha256": "314b5f9b298d8a1b6d3921c1fb993b70b5c834167e49eee07cd2fafcb7dc9a9d",
+      "old_sha256": "314b5f9b298d8a1b6d3921c1fb993b70b5c834167e49eee07cd2fafcb7dc9a9d",
+      "old_bytes": 6425,
+      "old_blob": "89f56939cb343a077ff682caa7a8e8d47ff929e5",
+      "baseline": "f7da93d649abcecf72b133211bd98849d7c8e5a6"
+    },
+    {
+      "name": "exact_repair_operator",
+      "source": "omega_engine_governance/contracts/contracts_omega_engine_crates/mathematics/discrete_deformation_algebra/exact_repair_operator.contract.yaml",
+      "projection": "omega_engine/crates_rs/omega_contracts/src/contract_canonical_definitions/math/exact_repair_operator.contract.yaml",
+      "source_sha256": "14ddbcf23a98e3e6fb383bd55e54dfd79486ed67f1f4cbb1fd173c8f7a0469ea",
+      "old_sha256": "c3b069d222446d57d6240876b241bafb6ce4c32af80d79db2578919e087ea7cd",
+      "old_bytes": 6604,
+      "old_blob": "eb6979033c8225b4f831980765734efc2265b9d0",
+      "baseline": "f7da93d649abcecf72b133211bd98849d7c8e5a6"
+    }
+  ],
+  "nonclaims": [
+    "native implementations of these declarations",
+    "operational contract acceptance",
+    "restored obsolete mirror receipt",
+    "M1-M5 completion"
+  ]
+}
