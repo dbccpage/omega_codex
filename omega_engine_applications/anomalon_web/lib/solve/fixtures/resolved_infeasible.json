@@ -1,0 +1,11 @@
+{
+  "kind": "resolved",
+  "result": {
+    "infeasible": {
+      "witness_pair": [
+        "s1",
+        "s2"
+      ]
+    }
+  }
+}

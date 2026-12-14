@@ -1,0 +1,10 @@
+{
+  "prepared_tasks": 60,
+  "producer_prompts_byte_identical": true,
+  "task_bindings_identical": true,
+  "rechecked_replies": 586,
+  "acceptance_verdicts_identical": true,
+  "full_reports_structurally_identical": true,
+  "binary_sha256": "d24f6a9f54d284c7d46f7c9789ad53c71ba6ab5eee30f0846ba2c1b3814cb777",
+  "scope": "Offline integration replay after merging current main; no provider calls or replacement outcomes."
+}

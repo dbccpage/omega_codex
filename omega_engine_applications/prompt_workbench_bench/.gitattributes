@@ -1,0 +1,4 @@
+# Frozen evidence and recovered versions bind exact captured bytes.
+evidence/** -text -whitespace
+historical/** -text -whitespace
+validation/** -text -whitespace
