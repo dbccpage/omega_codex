@@ -88,8 +88,8 @@ Family waves `W-016` through `W-029` do not unlock a new move. Their files are a
 | W-012 | v012 catalog registration | contract tests passing; archived under `_archive/woland_v001_v012` | `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v012`, `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v012` | none; do not move again |
 | W-013 | v013 surviving code and compat profiles | contract tests passing; not an archive candidate | `src/rust/omega_engine/woland_v013` | none |
 | W-014 | version roadmap and NEXT-W-1 notes | passing; archived | `experiments/anomalon/omega_engine_moscow/_archive/woland_versions` | none; do not move again |
-| W-015 | retinue inventory | archived ahead of its tests | `wolands_retinue.yaml`, `gates/gate_register.yaml`, `scenes/`, `_archive/retinue_woland_v13` | none until the tests exist and pass; no further move in this plan |
-| W-016 | Moscow `woland` family | input warehouse | prefixes `woland/` under `_archive/wave1_v13`, `_archive/wave2_v13`, and `_archive/live_remainder_20261213` | none until a split lists concrete paths |
+| W-015 | retinue gates | T-W-015-002 through T-W-015-008 passed; T-W-015-001 failed | live retinue gates and `tests/w015_intergate_harness` | none; T-W-015-001 has not passed |
+| W-016 | Moscow `woland` family | next planned wave; not started | prefixes `woland/` under `_archive/wave1_v13`, `_archive/wave2_v13`, and `_archive/live_remainder_20261213` | none until a split lists concrete paths |
 | W-017 | Moscow `omega_engine` family | input warehouse | prefixes `omega_engine/` under those three archives | none until a split lists concrete paths |
 | W-018 | Moscow `os` family | input warehouse | prefixes `os/` under those three archives | none until a split lists concrete paths |
 | W-019 | Moscow `cogops` family | input warehouse | prefixes `cogops/` under those three archives | none until a split lists concrete paths |
@@ -148,6 +148,14 @@ Each registered command exited 0 on checkout `a0735f8e399ca995b2b9de9709a75aec45
 
 `py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_versions_roadmap.py` exited 0. Four tests passed after the directory moved. `anomalon/omega_engine/woland_versions` is now `experiments/anomalon/omega_engine_moscow/_archive/woland_versions`. The roadmap text was not edited. It assigns no version after v012. `w_run_certificate` stays false. That record is not a committed-source W-RUN certificate.
 
+## W-015 record
+
+`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_retinue_gates_e2e.py -q --tb=short` exited 0. Eight tests passed: the 22-role roster and 35-gate register stay AuthorityEffect None; IG-10 Bezdomny to Woland matches the payload contract; a one-byte candidate edit returns `CHECKER_RECEIPT_CANDIDATE_MISMATCH`; an omitted receipt returns `CHECKER_RECEIPT_REQUIRED`; hex of ASCII `PASS` returns `CHECKER_RECEIPT_MALFORMED`; a dropped summary returns `INTERGATE_PAYLOAD_INVALID`; IG-07 and IG-08 keep the raw `PFP-07-MASTER` edge, resolve `PFP-07-THE-MASTER`, and a repeated edge with `residual_descent_observed` false diverts to `PFP-11-STRAVINSKY`. The receipt check is `omega_woland::intergates::verify_checker_binding`, compiled by `tests/w015_intergate_harness` because `omega_woland` is not a crates_rs workspace member. `w_run_certificate` stays false. That record is not a committed-source W-RUN certificate.
+
+`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_wave2_c1_gluing_and_negative_controls.py::test_mandatory_six_negative_and_null_controls_retained -q --tb=line` exited 1. `T-W-015-001` stays `written`. The test root is `parents[3]`, so it looks for `experiments/experiments/pfp/workflows/wf52_finite_qm_benchmark/README.md`. `experiments/pfp/workflows/wf52_finite_qm_benchmark/README.md` is also absent in this checkout. The six controls were not rewritten.
+
+W-016 is the next planned wave. `T-W-016-001` stays `written`. It was not run. Its allowed archive stays empty.
+
 ## Mechanisms the version waves must pin
 
 The wording comes from the crate comments and from `woland_versions/roadmap_v004_v100.md`. A sprint that finds the crate and this paragraph disagree stops and records the disagreement. It does not pick a winner silently.
@@ -168,7 +176,7 @@ The wording comes from the crate comments and from `woland_versions/roadmap_v004
 
 ## Tests already named, not yet written
 
-The handover listed these modules. They are `planned` rows in the JSON, not files on disk.
+The handover listed these modules. They are `planned` rows in the JSON, not files on disk, except `tests/test_woland_retinue_gates_e2e.py`, which is on disk.
 
 | Module | wave_id |
 |---|---|
@@ -177,7 +185,7 @@ The handover listed these modules. They are `planned` rows in the JSON, not file
 | `tests/test_woland_antibodies_eis_domain.py` | W-021 |
 | `tests/test_woland_pciv_cogops_domain.py` | W-019 and W-020 |
 | `tests/test_woland_councils_govt_domain.py` | W-023 and W-024 |
-| `tests/test_woland_retinue_gates_e2e.py` | W-015 |
+| `tests/test_woland_retinue_gates_e2e.py` | W-015, on disk; see the W-015 record |
 | `tests/test_woland_trace_and_archive_domain.py` | W-017, W-018, and W-025 |
 | `tests/test_woland_live_suite_offline.py` | W-RUN |
 
