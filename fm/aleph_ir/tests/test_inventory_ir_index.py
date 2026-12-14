@@ -250,6 +250,37 @@ class TestModuleIdentity(unittest.TestCase):
         self.assertEqual(counts["duplicate_module_identities"], 0)
         inv.close()
 
+    def test_nonlean_files_do_not_supply_import_edges_or_modules(self):
+        import hashlib
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "src"
+            root.mkdir()
+            (root / "Main.lean").write_text("import «Guide.md»\n",
+                                            encoding="utf-8")
+            (root / "Guide.md").write_text("import Main\n", encoding="utf-8")
+            inv = Inventory(os.path.join(tmp, "inv.db"))
+            inv.scan(str(root))
+            before = inv.get("Main.lean").import_closure_digest
+            self.assertEqual(before, hashlib.sha256(
+                "«Guide.md»=?".encode()).hexdigest())
+            self.assertEqual(inv.get("Guide.md").classification, "unsupported")
+            self.assertEqual(inv.get("Guide.md").imports, [])
+            self.assertEqual(inv.resolution_counts(), {
+                "resolved_import_edges": 0,
+                "unresolved_import_edges": 1,
+                "unresolved_module_names": 1,
+                "duplicate_module_identities": 0,
+            })
+            (root / "Guide.md.lean").write_text("def guide := 1\n",
+                                                 encoding="utf-8")
+            inv.scan(str(root))
+            self.assertNotEqual(inv.get("Main.lean").import_closure_digest,
+                                before)
+            self.assertEqual(inv.resolution_counts()["resolved_import_edges"], 1)
+            self.assertEqual(inv.resolution_counts()["duplicate_module_identities"], 0)
+            inv.close()
+
     def test_module_root_supplies_the_prefix_package_does_not(self):
         import hashlib
         base = tempfile.mkdtemp()

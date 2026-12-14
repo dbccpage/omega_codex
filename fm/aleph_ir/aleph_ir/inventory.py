@@ -286,7 +286,7 @@ class Inventory:
         """Import edges resolved against the latest discovery snapshot.
 
         An edge is resolved when ``canon_module`` of the import equals
-        ``module_canon`` of some discovered file. ``package`` is not
+        ``module_canon`` of some discovered Lean source file. ``package`` is not
         consulted. Requires ``scan`` to have completed discovery on this
         connection."""
         resolved = unresolved = 0
@@ -296,7 +296,8 @@ class Inventory:
             for raw in json.loads(imports_json):
                 key = canon_module(raw)
                 hit = self.conn.execute(
-                    "SELECT 1 FROM discovery WHERE module_canon=? LIMIT 1",
+                    "SELECT 1 FROM discovery WHERE module_canon=? "
+                    "AND substr(path, -5)='.lean' LIMIT 1",
                     (key,)).fetchone()
                 if hit:
                     resolved += 1
@@ -305,7 +306,8 @@ class Inventory:
                     unresolved_names.add(key)
         duplicates = self.conn.execute(
             "SELECT COUNT(*) FROM ("
-            "SELECT module_canon FROM discovery GROUP BY module_canon "
+            "SELECT module_canon FROM discovery "
+            "WHERE substr(path, -5)='.lean' GROUP BY module_canon "
             "HAVING COUNT(*) > 1)").fetchone()[0]
         return {
             "resolved_import_edges": resolved,
@@ -342,7 +344,8 @@ class Inventory:
                 "INSERT INTO discovery VALUES(?,?,?,?,?,?,?)",
                 (rel, hashlib.sha256(data).hexdigest(), git_blob_digest(data),
                  module, canon_module(module),
-                 json.dumps(parse_imports(data.decode("utf-8", "replace"))),
+                 json.dumps(parse_imports(data.decode("utf-8", "replace"))
+                            if rel.endswith(".lean") else []),
                  len(data)))
             seen += 1
         self.conn.execute(
@@ -365,7 +368,8 @@ class Inventory:
             seen.add(mod)
             row = self.conn.execute(
                 "SELECT sha256, imports_json FROM discovery "
-                "WHERE module_canon=? ORDER BY path LIMIT 1", (mod,)).fetchone()
+                "WHERE module_canon=? AND substr(path, -5)='.lean' "
+                "ORDER BY path LIMIT 1", (mod,)).fetchone()
             if row:
                 parts.append(f"{mod}={row[0]}")
                 frontier.extend(canon_module(m) for m in json.loads(row[1]))

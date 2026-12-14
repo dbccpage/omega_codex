@@ -23,6 +23,16 @@ toolchain fields do not disagree.
 Every row has `compile_status = not_attempted` and
 `extraction_status = not_attempted`.
 
+## Historical scan boundary
+
+The counts and module spellings below describe the original inventory
+implementation at the recorded revision, not a replay of the subsequent
+module-identity repair. The repaired scanner preserves quoted dotted
+components, accepts an explicit `--module-root`, and excludes non-Lean
+files from import resolution. A fresh scan is required before reporting
+updated resolution counts. None of these changes constitutes extraction
+or Lean verification.
+
 ## fm/lean/Aleph
 
 First scan: seen 943, processed 943, skipped 0, missing 0,
