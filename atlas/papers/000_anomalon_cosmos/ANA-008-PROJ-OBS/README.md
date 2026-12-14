@@ -2,7 +2,7 @@
 
 AuthorityEffect: None.
 
-This folder is the Anomalon Cosmos home for projection obstruction. Paper 000, the projection obstruction anchor, lives here. The other manuscripts stay in [`atlas/papers/003_projection_obstruction`](../../003_projection_obstruction/README.md).
+This folder is the Anomalon Cosmos home for projection obstruction. Paper 000, the projection obstruction anchor, lives here. PO-035 lives with the [general-relativity monograph](../../006_quantum_mechanics_and_gravity/000_general_relativity/README.md). The other manuscripts stay in [`atlas/papers/003_projection_obstruction`](../../003_projection_obstruction/README.md).
 
 A supplied report `p` and a supplied map `T` descend to the report exactly when `T` carries each report fiber into one report fiber. Writing a map on the report by means of a selected section does not establish that descent. Paper 110 records that criterion and the finite models that keep the leftover predicates apart.
 
@@ -16,7 +16,7 @@ A supplied report `p` and a supplied map `T` descend to the report exactly when 
 | [060](../../003_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/README.md) | Covering-edge descent and coherence defects (PO-001) |
 | [070](../../003_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/README.md) | Higher-cell product retractions and finite retraction dynamics (PO-034) |
 | [080](../../003_projection_obstruction/080_certified_adaptive_quantum_dynamics/README.md) | Adaptive quantum dynamics from projection residuals (PO-033) |
-| [090](../../003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/README.md) | Zero-container relational spacetime and witness holonomy (PO-035) |
+| [090](../../006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/README.md) | Zero-container relational spacetime and witness holonomy (PO-035), in the general-relativity monograph |
 | [100](../../003_projection_obstruction/100_end_to_end_verification_suite/) | End-to-end verification suite |
 | [110](../../003_projection_obstruction/110_set_theoretic_fiber_descent/README.md) | Set-theoretic fiber descent |
 | [120](../../003_projection_obstruction/120_indefinite_metric_split/README.md) | Indefinite metric split |

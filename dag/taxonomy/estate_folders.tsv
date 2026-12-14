@@ -1192,7 +1192,7 @@ atlas/papers/002_finite_obstruction_calculus/190_authority_firewall_and_verifica
 atlas/papers/002_finite_obstruction_calculus/190_authority_firewall_and_verification_limits/lean4	atlas-archive	4	0		
 atlas/papers/002_finite_obstruction_calculus/190_authority_firewall_and_verification_limits/scripts	atlas-archive	1	0		
 atlas/papers/002_finite_obstruction_calculus/190_authority_firewall_and_verification_limits/tools	atlas-archive	1	0		
-atlas/papers/003_projection_obstruction	atlas-archive	845	11	DER-16328,DER-16329,DER-16330,DER-16331,DER-16332,DER-16333,DER-16334,DER-16335,DER-16336,DER-16337,DER-16338,DER-16339,DER-16340,TFQ-0600,TFQ-0609,TFQ-0611	category-theory,chain-complexes,contextuality,enumeration,finite-state-behavior,inequalities,operator-theory,order-theory,probability,quantum-formalism,rings-and-algebras,sets-and-relations
+atlas/papers/003_projection_obstruction	atlas-archive	827	11	DER-16328,DER-16329,DER-16330,DER-16331,DER-16332,DER-16333,DER-16334,DER-16335,DER-16336,DER-16337,DER-16338,DER-16339,DER-16340,TFQ-0600,TFQ-0609,TFQ-0611	category-theory,chain-complexes,contextuality,enumeration,finite-state-behavior,inequalities,operator-theory,order-theory,probability,quantum-formalism,rings-and-algebras,sets-and-relations
 atlas/papers/003_projection_obstruction/010_projection_obstruction	atlas-archive	249	9	TFQ-0600,TFQ-0609,TFQ-0611	contextuality,finite-state-behavior,inequalities,operator-theory,probability,quantum-formalism,sets-and-relations
 atlas/papers/003_projection_obstruction/010_projection_obstruction/code	atlas-archive	118	1	TFQ-0600,TFQ-0609,TFQ-0611	contextuality,finite-state-behavior,inequalities,operator-theory,probability,quantum-formalism,sets-and-relations
 atlas/papers/003_projection_obstruction/010_projection_obstruction/code/republication	atlas-archive	15	0		
@@ -1272,18 +1272,18 @@ atlas/papers/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/
 atlas/papers/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/lean4/CAQD	atlas-archive	6	0		
 atlas/papers/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/scripts	atlas-archive	5	0		
 atlas/papers/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/tools	atlas-archive	1	0		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy	atlas-archive	18	0		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/code	atlas-archive	6	0		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/code/tests	atlas-archive	4	0		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/scripts	atlas-archive	3	0		
 atlas/papers/003_projection_obstruction/100_end_to_end_verification_suite	atlas-archive	20	0		
 atlas/papers/003_projection_obstruction/100_end_to_end_verification_suite/checks	atlas-archive	6	0		
 atlas/papers/003_projection_obstruction/110_set_theoretic_fiber_descent	atlas-archive	2	0		
 atlas/papers/003_projection_obstruction/120_indefinite_metric_split	atlas-archive	2	0		
 atlas/papers/003_projection_obstruction/130_stop_bit_fiber_collisions	atlas-archive	4	0		
 atlas/papers/003_projection_obstruction/130_stop_bit_fiber_collisions/code	atlas-archive	2	0		
-atlas/papers/006_quantum_mechanics_and_gravity	atlas-archive	9990	0		
-atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity	atlas-archive	282	0		
+atlas/papers/006_quantum_mechanics_and_gravity	atlas-archive	10008	0		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity	atlas-archive	300	0		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy	atlas-archive	18	0		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/code	atlas-archive	6	0		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/code/tests	atlas-archive	4	0		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/scripts	atlas-archive	3	0		
 atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/algebraic_quantization_of_gravity_from_the_null_cone	atlas-archive	30	0		
 atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/records	atlas-archive	13	0		
 atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/scripts	atlas-archive	5	0		
