@@ -1,7 +1,7 @@
-import L001ProjectionTransfer
-import L001ReplicaHierarchy
-import L003SecondDerivBound
-import L003DoubleCommutatorEstimates
+import ProjectionTransfer
+import ReplicaHierarchy
+import SecondDerivBound
+import DoubleCommutatorEstimates
 import PaperConstants
 
 -- PO-000 Projection Transfer Axiom Audit

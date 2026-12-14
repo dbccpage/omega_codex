@@ -194,8 +194,8 @@
       "proof_anchor": "**Lemma E.1 (associative complexification).**",
       "examples": [
         "code/tests/test_quantum_selector.py",
-        "lean4/Po000JordanLie.lean",
-        "lean4/Po000JordanLieImage.lean"
+        "lean4/JordanLie.lean",
+        "lean4/JordanLieImage.lean"
       ],
       "formalization": "Lean 4.34.0 / Mathlib v4.34.0 E.1 component (two modules) of the scoped three-module E.1/E.6 target: associativity, involution, faithful multiplicative left representation, adjoint identity, positive squares, closed finite-dimensional C*-image, self-adjoint part and positive-cone equality from the complexified B1 identities. Seventeen axiom reports within propext/Classical.choice/Quot.sound. The real-to-complex input construction remains a written argument; E.2-E.5 are not formalized by this target.",
       "disposition": "imported_sibling",
@@ -379,12 +379,12 @@
       "dependencies": [],
       "proof_anchor": "**Proposition E.6 (canonical trace witness).**",
       "examples": [
-        "lean4/Po000JordanTrace.lean",
+        "lean4/JordanTrace.lean",
         "code/tests/test_quantum_selector.py"
       ],
       "formalization": "Scoped Lean 4.34.0 proof: trace compatibility and positive definiteness for supplied spectral witnesses; scalar inhabitant; nine standard-axiom reports. No inner product assumed; no operational reconstruction.",
       "disposition": "imported_sibling",
-      "proof_file": "lean4/Po000JordanTrace.lean",
+      "proof_file": "lean4/JordanTrace.lean",
       "authority_effect": "None"
     },
     {

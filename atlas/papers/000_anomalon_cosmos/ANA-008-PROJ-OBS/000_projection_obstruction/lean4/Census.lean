@@ -6,9 +6,9 @@ Standalone replay: lake env lean Census.lean
 Compare the replay with axiom_report.txt.
 Repository check: python ../../tools/replay_lean_axiom_census.py --check projection_obstruction_paper
 -/
-import Po000JordanLie
-import Po000JordanLieImage
-import Po000JordanTrace
+import JordanLie
+import JordanLieImage
+import JordanTrace
 
 #print axioms AuthorizationBoundary.no_report_decision
 #print axioms AuthorizationBoundary.report_decision_if_fiber_constant
@@ -75,23 +75,23 @@ import Po000JordanTrace
 #print axioms PO000.ShortTimeJets.first_remainder
 #print axioms PO000.ShortTimeJets.second_remainder
 #print axioms PO000.ShortTimeJets.third_remainder
-#print axioms Po000JordanLie.Data.product_associative
-#print axioms Po000JordanLie.Data.star_product
-#print axioms Po000JordanLie.Data.product_involution
-#print axioms Po000JordanLie.Data.left_multiplicative
-#print axioms Po000JordanLie.Data.left_faithful
-#print axioms Po000JordanLie.Data.left_adjoint
-#print axioms Po000JordanLie.Data.positive_square
-#print axioms Po000JordanLie.Data.positive_jordan_square
-#print axioms Po000JordanLie.scalarData
-#print axioms Po000JordanLie.scalar_product
-#print axioms Po000JordanLie.Data.continuousLeft_faithful
-#print axioms Po000JordanLie.Data.image_closed
-#print axioms Po000JordanLie.Data.imageCStarAlgebra
-#print axioms Po000JordanLie.Data.image_finite
-#print axioms Po000JordanLie.Data.image_self_adjoint_iff
-#print axioms Po000JordanLie.Data.positive_iff_jordan_square
-#print axioms Po000JordanLie.Data.mem_positiveCone_iff
+#print axioms JordanLie.Data.product_associative
+#print axioms JordanLie.Data.star_product
+#print axioms JordanLie.Data.product_involution
+#print axioms JordanLie.Data.left_multiplicative
+#print axioms JordanLie.Data.left_faithful
+#print axioms JordanLie.Data.left_adjoint
+#print axioms JordanLie.Data.positive_square
+#print axioms JordanLie.Data.positive_jordan_square
+#print axioms JordanLie.scalarData
+#print axioms JordanLie.scalar_product
+#print axioms JordanLie.Data.continuousLeft_faithful
+#print axioms JordanLie.Data.image_closed
+#print axioms JordanLie.Data.imageCStarAlgebra
+#print axioms JordanLie.Data.image_finite
+#print axioms JordanLie.Data.image_self_adjoint_iff
+#print axioms JordanLie.Data.positive_iff_jordan_square
+#print axioms JordanLie.Data.mem_positiveCone_iff
 #print axioms Data.trace_bracket
 #print axioms Data.form_associative
 #print axioms Data.form_bracket_skew

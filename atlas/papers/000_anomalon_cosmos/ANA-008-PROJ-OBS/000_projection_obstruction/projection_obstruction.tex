@@ -153,7 +153,7 @@
   {\end{leftbar}}
 
 % Long file and declaration names are the paper's main source of overfull
-% boxes: `L003DoubleCommutatorEstimates.lean` and friends are set in
+% boxes: `DoubleCommutatorEstimates.lean` and friends are set in
 % typewriter, which by default neither hyphenates nor breaks, so a name wider
 % than the remaining line runs into the margin. [htt] lets typewriter text
 % hyphenate; the underscore and the other separators below give TeX explicit
@@ -4014,7 +4014,7 @@ To maintain focus on quantum lattice dynamics, local correlation bounds, and obs
 \item
   \textbf{Decoupled Banach Chart Formulations:} The full hierarchy of Banach-manifold chart-derivative formulas, vertical shear retractions, parameter-chart transitions, and bounded left-inverse failure criteria (formerly Lemmas 3.4--3.14 and Examples 3.4--3.14) is omitted from this streamlined edition (v6.9.18 onward). These results are preserved in archived monograph revisions \texttt{90e6231546} / \texttt{d44f760555}, with selected exact symbolic fixtures in \texttt{code/retraction\_geometry.py}.
 \item
-  \textbf{Operational Quantum Foundations:} The operational Jordan--Lie reconstruction, positive cone characterizations, canonical trace witnesses, and central-sector purification obstructions (formerly Appendix E) are imported from companion package \texttt{Finite\ QM} (\texttt{papers/finite\_quantum\_mechanics}, §13.8) with selected algebraic components formalized in \texttt{lean4/Po000JordanLie.lean} and \texttt{lean4/Po000JordanTrace.lean}. The operational reconstruction is not fully mechanized.
+  \textbf{Operational Quantum Foundations:} The operational Jordan--Lie reconstruction, positive cone characterizations, canonical trace witnesses, and central-sector purification obstructions (formerly Appendix E) are imported from companion package \texttt{Finite\ QM} (\texttt{papers/finite\_quantum\_mechanics}, §13.8) with selected algebraic components formalized in \texttt{lean4/JordanLie.lean} and \texttt{lean4/JordanTrace.lean}. The operational reconstruction is not fully mechanized.
 \item
   \textbf{Coordinated Sibling Packages:} Sibling packages in the \texttt{projection\_obstruction} series and \texttt{coda\_atlas} are listed in Appendix A.1 with their version anchors and scopes.
 \end{enumerate}
@@ -4147,7 +4147,7 @@ The package consists of the following components:
   \item
     \emph{Supplemental real/normed bounds (Lean 4.35.0, pinned Mathlib):} \texttt{lean4/ProjectionBounds.lean}, \texttt{lean4/ProjectionCensus.lean}, and \texttt{lean4/projection\_lakefile.lean}, with the 20-theorem census described under ``Supplemental formalization'' below.
   \item
-    \emph{Scoped Lake build modules (Lean 4.34.0 / Mathlib v4.34.0):} \texttt{lean4/Po000JordanLie.lean} and \texttt{lean4/Po000JordanLieImage.lean} (formalizing the complexified associative \(C^*\)-algebra construction and positive cone of the operational Jordan--Lie algebra), \texttt{lean4/Po000JordanTrace.lean} (formalizing the canonical trace witness, idempotent polynomial projections, and positive definiteness of the central trace), \texttt{lean4/Census.lean}, and \texttt{lean4/lakefile.lean}.
+    \emph{Scoped Lake build modules (Lean 4.34.0 / Mathlib v4.34.0):} \texttt{lean4/JordanLie.lean} and \texttt{lean4/JordanLieImage.lean} (formalizing the complexified associative \(C^*\)-algebra construction and positive cone of the operational Jordan--Lie algebra), \texttt{lean4/JordanTrace.lean} (formalizing the canonical trace witness, idempotent polynomial projections, and positive definiteness of the central trace), \texttt{lean4/Census.lean}, and \texttt{lean4/lakefile.lean}.
   \item
     \emph{Arithmetic jet constants:} \texttt{lean4/po000\_short\_time\_jets.lean} (checking support-factor and factorial-normalization arithmetic, including the constants \(24\), \(64\), and \(160\) in §§5.8 and 6.3).
   \item
