@@ -7,12 +7,14 @@ import argparse
 import csv
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ALEPH = HERE.parent
 ROOT = ALEPH.parents[2]
+BASELINE = "c3e0477ac3a64f4fbc1470731a8cd021aca1bf06"
 sys.path.insert(0, str(ALEPH / "Education"))
 import build_aleph_dag as dag
 sys.path.insert(0, str(HERE / "Pfp/controls"))
@@ -35,7 +37,11 @@ def rows(path, key, size):
 
 
 def declarations(path):
-    text = dag.blank_noncode(path.read_text(encoding="utf-8"))
+    return declarations_from_text(path.read_text(encoding="utf-8"), path)
+
+
+def declarations_from_text(source, path):
+    text = dag.blank_noncode(source)
     spaces = re.findall(r"^namespace\s+(\S+)", text, re.M)
     require(len(spaces) == 1, f"{path}: review namespace handling")
     public = [d for d in dag.parse_declarations(text) if d["visibility"] == "public"]
@@ -44,7 +50,25 @@ def declarations(path):
     return spaces[0], names
 
 
-def check():
+def check_history(row, ns, decls):
+    legacy = (HERE / row["legacy"]).relative_to(ROOT).as_posix()
+    spec = f"{BASELINE}:{legacy}"
+    try:
+        blob = subprocess.check_output(["git", "rev-parse", "--verify", spec],
+                                       cwd=ROOT, text=True).strip()
+        source = subprocess.check_output(["git", "cat-file", "blob", blob],
+                                         cwd=ROOT, encoding="utf-8")
+    except subprocess.CalledProcessError as exc:
+        raise ValueError(f"Historical source unavailable: {spec}; fetch the baseline revision") from exc
+    require(blob == row["source_blob"], f"wrong historical blob for {legacy}")
+    old_ns, old_decls = declarations_from_text(source, legacy)
+    require(old_ns == ns, f"historical namespace changed for {legacy}")
+    missing = {name: kind for name, kind in old_decls.items() if decls.get(name) != kind}
+    require(not missing, f"lost or changed declaration kinds in {legacy}: {missing}")
+    return len(old_decls), len(set(decls) - set(old_decls))
+
+
+def check(check_baseline=False):
     owners = rows("OWNERS.tsv", ["legacy"], 29)
     require({p.relative_to(HERE).as_posix() for p in HERE.rglob("*.lean")} ==
             {r["legacy"] for r in owners}, "unmapped legacy module")
@@ -54,6 +78,7 @@ def check():
     require(not any(m.startswith("Aleph.Discovery.") for m in aggregate), "aggregate uses redirect")
     occupied = [n.get("reading_address") for n in nodes.values()]
     theorem_names, by_owner, by_title = set(), {}, {}
+    retained, added = 0, 0
     for row in owners:
         path = ALEPH / row["owner"]
         old = HERE / row["legacy"]
@@ -72,6 +97,11 @@ def check():
                 "import " + node["id"], f"redirect contains extra code or wrong import {old}")
         ns, decls = declarations(path)
         require(ns == row["namespace"], f"namespace changed in {path}")
+        require(re.fullmatch(r"[0-9a-f]{40}", row["source_blob"]), f"invalid blob ID for {old}")
+        if check_baseline:
+            old_count, new_count = check_history(row, ns, decls)
+            retained += old_count
+            added += new_count
         names = {k for k, kind in decls.items() if kind == "theorem"}
         require(len(names) == int(row["public_theorems"]), f"theorem count changed in {path}")
         require(not node["sorry_count"] and not node["custom_axiom_count"], f"proof hole in {path}")
@@ -79,6 +109,9 @@ def check():
         by_owner[node["path"]] = (ns, decls)
         by_title[old.stem] = names
     require(len(theorem_names) == 1145, "public theorem census or namespace collision")
+    if check_baseline:
+        require((retained, added) == (1506, 3),
+                f"historical declaration census differs: retained={retained}, added={added}")
     rows("Cogops/CLAIM_LEDGER.tsv", ["id"], 152)
     claims = rows("ProjectionObstruction/CLAIM_LEDGER.tsv", ["id"], 117)
     ids = {c["id"] for c in claims}
@@ -115,8 +148,10 @@ def check():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--emit-lean", action="store_true")
+    parser.add_argument("--check-history", action="store_true",
+                        help="verify baseline blobs and retained public declaration names/kinds")
     args = parser.parse_args()
-    names = check()
+    names = check(check_baseline=args.check_history)
     if args.emit_lean:
         print("import Aleph")
         for name in names:
@@ -124,3 +159,5 @@ if __name__ == "__main__":
     else:
         print(f"Source check passed for 29 owners, {len(names)} theorem names, "
               "977 claim rows and 352 PO audit rows. Lean replay is separate.")
+        if args.check_history:
+            print("Historical source check passed for 1,506 retained and 3 added declarations.")
