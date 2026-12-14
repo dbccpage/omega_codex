@@ -461,31 +461,42 @@ def wdp_owned_test(path: str) -> bool:
 
 
 WOLAND_CONNECT_FILES = (
-    "anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect.py",
-    "anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect_manifest.json",
-    "anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json",
-    "anomalon/omega_engine/woland_v003/runs/NEXT-W-1/attachment_trace.json",
+    "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect.py",
+    "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect_manifest.json",
+    "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json",
+    "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v003/runs/NEXT-W-1/attachment_trace.json",
 )
 WOLAND_CONNECT_PREFIXES = (
-    "src/rust/omega_engine/woland_v001/",
-    "src/rust/omega_engine/woland_v002/",
-    "src/rust/omega_engine/woland_v003/",
-    "src/rust/omega_engine/woland_v004/",
+    "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v001/",
+    "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v002/",
+    "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v003/",
+    "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v004/",
 )
+
+
+WOLAND_VERSION_ROOT = "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/"
+
+
+def woland_crate(version: str) -> str:
+    return f"{WOLAND_VERSION_ROOT}src/rust/omega_engine/woland_{version}/"
+
+
+def woland_run(version: str) -> str:
+    return f"{WOLAND_VERSION_ROOT}anomalon/omega_engine/woland_{version}/runs/NEXT-W-1/"
 
 
 def woland_version_lanes(files: Sequence[str], version: str, inputs: Sequence[str],
                          *, unit_dependencies: Sequence[str] = ()) -> dict[str, bool]:
-    crate = f"src/rust/omega_engine/woland_{version}/"
-    run = f"anomalon/omega_engine/woland_{version}/runs/NEXT-W-1/"
+    crate = woland_crate(version)
+    run = woland_run(version)
     exact_files = {
         run + "connect.py", run + "connect_manifest.json",
-        "anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py",
+        woland_run("v005") + "replay.py",
     }
     if version == "v010":
-        exact_files.add("anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json")
+        exact_files.add(woland_run("v001") + "traces.json")
     def source_input(path: str, name: str) -> bool:
-        relative = path.removeprefix(f"src/rust/omega_engine/woland_{name}/")
+        relative = path.removeprefix(woland_crate(name))
         return relative != path and (relative in ("Cargo.toml", "Cargo.lock")
                                      or (relative.startswith("src/") and relative.endswith(".rs")))
     return {
@@ -534,8 +545,8 @@ def development_plan(root: Path, base: str) -> dict:
         "integration_tests": remaining if integration else [],
         "providers": providers, "wdp": wdp, "integration": integration,
         "build_host": host, "build_example": example,
-        "woland_v003": any(p.startswith("src/rust/omega_engine/woland_v003/") for p in files),
-        "woland_v004": any(p.startswith("src/rust/omega_engine/woland_v004/") for p in files),
+        "woland_v003": any(p.startswith("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v003/") for p in files),
+        "woland_v004": any(p.startswith("experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v004/") for p in files),
         "woland_v004_connect": woland_connect_selected(files),
         **woland_version_lanes(files, "v005", ("v004", "v005")),
         **woland_version_lanes(files, "v006", ("v005", "v006")),
