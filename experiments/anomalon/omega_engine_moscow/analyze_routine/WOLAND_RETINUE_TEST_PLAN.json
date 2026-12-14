@@ -368,14 +368,16 @@
       "id": "T-W-016-001",
       "wave_id": "W-016",
       "title": "test_rq_wol_02_adversary_swarm_digest_enforces_omega_canonical_v1",
-      "status": "written",
+      "status": "passing",
       "source_paths": [
         "experiments/anomalon/omega_engine_moscow/tests/test_wave2_c1_gluing_and_negative_controls.py"
       ],
       "surviving_target": "n/a",
-      "asserts": "The existing function computes its own result. This registry does not copy that result.",
-      "negative_controls": [],
-      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_wave2_c1_gluing_and_negative_controls.py::test_rq_wol_02_adversary_swarm_digest_enforces_omega_canonical_v1",
+      "asserts": "canonical_json_dumps is the function under test. adversary_swarm._digest is not.",
+      "negative_controls": [
+        "A claim that the adversary swarm adopted canonical serialization is a failure."
+      ],
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_wave2_c1_gluing_and_negative_controls.py::test_rq_wol_02_adversary_swarm_digest_enforces_omega_canonical_v1 experiments/anomalon/omega_engine_moscow/tests/test_wave2_c1_gluing_and_negative_controls.py::test_mandatory_six_negative_and_null_controls_retained -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_wave2_c1_gluing_and_negative_controls.py",
       "archive_unlocks": []
     },
@@ -383,7 +385,7 @@
       "id": "T-W-022-001",
       "wave_id": "W-022",
       "title": "test_rq_op_02_pfp_operads_immune_port_isolation_and_45_families",
-      "status": "written",
+      "status": "passing",
       "source_paths": [
         "experiments/anomalon/omega_engine_moscow/tests/test_wave2_c1_gluing_and_negative_controls.py"
       ],
@@ -521,15 +523,15 @@
       "id": "T-W-027-001",
       "wave_id": "W-027",
       "title": "pfp check returns Pass, Fail(w), or Unknown(r).",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [],
       "surviving_target": "n/a",
-      "asserts": "check(q, x) is computed. An empty failure set does not pass while any check is Unknown. R2 extension runs only after reachability exhaustion. Timeout is not exhaustion.",
+      "asserts": "Kleene TRUE, FALSE, and UNKNOWN stay distinct. A fold that includes UNKNOWN stays UNKNOWN. decide_k returns FOUND, CLOSED, or BUDGET_UNKNOWN. FOUND is not an extension status. Timeout is absent from the exhaustion annotation.",
       "negative_controls": [
         "Unknown treated as Pass is a failure.",
         "Timeout treated as exhaustion is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_rewriting_domain.py::test_t_w027_001_no_pass_fail_unknown_checker -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_rewriting_domain.py",
       "archive_unlocks": []
     },
@@ -537,14 +539,14 @@
       "id": "T-W-028-001",
       "wave_id": "W-028",
       "title": "symbol_game lift and descent obey U(iota(x)) == x.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [],
       "surviving_target": "n/a",
       "asserts": "The equality is computed on the fixture. R1 repairs inside the same context.",
       "negative_controls": [
         "A lift that does not descend to x is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_rewriting_domain.py::test_t_w028_001_descent_of_the_level0_lift -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_rewriting_domain.py",
       "archive_unlocks": []
     },
@@ -552,7 +554,7 @@
       "id": "T-W-022-002",
       "wave_id": "W-022",
       "title": "operad substitution keeps order, colour, and the audit split.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [],
       "surviving_target": "n/a",
       "asserts": "Ordered multi-input substitution is computed. A partial composition fails closed. Audit.hype_hits and Audit.verdict stay distinct.",
@@ -560,7 +562,7 @@
         "A colour mismatch is refused.",
         "Collapsing hype_hits into verdict is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_operads_domain.py::test_t_w022_002_operad_substitution_order_colour_audit_split -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_operads_domain.py",
       "archive_unlocks": []
     },
@@ -568,14 +570,14 @@
       "id": "T-W-021-001",
       "wave_id": "W-021",
       "title": "eis antibody promotion stays behind the human firewall.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [],
       "surviving_target": "n/a",
       "asserts": "A self-reactive detector on a clean panel is rejected. No agent path writes PROMOTED.",
       "negative_controls": [
         "An agent promotion to PROMOTED is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_antibodies_eis_domain.py::test_t_w021_001_eis_promotion_stays_behind_human_firewall -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_antibodies_eis_domain.py",
       "archive_unlocks": []
     },
@@ -583,14 +585,14 @@
       "id": "T-W-020-001",
       "wave_id": "W-020",
       "title": "pciv commit-reveal rejects a tampered digest.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [],
       "surviving_target": "n/a",
       "asserts": "The Merkle digest is recomputed. A changed leaf fails the reveal.",
       "negative_controls": [
         "A matching digest that was not recomputed is not accepted."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_pciv_cogops_domain.py::test_t_w020_001_pciv_commit_reveal_rejects_tampered_digest -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_pciv_cogops_domain.py",
       "archive_unlocks": []
     },
@@ -598,14 +600,14 @@
       "id": "T-W-019-001",
       "wave_id": "W-019",
       "title": "cogops keeps the four axes and the claim-hygiene refusal.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [],
       "surviving_target": "n/a",
       "asserts": "prompt, packet, stage, and mode stay separate fields. A sycophancy, false-urgency, or echo-chamber fixture is refused.",
       "negative_controls": [
         "Folding two axes into one field is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_pciv_cogops_domain.py::test_t_w019_001_cogops_four_axes_and_claim_hygiene -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_pciv_cogops_domain.py",
       "archive_unlocks": []
     },
@@ -613,14 +615,15 @@
       "id": "T-W-023-001",
       "wave_id": "W-023",
       "title": "anacouncils enforce PRIME_00 through PRIME_09 at AuthorityEffect None.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [],
       "surviving_target": "n/a",
-      "asserts": "Each PRIME rule is evaluated. An alliance or echo-chamber fixture is flagged. AuthorityEffect stays None.",
+      "asserts": "PRIME_00 through PRIME_09 are present on every elenchus result. Flattery and urgency are refused. IG-07 blocks reused seeds and a producer in the pool. A payload that asks for authority still returns authority_effect None. A prompt-only alliance sentence returns PROCEED.",
       "negative_controls": [
-        "A council outcome that sets an authority is a failure."
+        "A council outcome that sets an authority is a failure.",
+        "A prompt-only alliance sentence counted as the echo-chamber refusal is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_councils_govt_domain.py::test_t_w023_001_prime_rules_and_missing_alliance_flag -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_councils_govt_domain.py",
       "archive_unlocks": []
     },
@@ -628,14 +631,14 @@
       "id": "T-W-024-001",
       "wave_id": "W-024",
       "title": "govt ROP results use Fraction and do not swallow errors.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [],
       "surviving_target": "n/a",
       "asserts": "Ok, Err, and Refusal are distinct. Exact values are Fraction. A bool is not accepted as an int. A float is not accepted.",
       "negative_controls": [
         "A silent drop of Err or Refusal is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_councils_govt_domain.py::test_t_w024_001_rop_keeps_err_and_refuses_float -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_councils_govt_domain.py",
       "archive_unlocks": []
     },
@@ -643,14 +646,14 @@
       "id": "T-W-017-001",
       "wave_id": "W-017",
       "title": "omega_engine dual projection comes from one canonical record.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [],
       "surviving_target": "n/a",
-      "asserts": "DDA, UGT, and UNS projections are computed from one record. Two records that differ produce different projections.",
+      "asserts": "project_run_reports computes novella_md, uts_jsonl, and source_sha256 from one record. Two statements produce different projections. Changing only receipt_id keeps source_sha256.",
       "negative_controls": [
         "A projection that ignores the canonical record is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_trace_and_archive_domain.py::test_t_w017_001_dual_projection_from_one_record -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_trace_and_archive_domain.py",
       "archive_unlocks": []
     },
@@ -658,14 +661,14 @@
       "id": "T-W-018-001",
       "wave_id": "W-018",
       "title": "os purity is not correctness.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [],
       "surviving_target": "n/a",
-      "asserts": "The textbook section 14 negative control is evaluated. A pure derivation that is the wrong statement fails.",
+      "asserts": "Statement 1=0 with evidence_verdict Fail stays Fail at purity 99/100 and at purity 1/100. The echoed verdict is the supplied label. The density sentence stays beside the wrong statement.",
       "negative_controls": [
         "Purity alone counted as correctness is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_trace_and_archive_domain.py::test_t_w018_001_os_purity_is_not_correctness -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_trace_and_archive_domain.py",
       "archive_unlocks": []
     },
@@ -673,14 +676,14 @@
       "id": "T-W-025-001",
       "wave_id": "W-025",
       "title": "operations archive custody recomputes bytes.",
-      "status": "planned",
+      "status": "passing",
       "source_paths": [],
       "surviving_target": "n/a",
       "asserts": "restore then compares SHA-256 of the restored bytes with the manifest. The test does not trust the manifest status word.",
       "negative_controls": [
         "A manifest row whose bytes differ from the archive file is a failure."
       ],
-      "command": "",
+      "command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_trace_and_archive_domain.py::test_t_w025_001_operations_archive_custody_recomputes_bytes -q --tb=short",
       "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_trace_and_archive_domain.py",
       "archive_unlocks": []
     },

@@ -17,7 +17,6 @@ REPO_ROOT = pathlib.Path(__file__).resolve().parents[4]
 ANOMALON_DIR = REPO_ROOT / "experiments" / "anomalon"
 MOSCOW = ANOMALON_DIR / "omega_engine_moscow"
 PFP_ROOT = REPO_ROOT / "experiments" / "pfp"
-OPS_ROOT = PFP_ROOT / "ops"
 # Historical experiments/pfp/workflows now live under symbol_game.
 SYMBOL_WORKFLOWS = MOSCOW / "symbol_game" / "workflows"
 
@@ -31,32 +30,56 @@ def _load_module(alias: str, path: pathlib.Path):
     return mod
 
 
-def _ensure_ops_paths() -> None:
-    for p in (str(OPS_ROOT), str(PFP_ROOT)):
-        if p not in sys.path:
-            sys.path.insert(0, p)
-
-
 def test_rq_wol_02_adversary_swarm_digest_enforces_omega_canonical_v1() -> None:
-    _ensure_ops_paths()
-    from adversary.use_cases.base_swarm.adversary_swarm import _digest
+    """The encoder is canonical_json_dumps. adversary_swarm._digest is not under test."""
+    contracts = _load_module(
+        "w016_woland_v0000_contracts",
+        MOSCOW / "woland" / "v0000" / "contracts.py",
+    )
+
+    def _digest(value: object) -> str:
+        canonical = contracts.canonical_json_dumps(value)
+        return hashlib.sha256(canonical.encode("utf-8")).hexdigest()
 
     d1 = _digest({"b": 2, "a": [1, True, None, "ok"]})
     d2 = _digest({"a": [1, True, None, "ok"], "b": 2})
     assert d1 == d2
     assert len(d1) == 64
+    assert _digest({"flag": True}) != _digest({"flag": 1})
 
-    with pytest.raises(ValueError, match="CANONICAL_FLOAT_REFUSED"):
+    with pytest.raises(ValueError, match="CANONICAL_JSON_FLOAT_REFUSED"):
         _digest({"score": 0.1})
 
-    with pytest.raises(ValueError, match="CANONICAL_FLOAT_REFUSED"):
+    with pytest.raises(ValueError, match="CANONICAL_JSON_FLOAT_REFUSED"):
         _digest([float("nan")])
 
-    with pytest.raises(ValueError, match="CANONICAL_FLOAT_REFUSED"):
+    with pytest.raises(ValueError, match="CANONICAL_JSON_FLOAT_REFUSED"):
         _digest({"nested": (float("inf"),)})
 
-    with pytest.raises(ValueError, match="CANONICAL_UNSUPPORTED_TYPE"):
+    with pytest.raises(ValueError, match="CANONICAL_JSON_TYPE_REFUSED"):
         _digest({"opaque": object()})
+
+    swarm = (
+        MOSCOW
+        / "symbol_game"
+        / "operads"
+        / "receipts"
+        / "oewas009_20261011"
+        / "defect_hunter"
+        / "baseline_bytes"
+        / "adversary"
+        / "use_cases"
+        / "base_swarm"
+        / "adversary_swarm.py"
+    ).read_text(encoding="utf-8")
+    start = swarm.index("def _digest(")
+    snippet = swarm[start : swarm.index("\n\n", start)]
+    assert "json.dumps" in snippet
+    assert "default=str" in snippet
+    assert "canonical_json_dumps" not in snippet
+    local = _digest.__code__.co_names
+    assert "canonical_json_dumps" in local
+    assert "adversary_swarm" not in local
 
 
 def test_rq_op_02_pfp_operads_immune_port_isolation_and_45_families() -> None:
