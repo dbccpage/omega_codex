@@ -1488,7 +1488,7 @@ roots = ["OmegaCodexEschaton.ReportCollision"]
 
 [[lean_lib]]
 name = "EschatonFrozenSeparationCapacity"
-srcDir = "atlas/papers/008_proposal_fidelity_protocol/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
+srcDir = "atlas/papers/008_proposal_fidelity_protocol/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
 roots = ["Derivation.SeparationCapacity"]
 
 [[lean_lib]]
@@ -1558,12 +1558,12 @@ roots = ["Derivation.Quot"]
 
 [[lean_lib]]
 name = "EschatonFrozenPigeonhole"
-srcDir = "atlas/papers/008_proposal_fidelity_protocol/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
+srcDir = "atlas/papers/008_proposal_fidelity_protocol/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
 roots = ["Derivation.Pigeonhole"]
 
 [[lean_lib]]
 name = "EschatonFrozenCapacityBound"
-srcDir = "atlas/papers/008_proposal_fidelity_protocol/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
+srcDir = "atlas/papers/008_proposal_fidelity_protocol/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
 roots = ["Derivation.CapacityBound"]
 
 [[lean_lib]]
@@ -1613,17 +1613,17 @@ roots = ["OmegaCodexEschaton.BoundaryWeights"]
 
 [[lean_lib]]
 name = "EschatonFrozenInterpreterBoundary"
-srcDir = "atlas/papers/008_proposal_fidelity_protocol/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
+srcDir = "atlas/papers/008_proposal_fidelity_protocol/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
 roots = ["Derivation.InterpreterBoundary"]
 
 [[lean_lib]]
 name = "EschatonFrozenLocalStrategy"
-srcDir = "atlas/papers/008_proposal_fidelity_protocol/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
+srcDir = "atlas/papers/008_proposal_fidelity_protocol/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
 roots = ["Derivation.LocalStrategy"]
 
 [[lean_lib]]
 name = "EschatonFrozenG1Class"
-srcDir = "atlas/papers/008_proposal_fidelity_protocol/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
+srcDir = "atlas/papers/008_proposal_fidelity_protocol/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
 roots = ["Derivation.G1Class"]
 
 [[lean_lib]]
@@ -1893,12 +1893,12 @@ roots = ["AmplitudeBridge", "ComponentQuantum"]
 
 [[lean_lib]]
 name = "AnomalonBoundaryLaws"
-srcDir = "atlas/papers/008_proposal_fidelity_protocol/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
+srcDir = "atlas/papers/008_proposal_fidelity_protocol/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
 roots = ["Derivation.Attachment", "Derivation.BoundaryCancellation", "Derivation.Compression", "Derivation.HigherStructure", "Derivation.LadderGeneral", "Derivation.PrimDiff", "Derivation.PrimitiveCore", "Derivation.PrimitivePassage", "Derivation.RenamingStructure", "Derivation.TraceAlgebra", "Derivation.TransitionAlphabet", "Derivation.WeightProfile"]
 
 [[lean_lib]]
 name = "EschatonInterpreterSources"
-srcDir = "atlas/papers/008_proposal_fidelity_protocol/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
+srcDir = "atlas/papers/008_proposal_fidelity_protocol/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
 roots = [
   "Derivation.Basic",
   "Derivation.Bridge",
