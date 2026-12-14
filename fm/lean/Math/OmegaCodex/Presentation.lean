@@ -1,6 +1,6 @@
-import BehavioralQuotient
+import Aleph.«1.1.0.0.204.BehavioralQuotient»
 import Aleph.«1.2.0.0.33.LocalToGlobalConfluence»
-import FiniteDistinction
+import Aleph.«1.1.0.0.198.FiniteDistinction»
 
 /-!
 # Presentation, compressed presentation, emission (DER-600, Codex spine rung 5)

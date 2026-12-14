@@ -5,38 +5,38 @@ defaultTargets = ["CosmosCheckpoint", "SpineReplays", "U1Foundations", "GenesisF
 [[lean_lib]]
 name = "CosmosCheckpoint"
 roots = [
-  "AttestationControls",
-  "BinaryCoordinates",
-  "Checkpoint",
+  "Aleph.«1.2.0.0.4.AttestationControls»",
+  "Aleph.«1.2.0.0.7.BinaryCoordinates»",
+  "Aleph.«1.2.0.0.72.Checkpoint»",
   "Aleph.«0.4.4.0.17.Compression»",
-  "CorrectionCensus",
-  "CorrectionOrigins",
-  "EncounterAttestation",
-  "EncounterPerformance",
-  "FixedReader",
-  "ObsDescent",
-  "OccasionNameBinding",
-  "PartnerNameWarrant",
-  "PartnerOrbitCoverage",
+  "Aleph.«1.2.0.0.13.CorrectionCensus»",
+  "Aleph.«1.2.0.0.14.CorrectionOrigins»",
+  "Aleph.«1.2.0.0.21.EncounterAttestation»",
+  "Aleph.«1.2.0.0.22.EncounterPerformance»",
+  "Aleph.«1.2.0.0.26.FixedReader»",
+  "Aleph.«1.2.0.0.8.ObsDescent»",
+  "Aleph.«1.2.0.0.35.OccasionNameBinding»",
+  "Aleph.«1.2.0.0.37.PartnerNameWarrant»",
+  "Aleph.«1.2.0.0.38.PartnerOrbitCoverage»",
   "Aleph.«0.0.2.2.0.DifferenceVocabulary»",
   "Aleph.«0.0.2.2.1.PrimitiveVocabulary»",
-  "ReaderCorpusReuse",
-  "ReportReader",
-  "TwoSidedCorrection",
-  "TwoSidedCorrectionControls",
-  "WarrantHistories",
-  "WitnessedComparison",
-  "OccasionNameVerdict",
-  "VerdictMinimum",
-  "AcceptanceLawCollision",
-  "BinaryChannel",
-  "BinaryLawDistinction",
-  "BinaryVariation",
+  "Aleph.«1.2.0.0.39.ReaderCorpusReuse»",
+  "Aleph.«1.2.0.0.42.ReportReader»",
+  "Aleph.«1.2.0.0.48.TwoSidedCorrection»",
+  "Aleph.«1.2.0.0.49.TwoSidedCorrectionControls»",
+  "Aleph.«1.2.0.0.51.WarrantHistories»",
+  "Aleph.«1.2.0.0.52.WitnessedComparison»",
+  "Aleph.«1.2.0.0.36.OccasionNameVerdict»",
+  "Aleph.«1.2.0.0.50.VerdictMinimum»",
+  "Aleph.«1.2.0.0.3.AcceptanceLawCollision»",
+  "Aleph.«1.2.0.0.6.BinaryChannel»",
+  "Aleph.«1.2.0.0.8.BinaryLawDistinction»",
+  "Aleph.«1.2.0.0.9.BinaryVariation»",
   "RationalQubitCarrier",
-  "DiagonalTrace",
-  "CoherentPreparations",
+  "Aleph.«1.2.0.0.58.DiagonalTrace»",
+  "Aleph.«1.2.0.0.55.CoherentPreparations»",
   "WeightedFlipChannel",
-  "DiagonalErasure",
+  "Aleph.«1.2.0.0.57.DiagonalErasure»",
   "SquareGramRepair",
 ]
 
@@ -87,7 +87,7 @@ defaultFacets = ["extraDep"]
 [[lean_lib]]
 name = "SpineReplays"
 roots = [
-  "AdditiveTensorCompletion",
+  "Aleph.«1.1.0.0.203.AdditiveTensorCompletion»",
   "DaggerObserverPairing",
   "WitnessedDifference.FiniteHermitianization",
   "FiniteStateEffectReadout",
@@ -95,7 +95,7 @@ roots = [
   "MatrixAdapter",
   "PatchInterval",
   "RawFractionArithmetic",
-  "RegimeAndColon",
+  "Aleph.«1.2.0.0.40.RegimeAndColon»",
   "ThreeIsNotARationalNorm",
   "TriangleFactor",
   "WeightSplitting",
@@ -595,7 +595,7 @@ roots = [
   "Aleph.«0.2.4.0.10.PointedOccurrence»",
   "Aleph.«0.2.4.0.11.PointedOccurrenceCompat»",
   "Aleph.«0.2.4.0.13.PrimitiveWitnessCompat»",
-  "AnomalonCosmos.LGGRPrimitiveDifference",
+  "Aleph.LGGRPrimitiveDifference",
   "Aleph.«0.2.4.0.23.BoundaryWeights»",
   "Aleph.«0.4.4.0.23.Core»",
   "OmegaCodex.HistogramDescent",
@@ -654,23 +654,24 @@ roots = ["AlgebraicTopology.Cohomology.Singular.Coefficients", "Probability.Enta
 # Core Anomalon Cosmos Init-only spine (v4.33.0, zero Mathlib)
 [[lean_lib]]
 name = "AnomalonCosmos"
-srcDir = "AnomalonCosmos"
+srcDir = "."
 roots = [
-  "OccurrenceLadder",
-  "ProfilePreorderAndGenerator",
-  "StagingRecovery",
-  "OntologyBasic",
-  "OntologyPrimitiveBridge",
-  "FiniteConsequences",
-  "Sweeper",
-  "LGGR",
-  "LggrNonFactorization",
-  "CosmosSpineChecks",
-  "ObsDescent",
-  "NoOutside",
-  "ObservationIdentity",
-  "Regime4Renaming",
-  "RuleCoverageBlindness",
+  "Aleph.«1.2.0.0.63.OccurrenceLadder»",
+  "Aleph.«1.2.0.0.53.ProfilePreorderBridge»",
+  "Aleph.«1.2.0.0.68.StagingRecovery»",
+  "Aleph.«1.2.0.0.4.OntologyBasic»",
+  "Aleph.«1.2.0.0.5.OntologyPrimitiveBridge»",
+  "Aleph.«1.2.0.0.59.FiniteConsequences»",
+  "Aleph.«1.2.0.0.69.Sweeper»",
+  "Aleph.«1.2.0.0.0.LGGR»",
+  "Aleph.«1.2.0.0.1.LggrNonFactorization»",
+  "Aleph.«1.2.0.0.15.TriangleSpineChecks»",
+  "Aleph.«1.2.0.0.56.CosmosSpineChecks»",
+  "Aleph.«1.2.0.0.8.ObsDescent»",
+  "Aleph.«1.2.0.0.6.NoOutside»",
+  "Aleph.«1.2.0.0.13.ObservationIdentity»",
+  "Aleph.«1.2.0.0.12.Regime4Renaming»",
+  "Aleph.«1.2.0.0.11.RuleCoverageBlindness»",
 ]
 
 [[lean_lib]]
@@ -731,42 +732,42 @@ roots = [
 
 [[lean_lib]]
 name = "AnomalonCosmosLoose"
-srcDir = "AnomalonCosmos"
+srcDir = "."
 roots = [
-  "FamilyKnowledge",
-  "RulerTransport",
-  "SummarySufficiency",
-  "WitnessedComparison",
-  "EmpiricalModel",
-  "EmpiricalRepair",
-  "LocalToGlobalConfluence",
-  "EdgeWithoutNodes",
-  "GeneralBoundaryCancellation",
-  "EncounterAttestation",
-  "BoundaryReceipt",
-  "ContextParityCertificates",
-  "LocalCompatibility",
-  "TorsorAndOperations",
-  "MirrorNonIdentification",
-  "IncidenceIdentity",
-  "CorrectionOrigins",
-  "EncounterPerformance",
-  "FixedReader",
-  "ReaderCorpusReuse",
-  "BinaryCoordinates",
-  "WarrantHistories",
-  "TwoSidedCorrection",
-  "Ignition",
-  "LocalReuse",
-  "RetentionAndRefusal",
-  "ReportDescent",
-  "FamilyClosureNaturality",
+  "Aleph.«1.2.0.0.25.FamilyKnowledge»",
+  "Aleph.«1.2.0.0.44.RulerTransport»",
+  "Aleph.«1.2.0.0.46.SummarySufficiency»",
+  "Aleph.«1.2.0.0.52.WitnessedComparison»",
+  "Aleph.«1.2.0.0.19.EmpiricalModel»",
+  "Aleph.«1.2.0.0.20.EmpiricalRepair»",
+  "Aleph.«1.2.0.0.33.LocalToGlobalConfluence»",
+  "Aleph.«1.2.0.0.18.EdgeWithoutNodes»",
+  "Aleph.«1.2.0.0.27.GeneralBoundaryCancellation»",
+  "Aleph.«1.2.0.0.21.EncounterAttestation»",
+  "Aleph.«1.2.0.0.10.BoundaryReceipt»",
+  "Aleph.«1.2.0.0.12.ContextParityCertificates»",
+  "Aleph.«1.2.0.0.30.LocalCompatibility»",
+  "Aleph.«1.2.0.0.47.TorsorAndOperations»",
+  "Aleph.«1.2.0.0.34.MirrorNonIdentification»",
+  "Aleph.«1.2.0.0.29.IncidenceIdentity»",
+  "Aleph.«1.2.0.0.14.CorrectionOrigins»",
+  "Aleph.«1.2.0.0.22.EncounterPerformance»",
+  "Aleph.«1.2.0.0.26.FixedReader»",
+  "Aleph.«1.2.0.0.39.ReaderCorpusReuse»",
+  "Aleph.«1.2.0.0.7.BinaryCoordinates»",
+  "Aleph.«1.2.0.0.51.WarrantHistories»",
+  "Aleph.«1.2.0.0.48.TwoSidedCorrection»",
+  "Aleph.«1.2.0.0.28.Ignition»",
+  "Aleph.«1.2.0.0.31.LocalReuse»",
+  "Aleph.«1.2.0.0.43.RetentionAndRefusal»",
+  "Aleph.«1.2.0.0.41.ReportDescent»",
+  "Aleph.«1.2.0.0.24.FamilyClosureNaturality»",
 ]
 
 [[lean_lib]]
 name = "AnomalonCosmosArchive"
-srcDir = "Archive"
-roots = ["BehavioralQuotient", "FiniteDistinction", "AdditiveTensorCompletion", "GenerativeHistoryCompression"]
+srcDir = "."
+roots = ["Aleph.«1.1.0.0.204.BehavioralQuotient»", "Aleph.«1.1.0.0.198.FiniteDistinction»", "Aleph.«1.1.0.0.203.AdditiveTensorCompletion»", "Aleph.«1.1.0.0.205.GenerativeHistoryCompression»"]
 
 [[lean_lib]]
 name = "AnomalonCosmosStudies"
@@ -863,9 +864,9 @@ srcDir = "Math/Imported/WitnessedDifference"
 roots = ["WitnessedDifference.Core"]
 
 [[lean_lib]]
-name = "OmegaEngineMoscowOperads"
+name = "AlephWolandOperads"
 srcDir = "."
-roots = ["OmegaEngine.Moscow.Operads"]
+roots = ["Aleph.Woland.Operads"]
 [[lean_lib]]
 name = "MajoranaQuantum"
 srcDir = "Sciences/Physics/Quantum"
@@ -887,11 +888,6 @@ roots = [
 name = "AlephSrcMath"
 srcDir = "Math"
 roots = ["WitnessedDifference.CertifiedPreservers", "WitnessedDifference.Obstruction", "WitnessedDifference.CycleL1Minimum", "WitnessedDifference.BalancePreservingEdits", "WitnessedDifference.ClassicalZeroClassRetract", "WitnessedDifference.FunctionalClassification", "WitnessedDifference.ProbeAcquisition", "WitnessedDifference.ProductOfExperts", "WitnessedDifference.AdditiveReachContainment", "Algebra.RawFractionArithmetic", "AlgebraicTopology.FiniteCochain", "LinearAlgebra.WeylCommutant", "Geometry.CayleyMengerSchlafli", "Reasoning.EncounterClocks", "Reasoning.EncounterTestimony", "WitnessedDifference.AreaSpectrumLadder", "WitnessedDifference.CoherentPresentation2Groupoid", "WitnessedDifference.ComponentHolonomy", "WitnessedDifference.FamilyRelations", "WitnessedDifference.IdentificationObstruction", "WitnessedDifference.LggrIKernelComposition", "WitnessedDifference.NaturalSectionHolonomy", "WitnessedDifference.NonabelianCurvatureShadow", "WitnessedDifference.RelatedFamily2Groupoid", "WitnessedDifference.CurvatureRefinement", "WitnessedDifference.FiniteGravityObstructions", "WitnessedDifference.GraphTallyCohomology"]
-
-[[lean_lib]]
-name = "AlephSrcProofChecks"
-srcDir = "ProofChecks"
-roots = ["WitnessedDifference.LggrITwoRateDashboard"]
 
 [[lean_lib]]
 name = "Aleph"
@@ -941,11 +937,6 @@ name = "AlephCochainConsumerSources"
 srcDir = "Sciences/Physics/Quantum"
 roots = ["DerivationDagQMClosure"]
 
-[[lean_lib]]
-name = "AnomalonRelationEvidence"
-srcDir = "ProofChecks"
-roots = ["DerivationSources.Lggr.N11ArchivePapers.VolumeI.OmegaCensus", "Research.UnnamedStructure.C1.Mutants", "Research.UnnamedStructure.C2.Mutants", "Research.UnnamedStructure.C3.Mutants", "Research.UnnamedStructure.C4.Mutants", "Research.UnnamedStructure.C5.Mutants", "Research.UnnamedStructure.C6.Mutants", "Research.UnnamedStructure.C6.ReviewMutants", "WitnessedDifference.EnergySlopeExperiment", "WitnessedDifference.LggrIFiveTraceSource"]
-
 # Replay the four boundary laws in their shared original Lean 4.33 source edition.
 
 [[lean_lib]]
@@ -991,13 +982,8 @@ srcDir = "Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anoma
 roots = ["SLevel"]
 
 [[lean_lib]]
-name = "PrimitiveRepairReadoutChecks"
-srcDir = "ProofChecks"
-roots = ["DerivationSources.Integration.Agent4SourceReadouts.Legacy.SourceChecks"]
-
-[[lean_lib]]
 name = "UnaryGrammarOwner"
-roots = ["Archive.GrammarDepthCeiling"]
+roots = ["Aleph.«0.8.4.1.1.GrammarDepthCeiling»"]
 
 [[lean_lib]]
 name = "EschatonInterpreterSources"
@@ -1027,7 +1013,7 @@ roots = [
 [[lean_lib]]
 name = "NativePassageSources"
 srcDir = "."
-roots = ["Archive.Path", "Archive.Passage"]
+roots = ["Aleph.«0.4.4.0.147.Path»", "Aleph.«0.4.4.0.148.Passage»"]
 
 [[lean_lib]]
 name = "AlephQubitMatrixSource"
@@ -1048,3 +1034,8 @@ roots = ["EmbeddedLimits"]
 name = "GenesisAtlasMssnCrosswalk"
 srcDir = "../../atlas/papers/000_anomalon_cosmos/ANA-003-GEN/lean4"
 roots = ["GenesisAtlas.Ch01_GroundAndDiff", "GenesisAtlas.Ch02_FibersAndU1", "GenesisAtlas.Ch03_SnMssnCapacity", "GenesisAtlas.Ch04_HorizonAndEndogenous"]
+
+[[lean_lib]]
+name = "AnomalonRelationEvidence"
+srcDir = "ProofChecks"
+roots = ["Research.UnnamedStructure.C1.Mutants", "Research.UnnamedStructure.C2.Mutants", "Research.UnnamedStructure.C3.Mutants", "Research.UnnamedStructure.C4.Mutants", "Research.UnnamedStructure.C5.Mutants", "Research.UnnamedStructure.C6.Mutants", "Research.UnnamedStructure.C6.ReviewMutants"]

@@ -1,4 +1,4 @@
-import AnomalonCosmos.LGGRPrimitiveDifference
+import Aleph.LGGRPrimitiveDifference
 
 /-!
 # Reusable Local-Green / Global-Red witnesses
@@ -311,3 +311,6 @@ theorem scope_boundary_snapshot :
 
 end LGGRWitness
 end OmegaWorld
+
+private def l5aProvenance : String :=
+  "Origin: lean4/WorldLGGRWitness.lean Claim: exactPairFactorOrLGGRWitness AuthorityEffect: None Scope Fence: this file does not claim unproved continuum physics and does not inherit authority beyond its proved statements Level: L5"

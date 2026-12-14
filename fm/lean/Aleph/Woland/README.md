@@ -21,6 +21,9 @@ The other modules are deliberately small, core-Lean repair kernels.
   obstruction certificate; it intentionally does not pretend to define an
   iterated `Joint` without fixing its changing codomain.
 
+- `Operads.lean` and `Operads/` contain the operad kernel moved from
+  `OmegaEngine/Moscow/Operads`. The module path is `Aleph.Woland.Operads`.
+
 The modules have no Mathlib dependency.  Analytic, physical, and runtime
 claims remain outside this directory until their assumptions are stated and
 proved explicitly.

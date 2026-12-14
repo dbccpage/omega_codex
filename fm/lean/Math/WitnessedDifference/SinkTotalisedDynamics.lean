@@ -1,5 +1,5 @@
-import WitnessedDifference.BehavioralQuotient
-import WitnessedDifference.FiniteDistinction
+import Aleph.«1.1.0.0.204.BehavioralQuotient»
+import Aleph.«1.1.0.0.198.FiniteDistinction»
 import WitnessedDifference.GuardedHistoryCoherence
 
 /-!
