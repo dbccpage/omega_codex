@@ -1,0 +1,6 @@
+lifts=16 trace_agree_horizons_0..16=all irrefl2=2 period4=2
+c4_following_lifts=1
+writable_labellings slot6=64/1024 slot10=1024/1024
+corner_predicates=16 forcing_and_nonvacuous=[1]
+consecutive_window_layouts_checked=120 joint_specimen_ok=20 (all have 9 distinct window slots; +anchor => >=10)
+ALL CHECKS PASS
