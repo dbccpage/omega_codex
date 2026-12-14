@@ -1,6 +1,6 @@
 # OWE-200 — Host status of the pricing principles: bounded advance
 
-AuthorityEffect: None. Not pushed. Node: `OWE-200`
+AuthorityEffect: None. Research packet only. Node: `OWE-200`
 (`SPINE-R12-PRICING-PRINCIPLES-HOST-STATUS`, R2 main line), read in full from
 `~/workspace/derivations_next3/owe-200.json`. **This does not close OWE-200
 and does not claim DERIVED.** It formalizes, kernel-checked and axiom-free,
@@ -66,8 +66,11 @@ defect making blanket soundness under `{propext, Quot.sound}` false for
 that executable; 4.33.1 replay of 86 declarations).
 
 **Fences / gaps.** GitHub returned HTTP 429 on the DER-14102 fetch: hard
-stop, no further GitHub calls were made. DER-14102's statement is therefore
-SUPPLIED only as an input edge (`motivates_bridge`), not read. The atlas
+stop, no further GitHub calls were made. DER-14102's statement was therefore
+not read in the original run. During PR review its pinned shard was recovered
+(blob as above): it records pricing equivalences and explicitly leaves
+external host non-derivability transfer open in OWE-200. Its Lean source
+was not replayed by the reviewer. The atlas
 guide tooling (`apps/codex_search/atlas/`) is not present locally and could
 not be fetched remotely under the 429 fence; atlas packet unobtained,
 recorded as a gap, nothing exploratory substituted.
@@ -185,7 +188,7 @@ corrected kernel or an abstract calculus, not 4.33.0.
 | 8 | All five hold in classical set interpretation; UniqueChoice true, BinarySelection false in Jech symmetric model under Carneiro Lean 3 semantics | SUPPLIED (README; Jech §5.4/Thm 5.20 and Carneiro §6 as cited there) |
 | 9 | 4.33.0 blanket soundness under permitted axiom policy is false; 4.33.1 replay checks 86 declarations | SUPPLIED (README) |
 | 10 | Any of the five is unprovable/refutable/independent in H1 (corrected 4.33.1 choice-free calculus) | OPEN — exact missing Term below |
-| 11 | DER-14102's content; atlas packet | OPEN/unobtained (429 fence; atlas tooling absent locally) |
+| 11 | DER-14102 source replay; atlas packet | OPEN/unobtained (original 429 fence; atlas tooling absent locally); node statement recovered in review |
 
 No FINITELY CHECKED claim is made by the new artifact (DER-16120's census
 is the finite check, SUPPLIED). No claim is REFUTED except the fork-internal
@@ -199,9 +202,11 @@ iff `¬p x ∨ ¬¬p x` — a WLEM instance, not less. Smallest failure:
 the relation has no value at the root and UniqueChoiceBool cannot be
 applied. This is exactly why the rung costs WLEM and why it stops short
 of BoolComp (which would need `p ∨ ¬p` at the root, refuted by the same
-atom). Conversely at either leaf every fork proposition is decided, so
-all five internal forms hold at leaves — the obstruction is purely the
-root's two incomparable futures.
+atom). In the external classical truth-table interpretation, either terminal
+leaf has a decided proposition and a Boolean classifier. This is not an
+unconditional Lean proof of arbitrary predicate decidability or unique
+choice at a leaf: the fibrewise graph-to-function extraction still has
+the meta-level price identified in §3.
 
 ## What this does not establish
 

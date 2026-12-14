@@ -1,6 +1,6 @@
 # OWE-08 — Endogenous Sheet-Flip Holonomy Forcing and Ten-Stick Carrier Selection Beyond Minimal n = 3 (N19–N20)
 
-- **AuthorityEffect:** None. Not pushed. Staged only.
+- **AuthorityEffect:** None. Research packet only.
 - **Status:** **NOT DERIVED.** Bounded advance below; residual named in §6.
 - **holds_on:** `ten_stick_carrier_and_period_four_necessity_terms`
   (node `defines_terms` = `holds_on` = that key; incoming motivates_bridge
@@ -22,7 +22,8 @@ Recovered sequentially via `/opt/hatch/bin/github get_file_contents`
 DER-16040, DER-03, DER-25, DER-56 node JSON; artifact docs
 `visible_trace_and_component_gluing.md`, `der_16040_trace_and_gluing.md`,
 `3_regime_fields.md`, and the follow-up `owe_08_probe_and_lift_selection.md`
-(linked from the visible-trace doc). Copies in `sources/`.
+(linked from the visible-trace doc). The fetched owner copies are not included
+in this committed packet.
 
 **Fence / gap:** GitHub returned **HTTP 429** on
 `fm/lean/AnomalonCosmos/WitnessedDifference/TraceAndGluing.lean`; fetching
@@ -136,22 +137,24 @@ starts, separate anchor) and
   where irreflexivity fails. Joint specimen / named reflection are
   alternative slot-axis Terms (follow-up, **S**/**F** here).
 
-Exact extra Terms needed, stated as obligations on upstream provenance:
+Two necessary separations, stated as obligations on upstream provenance:
 **(T1)** a rule, derived from the reconstruction's own terms, that
 excludes the trivial lift — C4 shared-setting handoff is a sufficient
 form; its upstream source is the open part. **(T2)** a rule, likewise
 derived, that excludes overlapping allocation — independent writes,
 joint endpoint specimen on one board, or single named-reflection map are
-sufficient forms; their upstream source is the open part. T1 and T2 are
-independent: neither implies the other (controls above), so both must be
-supplied; a single-axis Term cannot close the node.
+sufficient forms; their upstream source is the open part. The controls show that neither concrete axis condition implies the other
+on the Original domain. Both separations must be warranted, but one joint
+rule could provide both; the proof does not require two independently
+derived Terms or establish their provenance. C4 and independent writes
+are sufficient examples, not uniquely necessary formulations.
 
 ## 4. Boundary check
 
-- Smallest counterexample to "trace + local probes force sheet":
+- Concrete counterexample to "trace + local probes force sheet":
   (triv, slot10) — Original holds, trace identical to sheet at every
   horizon, `Irrefl2` false (2-step returns `(false,false)`).
-- Smallest counterexample to "trace + local probes force injectivity":
+- Concrete counterexample to "trace + local probes force injectivity":
   (sheet, slot6) — shared cell `slot6 1 = slot6 3 = 1`; labelling true
   only at address 3 is unwritable; 960/1024 labellings unwritable.
 - Boundary of the floor: n=9 admits no injection (Lean, all maps);
@@ -160,8 +163,10 @@ supplied; a single-axis Term cannot close the node.
   and forces nothing. Boundary of joint specimen: per-probe specimen
   separately is satisfiable on slot6; jointly it is not (slot 1 conflict).
 - Failed implications recorded: Original ⇏ Irrefl2; Original ⇏ Injective;
-  C4 ⇏ Injective; Independent ⇏ Irrefl2; trace-factoring ⇏ either;
-  local-summary-factoring ⇏ either.
+  C4 ⇏ Injective; Independent ⇏ Irrefl2. A trace/local-summary
+  predicate accepting the good corner cannot force the conjunction
+  (Lean theorem); the individual failures follow by comparing the
+  same summaries at the two separate bad corners.
 
 ## 5. Receipts (verbatim)
 
@@ -208,8 +213,8 @@ setting, and whether the probes can read the same endpoint specimen
 together on an agreed linear layout), of rules excluding (triv, ·) and
 (·, slot6). §3 proves this residual cannot be shrunk abstractly: any
 closing Term must separate both axes, the weakest abstract forcing
-predicate is the conclusion pair itself, and trace/local data provably
-cannot supply either separation. Not established here: joint-specimen
+predicate is the conclusion pair itself, and trace/local data cannot supply both separations while accepting the
+good corner. Not established here: joint-specimen
 forcing in Lean (Python bounded control + supplied follow-up only);
 board-existence form of independent writes (DER-16040 supplied);
 anything about `owe_08_original_terms.md`, `research_map.md`, the Rust

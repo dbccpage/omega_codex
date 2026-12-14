@@ -1,6 +1,6 @@
-# OWE-350 — bounded advance: identification price trichotomy
+# OWE-350 — bounded advance: identification decoder boundaries
 
-**AuthorityEffect: None. Not pushed. Status: OPEN — not DERIVED.**
+**AuthorityEffect: None. Research packet only. Status: OPEN — not DERIVED.**
 The R7 question (whether R7 syntax/checker themselves yield the identification)
 remains open; this packet sharpens *what any such identification must carry*
 and prices the alternatives exactly.
@@ -47,7 +47,7 @@ whether R7 syntax/checker yield this identification is open.
 
 DER-14302 prices Lean `Eq` specifically; campaign prices the verdict bit
 specifically; Agda supplies the univalent-host equivalence. This packet proves
-the **host-independent trichotomy** for an abstract identification family
+the **abstract decoder boundaries** for an identification family
 `Id P Q` with decoder `decode : Id P Q → PresIso P Q`, in standalone Lean
 4.35.0 core (`Owe350Price.lean`, 263 lines, sha256 `a0ba9d7e…`), so the R7
 obligation is stated as a checkable interface rather than per-host instances.
@@ -67,8 +67,11 @@ zero preservation, zero-relation laws); groupoid laws are owner-equivalent
   surjectively at xor (instance of the above; compare DER-14302
   `bundledOfEq`/`not_hostEqUnivalentAt_xorPres`, same conclusion, wider scope).
 - `no_surj_factor_subsingleton`: decoding factoring through any subsingleton
-  (retained verdict bit) is not surjective (generalizes campaign
-  `bit_only_cannot_decode`).
+  (for example, one fixed accepted verdict with proof-irrelevant evidence)
+  is not surjective. This is not an obstruction for an arbitrary Boolean
+  readout: `Bool` has two elements and can label the two XOR loops.
+  The source comment's verdict-bit example is valid only when that
+  retained verdict is fixed or otherwise subsingleton.
 - `bijOfBijectiveDecode`: bijective decode/encode ⇔ explicit
   `Bij (Id P Q) (PresIso P Q)` with both inverse laws — the exact interface a
   univalent host (Agda `explicitIdentity`, supplied) or an R7 judgment must
@@ -81,7 +84,7 @@ zero preservation, zero-relation laws); groupoid laws are owner-equivalent
 - `xor_loops_distinct`, `xor_aut_classify`: identity ≠ flip (action at
   `false`); every xor automorphism acts pointwise as identity or negation
   on carrier and identity on readout.
-- Groupoid laws pointwise: `comp_id_car`, `id_comp_car`, `comp_assoc_car`,
+- Groupoid laws on forward carrier actions only: `comp_id_car`, `id_comp_car`, `comp_assoc_car`,
   `comp_inv_car`, `inv_comp_car`.
 
 ### FINITELY CHECKED
@@ -96,8 +99,9 @@ zero preservation, zero-relation laws); groupoid laws are owner-equivalent
   results; campaign finite compiler/congruence/diagonal — owner documents.
 
 ### REFUTED
-- "A proof-irrelevant / verdict-only / quotient-equality identity can carry
-  untruncated presentation automorphisms" — refuted in full generality above.
+- At XOR, a proof-irrelevant or otherwise subsingleton identity cannot
+  decode surjectively onto both distinct automorphisms. A fixed accepted
+  verdict is such a collapse. A freely varying Boolean tag is not.
 - Node artifact paths `agda/…` at current main — stale; owners at `fm/agda/…`.
 
 ### OPEN
@@ -109,7 +113,7 @@ zero preservation, zero-relation laws); groupoid laws are owner-equivalent
 ## holds_on / boundary / not-established
 
 - `holds_on`: `univalent_identity_host_terms` for the Agda equivalence
-  (supplied); the trichotomy theorems themselves need only Lean core
+  (supplied); the decoder-boundary theorems themselves need only Lean core
   (`propext` at most — see receipt) and hold for *every* candidate `Id`,
   which is precisely why they price the host term: meeting the interface
   requires either witnessed data (0 extra terms, not host identity) or a
@@ -117,7 +121,12 @@ zero preservation, zero-relation laws); groupoid laws are owner-equivalent
   supplied.
 - Domain: bundled presentations with varying sorts, explicit two-sided
   isomorphisms preserving diff and zero; xor classification on `Bool/Bool`.
-  No finiteness/enumeration assumption in the trichotomy.
+  No finiteness/enumeration assumption in the decoder obstruction.
+  These results are not an exhaustive or mutually exclusive trichotomy:
+  a non-subsingleton domain can still have a non-surjective decoder,
+  and a surjective decoder need not be injective. The explicit inverse
+  interface is sufficient and necessary for a witnessed bijection, not
+  for mere surjectivity.
 - Boundary check: xor (two loops, obstruction fires) vs rigid presentations
   (DER-14302: `Eq` surjective iff `IsSetPres`) — obstruction is exactly
   nontrivial automorphisms, nothing else.

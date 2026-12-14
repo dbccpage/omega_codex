@@ -27,6 +27,7 @@ irrefl = [f for f in lifts if all(it(f, 2, s) != s for s in states)]
 period4 = [f for f in lifts if all(it(f, 4, s) == s and it(f, 2, s) != s for s in states)]
 print(f"lifts=16 trace_agree_horizons_0..16=all irrefl2={len(irrefl)} period4={len(period4)}")
 assert len(irrefl) == 2 and len(period4) == 2
+assert irrefl == period4  # same lifts, not merely the same count
 assert all(it(sheet, 2, s) != s for s in states)
 assert all(it(triv, 2, s) == s for s in states)
 
@@ -89,6 +90,7 @@ for a, b, c in product(range(10), repeat=3):
     if ok:
         joint_ok += 1
         assert len(set(slots)) == 9, (a, b, c)
+assert (checked, joint_ok) == (120, 20)
 print(f"consecutive_window_layouts_checked={checked} joint_specimen_ok={joint_ok} "
       f"(all have 9 distinct window slots; +anchor => >=10)")
 print("ALL CHECKS PASS")

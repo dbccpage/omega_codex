@@ -1,6 +1,6 @@
 # Availability proof (next 3)
 
-Source: dag/next_owed.md at main (fetched 2026-12-14; search index ref 97193d98, parent pinned 9d6efb99 — main moved, next_owed content as fetched).
+Source: `dag/next_owed.md` at PR parent `9d6efb99b74a00e78dacf41bb5e572a4074d8a7b` (reviewer re-read; counts and ordering confirmed). Original search-index ref: `97193d98`.
 Rule (next_owed.md): "An open obligation is ready when every input node (derives, extends_to or motivates_bridge) is DERIVED... Start at the top: the main line first, then the bands, then intake."
 Counts: open 1352, ready 1069, blocked 283.
 
@@ -15,3 +15,6 @@ Input verification from dag/v2 node shards (bucket/status_detail):
 - OWE-350: DER-14302, DER-701 DERIVED/LEAN4_AND_RUST_VERIFIED, gate LEGACY_UNATTESTED.
 
 Access route: derivation_dag.json (16,933,210 B) not downloaded; dag/v2 sharded node JSON + next_owed.md via connector get_file_contents. No raw download retried.
+
+
+Review re-read: all eleven input shards at the pinned parent carry the stated verified status details; the three target shards carry `OPEN_PROOF_OBLIGATION`. This confirms readiness metadata, not a new proof of the upstream declarations. The DER-14102 shard was recovered during review (blob `358cacd0c1f8e77d9b70c644b999d943f291a9d4`); its external host non-derivability transfer remains open in OWE-200.
