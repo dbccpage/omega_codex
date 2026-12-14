@@ -1,68 +1,9 @@
-# Inventory of files kept under fm/lean/Archive/.
-# kept_files.yaml is this inventory. It is not a Lean source and is not a member of `kept`.
-# Every other file that was under fm/lean/Archive/ was removed. Those copies were historical
-# or superseded, and the external archives remain the place for that material.
-note: >
-  Seven Lean sources stay because an Aleph module or a live Lake root in fm/lean still
-  imports them, and the same declarations are not built from another file in fm/lean.
-  Each kept source is Init-only. None of them imports Mathlib.
-kept:
-  - path: fm/lean/Archive/AdditiveTensorCompletion.lean
-    reason: >
-      WitnessedDifference.DaggerObserverPairing imports this free commutative-monoid
-      and tensor completion. That module is a root of AnomalonCosmosMathWD.
-    references:
-      - fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean
-      - fm/lean/lakefile.toml#AnomalonCosmosArchive
-      - lakefile.toml#AnomalonCosmosArchive
-  - path: fm/lean/Archive/BehavioralQuotient.lean
-    reason: >
-      The behavioral quotient is imported by the presentation module, the functional
-      classification module, and the energy-slope proof check. Those are roots of
-      AnomalonCosmosMathWD, AlephSrcMath, and AnomalonRelationEvidence.
-    references:
-      - fm/lean/Math/OmegaCodex/Presentation.lean
-      - fm/lean/Math/WitnessedDifference/FunctionalClassification.lean
-      - fm/lean/ProofChecks/WitnessedDifference/EnergySlopeExperiment.lean
-      - fm/lean/lakefile.toml#AnomalonCosmosArchive
-  - path: fm/lean/Archive/FiniteDistinction.lean
-    reason: >
-      OmegaCodex.Presentation imports the finite-horizon Moore-machine relation.
-      That presentation module is a root of AnomalonCosmosMathWD.
-    references:
-      - fm/lean/Math/OmegaCodex/Presentation.lean
-      - fm/lean/lakefile.toml#AnomalonCosmosArchive
-  - path: fm/lean/Archive/GenerativeHistoryCompression.lean
-    reason: >
-      Aleph 1.1.0.0.35 GenesisConstruction imports this Init-only typed-history
-      quotient. It is also a root of AnomalonCosmosArchive.
-    references:
-      - fm/lean/Aleph/1.1.0.0.35.GenesisConstruction.lean
-      - fm/lean/ProofChecks/WitnessedDifference/FiniteDerivations.lean
-      - fm/lean/lakefile.toml#AnomalonCosmosArchive
-  - path: fm/lean/Archive/GrammarDepthCeiling.lean
-    reason: >
-      Aleph 0.8.4.1.0 UnaryGrammarWords imports Archive.GrammarDepthCeiling.
-      UnaryGrammarOwner builds that module. The file is the PaperER007 fixed-alphabet
-      unary term used by that Aleph development.
-    references:
-      - fm/lean/Aleph/0.8.4.1.0.UnaryGrammarWords.lean
-      - fm/lean/ProofChecks/Reasoning/GradeOne/Grammar.lean
-      - fm/lean/lakefile.toml#UnaryGrammarOwner
-      - lakefile.toml#UnaryGrammarOwner
-  - path: fm/lean/Archive/Passage.lean
-    reason: >
-      Aleph 0.3.3.2.0 ObservedCycles imports Archive.Passage. NativePassageSources
-      builds that module together with Archive.Path.
-    references:
-      - fm/lean/Aleph/0.3.3.2.0.ObservedCycles.lean
-      - fm/lean/lakefile.toml#NativePassageSources
-      - lakefile.toml#NativePassageSources
-  - path: fm/lean/Archive/Path.lean
-    reason: >
-      Archive.Passage imports Archive.Path. NativePassageSources builds both.
-      The path module is the Init-only replay used by the native passage.
-    references:
-      - fm/lean/Archive/Passage.lean
-      - fm/lean/lakefile.toml#NativePassageSources
-      - lakefile.toml#NativePassageSources
+# The seven Archive Lean sources now live under fm/lean/Aleph.
+# This note is not a catalogue. It only records where those files went.
+AdditiveTensorCompletion: fm/lean/Aleph/1.1.0.0.199.AdditiveTensorCompletion.lean
+BehavioralQuotient: fm/lean/Aleph/1.1.0.0.200.BehavioralQuotient.lean
+FiniteDistinction: fm/lean/Aleph/1.1.0.0.198.FiniteDistinction.lean
+GenerativeHistoryCompression: fm/lean/Aleph/1.1.0.0.201.GenerativeHistoryCompression.lean
+GrammarDepthCeiling: fm/lean/Aleph/0.8.4.1.1.GrammarDepthCeiling.lean
+Passage: fm/lean/Aleph/0.4.4.0.148.Passage.lean
+Path: fm/lean/Aleph/0.4.4.0.147.Path.lean

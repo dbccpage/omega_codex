@@ -1,4 +1,4 @@
-import GenerativeHistoryCompression
+import Aleph.«1.1.0.0.201.GenerativeHistoryCompression»
 
 /-!
 Absorbed from `fm/lean/AnomalonCosmos/WitnessedDifference/GenesisConstruction.lean` at `4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4`.

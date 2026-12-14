@@ -19,31 +19,31 @@ roots = [
 
 [[lean_lib]]
 name = "HistoryCompression"
-srcDir = "fm/lean/Archive"
+srcDir = "fm/lean"
 roots = [
-  "GenerativeHistoryCompression",
+  "Aleph.«1.1.0.0.201.GenerativeHistoryCompression»",
 ]
 
 [[lean_lib]]
 name = "RegisteredRequirements"
-srcDir = "fm/lean/AnomalonCosmos"
+srcDir = "fm/lean"
 roots = [
-  "MirrorNonIdentification",
-  "RetentionAndRefusal",
-  "TorsorAndOperations",
+  "Aleph.«1.2.0.0.34.MirrorNonIdentification»",
+  "Aleph.«1.2.0.0.43.RetentionAndRefusal»",
+  "Aleph.«1.2.0.0.47.TorsorAndOperations»",
 ]
 
 [[lean_lib]]
 name = "RegimeStudies"
-srcDir = "fm/lean/AnomalonCosmos"
+srcDir = "fm/lean"
 roots = [
-  "Regime4Renaming",
-  "RuleCoverageBlindness",
-  "WitnessedDifference.GenesisConstruction",
-  "WitnessedDifference.IdentificationUndo",
-  "WitnessedDifference.PairExcessCost",
-  "WitnessedDifference.TwoRelationChangeCost",
-  "WitnessedDifference.WdpBatch4",
+  "Aleph.«1.2.0.0.12.Regime4Renaming»",
+  "Aleph.«1.2.0.0.11.RuleCoverageBlindness»",
+  "Aleph.«1.1.0.0.35.GenesisConstruction»",
+  "Aleph.«1.1.0.0.89.IdentificationUndo»",
+  "Aleph.«1.1.0.0.134.PairExcessCost»",
+  "Aleph.«1.1.0.0.175.TwoRelationChangeCost»",
+  "Aleph.«1.1.0.0.183.WdpBatch4»",
 ]
 
 [[lean_lib]]

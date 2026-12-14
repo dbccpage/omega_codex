@@ -1,11 +1,6 @@
 name = "tfqm_mssn"
 version = "0.1.0"
-defaultTargets = ["DemandAndRecovery"]
+defaultTargets = []
 
-[[lean_lib]]
-name = "Paper001"
-srcDir = "../../../../../fm/lean/Archive"
-
-[[lean_lib]]
-name = "DemandAndRecovery"
-srcDir = "../../../../../fm/lean/ProofChecks/DerivationSources/Integration/Tfqm/Mssn"
+# Paper001 had no Lean file under fm/lean/Archive. The lib is removed
+# so this package does not claim that directory.

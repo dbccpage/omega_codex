@@ -1,5 +1,4 @@
 import Imported.CoordinateWiseAdditivity.PrimitiveDifference
-import WitnessedDifference.LggrIFiveTraceSource
 
 /-!
 # Aleph.«1.2.0.0.0.LGGR»
@@ -33,9 +32,19 @@ the local-dashboard quotient.
 
 namespace PaperAE004
 
-/-! `b2i`, `localProduct`, `deltaEval`, and
-`local_green_global_red_counterexample` are already declared in
-`WitnessedDifference.LggrIFiveTraceSource`. -/
+def b2i : Bool → Int
+  | true => 1
+  | false => 0
+
+def localProduct (e1 e2 : Bool) : Int :=
+  b2i e1 * b2i e2
+
+def deltaEval (e1 e2 eg : Bool) : Int :=
+  b2i eg - localProduct e1 e2
+
+theorem local_green_global_red_counterexample :
+    deltaEval true true false = -1 :=
+  rfl
 
 structure EvalTriple where
   e1 : Bool

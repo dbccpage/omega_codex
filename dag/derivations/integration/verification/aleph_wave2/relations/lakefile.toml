@@ -19,59 +19,46 @@ roots = [
   "Aleph.«0.0.2.1.2.ApartnessSchemaPrices»",
   "Aleph.«0.1.4.0.0.SeparationProgress»",
   "Aleph.«0.2.1.0.0.Collision»",
-  "AnomalonCosmos.LGGRPrimitiveDifference",
-  "AnomalonCosmos.U1.«19L57G1».Core",
+  "Aleph.LGGRPrimitiveDifference",
 ]
 
 [[lean_lib]]
 name = "WitnessedRelations"
-srcDir = "fm/lean/AnomalonCosmos"
+srcDir = "fm/lean"
 roots = [
-  "OccurrenceLadder",
-  "ProfilePreorderAndGenerator",
-  "Research.ApartFirst",
-  "Research.ApartnessFibres",
-  "Research.HalfExchangeExtension",
-  "Research.LocalDifference",
-  "Research.OrientationPrice",
-  "Research.Presentations",
-  "Research.QuantumFork",
-  "Research.Rebuild",
-  "Research.ReflectionBridges",
-  "Research.Reflective",
-  "Research.UnnamedStructure",
-  "Research.Yardstick",
-  "WitnessedDifference.EvaluatorGluingDefect",
-  "WitnessedDifference.FirstThings",
-  "WitnessedDifference.LawfulDiagonal",
-  "WitnessedDifference.LeftTailMinimality",
-  "WitnessedDifference.LggrICountGap",
-  "WitnessedDifference.LggrILocalQuotient",
-  "WitnessedDifference.LggrIMetricDefinitions",
-  "WitnessedDifference.NineReadings",
-  "WitnessedDifference.OneWayReading",
+  "Aleph.«1.2.0.0.63.OccurrenceLadder»",
+  "Aleph.«1.2.0.0.53.ProfilePreorderBridge»",
+  "Aleph.«1.1.0.0.21.EvaluatorGluingDefect»",
+  "Aleph.«1.1.0.0.29.FirstThings»",
+  "Aleph.«1.1.0.0.90.LawfulDiagonal»",
+  "Aleph.«1.1.0.0.91.LeftTailMinimality»",
+  "Aleph.«1.1.0.0.96.LggrICountGap»",
+  "Aleph.«1.1.0.0.105.LggrILocalQuotient»",
+  "Aleph.«1.1.0.0.106.LggrIMetricDefinitions»",
+  "Aleph.«1.1.0.0.119.NineReadings»",
+  "Aleph.«1.1.0.0.130.OneWayReading»",
 ]
 
 [[lean_lib]]
 name = "PrimitiveRequirements"
-srcDir = "fm/lean/AnomalonCosmos"
+srcDir = "fm/lean"
 roots = [
-  "ContextParityCertificates",
-  "EmpiricalModel",
-  "EmpiricalRepair",
-  "LocalToGlobalConfluence",
-  "MirrorNonIdentification",
-  "RetentionAndRefusal",
-  "TorsorAndOperations",
+  "Aleph.«1.2.0.0.12.ContextParityCertificates»",
+  "Aleph.«1.2.0.0.19.EmpiricalModel»",
+  "Aleph.«1.2.0.0.20.EmpiricalRepair»",
+  "Aleph.«1.2.0.0.33.LocalToGlobalConfluence»",
+  "Aleph.«1.2.0.0.34.MirrorNonIdentification»",
+  "Aleph.«1.2.0.0.43.RetentionAndRefusal»",
+  "Aleph.«1.2.0.0.47.TorsorAndOperations»",
 ]
 
 [[lean_lib]]
 name = "Archive"
-srcDir = "fm/lean/Archive"
+srcDir = "fm/lean"
 roots = [
-  "AdditiveTensorCompletion",
-  "BehavioralQuotient",
-  "FiniteDistinction",
+  "Aleph.«1.1.0.0.199.AdditiveTensorCompletion»",
+  "Aleph.«1.1.0.0.200.BehavioralQuotient»",
+  "Aleph.«1.1.0.0.198.FiniteDistinction»",
 ]
 
 [[lean_lib]]
@@ -138,13 +125,6 @@ name = "Logic"
 srcDir = "fm/lean/Math/Logic"
 roots = [
   "HornSoundnessTransfer",
-]
-
-[[lean_lib]]
-name = "ProofChecks"
-srcDir = "fm/lean/ProofChecks"
-roots = [
-  "WitnessedDifference.LggrIFiveTraceSource",
 ]
 
 [[lean_lib]]
