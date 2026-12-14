@@ -1,0 +1,1174 @@
+/-
+Copyright (c) 2026 Renfei Zhou. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Renfei Zhou
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.DataStructure.Dictionary.CuckooHashing.HashFamily
+public import CslibFrontier.DataStructure.HashFamily.WordRAM.KWise
+public import CslibFrontier.DataStructure.HashFamily.WordRAM.Tabulation
+public import CslibFrontier.Computability.WordRAM.RegisterFrame
+public import CslibFrontier.DataStructure.HashFamily.WordRAM.DoubleTabulation
+public import CslibFrontier.Probability.PMF.Map
+public import CslibFrontier.Probability.PMF.UniformSubset
+public import CslibFrontier.Probability.Uniform
+public import Mathlib.Order.ConditionallyCompleteLattice.Basic
+import CslibFrontier.Computability.WordRAM.Randomized.SymbolicExec
+import CslibFrontier.Computability.WordRAM.SymbolicExec.CanonicalCall
+import CslibFrontier.Probability.PMF.Independence
+import CslibFrontier.Tactic.Fits
+import CslibFrontier.Tactic.NatLog
+import CslibFrontier.Tactic.SuppCases
+import CslibFrontier.Tactic.WramOmega
+
+/-!
+# Regime-switched Word-RAM cuckoo hash family
+
+This module realizes a cuckoo hash pair by two Word-RAM hash blocks. Below
+`doubleTabThreshold c_exp`, each block uses `(2 * maxEvictions n_max + 2)`-wise independent
+trinomial polynomial hashing. At or above the threshold it uses Mikkel Thorup's double
+tabulation [Thorup2013]. The pure table and replay semantics and generic `IsCuckooHashPair`
+contract are imported from `CslibFrontier.DataStructure.Dictionary.CuckooHashing.HashFamily`.
+
+The bridge `CslibFrontier.DataStructure.Dictionary.WordRAM.CuckooHashing.Analysis` proves
+`isCuckooHashPair_provableFamily`: the resulting family satisfies that contract with `C_walk = 3`
+and `C_reh = 4` for every `n_max : ℕ`, whenever `U ≤ max n_max 4 ^ c_exp` and
+`32 * max n_max 4 ≤ 2 ^ M`. The oblivious dictionary sequence model and constants are unchanged.
+
+## Main definitions
+
+* `Seed`, `seedLaw`, `evalHash1`, `evalHash2`: regime-switched seed space, uniform seed law, and
+  deterministic hash evaluation.
+* `IsCuckooHashFamily`: specialization of the generic hash-pair contract to this seed law and pair.
+* `HashPairRep`, `initTableHashPairCode`, `resampleHashPairCode`, `evalHash1Code`, `evalHash2Code`:
+  two-block Word-RAM layout, initialization, resampling, and evaluation programs.
+
+## Main results
+
+* `initTableHashPairCode_execWithin`, `resampleHashPairCode_execRand`, `evalHash1Code_execWithin`,
+  `evalHash2Code_execWithin`: program correctness.
+* `hashPairSpace_le`, `evalHashSteps_le`: `O_{c_exp}(n_max + 1)` words across all capacities, and
+  at most `evalHashBound c_exp` evaluation instructions whenever `U ≤ max n_max 4 ^ c_exp` and
+  `M ≤ max c_exp 1 * Nat.clog 2 (max n_max 4) + 5`.
+
+## References
+
+* [R. Pagh and F. F. Rodler, "Cuckoo hashing"][PaghRodler2004] (8 December 2003 author manuscript,
+  Section 2.3, pp. 6–10).
+* [M. Thorup, "Simple Tabulation, Fast Expanders, Double Tabulation, and High
+  Independence"][Thorup2013] (FOCS 2013, pp. 90–99; `arXiv:1311.3121v2`, pp. 4–5, 11–13).
+* [J. L. Carter and M. N. Wegman, "Universal classes of hash functions"][CarterWegman1979]
+-/
+
+public section
+
+namespace Cslib.DataStructure.Dictionary.WordRAM.CuckooHashing
+
+open Cslib.WordRAM
+open Cslib.Probability
+open Cslib.Probability.PMF
+open Cslib.DataStructure.Dictionary.CuckooHashing
+open Cslib.DataStructure.HashFamily.WordRAM
+open scoped ENNReal Finset
+
+/-! ## Regime-switched seed space and evaluation -/
+
+/-- Regime-indexed seed space for a single regime-switched hash block (`h₁` or `h₂`):
+- When `reg = true` (`n_max < doubleTabThreshold c_exp`), a
+  `(2 * maxEvictions n_max + 2)`-wise independent trinomial polynomial seed
+  `Fin (cuckooK n_max) → Fin (2 ^ trinomialDeg U M)`.
+- When `reg = false` (`doubleTabThreshold c_exp ≤ n_max`), a double-tabulation seed pair
+  `DoubleTabTopSeed c d b × DoubleTabBotSeed d b M` with
+  `c = DoubleTabulation.provableC c_exp`, `d = DoubleTabulation.provableD c_exp`, and
+  `b = DoubleTabulation.provableB n_max`. -/
+@[expose]
+def SingleSeedAux (reg : Bool) (c_exp n_max U M : ℕ) : Type :=
+  match reg with
+  | true => Fin (cuckooK n_max) → Fin (2 ^ trinomialDeg U M)
+  | false =>
+    DoubleTabTopSeed (DoubleTabulation.provableC c_exp)
+      (DoubleTabulation.provableD c_exp) (DoubleTabulation.provableB n_max) ×
+    DoubleTabBotSeed (DoubleTabulation.provableD c_exp) (DoubleTabulation.provableB n_max) M
+
+/-- Seed type for a single regime-switched hash block (`h₁` or `h₂`). -/
+abbrev SingleSeed (c_exp n_max U M : ℕ) : Type :=
+  SingleSeedAux (decide (n_max < doubleTabThreshold c_exp)) c_exp n_max U M
+
+instance (reg : Bool) (c_exp n_max U M : ℕ) :
+    Fintype (SingleSeedAux reg c_exp n_max U M) := by
+  cases reg <;> dsimp [SingleSeedAux] <;> infer_instance
+
+instance (reg : Bool) (c_exp n_max U M : ℕ) :
+    Nonempty (SingleSeedAux reg c_exp n_max U M) := by
+  cases reg <;> dsimp [SingleSeedAux] <;> infer_instance
+
+instance (c d b : ℕ) : DecidableEq (DoubleTabTopSeed c d b) :=
+  inferInstanceAs (DecidableEq (Fin c → Fin d → Fin (2 ^ b) → Fin (2 ^ b)))
+
+instance (d b M : ℕ) : DecidableEq (DoubleTabBotSeed d b M) :=
+  inferInstanceAs (DecidableEq (Fin d → Fin (2 ^ b) → Fin (2 ^ M)))
+
+instance (reg : Bool) (c_exp n_max U M : ℕ) :
+    DecidableEq (SingleSeedAux reg c_exp n_max U M) := by
+  cases reg <;> dsimp [SingleSeedAux] <;> infer_instance
+
+/-- Regime-indexed deterministic evaluation of a single hash block (`h₁` or `h₂`). -/
+@[expose]
+noncomputable def evalSingleAux (reg : Bool) (c_exp n_max U M : ℕ) :
+    SingleSeedAux reg c_exp n_max U M → Fin U → Fin (2 ^ M) :=
+  match reg with
+  | true => fun θ u => trinomialPolyHash (trinomialStep U M) (cuckooK n_max) U M θ u
+  | false => fun θ u =>
+    doubleTabHash (DoubleTabulation.provableC c_exp) (DoubleTabulation.provableD c_exp)
+      (DoubleTabulation.provableB n_max) U M θ.1 θ.2 u
+
+/-- Deterministic evaluation of a single regime-switched hash block (`h₁` or `h₂`). -/
+@[expose]
+noncomputable def evalSingle (c_exp n_max U M : ℕ) :
+    SingleSeed c_exp n_max U M → Fin U → Fin (2 ^ M) :=
+  evalSingleAux (decide (n_max < doubleTabThreshold c_exp)) c_exp n_max U M
+
+/-- Regime-indexed seed space for the unconditional cuckoo hash pair `(h₁, h₂)`. -/
+abbrev SeedAux (reg : Bool) (c_exp n_max U M : ℕ) : Type :=
+  SingleSeedAux reg c_exp n_max U M × SingleSeedAux reg c_exp n_max U M
+
+/-- Regime-indexed first cuckoo hash function. -/
+@[expose]
+noncomputable def evalHash1Aux (reg : Bool) (c_exp n_max U M : ℕ) :
+    SeedAux reg c_exp n_max U M → Fin U → Fin (2 ^ M) :=
+  fun θ => evalSingleAux reg c_exp n_max U M θ.1
+
+/-- Regime-indexed second cuckoo hash function. -/
+@[expose]
+noncomputable def evalHash2Aux (reg : Bool) (c_exp n_max U M : ℕ) :
+    SeedAux reg c_exp n_max U M → Fin U → Fin (2 ^ M) :=
+  fun θ => evalSingleAux reg c_exp n_max U M θ.2
+
+/-- Seed space for the regime-switched cuckoo hash pair (`trinomialPolyHash` below
+`doubleTabThreshold c_exp`, `doubleTabHash` at or above `doubleTabThreshold c_exp`). -/
+abbrev Seed (c_exp n_max U M : ℕ) : Type :=
+  SeedAux (decide (n_max < doubleTabThreshold c_exp)) c_exp n_max U M
+
+/-- Uniform seed distribution over `Seed c_exp n_max U M`. -/
+@[expose]
+noncomputable def seedLaw (c_exp n_max U M : ℕ) : PMF (Seed c_exp n_max U M) :=
+  PMF.uniformOfFintype (Seed c_exp n_max U M)
+
+/-- First cuckoo hash function `h₁(u)` of the regime-switched cuckoo hash pair. -/
+@[expose]
+noncomputable def evalHash1 {c_exp n_max U M : ℕ} :
+    Seed c_exp n_max U M → Fin U → Fin (2 ^ M) :=
+  fun θ => evalSingle c_exp n_max U M θ.1
+
+/-- Second cuckoo hash function `h₂(u)` of the regime-switched cuckoo hash pair. -/
+@[expose]
+noncomputable def evalHash2 {c_exp n_max U M : ℕ} :
+    Seed c_exp n_max U M → Fin U → Fin (2 ^ M) :=
+  fun θ => evalSingle c_exp n_max U M θ.2
+
+/-- Specialization of `IsCuckooHashPair` to the regime-switched cuckoo hash pair
+`(evalHash1, evalHash2)` over `seedLaw c_exp n_max U M`.
+Proved unconditionally for every `n_max : ℕ` (`C_walk = 3`, `C_reh = 4`) whenever
+`U ≤ max n_max 4 ^ c_exp` and `32 * max n_max 4 ≤ 2 ^ M` via
+`Cslib.DataStructure.Dictionary.WordRAM.CuckooHashing.isCuckooHashPair_provableFamily`. -/
+abbrev IsCuckooHashFamily (c_exp U n_max M MaxLoop C_walk C_reh : ℕ) : Prop :=
+  IsCuckooHashPair (seedLaw c_exp n_max U M) evalHash1 evalHash2 n_max MaxLoop C_walk C_reh
+
+/-! ## Two-block Word-RAM hash pair representation and programs -/
+
+open Cslib.DataStructure.HashFamily.WordRAM
+
+/-- Word-RAM memory footprint of a single regime-switched hash instance (`h₁` or `h₂`). -/
+@[expose]
+def singleHashSpace (c_exp n_max : ℕ) : ℕ :=
+  DoubleTabulation.provableSpace c_exp (cuckooK n_max) n_max
+
+/-- Word-RAM memory footprint of the two-block hash pair `(h₁, h₂)` at `hashBase`:
+`singleHashSpace c_exp n_max` words at `hashBase` for `h₁` followed by
+`singleHashSpace c_exp n_max` words at `hash2Base hashBase c_exp n_max` for `h₂`. -/
+@[expose, wram_arith]
+def hashPairSpace (c_exp n_max : ℕ) : ℕ :=
+  2 * singleHashSpace c_exp n_max
+
+/-- Base address of the second hash instance `h₂`. -/
+@[expose, wram_arith]
+def hash2Base (hashBase c_exp n_max : ℕ) : ℕ :=
+  hashBase + singleHashSpace c_exp n_max
+
+attribute [local wram_arith] DoubleTabulation.provableC DoubleTabulation.provableD
+  KWise.space KWise.spaceFromB
+
+theorem le_singleHashSpace (c_exp n_max : ℕ) :
+    47 ≤ singleHashSpace c_exp n_max := by
+  dsimp only [singleHashSpace, DoubleTabulation.provableSpace]
+  split_ifs
+  · wram_omega [thirtyEight_le_cuckooK n_max, Nat.one_le_two_pow (n := 2 * KWise.chunkBits n_max)]
+  · dsimp only [DoubleTabulation.space]
+    have hc : 2 ≤ DoubleTabulation.provableC c_exp := by wram_omega
+    have hd : 16 ≤ DoubleTabulation.provableD c_exp := by wram_omega
+    have hb : 2 ≤ 2 ^ DoubleTabulation.provableB n_max := by
+      have h1 := DoubleTabulation.one_le_provableB n_max
+      exact Nat.le_self_pow (by omega) 2
+    have hcd : 48 ≤ (DoubleTabulation.provableC c_exp + 1) * DoubleTabulation.provableD c_exp := by
+      nlinarith
+    nlinarith
+
+/-- Below `doubleTabThreshold c_exp`, a single hash instance occupies a `cuckooK`-wise polynomial
+table. -/
+private theorem singleHashSpace_of_lt {c_exp n_max : ℕ} (h : n_max < doubleTabThreshold c_exp) :
+    singleHashSpace c_exp n_max = KWise.space n_max (cuckooK n_max) := by
+  simp only [singleHashSpace, DoubleTabulation.provableSpace, h, ↓reduceIte]
+
+/-- Below `doubleTabThreshold c_exp`, the header and `cuckooK n_max` seed words fit strictly inside
+`singleHashSpace c_exp n_max` because the carryless lookup table has at least one word. -/
+private theorem add_cuckooK_lt_singleHashSpace {c_exp n_max : ℕ}
+    (h : n_max < doubleTabThreshold c_exp) :
+    8 + cuckooK n_max < singleHashSpace c_exp n_max := by
+  rw [singleHashSpace_of_lt h]
+  wram_omega [Nat.one_le_two_pow (n := 2 * KWise.chunkBits n_max)]
+
+/-- From `doubleTabThreshold c_exp` on, a single hash instance occupies a Double Tabulation
+table. -/
+private theorem singleHashSpace_of_not_lt {c_exp n_max : ℕ}
+    (h : ¬ n_max < doubleTabThreshold c_exp) :
+    singleHashSpace c_exp n_max =
+      DoubleTabulation.space (DoubleTabulation.provableC c_exp)
+        (DoubleTabulation.provableD c_exp) (DoubleTabulation.provableB n_max) := by
+  simp only [singleHashSpace, DoubleTabulation.provableSpace, h, ↓reduceIte]
+
+theorem le_hashPairSpace (c_exp n_max : ℕ) :
+    49 ≤ hashPairSpace c_exp n_max := by
+  wram_omega [le_singleHashSpace c_exp n_max]
+
+/-- Constant upper bound `24 * doubleTabMinB c_exp + 26` on `cuckooK n_max` throughout the small
+regime `n_max < doubleTabThreshold c_exp`. -/
+@[expose, wram_arith]
+def cuckooKBound (c_exp : ℕ) : ℕ :=
+  24 * doubleTabMinB c_exp + 26
+
+theorem cuckooK_le_cuckooKBound_of_lt {c_exp n_max : ℕ}
+    (hlt : n_max < doubleTabThreshold c_exp) :
+    cuckooK n_max ≤ cuckooKBound c_exp := by
+  have hb_pos : 1 ≤ doubleTabMinB c_exp := by
+    rw [doubleTabMinB_eq]
+    have hbase : 1 ≤ 24 * (2 * max c_exp 1) + 8 := by omega
+    have hsq : 1 ≤ (24 * (2 * max c_exp 1) + 8) ^ 2 := Nat.one_le_pow 2 _ hbase
+    omega
+  have : Nat.clog 2 (max n_max 2) ≤ 2 * doubleTabMinB c_exp := by
+    rw [doubleTabThreshold_eq] at hlt; nat_log
+  wram_omega
+
+theorem singleHashSpace_le_provableSpace_cuckooKBound (c_exp n_max : ℕ) :
+    singleHashSpace c_exp n_max ≤
+      DoubleTabulation.provableSpace c_exp (cuckooKBound c_exp) n_max := by
+  dsimp only [singleHashSpace, DoubleTabulation.provableSpace]
+  split_ifs with h
+  · wram_omega [cuckooK_le_cuckooKBound_of_lt h]
+  · exact le_rfl
+
+/-- Explicit `O_{c_exp}(1)` linear-space factor for `hashPairSpace c_exp n_max`. -/
+@[expose]
+def hashPairSpaceFactor (c_exp : ℕ) : ℕ :=
+  2 * DoubleTabulation.provableSpaceFactor c_exp (cuckooKBound c_exp)
+
+/-- **All-`n_max` linear space bound for `hashPairSpace` (`O_{c_exp}(n_max + 1)`)**. -/
+theorem hashPairSpace_le (c_exp n_max : ℕ) :
+    hashPairSpace c_exp n_max ≤ hashPairSpaceFactor c_exp * (n_max + 1) := by
+  dsimp only [hashPairSpace, hashPairSpaceFactor]
+  rw [Nat.mul_assoc]
+  exact Nat.mul_le_mul_left 2
+    ((singleHashSpace_le_provableSpace_cuckooKBound c_exp n_max).trans
+      (DoubleTabulation.provableSpace_le c_exp (cuckooKBound c_exp) n_max))
+
+/-- Regime-indexed deterministic table representation for a single hash block at `base`. -/
+@[expose]
+def SingleTableRepAux (reg : Bool) (base n_max U M : ℕ) (mem : ℕ → ℕ) : Prop :=
+  match reg with
+  | true => KWise.TableRep base (KWise.chunkBits n_max) U M (cuckooK n_max) mem
+  | false => True
+
+/-- Deterministic table representation for a single hash block at `base`. -/
+@[expose]
+def SingleTableRep (base c_exp n_max U M : ℕ) (mem : ℕ → ℕ) : Prop :=
+  SingleTableRepAux (decide (n_max < doubleTabThreshold c_exp)) base n_max U M mem
+
+/-- Deterministic table representation invariant for the two-block hash pair at `hashBase`. -/
+@[expose]
+def HashPairTableRep (hashBase c_exp n_max U M : ℕ) (mem : ℕ → ℕ) : Prop :=
+  SingleTableRep hashBase c_exp n_max U M mem ∧
+  SingleTableRep (hash2Base hashBase c_exp n_max) c_exp n_max U M mem
+
+/-- Regime-indexed seed representation for a single hash block at `base`. -/
+@[expose]
+def SingleSeedRepAux (reg : Bool) (base c_exp n_max U M : ℕ) :
+    SingleSeedAux reg c_exp n_max U M → (ℕ → ℕ) → Prop :=
+  match reg with
+  | true => fun θ mem => KWise.SeedRep base U M (cuckooK n_max) θ mem
+  | false => fun θ mem =>
+    DoubleTabulation.SeedRep base
+      (DoubleTabulation.provableC c_exp) (DoubleTabulation.provableD c_exp)
+      (DoubleTabulation.provableB n_max) M θ mem
+
+/-- Seed representation for a single regime-switched hash block at `base`. -/
+@[expose]
+def SingleSeedRep (base c_exp n_max U M : ℕ)
+    (θ : SingleSeed c_exp n_max U M) (mem : ℕ → ℕ) : Prop :=
+  SingleSeedRepAux (decide (n_max < doubleTabThreshold c_exp)) base c_exp n_max U M θ mem
+
+/-- Regime-indexed seed extraction for a single hash block at `base`. -/
+@[expose]
+def extractSingleSeedAux (reg : Bool) (base c_exp n_max U M : ℕ) (mem : ℕ → ℕ) :
+    SingleSeedAux reg c_exp n_max U M :=
+  match reg with
+  | true => KWise.extractSeeds base U M (cuckooK n_max) mem
+  | false =>
+    DoubleTabulation.extractSeed base
+      (DoubleTabulation.provableC c_exp) (DoubleTabulation.provableD c_exp)
+      (DoubleTabulation.provableB n_max) M mem
+
+/-- Extract the seed of a single regime-switched hash block at `base`. -/
+@[expose]
+def extractSingleSeed (base c_exp n_max U M : ℕ) (mem : ℕ → ℕ) :
+    SingleSeed c_exp n_max U M :=
+  extractSingleSeedAux (decide (n_max < doubleTabThreshold c_exp)) base c_exp n_max U M mem
+
+/-- Regime-indexed seed representation for the two-block hash pair at `hashBase`. -/
+@[expose]
+def HashPairSeedRepAux (reg : Bool) (hashBase c_exp n_max U M : ℕ)
+    (θ : SeedAux reg c_exp n_max U M) (mem : ℕ → ℕ) : Prop :=
+  SingleSeedRepAux reg hashBase c_exp n_max U M θ.1 mem ∧
+  SingleSeedRepAux reg (hash2Base hashBase c_exp n_max) c_exp n_max U M θ.2 mem
+
+/-- Seed representation invariant for `θ : Seed c_exp n_max U M` at `hashBase`. -/
+@[expose]
+def HashPairSeedRep (hashBase c_exp n_max U M : ℕ)
+    (θ : Seed c_exp n_max U M) (mem : ℕ → ℕ) : Prop :=
+  SingleSeedRep hashBase c_exp n_max U M θ.1 mem ∧
+  SingleSeedRep (hash2Base hashBase c_exp n_max) c_exp n_max U M θ.2 mem
+
+/-- Full representation invariant for the hash pair `(h₁, h₂)` at `hashBase`. -/
+@[expose]
+def HashPairRep (hashBase c_exp n_max U M : ℕ)
+    (θ : Seed c_exp n_max U M) (mem : ℕ → ℕ) : Prop :=
+  HashPairTableRep hashBase c_exp n_max U M mem ∧
+  HashPairSeedRep hashBase c_exp n_max U M θ mem
+
+/-- Regime-indexed seed extraction from memory at `hashBase`. -/
+@[expose]
+def extractSeedAux (reg : Bool) (hashBase c_exp n_max U M : ℕ) (mem : ℕ → ℕ) :
+    SeedAux reg c_exp n_max U M :=
+  (extractSingleSeedAux reg hashBase c_exp n_max U M mem,
+   extractSingleSeedAux reg (hash2Base hashBase c_exp n_max) c_exp n_max U M mem)
+
+/-- Extract the full cuckoo hash seed `Seed c_exp n_max U M` from memory at `hashBase`. -/
+@[expose]
+def extractSeed (hashBase c_exp n_max U M : ℕ) (mem : ℕ → ℕ) : Seed c_exp n_max U M :=
+  (extractSingleSeed hashBase c_exp n_max U M mem,
+   extractSingleSeed (hash2Base hashBase c_exp n_max) c_exp n_max U M mem)
+
+theorem extractSingleSeed_eq_of_SingleSeedRep {base c_exp n_max U M : ℕ}
+    {θ : SingleSeed c_exp n_max U M} {mem : ℕ → ℕ}
+    (hseed : SingleSeedRep base c_exp n_max U M θ mem) :
+    extractSingleSeed base c_exp n_max U M mem = θ := by
+  unfold SingleSeed extractSingleSeed SingleSeedRep at *
+  revert θ hseed
+  cases decide (n_max < doubleTabThreshold c_exp) <;> intro θ hseed
+  · exact DoubleTabulation.extractSeed_eq_of_seedRep hseed
+  · exact KWise.extractSeeds_eq_of_seedRep hseed
+
+theorem extractSeed_eq_of_HashPairSeedRep {hashBase c_exp n_max U M : ℕ}
+    {θ : Seed c_exp n_max U M} {mem : ℕ → ℕ}
+    (hseed : HashPairSeedRep hashBase c_exp n_max U M θ mem) :
+    extractSeed hashBase c_exp n_max U M mem = θ :=
+  Prod.ext (extractSingleSeed_eq_of_SingleSeedRep hseed.1)
+    (extractSingleSeed_eq_of_SingleSeedRep hseed.2)
+
+/-- Transport `SingleTableRep` across base addresses and memories that agree word-for-word on the
+`singleHashSpace c_exp n_max`-word block. -/
+private theorem SingleTableRep.of_shift {base₁ base₂ c_exp n_max U M : ℕ} {mem₁ mem₂ : ℕ → ℕ}
+    (htab : SingleTableRep base₁ c_exp n_max U M mem₁)
+    (hm : ∀ j < singleHashSpace c_exp n_max, mem₂ (base₂ + j) = mem₁ (base₁ + j)) :
+    SingleTableRep base₂ c_exp n_max U M mem₂ := by
+  unfold SingleTableRep at *
+  revert htab
+  cases h : decide (n_max < doubleTabThreshold c_exp) <;> intro htab
+  · trivial
+  · have hsp := singleHashSpace_of_lt (of_decide_eq_true h)
+    have hk := thirtyEight_le_cuckooK n_max
+    have hpow : 1 ≤ 2 ^ (2 * KWise.chunkBits n_max) := Nat.one_le_two_pow
+    have hkw : KWise.space n_max (cuckooK n_max) =
+        8 + cuckooK n_max + 2 ^ (2 * KWise.chunkBits n_max) := rfl
+    rcases htab with ⟨h0, h1, h2, h3, h4, h5, h6, h7, hcl⟩
+    refine ⟨by simpa using (hm 0 (by omega)).trans (by simpa using h0),
+      (hm 1 (by omega)).trans h1, (hm 2 (by omega)).trans h2,
+      (hm 3 (by omega)).trans h3, (hm 4 (by omega)).trans h4,
+      (hm 5 (by omega)).trans h5, (hm 6 (by omega)).trans h6,
+      (hm 7 (by omega)).trans h7, fun idx hidx => ?_⟩
+    rw [show base₂ + 8 + cuckooK n_max + idx = base₂ + (8 + cuckooK n_max + idx) by omega,
+      hm (8 + cuckooK n_max + idx) (by omega),
+      show base₁ + (8 + cuckooK n_max + idx) = base₁ + 8 + cuckooK n_max + idx by omega]
+    exact hcl idx hidx
+
+theorem SingleTableRep.congr_of_footprint {base c_exp n_max U M : ℕ} {mem mem' : ℕ → ℕ}
+    (htab : SingleTableRep base c_exp n_max U M mem)
+    (hm : ∀ a, base ≤ a → a < base + singleHashSpace c_exp n_max → mem' a = mem a) :
+    SingleTableRep base c_exp n_max U M mem' :=
+  htab.of_shift fun j hj => hm (base + j) (Nat.le_add_right _ _) (Nat.add_lt_add_left hj _)
+
+theorem SingleTableRep.of_copy_from_hashBase {hashBase c_exp n_max U M : ℕ} {mem : ℕ → ℕ}
+    (htab : SingleTableRep hashBase c_exp n_max U M mem)
+    (hcopy : ∀ j < singleHashSpace c_exp n_max,
+      mem (hash2Base hashBase c_exp n_max + j) = mem (hashBase + j)) :
+    SingleTableRep (hash2Base hashBase c_exp n_max) c_exp n_max U M mem :=
+  htab.of_shift hcopy
+
+/-- Restrict agreement on the two-block footprint `[hashBase, hashBase + hashPairSpace c_exp n_max)`
+to each constituent `singleHashSpace c_exp n_max`-word block. -/
+private theorem hashPair_in_footprints {hashBase c_exp n_max : ℕ} {mem mem' : ℕ → ℕ}
+    (hm : ∀ a, hashBase ≤ a → a < hashBase + hashPairSpace c_exp n_max → mem' a = mem a) :
+    (∀ a, hashBase ≤ a → a < hashBase + singleHashSpace c_exp n_max → mem' a = mem a) ∧
+    (∀ a, hash2Base hashBase c_exp n_max ≤ a →
+      a < hash2Base hashBase c_exp n_max + singleHashSpace c_exp n_max → mem' a = mem a) :=
+  ⟨fun a hge hlt => hm a hge (by wram_omega),
+   fun a hge hlt => hm a (by wram_omega) (by wram_omega)⟩
+
+/-- An address outside `[hashBase, hashBase + hashPairSpace c_exp n_max)` lies outside both
+constituent `singleHashSpace c_exp n_max`-word blocks. -/
+private theorem hashPair_out_of_footprint {hashBase c_exp n_max a : ℕ}
+    (ha : a < hashBase ∨ hashBase + hashPairSpace c_exp n_max ≤ a) :
+    (a < hashBase ∨ hashBase + singleHashSpace c_exp n_max ≤ a) ∧
+    (a < hash2Base hashBase c_exp n_max ∨
+      hash2Base hashBase c_exp n_max + singleHashSpace c_exp n_max ≤ a) :=
+  ⟨ha.imp id (by wram_omega), ha.imp (by wram_omega) (by wram_omega)⟩
+
+/-- Preserving memory outside the second block preserves every word of the first block. -/
+private theorem block1_in_of_block2_out {hashBase c_exp n_max : ℕ} {mem mem' : ℕ → ℕ}
+    (hm : ∀ a, (a < hash2Base hashBase c_exp n_max ∨
+      hash2Base hashBase c_exp n_max + singleHashSpace c_exp n_max ≤ a) → mem' a = mem a) :
+    ∀ a, hashBase ≤ a → a < hashBase + singleHashSpace c_exp n_max → mem' a = mem a :=
+  fun a _ _ => hm a (Or.inl (by wram_omega))
+
+/-- Preserving memory outside the first block preserves every word of the second block. -/
+private theorem block2_in_of_block1_out {hashBase c_exp n_max : ℕ} {mem mem' : ℕ → ℕ}
+    (hm : ∀ a, (a < hashBase ∨ hashBase + singleHashSpace c_exp n_max ≤ a) → mem' a = mem a) :
+    ∀ a, hash2Base hashBase c_exp n_max ≤ a →
+      a < hash2Base hashBase c_exp n_max + singleHashSpace c_exp n_max → mem' a = mem a :=
+  fun a _ _ => hm a (Or.inr (by wram_omega))
+
+theorem HashPairTableRep.congr_of_footprint {hashBase c_exp n_max U M : ℕ} {mem mem' : ℕ → ℕ}
+    (htab : HashPairTableRep hashBase c_exp n_max U M mem)
+    (hm : ∀ a, hashBase ≤ a → a < hashBase + hashPairSpace c_exp n_max → mem' a = mem a) :
+    HashPairTableRep hashBase c_exp n_max U M mem' :=
+  ⟨htab.1.congr_of_footprint (hashPair_in_footprints hm).1,
+   htab.2.congr_of_footprint (hashPair_in_footprints hm).2⟩
+
+theorem SingleSeedRep.congr_of_footprint {base c_exp n_max U M : ℕ}
+    {θ : SingleSeed c_exp n_max U M} {mem mem' : ℕ → ℕ}
+    (hseed : SingleSeedRep base c_exp n_max U M θ mem)
+    (hm : ∀ a, base ≤ a → a < base + singleHashSpace c_exp n_max → mem' a = mem a) :
+    SingleSeedRep base c_exp n_max U M θ mem' := by
+  unfold SingleSeed SingleSeedRep at *
+  revert θ hseed
+  cases h : decide (n_max < doubleTabThreshold c_exp) <;> intro θ hseed
+  · exact hseed.congr_mem fun a ha1 ha2 =>
+      hm a ha1 (singleHashSpace_of_not_lt (of_decide_eq_false h) ▸ ha2)
+  · have := add_cuckooK_lt_singleHashSpace (of_decide_eq_true h)
+    exact hseed.congr_of_footprint fun a ha1 ha2 => hm a ha1 (by omega)
+
+theorem HashPairSeedRep.congr_of_footprint {hashBase c_exp n_max U M : ℕ}
+    {θ : Seed c_exp n_max U M} {mem mem' : ℕ → ℕ}
+    (hseed : HashPairSeedRep hashBase c_exp n_max U M θ mem)
+    (hm : ∀ a, hashBase ≤ a → a < hashBase + hashPairSpace c_exp n_max → mem' a = mem a) :
+    HashPairSeedRep hashBase c_exp n_max U M θ mem' :=
+  ⟨hseed.1.congr_of_footprint (hashPair_in_footprints hm).1,
+   hseed.2.congr_of_footprint (hashPair_in_footprints hm).2⟩
+
+theorem HashPairRep.congr_of_footprint {hashBase c_exp n_max U M : ℕ}
+    {θ : Seed c_exp n_max U M} {mem mem' : ℕ → ℕ}
+    (hrep : HashPairRep hashBase c_exp n_max U M θ mem)
+    (hm : ∀ a, hashBase ≤ a → a < hashBase + hashPairSpace c_exp n_max → mem' a = mem a) :
+    HashPairRep hashBase c_exp n_max U M θ mem' :=
+  ⟨hrep.1.congr_of_footprint hm, hrep.2.congr_of_footprint hm⟩
+
+theorem HashPairRep.congr_of_ge_hashBase {hashBase c_exp n_max U M : ℕ}
+    {θ : Seed c_exp n_max U M} {mem mem' : ℕ → ℕ}
+    (hrep : HashPairRep hashBase c_exp n_max U M θ mem)
+    (hm : ∀ a, hashBase ≤ a → mem' a = mem a) :
+    HashPairRep hashBase c_exp n_max U M θ mem' :=
+  hrep.congr_of_footprint (fun a hge _ => hm a hge)
+
+theorem extractSingleSeed_congr_of_footprint {base c_exp n_max U M : ℕ} {mem mem' : ℕ → ℕ}
+    (hm : ∀ a, base ≤ a → a < base + singleHashSpace c_exp n_max → mem' a = mem a) :
+    extractSingleSeed base c_exp n_max U M mem' = extractSingleSeed base c_exp n_max U M mem := by
+  unfold SingleSeed extractSingleSeed
+  cases h : decide (n_max < doubleTabThreshold c_exp)
+  · exact DoubleTabulation.extractSeed_congr_mem fun a ha1 ha2 =>
+      hm a ha1 (singleHashSpace_of_not_lt (of_decide_eq_false h) ▸ ha2)
+  · have := add_cuckooK_lt_singleHashSpace (of_decide_eq_true h)
+    exact KWise.extractSeeds_congr_of_footprint fun a ha1 ha2 => hm a ha1 (by omega)
+
+theorem extractSeed_congr_of_footprint {hashBase c_exp n_max U M : ℕ} {mem mem' : ℕ → ℕ}
+    (hm : ∀ a, hashBase ≤ a → a < hashBase + hashPairSpace c_exp n_max → mem' a = mem a) :
+    extractSeed hashBase c_exp n_max U M mem' = extractSeed hashBase c_exp n_max U M mem :=
+  Prod.ext
+    (extractSingleSeed_congr_of_footprint (hashPair_in_footprints hm).1)
+    (extractSingleSeed_congr_of_footprint (hashPair_in_footprints hm).2)
+
+theorem extractSeed_congr_of_ge_hashBase {hashBase c_exp n_max U M : ℕ} {mem mem' : ℕ → ℕ}
+    (hm : ∀ a, hashBase ≤ a → mem' a = mem a) :
+    extractSeed hashBase c_exp n_max U M mem' = extractSeed hashBase c_exp n_max U M mem :=
+  extractSeed_congr_of_footprint (fun a hge _ => hm a hge)
+
+/-- Injective register map embedding `Data 18` into `Data 19`. -/
+@[expose]
+def cast18To19 : Fin 18 → Fin 19 :=
+  Fin.castLE (by decide : 18 ≤ 19)
+
+theorem injective_cast18To19 : Function.Injective cast18To19 :=
+  Fin.castLE_injective _
+
+/-- Injective register map embedding `Data 12` into `Data 19`. -/
+@[expose]
+def cast12To19 : Fin 12 → Fin 19 :=
+  Fin.castLE (by decide : 12 ≤ 19)
+
+theorem injective_cast12To19 : Function.Injective cast12To19 :=
+  Fin.castLE_injective _
+
+/-- Body of `copyWordsLoop`: copies one word from `[reg 3]` to `[reg 4]` and increments both
+pointers by `reg 6 = 1`. -/
+@[expose]
+def copyWordsBody : Code .exact 19 :=
+  .seq (.op (.load 7 3))
+  (.seq (.op (.store 4 7))
+  (.seq (.op (.exactBin .add 3 3 6))
+        (.op (.exactBin .add 4 4 6))))
+
+/-- Word-slice copy loop `while reg 4 < reg 5 do copyWordsBody`. -/
+@[expose]
+def copyWordsLoop : Code .exact 19 :=
+  .loop (.lt 4 5) copyWordsBody
+
+/-- Word-fit bounds for `1`, `hashBase`, `singleHashSpace`, and the ends of both hash blocks from
+`Fits w (hashBase + hashPairSpace c_exp n_max)`. -/
+private theorem hashPairSpace_fits {w hashBase c_exp n_max : ℕ}
+    (hfit : Fits w (hashBase + hashPairSpace c_exp n_max)) :
+    Fits w 1 ∧ Fits w hashBase ∧ Fits w (singleHashSpace c_exp n_max) ∧
+      Fits w (hashBase + singleHashSpace c_exp n_max) ∧
+      Fits w (hash2Base hashBase c_exp n_max + singleHashSpace c_exp n_max) :=
+  ⟨by wram_omega [le_singleHashSpace c_exp n_max], by fits, by wram_omega,
+   by wram_omega, by wram_omega⟩
+
+theorem copyWordsLoop_exec {w : ℕ} (len src dst : ℕ) {x : Data 19}
+    (hsrc : x.regs 3 = src) (hdst : x.regs 4 = dst)
+    (hend : x.regs 5 = dst + len) (hone : x.regs 6 = 1)
+    (hdisj : src + len ≤ dst) (hfit_end : Fits w (dst + len)) :
+    ∃ y : Data 19,
+      Exec w copyWordsLoop x y (6 * len + 2) ∧
+      (∀ r : Fin 19, r ≠ 3 ∧ r ≠ 4 ∧ r ≠ 7 → y.regs r = x.regs r) ∧
+      (∀ j < len, y.mem (dst + j) = x.mem (src + j)) ∧
+      (∀ a, (a < dst ∨ dst + len ≤ a) → y.mem a = x.mem a) := by
+  induction len generalizing src dst x with
+  | zero =>
+    have hc : ¬ (Cond.lt (4 : Fin 19) 5).Holds x := by simp [Cond.Holds, hdst, hend]
+    exact ⟨x, Exec.loop_exit hc, fun _ _ => rfl, fun _ hj => by omega, fun _ _ => rfl⟩
+  | succ len ih =>
+    have hc : (Cond.lt (4 : Fin 19) 5).Holds x := by simp [Cond.Holds, hdst, hend]
+    refine WP.Exact.exists_exec (WP.Exact.loop_iter hc ?_)
+    wram_exec [copyWordsBody, hsrc, hdst, hone]
+    wram_call (ih (src + 1) (dst + 1)
+      (by wram_simp) (by wram_simp) (by wram_simp [hend]; omega) (by wram_simp [hone])
+      (by omega) (by rwa [show dst + 1 + len = dst + (len + 1) by omega]))
+      with y ⟨hy_regs, hy_copy, hy_frame⟩
+    refine ⟨by ring,
+      fun r ⟨hr3, hr4, hr7⟩ => (hy_regs r ⟨hr3, hr4, hr7⟩).trans (by wram_simp),
+      fun j hj => ?_,
+      fun a ha => (hy_frame a (ha.imp (by omega) (by omega))).trans (by wram_simp)⟩
+    rcases eq_or_ne j 0 with rfl | hj0
+    · rw [Nat.add_zero, Nat.add_zero, hy_frame dst (Or.inl (by omega))]
+      wram_simp
+    · have h1 := hy_copy (j - 1) (by omega)
+      rw [show dst + 1 + (j - 1) = dst + j by omega,
+        show src + 1 + (j - 1) = src + j by omega] at h1
+      exact h1.trans (by wram_simp)
+
+/-- Setup block preparing `copyWordsLoop` to duplicate
+`[hashBase, hashBase + singleHashSpace c_exp n_max)` into
+`[hash2Base hashBase c_exp n_max, hash2Base hashBase c_exp n_max + singleHashSpace c_exp n_max)`. -/
+@[expose]
+def copyTableSetup (c_exp n_max : ℕ) : Code .exact 19 :=
+  .seq (.op (.copy 3 0))
+  (.seq (.op (.const 4 (singleHashSpace c_exp n_max)))
+  (.seq (.op (.exactBin .add 4 0 4))
+  (.seq (.op (.const 5 (singleHashSpace c_exp n_max)))
+  (.seq (.op (.exactBin .add 5 4 5))
+        (.op (.const 6 1))))))
+
+/-- Deterministic table-initialization program for the two-block hash pair at `hashBase`:
+in the small-`n_max` regime `n_max < doubleTabThreshold c_exp`, initializes the `KWise` lookup table
+at `hashBase` and copies it to `hash2Base hashBase c_exp n_max`; in the large-`n_max` regime,
+executes a 1-instruction no-op (`SingleTableRep` is `True`). -/
+@[expose]
+def initTableHashPairCode (c_exp n_max : ℕ) : Code .exact 19 :=
+  if n_max < doubleTabThreshold c_exp then
+    .seq ((KWise.initTableCode (cuckooK n_max)).rename cast18To19)
+    (.seq (copyTableSetup c_exp n_max) copyWordsLoop)
+  else
+    .op (.copy 0 0)
+
+/-- Instruction bound for `initTableHashPairCode`. -/
+@[expose, wram_arith]
+def initTableHashPairSteps (c_exp n_max U M : ℕ) : ℕ :=
+  KWise.initTableSteps n_max U M + 6 * singleHashSpace c_exp n_max + 8
+
+theorem initTableHashPairCode_execWithin {w hashBase c_exp n_max U M : ℕ} {x : Data 19}
+    (h0 : x.regs 0 = hashBase) (h1 : x.regs 1 = n_max)
+    (h2 : x.regs 2 = U) (h3 : x.regs 3 = M)
+    (hfit_space : Fits w (hashBase + hashPairSpace c_exp n_max))
+    (hfit_n : Fits w (max n_max 2)) (hfit_U : Fits w (max U 2 + 1))
+    (hfit_q : Fits w (2 ^ Probability.trinomialDeg U M)) :
+    ∃ y : Data 19,
+      ExecWithin w (initTableHashPairCode c_exp n_max) x y
+        (initTableHashPairSteps c_exp n_max U M) ∧
+      HashPairTableRep hashBase c_exp n_max U M y.mem ∧
+      y.regs 0 = hashBase ∧
+      (∀ a, (a < hashBase ∨ hashBase + hashPairSpace c_exp n_max ≤ a) → y.mem a = x.mem a) := by
+  unfold initTableHashPairCode
+  split_ifs with hlt
+  · have hsp := singleHashSpace_of_lt hlt
+    obtain ⟨hfit_1, _, hfit_sh, hfit_h2, hfit_end⟩ := hashPairSpace_fits hfit_space
+    have hfit_kw : Fits w (hashBase + KWise.space n_max (cuckooK n_max)) := hsp ▸ hfit_h2
+    change Fits w (hash2Base hashBase c_exp n_max) at hfit_h2
+    refine WP.exists_execWithin (WP.seq ?_)
+    wram_call (KWise.initTableCode_execWithin h0 h1 h2 h3 hfit_kw hfit_n hfit_U hfit_q)
+      canonical injective_cast18To19 with y_kw ⟨htab_kw, hy_kw0, hy_kw_out⟩
+    wram_exec [copyTableSetup, hy_kw0, show hashBase + singleHashSpace c_exp n_max =
+      hash2Base hashBase c_exp n_max from rfl]
+    wram_call ((copyWordsLoop_exec (singleHashSpace c_exp n_max) hashBase
+      (hash2Base hashBase c_exp n_max) (by wram_simp [hy_kw0]) (by wram_simp) (by wram_simp)
+      (by wram_simp) (by wram_omega) hfit_end).imp
+      fun _ ⟨he, hp⟩ => ⟨he.within, hp⟩)
+      with y ⟨hy_regs, hy_copy, hy_frame⟩
+    have hframe_b1 := block1_in_of_block2_out hy_frame
+    have htab1_y : SingleTableRep hashBase c_exp n_max U M y.mem := by
+      have htab1 : SingleTableRep hashBase c_exp n_max U M y_kw.mem := by
+        unfold SingleTableRep; rwa [decide_eq_true hlt]
+      exact htab1.congr_of_footprint fun a ha1 ha2 => (hframe_b1 a ha1 ha2).trans (by wram_simp)
+    have htab2_y : SingleTableRep (hash2Base hashBase c_exp n_max) c_exp n_max U M y.mem :=
+      htab1_y.of_copy_from_hashBase fun j hj =>
+        (hy_copy j hj).trans <| by
+          wram_simp
+          exact ((hframe_b1 (hashBase + j) (Nat.le_add_right _ _)
+            (Nat.add_lt_add_left hj _)).trans (by wram_simp)).symm
+    refine ⟨by wram_omega, ⟨htab1_y, htab2_y⟩,
+      (hy_regs 0 ⟨by decide, by decide, by decide⟩).trans (by wram_simp [hy_kw0]),
+      fun a ha => ?_⟩
+    obtain ⟨ha1, ha2⟩ := hashPair_out_of_footprint ha
+    exact (hy_frame a ha2).trans ((by wram_simp : _ = y_kw.mem a).trans (hy_kw_out a (hsp ▸ ha1)))
+  · have : 1 ≤ initTableHashPairSteps c_exp n_max U M := by wram_omega
+    wram_exec [h0]
+    refine ⟨?_, by wram_simp [h0], fun _ _ => rfl⟩
+    unfold HashPairTableRep SingleTableRep
+    rw [decide_eq_false hlt]
+    exact ⟨trivial, trivial⟩
+
+/-- Shifts `reg 0` (`base`) forward by `singleHashSpace c_exp n_max` (`hashBase → hash2Base`)
+using scratch register `15`. -/
+@[expose]
+def shiftToHash2BaseCode (c_exp n_max : ℕ) : Code .exact 19 :=
+  .seq (.op (.const 15 (singleHashSpace c_exp n_max)))
+       (.op (.exactBin .add 0 0 15))
+
+/-- Closed-form machine state after `shiftToHash2BaseCode c_exp n_max`. -/
+@[expose]
+def shiftToHash2BaseData (hashBase c_exp n_max : ℕ) (x : Data 19) : Data 19 :=
+  (x.set 15 (singleHashSpace c_exp n_max)).set 0 (hash2Base hashBase c_exp n_max)
+
+/-- Shifts `reg 0` (`base`) back by `singleHashSpace c_exp n_max` (`hash2Base → hashBase`)
+using scratch register `15`. -/
+@[expose]
+def unshiftFromHash2BaseCode (c_exp n_max : ℕ) : Code .exact 19 :=
+  .seq (.op (.const 15 (singleHashSpace c_exp n_max)))
+       (.op (.exactBin .sub 0 0 15))
+
+/-- Closed-form machine state after `unshiftFromHash2BaseCode c_exp n_max`. -/
+@[expose]
+def unshiftFromHash2BaseData (hashBase c_exp n_max : ℕ) (x : Data 19) : Data 19 :=
+  (x.set 15 (singleHashSpace c_exp n_max)).set 0 hashBase
+
+theorem shiftToHash2BaseCode_exec {w hashBase c_exp n_max : ℕ} {x : Data 19}
+    (h0 : x.regs 0 = hashBase)
+    (hfit_space : Fits w (hashBase + hashPairSpace c_exp n_max)) :
+    Exec w (shiftToHash2BaseCode c_exp n_max) x
+      (shiftToHash2BaseData hashBase c_exp n_max x) 2 := by
+  obtain ⟨_, _, hfit_sh, hfit_h2, _⟩ := hashPairSpace_fits hfit_space
+  change Fits w (hash2Base hashBase c_exp n_max) at hfit_h2
+  unfold shiftToHash2BaseCode shiftToHash2BaseData
+  wram_exec [h0, show hashBase + singleHashSpace c_exp n_max =
+    hash2Base hashBase c_exp n_max from rfl]
+
+theorem unshiftFromHash2BaseCode_exec {w hashBase c_exp n_max : ℕ} {x : Data 19}
+    (h0 : x.regs 0 = hash2Base hashBase c_exp n_max)
+    (hfit_space : Fits w (hashBase + hashPairSpace c_exp n_max)) :
+    Exec w (unshiftFromHash2BaseCode c_exp n_max) x
+      (unshiftFromHash2BaseData hashBase c_exp n_max x) 2 := by
+  obtain ⟨_, hfit_hb, hfit_sh, _, _⟩ := hashPairSpace_fits hfit_space
+  have : singleHashSpace c_exp n_max ≤ hash2Base hashBase c_exp n_max := Nat.le_add_left _ _
+  unfold unshiftFromHash2BaseCode unshiftFromHash2BaseData
+  wram_exec [h0, show hash2Base hashBase c_exp n_max - singleHashSpace c_exp n_max =
+    hashBase by wram_omega]
+
+/-- Program resampling a single regime-switched hash block at `reg 0 = base`. -/
+@[expose]
+def resampleSingleCode (c_exp n_max M : ℕ) : Code .exact 19 :=
+  if n_max < doubleTabThreshold c_exp then
+    (KWise.resampleCode (cuckooK n_max)).rename cast18To19
+  else
+    (DoubleTabulation.resampleCode
+      (DoubleTabulation.provableC c_exp) (DoubleTabulation.provableD c_exp)
+      (DoubleTabulation.provableB n_max) M).rename cast12To19
+
+/-- Program shifting `reg 0` to `hash2Base`, resampling the second hash block, and restoring
+`reg 0 = hashBase`. -/
+@[expose]
+def resampleSecondBlockCode (c_exp n_max M : ℕ) : Code .exact 19 :=
+  .seq (shiftToHash2BaseCode c_exp n_max)
+  (.seq (resampleSingleCode c_exp n_max M)
+        (unshiftFromHash2BaseCode c_exp n_max))
+
+/-- Complete seed-resampling program `resampleHashPairCode`: resamples both regime-switched hash
+blocks at `hashBase` and `hash2Base hashBase c_exp n_max` while preserving `reg 0 = hashBase` and
+`HashPairTableRep`. -/
+@[expose]
+def resampleHashPairCode (c_exp n_max M : ℕ) : Code .exact 19 :=
+  .seq (resampleSingleCode c_exp n_max M) (resampleSecondBlockCode c_exp n_max M)
+
+/-- Exact instruction count of `resampleSingleCode c_exp n_max M`. -/
+@[expose]
+def resampleSingleSteps (c_exp n_max : ℕ) : ℕ :=
+  if n_max < doubleTabThreshold c_exp then
+    5 * cuckooK n_max + 10
+  else
+    DoubleTabulation.resampleSteps
+      (DoubleTabulation.provableC c_exp) (DoubleTabulation.provableD c_exp)
+      (DoubleTabulation.provableB n_max)
+
+/-- Exact instruction count of `resampleHashPairCode c_exp n_max M`. -/
+@[expose, wram_arith]
+def resampleHashPairSteps (c_exp n_max : ℕ) : ℕ :=
+  2 * resampleSingleSteps c_exp n_max + 4
+
+/-- Explicit `ProbComp (Data 19 × ℕ)` induced by `resampleSingleCode c_exp n_max M` at `base`. -/
+@[expose]
+noncomputable def resampleSingleComp (base c_exp n_max U M : ℕ) (x : Data 19) :
+    ProbComp (Data 19 × ℕ) :=
+  if n_max < doubleTabThreshold c_exp then
+    (fun z : Data 18 × ℕ => (z.1.extend cast18To19 x, z.2)) <$>
+      KWise.resampleComp base U M (cuckooK n_max) (x.comap cast18To19)
+  else
+    (fun z : Data 12 × ℕ => (z.1.extend cast12To19 x, z.2)) <$>
+      DoubleTabulation.resampleComp base
+        (DoubleTabulation.provableC c_exp) (DoubleTabulation.provableD c_exp)
+        (DoubleTabulation.provableB n_max) M (x.comap cast12To19)
+
+/-- Explicit `ProbComp (Data 19 × ℕ)` induced by `resampleSecondBlockCode c_exp n_max M`. -/
+@[expose]
+noncomputable def resampleSecondBlockComp (hashBase c_exp n_max U M : ℕ) (x : Data 19) :
+    ProbComp (Data 19 × ℕ) :=
+  let d0 := shiftToHash2BaseData hashBase c_exp n_max x
+  (fun z : Data 19 × ℕ => (unshiftFromHash2BaseData hashBase c_exp n_max z.1, 2 + (z.2 + 2))) <$>
+    resampleSingleComp (hash2Base hashBase c_exp n_max) c_exp n_max U M d0
+
+/-- Exact `ProbComp` semantics of `resampleHashPairCode c_exp n_max M`. -/
+@[expose]
+noncomputable def resampleHashPairComp (hashBase c_exp n_max U M : ℕ) (x : Data 19) :
+    ProbComp (Data 19 × ℕ) := do
+  let z1 ← resampleSingleComp hashBase c_exp n_max U M x
+  let z2 ← resampleSecondBlockComp hashBase c_exp n_max U M z1.1
+  pure (z2.1, z1.2 + z2.2)
+
+theorem resampleSingleCode_execRand {w base c_exp n_max U M : ℕ} {x : Data 19}
+    (htab : SingleTableRep base c_exp n_max U M x.mem) (hbase : x.regs 0 = base)
+    (hfit_space : Fits w (base + singleHashSpace c_exp n_max))
+    (hfit_q : Fits w (2 ^ Probability.trinomialDeg U M)) :
+    ExecRand w (resampleSingleCode c_exp n_max M) x
+      (resampleSingleComp base c_exp n_max U M x) := by
+  unfold resampleSingleCode resampleSingleComp
+  split_ifs with hlt
+  · have hfit_end : Fits w (base + 8 + cuckooK n_max) := by
+      fits [add_cuckooK_lt_singleHashSpace hlt]
+    have htab_kw : KWise.TableRep base (KWise.chunkBits n_max) U M (cuckooK n_max) x.mem := by
+      unfold SingleTableRep at htab
+      rwa [decide_eq_true hlt] at htab
+    exact (KWise.resampleCode_execRand htab_kw hbase hfit_end hfit_q).rename injective_cast18To19
+  · have hfit_dt : Fits w (base + DoubleTabulation.space (DoubleTabulation.provableC c_exp)
+        (DoubleTabulation.provableD c_exp) (DoubleTabulation.provableB n_max)) :=
+      singleHashSpace_of_not_lt hlt ▸ hfit_space
+    have hfit_mask_b : Fits w (2 ^ DoubleTabulation.provableB n_max - 1) := by
+      fits [DoubleTabulation.two_pow_provableB_le_space c_exp n_max]
+    have hfit_mask_M : Fits w (2 ^ M - 1) := by
+      fits [Nat.pow_le_pow_right two_pos (Probability.le_trinomialDeg U M)]
+    have hfit_1 : Fits w 1 := by fits [le_singleHashSpace c_exp n_max]
+    exact (DoubleTabulation.resampleCode_execRand hbase hfit_dt
+      hfit_mask_b hfit_mask_M hfit_1).rename injective_cast12To19
+
+theorem mem_support_resampleSingleComp {base c_exp n_max U M : ℕ} {x : Data 19} {z : Data 19 × ℕ}
+    (htab : SingleTableRep base c_exp n_max U M x.mem) (hbase : x.regs 0 = base)
+    (hz : z ∈ (resampleSingleComp base c_exp n_max U M x).support) :
+    z.2 ≤ resampleSingleSteps c_exp n_max ∧
+    z.1.regs 0 = base ∧
+    SingleTableRep base c_exp n_max U M z.1.mem ∧
+    SingleSeedRep base c_exp n_max U M (extractSingleSeed base c_exp n_max U M z.1.mem) z.1.mem ∧
+    (∀ a, (a < base ∨ base + singleHashSpace c_exp n_max ≤ a) → z.1.mem a = x.mem a) := by
+  unfold resampleSingleComp at hz
+  split_ifs at hz with hlt
+  · supp_cases hz with ⟨z₀, hz₀, rfl⟩
+    have htab_kw : KWise.TableRep base (KWise.chunkBits n_max) U M (cuckooK n_max) x.mem := by
+      unfold SingleTableRep at htab
+      rwa [decide_eq_true hlt] at htab
+    obtain ⟨⟨⟨htab', hseed'⟩, hz0, hout⟩, hsteps⟩ :=
+      KWise.mem_support_resampleComp htab_kw hbase hz₀
+    have := add_cuckooK_lt_singleHashSpace hlt
+    refine ⟨by simpa [resampleSingleSteps, hlt] using hsteps, by wram_simp [hz0], ?_, ?_,
+      fun a ha => hout a (by omega)⟩
+    · unfold SingleTableRep
+      rw [decide_eq_true hlt]
+      exact htab'
+    · unfold SingleSeedRep extractSingleSeed
+      revert hseed'
+      rw [decide_eq_true hlt]
+      exact id
+  · supp_cases hz with ⟨z₀, hz₀, rfl⟩
+    obtain ⟨hz0, hseed', hout, hsteps⟩ :=
+      DoubleTabulation.mem_support_resampleComp hbase hz₀
+    refine ⟨by simp [resampleSingleSteps, hlt, hsteps], by wram_simp [hz0], ?_, ?_,
+      fun a ha => hout a (singleHashSpace_of_not_lt hlt ▸ ha)⟩
+    · unfold SingleTableRep
+      rw [decide_eq_false hlt]
+      trivial
+    · unfold SingleSeedRep extractSingleSeed
+      revert hseed'
+      rw [decide_eq_false hlt]
+      exact id
+
+theorem resampleSecondBlockCode_execRand {w hashBase c_exp n_max U M : ℕ} {x : Data 19}
+    (htab2 : SingleTableRep (hash2Base hashBase c_exp n_max) c_exp n_max U M x.mem)
+    (h0 : x.regs 0 = hashBase)
+    (hfit_space : Fits w (hashBase + hashPairSpace c_exp n_max))
+    (hfit_q : Fits w (2 ^ Probability.trinomialDeg U M)) :
+    ExecRand w (resampleSecondBlockCode c_exp n_max M) x
+      (resampleSecondBlockComp hashBase c_exp n_max U M x) := by
+  set d0 := shiftToHash2BaseData hashBase c_exp n_max x
+  have hd0_0 : d0.regs 0 = hash2Base hashBase c_exp n_max := by
+    simp +decide [d0, shiftToHash2BaseData]
+  obtain ⟨_, _, _, _, hfit_h2⟩ := hashPairSpace_fits hfit_space
+  unfold resampleSecondBlockCode
+  refine WP.Rand.execRand ?_
+  wram_rand_call (shiftToHash2BaseCode_exec h0 hfit_space)
+  wram_rand_call (ExecRand.seq_det (resampleSingleCode_execRand (x := d0) htab2 hd0_0 hfit_h2
+    hfit_q) fun y n hz => unshiftFromHash2BaseCode_exec
+      (mem_support_resampleSingleComp (x := d0) htab2 hd0_0 hz).2.1 hfit_space)
+  simp only [resampleSecondBlockComp, d0, Functor.map_map]
+
+theorem mem_support_resampleSecondBlockComp {hashBase c_exp n_max U M : ℕ} {x : Data 19}
+    {z : Data 19 × ℕ}
+    (htab2 : SingleTableRep (hash2Base hashBase c_exp n_max) c_exp n_max U M x.mem)
+    (hz : z ∈ (resampleSecondBlockComp hashBase c_exp n_max U M x).support) :
+    z.2 ≤ resampleSingleSteps c_exp n_max + 4 ∧
+    z.1.regs 0 = hashBase ∧
+    SingleTableRep (hash2Base hashBase c_exp n_max) c_exp n_max U M z.1.mem ∧
+    SingleSeedRep (hash2Base hashBase c_exp n_max) c_exp n_max U M
+      (extractSingleSeed (hash2Base hashBase c_exp n_max) c_exp n_max U M z.1.mem) z.1.mem ∧
+    (∀ a, (a < hash2Base hashBase c_exp n_max ∨
+      hash2Base hashBase c_exp n_max + singleHashSpace c_exp n_max ≤ a) → z.1.mem a = x.mem a) := by
+  dsimp only [resampleSecondBlockComp] at hz
+  supp_cases hz with ⟨z₀, hz₀, rfl⟩
+  set d0 := shiftToHash2BaseData hashBase c_exp n_max x
+  have hd0_0 : d0.regs 0 = hash2Base hashBase c_exp n_max := by
+    simp +decide [d0, shiftToHash2BaseData]
+  obtain ⟨ht, -, htab', hseed', hout⟩ := mem_support_resampleSingleComp (x := d0) htab2 hd0_0 hz₀
+  exact ⟨by omega, by simp +decide [unshiftFromHash2BaseData], htab', hseed', hout⟩
+
+/-- **`resampleHashPairCode` randomized execution**: resamples both regime-switched hash blocks at
+`hashBase` and `hash2Base hashBase c_exp n_max`. -/
+theorem resampleHashPairCode_execRand {w hashBase c_exp n_max U M : ℕ} {x : Data 19}
+    (htab : HashPairTableRep hashBase c_exp n_max U M x.mem) (h0 : x.regs 0 = hashBase)
+    (hfit_space : Fits w (hashBase + hashPairSpace c_exp n_max))
+    (hfit_q : Fits w (2 ^ Probability.trinomialDeg U M)) :
+    ExecRand w (resampleHashPairCode c_exp n_max M) x
+      (resampleHashPairComp hashBase c_exp n_max U M x) := by
+  obtain ⟨_, _, _, hfit_h1, _⟩ := hashPairSpace_fits hfit_space
+  unfold resampleHashPairCode
+  refine WP.Rand.execRand ?_
+  wram_rand_call (resampleSingleCode_execRand htab.1 h0 hfit_h1 hfit_q) with y1 n1 hz1
+  · obtain ⟨-, hz1_0, -, -, hz1_frame⟩ := mem_support_resampleSingleComp htab.1 h0 hz1
+    wram_rand_call (resampleSecondBlockCode_execRand
+      (htab.2.congr_of_footprint (block2_in_of_block1_out hz1_frame)) hz1_0 hfit_space hfit_q)
+  · rfl
+
+theorem mem_support_resampleHashPairComp {hashBase c_exp n_max U M : ℕ} {x : Data 19}
+    {z : Data 19 × ℕ}
+    (htab : HashPairTableRep hashBase c_exp n_max U M x.mem) (h0 : x.regs 0 = hashBase)
+    (hz : z ∈ (resampleHashPairComp hashBase c_exp n_max U M x).support) :
+    z.2 ≤ resampleHashPairSteps c_exp n_max ∧
+    z.1.regs 0 = hashBase ∧
+    HashPairRep hashBase c_exp n_max U M (extractSeed hashBase c_exp n_max U M z.1.mem) z.1.mem ∧
+    (∀ a, (a < hashBase ∨ hashBase + hashPairSpace c_exp n_max ≤ a) → z.1.mem a = x.mem a) := by
+  dsimp only [resampleHashPairComp] at hz
+  supp_cases hz with ⟨z1, hz1, z2, hz2, rfl⟩
+  obtain ⟨ht1, -, htab1_z1, hseed1_z1, hframe1⟩ :=
+    mem_support_resampleSingleComp htab.1 h0 hz1
+  obtain ⟨ht2, hz2_0, htab2_z2, hseed2_z2, hframe2⟩ :=
+    mem_support_resampleSecondBlockComp
+      (htab.2.congr_of_footprint (block2_in_of_block1_out hframe1)) hz2
+  have hframe_block1 := block1_in_of_block2_out hframe2
+  have htab1_z2 : SingleTableRep hashBase c_exp n_max U M z2.1.mem :=
+    htab1_z1.congr_of_footprint hframe_block1
+  have hseed1_z2 : SingleSeedRep hashBase c_exp n_max U M
+      (extractSingleSeed hashBase c_exp n_max U M z2.1.mem) z2.1.mem := by
+    rw [extractSingleSeed_congr_of_footprint hframe_block1]
+    exact hseed1_z1.congr_of_footprint hframe_block1
+  refine ⟨by wram_omega, hz2_0,
+    ⟨⟨htab1_z2, htab2_z2⟩, ⟨hseed1_z2, hseed2_z2⟩⟩,
+    fun a ha => ?_⟩
+  obtain ⟨ha1, ha2⟩ := hashPair_out_of_footprint ha
+  rw [hframe2 a ha2, hframe1 a ha1]
+
+private theorem map_extractSingleSeed_eval_resampleSingleComp
+    (base c_exp n_max U M : ℕ) (x : Data 19) :
+    ((resampleSingleComp base c_exp n_max U M x).eval).map
+      (fun z => extractSingleSeed base c_exp n_max U M z.1.mem) =
+      PMF.uniformOfFintype (SingleSeed c_exp n_max U M) := by
+  unfold resampleSingleComp SingleSeed extractSingleSeed
+  split_ifs with hlt
+  · rw [decide_eq_true hlt, ProbComp.eval_map, PMF.map_comp]
+    exact KWise.map_extractSeeds_eval_resampleComp base U M (cuckooK n_max) (x.comap cast18To19)
+  · rw [decide_eq_false hlt, ProbComp.eval_map, PMF.map_comp]
+    exact DoubleTabulation.map_extractSeed_eval_resampleComp base
+      (DoubleTabulation.provableC c_exp) (DoubleTabulation.provableD c_exp)
+      (DoubleTabulation.provableB n_max) M (x.comap cast12To19)
+
+private theorem map_pair_extractSingleSeed_eval_resampleSecondBlockComp
+    {hashBase c_exp n_max U M : ℕ} {d : Data 19}
+    (htab2 : SingleTableRep (hash2Base hashBase c_exp n_max) c_exp n_max U M d.mem) :
+    ((resampleSecondBlockComp hashBase c_exp n_max U M d).eval).map
+      (fun z : Data 19 × ℕ =>
+        (extractSingleSeed hashBase c_exp n_max U M z.1.mem,
+         extractSingleSeed (hash2Base hashBase c_exp n_max) c_exp n_max U M z.1.mem)) =
+      (PMF.uniformOfFintype (SingleSeed c_exp n_max U M)).map
+        (extractSingleSeed hashBase c_exp n_max U M d.mem, ·) := by
+  set d0 := shiftToHash2BaseData hashBase c_exp n_max d
+  have hd0_0 : d0.regs 0 = hash2Base hashBase c_exp n_max := by
+    simp +decide [d0, shiftToHash2BaseData]
+  dsimp only [resampleSecondBlockComp]
+  rw [ProbComp.eval_map, PMF.map_comp]
+  have hcongr :
+      ((resampleSingleComp (hash2Base hashBase c_exp n_max) c_exp n_max U M d0).eval).map
+        ((fun z : Data 19 × ℕ =>
+            (extractSingleSeed hashBase c_exp n_max U M z.1.mem,
+             extractSingleSeed (hash2Base hashBase c_exp n_max) c_exp n_max U M z.1.mem)) ∘
+          fun z : Data 19 × ℕ =>
+            (unshiftFromHash2BaseData hashBase c_exp n_max z.1, 2 + (z.2 + 2))) =
+      ((resampleSingleComp (hash2Base hashBase c_exp n_max) c_exp n_max U M d0).eval).map
+        ((fun θ₂ => (extractSingleSeed hashBase c_exp n_max U M d.mem, θ₂)) ∘
+          fun z : Data 19 × ℕ =>
+            extractSingleSeed (hash2Base hashBase c_exp n_max) c_exp n_max U M z.1.mem) := by
+    refine PMF.map_congr_on_support _ _ _ fun z hz => ?_
+    rw [ProbComp.support_eval] at hz
+    obtain ⟨-, -, -, -, hframe⟩ := mem_support_resampleSingleComp (x := d0) htab2 hd0_0 hz
+    dsimp only [Function.comp_apply, unshiftFromHash2BaseData, Data.set]
+    exact congrArg (·, _)
+      (extractSingleSeed_congr_of_footprint (block1_in_of_block2_out hframe))
+  rw [hcongr, ← PMF.map_comp,
+    map_extractSingleSeed_eval_resampleSingleComp
+      (hash2Base hashBase c_exp n_max) c_exp n_max U M d0]
+
+private theorem map_pair_extractSingleSeed_eval_resampleHashPairComp
+    {hashBase c_exp n_max U M : ℕ} {x : Data 19}
+    (htab : HashPairTableRep hashBase c_exp n_max U M x.mem) (h0 : x.regs 0 = hashBase) :
+    ((resampleHashPairComp hashBase c_exp n_max U M x).eval).map
+      (fun z : Data 19 × ℕ =>
+        (extractSingleSeed hashBase c_exp n_max U M z.1.mem,
+         extractSingleSeed (hash2Base hashBase c_exp n_max) c_exp n_max U M z.1.mem)) =
+      PMF.uniformOfFintype (SingleSeed c_exp n_max U M × SingleSeed c_exp n_max U M) := by
+  dsimp only [resampleHashPairComp]
+  rw [ProbComp.eval_bind]
+  refine (map_bind_pair_eq_of_fixed_second _ _ _
+    (fun z₁ : Data 19 × ℕ => extractSingleSeed hashBase c_exp n_max U M z₁.1.mem)
+    (PMF.uniformOfFintype (SingleSeed c_exp n_max U M)) ?_).trans ?_
+  · intro z1 hz1
+    rw [ProbComp.support_eval] at hz1
+    obtain ⟨-, -, -, -, hframe1⟩ := mem_support_resampleSingleComp htab.1 h0 hz1
+    rw [bind_pure_comp, ProbComp.eval_map, PMF.map_comp]
+    exact map_pair_extractSingleSeed_eval_resampleSecondBlockComp
+      (htab.2.congr_of_footprint (block2_in_of_block1_out hframe1))
+  · rw [map_extractSingleSeed_eval_resampleSingleComp, PMF.uniformOfFintype_prod]
+
+/-- **Exact uniformity of `resampleHashPairComp`**: the extracted seed
+`extractSeed hashBase c_exp n_max U M z.1.mem` is distributed according to
+`seedLaw c_exp n_max U M`. -/
+theorem map_extractSeed_eval_resampleHashPairComp {hashBase c_exp n_max U M : ℕ} {x : Data 19}
+    (htab : HashPairTableRep hashBase c_exp n_max U M x.mem) (h0 : x.regs 0 = hashBase) :
+    ((resampleHashPairComp hashBase c_exp n_max U M x).eval).map
+      (fun z => extractSeed hashBase c_exp n_max U M z.1.mem) = seedLaw c_exp n_max U M :=
+  map_pair_extractSingleSeed_eval_resampleHashPairComp htab h0
+
+/-- Word-RAM program evaluating a single regime-switched hash block at `reg 0 = base` and
+`reg 1 = u.val` into `reg 2` (`regOut`) without modifying memory. -/
+@[expose]
+def evalSingleCode (c_exp n_max : ℕ) : Code .exact 19 :=
+  if n_max < doubleTabThreshold c_exp then
+    (KWise.evalCode (cuckooK n_max)).rename cast18To19
+  else
+    (DoubleTabulation.evalCode
+      (DoubleTabulation.provableC c_exp) (DoubleTabulation.provableD c_exp)
+      (DoubleTabulation.provableB n_max)).rename cast12To19
+
+/-- Word-RAM program evaluating `h₁(u)` into `reg 2` (`regOut`) while preserving
+`reg 0 = hashBase`, `reg 1 = u.val`, and all of memory (`y.mem = x.mem`). -/
+@[expose]
+def evalHash1Code (c_exp n_max : ℕ) : Code .exact 19 :=
+  evalSingleCode c_exp n_max
+
+/-- Word-RAM program evaluating `h₂(u)` into `reg 2` (`regOut`) while preserving
+`reg 0 = hashBase`, `reg 1 = u.val`, and all of memory (`y.mem = x.mem`). -/
+@[expose]
+def evalHash2Code (c_exp n_max : ℕ) : Code .exact 19 :=
+  .seq (shiftToHash2BaseCode c_exp n_max)
+  (.seq (evalSingleCode c_exp n_max)
+        (unshiftFromHash2BaseCode c_exp n_max))
+
+/-- Step bound for `evalSingleCode c_exp n_max`. -/
+@[expose]
+def evalSingleSteps (c_exp n_max U M : ℕ) : ℕ :=
+  if n_max < doubleTabThreshold c_exp then
+    KWise.evalSteps n_max U M (cuckooK n_max)
+  else
+    DoubleTabulation.evalSteps (DoubleTabulation.provableC c_exp) (DoubleTabulation.provableD c_exp)
+
+/-- Step bound for `evalHash1Code c_exp n_max` and `evalHash2Code c_exp n_max`. -/
+@[expose, wram_arith]
+def evalHashSteps (c_exp n_max U M : ℕ) : ℕ :=
+  evalSingleSteps c_exp n_max U M + 4
+
+/-- Instruction bound on `evalHashSteps c_exp n_max U M` depending only on `c_exp`. It holds for
+all `n_max : ℕ` whenever `U ≤ max n_max 4 ^ c_exp` and
+`M ≤ max c_exp 1 * Nat.clog 2 (max n_max 4) + 5` (`evalHashSteps_le`); below
+`doubleTabThreshold c_exp` it uses `cuckooK n_max ≤ cuckooKBound c_exp`
+(`cuckooK_le_cuckooKBound_of_lt`). -/
+@[expose, wram_arith]
+def evalHashBound (c_exp : ℕ) : ℕ :=
+  DoubleTabulation.provableEvalBound c_exp (cuckooKBound c_exp) + 4
+
+/-- **All-`n_max` constant instruction bound for `evalHashSteps` (`O_{c_exp}(1)`)**:
+whenever `U ≤ max n_max 4 ^ c_exp` and `M ≤ max c_exp 1 * Nat.clog 2 (max n_max 4) + 5`,
+`evalHashSteps c_exp n_max U M ≤ evalHashBound c_exp`. -/
+theorem evalHashSteps_le {c_exp n_max U M : ℕ}
+    (hU : U ≤ max n_max 4 ^ c_exp)
+    (hM : M ≤ max c_exp 1 * Nat.clog 2 (max n_max 4) + 5) :
+    evalHashSteps c_exp n_max U M ≤ evalHashBound c_exp := by
+  dsimp only [evalHashSteps, evalSingleSteps, evalHashBound, DoubleTabulation.provableEvalBound]
+  refine Nat.add_le_add_right ?_ 4
+  split_ifs with hlt
+  · refine le_trans ?_ (le_max_left _ _)
+    dsimp only [KWise.evalSteps, KWise.evalStepsFromB]
+    have hL : KWise.limbCountFromB (KWise.chunkBits n_max) (trinomialDeg U M) ≤
+        DoubleTabulation.provableLimbBound c_exp :=
+      DoubleTabulation.limbCount_le_provableLimbBound hU hM
+    have hk : cuckooK n_max ≤ cuckooKBound c_exp :=
+      cuckooK_le_cuckooKBound_of_lt hlt
+    gcongr
+  · exact le_max_right _ _
+
+theorem evalSingleCode_execWithin {w base c_exp n_max U M : ℕ}
+    {θ₀ : SingleSeed c_exp n_max U M} (u : Fin U) {x : Data 19}
+    (htab : SingleTableRep base c_exp n_max U M x.mem)
+    (hseed : SingleSeedRep base c_exp n_max U M θ₀ x.mem)
+    (h0 : x.regs 0 = base) (h1 : x.regs 1 = u.val)
+    (hw : 2 * Probability.trinomialDeg U M ≤ w)
+    (hfit_space : Fits w (base + singleHashSpace c_exp n_max)) :
+    ∃ y : Data 19,
+      ExecWithin w (evalSingleCode c_exp n_max) x y (evalSingleSteps c_exp n_max U M) ∧
+      y.regs 0 = base ∧
+      y.regs 1 = u.val ∧
+      y.regs 2 = (evalSingle c_exp n_max U M θ₀ u).val ∧
+      y.mem = x.mem := by
+  unfold evalSingleCode evalSingleSteps
+  split_ifs with hlt
+  · have hfit_kw : Fits w (base + KWise.space n_max (cuckooK n_max)) :=
+      singleHashSpace_of_lt hlt ▸ hfit_space
+    have htab_kw : KWise.TableRep base (KWise.chunkBits n_max) U M (cuckooK n_max) x.mem := by
+      unfold SingleTableRep at htab; rwa [decide_eq_true hlt] at htab
+    unfold SingleSeed SingleSeedRep evalSingle at *
+    revert θ₀ hseed; rw [decide_eq_true hlt]; intro θ₀ hseed
+    refine WP.exists_execWithin ?_
+    wram_call (KWise.evalCode_execWithin u ⟨htab_kw, hseed⟩ h0 h1 hw hfit_kw)
+      canonical injective_cast18To19 with y_kw ⟨hy0, hy1, hy2, hymem⟩
+    exact ⟨le_rfl, by wram_simp [hy0], by wram_simp [hy1], by wram_simp [hy2]; rfl, hymem⟩
+  · have hfit_dt : Fits w (base + DoubleTabulation.space (DoubleTabulation.provableC c_exp)
+        (DoubleTabulation.provableD c_exp) (DoubleTabulation.provableB n_max)) :=
+      singleHashSpace_of_not_lt hlt ▸ hfit_space
+    have hfit_q := KWise.fits_two_pow_trinomialDeg hw
+    have hfit_pow_b : Fits w (2 ^ DoubleTabulation.provableB n_max) := by
+      fits [DoubleTabulation.two_pow_provableB_le_space c_exp n_max]
+    have hfit_pow_M : Fits w (2 ^ M) := by
+      fits [Nat.pow_le_pow_right two_pos (Probability.le_trinomialDeg U M)]
+    have hfit_u : Fits w u.val := by
+      fits [u.isLt, Probability.le_two_pow_trinomialDeg U M]
+    unfold SingleSeed SingleSeedRep evalSingle at *
+    revert θ₀ hseed; rw [decide_eq_false hlt]; intro θ₀ hseed
+    refine WP.exists_execWithin ?_
+    wram_call (DoubleTabulation.evalCode_execWithin u h0 h1 hseed
+      hfit_dt hfit_pow_b hfit_pow_M hfit_u)
+      canonical injective_cast12To19 with y12 ⟨hymem, hy0, hy1, hy2, _⟩
+    exact ⟨le_rfl, by wram_simp [hy0], by wram_simp [hy1], by wram_simp [hy2]; rfl, hymem⟩
+
+theorem evalHash1Code_execWithin {w hashBase c_exp n_max U M : ℕ}
+    {θ : Seed c_exp n_max U M} (u : Fin U) {x : Data 19}
+    (hrep : HashPairRep hashBase c_exp n_max U M θ x.mem)
+    (h0 : x.regs 0 = hashBase) (h1 : x.regs 1 = u.val)
+    (hw : 2 * Probability.trinomialDeg U M ≤ w)
+    (hfit_space : Fits w (hashBase + hashPairSpace c_exp n_max)) :
+    ∃ y : Data 19,
+      ExecWithin w (evalHash1Code c_exp n_max) x y (evalHashSteps c_exp n_max U M) ∧
+      y.regs 0 = hashBase ∧
+      y.regs 1 = u.val ∧
+      y.regs 2 = (evalHash1 θ u).val ∧
+      HashPairRep hashBase c_exp n_max U M θ y.mem ∧
+      y.mem = x.mem := by
+  obtain ⟨_, _, _, hfit_h1, _⟩ := hashPairSpace_fits hfit_space
+  obtain ⟨y, he, hy0, hy1, hy2, hymem⟩ :=
+    evalSingleCode_execWithin u hrep.1.1 hrep.2.1 h0 h1 hw hfit_h1
+  exact ⟨y, he.mono (by wram_omega), hy0, hy1, hy2, hymem ▸ hrep, hymem⟩
+
+theorem evalHash2Code_execWithin {w hashBase c_exp n_max U M : ℕ}
+    {θ : Seed c_exp n_max U M} (u : Fin U) {x : Data 19}
+    (hrep : HashPairRep hashBase c_exp n_max U M θ x.mem)
+    (h0 : x.regs 0 = hashBase) (h1 : x.regs 1 = u.val)
+    (hw : 2 * Probability.trinomialDeg U M ≤ w)
+    (hfit_space : Fits w (hashBase + hashPairSpace c_exp n_max)) :
+    ∃ y : Data 19,
+      ExecWithin w (evalHash2Code c_exp n_max) x y (evalHashSteps c_exp n_max U M) ∧
+      y.regs 0 = hashBase ∧
+      y.regs 1 = u.val ∧
+      y.regs 2 = (evalHash2 θ u).val ∧
+      HashPairRep hashBase c_exp n_max U M θ y.mem ∧
+      y.mem = x.mem := by
+  obtain ⟨_, _, _, _, hfit_h2⟩ := hashPairSpace_fits hfit_space
+  unfold evalHash2Code
+  refine WP.exists_execWithin (WP.seq ?_)
+  wram_call ⟨_, (shiftToHash2BaseCode_exec h0 hfit_space).within, rfl⟩ with d0 rfl
+  refine WP.seq ?_
+  wram_call (evalSingleCode_execWithin u hrep.1.2 hrep.2.2
+    (by wram_simp [shiftToHash2BaseData]) (by wram_simp [shiftToHash2BaseData, h1]) hw hfit_h2)
+    with d1 ⟨hd1_0, hd1_1, hd1_2, hd1_mem⟩
+  wram_call ⟨_, (unshiftFromHash2BaseCode_exec hd1_0 hfit_space).within, rfl⟩ with y rfl
+  exact ⟨by wram_omega, by wram_simp [unshiftFromHash2BaseData],
+    by wram_simp [unshiftFromHash2BaseData, hd1_1],
+    by wram_simp [unshiftFromHash2BaseData, hd1_2, evalHash2],
+    hd1_mem ▸ hrep, hd1_mem⟩
+
+end Cslib.DataStructure.Dictionary.WordRAM.CuckooHashing

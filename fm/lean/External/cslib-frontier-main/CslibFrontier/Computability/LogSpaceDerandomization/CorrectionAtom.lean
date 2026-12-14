@@ -1,0 +1,353 @@
+/-
+Copyright (c) 2026 Christian Reitwiessner, Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Christian Reitwiessner, Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.LogSpaceDerandomization.StochasticAtom
+import CslibFrontier.Foundations.Data.Finset.Markov
+import CslibFrontier.Tactic.LinarithCast
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Tactic.Positivity
+
+/-!
+# Correction atoms with an incoming gate
+
+A *correction atom* represents an entry `Q (G x y / f) · g₀(y)` of a correction matrix as the
+conditional mean of a bounded table, like the dense atoms of
+`CslibFrontier.Computability.LogSpaceDerandomization.StochasticAtom`. Its table also has few nonzero
+entries in each *column*. That bound is what lets later error estimates sum over the sources of a
+column. This is idea 6 in issue #474, following the OpenAI preprint
+[OpenAI2026LogSpace, Sections 5.3 and 5.5].
+
+**The incoming gate.** A draw is a pair `(s, t)` of independent seeds: `s` for the start channel
+`X`, which retains sources, and `t` for the terminal channel (rank channel `Y`, usage channel
+`Yt`). The *auxiliary score* of a source `x'` at column `y` is `I (G x' y / f, rank_K {G x' w / f :
+Y t w})` (`Matrix.auxScore`). The *incoming gate* of column `y` is
+`τ (rank_{K_c} {aux x' y : X s x'})` (`Matrix.incomingGate`) [OpenAI2026LogSpace, (5.12)]. The atom
+is
+`1{Yt t y} · Q (G x y / f) · R · T_y / c(q_y) · g₀(y)` (`Matrix.correctionAtom`), where `R` is the
+row gate of `x`, `T_y` the incoming gate, `c(q) = max (1/2) (min 1 q)`, and `q_y` the conditional
+mean of the preparatory value `h (G x y / f) · R · T_y` given `X(x)` and `Yt(y)`
+(`Matrix.correctionPrep`, `Matrix.correctionNormalizer`) [OpenAI2026LogSpace, (5.13), (5.14)].
+
+**The identity** [OpenAI2026LogSpace, Lemma 5.3]. The conditional mean of the atom is exactly
+`Q (G x y / f) · g₀(y)` (`Matrix.expect_correctionAtom`). The row gate fails on at most a quarter
+of the conditioning draws, by `Matrix.card_filter_rowGate_lt_one_mul_le`. The auxiliary score can
+exceed the gate's threshold only on a fixed set `D` of sources, and the incoming gate fails only
+if `K_c` members of `D` are retained (`Matrix.card_filter_incomingGate_lt_one_mul_le`). When
+`g₀(y) ≠ 0`, the hypothesis `p · #D ≤ B` (the preprint's column bound (5.2)) makes this rare too.
+When `g₀(y) = 0` both sides vanish and no bound on `D` is needed. Both gates are then full on half
+of the draws, and the normalization principle (`Finset.expect_mul_div_clip_eq`) applies. The
+failure bounds use no independence between gates.
+
+**The incoming cap** [OpenAI2026LogSpace, (5.18), Lemma 5.6]. If `I = 1` wherever `Q` and `ρ` are
+both nonzero, and `τ` vanishes from `g ≤ 1` on, then on every draw a column has fewer than `K_c`
+retained sources with a nonzero atom (`Matrix.card_filter_correctionAtom_col_ne_zero_lt`). `K_c`
+such sources would all have score one, which closes the incoming gate
+(`Matrix.incomingGate_eq_zero`). Rows have fewer than `K` nonzero atoms, as for dense atoms
+(`Matrix.card_filter_correctionAtom_row_ne_zero_lt`).
+
+## Main definitions
+
+* `Matrix.auxScore`, `Matrix.incomingGate`: the auxiliary score and the incoming gate.
+* `Matrix.correctionPrep`, `Matrix.correctionNormalizer`, `Matrix.correctionAtom`: the atom.
+
+## Main results
+
+* `Matrix.correctionAtom_nonneg`: nonnegativity from nonnegative cutoffs and gates.
+* `Matrix.card_filter_incomingGate_lt_one_mul_le`: the incoming gate rarely fails.
+* `Matrix.expect_correctionAtom`: the correction atom identity.
+* `Matrix.abs_correctionAtom_le`: the atom is bounded.
+* `Matrix.incomingGate_eq_zero`, `Matrix.card_filter_row_ne_zero_lt_of_rowGate`,
+  `Matrix.card_filter_col_ne_zero_lt_of_incomingGate`,
+  `Matrix.card_filter_correctionAtom_col_ne_zero_lt`,
+  `Matrix.card_filter_correctionAtom_row_ne_zero_lt`: the incoming cap and the support bounds.
+
+## References
+
+* [OpenAI, *Exact Derandomization of Logarithmic Space: L = RL = BPL*][OpenAI2026LogSpace],
+  Sections 5.1, 5.3 and 5.5 (preprint, not peer reviewed)
+-/
+
+public section
+
+open Finset
+open scoped BigOperators
+
+namespace Matrix
+
+variable {V ι κ : Type*} [Fintype V]
+
+section Definitions
+
+variable (I : ℝ → ℝ → ℝ) (τ : ℝ → ℝ) (K Kc : ℕ) (f : ℝ) (G : Matrix V V ℝ)
+
+/-- The **auxiliary score** of the entry `(x, y)` for the retained set `T` of the rank channel:
+`I (G x y / f, rank_K {G x w / f : w ∈ T})` [OpenAI2026LogSpace, (5.5)]. -/
+@[expose] noncomputable def auxScore (T : Finset V) (x y : V) : ℝ :=
+  I (G x y / f) (kthLargest K T fun w => G x w / f)
+
+/-- The **incoming gate** of column `y`: `τ (rank_{K_c} {auxScore x y : x ∈ S})` over the retained
+set `S` of sources [OpenAI2026LogSpace, (5.12)]. -/
+@[expose] noncomputable def incomingGate (S T : Finset V) (y : V) : ℝ :=
+  τ (kthLargest Kc S fun x => auxScore I K f G T x y)
+
+variable {ι κ : Type*} [Fintype ι] [Fintype κ] (X : ι → V → Prop) (Y Yt : κ → V → Prop)
+  [∀ s v, Decidable (X s v)] [∀ t v, Decidable (Y t v)] [∀ t v, Decidable (Yt t v)]
+  (Q h ρ : ℝ → ℝ) (g₀ : V → ℝ)
+
+/-- The **preparatory value** of a correction atom: `h (G x y / f) · R · T_y`, with the row gate
+`R` and the incoming gate `T_y` [OpenAI2026LogSpace, (5.13)]. -/
+@[expose] noncomputable def correctionPrep (S T : Finset V) (x y : V) : ℝ :=
+  h (G x y / f) * rowGate ρ K f G T x * incomingGate I τ K Kc f G S T y
+
+/-- The **normalizer** `q_y` of a correction atom: the mean of the preparatory value over the
+draws that retain `x` in the start channel and `y` in the usage channel
+[OpenAI2026LogSpace, (5.13)]. -/
+@[expose] noncomputable def correctionNormalizer (x y : V) : ℝ :=
+  𝔼 d ∈ ({s | X s x} : Finset ι) ×ˢ ({t | Yt t y} : Finset κ),
+    correctionPrep I τ K Kc f G h ρ {w | X d.1 w} {w | Y d.2 w} x y
+
+/-- The **correction atom** at `(x, y)` on the draw `d = (s, t)`:
+`1{Yt t y} · Q (G x y / f) · R · T_y / c(q_y) · g₀(y)` [OpenAI2026LogSpace, (5.14)]. -/
+@[expose] noncomputable def correctionAtom (d : ι × κ) (x y : V) : ℝ :=
+  if Yt d.2 y then
+    Q (G x y / f) * (rowGate ρ K f G {w | Y d.2 w} x *
+        incomingGate I τ K Kc f G {w | X d.1 w} {w | Y d.2 w} y) /
+      max (1 / 2) (min 1 (correctionNormalizer I τ K Kc f G X Y Yt h ρ x y)) * g₀ y
+  else 0
+
+end Definitions
+
+variable {I : ℝ → ℝ → ℝ} {τ : ℝ → ℝ} {K Kc : ℕ} {f : ℝ} {G : Matrix V V ℝ}
+
+omit [Fintype V] in
+/-- **The incoming cap** [OpenAI2026LogSpace, Lemma 5.6]: if `τ` vanishes from `g ≤ 1` on and at
+least `K_c > 0` retained sources have auxiliary score at least one at column `y`, the incoming
+gate of `y` is closed. -/
+theorem incomingGate_eq_zero {S T : Finset V} {y : V} (hKc : 0 < Kc) {g : ℝ} (hg : g ≤ 1)
+    (hτ : ∀ r, g ≤ r → τ r = 0) (hcard : Kc ≤ #{x ∈ S | 1 ≤ auxScore I K f G T x y}) :
+    incomingGate I τ K Kc f G S T y = 0 :=
+  hτ _ (hg.trans ((le_kthLargest_iff hKc one_pos).mpr hcard))
+
+/-- **The incoming gate rarely fails** [OpenAI2026LogSpace, proof of Lemma 5.3]. Let `τ` be one
+through `τ₀ ≥ 0` and `I` vanish when its first argument is at most `e`, so a score above `τ₀`
+needs a source in `D = {x' | e < G x' y / f}`. If every member `w ≠ x` of `D` is retained on at
+most a `p` fraction of the draws in `S`, then for every terminal set `T` the incoming gate is
+below one on at most a `(1 + p #D) / K_c` fraction of `S`. -/
+theorem card_filter_incomingGate_lt_one_mul_le (X : ι → V → Prop)
+    [∀ s v, Decidable (X s v)] (S : Finset ι) (T : Finset V) (x y : V) (hKc : 0 < Kc)
+    {τ₀ : ℝ} (hτ₀ : 0 ≤ τ₀) (hττ : ∀ r, r ≤ τ₀ → τ r = 1) {e : ℝ}
+    (hI : ∀ v r, v ≤ e → I v r = 0) {p : ℝ} (hp : 0 ≤ p)
+    (hpair : ∀ w, e < G w y / f → w ≠ x → (#{s ∈ S | X s w} : ℝ) ≤ p * #S) :
+    (#{s ∈ S | incomingGate I τ K Kc f G {w | X s w} T y < 1} : ℝ) * Kc ≤
+      #S * (1 + p * #({w | e < G w y / f} : Finset V)) := by
+  set D : Finset V := {w | e < G w y / f}
+  refine le_trans ?_ (card_filter_le_card_filter_mul_le X S D x hp
+    (fun w hw hwx => hpair w (by simpa [D] using hw) hwx) Kc)
+  refine mul_le_mul_of_nonneg_right ?_ (by positivity)
+  refine Nat.cast_le.mpr (card_le_card fun s hs => ?_)
+  rw [mem_filter] at hs ⊢
+  refine ⟨hs.1, ?_⟩
+  have hlt : τ₀ < kthLargest Kc {w | X s w} fun w => auxScore I K f G T w y := by
+    grind [incomingGate]
+  refine ((lt_kthLargest_iff hKc hτ₀).mp hlt).trans (card_le_card fun w hw => ?_)
+  rw [mem_filter] at hw ⊢
+  refine ⟨?_, by simpa using hw.1⟩
+  simp only [D, mem_filter, mem_univ, true_and]
+  by_contra hle
+  rw [auxScore, hI _ _ (not_lt.mp hle)] at hw
+  exact absurd hw.2 (not_lt.mpr hτ₀)
+
+omit [Fintype V] in
+/-- A product of two gates with values in `[0, 1]` is at most one. -/
+private theorem mul_le_one_of_gate {r t : ℝ} (hr : r ≤ 1) (ht0 : 0 ≤ t) (ht1 : t ≤ 1) :
+    r * t ≤ 1 :=
+  (mul_le_mul_of_nonneg_right hr ht0).trans (by rw [one_mul]; exact ht1)
+
+omit [Fintype V] in
+/-- **Row support** [OpenAI2026LogSpace, Lemma 5.6] for any entry function that vanishes whenever
+`Q (G x y / f) * rowGate ρ K f G T x = 0`: if `Q` vanishes through `e` and `ρ` vanishes from
+`g ≤ e` on, then fewer than `K > 0` entries of row `x` in `T` are nonzero. -/
+theorem card_filter_row_ne_zero_lt_of_rowGate {F : V → V → ℝ} {T : Finset V} {Q ρ : ℝ → ℝ}
+    (hK : 0 < K) {e g : ℝ} (hQ : ∀ v, v ≤ e → Q v = 0) (hg : g ≤ e)
+    (hρ : ∀ r, g ≤ r → ρ r = 0) (x : V)
+    (hF : ∀ y ∈ T, Q (G x y / f) * rowGate ρ K f G T x = 0 → F x y = 0) :
+    #{y ∈ T | F x y ≠ 0} < K := by
+  refine lt_of_le_of_lt (card_le_card fun y hy => ?_)
+    (card_filter_mul_rowGate_ne_zero_lt (a := f) (G := G) T x hK hQ hg hρ)
+  rw [mem_filter] at hy ⊢
+  exact ⟨hy.1, fun h0 => hy.2 (hF y hy.1 h0)⟩
+
+omit [Fintype V] in
+/-- **Column support: the incoming cap** [OpenAI2026LogSpace, (5.18), Lemma 5.6] for any entry
+function that vanishes whenever `Q`, `rowGate`, or `incomingGate` vanishes: fewer than `K_c > 0`
+sources in `S` have a nonzero entry in column `y`. -/
+theorem card_filter_col_ne_zero_lt_of_incomingGate {F : V → V → ℝ} {S T : Finset V}
+    {Q ρ : ℝ → ℝ} (hKc : 0 < Kc) (hIQ : ∀ v r, Q v ≠ 0 → ρ r ≠ 0 → I v r = 1)
+    {g : ℝ} (hg : g ≤ 1) (hτ : ∀ r, g ≤ r → τ r = 0) (y : V)
+    (hFQ : ∀ x ∈ S, Q (G x y / f) = 0 → F x y = 0)
+    (hFρ : ∀ x ∈ S, rowGate ρ K f G T x = 0 → F x y = 0)
+    (hFτ : ∀ x ∈ S, incomingGate I τ K Kc f G S T y = 0 → F x y = 0) :
+    #{x ∈ S | F x y ≠ 0} < Kc := by
+  refine card_filter_lt_of_kthLargest (t := 1)
+    (h := fun x => auxScore I K f G T x y)
+    hKc (fun x hx hne => ?_) (fun hrank x hx => ?_)
+  · exact le_of_eq (hIQ _ _ (fun hQ => hne (hFQ x hx hQ))
+      (fun hρ => hne (hFρ x hx hρ))).symm
+  · exact not_not.mpr (hFτ x hx (hτ _ (hg.trans hrank)))
+
+variable [Fintype ι] [Fintype κ] {X : ι → V → Prop} {Y Yt : κ → V → Prop}
+  [∀ s v, Decidable (X s v)] [∀ t v, Decidable (Y t v)] [∀ t v, Decidable (Yt t v)]
+  {Q h ρ : ℝ → ℝ} {g₀ : V → ℝ}
+
+/-- **The correction atom is bounded**: `|F(x, y)| ≤ 2 |Q (G x y / f)| |g₀(y)|` on every draw,
+when the row and incoming gate functions take values in `[0, 1]`. -/
+theorem abs_correctionAtom_le (hρ0 : ∀ r, 0 ≤ ρ r) (hρ1 : ∀ r, ρ r ≤ 1) (hτ0 : ∀ r, 0 ≤ τ r)
+    (hτ1 : ∀ r, τ r ≤ 1) (d : ι × κ) (x y : V) :
+    |correctionAtom I τ K Kc f G X Y Yt Q h ρ g₀ d x y| ≤ 2 * |Q (G x y / f)| * |g₀ y| := by
+  rw [correctionAtom]
+  split_ifs
+  · rw [abs_mul]
+    exact mul_le_mul_of_nonneg_right (Cslib.abs_mul_div_clip_le (mul_nonneg (hρ0 _) (hτ0 _))
+      (mul_le_one_of_gate (hρ1 _) (hτ0 _) (hτ1 _)) _) (abs_nonneg _)
+  · rw [abs_zero]; positivity
+
+/-- **Row support** [OpenAI2026LogSpace, Lemma 5.6]: if `Q` vanishes through `e` and `ρ`
+vanishes from `g ≤ e` on, then on every draw fewer than `K > 0` correction atoms of a row are
+nonzero among the vertices the rank channel retains. -/
+theorem card_filter_correctionAtom_row_ne_zero_lt (hK : 0 < K) {e g : ℝ}
+    (hQ : ∀ v, v ≤ e → Q v = 0) (hg : g ≤ e) (hρ : ∀ r, g ≤ r → ρ r = 0) (d : ι × κ) (x : V) :
+    #{y ∈ ({w | Y d.2 w} : Finset V) | correctionAtom I τ K Kc f G X Y Yt Q h ρ g₀ d x y ≠ 0} <
+      K :=
+  card_filter_row_ne_zero_lt_of_rowGate (f := f) (G := G) hK hQ hg hρ x fun y _ h0 => by
+    unfold correctionAtom; split_ifs <;> simp [← mul_assoc, h0]
+
+/-- **Column support: the incoming cap** [OpenAI2026LogSpace, (5.18), Lemma 5.6]. Suppose the
+auxiliary score is one wherever `Q` and `ρ` are both nonzero, and `τ` vanishes from `g ≤ 1` on.
+Then on every draw fewer than `K_c > 0` retained sources have a nonzero atom in column `y`:
+`K_c` of them would close the incoming gate, which makes the whole column zero. -/
+theorem card_filter_correctionAtom_col_ne_zero_lt (hKc : 0 < Kc)
+    (hIQ : ∀ v r, Q v ≠ 0 → ρ r ≠ 0 → I v r = 1) {g : ℝ} (hg : g ≤ 1)
+    (hτ : ∀ r, g ≤ r → τ r = 0) (d : ι × κ) (y : V) :
+    #{x ∈ ({w | X d.1 w} : Finset V) | correctionAtom I τ K Kc f G X Y Yt Q h ρ g₀ d x y ≠ 0} <
+      Kc :=
+  card_filter_col_ne_zero_lt_of_incomingGate (I := I) (τ := τ) (K := K) (f := f) (G := G)
+    (T := {w | Y d.2 w}) hKc hIQ hg hτ y
+    (fun x _ hQ => by simp [correctionAtom, hQ])
+    (fun x _ hρ => by simp [correctionAtom, hρ])
+    (fun x _ hτ => by simp [correctionAtom, hτ])
+
+/-- **The correction atom identity, including zero multipliers** [OpenAI2026LogSpace, Lemma 5.3].
+Let `h = 1` wherever `Q ≠ 0`; let `ρ, τ ∈ [0, 1]`, with `ρ` one through `η > 0` and `τ` one
+through `τ₀ ≥ 0`; and let `I` vanish when its first argument is at most `e`. Let row `x` of
+`G ≥ 0` have mass at most `M`. Suppose the draws retaining `x` in `X` and `y` in `Yt` are
+nonempty, and two pair bounds hold. Every `w ≠ y` is retained by `Y` on at most a `c f` fraction
+of the draws with `Yt(y)`. Every `w ≠ x` is retained by `X` on at most a `p` fraction of the draws
+with `X(x)`. If `g₀(y) ≠ 0`, let the sources that can score satisfy
+`p · #{w | e < G w y / f} ≤ B`. Then, for `K ≥ 4 (1 + c M / η)` and `K_c ≥ 4 (1 + B)`, the
+conditional mean of the atom is exactly `Q (G x y / f) · g₀(y)`. -/
+theorem expect_correctionAtom {x y : V} (hSx : ({s | X s x} : Finset ι).Nonempty)
+    (hSy : ({t | Yt t y} : Finset κ).Nonempty) (hQh : ∀ v, Q v ≠ 0 → h v = 1)
+    (hρ0 : ∀ r, 0 ≤ ρ r) (hρ1 : ∀ r, ρ r ≤ 1) {η : ℝ} (hη : 0 < η) (hρη : ∀ r, r ≤ η → ρ r = 1)
+    (hτ0 : ∀ r, 0 ≤ τ r) (hτ1 : ∀ r, τ r ≤ 1) {τ₀ : ℝ} (hτ₀ : 0 ≤ τ₀)
+    (hττ : ∀ r, r ≤ τ₀ → τ r = 1) {e : ℝ} (hI : ∀ v r, v ≤ e → I v r = 0) (hf : 0 < f)
+    (hG0 : ∀ w, 0 ≤ G x w) {M : ℝ} (hGM : ∑ w, G x w ≤ M) {c : ℝ} (hc : 0 ≤ c)
+    (hK : 4 * (1 + c * M / η) ≤ K)
+    (hpairY : ∀ w, w ≠ y → (#{t | Yt t y ∧ Y t w} : ℝ) ≤ c * f * #{t | Yt t y}) {p : ℝ}
+    (hp : 0 ≤ p) (hpairX : ∀ w, w ≠ x → (#{s | X s x ∧ X s w} : ℝ) ≤ p * #{s | X s x}) {B : ℝ}
+    (hB : g₀ y ≠ 0 → p * #({w | e < G w y / f} : Finset V) ≤ B) (hKc : 4 * (1 + B) ≤ Kc) :
+    𝔼 d ∈ ({s | X s x} : Finset ι) ×ˢ ({t | Yt t y} : Finset κ),
+      correctionAtom I τ K Kc f G X Y Yt Q h ρ g₀ d x y = Q (G x y / f) * g₀ y := by
+  set Sx : Finset ι := {s | X s x}
+  set Sy : Finset κ := {t | Yt t y}
+  set C := Sx ×ˢ Sy
+  set γ : ι × κ → ℝ := fun d => rowGate ρ K f G {w | Y d.2 w} x *
+    incomingGate I τ K Kc f G {w | X d.1 w} {w | Y d.2 w} y
+  -- trivial cases: a zero entry or a zero multiplier
+  by_cases hz : Q (G x y / f) * g₀ y = 0
+  · rw [hz]
+    refine expect_eq_zero fun d _ => ?_
+    rcases mul_eq_zero.mp hz with h0 | h0 <;> simp [correctionAtom, h0]
+  obtain ⟨hQ0, hg0⟩ := mul_ne_zero_iff.mp hz
+  have hh1 : h (G x y / f) = 1 := hQh _ hQ0
+  have hM : 0 ≤ M := (sum_nonneg fun w _ => hG0 w).trans hGM
+  have hKr : (0 : ℝ) < K := by linarith [div_nonneg (mul_nonneg hc hM) hη.le]
+  have hKcr : (0 : ℝ) < Kc := by cast_nlinarith [hB hg0]
+  -- the row gate fails on at most a quarter of the terminal draws
+  have hR : (#{t ∈ Sy | rowGate ρ K f G {w | Y t w} x < 1} : ℝ) * 4 ≤ #Sy := by
+    have h := card_filter_rowGate_lt_one_mul_le (Y := Y) Sy x hf hη hρη hG0 hGM
+      (by exact_mod_cast hKr) hc fun w hwy => by simpa only [Sy, filter_filter] using hpairY w hwy
+    cast_nlinarith
+  -- the incoming gate fails on at most a quarter of the start draws, for every terminal set
+  have hT : ∀ T : Finset V,
+      (#{s ∈ Sx | incomingGate I τ K Kc f G {w | X s w} T y < 1} : ℝ) * 4 ≤ #Sx := by
+    intro T
+    have h := card_filter_incomingGate_lt_one_mul_le (τ := τ) (K := K) (f := f) (G := G) X Sx T x
+      y (by exact_mod_cast hKcr) hτ₀ hττ
+      hI hp fun w _ hwx => by simpa only [Sx, filter_filter] using hpairX w hwx
+    cast_nlinarith [hB hg0]
+  -- so the product gate fails on at most half of the conditioning draws
+  have hfail : 2 * (#{d ∈ C | γ d < 1} : ℝ) ≤ #C := by
+    have hsplit : ∀ d, (if γ d < 1 then (1 : ℝ) else 0) ≤
+        (if rowGate ρ K f G {w | Y d.2 w} x < 1 then 1 else 0) +
+          (if incomingGate I τ K Kc f G {w | X d.1 w} {w | Y d.2 w} y < 1 then 1 else 0) := by
+      intro d
+      by_cases h1 : rowGate ρ K f G {w | Y d.2 w} x < 1
+      · split_ifs <;> norm_num
+      by_cases h2 : incomingGate I τ K Kc f G {w | X d.1 w} {w | Y d.2 w} y < 1
+      · split_ifs <;> norm_num
+      have hγ : ¬γ d < 1 :=
+        not_lt.mpr (one_le_mul_of_one_le_of_one_le (not_lt.mp h1) (not_lt.mp h2))
+      simp only [hγ, h1, h2, ↓reduceIte, add_zero, le_refl]
+    have hcount : (#{d ∈ C | γ d < 1} : ℝ) ≤
+        #Sx * #{t ∈ Sy | rowGate ρ K f G {w | Y t w} x < 1} +
+          ∑ t ∈ Sy, (#{s ∈ Sx | incomingGate I τ K Kc f G {w | X s w} {w | Y t w} y < 1} : ℝ) := by
+      rw [natCast_card_filter]
+      refine (sum_le_sum fun d _ => hsplit d).trans_eq ?_
+      rw [sum_add_distrib, sum_product, sum_product_right]
+      simp only [sum_const, nsmul_eq_mul, ← natCast_card_filter]
+    have hsum : (∑ t ∈ Sy,
+        (#{s ∈ Sx | incomingGate I τ K Kc f G {w | X s w} {w | Y t w} y < 1} : ℝ)) * 4 ≤
+          #Sy * #Sx := by
+      rw [sum_mul]
+      exact (sum_le_sum fun t _ => hT _).trans_eq (by rw [sum_const, nsmul_eq_mul])
+    have hC : (#C : ℝ) = #Sx * #Sy := by rw [card_product]; push_cast; ring
+    rw [hC]
+    cast_nlinarith
+  -- the normalizer is the mean of the product gate, and the normalization principle applies
+  have hq : correctionNormalizer I τ K Kc f G X Y Yt h ρ x y = 𝔼 d ∈ C, γ d := by
+    simp only [correctionNormalizer, correctionPrep, hh1, one_mul, γ, C, Sx, Sy]
+  have hterm : ∀ d ∈ C, correctionAtom I τ K Kc f G X Y Yt Q h ρ g₀ d x y =
+      Q (G x y / f) * γ d / max (1 / 2) (min 1 (𝔼 d ∈ C, γ d)) * g₀ y := fun d hd => by
+    have hd' : Yt d.2 y := by simpa [C, Sy] using (mem_product.mp hd).2
+    simp only [correctionAtom, hd', ↓reduceIte, hq, γ]
+  have key : 𝔼 d ∈ C, Q (G x y / f) * γ d / max (1 / 2) (min 1 (𝔼 d ∈ C, γ d)) =
+      Q (G x y / f) :=
+    expect_mul_div_clip_eq (hSx.product hSy) (fun d _ => mul_nonneg (hρ0 _) (hτ0 _))
+      (fun d _ => mul_le_one_of_gate (hρ1 _) (hτ0 _) (hτ1 _)) hfail _
+  rw [expect_congr rfl hterm, ← expect_mul, key]
+
+section Nonneg
+
+variable {I : ℝ → ℝ → ℝ} {τ Q h ρ : ℝ → ℝ} {X : ι → V → Prop} {Z Zt : κ → V → Prop}
+  [∀ s x, Decidable (X s x)] [∀ t z, Decidable (Z t z)] [∀ t z, Decidable (Zt t z)]
+
+/-- Nonnegative cutoff and gate values give a nonnegative atom. -/
+theorem correctionAtom_nonneg {G : Matrix V V ℝ} {g₀ : V → ℝ}
+    (hQ0 : ∀ v, 0 ≤ Q v) (hρ0 : ∀ r, 0 ≤ ρ r) (hτ0 : ∀ r, 0 ≤ τ r)
+    (hg₀ : ∀ z, 0 ≤ g₀ z) (d : ι × κ) (x z : V) :
+    0 ≤ correctionAtom I τ K Kc f G X Z Zt Q h ρ g₀ d x z := by
+  rw [correctionAtom]
+  split_ifs
+  · exact mul_nonneg (div_nonneg (mul_nonneg (hQ0 _) (mul_nonneg (hρ0 _) (hτ0 _)))
+      (le_trans (by norm_num : (0 : ℝ) ≤ 1 / 2) (le_max_left _ _))) (hg₀ z)
+  · exact le_rfl
+
+end Nonneg
+
+end Matrix

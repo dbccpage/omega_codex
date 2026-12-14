@@ -1,0 +1,137 @@
+/-
+Copyright (c) 2026 Christian Reitwiessner. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Christian Reitwiessner
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.BlockComputation.QueryReplaySpace
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.InSpace.Pi
+import CslibFrontier.Tactic.Space
+
+/-!
+# Native extraction of a local replay result
+
+`RawResult` stores the finite control and output tags, binary head residues and the explicit
+local tape lists. Its type is independent of the runtime block width. `rawResult` is computed
+in linear encoded-state space; casting its residues and decoding its cells gives precisely the
+existing semantic `result` at positive widths. The original input pointer zero represents the
+blank left boundary, whose residue is `width - 1`, rather than zero.
+-/
+
+public section
+
+namespace Turing.MultiTapePTM.BlockComputation.QueryReplay
+
+open MultiTapeTM MultiTapeTM.ComputableInSpace
+
+variable {k : ℕ} {Q : Type}
+
+/-- Runtime-width local data, with the input head indexed by `none`. -/
+abbrev RawResult (k : ℕ) (Q : Type) :=
+  Option Q × (Option (Fin k) → ℕ) × OutputSummary × (Fin k → List ℕ)
+
+/-- A work-head residue, with zero as the guarded zero-width result. -/
+@[expose] def workResidue (width position : ℕ) : ℕ :=
+  if width = 0 then 0 else position % width
+
+/-- The original input uses physical coordinates with a blank boundary at zero. -/
+@[expose] def inputResidue (width position : ℕ) : ℕ :=
+  if width = 0 then 0 else if position = 0 then width - 1 else (position - 1) % width
+
+/-- Extract returned local data without a width-indexed runtime type. -/
+@[expose] def rawResult (s : Config k Q) : RawResult k Q :=
+  (s.control, fun h => match h with
+    | none => inputResidue s.width s.inputPos
+    | some i => workResidue s.width (s.heads i), s.track, s.cells)
+
+/-- Interpret explicit returned data at a positive block width. -/
+@[expose] def RawResult.toView (width : ℕ) : RawResult k Q → View k Q width :=
+  fun (control, residues, track, cells) =>
+    ⟨⟨control, fun h => (residues h : ZMod width), track⟩,
+      fun h d r => cellOfCode ((cells h).getD (d * width + r.val) 0)⟩
+
+@[simp] theorem workResidue_cast (width position : ℕ) [NeZero width] :
+    (workResidue width position : ZMod width) = (position : ZMod width) := by
+  simp only [workResidue, NeZero.ne width, ↓reduceIte, ZMod.natCast_mod]
+
+@[simp] theorem inputResidue_cast (width position : ℕ) [NeZero width] :
+    (inputResidue width position : ZMod width) = (((position : ℤ) - 1 : ℤ) : ZMod width) := by
+  have hw : 1 ≤ width := Nat.one_le_iff_ne_zero.mpr (NeZero.ne width)
+  cases position with
+  | zero => simp [inputResidue, NeZero.ne width, Nat.cast_sub hw]
+  | succ n => simp [inputResidue, NeZero.ne width]
+
+/-- Native result extraction agrees with the existing semantic view, including both input
+boundaries and every explicitly stored work-window cell. -/
+theorem toView_rawResult (s : Config k Q) (width : ℕ) [NeZero width]
+    (hwidth : s.width = width) :
+    (rawResult s).toView width = result width s := by
+  refine View.ext (BlockControl.ext rfl (funext fun h => ?_) rfl) rfl
+  cases h <;> simp [RawResult.toView, rawResult, result, hwidth]
+
+/-- The guarded work residue never exceeds the runtime block width. -/
+theorem workResidue_le (width position : ℕ) : workResidue width position ≤ width := by
+  by_cases hw : width = 0
+  · simp [workResidue, hw]
+  · simpa only [workResidue, hw, ↓reduceIte] using
+      (Nat.mod_lt position (Nat.pos_of_ne_zero hw)).le
+
+/-- The guarded input residue never exceeds the runtime block width. -/
+theorem inputResidue_le (width position : ℕ) : inputResidue width position ≤ width := by
+  by_cases hw : width = 0
+  · simp [inputResidue, hw]
+  · by_cases hp : position = 0
+    · simp [inputResidue, hw, hp]
+    · simpa only [inputResidue, hw, hp, ↓reduceIte] using
+        (Nat.mod_lt (position - 1) (Nat.pos_of_ne_zero hw)).le
+
+variable [Finite Q]
+
+/-- Finite tags, binary residues and explicit lists, without a runtime-width finite lookup. -/
+@[expose] noncomputable def encRawResult : RawResult k Q ↪ List Bool :=
+  encProd (encFinite (Option Q)) (encProd (encPi encNat)
+    (encProd (encFinite OutputSummary) (encPi (encList encNat))))
+
+/-- Uniform native extraction of the state-returning local replay result. -/
+theorem rawResult_inSpace : ComputableInSpace (rawResult (k := k) (Q := Q)) encConfig
+    encRawResult (fun s => (encConfig s).length) := by
+  classical
+  have hres (h : Option (Fin k)) : ComputableInSpace
+      (fun s : Config k Q => (rawResult s).2.1 h) encConfig encNat
+      (fun s => (encConfig s).length) := by
+    cases h with
+    | none => space [rawResult, inputResidue]
+    | some _ => space [rawResult, workResidue]
+  exact (budget_prod (encConfig_control_budget (k := k) (Q := Q) (budget_id (.refl _)))
+    (budget_prod (pi_linear hres)
+      (budget_prod (encConfig_track_budget (k := k) (Q := Q) (budget_id (.refl _)))
+        (encConfig_cells_budget (k := k) (Q := Q) (budget_id (.refl _)))))).of_enc_eq fun _ => rfl
+
+/-- Returned data fits in linear local-window space. Its type and encoding do not contain the
+original input, and all head residues are bounded by the runtime width. -/
+theorem length_encRawResult_le (s : Config k Q)
+    (hcells : ∀ h, (s.cells h).length ≤ 3 * s.width)
+    (hcodes : ∀ h n, n ∈ s.cells h → n ≤ 2) :
+    (encRawResult (rawResult s)).length ≤ 128 * (k + 1) *
+      (s.width + Nat.card (Option Q) + Nat.card OutputSummary + 1) := by
+  have hq := (length_encFinite_lt s.control).le
+  have ht := (length_encFinite_lt s.track).le
+  have hres (h : Option (Fin k)) : (encNat ((rawResult s).2.1 h)).length ≤ s.width := by
+    apply (length_encNat_le_self _).trans
+    cases h
+    · exact inputResidue_le _ _
+    · exact workResidue_le _ _
+  have hh : (encPi encNat (rawResult s).2.1).length ≤ (k + 1) * (2 * s.width + 1) := by
+    simpa only [Fintype.card_option, Fintype.card_fin] using
+      length_encPi_le encNat (rawResult s).2.1 hres
+  have hw := length_encCells_le s.cells hcells hcodes
+  change (encProd (encFinite (Option Q)) (encProd (encPi encNat)
+    (encProd (encFinite OutputSummary) (encPi (encList encNat)))) (rawResult s)).length ≤ _
+  simp only [length_encProd, rawResult]
+  simp only [rawResult] at hh
+  nlinarith
+
+end Turing.MultiTapePTM.BlockComputation.QueryReplay

@@ -1,0 +1,250 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Complexity.FineGrained.Sparsification
+import CslibFrontier.Computability.Complexity.FineGrained.Bounds
+import CslibFrontier.Computability.Complexity.Problems.SAT.PolyTime
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Basic
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Bounds
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Internal.OCombinators
+import CslibFrontier.Tactic.RealLog
+
+/-!
+# Reductions of linear size
+
+Exponential time bounds in a parameter of the instance transfer along polynomial-time reductions
+that increase the parameter at most linearly. If `f` reduces `A` to `B` in polynomial time and
+`μB (f a) ≤ c * μA a + c`, then a decider for `B` within time `2 ^ (δ * μB b)` times a polynomial in
+the length of the encoded instance gives a decider for `A` within time `2 ^ (c * δ * μA a)` times a
+polynomial (`Cslib.Complexity.DecidableInExpTime.of_reduction`): run the reduction, then the
+decider. The polynomial absorbs the running time of the reduction and the length of its output.
+Hence subexponential time in `μB` gives subexponential time in `μA`
+(`Cslib.Complexity.DecidableInSubexpTime.of_reduction`).
+
+More generally, subexponential time transfers along **$2^{O(m(a))}$-time reductions**
+(`Cslib.Complexity.DecidableInSubexpTime.of_expReduction`), where the target measure is bounded
+linearly in $m(a) \log_2 m(a)$ and the $2^{O(m(a))}$ runtime is absorbed into
+$2^{(\varepsilon / 2) m(a) \log_2 m(a)}$.
+
+Subexponential time in a smaller measure transfers to every measure that bounds it up to a linear
+factor (`Cslib.Complexity.DecidableInSubexpTime.mono_measure`).
+
+These transfers are how linear-size reductions from 3SAT give the classical lower bounds under the
+exponential time hypothesis [ImpagliazzoPaturiZane2001] [CyganEtAl2015, Chapter 14].
+`Cslib.Complexity.CountingNativeEndpoint.not_ETH` refutes that hypothesis, and with it
+`Cslib.Complexity.ETH_iff_not_decidableInSubexpTime_length` proves that `ThreeSAT` is decidable in
+subexponential time in the number of clauses, so a transfer whose conclusion is that statement
+carries no information and is not stated here.
+
+The scalar estimates for measure rescaling and reduction-time composition are shared with
+function-time and randomized transfers through
+`CslibFrontier.Computability.Complexity.FineGrained.Bounds`.
+
+## Main results
+
+* `Cslib.Complexity.DecidableInExpTime.mono_measure`,
+  `Cslib.Complexity.DecidableInSubexpTime.mono_measure`: changing the measure.
+* `Cslib.Complexity.DecidableInExpTime.of_reduction`,
+  `Cslib.Complexity.DecidableInSubexpTime.of_reduction`: transfer along reductions of linear
+  size.
+* `Cslib.Complexity.DecidableInSubexpTime.of_expReduction`: subexponential-time transfer along
+  $2^{O(m)}$-time reductions into parameter $m \log_2 m$.
+
+## References
+
+* [R. Impagliazzo, R. Paturi, F. Zane, *Which problems have strongly exponential
+  complexity?*][ImpagliazzoPaturiZane2001]
+* [M. Cygan, F. V. Fomin, Ł. Kowalik, D. Lokshtanov, D. Marx, M. Pilipczuk, M. Pilipczuk,
+  S. Saurabh, *Parameterized Algorithms*][CyganEtAl2015]
+-/
+
+public section
+
+namespace Cslib.Complexity
+
+open Cslib.Logic.PL Turing.MultiTapeTM
+
+/-! ### Changing the measure -/
+
+section Measure
+
+variable {α : Type*} {enc : α ↪ List Bool} {A : Set α} {μ μ' : α → ℕ}
+
+/-- A decider within time `2 ^ (δ * μ a)` times a polynomial, for a measure `μ ≤ c * μ' + c`,
+decides within time `2 ^ (c * δ * μ' a)` times a polynomial. -/
+theorem DecidableInExpTime.mono_measure {c : ℕ} (hμ : ∀ a, μ a ≤ c * μ' a + c) {δ : ℝ}
+    (hδ : 0 ≤ δ) (h : DecidableInExpTime A enc μ δ) : DecidableInExpTime A enc μ' (c * δ) :=
+  let ⟨e, h⟩ := h
+  ⟨e, h.mono _ (fun a => two_rpow_mul_pow_le_natCeil_mul_add hδ (hμ a)) fun a => by positivity⟩
+
+/-- Subexponential time in a measure `μ ≤ c * μ' + c` gives subexponential time in `μ'`. So a lower
+bound for `μ'` gives the lower bound for `μ`. -/
+theorem DecidableInSubexpTime.mono_measure {c : ℕ} (hμ : ∀ a, μ a ≤ c * μ' a + c)
+    (h : DecidableInSubexpTime A enc μ) : DecidableInSubexpTime A enc μ' := fun δ hδ =>
+  ((h (δ / (c + 1)) (by positivity)).mono_measure hμ (by positivity)).mono
+    (natCast_mul_div_add_one_le hδ.le c)
+
+end Measure
+
+/-! ### Reductions -/
+
+section Reduction
+
+variable {α β : Type} {encA : α ↪ List Bool} {encB : β ↪ List Bool} {A : Set α} {B : Set β}
+  {μA : α → ℕ} {μB : β → ℕ}
+
+/-- **Transfer along reductions of linear size.** If `f` reduces `A` to `B` in polynomial time
+with `μB (f a) ≤ c * μA a + c`, then a decider for `B` within time `2 ^ (δ * μB b)` times a
+polynomial in the length of the encoded instance gives a decider for `A` within time
+`2 ^ (c * δ * μA a)` times a polynomial. -/
+theorem DecidableInExpTime.of_reduction {f : α → β}
+    (hf : ComputableInPolyTime f encA encB) (hfA : ∀ a, a ∈ A ↔ f a ∈ B) {c : ℕ}
+    (hμ : ∀ a, μB (f a) ≤ c * μA a + c) {δ : ℝ} (hδ : 0 ≤ δ)
+    (h : DecidableInExpTime B encB μB δ) : DecidableInExpTime A encA μA (c * δ) := by
+  obtain ⟨e, h⟩ := h
+  obtain ⟨g, t, k, hg, hgB, ht⟩ := h.exists_computableInO
+  obtain ⟨d, _, hf⟩ := hf.exists_degree
+  obtain ⟨l, hl⟩ := hf.inO.length_le_time
+  -- run the reduction, then the decider on its output
+  refine DecidableInExpTime.of_computableInO (hg.comp hf.inO) (fun a => (hfA a).trans (hgB (f a)))
+    ⌈(1 + k * 2 ^ (δ * c) * (2 * l + 1) ^ e + k : ℝ)⌉₊ (d * (e + 1)) fun a => ?_
+  have hexp : (2 : ℝ) ^ (δ * μB (f a)) ≤ 2 ^ (δ * c) * 2 ^ (c * δ * μA a) :=
+    two_rpow_le_two_rpow_mul_of_le_mul_add hδ (hμ a)
+  have key := reduction_add_time_le (P := ((encA a).length + 1 : ℝ) ^ d)
+    (C := (2 : ℝ) ^ (δ * c))
+    (one_le_pow₀ (le_add_of_nonneg_left (Nat.cast_nonneg _)))
+    (Real.one_le_rpow (by norm_num) (by positivity)) (by positivity)
+    (by exact_mod_cast hl a) hexp (ht (f a))
+  push_cast
+  rw [pow_mul]
+  exact key.trans (mul_le_mul_of_nonneg_right (Nat.le_ceil _) (by positivity))
+
+/-- **Transfer along reductions of linear size.** If `f` reduces `A` to `B` in polynomial time
+with `μB (f a) ≤ c * μA a + c`, and `B` is decidable in subexponential time in `μB`, then `A` is
+decidable in subexponential time in `μA`. -/
+theorem DecidableInSubexpTime.of_reduction {f : α → β}
+    (hf : ComputableInPolyTime f encA encB) (hfA : ∀ a, a ∈ A ↔ f a ∈ B) {c : ℕ}
+    (hμ : ∀ a, μB (f a) ≤ c * μA a + c) (h : DecidableInSubexpTime B encB μB) :
+    DecidableInSubexpTime A encA μA := fun δ hδ =>
+  ((h (δ / (c + 1)) (by positivity)).of_reduction hf hfA hμ (by positivity)).mono
+    (natCast_mul_div_add_one_le hδ.le c)
+
+/-! ### Exponential-time reductions into $m \log_2 m$ -/
+
+/-- For any constant $C \ge 0$ and $\varepsilon > 0$, $(C : \mathbb{R}) \cdot n$ is bounded by an
+$\varepsilon$-dependent constant plus $(\varepsilon / 2) \cdot n \log_2 n$. -/
+private theorem mul_le_pow_add_mul_log (C : ℕ) {ε : ℝ} (hε : 0 < ε) (n : ℕ) :
+    (C : ℝ) * n ≤ C * ((2 ^ (⌈(2 * C : ℝ) / ε⌉₊ + 1) : ℕ) : ℝ) +
+      (ε / 2) * (n * Nat.log 2 n : ℝ) := by
+  set M : ℕ := ⌈(2 * C : ℝ) / ε⌉₊ + 1
+  have hnonneg : 0 ≤ (ε / 2) * (n * Nat.log 2 n : ℝ) := by positivity
+  have hpow_nonneg : 0 ≤ (C : ℝ) * ((2 ^ M : ℕ) : ℝ) := by positivity
+  by_cases hn : n < 2 ^ M
+  · have hn_le : (n : ℝ) ≤ ((2 ^ M : ℕ) : ℝ) := by exact_mod_cast hn.le
+    have h1 : (C : ℝ) * n ≤ C * ((2 ^ M : ℕ) : ℝ) :=
+      mul_le_mul_of_nonneg_left hn_le (Nat.cast_nonneg C)
+    linarith
+  · have hn' : 2 ^ M ≤ n := not_lt.mp hn
+    have hlog : M ≤ Nat.log 2 n := Nat.le_log_of_pow_le Nat.one_lt_two hn'
+    have hM_ge : (2 * C : ℝ) / ε ≤ M :=
+      (Nat.le_ceil ((2 * C : ℝ) / ε)).trans (by simp [M])
+    have hlog_ge : (2 * C : ℝ) / ε ≤ (Nat.log 2 n : ℝ) :=
+      hM_ge.trans (by exact_mod_cast hlog)
+    have hC_le : (C : ℝ) ≤ (ε / 2) * (Nat.log 2 n : ℝ) := by
+      rw [div_le_iff₀ hε] at hlog_ge
+      linarith
+    have hmul := mul_le_mul_of_nonneg_right hC_le (Nat.cast_nonneg n)
+    linarith [show (ε / 2) * (Nat.log 2 n : ℝ) * n = (ε / 2) * (n * Nat.log 2 n : ℝ) by ring]
+
+/-- **Subexponential-time transfer along $2^{O(m(a))}$-time reductions.** If $f : \alpha \to \beta$
+is computable in time $O(2^{C m(a)} \cdot (|a| + 1)^D)$, reduces $A$ to $B$, and maps every
+instance $a$ to one with parameter $\mu_B(f(a)) \le c \cdot m(a) \log_2 m(a) + c$, then a
+$2^{o(\mu_B)}$-time decider for $B$ yields a $2^{o(m \log m)}$-time decider for $A$. -/
+theorem DecidableInSubexpTime.of_expReduction {f : α → β} {m : α → ℕ}
+    (hf : ∃ C D : ℕ, ComputableInO f encA encB
+      (fun a => 2 ^ (C * m a) * ((encA a).length + 1) ^ D)
+      (fun a => 2 ^ (C * m a) * ((encA a).length + 1) ^ D))
+    (hfA : ∀ a, a ∈ A ↔ f a ∈ B) {c : ℕ}
+    (hμ : ∀ a, μB (f a) ≤ c * (m a * Nat.log 2 (m a)) + c)
+    (h : DecidableInSubexpTime B encB μB) :
+    DecidableInSubexpTime A encA (fun a => m a * Nat.log 2 (m a)) := by
+  intro ε hε
+  obtain ⟨C, D, hfO⟩ := hf
+  obtain ⟨l, hl⟩ := hfO.length_le_time
+  set δ : ℝ := ε / (2 * (c + 1))
+  have hδ : 0 < δ := by positivity
+  obtain ⟨e, hdec⟩ := h δ hδ
+  obtain ⟨g, t, k, hg, hgB, ht⟩ := hdec.exists_computableInO
+  set C' : ℕ := C * (e + 1)
+  set E : ℕ := D * (e + 1)
+  set M : ℕ := ⌈(2 * C' : ℝ) / ε⌉₊ + 1
+  set K₀ : ℝ := 2 ^ ((C' : ℝ) * ((2 ^ M : ℕ) : ℝ))
+  set K₁ : ℝ := 1 + k * 2 ^ (δ * c) * (2 * l + 1) ^ e + k
+  set K : ℝ := K₁ * K₀
+  refine DecidableInExpTime.of_computableInO (hg.comp hfO)
+    (fun a => (hfA a).trans (hgB (f a)))
+    ⌈K⌉₊ E fun a => ?_
+  show _ ≤ _
+  set L : ℕ := (encA a).length
+  set P_exp : ℝ := 2 ^ ((C : ℝ) * m a)
+  set P_poly : ℝ := ((L : ℝ) + 1) ^ D
+  set P : ℝ := P_exp * P_poly
+  set X₁ : ℝ := 2 ^ ((ε / 2) * (m a * Nat.log 2 (m a) : ℕ))
+  set X : ℝ := 2 ^ (ε * (m a * Nat.log 2 (m a) : ℕ))
+  have hP_exp1 : 1 ≤ P_exp := Real.one_le_rpow (by norm_num) (by positivity)
+  have hP_poly1 : 1 ≤ P_poly :=
+    one_le_pow₀ (by linarith [(Nat.cast_nonneg L : (0 : ℝ) ≤ L)])
+  have hP : 1 ≤ P := one_le_mul_of_one_le_of_one_le hP_exp1 hP_poly1
+  have hX₁ : 1 ≤ X₁ := Real.one_le_rpow (by norm_num) (by positivity)
+  have hP_nat : ((2 ^ (C * m a) * (L + 1) ^ D : ℕ) : ℝ) = P := by real_log [P, P_exp, P_poly]
+  have hexp : (2 : ℝ) ^ (δ * μB (f a)) ≤ 2 ^ (δ * c) * X₁ := by
+    have hcδ : (c : ℝ) * δ ≤ ε / 2 := by
+      simpa only [δ, div_div] using natCast_mul_div_add_one_le (half_pos hε).le c
+    have hμ' : (μB (f a) : ℝ) ≤ c * (m a * Nat.log 2 (m a) : ℕ) + c := by
+      exact_mod_cast hμ a
+    have hmul := mul_le_mul_of_nonneg_right hcδ (Nat.cast_nonneg (m a * Nat.log 2 (m a)))
+    push_cast at hμ' hmul
+    real_log [X₁]
+  have hstep1 : P + (t (f a) : ℝ) ≤ K₁ * (X₁ * P ^ (e + 1)) :=
+    reduction_add_time_le (C := (2 : ℝ) ^ (δ * c)) hP hX₁ (by positivity)
+      (by rw [← hP_nat]; exact_mod_cast hl a) hexp (ht (f a))
+  have hP_exp_pow : P_exp ^ (e + 1) ≤ K₀ * X₁ := by
+    have hmul : (C' : ℝ) * (m a : ℝ) ≤
+        (C' : ℝ) * ((2 ^ M : ℕ) : ℝ) + (ε / 2) * (m a * Nat.log 2 (m a) : ℕ) := by
+      simpa only [Nat.cast_mul] using mul_le_pow_add_mul_log C' hε (m a)
+    push_cast [C'] at hmul
+    real_log [P_exp, K₀, X₁, C']
+  have hP_poly_pow : P_poly ^ (e + 1) = ((L : ℝ) + 1) ^ E := by
+    simp only [P_poly, E, ← pow_mul]
+  have hX₁_sq : X₁ * X₁ = X := by real_log [X₁, X]
+  have hstep2 : X₁ * P ^ (e + 1) ≤ K₀ * (X * ((L : ℝ) + 1) ^ E) := by
+    have hsplit : X₁ * P ^ (e + 1) = X₁ * P_exp ^ (e + 1) * P_poly ^ (e + 1) := by
+      simp only [P, mul_pow]
+      ring
+    rw [hsplit, hP_poly_pow]
+    have hmul1 := mul_le_mul_of_nonneg_left hP_exp_pow (by positivity : (0 : ℝ) ≤ X₁)
+    have hmul2 := mul_le_mul_of_nonneg_right hmul1 (by positivity : (0 : ℝ) ≤ ((L : ℝ) + 1) ^ E)
+    calc X₁ * P_exp ^ (e + 1) * ((L : ℝ) + 1) ^ E
+        ≤ X₁ * (K₀ * X₁) * ((L : ℝ) + 1) ^ E := hmul2
+      _ = K₀ * ((X₁ * X₁) * ((L : ℝ) + 1) ^ E) := by ring
+      _ = K₀ * (X * ((L : ℝ) + 1) ^ E) := by rw [hX₁_sq]
+  have hK_ceil : K ≤ ⌈K⌉₊ := Nat.le_ceil K
+  have hLHS : (((2 ^ (C * m a) * (L + 1) ^ D + t (f a) : ℕ) : ℝ)) =
+      P + (t (f a) : ℝ) := by
+    rw [Nat.cast_add, hP_nat]
+  calc (((2 ^ (C * m a) * (L + 1) ^ D + t (f a) : ℕ) : ℝ))
+      = P + (t (f a) : ℝ) := hLHS
+    _ ≤ K₁ * (X₁ * P ^ (e + 1)) := hstep1
+    _ ≤ K₁ * (K₀ * (X * ((L : ℝ) + 1) ^ E)) := by gcongr
+    _ = K * (X * ((L : ℝ) + 1) ^ E) := by simp only [K, mul_assoc]
+    _ ≤ ⌈K⌉₊ * (X * ((L : ℝ) + 1) ^ E) := by gcongr
+
+end Reduction
+
+end Cslib.Complexity

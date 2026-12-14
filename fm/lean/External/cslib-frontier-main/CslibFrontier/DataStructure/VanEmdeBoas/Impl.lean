@@ -1,0 +1,494 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.DataStructure.VanEmdeBoas.Elements
+public import CslibFrontier.DataStructure.OrderedSet.Spec
+public import CslibFrontier.DataStructure.StateTransition.Resource
+public import CslibFrontier.DataStructure.StateTransition.StepFunction
+public import Mathlib.Data.Fintype.Fin
+public import Mathlib.Order.Fin.Basic
+
+/-!
+# Stateful ordered-set realization by recursive van Emde Boas trees
+
+This module realizes the shared `Cslib.DataStructure.OrderedSet.spec (Fin (universeSize d))`
+interface (`contains`, `insert`, `delete`, `minimum`, `successor`) using recursive minimum-excluded
+van Emde Boas trees `Tree d` over the bounded universe `Fin (universeSize d)` of size
+`universeSize d = 2 ^ (2 ^ d)`, and supplies an active-recursive-call depth certificate
+`callDepthBound` of `d + 1` per operation ([Demaine2015VanEmdeBoas], pp. 4–5; [CLRS2009],
+Section 20.3).
+
+Alongside `Cslib.DataStructure.SearchTree` (linear worst-case bound `s.card`), this provides a
+bounded-universe realization of `Cslib.DataStructure.OrderedSet.spec` with doubly-logarithmic
+recursion depth `d + 1` on bounded integer keys.
+
+## Cost model and limitations
+
+Native operation traces count **active recursive van Emde Boas calls** (`1` at the root plus the
+active calls of the single recursive subcall, if any, at each internal level; at most `d + 1` per
+operation). In particular:
+* Empty-node insertion (`bounds = none`) and singleton-node deletion (`bounds = some (m, m)`)
+  terminate in `1` active call without recursing into children.
+* Non-recursive `O(1)` child-header reads and updates (`bounds`, `minimum`, `maximum`,
+  `withBounds`, `eraseTarget`, `clusterMax`), immutable `Function.update` cluster-array updates,
+  initial tree allocation (`Tree.empty d`, whose span is `O(universeSize d)`), division/modulo
+  coordinate arithmetic, `Fin` bounds wrapping, and pure client continuations are **not** charged
+  here. See `CslibFrontier.DataStructure.VanEmdeBoas.WordRAM.Call` (and its companion
+  initialization, membership, insertion, deletion, successor, predecessor, and `CellProbe` modules)
+  for explicit Word-RAM memory, instruction, and cell-probe accounting.
+
+## Main definitions
+
+* `Tree.memberVisits`, `Tree.insertVisits`, `Tree.eraseVisits`, `Tree.minimumVisits`,
+  `Tree.successorVisits`, `Tree.predecessorVisits`: active recursive-call counts for `Tree d`
+  operations.
+* `Tree.finElements`, `Tree.finMinimum`, `Tree.finSuccessor`, `Tree.finPredecessor`: typed
+  `Fin (universeSize d)` observations and queries.
+* `step`, `Exec`, `run`: concrete `OrderedSet.Op (Fin (universeSize d))` step, native execution
+  relation, and executable client interpreter, built with `Cslib.DataStructure.Execution.ofStep`.
+* `Rep`, `impl`, `callDepthBound`: representation relation, semantic realization of
+  `OrderedSet.spec (Fin (universeSize d))`, and uniform `d + 1` per-operation resource bound.
+
+## Main results
+
+* `Tree.memberVisits_le`, `Tree.insertVisits_le`, `Tree.eraseVisits_le`,
+  `Tree.minimumVisits_le`, `Tree.successorVisits_le`, `Tree.predecessorVisits_le`: each operation
+  makes at most `d + 1` active recursive calls.
+* `Tree.insertVisits_of_bounds_none`, `Tree.eraseVisits_of_bounds_eq`: `O(1)` single-call base
+  cases on empty insertion and singleton deletion.
+* `Rep.valid`, `Rep.finElements_eq`, `rep_empty`, `impl_rep`: representation projections
+  and empty-set initialization.
+* `callDepthBound`, `realized_client`, `run_correct`: adaptive `OrderedSet` clients execute with
+  finite-set correctness and total active-call cost at most `history.length * (d + 1)`.
+
+## References
+
+* [E. Demaine, *Divide and conquer: van Emde Boas trees*, Lecture 4][Demaine2015VanEmdeBoas]
+* [T. H. Cormen, C. E. Leiserson, R. L. Rivest and C. Stein, *Introduction to Algorithms*,
+  Section 20.3][CLRS2009]
+-/
+
+public section
+
+namespace Cslib.DataStructure.VanEmdeBoas
+
+open Cslib.DataStructure Cslib.DataStructure.OrderedSet
+
+/-- Every van Emde Boas universe size is nonzero, enabling `OfNat (Fin (universeSize d))` numerals
+for bounded-key clients. -/
+instance instNeZeroUniverseSize (d : ℕ) : NeZero (universeSize d) :=
+  ⟨(universeSize_pos d).ne'⟩
+
+namespace Tree
+
+variable {d : ℕ}
+
+/-- Active recursive calls performed by `Tree.minimum` (`1` root header read). -/
+@[expose] def minimumVisits (_ : Tree d) : ℕ := 1
+
+/-- Active recursive calls performed by `Tree.member`. -/
+@[expose] def memberVisits : {d : ℕ} → Tree d → ℕ → ℕ
+  | 0, .leaf _, _ => 1
+  | d + 1, .node b _ c, x => match b with
+    | none => 1
+    | some (m, _) =>
+      if x = m then 1
+      else if h : x / universeSize d < universeSize d then
+        1 + memberVisits (c ⟨x / universeSize d, h⟩) (x % universeSize d)
+      else 1
+
+/-- Active recursive calls performed by `Tree.insert`. -/
+@[expose] def insertVisits : {d : ℕ} → Tree d → ℕ → ℕ
+  | 0, .leaf _, _ => 1
+  | d + 1, .node b s c, x => match b with
+    | none => 1
+    | some (m, _) =>
+      if x = m then 1
+      else
+        let displaced := max m x
+        if h : displaced / universeSize d < universeSize d then
+          let i : Fin (universeSize d) := ⟨displaced / universeSize d, h⟩
+          match (c i).bounds with
+          | none => 1 + insertVisits s i.val
+          | some _ => 1 + insertVisits (c i) (displaced % universeSize d)
+        else 1
+
+/-- Active recursive calls performed by `Tree.erase`. -/
+@[expose] def eraseVisits : {d : ℕ} → Tree d → ℕ → ℕ
+  | 0, .leaf _, _ => 1
+  | _ + 1, .node b s c, x => match b with
+    | none => 1
+    | some (m, M) =>
+      if x < m ∨ M < x then 1
+      else if m = M then 1
+      else
+        match eraseTarget m x s c with
+        | none => 1
+        | some ⟨_, i, low⟩ =>
+          match (c i).bounds with
+          | none => 1
+          | some (cm, cM) =>
+            if cm = cM then
+              if low = cm then 1 + eraseVisits s i.val else 1
+            else 1 + eraseVisits (c i) low
+
+/-- Active recursive calls performed by `Tree.successor`. -/
+@[expose] def successorVisits : {d : ℕ} → Tree d → ℕ → ℕ
+  | 0, .leaf _, _ => 1
+  | d + 1, .node b s c, x => match b with
+    | none => 1
+    | some (m, M) =>
+      if x < m then 1
+      else if M ≤ x then 1
+      else if h : x / universeSize d < universeSize d then
+        let i : Fin (universeSize d) := ⟨x / universeSize d, h⟩
+        let low := x % universeSize d
+        if (c i).maximum.any (low < ·) then
+          1 + successorVisits (c i) low
+        else
+          1 + successorVisits s i.val
+      else 1
+
+/-- Active recursive calls performed by `Tree.predecessor`. -/
+@[expose] def predecessorVisits : {d : ℕ} → Tree d → ℕ → ℕ
+  | 0, .leaf _, _ => 1
+  | d + 1, .node b s c, x => match b with
+    | none => 1
+    | some (m, M) =>
+      if M < x then 1
+      else if x ≤ m then 1
+      else if h : x / universeSize d < universeSize d then
+        let i : Fin (universeSize d) := ⟨x / universeSize d, h⟩
+        let low := x % universeSize d
+        if (c i).minimum.any (· < low) then
+          1 + predecessorVisits (c i) low
+        else
+          1 + predecessorVisits s i.val
+      else 1
+
+private theorem one_add_le_succ {d a : ℕ} (h : a ≤ d + 1) : 1 + a ≤ d + 1 + 1 := by omega
+
+private theorem visits_le_of_step (f : {d : ℕ} → Tree d → ℕ → ℕ)
+    (h0 : ∀ (t : Tree 0) x, f t x = 1)
+    (hnone : ∀ (k : ℕ) (s : Tree k) (c : Fin (universeSize k) → Tree k) (x : ℕ),
+      f (.node none s c) x = 1)
+    (hsome : ∀ (k m M : ℕ) (s : Tree k) (c : Fin (universeSize k) → Tree k) (x : ℕ),
+      (∀ (t : Tree k) y, f t y ≤ k + 1) → f (.node (some (m, M)) s c) x ≤ k + 1 + 1)
+    (t : Tree d) (x : ℕ) : f t x ≤ d + 1 := by
+  induction d generalizing x with
+  | zero => rw [h0 t x]
+  | succ d ih =>
+    cases t with
+    | node b s c =>
+      cases b with
+      | none => rw [hnone]; exact Nat.le_add_left 1 _
+      | some b => exact hsome d b.1 b.2 s c x ih
+
+private theorem two_branch_visits_le {d : ℕ} {f : Tree d → ℕ → ℕ}
+    (ih : ∀ t x, f t x ≤ d + 1) (p q r : Prop) [Decidable p] [Decidable q] [Decidable r]
+    (k : r → Prop) [∀ h, Decidable (k h)] (sub : r → Tree d) (low : ℕ) (s : Tree d) (hi : ℕ) :
+    (if p then 1 else if q then 1 else if h : r then
+      if k h then 1 + f (sub h) low else 1 + f s hi
+    else 1) ≤ d + 1 + 1 := by
+  split_ifs with hp hq hr hk
+  exacts [Nat.le_add_left 1 _, Nat.le_add_left 1 _, one_add_le_succ (ih (sub hr) low),
+    one_add_le_succ (ih s hi), Nat.le_add_left 1 _]
+
+/-- `minimum` performs `1 ≤ d + 1` active calls. -/
+theorem minimumVisits_le (t : Tree d) : t.minimumVisits ≤ d + 1 :=
+  Nat.succ_le_succ (Nat.zero_le d)
+
+/-- `member` performs at most `d + 1` active recursive calls. -/
+theorem memberVisits_le (t : Tree d) (x : ℕ) : t.memberVisits x ≤ d + 1 :=
+  visits_le_of_step memberVisits (fun (.leaf _) _ => rfl) (fun _ _ _ _ => rfl)
+    (fun _ _ _ _ _ _ ih => by
+      simp only [memberVisits]
+      split_ifs
+      exacts [Nat.le_add_left 1 _, one_add_le_succ (ih _ _), Nat.le_add_left 1 _]) t x
+
+/-- Inserting into an empty node performs only `1` active call at any depth. -/
+theorem insertVisits_of_bounds_none {t : Tree d} (hb : t.bounds = none) (x : ℕ) :
+    t.insertVisits x = 1 := by
+  cases t with
+  | leaf _ => rfl
+  | node _ _ _ =>
+    cases hb
+    rfl
+
+/-- `insert` performs at most `d + 1` active recursive calls. -/
+theorem insertVisits_le (t : Tree d) (x : ℕ) : t.insertVisits x ≤ d + 1 :=
+  visits_le_of_step insertVisits (fun (.leaf _) _ => rfl) (fun _ _ _ _ => rfl)
+    (fun _ _ _ s c _ ih => by
+      simp only [insertVisits]
+      split_ifs with hm hi
+      · exact Nat.le_add_left 1 _
+      · cases (c ⟨_, hi⟩).bounds with
+        | none => exact one_add_le_succ (ih s _)
+        | some _ => exact one_add_le_succ (ih (c _) _)
+      · exact Nat.le_add_left 1 _) t x
+
+/-- Deleting from a singleton node (`bounds = some (m, m)`) performs only `1` active call at any
+depth. -/
+theorem eraseVisits_of_bounds_eq {t : Tree d} {m : ℕ} (hb : t.bounds = some (m, m)) (x : ℕ) :
+    t.eraseVisits x = 1 := by
+  cases t with
+  | leaf _ => rfl
+  | node _ _ _ =>
+    cases hb
+    simp only [eraseVisits, ↓reduceIte, ite_self]
+
+/-- `erase` performs at most `d + 1` active recursive calls. -/
+theorem eraseVisits_le (t : Tree d) (x : ℕ) : t.eraseVisits x ≤ d + 1 :=
+  visits_le_of_step eraseVisits (fun (.leaf _) _ => rfl) (fun _ _ _ _ => rfl)
+    (fun _ m _ s c x ih => by
+      simp only [eraseVisits]
+      split_ifs
+      · exact Nat.le_add_left 1 _
+      · exact Nat.le_add_left 1 _
+      · rcases eraseTarget m x s c with _ | ⟨_, i, _⟩
+        · exact Nat.le_add_left 1 _
+        · dsimp only
+          rcases (c i).bounds with _ | ⟨_, _⟩
+          · exact Nat.le_add_left 1 _
+          · dsimp only
+            split_ifs
+            exacts [one_add_le_succ (ih s _), Nat.le_add_left 1 _,
+              one_add_le_succ (ih (c _) _)]) t x
+
+/-- `successor` performs at most `d + 1` active recursive calls. -/
+theorem successorVisits_le (t : Tree d) (x : ℕ) : t.successorVisits x ≤ d + 1 :=
+  visits_le_of_step successorVisits (fun (.leaf _) _ => rfl) (fun _ _ _ _ => rfl)
+    (fun _ _ _ _ _ _ ih => by
+      simp only [successorVisits]
+      exact two_branch_visits_le ih _ _ _ _ _ _ _ _) t x
+
+/-- `predecessor` performs at most `d + 1` active recursive calls. -/
+theorem predecessorVisits_le (t : Tree d) (x : ℕ) : t.predecessorVisits x ≤ d + 1 :=
+  visits_le_of_step predecessorVisits (fun (.leaf _) _ => rfl) (fun _ _ _ _ => rfl)
+    (fun _ _ _ _ _ _ ih => by
+      simp only [predecessorVisits]
+      exact two_branch_visits_le ih _ _ _ _ _ _ _ _) t x
+
+/-- Mathematical finite-set observation in `Fin (universeSize d)`. -/
+@[expose] def finElements (t : Tree d) : Finset (Fin (universeSize d)) :=
+  Finset.univ.filter fun x => t.member x.val
+
+/-- Membership in `finElements` agrees with `Tree.Contains` on valid trees. -/
+theorem mem_finElements_iff {t : Tree d} (ht : t.Valid) (x : Fin (universeSize d)) :
+    x ∈ t.finElements ↔ t.Contains x.val := by
+  simp only [finElements, Finset.mem_filter, Finset.mem_univ, true_and, member_iff_contains ht]
+
+/-- Membership in `finElements` agrees with `Tree.elements` on `x.val`. -/
+theorem mem_finElements_iff_val_mem_elements {t : Tree d} (ht : t.Valid)
+    (x : Fin (universeSize d)) : x ∈ t.finElements ↔ x.val ∈ t.elements := by
+  rw [mem_finElements_iff ht, mem_elements_iff ht]
+
+/-- The empty tree represents the empty finite set of bounded keys. -/
+@[simp] theorem finElements_empty (d : ℕ) : (empty d).finElements = ∅ := by
+  ext x
+  simp only [mem_finElements_iff (valid_empty d), contains_empty, Finset.notMem_empty]
+
+/-- Bounded insertion commutes with `finElements`. -/
+theorem finElements_insert {t : Tree d} (ht : t.Valid) (x : Fin (universeSize d)) :
+    (t.insert x.val).finElements = Insert.insert x t.finElements := by
+  ext y
+  simp only [mem_finElements_iff (valid_insert ht x.isLt), Finset.mem_insert,
+    mem_finElements_iff ht, contains_insert ht x.isLt, Fin.ext_iff]
+
+/-- Deletion commutes with `finElements`. -/
+theorem finElements_erase {t : Tree d} (ht : t.Valid) (x : Fin (universeSize d)) :
+    (t.erase x.val).finElements = t.finElements.erase x := by
+  ext y
+  simp only [mem_finElements_iff (valid_erase ht x.val), Finset.mem_erase,
+    mem_finElements_iff ht, contains_erase ht, ne_eq, Fin.ext_iff]
+
+/-- Typed `Fin (universeSize d)` minimum read from the cached root bounds. -/
+@[expose] def finMinimum (t : Tree d) : Option (Fin (universeSize d)) :=
+  match t.minimum with
+  | none => none
+  | some m => if hm : m < universeSize d then some ⟨m, hm⟩ else none
+
+/-- Typed `Fin (universeSize d)` strict successor query. -/
+@[expose] def finSuccessor (t : Tree d) (x : Fin (universeSize d)) :
+    Option (Fin (universeSize d)) :=
+  match t.successor x.val with
+  | none => none
+  | some y => if hy : y < universeSize d then some ⟨y, hy⟩ else none
+
+/-- Typed `Fin (universeSize d)` strict predecessor query. -/
+@[expose] def finPredecessor (t : Tree d) (x : Fin (universeSize d)) :
+    Option (Fin (universeSize d)) :=
+  match t.predecessor x.val with
+  | none => none
+  | some y => if hy : y < universeSize d then some ⟨y, hy⟩ else none
+
+/-- `finMinimum` satisfies the optional-minimum contract for `t.finElements`. -/
+theorem finMinimum_spec {t : Tree d} (ht : t.Valid) :
+    LeastResult t.finElements t.finMinimum := by
+  cases hb : t.bounds with
+  | none =>
+    simp only [finMinimum, minimum, hb, Option.map_none, LeastResult]
+    exact Finset.eq_empty_iff_forall_notMem.mpr fun x =>
+      mt (mem_finElements_iff ht x).mp (not_contains_of_bounds_none hb x.val)
+  | some b =>
+    obtain ⟨_, _, hm_mem, _, hbounds⟩ := ht.extrema_of_bounds hb
+    simp only [finMinimum, minimum, hb, Option.map_some, dite_eq_left (ht.contains_lt hm_mem),
+      LeastResult, mem_finElements_iff ht]
+    exact ⟨hm_mem, fun z hz => (hbounds z.val hz).1⟩
+
+/-- `finSuccessor` computes `OrderedSet.successor` on `t.finElements`. -/
+theorem finSuccessor_spec {t : Tree d} (ht : t.Valid) (x : Fin (universeSize d)) :
+    t.finSuccessor x = OrderedSet.successor t.finElements x := by
+  cases hs : t.successor x.val with
+  | none =>
+    simp only [finSuccessor, hs]
+    exact (OrderedSet.successor_eq_none_iff.mpr fun z hz =>
+      (successor_eq_none_iff ht x.val).mp hs z.val ((mem_finElements_iff ht z).mp hz)).symm
+  | some y =>
+    have hy_spec := (successor_eq_some_iff ht x.val y).mp hs
+    simp only [finSuccessor, hs, dite_eq_left (ht.contains_lt hy_spec.1)]
+    exact (OrderedSet.successor_eq_some_iff.mpr
+      ⟨(mem_finElements_iff ht _).mpr hy_spec.1, hy_spec.2.1, fun z hz hxz =>
+        hy_spec.2.2 z.val ((mem_finElements_iff ht z).mp hz) hxz⟩).symm
+
+/-- A successful `finPredecessor` returns the greatest element of `t.finElements` strictly below
+`x`. -/
+theorem finPredecessor_eq_some_iff {t : Tree d} (ht : t.Valid)
+    (x y : Fin (universeSize d)) :
+    t.finPredecessor x = some y ↔
+      y ∈ t.finElements ∧ y < x ∧ ∀ z ∈ t.finElements, z < x → z ≤ y := by
+  cases hp : t.predecessor x.val with
+  | none =>
+    simp only [finPredecessor, hp, reduceCtorEq, false_iff, mem_finElements_iff ht,
+      not_and, not_forall, not_le]
+    exact fun hy hyx =>
+      absurd ((predecessor_eq_none_iff ht x.val).mp hp y.val hy) (not_le_of_gt hyx)
+  | some w =>
+    have hspec := (predecessor_eq_some_iff ht x.val w).mp hp
+    have hw : w < universeSize d := ht.contains_lt hspec.1
+    simp only [finPredecessor, hp, dite_eq_left hw, Option.some.injEq, mem_finElements_iff ht]
+    refine ⟨?_, fun ⟨hy, hyx, hmax⟩ => Fin.ext <|
+      Nat.le_antisymm (hmax ⟨w, hw⟩ hspec.1 hspec.2.1) (hspec.2.2 y.val hy hyx)⟩
+    rintro rfl
+    exact ⟨hspec.1, hspec.2.1, fun z hz hzx => hspec.2.2 z.val hz hzx⟩
+
+/-- `finPredecessor` returns `none` iff every element of `t.finElements` is at least `x`. -/
+theorem finPredecessor_eq_none_iff {t : Tree d} (ht : t.Valid) (x : Fin (universeSize d)) :
+    t.finPredecessor x = none ↔ ∀ z ∈ t.finElements, x ≤ z := by
+  cases hp : t.predecessor x.val with
+  | none =>
+    simp only [finPredecessor, hp, true_iff, mem_finElements_iff ht]
+    exact fun z => (predecessor_eq_none_iff ht x.val).mp hp z.val
+  | some y =>
+    have hspec := (predecessor_eq_some_iff ht x.val y).mp hp
+    have hy : y < universeSize d := ht.contains_lt hspec.1
+    simp only [finPredecessor, hp, dite_eq_left hy, reduceCtorEq, false_iff, not_forall]
+    exact ⟨⟨y, hy⟩, (mem_finElements_iff ht ⟨y, hy⟩).mpr hspec.1, not_le_of_gt hspec.2.1⟩
+
+end Tree
+
+section OrderedSetImpl
+
+variable {d : ℕ}
+
+/-- Execute a single `OrderedSet.Op (Fin (universeSize d))` on `t : Tree d`, returning the updated
+tree, result, and active recursive-call count. -/
+@[expose] def step (t : Tree d) (o : Op (Fin (universeSize d))) :
+    StepResult (Tree d) ℕ ((spec (Fin (universeSize d))).Result o) :=
+  match o with
+  | .contains x => ⟨t, t.member x.val, t.memberVisits x.val⟩
+  | .insert x => ⟨t.insert x.val, (), t.insertVisits x.val⟩
+  | .delete x => ⟨t.erase x.val, (), t.eraseVisits x.val⟩
+  | .minimum => ⟨t, t.finMinimum, t.minimumVisits⟩
+  | .successor x => ⟨t, t.finSuccessor x, t.successorVisits x.val⟩
+
+/-- Native execution relation for `OrderedSet.spec (Fin (universeSize d))` over `Tree d`. -/
+abbrev Exec (d : ℕ) : Execution (spec (Fin (universeSize d))) (Tree d) ℕ :=
+  Execution.ofStep (step (d := d))
+
+/-- Representation relation coupling a finite set `s : Finset (Fin (universeSize d))` with a valid
+van Emde Boas tree `t : Tree d`. -/
+@[expose] def Rep (s : Finset (Fin (universeSize d))) (t : Tree d) : Prop :=
+  t.Valid ∧ t.finElements = s
+
+/-- Extract `Tree.Valid` from `Rep`. -/
+theorem Rep.valid {s : Finset (Fin (universeSize d))} {t : Tree d} (hr : Rep s t) :
+    t.Valid := hr.1
+
+/-- Extract the `finElements` equality from `Rep`. -/
+theorem Rep.finElements_eq {s : Finset (Fin (universeSize d))} {t : Tree d} (hr : Rep s t) :
+    t.finElements = s := hr.2
+
+/-- `Tree.empty d` represents the empty `Finset (Fin (universeSize d))`. -/
+theorem rep_empty (d : ℕ) : Rep (∅ : Finset (Fin (universeSize d))) (Tree.empty d) :=
+  ⟨Tree.valid_empty d, Tree.finElements_empty d⟩
+
+/-- Semantic realization of `OrderedSet.spec (Fin (universeSize d))` by `Tree d`. -/
+@[expose] def impl (d : ℕ) :
+    StateTransitionImpl (spec (Fin (universeSize d))) (Exec d) :=
+  StateTransitionImpl.ofStep (D := spec (Fin (universeSize d))) Rep step fun {_ t} o hr _ => by
+    obtain ⟨ht, rfl⟩ := hr
+    cases o with
+    | contains x =>
+      exact ⟨Bool.eq_iff_iff.mpr ((Tree.member_iff_contains ht x.val).trans
+        ((Tree.mem_finElements_iff ht x).symm.trans decide_eq_true_iff.symm)), ht, rfl⟩
+    | insert x => exact ⟨rfl, Tree.valid_insert ht x.isLt, Tree.finElements_insert ht x⟩
+    | delete x => exact ⟨rfl, Tree.valid_erase ht x.val, Tree.finElements_erase ht x⟩
+    | minimum => exact ⟨(Tree.finMinimum_spec ht).eq_least, ht, rfl⟩
+    | successor x => exact ⟨Tree.finSuccessor_spec ht x, ht, rfl⟩
+
+/-- `(impl d).rep` is definitionally `Rep`. -/
+@[simp] theorem impl_rep (d : ℕ) : (impl d).rep = Rep := rfl
+
+/-- Every native `OrderedSet` operation on `Tree d` performs at most `d + 1` active recursive
+calls. -/
+theorem exec_visits_le {t t' : Tree d} {o : Op (Fin (universeSize d))}
+    {a : (spec (Fin (universeSize d))).Result o} {n : ℕ} (he : Exec d t o a t' n) :
+    n ≤ d + 1 := by
+  cases o <;> cases he
+  exacts [Tree.memberVisits_le t _, Tree.insertVisits_le t _, Tree.eraseVisits_le t _,
+    Tree.minimumVisits_le t, Tree.successorVisits_le t _]
+
+/-- Uniform `d + 1` active-call depth bound (`O(log log U)` since `universeSize d = 2 ^ (2 ^ d)`)
+for `VanEmdeBoas.impl d`. -/
+theorem callDepthBound (d : ℕ) : Bound (impl d) id (fun _ _ => d + 1) :=
+  fun _ _ he => exec_visits_le he
+
+/-- Every adaptive `OrderedSet` client over `Fin (universeSize d)` executes on `Tree d` with
+finite-set correctness and total active recursive calls at most `history.length * (d + 1)`. -/
+theorem realized_client {β : Type} (p : (spec (Fin (universeSize d))).Client β)
+    {s : Finset (Fin (universeSize d))} {t : Tree d} (hr : Rep s t) :
+    let (value, finalState, history) := (spec (Fin (universeSize d))).runClient s p
+    ∃ t' ns, Executes (Exec d) p t value t' ns ∧ Rep finalState t' ∧
+      total id ns ≤ history.length * (d + 1) :=
+  Bound.exists_executes_const (callDepthBound d) p hr
+    ((spec (Fin (universeSize d))).validHistory_of_forall_valid (fun _ _ => trivial) s _)
+
+/-- Execute an `OrderedSet` client concretely on `Tree d`, recording active recursive-call counts
+per operation. -/
+abbrev run {β : Type} (t : Tree d) (p : (spec (Fin (universeSize d))).Client β) :
+    RunResult (Tree d) ℕ β :=
+  Execution.run step t p
+
+/-- Running the concrete vEB interpreter agrees with abstract `Finset (Fin (universeSize d))`
+semantics, preserves `Rep`, and satisfies the `history.length * (d + 1)` active-call bound. -/
+theorem run_correct {β : Type} (p : (spec (Fin (universeSize d))).Client β)
+    {s : Finset (Fin (universeSize d))} {t : Tree d} (hr : Rep s t) :
+    let (value, finalState, history) := (spec (Fin (universeSize d))).runClient s p
+    (run t p).value = value ∧ Rep finalState (run t p).state ∧
+      total id (run t p).traces ≤ history.length * (d + 1) := by
+  have hv := (spec (Fin (universeSize d))).validHistory_of_forall_valid (fun _ _ => trivial) s
+    ((spec (Fin (universeSize d))).clientHistory s p)
+  have hexec := Execution.executes_run step p t
+  have hc := (impl d).correct_client hr hv hexec
+  exact ⟨hc.1, hc.2, Bound.client_const (callDepthBound d) hr hv hexec⟩
+
+end OrderedSetImpl
+
+end Cslib.DataStructure.VanEmdeBoas

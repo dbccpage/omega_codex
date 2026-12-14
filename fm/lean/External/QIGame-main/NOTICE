@@ -1,0 +1,17 @@
+Quantum Game
+Copyright 2026 Erickson Tjoa
+
+The levels, their texts, the rules of the game (Game/), the comparison with complex
+matrices (Model/), the scripts setup.mjs and play.ps1 and the documentation are licensed
+under the Apache License, Version 2.0; see the file LICENSE.
+
+Parts taken from other works keep their own terms:
+
+- The repository was started from the GameSkeleton template
+  (https://github.com/hhu-adam/GameSkeleton), Copyright 2023 Jon Eugster, under the MIT
+  licence; see LICENSES/GameSkeleton-MIT.txt. This concerns the build file lakefile.lean,
+  Game/Metadata.lean, the settings in .i18n/config.json, .gitignore and .editorconfig, and
+  the layout of Game.lean.
+- The cover image images/cover.png comes from Robo-Images
+  (https://github.com/hhu-adam/Robo-Images), licensed under CC BY 4.0; see
+  images/LICENSE.md.

@@ -1,0 +1,109 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Crypto.Protocols.SigmaProtocol.Abort
+import CslibFrontier.Probability.PMF.Option
+
+/-!
+# Recovering complete aborting transcript laws
+
+Erased-abort equality alone does not determine a full transcript. Equality of the commitment
+marginal supplies the missing information. Equality at each fixed challenge then also applies
+to a common public randomized challenge/state kernel chosen from the commitment, including
+deterministic commitment-dependent challenges.
+
+## Main results
+
+* `SigmaProtocol.transcript_eq_of_acceptedTranscript_eq`: recover full optional-response laws.
+* `SigmaProtocol.bind_respond_challenge_eq_of_transcript_eq`: public randomized challenges/state.
+* `SigmaProtocol.map_respond_challenge_eq_of_transcript_eq`: choose challenges from commitments.
+* `SigmaProtocol.SpecialHVZK.bind_respond_challenge_eq`,
+  `SigmaProtocol.SpecialHVZK.map_respond_challenge_eq`: adaptive witness indistinguishability for
+  any `SpecialHVZK` protocol.
+-/
+
+public section
+
+namespace Cslib.Crypto.Protocols.SigmaProtocol
+
+open Probability
+
+universe u
+
+/-- Equal commitment marginals and erased-abort laws determine the full transcript, including
+the commitment when the response is `none`. -/
+theorem transcript_eq_of_acceptedTranscript_eq {X Y T C Z : Type u}
+    (P : SigmaProtocol X Y T C (Option Z)) {x x' : X} {y : Y} {c : C}
+    (hcommit : (P.commit x y).map Prod.fst = (P.commit x' y).map Prod.fst)
+    (haccept : P.acceptedTranscript x y c = P.acceptedTranscript x' y c) :
+    P.transcript x y c = P.transcript x' y c := by
+  exact PMF.ext_prod_option
+    (by simpa only [transcript, PMF.map_comp, Function.comp_def] using hcommit) haccept
+
+/-- Equal full fixed-challenge laws remain equal under a common public randomized challenge
+and state kernel. The kernel sees the commitment but not the witness or private prover state. -/
+theorem bind_respond_challenge_eq_of_transcript_eq {X Y T C Z : Type u} {R : Type*}
+    (P : SigmaProtocol X Y T C Z) {x x' : X} {y : Y}
+    (h : ∀ c, P.transcript x y c = P.transcript x' y c) (kernel : T → PMF (C × R)) :
+    ((P.commit x y).bind fun ts => (kernel ts.1).map fun cr =>
+      (ts.1, cr.1, P.respond x y ts.2 cr.1, cr.2)) =
+    (P.commit x' y).bind fun ts => (kernel ts.1).map fun cr =>
+      (ts.1, cr.1, P.respond x' y ts.2 cr.1, cr.2) := by
+  classical
+  have hmass (w : T) (c : C) (z : Z) (r : R) (x : X) :
+      ((P.commit x y).bind fun ts => (kernel ts.1).map fun cr =>
+        (ts.1, cr.1, P.respond x y ts.2 cr.1, cr.2)) (w, c, z, r) =
+        kernel w (c, r) * P.transcript x y c (w, z) := by
+    rw [PMF.bind_apply, transcript, PMF.map_apply, ← ENNReal.tsum_mul_left]
+    refine tsum_congr fun ts => ?_
+    rw [PMF.map_apply, tsum_eq_single (c, r)]
+    · by_cases hw : w = ts.1 <;> by_cases hz : z = P.respond x y ts.2 c <;>
+        simp [Prod.mk.injEq, hw, hz, mul_comm]
+    · rintro ⟨c', r'⟩ hne
+      exact ite_eq_right fun heq =>
+        hne (congrArg (fun view : T × C × Z × R => (view.2.1, view.2.2.2)) heq).symm
+  ext ⟨w, c, z, r⟩
+  rw [hmass, hmass, h]
+
+/-- Equality of full transcripts at every fixed challenge gives equality when the same
+challenge function is applied to the observed commitment. This is an equality of laws, not a
+coupling that reuses the prover's private coins in two runs. -/
+theorem map_respond_challenge_eq_of_transcript_eq {X Y T C Z : Type u}
+    (P : SigmaProtocol X Y T C Z) {x x' : X} {y : Y}
+    (h : ∀ c, P.transcript x y c = P.transcript x' y c) (challenge : T → C) :
+    ((P.commit x y).map fun ts => (ts.1, P.respond x y ts.2 (challenge ts.1))) =
+      (P.commit x' y).map fun ts => (ts.1, P.respond x' y ts.2 (challenge ts.1)) := by
+  have hk := bind_respond_challenge_eq_of_transcript_eq P h
+    (fun w => PMF.pure (challenge w, ()))
+  simpa only [PMF.map, PMF.bind_bind, PMF.pure_bind, Function.comp_def] using
+    congrArg (PMF.map fun view => (view.1, view.2.2.1)) hk
+
+/-- Every special honest-verifier zero-knowledge Sigma protocol is witness indistinguishable
+against any adaptive randomized challenge/state kernel seeing only the commitment. -/
+theorem SpecialHVZK.bind_respond_challenge_eq {X Y T C Z : Type u} {Rel : X → Y → Prop}
+    {R : Type*} {P : SigmaProtocol X Y T C Z} {simulate : Y → C → PMF (T × Z)}
+    (h : P.SpecialHVZK Rel simulate) {x x' : X} {y : Y} (hx : Rel x y) (hx' : Rel x' y)
+    (kernel : T → PMF (C × R)) :
+    ((P.commit x y).bind fun ts => (kernel ts.1).map fun cr =>
+      (ts.1, cr.1, P.respond x y ts.2 cr.1, cr.2)) =
+    (P.commit x' y).bind fun ts => (kernel ts.1).map fun cr =>
+      (ts.1, cr.1, P.respond x' y ts.2 cr.1, cr.2) :=
+  bind_respond_challenge_eq_of_transcript_eq P (h.transcript_eq_of_rel hx hx') kernel
+
+/-- Every special honest-verifier zero-knowledge Sigma protocol is witness indistinguishable
+when the challenge is chosen deterministically from the commitment. -/
+theorem SpecialHVZK.map_respond_challenge_eq {X Y T C Z : Type u} {Rel : X → Y → Prop}
+    {P : SigmaProtocol X Y T C Z} {simulate : Y → C → PMF (T × Z)}
+    (h : P.SpecialHVZK Rel simulate) {x x' : X} {y : Y} (hx : Rel x y) (hx' : Rel x' y)
+    (challenge : T → C) :
+    ((P.commit x y).map fun ts => (ts.1, P.respond x y ts.2 (challenge ts.1))) =
+      (P.commit x' y).map fun ts => (ts.1, P.respond x' y ts.2 (challenge ts.1)) :=
+  map_respond_challenge_eq_of_transcript_eq P (h.transcript_eq_of_rel hx hx') challenge
+
+end Cslib.Crypto.Protocols.SigmaProtocol

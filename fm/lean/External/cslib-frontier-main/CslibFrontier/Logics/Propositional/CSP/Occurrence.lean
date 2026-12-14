@@ -1,0 +1,305 @@
+/-
+Copyright (c) 2026 Erik Demaine. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Erik Demaine
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Logics.Propositional.CSP
+public import Mathlib.Data.Fintype.Sigma
+import CslibFrontier.Logics.Propositional.CNF.Occurrence
+import Mathlib.Data.List.OfFn
+
+/-!
+# Ordered argument occurrences of CSP instances
+
+An occurrence is a constraint position together with a position in its scope. Neither repeated
+constraints nor repeated variables are identified. Local labelings read scopes in argument order;
+consistency requires equal labels at all occurrences of a variable. A consistent local labeling
+reconstructs a global assignment, using an explicitly supplied value for nonoccurring variables.
+These definitions use the existing `CSP` and its arbitrary-domain semantics.
+
+## Main definitions
+
+* `Cslib.Logic.PL.CSP.OccurrenceRecord`: executable constraint-index, scope-position, and variable
+  record.
+* `Cslib.Logic.PL.CSP.Occurrence`: dependent indices into the existing instance.
+* `Cslib.Logic.PL.CSP.occurrences`: executable records in constraint-then-scope order.
+* `Cslib.Logic.PL.CSP.ValidLabeling`, `Cslib.Logic.PL.CSP.ConsistentLabeling`: local validity
+  and agreement on variables.
+* `Cslib.Logic.PL.CSP.EdgeInstance`: every occurring variable has precisely two occurrences,
+  in distinct constraint positions.
+
+## References
+
+The Boolean specialization of `EdgeInstance` matches [KazdaKolmogorovRolinek2018], Section 2,
+Definition 3 (arXiv v6, p. 3). That source uses set scopes; the distinct-position and exactly-two
+requirements here explicitly enforce its no-repeat convention without normalizing input scopes.
+Local validity and agreement specialize Section 5.1, Definition 20. The occurrence enumeration
+and reconstruction proofs are original, and impose no planarity or arity bound.
+-/
+
+public section
+
+namespace Cslib.Logic.PL.CSP
+
+variable {Rel V D : Type*} {F : CSP Rel V}
+
+/-- Executable record of an argument occurrence in a CSP: its constraint index, its argument
+position in that constraint's ordered scope, and the variable at that position. -/
+@[ext]
+structure OccurrenceRecord (V : Type*) where
+  /-- Constraint index in the CSP. -/
+  constraint : ℕ
+  /-- Argument position in that constraint's ordered scope. -/
+  pos : ℕ
+  /-- Variable at this argument position. -/
+  var : V
+  deriving Repr
+
+@[expose] section
+deriving instance DecidableEq, Inhabited for OccurrenceRecord
+end
+
+/-- A constraint position and an argument position in that constraint's ordered scope. -/
+structure Occurrence (F : CSP Rel V) where
+  /-- The constraint index in `F`. -/
+  constraint : Fin F.length
+  /-- The argument position in that constraint's ordered scope. -/
+  pos : Fin F[constraint.val].scope.length
+
+@[expose] section
+instance Occurrence.instDecidableEq : DecidableEq (Occurrence F)
+  | ⟨i₁, j₁⟩, ⟨i₂, j₂⟩ =>
+    match decEq i₁ i₂ with
+    | isFalse hi => isFalse fun h => hi (congrArg Occurrence.constraint h)
+    | isTrue hi =>
+      match i₂, hi, j₂ with
+      | _, rfl, j₂ =>
+        decidable_of_iff (j₁ = j₂)
+          ⟨fun hj => hj ▸ rfl, fun h => eq_of_heq (Occurrence.mk.inj h).2⟩
+
+instance Occurrence.instFintype : Fintype (Occurrence F) :=
+  Fintype.ofEquiv ((i : Fin F.length) × Fin F[i.val].scope.length)
+    { toFun := fun (p : (i : Fin F.length) × Fin F[i.val].scope.length) => ⟨p.fst, p.snd⟩
+      invFun := fun o => ⟨o.constraint, o.pos⟩
+      left_inv := fun _ => rfl
+      right_inv := fun _ => rfl }
+end
+
+namespace Occurrence
+
+/-- Relation symbol at this occurrence's constraint position. -/
+@[expose] def relation (o : Occurrence F) : Rel := F[o.constraint.val].rel
+
+/-- Ordered scope at this occurrence's constraint position. -/
+@[expose] def scope (o : Occurrence F) : List V := F[o.constraint.val].scope
+
+/-- Variable at this argument position, retaining repeated occurrences. -/
+@[expose] def var (o : Occurrence F) : V := F[o.constraint.val].scope[o.pos.val]
+
+/-- Executable record: constraint index, scope index, variable. -/
+@[expose] def record (o : Occurrence F) : OccurrenceRecord V := ⟨o.constraint, o.pos, o.var⟩
+
+/-- The two position indices identify an occurrence independently of variable names. -/
+theorem record_injective : Function.Injective (record (F := F)) := by
+  rintro ⟨i, j⟩ ⟨i', j'⟩ h
+  obtain rfl : i = i' := Fin.ext (congrArg OccurrenceRecord.constraint h)
+  exact congrArg (Occurrence.mk i) (Fin.ext (congrArg OccurrenceRecord.pos h))
+
+/-- Every named variable is an occurring variable of the original CSP. -/
+theorem var_mem (o : Occurrence F) : o.var ∈ F.vars :=
+  List.mem_flatMap.mpr ⟨F[o.constraint.val], List.getElem_mem _, List.getElem_mem _⟩
+
+end Occurrence
+
+/-- Every occurring variable has a constraint-position/scope-position witness. -/
+theorem exists_occurrence_iff (v : V) :
+    (∃ o : Occurrence F, o.var = v) ↔ v ∈ F.vars :=
+  ⟨fun ⟨o, h⟩ => h ▸ o.var_mem, fun hv => by
+    obtain ⟨c, hc, hv⟩ := List.mem_flatMap.mp hv
+    obtain ⟨i, hi, rfl⟩ := List.mem_iff_getElem.mp hc
+    obtain ⟨j, hj, h⟩ := List.mem_iff_getElem.mp hv
+    exact ⟨⟨⟨i, hi⟩, ⟨j, hj⟩⟩, h⟩⟩
+
+/-- Occurrence records in constraint order, then scope order. The positive-CNF adapter preserves
+all positions and lets us reuse the existing executable occurrence enumeration. -/
+@[expose] def occurrences (F : CSP Rel V) : List (OccurrenceRecord V) :=
+  (Cslib.Logic.PL.occurrences F.varCNF).map fun o => ⟨o.clause, o.pos, o.lit.1⟩
+
+/-- The enumeration contains exactly the valid position/variable records. -/
+theorem mem_occurrences {r : OccurrenceRecord V} :
+    r ∈ F.occurrences ↔ ∃ o : Occurrence F, o.record = r := by
+  rcases r with ⟨i, j, v⟩
+  simp only [occurrences, List.mem_map, Cslib.Logic.PL.mem_occurrences]
+  refine ⟨?_, ?_⟩
+  · rintro ⟨⟨i', j', v', b⟩, ⟨hi, hj, he⟩, ⟨⟩⟩
+    simp only [varCNF, List.length_map, List.getElem_map] at hi hj he
+    exact ⟨⟨⟨i', hi⟩, ⟨j', hj⟩⟩, OccurrenceRecord.ext rfl rfl (congrArg Prod.fst he.symm)⟩
+  · rintro ⟨⟨⟨i', hi⟩, ⟨j', hj⟩⟩, hr⟩
+    cases hr
+    exact ⟨⟨i', j', (F[i'].scope[j'], true)⟩, ⟨by simpa only [varCNF, List.length_map] using hi,
+      by simpa only [varCNF, List.getElem_map, List.length_map] using hj,
+      by simp only [varCNF, List.getElem_map]⟩, rfl⟩
+
+/-- Forgetting positions gives the original occurrence list, including repetitions. -/
+theorem map_occurrences (F : CSP Rel V) :
+    F.occurrences.map OccurrenceRecord.var = F.vars := by
+  simpa only [occurrences, List.map_map, Function.comp_def, vars_varCNF] using
+    Cslib.Logic.PL.map_occurrences F.varCNF
+
+/-- The variable scan and the indexed occurrence scan have the same length, including
+repeated names and scope positions. -/
+theorem vars_length_eq_occurrences (F : CSP Rel V) :
+    F.vars.length = F.occurrences.length := by
+  rw [← CSP.map_occurrences F, List.length_map]
+
+/-- Every position record occurs exactly once, even if its variable or constraint is repeated. -/
+theorem occurrences_nodup (F : CSP Rel V) : F.occurrences.Nodup := by
+  have polarity (o : Cslib.Logic.PL.Occurrence V)
+      (ho : o ∈ Cslib.Logic.PL.occurrences F.varCNF) : o.lit.2 = true := by
+    obtain ⟨hi, hj, he⟩ := Cslib.Logic.PL.mem_occurrences.mp ho
+    simpa only [varCNF, List.getElem_map] using congrArg Prod.snd he
+  apply (Cslib.Logic.PL.occurrences_nodup F.varCNF).map_on
+  intro a ha b hb hab
+  simp only [OccurrenceRecord.mk.injEq] at hab
+  exact Cslib.Logic.PL.Occurrence.ext hab.1 hab.2.1
+    (Prod.ext hab.2.2 ((polarity a ha).trans (polarity b hb).symm))
+
+/-- The number of argument occurrences is the sum of the scope lengths. -/
+theorem length_occurrences (F : CSP Rel V) :
+    F.occurrences.length = (F.map fun c => c.scope.length).sum := by
+  rw [← vars_length_eq_occurrences]
+  simp [vars, List.length_flatMap]
+
+/-- A local labeling assigns a domain value separately to each argument occurrence. -/
+abbrev OccurrenceLabeling (F : CSP Rel V) (D : Type*) := Occurrence F → D
+
+/-- The tuple at a constraint reads its argument labels in their original order. -/
+@[expose] def localTuple (l : OccurrenceLabeling F D) (i : Fin F.length) : List D :=
+  List.ofFn fun j => l ⟨i, j⟩
+
+/-- Every constraint accepts its own ordered tuple of occurrence labels. -/
+@[expose] def ValidLabeling (sem : Rel → List D → Bool) (l : OccurrenceLabeling F D) : Prop :=
+  ∀ i : Fin F.length, sem F[i].rel (localTuple l i) = true
+
+/-- All occurrences of the same variable have the same label. -/
+@[expose] def ConsistentLabeling (l : OccurrenceLabeling F D) : Prop :=
+  ∀ o p : Occurrence F, o.var = p.var → l o = l p
+
+/-- Restrict a global assignment to the ordered argument occurrences. -/
+@[expose] def labelAssignment (σ : V → D) : OccurrenceLabeling F D := fun o => σ o.var
+
+/-- Global assignments always induce consistent labels. -/
+theorem consistentLabeling_labelAssignment (σ : V → D) :
+    ConsistentLabeling (labelAssignment (F := F) σ) := fun _ _ h => congrArg σ h
+
+/-- Restricting an assignment preserves each constraint's ordered tuple. -/
+@[simp] theorem localTuple_labelAssignment (σ : V → D) (i : Fin F.length) :
+    localTuple (labelAssignment σ) i = F[i].scope.map σ := by
+  exact List.ofFn_getElem_eq_map _ _
+
+/-- Local validity of assignment labels is exactly the existing CSP evaluation. -/
+theorem validLabeling_labelAssignment_iff (sem : Rel → List D → Bool) (σ : V → D) :
+    ValidLabeling sem (labelAssignment (F := F) σ) ↔ F.eval sem σ = true := by
+  simp only [ValidLabeling, localTuple_labelAssignment, eval, List.all_eq_true,
+    Constraint.eval, List.mem_iff_getElem]
+  exact ⟨fun h _ ⟨i, hi, hc⟩ => hc ▸ h ⟨i, hi⟩, fun h i => h _ ⟨i, i.isLt, rfl⟩⟩
+
+/-- Recover an assignment by choosing one occurrence of each occurring variable; `outside` is
+the value on every variable absent from the instance. -/
+noncomputable def reconstruct (l : OccurrenceLabeling F D) (outside : D) : V → D :=
+  Function.extend Occurrence.var l (fun _ => outside)
+
+/-- The reconstructed assignment has precisely the supplied value off the occurring variables. -/
+theorem reconstruct_of_not_mem (l : OccurrenceLabeling F D) (outside : D) {v : V}
+    (hv : v ∉ F.vars) : reconstruct l outside v = outside :=
+  Function.extend_apply' l (fun _ => outside) v (mt (exists_occurrence_iff v).mp hv)
+
+/-- Consistency makes reconstruction independent of the chosen representative occurrence. -/
+theorem reconstruct_variable {l : OccurrenceLabeling F D} (h : ConsistentLabeling l)
+    (outside : D) (o : Occurrence F) : reconstruct l outside o.var = l o :=
+  Function.FactorsThrough.extend_apply (fun _ _ hp => h _ _ hp) (fun _ => outside) o
+
+/-- A consistent valid local labeling reconstructs a model of the original CSP. -/
+theorem eval_reconstruct {sem : Rel → List D → Bool} {l : OccurrenceLabeling F D}
+    (hl : ValidLabeling sem l) (hc : ConsistentLabeling l) (outside : D) :
+    F.eval sem (reconstruct l outside) = true := by
+  rwa [← validLabeling_labelAssignment_iff,
+    show labelAssignment (reconstruct l outside) = l from funext (reconstruct_variable hc outside)]
+
+/-- Consistent occurrence labels are exactly restrictions of global assignments. -/
+theorem consistentLabeling_iff_exists_assignment (l : OccurrenceLabeling F D) (outside : D) :
+    ConsistentLabeling l ↔ ∃ σ : V → D, labelAssignment σ = l :=
+  ⟨fun h => ⟨reconstruct l outside, funext (reconstruct_variable h outside)⟩,
+   fun ⟨σ, h⟩ => h ▸ consistentLabeling_labelAssignment σ⟩
+
+/-- Satisfiability is equivalent to existence of a valid, consistent occurrence labeling. -/
+theorem satisfiable_iff_exists_labeling (sem : Rel → List D → Bool) (outside : D) :
+    F.Satisfiable sem ↔ ∃ l : OccurrenceLabeling F D,
+      ValidLabeling sem l ∧ ConsistentLabeling l :=
+  ⟨fun ⟨σ, hσ⟩ => ⟨labelAssignment σ, (validLabeling_labelAssignment_iff sem σ).mpr hσ,
+    consistentLabeling_labelAssignment σ⟩,
+   fun ⟨l, hl, hc⟩ => ⟨reconstruct l outside, eval_reconstruct hl hc outside⟩⟩
+
+/-- Every occurring variable appears exactly twice, at distinct constraint positions. This also
+excludes repetitions within one scope, without changing the instance. -/
+@[expose] def EdgeInstance (F : CSP Rel V) : Prop :=
+  ∀ o : Occurrence F, ∃ p : Occurrence F, o.constraint ≠ p.constraint ∧ o.var = p.var ∧
+    ∀ q : Occurrence F, q.var = o.var → q = o ∨ q = p
+
+namespace EdgeInstance
+
+variable (h : EdgeInstance F)
+
+/-- The other occurrence of an edge variable. -/
+noncomputable def partner (o : Occurrence F) : Occurrence F := (h o).choose
+
+/-- An edge's two occurrences belong to different constraint positions. -/
+theorem partner_constraint_ne (o : Occurrence F) : o.constraint ≠ (h.partner o).constraint :=
+  (h o).choose_spec.1
+
+/-- Both ends of an edge name the same variable. -/
+theorem partner_variable (o : Occurrence F) : o.var = (h.partner o).var :=
+  (h o).choose_spec.2.1
+
+/-- The partner is a genuinely different argument occurrence. -/
+theorem partner_ne (o : Occurrence F) : o ≠ h.partner o :=
+  fun he => h.partner_constraint_ne o (congrArg Occurrence.constraint he)
+
+/-- A variable has no occurrences beyond these two ends. -/
+theorem eq_or_eq_partner {o p : Occurrence F} (hp : p.var = o.var) :
+    p = o ∨ p = h.partner o := (h o).choose_spec.2.2 p hp
+
+include h in
+/-- Each of the two constraint scopes contains the variable only once. -/
+theorem eq_of_constraint_eq {o p : Occurrence F} (hv : o.var = p.var)
+    (hi : o.constraint = p.constraint) : o = p :=
+  (h.eq_or_eq_partner hv.symm).elim Eq.symm fun hp =>
+    (h.partner_constraint_ne o (hi.trans (congrArg Occurrence.constraint hp))).elim
+
+/-- Taking the other end twice returns the original argument occurrence. -/
+@[simp] theorem partner_partner (o : Occurrence F) : h.partner (h.partner o) = o :=
+  (h.eq_or_eq_partner ((h.partner_variable (h.partner o)).symm.trans
+    (h.partner_variable o).symm)).elim id fun hp => (h.partner_ne (h.partner o) hp.symm).elim
+
+/-- The two endpoint labels agree on each edge variable. -/
+@[expose] def Agrees (l : OccurrenceLabeling F D) : Prop := ∀ o, l o = l (h.partner o)
+
+/-- For edge instances, agreement of the two endpoint labels is exactly global consistency. -/
+theorem agrees_iff_consistent (l : OccurrenceLabeling F D) :
+    h.Agrees l ↔ ConsistentLabeling l :=
+  ⟨fun hl o _ hp => (h.eq_or_eq_partner hp.symm).elim (· ▸ rfl) (· ▸ hl o),
+   fun hl o => hl _ _ (h.partner_variable o)⟩
+
+/-- A model exists iff there is a valid local labeling with agreeing endpoints on every edge.
+This includes the empty instance and retains nullary constraints. -/
+theorem satisfiable_iff_exists_agrees (sem : Rel → List D → Bool) (outside : D) :
+    F.Satisfiable sem ↔ ∃ l : OccurrenceLabeling F D, ValidLabeling sem l ∧ h.Agrees l := by
+  simp only [satisfiable_iff_exists_labeling sem outside, h.agrees_iff_consistent]
+
+end EdgeInstance
+
+end Cslib.Logic.PL.CSP

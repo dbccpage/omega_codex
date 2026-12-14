@@ -1,0 +1,732 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Crypto.Computational.DiscreteLog
+public import CslibFrontier.Probability.PMF
+import CslibFrontier.Probability.PMF.Bind
+import CslibFrontier.Probability.PMF.Map
+import CslibFrontier.Tactic.UniformRelabel
+import Mathlib.Algebra.Field.ZMod
+import Mathlib.Tactic.Ring
+
+/-!
+# Universal and $\text{universal}_2$ projective hash functions over prime-order groups
+
+This module formalizes the universal and $\text{universal}_2$ projective hash families over a
+`PrimeOrderGroupFamily` from
+[Boneh and Shoup, Sections 12.5.1–12.5.2, printed pp. 484–488][BonehShoup2023], which form the
+algebraic core of the Cramer–Shoup public-key encryption scheme (Section 12.5.3 and Exercise 12.27).
+
+Groups are written additively as `ZMod (F.order d)`-modules (matching `DiscreteLog`,
+`DiffieHellman`, and `ElGamal`), so the book's $v^\sigma w^\tau$ is
+$\sigma \bullet v + \tau \bullet w$.
+
+## Source Statements ([BonehShoup2023], Sections 12.5.1–12.5.2, printed pp. 485–488)
+
+Verbatim from [BonehShoup2023], Section 12.5.1 (printed p. 485):
+
+> The function $f := f_{\sigma, \tau}$ is indexed by randomly chosen
+> $\sigma, \tau \in \mathbb{Z}_q$, and is defined as follows:
+> $$f_{\sigma, \tau} : \mathbb{G}^2 \to \mathbb{G}, \quad
+> (v, w) \mapsto v^\sigma w^\tau. \quad (12.13)$$
+> The auxiliary information $h$ that defines $f$ on $L_u$ is
+> $$h := f(g, u) = g^\sigma u^\tau. \quad (12.14)$$
+> …
+> **Lemma 12.5.** Suppose $\sigma$ and $\tau$ are uniformly and independently distributed over
+> $\mathbb{Z}_q$. Then for all $u, v, w, h, z \in \mathbb{G}$, if $(u, v, w)$ is not a DH-triple,
+> then
+> $$\Pr[g^\sigma u^\tau = h \land v^\sigma w^\tau = z] = \frac{1}{q^2}.$$
+
+Verbatim from [BonehShoup2023], Section 12.5.2 (printed pp. 487–488):
+
+> We define a new function $f' := f'_{\sigma_1, \tau_1, \sigma_2, \tau_2}$, indexed by randomly
+> chosen $\sigma_1, \tau_1, \sigma_2, \tau_2 \in \mathbb{Z}_q$, as follows
+> $$f'_{\sigma_1, \tau_1, \sigma_2, \tau_2} : \mathbb{G}^2 \times \mathbb{Z}_q \to \mathbb{G}, \quad
+> (v, w, \rho) \mapsto f_{\sigma_1, \tau_1}(v, w) \cdot f_{\sigma_2, \tau_2}(v, w)^\rho =
+> v^{\sigma_1 + \rho \sigma_2} w^{\tau_1 + \rho \tau_2}. \quad (12.16)$$
+> The auxiliary information that defines $f'$ on $L_u \times \mathbb{Z}_q$ is $h' := (h_1, h_2)$,
+> where $h_i$ is the auxiliary information that defines $f_{\sigma_i, \tau_i}$ on $L_u$; that is
+> $$h_i := f_{\sigma_i, \tau_i}(g, u) = g^{\sigma_i} u^{\tau_i}
+> \quad \text{for } i = 1, 2. \quad (12.17)$$
+> …
+> **Lemma 12.7.** Suppose $\sigma_1, \tau_1, \sigma_2, \tau_2$ are uniformly and independently
+> distributed over $\mathbb{Z}_q$. Then for all
+> $u, v, w, \hat{v}, \hat{w}, h_1, h_2, z, \hat{z} \in \mathbb{G}$ and all
+> $\rho, \hat{\rho} \in \mathbb{Z}_q$, if $(u, v, w)$ and $(u, \hat{v}, \hat{w})$
+> are not DH-triples, and $\rho \ne \hat{\rho}$, then
+> $$\Pr[g^{\sigma_1} u^{\tau_1} = h_1 \land g^{\sigma_2} u^{\tau_2} = h_2 \land
+> v^{\sigma_1 + \rho_1 \sigma_2} w^{\tau_1 + \rho_1 \tau_2} = z \land
+> \hat{v}^{\sigma_1 + \rho_2 \sigma_2} \hat{w}^{\tau_1 + \rho_2 \tau_2} = \hat{z}] =
+> \frac{1}{q^4}.$$
+> …
+> **Lemma 12.8.** In Attack Game 12.5, for any adversary $\mathcal{A}$ that outputs at most $Q$
+> tuples, the probability that it wins is at most $Q/q$.
+
+This module proves the Diffie–Hellman-subspace predicate (`IsDHTriple`) and its fiber-invariance
+lemmas (`projHash_fiber_eq_of_isDHTriple`, `projHash2_fiber_eq_of_isDHTriple`), the explicit
+change-of-variables equivalences (`projHashFiberChangeEquiv`, `projHash2FiberChangeEquiv`), the
+single-tuple `1 / q` hit law (`uniform_projHash2_fiber_apply`), and the finite-list `Q / q` union
+bound (`uniform_projHash2_fiber_any_le`) on the `τ₂`-fiber given `δ₁ = σ₁ + α * τ₁`,
+`δ₂ = σ₂ + α * τ₂`, and `ξ = τ₁ + ρ * τ₂` (where `(h₁, h₂, z)` and all DH queries depend only on
+`(δ₁, δ₂, ξ)`). The standalone Attack Games 12.4–12.5 (in the adaptive form of Exercise 12.26)
+are formalized in `CslibFrontier/Crypto/Computational/CramerShoup/ProjectiveHash/Games.lean`; the
+adaptive decryption-oracle reduction for Cramer–Shoup in
+`CslibFrontier/Crypto/Computational/CramerShoup/Scheme.lean` applies these fiber and union-bound
+ingredients directly without routing through the standalone games.
+
+## Main definitions
+
+* `Cslib.Crypto.ProjectiveHash.IsDHTriple`: membership of `(v, w)` in the Diffie–Hellman subspace
+  `L_u`.
+* `Cslib.Crypto.ProjectiveHash.projHash`, `Cslib.Crypto.ProjectiveHash.projHashAux`: universal
+  projective hash evaluation `(12.13)` and public projection `(12.14)`.
+* `Cslib.Crypto.ProjectiveHash.projHashFiberChangeEquiv`,
+  `Cslib.Crypto.ProjectiveHash.projHashEquiv`: fiber change-of-variables `(δ, τ) ↦ (δ - α * τ, τ)`
+  and 2×2 linear equivalence on `ZMod q × ZMod q` underlying Lemma 12.5 when `γ ≠ α * β`.
+* `Cslib.Crypto.ProjectiveHash.projHash2`, `Cslib.Crypto.ProjectiveHash.projHash2Aux`:
+  $\text{universal}_2$ projective hash evaluation `(12.16)` and public projection pair `(12.17)`.
+* `Cslib.Crypto.ProjectiveHash.projHash2FiberChangeEquiv`,
+  `Cslib.Crypto.ProjectiveHash.projHash2Equiv`: 4-tuple fiber change-of-variables
+  `((δ₁, δ₂), (ξ, τ₂)) ↦ ((δ₁ - α * (ξ - ρ * τ₂), ξ - ρ * τ₂), (δ₂ - α * τ₂, τ₂))` and 4×4 linear
+  equivalence on `(ZMod q × ZMod q) × (ZMod q × ZMod q)` underlying Lemma 12.7 when `γ ≠ α * β`,
+  `γ' ≠ α * β'`, and `ρ' ≠ ρ`.
+
+## Main results
+
+* `Cslib.Crypto.ProjectiveHash.isDHTriple_generator_smul_iff`,
+  `Cslib.Crypto.ProjectiveHash.projHash_fiber_eq_of_isDHTriple`,
+  `Cslib.Crypto.ProjectiveHash.projHash2_fiber_eq_of_isDHTriple`: exponent characterization of
+  `L_u` and fiber invariance of `projHash` and `projHash2` on `L_u`.
+* `Cslib.Crypto.ProjectiveHash.projHash_smul_generator`,
+  `Cslib.Crypto.ProjectiveHash.projHash2_smul_generator`: projective evaluation on Diffie–Hellman
+  triples `(β • g, β • u) ∈ L_u` via the public projections `h` and `(h₁, h₂)`.
+* `Cslib.Crypto.ProjectiveHash.projHash_bijective_of_ne`,
+  `Cslib.Crypto.ProjectiveHash.uniform_projHash_apply_of_ne`,
+  `Cslib.Crypto.ProjectiveHash.uniform_projHash_fiber`,
+  `Cslib.Crypto.ProjectiveHash.uniform_projHash_fiber_add`: Lemma 12.5 bijection and `1 / q ^ 2`
+  joint point mass, together with conditional uniform masking on non-DH triples as a consequence of
+  Lemma 12.5 under `projHashFiberChangeEquiv`.
+* `Cslib.Crypto.ProjectiveHash.projHash2_fiber_eq`,
+  `Cslib.Crypto.ProjectiveHash.projHash2_bijective_of_ne`,
+  `Cslib.Crypto.ProjectiveHash.uniform_projHash2_apply_of_ne`,
+  `Cslib.Crypto.ProjectiveHash.projHash2_fiber_bijective_of_ne`,
+  `Cslib.Crypto.ProjectiveHash.uniform_projHash2_fiber_apply`,
+  `Cslib.Crypto.ProjectiveHash.uniform_projHash2_fiber_any_le`: Lemma 12.7 4-tuple bijection and
+  `1 / q ^ 4` joint point mass, and the single-tuple `1 / q` and `Q`-tuple `Q / q` union-bound
+  ingredients of Lemma 12.8 (via Lemma 12.7) on the `τ₂`-fiber of `projHash2FiberChangeEquiv` for
+  non-DH triples with `ρ' ≠ ρ`.
+
+## References
+
+* [D. Boneh, V. Shoup, *A Graduate Course in Applied Cryptography*,
+  Version 0.6][BonehShoup2023], Sections 12.5.1–12.5.2 (printed pp. 484–488).
+-/
+
+@[expose] public section
+
+namespace Cslib.Crypto.ProjectiveHash
+
+open Probability
+open scoped ENNReal
+
+variable (F : PrimeOrderGroupFamily)
+
+/-! ### Universal projective hash functions ([BonehShoup2023], Section 12.5.1, printed p. 485) -/
+
+/-- Universal projective hash evaluation `f_{σ,τ}(v, w) = σ • v + τ • w`
+([BonehShoup2023], Section 12.5.1, equation (12.13), printed p. 485). -/
+def projHash (d : F.Desc) (σ τ : ZMod (F.order d)) (v w : F.Carrier d) : F.Carrier d :=
+  σ • v + τ • w
+
+/-- Auxiliary public projection `h = f_{σ,τ}(g, u) = σ • g + τ • u`
+([BonehShoup2023], Section 12.5.1, equation (12.14), printed p. 485). -/
+def projHashAux (d : F.Desc) (σ τ : ZMod (F.order d)) (u : F.Carrier d) : F.Carrier d :=
+  projHash F d σ τ (F.generator d) u
+
+/-- **Projective property of `projHash` on $L_u$** ([BonehShoup2023], Section 12.5.1, printed
+p. 485): on any Diffie–Hellman pair `(v, w) = (β • g, β • u)`, `f_{σ,τ}(v, w) = β • h`. -/
+@[simp]
+theorem projHash_smul_generator (d : F.Desc) (σ τ β : ZMod (F.order d)) (u : F.Carrier d) :
+    projHash F d σ τ (β • F.generator d) (β • u) = β • projHashAux F d σ τ u := by
+  simp only [projHash, projHashAux, smul_add, smul_smul, mul_comm]
+
+/-- Explicit generator-exponent form of `projHashAux` on `u = α • g`. -/
+@[simp]
+theorem projHashAux_generator_smul (d : F.Desc) (σ τ α : ZMod (F.order d)) :
+    projHashAux F d σ τ (α • F.generator d) = (σ + α * τ) • F.generator d := by
+  simp only [projHashAux, projHash, smul_smul, ← add_smul, mul_comm τ α]
+
+/-- Explicit generator-exponent form of `projHash` on `(v, w) = (β • g, γ • g)`. -/
+@[simp]
+theorem projHash_generator_smul (d : F.Desc) (σ τ β γ : ZMod (F.order d)) :
+    projHash F d σ τ (β • F.generator d) (γ • F.generator d) =
+      (β * σ + γ * τ) • F.generator d := by
+  simp only [projHash, smul_smul, ← add_smul, mul_comm σ β, mul_comm τ γ]
+
+/-- On the fiber `σ = δ - α * τ` where `projHashAux F d σ τ (α • g) = δ • g`, evaluating `projHash`
+on `(β • g, γ • g)` gives `(β * δ + (γ - α * β) * τ) • g`. -/
+theorem projHash_fiber_eq (d : F.Desc) (α β γ δ τ : ZMod (F.order d)) :
+    projHash F d (δ - α * τ) τ (β • F.generator d) (γ • F.generator d) =
+      (β * δ + (γ - α * β) * τ) • F.generator d := by
+  rw [projHash_generator_smul]
+  exact congrArg (· • F.generator d) (by ring)
+
+/-- On the fiber `σ = δ - α * τ`, the auxiliary projection `projHashAux` is independent of `τ` and
+equals `δ • g`. -/
+theorem projHashAux_fiber_eq (d : F.Desc) (α δ τ : ZMod (F.order d)) :
+    projHashAux F d (δ - α * τ) τ (α • F.generator d) = δ • F.generator d := by
+  rw [projHashAux_generator_smul]
+  exact congrArg (· • F.generator d) (by ring)
+
+/-- The fiber change-of-variables `(δ, τ) ↦ (δ - α * τ, τ)` on `ZMod (F.order d) × ZMod (F.order d)`
+under which `projHashAux F d σ τ (α • g) = δ • g` depends only on `δ`. -/
+def projHashFiberChangeEquiv (d : F.Desc) (α : ZMod (F.order d)) :
+    ZMod (F.order d) × ZMod (F.order d) ≃ ZMod (F.order d) × ZMod (F.order d) where
+  toFun p := (p.1 - α * p.2, p.2)
+  invFun q := (q.1 + α * q.2, q.2)
+  left_inv p := by
+    ext
+    · dsimp only; ring
+    · rfl
+  right_inv q := by
+    ext
+    · dsimp only; ring
+    · rfl
+
+@[simp]
+theorem projHashFiberChangeEquiv_apply (d : F.Desc) (α δ τ : ZMod (F.order d)) :
+    projHashFiberChangeEquiv F d α (δ, τ) = (δ - α * τ, τ) :=
+  rfl
+
+/-- The affine bijection `τ ↦ β * δ + (γ - α * β) * τ` on `ZMod (F.order d)` when `γ ≠ α * β`. -/
+def projHashFiberEquiv (d : F.Desc) {α β γ : ZMod (F.order d)} (hγ : γ ≠ α * β)
+    (δ : ZMod (F.order d)) : ZMod (F.order d) ≃ ZMod (F.order d) :=
+  (Equiv.mulLeft₀ (γ - α * β) (sub_ne_zero.mpr hγ)).trans (Equiv.addLeft (β * δ))
+
+@[simp]
+theorem projHashFiberEquiv_apply (d : F.Desc) {α β γ : ZMod (F.order d)} (hγ : γ ≠ α * β)
+    (δ τ : ZMod (F.order d)) :
+    projHashFiberEquiv F d hγ δ τ = β * δ + (γ - α * β) * τ := by
+  simp [projHashFiberEquiv]
+
+/-- Explicit 2×2 linear equivalence `(σ, τ) ↦ (σ + α * τ, β * p.1 + γ * p.2)` on
+`ZMod (F.order d) × ZMod (F.order d)` when `γ ≠ α * β` ([BonehShoup2023], proof of Lemma 12.5,
+printed pp. 485–486). -/
+def projHashEquiv (d : F.Desc) {α β γ : ZMod (F.order d)} (hγ : γ ≠ α * β) :
+    ZMod (F.order d) × ZMod (F.order d) ≃ ZMod (F.order d) × ZMod (F.order d) where
+  toFun p := (p.1 + α * p.2, β * p.1 + γ * p.2)
+  invFun q :=
+    let τ := (γ - α * β)⁻¹ * (q.2 - β * q.1)
+    (q.1 - α * τ, τ)
+  left_inv p := by
+    have hne : γ - α * β ≠ 0 := sub_ne_zero.mpr hγ
+    have hsub : β * p.1 + γ * p.2 - β * (p.1 + α * p.2) = (γ - α * β) * p.2 := by ring
+    ext <;> dsimp only <;> rw [hsub, inv_mul_cancel_left₀ hne]
+    ring
+  right_inv q := by
+    have hne : γ - α * β ≠ 0 := sub_ne_zero.mpr hγ
+    ext
+    · dsimp only
+      ring
+    · dsimp only
+      have hlin :
+          β * (q.1 - α * ((γ - α * β)⁻¹ * (q.2 - β * q.1))) +
+            γ * ((γ - α * β)⁻¹ * (q.2 - β * q.1)) =
+          β * q.1 + (γ - α * β) * ((γ - α * β)⁻¹ * (q.2 - β * q.1)) := by ring
+      rw [hlin, mul_inv_cancel_left₀ hne]
+      ring
+
+/-- **Lemma 12.5 bijection** ([BonehShoup2023], Section 12.5.1, printed p. 485): when `γ ≠ α * β`,
+the map `(σ, τ) ↦ (projHashAux F d σ τ (α • g), projHash F d σ τ (β • g) (γ • g))` is a bijection
+from `ZMod (F.order d) × ZMod (F.order d)` to `F.Carrier d × F.Carrier d`. -/
+theorem projHash_bijective_of_ne (d : F.Desc) {α β γ : ZMod (F.order d)} (hγ : γ ≠ α * β) :
+    Function.Bijective (fun p : ZMod (F.order d) × ZMod (F.order d) =>
+      (projHashAux F d p.1 p.2 (α • F.generator d),
+        projHash F d p.1 p.2 (β • F.generator d) (γ • F.generator d))) := by
+  have hcomp :
+      (fun p : ZMod (F.order d) × ZMod (F.order d) =>
+        (projHashAux F d p.1 p.2 (α • F.generator d),
+          projHash F d p.1 p.2 (β • F.generator d) (γ • F.generator d))) =
+      (Prod.map (fun x : ZMod (F.order d) => x • F.generator d)
+        (fun y : ZMod (F.order d) => y • F.generator d)) ∘ projHashEquiv F d hγ := by
+    funext p
+    simp [projHashEquiv]
+  rw [hcomp]
+  exact ((F.smul_generator_bijective d).prodMap (F.smul_generator_bijective d)).comp
+    (projHashEquiv F d hγ).bijective
+
+/-- A uniform sample pushed along a bijection takes each value with probability `1 / card`. -/
+private theorem uniformOfFintype_map_apply_of_bijective {X Y : Type} [Fintype X] [Nonempty X]
+    {f : X → Y} (hf : Function.Bijective f) (y : Y) :
+    ((PMF.uniformOfFintype X).map f) y = (Fintype.card X : ℝ≥0∞)⁻¹ := by
+  obtain ⟨x, rfl⟩ := hf.2 y
+  rw [PMF.map_apply_of_injective _ hf.1, PMF.uniformOfFintype_apply]
+
+/-- **Lemma 12.5 (`1 / q ^ 2` joint point mass)** ([BonehShoup2023], Section 12.5.1,
+printed p. 485): under uniform `(σ, τ) : ZMod (F.order d) × ZMod (F.order d)`, for any non-DH
+triple `γ ≠ α * β` and any `h, z : F.Carrier d`, the joint pair
+`(projHashAux F d σ τ (α • g), projHash F d σ τ (β • g) (γ • g))` equals `(h, z)` with
+probability `((F.order d : ℝ≥0∞) ^ 2)⁻¹`. -/
+theorem uniform_projHash_apply_of_ne (d : F.Desc) {α β γ : ZMod (F.order d)} (hγ : γ ≠ α * β)
+    (h z : F.Carrier d) :
+    ((PMF.uniformOfFintype (ZMod (F.order d) × ZMod (F.order d))).map (fun p =>
+      (projHashAux F d p.1 p.2 (α • F.generator d),
+        projHash F d p.1 p.2 (β • F.generator d) (γ • F.generator d)))) (h, z) =
+      ((F.order d : ℝ≥0∞) ^ 2)⁻¹ := by
+  rw [uniformOfFintype_map_apply_of_bijective (projHash_bijective_of_ne F d hγ)]
+  simp [ZMod.card, sq]
+
+/-- **Consequence of Lemma 12.5 (conditional uniformity on the `τ`-fiber)**
+([BonehShoup2023], Section 12.5.1, printed p. 485): under the change of variables
+`projHashFiberChangeEquiv` (`σ = δ - α * τ`, so `h = δ • g`), for any fixed `δ` and uniform
+`τ : ZMod (F.order d)`, `projHash F d (δ - α * τ) τ (β • g) (γ • g)` has the same distribution as
+`ζ • g` for a uniform `ζ : ZMod (F.order d)` whenever `γ ≠ α * β`. -/
+theorem uniform_projHash_fiber {α_out : Type*} (d : F.Desc) {α β γ : ZMod (F.order d)}
+    (hγ : γ ≠ α * β) (δ : ZMod (F.order d)) (f : F.Carrier d → PMF α_out) :
+    ((PMF.uniformOfFintype (ZMod (F.order d))).bind fun τ =>
+      f (projHash F d (δ - α * τ) τ (β • F.generator d) (γ • F.generator d))) =
+      (PMF.uniformOfFintype (ZMod (F.order d))).bind fun ζ => f (ζ • F.generator d) := by
+  simp only [projHash_fiber_eq]
+  relabel_uniform (projHashFiberEquiv F d hγ δ)
+
+/-- **One-time group mask via `projHash` on a non-DH triple**: fixing `δ = σ + α * τ`, for any
+message `m : F.Carrier d` and any non-DH triple `γ ≠ α * β`, masking `m` by
+`projHash F d (δ - α * τ) τ (β • g) (γ • g) + m` under uniform `τ` has the same distribution as
+`ζ • g` for uniform `ζ : ZMod (F.order d)` (and is therefore independent of `m`). -/
+theorem uniform_projHash_fiber_add {α_out : Type*} (d : F.Desc) {α β γ : ZMod (F.order d)}
+    (hγ : γ ≠ α * β) (δ : ZMod (F.order d)) (m : F.Carrier d) (f : F.Carrier d → PMF α_out) :
+    ((PMF.uniformOfFintype (ZMod (F.order d))).bind fun τ =>
+      f (projHash F d (δ - α * τ) τ (β • F.generator d) (γ • F.generator d) + m)) =
+      (PMF.uniformOfFintype (ZMod (F.order d))).bind fun ζ => f (ζ • F.generator d) := by
+  rw [uniform_projHash_fiber F d hγ δ (fun z => f (z + m)), F.uniform_smul_generator_add d m f]
+
+/-! ### $\text{Universal}_2$ projective hash functions ([BonehShoup2023], Section 12.5.2) -/
+
+/-- $\text{Universal}_2$ projective hash evaluation
+`f'_{σ₁,τ₁,σ₂,τ₂}(v, w, ρ) = (σ₁ + ρ * σ₂) • v + (τ₁ + ρ * τ₂) • w`
+([BonehShoup2023], Section 12.5.2, equation (12.16), printed p. 487). -/
+def projHash2 (d : F.Desc) (σ₁ τ₁ σ₂ τ₂ ρ : ZMod (F.order d))
+    (v w : F.Carrier d) : F.Carrier d :=
+  (σ₁ + ρ * σ₂) • v + (τ₁ + ρ * τ₂) • w
+
+/-- Auxiliary public projection pair `(h₁, h₂) = (σ₁ • g + τ₁ • u, σ₂ • g + τ₂ • u)`
+([BonehShoup2023], Section 12.5.2, equation (12.17), printed p. 487). -/
+def projHash2Aux (d : F.Desc) (σ₁ τ₁ σ₂ τ₂ : ZMod (F.order d)) (u : F.Carrier d) :
+    F.Carrier d × F.Carrier d :=
+  (projHashAux F d σ₁ τ₁ u, projHashAux F d σ₂ τ₂ u)
+
+/-- `projHash2` decomposes as `f_{σ₁,τ₁}(v, w) + ρ • f_{σ₂,τ₂}(v, w)` ([BonehShoup2023],
+equation (12.16), printed p. 487). -/
+theorem projHash2_eq_projHash_add (d : F.Desc) (σ₁ τ₁ σ₂ τ₂ ρ : ZMod (F.order d))
+    (v w : F.Carrier d) :
+    projHash2 F d σ₁ τ₁ σ₂ τ₂ ρ v w =
+      projHash F d σ₁ τ₁ v w + ρ • projHash F d σ₂ τ₂ v w := by
+  simp only [projHash2, projHash, add_smul, smul_add, smul_smul]
+  abel
+
+/-- **Projective property of `projHash2` on $L_u$** ([BonehShoup2023], Section 12.5.2, printed
+p. 487): on any Diffie–Hellman pair `(v, w) = (β • g, β • u)`,
+`f'(v, w, ρ) = β • (h₁ + ρ • h₂)`. -/
+@[simp]
+theorem projHash2_smul_generator (d : F.Desc) (σ₁ τ₁ σ₂ τ₂ β ρ : ZMod (F.order d))
+    (u : F.Carrier d) :
+    projHash2 F d σ₁ τ₁ σ₂ τ₂ ρ (β • F.generator d) (β • u) =
+      β • ((projHash2Aux F d σ₁ τ₁ σ₂ τ₂ u).1 + ρ • (projHash2Aux F d σ₁ τ₁ σ₂ τ₂ u).2) := by
+  rw [projHash2_eq_projHash_add, projHash_smul_generator, projHash_smul_generator,
+    smul_add, smul_comm ρ β]
+  rfl
+
+/-- Explicit generator-exponent form of `projHash2` on `(v, w) = (β • g, γ • g)`. -/
+@[simp]
+theorem projHash2_generator_smul (d : F.Desc) (σ₁ τ₁ σ₂ τ₂ ρ β γ : ZMod (F.order d)) :
+    projHash2 F d σ₁ τ₁ σ₂ τ₂ ρ (β • F.generator d) (γ • F.generator d) =
+      (β * (σ₁ + ρ * σ₂) + γ * (τ₁ + ρ * τ₂)) • F.generator d := by
+  simp only [projHash2, smul_smul, ← add_smul, mul_comm _ β, mul_comm _ γ]
+
+/-- On the fiber `σ₁ = δ₁ - α * τ₁` and `σ₂ = δ₂ - α * τ₂` (where `(h₁, h₂) = (δ₁ • g, δ₂ • g)`),
+evaluating `projHash2` on `(β • g, γ • g, ρ)` gives
+`(β * (δ₁ + ρ * δ₂) + (γ - α * β) * (τ₁ + ρ * τ₂)) • g`. -/
+theorem projHash2_fiber_eq (d : F.Desc) (α β γ δ₁ δ₂ τ₁ τ₂ ρ : ZMod (F.order d)) :
+    projHash2 F d (δ₁ - α * τ₁) τ₁ (δ₂ - α * τ₂) τ₂ ρ
+      (β • F.generator d) (γ • F.generator d) =
+      (β * (δ₁ + ρ * δ₂) + (γ - α * β) * (τ₁ + ρ * τ₂)) • F.generator d := by
+  rw [projHash2_generator_smul]
+  exact congrArg (· • F.generator d) (by ring)
+
+/-- On a Diffie–Hellman triple `γ = α * β`, `projHash2` on the fiber `σ₁ = δ₁ - α * τ₁`,
+`σ₂ = δ₂ - α * τ₂` equals `(β * (δ₁ + ρ * δ₂)) • g`, independent of `(τ₁, τ₂)`. -/
+theorem projHash2_fiber_dh (d : F.Desc) (α β δ₁ δ₂ τ₁ τ₂ ρ : ZMod (F.order d)) :
+    projHash2 F d (δ₁ - α * τ₁) τ₁ (δ₂ - α * τ₂) τ₂ ρ
+      (β • F.generator d) ((α * β) • F.generator d) =
+      (β * (δ₁ + ρ * δ₂)) • F.generator d := by
+  rw [projHash2_fiber_eq, sub_self, zero_mul, add_zero]
+
+/-- On the fiber `σ₁ = δ₁ - α * τ₁` and `σ₂ = δ₂ - α * τ₂`, `projHash2Aux` is `(δ₁ • g, δ₂ • g)`. -/
+@[simp]
+theorem projHash2Aux_fiber_eq (d : F.Desc) (α δ₁ δ₂ τ₁ τ₂ : ZMod (F.order d)) :
+    projHash2Aux F d (δ₁ - α * τ₁) τ₁ (δ₂ - α * τ₂) τ₂ (α • F.generator d) =
+      (δ₁ • F.generator d, δ₂ • F.generator d) := by
+  simp only [projHash2Aux, projHashAux_fiber_eq]
+
+/-- The 4-tuple fiber change-of-variables
+`((δ₁, δ₂), (ξ, τ₂)) ↦ ((δ₁ - α * (ξ - ρ * τ₂), ξ - ρ * τ₂), (δ₂ - α * τ₂, τ₂))`
+on `(ZMod (F.order d) × ZMod (F.order d)) × (ZMod (F.order d) × ZMod (F.order d))`, under which
+`(h₁, h₂)`, the challenge tag on `(β • g, γ • g, ρ)`, and all Diffie–Hellman queries depend only
+on `(δ₁, δ₂, ξ)` and are independent of `τ₂`. -/
+def projHash2FiberChangeEquiv (d : F.Desc) (α ρ : ZMod (F.order d)) :
+    (ZMod (F.order d) × ZMod (F.order d)) × (ZMod (F.order d) × ZMod (F.order d)) ≃
+      (ZMod (F.order d) × ZMod (F.order d)) × (ZMod (F.order d) × ZMod (F.order d)) where
+  toFun := fun ((δ₁, δ₂), (ξ, τ₂)) =>
+    let τ₁ := ξ - ρ * τ₂
+    ((δ₁ - α * τ₁, τ₁), (δ₂ - α * τ₂, τ₂))
+  invFun := fun ((σ₁, τ₁), (σ₂, τ₂)) =>
+    ((σ₁ + α * τ₁, σ₂ + α * τ₂), (τ₁ + ρ * τ₂, τ₂))
+  left_inv p := by
+    ext
+    · dsimp only; ring
+    · dsimp only; ring
+    · dsimp only; ring
+    · rfl
+  right_inv q := by
+    ext
+    · dsimp only; ring
+    · dsimp only; ring
+    · dsimp only; ring
+    · rfl
+
+@[simp]
+theorem projHash2FiberChangeEquiv_apply (d : F.Desc) (α ρ δ₁ δ₂ ξ τ₂ : ZMod (F.order d)) :
+    projHash2FiberChangeEquiv F d α ρ ((δ₁, δ₂), (ξ, τ₂)) =
+      ((δ₁ - α * (ξ - ρ * τ₂), ξ - ρ * τ₂), (δ₂ - α * τ₂, τ₂)) :=
+  rfl
+
+/-- Further conditioning on `ξ = τ₁ + ρ * τ₂` (so `τ₁ = ξ - ρ * τ₂`) makes the challenge tag on
+`(β • g, γ • g, ρ)` equal to `(β * (δ₁ + ρ * δ₂) + (γ - α * β) * ξ) • g`, independent of `τ₂`. -/
+theorem projHash2_fiber_challenge_eq (d : F.Desc) (α β γ δ₁ δ₂ ξ τ₂ ρ : ZMod (F.order d)) :
+    projHash2 F d (δ₁ - α * (ξ - ρ * τ₂)) (ξ - ρ * τ₂) (δ₂ - α * τ₂) τ₂ ρ
+      (β • F.generator d) (γ • F.generator d) =
+      (β * (δ₁ + ρ * δ₂) + (γ - α * β) * ξ) • F.generator d := by
+  rw [projHash2_fiber_eq]
+  exact congrArg (· • F.generator d) (by ring)
+
+/-- Further conditioning on `ξ = τ₁ + ρ * τ₂` (so `τ₁ = ξ - ρ * τ₂`), a query on
+`(β' • g, γ' • g, ρ')` evaluates to
+`(β' * (δ₁ + ρ' * δ₂) + (γ' - α * β') * ξ + (γ' - α * β') * (ρ' - ρ) * τ₂) • g`. -/
+theorem projHash2_fiber_query_eq (d : F.Desc) (α β' γ' δ₁ δ₂ ξ τ₂ ρ ρ' : ZMod (F.order d)) :
+    projHash2 F d (δ₁ - α * (ξ - ρ * τ₂)) (ξ - ρ * τ₂) (δ₂ - α * τ₂) τ₂ ρ'
+      (β' • F.generator d) (γ' • F.generator d) =
+      ((β' * (δ₁ + ρ' * δ₂) + (γ' - α * β') * ξ) +
+        ((γ' - α * β') * (ρ' - ρ)) * τ₂) • F.generator d := by
+  rw [projHash2_fiber_eq]
+  exact congrArg (· • F.generator d) (by ring)
+
+/-- The affine bijection
+`τ₂ ↦ (β' * (δ₁ + ρ' * δ₂) + (γ' - α * β') * ξ) + ((γ' - α * β') * (ρ' - ρ)) * τ₂`
+on `ZMod (F.order d)` when `γ' ≠ α * β'` and `ρ' ≠ ρ`. -/
+def projHash2QueryFiberEquiv (d : F.Desc) {α β' γ' ρ ρ' : ZMod (F.order d)}
+    (hγ' : γ' ≠ α * β') (hρ : ρ' ≠ ρ) (δ₁ δ₂ ξ : ZMod (F.order d)) :
+    ZMod (F.order d) ≃ ZMod (F.order d) :=
+  (Equiv.mulLeft₀ ((γ' - α * β') * (ρ' - ρ))
+    (mul_ne_zero (sub_ne_zero.mpr hγ') (sub_ne_zero.mpr hρ))).trans
+    (Equiv.addLeft (β' * (δ₁ + ρ' * δ₂) + (γ' - α * β') * ξ))
+
+@[simp]
+theorem projHash2QueryFiberEquiv_apply (d : F.Desc) {α β' γ' ρ ρ' : ZMod (F.order d)}
+    (hγ' : γ' ≠ α * β') (hρ : ρ' ≠ ρ) (δ₁ δ₂ ξ τ₂ : ZMod (F.order d)) :
+    projHash2QueryFiberEquiv F d hγ' hρ δ₁ δ₂ ξ τ₂ =
+      (β' * (δ₁ + ρ' * δ₂) + (γ' - α * β') * ξ) + ((γ' - α * β') * (ρ' - ρ)) * τ₂ := by
+  simp only [projHash2QueryFiberEquiv, Equiv.trans_apply, Equiv.mulLeft₀_apply,
+    Equiv.coe_addLeft]
+
+/-- **Single-tuple ingredient of Lemma 12.8 via Lemma 12.7 (bijection on the `τ₂`-fiber)**
+([BonehShoup2023], Section 12.5.2, printed pp. 487–488): under the change of variables
+`projHash2FiberChangeEquiv`, for any `γ' ≠ α * β'` and `ρ' ≠ ρ`, the map
+`τ₂ ↦ projHash2 F d (δ₁ - α * (ξ - ρ * τ₂)) (ξ - ρ * τ₂) (δ₂ - α * τ₂) τ₂ ρ' (β' • g) (γ' • g)`
+is a bijection from `ZMod (F.order d)` to `F.Carrier d`. -/
+theorem projHash2_fiber_bijective_of_ne (d : F.Desc) {α β' γ' ρ ρ' : ZMod (F.order d)}
+    (hγ' : γ' ≠ α * β') (hρ : ρ' ≠ ρ) (δ₁ δ₂ ξ : ZMod (F.order d)) :
+    Function.Bijective (fun τ₂ : ZMod (F.order d) =>
+      projHash2 F d (δ₁ - α * (ξ - ρ * τ₂)) (ξ - ρ * τ₂) (δ₂ - α * τ₂) τ₂ ρ'
+        (β' • F.generator d) (γ' • F.generator d)) := by
+  have hcomp :
+      (fun τ₂ : ZMod (F.order d) =>
+        projHash2 F d (δ₁ - α * (ξ - ρ * τ₂)) (ξ - ρ * τ₂) (δ₂ - α * τ₂) τ₂ ρ'
+          (β' • F.generator d) (γ' • F.generator d)) =
+      (fun x : ZMod (F.order d) => x • F.generator d) ∘
+        projHash2QueryFiberEquiv F d hγ' hρ δ₁ δ₂ ξ := by
+    funext τ₂
+    rw [Function.comp_apply, projHash2QueryFiberEquiv_apply, projHash2_fiber_query_eq]
+  rw [hcomp]
+  exact (F.smul_generator_bijective d).comp (projHash2QueryFiberEquiv F d hγ' hρ δ₁ δ₂ ξ).bijective
+
+/-- **Single-tuple ingredient of Lemma 12.8 via Lemma 12.7 (`1 / q` hit law on the `τ₂`-fiber)**
+([BonehShoup2023], Section 12.5.2, printed pp. 487–488): under `projHash2FiberChangeEquiv`, fixing
+`δ₁ = σ₁ + α * τ₁`, `δ₂ = σ₂ + α * τ₂`, and `ξ = τ₁ + ρ * τ₂` (which completely determine
+`(h₁, h₂)`, the challenge tag `z`, and all DH queries), as `τ₂` varies uniformly over
+`ZMod (F.order d)`, the tag on any non-DH query `(β' • g, γ' • g, ρ')` hits any target
+`z' : F.Carrier d` with probability `(F.order d : ℝ≥0∞)⁻¹` whenever `γ' ≠ α * β'` and `ρ' ≠ ρ`. -/
+theorem uniform_projHash2_fiber_apply (d : F.Desc) {α β' γ' ρ ρ' : ZMod (F.order d)}
+    (hγ' : γ' ≠ α * β') (hρ : ρ' ≠ ρ) (δ₁ δ₂ ξ : ZMod (F.order d)) (z' : F.Carrier d) :
+    ((PMF.uniformOfFintype (ZMod (F.order d))).map (fun τ₂ =>
+      projHash2 F d (δ₁ - α * (ξ - ρ * τ₂)) (ξ - ρ * τ₂) (δ₂ - α * τ₂) τ₂ ρ'
+        (β' • F.generator d) (γ' • F.generator d))) z' = (F.order d : ℝ≥0∞)⁻¹ := by
+  rw [uniformOfFintype_map_apply_of_bijective
+    (projHash2_fiber_bijective_of_ne F d hγ' hρ δ₁ δ₂ ξ), ZMod.card]
+
+/-- **Finite-list `Q / q` union-bound ingredient of Lemma 12.8 on the `τ₂`-fiber**
+([BonehShoup2023], Section 12.5.2, printed p. 488): for any list `queries` of candidate tuples
+`(β', γ', ρ', z')` all satisfying `γ' ≠ α * β'` and `ρ' ≠ ρ`, and any fixed `δ₁, δ₂, ξ : ZMod q`,
+the probability over uniform `τ₂ : ZMod (F.order d)` that at least one tuple in `queries` has tag
+`z'` is at most `(queries.length : ℝ≥0∞) / (F.order d : ℝ≥0∞)`. -/
+theorem uniform_projHash2_fiber_any_le (d : F.Desc)
+    (α ρ δ₁ δ₂ ξ : ZMod (F.order d))
+    (queries : List (ZMod (F.order d) × ZMod (F.order d) × ZMod (F.order d) × F.Carrier d))
+    (hq : ∀ q ∈ queries,
+      let (β', γ', ρ', _) := q
+      γ' ≠ α * β' ∧ ρ' ≠ ρ) :
+    ((PMF.uniformOfFintype (ZMod (F.order d))).map (fun τ₂ =>
+      queries.any (fun (β', γ', ρ', z') =>
+        decide (projHash2 F d (δ₁ - α * (ξ - ρ * τ₂)) (ξ - ρ * τ₂) (δ₂ - α * τ₂) τ₂
+          ρ' (β' • F.generator d) (γ' • F.generator d) = z')))) true ≤
+      (queries.length : ℝ≥0∞) / (F.order d : ℝ≥0∞) := by
+  let μ := PMF.uniformOfFintype (ZMod (F.order d))
+  let hit (q : ZMod (F.order d) × ZMod (F.order d) × ZMod (F.order d) × F.Carrier d)
+      (τ₂ : ZMod (F.order d)) : Bool :=
+    let (β', γ', ρ', z') := q
+    decide (projHash2 F d (δ₁ - α * (ξ - ρ * τ₂)) (ξ - ρ * τ₂) (δ₂ - α * τ₂) τ₂ ρ'
+      (β' • F.generator d) (γ' • F.generator d) = z')
+  induction queries with
+  | nil =>
+    simp
+  | cons q qs ih =>
+    have hor :
+        (μ.map (fun τ₂ => (q :: qs).any (fun q' => hit q' τ₂))) true ≤
+          (μ.map (hit q)) true + (μ.map (fun τ₂ => qs.any (fun q' => hit q' τ₂))) true := by
+      simp only [List.any_cons, PMF.map_apply, ← tsum_add]
+      refine tsum_le_tsum fun τ₂ => ?_
+      cases hit q τ₂ <;> cases qs.any (fun q' => hit q' τ₂) <;> simp
+    obtain ⟨β', γ', ρ', z'⟩ := q
+    have hq_head : γ' ≠ α * β' ∧ ρ' ≠ ρ := hq _ List.mem_cons_self
+    have hsingle : (μ.map (hit (β', γ', ρ', z'))) true = (F.order d : ℝ≥0∞)⁻¹ := by
+      rw [← uniform_projHash2_fiber_apply F d hq_head.1 hq_head.2 δ₁ δ₂ ξ z',
+        PMF.map_apply, PMF.map_apply]
+      refine tsum_congr fun τ₂ => ?_
+      by_cases h : projHash2 F d (δ₁ - α * (ξ - ρ * τ₂)) (ξ - ρ * τ₂) (δ₂ - α * τ₂) τ₂ ρ'
+          (β' • F.generator d) (γ' • F.generator d) = z'
+      · simp only [μ, hit, h, decide_true, ↓reduceIte]
+      · simp only [hit, h, decide_false, Bool.true_eq_false, ↓reduceIte, ite_eq_right (Ne.symm h)]
+    refine hor.trans ?_
+    rw [hsingle, List.length_cons, Nat.cast_add, Nat.cast_one, ENNReal.add_div, one_div, add_comm]
+    exact add_le_add_left (ih fun q' hmem => hq q' (List.mem_cons_of_mem _ hmem)) _
+
+private abbrev projHash2ToFun (d : F.Desc) (α β γ β' γ' ρ ρ' : ZMod (F.order d)) :
+    (ZMod (F.order d) × ZMod (F.order d)) × (ZMod (F.order d) × ZMod (F.order d)) →
+      (ZMod (F.order d) × ZMod (F.order d)) × (ZMod (F.order d) × ZMod (F.order d)) :=
+  fun ((σ₁, τ₁), (σ₂, τ₂)) =>
+    ((σ₁ + α * τ₁, σ₂ + α * τ₂),
+      (β * (σ₁ + ρ * σ₂) + γ * (τ₁ + ρ * τ₂),
+        β' * (σ₁ + ρ' * σ₂) + γ' * (τ₁ + ρ' * τ₂)))
+
+private abbrev projHash2InvFun (d : F.Desc) (α β γ β' γ' ρ ρ' : ZMod (F.order d)) :
+    (ZMod (F.order d) × ZMod (F.order d)) × (ZMod (F.order d) × ZMod (F.order d)) →
+      (ZMod (F.order d) × ZMod (F.order d)) × (ZMod (F.order d) × ZMod (F.order d)) :=
+  fun ((δ₁, δ₂), (z, z')) =>
+    let ξ := (γ - α * β)⁻¹ * (z - β * (δ₁ + ρ * δ₂))
+    let ξ' := (γ' - α * β')⁻¹ * (z' - β' * (δ₁ + ρ' * δ₂))
+    let τ₂ := (ρ' - ρ)⁻¹ * (ξ' - ξ)
+    let τ₁ := ξ - ρ * τ₂
+    ((δ₁ - α * τ₁, τ₁), (δ₂ - α * τ₂, τ₂))
+
+private theorem projHash2Equiv_left_inv (d : F.Desc) {α β γ β' γ' ρ ρ' : ZMod (F.order d)}
+    (hγ : γ ≠ α * β) (hγ' : γ' ≠ α * β') (hρ : ρ' ≠ ρ)
+    (p : (ZMod (F.order d) × ZMod (F.order d)) × (ZMod (F.order d) × ZMod (F.order d))) :
+    projHash2InvFun F d α β γ β' γ' ρ ρ' (projHash2ToFun F d α β γ β' γ' ρ ρ' p) = p := by
+  obtain ⟨⟨σ₁, τ₁⟩, σ₂, τ₂⟩ := p
+  have hne : γ - α * β ≠ 0 := sub_ne_zero.mpr hγ
+  have hne' : γ' - α * β' ≠ 0 := sub_ne_zero.mpr hγ'
+  have hneρ : ρ' - ρ ≠ 0 := sub_ne_zero.mpr hρ
+  have hξ :
+      (γ - α * β)⁻¹ *
+        (β * (σ₁ + ρ * σ₂) + γ * (τ₁ + ρ * τ₂) -
+          β * (σ₁ + α * τ₁ + ρ * (σ₂ + α * τ₂))) =
+      τ₁ + ρ * τ₂ := by
+    have hsub :
+        β * (σ₁ + ρ * σ₂) + γ * (τ₁ + ρ * τ₂) -
+          β * (σ₁ + α * τ₁ + ρ * (σ₂ + α * τ₂)) =
+        (γ - α * β) * (τ₁ + ρ * τ₂) := by ring
+    rw [hsub, inv_mul_cancel_left₀ hne]
+  have hξ' :
+      (γ' - α * β')⁻¹ *
+        (β' * (σ₁ + ρ' * σ₂) + γ' * (τ₁ + ρ' * τ₂) -
+          β' * (σ₁ + α * τ₁ + ρ' * (σ₂ + α * τ₂))) =
+      τ₁ + ρ' * τ₂ := by
+    have hsub :
+        β' * (σ₁ + ρ' * σ₂) + γ' * (τ₁ + ρ' * τ₂) -
+          β' * (σ₁ + α * τ₁ + ρ' * (σ₂ + α * τ₂)) =
+        (γ' - α * β') * (τ₁ + ρ' * τ₂) := by ring
+    rw [hsub, inv_mul_cancel_left₀ hne']
+  have hτ₂ : (ρ' - ρ)⁻¹ * ((τ₁ + ρ' * τ₂) - (τ₁ + ρ * τ₂)) = τ₂ := by
+    have hsub : (τ₁ + ρ' * τ₂) - (τ₁ + ρ * τ₂) = (ρ' - ρ) * τ₂ := by ring
+    rw [hsub, inv_mul_cancel_left₀ hneρ]
+  ext <;> dsimp only [projHash2InvFun, projHash2ToFun] <;> rw [hξ, hξ', hτ₂] <;> ring
+
+private theorem projHash2Equiv_right_inv (d : F.Desc) {α β γ β' γ' ρ ρ' : ZMod (F.order d)}
+    (hγ : γ ≠ α * β) (hγ' : γ' ≠ α * β') (hρ : ρ' ≠ ρ)
+    (q : (ZMod (F.order d) × ZMod (F.order d)) × (ZMod (F.order d) × ZMod (F.order d))) :
+    projHash2ToFun F d α β γ β' γ' ρ ρ' (projHash2InvFun F d α β γ β' γ' ρ ρ' q) = q := by
+  obtain ⟨⟨δ₁, δ₂⟩, z, z'⟩ := q
+  have hne : γ - α * β ≠ 0 := sub_ne_zero.mpr hγ
+  have hne' : γ' - α * β' ≠ 0 := sub_ne_zero.mpr hγ'
+  have hneρ : ρ' - ρ ≠ 0 := sub_ne_zero.mpr hρ
+  dsimp only [projHash2ToFun, projHash2InvFun]
+  set ξ := (γ - α * β)⁻¹ * (z - β * (δ₁ + ρ * δ₂))
+  set ξ' := (γ' - α * β')⁻¹ * (z' - β' * (δ₁ + ρ' * δ₂))
+  set τ₂ := (ρ' - ρ)⁻¹ * (ξ' - ξ)
+  ext
+  · ring
+  · ring
+  · have hlin :
+        β * (δ₁ - α * (ξ - ρ * τ₂) + ρ * (δ₂ - α * τ₂)) + γ * (ξ - ρ * τ₂ + ρ * τ₂) =
+          β * (δ₁ + ρ * δ₂) + (γ - α * β) * ξ := by ring
+    rw [hlin]
+    dsimp only [ξ]
+    rw [mul_inv_cancel_left₀ hne]
+    ring
+  · have hτ : ξ - ρ * τ₂ + ρ' * τ₂ = ξ' := by
+      have hlin : ξ - ρ * τ₂ + ρ' * τ₂ = ξ + (ρ' - ρ) * τ₂ := by ring
+      rw [hlin]
+      dsimp only [τ₂]
+      rw [mul_inv_cancel_left₀ hneρ]
+      ring
+    have hlin :
+        β' * (δ₁ - α * (ξ - ρ * τ₂) + ρ' * (δ₂ - α * τ₂)) + γ' * (ξ - ρ * τ₂ + ρ' * τ₂) =
+          β' * (δ₁ + ρ' * δ₂) + (γ' - α * β') * (ξ - ρ * τ₂ + ρ' * τ₂) := by ring
+    rw [hlin, hτ]
+    dsimp only [ξ']
+    rw [mul_inv_cancel_left₀ hne']
+    ring
+
+/-- Explicit 4-tuple linear equivalence
+`(σ₁, τ₁, σ₂, τ₂) ↦ ((σ₁ + α * τ₁, σ₂ + α * τ₂), (z, z'))`
+on `(ZMod (F.order d) × ZMod (F.order d)) × (ZMod (F.order d) × ZMod (F.order d))` when
+`γ ≠ α * β`, `γ' ≠ α * β'`, and `ρ' ≠ ρ` ([BonehShoup2023], proof of Lemma 12.7, printed p. 487). -/
+def projHash2Equiv (d : F.Desc) {α β γ β' γ' ρ ρ' : ZMod (F.order d)}
+    (hγ : γ ≠ α * β) (hγ' : γ' ≠ α * β') (hρ : ρ' ≠ ρ) :
+    (ZMod (F.order d) × ZMod (F.order d)) × (ZMod (F.order d) × ZMod (F.order d)) ≃
+      (ZMod (F.order d) × ZMod (F.order d)) × (ZMod (F.order d) × ZMod (F.order d)) where
+  toFun := fun ((σ₁, τ₁), (σ₂, τ₂)) =>
+    ((σ₁ + α * τ₁, σ₂ + α * τ₂),
+      (β * (σ₁ + ρ * σ₂) + γ * (τ₁ + ρ * τ₂),
+        β' * (σ₁ + ρ' * σ₂) + γ' * (τ₁ + ρ' * τ₂)))
+  invFun := fun ((δ₁, δ₂), (z, z')) =>
+    let ξ := (γ - α * β)⁻¹ * (z - β * (δ₁ + ρ * δ₂))
+    let ξ' := (γ' - α * β')⁻¹ * (z' - β' * (δ₁ + ρ' * δ₂))
+    let τ₂ := (ρ' - ρ)⁻¹ * (ξ' - ξ)
+    let τ₁ := ξ - ρ * τ₂
+    ((δ₁ - α * τ₁, τ₁), (δ₂ - α * τ₂, τ₂))
+  left_inv p := by exact projHash2Equiv_left_inv F d hγ hγ' hρ p
+  right_inv q := by exact projHash2Equiv_right_inv F d hγ hγ' hρ q
+
+/-- **Lemma 12.7 (`universal₂` projective hash 4-tuple bijection)**
+([BonehShoup2023], Section 12.5.2, printed pp. 487–488): for any non-DH triples `γ ≠ α * β` and
+`γ' ≠ α * β'` and any distinct tags `ρ' ≠ ρ`, the evaluation map
+`((σ₁, τ₁), (σ₂, τ₂)) ↦ ((h₁, h₂), (f'(v, w, ρ), f'(v', w', ρ')))` is a bijection from
+`(ZMod (F.order d) × ZMod (F.order d)) × (ZMod (F.order d) × ZMod (F.order d))` to
+`(F.Carrier d × F.Carrier d) × (F.Carrier d × F.Carrier d)`. -/
+theorem projHash2_bijective_of_ne (d : F.Desc) {α β γ β' γ' ρ ρ' : ZMod (F.order d)}
+    (hγ : γ ≠ α * β) (hγ' : γ' ≠ α * β') (hρ : ρ' ≠ ρ) :
+    Function.Bijective
+      (fun (((σ₁, τ₁), (σ₂, τ₂)) :
+          (ZMod (F.order d) × ZMod (F.order d)) × (ZMod (F.order d) × ZMod (F.order d))) =>
+        (projHash2Aux F d σ₁ τ₁ σ₂ τ₂ (α • F.generator d),
+          (projHash2 F d σ₁ τ₁ σ₂ τ₂ ρ (β • F.generator d) (γ • F.generator d),
+            projHash2 F d σ₁ τ₁ σ₂ τ₂ ρ'
+              (β' • F.generator d) (γ' • F.generator d)))) := by
+  have hcomp :
+      (fun (((σ₁, τ₁), (σ₂, τ₂)) :
+          (ZMod (F.order d) × ZMod (F.order d)) × (ZMod (F.order d) × ZMod (F.order d))) =>
+        (projHash2Aux F d σ₁ τ₁ σ₂ τ₂ (α • F.generator d),
+          (projHash2 F d σ₁ τ₁ σ₂ τ₂ ρ (β • F.generator d) (γ • F.generator d),
+            projHash2 F d σ₁ τ₁ σ₂ τ₂ ρ'
+              (β' • F.generator d) (γ' • F.generator d)))) =
+      (Prod.map
+        (Prod.map (fun x : ZMod (F.order d) => x • F.generator d)
+          (fun y : ZMod (F.order d) => y • F.generator d))
+        (Prod.map (fun x : ZMod (F.order d) => x • F.generator d)
+          (fun y : ZMod (F.order d) => y • F.generator d))) ∘
+        projHash2Equiv F d hγ hγ' hρ := by
+    funext p
+    simp [projHash2Equiv, projHash2Aux]
+  rw [hcomp]
+  exact (((F.smul_generator_bijective d).prodMap (F.smul_generator_bijective d)).prodMap
+    ((F.smul_generator_bijective d).prodMap (F.smul_generator_bijective d))).comp
+    (projHash2Equiv F d hγ hγ' hρ).bijective
+
+/-- **Lemma 12.7 (`1 / q ^ 4` joint 4-tuple point mass)** ([BonehShoup2023], Section 12.5.2,
+printed pp. 487–488): under uniform `((σ₁, τ₁), (σ₂, τ₂))`, for any non-DH triples `γ ≠ α * β` and
+`γ' ≠ α * β'`, any distinct tags `ρ' ≠ ρ`, and any `h₁, h₂, z, z' : F.Carrier d`, the 4-tuple
+`((h₁, h₂), (z, z'))` has probability `((F.order d : ℝ≥0∞) ^ 4)⁻¹`. -/
+theorem uniform_projHash2_apply_of_ne (d : F.Desc) {α β γ β' γ' ρ ρ' : ZMod (F.order d)}
+    (hγ : γ ≠ α * β) (hγ' : γ' ≠ α * β') (hρ : ρ' ≠ ρ) (h₁ h₂ z z' : F.Carrier d) :
+    ((PMF.uniformOfFintype
+      ((ZMod (F.order d) × ZMod (F.order d)) × (ZMod (F.order d) × ZMod (F.order d)))).map
+      (fun ((σ₁, τ₁), (σ₂, τ₂)) =>
+        (projHash2Aux F d σ₁ τ₁ σ₂ τ₂ (α • F.generator d),
+          (projHash2 F d σ₁ τ₁ σ₂ τ₂ ρ (β • F.generator d) (γ • F.generator d),
+            projHash2 F d σ₁ τ₁ σ₂ τ₂ ρ'
+              (β' • F.generator d) (γ' • F.generator d))))) ((h₁, h₂), (z, z')) =
+      ((F.order d : ℝ≥0∞) ^ 4)⁻¹ := by
+  refine (uniformOfFintype_map_apply_of_bijective (projHash2_bijective_of_ne F d hγ hγ' hρ)
+    _).trans ?_
+  simp only [Fintype.card_prod, ZMod.card, Nat.cast_mul]
+  congr 1
+  ring
+
+/-! ### Diffie–Hellman subspace $L_u$ and fiber invariance -/
+
+/-- Membership in the Diffie–Hellman subspace $L_u \subseteq \mathbb{G}^2$
+([BonehShoup2023], Section 12.5.1, printed p. 485): `(v, w) ∈ L_u` iff `(u, v, w)` is a
+DH-triple, i.e. `∃ β : ZMod (F.order d), v = β • F.generator d ∧ w = β • u`. -/
+def IsDHTriple (d : F.Desc) (u v w : F.Carrier d) : Prop :=
+  ∃ β : ZMod (F.order d), v = β • F.generator d ∧ w = β • u
+
+/-- In generator-exponent coordinates `u = α • g`, `v = β • g`, `w = γ • g`, `(v, w) ∈ L_u` iff
+`γ = α * β`. -/
+theorem isDHTriple_generator_smul_iff (d : F.Desc) (α β γ : ZMod (F.order d)) :
+    IsDHTriple F d (α • F.generator d) (β • F.generator d) (γ • F.generator d) ↔ γ = α * β := by
+  constructor
+  · rintro ⟨β', hv, hw⟩
+    obtain rfl := F.smul_generator_injective d hv
+    exact (F.smul_generator_injective d (hw.trans (smul_smul β α (F.generator d)))).trans
+      (mul_comm β α)
+  · rintro rfl
+    exact ⟨β, rfl, by rw [mul_comm, smul_smul]⟩
+
+/-- For every `(v, w) ∈ L_u` with `u = α • g`, `projHash` on the `δ`-fiber `(δ - α * τ, τ)`
+agrees with `projHash` at `(δ, 0)` (independent of `τ`). -/
+theorem projHash_fiber_eq_of_isDHTriple (d : F.Desc) {α δ τ : ZMod (F.order d)}
+    {v w : F.Carrier d} (hL : IsDHTriple F d (α • F.generator d) v w) :
+    projHash F d (δ - α * τ) τ v w = projHash F d δ 0 v w := by
+  obtain ⟨β, rfl, rfl⟩ := hL
+  simp only [projHash_smul_generator, projHashAux_generator_smul, sub_add_cancel,
+    mul_zero, add_zero]
+
+/-- For every `(v, w) ∈ L_u` with `u = α • g`, `projHash2` on the `(δ₁, δ₂)`-fiber
+`((δ₁ - α * τ₁, τ₁), (δ₂ - α * τ₂, τ₂))` agrees with `projHash2` at `(δ₁, 0, δ₂, 0)`
+(independent of `(τ₁, τ₂)`). -/
+theorem projHash2_fiber_eq_of_isDHTriple (d : F.Desc)
+    {α δ₁ τ₁ δ₂ τ₂ ρ : ZMod (F.order d)} {v w : F.Carrier d}
+    (hL : IsDHTriple F d (α • F.generator d) v w) :
+    projHash2 F d (δ₁ - α * τ₁) τ₁ (δ₂ - α * τ₂) τ₂ ρ v w =
+      projHash2 F d δ₁ 0 δ₂ 0 ρ v w := by
+  obtain ⟨β, rfl, rfl⟩ := hL
+  simp only [projHash2_smul_generator, projHash2Aux, projHashAux_generator_smul,
+    sub_add_cancel, mul_zero, add_zero]
+
+end Cslib.Crypto.ProjectiveHash

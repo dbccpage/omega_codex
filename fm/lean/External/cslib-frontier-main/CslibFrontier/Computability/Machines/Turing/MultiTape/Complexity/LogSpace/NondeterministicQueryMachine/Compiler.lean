@@ -1,0 +1,438 @@
+/-
+Copyright (c) 2026 Christian Reitwiessner, Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Christian Reitwiessner, Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.LogSpace.NondeterministicQueryMachine.Routines
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.LogSpace.PolyClock
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.LogSpace.HaltingTime
+
+/-!
+# Native finite-state compilation of nondeterministic query machines
+
+Local linear-space callbacks compile to native binary-choice passes. The abstract state remains
+on the work tapes; finite native control stores only callback control states and routing states.
+
+The abstract run may start in a state depending on the input, written by a native initializer
+computable in the target space; the passes and the finalizer do not depend on the input.
+
+## Main results
+
+* `Turing.NondeterministicQueryMachine.Routines.exists_logSpace_polyClock`: a compiled
+  logarithmic-space machine with all branches halting has a uniform polynomial clock.
+* `Turing.NondeterministicQueryMachine.exists_recognizesInSpace`: the native compiler preserves
+  existential acceptance and bounds every computation prefix, with no halting hypothesis.
+* `Turing.NondeterministicQueryMachine.exists_decidesInSpace`: given a common abstract clock, the
+  compiled recognizer also halts on every branch.
+-/
+
+@[expose] public section
+
+namespace Turing.NondeterministicQueryMachine
+
+open MultiTapeTM
+
+namespace Routines
+
+variable {α σ : Type} {M : NondeterministicQueryMachine σ} {start : α → σ}
+  {enc : α ↪ List Bool} {S : α → ℕ} (R : Routines M start enc S)
+
+/-- The compiled native nondeterministic machine. -/
+noncomputable abbrev machine : MultiTapeNTM R.k Bool (Native.State R.SI R.SP R.SF) :=
+  Native.machine R.I R.P R.F R.C
+
+/-- The boundary invariant includes both possible continuation flags. Initialization and each
+completed pass set the flag used by the deterministic continuation check. -/
+def Inv (a : α) (ws : Fin R.k → List Bool) : Prop :=
+  ∃ s flag, (M.withInit (start a)).Reachable (enc a) s ∧ ws = R.boundary s flag
+
+private theorem pass_inv (a : α) (b : Bool) (ws : Fin R.k → List Bool) (h : R.Inv a ws) :
+    ∃ t, TransformsTapes (R.P b) (fun inp w => inp = enc a ∧ w = ws)
+      (fun _ _ w' _ => R.Inv a w') t (R.c * S a) := by
+  obtain ⟨s, flag, hs, rfl⟩ := h
+  obtain ⟨t, ht⟩ := R.pass_spec a s hs b flag
+  exact ⟨t, ht.imp (fun _ _ h => h)
+    (fun _ _ _ _ _ ⟨hw, _⟩ => ⟨_, _, Reachable.step _ (enc a) hs b, hw⟩) le_rfl le_rfl⟩
+
+private theorem finish_spec (a : α) (ws : Fin R.k → List Bool) (h : R.Inv a ws) :
+    ∃ t, TransformsTapes R.F (fun inp w => inp = enc a ∧ w = ws)
+      (fun _ _ _ _ => True) t (R.c * S a) := by
+  obtain ⟨s, flag, hs, rfl⟩ := h
+  obtain ⟨t, ht⟩ := R.final_spec a s hs flag
+  exact ⟨t, ht.imp (fun _ _ h => h) (fun _ _ _ _ _ _ => trivial) le_rfl le_rfl⟩
+
+/-- All native prefixes remain in the shared workspace window. -/
+theorem runsInSpace (a : α) : R.machine.RunsInSpace (enc a) (R.k * (2 * (R.c * S a) + 1)) := by
+  obtain ⟨t, ht⟩ := R.initial_spec a
+  exact Native.runsInSpace_of_transforms R.I R.P R.F R.C (R.Inv a)
+    (ht.imp (fun _ _ h => h)
+      (fun _ _ _ _ _ ⟨hw, _⟩ => ⟨_, _, (M.withInit (start a)).reachable_init _, hw⟩) le_rfl le_rfl)
+    (R.pass_inv a) (R.finish_spec a)
+
+/-- Decode a boundary state for proof purposes only. It is never stored in finite control. -/
+noncomputable def boundaryState (ws : Fin R.k → List Bool) : σ :=
+  open scoped Classical in
+  if h : ∃ s flag, ws = R.boundary s flag then h.choose else M.init
+
+private theorem boundaryState_eq (s : σ) (flag : Bool) :
+    R.boundaryState (R.boundary s flag) = s := by
+  classical
+  have h : ∃ s' flag', R.boundary s flag = R.boundary s' flag' := ⟨s, flag, rfl⟩
+  rw [boundaryState, dite_eq_left h]
+  obtain ⟨flag', heq⟩ := h.choose_spec
+  exact R.boundary_injective _ _ _ _ heq.symm
+
+/-- A common abstract clock yields an all-branches native clock, without an encoded clock. -/
+theorem exists_runsInTime (a : α) {time : ℕ}
+    (hhalt : (M.withInit (start a)).HaltsWithin (enc a) time) :
+    ∃ t, R.machine.RunsInTime (enc a) t := by
+  obtain ⟨tI, hI⟩ := R.initial_spec a
+  apply Native.exists_runsInTime_of_transforms R.I R.P R.F R.C (R.Inv a)
+    (fun ws => (M.withInit (start a)).remainingSteps (enc a) (R.boundaryState ws))
+    (hI.imp (fun _ _ h => h)
+      (fun _ _ _ _ _ ⟨hw, _⟩ => ⟨_, _, (M.withInit (start a)).reachable_init _, hw⟩) le_rfl le_rfl)
+  · rintro b _ ⟨s, flag, hs, rfl⟩
+    obtain ⟨t, ht⟩ := R.pass_spec a s hs b flag
+    refine ⟨t, R.c * S a, ht.imp (fun _ _ h => h) ?_ le_rfl le_rfl⟩
+    rintro _ _ _ _ _ ⟨rfl, _⟩
+    refine ⟨⟨_, _, Reachable.step _ (enc a) hs b, rfl⟩, fun hflag => ?_⟩
+    rw [R.boundary_flag] at hflag
+    have hnext : M.halted (M.step (enc a) s b) = false := by
+      cases h : M.halted (M.step (enc a) s b) <;> simp_all [flagWord]
+    have hsLive : M.halted s = false :=
+      Bool.eq_false_iff.mpr fun h => by simp [M.step_of_halted _ h, h] at hnext
+    simp only [R.boundaryState_eq]
+    exact (M.withInit (start a)).remainingSteps_step_lt _
+      ⟨time, (M.withInit (start a)).haltsFrom_of_reachable _ hhalt hs⟩ hsLive b
+  · intro ws hws
+    exact (R.finish_spec a ws hws).imp fun _ ht => ⟨R.c * S a, ht⟩
+
+private theorem runPath_length_pos {a : α} {p : R.machine.RunPath (enc a)}
+    {q : Native.State R.SI R.SP R.SF} {ws : Fin R.k → List Bool} {out : List Bool}
+    (hhead : p.head = wordsCfg (enc a) (some q) ws out) (hhalt : p.last.Halted) :
+    0 < p.length :=
+  RelSeries.length_pos_of_nontrivial ⟨_, p.head_mem, _, p.last_mem, fun h => by
+    rw [← h, hhead] at hhalt
+    cases hhalt⟩
+
+private theorem finish_output (a : α) (s : σ) (hs : (M.withInit (start a)).Reachable (enc a) s)
+    (flag : Bool) (out : List Bool) (p : R.machine.RunPath (enc a))
+    (hhead : p.head = wordsCfg (enc a) (some (.finish R.F.q₀)) (R.boundary s flag) out)
+    (hhalt : p.last.Halted) : p.last.output = out ++ [M.accept s] := by
+  obtain ⟨t, ht⟩ := R.final_spec a s hs flag
+  obtain ⟨ws', e, he, q₀, hqhead, hqlast, _, _⟩ := ht _ _ out ⟨rfl, rfl⟩
+  obtain ⟨q, hhead', hlast', _, _⟩ := q₀.exists_running (by rw [hqlast]; rfl)
+  have hmap : p.head = q.head.mapState Native.finishState := by
+    rw [hhead, hhead', hqhead, mapState_wordsCfg]; rfl
+  by_cases hshort : p.length < q.length
+  · have h := Native.follows_finish R.I R.P R.F R.C p q hmap p.length
+      (Nat.lt_succ_self _) (by omega)
+    change p.last = (q ⟨p.length, by omega⟩).mapState Native.finishState at h
+    exact absurd (Option.map_eq_none_iff.mp (h ▸ hhalt)) (q.step ⟨p.length, hshort⟩).1
+  · have hq : q.length < p.length + 1 := by omega
+    have h := Native.follows_finish R.I R.P R.F R.C p q hmap q.length hq
+      (Nat.lt_succ_self _)
+    change p ⟨q.length, hq⟩ = q.last.mapState Native.finishState at h
+    have heq : p ⟨q.length, hq⟩ = wordsCfg (enc a) none ws' (out ++ e) := by
+      simpa [hlast', hqlast, Native.finishState] using h
+    rw [MultiTapeNTM.RunPath.last_eq_of_halted p _ (by rw [heq]; rfl), heq, he]
+    rfl
+
+/-- Reverse simulation of every halted native branch, including arbitrary native prefixes
+within routines. Passes do not emit; the final bit belongs to a reachable halted abstract state. -/
+theorem choose_output (a : α) (p : R.machine.RunPath (enc a)) (s : σ)
+    (hs : (M.withInit (start a)).Reachable (enc a) s) (flag : Bool) (out : List Bool)
+    (hhead : p.head = wordsCfg (enc a) (some .choose) (R.boundary s flag) out)
+    (hhalt : p.last.Halted) :
+    ∃ s', (M.withInit (start a)).Reachable (enc a) s' ∧ M.halted s' = true ∧
+      p.last.output = out ++ [M.accept s'] := by
+  induction p using (_root_.measure fun p : R.machine.RunPath (enc a) => p.length).wf.induction
+      generalizing s flag out with
+  | h p ih =>
+    have hpos : 0 < p.length := R.runPath_length_pos hhead hhalt
+    have hone : 1 < p.length + 1 := by omega
+    have hfirst : R.machine.Step p.head (p ⟨1, hone⟩) := p.step ⟨0, hpos⟩
+    obtain ⟨b, hb⟩ := (Native.step_iff R.I R.P R.F R.C).mp (hhead ▸ hfirst)
+    rw [Native.step_choose R.I R.P R.F R.C b _ rfl, withState_wordsCfg] at hb
+    let p₁ := p.drop ⟨1, hone⟩
+    obtain ⟨t, ht⟩ := R.pass_spec a s hs b flag
+    obtain ⟨ws', e, ⟨hws, he⟩, q₀, hqhead, hqlast, _, _⟩ := ht _ _ out ⟨rfl, rfl⟩
+    obtain ⟨q, hhead', hlast', _, _⟩ := q₀.exists_running (by rw [hqlast]; rfl)
+    have hmap : p₁.head = q.head.mapState (Native.passState b) :=
+      hb.symm.trans (by rw [hhead', hqhead, mapState_wordsCfg]; rfl)
+    have hlong : q.length + 1 < p.length := by
+      by_contra hshort
+      have hq : p₁.length < q.length + 1 := by simp only [p₁, RelSeries.drop_length]; omega
+      have h := Native.follows_pass R.I R.P R.F R.C b p₁ q hmap p₁.length
+        (Nat.lt_succ_self _) hq
+      change p₁.last = (q ⟨p₁.length, hq⟩).mapState (Native.passState b) at h
+      have hh : p₁.last.Halted := by simpa [p₁] using hhalt
+      nomatch h ▸ hh
+    have hcfg : p ⟨q.length + 1, by omega⟩ =
+        wordsCfg (enc a) (some .check) ws' (out ++ e) := by
+      have h := Native.follows_pass R.I R.P R.F R.C b p₁ q hmap q.length
+        (by simp only [p₁, RelSeries.drop_length]; omega) (Nat.lt_succ_self _)
+      change p ⟨q.length + 1, by omega⟩ = q.last.mapState (Native.passState b) at h
+      simpa [hlast', hqlast, Native.passState] using h
+    have hnext := Native.head_drop_check R.I R.P R.F R.C p ⟨q.length + 1, hlong⟩ hcfg
+    rw [hws, he, List.append_nil] at hnext
+    let cut : Fin (p.length + 1) := ⟨q.length + 2, by omega⟩
+    have hreach := Reachable.step _ (enc a) hs b
+    by_cases hblank : R.boundary (M.step (enc a) s b) (!M.halted (M.step (enc a) s b)) R.C = []
+    · have hhalt' : M.halted (M.step (enc a) s b) = true := by
+        rw [R.boundary_flag] at hblank
+        cases hh : M.halted (M.step (enc a) s b) <;> simp_all [flagWord]
+      refine ⟨_, hreach, hhalt', ?_⟩
+      simpa only [RelSeries.last_drop] using R.finish_output a _ hreach _ out (p.drop cut)
+        (by simpa [cut, hblank] using hnext) (by simpa using hhalt)
+    · simpa only [RelSeries.last_drop] using ih (p.drop cut)
+        (show (p.drop cut).length < p.length by simp only [RelSeries.drop_length, cut]; omega)
+        _ hreach _ out (by simpa [cut, hblank] using hnext) (by simpa using hhalt)
+
+private theorem exists_finish_path (a : α) (s : σ)
+    (hs : (M.withInit (start a)).Reachable (enc a) s)
+    (flag : Bool) (out : List Bool) :
+    ∃ p : R.machine.RunPath (enc a),
+      p.head = wordsCfg (enc a) (some (.finish R.F.q₀)) (R.boundary s flag) out ∧
+      p.last.Halted ∧ p.last.output = out ++ [M.accept s] := by
+  obtain ⟨t, ht⟩ := R.final_spec a s hs flag
+  obtain ⟨ws', e, he, q₀, hqhead, hqlast, _, _⟩ := ht _ _ out ⟨rfl, rfl⟩
+  obtain ⟨q, hhead', hlast', _, _⟩ := q₀.exists_running (by rw [hqlast]; rfl)
+  let p := q.map (Native.finishHom R.I R.P R.F R.C)
+  have hlast : p.last = wordsCfg (enc a) none ws' (out ++ [M.accept s]) := by
+    simp [p, hlast', hqlast, Native.finishState, he]
+  exact ⟨p, by simp [p, hhead', hqhead, Native.finishState], hlast ▸ rfl, congrArg Cfg.output hlast⟩
+
+private theorem exists_pass_path (a : α) (s : σ)
+    (hs : (M.withInit (start a)).Reachable (enc a) s)
+    (b flag : Bool) (out : List Bool) :
+    ∃ p : R.machine.RunPath (enc a),
+      p.head = wordsCfg (enc a) (some .choose) (R.boundary s flag) out ∧
+      p.last = wordsCfg (enc a)
+        (some (if M.halted (M.step (enc a) s b) then .finish R.F.q₀ else .choose))
+        (R.boundary (M.step (enc a) s b) (!M.halted (M.step (enc a) s b))) out := by
+  obtain ⟨t, ht⟩ := R.pass_spec a s hs b flag
+  obtain ⟨ws', e, ⟨hws, he⟩, p, hhead, hlast, _, _⟩ :=
+    Native.exists_round R.I R.P R.F R.C b ht out ⟨rfl, rfl⟩
+  refine ⟨p, hhead, ?_⟩
+  rw [hws, he, List.append_nil, R.boundary_flag] at hlast
+  cases hh : M.halted (M.step (enc a) s b) <;> simpa [hh, flagWord] using hlast
+
+private theorem halted_realizes (a : α) (s : σ)
+    (hs : (M.withInit (start a)).Reachable (enc a) s)
+    (hh : M.halted s = true) (flag : Bool) (out : List Bool) :
+    ∃ p : R.machine.RunPath (enc a),
+      p.head = wordsCfg (enc a) (some .choose) (R.boundary s flag) out ∧
+      p.last.Halted ∧ p.last.output = out ++ [M.accept s] := by
+  obtain ⟨p, hphead, hplast⟩ := R.exists_pass_path a s hs false flag out
+  simp only [M.step_of_halted _ hh, hh, Bool.not_true, ↓reduceIte] at hplast
+  obtain ⟨q, hqhead, hqhalt, hqout⟩ := R.exists_finish_path a s hs false out
+  exact ⟨p.smash q (hplast.trans hqhead.symm), by simpa using hphead,
+    by simpa using hqhalt, by simpa using hqout⟩
+
+/-- Every finite abstract branch ending halted is realized by a native branch. A supplied choice
+boundary whose source is already halted uses one self-loop pass. Initialization instead checks
+the halt flag before entering any choice boundary. -/
+theorem choose_realizes (a : α) (choices : List Bool) (s : σ)
+    (hs : (M.withInit (start a)).Reachable (enc a) s)
+    (hh : M.halted (M.replay (enc a) choices s) = true)
+    (flag : Bool) (out : List Bool) :
+    ∃ p : R.machine.RunPath (enc a),
+      p.head = wordsCfg (enc a) (some .choose) (R.boundary s flag) out ∧
+      p.last.Halted ∧ p.last.output = out ++ [M.accept (M.replay (enc a) choices s)] := by
+  induction choices generalizing s flag out with
+  | nil => exact R.halted_realizes a s hs hh flag out
+  | cons b choices ih =>
+    have hs' : (M.withInit (start a)).Reachable (enc a) (M.step (enc a) s b) :=
+      Reachable.step _ (enc a) hs b
+    obtain ⟨p, hphead, hplast⟩ := R.exists_pass_path a s hs b flag out
+    cases hnext : M.halted (M.step (enc a) s b) with
+    | false =>
+      obtain ⟨q, hqhead, hqhalt, hqout⟩ := ih _ hs' hh true out
+      rw [hnext] at hplast
+      exact ⟨p.smash q (hplast.trans hqhead.symm), by simpa using hphead,
+        by simpa using hqhalt, by simpa only [RelSeries.last_smash, replay_cons] using hqout⟩
+    | true =>
+      obtain ⟨q, hqhead, hqhalt, hqout⟩ := R.exists_finish_path a _ hs' false out
+      rw [hnext] at hplast
+      exact ⟨p.smash q (hplast.trans hqhead.symm), by simpa using hphead, by simpa using hqhalt,
+        by simpa only [RelSeries.last_smash, replay_cons, M.replay_of_halted _ hnext] using hqout⟩
+
+private theorem check_output (a : α) (p : R.machine.RunPath (enc a)) (s : σ)
+    (hs : (M.withInit (start a)).Reachable (enc a) s) (out : List Bool)
+    (hhead : p.head = wordsCfg (enc a) (some .check) (R.boundary s (!M.halted s)) out)
+    (hhalt : p.last.Halted) :
+    ∃ s', (M.withInit (start a)).Reachable (enc a) s' ∧ M.halted s' = true ∧
+      p.last.output = out ++ [M.accept s'] := by
+  have hpos : 0 < p.length := R.runPath_length_pos hhead hhalt
+  have hroute := Native.head_drop_check R.I R.P R.F R.C p ⟨0, hpos⟩ hhead
+  rw [R.boundary_flag] at hroute
+  cases hh : M.halted s with
+  | false =>
+    simpa only [RelSeries.last_drop] using R.choose_output a (p.drop ⟨1, by omega⟩) s hs
+      true out (by simpa [hh, flagWord] using hroute) (by simpa using hhalt)
+  | true =>
+    refine ⟨s, hs, hh, ?_⟩
+    simpa only [RelSeries.last_drop] using R.finish_output a s hs false out
+      (p.drop ⟨1, by omega⟩) (by simpa [hh, flagWord] using hroute)
+      (by simpa using hhalt)
+
+private theorem check_realizes (a : α) (choices : List Bool) (s : σ)
+    (hs : (M.withInit (start a)).Reachable (enc a) s)
+    (hh : M.halted (M.replay (enc a) choices s) = true) (out : List Bool) :
+    ∃ p : R.machine.RunPath (enc a),
+      p.head = wordsCfg (enc a) (some .check) (R.boundary s (!M.halted s)) out ∧
+      p.last.Halted ∧ p.last.output = out ++ [M.accept (M.replay (enc a) choices s)] := by
+  obtain ⟨p, hphead, hphalt, hpout⟩ : ∃ p : R.machine.RunPath (enc a),
+      p.head = wordsCfg (enc a)
+        (some (if M.halted s then .finish R.F.q₀ else .choose))
+        (R.boundary s (!M.halted s)) out ∧ p.last.Halted ∧
+          p.last.output = out ++ [M.accept (M.replay (enc a) choices s)] := by
+    cases hn : M.halted s with
+    | false => simpa [hn] using R.choose_realizes a choices s hs hh true out
+    | true =>
+      simpa [hn, M.replay_of_halted (enc a) hn] using R.exists_finish_path a s hs false out
+  let initial := wordsCfg (enc a) (some (.check : Native.State R.SI R.SP R.SF))
+    (R.boundary s (!M.halted s)) out
+  have hstep : R.machine.Step initial p.head :=
+    (Native.step_iff R.I R.P R.F R.C).mpr ⟨false, by
+      rw [hphead, Native.step_check_words R.I R.P R.F R.C false, R.boundary_flag]
+      cases M.halted s <;> simp [flagWord]⟩
+  exact ⟨p.cons initial hstep, rfl, by simpa using hphalt, by simpa using hpout⟩
+
+/-- Native acceptance is exactly existential halted acceptance of the query machine. -/
+theorem accepts_iff (a : α) :
+    R.machine.Accepts (enc a) ↔ (M.withInit (start a)).Accepts (enc a) := by
+  obtain ⟨tI, hI⟩ := R.initial_spec a
+  obtain ⟨ws, e, ⟨hws, he⟩, q₀, hqhead, hqlast, _, _⟩ :=
+    hI _ _ [] ⟨rfl, rfl⟩
+  obtain ⟨q, hhead', hlast', _, _⟩ := q₀.exists_running (by rw [hqlast]; rfl)
+  constructor
+  · rintro ⟨p, hhalt, hout⟩
+    have hmap : p.head = q.head.mapState Native.initState := by
+      rw [p.head_eq, hhead', hqhead, mapState_wordsCfg]
+      simp [Native.initState, wordsCfg]; rfl
+    have hlong : q.length < p.length + 1 := by
+      by_contra hshort
+      have h := Native.follows_init R.I R.P R.F R.C p.toRunPath q hmap p.length
+        (Nat.lt_succ_self _) (by omega)
+      change p.last = (q ⟨p.length, by omega⟩).mapState Native.initState at h
+      nomatch h ▸ hhalt
+    have hcfg : p.toRunPath ⟨q.length, hlong⟩ =
+        wordsCfg (enc a) (some .check) (R.boundary (start a) (!M.halted (start a))) [] := by
+      have h := Native.follows_init R.I R.P R.F R.C p.toRunPath q hmap q.length hlong
+        (Nat.lt_succ_self _)
+      change p.toRunPath ⟨q.length, hlong⟩ = q.last.mapState Native.initState at h
+      simpa [hlast', hqlast, Native.initState, hws, he] using h
+    obtain ⟨s, ⟨choices, hchoices⟩, hhalt', hout'⟩ :=
+      R.check_output a (p.toRunPath.drop ⟨q.length, hlong⟩) (start a)
+        ((M.withInit (start a)).reachable_init _) [] (by simpa using hcfg)
+        (by simpa using hhalt)
+    have hbit : [M.accept s] = [true] := by simpa [hout] using hout'.symm
+    exact ⟨choices, hchoices ▸ hhalt', hchoices ▸ List.head_eq_of_cons_eq hbit⟩
+  · rintro ⟨choices, hhalt, haccept⟩
+    let p := q.map (Native.initHom R.I R.P R.F R.C)
+    have hphead : p.head = Cfg.init (.init R.I.q₀) (enc a) := by
+      simp [p, hhead', hqhead, Native.initState, wordsCfg, Cfg.mapState]
+    have hplast : p.last =
+        wordsCfg (enc a) (some .check) (R.boundary (start a) (!M.halted (start a))) [] := by
+      simp [p, hlast', hqlast, Native.initState, hws, he]
+    obtain ⟨p', hp'head, hp'halt, hp'out⟩ :=
+      R.check_realizes a choices (start a) ((M.withInit (start a)).reachable_init _) hhalt []
+    change M.accept (M.replay (enc a) choices (start a)) = true at haccept
+    exact ⟨⟨p.smash p' (hplast.trans hp'head.symm), (RelSeries.head_smash ..).trans hphead⟩,
+      by simpa using hp'halt, by simpa [haccept] using hp'out⟩
+
+private theorem runsInSpace_mul (a : α) (hS : 1 ≤ S a) :
+    R.machine.RunsInSpace (enc a) (R.k * (2 * R.c + 1) * S a) :=
+  (R.runsInSpace a).mono (calc
+    R.k * (2 * (R.c * S a) + 1) ≤ R.k * ((2 * R.c + 1) * S a) :=
+      Nat.mul_le_mul_left _ (by nlinarith only [hS])
+    _ = R.k * (2 * R.c + 1) * S a := by ring)
+
+/-- A common selector clock for each input yields a single polynomial native halting
+bound when the compiled routines use logarithmic space. -/
+theorem exists_logSpace_polyClock
+    (R : Routines M start enc (fun a => Nat.log2 (enc a).length + 1))
+    {time : α → ℕ} (hhalt : ∀ a, (M.withInit (start a)).HaltsWithin (enc a) (time a)) :
+    ∃ L d, ∀ a, R.machine.RunsInSpace (enc a) (L * (Nat.log2 (enc a).length + 1)) ∧
+      R.machine.RunsInTime (enc a) (polyClock d (enc a).length) := by
+  let L := R.k * (2 * R.c + 1)
+  let : Finite R.SI := R.finiteI
+  let : ∀ b, Finite (R.SP b) := R.finiteP
+  let : Finite R.SF := R.finiteF
+  obtain ⟨d, hd⟩ := R.machine.exists_runsInTime_polynomial_of_runsInSpace_log L
+  refine ⟨L, d, fun a => ?_⟩
+  have hspace := R.runsInSpace_mul a (Nat.succ_le_succ (Nat.zero_le _))
+  obtain ⟨_, htime⟩ := R.exists_runsInTime a (hhalt a)
+  exact ⟨hspace, hd hspace htime⟩
+
+/-- The compiled machine recognizes `A` in `O(S)` visited-cell space whenever the abstract run on
+`enc a`, started in `start a`, accepts exactly the members of `A`. No halting is required. -/
+theorem recognizesInSpace {A : Set α}
+    (hcorrect : ∀ a, a ∈ A ↔ (M.withInit (start a)).Accepts (enc a)) (hS : ∀ a, 1 ≤ S a) :
+    R.machine.RecognizesInSpace enc A (fun a => R.k * (2 * R.c + 1) * S a) := fun a =>
+  ⟨R.runsInSpace_mul a (hS a), (hcorrect a).trans (R.accepts_iff a).symm⟩
+
+end Routines
+
+/-- **Native finite-state compilation of recognizers.** Linear-space local callbacks, a start
+state computable in space `O(S)`, and a uniform bound on all encoded abstract prefixes yield a
+native nondeterministic recognizer in `O(S)` visited-cell space. Abstract branches need not halt.
+Neither an abstract state nor a choice history is stored in native finite control. -/
+theorem exists_recognizesInSpace {α σ : Type} {enc : α ↪ List Bool} {encS : σ ↪ List Bool}
+    (M : NondeterministicQueryMachine σ)
+    (hquery : ComputableInSpace M.query encS encNat fun s => (encS s).length)
+    (hnext : ComputableInSpace M.next
+      (encProd encS encReadChoice) encS
+      fun p => (encProd encS encReadChoice p).length)
+    (hhalted : ComputableInSpace M.halted encS encBool fun s => (encS s).length)
+    (haccept : ComputableInSpace M.accept encS encBool fun s => (encS s).length)
+    (start : α → σ) {A : Set α} (hcorrect : ∀ a, a ∈ A ↔ (M.withInit (start a)).Accepts (enc a))
+    (S : α → ℕ) (hlog : ∀ a, Nat.log2 (enc a).length + 1 ≤ S a)
+    (hstart : ComputableInSpace start enc encS S)
+    (hsize : ∃ c, ∀ a choices,
+      (encS ((M.withInit (start a)).run (enc a) choices)).length ≤ c * S a) :
+    ∃ (k : ℕ) (State : Type) (_ : Finite State) (ntm : MultiTapeNTM k Bool State) (c : ℕ),
+      ntm.RecognizesInSpace enc A (fun a => c * S a) := by
+  obtain ⟨R⟩ := M.exists_routines hquery hnext hhalted haccept start S hlog hstart hsize
+  let : Finite R.SI := R.finiteI
+  let : ∀ b, Finite (R.SP b) := R.finiteP
+  let : Finite R.SF := R.finiteF
+  exact ⟨R.k, Native.State R.SI R.SP R.SF, inferInstance, R.machine, R.k * (2 * R.c + 1),
+    R.recognizesInSpace hcorrect fun a => (Nat.le_add_left _ _).trans (hlog a)⟩
+
+/-- **Native finite-state compilation of deciders.** Under the hypotheses of
+`exists_recognizesInSpace`, a common abstract clock on every input makes the compiled recognizer
+halt on every branch. The clock is used only in the proof; it is not stored in native finite
+control. -/
+theorem exists_decidesInSpace {α σ : Type} {enc : α ↪ List Bool} {encS : σ ↪ List Bool}
+    (M : NondeterministicQueryMachine σ)
+    (hquery : ComputableInSpace M.query encS encNat fun s => (encS s).length)
+    (hnext : ComputableInSpace M.next
+      (encProd encS encReadChoice) encS
+      fun p => (encProd encS encReadChoice p).length)
+    (hhalted : ComputableInSpace M.halted encS encBool fun s => (encS s).length)
+    (haccept : ComputableInSpace M.accept encS encBool fun s => (encS s).length)
+    (start : α → σ) (time : α → ℕ)
+    (hhalt : ∀ a, (M.withInit (start a)).HaltsWithin (enc a) (time a))
+    {A : Set α} (hcorrect : ∀ a, a ∈ A ↔ (M.withInit (start a)).Accepts (enc a))
+    (S : α → ℕ) (hlog : ∀ a, Nat.log2 (enc a).length + 1 ≤ S a)
+    (hstart : ComputableInSpace start enc encS S)
+    (hsize : ∃ c, ∀ a choices,
+      (encS ((M.withInit (start a)).run (enc a) choices)).length ≤ c * S a) :
+    ∃ (k : ℕ) (State : Type) (_ : Finite State) (ntm : MultiTapeNTM k Bool State) (c : ℕ),
+      ntm.DecidesInSpace enc A (fun a => c * S a) := by
+  obtain ⟨R⟩ := M.exists_routines hquery hnext hhalted haccept start S hlog hstart hsize
+  let : Finite R.SI := R.finiteI
+  let : ∀ b, Finite (R.SP b) := R.finiteP
+  let : Finite R.SF := R.finiteF
+  exact ⟨R.k, Native.State R.SI R.SP R.SF, inferInstance, R.machine, R.k * (2 * R.c + 1),
+    R.recognizesInSpace hcorrect (fun a => (Nat.le_add_left _ _).trans (hlog a)),
+    fun a => R.exists_runsInTime a (hhalt a)⟩
+
+end Turing.NondeterministicQueryMachine

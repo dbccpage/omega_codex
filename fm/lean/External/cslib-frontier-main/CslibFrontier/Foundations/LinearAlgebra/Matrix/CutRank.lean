@@ -1,0 +1,312 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Foundations.LinearAlgebra.Matrix.ExtendBlock
+public import Mathlib.Data.Set.Card
+public import Mathlib.LinearAlgebra.Matrix.Rank
+import CslibFrontier.Tactic.SumRing
+import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+import Mathlib.LinearAlgebra.Matrix.Symmetric
+
+/-!
+# Block ranks and cut ranks
+
+The *block rank* `M.blockRank S T` of a matrix `M` over a field is the rank of its block with rows
+in the set `S` and columns in the set `T`: the dimension of the span of the rows of
+`M.submatrix (↑) (↑)`. It agrees with `Matrix.rank` of that submatrix (`Matrix.blockRank_eq_rank`)
+but needs no `Fintype` instance on the sets.
+
+The *cut rank* `M.cutRank X` of a square matrix is the block rank of the rows in `X` and the
+columns outside `X`. For the adjacency matrix of a graph over `𝔽₂` this is the cut rank of `X` in
+the graph [Oum][Oum2005]; here it measures how far a quadratic form is from splitting
+across the cut. A quadratic form `v ⬝ᵥ Q *ᵥ v` on a vector glued from a part `u` on `X` and a part
+`w` off `X` is a form in `u`, plus a form in `w`, plus the pairing `u ⬝ᵥ C *ᵥ w` of the block `C`
+of the polar matrix `Q + Qᵀ` with rows `X` and columns off `X`
+(`Matrix.dotProduct_mulVec_self_eq_add`). A matrix that carries a block `R` on rows `f` and
+columns `g` and vanishes elsewhere (`Matrix.extendBlock`) has the bilinear form of `R` as its
+quadratic form (`Matrix.dotProduct_mulVec_eq_of_submatrix`).
+
+Block ranks grow with the block, drop by at most one per deleted row, are invariant under
+transposition and injective relabelling, and add over blocks whose rows live on disjoint sets of
+columns. Cut ranks of a symmetric matrix are symmetric under complementation.
+
+## Main definitions
+
+* `Matrix.blockRank`: the block rank `M.blockRank S T`, the rank of the block of `M` with rows `S`
+  and columns `T`.
+* `Matrix.cutRank`: the cut rank `M.cutRank X`, the rank of the block of `M` with rows `X` and
+  columns `Xᶜ`.
+
+## Main results
+
+* `Matrix.blockRank_eq_rank`: block ranks are ranks of submatrices.
+* `Matrix.blockRank_mono`, `Matrix.blockRank_le_add_ncard_sdiff`, `Matrix.blockRank_transpose`,
+  `Matrix.blockRank_submatrix`, `Matrix.add_blockRank_le_of_disjoint`: the algebra of block ranks.
+* `Matrix.cutRank_le_add_ncard_sdiff`, `Matrix.IsSymm.cutRank_compl`,
+  `Matrix.cutRank_biUnion_le_sum`: the algebra of cut ranks.
+* `Matrix.dotProduct_mulVec_self_eq_add`: a quadratic form across a cut.
+
+## References
+
+* [S. Oum, *Rank-width and vertex-minors*][Oum2005]
+-/
+
+@[expose] public section
+
+namespace Matrix
+
+open Module Set Submodule
+
+variable {m n m' n' ι K : Type*} [Field K]
+
+/-- The rank of the block of `M` with rows in `S` and columns in `T`: the dimension of the span of
+the rows of the block. It equals `Matrix.rank` of the submatrix (`Matrix.blockRank_eq_rank`) but
+needs no `Fintype` instance on `T`. -/
+noncomputable def blockRank (M : Matrix m n K) (S : Set m) (T : Set n) : ℕ :=
+  finrank K (span K (range (M.submatrix ((↑) : S → m) ((↑) : T → n)).row))
+
+/-- The *cut rank* of a square matrix `M` at a set `X` of indices: the rank of the block of `M` with
+rows in `X` and columns outside `X`. -/
+noncomputable def cutRank (M : Matrix ι ι K) (X : Set ι) : ℕ :=
+  M.blockRank X Xᶜ
+
+section BlockRank
+
+variable (M : Matrix m n K)
+
+/-- Block ranks are ranks of submatrices. -/
+theorem blockRank_eq_rank [Finite m] (S : Set m) (T : Set n) [Finite T] :
+    M.blockRank S T = (M.submatrix ((↑) : S → m) ((↑) : T → n)).rank :=
+  finrank_span_range_row _
+
+/-- Restricting the columns of a block maps its row space onto the row space of the smaller
+block. -/
+theorem span_range_row_submatrix_eq_map (S : Set m) {T T' : Set n} (h : T' ⊆ T) :
+    span K (range (M.submatrix ((↑) : S → m) ((↑) : T' → n)).row) =
+      (span K (range (M.submatrix ((↑) : S → m) ((↑) : T → n)).row)).map
+        (LinearMap.funLeft K K (inclusion h)) := by
+  rw [Submodule.map_span, ← range_comp]
+  rfl
+
+/-- Deleting columns does not increase the rank of a block. -/
+theorem blockRank_mono_right [Finite n] (S : Set m) {T T' : Set n} (h : T' ⊆ T) :
+    M.blockRank S T' ≤ M.blockRank S T := by
+  rw [blockRank, blockRank, M.span_range_row_submatrix_eq_map S h]
+  exact Submodule.finrank_map_le _ _
+
+/-- Deleting rows does not increase the rank of a block. -/
+theorem blockRank_mono_left [Finite n] {S S' : Set m} (T : Set n) (h : S' ⊆ S) :
+    M.blockRank S' T ≤ M.blockRank S T := by
+  refine Submodule.finrank_mono (span_mono ?_)
+  rintro _ ⟨i, rfl⟩
+  exact ⟨⟨i, h i.property⟩, rfl⟩
+
+/-- A sub-block has at most the rank of the block. -/
+theorem blockRank_mono [Finite n] {S S' : Set m} {T T' : Set n} (hS : S' ⊆ S) (hT : T' ⊆ T) :
+    M.blockRank S' T' ≤ M.blockRank S T :=
+  (M.blockRank_mono_right S' hT).trans (M.blockRank_mono_left T hS)
+
+/-- The rank of a block is at most the number of its rows. -/
+theorem blockRank_le_ncard [Finite m] (S : Set m) (T : Set n) : M.blockRank S T ≤ S.ncard := by
+  have := Fintype.ofFinite S
+  calc M.blockRank S T ≤ Fintype.card S := finrank_range_le_card _
+    _ = S.ncard := by rw [← Nat.card_eq_fintype_card, Nat.card_coe_set_eq]
+
+/-- Deleting the rows outside `S'` lowers the rank of a block by at most their number. -/
+theorem blockRank_le_add_ncard_sdiff [Finite m] [Finite n] {S S' : Set m} (T : Set n) :
+    M.blockRank S T ≤ M.blockRank S' T + (S \ S').ncard := by
+  have hspan : span K (range (M.submatrix ((↑) : S → m) ((↑) : T → n)).row) ≤
+      span K (range (M.submatrix ((↑) : S' → m) ((↑) : T → n)).row) ⊔
+        span K (range (M.submatrix ((↑) : ↥(S \ S') → m) ((↑) : T → n)).row) := by
+    refine span_le.mpr ?_
+    rintro _ ⟨⟨i, hi⟩, rfl⟩
+    by_cases hi' : i ∈ S'
+    · exact mem_sup_left (subset_span ⟨⟨i, hi'⟩, rfl⟩)
+    · exact mem_sup_right (subset_span ⟨⟨i, hi, hi'⟩, rfl⟩)
+  have h₁ := Submodule.finrank_add_le_finrank_add_finrank
+    (span K (range (M.submatrix ((↑) : S' → m) ((↑) : T → n)).row))
+    (span K (range (M.submatrix ((↑) : ↥(S \ S') → m) ((↑) : T → n)).row))
+  have h₂ := M.blockRank_le_ncard (S \ S') T
+  have hle := Submodule.finrank_mono hspan
+  rw [blockRank] at h₂ ⊢
+  rw [blockRank]
+  omega
+
+/-- Blocks that agree entrywise have the same rank. -/
+theorem blockRank_congr {M M' : Matrix m n K} {S : Set m} {T : Set n}
+    (h : ∀ i ∈ S, ∀ j ∈ T, M i j = M' i j) : M.blockRank S T = M'.blockRank S T := by
+  have : M.submatrix ((↑) : S → m) ((↑) : T → n) = M'.submatrix (↑) (↑) :=
+    Matrix.ext fun i j => h i i.property j j.property
+  rw [blockRank, blockRank, this]
+
+/-- Row rank equals column rank: transposing a matrix transposes its blocks. -/
+theorem blockRank_transpose [Finite m] [Finite n] (S : Set m) (T : Set n) :
+    Mᵀ.blockRank T S = M.blockRank S T := by
+  have := Fintype.ofFinite S
+  have := Fintype.ofFinite T
+  rw [blockRank_eq_rank, blockRank_eq_rank, ← transpose_submatrix, rank_transpose]
+
+/-- Relabelling the rows and columns injectively does not change the rank of a block. -/
+theorem blockRank_submatrix {f : m' → m} {g : n' → n} (hf : Function.Injective f)
+    (hg : Function.Injective g) (S : Set m') (T : Set n') :
+    (M.submatrix f g).blockRank S T = M.blockRank (f '' S) (g '' T) := by
+  let eS := Equiv.Set.image f S hf
+  let eT := Equiv.Set.image g T hg
+  let L := LinearEquiv.funCongrLeft K K eT
+  have hrange : range ((M.submatrix f g).submatrix ((↑) : S → m') ((↑) : T → n')).row =
+      (L : (↥(g '' T) → K) →ₗ[K] (T → K)) ''
+        range (M.submatrix ((↑) : ↥(f '' S) → m) ((↑) : ↥(g '' T) → n)).row := by
+    ext v
+    refine ⟨fun ⟨i, hv⟩ => ⟨_, ⟨eS i, rfl⟩, hv⟩, ?_⟩
+    rintro ⟨_, ⟨i', rfl⟩, rfl⟩
+    exact ⟨eS.symm i', funext fun j =>
+      congrArg (M · (g j)) (congrArg Subtype.val (eS.apply_symm_apply i'))⟩
+  rw [blockRank, blockRank, hrange, span_image]
+  exact L.finrank_map_eq _
+
+/-- **Blocks on disjoint columns.** If, among the columns `T`, the rows of `S₁` vanish outside
+`T₁` and the rows of `S₂` vanish outside `T₂`, where `T₁` and `T₂` are disjoint, then the ranks of
+the blocks `S₁ × T` and `S₂ × T` add up to at most the rank of the block `S × T`. -/
+theorem add_blockRank_le_of_disjoint [Finite n] {S S₁ S₂ : Set m} {T T₁ T₂ : Set n}
+    (h₁ : S₁ ⊆ S) (h₂ : S₂ ⊆ S) (hT : Disjoint T₁ T₂)
+    (hM₁ : ∀ i ∈ S₁, ∀ j ∈ T, j ∉ T₁ → M i j = 0)
+    (hM₂ : ∀ i ∈ S₂, ∀ j ∈ T, j ∉ T₂ → M i j = 0) :
+    M.blockRank S₁ T + M.blockRank S₂ T ≤ M.blockRank S T := by
+  set V₁ := span K (range (M.submatrix ((↑) : S₁ → m) ((↑) : T → n)).row)
+  set V₂ := span K (range (M.submatrix ((↑) : S₂ → m) ((↑) : T → n)).row)
+  -- The rows of a block vanishing off `B` span vectors vanishing off `B`.
+  have hsupp (A : Set m) (B : Set n) (hM : ∀ i ∈ A, ∀ j ∈ T, j ∉ B → M i j = 0)
+      (v : T → K) (hv : v ∈ span K (range (M.submatrix ((↑) : A → m) ((↑) : T → n)).row))
+      (j : T) (hj : (j : n) ∉ B) : v j = 0 := by
+    induction hv using Submodule.span_induction with
+    | mem x hx =>
+      obtain ⟨i, rfl⟩ := hx
+      exact hM i i.property j j.property hj
+    | zero => rfl
+    | add _ _ _ _ hx hy => simp [hx, hy]
+    | smul _ _ _ hx => simp [hx]
+  have hinf : V₁ ⊓ V₂ = ⊥ := eq_bot_iff.mpr fun v ⟨hv₁, hv₂⟩ =>
+    (Submodule.mem_bot K).mpr <| funext fun j => by
+      by_cases hj : (j : n) ∈ T₁
+      · exact hsupp S₂ T₂ hM₂ v hv₂ j fun hj' => hT.ne_of_mem hj hj' rfl
+      · exact hsupp S₁ T₁ hM₁ v hv₁ j hj
+  have hsum := Submodule.finrank_sup_add_finrank_inf_eq V₁ V₂
+  rw [hinf, finrank_bot, add_zero] at hsum
+  rw [blockRank, blockRank, ← hsum]
+  refine Submodule.finrank_mono (sup_le (span_mono ?_) (span_mono ?_))
+  · rintro _ ⟨i, rfl⟩
+    exact ⟨⟨i, h₁ i.property⟩, rfl⟩
+  · rintro _ ⟨i, rfl⟩
+    exact ⟨⟨i, h₂ i.property⟩, rfl⟩
+
+end BlockRank
+
+section CutRank
+
+variable (M : Matrix ι ι K)
+
+/-- Cut ranks are ranks of submatrices. -/
+theorem cutRank_eq_rank [Finite ι] (X : Set ι) :
+    M.cutRank X = (M.submatrix ((↑) : X → ι) ((↑) : ↥Xᶜ → ι)).rank :=
+  M.blockRank_eq_rank X Xᶜ
+
+/-- Passing from `X` to a subset `D` lowers the cut rank by at most `|X \ D|`. -/
+theorem cutRank_le_add_ncard_sdiff [Finite ι] {D X : Set ι} (h : D ⊆ X) :
+    M.cutRank X ≤ M.cutRank D + (X \ D).ncard :=
+  (M.blockRank_le_add_ncard_sdiff _).trans
+    (Nat.add_le_add_right (M.blockRank_mono_right D (compl_subset_compl.mpr h)) _)
+
+/-- Passing from `X` to a subset `D` lowers the cut rank by at most `|X| - |D|`:
+`|D| + ρ(X) ≤ ρ(D) + |X|`. -/
+theorem ncard_add_cutRank_le_of_subset [Finite ι] {D X : Set ι} (h : D ⊆ X) :
+    D.ncard + M.cutRank X ≤ M.cutRank D + X.ncard := by
+  have h₁ := M.cutRank_le_add_ncard_sdiff h
+  have h₂ := ncard_sdiff_add_ncard_of_subset h
+  omega
+
+/-- The cut rank of the transpose at the complement is the cut rank. -/
+theorem cutRank_transpose_compl [Finite ι] (X : Set ι) : Mᵀ.cutRank Xᶜ = M.cutRank X := by
+  rw [cutRank, cutRank, compl_compl, blockRank_transpose]
+
+/-- The cut rank of a symmetric matrix is symmetric under complementation. -/
+theorem IsSymm.cutRank_compl [Finite ι] {M : Matrix ι ι K} (hM : M.IsSymm) (X : Set ι) :
+    M.cutRank Xᶜ = M.cutRank X := by
+  conv_lhs => rw [← hM.eq]
+  exact M.cutRank_transpose_compl X
+
+/-- The cut rank is at most the size of the set. -/
+theorem cutRank_le_ncard [Finite ι] (X : Set ι) : M.cutRank X ≤ X.ncard :=
+  M.blockRank_le_ncard X Xᶜ
+
+private theorem blockRank_biUnion_left_le {m n α : Type*} [Finite n] (M : Matrix m n K)
+    (s : Finset α) (S : α → Set m) (T : Set n) :
+    M.blockRank (⋃ i ∈ s, S i) T ≤ ∑ i ∈ s, M.blockRank (S i) T := by
+  classical
+  induction s using Finset.induction with
+  | empty =>
+    simp only [Finset.notMem_empty, Set.iUnion_of_empty, Set.iUnion_empty, Finset.sum_empty]
+    have hbot : span K (range (M.submatrix ((↑) : (∅ : Set m) → m) ((↑) : T → n)).row) = ⊥ := by
+      rw [Submodule.span_eq_bot]
+      rintro _ ⟨⟨_, hi⟩, _⟩
+      exact False.elim hi
+    rw [blockRank, hbot, finrank_bot]
+  | @insert i s' his ih =>
+    rw [Finset.sum_insert his]
+    have hun : (⋃ j ∈ insert i s', S j) = S i ∪ ⋃ j ∈ s', S j := by
+      ext x
+      simp only [Set.mem_iUnion, Finset.mem_insert, Set.mem_union, exists_prop]
+      exact ⟨fun ⟨j, hj, hxj⟩ => hj.elim (fun h => Or.inl (h ▸ hxj)) fun h => Or.inr ⟨j, h, hxj⟩,
+        fun h => h.elim (fun h => ⟨i, Or.inl rfl, h⟩) fun ⟨j, hj, hxj⟩ => ⟨j, Or.inr hj, hxj⟩⟩
+    have hspan :
+        span K (range (M.submatrix ((↑) : ↥(S i ∪ ⋃ j ∈ s', S j) → m) ((↑) : T → n)).row) ≤
+        span K (range (M.submatrix ((↑) : S i → m) ((↑) : T → n)).row) ⊔
+          span K (range (M.submatrix ((↑) : ↥(⋃ j ∈ s', S j) → m) ((↑) : T → n)).row) := by
+      rw [Submodule.span_le]
+      rintro _ ⟨⟨x, hx⟩, rfl⟩
+      rcases hx with hx1 | hx2
+      · exact Submodule.mem_sup_left (Submodule.subset_span ⟨⟨x, hx1⟩, rfl⟩)
+      · exact Submodule.mem_sup_right (Submodule.subset_span ⟨⟨x, hx2⟩, rfl⟩)
+    have hadd := Submodule.finrank_add_le_finrank_add_finrank
+      (span K (range (M.submatrix ((↑) : S i → m) ((↑) : T → n)).row))
+      (span K (range (M.submatrix ((↑) : ↥(⋃ j ∈ s', S j) → m) ((↑) : T → n)).row))
+    rw [← blockRank, ← blockRank] at hadd
+    rw [hun, blockRank]
+    exact ((Submodule.finrank_mono hspan).trans hadd).trans (Nat.add_le_add_left ih _)
+
+/-- Union subadditivity of `Matrix.cutRank` over finite families of index sets. -/
+theorem cutRank_biUnion_le_sum [Finite ι] {α : Type*} (s : Finset α) (S : α → Set ι) :
+    M.cutRank (⋃ i ∈ s, S i) ≤ ∑ i ∈ s, M.cutRank (S i) := by
+  have h1 := blockRank_biUnion_left_le M s S (⋃ i ∈ s, S i)ᶜ
+  have h2 : (∑ i ∈ s, M.blockRank (S i) (⋃ j ∈ s, S j)ᶜ) ≤ ∑ i ∈ s, M.cutRank (S i) :=
+    Finset.sum_le_sum fun i hi => M.blockRank_mono_right _ <|
+      Set.compl_subset_compl.mpr fun _ hx => Set.mem_iUnion.mpr ⟨i, Set.mem_iUnion.mpr ⟨hi, hx⟩⟩
+  exact h1.trans h2
+
+end CutRank
+
+/-! ### Quadratic forms across a cut -/
+
+/-- **A quadratic form across a cut.** For a set `X` of indices, the quadratic form
+`v ⬝ᵥ Q *ᵥ v` is the form of the block `Q` on `X × X` at the part of `v` on `X`, plus the form of
+the block on `Xᶜ × Xᶜ` at the part of `v` off `X`, plus the pairing of the two parts through the
+block of the polar matrix `Q + Qᵀ` with rows `X` and columns `Xᶜ`. -/
+theorem dotProduct_mulVec_self_eq_add {R : Type*} [CommRing R] [Fintype ι] (Q : Matrix ι ι R)
+    (X : Set ι) [DecidablePred (· ∈ X)] (v : ι → R) :
+    v ⬝ᵥ Q *ᵥ v =
+      X.domRestrict v ⬝ᵥ Q.submatrix ((↑) : X → ι) ((↑) : X → ι) *ᵥ X.domRestrict v +
+        Xᶜ.domRestrict v ⬝ᵥ Q.submatrix ((↑) : ↥Xᶜ → ι) ((↑) : ↥Xᶜ → ι) *ᵥ Xᶜ.domRestrict v +
+          X.domRestrict v ⬝ᵥ (Q + Qᵀ).submatrix ((↑) : X → ι) ((↑) : ↥Xᶜ → ι) *ᵥ
+            Xᶜ.domRestrict v := by
+  -- Split every sum over `ι` into the indices in `X` and those outside.
+  have hsplit (f : ι → R) : ∑ i, f i = ∑ i : X, f i + ∑ i : ↥Xᶜ, f i :=
+    (Fintype.sum_subtype_add_sum_subtype (· ∈ X) f).symm
+  sum_ring [dotProduct, mulVec, hsplit, submatrix_apply, Matrix.add_apply, transpose_apply,
+    Set.domRestrict_apply]
+
+end Matrix

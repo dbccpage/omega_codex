@@ -1,0 +1,58 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Plain
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Encodings.IntBinary
+public import CslibFrontier.Computability.Probabilistic.Repeat
+public import CslibFrontier.Languages.Probabilistic.CenteredBinomial
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Int.Binary
+import CslibFrontier.Tactic.RealizePPT
+
+/-!
+# Native centered binomial sampling
+
+The actual two-count program has one strict fair-coin polynomial-time implementation for all
+unary parameters `η`. Its signed output uses the binary integer encoding. The certificate
+charges both blocks of independent trials, their counts, and signed subtraction.
+
+## Main results
+
+* `isPPTOn_sampleCenteredBinomial`: the unary-input, binary-output sampler certificate.
+* `Turing.MultiTapeTM.ComputableInPolyTime.sampleCenteredBinomial`: composition with an
+  efficiently computed unary parameter.
+
+## References
+
+* [NIST, *Module-Lattice-Based Key-Encapsulation Mechanism Standard*, Section 4.2.2,
+  Algorithm 8][NISTFIPS203]
+-/
+
+public section
+
+namespace Cslib.Probability
+
+open ProbComp Turing.MultiTapeTM
+
+/-- The centered-binomial program is uniformly strict PPT, with a unary parameter and binary
+signed output. No fixed finite output type or finite-rank encoding is used. -/
+theorem isPPTOn_sampleCenteredBinomial :
+    IsPPTOn encUnary encIntBin sampleCenteredBinomial := by
+  have _ := (isPPTOn_uniform_bool encUnary).countTrue .id'
+  realize_ppt [sampleCenteredBinomial]
+
+end Cslib.Probability
+
+/-- Sample a centered-binomial integer using an efficiently computed unary parameter. -/
+@[fun_prop]
+theorem Turing.MultiTapeTM.ComputableInPolyTime.sampleCenteredBinomial {α : Type}
+    {input : α ↪ List Bool} {parameter : α → ℕ}
+    (hparameter : ComputableInPolyTime parameter input encUnary) :
+    Cslib.Probability.IsPPTOn input encIntBin
+      (fun a => Cslib.ProbComp.sampleCenteredBinomial (parameter a)) :=
+  Cslib.Probability.isPPTOn_sampleCenteredBinomial.preprocess hparameter

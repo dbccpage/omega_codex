@@ -1,0 +1,481 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Circuit.Boolean.Hastad
+public import CslibFrontier.Computability.Circuit.Depth
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import CslibFrontier.Foundations.Data.Nat.Div
+import CslibFrontier.Logics.Propositional.Parity
+import CslibFrontier.Tactic.RealLog
+
+/-!
+# Håstad's theorem with the sharp exponent
+
+**Håstad's theorem** [Hastad1986], [Jukna, Chapter 12][Jukna2012],
+[Arora and Barak, Section 14.1][AroraBarak09] with the exponent `1 / (d - 1)`: a circuit of
+negations and unbounded fan-in conjunctions and disjunctions whose AND/OR depth is at most `d`
+(the largest number of conjunctions and disjunctions on a path, negations free:
+`Circuit.depthWith Unbounded.andOrCost`), computing the parity of `n` bits, has at least `2 ^ s`
+conjunctions and disjunctions for every `s ≥ 2` with `17 s (16 s + 1) ^ (d - 2) ≤ n`
+(`Unbounded.two_pow_le_card_andOr_of_computes_parity`). In particular it has at least `2 ^ s`
+gates whenever `(17 s) ^ (d - 1) ≤ n` and `d ≥ 2`
+(`Unbounded.two_pow_le_size_of_computes_parity_of_pow_le`), and at least
+`2 ^ (n ^ (1 / (d - 1)) / 17) / 2` gates once `n ≥ 34 ^ (d - 1)`
+(`Unbounded.two_rpow_le_two_mul_size_of_computes_parity`), a size `2 ^ Ω(n ^ (1 / (d - 1)))`
+with explicit constants. The exponent is optimal: parity has circuits of AND/OR depth `d` with
+`2 ^ O(n ^ (1 / (d - 1)))` gates [Hastad1986], and indeed every symmetric function has circuits of
+AND/OR depth `d` with at most `2 ^ (C n ^ (1 / (d - 1))) + n` gates [LecomteRamakrishnan2026]
+(`Unbounded.exists_circuit_of_isSymmetric`). Korten's top-down argument gives the same exponent
+with an unspecified constant (`Unbounded.two_rpow_lt_add_size_of_computes_parity`). Since
+negations are free, the bounds hold for `Circuit.depth`, which counts them
+(`Circuit.depthWith_le_depth`, `Unbounded.two_pow_le_size_of_computes_parity_of_depth_le`),
+improving the exponent `1 / (d + 1)` of `Unbounded.two_pow_le_size_of_computes_parity`, and for
+formulas (`Unbounded.two_pow_le_size_of_formula_computes_parity_of_depthWith_le`).
+
+The proof refines the one of `Unbounded.two_pow_le_size_of_computes_parity` in three ways.
+* Negations are free: the stages are indexed by AND/OR depth, and only conjunctions and
+  disjunctions are switched; a negation is shallow when its argument is
+  (`Unbounded.shallow_trace_of_forall_ne_not`).
+* The first stage switches conjunctions and disjunctions of literals, formulas in disjunctive
+  normal form with terms of one literal, so it leaves a constant fraction `1 / 17` of the bits
+  free rather than `1 / (16 s + 1)` (`Unbounded.two_pow_mul_card_filter_not_shallow_le_of_ne_not`
+  with `k = 1`).
+* There is no last stage: after `d - 1` stages every gate of AND/OR depth at most `d - 1` is
+  shallow, so a gate of AND/OR depth `d` is, up to negation, a formula in disjunctive normal form
+  with terms of fewer than `s` literals (`Unbounded.exists_dnf_of_shallow`), and such a formula
+  cannot compute restricted parity on `s` or more free bits
+  (`Cslib.Logic.PL.DNF.not_forall_eval_eq_parity_fill_bne`).
+
+## Main results
+
+* `Cslib.Circuits.Boolean.Unbounded.shallow_trace_of_forall_ne_not`: negations keep wires shallow.
+* `Cslib.Circuits.Boolean.Unbounded.two_pow_mul_card_filter_exists_not_shallow_le_depthWith_map`,
+  `Cslib.Circuits.Boolean.Unbounded.two_pow_mul_card_filter_exists_not_shallow_le_depthWith`:
+  random restrictions (optionally lifted through an extension- and free-count-preserving map) make
+  the gates of small AND/OR depth shallow, stage by stage.
+* `Cslib.Circuits.Boolean.Unbounded.two_pow_le_card_andOr_of_computes_parity`: Håstad's theorem
+  with the sharp exponent, counting conjunctions and disjunctions.
+* `Cslib.Circuits.Boolean.Unbounded.two_pow_le_size_of_computes_parity_of_depthWith_le`,
+  `Cslib.Circuits.Boolean.Unbounded.two_pow_le_size_of_computes_parity_of_pow_le`,
+  `Cslib.Circuits.Boolean.Unbounded.two_rpow_le_two_mul_size_of_computes_parity`: the same for the
+  number of gates.
+* `Cslib.Circuits.Boolean.Unbounded.two_pow_le_size_of_computes_parity_of_depth_le`,
+  `Cslib.Circuits.Boolean.Unbounded.two_pow_le_size_of_computes_parity_of_depth_le_of_pow_le`,
+  `Cslib.Circuits.Boolean.Unbounded.two_rpow_le_two_mul_size_of_computes_parity_of_depth_le`: the
+  same when depth counts negations.
+* `Cslib.Circuits.Boolean.Unbounded.two_pow_le_size_of_formula_computes_parity_of_depthWith_le`,
+  `Cslib.Circuits.Boolean.Unbounded.two_pow_le_size_of_formula_computes_parity_of_pow_le`,
+  `Cslib.Circuits.Boolean.Unbounded.two_rpow_le_two_mul_size_of_formula_computes_parity`: the same
+  for formulas.
+
+## References
+
+* [J. Håstad, *Almost optimal lower bounds for small depth circuits*][Hastad1986]
+* [S. Jukna, *Boolean Function Complexity: Advances and Frontiers*][Jukna2012]
+* [S. Arora, B. Barak, *Computational Complexity: A Modern Approach*][AroraBarak09]
+* [Lecomte and Ramakrishnan][LecomteRamakrishnan2026]
+-/
+
+public section
+
+namespace Cslib.Circuits.Boolean.Unbounded
+
+open Cslib.BitString Cslib.DecisionTree Cslib.Logic.PL Finset
+
+variable {n s g : ℕ} {ρ : PartialAssignment (Fin n)}
+
+/-! ### Programs, with free negations -/
+
+/-- If every conjunction and disjunction of AND/OR depth at most `j` is shallow under `ρ`, so is
+every wire of AND/OR depth at most `j`: inputs are shallow, and negations keep functions
+shallow. -/
+theorem shallow_trace_of_forall_ne_not {p : Program signature n g} (hs : 2 ≤ s) {j : ℕ}
+    (h : ∀ k, (p.lines k).op ≠ .not → p.depthsWith andOrCost k ≤ j →
+      Shallow s ρ fun x => p.eval interpretation x k)
+    (w : Wire n g) (hw : p.wireDepthsWith andOrCost w ≤ j) :
+    Shallow s ρ fun x => p.trace interpretation x w := by
+  refine p.wire_induction (P := fun w => p.wireDepthsWith andOrCost w ≤ j →
+    Shallow s ρ fun x => p.trace interpretation x w) (fun i _ => shallow_proj hs ρ i) ?_ w hw
+  intro k ih hk
+  by_cases hop : (p.lines k).op = .not
+  · have heq : (fun x => p.trace interpretation x (.gate k)) =
+        fun x => !p.trace interpretation x ((p.lines k).wires ⟨0, by simp [hop]⟩) :=
+      funext fun x => (p.trace_gate interpretation x k).trans
+        (interpretation_of_op_eq_not hop (p.trace interpretation x))
+    rw [heq]
+    exact (ih _ ((Nat.le_add_right _ _).trans
+      ((p.wireDepthsWith_lines_add_le andOrCost k _).trans hk))).not
+  · exact h k hop hk
+
+/-- Every wire of AND/OR depth zero, a literal, has decision tree depth at most one under every
+restriction. -/
+theorem shallow_two_trace_of_wireDepthsWith_eq_zero {p : Program signature n g}
+    (ρ : PartialAssignment (Fin n)) (w : Wire n g) (hw : p.wireDepthsWith andOrCost w = 0) :
+    Shallow 2 ρ fun x => p.trace interpretation x w :=
+  shallow_trace_of_forall_ne_not le_rfl (fun k hop hk => absurd hk (by
+    have := p.cost_le_depthsWith andOrCost k
+    rw [andOrCost_eq_one_of_ne_not hop] at this
+    omega)) w hw.le
+
+/-- **One stage, counted, with free negations, through a lifting map.** Parameterizes the
+one-stage switching bound over any map `f : PartialAssignment (Fin m) → PartialAssignment (Fin n)`
+preserving extension order, free-bit count, and filtered extension counts. -/
+private theorem two_pow_mul_card_filter_extensions_le_depthWith_map {m : ℕ}
+    {p : Program signature n g} (f : PartialAssignment (Fin m) → PartialAssignment (Fin n))
+    (hf_ext : ∀ {ρ₁ ρ₂ : PartialAssignment (Fin m)}, ρ₂.Extends ρ₁ → (f ρ₂).Extends (f ρ₁))
+    (hf_free : ∀ ρ : PartialAssignment (Fin m), #(f ρ).free = #ρ.free)
+    (hf_filt : ∀ (ρ : PartialAssignment (Fin m)) (ℓ' : ℕ) (P : PartialAssignment (Fin n) → Prop)
+      [DecidablePred P], #{ρ' ∈ ρ.extensions ℓ' | P (f ρ')} = #{θ ∈ (f ρ).extensions ℓ' | P θ})
+    {ρ : PartialAssignment (Fin m)} {k j ℓ' : ℕ} (hk : 1 ≤ k) (hks : k + 1 ≤ s) (hsℓ' : s ≤ ℓ')
+    (hℓ : (16 * k + 1) * ℓ' ≤ #ρ.free)
+    (hgood : ∀ k', p.depthsWith andOrCost k' ≤ j →
+      Shallow (k + 1) (f ρ) fun x => p.eval interpretation x k') :
+    2 ^ s * #{ρ' ∈ ρ.extensions ℓ' | ∃ k', p.depthsWith andOrCost k' ≤ j + 1 ∧
+        ¬ Shallow s (f ρ') fun x => p.eval interpretation x k'} ≤
+      #{k' | (p.lines k').op ≠ .not ∧ p.depthsWith andOrCost k' = j + 1} *
+        #(ρ.extensions ℓ') := by
+  set T : Finset (Fin g) := {k' | (p.lines k').op ≠ .not ∧ p.depthsWith andOrCost k' = j + 1}
+  have hsub : {ρ' ∈ ρ.extensions ℓ' | ∃ k', p.depthsWith andOrCost k' ≤ j + 1 ∧
+      ¬ Shallow s (f ρ') fun x => p.eval interpretation x k'} ⊆
+      T.biUnion fun k' => {ρ' ∈ ρ.extensions ℓ' |
+        ¬ Shallow s (f ρ') fun x => p.eval interpretation x k'} := by
+    intro ρ' hρ'
+    obtain ⟨hext, k₀, hk₀, hdeep⟩ := mem_filter.1 hρ'
+    have hext' : (f ρ').Extends (f ρ) := hf_ext (PartialAssignment.mem_extensions.1 hext).1
+    by_contra hnot
+    refine hdeep (shallow_trace_of_forall_ne_not (by omega) (j := j + 1) (fun k' hop hk' => ?_)
+      (.gate k₀) hk₀)
+    by_cases hk'j : p.depthsWith andOrCost k' ≤ j
+    · exact ((hgood k' hk'j).of_le hks).mono hext'
+    · by_contra hdeep'
+      exact hnot (mem_biUnion.2 ⟨k', mem_filter.2 ⟨mem_univ _, hop, by omega⟩,
+        mem_filter.2 ⟨hext, hdeep'⟩⟩)
+  calc 2 ^ s * #{ρ' ∈ ρ.extensions ℓ' | ∃ k', p.depthsWith andOrCost k' ≤ j + 1 ∧
+        ¬ Shallow s (f ρ') fun x => p.eval interpretation x k'}
+      ≤ 2 ^ s * ∑ k' ∈ T, #{ρ' ∈ ρ.extensions ℓ' |
+          ¬ Shallow s (f ρ') fun x => p.eval interpretation x k'} :=
+        Nat.mul_le_mul_left _ ((card_le_card hsub).trans card_biUnion_le)
+    _ = ∑ k' ∈ T, 2 ^ s * #{ρ' ∈ ρ.extensions ℓ' |
+          ¬ Shallow s (f ρ') fun x => p.eval interpretation x k'} := mul_sum _ _ _
+    _ ≤ ∑ _k' ∈ T, #(ρ.extensions ℓ') := sum_le_sum fun k' hk' => by
+        obtain ⟨hop, hdk⟩ := (mem_filter.1 hk').2
+        have hcf := hf_filt ρ ℓ' (fun θ => ¬ Shallow s θ fun x => p.eval interpretation x k')
+        have hce : #(ρ.extensions ℓ') = #((f ρ).extensions ℓ') := by
+          simpa using hf_filt ρ ℓ' (fun _ => True)
+        rw [hcf, hce]
+        have hgate : (fun x => p.eval interpretation x k') = fun x =>
+            interpretation (p.lines k').op fun a =>
+              p.trace interpretation x ((p.lines k').wires a) :=
+          funext fun x => (p.lines_eval interpretation x k').symm
+        rw [hgate]
+        refine two_pow_mul_card_filter_not_shallow_le_of_ne_not hop (fun a => ?_) hsℓ'
+          (by rw [hf_free]; exact hℓ)
+        have hlt := p.wireDepthsWith_lines_lt andOrCost k'
+          (Nat.one_pos.trans_eq (andOrCost_eq_one_of_ne_not hop).symm) a
+        cases hw : (p.lines k').wires a with
+        | input i => exact shallow_proj (by omega) (f ρ) i
+        | gate k'' =>
+          rw [hw, Program.wireDepthsWith_gateWire] at hlt
+          exact hgood k'' (by omega)
+    _ = #T * #(ρ.extensions ℓ') := by rw [sum_const, smul_eq_mul]
+
+/-- **Multi-stage switching through a lifting map.** Generalizes
+`two_pow_mul_card_filter_exists_not_shallow_le_depthWith` to restrictions on `Fin m` lifted to
+`Fin n` via any map `f` preserving filtered extension counts (from which preservation of free-bit
+counts and extension order follow). -/
+theorem two_pow_mul_card_filter_exists_not_shallow_le_depthWith_map {m : ℕ}
+    {p : Program signature n g} (f : PartialAssignment (Fin m) → PartialAssignment (Fin n))
+    (hf_filt : ∀ (ρ : PartialAssignment (Fin m)) (ℓ' : ℕ) (P : PartialAssignment (Fin n) → Prop)
+      [DecidablePred P], #{ρ' ∈ ρ.extensions ℓ' | P (f ρ')} = #{θ ∈ (f ρ).extensions ℓ' | P θ})
+    (hs : 2 ≤ s) {e : ℕ} (hm : s * (16 * s + 1) ^ e ≤ m / 17) (i : ℕ) (hi : i ≤ e) :
+    2 ^ s * #{ρ ∈ PartialAssignment.withFree (Fin m) (m / 17 / (16 * s + 1) ^ i) |
+        ∃ k, p.depthsWith andOrCost k ≤ i + 1 ∧
+          ¬ Shallow s (f ρ) fun x => p.eval interpretation x k} ≤
+      #{k | (p.lines k).op ≠ .not ∧ p.depthsWith andOrCost k ≤ i + 1} *
+        #(PartialAssignment.withFree (Fin m) (m / 17 / (16 * s + 1) ^ i)) := by
+  have hf_free (ρ : PartialAssignment (Fin m)) : #(f ρ).free = #ρ.free := by
+    have h1 := hf_filt ρ (#ρ.free) (fun _ => True)
+    simp only [filter_true, PartialAssignment.card_extensions, Nat.choose_self, Nat.sub_self,
+      pow_zero, mul_one] at h1
+    have hle : #ρ.free ≤ #(f ρ).free := by
+      by_contra! hlt
+      simp [Nat.choose_eq_zero_of_lt hlt] at h1
+    have hsub : #(f ρ).free - #ρ.free = 0 := by
+      by_contra hne
+      have := Nat.mul_le_mul (Nat.choose_pos hle) (Nat.le_self_pow hne 2)
+      omega
+    omega
+  have hf_ext {ρ₁ ρ₂ : PartialAssignment (Fin m)} (h₁₂ : ρ₂.Extends ρ₁) :
+      (f ρ₂).Extends (f ρ₁) := by
+    classical
+    have h0 := hf_filt ρ₁ (#ρ₂.free) (fun θ => ¬ θ.Extends (f ρ₁))
+    have hrhs : #{θ ∈ (f ρ₁).extensions (#ρ₂.free) | ¬ θ.Extends (f ρ₁)} = 0 :=
+      card_eq_zero.2 (filter_eq_empty_iff.2 fun θ hθ =>
+        not_not.2 (PartialAssignment.mem_extensions.1 hθ).1)
+    rw [hrhs, card_eq_zero, filter_eq_empty_iff] at h0
+    exact not_not.1 (h0 (PartialAssignment.mem_extensions.2 ⟨h₁₂, rfl⟩))
+  have hsm : s ≤ m / 17 / (16 * s + 1) ^ i := Nat.le_div_pow_of_mul_pow_le (by omega) hi hm
+  induction i with
+  | zero =>
+    rw [pow_zero, Nat.div_one] at hsm ⊢
+    refine PartialAssignment.mul_card_filter_withFree_le (B := fun _ => False) (G := 0)
+      (H := #{k | (p.lines k).op ≠ .not ∧ p.depthsWith andOrCost k = 0 + 1})
+      (Nat.div_le_self m 17) le_rfl (by simp) (fun ρ hρ _ => ?_) ?_
+    · refine two_pow_mul_card_filter_extensions_le_depthWith_map f hf_ext hf_free hf_filt
+        (k := 1) (j := 0) le_rfl hs hsm (by rw [PartialAssignment.mem_withFree.1 hρ]; omega)
+        fun k' hk' =>
+          shallow_two_trace_of_wireDepthsWith_eq_zero (f ρ) (.gate k') (Nat.le_zero.1 hk')
+    · rw [zero_add]
+      exact card_le_card fun k hk => by simp only [mem_filter, mem_univ, true_and] at hk ⊢; grind
+  | succ i ih =>
+    have ih := ih (by omega) (Nat.le_div_pow_of_mul_pow_le (by omega) (by omega) hm)
+    set ℓ := m / 17 / (16 * s + 1) ^ i
+    set ℓ' := m / 17 / (16 * s + 1) ^ (i + 1)
+    have hℓ : (16 * s + 1) * ℓ' ≤ ℓ := Nat.mul_div_pow_succ_le (m / 17) _ i
+    have hℓm : ℓ ≤ m := (Nat.div_le_self _ _).trans (Nat.div_le_self _ _)
+    have hℓ'ℓ : ℓ' ≤ ℓ := le_trans (Nat.le_mul_of_pos_left _ (by omega)) hℓ
+    have hG : #{k | (p.lines k).op ≠ .not ∧ p.depthsWith andOrCost k ≤ i + 1} +
+        #{k | (p.lines k).op ≠ .not ∧ p.depthsWith andOrCost k = i + 1 + 1} ≤
+        #{k | (p.lines k).op ≠ .not ∧ p.depthsWith andOrCost k ≤ i + 1 + 1} := by
+      rw [← card_union_of_disjoint (disjoint_filter.2 fun k _ h₁ h₂ => by omega)]
+      refine card_le_card fun k hk => ?_
+      simp only [mem_union, mem_filter, mem_univ, true_and] at hk ⊢; grind
+    refine PartialAssignment.mul_card_filter_withFree_le hℓ'ℓ hℓm ih (fun ρ hρ hb => ?_) hG
+    refine two_pow_mul_card_filter_extensions_le_depthWith_map f hf_ext hf_free hf_filt
+      (k := s - 1) (j := i + 1) (by omega) (by omega) hsm ?_ fun k' hk' => ?_
+    · exact PartialAssignment.mem_withFree.1 hρ ▸ (Nat.mul_le_mul_right _ (by omega)).trans hℓ
+    · rw [Nat.sub_add_cancel (by omega)]
+      exact not_not.1 fun hdeep => hb ⟨k', hk', hdeep⟩
+
+/-- **Random restrictions make the gates of small AND/OR depth shallow.** For `s ≥ 2` and
+`s (16 s + 1) ^ e ≤ ⌊n / 17⌋`, after a first stage leaving `⌊n / 17⌋` bits free and `i ≤ e` more
+stages each leaving a `1 / (16 s + 1)` fraction of the free bits, at most a `G / 2 ^ s` fraction of
+the restrictions make some gate of AND/OR depth at most `i + 1` `s`-deep, where `G` is the number
+of conjunctions and disjunctions of AND/OR depth at most `i + 1`. -/
+theorem two_pow_mul_card_filter_exists_not_shallow_le_depthWith {p : Program signature n g}
+    (hs : 2 ≤ s) {e : ℕ} (hn : s * (16 * s + 1) ^ e ≤ n / 17) (i : ℕ) (hi : i ≤ e) :
+    2 ^ s * #{ρ ∈ PartialAssignment.withFree (Fin n) (n / 17 / (16 * s + 1) ^ i) |
+        ∃ k, p.depthsWith andOrCost k ≤ i + 1 ∧
+          ¬ Shallow s ρ fun x => p.eval interpretation x k} ≤
+      #{k | (p.lines k).op ≠ .not ∧ p.depthsWith andOrCost k ≤ i + 1} *
+        #(PartialAssignment.withFree (Fin n) (n / 17 / (16 * s + 1) ^ i)) :=
+  two_pow_mul_card_filter_exists_not_shallow_le_depthWith_map id (fun _ _ _ => rfl) hs hn i hi
+
+/-- Under a restriction leaving at least `s ≥ 2` bits free and making every gate of AND/OR depth at
+most `j` `s`-shallow, no wire of AND/OR depth at most `j + 1` computes restricted parity, up to
+negation. -/
+private theorem not_forall_trace_fill_eq_parity_bne {p : Program signature n g} (hs : 2 ≤ s)
+    (hsρ : s ≤ #ρ.free) {j : ℕ}
+    (h : ∀ k, p.depthsWith andOrCost k ≤ j → Shallow s ρ fun x => p.eval interpretation x k)
+    (w : Wire n g) (hw : p.wireDepthsWith andOrCost w ≤ j + 1) (b : Bool) :
+    ¬ ∀ y, p.trace interpretation (ρ.fill y) w = (parity n (ρ.fill y) != b) := by
+  refine p.wire_induction (P := fun w => p.wireDepthsWith andOrCost w ≤ j + 1 → ∀ b,
+    ¬ ∀ y, p.trace interpretation (ρ.fill y) w = (parity n (ρ.fill y) != b)) ?_ ?_ w hw b
+  · -- an input is shallow, restricted parity is not
+    intro i _ b hi
+    have h₁ : Shallow s ρ fun x => parity n x != b := by
+      change DecisionTree.complexity _ < s
+      exact funext hi ▸ shallow_proj hs ρ i
+    cases b <;> refine not_shallow_parity hsρ ?_
+    · simpa using h₁
+    · simpa using h₁.not
+  · intro k ih hk b hk'
+    by_cases hop : (p.lines k).op = .not
+    · -- a negation computes restricted parity exactly when its argument computes its negation
+      refine ih ⟨0, by simp [hop]⟩ ((Nat.le_add_right _ _).trans
+        ((p.wireDepthsWith_lines_add_le andOrCost k _).trans hk)) (!b) fun y => ?_
+      have hy := ((p.trace_gate interpretation (ρ.fill y) k).trans
+        (interpretation_of_op_eq_not hop (p.trace interpretation (ρ.fill y)))).symm.trans (hk' y)
+      revert hy
+      cases p.trace interpretation (ρ.fill y) ((p.lines k).wires ⟨0, by simp [hop]⟩) <;>
+        cases parity n (ρ.fill y) <;> cases b <;> simp
+    · -- a conjunction or disjunction of shallow functions is a narrow formula in disjunctive
+      -- normal form, up to negation
+      have hargs : ∀ a, Shallow s ρ fun x => p.trace interpretation x ((p.lines k).wires a) :=
+        fun a => by
+          have hlt := p.wireDepthsWith_lines_lt andOrCost k
+            (Nat.one_pos.trans_eq (andOrCost_eq_one_of_ne_not hop).symm) a
+          cases hw' : (p.lines k).wires a with
+          | input i => exact shallow_proj hs ρ i
+          | gate k' =>
+            rw [hw', Program.wireDepthsWith_gateWire] at hlt
+            exact h k' (by change p.depthsWith andOrCost k ≤ j + 1 at hk; omega)
+      obtain ⟨D, b', hD, heval⟩ := exists_dnf_of_shallow hop hargs
+      refine DNF.not_forall_eval_eq_parity_fill_bne (fun t ht => (hD t ht).1.trans_le hsρ)
+        (card_pos.1 (by omega)) (b != b') fun y => ?_
+      rw [heval y]
+      refine (congrArg (· != b')
+        ((p.lines_eval interpretation (ρ.fill y) k).trans (hk' y))).trans ?_
+      cases parity n (ρ.fill y) <;> cases b <;> cases b' <;> rfl
+
+/-! ### Håstad's theorem -/
+
+/-- **Håstad's theorem with the sharp exponent**, for programs: if a wire of AND/OR depth at most
+`d` computes the parity of `n` bits, the program has at least `2 ^ s` conjunctions and
+disjunctions, for every `s ≥ 2` with `17 s (16 s + 1) ^ (d - 2) ≤ n`. -/
+private theorem two_pow_le_card_andOr_of_trace_eq_parity {p : Program signature n g} {w : Wire n g}
+    (hw : ∀ x, p.trace interpretation x w = parity n x) (hs : 2 ≤ s) {d : ℕ}
+    (hd : p.wireDepthsWith andOrCost w ≤ d) (hn : 17 * s * (16 * s + 1) ^ (d - 2) ≤ n) :
+    2 ^ s ≤ #{k | (p.lines k).op ≠ .not} := by
+  by_contra! hS
+  set e := d - 2
+  set ℓ := n / 17 / (16 * s + 1) ^ e
+  have hm : s * (16 * s + 1) ^ e ≤ n / 17 :=
+    (Nat.le_div_iff_mul_le (by norm_num)).2 (by linarith)
+  have hsℓ : s ≤ ℓ := Nat.le_div_pow_of_mul_pow_le (by omega) le_rfl hm
+  -- fewer than all restrictions leaving `ℓ` bits free make some gate deep
+  have h := two_pow_mul_card_filter_exists_not_shallow_le_depthWith (p := p) hs hm e le_rfl
+  have hW : 0 < #(PartialAssignment.withFree (Fin n) ℓ) := by
+    rw [PartialAssignment.card_withFree, Fintype.card_fin]
+    exact Nat.mul_pos (Nat.choose_pos ((Nat.div_le_self _ _).trans (Nat.div_le_self _ _)))
+      (by positivity)
+  have hcard : #{k | (p.lines k).op ≠ .not ∧ p.depthsWith andOrCost k ≤ e + 1} ≤
+      #{k | (p.lines k).op ≠ .not} :=
+    card_le_card fun k hk => mem_filter.2 ⟨mem_univ k, (mem_filter.1 hk).2.1⟩
+  have hlt : #{ρ ∈ PartialAssignment.withFree (Fin n) ℓ | ∃ k, p.depthsWith andOrCost k ≤ e + 1 ∧
+      ¬ Shallow s ρ fun x => p.eval interpretation x k} <
+      #(PartialAssignment.withFree (Fin n) ℓ) :=
+    Nat.lt_of_mul_lt_mul_left (h.trans_lt (Nat.mul_lt_mul_of_pos_right (hcard.trans_lt hS) hW))
+  obtain ⟨ρ, hρ, hgood⟩ := exists_mem_notMem_of_card_lt_card hlt
+  have hall : ∀ k, p.depthsWith andOrCost k ≤ e + 1 →
+      Shallow s ρ fun x => p.eval interpretation x k := fun k hk =>
+    not_not.1 fun hdeep => hgood (mem_filter.2 ⟨hρ, k, hk, hdeep⟩)
+  exact not_forall_trace_fill_eq_parity_bne hs ((PartialAssignment.mem_withFree.1 hρ).symm ▸ hsℓ)
+    hall w (by omega) false fun y => by rw [hw, Bool.bne_false]
+
+/-- **Håstad's theorem with the sharp exponent**, counting conjunctions and disjunctions. A circuit
+of negations and unbounded fan-in conjunctions and disjunctions of AND/OR depth at most `d`
+computing the parity of `n` bits has at least `2 ^ s` conjunctions and disjunctions, for every
+`s ≥ 2` with `17 s (16 s + 1) ^ (d - 2) ≤ n`. Their number is the AND/OR cost
+`C.program.cost andOrCost` (`cost_andOrCost_eq_card`). -/
+theorem two_pow_le_card_andOr_of_computes_parity {C : Circuit signature n 1}
+    (hC : C.Computes interpretation (single (parity n))) (hs : 2 ≤ s) {d : ℕ}
+    (hd : C.depthWith andOrCost ≤ d) (hn : 17 * s * (16 * s + 1) ^ (d - 2) ≤ n) :
+    2 ^ s ≤ #{k | (C.program.lines k).op ≠ .not} :=
+  two_pow_le_card_andOr_of_trace_eq_parity (fun x => congrFun (hC x) 0) hs
+    ((C.wireDepthsWith_outputs_le_depthWith andOrCost 0).trans hd) hn
+
+/-- **Håstad's theorem with the sharp exponent.** A circuit of negations and unbounded fan-in
+conjunctions and disjunctions of AND/OR depth at most `d` computing the parity of `n` bits has at
+least `2 ^ s` gates, for every `s ≥ 2` with `17 s (16 s + 1) ^ (d - 2) ≤ n`. -/
+theorem two_pow_le_size_of_computes_parity_of_depthWith_le {C : Circuit signature n 1}
+    (hC : C.Computes interpretation (single (parity n))) (hs : 2 ≤ s) {d : ℕ}
+    (hd : C.depthWith andOrCost ≤ d) (hn : 17 * s * (16 * s + 1) ^ (d - 2) ≤ n) :
+    2 ^ s ≤ C.size :=
+  (two_pow_le_card_andOr_of_computes_parity hC hs hd hn).trans
+    ((card_filter_le _ _).trans (by simp))
+
+/-! ### Round numbers -/
+
+/-- The hypothesis `(17 s) ^ (d - 1) ≤ n` is stronger than `17 s (16 s + 1) ^ (d - 2) ≤ n`. -/
+private theorem mul_pow_le_of_pow_le (hs : 2 ≤ s) {d : ℕ} (hd₂ : 2 ≤ d)
+    (hn : (17 * s) ^ (d - 1) ≤ n) : 17 * s * (16 * s + 1) ^ (d - 2) ≤ n := by
+  obtain ⟨e, rfl⟩ : ∃ e, d = e + 2 := ⟨d - 2, by omega⟩
+  exact (Nat.mul_le_mul_left (17 * s) (Nat.pow_le_pow_left (by omega) e)).trans
+    (pow_succ' (17 * s) e ▸ hn)
+
+/-- Bounds `2 ^ s ≤ m` for every `s ≥ 2` with `(17 s) ^ (d - 1) ≤ n` give
+`2 ^ (n ^ (1 / (d - 1)) / 17) ≤ 2 m` once `n ≥ 34 ^ (d - 1)`. -/
+private theorem two_rpow_le_two_mul_of_forall {d m : ℕ} (hd₂ : 2 ≤ d) (hn : 34 ^ (d - 1) ≤ n)
+    (h : ∀ s, 2 ≤ s → (17 * s) ^ (d - 1) ≤ n → 2 ^ s ≤ m) :
+    (2 : ℝ) ^ ((n : ℝ) ^ (((d - 1 : ℕ) : ℝ)⁻¹) / 17) ≤ 2 * m := by
+  set r := (n : ℝ) ^ (((d - 1 : ℕ) : ℝ)⁻¹)
+  have hd1 : d - 1 ≠ 0 := by omega
+  have hr : r ^ (d - 1) = n := Real.rpow_inv_natCast_pow (Nat.cast_nonneg n) hd1
+  have hr0 : 0 ≤ r := Real.rpow_nonneg (Nat.cast_nonneg n) _
+  -- `r ≥ 34`
+  have hr34 : 34 ≤ r := by
+    rw [← Real.pow_rpow_inv_natCast (by norm_num : (0 : ℝ) ≤ 34) hd1]
+    exact Real.rpow_le_rpow (by positivity) (by exact_mod_cast hn) (by positivity)
+  set s := ⌊r / 17⌋₊
+  have hs : 2 ≤ s := Nat.le_floor (by norm_num; linarith)
+  have hsr : (17 * s : ℝ) ≤ r := by linarith [Nat.floor_le (div_nonneg hr0 (Nat.ofNat_nonneg 17))]
+  have hsn : (17 * s) ^ (d - 1) ≤ n := by
+    exact_mod_cast (pow_le_pow_left₀ (a := ((17 * s : ℕ) : ℝ)) (Nat.cast_nonneg _)
+      (by exact_mod_cast hsr) (d - 1)).trans_eq hr
+  have hs1 : r / 17 ≤ (s : ℝ) + 1 := (Nat.lt_floor_add_one _).le
+  have hm_pos : (0 : ℝ) < m := by exact_mod_cast (Nat.two_pow_pos s).trans_le (h s hs hsn)
+  real_log [hs1, show (2 : ℝ) ^ s ≤ m by exact_mod_cast h s hs hsn]
+
+/-- **Håstad's theorem with the sharp exponent**, in round numbers. A circuit of negations and
+unbounded fan-in conjunctions and disjunctions of AND/OR depth at most `d ≥ 2` computing the
+parity of `n` bits has at least `2 ^ s` gates, for every `s ≥ 2` with `(17 s) ^ (d - 1) ≤ n`. -/
+theorem two_pow_le_size_of_computes_parity_of_pow_le {C : Circuit signature n 1}
+    (hC : C.Computes interpretation (single (parity n))) (hs : 2 ≤ s) {d : ℕ} (hd₂ : 2 ≤ d)
+    (hd : C.depthWith andOrCost ≤ d) (hn : (17 * s) ^ (d - 1) ≤ n) : 2 ^ s ≤ C.size :=
+  two_pow_le_size_of_computes_parity_of_depthWith_le hC hs hd (mul_pow_le_of_pow_le hs hd₂ hn)
+
+/-- **Håstad's theorem with the sharp exponent**, as a real bound. A circuit of negations and
+unbounded fan-in conjunctions and disjunctions of AND/OR depth at most `d ≥ 2` computing the
+parity of `n ≥ 34 ^ (d - 1)` bits has at least `2 ^ (n ^ (1 / (d - 1)) / 17) / 2` gates. -/
+theorem two_rpow_le_two_mul_size_of_computes_parity {C : Circuit signature n 1}
+    (hC : C.Computes interpretation (single (parity n))) {d : ℕ} (hd₂ : 2 ≤ d)
+    (hd : C.depthWith andOrCost ≤ d) (hn : 34 ^ (d - 1) ≤ n) :
+    (2 : ℝ) ^ ((n : ℝ) ^ (((d - 1 : ℕ) : ℝ)⁻¹) / 17) ≤ 2 * C.size :=
+  two_rpow_le_two_mul_of_forall hd₂ hn fun _ hs hsn =>
+    two_pow_le_size_of_computes_parity_of_pow_le hC hs hd₂ hd hsn
+
+/-! ### Depth counting negations -/
+
+/-- **Håstad's theorem with the sharp exponent, when depth counts negations.** A circuit of
+negations and unbounded fan-in conjunctions and disjunctions of depth at most `d` computing the
+parity of `n` bits has at least `2 ^ s` gates, for every `s ≥ 2` with
+`17 s (16 s + 1) ^ (d - 2) ≤ n`. -/
+theorem two_pow_le_size_of_computes_parity_of_depth_le {C : Circuit signature n 1}
+    (hC : C.Computes interpretation (single (parity n))) (hs : 2 ≤ s) {d : ℕ}
+    (hd : C.depth ≤ d) (hn : 17 * s * (16 * s + 1) ^ (d - 2) ≤ n) : 2 ^ s ≤ C.size :=
+  two_pow_le_size_of_computes_parity_of_depthWith_le hC hs
+    ((C.depthWith_le_depth andOrCost_le_one).trans hd) hn
+
+/-- **Håstad's theorem with the sharp exponent, when depth counts negations**, in round numbers:
+at least `2 ^ s` gates for every `s ≥ 2` with `(17 s) ^ (d - 1) ≤ n`, when `d ≥ 2`. -/
+theorem two_pow_le_size_of_computes_parity_of_depth_le_of_pow_le {C : Circuit signature n 1}
+    (hC : C.Computes interpretation (single (parity n))) (hs : 2 ≤ s) {d : ℕ} (hd₂ : 2 ≤ d)
+    (hd : C.depth ≤ d) (hn : (17 * s) ^ (d - 1) ≤ n) : 2 ^ s ≤ C.size :=
+  two_pow_le_size_of_computes_parity_of_depth_le hC hs hd (mul_pow_le_of_pow_le hs hd₂ hn)
+
+/-- **Håstad's theorem with the sharp exponent, when depth counts negations**, as a real bound: at
+least `2 ^ (n ^ (1 / (d - 1)) / 17) / 2` gates when `d ≥ 2` and `n ≥ 34 ^ (d - 1)`. -/
+theorem two_rpow_le_two_mul_size_of_computes_parity_of_depth_le {C : Circuit signature n 1}
+    (hC : C.Computes interpretation (single (parity n))) {d : ℕ} (hd₂ : 2 ≤ d)
+    (hd : C.depth ≤ d) (hn : 34 ^ (d - 1) ≤ n) :
+    (2 : ℝ) ^ ((n : ℝ) ^ (((d - 1 : ℕ) : ℝ)⁻¹) / 17) ≤ 2 * C.size :=
+  two_rpow_le_two_mul_of_forall hd₂ hn fun _ hs hsn =>
+    two_pow_le_size_of_computes_parity_of_depth_le_of_pow_le hC hs hd₂ hd hsn
+
+/-! ### Formulas -/
+
+/-- **Håstad's theorem with the sharp exponent, for formulas.** A formula of negations and unbounded
+fan-in conjunctions and disjunctions of AND/OR depth at most `d` computing the parity of `n` bits
+has at least `2 ^ s` operation nodes, for every `s ≥ 2` with `17 s (16 s + 1) ^ (d - 2) ≤ n`. -/
+theorem two_pow_le_size_of_formula_computes_parity_of_depthWith_le {F : Formula signature n}
+    (hF : F.Computes interpretation (parity n)) (hs : 2 ≤ s) {d : ℕ}
+    (hd : F.depthWith andOrCost ≤ d) (hn : 17 * s * (16 * s + 1) ^ (d - 2) ≤ n) :
+    2 ^ s ≤ F.size :=
+  F.size_toCircuit ▸ two_pow_le_size_of_computes_parity_of_depthWith_le hF.toCircuit hs
+    ((F.depthWith_toCircuit_le andOrCost).trans hd) hn
+
+/-- **Håstad's theorem with the sharp exponent, for formulas**, in round numbers: at least `2 ^ s`
+operation nodes for every `s ≥ 2` with `(17 s) ^ (d - 1) ≤ n`, when `d ≥ 2`. -/
+theorem two_pow_le_size_of_formula_computes_parity_of_pow_le {F : Formula signature n}
+    (hF : F.Computes interpretation (parity n)) (hs : 2 ≤ s) {d : ℕ} (hd₂ : 2 ≤ d)
+    (hd : F.depthWith andOrCost ≤ d) (hn : (17 * s) ^ (d - 1) ≤ n) : 2 ^ s ≤ F.size :=
+  two_pow_le_size_of_formula_computes_parity_of_depthWith_le hF hs hd
+    (mul_pow_le_of_pow_le hs hd₂ hn)
+
+/-- **Håstad's theorem with the sharp exponent, for formulas**, as a real bound: at least
+`2 ^ (n ^ (1 / (d - 1)) / 17) / 2` operation nodes when `d ≥ 2` and `n ≥ 34 ^ (d - 1)`. -/
+theorem two_rpow_le_two_mul_size_of_formula_computes_parity {F : Formula signature n}
+    (hF : F.Computes interpretation (parity n)) {d : ℕ} (hd₂ : 2 ≤ d)
+    (hd : F.depthWith andOrCost ≤ d) (hn : 34 ^ (d - 1) ≤ n) :
+    (2 : ℝ) ^ ((n : ℝ) ^ (((d - 1 : ℕ) : ℝ)⁻¹) / 17) ≤ 2 * F.size :=
+  two_rpow_le_two_mul_of_forall hd₂ hn fun _ hs hsn =>
+    two_pow_le_size_of_formula_computes_parity_of_pow_le hF hs hd₂ hd hsn
+
+end Cslib.Circuits.Boolean.Unbounded

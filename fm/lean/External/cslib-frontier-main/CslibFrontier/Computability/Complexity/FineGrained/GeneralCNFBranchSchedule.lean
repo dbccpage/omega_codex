@@ -1,0 +1,772 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger, Anton Kovsharov
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Init
+public import CslibFrontier.Computability.Complexity.FineGrained.SparseBranchAsymptotics
+public import CslibFrontier.Logics.Propositional.CNF.SparseDesignCounter
+public import CslibFrontier.Logics.Propositional.ClauseSet.Sparsification.Bounds
+public import CslibFrontier.Logics.Propositional.ClauseSet.Sparsification.CountingParameters
+public import CslibFrontier.Logics.Propositional.ClauseSet.Sparsification.CountingTree
+
+/-!
+# Section 6.4 Proposition 6.4 disjoint sparsification leaf-to-root schedule and recovery
+
+This module connects the Section 6.4 disjoint counting-sparsification tree
+(`CslibFrontier.Logics.Propositional.ClauseSet.Sparsification.CountingTree`,
+`CountingParameters`, and `Bounds`) with the Section 6.3 compiled parity-row
+`ReplacementDesign` recovery (`CslibFrontier.Logics.Propositional.CNF.SparseDesignCounter`) and the
+Section 5.5 / 6.3 `interpolationScale` domain-examination bounds
+(`CslibFrontier.Computability.Complexity.FineGrained.SparseBranchAsymptotics`) of
+[OpenAI, *The Exponential Time Hypothesis is False*][OpenAI2026ETH] (printed pp. 38–47):
+
+1. **Proposition 6.4 sparsification parameter and leaf clause-density bounds (§6.4, pp. 43–44)**:
+   At `s = numGroups n = ⌊√⌈log₂ n⌉ / ⌈log₂ ⌈log₂ n⌉⌉²⌋`, `CNF.prop64ThresholdBase k n` selects
+   the Appendix A.3 dyadic threshold base `M = countingThresholdBase k (numGroups n) ≥ 2`, and
+   `CNF.prop64Leaves k φ = countingLeaves (fun j => M ^ j) (reduce φ.toClauseSet)` enumerates the
+   disjoint counting-sparsification leaves of `φ`:
+   - `CNF.sum_modelCountOn_prop64Leaves` and `CNF.countP_eval_toCNF_prop64Leaves`: exact leaf-summed
+     model-count conservation `((φ.prop64Leaves k).map fun L => L.toCNF.modelCountOn declared).sum =
+     φ.modelCountOn declared` and `0`/`1` assignment partition.
+   - `CNF.length_le_of_mem_prop64Leaves`: for any width-`≤ k` CNF `φ : CNF V` and any leaf
+     `L ∈ φ.prop64Leaves k`, `L.toCNF` has clause width `≤ k`, per-variable occurrence at most
+     `2 * ∑ c ∈ range k, M ^ c`, and (when `1 ≤ Fintype.card V`) clause count
+     `L.toCNF.length ≤ CNF.prop64LeafClauseRatio k (Fintype.card V) * Fintype.card V`, where
+     `CNF.prop64LeafClauseRatio k n = 2 * (∑ c ∈ range k, M ^ c) + 1`.
+   - `CNF.exists_prop64ThresholdBase_le_mul_clog_sq` and
+     `CNF.exists_prop64LeafClauseRatio_le_mul_clog_pow`: for `k ≥ 2` and `n ≥ 2`,
+     `CNF.prop64ThresholdBase k n ≤ C_M * (Nat.clog 2 n) ^ 2` and
+     `CNF.prop64LeafClauseRatio k n ≤ C_B * (Nat.clog 2 n) ^ (2 * (k - 1))`, discharging the
+     Section 6.3 polylogarithmic clause-density hypothesis with exponent `β_B = 2 * (k - 1)`.
+2. **Unified Section 6.3 `ReplacementDesign` constant-term recovery and
+   `2 ^ (A * interpolationScale n)` domain-examination bounds (§5.4–5.5 & §6.3, pp. 38–43)**:
+   - `CNF.exists_branch_schedule_recovery_and_examBound_parityRowSystem_of_le_clog_pow` and
+     `CNF.exists_greedy_parityRowSystem_recovery_and_examBound_of_le_clog_pow`: combine
+     `SparseBranchAsymptotics` with `CNF.SparseDesignCounter` so that the same per-branch
+     `ReplacementDesign` family `D b` simultaneously certifies exact branch-summed constant-term
+     recovery of `commonZeroCount univ (φ.parityRowSystem rows)` (and `φ.modelCountOn Finset.univ`
+     after `3 * n` greedy rounds) via `univariateClearedParityTruncatedSum`, numerator degree at
+     most `(k * (rowBound (2 * β_B + 5) n' - 1)) * (8 * Fintype.card V)`, and per-branch /
+     branch-summed `2 ^ (A * interpolationScale (Fintype.card V))` domain-examination bounds.
+3. **End-to-end Proposition 6.4 leaf-to-root decomposition for arbitrary `k`-CNFs
+   (§6.4, pp. 43–44)**:
+   - `CNF.exists_prop64Leaves_greedy_recovery_and_examBound`: for any `k ≥ 2`, there exists
+     `N₂ ≥ 16384` such that for any finite variable type `V` with `N₂ ≤ Fintype.card V` and any
+     width-`≤ k` CNF `φ : CNF V` (with no clause-count or occurrence restriction on `φ`),
+     `φ.modelCountOn Finset.univ` equals the sum of `L.toCNF.modelCountOn Finset.univ` across
+     `L ∈ φ.prop64Leaves k`, and every leaf formula `L.toCNF` admits Lemma 6.1 initial parity rows
+     and Lemma 6.2 greedy extensions whose `3 * n`-round `ReplacementDesign` family recovers
+     `L.toCNF.modelCountOn Finset.univ` with univariate degree
+     `≤ (k * (rowBound β n' - 1)) * (8 * n)` and branch-summed examination count
+     `≤ (2 : ℝ) ^ ((CNF.prop64BranchExamScaleCoeff k + 32) * interpolationScale (Fintype.card V))`.
+
+## Main definitions
+
+* `Cslib.Logic.PL.CNF.prop64ThresholdBase`
+* `Cslib.Logic.PL.CNF.prop64LeafClauseRatio`
+* `Cslib.Logic.PL.CNF.prop64Leaves`
+* `Cslib.Logic.PL.CNF.prop64ScheduleExponent`
+* `Cslib.Logic.PL.CNF.prop64BranchExamScaleCoeff`
+* `Cslib.Logic.PL.CNF.ParityRowBranchRecovery`
+
+## Main results
+
+* `CNF.two_le_prop64ThresholdBase`
+* `CNF.one_le_prop64LeafClauseRatio`
+* `CNF.sum_modelCountOn_prop64Leaves`
+* `CNF.countP_eval_toCNF_prop64Leaves`
+* `CNF.length_le_of_mem_prop64Leaves`
+* `CNF.exists_prop64ThresholdBase_le_mul_clog_sq`
+* `CNF.prop64ThresholdBase_three_le`: width 3 with explicit constant `256`.
+* `CNF.prop64LeafClauseRatio_three_le`: width 3 with degree `2` and constant `2 ^ 19`.
+* `CNF.exists_prop64LeafClauseRatio_le_mul_clog_pow`
+* `CNF.ParityRowBranchExamBound.toRecovery`
+* `CNF.exists_branch_schedule_recovery_and_examBound_parityRowSystem_of_le_clog_pow`
+* `CNF.exists_greedy_parityRowSystem_recovery_and_examBound_of_le_clog_pow`
+* `CNF.exists_parityRowSystem_modelCountOn_recovery_and_examBound_of_le_clog_pow`
+* `CNF.exists_prop64Leaves_greedy_recovery_and_examBound`
+* `CNF.exists_prop64Leaves_modelCountOn_recovery_and_examBound`
+
+## References
+
+* [OpenAI, *The Exponential Time Hypothesis is False*][OpenAI2026ETH]
+  (Sections 5.4–5.5, pp. 38–39; Sections 6.1–6.4, pp. 39–44; Appendix A, pp. 44–47)
+-/
+
+public noncomputable section
+
+namespace Cslib.Logic.PL
+
+open Finset
+open Cslib.BitString
+open Cslib.LinearAlgebra
+open Cslib.Logic.PL.ClauseSet.Sparsification
+open Cslib.Complexity.SubexponentialSAT
+open Cslib.Complexity.SubexponentialSAT.ReplacementParams
+
+variable {V : Type*} {n' : ℕ}
+
+/-! ### 1. Proposition 6.4 sparsification parameter and leaf clause-density bounds -/
+
+/-- The Proposition 6.4 / Appendix A.3 dyadic threshold base
+`M = countingThresholdBase k (numGroups n)` at sparsification parameter
+`s = numGroups n = ⌊√⌈log₂ n⌉ / ⌈log₂ ⌈log₂ n⌉⌉²⌋`
+([OpenAI2026ETH], Proposition 6.4, pp. 43–44). -/
+@[expose] def CNF.prop64ThresholdBase (k n : ℕ) : ℕ :=
+  countingThresholdBase k (numGroups n)
+
+/-- The Proposition 6.4 leaf clause-to-variable ratio
+`B_leaf = 2 * (∑ c ∈ range k, (prop64ThresholdBase k n) ^ c) + 1` bounding
+`L.toCNF.length ≤ B_leaf * n` on every sparse leaf `L` over `n ≥ 1` variables. -/
+@[expose] def CNF.prop64LeafClauseRatio (k n : ℕ) : ℕ :=
+  2 * (∑ c ∈ range k, (CNF.prop64ThresholdBase k n) ^ c) + 1
+
+/-- The Proposition 6.4 disjoint counting-sparsification leaf list of `φ : CNF V` at geometric
+threshold schedule `θ j = (CNF.prop64ThresholdBase k (Fintype.card V)) ^ j`
+([OpenAI2026ETH], Lemma 6.3 & Proposition 6.4, pp. 43–44). -/
+@[expose] def CNF.prop64Leaves (k : ℕ) [Fintype V] [DecidableEq V] (φ : CNF V) :
+    List (ClauseSet V) :=
+  countingLeaves (fun j => (CNF.prop64ThresholdBase k (Fintype.card V)) ^ j)
+    (reduce φ.toClauseSet)
+
+/-- The Lemma 4.8 / Section 6.3 replacement schedule exponent `β = 2 * (2 * (k - 1)) + 5`
+associated to the Proposition 6.4 leaf clause-density exponent `β_B = 2 * (k - 1)`. -/
+@[expose] def CNF.prop64ScheduleExponent (k : ℕ) : ℕ :=
+  2 * (2 * (k - 1)) + 5
+
+/-- The single-branch `interpolationScale` exponent multiplier
+`CNF.parityBranchExamScaleCoeff k (2 * (k - 1))` for Proposition 6.4 leaf formulas. -/
+@[expose] def CNF.prop64BranchExamScaleCoeff (k : ℕ) : ℕ :=
+  CNF.parityBranchExamScaleCoeff k (2 * (k - 1))
+
+/-- `CNF.prop64ThresholdBase k n` is at least `2` for all `k, n : ℕ`. -/
+theorem CNF.two_le_prop64ThresholdBase (k n : ℕ) : 2 ≤ CNF.prop64ThresholdBase k n :=
+  two_le_countingThresholdBase k (numGroups n)
+
+/-- `CNF.prop64LeafClauseRatio k n` is at least `1` for all `k, n : ℕ`. -/
+theorem CNF.one_le_prop64LeafClauseRatio (k n : ℕ) : 1 ≤ CNF.prop64LeafClauseRatio k n :=
+  Nat.succ_pos _
+
+/-- **Proposition 6.4 additive model-count conservation:**
+Summing `L.toCNF.modelCountOn declared` across all leaves `L ∈ φ.prop64Leaves k` recovers
+`φ.modelCountOn declared`. -/
+theorem CNF.sum_modelCountOn_prop64Leaves [Fintype V] [DecidableEq V]
+    (k : ℕ) (φ : CNF V) (declared : Finset V) :
+    ((φ.prop64Leaves k).map fun L => L.toCNF.modelCountOn declared).sum =
+      φ.modelCountOn declared :=
+  sum_modelCountOn_countingLeaves_reduce_toClauseSet
+    (fun j => (CNF.prop64ThresholdBase k (Fintype.card V)) ^ j) φ declared
+
+/-- **Proposition 6.4 exact assignment partition:**
+For every assignment `x : V → Bool`, the number of leaf formulas `L.toCNF` (`L ∈ φ.prop64Leaves k`)
+satisfied by `x` is `1` if `φ.eval x = true` and `0` otherwise. -/
+theorem CNF.countP_eval_toCNF_prop64Leaves [Fintype V] [DecidableEq V]
+    (k : ℕ) (φ : CNF V) (x : V → Bool) :
+    ((φ.prop64Leaves k).map ClauseSet.toCNF).countP (fun F => F.eval x) =
+      if φ.eval x then 1 else 0 :=
+  countP_eval_toCNF_countingLeaves_of_sat_iff _
+    (sat_reduce_iff.trans (CNF.sat_toClauseSet_iff φ x))
+
+/-- **Proposition 6.4 leaf width, variable-occurrence, and clause-density bounds:**
+If `∀ c ∈ φ, c.length ≤ k`, then for every leaf `L ∈ φ.prop64Leaves k`:
+1. Every clause `c ∈ L.toCNF` has width `c.length ≤ k`.
+2. Every variable `v : V` occurs in at most
+   `2 * ∑ c ∈ range k, (CNF.prop64ThresholdBase k (Fintype.card V)) ^ c` clauses of `L.toCNF`.
+3. Whenever `1 ≤ Fintype.card V`,
+   `L.toCNF.length ≤ CNF.prop64LeafClauseRatio k (Fintype.card V) * Fintype.card V`. -/
+theorem CNF.length_le_of_mem_prop64Leaves [Fintype V] [DecidableEq V]
+    {φ : CNF V} {k : ℕ} (hk : ∀ c ∈ φ, c.length ≤ k)
+    {L : ClauseSet V} (hL : L ∈ φ.prop64Leaves k) :
+    (∀ c ∈ L.toCNF, c.length ≤ k) ∧
+    (∀ v : V, L.toCNF.occurrences v ≤
+      2 * ∑ c ∈ range k, (CNF.prop64ThresholdBase k (Fintype.card V)) ^ c) ∧
+    (1 ≤ Fintype.card V →
+      L.toCNF.length ≤ CNF.prop64LeafClauseRatio k (Fintype.card V) * Fintype.card V) := by
+  set M := CNF.prop64ThresholdBase k (Fintype.card V)
+  have hM2 := CNF.two_le_prop64ThresholdBase k (Fintype.card V)
+  have hθ1 : ∀ j, 1 ≤ M ^ j := fun j => Nat.one_le_pow j M (by omega)
+  have hsparse : Sparse (M ^ ·) L := sparse_of_mem_countingLeaves_pow hM2 hL
+  have hL_k : ∀ C ∈ L, C.card ≤ k := card_le_of_mem_countingLeaves (fun C hC => by
+    obtain ⟨c, hc, hcard⟩ := CNF.exists_card_le_of_mem_toClauseSet (reduce_subset _ hC)
+    exact hcard.trans (hk c hc)) hL
+  refine ⟨fun c hc => ClauseSet.length_le_of_mem_toCNF hL_k hc,
+    fun v => ClauseSet.occurrences_toCNF L v ▸ occurrences_le_of_sparse hθ1 hsparse hL_k v,
+    fun hn1 => ?_⟩
+  simp only [ClauseSet.toCNF, List.length_map, Finset.length_toList, CNF.prop64LeafClauseRatio]
+  calc L.card
+      ≤ 2 * (∑ c ∈ range k, M ^ c) * Fintype.card V + 1 := by
+        simpa only [card_univ] using
+          card_le_of_sparse hθ1 hsparse hL_k univ fun _ _ _ _ => mem_univ _
+    _ ≤ 2 * (∑ c ∈ range k, M ^ c) * Fintype.card V + Fintype.card V := by gcongr
+    _ = (2 * (∑ c ∈ range k, M ^ c) + 1) * Fintype.card V := by ring
+
+/-- For `s ≥ 2`, `⌈log₂ s⌉ + 1 ≤ s`. -/
+private theorem clog_succ_le_groups {s : ℕ} (hs : 2 ≤ s) : Nat.clog 2 s + 1 ≤ s := by
+  have hpow : s ≤ 2 ^ (s - 1) := by
+    have hpred : s - 1 < 2 ^ (s - 1) := Nat.lt_two_pow_self
+    omega
+  have hclog : Nat.clog 2 s ≤ s - 1 := Nat.clog_le_of_le_pow hpow
+  omega
+
+/-- Width 3: `CNF.prop64ThresholdBase 3 n ≤ 256 * ⌈log₂ n⌉` for every `n ≥ 2`.
+One group gives the value `512`, and `512 = 256 * 2`, so `256` is tight at `n = 3` and `n = 4`.
+With at least two groups, `sq_mul_pow_four_le_clog` gives the stronger
+`CNF.prop64ThresholdBase 3 n ≤ 128 * ⌈log₂ n⌉`. `2048` does not improve the one-group constant. -/
+theorem CNF.prop64ThresholdBase_three_le {n : ℕ} (hn : 2 ≤ n) :
+    CNF.prop64ThresholdBase 3 n ≤ 256 * Nat.clog 2 n := by
+  set lam := Nat.clog 2 n with hlam_def
+  set nu := Nat.clog 2 lam with hnu_def
+  set s := numGroups n with hs_def
+  have hlam1 : 1 ≤ lam := (Nat.lt_clog_iff_pow_lt one_lt_two).mpr (by omega)
+  unfold CNF.prop64ThresholdBase
+  rw [← hs_def]
+  rcases Nat.eq_zero_or_pos s with hs0 | hs
+  · rw [hs0, countingThresholdBase_zero]
+    omega
+  · have hnu : 1 ≤ nu := by
+      by_contra h0
+      have hnu0 : nu = 0 := by omega
+      have hs0 : s = 0 := by
+        rw [hs_def, numGroups, ← hlam_def, ← hnu_def, hnu0, show (0 : ℕ) ^ 2 = 0 by decide]
+        exact Nat.div_zero _
+      omega
+    have hlam2 : 2 ≤ lam := by
+      have hlt : 1 < lam :=
+        (Nat.lt_clog_iff_pow_lt (x := lam) (y := 0) one_lt_two).mp (by omega : 0 < nu)
+      omega
+    rcases eq_or_lt_of_le (Nat.succ_le_of_lt hs) with hs1 | hs2
+    · have h512 : countingThresholdBase 3 1 = 512 :=
+        countingThresholdBase_eq_two_pow (m := 9) (by decide) (by decide) (by decide) (by decide)
+      rw [← hs1, h512]
+      calc 512 = 256 * 2 := by decide
+        _ ≤ 256 * lam := Nat.mul_le_mul_left _ hlam2
+    · have hs2' : 2 ≤ s := Nat.succ_le_of_lt hs2
+      have hsq : s ^ 2 * nu ^ 4 ≤ lam := by
+        simpa [hs_def, hnu_def, hlam_def] using sq_mul_pow_four_le_clog n
+      have hlam4 : 4 ≤ lam := by
+        have hs4 : 4 ≤ s ^ 2 := by simpa using Nat.pow_le_pow_left hs2' 2
+        have hnu1 : 1 ≤ nu ^ 4 := by simpa using Nat.pow_le_pow_left hnu 4
+        exact (Nat.mul_le_mul hs4 hnu1).trans hsq
+      have hnu2 : 2 ≤ nu :=
+        Nat.succ_le_of_lt ((Nat.lt_clog_iff_pow_lt (x := lam) (y := 1) one_lt_two).mpr
+          (by omega : 2 ^ 1 < lam))
+      have h16 : 16 * s ^ 2 ≤ lam := by
+        have hpow : 16 ≤ nu ^ 4 := by simpa using Nat.pow_le_pow_left hnu2 4
+        calc 16 * s ^ 2
+            = s ^ 2 * 16 := by ring
+          _ ≤ s ^ 2 * nu ^ 4 := Nat.mul_le_mul_left _ hpow
+          _ ≤ lam := hsq
+      have hclog : Nat.clog 2 s + 1 ≤ s := clog_succ_le_groups hs2'
+      calc countingThresholdBase 3 s
+          ≤ 2048 * s * (Nat.clog 2 s + 1) := countingThresholdBase_three_le (by omega)
+        _ ≤ 2048 * s * s := Nat.mul_le_mul_left _ hclog
+        _ = 128 * (16 * s ^ 2) := by ring
+        _ ≤ 128 * lam := Nat.mul_le_mul_left _ h16
+        _ ≤ 256 * lam := by omega
+
+/-- Width 3: `CNF.prop64LeafClauseRatio 3 n ≤ 2 ^ 19 * (⌈log₂ n⌉) ^ 2` for every `n ≥ 2`.
+The uniform bound has degree `2 * (3 - 1) = 4` because it only knows
+`M ≤ C_M * (⌈log₂ n⌉) ^ 2`. `CNF.prop64ThresholdBase_three_le` gives `M ≤ 256 * ⌈log₂ n⌉`,
+so `M ^ 2` has degree 2. `2 ^ 19` is a convenient upper bound, not a tight constant. -/
+theorem CNF.prop64LeafClauseRatio_three_le {n : ℕ} (hn : 2 ≤ n) :
+    CNF.prop64LeafClauseRatio 3 n ≤ 2 ^ 19 * (Nat.clog 2 n) ^ 2 := by
+  set lam := Nat.clog 2 n
+  set M := CNF.prop64ThresholdBase 3 n
+  have hlam : 1 ≤ lam := (Nat.lt_clog_iff_pow_lt one_lt_two).mpr (by omega)
+  have hM : M ≤ 256 * lam := CNF.prop64ThresholdBase_three_le hn
+  have hM1 : 1 ≤ M := le_trans (by decide) (CNF.two_le_prop64ThresholdBase 3 n)
+  have hsum : ∑ c ∈ range 3, M ^ c ≤ 3 * M ^ 2 := by
+    rw [sum_range_succ, sum_range_succ, sum_range_succ, sum_range_zero, pow_zero, pow_one]
+    have h1 : 1 ≤ M ^ 2 := Nat.one_le_pow 2 M hM1
+    have hMsq : M ≤ M ^ 2 := by
+      simpa [pow_one] using Nat.pow_le_pow_right hM1 (by decide : 1 ≤ 2)
+    omega
+  have hpow : M ^ 2 ≤ (256 * lam) ^ 2 := Nat.pow_le_pow_left hM 2
+  have hone : 1 ≤ lam ^ 2 := Nat.one_le_pow 2 lam hlam
+  unfold CNF.prop64LeafClauseRatio
+  calc 2 * (∑ c ∈ range 3, M ^ c) + 1
+      ≤ 6 * M ^ 2 + lam ^ 2 := by
+        have : 2 * (∑ c ∈ range 3, M ^ c) ≤ 6 * M ^ 2 := by
+          simpa [show 2 * (3 * M ^ 2) = 6 * M ^ 2 by ring] using Nat.mul_le_mul_left 2 hsum
+        exact Nat.add_le_add this hone
+    _ ≤ 6 * (256 * lam) ^ 2 + lam ^ 2 := Nat.add_le_add_right (Nat.mul_le_mul_left _ hpow) _
+    _ = (6 * 256 ^ 2 + 1) * lam ^ 2 := by ring
+    _ ≤ 2 ^ 19 * lam ^ 2 := Nat.mul_le_mul_right _ (by decide)
+
+/-- **Proposition 6.4 polylogarithmic threshold-base bound (printed pp. 43–44):**
+For any `k ≥ 2`, there exists `C_M ≥ 1` such that for all `n ≥ 2`,
+`CNF.prop64ThresholdBase k n ≤ C_M * (Nat.clog 2 n) ^ 2`. -/
+theorem CNF.exists_prop64ThresholdBase_le_mul_clog_sq {k : ℕ} (hk : 2 ≤ k) :
+    ∃ C_M : ℕ, 1 ≤ C_M ∧ ∀ n : ℕ, 2 ≤ n →
+      CNF.prop64ThresholdBase k n ≤ C_M * (Nat.clog 2 n) ^ 2 := by
+  obtain ⟨A, hA⟩ := exists_countingThresholdBase_le_mul_clog hk
+  refine ⟨max (2 * A) 2, le_trans (by decide) (le_max_right _ _), fun n hn => ?_⟩
+  unfold CNF.prop64ThresholdBase
+  set lam := Nat.clog 2 n
+  have hlam1 : 1 ≤ lam := (Nat.lt_clog_iff_pow_lt one_lt_two).mpr (by omega)
+  rcases Nat.eq_zero_or_pos (numGroups n) with hs0 | hs_pos
+  · rw [hs0, countingThresholdBase_zero]
+    nlinarith [le_max_right (2 * A) 2, Nat.one_le_pow 2 lam hlam1]
+  · have hs_le : numGroups n ≤ lam := (Nat.div_le_self _ _).trans (Nat.sqrt_le_self _)
+    have hle : Nat.clog 2 (numGroups n) ≤ lam := (Nat.clog_le_iff_le_pow one_lt_two).mpr
+      (hs_le.trans (Nat.lt_two_pow_self (n := lam)).le)
+    have hclog_s : Nat.clog 2 (numGroups n) + 1 ≤ 2 * lam := by omega
+    calc countingThresholdBase k (numGroups n)
+        ≤ A * numGroups n * (Nat.clog 2 (numGroups n) + 1) := hA _ hs_pos
+      _ ≤ A * lam * (2 * lam) := by gcongr
+      _ = (2 * A) * lam ^ 2 := by ring
+      _ ≤ max (2 * A) 2 * lam ^ 2 := Nat.mul_le_mul_right _ (le_max_left _ _)
+
+/-- **Proposition 6.4 polylogarithmic leaf clause-density bound (`B = (log n)^{O_k(1)}`,
+printed p. 44):**
+For any `k ≥ 2`, there exists `C_B ≥ 1` such that for all `n ≥ 2`,
+`CNF.prop64LeafClauseRatio k n ≤ C_B * (Nat.clog 2 n) ^ (2 * (k - 1))`. -/
+theorem CNF.exists_prop64LeafClauseRatio_le_mul_clog_pow {k : ℕ} (hk : 2 ≤ k) :
+    ∃ C_B : ℕ, 1 ≤ C_B ∧ ∀ n : ℕ, 2 ≤ n →
+      CNF.prop64LeafClauseRatio k n ≤ C_B * (Nat.clog 2 n) ^ (2 * (k - 1)) := by
+  obtain ⟨C_M, _, hCM⟩ := CNF.exists_prop64ThresholdBase_le_mul_clog_sq hk
+  refine ⟨2 * k * C_M ^ (k - 1) + 1, Nat.succ_pos _, fun n hn => ?_⟩
+  set lam := Nat.clog 2 n
+  set M := CNF.prop64ThresholdBase k n
+  have hlam1 : 1 ≤ lam := (Nat.lt_clog_iff_pow_lt one_lt_two).mpr (by omega)
+  have hM1 : 1 ≤ M := le_trans (by decide) (CNF.two_le_prop64ThresholdBase k n)
+  have hM_bound : M ≤ C_M * lam ^ 2 := hCM n hn
+  have hsum_le :
+      ∑ c ∈ range k, M ^ c ≤ k * (C_M ^ (k - 1) * lam ^ (2 * (k - 1))) := by
+    calc ∑ c ∈ range k, M ^ c
+        ≤ ∑ _c ∈ range k, M ^ (k - 1) :=
+          sum_le_sum fun c hc => Nat.pow_le_pow_right hM1 (Nat.le_sub_one_of_lt (mem_range.mp hc))
+      _ = k * M ^ (k - 1) := by rw [sum_const, card_range, smul_eq_mul]
+      _ ≤ k * (C_M * lam ^ 2) ^ (k - 1) := by gcongr
+      _ = k * (C_M ^ (k - 1) * lam ^ (2 * (k - 1))) := by rw [Nat.mul_pow, ← pow_mul]
+  unfold CNF.prop64LeafClauseRatio
+  calc 2 * (∑ c ∈ range k, M ^ c) + 1
+      ≤ 2 * (k * (C_M ^ (k - 1) * lam ^ (2 * (k - 1)))) + lam ^ (2 * (k - 1)) :=
+        Nat.add_le_add (Nat.mul_le_mul_left 2 hsum_le) (Nat.one_le_pow _ lam hlam1)
+    _ = (2 * k * C_M ^ (k - 1) + 1) * lam ^ (2 * (k - 1)) := by ring
+
+/-! ### 2. Unified Section 6.3 `ReplacementDesign` recovery and `interpolationScale` bounds -/
+
+/-- Unified Section 6.3 post-branching `ReplacementDesign` constant-term recovery of `target : ℤ`,
+numerator degree bound, and single- / multi-branch `2 ^ (A * interpolationScale (Fintype.card V))`
+domain-examination bounds for `φ.parityRowSystem rows` at width cap `k`, schedule exponent `β`,
+single-branch scale multiplier `scaleCoeff`, row-weight cap `W`, and heavy-variable threshold
+`b₀`. -/
+abbrev CNF.ParityRowBranchRecovery [Fintype V] [DecidableEq V]
+    (φ : CNF V) (k β scaleCoeff W b₀ : ℕ) (rows : List (Fin φ.length → Bool))
+    (target : ℤ)
+    (e : ↥(univ \ heavyVars univ (univ : Finset (Fin rows.length))
+      (fun j => equationScope (φ.parityRowSystem rows j)) b₀) ≃ Fin n') : Prop :=
+  let S := heavyVars univ (univ : Finset (Fin rows.length))
+    (fun j => equationScope (φ.parityRowSystem rows j)) b₀
+  (Fintype.card V ≤ 2 * n' ∧ n' ≤ Fintype.card V) ∧
+  (∃ (hF : ∀ b : V → Bool,
+        Feasible β n' (b₀ + 1) (max (k * (W * 2 ^ k)) 1)
+          (∑ f : {j : Fin rows.length // j ∈ (univ : Finset (Fin rows.length))} ⊕ Fin n',
+            #(branchAugmentedScope S e univ (φ.parityRowSystem rows) b f)))
+      (D : ∀ b : V → Bool,
+        ReplacementDesign
+          (branchAugmentedScope S e univ (φ.parityRowSystem rows) b)
+          (numNodes n') (numGroups n') (intervalStart β n')
+          (rowBound β n') (tauRat n')),
+      target =
+        (∑ b ∈ branchAssignments S,
+          ((univariateClearedParityTruncatedSum (univ : Finset (Fin rows.length))
+            (φ.branchParityRowSystem rows S e b)
+            (commonDenom (numNodes n') (rowBound β n') : ℤ) k
+            (branchPrecision (Fintype.card V))
+            (designReplacementScaledIntMap (D b)
+              (fun j => Sum.inl ⟨j, mem_univ j⟩))).eval 0 /
+              clearedProductDenom
+                (commonDenom (numNodes n') (rowBound β n') : ℤ) k
+                (branchPrecision (Fintype.card V))
+                #(univ : Finset (Fin rows.length))) %
+                  ((2 : ℤ) ^ branchPrecision (Fintype.card V))) ∧
+      (∀ b : V → Bool,
+        (univariateClearedParityTruncatedSum (univ : Finset (Fin rows.length))
+          (φ.branchParityRowSystem rows S e b)
+          (commonDenom (numNodes n') (rowBound β n') : ℤ) k
+          (branchPrecision (Fintype.card V))
+          (designReplacementScaledIntMap (D b)
+            (fun j => Sum.inl ⟨j, mem_univ j⟩))).natDegree ≤
+          (k * (rowBound β n' - 1)) * (8 * Fintype.card V)) ∧
+      ∀ (b : V → Bool)
+          (s_active : Finset
+            ({j : Fin rows.length // j ∈ (univ : Finset (Fin rows.length))} ⊕ Fin n')),
+        let d := k * (rows.length + 2 * (branchPrecision (Fintype.card V) - 1))
+        let q := (d * rowBound β n') / numNodes n'
+        let C := (hF b).toCountingDesign (D b) s_active
+        (∑ t : Fin (numNodes n'),
+            (#{p : Finset (Fin n') × Finset (Fin n') | #p.1 ≤ q ∧ p.2 ⊆ p.1} : ℝ) *
+              (2 * (#(C.measurementBox t) : ℝ) *
+                ∑ g : Fin (numGroups n'), (Fintype.card (C.LocalCube t g) : ℝ))) ≤
+          (2 : ℝ) ^ ((scaleCoeff : ℝ) * interpolationScale (Fintype.card V))) ∧
+  ∀ (examSum : (V → Bool) → ℝ),
+    (∀ b ∈ branchAssignments S,
+      examSum b ≤ (2 : ℝ) ^ ((scaleCoeff : ℝ) * interpolationScale (Fintype.card V))) →
+    (∑ b ∈ branchAssignments S, examSum b) ≤
+      (2 : ℝ) ^ (((scaleCoeff + 32 : ℕ) : ℝ) * interpolationScale (Fintype.card V))
+
+/-- Combine `CNF.ParityRowBranchExamBound` with `CNF.SparseDesignCounter` so that the chosen
+per-branch `ReplacementDesign` family recovers `commonZeroCount univ (φ.parityRowSystem rows)`
+via `univariateClearedParityTruncatedSum` with bounded numerator degree. -/
+theorem CNF.ParityRowBranchExamBound.toRecovery [Fintype V] [DecidableEq V]
+    {φ : CNF V} {k β_B W b₀ : ℕ} {rows : List (Fin φ.length → Bool)}
+    {e : ↥(univ \ heavyVars univ (univ : Finset (Fin rows.length))
+      (fun j => equationScope (φ.parityRowSystem rows j)) b₀) ≃ Fin n'}
+    (h : CNF.ParityRowBranchExamBound φ k β_B W b₀ rows e)
+    (hk : ∀ c ∈ φ, c.length ≤ k)
+    (hlen : rows.length ≤ 6 * Fintype.card V) :
+    CNF.ParityRowBranchRecovery φ k (2 * β_B + 5) (CNF.parityBranchExamScaleCoeff k β_B)
+      W b₀ rows
+      (commonZeroCount (univ : Finset (Fin rows.length)) (φ.parityRowSystem rows) : ℤ) e := by
+  obtain ⟨hn_bounds, hbranch, hsum⟩ := h
+  choose hF D hexam using hbranch
+  have hprec : rows.length + 2 * (branchPrecision (Fintype.card V) - 1) ≤ 8 * Fintype.card V := by
+    unfold branchPrecision
+    omega
+  exact ⟨hn_bounds, ⟨hF, D,
+    CNF.commonZeroCount_parityRowSystem_eq_sum_branch_emod_ediv_design hk rows _ e
+      (fun b => branchAugmentedScope _ e univ (φ.parityRowSystem rows) b) D
+      (fun _ j => Sum.inl ⟨j, mem_univ j⟩),
+    fun b => (CNF.natDegree_univariateClearedParityTruncatedSum_branchParityRowSystem_le hk rows _
+      e b (D b) (fun j => Sum.inl ⟨j, mem_univ j⟩) (branchPrecision (Fintype.card V))).trans
+      (Nat.mul_le_mul_left _ hprec),
+    hexam⟩, hsum⟩
+
+/-- **Unified Section 6.3 schedule feasibility, `ReplacementDesign` constant-term recovery,
+degree bound, and `2 ^ (A * interpolationScale n)` examination bound for `CNF.parityRowSystem`:**
+For any `k C_B β_B : ℕ`, at the threshold `N₁ ≥ 16384` of
+`CNF.exists_branch_schedule_and_examBound_parityRowSystem_of_le_clog_pow k C_B β_B`, whenever
+`∀ c ∈ φ, c.length ≤ k`, `N₁ ≤ Fintype.card V`, `φ.length ≤ B * Fintype.card V`,
+`B ≤ C_B * Nat.clog 2 (Fintype.card V) ^ β_B`, `W ≤ initialRowWeightBound B φ.length`,
+`∀ r ∈ rows, weight r ≤ W`, and `rows.length ≤ 6 * Fintype.card V`, at
+`b₀ = CNF.parityBranchThreshold k W (Fintype.card V)` and `β = 2 * β_B + 5`, there exist
+per-branch feasibility proofs `hF b` and concrete `ReplacementDesign`s `D b` such that:
+1. `(commonZeroCount univ (φ.parityRowSystem rows) : ℤ) = (numPassing φ.violations rows : ℤ)` equals
+   the branch-summed constant-term evaluation of `univariateClearedParityTruncatedSum`.
+2. Every branch polynomial has
+   `natDegree ≤ (k * (rowBound (2 * β_B + 5) n' - 1)) * (8 * Fintype.card V)`.
+3. Every branch `b : V → Bool` has domain-examination count at most
+   `(2 : ℝ) ^ ((CNF.parityBranchExamScaleCoeff k β_B : ℝ) * interpolationScale (Fintype.card V))`,
+   and any per-branch examination family bounded by that quantity sums across `branchAssignments S`
+   to at most `(2 : ℝ) ^ (((CNF.parityBranchExamScaleCoeff k β_B + 32 : ℕ) : ℝ) *`
+   `interpolationScale (Fintype.card V))`. -/
+theorem CNF.exists_branch_schedule_recovery_and_examBound_parityRowSystem_of_le_clog_pow
+    (k C_B β_B : ℕ) :
+    ∃ N₁ : ℕ, 16384 ≤ N₁ ∧
+      ∀ {V : Type*} [Fintype V] [DecidableEq V]
+        {φ : CNF V} ⦃n' B W : ℕ⦄,
+        (∀ c ∈ φ, c.length ≤ k) →
+        N₁ ≤ Fintype.card V →
+        φ.length ≤ B * Fintype.card V →
+        B ≤ C_B * Nat.clog 2 (Fintype.card V) ^ β_B →
+        W ≤ initialRowWeightBound B φ.length →
+        ∀ {rows : List (Fin φ.length → Bool)},
+          (∀ r ∈ rows, weight r ≤ W) →
+          rows.length ≤ 6 * Fintype.card V →
+          let b₀ := CNF.parityBranchThreshold k W (Fintype.card V)
+          let S := heavyVars univ (univ : Finset (Fin rows.length))
+            (fun j => equationScope (φ.parityRowSystem rows j)) b₀
+          ∀ (e : ↥(univ \ S) ≃ Fin n'),
+            CNF.ParityRowBranchRecovery φ k (2 * β_B + 5)
+              (CNF.parityBranchExamScaleCoeff k β_B) W b₀ rows
+              (commonZeroCount (univ : Finset (Fin rows.length)) (φ.parityRowSystem rows) : ℤ)
+              e := by
+  obtain ⟨N₁, hN₁, hsched⟩ :=
+    CNF.exists_branch_schedule_and_examBound_parityRowSystem_of_le_clog_pow k C_B β_B
+  exact ⟨N₁, hN₁, fun {V _ _ φ n' B W} hk hcard hm hB hW_bound {rows} hW hlen e =>
+    (hsched hk hcard hm hB hW_bound hW hlen e).toRecovery hk hlen⟩
+
+/-- **Unified Lemma 6.1 + Lemma 6.2 + Section 6.3 greedy parity-test schedule with
+`ReplacementDesign` constant-term recovery and `2 ^ (A * interpolationScale n)` bounds:**
+For any `k C_B β_B : ℕ`, at the threshold `N₁ ≥ 16384` of
+`CNF.exists_greedy_parityRowSystem_branch_schedule_and_examBound_of_le_clog_pow k C_B β_B`, for
+any width-`≤ k` CNF `φ : CNF V` with `N₁ ≤ Fintype.card V`, `1 ≤ B`,
+`B ≤ C_B * Nat.clog 2 (Fintype.card V) ^ β_B`, and `φ.length ≤ B * Fintype.card V`, there exist
+initial rows `A₀` (`A₀.length ≤ 3 * Fintype.card V`, weight `≤ D₀`) such that for any greedy
+extension `A` up to stage `3 * Fintype.card V`:
+1. `commonZeroCount univ (φ.parityRowSystem (A (3 * Fintype.card V))) = φ.modelCountOn univ`.
+2. At every stage `i ≤ 3 * Fintype.card V`, `(A i).length ≤ 6 * Fintype.card V`, and for any
+   `e : ↥(univ \ S_i) ≃ Fin n'`, there exist per-branch `hF b` and `D b` recovering
+   `commonZeroCount univ (φ.parityRowSystem (A i))` (and `φ.modelCountOn Finset.univ` at stage
+   `3 * Fintype.card V`) via `univariateClearedParityTruncatedSum` with numerator degree
+   `≤ (k * (rowBound (2 * β_B + 5) n' - 1)) * (8 * Fintype.card V)` and per-branch / branch-summed
+   `2 ^ (A * interpolationScale n)` domain-examination bounds. -/
+theorem CNF.exists_greedy_parityRowSystem_recovery_and_examBound_of_le_clog_pow
+    (k C_B β_B : ℕ) :
+    ∃ N₁ : ℕ, 16384 ≤ N₁ ∧
+      ∀ {V : Type*} [Fintype V] [DecidableEq V]
+        (φ : CNF V) {B : ℕ},
+        (∀ c ∈ φ, c.length ≤ k) →
+        N₁ ≤ Fintype.card V →
+        1 ≤ B →
+        B ≤ C_B * Nat.clog 2 (Fintype.card V) ^ β_B →
+        φ.length ≤ B * Fintype.card V →
+        let D₀ := initialRowWeightBound B φ.length
+        let P := greedyRowListLength B φ.length
+        let b₀ := CNF.parityBranchThreshold k D₀ (Fintype.card V)
+        ∃ A₀ : List (Fin φ.length → Bool), A₀.length ≤ 3 * Fintype.card V ∧
+          (∀ r ∈ A₀, weight r ≤ D₀) ∧
+          ∀ (A : ℕ → List (Fin φ.length → Bool))
+            (γ : ℕ → Fin P → Fin φ.length × Bool),
+            A 0 = A₀ → (∀ i, A (i + 1) = A i ++ [testRow (γ i)]) →
+            (∀ i (γ' : Fin P → Fin φ.length × Bool),
+              commonZeroCount univ (φ.parityRowSystem (A i ++ [testRow (γ i)])) ≤
+                commonZeroCount univ (φ.parityRowSystem (A i ++ [testRow γ']))) →
+            commonZeroCount univ (φ.parityRowSystem (A (3 * Fintype.card V))) =
+              φ.modelCountOn Finset.univ ∧
+            ∀ i ≤ 3 * Fintype.card V,
+              (A i).length ≤ 6 * Fintype.card V ∧
+              let S := heavyVars univ (univ : Finset (Fin (A i).length))
+                (fun j => equationScope (φ.parityRowSystem (A i) j)) b₀
+              ∀ ⦃n' : ℕ⦄ (e : ↥(univ \ S) ≃ Fin n'),
+                CNF.ParityRowBranchRecovery φ k (2 * β_B + 5)
+                  (CNF.parityBranchExamScaleCoeff k β_B) D₀ b₀ (A i)
+                  (commonZeroCount (univ : Finset (Fin (A i).length))
+                    (φ.parityRowSystem (A i)) : ℤ) e := by
+  obtain ⟨N₁, hN₁, hgreedy_sched⟩ :=
+    CNF.exists_greedy_parityRowSystem_branch_schedule_and_examBound_of_le_clog_pow k C_B β_B
+  refine ⟨N₁, hN₁, fun {V _ _} φ {B} hk hcard hB1 hB_le hm => ?_⟩
+  intro D₀ P b₀
+  obtain ⟨A₀, hlen0, hw0, hgreedy⟩ := hgreedy_sched φ hk hcard hB1 hB_le hm
+  refine ⟨A₀, hlen0, hw0, fun A γ h0 hA hγ => ?_⟩
+  obtain ⟨hcount, hstage⟩ := hgreedy A γ h0 hA hγ
+  exact ⟨hcount, fun i hi => ⟨(hstage i hi).1, fun ⦃_⦄ e =>
+    ((hstage i hi).2 e).toRecovery hk (hstage i hi).1⟩⟩
+
+private noncomputable def nextGreedyStep [Fintype V] [DecidableEq V]
+    (φ : CNF V) (P : ℕ) [Nonempty (Fin φ.length)]
+    (L : List (Fin φ.length → Bool)) : Fin P → Fin φ.length × Bool :=
+  (exists_min_image (univ : Finset (Fin P → Fin φ.length × Bool))
+    (fun γ' => commonZeroCount univ (φ.parityRowSystem (L ++ [testRow γ'])))
+    univ_nonempty).choose
+
+private noncomputable def greedyTrajectory [Fintype V] [DecidableEq V]
+    (φ : CNF V) (P : ℕ) [Nonempty (Fin φ.length)]
+    (A₀ : List (Fin φ.length → Bool)) : ℕ → List (Fin φ.length → Bool)
+  | 0 => A₀
+  | i + 1 =>
+    let L := greedyTrajectory φ P A₀ i
+    L ++ [testRow (nextGreedyStep φ P L)]
+
+/-- **Unconditional Section 6.3 parity-row system existence, `ReplacementDesign` recovery of
+`φ.modelCountOn Finset.univ`, degree bound, and `2 ^ (A * interpolationScale n)` examination
+bound:**
+For any `k C_B β_B : ℕ`, there exists `N₁ ≥ 16384` such that for any width-`≤ k` CNF `φ : CNF V`
+with `N₁ ≤ Fintype.card V`, `1 ≤ B`, `B ≤ C_B * Nat.clog 2 (Fintype.card V) ^ β_B`, and
+`φ.length ≤ B * Fintype.card V` (including `φ = []`), at
+`D₀ = initialRowWeightBound B φ.length` and
+`b₀ = CNF.parityBranchThreshold k D₀ (Fintype.card V)`, there exists a parity-row list
+`rows : List (Fin φ.length → Bool)` (`rows.length ≤ 6 * Fintype.card V`) such that:
+1. `commonZeroCount univ (φ.parityRowSystem rows) = φ.modelCountOn Finset.univ`.
+2. For any free-variable equivalence `e : ↥(univ \ S) ≃ Fin n'`, there exist per-branch `hF b` and
+   concrete `ReplacementDesign`s `D b` such that `(φ.modelCountOn Finset.univ : ℤ)` equals the
+   branch-summed constant-term evaluation of `univariateClearedParityTruncatedSum`, with numerator
+   degree `≤ (k * (rowBound (2 * β_B + 5) n' - 1)) * (8 * Fintype.card V)` and single-branch /
+   branch-summed `2 ^ (A * interpolationScale (Fintype.card V))` domain-examination bounds. -/
+theorem CNF.exists_parityRowSystem_modelCountOn_recovery_and_examBound_of_le_clog_pow
+    (k C_B β_B : ℕ) :
+    ∃ N₁ : ℕ, 16384 ≤ N₁ ∧
+      ∀ {V : Type*} [Fintype V] [DecidableEq V]
+        (φ : CNF V) {B : ℕ},
+        (∀ c ∈ φ, c.length ≤ k) →
+        N₁ ≤ Fintype.card V →
+        1 ≤ B →
+        B ≤ C_B * Nat.clog 2 (Fintype.card V) ^ β_B →
+        φ.length ≤ B * Fintype.card V →
+        let D₀ := initialRowWeightBound B φ.length
+        let b₀ := CNF.parityBranchThreshold k D₀ (Fintype.card V)
+        ∃ rows : List (Fin φ.length → Bool),
+          rows.length ≤ 6 * Fintype.card V ∧
+          commonZeroCount univ (φ.parityRowSystem rows) = φ.modelCountOn Finset.univ ∧
+          let S := heavyVars univ (univ : Finset (Fin rows.length))
+            (fun j => equationScope (φ.parityRowSystem rows j)) b₀
+          ∀ ⦃n' : ℕ⦄ (e : ↥(univ \ S) ≃ Fin n'),
+            CNF.ParityRowBranchRecovery φ k (2 * β_B + 5)
+              (CNF.parityBranchExamScaleCoeff k β_B) D₀ b₀ rows
+              (φ.modelCountOn Finset.univ : ℤ) e := by
+  obtain ⟨N_row, hN_row16, hrow_rec⟩ :=
+    CNF.exists_branch_schedule_recovery_and_examBound_parityRowSystem_of_le_clog_pow k C_B β_B
+  obtain ⟨N_gr, _, hgreedy_rec⟩ :=
+    CNF.exists_greedy_parityRowSystem_recovery_and_examBound_of_le_clog_pow k C_B β_B
+  refine ⟨max N_row N_gr, le_trans hN_row16 (le_max_left _ _),
+    fun {V _ _} φ {B} hk hcard hB1 hB_le hm => ?_⟩
+  intro D₀ b₀
+  rcases Nat.eq_zero_or_pos φ.length with hlen0 | hlen_pos
+  · have hnil : φ = [] := List.eq_nil_of_length_eq_zero hlen0
+    have hcount_nil :
+        commonZeroCount (univ : Finset (Fin ([] : List (Fin φ.length → Bool)).length))
+          (φ.parityRowSystem []) = φ.modelCountOn Finset.univ := by
+      rw [CNF.commonZeroCount_parityRowSystem_eq_modelCountOn_add]
+      suffices #{σ : V → Bool | φ.eval σ = false ∧ PassesTests φ.violations [] σ} = 0 by omega
+      exact card_eq_zero.2 (filter_eq_empty_iff.2 fun _ _ ⟨hev, _⟩ => Bool.noConfusion (hnil ▸ hev))
+    exact ⟨[], Nat.zero_le _, hcount_nil, fun ⦃_⦄ e =>
+      hcount_nil ▸ hrow_rec hk ((le_max_left _ _).trans hcard) hm hB_le le_rfl
+        (fun _ hr => by cases hr) (Nat.zero_le _) e⟩
+  · have : Nonempty (Fin φ.length) := ⟨⟨0, hlen_pos⟩⟩
+    obtain ⟨A₀, _, _, hgreedy⟩ := hgreedy_rec φ hk ((le_max_right _ _).trans hcard) hB1 hB_le hm
+    let P := greedyRowListLength B φ.length
+    let A := greedyTrajectory φ P A₀
+    obtain ⟨hcount, hstage⟩ := hgreedy A (fun i => nextGreedyStep φ P (A i)) rfl (fun _ => rfl)
+      fun i γ' => (exists_min_image (univ : Finset (Fin P → Fin φ.length × Bool))
+        (fun γ'' => commonZeroCount univ (φ.parityRowSystem (A i ++ [testRow γ''])))
+        univ_nonempty).choose_spec.2 γ' (mem_univ γ')
+    obtain ⟨hlen_final, hstage_final⟩ := hstage (3 * Fintype.card V) le_rfl
+    exact ⟨A (3 * Fintype.card V), hlen_final, hcount, fun ⦃_⦄ e => hcount ▸ hstage_final e⟩
+
+/-! ### 3. Section 6.4 Proposition 6.4 leaf-to-root decomposition for arbitrary `k`-CNFs -/
+
+private theorem exists_prop64Leaves_of_le_clog_pow.{u} {k : ℕ} (hk : 2 ≤ k)
+    (Q : ∀ {V : Type u} [Fintype V] [DecidableEq V], CNF V → ℕ → Prop)
+    (hsparse : ∀ C_B : ℕ, ∃ N₁ : ℕ, 16384 ≤ N₁ ∧
+      ∀ {V : Type u} [Fintype V] [DecidableEq V] (ψ : CNF V) {B : ℕ},
+        (∀ c ∈ ψ, c.length ≤ k) →
+        N₁ ≤ Fintype.card V →
+        1 ≤ B →
+        B ≤ C_B * Nat.clog 2 (Fintype.card V) ^ (2 * (k - 1)) →
+        ψ.length ≤ B * Fintype.card V →
+        Q ψ B) :
+    ∃ N₂ : ℕ, 16384 ≤ N₂ ∧
+      ∀ {V : Type u} [Fintype V] [DecidableEq V] (φ : CNF V),
+        (∀ c ∈ φ, c.length ≤ k) →
+        N₂ ≤ Fintype.card V →
+        ((φ.prop64Leaves k).map fun L => L.toCNF.modelCountOn Finset.univ).sum =
+          φ.modelCountOn Finset.univ ∧
+        ∀ L ∈ φ.prop64Leaves k,
+          let ψ := L.toCNF
+          let B := CNF.prop64LeafClauseRatio k (Fintype.card V)
+          (∀ c ∈ ψ, c.length ≤ k) ∧
+          ψ.length ≤ B * Fintype.card V ∧
+          Q ψ B := by
+  obtain ⟨C_B, _, hCB⟩ := CNF.exists_prop64LeafClauseRatio_le_mul_clog_pow hk
+  obtain ⟨N₁, hN₁, hrec⟩ := hsparse C_B
+  refine ⟨N₁, hN₁, fun {V _ _} φ hk_φ hcard =>
+    ⟨CNF.sum_modelCountOn_prop64Leaves k φ Finset.univ, fun L hL => ?_⟩⟩
+  intro ψ B
+  obtain ⟨hk_ψ, _, hlen_ψ⟩ := CNF.length_le_of_mem_prop64Leaves hk_φ hL
+  have hm_ψ : ψ.length ≤ B * Fintype.card V := hlen_ψ (by omega)
+  exact ⟨hk_ψ, hm_ψ, hrec ψ hk_ψ hcard
+    (CNF.one_le_prop64LeafClauseRatio k (Fintype.card V))
+    (hCB (Fintype.card V) (by omega)) hm_ψ⟩
+
+/-- **Proposition 6.4 end-to-end disjoint sparsification leaf-to-root decomposition,
+`ReplacementDesign` constant-term recovery, and `2 ^ (A * interpolationScale n)` examination
+bounds for arbitrary `k`-CNFs ([OpenAI2026ETH], §6.4, pp. 43–44):**
+For any `k ≥ 2`, there exists `N₂ ≥ 16384` such that for any finite variable type `V` with
+`N₂ ≤ Fintype.card V` and any width-`≤ k` CNF `φ : CNF V` (with no clause-count or
+variable-occurrence restriction on `φ`):
+1. **Exact leaf-summed model-count conservation:**
+   `((φ.prop64Leaves k).map fun L => L.toCNF.modelCountOn Finset.univ).sum =`
+   `φ.modelCountOn Finset.univ`.
+2. **Per-leaf greedy parity-design recovery and `interpolationScale` examination bounds:**
+   For every leaf `L ∈ φ.prop64Leaves k`, setting `ψ := L.toCNF`,
+   `B := CNF.prop64LeafClauseRatio k (Fintype.card V)`,
+   `D₀ := initialRowWeightBound B ψ.length`,
+   `P := greedyRowListLength B ψ.length`, and
+   `b₀ := CNF.parityBranchThreshold k D₀ (Fintype.card V)`:
+   - `(∀ c ∈ ψ, c.length ≤ k) ∧ ψ.length ≤ B * Fintype.card V`, and
+   - `ψ` admits Lemma 6.1 initial parity rows `A₀` (`A₀.length ≤ 3 * Fintype.card V`, row weight
+     `≤ D₀`) such that for any Lemma 6.2 greedy extension `A` up to stage `3 * Fintype.card V`:
+     - `commonZeroCount univ (ψ.parityRowSystem (A (3 * Fintype.card V))) = ψ.modelCountOn univ`,
+     - at every stage `i ≤ 3 * Fintype.card V`, `(A i).length ≤ 6 * Fintype.card V`, and for any
+       free-variable equivalence `e : ↥(univ \ S_i) ≃ Fin n'`, there exist per-branch `hF b` and
+       concrete `ReplacementDesign`s `D b` at schedule exponent `β = CNF.prop64ScheduleExponent k`
+       recovering `commonZeroCount univ (ψ.parityRowSystem (A i))` (and `L.toCNF.modelCountOn univ`
+       at stage `3 * Fintype.card V`) via `univariateClearedParityTruncatedSum` with numerator
+       degree `≤ (k * (rowBound (CNF.prop64ScheduleExponent k) n' - 1)) * (8 * Fintype.card V)`,
+       single-branch examination count at most
+       `(2 : ℝ) ^ ((CNF.prop64BranchExamScaleCoeff k : ℝ) * interpolationScale (Fintype.card V))`,
+       and branch-summed examination count at most
+       `(2 : ℝ) ^ (((CNF.prop64BranchExamScaleCoeff k + 32 : ℕ) : ℝ) *`
+       `interpolationScale (Fintype.card V))`. -/
+theorem CNF.exists_prop64Leaves_greedy_recovery_and_examBound {k : ℕ} (hk : 2 ≤ k) :
+    ∃ N₂ : ℕ, 16384 ≤ N₂ ∧
+      ∀ {V : Type*} [Fintype V] [DecidableEq V]
+        (φ : CNF V),
+        (∀ c ∈ φ, c.length ≤ k) →
+        N₂ ≤ Fintype.card V →
+        ((φ.prop64Leaves k).map fun L => L.toCNF.modelCountOn Finset.univ).sum =
+          φ.modelCountOn Finset.univ ∧
+        ∀ L ∈ φ.prop64Leaves k,
+          let ψ := L.toCNF
+          let B := CNF.prop64LeafClauseRatio k (Fintype.card V)
+          let D₀ := initialRowWeightBound B ψ.length
+          let P := greedyRowListLength B ψ.length
+          let b₀ := CNF.parityBranchThreshold k D₀ (Fintype.card V)
+          (∀ c ∈ ψ, c.length ≤ k) ∧
+          ψ.length ≤ B * Fintype.card V ∧
+          ∃ A₀ : List (Fin ψ.length → Bool), A₀.length ≤ 3 * Fintype.card V ∧
+            (∀ r ∈ A₀, weight r ≤ D₀) ∧
+            ∀ (A : ℕ → List (Fin ψ.length → Bool))
+              (γ : ℕ → Fin P → Fin ψ.length × Bool),
+              A 0 = A₀ → (∀ i, A (i + 1) = A i ++ [testRow (γ i)]) →
+              (∀ i (γ' : Fin P → Fin ψ.length × Bool),
+                commonZeroCount univ (ψ.parityRowSystem (A i ++ [testRow (γ i)])) ≤
+                  commonZeroCount univ (ψ.parityRowSystem (A i ++ [testRow γ']))) →
+              commonZeroCount univ (ψ.parityRowSystem (A (3 * Fintype.card V))) =
+                ψ.modelCountOn Finset.univ ∧
+              ∀ i ≤ 3 * Fintype.card V,
+                (A i).length ≤ 6 * Fintype.card V ∧
+                let S := heavyVars univ (univ : Finset (Fin (A i).length))
+                  (fun j => equationScope (ψ.parityRowSystem (A i) j)) b₀
+                ∀ ⦃n' : ℕ⦄ (e : ↥(univ \ S) ≃ Fin n'),
+                  CNF.ParityRowBranchRecovery ψ k (CNF.prop64ScheduleExponent k)
+                    (CNF.prop64BranchExamScaleCoeff k) D₀ b₀ (A i)
+                    (commonZeroCount (univ : Finset (Fin (A i).length))
+                      (ψ.parityRowSystem (A i)) : ℤ) e :=
+  exists_prop64Leaves_of_le_clog_pow hk _ fun C_B =>
+    CNF.exists_greedy_parityRowSystem_recovery_and_examBound_of_le_clog_pow k C_B (2 * (k - 1))
+
+/-- **Proposition 6.4 unconditional leaf-to-root `modelCountOn` recovery and
+`2 ^ (A * interpolationScale n)` examination bounds for arbitrary `k`-CNFs
+([OpenAI2026ETH], §6.4, pp. 43–44):**
+For any `k ≥ 2`, there exists `N₂ ≥ 16384` such that for any finite variable type `V` with
+`N₂ ≤ Fintype.card V` and any width-`≤ k` CNF `φ : CNF V` (with no clause-count, occurrence, or
+nonemptiness restriction on `φ` or its leaves):
+1. `((φ.prop64Leaves k).map fun L => L.toCNF.modelCountOn Finset.univ).sum =`
+   `φ.modelCountOn Finset.univ`.
+2. For every leaf `L ∈ φ.prop64Leaves k` (`ψ := L.toCNF`), there unconditionally exists a parity-row
+   list `rows : List (Fin ψ.length → Bool)` (`rows.length ≤ 6 * Fintype.card V`) such that
+   `commonZeroCount univ (ψ.parityRowSystem rows) = ψ.modelCountOn Finset.univ`, and for any
+   free-variable equivalence `e : ↥(univ \ S) ≃ Fin n'`, there exist per-branch `hF b` and concrete
+   `ReplacementDesign`s `D b` at schedule exponent `β = CNF.prop64ScheduleExponent k` recovering
+   `(L.toCNF.modelCountOn Finset.univ : ℤ)` via `univariateClearedParityTruncatedSum` with
+   numerator degree
+   `≤ (k * (rowBound (CNF.prop64ScheduleExponent k) n' - 1)) * (8 * Fintype.card V)`
+   and single-branch / branch-summed `2 ^ (A * interpolationScale (Fintype.card V))`
+   domain-examination bounds. -/
+theorem CNF.exists_prop64Leaves_modelCountOn_recovery_and_examBound {k : ℕ} (hk : 2 ≤ k) :
+    ∃ N₂ : ℕ, 16384 ≤ N₂ ∧
+      ∀ {V : Type*} [Fintype V] [DecidableEq V]
+        (φ : CNF V),
+        (∀ c ∈ φ, c.length ≤ k) →
+        N₂ ≤ Fintype.card V →
+        ((φ.prop64Leaves k).map fun L => L.toCNF.modelCountOn Finset.univ).sum =
+          φ.modelCountOn Finset.univ ∧
+        ∀ L ∈ φ.prop64Leaves k,
+          let ψ := L.toCNF
+          let B := CNF.prop64LeafClauseRatio k (Fintype.card V)
+          let D₀ := initialRowWeightBound B ψ.length
+          let b₀ := CNF.parityBranchThreshold k D₀ (Fintype.card V)
+          (∀ c ∈ ψ, c.length ≤ k) ∧
+          ψ.length ≤ B * Fintype.card V ∧
+          ∃ rows : List (Fin ψ.length → Bool),
+            rows.length ≤ 6 * Fintype.card V ∧
+            commonZeroCount univ (ψ.parityRowSystem rows) = ψ.modelCountOn Finset.univ ∧
+            let S := heavyVars univ (univ : Finset (Fin rows.length))
+              (fun j => equationScope (ψ.parityRowSystem rows j)) b₀
+            ∀ ⦃n' : ℕ⦄ (e : ↥(univ \ S) ≃ Fin n'),
+              CNF.ParityRowBranchRecovery ψ k (CNF.prop64ScheduleExponent k)
+                (CNF.prop64BranchExamScaleCoeff k) D₀ b₀ rows
+                (ψ.modelCountOn Finset.univ : ℤ) e :=
+  exists_prop64Leaves_of_le_clog_pow hk _ fun C_B =>
+    CNF.exists_parityRowSystem_modelCountOn_recovery_and_examBound_of_le_clog_pow
+      k C_B (2 * (k - 1))
+
+end Cslib.Logic.PL

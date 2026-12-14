@@ -1,0 +1,125 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Complexity.CookLevin.RunFeatures
+public import CslibFrontier.Computability.Complexity.CookLevin.Encoding
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Int
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Tape
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Window
+import CslibFrontier.Tactic.PolyTime
+
+/-!
+# Polynomial time for the variables listed along a run
+
+For a fixed machine, the variables `Cslib.Complexity.CookLevin.trueVars tm u w T` listed along its
+run are computable in polynomial time from `u`, `w` and the unary bound `T`
+(`Cslib.Complexity.CookLevin.computableInPolyTime_trueVars`). Each time step reads the tracked
+storage (`Turing.MultiTapeTM.computableInPolyTime_trackedRun`) and builds its features with the
+constructor certificates of `CslibFrontier.Computability.Complexity.CookLevin.Encoding`; the
+features
+with finitely many values are selected by a finite case analysis.
+
+## Main results
+
+* `Cslib.Complexity.CookLevin.computableInPolyTime_trueFeatures`: the features listed for tracked
+  storage.
+* `Cslib.Complexity.CookLevin.computableInPolyTime_trueVars`: the variables listed for a run.
+-/
+
+public section
+
+namespace Cslib.Complexity.CookLevin
+
+open _root_.Turing _root_.Turing.MultiTapeTM _root_.Turing.MultiTapeTM.Feature Cslib.Logic.PL
+  Cslib.Turing ComputableInPolyTime
+
+variable {k : ℕ} {State : Type} [Fintype State]
+
+/-- The view of a written output, by cases on its first two symbols. -/
+private theorem ofList_eq_ite (l : List Bool) :
+    OutView.ofList l = if l.length = 0 then .empty
+      else if l.length = 1 then .one (l.headD false) else .many := by
+  rcases l with _ | ⟨b, _ | ⟨b', l⟩⟩ <;> simp [OutView.ofList]
+
+private theorem computableInPolyTime_ofList :
+    ComputableInPolyTime OutView.ofList encBits (encFinite OutView) := by
+  simp only [funext ofList_eq_ite]
+  have := of_finite (encIn := encBool) (encOut := encFinite OutView) OutView.one
+  polytime
+
+/-- Reading a tape at an integer displacement, by cases on its sign. -/
+private theorem read_eq_ite (tape : BiTape Bool) (d : ℤ) :
+    tape.read d = if 0 < d then tape.right.toList.getD (d.toNat - 1) none
+      else if d < 0 then tape.left.toList.getD (d.natAbs - 1) none else tape.head := by
+  have hjoin (l : List (Option Bool)) (n : ℕ) : l.getD n none = l[n]?.join := by
+    rw [List.getD_eq_getElem?_getD]
+    cases l[n]? <;> rfl
+  rcases d with (_ | n) | n
+  · simp [BiTape.read]
+  · simp only [BiTape.read, hjoin, ← StackTape.read_eq_getElem?]
+    simp
+  · simp only [BiTape.read, hjoin, ← StackTape.read_eq_getElem?]
+    simp [Int.negSucc_lt_zero]
+
+attribute [local fun_prop] stackTape_toList biTape_right biTape_left biTape_head
+  int_toNat int_natAbs int_pos int_neg int_sub finiteCfg_state finiteCfg_inputSymbol
+  finiteCfg_workTapeSymbols finiteCfg_output finiteCfg_inputPos finiteCfg_workTapes
+  computableInPolyTime_ofList computableInPolyTime_inPos computableInPolyTime_windowList
+  computableInPolyTime_head pi_apply
+
+@[local fun_prop]
+private theorem computableInPolyTime_read :
+    ComputableInPolyTime (fun p : BiTape Bool × ℤ => p.1.read p.2)
+      (encProd (encBiTape encBool) encIntUnary) (encSilentOption encBool) := by
+  simp only [read_eq_ite]
+  exact ite_decide (int_pos.comp (snd _ _)) (by polytime)
+    (ite_decide (int_neg.comp (snd _ _)) (by polytime) (by polytime))
+
+/-- **The listed features are polynomial-time** in the unary window bound and the tracked
+storage. -/
+theorem computableInPolyTime_trueFeatures :
+    ComputableInPolyTime
+      (fun p : ℕ × (FiniteCfg k Bool State × (Fin k → ℤ)) => trueFeatures p.1 p.2)
+      (encProd encUnary (encTrackedCfg (k := k) (State := State))) (encList encFeature) := by
+  unfold trueFeatures
+  have hkey : ComputableInPolyTime
+      (fun p : ℕ × (FiniteCfg k Bool State × (Fin k → ℤ)) =>
+        (p.2.1.state, p.2.1.inputSymbol, p.2.1.workTapeSymbols, OutView.ofList p.2.1.output))
+      (encProd encUnary (encTrackedCfg (k := k) (State := State)))
+      (encProd (encFinite (Option State)) (encProd (encFinEnum (Option Bool))
+        (encProd (encFinEnum (Fin k → Option Bool)) (encFinite OutView)))) := by
+    polytime [encTrackedCfg]
+  have hfin := (of_finite (encOut := encList encFeature)
+    (finiteFeatures (k := k) (State := State))).comp hkey
+  refine listAppend' hfin (cons' ((computableInPolyTime_inPos.comp finiteCfg_inputPos).comp
+    (by polytime : ComputableInPolyTime
+      (fun p : ℕ × (FiniteCfg k Bool State × (Fin k → ℤ)) => p.2.1)
+      (encProd encUnary (encTrackedCfg (k := k) (State := State))) encFiniteCfg))
+    (flatMapConst _ fun i _ => ?_))
+  refine cons' (by polytime [encTrackedCfg]) (mapWithInput (by polytime [encTrackedCfg]) ?_)
+  exact finite_cases (tagEncoding := encSilentOption encBool)
+    (by polytime [encTrackedCfg] : ComputableInPolyTime
+      (fun q : (ℕ × (FiniteCfg k Bool State × (Fin k → ℤ))) × ℤ =>
+        (q.1.2.1.workTapes i).read (q.2 - q.1.2.2 i))
+      (encProd (encProd encUnary (encTrackedCfg (k := k) (State := State))) encIntUnary)
+      (encSilentOption encBool))
+    fun s => (computableInPolyTime_cell i s).comp (snd _ _)
+
+/-- **The listed variables are polynomial-time** in the input prefix `u`, the certificate `w`
+and the unary bound `T`, for a fixed machine. -/
+theorem computableInPolyTime_trueVars (tm : MultiTapeTM k Bool State) :
+    ComputableInPolyTime (fun x : (List Bool × List Bool) × ℕ => trueVars tm x.1.1 x.1.2 x.2)
+      (encProd (encProd encBits encBits) encUnary) (encList encVar) := by
+  have := computableInPolyTime_trackedRun tm
+  have := @computableInPolyTime_trueFeatures k State _
+  have := @computableInPolyTime_holds k State _
+  have := @computableInPolyTime_cert k State _
+  polytime [trueVars]
+
+end Cslib.Complexity.CookLevin

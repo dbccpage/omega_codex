@@ -1,0 +1,295 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.WordRAM.Realization.While
+public import CslibFrontier.Computability.WordRAM.Realization.Reindex
+public import CslibFrontier.Computability.WordRAM.Realization.Witness
+public import CslibFrontier.DataStructure.PriorityQueue.BinaryHeap.Native.Encoding
+import CslibFrontier.Tactic.Realize
+import CslibFrontier.Tactic.ValidProg
+
+/-!
+# Native realization of the memory heap's sift-up
+
+The source is the existing memory-oracle sift-up, including its four reads and four-write swap.
+A finite while view uses an input logarithmic cutoff only to prove termination; the native loop
+exits on its actual index guard. This primitive supports the binary-heap migration; it does not
+by itself supply the complete heap interface or its initialization contract. Bounds count
+unit-cost `.exact` word-RAM instructions, with fitting words and the explicit installed-argument
+ABI. They are not bit-operation bounds.
+
+## Main results
+
+* `finish_loop_eq`: the finite while view is the original free-monad program, not only an
+  equal-result implementation. Its complete operation history and memory charge are preserved.
+* `realizes_siftUp`: shared compiler and while rules supply one uniform native realization.
+* `exec_siftUp`: native instruction time is logarithmic, with the source's order repair,
+  exact whole-memory state and caller-register frame.
+
+The heap source and its invariant proofs are reused from `BinaryHeap.Memory`; no heap algorithm
+or machine semantics is redefined here.
+-/
+
+@[expose] public section
+
+namespace Cslib.DataStructure.PriorityQueue.BinaryHeap.Native.SiftUp
+
+open Cslib.DataStructure Cslib.DataStructure.Memory
+open Cslib.WordRAM Cslib.WordRAM.Realization
+open Cslib.DataStructure.PriorityQueue.BinaryHeap
+
+open Cslib.DataStructure.PriorityQueue
+
+/-- The loop environment: the runtime layout and a prepared constant-one word. -/
+abbrev Env := HeapLayout × Unit
+
+namespace Env
+
+/-- The number of handles. -/
+abbrev capacity (d : Env) : ℕ := d.1.1
+
+/-- The heap layout. -/
+abbrev layout (d : Env) : BinaryHeap.Memory.Layout d.capacity := d.1.2
+
+end Env
+
+/-- Four original reads, followed by the original priority test, swap or stop index. -/
+def step (d : Env × ℕ) : Memory.Prog ℕ := do
+  let L := d.1.layout
+  let k := d.2
+  let vk ← L.heap.get k
+  let kk ← L.key.get vk
+  let vp ← L.heap.get (k / 2)
+  let kp ← L.key.get vp
+  if IndexedMinPQ.RawPrioLT (vk, kk) (vp, kp) then do
+    PriorityQueue.BinaryHeap.Memory.swap L k (k / 2) vk vp
+    pure (k / 2)
+  else pure 1
+
+/-- The loop state is a one-based position; returning 1 terminates without another read. -/
+def guard (_ : Env) (k : ℕ) : Prop := 2 ≤ k
+
+instance (d : Env) (k : ℕ) : Decidable (guard d k) :=
+  inferInstanceAs (Decidable (2 ≤ k))
+
+/-- The while view preserves the entire existing `siftUp` free-monad program. -/
+theorem finish_loop_eq (d : Env) (fuel k : ℕ) (hf : Nat.log 2 k ≤ fuel) :
+    (do
+      let _ ← boundedWhile guard step d fuel k
+      pure ()) = PriorityQueue.BinaryHeap.Memory.siftUp d.layout k := by
+  induction fuel generalizing k with
+  | zero =>
+    have hk : k < 2 := Nat.lt_pow_of_log_lt one_lt_two (Nat.lt_succ_of_le hf)
+    rw [PriorityQueue.BinaryHeap.Memory.siftUp, ite_eq_right hk.not_ge]
+    rfl
+  | succ fuel ih =>
+    rw [PriorityQueue.BinaryHeap.Memory.siftUp]
+    by_cases hk : 2 ≤ k
+    · have hlog := Nat.log_of_one_lt_of_le one_lt_two hk
+      simp only [boundedWhile, guard, hk, ↓reduceIte, step, bind_assoc]
+      congr 1 with vk : 1
+      congr 1 with kk : 1
+      congr 1 with vp : 1
+      congr 1 with kp : 1
+      split
+      · simp only [bind_assoc, pure_bind]
+        congr 1 with _ : 1
+        exact ih (k / 2) (by omega)
+      · simp only [pure_bind, boundedWhile_of_not guard step d fuel 1 (by change ¬(2 ≤ 1); omega)]
+    · simp [boundedWhile, guard, hk]
+
+/-- A certified constant-one register. The preparation rule below emits this value; it is
+not a preinstalled or free host argument to the native loop. -/
+def oneWords : Unit ↪ (Fin 1 → ℕ) where
+  toFun _ := fun _ => 1
+  inj' := by intro a b _; cases a; cases b; rfl
+
+/-- The existing heap-shape invariant is sufficient for each sift step. Order repair remains
+in the source's `siftUp_triple`, rather than being reproved for a native implementation. -/
+def Shape (w : ℕ) (d : Env) (k : ℕ) (s : Memory.State) : Prop :=
+  Fits w d.capacity ∧ d.layout.arrays.Allocated s ∧
+    ∃ S, 1 ≤ k ∧ k ≤ S ∧ HeapShape d.capacity d.layout.base S s.mem
+
+/-- One real step preserves heap shape and drops the logarithmic rank. Its eight-unit bound
+uses the original four-read/four-write source trace, including the no-swap early exit. -/
+theorem step_triple {w : ℕ} {d : Env} {k : ℕ} {s : Memory.State}
+    (hi : Shape w d k s) (hk : 2 ≤ k) :
+    Triple w s (step (d, k)) 8
+      (fun a s' => Shape w d a s' ∧ Nat.log 2 a < Nat.log 2 k) := by
+  obtain ⟨hn, hA, S, hk1, hkS, hshape⟩ := hi
+  have hSn := hshape.size_le
+  have hvk := hshape.vertex_lt k hk1 hkS
+  have hvp := hshape.vertex_lt (k / 2) (by omega) (by omega)
+  have hlog := Nat.log_of_one_lt_of_le one_lt_two hk
+  unfold step
+  dsimp only
+  refine Triple.read_bind (PriorityQueue.BinaryHeap.Memory.heap_lt hA (by omega)) <|
+    Triple.read_bind (PriorityQueue.BinaryHeap.Memory.key_lt hA hvk) <|
+    Triple.read_bind (PriorityQueue.BinaryHeap.Memory.heap_lt hA (by omega)) <|
+    Triple.read_bind (PriorityQueue.BinaryHeap.Memory.key_lt hA hvp) ?_
+  split
+  · obtain ⟨hshape', -, -, -, -, -⟩ :=
+      hshape.swap (a := k) (b := k / 2) hk1 hkS (by omega) (by omega) (by omega)
+    exact PriorityQueue.BinaryHeap.Memory.swap_bind hn hA (by omega) (by omega) hvk hvp <|
+      Triple.pure ⟨⟨hn, hA, S, by omega, by omega, hshape'⟩, by omega⟩
+  · exact Triple.pure ⟨⟨hn, hA, S, by omega, by omega, hshape⟩, by simp; omega⟩
+
+/-- Eight source-memory units and one continuing-control unit per logarithmic rank level.
+Unused cutoff steps are not charged as iterations; exit potential is retained. -/
+theorem loop_currency_le {w : ℕ} {d : Env} {k fuel : ℕ} {s : Memory.State}
+    (hi : Shape w d k s)
+    (hv : (Memory.spec w).ValidHistory s
+      ((Memory.spec w).clientHistory s (boundedWhile guard step d fuel k))) :
+    memoryCost (boundedWhile guard step d fuel k) s +
+        whileWork guard step (fun _ _ => 0) d fuel k s +
+        9 * Nat.log 2 ((Memory.spec 0).clientResult s
+          (boundedWhile guard step d fuel k)) ≤ 9 * Nat.log 2 k := by
+  refine while_charge_le_potential guard step (fun _ _ => 0) w d (Shape w d)
+    (fun a _ => 9 * Nat.log 2 a) (fun a s hi hg _ => ?_) hi hv
+  obtain ⟨_, _, hpost⟩ := triple_iff.mp (step_triple hi hg)
+  rw [clientResult_width w, clientState_width w] at hpost
+  have hc' : memoryCost (step (d, a)) s ≤ 8 := by
+    unfold step PriorityQueue.BinaryHeap.Memory.swap
+      BinaryHeap.Memory.Layout.heap BinaryHeap.Memory.Layout.key BinaryHeap.Memory.Layout.pos
+      Block.get Block.set
+    prog_cost
+  exact ⟨hpost.1, by omega⟩
+
+/-- One fixed compiler-generated step body before all runtime layouts, widths and indices.
+Local straight-line computation is absorbed into the uniform realization factor. -/
+theorem realizes_step :
+    Realizes .exact step
+      (appendWords (appendWords layoutWords oneWords)
+        (Equiv.funUnique (Fin 1) ℕ).symm.toEmbedding)
+      (Equiv.funUnique (Fin 1) ℕ).symm.toEmbedding
+      (fun w (d, k) s => 2 ≤ k ∧ Shape w d k s) (fun _ _ => 0) := by
+  realize
+  all_goals
+    rcases h with ⟨hk, hn, hA, S, hk1, hkS, hshape⟩
+    have hSn := hshape.size_le
+    have hvk := hshape.vertex_lt d.2 hk1 hkS
+    have hvp := hshape.vertex_lt (d.2 / 2) (by omega) (by omega)
+    first
+    | omega
+    | exact hn.of_le (by omega)
+    | exact hmem.fits_of_lt_frontier (PriorityQueue.BinaryHeap.Memory.heap_lt hA (by omega))
+    | exact hmem.fits_of_lt_frontier (PriorityQueue.BinaryHeap.Memory.key_lt hA hvk)
+    | exact hmem.fits_of_lt_frontier (PriorityQueue.BinaryHeap.Memory.key_lt hA hvp)
+    | exact hmem.fits_of_lt_frontier (PriorityQueue.BinaryHeap.Memory.pos_lt hA hvk)
+    | exact hmem.fits_of_lt_frontier (PriorityQueue.BinaryHeap.Memory.pos_lt hA hvp)
+
+/-- The actual index guard selects a native early exit; the logarithmic cutoff is proof data.
+No register contains a fuel counter or a computed logarithm. The source guard `2 ≤ k` is tested
+as `1 < k`, using the prepared constant-one word. -/
+theorem realizes_loop :
+    Realizes .exact
+      (fun (d, k) => boundedWhile guard step d (Nat.log 2 k) k)
+      (appendWords (appendWords layoutWords oneWords)
+        (Equiv.funUnique (Fin 1) ℕ).symm.toEmbedding)
+      (Equiv.funUnique (Fin 1) ℕ).symm.toEmbedding
+      (fun w (d, k) s => Shape w d k s)
+      (fun (d, k) s => whileWork guard step (fun _ _ => 0) d (Nat.log 2 k) k s) := by
+  realize [realizes_step]
+  intro hv
+  refine whileSafe_of_measure guard step _ w _ (Shape w d.1) (fun k _ => Nat.log 2 k)
+    (fun k _ _ hz hk =>
+      absurd hk (Nat.lt_pow_of_log_lt one_lt_two (Nat.lt_succ_of_le hz.le)).not_ge)
+    (fun k t hi hg _ => ?_) h le_rfl hv
+  obtain ⟨_, _, hp⟩ := triple_iff.mp (step_triple hi hg)
+  rw [clientResult_width w, clientState_width w] at hp
+  exact ⟨⟨hg, hi⟩, hp⟩
+
+/-- Actual reached loop controls, plus two binds. Constant preparation and the Unit return are
+certified native glue, absorbed into the same fixed exchange factor. -/
+def localWork (d : IndexArgument) (s : Memory.State) : ℕ :=
+  whileWork guard step (fun _ _ => 0) (d.heap, ()) (Nat.log 2 d.index) d.index s + 2
+
+/-- The queryful source pays every executed loop control. Bounded preparation/finish work is
+absorbed into one fixed factor, so call sites may use the standard zero-work certificate.
+This does not discard a query-free or arbitrary grading. The local loop certificate lets
+`realize` prepare the constant-one word and wire the call. -/
+theorem realizes_siftUp :
+    Realizes .exact
+      (fun d : IndexArgument => PriorityQueue.BinaryHeap.Memory.siftUp d.layout d.index)
+      indexWords (Equiv.ofUnique Unit (Fin 0 → ℕ)).toEmbedding
+      (fun w d s => Shape w (d.heap, ()) d.index s) (fun _ _ => 0) := by
+  have hquery (x t) : 1 ≤ memoryCost (step x) t := Nat.le_add_right 1 _
+  have hLoop := realizes_loop.mono_mul (work' := fun _ _ => 0) 1 fun (d, k) s => by
+    have hc := whileWork_zero_le guard step hquery d (Nat.log 2 k) k s
+    dsimp only; omega
+  let p (d : IndexArgument) : Memory.Prog Unit := do
+    let _ ← boundedWhile guard step (d.heap, ()) (Nat.log 2 d.index) d.index
+    pure ()
+  have hp : Realizes .exact p indexWords (Equiv.ofUnique Unit (Fin 0 → ℕ)).toEmbedding
+      (fun w d s => Shape w (d.heap, ()) d.index s) (fun _ _ => 0) := by
+    realize
+    all_goals
+      first
+      | exact h
+      | obtain ⟨hn, _, S, hk, hkS, hshape⟩ := h
+        exact hn.of_le (hk.trans (hkS.trans hshape.size_le))
+  exact hp.congr fun d => finish_loop_eq (d.heap, ()) (Nat.log 2 d.index) d.index le_rfl
+
+/-- The actual combined currency is logarithmic. The premise is admissibility of the original
+program's complete history, not an assumed cost of a different implementation. -/
+theorem combined_le {w : ℕ} {d : IndexArgument} {s : Memory.State}
+    (hi : Shape w (d.heap, ()) d.index s)
+    (hv : (Memory.spec w).ValidHistory s ((Memory.spec w).clientHistory s
+      (PriorityQueue.BinaryHeap.Memory.siftUp d.layout d.index))) :
+    memoryCost (PriorityQueue.BinaryHeap.Memory.siftUp d.layout d.index) s + localWork d s ≤
+      9 * Nat.log 2 d.index + 2 := by
+  rw [← finish_loop_eq (d.heap, ()) (Nat.log 2 d.index) d.index le_rfl] at hv ⊢
+  simp only [← PFunctor.FreeM.bind_eq_bind] at hv
+  have hp := loop_currency_le hi ((validHistory_bind w _ _ s).mp hv).1
+  simp only [← PFunctor.FreeM.bind_eq_bind, memoryCost_bind, memoryCost_pure, Nat.add_zero,
+    localWork]
+  omega
+
+/-- One fixed native emitter repairs a sift-up defect in logarithmic instruction time. The
+complete whole-memory result and live-register frame come from `Realizes`; order repair and
+history admissibility come from the original source theorem. Arguments are already installed
+in the stated register ABI. This bound does not include loading an arbitrary external heap. -/
+theorem exec_siftUp {r : ℕ} (frontier : Fin r) (src : Fin 5 → Fin r)
+    (tmp : Fin (0 + realizes_siftUp.scratchSize + 1) → Fin r)
+    (hi : Function.Injective tmp) (hd : ∀ i j, src i ≠ tmp j)
+    (hf : ∀ j, tmp j ≠ frontier) (hs : ∀ i, src i ≠ frontier)
+    {w n S k : ℕ} (L : PriorityQueue.BinaryHeap.Memory.Layout n) (x : Data r)
+    (hx : x.Bounded w) (hin : x.regs ∘ src = indexWords (⟨n, L⟩, k))
+    (hA : L.arrays.Allocated (memoryState frontier x)) (hk : 1 ≤ k) (hkS : k ≤ S)
+    (hshape : HeapShape n L.base S x.mem) (hord : UpOrdered (heapEntry n L.base x.mem) S k) :
+    ∃ y, ExecWithin w (realizes_siftUp.code frontier src tmp) x y
+        (9 * realizes_siftUp.factor * (Nat.log 2 n + 1)) ∧
+      memoryState frontier y =
+        (Memory.spec w).clientState (memoryState frontier x)
+          (PriorityQueue.BinaryHeap.Memory.siftUp L k) ∧
+      HeapInv n L.base S y.mem ∧
+      PriorityQueue.BinaryHeap.Memory.Rearranges L
+        (memoryState frontier x) (memoryState frontier y) ∧
+      ∀ i, i ≠ frontier → (∀ j, tmp j ≠ i) → y.regs i = x.regs i := by
+  have hn : Fits w n := by
+    have h : Fits w ((x.regs ∘ src) 0) := hx.1 (src 0)
+    rwa [hin] at h
+  obtain ⟨hv, _, hpost⟩ := triple_iff.mp
+    (PriorityQueue.BinaryHeap.Memory.siftUp_triple hn hA hk hkS hshape hord)
+  have hI : Shape w ((⟨n, L⟩ : HeapLayout), ()) k (memoryState frontier x) :=
+    ⟨hn, hA, S, hk, hkS, hshape⟩
+  obtain ⟨y, hy, hm, _, hframe⟩ :=
+    (realizes_siftUp.code_spec frontier src tmp hi hd hf hs).2 w (⟨n, L⟩, k) x hx hin hI hv
+  have hc : memoryCost (PriorityQueue.BinaryHeap.Memory.siftUp L k) (memoryState frontier x) +
+      localWork (⟨n, L⟩, k) (memoryState frontier x) ≤ 9 * Nat.log 2 k + 2 :=
+    combined_le (d := (⟨n, L⟩, k)) hI hv
+  have hlog := Nat.log_mono_right (b := 2) (hkS.trans hshape.size_le)
+  rw [← hm] at hpost
+  refine ⟨y, hy.mono ?_, hm, hpost.1, hpost.2, hframe⟩
+  calc realizes_siftUp.factor *
+        (memoryCost (PriorityQueue.BinaryHeap.Memory.siftUp L k) (memoryState frontier x) + 0 + 1)
+      ≤ realizes_siftUp.factor * (9 * (Nat.log 2 n + 1)) := Nat.mul_le_mul_left _ (by omega)
+    _ = 9 * realizes_siftUp.factor * (Nat.log 2 n + 1) := by ring
+
+end Cslib.DataStructure.PriorityQueue.BinaryHeap.Native.SiftUp

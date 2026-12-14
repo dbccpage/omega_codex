@@ -1,0 +1,697 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Init
+public import CslibFrontier.Foundations.BooleanAnalysis.SparseEquations
+public import CslibFrontier.Foundations.Data.Polynomial.ParityAmplifierDegree
+import CslibFrontier.Tactic.NatDegree
+import Mathlib.Data.Finset.Sum
+import Mathlib.Data.Fintype.Pi
+
+/-!
+# Univariate parity-product specialization and heavy-variable branch reduction
+
+This module completes the algebraic and combinatorial infrastructure of Sections 5.3 and 5.5
+(Proof of Theorem 2.2) of [OpenAI, *The Exponential Time Hypothesis is False*][OpenAI2026ETH]
+(pp. 37–39), building on `CslibFrontier.Foundations.BooleanAnalysis.SparseEquations` and
+`CslibFrontier.Foundations.Data.Polynomial.ParityAmplifierDegree`:
+
+1. **Univariate $H(T)$ and coordinatewise $H_s(T) = [V^s] H(T)$ specialization (§5.3, eq. 5.5)**:
+   When each variable $v \in \iota$ in equation $i \in I$ is replaced by a univariate polynomial
+   $q_{x, i, v}(T) \in R[T]$ of degree at most $R_{\mathrm{deg}}$ that restores the Boolean input
+   $\mathrm{bitVal}(x_v)$ at $T = 0$, the substituted equation polynomial
+   `Cslib.BitString.univariateMonomialSumPoly` has `natDegree ≤ k * R_deg` and evaluates to
+   `monomialSum R (P i) x` at $T = 0$. Summing the parity-factor product over $x \in \{0, 1\}^\iota$
+   yields `Cslib.BitString.univariateParityProduct`, whose $V^s$-coordinate polynomials
+   `Cslib.BitString.univariateParityCoord` ($s < \ell$) and truncated sum
+   `Cslib.BitString.univariateParityTruncatedSum` have `natDegree` at most
+   `(k * R_deg) * (#I + 2 * (ℓ - 1))` (`Cslib.BitString.natDegree_univariateParityCoord_le`,
+   `Cslib.BitString.natDegree_univariateParityTruncatedSum_le`). For integer-coefficient
+   replacements `q : (ι → Bool) → κ → ι → ℤ[X]`, evaluating at $T = 0$ is congruent to
+   `commonZeroCount I P` modulo $2^\ell$
+   (`Cslib.BitString.eval_zero_univariateParityTruncatedSum_modEq_commonZeroCount`) and recovers
+   `commonZeroCount I P` via `(· % 2 ^ ℓ)` when `Fintype.card ι < ℓ`
+   (`Cslib.BitString.emod_eval_zero_univariateParityTruncatedSum_eq_commonZeroCount`). Note that
+   generic-ring degree and evaluation transport over `R[X]` does not by itself close modular
+   recovery for rational replacement rows `ℚ[X]`; bridging rational replacement rows with nonzero
+   cleared denominators to integer modular recovery is a separate follow-up milestone (as in #1248).
+2. **Free-variable branch relabeling (§5.5, Proof of Theorem 2.2)**:
+   After branching on a subset $S \subseteq \iota$ of heavy variables, every restricted equation
+   `restrictMonomials S b (P i)` is supported on `univ \ S`. Transporting along an equivalence
+   `e : ↥(univ \ S) ≃ ι'` (such as `Fin n'` with $n' = n - |S|$) via
+   `Cslib.BitString.relabelRestrictedMonomials` preserves degree bounds `#M ≤ k`, never increases
+   monomial counts, bounds every free variable's equation incidence by `b₀` when $S$ is the
+   heavy-variable set and `∀ i ∈ I, equationScope (P i) ⊆ V`
+   (`Cslib.BitString.varIncidence_relabelRestrictedMonomials_heavyVars_le`), and decomposes
+   `commonZeroCount I P` additively as the sum of `commonZeroCount` on the relabeled free-variable
+   cube `ι' → Bool` (`Cslib.BitString.commonZeroCount_eq_sum_relabelRestrictedMonomials`).
+3. **Neutral variable-coverage scopes and Theorem 2.2 threshold bounds (§5.5)**:
+   Adjoining a singleton neutral scope `{v}` for each declared variable $v \in \iota'$ via
+   `Cslib.BitString.withNeutralFactors` and `Cslib.BitString.withNeutralScope` increments each
+   variable's incidence by `1`, ensuring positive variable incidence (`1 ≤ varIncidence`),
+   total incidence $M' \ge n'$ (`Cslib.BitString.card_le_totalIncidence_withNeutralFactors`), and
+   light-variable incidence at most $b_0 + 1$. Finally, when `1 ≤ s` and
+   `totalIncidence F scope * s ≤ b₀ * #V` (which holds both for the
+   manuscript's threshold `paperHeavyThreshold M n s = ⌈M / n⌉ * s` and for the combined-ceiling
+   variant `heavyThreshold M n s = ⌈M * s / n⌉` when `1 ≤ n`), the heavy-variable set has size at
+   most `#V / s`, at most `2 ^ (Fintype.card ι / s)` branches, and leaves
+   `#(V \ heavyVars V F scope b₀) ≥ #V - #V / s ≥ #V / 2` free variables when `2 ≤ s`.
+
+## Main definitions
+
+* `Cslib.BitString.univariateMonomialPoly`, `Cslib.BitString.univariateMonomialSumPoly`: univariate
+  polynomial replacement in a monomial and a sparse polynomial equation.
+* `Cslib.BitString.univariateParityProduct`, `Cslib.BitString.univariateParityCoord`,
+  `Cslib.BitString.univariateParityTruncatedSum`: the cube-summed bivariate polynomial $H(T, V)$,
+  its $V^s$-coordinate polynomials $[V^s] H(T)$, and its truncated sum $S_\ell(H(T))$.
+* `Cslib.BitString.relabelMonomials`, `Cslib.BitString.relabelRestrictedMonomials`: relabeling
+  monomial families and restricted branch equations onto a free-variable index type `ι'`.
+* `Cslib.BitString.withNeutralFactors`, `Cslib.BitString.withNeutralScope`: adjoining neutral
+  singleton scopes `{v}` for every variable $v \in \iota'$.
+* `Cslib.BitString.paperHeavyThreshold`, `Cslib.BitString.heavyThreshold`: the manuscript's
+  heavy-variable threshold $\lceil M / n \rceil s$ and the combined-ceiling variant
+  $\lceil M s / n \rceil$.
+* `Cslib.BitString.branchPrecision`: the shared modular precision $\ell = n + 1$ used across the
+  unrestricted system and all free-variable branches.
+
+## Main results
+
+* `Cslib.BitString.natDegree_univariateParityCoord_le` and
+  `Cslib.BitString.natDegree_univariateParityTruncatedSum_le`: equation (5.5) degree bound
+  $\deg_T \le (k R_{\mathrm{deg}})(m_{\mathrm{test}} + 2(\ell - 1))$.
+* `Cslib.BitString.eval_zero_univariateParityTruncatedSum_modEq_commonZeroCount` and
+  `Cslib.BitString.emod_eval_zero_univariateParityTruncatedSum_eq_commonZeroCount`: equation (5.5)
+  congruence and exact recovery (for `Fintype.card ι < ℓ`) of `commonZeroCount` at
+  $T = 0$ under integer-coefficient replacements.
+* `Cslib.BitString.commonZeroCount_eq_sum_relabelRestrictedMonomials`: additive branch decomposition
+  of `commonZeroCount` into `commonZeroCount` over the relabeled free-variable cube `ι' → Bool`.
+* `Cslib.BitString.varIncidence_relabelRestrictedMonomials_heavyVars_le`: post-branching
+  free-variable incidence bound $\le b_0$ on `ι'`.
+* `Cslib.BitString.card_le_totalIncidence_withNeutralFactors`: neutral scopes guarantee $M' \ge n'$.
+* `Cslib.BitString.card_heavyVars_le_card_div` and
+  `Cslib.BitString.card_sdiff_heavyVars_ge_half`: $|S| \le n / s$ and $n' \ge n / 2$ for $s \ge 2$,
+  $b_0 \ge 1$, and scope coverage.
+* `Cslib.BitString.commonZeroCount_eq_sum_branch_emod_eval_zero` and
+  `Cslib.BitString.natDegree_univariateParityTruncatedSum_branch_le`: §5.5 shared-precision
+  $\ell = n + 1$ branch recovery and linear degree bound
+  $\deg_T \le (k R_{\mathrm{deg}})((2 c + 4) n')$ when $m_{\mathrm{test}} \le c n$ and
+  $n \le 2 n'$.
+
+## References
+
+* [OpenAI, *The Exponential Time Hypothesis is False*][OpenAI2026ETH]
+  (Sections 5.3 and 5.5)
+-/
+
+@[expose] public noncomputable section
+
+namespace Cslib.BitString
+
+open Finset
+
+variable {ι ι' κ R : Type*}
+
+/-! ### Section 1: Univariate replacement forms and degree / restoration lemmas (§5.3) -/
+
+section UnivariateReplacement
+
+/-- Replacing each variable `v ∈ M` by a univariate polynomial `q v : Polynomial R` in a monomial
+`M`. -/
+def univariateMonomialPoly (R : Type*) [CommSemiring R] (q : ι → Polynomial R)
+    (M : Finset ι) : Polynomial R :=
+  ∏ v ∈ M, q v
+
+/-- Replacing each variable `v` by `q v : Polynomial R` in a sparse polynomial `𝓜`. -/
+def univariateMonomialSumPoly (R : Type*) [CommSemiring R] (q : ι → Polynomial R)
+    (𝓜 : Finset (Finset ι)) : Polynomial R :=
+  ∑ M ∈ 𝓜, univariateMonomialPoly R q M
+
+/-- Pointwise evaluation of `univariateMonomialPoly R q M` at `t : R`. -/
+theorem eval_univariateMonomialPoly [CommSemiring R] (q : ι → Polynomial R) (M : Finset ι)
+    (t : R) :
+    (univariateMonomialPoly R q M).eval t = ∏ v ∈ M, (q v).eval t := by
+  rw [univariateMonomialPoly, Polynomial.eval_prod]
+
+/-- Pointwise evaluation of `univariateMonomialSumPoly R q 𝓜` at `t : R`. -/
+theorem eval_univariateMonomialSumPoly [CommSemiring R] (q : ι → Polynomial R)
+    (𝓜 : Finset (Finset ι)) (t : R) :
+    (univariateMonomialSumPoly R q 𝓜).eval t = ∑ M ∈ 𝓜, ∏ v ∈ M, (q v).eval t := by
+  rw [univariateMonomialSumPoly, Polynomial.eval_finsetSum]
+  exact sum_congr rfl fun M _ => eval_univariateMonomialPoly q M t
+
+/-- **Restoration at `T = 0`**: if every `q v` (`v ∈ M`) evaluates at `0` to `bitVal R (x v)`, then
+`univariateMonomialSumPoly R q 𝓜` evaluates at `0` to `monomialSum R 𝓜 x`. -/
+theorem eval_zero_univariateMonomialSumPoly [CommRing R] {q : ι → Polynomial R}
+    {𝓜 : Finset (Finset ι)} {x : ι → Bool}
+    (hq0 : ∀ M ∈ 𝓜, ∀ v ∈ M, (q v).eval 0 = bitVal R (x v)) :
+    (univariateMonomialSumPoly R q 𝓜).eval 0 = monomialSum R 𝓜 x := by
+  simp_rw [eval_univariateMonomialSumPoly, monomialSum, monomial]
+  exact sum_congr rfl fun M hM => prod_congr rfl (hq0 M hM)
+
+/-- If `#M ≤ k` and every `q v` (`v ∈ M`) has `natDegree ≤ d₀`, then
+`univariateMonomialPoly R q M` has `natDegree ≤ k * d₀`. -/
+theorem natDegree_univariateMonomialPoly_le [CommSemiring R] {q : ι → Polynomial R}
+    {M : Finset ι} {k d₀ : ℕ} (hk : #M ≤ k) (hd : ∀ v ∈ M, (q v).natDegree ≤ d₀) :
+    (univariateMonomialPoly R q M).natDegree ≤ k * d₀ := by
+  nat_degree [univariateMonomialPoly]
+  exact Nat.mul_le_mul_right d₀ hk
+
+/-- If every monomial `M ∈ 𝓜` has `#M ≤ k` and every `q v` has `natDegree ≤ d₀`, then
+`univariateMonomialSumPoly R q 𝓜` has `natDegree ≤ k * d₀`. -/
+theorem natDegree_univariateMonomialSumPoly_le [CommSemiring R] {q : ι → Polynomial R}
+    {𝓜 : Finset (Finset ι)} {k d₀ : ℕ} (hk : ∀ M ∈ 𝓜, #M ≤ k)
+    (hd : ∀ M ∈ 𝓜, ∀ v ∈ M, (q v).natDegree ≤ d₀) :
+    (univariateMonomialSumPoly R q 𝓜).natDegree ≤ k * d₀ := by
+  nat_degree [univariateMonomialSumPoly]
+  exact natDegree_univariateMonomialPoly_le (hk _ ‹_›) (hd _ ‹_›)
+
+end UnivariateReplacement
+
+/-! ### Section 2: Cube-summed univariate polynomial $H(T)$ and equation (5.5) -/
+
+section CubeSummedUnivariate
+
+/-- **§5.3 (`H(T)` in `R[T][V]`)**: the cube sum over `x : ι → Bool` of the product of parity
+factors evaluated at the univariate replacement forms `q x i : ι → Polynomial R`. -/
+def univariateParityProduct [Fintype ι] [DecidableEq ι] [CommRing R] (I : Finset κ)
+    (P : κ → Finset (Finset ι)) (ℓ : ℕ)
+    (q : (ι → Bool) → κ → ι → Polynomial R) : Polynomial (Polynomial R) :=
+  ∑ x : ι → Bool,
+    ∏ i ∈ I, Polynomial.parityFactor ℓ (univariateMonomialSumPoly R (q x i) (P i))
+
+/-- **§5.3 (`[V ^ s] H(T)`)**: the `s`-th `V`-coefficient polynomial of `univariateParityProduct`
+in `R[T]`. -/
+def univariateParityCoord [Fintype ι] [DecidableEq ι] [CommRing R] (I : Finset κ)
+    (P : κ → Finset (Finset ι)) (ℓ : ℕ)
+    (q : (ι → Bool) → κ → ι → Polynomial R) (s : ℕ) : Polynomial R :=
+  (univariateParityProduct I P ℓ q).coeff s
+
+/-- **§5.3 (`S_ℓ(H(T))`)**: the sum of the first `ℓ` `V`-coefficient polynomials of
+`univariateParityProduct` in `R[T]`. -/
+def univariateParityTruncatedSum [Fintype ι] [DecidableEq ι] [CommRing R] (I : Finset κ)
+    (P : κ → Finset (Finset ι)) (ℓ : ℕ)
+    (q : (ι → Bool) → κ → ι → Polynomial R) : Polynomial R :=
+  (univariateParityProduct I P ℓ q).sumCoeffsBelow ℓ
+
+/-- `univariateParityTruncatedSum` is the sum of `univariateParityCoord I P ℓ q s` for
+`s ∈ range ℓ`. -/
+theorem univariateParityTruncatedSum_eq_sum_coord [Fintype ι] [DecidableEq ι] [CommRing R]
+    (I : Finset κ) (P : κ → Finset (Finset ι)) (ℓ : ℕ)
+    (q : (ι → Bool) → κ → ι → Polynomial R) :
+    univariateParityTruncatedSum I P ℓ q =
+      ∑ s ∈ range ℓ, univariateParityCoord I P ℓ q s :=
+  rfl
+
+/-- `univariateParityCoord` expands as the cube sum of the `V ^ s`-coefficients of each `x`-term. -/
+theorem univariateParityCoord_eq_sum [Fintype ι] [DecidableEq ι] [CommRing R] (I : Finset κ)
+    (P : κ → Finset (Finset ι)) (ℓ : ℕ) (q : (ι → Bool) → κ → ι → Polynomial R) (s : ℕ) :
+    univariateParityCoord I P ℓ q s =
+      ∑ x : ι → Bool,
+        (∏ i ∈ I,
+          Polynomial.parityFactor ℓ (univariateMonomialSumPoly R (q x i) (P i))).coeff s := by
+  rw [univariateParityCoord, univariateParityProduct, Polynomial.finsetSum_coeff]
+
+/-- `univariateParityTruncatedSum` expands as the cube sum of `sumCoeffsBelow ℓ` of each
+`x`-term. -/
+theorem univariateParityTruncatedSum_eq_sum [Fintype ι] [DecidableEq ι] [CommRing R]
+    (I : Finset κ) (P : κ → Finset (Finset ι)) (ℓ : ℕ)
+    (q : (ι → Bool) → κ → ι → Polynomial R) :
+    univariateParityTruncatedSum I P ℓ q =
+      ∑ x : ι → Bool,
+        (∏ i ∈ I,
+          Polynomial.parityFactor ℓ
+            (univariateMonomialSumPoly R (q x i) (P i))).sumCoeffsBelow ℓ := by
+  simp only [univariateParityTruncatedSum, univariateParityProduct, Polynomial.sumCoeffsBelow,
+    Polynomial.finsetSum_coeff]
+  exact sum_comm
+
+/-- **§5.3, eq. (5.5a) (coordinatewise degree bound $\deg_T [V^s] H(T) \le k R_{\mathrm{deg}}
+(\#I + 2(\ell - 1))$)**: if every equation has degree at most `k` and every replacement polynomial
+`q x i v` has `natDegree ≤ R_deg`, then for `s < ℓ`, `univariateParityCoord I P ℓ q s` has
+`natDegree ≤ (k * R_deg) * (#I + 2 * (ℓ - 1))`. -/
+theorem natDegree_univariateParityCoord_le [Fintype ι] [DecidableEq ι] [CommRing R]
+    (I : Finset κ) (P : κ → Finset (Finset ι)) (ℓ : ℕ)
+    (q : (ι → Bool) → κ → ι → Polynomial R) {k R_deg : ℕ}
+    (hk : ∀ i ∈ I, ∀ M ∈ P i, #M ≤ k)
+    (hq : ∀ x : ι → Bool, ∀ i ∈ I, ∀ M ∈ P i, ∀ v ∈ M, (q x i v).natDegree ≤ R_deg)
+    {s : ℕ} (hs : s < ℓ) :
+    (univariateParityCoord I P ℓ q s).natDegree ≤ (k * R_deg) * (#I + 2 * (ℓ - 1)) := by
+  nat_degree [univariateParityCoord_eq_sum]
+  exact Polynomial.natDegree_coeff_prod_parityFactor_le_of_lt I ℓ _
+    (fun i hi => natDegree_univariateMonomialSumPoly_le (hk i hi) (hq _ i hi)) hs
+
+/-- **§5.3, eq. (5.5a) ($\deg_T S_\ell(H(T)) \le k R_{\mathrm{deg}} (\#I + 2(\ell - 1))$)**: if
+every equation has degree at most `k` and every replacement polynomial `q x i v` has
+`natDegree ≤ R_deg`, then `univariateParityTruncatedSum I P ℓ q` has
+`natDegree ≤ (k * R_deg) * (#I + 2 * (ℓ - 1))`. -/
+theorem natDegree_univariateParityTruncatedSum_le [Fintype ι] [DecidableEq ι] [CommRing R]
+    (I : Finset κ) (P : κ → Finset (Finset ι)) (ℓ : ℕ)
+    (q : (ι → Bool) → κ → ι → Polynomial R) {k R_deg : ℕ}
+    (hk : ∀ i ∈ I, ∀ M ∈ P i, #M ≤ k)
+    (hq : ∀ x : ι → Bool, ∀ i ∈ I, ∀ M ∈ P i, ∀ v ∈ M, (q x i v).natDegree ≤ R_deg) :
+    (univariateParityTruncatedSum I P ℓ q).natDegree ≤ (k * R_deg) * (#I + 2 * (ℓ - 1)) := by
+  nat_degree [univariateParityTruncatedSum_eq_sum_coord]
+  exact natDegree_univariateParityCoord_le I P ℓ q hk hq (mem_range.mp ‹_›)
+
+/-- **§5.3, eq. (5.5b) (evaluation restoration at `T = 0`)**: when every replacement polynomial
+`q x i v` restores `bitVal R (x v)` at `T = 0`, evaluating `univariateParityTruncatedSum` at `0`
+yields the cube sum of truncated parity-factor products at `monomialSum R (P i) x`. -/
+theorem eval_zero_univariateParityTruncatedSum [Fintype ι] [DecidableEq ι] [CommRing R]
+    (I : Finset κ) (P : κ → Finset (Finset ι)) (ℓ : ℕ)
+    (q : (ι → Bool) → κ → ι → Polynomial R)
+    (hq0 : ∀ x : ι → Bool, ∀ i ∈ I, ∀ M ∈ P i, ∀ v ∈ M, (q x i v).eval 0 = bitVal R (x v)) :
+    (univariateParityTruncatedSum I P ℓ q).eval 0 =
+      ∑ x : ι → Bool,
+        (∏ i ∈ I, Polynomial.parityFactor ℓ (monomialSum R (P i) x)).sumCoeffsBelow ℓ := by
+  rw [univariateParityTruncatedSum_eq_sum, Polynomial.eval_finsetSum]
+  refine sum_congr rfl fun x _ => ?_
+  rw [Polynomial.eval_sumCoeffsBelow_prod_parityFactor]
+  exact congrArg (Polynomial.sumCoeffsBelow ℓ)
+    (prod_congr rfl fun i hi => by rw [eval_zero_univariateMonomialSumPoly (hq0 x i hi)])
+
+/-- **§5.3, eq. (5.5b) ($S_\ell(H(0)) \equiv N(\mathcal{P}) \pmod{2^\ell}$)**: when every integer
+replacement polynomial `q x i v` restores `bitVal ℤ (x v)` at `T = 0`,
+`(univariateParityTruncatedSum I P ℓ q).eval 0 ≡ commonZeroCount I P [ZMOD 2 ^ ℓ]`. -/
+theorem eval_zero_univariateParityTruncatedSum_modEq_commonZeroCount [Fintype ι] [DecidableEq ι]
+    (I : Finset κ) (P : κ → Finset (Finset ι)) (ℓ : ℕ)
+    (q : (ι → Bool) → κ → ι → Polynomial ℤ)
+    (hq0 : ∀ x : ι → Bool, ∀ i ∈ I, ∀ M ∈ P i, ∀ v ∈ M, (q x i v).eval 0 = bitVal ℤ (x v)) :
+    (univariateParityTruncatedSum I P ℓ q).eval 0 ≡
+      (commonZeroCount I P : ℤ) [ZMOD (2 : ℤ) ^ ℓ] := by
+  rw [eval_zero_univariateParityTruncatedSum I P ℓ q hq0]
+  exact sum_sumCoeffsBelow_prod_parityFactor_modEq_commonZeroCount I P ℓ
+
+/-- **§5.3, eq. (5.5b) (exact recovery of $N(\mathcal{P})$ from $S_\ell(H(0)) \bmod 2^\ell$)**:
+when `Fintype.card ι < ℓ` and every replacement polynomial `q x i v` restores `bitVal ℤ (x v)` at
+`T = 0`, the least nonnegative residue of `(univariateParityTruncatedSum I P ℓ q).eval 0` modulo
+`2 ^ ℓ` equals `commonZeroCount I P`. -/
+theorem emod_eval_zero_univariateParityTruncatedSum_eq_commonZeroCount [Fintype ι] [DecidableEq ι]
+    (I : Finset κ) (P : κ → Finset (Finset ι)) {ℓ : ℕ} (hℓ : Fintype.card ι < ℓ)
+    (q : (ι → Bool) → κ → ι → Polynomial ℤ)
+    (hq0 : ∀ x : ι → Bool, ∀ i ∈ I, ∀ M ∈ P i, ∀ v ∈ M, (q x i v).eval 0 = bitVal ℤ (x v)) :
+    ((univariateParityTruncatedSum I P ℓ q).eval 0) % ((2 : ℤ) ^ ℓ) =
+      (commonZeroCount I P : ℤ) := by
+  rw [eval_zero_univariateParityTruncatedSum I P ℓ q hq0]
+  exact emod_sum_sumCoeffsBelow_prod_parityFactor_eq_commonZeroCount I P hℓ
+
+end CubeSummedUnivariate
+
+/-! ### Section 3: Free-variable branch relabeling (§5.5, Proof of Theorem 2.2) -/
+
+section BranchRelabeling
+
+/-- Relabeling every monomial `M ∈ 𝓜` along a map `f : ι → ι'`. -/
+def relabelMonomials [DecidableEq ι'] (f : ι → ι') (𝓜 : Finset (Finset ι)) :
+    Finset (Finset ι') :=
+  𝓜.image fun M => M.image f
+
+/-- Relabeling a restricted branch equation `restrictMonomials S b 𝓜` (whose monomials are subsets
+of `univ \ S`) across an equivalence `e : ↥(univ \ S) ≃ ι'` onto a free-variable index type `ι'`. -/
+def relabelRestrictedMonomials [Fintype ι] [DecidableEq ι] [DecidableEq ι']
+    (S : Finset ι) (e : ↥(univ \ S) ≃ ι') (b : ι → Bool) (𝓜 : Finset (Finset ι)) :
+    Finset (Finset ι') :=
+  (restrictMonomials S b 𝓜).image fun M => (M.subtype (· ∈ univ \ S)).image e
+
+/-- Extending a free-variable assignment `y : ι' → Bool` by `false` on `S` to obtain a canonical
+representative in `subproblemAssignments S`. -/
+def extendFreeAssignment [Fintype ι] [DecidableEq ι] (S : Finset ι) (e : ↥(univ \ S) ≃ ι')
+    (y : ι' → Bool) (v : ι) : Bool :=
+  if hv : v ∈ univ \ S then y (e ⟨v, hv⟩) else false
+
+/-- Restricting an assignment `z : ι → Bool` to `ι'` along `e : ↥(univ \ S) ≃ ι'`. -/
+def restrictToFreeVars [Fintype ι] [DecidableEq ι] (S : Finset ι) (e : ↥(univ \ S) ≃ ι')
+    (z : ι → Bool) (w : ι') : Bool :=
+  z (e.symm w).val
+
+@[simp]
+theorem restrictToFreeVars_extendFreeAssignment [Fintype ι] [DecidableEq ι] (S : Finset ι)
+    (e : ↥(univ \ S) ≃ ι') (y : ι' → Bool) :
+    restrictToFreeVars S e (extendFreeAssignment S e y) = y := by
+  ext w
+  simp only [restrictToFreeVars, extendFreeAssignment, (e.symm w).property, ↓reduceDIte,
+    Subtype.coe_eta,
+    Equiv.apply_symm_apply]
+
+theorem extendFreeAssignment_mem_subproblemAssignments [Fintype ι] [DecidableEq ι]
+    (S : Finset ι) (e : ↥(univ \ S) ≃ ι') (y : ι' → Bool) :
+    extendFreeAssignment S e y ∈ subproblemAssignments S := by
+  rw [subproblemAssignments, mem_filter]
+  exact ⟨mem_univ _, fun v hv => dite_eq_right fun h => (mem_sdiff.mp h).2 hv⟩
+
+theorem extendFreeAssignment_restrictToFreeVars [Fintype ι] [DecidableEq ι]
+    (S : Finset ι) (e : ↥(univ \ S) ≃ ι') {z : ι → Bool} (hz : z ∈ subproblemAssignments S) :
+    extendFreeAssignment S e (restrictToFreeVars S e z) = z := by
+  ext v
+  by_cases hv : v ∈ univ \ S
+  · simp [extendFreeAssignment, restrictToFreeVars, hv]
+  · simp [extendFreeAssignment, hv, (mem_filter.mp hz).2 v (by simpa [mem_sdiff] using hv)]
+
+/-- Every monomial in `relabelRestrictedMonomials S e b 𝓜` has degree at most `k` when every
+monomial in `𝓜` has degree at most `k`. -/
+theorem card_mem_relabelRestrictedMonomials_le [Fintype ι] [DecidableEq ι] [DecidableEq ι']
+    {S : Finset ι} {e : ↥(univ \ S) ≃ ι'} {b : ι → Bool} {𝓜 : Finset (Finset ι)} {k : ℕ}
+    (hk : ∀ M ∈ 𝓜, #M ≤ k) :
+    ∀ M' ∈ relabelRestrictedMonomials S e b 𝓜, #M' ≤ k := by
+  intro M' hM'
+  rcases mem_image.mp hM' with ⟨M, hM, rfl⟩
+  calc
+    #((M.subtype (· ∈ univ \ S)).image e)
+      ≤ #(M.subtype (· ∈ univ \ S)) := card_image_le
+    _ = #(M.filter (· ∈ univ \ S)) := card_subtype _ _
+    _ ≤ #M := card_filter_le _ _
+    _ ≤ k := card_le_of_mem_restrictMonomials hk hM
+
+/-- `relabelRestrictedMonomials` never increases the number of monomials. -/
+theorem card_relabelRestrictedMonomials_le [Fintype ι] [DecidableEq ι] [DecidableEq ι']
+    (S : Finset ι) (e : ↥(univ \ S) ≃ ι') (b : ι → Bool) (𝓜 : Finset (Finset ι)) :
+    #(relabelRestrictedMonomials S e b 𝓜) ≤ #𝓜 :=
+  card_image_le.trans (card_restrictMonomials_le S b 𝓜)
+
+/-- Every monomial of a restricted branch equation lies among the free variables `univ \ S`. -/
+private theorem subset_sdiff_of_mem_restrictMonomials [Fintype ι] [DecidableEq ι] {S : Finset ι}
+    {b : ι → Bool} {𝓜 : Finset (Finset ι)} {M : Finset ι} (hM : M ∈ restrictMonomials S b 𝓜) :
+    M ⊆ univ \ S :=
+  subset_sdiff.mpr ⟨subset_univ M, disjoint_of_mem_restrictMonomials hM⟩
+
+/-- On any monomial `M ⊆ univ \ S`, the subtype-image map `M ↦ (M.subtype (· ∈ univ \ S)).image e`
+is injective. -/
+private theorem subtype_image_injOn_restrictMonomials [Fintype ι] [DecidableEq ι] [DecidableEq ι']
+    (S : Finset ι) (e : ↥(univ \ S) ≃ ι') (b : ι → Bool) (𝓜 : Finset (Finset ι)) :
+    Set.InjOn (fun M : Finset ι => (M.subtype (· ∈ univ \ S)).image e)
+      (restrictMonomials S b 𝓜) := by
+  intro M₁ hM₁ M₂ hM₂ hEq
+  -- `image e` is injective, and a monomial inside `univ \ S` is recovered from its subtype
+  have h := image_injective e.injective hEq
+  calc M₁ = (M₁.subtype (· ∈ univ \ S)).map (Function.Embedding.subtype _) :=
+        (subtype_map_of_mem fun _ hv => subset_sdiff_of_mem_restrictMonomials hM₁ hv).symm
+    _ = (M₂.subtype (· ∈ univ \ S)).map (Function.Embedding.subtype _) := by rw [h]
+    _ = M₂ := subtype_map_of_mem fun _ hv => subset_sdiff_of_mem_restrictMonomials hM₂ hv
+
+/-- Evaluating `relabelRestrictedMonomials S e b 𝓜` at `y : ι' → Bool` in any commutative ring `R`
+agrees with evaluating `restrictMonomials S b 𝓜` at `extendFreeAssignment S e y`. -/
+theorem monomialSum_relabelRestrictedMonomials [Fintype ι] [DecidableEq ι] [DecidableEq ι']
+    (R : Type*) [CommRing R] (S : Finset ι) (e : ↥(univ \ S) ≃ ι') (b : ι → Bool)
+    (𝓜 : Finset (Finset ι)) (y : ι' → Bool) :
+    monomialSum R (relabelRestrictedMonomials S e b 𝓜) y =
+      monomialSum R (restrictMonomials S b 𝓜) (extendFreeAssignment S e y) := by
+  rw [monomialSum, monomialSum, relabelRestrictedMonomials,
+    sum_image (subtype_image_injOn_restrictMonomials S e b 𝓜)]
+  refine sum_congr rfl fun M hM => ?_
+  have hsub := subset_sdiff_of_mem_restrictMonomials hM
+  rw [monomial, monomial, prod_image (fun u _ v _ huv => e.injective huv)]
+  refine prod_nbij Subtype.val (fun x hx => mem_coe.mpr (mem_subtype.mp hx))
+    Subtype.val_injective.injOn
+    (fun v hv => ⟨⟨v, hsub hv⟩, mem_coe.mpr (mem_subtype.mpr hv), rfl⟩)
+    (fun x _ => ?_)
+  simp only [extendFreeAssignment, x.property, ↓reduceDIte]
+
+/-- **§5.5–5.6 (Theorem 2.2 additive branch decomposition on the relabeled free-variable cube
+`ι' → Bool`)**: for any branch variable set `S` and equivalence `e : ↥(univ \ S) ≃ ι'`, the
+common-zero count `commonZeroCount I P` equals the sum over `b ∈ branchAssignments S` of
+`commonZeroCount` of the relabeled restricted equations on `ι' → Bool`. -/
+theorem commonZeroCount_eq_sum_relabelRestrictedMonomials [Fintype ι] [DecidableEq ι]
+    [Fintype ι'] [DecidableEq ι'] (S : Finset ι) (e : ↥(univ \ S) ≃ ι') (I : Finset κ)
+    (P : κ → Finset (Finset ι)) :
+    commonZeroCount I P =
+      ∑ b ∈ branchAssignments S,
+        commonZeroCount I (fun i => relabelRestrictedMonomials S e b (P i)) := by
+  rw [commonZeroCount_eq_sum_branches S I P]
+  refine sum_congr rfl fun b _ => card_bij (fun z _ => restrictToFreeVars S e z)
+    (fun z hz => ?_) (fun z₁ hz₁ z₂ hz₂ hEq => ?_) (fun y hy => ?_)
+  · rw [mem_filter] at hz ⊢
+    refine ⟨mem_univ _, fun i hi => ?_⟩
+    rw [monomialSum_relabelRestrictedMonomials,
+      extendFreeAssignment_restrictToFreeVars S e hz.1]
+    exact hz.2 i hi
+  · rw [← extendFreeAssignment_restrictToFreeVars S e (mem_filter.mp hz₁).1,
+      ← extendFreeAssignment_restrictToFreeVars S e (mem_filter.mp hz₂).1, hEq]
+  · refine ⟨extendFreeAssignment S e y, mem_filter.mpr
+      ⟨extendFreeAssignment_mem_subproblemAssignments S e y, fun i hi => ?_⟩,
+      restrictToFreeVars_extendFreeAssignment S e y⟩
+    rw [← monomialSum_relabelRestrictedMonomials]
+    exact (mem_filter.mp hy).2 i hi
+
+/-- A variable `w` of the relabeled restricted equation comes from the variable `e.symm w` of the
+restricted equation. -/
+private theorem symm_mem_equationScope_restrictMonomials [Fintype ι] [DecidableEq ι]
+    [DecidableEq ι'] {S : Finset ι} {e : ↥(univ \ S) ≃ ι'} {b : ι → Bool}
+    {𝓜 : Finset (Finset ι)} {w : ι'}
+    (hw : w ∈ equationScope (relabelRestrictedMonomials S e b 𝓜)) :
+    (e.symm w).val ∈ equationScope (restrictMonomials S b 𝓜) := by
+  rcases mem_biUnion.mp hw with ⟨_, hM', hwM'⟩
+  rcases mem_image.mp hM' with ⟨M, hM, rfl⟩
+  rcases mem_image.mp hwM' with ⟨v, hv, rfl⟩
+  exact mem_biUnion.mpr ⟨M, hM, by simpa using mem_subtype.mp hv⟩
+
+/-- The variable scope of `relabelRestrictedMonomials S e b 𝓜` is contained in the image under `e`
+of `(equationScope 𝓜 \ S).subtype (· ∈ univ \ S)`. -/
+theorem equationScope_relabelRestrictedMonomials_subset [Fintype ι] [DecidableEq ι]
+    [DecidableEq ι'] (S : Finset ι) (e : ↥(univ \ S) ≃ ι') (b : ι → Bool)
+    (𝓜 : Finset (Finset ι)) :
+    equationScope (relabelRestrictedMonomials S e b 𝓜) ⊆
+      ((equationScope 𝓜 \ S).subtype (· ∈ univ \ S)).image e := by
+  intro w hw
+  refine mem_image.mpr ⟨e.symm w, mem_subtype.mpr ?_, e.apply_symm_apply w⟩
+  exact equationScope_restrictMonomials_subset_sdiff S b 𝓜
+    (symm_mem_equationScope_restrictMonomials hw)
+
+/-- **§5.5–5.6 (free-variable incidence bound on `ι'` after branching on `heavyVars`)**: for
+`S = heavyVars univ F (fun i => equationScope (P i)) b₀` and `I ⊆ F`, every variable `w : ι'` has
+incidence at most `b₀` in the relabeled restricted system. -/
+theorem varIncidence_relabelRestrictedMonomials_heavyVars_le [Fintype ι] [DecidableEq ι]
+    [DecidableEq ι'] (F I : Finset κ) (P : κ → Finset (Finset ι)) (b₀ : ℕ)
+    (hIF : I ⊆ F) (e : ↥(univ \ heavyVars univ F (fun i => equationScope (P i)) b₀) ≃ ι')
+    (b : ι → Bool) (w : ι') :
+    varIncidence I
+      (fun i => equationScope
+        (relabelRestrictedMonomials
+          (heavyVars univ F (fun i => equationScope (P i)) b₀) e b (P i))) w ≤ b₀ := by
+  let S := heavyVars univ F (fun i => equationScope (P i)) b₀
+  calc
+    varIncidence I (fun i => equationScope (relabelRestrictedMonomials S e b (P i))) w
+      ≤ varIncidence F (fun i => equationScope (restrictMonomials S b (P i))) (e.symm w).val :=
+        card_le_card fun i hi => mem_filter.mpr
+          ⟨hIF (mem_filter.mp hi).1,
+            symm_mem_equationScope_restrictMonomials (mem_filter.mp hi).2⟩
+    _ ≤ b₀ :=
+        varIncidence_equationScope_restrictMonomials_heavyVars_le univ F P b₀
+          (fun _ _ => subset_univ _) b (e.symm w).val
+
+end BranchRelabeling
+
+/-! ### Section 4: Neutral variable-coverage scopes and Theorem 2.2 threshold bounds (§5.5) -/
+
+section NeutralScopesAndThresholds
+
+/-- **§5.5 (neutral variable-coverage factor index set)**: adjoins one neutral factor `Sum.inr v`
+for each declared variable `v : ι'` to the equation index set `I`. -/
+def withNeutralFactors [Fintype ι'] (I : Finset κ) : Finset (κ ⊕ ι') :=
+  I.disjSum univ
+
+/-- **§5.5 (neutral variable-coverage scopes)**: retains `scope i` for `Sum.inl i` and assigns the
+singleton scope `{v}` to each neutral factor `Sum.inr v`. -/
+def withNeutralScope (scope : κ → Finset ι') : κ ⊕ ι' → Finset ι'
+  | Sum.inl i => scope i
+  | Sum.inr v => {v}
+
+/-- Adjoining neutral singleton scopes increments the incidence of every variable `v : ι'` by
+exactly `1`. -/
+theorem varIncidence_withNeutralFactors [Fintype ι'] [DecidableEq ι'] (I : Finset κ)
+    (scope : κ → Finset ι') (v : ι') :
+    varIncidence (withNeutralFactors I) (withNeutralScope scope) v =
+      varIncidence I scope v + 1 := by
+  classical
+  rw [varIncidence, withNeutralFactors, card_filter, sum_disjSum, ← card_filter]
+  congr 1
+  simp [withNeutralScope, @eq_comm _ v]
+
+/-- Every declared variable `v : ι'` has incidence at least `1` after adjoining neutral scopes. -/
+theorem one_le_varIncidence_withNeutralFactors [Fintype ι'] [DecidableEq ι'] (I : Finset κ)
+    (scope : κ → Finset ι') (v : ι') :
+    1 ≤ varIncidence (withNeutralFactors I) (withNeutralScope scope) v := by
+  rw [varIncidence_withNeutralFactors]
+  omega
+
+/-- If `varIncidence I scope v ≤ b₀`, then after adjoining neutral scopes the variable incidence is
+at most `b₀ + 1`. -/
+theorem varIncidence_withNeutralFactors_le [Fintype ι'] [DecidableEq ι'] {I : Finset κ}
+    {scope : κ → Finset ι'} {v : ι'} {b₀ : ℕ} (hv : varIncidence I scope v ≤ b₀) :
+    varIncidence (withNeutralFactors I) (withNeutralScope scope) v ≤ b₀ + 1 := by
+  rw [varIncidence_withNeutralFactors]
+  exact Nat.add_le_add_right hv 1
+
+/-- Adjoining neutral singleton scopes adds `Fintype.card ι'` to `totalIncidence`. -/
+theorem totalIncidence_withNeutralFactors [Fintype ι'] (I : Finset κ) (scope : κ → Finset ι') :
+    totalIncidence (withNeutralFactors I) (withNeutralScope scope) =
+      totalIncidence I scope + Fintype.card ι' := by
+  rw [totalIncidence, withNeutralFactors, sum_disjSum, totalIncidence]
+  congr 1
+  simp only [withNeutralScope, card_singleton, sum_const, card_univ, smul_eq_mul, mul_one]
+
+/-- **§5.5 ($M' \ge n'$)**: after adjoining neutral singleton scopes, the total incidence is at
+least `Fintype.card ι'`. -/
+theorem card_le_totalIncidence_withNeutralFactors [Fintype ι'] (I : Finset κ)
+    (scope : κ → Finset ι') :
+    Fintype.card ι' ≤ totalIncidence (withNeutralFactors I) (withNeutralScope scope) := by
+  rw [totalIncidence_withNeutralFactors]
+  exact Nat.le_add_left _ _
+
+/-- **§5.5 (manuscript heavy-variable threshold $b_0 = \lceil M / n \rceil s$, p. 38)**: the
+product `((M + n - 1) / n) * s` of the integer ceiling `⌈M / n⌉` and `s`. -/
+def paperHeavyThreshold (M n s : ℕ) : ℕ :=
+  ((M + n - 1) / n) * s
+
+/-- Combined-ceiling variant `⌈M * s / n⌉ = (M * s + n - 1) / n` of the heavy-variable threshold. -/
+def heavyThreshold (M n s : ℕ) : ℕ :=
+  (M * s + n - 1) / n
+
+/-- When `1 ≤ n`, `M * s ≤ heavyThreshold M n s * n`. -/
+theorem mul_le_heavyThreshold_mul {M n s : ℕ} (hn : 1 ≤ n) :
+    M * s ≤ heavyThreshold M n s * n := by
+  unfold heavyThreshold
+  have := Nat.div_add_mod (M * s + n - 1) n
+  have := Nat.mod_lt (M * s + n - 1) hn
+  rw [Nat.mul_comm _ n]
+  omega
+
+/-- When `1 ≤ n`, `M * s ≤ paperHeavyThreshold M n s * n`. -/
+theorem mul_le_paperHeavyThreshold_mul {M n s : ℕ} (hn : 1 ≤ n) :
+    M * s ≤ paperHeavyThreshold M n s * n := by
+  have hceil : M ≤ ((M + n - 1) / n) * n := by
+    simpa only [heavyThreshold, mul_one] using mul_le_heavyThreshold_mul (M := M) (s := 1) hn
+  calc
+    M * s ≤ (((M + n - 1) / n) * n) * s := Nat.mul_le_mul_right s hceil
+    _ = paperHeavyThreshold M n s * n := by rw [paperHeavyThreshold, Nat.mul_right_comm]
+
+/-- **§5.5 ($|S| \le n / s$)**: whenever `totalIncidence F scope * s ≤ b₀ * #V` and `1 ≤ s`, the
+heavy-variable set `heavyVars V F scope b₀` has cardinality at most `#V / s`. -/
+theorem card_heavyVars_le_card_div [DecidableEq ι] (V : Finset ι) (F : Finset κ)
+    (scope : κ → Finset ι) {b₀ s : ℕ} (hs : 1 ≤ s)
+    (hM : totalIncidence F scope * s ≤ b₀ * #V) :
+    #(heavyVars V F scope b₀) ≤ #V / s := by
+  refine (Nat.le_div_iff_mul_le hs).mpr (Nat.le_of_mul_le_mul_right ?_ (Nat.succ_pos b₀))
+  calc (#(heavyVars V F scope b₀) * s) * (b₀ + 1)
+      = (#(heavyVars V F scope b₀) * (b₀ + 1)) * s := by ring
+    _ ≤ totalIncidence F scope * s :=
+      Nat.mul_le_mul_right s (card_heavyVars_mul_succ_le_totalIncidence V F scope b₀)
+    _ ≤ #V * (b₀ + 1) := hM.trans (by nlinarith)
+
+/-- **§5.5 ($2^{|S|} \le 2^{n / s}$)**: under `totalIncidence F scope * s ≤ b₀ * Fintype.card ι`
+and `1 ≤ s`, there are at most `2 ^ (Fintype.card ι / s)` heavy-variable branches. -/
+theorem card_branchAssignments_heavyVars_le_two_pow_div [Fintype ι] [DecidableEq ι]
+    (F : Finset κ) (scope : κ → Finset ι) {b₀ s : ℕ} (hs : 1 ≤ s)
+    (hM : totalIncidence F scope * s ≤ b₀ * Fintype.card ι) :
+    #(branchAssignments (heavyVars univ F scope b₀)) ≤ 2 ^ (Fintype.card ι / s) := by
+  rw [card_branchAssignments]
+  refine Nat.pow_le_pow_right (by decide) ?_
+  simpa [card_univ] using card_heavyVars_le_card_div univ F scope hs (by simpa [card_univ] using hM)
+
+/-- **§5.5 ($n' = n - |S| \ge n - n / s$)**: under `totalIncidence F scope * s ≤ b₀ * #V` and
+`1 ≤ s`, the set `V \ heavyVars V F scope b₀` of free variables has cardinality at least
+`#V - #V / s`. -/
+theorem card_sdiff_heavyVars_ge [DecidableEq ι] (V : Finset ι) (F : Finset κ)
+    (scope : κ → Finset ι) {b₀ s : ℕ} (hs : 1 ≤ s)
+    (hM : totalIncidence F scope * s ≤ b₀ * #V) :
+    #V - #V / s ≤ #(V \ heavyVars V F scope b₀) := by
+  rw [card_sdiff_of_subset (s := heavyVars V F scope b₀) (filter_subset _ V)]
+  have := card_heavyVars_le_card_div V F scope hs hM
+  omega
+
+/-- **§5.5 ($n' \ge n / 2$ for $s \ge 2$)**: when `2 ≤ s` and
+`totalIncidence F scope * s ≤ b₀ * #V`, at least half of the variables in `V` remain free after
+removing `heavyVars V F scope b₀`: `#V ≤ 2 * #(V \ heavyVars V F scope b₀)` and
+`#V / 2 ≤ #(V \ heavyVars V F scope b₀)`. -/
+theorem card_sdiff_heavyVars_ge_half [DecidableEq ι] (V : Finset ι) (F : Finset κ)
+    (scope : κ → Finset ι) {b₀ s : ℕ} (hs : 2 ≤ s)
+    (hM : totalIncidence F scope * s ≤ b₀ * #V) :
+    #V ≤ 2 * #(V \ heavyVars V F scope b₀) ∧
+      #V / 2 ≤ #(V \ heavyVars V F scope b₀) := by
+  have hdiv : #V / s ≤ #V / 2 := Nat.div_le_div_left hs (by decide)
+  have hge := card_sdiff_heavyVars_ge V F scope (by omega) hM
+  constructor <;> omega
+
+/-- **§5.1 & §5.5 ($\ell = n + 1$)**: the shared modular precision `n + 1` used for both the
+unrestricted system on `n` variables and every free-variable branch. -/
+def branchPrecision (n : ℕ) : ℕ :=
+  n + 1
+
+/-- **§5.5 (exact branch recovery at original precision $\ell = n + 1$)**: on any branch `(S, b)`
+relabeled along `e : ↥(univ \ S) ≃ ι'`, evaluating `univariateParityTruncatedSum` at `T = 0` with
+the original precision `branchPrecision (Fintype.card ι) = n + 1` and taking the remainder modulo
+`2 ^ branchPrecision (Fintype.card ι)` yields the exact branch common-zero count. -/
+theorem emod_eval_zero_univariateParityTruncatedSum_branch_eq [Fintype ι] [Fintype ι']
+    [DecidableEq ι] [DecidableEq ι'] (S : Finset ι) (e : ↥(univ \ S) ≃ ι') (I : Finset κ)
+    (P : κ → Finset (Finset ι)) (b : ι → Bool)
+    (q : (ι' → Bool) → κ → ι' → Polynomial ℤ)
+    (hq0 : ∀ x : ι' → Bool, ∀ i ∈ I, ∀ M ∈ relabelRestrictedMonomials S e b (P i),
+      ∀ v ∈ M, (q x i v).eval 0 = bitVal ℤ (x v)) :
+    ((univariateParityTruncatedSum I (fun i => relabelRestrictedMonomials S e b (P i))
+      (branchPrecision (Fintype.card ι)) q).eval 0) %
+        ((2 : ℤ) ^ branchPrecision (Fintype.card ι)) =
+      (commonZeroCount I (fun i => relabelRestrictedMonomials S e b (P i)) : ℤ) := by
+  have hcard : Fintype.card ι' < branchPrecision (Fintype.card ι) := by
+    rw [branchPrecision, ← Fintype.card_congr e, Fintype.card_coe]
+    exact Nat.lt_succ_of_le (card_le_univ (univ \ S))
+  exact emod_eval_zero_univariateParityTruncatedSum_eq_commonZeroCount I
+    (fun i => relabelRestrictedMonomials S e b (P i)) hcard q hq0
+
+/-- **§5.5 (Theorem 2.2 branch-summed modular recovery)**: summing the per-branch `T = 0`
+remainders modulo `2 ^ branchPrecision (Fintype.card ι)` across all `b ∈ branchAssignments S`
+recovers the exact unrestricted count `(commonZeroCount I P : ℤ)`. -/
+theorem commonZeroCount_eq_sum_branch_emod_eval_zero [Fintype ι] [Fintype ι']
+    [DecidableEq ι] [DecidableEq ι'] (S : Finset ι) (e : ↥(univ \ S) ≃ ι')
+    (I : Finset κ) (P : κ → Finset (Finset ι))
+    (q : (ι → Bool) → (ι' → Bool) → κ → ι' → Polynomial ℤ)
+    (hq0 : ∀ b ∈ branchAssignments S, ∀ x : ι' → Bool, ∀ i ∈ I,
+      ∀ M ∈ relabelRestrictedMonomials S e b (P i), ∀ v ∈ M,
+        (q b x i v).eval 0 = bitVal ℤ (x v)) :
+    (commonZeroCount I P : ℤ) =
+      ∑ b ∈ branchAssignments S,
+        ((univariateParityTruncatedSum I
+          (fun i => relabelRestrictedMonomials S e b (P i))
+          (branchPrecision (Fintype.card ι)) (q b)).eval 0) %
+            ((2 : ℤ) ^ branchPrecision (Fintype.card ι)) := by
+  rw [commonZeroCount_eq_sum_relabelRestrictedMonomials S e I P, Nat.cast_sum]
+  refine sum_congr rfl fun b hb => ?_
+  exact (emod_eval_zero_univariateParityTruncatedSum_branch_eq S e I P b (q b) (hq0 b hb)).symm
+
+/-- **§5.5 ($m_{\mathrm{test}} + 2(\ell - 1) \le (2c + 4)n'$ when $n \le 2n'$)**: when `m ≤ c * n`
+and `n ≤ 2 * n'`, the equation-plus-precision factor `m + 2 * (branchPrecision n - 1)` is at most
+`(2 * c + 4) * n'`. -/
+theorem branchEquationBudget_le {m c n n' : ℕ} (hm : m ≤ c * n) (hn : n ≤ 2 * n') :
+    m + 2 * (branchPrecision n - 1) ≤ (2 * c + 4) * n' := by
+  rw [branchPrecision, Nat.add_sub_cancel]
+  nlinarith
+
+/-- **§5.5 ($d_H = O_{k, c}(n' R)$ per-branch degree bound)**: on any branch `(S, b)` relabeled
+along `e : ↥(univ \ S) ≃ ι'`, if `#I ≤ c * Fintype.card ι`, `Fintype.card ι ≤ 2 * Fintype.card ι'`,
+every monomial in the unrestricted system `P` has degree at most `k`, and every branch replacement
+polynomial `q x i v` has `natDegree ≤ R_deg`, then `univariateParityTruncatedSum` at precision
+`branchPrecision (Fintype.card ι)` has `natDegree` at most
+`(k * R_deg) * ((2 * c + 4) * Fintype.card ι')`. -/
+theorem natDegree_univariateParityTruncatedSum_branch_le [CommRing R] [Fintype ι] [Fintype ι']
+    [DecidableEq ι] [DecidableEq ι'] (S : Finset ι) (e : ↥(univ \ S) ≃ ι') (I : Finset κ)
+    (P : κ → Finset (Finset ι)) (b : ι → Bool) (q : (ι' → Bool) → κ → ι' → Polynomial R)
+    {k R_deg c : ℕ} (hm : #I ≤ c * Fintype.card ι)
+    (hn : Fintype.card ι ≤ 2 * Fintype.card ι')
+    (hk : ∀ i ∈ I, ∀ M ∈ P i, #M ≤ k)
+    (hdeg : ∀ x : ι' → Bool, ∀ i ∈ I,
+      ∀ M ∈ relabelRestrictedMonomials S e b (P i), ∀ v ∈ M,
+        (q x i v).natDegree ≤ R_deg) :
+    (univariateParityTruncatedSum I
+      (fun i => relabelRestrictedMonomials S e b (P i))
+      (branchPrecision (Fintype.card ι)) q).natDegree ≤
+      (k * R_deg) * ((2 * c + 4) * Fintype.card ι') :=
+  (natDegree_univariateParityTruncatedSum_le I _ _ q
+    (fun i hi => card_mem_relabelRestrictedMonomials_le (hk i hi)) hdeg).trans
+    (Nat.mul_le_mul_left _ (branchEquationBudget_le hm hn))
+
+end NeutralScopesAndThresholds
+
+end Cslib.BitString

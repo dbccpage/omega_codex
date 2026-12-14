@@ -1,0 +1,142 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Crypto.Protocols.MPC.OTCommitment.SenderProgram
+public import CslibFrontier.Computability.Probabilistic.Fold
+public import CslibFrontier.Computability.Probabilistic.PPT.Capture
+public import CslibFrontier.Computability.Probabilistic.Sampling
+import CslibFrontier.Tactic.RealizePPT
+import CslibFrontier.Tactic.EncLen
+import CslibFrontier.Tactic.SuppCases
+
+/-!
+# Uniform runtime of the corrupted-sender simulator
+
+The input charges the unary round count and initial state. Tables use one fixed encoding of the
+16-element type `Fin 4 → Bool`, and the growing transcript is an honestly encoded list. Supplied
+choose, update and finish callbacks have uniform certificates on their complete inputs.
+
+The growth premise bounds the combined round's final state on every supported choice. The
+intermediate state's polynomial size is charged by fixed callback composition; it need not obey
+a separate additive bound. Individually efficient callbacks alone do not bound iterated growth.
+
+## Main results
+
+* `senderViewProgram_isPPT`: uniform strict PPT under supported combined round growth.
+* `senderClosedProgram_isPPT`: uniform strict PPT of the actual closed four-call simulator,
+  including complete observations, sender state and auxiliary output.
+
+These restrictions do not quantify over all globally PPT adversaries. A common protocol execution
+contract for both corruption adapters, arbitrary scheduling, composition and full MPC remain open.
+-/
+
+public section
+
+namespace Cslib.Crypto.Protocols.MPC.OTCommitment
+
+open Probability Turing.MultiTapeTM Crypto.Protocols.Commitment
+
+variable {State : Type}
+
+private noncomputable def senderLoopStep
+    (choose : ℕ → State → ProbComp ((Fin 4 → Bool) × State))
+    (receive : State → Unit → State)
+    (acc : ℕ × State × List (Fin 4 → Bool)) (_ : Unit) :
+    ProbComp (ℕ × State × List (Fin 4 → Bool)) := do
+  let (t, middle) ← choose (acc.1 - 1) acc.2.1
+  return (acc.1 - 1, receive middle (), t :: acc.2.2)
+
+private theorem senderLoop_eq
+    (choose : ℕ → State → ProbComp ((Fin 4 → Bool) × State))
+    (receive : State → Unit → State) (k : ℕ) (st : State)
+    (acc : List (Fin 4 → Bool)) :
+    (List.replicate k ()).foldlM (senderLoopStep choose receive) (k, st, acc) =
+      (fun (tables, final) => (0, final, tables.reverse ++ acc)) <$>
+        senderViewProgram choose receive k st := by
+  induction k generalizing st acc with
+  | zero => simp [senderViewProgram_zero]
+  | succ k ih =>
+    simp only [List.replicate_succ, List.foldlM_cons, senderLoopStep,
+      Nat.add_sub_cancel, bind_assoc, pure_bind, ih, senderViewProgram_succ, map_bind]
+    exact congrArg (Bind.bind (choose k st))
+      (funext fun ⟨_, _⟩ => by simp [List.reverse_cons, List.append_assoc])
+
+/-- Native list transcript generation, uniformly in the unary count and charged initial state.
+Only the combined round's final state needs additive growth on supported choices. -/
+theorem senderViewProgram_isPPT (stateEncoding : State ↪ List Bool)
+    (choose : ℕ → State → ProbComp ((Fin 4 → Bool) × State))
+    (receive : State → Unit → State)
+    (hchoose : IsPPTOn (encProd encUnary stateEncoding)
+      (encProd (encFinEnum (Fin 4 → Bool)) stateEncoding) (fun p => choose p.1 p.2))
+    (hreceive : ComputableInPolyTime (fun st => receive st ()) stateEncoding stateEncoding)
+    (growth : ℕ)
+    (hgrowth : ∀ k st t middle, (t, middle) ∈ (ProbComp.eval (choose k st)).support →
+      (stateEncoding (receive middle ())).length ≤ (stateEncoding st).length + growth) :
+    IsPPTOn (encProd encUnary stateEncoding)
+      (encProd (encList (encFinEnum (Fin 4 → Bool))) stateEncoding)
+      (fun p => senderViewProgram choose receive p.1 p.2) := by
+  let tableEncoding := encFinEnum (Fin 4 → Bool)
+  let accEncoding := encProd encUnary (encProd stateEncoding (encList tableEncoding))
+  have hstep : IsPPTOn (encProd accEncoding (encFinite Unit)) accEncoding
+      (Function.uncurry (senderLoopStep choose receive)) := by
+    realize_ppt [senderLoopStep, Function.uncurry, accEncoding, tableEncoding]
+  have hbound : ∀ acc item, ∀ next ∈
+      (ProbComp.eval (senderLoopStep choose receive acc item)).support,
+      (accEncoding next).length ≤ (accEncoding acc).length + (2 * growth + 31) := by
+    rintro ⟨count, st, tables⟩ _ next hnext
+    supp_cases hnext [senderLoopStep] with ⟨⟨t, middle⟩, ht, rfl⟩
+    have hstate := hgrowth (count - 1) st t middle ht
+    have htable := length_encFinEnum_lt t
+    norm_num [Nat.card_eq_fintype_card, Fintype.card_fun, Fintype.card_bool,
+      Fintype.card_fin] at htable
+    enc_len [accEncoding, tableEncoding]
+  have hloop : IsPPTOn (encProd encUnary stateEncoding) accEncoding
+      (fun p : ℕ × State => (List.replicate p.1 ()).foldlM
+        (senderLoopStep choose receive) (p.1, p.2, [])) :=
+    IsPPTOn.foldlM_of_bounded_growth () (by realize_ppt) (by realize_ppt [accEncoding])
+      hstep hbound
+  simpa [senderLoop_eq, Function.comp_def] using
+    hloop.map (by realize_ppt [accEncoding, tableEncoding] :
+      ComputableInPolyTime (fun p : ℕ × State × List (Fin 4 → Bool) => (p.2.2.reverse, p.2.1))
+        accEncoding (encProd (encList tableEncoding) stateEncoding))
+
+/-- Selected OT answers from explicitly encoded fixed-size tables and raw choice bits. -/
+theorem selectedBits_polyTime :
+    ComputableInPolyTime (fun p : List (Fin 4 → Bool) × List Bool => selectedBits p.1 p.2)
+      (encProd (encList (encFinEnum (Fin 4 → Bool))) encBits) encBits := by
+  realize_ppt [selectedBits]
+
+/-- The complete simulator is uniformly strict PPT. The one-time finish callback can grow its
+output polynomially; the extra additive premise applies only to repeated rounds. -/
+theorem senderClosedProgram_isPPT {Output : Type}
+    (stateEncoding : State ↪ List Bool) (outputEncoding : Output ↪ List Bool)
+    (choose : ℕ → State → ProbComp ((Fin 4 → Bool) × State))
+    (receive : State → Unit → State)
+    (finish : ℕ → State → ProbComp (Option (Bool × List (Bool × Bool)) × Output))
+    (hchoose : IsPPTOn (encProd encUnary stateEncoding)
+      (encProd (encFinEnum (Fin 4 → Bool)) stateEncoding) (fun p => choose p.1 p.2))
+    (hreceive : ComputableInPolyTime (fun st => receive st ()) stateEncoding stateEncoding)
+    (hfinish : IsPPTOn (encProd encUnary stateEncoding)
+      (encProd (encSilentOption (encProd encBool encOpeningPairs)) outputEncoding)
+      (fun p => finish p.1 p.2))
+    (growth : ℕ)
+    (hgrowth : ∀ k st t middle, (t, middle) ∈ (ProbComp.eval (choose k st)).support →
+      (stateEncoding (receive middle ())).length ≤ (stateEncoding st).length + growth) :
+    IsPPTOn (encProd encUnary stateEncoding)
+      (encProd (encFinite Phased.Observation)
+        (encProd (encFinite Phased.Observation) (encProd stateEncoding outputEncoding)))
+      (fun p => senderClosedProgram choose receive p.1 p.2 finish) := by
+  have hview := senderViewProgram_isPPT stateEncoding choose receive hchoose hreceive growth hgrowth
+  have := extractPairs_polyTime
+  have := openPairs_polyTime
+  have := selectedBits_polyTime
+  simp only [senderClosedProgram_eq]
+  realize_ppt
+
+end Cslib.Crypto.Protocols.MPC.OTCommitment

@@ -1,0 +1,53 @@
+/-
+Copyright (c) 2026 Christian Reitwiessner. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Christian Reitwiessner
+-/
+
+import CslibFrontier.Computability.TreeEval.Ary.CookMertz
+
+/-!
+# Tree Evaluation with fan-in `d`
+
+A ternary instance evaluated directly, and the Cook–Mertz procedure over `ZMod 11` on two-bit
+values: the field-size hypothesis `d * ℓ < |K| - 1` holds, as `3 * 2 < 10`, so the correctness
+theorem is not vacuous.
+-/
+
+namespace CslibFrontierTests.TreeEvalAry
+
+open Cslib.TreeEval Cslib.TreeEval.Ary
+
+instance : Fact (Nat.Prime 11) := ⟨by decide⟩
+
+/-- Bitwise majority of three two-bit values. -/
+def majGate : Ary.Gate 3 2 := fun v i => (v 0 i && v 1 i) || (v 0 i && v 2 i) || (v 1 i && v 2 i)
+
+/-- Bitwise exclusive or of three two-bit values. -/
+def xorGate : Ary.Gate 3 2 := fun v i => v 0 i ^^ v 1 i ^^ v 2 i
+
+/-- A height-two ternary instance:
+`maj (10 ⊕ 11 ⊕ 01, 01 ⊕ 00 ⊕ 00, 11 ⊕ 11 ⊕ 11) = maj (00, 01, 11) = 01`. -/
+def sample : Ary.Tree 3 2 2 :=
+  .node majGate ![
+    .node xorGate ![.leaf ![true, false], .leaf ![true, true], .leaf ![false, true]],
+    .node xorGate ![.leaf ![false, true], .leaf ![false, false], .leaf ![false, false]],
+    .node xorGate ![.leaf ![true, true], .leaf ![true, true], .leaf ![true, true]]]
+
+example : sample.eval = ![false, true] := by decide
+
+example : sample.nodeAt [2, 0] = .leaf ![true, true] := rfl
+
+/-- The ternary Cook–Mertz procedure over `ZMod 11` computes the value of the sample instance. -/
+example : Ary.proc (Finset.univ : Finset (ZMod 11)ˣ).toList sample 1 3 0 3 =
+    embed ![false, true] := by
+  rw [← Ary.embed_eval_eq_proc (by simp) sample 3]
+  congr 1
+  decide
+
+/-- Any ternary two-bit instance over `ZMod 11` is computed, for every target register. -/
+example {h : ℕ} (T : Ary.Tree 3 2 h) (t : Fin 4) :
+    embed T.eval = Ary.proc (Finset.univ : Finset (ZMod 11)ˣ).toList T 1 t 0 t :=
+  Ary.embed_eval_eq_proc (by simp) T t
+
+end CslibFrontierTests.TreeEvalAry

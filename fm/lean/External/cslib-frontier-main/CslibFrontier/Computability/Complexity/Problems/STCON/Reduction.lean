@@ -1,0 +1,348 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Complexity.Problems.STCON
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.LogSpace.ConfigurationGraph
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.LogSpace.ConfigurationGraph.Expr
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.LogSpace.ConfigurationGraph.ReadSymbol
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.LogSpace.ConfigurationGraph.Correctness
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.LogSpace.ConfigurationGraph.CounterBounds
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.LogSpace.ConfigurationGraph.RadixRounds
+
+/-!
+# The configuration graph as an instance of directed connectivity
+
+A nondeterministic machine `ntm` within space `c * (Nat.log2 n + 1)` accepts an input `w` exactly
+when an accepting halted vertex is reachable from the start vertex in its compact configuration
+graph (`Turing.MultiTapeNTM.ConfigurationGraph.accepts_iff_reachable_bad_of_runsInSpace`). Adding
+one sink vertex, with an arc from every accepting halted vertex, turns this into a question of
+directed `s`–`t` connectivity (`Cslib.Complexity.STCON.configurationInstance`): the vertices are
+the `vertexBound` identifiers of the compact graph and the sink, the source is the start vertex
+and the target is the sink [Sipser, Theorem 8.25][Sipser2013].
+
+The instance is computed in logarithmic space from the framed input
+(`Cslib.Complexity.STCON.computableInLogSpace_configurationInstance`) by a counter program with
+output (`Cslib.Complexity.STCON.writer`). It counts the input length `n`, writes the unary header,
+and writes the adjacency matrix entry by entry, keeping only `n`, the two vertex identifiers and
+the code of one input symbol: each entry reads at most the one input bit that the arc of the
+configuration graph depends on, and evaluates the arithmetic edge test
+(`Turing.MultiTapeNTM.ConfigurationGraph.edgeExpr`). The identifiers are below a fixed polynomial
+in `n`, so the registers stay polynomially bounded. The framing of the input keeps them bounded by
+a polynomial in the length of the input even when the instance is encoded by the empty word.
+
+## Main definitions
+
+* `Cslib.Complexity.STCON.sinkAdj`: the arcs of the configuration graph with a sink.
+* `Cslib.Complexity.STCON.configurationInstance`: the instance of directed connectivity.
+* `Cslib.Complexity.STCON.writer`: the counter program writing the encoded instance.
+
+## Main results
+
+* `Cslib.Complexity.STCON.accepts_of_configurationInstance_mem`: a path to the sink is an
+  accepting computation, for every `c` and with no space bound on the machine.
+* `Cslib.Complexity.STCON.configurationInstance_mem_iff`: the instance is in `STCON` exactly when
+  the machine accepts.
+* `Cslib.Complexity.STCON.computableInLogSpace_configurationInstance`: the instance is computed in
+  logarithmic space.
+
+## References
+
+* [M. Sipser, *Introduction to the Theory of Computation*, Theorem 8.25][Sipser2013]
+-/
+
+@[expose] public section
+
+namespace Cslib.Complexity
+
+namespace STCON
+
+open _root_.Turing _root_.Turing.MultiTapeNTM _root_.Turing.MultiTapeNTM.ConfigurationGraph
+
+variable {k : ℕ} {State : Type} [Fintype State] (ntm : MultiTapeNTM k Bool State) (c : ℕ)
+
+/-- The start vertex is a vertex of the ambient graph. -/
+theorem startID_lt_vertexBound (n : ℕ) :
+    startID ntm (radix (radixExponent State c) n) <
+      vertexBound (k := k) (radix (radixExponent State c) n) :=
+  startID_lt (card_succ_lt_radix c n)
+
+/-- The arcs of the configuration graph on `w`, with a sink at `vertexBound`: an arc of the
+compact configuration graph between identifiers below `vertexBound`, and an arc from each
+accepting halted vertex to the sink. -/
+noncomputable def sinkAdj (D : ℕ) (w : List Bool) (u v : ℕ) : Bool :=
+  if v < vertexBound (k := k) (radix D w.length) then
+    edgeWithSymbol ntm (radix D w.length) w.length u v w[queryIndex (k := k) (radix D w.length) u]?
+  else bad (k := k) (State := State) (radix D w.length) w.length u
+
+/-- **The configuration graph of `ntm` on `w` as an instance of directed connectivity**: the
+`vertexBound` identifiers of the compact configuration graph and a sink, with source the start
+vertex and target the sink. -/
+noncomputable def configurationInstance (w : List Bool) : STCONInstance where
+  n := vertexBound (k := k) (radix (radixExponent State c) w.length) + 1
+  adj u v := sinkAdj ntm (radixExponent State c) w u v
+  s := ⟨startID ntm (radix (radixExponent State c) w.length),
+    (startID_lt_vertexBound ntm c w.length).trans (Nat.lt_succ_self _)⟩
+  t := ⟨vertexBound (k := k) (radix (radixExponent State c) w.length), Nat.lt_succ_self _⟩
+
+/-- The arcs of `configurationInstance` are those of `sinkAdj`. -/
+private theorem adj_configurationInstance (w : List Bool)
+    (u v : Fin (configurationInstance ntm c w).n) :
+    (configurationInstance ntm c w).adj u v = sinkAdj ntm (radixExponent State c) w u v := by
+  simp only [configurationInstance]
+
+/-- Every path from the source to the sink in `configurationInstance` passes through an accepting
+halted vertex just before the sink. -/
+private theorem exists_bad_of_mem_configurationInstance {w : List Bool}
+    (h : configurationInstance ntm c w ∈ STCON) :
+    ∃ u, Relation.ReflTransGen (Edge ntm (radix (radixExponent State c) w.length) w)
+      (startID ntm (radix (radixExponent State c) w.length)) u ∧
+      bad (k := k) (State := State) (radix (radixExponent State c) w.length) w.length u = true := by
+  -- a path to the sink passes through an accepting vertex just before it
+  set D := radixExponent State c
+  set I := configurationInstance ntm c w
+  have hstart := startID_lt_vertexBound ntm c w.length
+  have key : ∀ x : Fin I.n, Relation.ReflTransGen I.Adj I.s x →
+      ((x : ℕ) < vertexBound (k := k) (radix D w.length) →
+        Relation.ReflTransGen (Edge ntm (radix D w.length) w)
+          (startID ntm (radix D w.length)) x) ∧
+      ((x : ℕ) = vertexBound (k := k) (radix D w.length) → ∃ u,
+        Relation.ReflTransGen (Edge ntm (radix D w.length) w) (startID ntm (radix D w.length)) u ∧
+          bad (k := k) (State := State) (radix D w.length) w.length u = true) := by
+    intro x hx
+    induction hx with
+    | refl => exact ⟨fun _ => .refl, fun h => absurd h (Nat.ne_of_lt hstart)⟩
+    | @tail y z _ hyz ih =>
+      rw [STCONInstance.Adj, adj_configurationInstance, sinkAdj] at hyz
+      split_ifs at hyz with hz
+      · have hy := (lt_vertexBound_of_edgeWithSymbol (ntm := ntm) hyz).1
+        exact ⟨fun _ => (ih.1 hy).tail hyz, fun h => absurd h (Nat.ne_of_lt hz)⟩
+      · have hy := lt_vertexBound_of_valid (k := k) (State := State) (by
+          simp only [bad, Bool.and_eq_true] at hyz
+          exact hyz.1.1)
+        exact ⟨fun h => absurd h hz, fun _ => ⟨y, ih.1 hy, hyz⟩⟩
+  exact (key I.t h).2 rfl
+
+/-- **A path to the sink is an accepting computation**, for every `c` and with no space bound on
+the machine. The instance contains only configurations that fit its radix, and its arcs are steps
+of the machine, so a radix too small for the machine can lose accepting computations but cannot
+add any. The converse is `configurationInstance_mem_iff`, which needs the space bound. -/
+theorem accepts_of_configurationInstance_mem {w : List Bool}
+    (h : configurationInstance ntm c w ∈ STCON) : ntm.Accepts w := by
+  obtain ⟨u, hu, hbad⟩ := exists_bad_of_mem_configurationInstance ntm c h
+  exact accepts_of_reachable_bad (fits_init (card_succ_lt_radix c w.length)) hu hbad
+
+/-- **The instance is in `STCON` exactly when the machine accepts**, for a machine within space
+`c * (Nat.log2 n + 1)` on the input. -/
+theorem configurationInstance_mem_iff {w : List Bool}
+    (hs : ntm.RunsInSpace w (c * (Nat.log2 w.length + 1))) :
+    configurationInstance ntm c w ∈ STCON ↔ ntm.Accepts w := by
+  set D := radixExponent State c
+  set I := configurationInstance ntm c w
+  refine ⟨accepts_of_configurationInstance_mem ntm c, fun h => ?_⟩
+  -- a path to an accepting vertex continues to the sink
+  obtain ⟨u, hu, hbad⟩ := (accepts_iff_reachable_bad_of_runsInSpace c hs).mp h
+  rw [mem_STCON]
+  have hlift : ∀ x, Relation.ReflTransGen (Edge ntm (radix D w.length) w)
+      (startID ntm (radix D w.length)) x →
+      ∃ hx : x < I.n, Relation.ReflTransGen I.Adj I.s ⟨x, hx⟩ := by
+    intro x hx
+    induction hx with
+    | refl => exact ⟨I.s.isLt, .refl⟩
+    | @tail y z _ hyz ih =>
+      obtain ⟨hy, hpath⟩ := ih
+      have hz := (lt_vertexBound_of_edgeWithSymbol (ntm := ntm) hyz).2
+      refine ⟨hz.trans (Nat.lt_succ_self _), hpath.tail ?_⟩
+      rw [STCONInstance.Adj, adj_configurationInstance, sinkAdj, ite_eq_left hz]
+      exact hyz
+  obtain ⟨hu', hpath⟩ := hlift u hu
+  refine hpath.tail ?_
+  rw [STCONInstance.Adj, adj_configurationInstance]
+  change sinkAdj ntm D w u (vertexBound (k := k) (radix D w.length)) = true
+  rw [sinkAdj, ite_eq_right (lt_irrefl _)]
+  exact hbad
+
+/-! ### The writer -/
+
+section Writer
+
+open CounterProgram Instr Expr _root_.Turing.MultiTapeTM
+
+variable (D : ℕ)
+
+/-- The number of vertices, from the input length in register `0`. -/
+noncomputable abbrev numVerticesExpr : Expr :=
+  add (vertexBoundExpr k (radixExpr D (reg 0))) (const 1)
+
+/-- **The writer** of the encoded instance, on the framed input. Register `0` holds the input
+length, register `1` a counter or the row, register `2` the column and register `3` the code of
+the input symbol of the row's arc. Labels `0` and `1` count the input; the three counting loops
+at labels `2`, `7` and `12` write the unary header; the nested loops at labels `17` and `20`
+write the matrix, the entry at labels `23` to `32`; label `33` halts. -/
+noncomputable def writer : CounterProgram where
+  code := List.flatten [
+    [read (mul (const 2) (reg 0)) 1 2 2,
+     assign 0 (add (reg 0) (const 1)) 0],
+    forCode 2 1 (numVerticesExpr (k := k) D) 5 6, [emit true 4, emit false 7],
+    forCode 7 1 (startIDExpr ntm (radixExpr D (reg 0))) 10 11, [emit true 9, emit false 12],
+    forCode 12 1 (vertexBoundExpr k (radixExpr D (reg 0))) 15 16, [emit true 14, emit false 17],
+    forCode 17 1 (numVerticesExpr (k := k) D) 20 33,
+    forCode 20 2 (numVerticesExpr (k := k) D) 23 19,
+    [lt (reg 2) (vertexBoundExpr k (radixExpr D (reg 0))) 24 30],
+    readSymbolCode 24 3 29 (reg 0) (queryIndexExpr k (radixExpr D (reg 0)) (reg 1)),
+    [lt (const 0) (edgeExpr ntm (radixExpr D (reg 0)) (reg 0) (reg 1) (reg 2) (reg 3)) 31 32,
+     lt (const 0) (badExpr k State (radixExpr D (reg 0)) (reg 0) (reg 1)) 31 32,
+     emit true 22,
+     emit false 22,
+     halt []]]
+  registers := 4
+
+variable {ntm D} (w : List Bool) {B : ℕ}
+
+/-- A counting loop writing `M` set bits. -/
+private theorem reachesOut_ones {b body exit M : ℕ} {bound : Expr}
+    (hcode : (writer ntm D).CodeAt b (forCode b 1 bound body exit))
+    (hbody : (writer ntm D).instr body = emit true (b + 2))
+    (hbound : ∀ i, bound.eval [w.length, i, 0, 0] = M) (hM : M ≤ B) (hL : w.length ≤ B)
+    {i₀ : ℕ} (hi₀ : i₀ ≤ B) :
+    (writer ntm D).ReachesOut (delimit w) ((writer ntm D).Active B) ⟨b, [w.length, i₀, 0, 0]⟩
+      ⟨exit, [w.length, M, 0, 0]⟩ (List.replicate M true) :=
+  reachesOut_forCode_emit (fun i => [w.length, i, 0, 0]) hcode hbody (fun _ => rfl)
+    (fun _ _ => rfl) hbound (fun hk => forall_mem_four_le hL (hk.trans hM) (by omega) (by omega))
+    (forall_mem_four_le hL hi₀ (by omega) (by omega))
+
+/-- The entry at labels `29` and `30`: compare the Boolean value of an expression with `0`. -/
+private theorem reachesOut_bit {l : ℕ} {e : Expr} {regs : List ℕ} {b : Bool}
+    (hl : (writer ntm D).instr l = lt (const 0) e 31 32) (he : e.eval regs = b.toNat)
+    (hB : ∀ r ∈ regs, r ≤ B) :
+    (writer ntm D).ReachesOut (delimit w) ((writer ntm D).Active B) ⟨l, regs⟩ ⟨22, regs⟩ [b] := by
+  refine ReachesOut.lt hl hB ?_
+  rw [eval_const, he]
+  cases b
+  · exact ReachesOut.emit (show (writer ntm D).instr 32 = _ from rfl) hB (ReachesOut.refl _)
+  · exact ReachesOut.emit (show (writer ntm D).instr 31 = _ from rfl) hB (ReachesOut.refl _)
+
+/-- Reading the symbol at `queryIndex` from the framed input into register `3`. -/
+private theorem reachesOut_entry_symbol (hL : w.length ≤ B)
+    (hN : vertexBound (k := k) (radix D w.length) + 1 ≤ B) (h2 : 2 ≤ B) {u v y : ℕ}
+    (hu : u ≤ vertexBound (k := k) (radix D w.length) + 1)
+    (hv : v < vertexBound (k := k) (radix D w.length) + 1) (hy : y ≤ 2) :
+    ∃ y' ≤ 2, y' = symbolCode w[queryIndex (k := k) (radix D w.length) u]? ∧
+      (writer ntm D).ReachesOut (delimit w) ((writer ntm D).Active B)
+        ⟨24, [w.length, u, v, y]⟩ ⟨29, [w.length, u, v, y']⟩ [] := by
+  have hB : ∀ r ∈ [w.length, u, v, y], r ≤ B :=
+    forall_mem_four_le hL (by omega) (by omega) (by omega)
+  have hcode : (writer ntm D).CodeAt 24
+      (readSymbolCode 24 3 29 (reg 0) (queryIndexExpr k (radixExpr D (reg 0)) (reg 1))) :=
+    codeAt_of_prefix ⟨_, rfl⟩
+  refine ⟨_, Nat.le_of_lt_succ (symbolCode_lt _), rfl, ?_⟩
+  simpa using reachesOut_readSymbolCode (w := w) hcode (by simp) hB
+
+/-- **An entry of the matrix**: the code of the requested input symbol is stored in register `3`,
+and the entry is written. -/
+private theorem reachesOut_entry (hL : w.length ≤ B)
+    (hN : vertexBound (k := k) (radix D w.length) + 1 ≤ B) (h2 : 2 ≤ B) {u v y : ℕ}
+    (hu : u ≤ vertexBound (k := k) (radix D w.length) + 1)
+    (hv : v < vertexBound (k := k) (radix D w.length) + 1)
+    (hy : y ≤ 2) :
+    ∃ y' ≤ 2, (writer ntm D).ReachesOut (delimit w) ((writer ntm D).Active B)
+      ⟨23, [w.length, u, v, y]⟩ ⟨22, [w.length, u, v, y']⟩ [sinkAdj ntm D w u v] := by
+  have hB : ∀ {y'}, y' ≤ 2 → ∀ r ∈ [w.length, u, v, y'], r ≤ B := fun hy' =>
+    forall_mem_four_le hL (by omega) (by omega) (by omega)
+  by_cases hvb : v < vertexBound (k := k) (radix D w.length)
+  · obtain ⟨y', hy', hsym, hreach⟩ :=
+      reachesOut_entry_symbol (ntm := ntm) (D := D) w hL hN h2 hu hv hy
+    refine ⟨y', hy', ?_⟩
+    refine ReachesOut.lt (show (writer ntm D).instr 23 = _ from rfl) (hB hy) ?_
+    simp only [eval_reg, eval_vertexBoundExpr, eval_radixExpr, List.getD_cons_zero,
+      List.getD_cons_succ, hvb, ↓reduceIte]
+    refine (hreach.trans (reachesOut_bit w (show (writer ntm D).instr 29 = _ from rfl)
+      (eval_edgeExpr ntm (symbol := w[queryIndex (k := k) (radix D w.length) u]?) (by simp [hsym]))
+      (hB hy'))).of_eq ?_
+    simp [sinkAdj, hvb]
+  · refine ⟨y, hy, ?_⟩
+    refine ReachesOut.lt (show (writer ntm D).instr 23 = _ from rfl) (hB hy) ?_
+    simp only [eval_reg, eval_vertexBoundExpr, eval_radixExpr, List.getD_cons_zero,
+      List.getD_cons_succ, hvb, ↓reduceIte]
+    refine (reachesOut_bit w (show (writer ntm D).instr 30 = _ from rfl) eval_badExpr
+      (hB hy)).of_eq ?_
+    simp [sinkAdj, hvb]
+
+/-- **The matrix**, by the nested counting loops at labels `17` and `20`. -/
+private theorem reachesOut_matrix (hL : w.length ≤ B)
+    (hN : vertexBound (k := k) (radix D w.length) + 1 ≤ B) (h2 : 2 ≤ B) {i₀ : ℕ} (hi₀ : i₀ ≤ B) :
+    ∃ regs, (writer ntm D).ReachesOut (delimit w) ((writer ntm D).Active B)
+      ⟨17, [w.length, i₀, 0, 0]⟩ ⟨33, regs⟩
+      ((List.range (vertexBound (k := k) (radix D w.length) + 1)).flatMap fun u =>
+        (List.range (vertexBound (k := k) (radix D w.length) + 1)).map (sinkAdj ntm D w u)) ∧
+      ∀ r ∈ regs, r ≤ B := by
+  simpa only [List.map_eq_flatMap] using reachesOut_nestedForCode_state (PS := (· ≤ 2))
+    (fun u v y => [w.length, u, v, y]) (fun u v => [sinkAdj ntm D w u v])
+    (codeAt_of_prefix ⟨_, rfl⟩) (codeAt_of_prefix ⟨_, rfl⟩)
+    (fun _ _ _ => rfl) (fun _ _ _ _ => rfl) (fun _ _ _ => rfl) (fun _ _ _ _ => rfl)
+    (fun _ _ _ => by simp)
+    (fun hu hv hy => forall_mem_four_le hL (hu.trans hN) (hv.trans hN) (hy.trans h2))
+    (fun u hu v hv _ hy => reachesOut_entry (ntm := ntm) (D := D) w hL hN h2 hu.le hv hy)
+    (Nat.zero_le 2) (forall_mem_four_le hL hi₀ (by omega) (by omega))
+
+
+variable (ntm) in
+/-- **The instance is computed in logarithmic space** from the framed input. -/
+theorem computableInLogSpace_configurationInstance :
+    ComputableInLogSpace (configurationInstance ntm c) (encDelimited encBits) encSTCON := by
+  set D := radixExponent State c
+  refine (writer ntm D).computableInLogSpace_of_reachesOut
+    (D * Fintype.card (Register k) + 1) fun w => ?_
+  simp only [encDelimited_apply, encBits_apply]
+  set VB := vertexBound (k := k) (radix D w.length)
+  set S := startID ntm (radix D w.length)
+  set B := ((delimit w).length + 1) ^ (D * Fintype.card (Register k) + 1)
+  have hS : S < VB := startID_lt_vertexBound ntm c w.length
+  obtain ⟨hN, hL, h2⟩ := configurationCounter_bounds (k := k) D w
+  have hreg (i : ℕ) (hi : i ≤ B) : ∀ r ∈ [w.length, i, 0, 0], r ≤ B :=
+    forall_mem_four_le hL hi (by omega) (by omega)
+  have hones₁ := reachesOut_ones (ntm := ntm) (D := D) w
+    (codeAt_of_prefix ⟨_, rfl⟩)
+    (show (writer ntm D).instr 5 = _ from rfl) (M := VB + 1) (fun _ => by simp [VB]) hN hL
+    (i₀ := 0) (by omega)
+  have hones₂ := reachesOut_ones (ntm := ntm) (D := D) w
+    (codeAt_of_prefix ⟨_, rfl⟩)
+    (show (writer ntm D).instr 10 = _ from rfl) (M := S) (fun _ => by simp [S]) (by omega) hL
+    (i₀ := VB + 1) hN
+  have hones₃ := reachesOut_ones (ntm := ntm) (D := D) w
+    (codeAt_of_prefix ⟨_, rfl⟩)
+    (show (writer ntm D).instr 15 = _ from rfl) (M := VB) (fun _ => by simp [VB]) (by omega) hL
+    (i₀ := S) (by omega)
+  obtain ⟨regs, hmat, hregs⟩ := reachesOut_matrix (ntm := ntm) (D := D) w hL hN h2
+    (i₀ := VB) (by omega)
+  -- the input length is counted by reading the markers of the framed input
+  have hcount := reachesOut_count (P := writer ntm D) (n := w.length) (fun j => [j, 0, 0, 0])
+    (u := 0) (show (writer ntm D).instr 0 = _ from rfl) (show (writer ntm D).instr 1 = _ from rfl)
+    (fun _ _ => by simp)
+    (fun j hj => forall_mem_four_le (hj.trans hL) (by omega) (by omega) (by omega))
+    (fun j hj => by simpa using getElem?_delimit_two_mul hj)
+    (by simp only [eval_mul, eval_const, eval_reg, List.getD_cons_zero,
+      getElem?_delimit_two_mul_length]; decide) 0 (Nat.zero_le _)
+  have hchain := hcount.trans
+    (hones₁.trans (ReachesOut.emit (show (writer ntm D).instr 6 = _ from rfl)
+      (hreg _ (by omega)) (hones₂.trans (ReachesOut.emit
+        (show (writer ntm D).instr 11 = _ from rfl) (hreg _ (by omega))
+        (hones₃.trans (ReachesOut.emit (show (writer ntm D).instr 16 = _ from rfl)
+          (hreg _ (by omega)) hmat))))))
+  refine ⟨⟨33, regs⟩, _, [], hchain, rfl, ?_, hregs⟩
+  rw [encSTCON_apply, STCONInstance.encode,
+    STCONInstance.matrix_eq_flatMap _ (sinkAdj ntm D w) (adj_configurationInstance ntm c w)]
+  simp [configurationInstance, VB, S, D]
+
+
+end Writer
+
+
+end STCON
+
+end Cslib.Complexity

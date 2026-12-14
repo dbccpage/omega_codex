@@ -1,0 +1,166 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Privacy.DifferentialPrivacy.Basic
+
+/-!
+# Composition of differentially private mechanisms
+
+Running a `(ε₁, δ₁)`-private mechanism and then a mechanism chosen from its output, which is
+`(ε₂, δ₂)`-private for each choice, and releasing both outputs, is `(ε₁ + ε₂, δ₁ + δ₂)`-private
+(`DifferentiallyPrivate.bind_pair`) [DworkRoth2014, Theorem B.1]. The source states the case
+`ε₁ = ε₂`, `δ₁ = δ₂`; its proof, followed here, bounds the second-stage probability by
+`min 1 (exp ε₂ · Pr[…]) + δ₂` and applies the first-stage guarantee to the `[0, 1]`-valued
+function `min 1 (exp ε₂ · Pr[…])`. Releasing two independent
+mechanisms (`DifferentiallyPrivate.prod`) is the non-adaptive special case
+[DworkRoth2014, Theorem 3.16].
+
+`adaptiveComposition M k` runs `k` rounds; round `i` runs `M history`, where `history` lists the
+outputs of the previous rounds, most recent first. If every round with `i` previous outputs is
+`(ε i, δ i)`-private, the whole transcript is `(∑ i < k, ε i, ∑ i < k, δ i)`-private
+(`DifferentiallyPrivate.adaptiveComposition`) [DworkRoth2014, Corollary B.2]. The source fixes
+one pair `(ε, δ)` for every round; here the parameters may depend on the round. A mechanism
+that ignores its history gives non-adaptive `k`-fold composition.
+
+## Main definitions
+
+* `Cslib.Privacy.adaptiveComposition`: `k` rounds of adaptively chosen mechanisms.
+
+## Main results
+
+* `Cslib.Privacy.DifferentiallyPrivate.bind_pair`: adaptive composition of two mechanisms.
+* `Cslib.Privacy.DifferentiallyPrivate.prod`: composition of two independent mechanisms.
+* `Cslib.Privacy.DifferentiallyPrivate.adaptiveComposition`: `k`-fold adaptive composition.
+
+## References
+
+* [DworkRoth2014]
+-/
+
+open scoped ENNReal
+open Cslib.Probability.PMF (monad_bind_eq_bind monad_pure_eq_pure)
+
+public section
+
+namespace Cslib.Privacy
+
+universe u v
+
+namespace DifferentiallyPrivate
+
+variable {D : Type u} {R₁ R₂ : Type v} {Adj : D → D → Prop} {ε₁ ε₂ : ℝ} {δ₁ δ₂ : ℝ≥0∞}
+
+/-- Adaptive composition when the second stage is private only after first-stage outputs
+satisfying `P`, and the first stage produces only such outputs. -/
+theorem bind_pair_of_support {M₁ : D → PMF R₁} {M₂ : R₁ → D → PMF R₂}
+    (h₁ : DifferentiallyPrivate Adj M₁ ε₁ δ₁) (P : R₁ → Prop)
+    (hP : ∀ x r₁, r₁ ∈ (M₁ x).support → P r₁)
+    (h₂ : ∀ r₁, P r₁ → DifferentiallyPrivate Adj (M₂ r₁) ε₂ δ₂) :
+    DifferentiallyPrivate Adj
+      (fun x => do
+        let r₁ ← M₁ x
+        let r₂ ← M₂ r₁ x
+        return (r₁, r₂)) (ε₁ + ε₂) (δ₁ + δ₂) := by
+  rw [iff_hockeyStick_le]
+  intro x y hxy
+  rw [Real.exp_add, ENNReal.ofReal_mul (Real.exp_pos _).le]
+  exact (Probability.PMF.hockeyStick_bind_pair_le ENNReal.ofReal_ne_top ENNReal.ofReal_ne_top
+    (M₁ x) (M₁ y) fun r₁ hr₁ => iff_hockeyStick_le.mp (h₂ r₁ (hP x r₁ hr₁)) hxy).trans
+    (add_le_add (iff_hockeyStick_le.mp h₁ hxy) le_rfl)
+
+/-- Adaptive composition: if `M₁` is `(ε₁, δ₁)`-private and `M₂ r₁` is `(ε₂, δ₂)`-private for
+every first output `r₁`, then releasing both outputs is `(ε₁ + ε₂, δ₁ + δ₂)`-private
+[DworkRoth2014, Theorem B.1]. -/
+theorem bind_pair {M₁ : D → PMF R₁} {M₂ : R₁ → D → PMF R₂}
+    (h₁ : DifferentiallyPrivate Adj M₁ ε₁ δ₁)
+    (h₂ : ∀ r₁, DifferentiallyPrivate Adj (M₂ r₁) ε₂ δ₂) :
+    DifferentiallyPrivate Adj
+      (fun x => do
+        let r₁ ← M₁ x
+        let r₂ ← M₂ r₁ x
+        return (r₁, r₂)) (ε₁ + ε₂) (δ₁ + δ₂) :=
+  bind_pair_of_support h₁ (fun _ => True) (fun _ _ _ => trivial) fun r₁ _ => h₂ r₁
+
+/-- Releasing the outputs of two independent mechanisms, which are `(ε₁, δ₁)`- and
+`(ε₂, δ₂)`-private, is `(ε₁ + ε₂, δ₁ + δ₂)`-private [DworkRoth2014, Theorem 3.16]. -/
+theorem prod {M₁ : D → PMF R₁} {M₂ : D → PMF R₂}
+    (h₁ : DifferentiallyPrivate Adj M₁ ε₁ δ₁) (h₂ : DifferentiallyPrivate Adj M₂ ε₂ δ₂) :
+    DifferentiallyPrivate Adj
+      (fun x => do
+        let r₁ ← M₁ x
+        let r₂ ← M₂ x
+        return (r₁, r₂)) (ε₁ + ε₂) (δ₁ + δ₂) :=
+  bind_pair (M₂ := fun _ => M₂) h₁ fun _ => h₂
+
+end DifferentiallyPrivate
+
+variable {D : Type u} {R : Type v}
+
+/-- `k` rounds of adaptive composition. Round `i` runs `M history`, where `history` lists the
+outputs of the previous `i` rounds with the most recent first; the result lists all `k` outputs
+in the same order. -/
+noncomputable def adaptiveComposition (M : List R → D → PMF R) : ℕ → D → PMF (List R)
+  | 0, _ => PMF.pure []
+  | k + 1, x => do
+    let history ← adaptiveComposition M k x
+    let r ← M history x
+    return r :: history
+
+theorem adaptiveComposition_zero (M : List R → D → PMF R) (x : D) :
+    adaptiveComposition M 0 x = PMF.pure [] := by
+  simp only [adaptiveComposition]
+
+theorem adaptiveComposition_succ (M : List R → D → PMF R) (k : ℕ) (x : D) :
+    adaptiveComposition M (k + 1) x = (adaptiveComposition M k x).bind fun history =>
+      (M history x).bind fun r => PMF.pure (r :: history) := by
+  simp only [adaptiveComposition, monad_bind_eq_bind, monad_pure_eq_pure]
+
+/-- One step of `adaptiveComposition` is the `bind`-pair mapped by `List.cons`. -/
+theorem adaptiveComposition_succ_eq_map (M : List R → D → PMF R) (k : ℕ) (x : D) :
+    adaptiveComposition M (k + 1) x =
+      (do
+        let history ← adaptiveComposition M k x
+        let r ← M history x
+        return (history, r)).map (fun p : List R × R => p.2 :: p.1) := by
+  rw [adaptiveComposition_succ]
+  simp only [monad_bind_eq_bind, monad_pure_eq_pure, PMF.map_bind, PMF.pure_map]
+
+/-- Every transcript of `k` rounds lists `k` outputs. -/
+theorem length_of_mem_support_adaptiveComposition (M : List R → D → PMF R) (k : ℕ) (x : D)
+    {l : List R} (hl : l ∈ (adaptiveComposition M k x).support) : l.length = k := by
+  induction k generalizing l with
+  | zero => simp_all [adaptiveComposition]
+  | succ k ih =>
+    rw [adaptiveComposition_succ] at hl
+    simp only [PMF.support_bind, PMF.support_pure, Set.mem_iUnion, Set.mem_singleton_iff,
+      exists_prop] at hl
+    obtain ⟨history, hhist, _, -, rfl⟩ := hl
+    simp [ih hhist]
+
+/-- `k`-fold adaptive composition: if the mechanism run after `i` previous rounds is
+`(ε i, δ i)`-private for every history, then the transcript of `k` rounds is
+`(∑ i < k, ε i, ∑ i < k, δ i)`-private [DworkRoth2014, Corollary B.2]. -/
+theorem DifferentiallyPrivate.adaptiveComposition {Adj : D → D → Prop} {M : List R → D → PMF R}
+    {ε : ℕ → ℝ} {δ : ℕ → ℝ≥0∞}
+    (h : ∀ history : List R,
+      DifferentiallyPrivate Adj (M history) (ε history.length) (δ history.length)) (k : ℕ) :
+    DifferentiallyPrivate Adj (Privacy.adaptiveComposition M k)
+      (∑ i ∈ Finset.range k, ε i) (∑ i ∈ Finset.range k, δ i) := by
+  induction k with
+  | zero =>
+    intro x y _ S
+    simp [adaptiveComposition_zero]
+  | succ k ih =>
+    rw [Finset.sum_range_succ, Finset.sum_range_succ]
+    convert (ih.bind_pair_of_support (M₂ := M) (fun history => history.length = k)
+      (fun x _ => length_of_mem_support_adaptiveComposition M k x)
+      (fun history hl => hl ▸ h history)).map (fun p => p.2 :: p.1) using 2 with x
+    exact adaptiveComposition_succ_eq_map M k x
+
+end Cslib.Privacy

@@ -1,0 +1,998 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Crypto.Computational.PseudorandomFunction.MultiKey
+public import CslibFrontier.Crypto.Computational.PseudorandomPermutation
+public import CslibFrontier.Crypto.Protocols.Cipher.EvenMansour
+public import CslibFrontier.Languages.Probabilistic.Oracle.CoinFixing
+public import CslibFrontier.Crypto.Encoding
+import CslibFrontier.Foundations.Data.BitString.List.Operations
+import CslibFrontier.Languages.Probabilistic.Norm
+import CslibFrontier.Tactic.Negligible
+import CslibFrontier.Tactic.RealizePPT
+import CslibFrontier.Tactic.UniformRelabel
+
+/-!
+# Word-level Even–Mansour block cipher and ideal-permutation PRP security
+
+The Even–Mansour block cipher ([EvenMansour1997]; [BonehShoup2023], Section 4.7;
+[KatzLindell2020]) constructs a block cipher on `n`-bit blocks from a public permutation `P` by
+XORing pre-whitening and post-whitening keys before and after `P`:
+$$E_{k_1, k_2}(x) = P(x \oplus k_1) \oplus k_2, \qquad
+  D_{k_1, k_2}(y) = P^{-1}(y \oplus k_2) \oplus k_1,$$
+together with the single-key variant $E_k(x) = P(x \oplus k) \oplus k$
+([DunkelmanKellerShamir2012]).
+
+This module provides the computational word-level counterpart to
+`CslibFrontier.Crypto.Protocols.Cipher.EvenMansour`, mirroring how
+`CslibFrontier.Crypto.Computational.LubyRackoff` pairs with
+`CslibFrontier.Crypto.Protocols.Cipher.LubyRackoff`:
+
+1. **Word-level Even–Mansour operations and `ComputableInPolyTime` certificates**:
+   `evenMansourPreKeyWord`, `evenMansourPostKeyWord`, `splitTwoKeys`, `evenMansourEncryptWord`,
+   `evenMansourDecryptWord`, `singleKeyEvenMansourEncryptWord`, and
+   `singleKeyEvenMansourDecryptWord` act on `List Bool` words, satisfy exact length, involution,
+   inversion, and `BitString n` representation laws, and carry `ComputableInPolyTime` certificates.
+   Given polynomial-time word-level forward and inverse permutations `P, P_inv : ℕ → List Bool →
+   List Bool`, `evenMansourCipher` and `singleKeyEvenMansourCipher` bundle the two-key (`2 * n`-bit
+   key, `n`-bit block) and single-key (`n`-bit key, `n`-bit block) constructions as uniform
+   `BlockCipher` instances whose induced permutations `BlockCipher.permEquiv` agree with
+   `EvenMansour.evenMansourEquiv` and `EvenMansour.singleKeyEvenMansourEquiv`.
+2. **Asymptotic `Negligible` security for polynomially query-bounded randomized (`ProbOracleComp`)
+   distinguishers**: building on the finite-group coin-fixing bounds
+   `EvenMansour.advantage_evenMansourProbRealGame_bitString_le` and
+   `EvenMansour.advantage_singleKeyEvenMansourProbRealGame_bitString_le` from
+   `CslibFrontier.Crypto.Protocols.Cipher.EvenMansour`, any family of randomized distinguishers
+   whose cipher and primitive query budgets `Q_C, Q_P : ℕ → ℕ` are polynomially bounded has
+   `Negligible` distinguishing advantage (`negligible_advantage_evenMansourProbRealGame`,
+   `negligible_advantage_singleKeyEvenMansourProbRealGame`).
+3. **Function-oracle (`FunctionOracleComp`) ideal-permutation games and `IsOraclePPT` security**:
+   `evenMansourWordRealGame`, `singleKeyEvenMansourWordRealGame`, and `evenMansourWordIdealGame`
+   expose the bidirectional cipher and primitive permutation channels as function oracles (rejecting
+   malformed queries with `[]`), satisfy the `2 * Q_C * Q_P / 2 ^ n` security bound, and are
+   `Game.Indistinguishable` against all `IsOraclePPT encBool` distinguishers
+   (`indistinguishable_evenMansourWordRealGame_evenMansourWordIdealGame`,
+   `indistinguishable_singleKeyEvenMansourWordRealGame_evenMansourWordIdealGame`).
+
+All security results here are information-theoretic in the ideal-permutation model: `P` is a
+uniformly random permutation, the bounds hold for every distinguisher with the stated query counts
+whatever its running time, and the `IsOraclePPT` theorems use that class only for its polynomial
+query bound. No computational assumption is involved.
+
+## Main definitions
+
+* `Cslib.Crypto.evenMansourPreKeyWord`, `Cslib.Crypto.evenMansourPostKeyWord`,
+  `Cslib.Crypto.splitTwoKeys`: word-level XOR key masking and `2 * n`-bit key splitting.
+* `Cslib.Crypto.evenMansourEncryptWord`, `Cslib.Crypto.evenMansourDecryptWord`,
+  `Cslib.Crypto.singleKeyEvenMansourEncryptWord`,
+  `Cslib.Crypto.singleKeyEvenMansourDecryptWord`: word-level Even–Mansour encryption and decryption.
+* `Cslib.Crypto.evenMansourCipher`, `Cslib.Crypto.singleKeyEvenMansourCipher`: uniform
+  `BlockCipher` bundles for two-key and single-key Even–Mansour.
+* `Cslib.Crypto.EvenMansourDistinguisher`, `Cslib.Crypto.evenMansourWordRealGame`,
+  `Cslib.Crypto.singleKeyEvenMansourWordRealGame`, `Cslib.Crypto.evenMansourWordIdealGame`:
+  function-oracle ideal-permutation games.
+
+## Main results
+
+* `Cslib.Crypto.computableInPolyTime_evenMansourPreKeyWord`,
+  `Cslib.Crypto.computableInPolyTime_evenMansourPostKeyWord`,
+  `Cslib.Crypto.computableInPolyTime_splitTwoKeys`,
+  `Cslib.Crypto.computableInPolyTime_evenMansourEncryptWord`,
+  `Cslib.Crypto.computableInPolyTime_evenMansourDecryptWord`: polynomial-time certificates for
+  word-level Even–Mansour operations.
+* `Cslib.Crypto.evenMansourDecryptWord_evenMansourEncryptWord`,
+  `Cslib.Crypto.evenMansourEncryptWord_evenMansourDecryptWord`: word-level inversion laws.
+* `Cslib.Crypto.negligible_advantage_evenMansourProbRealGame`,
+  `Cslib.Crypto.negligible_advantage_singleKeyEvenMansourProbRealGame`: asymptotic `Negligible`
+  security when `Q_C` and `Q_P` are polynomially bounded.
+* `Cslib.Crypto.advantage_evenMansourWordRealGame_evenMansourWordIdealGame_le`,
+  `Cslib.Crypto.advantage_singleKeyEvenMansourWordRealGame_evenMansourWordIdealGame_le`,
+  `Cslib.Crypto.indistinguishable_evenMansourWordRealGame_evenMansourWordIdealGame`,
+  `Cslib.Crypto.indistinguishable_singleKeyEvenMansourWordRealGame_evenMansourWordIdealGame`:
+  quantitative and asymptotic security for function-oracle distinguishers, information-theoretic in
+  the ideal-permutation model (`IsOraclePPT` supplies only the query bound).
+
+## References
+
+* [S. Even, Y. Mansour, *A Construction of a Cipher from a Single Pseudorandom
+  Permutation*][EvenMansour1997].
+* [D. Boneh, V. Shoup, *A Graduate Course in Applied Cryptography*,
+  Version 0.6][BonehShoup2023], Section 4.7 (Theorem 4.14, p. 159).
+* [J. Katz, Y. Lindell, *Introduction to Modern Cryptography*, 3rd ed.][KatzLindell2020].
+* [O. Dunkelman, N. Keller, A. Shamir, *Minimalism in Cryptography: The Even–Mansour Scheme
+  Revisited*][DunkelmanKellerShamir2012].
+-/
+
+public section
+
+namespace Cslib.Crypto
+
+open Probability Turing.MultiTapeTM
+open scoped NNReal ENNReal
+
+/-! ### Word-level Even–Mansour operations and `ComputableInPolyTime` certificates -/
+
+/-- Pre-whitening XOR mask on bit words: `x ⊕ k₁` (`List.zipWith Bool.xor x k₁`). -/
+@[expose] def evenMansourPreKeyWord (k₁ x : List Bool) : List Bool :=
+  List.zipWith Bool.xor x k₁
+
+/-- Post-whitening XOR mask on bit words: `y ⊕ k₂` (`List.zipWith Bool.xor y k₂`). -/
+@[expose] def evenMansourPostKeyWord (k₂ y : List Bool) : List Bool :=
+  List.zipWith Bool.xor y k₂
+
+/-- Split a `2 * n`-bit key word `k₁ ++ k₂` into its two `n`-bit subkeys
+`(keyBlock n 0 key, keyBlock n 1 key)`. -/
+@[expose] def splitTwoKeys (n : ℕ) (key : List Bool) : List Bool × List Bool :=
+  (keyBlock n 0 key, keyBlock n 1 key)
+
+/-- Word-level two-key Even–Mansour encryption `E_{k₁, k₂}(x) = P(x ⊕ k₁) ⊕ k₂`
+([EvenMansour1997]; [BonehShoup2023], Section 4.7). -/
+@[expose] def evenMansourEncryptWord (P : List Bool → List Bool) (k₁ k₂ x : List Bool) :
+    List Bool :=
+  evenMansourPostKeyWord k₂ (P (evenMansourPreKeyWord k₁ x))
+
+/-- Word-level two-key Even–Mansour decryption `D_{k₁, k₂}(y) = P⁻¹(y ⊕ k₂) ⊕ k₁`
+([EvenMansour1997]; [BonehShoup2023], Section 4.7). -/
+@[expose] def evenMansourDecryptWord (P_inv : List Bool → List Bool) (k₁ k₂ y : List Bool) :
+    List Bool :=
+  evenMansourPreKeyWord k₁ (P_inv (evenMansourPostKeyWord k₂ y))
+
+/-- Word-level single-key Even–Mansour encryption `E_k(x) = P(x ⊕ k) ⊕ k`
+([DunkelmanKellerShamir2012]). -/
+@[expose] def singleKeyEvenMansourEncryptWord (P : List Bool → List Bool) (k x : List Bool) :
+    List Bool :=
+  evenMansourEncryptWord P k k x
+
+/-- Word-level single-key Even–Mansour decryption `D_k(y) = P⁻¹(y ⊕ k) ⊕ k`
+([DunkelmanKellerShamir2012]). -/
+@[expose] def singleKeyEvenMansourDecryptWord (P_inv : List Bool → List Bool) (k y : List Bool) :
+    List Bool :=
+  evenMansourDecryptWord P_inv k k y
+
+/-- Parameterized two-key Even–Mansour encryption on a `2 * n`-bit key `k₁ ++ k₂` and `n`-bit
+block. -/
+@[expose] def evenMansourEncrypt (P : ℕ → List Bool → List Bool) (n : ℕ)
+    (key block : List Bool) : List Bool :=
+  let keys := splitTwoKeys n key
+  evenMansourEncryptWord (P n) keys.1 keys.2 block
+
+/-- Parameterized two-key Even–Mansour decryption on a `2 * n`-bit key `k₁ ++ k₂` and `n`-bit
+ciphertext. -/
+@[expose] def evenMansourDecrypt (P_inv : ℕ → List Bool → List Bool) (n : ℕ)
+    (key block : List Bool) : List Bool :=
+  let keys := splitTwoKeys n key
+  evenMansourDecryptWord (P_inv n) keys.1 keys.2 block
+
+/-- Parameterized single-key Even–Mansour encryption on an `n`-bit key and `n`-bit block. -/
+@[expose] def singleKeyEvenMansourEncrypt (P : ℕ → List Bool → List Bool) (n : ℕ)
+    (key block : List Bool) : List Bool :=
+  singleKeyEvenMansourEncryptWord (P n) key block
+
+/-- Parameterized single-key Even–Mansour decryption on an `n`-bit key and `n`-bit ciphertext. -/
+@[expose] def singleKeyEvenMansourDecrypt (P_inv : ℕ → List Bool → List Bool) (n : ℕ)
+    (key block : List Bool) : List Bool :=
+  singleKeyEvenMansourDecryptWord (P_inv n) key block
+
+/-! #### Length, involution, and representation lemmas -/
+
+@[simp] theorem length_evenMansourPreKeyWord (k₁ x : List Bool) :
+    (evenMansourPreKeyWord k₁ x).length = min x.length k₁.length := by
+  simp [evenMansourPreKeyWord]
+
+@[simp] theorem length_evenMansourPostKeyWord (k₂ y : List Bool) :
+    (evenMansourPostKeyWord k₂ y).length = min y.length k₂.length := by
+  simp [evenMansourPostKeyWord]
+
+private theorem length_evenMansourPreKeyWord_of_eq {n : ℕ} {k₁ x : List Bool}
+    (hk₁ : k₁.length = n) (hx : x.length = n) :
+    (evenMansourPreKeyWord k₁ x).length = n := by
+  simp [hk₁, hx]
+
+private theorem length_evenMansourPostKeyWord_of_eq {n : ℕ} {k₂ y : List Bool}
+    (hk₂ : k₂.length = n) (hy : y.length = n) :
+    (evenMansourPostKeyWord k₂ y).length = n := by
+  simp [hk₂, hy]
+
+/-- Applying `evenMansourPreKeyWord k₁` twice cancels on equal-length words. -/
+@[simp] theorem evenMansourPreKeyWord_self (k₁ x : List Bool) (h : x.length = k₁.length) :
+    evenMansourPreKeyWord k₁ (evenMansourPreKeyWord k₁ x) = x :=
+  BitString.zipWith_xor_self_right x k₁ h
+
+/-- Applying `evenMansourPostKeyWord k₂` twice cancels on equal-length words. -/
+@[simp] theorem evenMansourPostKeyWord_self (k₂ y : List Bool) (h : y.length = k₂.length) :
+    evenMansourPostKeyWord k₂ (evenMansourPostKeyWord k₂ y) = y :=
+  BitString.zipWith_xor_self_right y k₂ h
+
+/-- On `BitString n`, `evenMansourPreKeyWord` computes `x + k₁`. -/
+theorem evenMansourPreKeyWord_ofFn {n : ℕ} (k₁ x : BitString n) :
+    evenMansourPreKeyWord (List.ofFn k₁) (List.ofFn x) = List.ofFn (x + k₁) :=
+  (BitString.ofFn_add x k₁).symm
+
+/-- On `BitString n`, `evenMansourPostKeyWord` computes `y + k₂`. -/
+theorem evenMansourPostKeyWord_ofFn {n : ℕ} (k₂ y : BitString n) :
+    evenMansourPostKeyWord (List.ofFn k₂) (List.ofFn y) = List.ofFn (y + k₂) :=
+  (BitString.ofFn_add y k₂).symm
+
+private theorem splitTwoKeys_fst_eq_take (n : ℕ) (key : List Bool) :
+    (splitTwoKeys n key).1 = key.take n := by
+  simp [splitTwoKeys, keyBlock]
+
+/-- The first subkey returned by `splitTwoKeys n key` has length `n` when `key.length = 2 * n`. -/
+theorem length_splitTwoKeys_fst {n : ℕ} {key : List Bool} (hkey : key.length = 2 * n) :
+    (splitTwoKeys n key).1.length = n :=
+  length_keyBlock hkey (by decide)
+
+/-- The second subkey returned by `splitTwoKeys n key` has length `n` when `key.length = 2 * n`. -/
+theorem length_splitTwoKeys_snd {n : ℕ} {key : List Bool} (hkey : key.length = 2 * n) :
+    (splitTwoKeys n key).2.length = n :=
+  length_keyBlock hkey (by decide)
+
+/-- Word-level Even–Mansour encryption preserves `n`-bit block length when `P` preserves `n`-bit
+words and the subkeys have length `n`. -/
+theorem length_evenMansourEncryptWord {n : ℕ} {P : List Bool → List Bool}
+    (hP : ∀ u : List Bool, u.length = n → (P u).length = n)
+    {k₁ k₂ x : List Bool} (hk₁ : k₁.length = n) (hk₂ : k₂.length = n) (hx : x.length = n) :
+    (evenMansourEncryptWord P k₁ k₂ x).length = n :=
+  length_evenMansourPostKeyWord_of_eq hk₂ (hP _ (length_evenMansourPreKeyWord_of_eq hk₁ hx))
+
+/-- Word-level Even–Mansour decryption preserves `n`-bit block length when `P_inv` preserves
+`n`-bit words and the subkeys have length `n`. -/
+theorem length_evenMansourDecryptWord {n : ℕ} {P_inv : List Bool → List Bool}
+    (hP_inv : ∀ v : List Bool, v.length = n → (P_inv v).length = n)
+    {k₁ k₂ y : List Bool} (hk₁ : k₁.length = n) (hk₂ : k₂.length = n) (hy : y.length = n) :
+    (evenMansourDecryptWord P_inv k₁ k₂ y).length = n :=
+  length_evenMansourEncryptWord hP_inv hk₂ hk₁ hy
+
+/-- Word-level Even–Mansour decryption inverts encryption on `n`-bit words whenever `P_inv`
+left-inverts `P` on `n`-bit words and `P` preserves `n`-bit length. -/
+theorem evenMansourDecryptWord_evenMansourEncryptWord {n : ℕ}
+    {P P_inv : List Bool → List Bool}
+    (hP : ∀ u : List Bool, u.length = n → (P u).length = n)
+    (hleft : ∀ u : List Bool, u.length = n → P_inv (P u) = u)
+    {k₁ k₂ x : List Bool} (hk₁ : k₁.length = n) (hk₂ : k₂.length = n) (hx : x.length = n) :
+    evenMansourDecryptWord P_inv k₁ k₂ (evenMansourEncryptWord P k₁ k₂ x) = x := by
+  have hpre := length_evenMansourPreKeyWord_of_eq hk₁ hx
+  simp only [evenMansourEncryptWord, evenMansourDecryptWord]
+  rw [evenMansourPostKeyWord_self k₂ _ ((hP _ hpre).trans hk₂.symm), hleft _ hpre,
+    evenMansourPreKeyWord_self k₁ x (hx.trans hk₁.symm)]
+
+/-- Word-level Even–Mansour encryption inverts decryption on `n`-bit words whenever `P_inv`
+right-inverts `P` on `n`-bit words and `P_inv` preserves `n`-bit length. -/
+theorem evenMansourEncryptWord_evenMansourDecryptWord {n : ℕ}
+    {P P_inv : List Bool → List Bool}
+    (hP_inv : ∀ v : List Bool, v.length = n → (P_inv v).length = n)
+    (hright : ∀ v : List Bool, v.length = n → P (P_inv v) = v)
+    {k₁ k₂ y : List Bool} (hk₁ : k₁.length = n) (hk₂ : k₂.length = n) (hy : y.length = n) :
+    evenMansourEncryptWord P k₁ k₂ (evenMansourDecryptWord P_inv k₁ k₂ y) = y :=
+  evenMansourDecryptWord_evenMansourEncryptWord hP_inv hright hk₂ hk₁ hy
+
+/-- Single-key word-level decryption inverts encryption on `n`-bit words. -/
+theorem singleKeyEvenMansourDecryptWord_singleKeyEvenMansourEncryptWord {n : ℕ}
+    {P P_inv : List Bool → List Bool}
+    (hP : ∀ u : List Bool, u.length = n → (P u).length = n)
+    (hleft : ∀ u : List Bool, u.length = n → P_inv (P u) = u)
+    {k x : List Bool} (hk : k.length = n) (hx : x.length = n) :
+    singleKeyEvenMansourDecryptWord P_inv k (singleKeyEvenMansourEncryptWord P k x) = x :=
+  evenMansourDecryptWord_evenMansourEncryptWord hP hleft hk hk hx
+
+/-- Single-key word-level encryption inverts decryption on `n`-bit words. -/
+theorem singleKeyEvenMansourEncryptWord_singleKeyEvenMansourDecryptWord {n : ℕ}
+    {P P_inv : List Bool → List Bool}
+    (hP_inv : ∀ v : List Bool, v.length = n → (P_inv v).length = n)
+    (hright : ∀ v : List Bool, v.length = n → P (P_inv v) = v)
+    {k y : List Bool} (hk : k.length = n) (hy : y.length = n) :
+    singleKeyEvenMansourEncryptWord P k (singleKeyEvenMansourDecryptWord P_inv k y) = y :=
+  evenMansourEncryptWord_evenMansourDecryptWord hP_inv hright hk hk hy
+
+/-- When `P` represents `π : Equiv.Perm (BitString n)` on `n`-bit words, `evenMansourEncryptWord`
+computes `EvenMansour.evenMansourEquiv π k₁ k₂`. -/
+theorem evenMansourEncryptWord_ofFn {n : ℕ} {P : List Bool → List Bool}
+    {π : Equiv.Perm (BitString n)} (hP : ∀ u : BitString n, P (List.ofFn u) = List.ofFn (π u))
+    (k₁ k₂ x : BitString n) :
+    evenMansourEncryptWord P (List.ofFn k₁) (List.ofFn k₂) (List.ofFn x) =
+      List.ofFn (EvenMansour.evenMansourEquiv π k₁ k₂ x) := by
+  simp only [evenMansourEncryptWord, evenMansourPreKeyWord_ofFn, hP, evenMansourPostKeyWord_ofFn,
+    EvenMansour.evenMansourEquiv_apply]
+
+/-- When `P_inv` represents `π.symm` on `n`-bit words, `evenMansourDecryptWord` computes
+`(EvenMansour.evenMansourEquiv π k₁ k₂).symm`. -/
+theorem evenMansourDecryptWord_ofFn {n : ℕ} {P_inv : List Bool → List Bool}
+    {π : Equiv.Perm (BitString n)}
+    (hP_inv : ∀ v : BitString n, P_inv (List.ofFn v) = List.ofFn (π.symm v))
+    (k₁ k₂ y : BitString n) :
+    evenMansourDecryptWord P_inv (List.ofFn k₁) (List.ofFn k₂) (List.ofFn y) =
+      List.ofFn ((EvenMansour.evenMansourEquiv π k₁ k₂).symm y) := by
+  rw [EvenMansour.evenMansourEquiv_symm_bitString]
+  exact evenMansourEncryptWord_ofFn hP_inv k₂ k₁ y
+
+/-! #### `ComputableInPolyTime` certificates -/
+
+/-- Pre-whitening XOR masking is computable in polynomial time. -/
+@[program_certificate]
+theorem computableInPolyTime_evenMansourPreKeyWord :
+    ComputableInPolyTime (fun p : List Bool × List Bool => evenMansourPreKeyWord p.1 p.2)
+      (encProd encBits encBits) encBits := by
+  realize_ppt [evenMansourPreKeyWord]
+
+/-- Post-whitening XOR masking is computable in polynomial time. -/
+@[program_certificate]
+theorem computableInPolyTime_evenMansourPostKeyWord :
+    ComputableInPolyTime (fun p : List Bool × List Bool => evenMansourPostKeyWord p.1 p.2)
+      (encProd encBits encBits) encBits :=
+  computableInPolyTime_evenMansourPreKeyWord
+
+/-- Splitting a `2 * n`-bit key into two `n`-bit keys is computable in polynomial time. -/
+@[program_certificate]
+theorem computableInPolyTime_splitTwoKeys :
+    ComputableInPolyTime (fun p : ℕ × List Bool => splitTwoKeys p.1 p.2)
+      (encProd encUnary encBits) (encProd encBits encBits) := by
+  realize_ppt [splitTwoKeys, keyBlock]
+
+/-- Word-level Even–Mansour encryption is computable in polynomial time whenever `P` is. -/
+@[program_certificate]
+theorem computableInPolyTime_evenMansourEncryptWord {P : List Bool → List Bool}
+    (hP : ComputableInPolyTime P encBits encBits) :
+    ComputableInPolyTime
+      (fun t : List Bool × List Bool × List Bool => evenMansourEncryptWord P t.1 t.2.1 t.2.2)
+      (encProd encBits (encProd encBits encBits)) encBits := by
+  realize_ppt [evenMansourEncryptWord, evenMansourPostKeyWord, evenMansourPreKeyWord]
+
+/-- Word-level Even–Mansour decryption is computable in polynomial time whenever `P_inv` is. -/
+@[program_certificate]
+theorem computableInPolyTime_evenMansourDecryptWord {P_inv : List Bool → List Bool}
+    (hP_inv : ComputableInPolyTime P_inv encBits encBits) :
+    ComputableInPolyTime
+      (fun t : List Bool × List Bool × List Bool => evenMansourDecryptWord P_inv t.1 t.2.1 t.2.2)
+      (encProd encBits (encProd encBits encBits)) encBits := by
+  realize_ppt [evenMansourDecryptWord, evenMansourPreKeyWord, evenMansourPostKeyWord]
+
+/-- Parameterized two-key Even–Mansour encryption is computable in polynomial time whenever `P`
+is. -/
+@[program_certificate]
+theorem computableInPolyTime_evenMansourEncrypt {P : ℕ → List Bool → List Bool}
+    (hP : ComputableInPolyTime (fun p : ℕ × List Bool => P p.1 p.2)
+      (encProd encUnary encBits) encBits) :
+    ComputableInPolyTime (fun t : ℕ × List Bool × List Bool => evenMansourEncrypt P t.1 t.2.1 t.2.2)
+      (encKeyedInput encBits) encBits := by
+  realize_ppt [evenMansourEncrypt, splitTwoKeys, keyBlock, evenMansourEncryptWord,
+    evenMansourPostKeyWord, evenMansourPreKeyWord]
+
+/-- Parameterized two-key Even–Mansour decryption is computable in polynomial time whenever `P_inv`
+is. -/
+@[program_certificate]
+theorem computableInPolyTime_evenMansourDecrypt {P_inv : ℕ → List Bool → List Bool}
+    (hP_inv : ComputableInPolyTime (fun p : ℕ × List Bool => P_inv p.1 p.2)
+      (encProd encUnary encBits) encBits) :
+    ComputableInPolyTime
+      (fun t : ℕ × List Bool × List Bool => evenMansourDecrypt P_inv t.1 t.2.1 t.2.2)
+      (encKeyedInput encBits) encBits := by
+  realize_ppt [evenMansourDecrypt, splitTwoKeys, keyBlock, evenMansourDecryptWord,
+    evenMansourPreKeyWord, evenMansourPostKeyWord]
+
+/-- Parameterized single-key Even–Mansour encryption is computable in polynomial time whenever `P`
+is. -/
+@[program_certificate]
+theorem computableInPolyTime_singleKeyEvenMansourEncrypt {P : ℕ → List Bool → List Bool}
+    (hP : ComputableInPolyTime (fun p : ℕ × List Bool => P p.1 p.2)
+      (encProd encUnary encBits) encBits) :
+    ComputableInPolyTime
+      (fun t : ℕ × List Bool × List Bool => singleKeyEvenMansourEncrypt P t.1 t.2.1 t.2.2)
+      (encKeyedInput encBits) encBits := by
+  realize_ppt [singleKeyEvenMansourEncrypt, singleKeyEvenMansourEncryptWord, evenMansourEncryptWord,
+    evenMansourPostKeyWord, evenMansourPreKeyWord]
+
+/-- Parameterized single-key Even–Mansour decryption is computable in polynomial time whenever
+`P_inv` is. -/
+@[program_certificate]
+theorem computableInPolyTime_singleKeyEvenMansourDecrypt {P_inv : ℕ → List Bool → List Bool}
+    (hP_inv : ComputableInPolyTime (fun p : ℕ × List Bool => P_inv p.1 p.2)
+      (encProd encUnary encBits) encBits) :
+    ComputableInPolyTime
+      (fun t : ℕ × List Bool × List Bool => singleKeyEvenMansourDecrypt P_inv t.1 t.2.1 t.2.2)
+      (encKeyedInput encBits) encBits :=
+  computableInPolyTime_singleKeyEvenMansourEncrypt hP_inv
+
+/-! #### Uniform `BlockCipher` bundles -/
+
+/-- The permutation on `BitString n` induced by a pair of length-preserving inverse word functions
+`(P n, P_inv n)`. -/
+def permOfWordFamily (P P_inv : ℕ → List Bool → List Bool)
+    (hP_len : ∀ n block, block.length = n → (P n block).length = n)
+    (hP_inv_len : ∀ n block, block.length = n → (P_inv n block).length = n)
+    (hleft : ∀ n block, block.length = n → P_inv n (P n block) = block)
+    (hright : ∀ n block, block.length = n → P n (P_inv n block) = block)
+    (n : ℕ) : Equiv.Perm (BitString n) where
+  toFun x := BitString.ofList n (P n (List.ofFn x))
+  invFun y := BitString.ofList n (P_inv n (List.ofFn y))
+  left_inv x := by
+    dsimp only
+    have hx : (List.ofFn x).length = n := List.length_ofFn
+    rw [BitString.ofFn_ofList (hP_len n _ hx), hleft n _ hx, BitString.ofList_ofFn]
+  right_inv y := by
+    dsimp only
+    have hy : (List.ofFn y).length = n := List.length_ofFn
+    rw [BitString.ofFn_ofList (hP_inv_len n _ hy), hright n _ hy, BitString.ofList_ofFn]
+
+/-- The uniform two-key Even–Mansour `BlockCipher` with `2 * n`-bit keys and `n`-bit blocks, built
+from polynomial-time inverse word permutations `P` and `P_inv`
+([EvenMansour1997]; [BonehShoup2023], Section 4.7). -/
+@[expose] def evenMansourCipher (P P_inv : ℕ → List Bool → List Bool)
+    (hP_poly : ComputableInPolyTime (fun p : ℕ × List Bool => P p.1 p.2)
+      (encProd encUnary encBits) encBits)
+    (hP_inv_poly : ComputableInPolyTime (fun p : ℕ × List Bool => P_inv p.1 p.2)
+      (encProd encUnary encBits) encBits)
+    (hP_len : ∀ n block, block.length = n → (P n block).length = n)
+    (hP_inv_len : ∀ n block, block.length = n → (P_inv n block).length = n)
+    (hleft : ∀ n block, block.length = n → P_inv n (P n block) = block)
+    (hright : ∀ n block, block.length = n → P n (P_inv n block) = block) :
+    BlockCipher where
+  keyLen n := 2 * n
+  blockLen n := n
+  keyLen_polyTime := by realize_ppt
+  blockLen_polyTime := ComputableInPolyTime.id'
+  encrypt := evenMansourEncrypt P
+  decrypt := evenMansourDecrypt P_inv
+  encrypt_polyTime := computableInPolyTime_evenMansourEncrypt hP_poly
+  decrypt_polyTime := computableInPolyTime_evenMansourDecrypt hP_inv_poly
+  length_encrypt n key block hkey hblock :=
+    length_evenMansourEncryptWord (hP_len n)
+      (length_splitTwoKeys_fst hkey) (length_splitTwoKeys_snd hkey) hblock
+  length_decrypt n key block hkey hblock :=
+    length_evenMansourDecryptWord (hP_inv_len n)
+      (length_splitTwoKeys_fst hkey) (length_splitTwoKeys_snd hkey) hblock
+  decrypt_encrypt n key block hkey hblock :=
+    evenMansourDecryptWord_evenMansourEncryptWord (hP_len n) (hleft n)
+      (length_splitTwoKeys_fst hkey) (length_splitTwoKeys_snd hkey) hblock
+  encrypt_decrypt n key block hkey hblock :=
+    evenMansourEncryptWord_evenMansourDecryptWord (hP_inv_len n) (hright n)
+      (length_splitTwoKeys_fst hkey) (length_splitTwoKeys_snd hkey) hblock
+
+/-- The uniform single-key Even–Mansour `BlockCipher` with `n`-bit keys and `n`-bit blocks, built
+from polynomial-time inverse word permutations `P` and `P_inv` ([DunkelmanKellerShamir2012]). -/
+@[expose] def singleKeyEvenMansourCipher (P P_inv : ℕ → List Bool → List Bool)
+    (hP_poly : ComputableInPolyTime (fun p : ℕ × List Bool => P p.1 p.2)
+      (encProd encUnary encBits) encBits)
+    (hP_inv_poly : ComputableInPolyTime (fun p : ℕ × List Bool => P_inv p.1 p.2)
+      (encProd encUnary encBits) encBits)
+    (hP_len : ∀ n (block : List Bool), block.length = n → (P n block).length = n)
+    (hP_inv_len : ∀ n (block : List Bool), block.length = n → (P_inv n block).length = n)
+    (hleft : ∀ n (block : List Bool), block.length = n → P_inv n (P n block) = block)
+    (hright : ∀ n (block : List Bool), block.length = n → P n (P_inv n block) = block) :
+    BlockCipher where
+  keyLen n := n
+  blockLen n := n
+  keyLen_polyTime := ComputableInPolyTime.id'
+  blockLen_polyTime := ComputableInPolyTime.id'
+  encrypt := singleKeyEvenMansourEncrypt P
+  decrypt := singleKeyEvenMansourDecrypt P_inv
+  encrypt_polyTime := computableInPolyTime_singleKeyEvenMansourEncrypt hP_poly
+  decrypt_polyTime := computableInPolyTime_singleKeyEvenMansourDecrypt hP_inv_poly
+  length_encrypt n _ _ hkey hblock :=
+    length_evenMansourEncryptWord (hP_len n) hkey hkey hblock
+  length_decrypt n _ _ hkey hblock :=
+    length_evenMansourDecryptWord (hP_inv_len n) hkey hkey hblock
+  decrypt_encrypt n _ _ hkey hblock :=
+    singleKeyEvenMansourDecryptWord_singleKeyEvenMansourEncryptWord (hP_len n) (hleft n) hkey hblock
+  encrypt_decrypt n _ _ hkey hblock :=
+    singleKeyEvenMansourEncryptWord_singleKeyEvenMansourDecryptWord (hP_inv_len n) (hright n)
+      hkey hblock
+
+private theorem ofList_evenMansourEncryptWord_permOfWordFamily
+    (P P_inv : ℕ → List Bool → List Bool)
+    (hP_len : ∀ n block, block.length = n → (P n block).length = n)
+    (hP_inv_len : ∀ n block, block.length = n → (P_inv n block).length = n)
+    (hleft : ∀ n block, block.length = n → P_inv n (P n block) = block)
+    (hright : ∀ n block, block.length = n → P n (P_inv n block) = block)
+    (n : ℕ) {k₁ k₂ : List Bool} (hk₁ : k₁.length = n) (hk₂ : k₂.length = n) (x : BitString n) :
+    BitString.ofList n (evenMansourEncryptWord (P n) k₁ k₂ (List.ofFn x)) =
+      EvenMansour.evenMansourEquiv
+        (permOfWordFamily P P_inv hP_len hP_inv_len hleft hright n)
+        (BitString.ofList n k₁) (BitString.ofList n k₂) x := by
+  have hrep : ∀ u : BitString n, P n (List.ofFn u) =
+      List.ofFn (permOfWordFamily P P_inv hP_len hP_inv_len hleft hright n u) := fun u => by
+    dsimp only [permOfWordFamily, Equiv.coe_fn_mk]
+    rw [BitString.ofFn_ofList (hP_len n _ List.length_ofFn)]
+  conv_lhs =>
+    rw [← BitString.ofFn_ofList hk₁, ← BitString.ofFn_ofList hk₂,
+      evenMansourEncryptWord_ofFn hrep]
+  exact BitString.ofList_ofFn _
+
+/-- The permutation induced by `evenMansourCipher` on a `2 * n`-bit key `key` equals
+`EvenMansour.evenMansourEquiv` with the split `n`-bit subkeys. -/
+theorem permEquiv_evenMansourCipher (P P_inv : ℕ → List Bool → List Bool)
+    (hP_poly : ComputableInPolyTime (fun p : ℕ × List Bool => P p.1 p.2)
+      (encProd encUnary encBits) encBits)
+    (hP_inv_poly : ComputableInPolyTime (fun p : ℕ × List Bool => P_inv p.1 p.2)
+      (encProd encUnary encBits) encBits)
+    (hP_len : ∀ n block, block.length = n → (P n block).length = n)
+    (hP_inv_len : ∀ n block, block.length = n → (P_inv n block).length = n)
+    (hleft : ∀ n block, block.length = n → P_inv n (P n block) = block)
+    (hright : ∀ n block, block.length = n → P n (P_inv n block) = block)
+    (n : ℕ) (key : List Bool) (hkey : key.length = 2 * n) :
+    (evenMansourCipher P P_inv hP_poly hP_inv_poly hP_len hP_inv_len hleft hright).permEquiv
+      n key hkey =
+    EvenMansour.evenMansourEquiv
+      (permOfWordFamily P P_inv hP_len hP_inv_len hleft hright n)
+      (BitString.ofList n (splitTwoKeys n key).1)
+      (BitString.ofList n (splitTwoKeys n key).2) := by
+  ext (x : BitString n) : 1
+  exact ofList_evenMansourEncryptWord_permOfWordFamily P P_inv hP_len hP_inv_len hleft hright n
+    (length_splitTwoKeys_fst hkey) (length_splitTwoKeys_snd hkey) x
+
+/-- The permutation induced by `singleKeyEvenMansourCipher` on an `n`-bit key `key` equals
+`EvenMansour.singleKeyEvenMansourEquiv`. -/
+theorem permEquiv_singleKeyEvenMansourCipher (P P_inv : ℕ → List Bool → List Bool)
+    (hP_poly : ComputableInPolyTime (fun p : ℕ × List Bool => P p.1 p.2)
+      (encProd encUnary encBits) encBits)
+    (hP_inv_poly : ComputableInPolyTime (fun p : ℕ × List Bool => P_inv p.1 p.2)
+      (encProd encUnary encBits) encBits)
+    (hP_len : ∀ n block, block.length = n → (P n block).length = n)
+    (hP_inv_len : ∀ n block, block.length = n → (P_inv n block).length = n)
+    (hleft : ∀ n block, block.length = n → P_inv n (P n block) = block)
+    (hright : ∀ n block, block.length = n → P n (P_inv n block) = block)
+    (n : ℕ) (key : List Bool) (hkey : key.length = n) :
+    (singleKeyEvenMansourCipher P P_inv hP_poly hP_inv_poly hP_len hP_inv_len hleft
+      hright).permEquiv n key hkey =
+    EvenMansour.singleKeyEvenMansourEquiv
+      (permOfWordFamily P P_inv hP_len hP_inv_len hleft hright n)
+      (BitString.ofList n key) := by
+  ext (x : BitString n) : 1
+  exact ofList_evenMansourEncryptWord_permOfWordFamily P P_inv hP_len hP_inv_len hleft hright n
+    hkey hkey x
+
+/-! ### Asymptotic `Negligible` security for polynomially query-bounded `ProbOracleComp`
+distinguishers -/
+
+private theorem negligible_advantage_of_bitString_le {g₁ g₂ : ℕ → Game} {Q_e Q_π : ℕ → ℕ}
+    (hQ_e : PolynomiallyBounded Q_e) (hQ_π : PolynomiallyBounded Q_π)
+    (hle : ∀ n, (Game.advantage (g₁ n) (g₂ n) : ℝ) ≤
+      2 * (Q_e n : ℝ) * (Q_π n : ℝ) / (2 : ℝ) ^ n) :
+    Negligible fun n => Game.advantage (g₁ n) (g₂ n) := by
+  negligible using hle
+
+/-- **Asymptotic two-key Even–Mansour security for polynomially query-bounded randomized
+distinguishers** ([EvenMansour1997]; [BonehShoup2023], Theorem 4.14): for any family of randomized
+distinguishers `program : (n : ℕ) → ProbOracleComp (EvenMansourSpec (BitString n)) Bool` whose
+cipher and primitive query budgets `Q_e, Q_π : ℕ → ℕ` are polynomially bounded, the distinguishing
+advantage is `Negligible`. -/
+theorem negligible_advantage_evenMansourProbRealGame
+    {program : (n : ℕ) → ProbOracleComp (EvenMansour.EvenMansourSpec (BitString n)) Bool}
+    {Q_e Q_π : ℕ → ℕ} (hQ_e : PolynomiallyBounded Q_e) (hQ_π : PolynomiallyBounded Q_π)
+    (hcall : ∀ n, EvenMansour.IsProbCallBounded (program n) (Q_e n) (Q_π n)) :
+    Negligible fun n =>
+      Game.advantage (EvenMansour.evenMansourProbRealGame (program n))
+        (EvenMansour.evenMansourProbIdealGame (program n)) :=
+  negligible_advantage_of_bitString_le hQ_e hQ_π fun n =>
+    EvenMansour.advantage_evenMansourProbRealGame_bitString_le (hcall n)
+
+/-- **Asymptotic single-key Even–Mansour security for polynomially query-bounded randomized
+distinguishers** ([DunkelmanKellerShamir2012]; [BonehShoup2023], Section 4.7): for any family of
+randomized distinguishers `program : (n : ℕ) → ProbOracleComp (EvenMansourSpec (BitString n)) Bool`
+whose cipher and primitive query budgets `Q_e, Q_π : ℕ → ℕ` are polynomially bounded, the
+distinguishing advantage is `Negligible`. -/
+theorem negligible_advantage_singleKeyEvenMansourProbRealGame
+    {program : (n : ℕ) → ProbOracleComp (EvenMansour.EvenMansourSpec (BitString n)) Bool}
+    {Q_e Q_π : ℕ → ℕ} (hQ_e : PolynomiallyBounded Q_e) (hQ_π : PolynomiallyBounded Q_π)
+    (hcall : ∀ n, EvenMansour.IsProbCallBounded (program n) (Q_e n) (Q_π n)) :
+    Negligible fun n =>
+      Game.advantage (EvenMansour.singleKeyEvenMansourProbRealGame (program n))
+        (EvenMansour.evenMansourProbIdealGame (program n)) :=
+  negligible_advantage_of_bitString_le hQ_e hQ_π fun n =>
+    EvenMansour.advantage_singleKeyEvenMansourProbRealGame_bitString_le (hcall n)
+
+/-! ### Function-oracle (`FunctionOracleComp`) ideal-permutation games and `IsOraclePPT` security -/
+
+/-- A parameterized adaptive function-oracle distinguisher in the Even–Mansour ideal-permutation
+model: operation `(false, false)` queries cipher encryption, `(false, true)` queries cipher
+decryption, `(true, false)` queries the forward public permutation, and `(true, true)` queries the
+inverse public permutation. -/
+abbrev EvenMansourDistinguisher := ℕ → List Bool → FunctionOracleComp (Bool × Bool) Bool
+
+/-- Cost function counting function-oracle cipher queries (`1` when `isPerm = false`, `0` when
+`isPerm = true`). -/
+@[expose] def wordCipherCost : (Bool × Bool) × List Bool → ℕ
+  | ((false, _), _) => 1
+  | ((true, _), _) => 0
+
+/-- Cost function counting function-oracle primitive permutation queries (`0` when `isPerm = false`,
+`1` when `isPerm = true`). -/
+@[expose] def wordPermCost : (Bool × Bool) × List Bool → ℕ
+  | ((false, _), _) => 0
+  | ((true, _), _) => 1
+
+/-- Separate cipher and primitive query budgets for a `FunctionOracleComp (Bool × Bool)`
+distinguisher.
+-/
+@[expose] def IsWordCallBounded {α : Type} (program : FunctionOracleComp (Bool × Bool) α)
+    (Q_e Q_π : ℕ) : Prop :=
+  OracleComp.IsCostBounded (Sum.elim (fun _ => 0) wordCipherCost) program Q_e ∧
+    OracleComp.IsCostBounded (Sum.elim (fun _ => 0) wordPermCost) program Q_π
+
+/-- Any function-oracle distinguisher making at most `Q` total queries satisfies
+`IsWordCallBounded program Q Q`. -/
+theorem IsWordCallBounded.of_isQueryBounded {α : Type}
+    {program : FunctionOracleComp (Bool × Bool) α} {Q : ℕ}
+    (hQ : program.IsQueryBounded Q) : IsWordCallBounded program Q Q :=
+  ⟨hQ.of_le fun | .inl _ => le_rfl | .inr ⟨⟨b, _⟩, _⟩ => by cases b <;> simp [wordCipherCost],
+   hQ.of_le fun | .inl _ => le_rfl | .inr ⟨⟨b, _⟩, _⟩ => by cases b <;> simp [wordPermCost]⟩
+
+/-- Two-permutation function oracle on `n`-bit blocks: `isPerm = false` dispatches to the cipher
+permutation `E` (in direction `inverse`) and `isPerm = true` dispatches to the primitive permutation
+`π` (in direction `inverse`), rejecting malformed words of length `≠ n` with `[]`. -/
+private def evenMansourTwoPermFunctionOracle (n : ℕ) (E π : Equiv.Perm (BitString n))
+    (request : (Bool × Bool) × List Bool) : List Bool :=
+  match request with
+  | ((isPerm, inverse), query) =>
+    strongRandomPermOracle n (if isPerm then π else E) (inverse, query)
+
+/-- Keyed word-level two-key Even–Mansour oracle on a `2 * n`-bit key `key` and primitive
+permutation `π`: cipher queries (`isPerm = false`) apply word-level `evenMansourEncrypt` /
+`evenMansourDecrypt` around `strongRandomPermOracle n π`, and primitive queries (`isPerm = true`)
+query `strongRandomPermOracle n π` directly. -/
+private def evenMansourKeyedFunctionOracle (n : ℕ) (π : Equiv.Perm (BitString n)) (key : List Bool)
+    (request : (Bool × Bool) × List Bool) : List Bool :=
+  match request with
+  | ((false, false), query) =>
+    if query.length = n then
+      evenMansourEncrypt (fun _ block => strongRandomPermOracle n π (false, block)) n key query
+    else []
+  | ((false, true), query) =>
+    if query.length = n then
+      evenMansourDecrypt (fun _ block => strongRandomPermOracle n π (true, block)) n key query
+    else []
+  | ((true, inverse), query) =>
+    strongRandomPermOracle n π (inverse, query)
+
+/-- Keyed word-level single-key Even–Mansour oracle on an `n`-bit key `key` and primitive
+permutation `π`. -/
+private def singleKeyEvenMansourKeyedFunctionOracle (n : ℕ) (π : Equiv.Perm (BitString n))
+    (key : List Bool) (request : (Bool × Bool) × List Bool) : List Bool :=
+  match request with
+  | ((false, false), query) =>
+    if query.length = n then
+      singleKeyEvenMansourEncrypt
+        (fun _ block => strongRandomPermOracle n π (false, block)) n key query
+    else []
+  | ((false, true), query) =>
+    if query.length = n then
+      singleKeyEvenMansourDecrypt
+        (fun _ block => strongRandomPermOracle n π (true, block)) n key query
+    else []
+  | ((true, inverse), query) =>
+    strongRandomPermOracle n π (inverse, query)
+
+private theorem subkeyFunctionOracle_eq_twoPermFunctionOracle {n : ℕ} (π : Equiv.Perm (BitString n))
+    {k₁ k₂ : List Bool} (hk₁ : k₁.length = n) (hk₂ : k₂.length = n)
+    (request : (Bool × Bool) × List Bool) :
+    (match request with
+      | ((false, false), query) =>
+        if query.length = n then
+          evenMansourEncryptWord
+            (fun block => strongRandomPermOracle n π (false, block)) k₁ k₂ query
+        else []
+      | ((false, true), query) =>
+        if query.length = n then
+          evenMansourDecryptWord (fun block => strongRandomPermOracle n π (true, block)) k₁ k₂ query
+        else []
+      | ((true, inverse), query) =>
+        strongRandomPermOracle n π (inverse, query)) =
+      evenMansourTwoPermFunctionOracle n
+        (EvenMansour.evenMansourEquiv π (BitString.ofList n k₁) (BitString.ofList n k₂))
+        π request := by
+  rcases request with ⟨⟨_ | _, inverse⟩, query⟩
+  · cases inverse <;>
+      simp only [evenMansourTwoPermFunctionOracle, strongRandomPermOracle, Bool.false_eq_true,
+        ↓reduceIte] <;>
+      split_ifs with hq <;> try rfl
+    · conv_lhs =>
+        rw [← BitString.ofFn_ofList hk₁, ← BitString.ofFn_ofList hk₂, ← BitString.ofFn_ofList hq]
+      exact evenMansourEncryptWord_ofFn (fun _ => by simp) _ _ _
+    · conv_lhs =>
+        rw [← BitString.ofFn_ofList hk₁, ← BitString.ofFn_ofList hk₂, ← BitString.ofFn_ofList hq]
+      exact evenMansourDecryptWord_ofFn (fun _ => by simp) _ _ _
+  · rfl
+
+/-- For any `2 * n`-bit key `key`, `evenMansourKeyedFunctionOracle` agrees on all requests with
+`evenMansourTwoPermFunctionOracle` for `EvenMansour.evenMansourEquiv π k₁ k₂`. -/
+private theorem evenMansourKeyedFunctionOracle_eq_twoPermFunctionOracle {n : ℕ}
+    (π : Equiv.Perm (BitString n)) {key : List Bool} (hkey : key.length = 2 * n)
+    (request : (Bool × Bool) × List Bool) :
+    evenMansourKeyedFunctionOracle n π key request =
+      evenMansourTwoPermFunctionOracle n
+        (EvenMansour.evenMansourEquiv π
+          (BitString.ofList n (splitTwoKeys n key).1)
+          (BitString.ofList n (splitTwoKeys n key).2))
+        π request := by
+  rcases request with ⟨⟨isPerm, inverse⟩, query⟩
+  simpa only [evenMansourKeyedFunctionOracle, evenMansourEncrypt, evenMansourDecrypt] using
+    subkeyFunctionOracle_eq_twoPermFunctionOracle π (length_splitTwoKeys_fst hkey)
+      (length_splitTwoKeys_snd hkey) ((isPerm, inverse), query)
+
+/-- For any `n`-bit key `key`, `singleKeyEvenMansourKeyedFunctionOracle` agrees on all requests with
+`evenMansourTwoPermFunctionOracle` for `EvenMansour.singleKeyEvenMansourEquiv π k`. -/
+private theorem singleKeyEvenMansourKeyedFunctionOracle_eq_twoPermFunctionOracle {n : ℕ}
+    (π : Equiv.Perm (BitString n)) {key : List Bool} (hkey : key.length = n)
+    (request : (Bool × Bool) × List Bool) :
+    singleKeyEvenMansourKeyedFunctionOracle n π key request =
+      evenMansourTwoPermFunctionOracle n
+        (EvenMansour.singleKeyEvenMansourEquiv π (BitString.ofList n key))
+        π request := by
+  rcases request with ⟨⟨isPerm, inverse⟩, query⟩
+  simpa only [singleKeyEvenMansourKeyedFunctionOracle, singleKeyEvenMansourEncrypt,
+    singleKeyEvenMansourDecrypt, singleKeyEvenMansourEncryptWord,
+    singleKeyEvenMansourDecryptWord] using
+    subkeyFunctionOracle_eq_twoPermFunctionOracle π hkey hkey ((isPerm, inverse), query)
+
+/-- The real function-oracle two-key Even–Mansour experiment: sample a uniform permutation `π` of
+`BitString n` and a uniform `2 * n`-bit key `key`, and run `adversary n []` against the two-key
+Even–Mansour cipher and primitive permutation word channels (answering malformed queries of length
+`≠ n` with `[]`). -/
+noncomputable def evenMansourWordRealGame (adversary : EvenMansourDistinguisher)
+    (n : ℕ) : ProbComp Bool := do
+  let π ← ProbComp.uniform (Equiv.Perm (BitString n))
+  let key ← BitString.sampleList (2 * n)
+  (adversary n []).run fun request => pure (evenMansourKeyedFunctionOracle n π key request)
+
+/-- The real function-oracle single-key Even–Mansour experiment: sample a uniform permutation `π` of
+`BitString n` and a uniform `n`-bit key `key`, and run `adversary n []` against the single-key
+Even–Mansour cipher and primitive permutation word channels (answering malformed queries of length
+`≠ n` with `[]`). -/
+noncomputable def singleKeyEvenMansourWordRealGame
+    (adversary : EvenMansourDistinguisher) (n : ℕ) : ProbComp Bool := do
+  let π ← ProbComp.uniform (Equiv.Perm (BitString n))
+  let key ← BitString.sampleList n
+  (adversary n []).run fun request => pure (singleKeyEvenMansourKeyedFunctionOracle n π key request)
+
+/-- The ideal function-oracle Even–Mansour experiment: sample two independent uniform permutations
+`E, π` of `BitString n` and run `adversary n []` against the bidirectional word channels of `E` and
+`π` (answering malformed queries of length `≠ n` with `[]`). -/
+noncomputable def evenMansourWordIdealGame (adversary : EvenMansourDistinguisher)
+    (n : ℕ) : ProbComp Bool := do
+  let E ← ProbComp.uniform (Equiv.Perm (BitString n))
+  let π ← ProbComp.uniform (Equiv.Perm (BitString n))
+  (adversary n []).run fun request => pure (evenMansourTwoPermFunctionOracle n E π request)
+
+/-- Translate a single function-oracle request into a typed `EvenMansourSpec (BitString n)` query,
+returning `[]` on malformed words of length `≠ n` without querying. -/
+private def evenMansourWordQuery (n : ℕ) (request : (Bool × Bool) × List Bool) :
+    ProbOracleComp (EvenMansour.EvenMansourSpec (BitString n)) (List Bool) :=
+  match request with
+  | ((isPerm, inverse), query) =>
+    if query.length = n then
+      let x := BitString.ofList n query
+      let pq : RandomPermutation.PermQuery (BitString n) :=
+        if inverse then .inverse x else .forward x
+      if isPerm then
+        List.ofFn <$> ProbOracleComp.query
+          (spec := EvenMansour.EvenMansourSpec (BitString n)) (Sum.inr pq)
+      else
+        List.ofFn <$> ProbOracleComp.query
+          (spec := EvenMansour.EvenMansourSpec (BitString n)) (Sum.inl pq)
+    else pure []
+
+/-- Adapt a `FunctionOracleComp (Bool × Bool)` program into a typed
+`ProbOracleComp (EvenMansourSpec (BitString n))` program. -/
+private def evenMansourWordAdapter {α : Type} (n : ℕ)
+    (program : FunctionOracleComp (Bool × Bool) α) :
+    ProbOracleComp (EvenMansour.EvenMansourSpec (BitString n)) α :=
+  OracleComp.interpret
+    (OracleComp.sumHandler (fun k => ProbOracleComp.sample (ProbComp.unifFin k))
+      (evenMansourWordQuery n))
+    program
+
+private theorem isCostBounded_evenMansourWordAdapter {α : Type} (n : ℕ)
+    (wCost : (Bool × Bool) × List Bool → ℕ)
+    (tCost : RandomPermutation.PermQuery (BitString n) ⊕
+      RandomPermutation.PermQuery (BitString n) → ℕ)
+    (hmatch : ∀ (isPerm : Bool) (pq : RandomPermutation.PermQuery (BitString n))
+      (inverse : Bool) (query : List Bool),
+      tCost (if isPerm then Sum.inr pq else Sum.inl pq) = wCost ((isPerm, inverse), query))
+    {program : FunctionOracleComp (Bool × Bool) α} {Q : ℕ}
+    (h : OracleComp.IsCostBounded (Sum.elim (fun _ => 0) wCost) program Q) :
+    OracleComp.IsCostBounded (Sum.elim (fun _ => 0) tCost)
+      (evenMansourWordAdapter n program) Q := by
+  refine h.interpret fun
+    | .inl k => ProbOracleComp.isCostBounded_sample tCost (ProbComp.unifFin k)
+    | .inr ⟨⟨isPerm, inverse⟩, query⟩ => ?_
+  dsimp only [OracleComp.sumHandler, evenMansourWordQuery]
+  by_cases hq : query.length = n
+  · let pq : RandomPermutation.PermQuery (BitString n) :=
+      if inverse then .inverse (BitString.ofList n query) else .forward (BitString.ofList n query)
+    rw [Sum.elim_inr, ← hmatch isPerm pq inverse query]
+    cases isPerm <;>
+      simpa only [hq, ↓reduceIte, Bool.false_eq_true, map_eq_bind_pure_comp, Function.comp_def,
+        Nat.add_zero] using
+        (ProbOracleComp.isCostBounded_query tCost _).bind fun _ => .pure _ 0
+  · simp only [hq, ↓reduceIte]
+    exact .pure [] _
+
+/-- `evenMansourWordAdapter` preserves separate cipher and primitive query budgets `(Q_e, Q_π)`. -/
+private theorem IsWordCallBounded.evenMansourWordAdapter {α : Type} (n : ℕ)
+    {program : FunctionOracleComp (Bool × Bool) α} {Q_e Q_π : ℕ}
+    (h : IsWordCallBounded program Q_e Q_π) :
+    EvenMansour.IsProbCallBounded (evenMansourWordAdapter n program) Q_e Q_π :=
+  ⟨isCostBounded_evenMansourWordAdapter n wordCipherCost EvenMansour.cipherCost
+     (fun b _ _ _ => by cases b <;> rfl) h.1,
+   isCostBounded_evenMansourWordAdapter n wordPermCost EvenMansour.permCost
+     (fun b _ _ _ => by cases b <;> rfl) h.2⟩
+
+private theorem evalProbTwoPerms_evenMansourWordAdapter {α : Type} (n : ℕ)
+    (E π : Equiv.Perm (BitString n)) (program : FunctionOracleComp (Bool × Bool) α) :
+    EvenMansour.evalProbTwoPerms E π (evenMansourWordAdapter n program) =
+      OracleComp.interpret
+        (OracleComp.sumHandler ProbComp.unifOracle
+          (fun request => PMF.pure (evenMansourTwoPermFunctionOracle n E π request)))
+        program := by
+  simp only [EvenMansour.evalProbTwoPerms, evenMansourWordAdapter, OracleComp.interpret_interpret,
+    OracleComp.interpret_sumHandler, ProbOracleComp.interpret_sample, ProbComp.unifFin,
+    OracleComp.interpret_query]
+  refine congrArg (fun h => OracleComp.interpret (OracleComp.sumHandler ProbComp.unifOracle h)
+    program) (funext fun ⟨⟨isPerm, inverse⟩, query⟩ => ?_)
+  by_cases hq : query.length = n
+  · cases isPerm <;> cases inverse <;>
+      simp [evenMansourWordQuery, evenMansourTwoPermFunctionOracle, strongRandomPermOracle, hq,
+        ProbOracleComp.interpret_query, EvenMansour.evalTwoPermsQuery,
+        RandomPermutation.evalPerm, PMF.monad_map_eq_map]
+  · simp [evenMansourWordQuery, evenMansourTwoPermFunctionOracle, strongRandomPermOracle, hq,
+      Probability.PMF.monad_pure_eq_pure]
+
+/-- Evaluating `evenMansourWordRealGame` produces the exact same distribution as running
+`EvenMansour.evenMansourProbRealGame` on `evenMansourWordAdapter`. -/
+private theorem eval_evenMansourWordRealGame (adversary : EvenMansourDistinguisher) (n : ℕ) :
+    ProbComp.eval (evenMansourWordRealGame adversary n) =
+      EvenMansour.evenMansourProbRealGame (evenMansourWordAdapter n (adversary n [])) := by
+  simp only [pmf_norm, evenMansourWordRealGame, EvenMansour.evenMansourProbRealGame,
+    ProbComp.eval_uniform, BitString.eval_sampleList, ProbOracleComp.eval_run]
+  congr 1 with π : 1
+  rw [BitString.uniformList]
+  relabel_uniform (fun z : BitString (2 * n) =>
+    (BitString.ofList n (splitTwoKeys n (List.ofFn z)).1,
+     BitString.ofList n (splitTwoKeys n (List.ofFn z)).2)) with p
+  · intro z₁ z₂ h
+    have h1 (z : BitString (2 * n)) :
+        List.ofFn (BitString.ofList n (splitTwoKeys n (List.ofFn z)).1) ++
+          List.ofFn (BitString.ofList n (splitTwoKeys n (List.ofFn z)).2) = List.ofFn z := by
+      rw [BitString.ofFn_ofList (length_splitTwoKeys_fst List.length_ofFn),
+        BitString.ofFn_ofList (length_splitTwoKeys_snd List.length_ofFn), splitTwoKeys_fst_eq_take]
+      simp only [splitTwoKeys, keyBlock, one_mul]
+      rw [List.take_of_length_le (l := (List.ofFn z).drop n) (by simp [two_mul]),
+        List.take_append_drop]
+    exact List.ofFn_injective (by rw [← h1 z₁, ← h1 z₂, (Prod.mk.inj h).1, (Prod.mk.inj h).2])
+  · simp [Fintype.card_prod, two_mul, pow_add]
+  · simp only [evalProbTwoPerms_evenMansourWordAdapter]
+    congr 2 with request : 1
+    rw [evenMansourKeyedFunctionOracle_eq_twoPermFunctionOracle π List.length_ofFn request]
+
+/-- Evaluating `singleKeyEvenMansourWordRealGame` produces the exact same distribution as running
+`EvenMansour.singleKeyEvenMansourProbRealGame` on `evenMansourWordAdapter`. -/
+private theorem eval_singleKeyEvenMansourWordRealGame
+    (adversary : EvenMansourDistinguisher) (n : ℕ) :
+    ProbComp.eval (singleKeyEvenMansourWordRealGame adversary n) =
+      EvenMansour.singleKeyEvenMansourProbRealGame (evenMansourWordAdapter n (adversary n [])) := by
+  simp only [pmf_norm, singleKeyEvenMansourWordRealGame,
+    EvenMansour.singleKeyEvenMansourProbRealGame,
+    ProbComp.eval_uniform, BitString.eval_sampleList, ProbOracleComp.eval_run]
+  congr 1 with π : 1
+  rw [BitString.uniformList, PMF.bind_map]
+  congr 1 with k : 1
+  simp only [Function.comp_apply, evalProbTwoPerms_evenMansourWordAdapter]
+  congr 2 with request : 1
+  rw [singleKeyEvenMansourKeyedFunctionOracle_eq_twoPermFunctionOracle π List.length_ofFn request,
+    BitString.ofList_ofFn]
+
+/-- Evaluating `evenMansourWordIdealGame` produces the exact same distribution as running
+`EvenMansour.evenMansourProbIdealGame` on `evenMansourWordAdapter`. -/
+private theorem eval_evenMansourWordIdealGame (adversary : EvenMansourDistinguisher) (n : ℕ) :
+    ProbComp.eval (evenMansourWordIdealGame adversary n) =
+      EvenMansour.evenMansourProbIdealGame (evenMansourWordAdapter n (adversary n [])) := by
+  simp only [pmf_norm, evenMansourWordIdealGame, EvenMansour.evenMansourProbIdealGame,
+    ProbComp.eval_uniform, ProbOracleComp.eval_run, evalProbTwoPerms_evenMansourWordAdapter]
+
+/-- **Function-oracle two-key Even–Mansour security bound** ([EvenMansour1997];
+[BonehShoup2023], Theorem 4.14): any function-oracle distinguisher making at most `Q_e` cipher
+queries and at most `Q_π` primitive permutation queries at security parameter `n` has distinguishing
+advantage at most `2 * Q_e * Q_π / 2 ^ n`. -/
+theorem advantage_evenMansourWordRealGame_evenMansourWordIdealGame_le
+    (adversary : EvenMansourDistinguisher) (n Q_e Q_π : ℕ)
+    (hcall : IsWordCallBounded (adversary n []) Q_e Q_π) :
+    (Game.advantage (ProbComp.eval (evenMansourWordRealGame adversary n))
+      (ProbComp.eval (evenMansourWordIdealGame adversary n)) : ℝ) ≤
+      2 * (Q_e : ℝ) * (Q_π : ℝ) / (2 : ℝ) ^ n := by
+  rw [eval_evenMansourWordRealGame, eval_evenMansourWordIdealGame]
+  exact EvenMansour.advantage_evenMansourProbRealGame_bitString_le
+    (hcall.evenMansourWordAdapter n)
+
+/-- **Function-oracle single-key Even–Mansour security bound** ([DunkelmanKellerShamir2012];
+[BonehShoup2023], Section 4.7): any function-oracle distinguisher making at most `Q_e` cipher
+queries and at most `Q_π` primitive permutation queries at security parameter `n` has distinguishing
+advantage at most `2 * Q_e * Q_π / 2 ^ n`. -/
+theorem advantage_singleKeyEvenMansourWordRealGame_evenMansourWordIdealGame_le
+    (adversary : EvenMansourDistinguisher) (n Q_e Q_π : ℕ)
+    (hcall : IsWordCallBounded (adversary n []) Q_e Q_π) :
+    (Game.advantage (ProbComp.eval (singleKeyEvenMansourWordRealGame adversary n))
+      (ProbComp.eval (evenMansourWordIdealGame adversary n)) : ℝ) ≤
+      2 * (Q_e : ℝ) * (Q_π : ℝ) / (2 : ℝ) ^ n := by
+  rw [eval_singleKeyEvenMansourWordRealGame, eval_evenMansourWordIdealGame]
+  exact EvenMansour.advantage_singleKeyEvenMansourProbRealGame_bitString_le
+    (hcall.evenMansourWordAdapter n)
+
+/-- **Asymptotic function-oracle two-key Even–Mansour security** for any distinguisher with
+polynomially bounded cipher and primitive query schedules `Q_e, Q_π : ℕ → ℕ`. -/
+theorem negligible_advantage_evenMansourWordRealGame (adversary : EvenMansourDistinguisher)
+    {Q_e Q_π : ℕ → ℕ} (hQ_e : PolynomiallyBounded Q_e) (hQ_π : PolynomiallyBounded Q_π)
+    (hcall : ∀ n, IsWordCallBounded (adversary n []) (Q_e n) (Q_π n)) :
+    Negligible fun n =>
+      Game.advantage (ProbComp.eval (evenMansourWordRealGame adversary n))
+        (ProbComp.eval (evenMansourWordIdealGame adversary n)) := by
+  simpa only [eval_evenMansourWordRealGame, eval_evenMansourWordIdealGame] using
+    negligible_advantage_evenMansourProbRealGame hQ_e hQ_π
+      (fun n => (hcall n).evenMansourWordAdapter n)
+
+/-- **Asymptotic function-oracle single-key Even–Mansour security** for any distinguisher with
+polynomially bounded cipher and primitive query schedules `Q_e, Q_π : ℕ → ℕ`. -/
+theorem negligible_advantage_singleKeyEvenMansourWordRealGame
+    (adversary : EvenMansourDistinguisher)
+    {Q_e Q_π : ℕ → ℕ} (hQ_e : PolynomiallyBounded Q_e) (hQ_π : PolynomiallyBounded Q_π)
+    (hcall : ∀ n, IsWordCallBounded (adversary n []) (Q_e n) (Q_π n)) :
+    Negligible fun n =>
+      Game.advantage (ProbComp.eval (singleKeyEvenMansourWordRealGame adversary n))
+        (ProbComp.eval (evenMansourWordIdealGame adversary n)) := by
+  simpa only [eval_singleKeyEvenMansourWordRealGame, eval_evenMansourWordIdealGame] using
+    negligible_advantage_singleKeyEvenMansourProbRealGame hQ_e hQ_π
+      (fun n => (hcall n).evenMansourWordAdapter n)
+
+private theorem indistinguishable_of_negligible_wordGame
+    {realGame : EvenMansourDistinguisher → ℕ → ProbComp Bool}
+    (hneg : ∀ adversary : EvenMansourDistinguisher, ∀ {Q_e Q_π : ℕ → ℕ},
+      PolynomiallyBounded Q_e → PolynomiallyBounded Q_π →
+      (∀ n, IsWordCallBounded (adversary n []) (Q_e n) (Q_π n)) →
+      Negligible fun n =>
+        Game.advantage (ProbComp.eval (realGame adversary n))
+          (ProbComp.eval (evenMansourWordIdealGame adversary n))) :
+    Game.Indistinguishable
+      (fun adversary n => ProbComp.eval (realGame adversary n))
+      (fun adversary n => ProbComp.eval (evenMansourWordIdealGame adversary n))
+      (IsOraclePPT encBool) := by
+  intro adversary hadversary
+  obtain ⟨c, d, hbounds⟩ := hadversary.query_bounds
+  have hQ : PolynomiallyBounded (fun n => c * (n + 2) ^ d) := by fun_prop
+  exact hneg adversary hQ hQ fun n => IsWordCallBounded.of_isQueryBounded
+    (by simpa only [List.length_nil, Nat.add_zero] using (hbounds n []).1)
+
+/-- **Two-key Even–Mansour security in the ideal-permutation model, against `IsOraclePPT`
+distinguishers** ([EvenMansour1997]; [BonehShoup2023], Theorem 4.14; [KatzLindell2020]): no
+uniform `IsOraclePPT encBool` distinguisher can distinguish `evenMansourWordRealGame` from
+`evenMansourWordIdealGame` with non-negligible advantage. The security is information-theoretic:
+the permutation is ideal, and the proof uses `IsOraclePPT` only for its polynomial query bound, so
+the conclusion holds for every distinguisher with polynomially many queries
+(`negligible_advantage_evenMansourWordRealGame`). -/
+theorem indistinguishable_evenMansourWordRealGame_evenMansourWordIdealGame :
+    Game.Indistinguishable
+      (fun adversary n => ProbComp.eval (evenMansourWordRealGame adversary n))
+      (fun adversary n => ProbComp.eval (evenMansourWordIdealGame adversary n))
+      (IsOraclePPT encBool) :=
+  indistinguishable_of_negligible_wordGame fun adversary _ _ =>
+    negligible_advantage_evenMansourWordRealGame adversary
+
+/-- **Single-key Even–Mansour security in the ideal-permutation model, against `IsOraclePPT`
+distinguishers** ([DunkelmanKellerShamir2012]; [BonehShoup2023], Section 4.7): no uniform
+`IsOraclePPT encBool` distinguisher can distinguish `singleKeyEvenMansourWordRealGame` from
+`evenMansourWordIdealGame` with non-negligible advantage. The security is information-theoretic:
+the permutation is ideal, and the proof uses `IsOraclePPT` only for its polynomial query bound, so
+the conclusion holds for every distinguisher with polynomially many queries
+(`negligible_advantage_singleKeyEvenMansourWordRealGame`). -/
+theorem indistinguishable_singleKeyEvenMansourWordRealGame_evenMansourWordIdealGame :
+    Game.Indistinguishable
+      (fun adversary n => ProbComp.eval (singleKeyEvenMansourWordRealGame adversary n))
+      (fun adversary n => ProbComp.eval (evenMansourWordIdealGame adversary n))
+      (IsOraclePPT encBool) :=
+  indistinguishable_of_negligible_wordGame fun adversary _ _ =>
+    negligible_advantage_singleKeyEvenMansourWordRealGame adversary
+
+end Cslib.Crypto

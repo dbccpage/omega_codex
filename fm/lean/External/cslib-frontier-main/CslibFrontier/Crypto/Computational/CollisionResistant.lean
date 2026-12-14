@@ -1,0 +1,603 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Plain
+public import CslibFrontier.Computability.Probabilistic.Parameter
+public import CslibFrontier.Crypto.Game
+public import CslibFrontier.Crypto.Game.Experiment
+public import CslibFrontier.Languages.Probabilistic.BitString
+import CslibFrontier.Probability.PMF.Bind
+import CslibFrontier.Crypto.Negligible.Basic
+import CslibFrontier.Probability.PMF.Bool
+import CslibFrontier.Tactic.RealizePPT
+import CslibFrontier.Crypto.Game.Order
+
+/-!
+# Keyed collision-resistant hash families and compression functions
+
+In the uniform PPT model, an unkeyed deterministic function `H : List Bool → List Bool` with
+unrestricted inputs (`valid := fun _ _ => true`, or any domain predicate that accepts a fixed pair
+at every security parameter `n`) cannot be collision-resistant whenever a single colliding pair
+`(m₁, m₂)` exists, because one uniform algorithm can hardcode `(m₁, m₂)` as a constant and win for
+every `n`. (In the length-indexed compression setting `validCompressionInput n x :=
+(x.length == 2 * n)`, by contrast, a single hardcoded pair has fixed length and is valid at most at
+one parameter `n`.) Standard uniform formulations therefore index both compression and hash families
+`H : List Bool → List Bool → List Bool` by a public key `k ← {0, 1}^n` sampled uniformly at
+security parameter `n`; the adversary receives `(1^n, k)` and wins by outputting a pair `(m₁, m₂)`
+of valid inputs with `m₁ ≠ m₂` and `H k m₁ = H k m₂` ([BonehShoup2023], Sections 8.1–8.2;
+[KatzLindell2020], Section 6.1).
+
+Parameterizing the experiment by a validity predicate `valid : ℕ → List Bool → Bool` accommodates
+both fixed-input-length compression families (`validCompressionInput n x := (x.length == 2 * n)`,
+mapping `2n`-bit inputs to `n`-bit outputs under an `n`-bit key) and arbitrary-input-length hash
+families (`valid := fun _ _ => true`).
+
+Following [BonehShoup2023], Section 8.1.1 (Definition 8.2 and Fig. 8.3, printed pp. 290–291), we
+define the general setup-parameterized notions `CollisionFinderFor`, `isCollisionFor`,
+`collisionExperiment`, `collisionGameFor`, `CollisionResistantForOn`, and `CollisionResistantFor`
+for hash families `H : (d : Param) → List Bool → Digest d` indexed by a public system parameter
+`d ← setup n` (where `setup : ℕ → PMF Param` need not be efficiently sampleable, matching
+`PrimeOrderGroupFamily` in `DiscreteLog` and `DiffieHellman`, and where `d` subsumes any hash key
+per footnote 1 on printed p. 290). `collisionExperiment` is the experiment at a fixed `d`, and
+`collisionGameFor` runs it under `Game.withSetup`. Standard keyed word-level collision resistance
+(`CollisionFinder`, `CollisionResistantOn`, `CollisionResistant`) is the `abbrev` specialization
+`Param = List Bool`, `Digest _ = List Bool`, `encParam = encBits`,
+`setup n = ProbComp.eval (BitString.sampleList n)`.
+
+## Main definitions
+
+* `Cslib.Crypto.CollisionFinderFor`, `Cslib.Crypto.isCollisionFor`,
+  `Cslib.Crypto.collisionExperiment`, `Cslib.Crypto.collisionGameFor`,
+  `Cslib.Crypto.CollisionResistantForOn`, `Cslib.Crypto.CollisionResistantFor`: the
+  collision-finding experiment at a fixed public parameter, its setup-parameterized game, and
+  collision resistance for families `H : (d : Param) → List Bool → Digest d` indexed by a public
+  setup parameter `d ← setup n` (used for group-indexed $\mathbb{Z}_q$-valued hashes such as
+  $H' : \mathbb{G}^3 \to \mathbb{Z}_q$ in Cramer–Shoup).
+* `Cslib.Crypto.CollisionFinder`, `Cslib.Crypto.isCollision`, `Cslib.Crypto.collisionGame`,
+  `Cslib.Crypto.CollisionResistantOn`, `Cslib.Crypto.CollisionResistant`: uniform keyed word-level
+  collision resistance (`Param = List Bool`, `setup n = ProbComp.eval (BitString.sampleList n)`).
+* `Cslib.Crypto.validCompressionInput`, `Cslib.Crypto.CompressionFamily`: `2n → n` collision-
+  resistant compression families.
+* `Cslib.Crypto.HashFamily`: unrestricted collision-resistant hash families on arbitrary bit
+  strings.
+
+## Main results
+
+* `Cslib.Crypto.CollisionResistantForOn.negligible`,
+  `Cslib.Crypto.CollisionResistantForOn.of_negligible`,
+  `Cslib.Crypto.not_collisionResistantForOn_of_le_succProbability`,
+  `Cslib.Crypto.succProbability_collisionGameFor_map_le`,
+  `Cslib.Crypto.CollisionResistantForOn.of_map`,
+  `Cslib.Crypto.CollisionResistantForOn.mono`,
+  `Cslib.Crypto.CollisionResistantOn.collisionResistantForOn`: setup-parameterized collision
+  resistance properties, restriction of the valid input domain, and injective-digest reductions
+  (including the specialization from word-level `CollisionResistantOn`).
+* `Cslib.Crypto.isPPTOn_collisionGame`, `Cslib.Crypto.isPPT_collisionGame`: strict PPT certificates
+  for the keyed word-level collision experiment.
+* `Cslib.Crypto.CollisionResistantOn.negligible`,
+  `Cslib.Crypto.CollisionResistantOn.of_negligible`: equivalence with negligible collision-finding
+  probability.
+* `Cslib.Crypto.succProbability_collisionGame_le_of_extract`,
+  `Cslib.Crypto.CollisionResistantOn.of_extract`: deterministic polynomial-time collision
+  extraction transfers collision resistance between hash families.
+* `Cslib.Crypto.CollisionResistantOn.mono`: restricting the valid input domain preserves collision
+  resistance.
+* `Cslib.Crypto.not_collisionResistantOn_of_le_succProbability`: finding collisions with
+  probability bounded away from zero refutes collision resistance.
+
+## References
+
+* [D. Boneh, V. Shoup, *A Graduate Course in Applied Cryptography*,
+  Version 0.6][BonehShoup2023], Section 8.1 (Definition 8.2 and Fig. 8.3, printed pp. 290–291).
+* [J. Katz, Y. Lindell, *Introduction to Modern Cryptography*][KatzLindell2020], Section 6.1.
+-/
+
+@[expose] public section
+
+namespace Cslib.Crypto
+
+open Probability Turing.MultiTapeTM
+open scoped NNReal
+
+/-! ### Setup-parameterized collision-resistant hash families ([BonehShoup2023], Section 8.1.1)
+
+Verbatim from [BonehShoup2023], Section 8.1.1 (printed pp. 290–291):
+
+> **Definition 8.2 (Keyless hash functions).** A **(keyless) hash function** is an efficient
+> algorithm $H$, along with two families of spaces with system parameterization $P$:
+> $$\mathcal{M} = \{\mathcal{M}_{\lambda, \Lambda}\}_{\lambda, \Lambda}, \quad \text{and} \quad
+> \mathcal{T} = \{\mathcal{T}_{\lambda, \Lambda}\}_{\lambda, \Lambda},$$
+> such that
+> 1. $\mathcal{M}$, and $\mathcal{T}$ are efficiently recognizable.
+> 2. Algorithm $H$ is an efficient deterministic algorithm that on input
+>    $\lambda \in \mathbb{Z}_{\ge 1}$, $\Lambda \in \text{Supp}(P(\lambda))$, and
+>    $m \in \mathcal{M}_{\lambda, \Lambda}$, outputs an element of $\mathcal{T}_{\lambda, \Lambda}$.
+>
+> In defining collision resistance, we parameterize Attack Game 8.1 by the security parameter
+> $\lambda$. The asymptotic game is shown in Fig. 8.3. The advantage $\text{CRadv}[\mathcal{A}, H]$
+> is then a function of $\lambda$. Definition 8.1 should be read as saying that
+> $\text{CRadv}[\mathcal{A}, H](\lambda)$ is a negligible function.
+-/
+
+/-- A setup-parameterized collision finder receives the unary security parameter `n` and the public
+system parameter `d : Param` (which may be a hash key `k : List Bool`, a group description
+`d : F.Desc`, or a pair `(d, k)`), and outputs a candidate colliding pair `(m₁, m₂)`. -/
+abbrev CollisionFinderFor (Param : Type) :=
+  ℕ → Param → ProbComp (List Bool × List Bool)
+
+/-- Test whether `(m₁, m₂)` is a valid collision for `H d` at security parameter `n` and public
+parameter `d` under the domain predicate `valid`. -/
+def isCollisionFor {Param : Type} {Digest : Param → Type} [∀ d, DecidableEq (Digest d)]
+    (H : (d : Param) → List Bool → Digest d)
+    (valid : ℕ → Param → List Bool → Bool)
+    (n : ℕ) (d : Param) (m₁ m₂ : List Bool) : Bool :=
+  valid n d m₁ && valid n d m₂ && (m₁ != m₂) && decide (H d m₁ = H d m₂)
+
+@[simp]
+theorem isCollisionFor_eq_true_iff {Param : Type} {Digest : Param → Type}
+    [∀ d, DecidableEq (Digest d)] {H : (d : Param) → List Bool → Digest d}
+    {valid : ℕ → Param → List Bool → Bool} {n : ℕ} {d : Param} {m₁ m₂ : List Bool} :
+    isCollisionFor H valid n d m₁ m₂ = true ↔
+      valid n d m₁ = true ∧ valid n d m₂ = true ∧ m₁ ≠ m₂ ∧ H d m₁ = H d m₂ := by
+  simp only [isCollisionFor, Bool.and_eq_true, bne_iff_ne, decide_eq_true_eq, and_assoc]
+
+/-- Parameterized collision testing is symmetric in the two candidate messages. -/
+theorem isCollisionFor_comm {Param : Type} {Digest : Param → Type} [∀ d, DecidableEq (Digest d)]
+    (H : (d : Param) → List Bool → Digest d)
+    (valid : ℕ → Param → List Bool → Bool) (n : ℕ) (d : Param) (m₁ m₂ : List Bool) :
+    isCollisionFor H valid n d m₁ m₂ = isCollisionFor H valid n d m₂ m₁ := by
+  rw [Bool.eq_iff_iff, isCollisionFor_eq_true_iff, isCollisionFor_eq_true_iff]
+  tauto
+
+@[simp]
+theorem isCollisionFor_self {Param : Type} {Digest : Param → Type} [∀ d, DecidableEq (Digest d)]
+    (H : (d : Param) → List Bool → Digest d)
+    (valid : ℕ → Param → List Bool → Bool) (n : ℕ) (d : Param) (m : List Bool) :
+    isCollisionFor H valid n d m m = false := by
+  simp [isCollisionFor]
+
+/-- The collision-finding experiment at security parameter `n` and public parameter `d`
+([BonehShoup2023], Section 8.1.1, Fig. 8.3, printed p. 291): run `adversary n d` to obtain
+`(m₁, m₂)`, and accept when `isCollisionFor H valid n d m₁ m₂` holds. -/
+noncomputable def collisionExperiment {Param : Type} {Digest : Param → Type}
+    [∀ d, DecidableEq (Digest d)]
+    (H : (d : Param) → List Bool → Digest d) (valid : ℕ → Param → List Bool → Bool)
+    (adversary : CollisionFinderFor Param) (n : ℕ) (d : Param) : Experiment := do
+  let pair ← adversary n d
+  return isCollisionFor H valid n d pair.1 pair.2
+
+/-- The setup-parameterized collision-finding game ([BonehShoup2023], Section 8.1.1,
+Definition 8.2 and Fig. 8.3, printed pp. 290–291): draw `d ← setup n` and run
+`collisionExperiment` at `d`. The setup law need not be efficiently sampleable, matching
+`DiscreteLog` and `DDH`. -/
+noncomputable def collisionGameFor {Param : Type} {Digest : Param → Type}
+    [∀ d, DecidableEq (Digest d)]
+    (setup : ℕ → PMF Param) (H : (d : Param) → List Bool → Digest d)
+    (valid : ℕ → Param → List Bool → Bool)
+    (adversary : CollisionFinderFor Param) (n : ℕ) : Game :=
+  Game.withSetup (setup n) (collisionExperiment H valid adversary n)
+
+/-- Collision resistance of a setup-parameterized hash family `H` on `valid` against every
+uniform strict PPT collision finder ([BonehShoup2023], Section 8.1.1, Definition 8.2 and Fig. 8.3,
+printed pp. 290–291). The setup distribution `setup : ℕ → PMF Param` need not be efficiently
+sampleable. -/
+def CollisionResistantForOn {Param : Type} {Digest : Param → Type}
+    [∀ d, DecidableEq (Digest d)]
+    (encParam : Param ↪ List Bool) (setup : ℕ → PMF Param)
+    (H : (d : Param) → List Bool → Digest d)
+    (valid : ℕ → Param → List Bool → Bool) : Prop :=
+  Game.Indistinguishable
+    (collisionGameFor setup H valid)
+    (fun _ _ => PMF.pure false)
+    (fun adversary =>
+      IsPPTOn (encProd encUnary encParam) (encProd encBits encBits)
+        (fun p => adversary p.1 p.2))
+
+/-- Unrestricted collision resistance of a setup-parameterized hash family `H`:
+`CollisionResistantForOn` with every input valid. This is collision resistance as in
+[BonehShoup2023], Attack Game 8.1 and Definitions 8.1–8.2 (pp. 290–291), with the system parameter
+drawn from `setup`, against uniform strict PPT collision finders. The setup law need not be
+efficiently samplable, whereas the source's system parameterization is an efficient algorithm
+(Definition 2.9, p. 30). -/
+abbrev CollisionResistantFor {Param : Type} {Digest : Param → Type}
+    [∀ d, DecidableEq (Digest d)]
+    (encParam : Param ↪ List Bool) (setup : ℕ → PMF Param)
+    (H : (d : Param) → List Bool → Digest d) : Prop :=
+  CollisionResistantForOn encParam setup H (fun _ _ _ => true)
+
+/-- Setup-parameterized collision resistance gives negligible collision-finding probability for
+every strict PPT collision finder. -/
+theorem CollisionResistantForOn.negligible {Param : Type} {Digest : Param → Type}
+    [∀ d, DecidableEq (Digest d)] {encParam : Param ↪ List Bool}
+    {setup : ℕ → PMF Param} {H : (d : Param) → List Bool → Digest d}
+    {valid : ℕ → Param → List Bool → Bool}
+    (h : CollisionResistantForOn encParam setup H valid)
+    (adversary : CollisionFinderFor Param)
+    (hPPT : IsPPTOn (encProd encUnary encParam) (encProd encBits encBits)
+      (fun p => adversary p.1 p.2)) :
+    Negligible (fun n => Game.succProbability (collisionGameFor setup H valid adversary n)) :=
+  Game.Indistinguishable.negligible_succProbability h adversary hPPT
+
+/-- Establish setup-parameterized collision resistance by bounding every strict PPT adversary's
+success probability. -/
+theorem CollisionResistantForOn.of_negligible {Param : Type} {Digest : Param → Type}
+    [∀ d, DecidableEq (Digest d)] {encParam : Param ↪ List Bool}
+    {setup : ℕ → PMF Param} {H : (d : Param) → List Bool → Digest d}
+    {valid : ℕ → Param → List Bool → Bool}
+    (h : ∀ adversary : CollisionFinderFor Param,
+      IsPPTOn (encProd encUnary encParam) (encProd encBits encBits)
+        (fun p => adversary p.1 p.2) →
+      Negligible (fun n => Game.succProbability (collisionGameFor setup H valid adversary n))) :
+    CollisionResistantForOn encParam setup H valid :=
+  Game.Indistinguishable.of_negligible_succProbability h
+
+/-- **Finding collisions with probability bounded away from zero refutes
+`CollisionResistantForOn`**: a strict PPT collision finder whose success probability is at least a
+fixed `c > 0` at every security parameter. -/
+theorem not_collisionResistantForOn_of_le_succProbability
+    {Param : Type} {Digest : Param → Type} [∀ d, DecidableEq (Digest d)]
+    {encParam : Param ↪ List Bool} {setup : ℕ → PMF Param}
+    {H : (d : Param) → List Bool → Digest d} {valid : ℕ → Param → List Bool → Bool}
+    {c : ℝ≥0} (hc : c ≠ 0) (adversary : CollisionFinderFor Param)
+    (hPPT : IsPPTOn (encProd encUnary encParam) (encProd encBits encBits)
+      (fun p => adversary p.1 p.2))
+    (h : ∀ n, c ≤ Game.succProbability (collisionGameFor setup H valid adversary n)) :
+    ¬ CollisionResistantForOn encParam setup H valid :=
+  fun hCR => not_negligible_const hc (negligible_of_le (hCR.negligible adversary hPPT) h)
+
+/-- Pushing a setup distribution `setup₁ n` forward along `f n : Param₁ → Param₂` and post-composing
+`H₁` with a digest map that is injective on valid `H₁ p₁`-outputs for `p₁ ∈ (setup₁ n).support`
+never increases collision-finding success probability. -/
+theorem succProbability_collisionGameFor_map_le
+    {Param₁ Param₂ : Type} {Digest₁ : Param₁ → Type} {Digest₂ : Param₂ → Type}
+    [∀ p₁, DecidableEq (Digest₁ p₁)] [∀ p₂, DecidableEq (Digest₂ p₂)]
+    (setup₁ : ℕ → PMF Param₁) (f : ℕ → Param₁ → Param₂)
+    (H₁ : (p₁ : Param₁) → List Bool → Digest₁ p₁)
+    (H₂ : (p₂ : Param₂) → List Bool → Digest₂ p₂)
+    (valid₁ : ℕ → Param₁ → List Bool → Bool)
+    (valid₂ : ℕ → Param₂ → List Bool → Bool)
+    (adversary : CollisionFinderFor Param₂) (n : ℕ)
+    (hinj : ∀ p₁ ∈ (setup₁ n).support, ∀ m₁ m₂,
+      valid₂ n (f n p₁) m₁ = true → valid₂ n (f n p₁) m₂ = true →
+      H₂ (f n p₁) m₁ = H₂ (f n p₁) m₂ →
+      valid₁ n p₁ m₁ = true ∧ valid₁ n p₁ m₂ = true ∧ H₁ p₁ m₁ = H₁ p₁ m₂) :
+    Game.succProbability
+      (collisionGameFor (fun m => (setup₁ m).map (f m)) H₂ valid₂ adversary n) ≤
+      Game.succProbability
+        (collisionGameFor setup₁ H₁ valid₁ (fun m p₁ => adversary m (f m p₁)) n) := by
+  apply Game.succProbability_mono
+  simp only [collisionGameFor, Game.withSetup, collisionExperiment, ProbComp.eval_bind,
+    ProbComp.eval_pure, PMF.bind_map, Function.comp_def]
+  refine PMF.bind_apply_mono_on_support _ _ fun p₁ hp₁ =>
+    PMF.map_true_mono _ fun pair _ hcol => ?_
+  rw [isCollisionFor_eq_true_iff] at hcol ⊢
+  obtain ⟨hv₁, hv₂, hH₁⟩ := hinj p₁ hp₁ pair.1 pair.2 hcol.1 hcol.2.1 hcol.2.2.2
+  exact ⟨hv₁, hv₂, hcol.2.2.1, hH₁⟩
+
+/-- **Parameter-map and injective-digest reduction for `CollisionResistantForOn`**: if `f` is
+computable in polynomial time and every `H₂ (f n p₁)`-collision on `p₁ ∈ (setup₁ n).support` is a
+valid `H₁ p₁`-collision, then `CollisionResistantForOn` for `H₁` implies `CollisionResistantForOn`
+for `H₂` under `fun n => (setup₁ n).map (f n)`. -/
+theorem CollisionResistantForOn.of_map
+    {Param₁ Param₂ : Type} {Digest₁ : Param₁ → Type} {Digest₂ : Param₂ → Type}
+    [∀ p₁, DecidableEq (Digest₁ p₁)] [∀ p₂, DecidableEq (Digest₂ p₂)]
+    {encParam₁ : Param₁ ↪ List Bool} {encParam₂ : Param₂ ↪ List Bool}
+    {setup₁ : ℕ → PMF Param₁} {f : ℕ → Param₁ → Param₂}
+    {H₁ : (p₁ : Param₁) → List Bool → Digest₁ p₁}
+    {H₂ : (p₂ : Param₂) → List Bool → Digest₂ p₂}
+    {valid₁ : ℕ → Param₁ → List Bool → Bool}
+    {valid₂ : ℕ → Param₂ → List Bool → Bool}
+    (hCR : CollisionResistantForOn encParam₁ setup₁ H₁ valid₁)
+    (hf : ComputableInPolyTime (fun p : ℕ × Param₁ => f p.1 p.2)
+      (encProd encUnary encParam₁) encParam₂)
+    (hinj : ∀ᶠ n in Filter.atTop, ∀ p₁ ∈ (setup₁ n).support, ∀ m₁ m₂,
+      valid₂ n (f n p₁) m₁ = true → valid₂ n (f n p₁) m₂ = true →
+      H₂ (f n p₁) m₁ = H₂ (f n p₁) m₂ →
+      valid₁ n p₁ m₁ = true ∧ valid₁ n p₁ m₂ = true ∧ H₁ p₁ m₁ = H₁ p₁ m₂) :
+    CollisionResistantForOn encParam₂ (fun m => (setup₁ m).map (f m)) H₂ valid₂ :=
+  hCR.of_eventually_succProbability_reduction
+    (fun adversary n p₁ => adversary n (f n p₁))
+    (fun _ hadversary => hadversary.preprocess ((ComputableInPolyTime.fst _ _).prod hf))
+    fun adversary _ => hinj.mono fun n hn =>
+      succProbability_collisionGameFor_map_le setup₁ f H₁ H₂ valid₁ valid₂ adversary n hn
+
+/-- Restricting the valid input domain preserves setup-parameterized collision resistance: a
+collision on `valid₁` is a collision on `valid₂` whenever `valid₁ ⊆ valid₂` on supported
+parameters. This is `CollisionResistantForOn.of_map` with the identity parameter map. In
+particular `CollisionResistantFor` gives `CollisionResistantForOn` for every `valid`. -/
+theorem CollisionResistantForOn.mono {Param : Type} {Digest : Param → Type}
+    [∀ d, DecidableEq (Digest d)] {encParam : Param ↪ List Bool}
+    {setup : ℕ → PMF Param} {H : (d : Param) → List Bool → Digest d}
+    {valid₁ valid₂ : ℕ → Param → List Bool → Bool}
+    (hCR : CollisionResistantForOn encParam setup H valid₂)
+    (hsub : ∀ᶠ n in Filter.atTop, ∀ d ∈ (setup n).support, ∀ m,
+      valid₁ n d m = true → valid₂ n d m = true) :
+    CollisionResistantForOn encParam setup H valid₁ := by
+  simpa only [PMF.map_id] using hCR.of_map (f := fun _ => id) (H₂ := H) (valid₂ := valid₁)
+    (ComputableInPolyTime.snd encUnary encParam)
+    (hsub.mono fun _ hn d hd m₁ m₂ h₁ h₂ hH => ⟨hn d hd m₁ h₁, hn d hd m₂ h₂, hH⟩)
+
+/-! ### Keyed word-level collision-resistant hash families (`Param = List Bool`) -/
+
+/-- A collision finder receives the unary security parameter `n` and public hash key `k` and
+outputs a pair `(m₁, m₂)` of candidate colliding messages. -/
+abbrev CollisionFinder := CollisionFinderFor (List Bool)
+
+/-- Test whether `(m₁, m₂)` is a valid collision for `H k` at security parameter `n` under the
+domain predicate `valid`. -/
+def isCollision (H : List Bool → List Bool → List Bool) (valid : ℕ → List Bool → Bool)
+    (n : ℕ) (k m₁ m₂ : List Bool) : Bool :=
+  valid n m₁ && valid n m₂ && (m₁ != m₂) && (H k m₁ == H k m₂)
+
+@[simp]
+theorem isCollision_eq_true_iff {H : List Bool → List Bool → List Bool}
+    {valid : ℕ → List Bool → Bool} {n : ℕ} {k m₁ m₂ : List Bool} :
+    isCollision H valid n k m₁ m₂ = true ↔
+      valid n m₁ = true ∧ valid n m₂ = true ∧ m₁ ≠ m₂ ∧ H k m₁ = H k m₂ := by
+  simp only [isCollision, Bool.and_eq_true, bne_iff_ne, beq_iff_eq, and_assoc]
+
+@[simp]
+theorem isCollisionFor_eq_isCollision (H : List Bool → List Bool → List Bool)
+    (valid : ℕ → List Bool → Bool) (n : ℕ) (k m₁ m₂ : List Bool) :
+    isCollisionFor (Param := List Bool) (Digest := fun _ => List Bool)
+      H (fun m _ => valid m) n k m₁ m₂ = isCollision H valid n k m₁ m₂ := by
+  rw [Bool.eq_iff_iff, isCollisionFor_eq_true_iff, isCollision_eq_true_iff]
+
+/-- Collision testing is symmetric in the two candidate messages. -/
+theorem isCollision_comm (H : List Bool → List Bool → List Bool)
+    (valid : ℕ → List Bool → Bool) (n : ℕ) (k m₁ m₂ : List Bool) :
+    isCollision H valid n k m₁ m₂ = isCollision H valid n k m₂ m₁ := by
+  rw [Bool.eq_iff_iff, isCollision_eq_true_iff, isCollision_eq_true_iff]
+  tauto
+
+@[simp]
+theorem isCollision_self (H : List Bool → List Bool → List Bool)
+    (valid : ℕ → List Bool → Bool) (n : ℕ) (k m : List Bool) :
+    isCollision H valid n k m m = false := by
+  simp [isCollision]
+
+/-- Testing whether `(m₁, m₂)` is a valid collision is polynomial-time when `H` and `valid` are
+polynomial-time. -/
+@[program_certificate]
+theorem computableInPolyTime_isCollision
+    {H : List Bool → List Bool → List Bool} {valid : ℕ → List Bool → Bool}
+    (hH : ComputableInPolyTime (fun p : List Bool × List Bool => H p.1 p.2)
+      (encProd encBits encBits) encBits)
+    (hvalid : ComputableInPolyTime (fun p : ℕ × List Bool => valid p.1 p.2)
+      (encProd encUnary encBits) encBool) :
+    ComputableInPolyTime
+      (fun p : ℕ × List Bool × List Bool × List Bool =>
+        isCollision H valid p.1 p.2.1 p.2.2.1 p.2.2.2)
+      (encProd encUnary (encProd encBits (encProd encBits encBits))) encBool := by
+  realize_ppt [isCollision]
+
+/-- The keyed collision-finding experiment: sample a uniform `n`-bit key `k`, run `adversary n k`
+to obtain a candidate pair `(m₁, m₂)`, and accept when `isCollision H valid n k m₁ m₂` holds. -/
+noncomputable def collisionGame (H : List Bool → List Bool → List Bool)
+    (valid : ℕ → List Bool → Bool) (adversary : CollisionFinder) (n : ℕ) : ProbComp Bool := do
+  let k ← BitString.sampleList n
+  let pair ← adversary n k
+  return isCollision H valid n k pair.1 pair.2
+
+/-- The keyed `collisionGame` is the `Param = List Bool`, `setup n = ProbComp.eval (sampleList n)`
+specialization of `collisionGameFor`. -/
+theorem collisionGameFor_sampleList_eq (H : List Bool → List Bool → List Bool)
+    (valid : ℕ → List Bool → Bool) (adversary : CollisionFinder) (n : ℕ) :
+    collisionGameFor (Param := List Bool) (Digest := fun _ => List Bool)
+      (fun m => ProbComp.eval (BitString.sampleList m)) H (fun m _ => valid m) adversary n =
+      ProbComp.eval (collisionGame H valid adversary n) := by
+  simp only [collisionGameFor, Game.withSetup, collisionExperiment, collisionGame,
+    ProbComp.eval_bind, ProbComp.eval_pure, isCollisionFor_eq_isCollision]
+
+/-- Run the complete collision experiment on its unary security parameter. -/
+@[program_certificate]
+theorem isPPTOn_collisionGame {H : List Bool → List Bool → List Bool}
+    {valid : ℕ → List Bool → Bool} {adversary : CollisionFinder}
+    (hH : ComputableInPolyTime (fun p : List Bool × List Bool => H p.1 p.2)
+      (encProd encBits encBits) encBits)
+    (hvalid : ComputableInPolyTime (fun p : ℕ × List Bool => valid p.1 p.2)
+      (encProd encUnary encBits) encBool)
+    (ha : IsPPT (encProd encBits encBits) adversary) :
+    IsPPTOn encUnary encBool (collisionGame H valid adversary) := by
+  realize_ppt [collisionGame]
+
+/-- The collision experiment is uniformly strict PPT, independently of unused auxiliary input. -/
+@[program_certificate]
+theorem isPPT_collisionGame {H : List Bool → List Bool → List Bool}
+    {valid : ℕ → List Bool → Bool} {adversary : CollisionFinder}
+    (hH : ComputableInPolyTime (fun p : List Bool × List Bool => H p.1 p.2)
+      (encProd encBits encBits) encBits)
+    (hvalid : ComputableInPolyTime (fun p : ℕ × List Bool => valid p.1 p.2)
+      (encProd encUnary encBits) encBool)
+    (ha : IsPPT (encProd encBits encBits) adversary) :
+    IsPPT encBool (fun n _ => collisionGame H valid adversary n) :=
+  ((isPPTOn_collisionGame hH hvalid ha).preprocess (ComputableInPolyTime.fst _ _)).isPPT
+
+/-- Collision resistance of a keyed hash family `H` on the valid input domain `valid`:
+specialization of `CollisionResistantForOn` to `Param = List Bool`, `Digest _ = List Bool`,
+`encParam = encBits`, and `setup n = ProbComp.eval (BitString.sampleList n)`. This is
+[BonehShoup2023], Attack Game 8.1 and Definitions 8.1–8.2 (pp. 290–291), with a uniform `n`-bit
+key given to the finder as the system parameter, the keyed form that footnote 1 on p. 290 says is
+the same as the source's, and with messages the words that `valid n` accepts. Finders are uniform
+strict PPT. -/
+abbrev CollisionResistantOn (H : List Bool → List Bool → List Bool)
+    (valid : ℕ → List Bool → Bool) : Prop :=
+  CollisionResistantForOn (Param := List Bool) (Digest := fun _ => List Bool) encBits
+    (fun n => ProbComp.eval (BitString.sampleList n)) H (fun n _ => valid n)
+
+/-- Unrestricted collision resistance on all bit strings `List Bool`: `CollisionResistantOn` with
+every word valid, that is, [BonehShoup2023], Attack Game 8.1 and Definitions 8.1–8.2
+(pp. 290–291), keyed by a uniform `n`-bit key. The source's message spaces are finite sets of
+words of polynomially bounded length; since a strict PPT finder outputs words of polynomially
+bounded length, this is collision resistance on every such message space at once. -/
+abbrev CollisionResistant (H : List Bool → List Bool → List Bool) : Prop :=
+  CollisionResistantOn H (fun _ _ => true)
+
+/-- Collision resistance gives negligible collision-finding probability for every strict PPT
+adversary. -/
+theorem CollisionResistantOn.negligible {H : List Bool → List Bool → List Bool}
+    {valid : ℕ → List Bool → Bool} (h : CollisionResistantOn H valid)
+    (adversary : CollisionFinder) (hPPT : IsPPT (encProd encBits encBits) adversary) :
+    Negligible
+      (fun n => Game.succProbability (ProbComp.eval (collisionGame H valid adversary n))) := by
+  simpa only [collisionGameFor_sampleList_eq] using
+    CollisionResistantForOn.negligible h adversary hPPT
+
+/-- Establish collision resistance by bounding every strict PPT adversary's success probability. -/
+theorem CollisionResistantOn.of_negligible {H : List Bool → List Bool → List Bool}
+    {valid : ℕ → List Bool → Bool}
+    (h : ∀ adversary : CollisionFinder, IsPPT (encProd encBits encBits) adversary →
+      Negligible
+        (fun n => Game.succProbability (ProbComp.eval (collisionGame H valid adversary n)))) :
+    CollisionResistantOn H valid :=
+  CollisionResistantForOn.of_negligible fun adversary hPPT => by
+    simpa only [collisionGameFor_sampleList_eq] using h adversary hPPT
+
+/-- If a deterministic map `extract` turns every valid `H₁`-collision under an `n`-bit key `k`
+into a valid `H₂`-collision under `k`, then postprocessing `adversary` by `extract` at parameter `n`
+never decreases the collision success probability. -/
+theorem succProbability_collisionGame_le_of_extract
+    {H₁ H₂ : List Bool → List Bool → List Bool} {valid₁ valid₂ : ℕ → List Bool → Bool}
+    (extract : ℕ → List Bool → List Bool → List Bool → List Bool × List Bool)
+    (adversary : CollisionFinder) (n : ℕ)
+    (himp : ∀ k, k.length = n → ∀ m₁ m₂,
+      isCollision H₁ valid₁ n k m₁ m₂ = true →
+      isCollision H₂ valid₂ n k (extract n k m₁ m₂).1 (extract n k m₁ m₂).2 = true) :
+    Game.succProbability (ProbComp.eval (collisionGame H₁ valid₁ adversary n)) ≤
+      Game.succProbability
+        (ProbComp.eval (collisionGame H₂ valid₂
+          (fun m k => do
+            let pair ← adversary m k
+            return extract m k pair.1 pair.2) n)) := by
+  apply Game.succProbability_mono
+  simp only [collisionGame, ProbComp.eval_bind, ProbComp.eval_pure, PMF.bind_bind, PMF.pure_bind]
+  exact PMF.bind_apply_mono_on_support _ _ fun k hk => PMF.map_true_mono _ fun pair _ hcol =>
+    himp k (BitString.length_of_mem_support_uniformList (BitString.eval_sampleList n ▸ hk))
+      pair.1 pair.2 hcol
+
+/-- **Deterministic collision-extraction reduction**: if a polynomial-time function `extract`
+turns every `H₁`-collision at parameter `n` (for all sufficiently large `n` and `n`-bit keys `k`)
+into an `H₂`-collision under the same key `k`, then collision resistance of `H₂` implies collision
+resistance of `H₁`. -/
+theorem CollisionResistantOn.of_extract
+    {H₁ H₂ : List Bool → List Bool → List Bool} {valid₁ valid₂ : ℕ → List Bool → Bool}
+    (hCR : CollisionResistantOn H₂ valid₂)
+    (extract : ℕ → List Bool → List Bool → List Bool → List Bool × List Bool)
+    (hextract : ComputableInPolyTime
+      (fun ((n, k, m₁, m₂) : ℕ × List Bool × List Bool × List Bool) => extract n k m₁ m₂)
+      (encProd encUnary (encProd encBits (encProd encBits encBits)))
+      (encProd encBits encBits))
+    (himp : ∀ᶠ n in Filter.atTop, ∀ k, k.length = n → ∀ m₁ m₂,
+      isCollision H₁ valid₁ n k m₁ m₂ = true →
+      isCollision H₂ valid₂ n k (extract n k m₁ m₂).1 (extract n k m₁ m₂).2 = true) :
+    CollisionResistantOn H₁ valid₁ :=
+  hCR.of_eventually_succProbability_reduction
+    (fun adversary n k => do
+      let pair ← adversary n k
+      return extract n k pair.1 pair.2)
+    (fun _ hadversary => by realize_ppt)
+    fun adversary _ => himp.mono fun n hn => by
+      simpa only [collisionGameFor_sampleList_eq] using
+        succProbability_collisionGame_le_of_extract extract adversary n hn
+
+/-- Restricting the valid input domain preserves collision resistance. -/
+theorem CollisionResistantOn.mono
+    {H : List Bool → List Bool → List Bool} {valid₁ valid₂ : ℕ → List Bool → Bool}
+    (hCR : CollisionResistantOn H valid₂)
+    (hsub : ∀ᶠ n in Filter.atTop, ∀ m, valid₁ n m = true → valid₂ n m = true) :
+    CollisionResistantOn H valid₁ :=
+  CollisionResistantForOn.mono hCR (hsub.mono fun _ hn _ _ m => hn m)
+
+/-- **Finding collisions with probability bounded away from zero refutes collision resistance**:
+a strict PPT adversary whose success probability is at least a fixed `c > 0` at every security
+parameter. -/
+theorem not_collisionResistantOn_of_le_succProbability
+    {H : List Bool → List Bool → List Bool} {valid : ℕ → List Bool → Bool}
+    {c : ℝ≥0} (hc : c ≠ 0) (adversary : CollisionFinder)
+    (hPPT : IsPPT (encProd encBits encBits) adversary)
+    (h : ∀ n, c ≤ Game.succProbability (ProbComp.eval (collisionGame H valid adversary n))) :
+    ¬ CollisionResistantOn H valid :=
+  not_collisionResistantForOn_of_le_succProbability hc adversary hPPT fun n => by
+    simpa only [collisionGameFor_sampleList_eq] using h n
+
+/-- **Bridge from word-level `CollisionResistantOn` to `CollisionResistantForOn` over
+`(d n, k) : Param × List Bool`**: when `d : ℕ → Param` is computable in polynomial time and
+`toDigest (d n)` is eventually injective on valid `H k`-outputs for `n`-bit keys `k`, collision
+resistance of `H` implies parameterized collision resistance of
+`fun pk x => toDigest pk.1 (H pk.2 x)` under
+`setup n = (ProbComp.eval (BitString.sampleList n)).map (fun k => (d n, k))`. -/
+theorem CollisionResistantOn.collisionResistantForOn {Param : Type} {Digest : Param → Type}
+    [∀ d, DecidableEq (Digest d)] {encParam : Param ↪ List Bool}
+    {d : ℕ → Param} {H : List Bool → List Bool → List Bool}
+    {toDigest : (p : Param) → List Bool → Digest p}
+    {valid : ℕ → List Bool → Bool}
+    (hCR : CollisionResistantOn H valid)
+    (hd : ComputableInPolyTime d encUnary encParam)
+    (hinj : ∀ᶠ n in Filter.atTop, ∀ k, k.length = n → ∀ m₁ m₂,
+      valid n m₁ = true → valid n m₂ = true →
+      toDigest (d n) (H k m₁) = toDigest (d n) (H k m₂) → H k m₁ = H k m₂) :
+    CollisionResistantForOn (encProd encParam encBits)
+      (fun m => (ProbComp.eval (BitString.sampleList m)).map (fun k => (d m, k)))
+      (fun pk x => toDigest pk.1 (H pk.2 x)) (fun m _ x => valid m x) :=
+  hCR.of_map (Digest₂ := fun pk : Param × List Bool => Digest pk.1)
+    ((hd.comp (.fst encUnary encBits)).prod (.snd encUnary encBits)) <|
+    hinj.mono fun n hn k hk m₁ m₂ hv₁ hv₂ hcol =>
+      ⟨hv₁, hv₂, hn k (BitString.length_of_mem_support_uniformList
+        (BitString.eval_sampleList n ▸ hk)) m₁ m₂ hv₁ hv₂ hcol⟩
+
+/-- Validity predicate for a fixed-input-length `2n → n` compression family: at security parameter
+`n`, valid inputs have length `2 * n`. -/
+def validCompressionInput (n : ℕ) (x : List Bool) : Bool :=
+  x.length == 2 * n
+
+@[simp]
+theorem validCompressionInput_eq_true_iff {n : ℕ} {x : List Bool} :
+    validCompressionInput n x = true ↔ x.length = 2 * n :=
+  beq_iff_eq
+
+/-- Testing whether an input has length `2 * n` is computable in plain polynomial time. -/
+@[local fun_prop, program_certificate]
+theorem computableInPolyTime_validCompressionInput :
+    ComputableInPolyTime
+      (fun p : ℕ × List Bool => validCompressionInput p.1 p.2)
+      (encProd encUnary encBits) encBool := by
+  realize_ppt [validCompressionInput]
+
+/-- A keyed `2n → n` collision-resistant compression family: computable in deterministic
+polynomial time, mapping `2n`-bit inputs under an `n`-bit key to `n`-bit outputs, and
+collision-resistant on `2n`-bit inputs (`CollisionResistantOn`). In [BonehShoup2023], Section 8.4
+(pp. 295–296), a compression function is a hash function `h` over `(X × Y, X)` that is collision
+resistant in the sense of Attack Game 8.1 and Definitions 8.1–8.2 (pp. 290–291); here the chaining
+value and the block are one `2n`-bit word, keyed by a uniform `n`-bit key. -/
+structure CompressionFamily (h : List Bool → List Bool → List Bool) : Prop where
+  /-- Deterministic polynomial-time evaluation of `(k, x) ↦ h k x`. -/
+  polyTime : ComputableInPolyTime (fun p : List Bool × List Bool => h p.1 p.2)
+    (encProd encBits encBits) encBits
+  /-- Compressing a `2n`-bit input under an `n`-bit key produces an `n`-bit digest. -/
+  length_eq : ∀ k x, x.length = 2 * k.length → (h k x).length = k.length
+  /-- Finding two distinct `2n`-bit inputs with the same digest under a uniform `n`-bit key is
+  hard for every uniform strict PPT adversary. -/
+  collisionResistant : CollisionResistantOn h validCompressionInput
+
+/-- A keyed collision-resistant hash family on arbitrary-length bit strings (`List Bool`), mapping
+every message under an `n`-bit key to an `n`-bit digest: a hash function in the sense of
+[BonehShoup2023], Definition 8.2 (pp. 290–291), with a uniform `n`-bit key as its system
+parameter, that is `CollisionResistant` (Attack Game 8.1 and Definition 8.1, p. 290). Digests of
+exactly `n` bits are a restriction of this interface; the source does not require them. -/
+structure HashFamily (H : List Bool → List Bool → List Bool) : Prop where
+  /-- Deterministic polynomial-time evaluation of `(k, msg) ↦ H k msg`. -/
+  polyTime : ComputableInPolyTime (fun p : List Bool × List Bool => H p.1 p.2)
+    (encProd encBits encBits) encBits
+  /-- Hashing any message under an `n`-bit key produces an `n`-bit digest. -/
+  length_eq : ∀ k msg, (H k msg).length = k.length
+  /-- Finding two distinct bit strings of any lengths with the same digest under a uniform `n`-bit
+  key is hard for every uniform strict PPT adversary. -/
+  collisionResistant : CollisionResistant H
+
+end Cslib.Crypto

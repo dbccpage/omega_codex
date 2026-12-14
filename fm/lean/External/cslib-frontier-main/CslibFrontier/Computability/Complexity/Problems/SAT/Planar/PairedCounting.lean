@@ -1,0 +1,171 @@
+/-
+Copyright (c) 2026 Erik Demaine. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Erik Demaine
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Complexity.Problems.SAT.Planar.PairedCorrectness
+public import CslibFrontier.Logics.Propositional.CNF.Compact.ModelCount
+import CslibFrontier.Computability.Complexity.Problems.SAT.Planar.PathAssignments
+import Mathlib.Data.List.GetD
+
+/-!
+# Parsimony of the actual paired-port compiler
+
+For width-three inputs with at most three literal occurrences per variable, every satisfying
+source assignment has a satisfying output extension. Its values on the occurring output
+variables are uniquely determined by the source assignment. Conversely, reading the ordinary
+source cells recovers the source assignment. Counts use only occurring variables on both sides.
+
+## Main results
+
+* `sourceVariable_mem_rawFormula`: every used source representative occurs in the actual output.
+* `raw_assignments_agree_iff`: source and output agreement coincide for satisfying assignments.
+* `exists_satisfying_extension`: every satisfying source assignment has an output extension.
+* `modelCount_rawFormula`, `modelCount_formula`: the actual compiler preserves model counts.
+* `satisfiable_formula_iff`: the corresponding satisfiability equivalence.
+
+## References
+
+These are original counting and assignment-correspondence proofs for `PairedCompile`.
+-/
+
+public section
+
+namespace Cslib.Complexity.SAT.ParsimoniousPlanar
+
+open Cslib.Logic.PL Cslib.Logic.PL.CNF Orthogonal
+
+/-- Every used source cell is retained and receives an ordinary ring. -/
+theorem source_cell_mem_ordinary {φ : CNF ℕ} {v : ℕ} (hv : v ∈ φ.vars) :
+    Layout.center (φ.distinctVars.idxOf v) ∈ ordinaryCells φ := by
+  obtain ⟨o, ho, rfl⟩ := exists_occurrence_of_mem_vars hv
+  have hlen : 2 ≤ (occurrencePath φ o).length := PlanarCompile.occurrencePath_length_ge_two ho
+  have hhead : (occurrencePath φ o).head? = _ := (PlanarCompile.occurrencePath_endpoints ho).1
+  rw [List.head?_eq_getElem?, List.getElem?_eq_getElem (by omega)] at hhead
+  have hret : Layout.center (φ.distinctVars.idxOf o.lit.1) ∈ (occurrencePath φ o).dropLast := by
+    rw [← Option.some.inj hhead, ← List.getElem_dropLast (by grind)]
+    exact List.getElem_mem _
+  exact (mem_ordinaryCells φ _).2
+    ⟨⟨_, PlanarCompile.occurrencePath_mem_paths ho, hret⟩,
+      PlanarCompile.source_center_not_crossing ho⟩
+
+/-- Every used source representative is an occurring variable of the actual raw output. -/
+theorem sourceVariable_mem_rawFormula {φ : CNF ℕ} {v : ℕ} (hv : v ∈ φ.vars) :
+    (Layout.center (φ.distinctVars.idxOf v), Sum.inl (0, 0)) ∈ (rawFormula φ).vars := by
+  have hm : (Layout.center (φ.distinctVars.idxOf v), Sum.inl (0, 0)) ∈
+      CNF.vars ((ordinaryClauses (Layout.center (φ.distinctVars.idxOf v))).map
+        PlacedClause.clause) := by
+    rw [map_clause_ordinaryClauses, CNF.vars_relabel]
+    exact List.mem_map_of_mem (OrdinaryRing.variables_used (0, 0))
+  obtain ⟨c, hc, b, hvar⟩ := CNF.mem_vars.mp hm
+  obtain ⟨pc, hpc, rfl⟩ := List.mem_map.mp hc
+  exact CNF.mem_vars.mpr ⟨pc.clause, List.mem_map.mpr
+    ⟨pc, mem_placedClauses.mpr (.inr (.inl ⟨_, source_cell_mem_ordinary hv, hpc⟩)), rfl⟩, b, hvar⟩
+
+private theorem pairedLinks_variable_value {V : Type*} (σ : V → Bool)
+    (cells : List (PairedWire.Cell V)) (value : Bool)
+    (h : ∀ c ∈ cells, ∀ lane, σ (c lane).1 = value ∧ σ (c lane).2 = value)
+    {v : V} (hv : v ∈ (PairedWire.links cells).vars) : σ v = value := by
+  obtain ⟨c, hc, _, hl⟩ := CNF.mem_vars.mp hv
+  obtain ⟨p, hp, hc⟩ := List.mem_flatMap.mp hc
+  have hm := List.of_mem_zip hp
+  simp only [PairedWire.gapClauses, List.mem_cons, List.not_mem_nil, or_false] at hc
+  rcases hc with rfl | rfl <;> rcases Clause.fst_mem_of_mem_imp hl with hv | hv
+  · exact (congrArg σ (List.mem_singleton.mp hv)).trans (h p.1 hm.1 0).2
+  · exact (congrArg σ hv).trans (h p.2 (List.mem_of_mem_tail hm.2) 0).1
+  · exact (congrArg σ (List.mem_singleton.mp hv)).trans (h p.2 (List.mem_of_mem_tail hm.2) 1).1
+  · exact (congrArg σ hv).trans (h p.1 hm.1 1).2
+
+/-- Source agreement determines every occurring raw output variable. Assignments outside the
+formula's variable support are unrestricted. -/
+theorem raw_assignments_agree {φ : CNF ℕ}
+    (hw : ∀ c ∈ φ, c.length ≤ 3) (hv : ∀ v, φ.vars.count v ≤ 3)
+    {σ τ : Variable → Bool} (hσ : (rawFormula φ).eval σ = true)
+    (hτ : (rawFormula φ).eval τ = true)
+    (he : ∀ v ∈ φ.vars, sourceValue φ σ v = sourceValue φ τ v) :
+    ∀ v ∈ (rawFormula φ).vars, σ v = τ v := by
+  intro v hvar
+  obtain ⟨c, hc, b, hl⟩ := CNF.mem_vars.mp hvar
+  obtain ⟨pc, hpc, rfl⟩ := List.mem_map.mp hc
+  rcases mem_placedClauses.mp hpc with hpc | ⟨p, hp, hpc⟩ | ⟨p, hp, hpc⟩ | ⟨o, ho, hpc⟩
+  · obtain ⟨i, j, x, ho, heq⟩ := (exists_occurrence_of_mem_originalClauses hpc).1 _ hl
+    have heq' : (lastLiteral (crossingSites φ) (occurrencePath φ ⟨i, j, x⟩) x.2).lit.1 = v :=
+      congrArg Prod.fst heq
+    rw [← heq']
+    exact (lastLiteral_value hw hv hσ ho).trans
+      ((he _ (variable_mem_of_mem_occurrences ho)).trans (lastLiteral_value hw hv hτ ho).symm)
+  · obtain ⟨_, _, rfl⟩ := List.mem_map.mp hpc
+    obtain ⟨lit, _, heq⟩ := List.mem_map.mp hl
+    rw [← show (p, Sum.inl lit.1) = v from congrArg Prod.fst heq]
+    exact ordinary_assignments_agree hw hv hσ hτ he hp lit.1
+  · obtain ⟨_, _, rfl⟩ := List.mem_map.mp hpc
+    obtain ⟨lit, _, heq⟩ := List.mem_map.mp hl
+    rw [← show (p, Sum.inr lit.1) = v from congrArg Prod.fst heq]
+    exact crossing_assignments_agree hw hv hσ hτ he hp lit.1
+  · have hm : v ∈ CNF.vars ((links (crossingSites φ) (occurrencePath φ o)).map
+        PlacedClause.clause) :=
+      CNF.mem_vars.mpr ⟨pc.clause, List.mem_map.mpr ⟨pc, mem_links.mpr hpc, rfl⟩, b, hl⟩
+    rw [map_clause_links] at hm
+    exact (pairedLinks_variable_value σ _ _ (wire_values_source hw hv hσ ho) hm).trans
+      ((he _ (variable_mem_of_mem_occurrences ho)).trans
+        (pairedLinks_variable_value τ _ _ (wire_values_source hw hv hτ ho) hm).symm)
+
+/-- Among satisfying assignments, agreement on raw variables is equivalent to agreement on the
+occurring source variables read at their fixed source representatives. -/
+theorem raw_assignments_agree_iff {φ : CNF ℕ}
+    (hw : ∀ c ∈ φ, c.length ≤ 3) (hv : ∀ v, φ.vars.count v ≤ 3)
+    {σ τ : Variable → Bool} (hσ : (rawFormula φ).eval σ = true)
+    (hτ : (rawFormula φ).eval τ = true) :
+    (∀ v ∈ (rawFormula φ).vars, σ v = τ v) ↔
+      ∀ v ∈ φ.vars, sourceValue φ σ v = sourceValue φ τ v :=
+  ⟨fun he _ hm => he _ (sourceVariable_mem_rawFormula hm),
+    raw_assignments_agree hw hv hσ hτ⟩
+
+/-- Every satisfying source assignment extends to a satisfying raw output assignment with the
+same source values. Together with `raw_assignments_agree_iff`, its occurring values are unique. -/
+theorem exists_satisfying_extension {φ : CNF ℕ}
+    (hw : ∀ c ∈ φ, c.length ≤ 3) (hv : ∀ v, φ.vars.count v ≤ 3)
+    (τ : ℕ → Bool) (hτ : φ.eval τ = true) :
+    ∃ σ : Variable → Bool, (rawFormula φ).eval σ = true ∧
+      ∀ v ∈ φ.vars, sourceValue φ σ v = τ v := by
+  obtain ⟨σ, hcompat, hord, hcross⟩ := exists_compatible_assignment hw hv τ
+  have hσ := eval_rawFormula_of_compatible τ σ hcompat hord hcross hτ
+  refine ⟨σ, hσ, fun v hmem => ?_⟩
+  obtain ⟨o, ho, rfl⟩ := exists_occurrence_of_mem_vars hmem
+  obtain ⟨c, hc⟩ := List.exists_mem_of_ne_nil _ (wire_ne_nil ho)
+  exact (wire_values_source hw hv hσ ho c hc 0).1.symm.trans (hcompat o ho c hc 0).1
+
+/-- The actual raw compiler preserves satisfying-assignment counts under the source width and
+literal-occurrence restrictions. Both sides count only occurring variables. -/
+theorem modelCount_rawFormula (φ : CNF ℕ)
+    (hw : ∀ c ∈ φ, c.length ≤ 3) (hv : ∀ v, φ.vars.count v ≤ 3) :
+    (rawFormula φ).modelCount = φ.modelCount := by
+  refine CNF.modelCount_eq_card_filter
+    (fun σ (v : φ.vars.toFinset) => sourceValue φ σ v)
+    (fun τ => φ.eval (φ.extendAssignment τ) = true) (fun σ τ hσ hτ => ?_) fun τ => ⟨?_, ?_⟩
+  · simpa only [funext_iff, Subtype.forall, List.mem_toFinset] using
+      (raw_assignments_agree_iff hw hv hσ hτ).symm
+  · intro hτ
+    obtain ⟨σ, hσ, he⟩ := exists_satisfying_extension hw hv (φ.extendAssignment τ) hτ
+    exact ⟨σ, hσ, funext fun v => (he v (List.mem_toFinset.mp v.property)).trans
+      (CNF.extendAssignment_of_mem _ (List.mem_toFinset.mp v.property))⟩
+  · rintro ⟨σ, hσ, rfl⟩
+    simpa only [CNF.eval_extendAssignment_restrict] using eval_source_of_rawFormula hw hv hσ
+
+/-- Compact natural-number labels preserve the raw compiler's exact model count. -/
+theorem modelCount_formula (φ : CNF ℕ)
+    (hw : ∀ c ∈ φ, c.length ≤ 3) (hv : ∀ v, φ.vars.count v ≤ 3) :
+    (formula φ).modelCount = φ.modelCount := by
+  rw [formula, CNF.modelCount_compact, modelCount_rawFormula φ hw hv]
+
+/-- The actual compact compiler preserves satisfiability under the source restrictions. -/
+theorem satisfiable_formula_iff (φ : CNF ℕ)
+    (hw : ∀ c ∈ φ, c.length ≤ 3) (hv : ∀ v, φ.vars.count v ≤ 3) :
+    (formula φ).Satisfiable ↔ φ.Satisfiable := by
+  rw [← CNF.modelCount_pos_iff, ← CNF.modelCount_pos_iff, modelCount_formula φ hw hv]
+
+end Cslib.Complexity.SAT.ParsimoniousPlanar

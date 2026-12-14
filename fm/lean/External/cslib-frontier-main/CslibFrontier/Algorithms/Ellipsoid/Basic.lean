@@ -1,0 +1,322 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Init
+public import CslibFrontier.Foundations.Analysis.Convex.Ellipsoid
+import CslibFrontier.Tactic.RealLog
+
+/-!
+# The central-cut ellipsoid method with a strong separation oracle
+
+Khachiyan's ellipsoid method [Khachiyan1979] for a set `P ⊆ ℝⁿ` given by a strong separation
+oracle [GrotschelLovaszSchrijver1988, Section 2.1]. Starting from an ellipsoid `E(A₀, c₀) ⊇ P`,
+each step queries the oracle at the current center. If the oracle certifies the center is in `P`
+the method stops (the state no longer changes). Otherwise it returns a hyperplane through the
+center with `P` strictly on one side, and the method replaces the ellipsoid by the central-cut
+ellipsoid `Matrix.centralCutShape`/`Matrix.centralCutCenter` containing that half
+[GrotschelLovaszSchrijver1988, Section 3.1], [BertsimasTsitsiklis1997, Section 8.2]. This is the
+exact-arithmetic method of those sections; the finite-precision central-cut method of
+[GrotschelLovaszSchrijver1988, Section 3.2], with rounding and its larger constants, is not
+formalized here.
+
+Since each cut shrinks the volume by the factor `exp (-1 / (2 (n + 1)))`
+(`Matrix.volume_ellipsoid_centralCut_lt`), after `N` steps either the current center is in `P` or
+`vol P ≤ exp (-N / (2 (n + 1))) · vol E(A₀, c₀)`.
+
+Arithmetic is exact over `ℝ`: the square root in the update is computed exactly and nothing is
+rounded. Finite-precision ellipsoids, the bit complexity of the method, and its use for rational
+linear programming (a volume lower bound for full-dimensional rational polytopes and the
+reduction of feasibility to that case) are not formalized here.
+
+## Main definitions
+
+* `Cslib.Algorithms.Ellipsoid.IsStrongSeparationOracle`: the oracle contract.
+* `Cslib.Algorithms.Ellipsoid.step`, `Cslib.Algorithms.Ellipsoid.run`: one step and `N` steps of
+  the method.
+
+## Main results
+
+* `Cslib.Algorithms.Ellipsoid.posDef_run_shape`, `Cslib.Algorithms.Ellipsoid.subset_ellipsoid_run`:
+  every shape is positive definite and every ellipsoid contains `P`.
+* `Cslib.Algorithms.Ellipsoid.center_mem_or_volume_le`: after `N` steps the center is in `P` or
+  `vol P ≤ exp (-N / (2 (n + 1))) · vol E(A₀, c₀)`.
+* `Cslib.Algorithms.Ellipsoid.center_mem_or_volume_lt`: the same with
+  `N > 2 (n + 1) ln (vol E(A₀, c₀) / v)` and conclusion `vol P < v`.
+* `Cslib.Algorithms.Ellipsoid.center_mem_of_ball_subset`: if `P` contains a ball of radius `r` and
+  lies in the ball of radius `R` about `c₀`, the method started from the latter ball has its center
+  in `P` after any `N > 2 n (n + 1) ln (R / r)` steps.
+* `Cslib.Algorithms.Ellipsoid.exists_center_mem_or_volume_le`,
+  `Cslib.Algorithms.Ellipsoid.exists_center_mem_of_inner_ball_subset`: asymmetric target/inner-set
+  variants for oracles that certify `z ∈ Target` on `none` and separate any `z ∉ Target` from a
+  full-dimensional inner set `Inner`, guaranteeing some iterate `k ≤ N` hits `Target`.
+
+## References
+
+* [BertsimasTsitsiklis1997], Section 8.2
+* [GrotschelLovaszSchrijver1988], Sections 2.1 and 3.1
+* [Khachiyan1979]
+-/
+
+public section
+
+namespace Cslib.Algorithms.Ellipsoid
+
+open Matrix MeasureTheory
+
+variable {ι : Type*} [Fintype ι]
+
+/-- `sep` is a *strong separation oracle* for `P` [GrotschelLovaszSchrijver1988, Section 2.1]: on a
+query `z` it either answers `none`, certifying `z ∈ P`, or returns a nonzero vector `a` with
+`a ⬝ᵥ x < a ⬝ᵥ z` for every `x ∈ P`, i.e. a hyperplane strictly separating `z` from `P`.
+
+Grötschel, Lovász and Schrijver pose the strong separation problem for convex sets, with a
+normalized cut vector given in binary. Here `P` is an arbitrary set, any nonzero real `a` is
+allowed and no encoding or output size is involved, so for convex `P` this is the real-number
+content of that problem up to scaling of `a`. -/
+structure IsStrongSeparationOracle (P : Set (ι → ℝ)) (sep : (ι → ℝ) → Option (ι → ℝ)) : Prop where
+  mem_of_eq_none {z : ι → ℝ} : sep z = none → z ∈ P
+  ne_zero_of_eq_some {z a : ι → ℝ} : sep z = some a → a ≠ 0
+  separates {z a : ι → ℝ} : sep z = some a → ∀ x ∈ P, a ⬝ᵥ x < a ⬝ᵥ z
+
+namespace IsStrongSeparationOracle
+
+variable {P : Set (ι → ℝ)} {sep : (ι → ℝ) → Option (ι → ℝ)}
+
+/-- A strong separation oracle decides membership: it answers `none` exactly on `P`. -/
+theorem eq_none_iff (h : IsStrongSeparationOracle P sep) {z : ι → ℝ} : sep z = none ↔ z ∈ P := by
+  refine ⟨h.mem_of_eq_none, fun hz => ?_⟩
+  cases hs : sep z with
+  | none => rfl
+  | some a => exact absurd (h.separates hs z hz) (lt_irrefl _)
+
+end IsStrongSeparationOracle
+
+/-- The state of the ellipsoid method: the current ellipsoid `ellipsoid shape center`. -/
+structure State (ι : Type*) where
+  /-- The shape matrix `A` of the current ellipsoid `E(A, c)`. -/
+  shape : Matrix ι ι ℝ
+  /-- The center `c` of the current ellipsoid `E(A, c)`. -/
+  center : ι → ℝ
+
+/-- One step of the central-cut ellipsoid method: query the oracle at the center; if it answers
+`none` the center lies in `P` and the state is kept, otherwise cut through the center with the
+returned normal [GrotschelLovaszSchrijver1988, Section 3.1]. -/
+noncomputable def step (sep : (ι → ℝ) → Option (ι → ℝ)) (s : State ι) : State ι :=
+  match sep s.center with
+  | none => s
+  | some a => ⟨centralCutShape s.shape a, centralCutCenter s.shape s.center a⟩
+
+/-- `N` steps of the central-cut ellipsoid method started from `E(A₀, c₀)`. -/
+noncomputable def run (sep : (ι → ℝ) → Option (ι → ℝ)) (A₀ : Matrix ι ι ℝ) (c₀ : ι → ℝ) :
+    ℕ → State ι
+  | 0 => ⟨A₀, c₀⟩
+  | N + 1 => step sep (run sep A₀ c₀ N)
+
+variable {sep : (ι → ℝ) → Option (ι → ℝ)}
+
+theorem step_of_eq_none {s : State ι} (h : sep s.center = none) : step sep s = s := by
+  simp [step, h]
+
+theorem step_of_eq_some {s : State ι} {a : ι → ℝ} (h : sep s.center = some a) :
+    step sep s = ⟨centralCutShape s.shape a, centralCutCenter s.shape s.center a⟩ := by
+  simp [step, h]
+
+@[simp]
+theorem run_zero (A₀ : Matrix ι ι ℝ) (c₀ : ι → ℝ) : run sep A₀ c₀ 0 = ⟨A₀, c₀⟩ := by
+  rw [run]
+
+theorem run_succ (A₀ : Matrix ι ι ℝ) (c₀ : ι → ℝ) (N : ℕ) :
+    run sep A₀ c₀ (N + 1) = step sep (run sep A₀ c₀ N) := by
+  rw [run]
+
+variable {P : Set (ι → ℝ)}
+
+/-- Every shape produced by the method is positive definite. -/
+theorem posDef_run_shape (hsep : IsStrongSeparationOracle P sep) {A₀ : Matrix ι ι ℝ}
+    (hA₀ : A₀.PosDef) (c₀ : ι → ℝ) (N : ℕ) : (run sep A₀ c₀ N).shape.PosDef := by
+  induction N with
+  | zero => exact hA₀
+  | succ N ih =>
+    rw [run_succ]
+    cases hs : sep (run sep A₀ c₀ N).center with
+    | none => rwa [step_of_eq_none hs]
+    | some a => rw [step_of_eq_some hs]; exact ih.centralCutShape (hsep.ne_zero_of_eq_some hs)
+
+private theorem run_center_mem_of_le (hsep : IsStrongSeparationOracle P sep)
+    {A₀ : Matrix ι ι ℝ} {c₀ : ι → ℝ} {k N : ℕ} (hk : k ≤ N)
+    (hmem : (run sep A₀ c₀ k).center ∈ P) : (run sep A₀ c₀ N).center ∈ P := by
+  induction N, hk using Nat.le_induction with
+  | base => exact hmem
+  | succ m _ ih =>
+    rw [run_succ, step_of_eq_none (hsep.eq_none_iff.mpr ih)]
+    exact ih
+
+variable [DecidableEq ι]
+
+/-- Every ellipsoid produced by the method contains `P`, if the initial one does. -/
+theorem subset_ellipsoid_run (hsep : IsStrongSeparationOracle P sep) {A₀ : Matrix ι ι ℝ}
+    (hA₀ : A₀.PosDef) {c₀ : ι → ℝ} (hP : P ⊆ ellipsoid A₀ c₀) (N : ℕ) :
+    P ⊆ ellipsoid (run sep A₀ c₀ N).shape (run sep A₀ c₀ N).center := by
+  induction N with
+  | zero => exact hP
+  | succ N ih =>
+    rw [run_succ]
+    cases hs : sep (run sep A₀ c₀ N).center with
+    | none => rwa [step_of_eq_none hs]
+    | some a =>
+      rw [step_of_eq_some hs]
+      exact fun x hx => ellipsoid_inter_halfspace_subset (posDef_run_shape hsep hA₀ c₀ N)
+        (hsep.ne_zero_of_eq_some hs) _ ⟨ih hx, (hsep.separates hs x hx).le⟩
+
+/-- Core volume-shrinkage invariant for asymmetric target/inner-set separation oracles: after `N`
+steps either some iterate `k ≤ N` hits `Target`, or `Inner` remains inside the positive-definite
+`N`-th ellipsoid whose volume has shrunk by `exp (-N / (2 (n + 1)))`. -/
+private theorem exists_center_mem_or_posDef_and_subset_and_volume_le
+    {Target Inner : Set (ι → ℝ)}
+    (hnone : ∀ {z : ι → ℝ}, sep z = none → z ∈ Target)
+    (hne : ∀ {z a : ι → ℝ}, z ∉ Target → sep z = some a → a ≠ 0)
+    (hsep : ∀ {z a : ι → ℝ}, z ∉ Target → sep z = some a → ∀ x ∈ Inner, a ⬝ᵥ x < a ⬝ᵥ z)
+    {A₀ : Matrix ι ι ℝ} (hA₀ : A₀.PosDef) {c₀ : ι → ℝ} (hI : Inner ⊆ ellipsoid A₀ c₀) (N : ℕ) :
+    (∃ k ≤ N, (run sep A₀ c₀ k).center ∈ Target) ∨
+      ((run sep A₀ c₀ N).shape.PosDef ∧
+       Inner ⊆ ellipsoid (run sep A₀ c₀ N).shape (run sep A₀ c₀ N).center ∧
+       volume (ellipsoid (run sep A₀ c₀ N).shape (run sep A₀ c₀ N).center) ≤
+         ENNReal.ofReal (Real.exp (-(N : ℝ) / (2 * ((Fintype.card ι : ℝ) + 1)))) *
+           volume (ellipsoid A₀ c₀)) := by
+  induction N with
+  | zero =>
+    right
+    rw [run_zero]
+    exact ⟨hA₀, hI, by simp⟩
+  | succ k ih =>
+    rcases ih with ⟨j, hj, hmem⟩ | ⟨hpos_k, hsub_k, hvol_k⟩
+    · exact .inl ⟨j, hj.trans (Nat.le_succ k), hmem⟩
+    · by_cases hhit : (run sep A₀ c₀ k).center ∈ Target
+      · exact .inl ⟨k, Nat.le_succ k, hhit⟩
+      · rw [run_succ]
+        cases hs : sep (run sep A₀ c₀ k).center with
+        | none => exact absurd (hnone hs) hhit
+        | some a =>
+          right
+          rw [step_of_eq_some hs]
+          refine ⟨hpos_k.centralCutShape (hne hhit hs),
+            fun x hx => ellipsoid_inter_halfspace_subset hpos_k (hne hhit hs) _
+              ⟨hsub_k hx, (hsep hhit hs x hx).le⟩, ?_⟩
+          refine (volume_ellipsoid_centralCut_lt hpos_k (hne hhit hs) _).le.trans ?_
+          refine (mul_le_mul_right hvol_k _).trans_eq ?_
+          rw [← mul_assoc, ← ENNReal.ofReal_mul (Real.exp_pos _).le, ← Real.exp_add]
+          congr 3
+          push_cast; ring
+
+/-- **Volume decrease of the ellipsoid method**: after `N` steps either the current center lies in
+`P` or the current ellipsoid has volume at most `exp (-N / (2 (n + 1)))` times the initial one,
+where `n = card ι` [GrotschelLovaszSchrijver1988, Section 3.1], [BertsimasTsitsiklis1997,
+Section 8.2]. -/
+theorem center_mem_or_volume_ellipsoid_run_le (hsep : IsStrongSeparationOracle P sep)
+    {A₀ : Matrix ι ι ℝ} (hA₀ : A₀.PosDef) (c₀ : ι → ℝ) (N : ℕ) :
+    (run sep A₀ c₀ N).center ∈ P ∨
+      volume (ellipsoid (run sep A₀ c₀ N).shape (run sep A₀ c₀ N).center) ≤
+        ENNReal.ofReal (Real.exp (-(N : ℝ) / (2 * ((Fintype.card ι : ℝ) + 1)))) *
+          volume (ellipsoid A₀ c₀) :=
+  (exists_center_mem_or_posDef_and_subset_and_volume_le (Target := P) (Inner := ∅)
+    hsep.mem_of_eq_none (fun _ hs => hsep.ne_zero_of_eq_some hs) (fun _ _ _ hx => hx.elim)
+    hA₀ (Set.empty_subset _) N).imp
+    (fun ⟨_, hk, hmem⟩ => run_center_mem_of_le hsep hk hmem)
+    (fun h => h.2.2)
+
+/-- **Volume decrease for asymmetric target/inner-set separation oracles**: if `sep z = none`
+certifies `z ∈ Target`, while on every `z ∉ Target` with `sep z = some a`, `a` strictly separates
+`z` from `Inner ⊆ E(A₀, c₀)`, then after `N` steps either some iterate `k ≤ N`
+hits `Target`, or `vol Inner ≤ exp (-N / (2 (n + 1))) · vol E(A₀, c₀)`. -/
+theorem exists_center_mem_or_volume_le
+    {Target Inner : Set (ι → ℝ)}
+    (hnone : ∀ {z : ι → ℝ}, sep z = none → z ∈ Target)
+    (hsep : ∀ {z a : ι → ℝ}, z ∉ Target → sep z = some a → ∀ x ∈ Inner, a ⬝ᵥ x < a ⬝ᵥ z)
+    {A₀ : Matrix ι ι ℝ} (hA₀ : A₀.PosDef) {c₀ : ι → ℝ} (hI : Inner ⊆ ellipsoid A₀ c₀) (N : ℕ) :
+    (∃ k ≤ N, (run sep A₀ c₀ k).center ∈ Target) ∨
+      volume Inner ≤
+        ENNReal.ofReal (Real.exp (-(N : ℝ) / (2 * ((Fintype.card ι : ℝ) + 1)))) *
+          volume (ellipsoid A₀ c₀) := by
+  rcases Inner.eq_empty_or_nonempty with rfl | ⟨x, hx⟩
+  · simp
+  · refine (exists_center_mem_or_posDef_and_subset_and_volume_le hnone (fun hz hs h0 => ?_) hsep
+      hA₀ hI N).imp_right fun ⟨_, hsub, hvol⟩ => (measure_mono hsub).trans hvol
+    simpa [h0] using hsep hz hs x hx
+
+/-- **The ellipsoid method with a strong separation oracle**: if `P ⊆ E(A₀, c₀)`, then after `N`
+steps either the current center lies in `P` or
+`vol P ≤ exp (-N / (2 (n + 1))) · vol E(A₀, c₀)` [GrotschelLovaszSchrijver1988, Section 3.1],
+[BertsimasTsitsiklis1997, Section 8.2]. Arithmetic is exact over `ℝ`. -/
+theorem center_mem_or_volume_le (hsep : IsStrongSeparationOracle P sep) {A₀ : Matrix ι ι ℝ}
+    (hA₀ : A₀.PosDef) {c₀ : ι → ℝ} (hP : P ⊆ ellipsoid A₀ c₀) (N : ℕ) :
+    (run sep A₀ c₀ N).center ∈ P ∨
+      volume P ≤
+        ENNReal.ofReal (Real.exp (-(N : ℝ) / (2 * ((Fintype.card ι : ℝ) + 1)))) *
+          volume (ellipsoid A₀ c₀) :=
+  (center_mem_or_volume_ellipsoid_run_le hsep hA₀ c₀ N).imp_right
+    ((measure_mono (subset_ellipsoid_run hsep hA₀ hP N)).trans)
+
+/-- **Iteration bound**: if `P ⊆ E(A₀, c₀)`, `0 < v` and `N > 2 (n + 1) ln (vol E(A₀, c₀) / v)`,
+then after `N` steps either the current center lies in `P` or `vol P < v`
+[GrotschelLovaszSchrijver1988, Section 3.1], [BertsimasTsitsiklis1997, Section 8.2]. -/
+theorem center_mem_or_volume_lt (hsep : IsStrongSeparationOracle P sep) {A₀ : Matrix ι ι ℝ}
+    (hA₀ : A₀.PosDef) {c₀ : ι → ℝ} (hP : P ⊆ ellipsoid A₀ c₀) {v : ℝ} (hv : 0 < v) {N : ℕ}
+    (hN : 2 * ((Fintype.card ι : ℝ) + 1) *
+      Real.log ((volume (ellipsoid A₀ c₀)).toReal / v) < N) :
+    (run sep A₀ c₀ N).center ∈ P ∨ volume P < ENNReal.ofReal v := by
+  refine (center_mem_or_volume_le hsep hA₀ hP N).imp_right fun h => h.trans_lt ?_
+  set V := (volume (ellipsoid A₀ c₀)).toReal with hV
+  have hV0 : 0 < V := ENNReal.toReal_pos (volume_ellipsoid_pos hA₀ c₀).ne'
+    (volume_ellipsoid_lt_top hA₀ c₀).ne
+  rw [← ENNReal.ofReal_toReal (volume_ellipsoid_lt_top hA₀ c₀).ne, ← hV,
+    ← ENNReal.ofReal_mul (Real.exp_pos _).le, ENNReal.ofReal_lt_ofReal_iff hv]
+  real_log [hN]
+
+/-- **Ball sandwich for asymmetric target/inner-set separation oracles**: if `sep z = none`
+certifies `z ∈ Target`, while on every `z ∉ Target` with `sep z = some a`, `a` strictly separates
+`z` from `Inner`, and `Inner` contains a ball of radius `r > 0` inside the ball
+of radius `R > 0` about `c₀`, then some iterate `k ≤ N` hits `Target` for any
+`N > 2 n (n + 1) ln (R / r)`. -/
+theorem exists_center_mem_of_inner_ball_subset
+    {Target Inner : Set (ι → ℝ)}
+    (hnone : ∀ {z : ι → ℝ}, sep z = none → z ∈ Target)
+    (hsep : ∀ {z a : ι → ℝ}, z ∉ Target → sep z = some a → ∀ x ∈ Inner, a ⬝ᵥ x < a ⬝ᵥ z)
+    {r R : ℝ} (hr : 0 < r) (hR : 0 < R) {z₀ c₀ : ι → ℝ}
+    (hz : {x : ι → ℝ | (x - z₀) ⬝ᵥ (x - z₀) ≤ r ^ 2} ⊆ Inner)
+    (hIc : Inner ⊆ {x : ι → ℝ | (x - c₀) ⬝ᵥ (x - c₀) ≤ R ^ 2}) {N : ℕ}
+    (hN : 2 * (Fintype.card ι : ℝ) * ((Fintype.card ι : ℝ) + 1) * Real.log (R / r) < N) :
+    ∃ k ≤ N, (run sep ((R ^ 2) • (1 : Matrix ι ι ℝ)) c₀ k).center ∈ Target := by
+  rw [← ellipsoid_sq_smul_one hr.ne'] at hz
+  rw [← ellipsoid_sq_smul_one hR.ne'] at hIc
+  refine (exists_center_mem_or_volume_le hnone hsep
+    (PosDef.sq_smul_one hR.ne') hIc N).resolve_right fun h => ?_
+  have h1 := (measure_mono hz).trans h
+  rw [volume_ellipsoid_sq_smul_one hr, volume_ellipsoid_sq_smul_one hR, ← mul_assoc,
+    ← ENNReal.ofReal_mul (Real.exp_pos _).le] at h1
+  have h2 := (ENNReal.ofReal_le_ofReal_iff (by positivity)).mp <|
+    (ENNReal.mul_le_mul_iff_left volume_ellipsoid_one_zero_pos.ne'
+      volume_ellipsoid_one_zero_lt_top.ne).mp h1
+  exact not_le_of_gt (by real_log [hN] :
+    Real.exp (-(N : ℝ) / (2 * ((Fintype.card ι : ℝ) + 1))) * R ^ Fintype.card ι <
+      r ^ Fintype.card ι) h2
+
+/-- **Ball sandwich**: if `P` contains a ball of radius `r > 0` and lies in the ball of radius `R`
+about `c₀`, the method started from that ball finds a point of `P` within any
+`N > 2 n (n + 1) ln (R / r)` steps [GrotschelLovaszSchrijver1988, Section 3.1],
+[BertsimasTsitsiklis1997, Section 8.2]. -/
+theorem center_mem_of_ball_subset (hsep : IsStrongSeparationOracle P sep) {r R : ℝ} (hr : 0 < r)
+    (hR : 0 < R) {z c₀ : ι → ℝ} (hzP : {x | (x - z) ⬝ᵥ (x - z) ≤ r ^ 2} ⊆ P)
+    (hPc : P ⊆ {x | (x - c₀) ⬝ᵥ (x - c₀) ≤ R ^ 2}) {N : ℕ}
+    (hN : 2 * (Fintype.card ι : ℝ) * ((Fintype.card ι : ℝ) + 1) * Real.log (R / r) < N) :
+    (run sep ((R ^ 2) • (1 : Matrix ι ι ℝ)) c₀ N).center ∈ P :=
+  let ⟨_, hk, hmem⟩ := exists_center_mem_of_inner_ball_subset hsep.mem_of_eq_none
+    (fun _ hs => hsep.separates hs) hr hR hzP hPc hN
+  run_center_mem_of_le hsep hk hmem
+
+end Cslib.Algorithms.Ellipsoid

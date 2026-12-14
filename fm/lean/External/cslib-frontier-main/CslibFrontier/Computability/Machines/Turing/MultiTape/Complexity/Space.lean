@@ -1,0 +1,256 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Machine.Space
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Machine.ChoiceTable
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Configuration
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Plain
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.Space.Decode
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Encodings.Padding
+import CslibFrontier.Tactic.PolyTime
+
+/-!
+# The configuration graph on view codes
+
+The step relation of the views of a machine with finitely many states
+(`Turing.MultiTapeNTM.ViewStep`) is decided by `Turing.MultiTapeNTM.viewStepB`: a halted view
+steps only to itself, and a running view to the summarized result of one of the finitely many
+actions its transition relation permits for its control and read symbols. The resource bounds
+for this test and the edge test are in
+`CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.Space.CodeEdge`.
+
+For Savitch's theorem the views are written as words of one width: the code of a view is a zero
+tag followed by its encoding padded by `Cslib.BitString.padWord`, and the accepting code is the
+word of all ones. The edge test `Turing.MultiTapeNTM.codeEdge` decodes both words by
+`Turing.MultiTapeTM.decodeFiniteCfg` and links the code of a view to the code of each view it
+steps to, and the code of a halted view with output `[true]` to every word with tag one. Malformed
+words with tag zero decode to some view, which is harmless: every word with tag zero reachable
+from the code of the initial view decodes to a view reachable from the initial view. Acceptance
+is then reachability of the accepting code
+(`Turing.MultiTapeNTM.accepts_iff_reflTransGen_codeStep`). The initial and accepting codes are
+polynomial-time.
+
+## Main definitions
+
+* `Turing.MultiTapeNTM.viewStepB`: the Boolean step test of views.
+* `Turing.MultiTapeNTM.viewCode`, `Turing.MultiTapeNTM.acceptCode`: codes of views and the
+  accepting code.
+* `Turing.MultiTapeNTM.codeEdge`, `Turing.MultiTapeNTM.CodeStep`: the edges between codes.
+
+## Main results
+
+* `Turing.MultiTapeNTM.viewStepB_iff`: the test decides `Turing.MultiTapeNTM.ViewStep`.
+* `Turing.MultiTapeNTM.accepts_iff_reflTransGen_codeStep`: acceptance is reachability of the
+  accepting code.
+* `Turing.MultiTapeNTM.computableInPolyTime_viewCode_initView`,
+  `Turing.MultiTapeNTM.computableInPolyTime_acceptCode`: the initial and accepting codes are
+  polynomial-time.
+
+## References
+
+* [M. Sipser, *Introduction to the Theory of Computation*, Theorem 8.5][Sipser2013]
+-/
+
+@[expose] public section
+
+namespace Turing
+
+open MultiTapeTM
+
+namespace MultiTapeTM.ComputableInPolyTime
+
+/-- The output summary is polynomial-time on raw words. -/
+@[fun_prop]
+theorem outputClass :
+    ComputableInPolyTime MultiTapeNTM.outputClass encBits encBits := by
+  have h : MultiTapeNTM.outputClass = fun word : List Bool =>
+      if decide (word = []) then [] else if decide (word = [true]) then [true] else [false] := by
+    funext word
+    simp only [MultiTapeNTM.outputClass, OutputSummary.toList_ofList]
+    split_ifs <;> simp_all
+  rw [h]
+  exact ite' (decide_eq' id' (const [])) (const [])
+    (ite' (decide_eq' id' (const [true])) (const [true]) (const [false]))
+
+/-- Summarizing the output of a configuration is polynomial-time. -/
+@[fun_prop]
+theorem finiteCfg_summarizeOutput {k : ℕ} {State : Type} [Finite State] :
+    ComputableInPolyTime (FiniteCfg.summarizeOutput (k := k) (State := State)) encFiniteCfg
+      encFiniteCfg :=
+  finiteCfg_mk finiteCfg_input finiteCfg_state finiteCfg_inputPos finiteCfg_workTapes
+    (outputClass.comp finiteCfg_output)
+
+end MultiTapeTM.ComputableInPolyTime
+
+namespace MultiTapeNTM
+
+variable {k : ℕ} {State : Type} [Finite State] (ntm : MultiTapeNTM k Bool State)
+
+open scoped Classical in
+/-- **The step test of views.** -/
+noncomputable def viewStepB (views : FiniteCfg k Bool State × FiniteCfg k Bool State) : Bool :=
+  match views.1.state with
+  | none => decide (views.2 = views.1)
+  | some state => (ntm.actions state views.1.inputSymbol views.1.workTapeSymbols).any
+      fun action => decide (views.2 = (views.1.step action).summarizeOutput)
+
+/-- The test decides the steps of views. -/
+theorem viewStepB_iff {finite next : FiniteCfg k Bool State} :
+    ntm.viewStepB (finite, next) = true ↔ ntm.ViewStep finite next := by
+  unfold viewStepB ViewStep
+  rcases finite.state with _ | state
+  · simp
+  · simp only [List.any_eq_true, decide_eq_true_eq, mem_actions]
+
+/-! ### Codes of views -/
+
+/-- The code of a view for encodings of length at most `width`: a zero tag, then its encoding
+padded to `2 * width + 1` bits (`Cslib.BitString.padWord`). -/
+noncomputable def viewCode (width : ℕ) (finite : FiniteCfg k Bool State) : List Bool :=
+  false :: Cslib.BitString.padWord width (encFiniteCfg finite)
+
+/-- The accepting code for width `width`: all ones. Its tag is one, so it is no view's code. -/
+def acceptCode (width : ℕ) : List Bool := List.replicate (2 * width + 2) true
+
+/-- Read the view of a code with a zero tag: decode its first frame by
+`Turing.MultiTapeTM.decodeFiniteCfg`. -/
+noncomputable def decodeView : List Bool → Option (FiniteCfg k Bool State)
+  | false :: code => some (decodeFiniteCfg (undelimit code))
+  | _ => none
+
+/-- Reading the view of a code, by cases on its tag. -/
+theorem decodeView_eq (code : List Bool) :
+    decodeView code = if code.headD true then none else
+      some (decodeFiniteCfg (k := k) (State := State) (undelimit code.tail)) := by
+  rcases code with _ | ⟨_ | _, code⟩ <;> rfl
+
+open scoped Classical in
+/-- **The edge test of codes.** A code of a view `finite` has an edge to every code with tag one
+if `finite` has halted with output `[true]`, and to the code of every view `finite` steps to. -/
+noncomputable def codeEdge (code next : List Bool) : Bool :=
+  match decodeView code with
+  | none => false
+  | some finite =>
+    if next.headD false then decide (finite.state = none) && decide (finite.output = [true])
+    else match decodeView next with
+      | none => false
+      | some next => ntm.viewStepB (finite, next)
+
+/-- The edges between codes of `2 * width + 2` bits. -/
+def CodeStep (width : ℕ) (code next : List Bool) : Prop :=
+  code.length = 2 * width + 2 ∧ next.length = 2 * width + 2 ∧ ntm.codeEdge code next = true
+
+variable {ntm}
+
+/-- The code of a view decodes to the view. -/
+theorem decodeView_viewCode (width : ℕ) (finite : FiniteCfg k Bool State) :
+    decodeView (viewCode width finite) = some finite := by
+  simp only [decodeView, viewCode, Cslib.BitString.padWord, undelimit_delimit_append,
+    decodeFiniteCfg_encFiniteCfg]
+
+/-- The code of a view with an encoding of length at most `width` has `2 * width + 2` bits. -/
+theorem length_viewCode {width : ℕ} {finite : FiniteCfg k Bool State}
+    (h : (encFiniteCfg finite).length ≤ width) :
+    (viewCode width finite).length = 2 * width + 2 := by
+  rw [viewCode, List.length_cons, Cslib.BitString.length_padWord h]
+
+/-- Between codes of views, the edges are the steps of the views. -/
+theorem codeEdge_viewCode {width : ℕ} {finite next : FiniteCfg k Bool State} :
+    ntm.codeEdge (viewCode width finite) (viewCode width next) = true ↔
+      ntm.ViewStep finite next := by
+  simp only [codeEdge, viewCode, decodeView, Cslib.BitString.padWord, undelimit_delimit_append,
+    decodeFiniteCfg_encFiniteCfg]
+  exact ntm.viewStepB_iff
+
+/-- The code of a view has an edge to the accepting code exactly when the view has halted with
+output `[true]`. -/
+theorem codeEdge_acceptCode {width : ℕ} {finite : FiniteCfg k Bool State} :
+    ntm.codeEdge (viewCode width finite) (acceptCode width) = true ↔
+      finite.state = none ∧ finite.output = [true] := by
+  simp only [codeEdge, decodeView_viewCode, acceptCode, List.replicate_succ, List.headD_cons,
+    ↓reduceIte, Bool.and_eq_true, decide_eq_true_eq]
+
+/-- **Acceptance is reachability of the accepting code**, along the edges between codes of a
+width at least the length of the encoding of every reachable view. -/
+theorem accepts_iff_reflTransGen_codeStep {input : List Bool} {width : ℕ}
+    (hwidth : ∀ finite, Relation.ReflTransGen ntm.ViewStep (ntm.initView input) finite →
+      (encFiniteCfg finite).length ≤ width) :
+    ntm.Accepts input ↔ Relation.ReflTransGen (ntm.CodeStep width)
+      (viewCode width (ntm.initView input)) (acceptCode width) := by
+  rw [accepts_iff_reflTransGen_viewStep]
+  constructor
+  · rintro ⟨finite, hreach, hstate, houtput⟩
+    have hcodes (next) (hnext : Relation.ReflTransGen ntm.ViewStep (ntm.initView input) next) :
+        Relation.ReflTransGen (ntm.CodeStep width) (viewCode width (ntm.initView input))
+          (viewCode width next) := by
+      induction hnext with
+      | refl => rfl
+      | @tail view next hview hstep ih =>
+        exact ih.tail ⟨length_viewCode (hwidth _ hview),
+          length_viewCode (hwidth _ (hview.tail hstep)), (codeEdge_viewCode).mpr hstep⟩
+    exact (hcodes finite hreach).tail ⟨length_viewCode (hwidth _ hreach),
+      List.length_replicate .., (codeEdge_acceptCode).mpr ⟨hstate, houtput⟩⟩
+  · intro hreach
+    -- every reachable code decodes to a reachable view, or has tag one after an accepting view
+    have hinv (code) (hcode : Relation.ReflTransGen (ntm.CodeStep width)
+        (viewCode width (ntm.initView input)) code) :
+        (∃ finite, decodeView code = some finite ∧
+          Relation.ReflTransGen ntm.ViewStep (ntm.initView input) finite) ∨
+        (code.head? = some true ∧ ∃ finite,
+          Relation.ReflTransGen ntm.ViewStep (ntm.initView input) finite ∧
+            finite.state = none ∧ finite.output = [true]) := by
+      induction hcode with
+      | refl => exact .inl ⟨_, decodeView_viewCode _ _, .refl⟩
+      | @tail code next _ hstep ih =>
+        obtain ⟨-, -, hedge⟩ := hstep
+        unfold codeEdge at hedge
+        rcases ih with ⟨finite, hfinite, hreach⟩ | ⟨hhead, -⟩
+        · rw [hfinite] at hedge
+          rcases next with _ | ⟨_ | _, next⟩
+          · simp [decodeView] at hedge
+          · simp only [List.headD_cons, Bool.false_eq_true, ↓reduceIte, decodeView,
+              viewStepB_iff] at hedge
+            exact .inl ⟨_, rfl, hreach.tail hedge⟩
+          · simp only [List.headD_cons, ↓reduceIte, Bool.and_eq_true, decide_eq_true_eq] at hedge
+            exact .inr ⟨rfl, finite, hreach, hedge⟩
+        · rcases code with _ | ⟨_ | _, code⟩
+          · cases hhead
+          · cases hhead
+          · cases hedge
+    rcases hinv _ hreach with ⟨finite, hfinite, -⟩ | ⟨-, hacc⟩
+    · simp [acceptCode, List.replicate_succ, decodeView] at hfinite
+    · exact hacc
+
+/-! ### Computing the initial and accepting codes -/
+
+section Certificate
+
+variable {α : Type} {encA : α ↪ List Bool}
+
+/-- The code of the initial view of a computed input is polynomial-time, for a polynomial-time
+width. -/
+theorem computableInPolyTime_viewCode_initView {width : α → ℕ} {word : α → List Bool}
+    (hwidth : ComputableInPolyTime width encA encUnary)
+    (hword : ComputableInPolyTime word encA encBits) :
+    ComputableInPolyTime (fun a => viewCode (width a) (ntm.initView (word a))) encA encBits := by
+  have hinit := ComputableInPolyTime.finiteCfg_init (k := k) hword ntm.q₀
+  exact ComputableInPolyTime.bitsAppend (left := fun _ => [false]) (.const _)
+    (ComputableInPolyTime.bitsPadWord hwidth (hinit.of_enc_eq fun _ => rfl))
+
+/-- The accepting code of a polynomial-time width is polynomial-time. -/
+theorem computableInPolyTime_acceptCode {width : α → ℕ}
+    (hwidth : ComputableInPolyTime width encA encUnary) :
+    ComputableInPolyTime (fun a => acceptCode (width a)) encA encBits := by
+  polytime [acceptCode]
+
+end Certificate
+
+end MultiTapeNTM
+
+end Turing

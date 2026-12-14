@@ -1,0 +1,332 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Circuit.Frontier.TensorNetwork.IncidenceEntryPolyTime
+public import CslibFrontier.Computability.GenericRAM.Native.BooleanFold
+public import CslibFrontier.Computability.GenericRAM.Native.Combinators
+import CslibFrontier.Computability.GenericRAM.Native.ExpTimePolySpace
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Sum
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Internal.PolyTimeOptionPrimitives
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Internal.PolyTimePrimitives
+import CslibFrontier.Computability.Machines.Turing.MultiTape.ResourceBounds.Polynomial.Automation
+import CslibFrontier.Tactic.EncLen
+import CslibFrontier.Tactic.PolyTime
+
+/-!
+# The native certificate of the entries of the incidence network
+
+One native machine evaluates every entry of the incidence network of Lemma D.2 of
+[OpenAI2026ETH] (`Cslib.Circuits.Frontier.IncidenceNetwork.incEntry`, p. 56)
+(`IncidenceNetwork.incCertificate`). A row runs the streaming Boolean fold
+`Cslib.GenericRAM.BooleanFold` over the `2 ^ |sel|` words on its selected incidences, one
+polynomial-time term each (`IncidenceNetwork.rowSumCertificate`); everything else is
+polynomial-time. So on a descriptor and bits of encoded length `m`, with `N` incidences in the
+blocks of a row descriptor (`IncidenceNetwork.descInc`, none for other descriptors), the machine
+takes time at most `c (m + 1) ^ c 2 ^ N` and space at most `c (m + 1) ^ c`
+(`IncidenceNetwork.exists_incCertificate_le`). The source evaluates a test-group entry in
+`2 ^ λ ^ O(1)` bit operations and polynomial space (p. 56), summing one test at a time over the
+`2 ^ |S_i|` subsets; here one sum runs over the subsets of all selected incidences of the group,
+so the exponent is bounded by the incidences of the group.
+
+## Main definitions
+
+* `Cslib.Circuits.Frontier.IncidenceNetwork.rowSumCertificate`: the sum of a row.
+* `Cslib.Circuits.Frontier.IncidenceNetwork.rowCertificate`: the entries of rows.
+* `Cslib.Circuits.Frontier.IncidenceNetwork.incCertificate`: the entry procedure.
+* `Cslib.Circuits.Frontier.IncidenceNetwork.descInc`: the incidences of a row descriptor.
+
+## Main results
+
+* `Cslib.Circuits.Frontier.IncidenceNetwork.incCertificate_bounds`: time `2 ^ N` times a
+  polynomial and polynomial space.
+* `Cslib.Circuits.Frontier.IncidenceNetwork.exists_incCertificate_le`: the same bounds with
+  explicit constants.
+
+## References
+
+* [OpenAI, *The Exponential Time Hypothesis is False*][OpenAI2026ETH], Lemma D.2 (p. 56).
+-/
+
+public section
+
+namespace Cslib.Circuits.Frontier.IncidenceNetwork
+
+open Turing.MultiTapeTM Cslib.GenericRAM GaloisRingArith Cslib.BitString
+
+/-- Composing `d` after a polynomial-time preprocessing step keeps polynomial space and carries a
+conditional `2 ^ N * T` time bound. -/
+private theorem comp_ofPolyTime_bounds_of_two_pow {α β γ : Type}
+    {enc : α ↪ List Bool} {eβ : β ↪ List Bool} {eγ : γ ↪ List Bool}
+    {pre : α → β} {g : β → γ} (hpre : ComputableInPolyTime pre enc eβ)
+    {d : NativeCertificate g eβ eγ} (hdS : PolyBounded (fun b => (eβ b).length) d.space)
+    {N : α → ℕ} {Td : β → ℕ} (hdT : PolyBounded (fun b => (eβ b).length) Td)
+    {P : α → Prop} (hdt : ∀ a, P a → d.time (pre a) ≤ 2 ^ N a * Td (pre a)) :
+    PolyBounded (fun a => (enc a).length) (d.comp (NativeCertificate.ofPolyTime hpre)).space ∧
+      ∃ Ty : α → ℕ, PolyBounded (fun a => (enc a).length) Ty ∧
+        ∀ a, P a → (d.comp (NativeCertificate.ofPolyTime hpre)).time a ≤ 2 ^ N a * Ty a := by
+  have hc := NativeCertificate.ofPolyTime_isPolynomial hpre
+  have hlen := hpre.polyBounded_length
+  refine ⟨hc.2.add (hdS.comp hlen),
+    fun a => (NativeCertificate.ofPolyTime hpre).time a + Td (pre a),
+    hc.1.add (hdT.comp hlen), fun a ha => ?_⟩
+  have h1 : 1 ≤ 2 ^ N a := Nat.one_le_two_pow
+  have hd := hdt a ha
+  simp only [NativeCertificate.comp_time]
+  nlinarith
+
+/-- A branch on a polynomial-time test whose `yes` arm runs `d` after polynomial-time
+preprocessing and whose `no` arm is polynomial runs in polynomial space and time `2 ^ N * T`. -/
+private theorem branch_comp_ofPolyTime_bounds_of_two_pow {α β γ : Type}
+    {enc : α ↪ List Bool} {eβ : β ↪ List Bool} {eγ : γ ↪ List Bool}
+    {cond : α → Bool} {pre : α → β} {g : β → γ} {f₂ : α → γ}
+    (hcond : ComputableInPolyTime cond enc encBool)
+    (hpre : ComputableInPolyTime pre enc eβ)
+    {no : NativeCertificate f₂ enc eγ} (hno : no.IsPolynomial)
+    {d : NativeCertificate g eβ eγ} (hdS : PolyBounded (fun b => (eβ b).length) d.space)
+    {N : α → ℕ} {Td : β → ℕ} (hdT : PolyBounded (fun b => (eβ b).length) Td)
+    (hdt : ∀ a, cond a = true → d.time (pre a) ≤ 2 ^ N a * Td (pre a)) :
+    let cert := NativeCertificate.branch (NativeCertificate.ofPolyTime hcond)
+      (d.comp (NativeCertificate.ofPolyTime hpre)) no
+    PolyBounded (fun a => (enc a).length) cert.space ∧
+      ∃ T : α → ℕ, PolyBounded (fun a => (enc a).length) T ∧
+        ∀ a, cert.time a ≤ 2 ^ N a * T a := by
+  obtain ⟨hyS, Ty, hTy, hyt⟩ := comp_ofPolyTime_bounds_of_two_pow hpre hdS hdT hdt
+  exact NativeCertificate.branch_bounds_of_two_pow
+    (NativeCertificate.ofPolyTime_isPolynomial hcond) hno hyS hTy hyt
+
+/-! ### The sum of a row -/
+
+/-- The number of selected incidences of a context, in unary. -/
+theorem rowDim_polyTime :
+    ComputableInPolyTime (fun (⟨_, _, _, sel⟩ : RowCtx) => sel.length) encRowCtx encUnary := by
+  change ComputableInPolyTime (fun p : RowCtx => p.sel.length) encRowCtx encUnary
+  fun_prop
+
+/-- The initial state of the sum of a row: the context and zero. -/
+theorem rowInit_polyTime :
+    ComputableInPolyTime
+      (fun (⟨P, ℓ, tests, sel⟩ : RowCtx) => (⟨P, ℓ, tests, sel⟩, zero (truncFl ℓ))) encRowCtx
+      encRowState :=
+  (by polytime [zero] : ComputableInPolyTime
+    (fun ctx : RowCtx => (ctx, zero (truncFl ctx.ℓ))) encRowCtx encRowState).of_enc_eq
+    fun ⟨_, _, _, _⟩ => rfl
+
+/-- The streaming fold of the sum of a row. -/
+noncomputable def rowLoopCertificate :=
+  BooleanFold.certificate (encIn := encRowCtx) (encB := encRowState)
+    (dimension := fun (⟨_, _, _, sel⟩ : RowCtx) => sel.length)
+    (initial := fun (⟨P, ℓ, tests, sel⟩ : RowCtx) => (⟨P, ℓ, tests, sel⟩, zero (truncFl ℓ)))
+    (body := rowBody)
+    (NativeCertificate.ofPolyTime rowDim_polyTime) (NativeCertificate.ofPolyTime rowInit_polyTime)
+    (NativeCertificate.ofPolyTime rowBody_polyTime)
+
+/-- The streaming fold computes the sum of a row. -/
+private theorem run_rowBody (P ℓ : ℕ) (tests : List (List (List ℕ))) (sel : List (ℕ × ℕ)) :
+    (BooleanFold.run rowBody sel.length (⟨P, ℓ, tests, sel⟩, zero (truncFl ℓ))).2.acc.2 =
+      rowSum ⟨P, ℓ, tests, sel⟩ :=
+  congrArg Prod.snd (BooleanFold.run_accumulator ..)
+
+/-- **The native certificate of the sum of a row.** -/
+noncomputable def rowSumCertificate : NativeCertificate rowSum encRowCtx (encList encNat) :=
+  (NativeCertificate.snd
+    ((NativeCertificate.snd rowLoopCertificate).post
+      (BooleanFold.encStreamAcc_acc_inO encRowState))).congr
+    fun ⟨P, ℓ, tests, sel⟩ => run_rowBody P ℓ tests sel
+
+/-- A term keeps the context. -/
+theorem fst_rowBody (n : ℕ) (w : List Bool) (ctx : RowCtx) (acc : List ℕ) :
+    (rowBody ⟨⟨n, w⟩, ctx, acc⟩).1 = ctx := by
+  obtain ⟨_, _, _, _⟩ := ctx
+  rfl
+
+/-- A term leaves a reduced accumulator: `ℓ` coefficients below `2 ^ P`. -/
+theorem reduced_rowBody (n : ℕ) (w : List Bool) (P ℓ : ℕ) (tests : List (List (List ℕ)))
+    (sel : List (ℕ × ℕ)) (acc : List ℕ) :
+    (rowBody ⟨⟨n, w⟩, ⟨P, ℓ, tests, sel⟩, acc⟩).2.length = ℓ ∧
+      ∀ x ∈ (rowBody ⟨⟨n, w⟩, ⟨P, ℓ, tests, sel⟩, acc⟩).2, x < 2 ^ P := by
+  simp only [rowBody]
+  split_ifs
+  · exact ⟨by simp, fun x hx => lt_of_mem_add hx⟩
+  · exact ⟨by simp [sub], fun x hx => lt_of_mem_add hx⟩
+
+/-- Every prefix of the sum of a row keeps the context and a reduced accumulator. -/
+theorem foldl_rowBody {α : Type*} (P ℓ : ℕ) (tests : List (List (List ℕ)))
+    (sel : List (ℕ × ℕ)) (n : ℕ) (word : α → List Bool) (l : List α) (acc : List ℕ)
+    (hlen : acc.length = ℓ) (hlt : ∀ x ∈ acc, x < 2 ^ P) :
+    (l.foldl (fun st i => rowBody ⟨⟨n, word i⟩, st⟩) (⟨P, ℓ, tests, sel⟩, acc)).1 =
+        ⟨P, ℓ, tests, sel⟩ ∧
+      (l.foldl (fun st i => rowBody ⟨⟨n, word i⟩, st⟩) (⟨P, ℓ, tests, sel⟩, acc)).2.length = ℓ ∧
+      ∀ x ∈ (l.foldl (fun st i => rowBody ⟨⟨n, word i⟩, st⟩) (⟨P, ℓ, tests, sel⟩, acc)).2,
+        x < 2 ^ P := by
+  induction l generalizing acc with
+  | nil => exact ⟨rfl, hlen, hlt⟩
+  | cons i l ih =>
+    rw [List.foldl_cons]
+    have h := reduced_rowBody n (word i) P ℓ tests sel acc
+    have hst : rowBody ⟨⟨n, word i⟩, (⟨P, ℓ, tests, sel⟩, acc)⟩ =
+        (⟨P, ℓ, tests, sel⟩, (rowBody ⟨⟨n, word i⟩, (⟨P, ℓ, tests, sel⟩, acc)⟩).2) :=
+      Prod.ext (fst_rowBody _ _ _ _) rfl
+    rw [hst]
+    exact ih _ h.1 h.2
+
+/-- The bound on the states of the sum of a row. -/
+theorem length_encRowState_le (P ℓ : ℕ) (tests : List (List (List ℕ))) (sel : List (ℕ × ℕ))
+    (acc : List ℕ) (hlen : acc.length = ℓ) (hlt : ∀ x ∈ acc, x < 2 ^ P) :
+    (encRowState (⟨P, ℓ, tests, sel⟩, acc)).length ≤
+      2 * (encRowCtx ⟨P, ℓ, tests, sel⟩).length + 1 +
+        (encRowCtx ⟨P, ℓ, tests, sel⟩).length *
+          (2 * (encRowCtx ⟨P, ℓ, tests, sel⟩).length + 1) := by
+  have h1 := GaloisRingArith.length_encList_le hlen hlt
+  have hP : P ≤ (encRowCtx ⟨P, ℓ, tests, sel⟩).length := by
+    enc_len [encRowCtx_apply, encRowCtxFields]
+  have hℓ : ℓ ≤ (encRowCtx ⟨P, ℓ, tests, sel⟩).length := by
+    enc_len [encRowCtx_apply, encRowCtxFields]
+  have h0 : (encRowState (⟨P, ℓ, tests, sel⟩, acc)).length =
+      2 * (encRowCtx ⟨P, ℓ, tests, sel⟩).length + 1 + (encList encNat acc).length :=
+    length_encProd _ _ _
+  have := Nat.mul_le_mul hℓ (Nat.add_le_add_right (Nat.mul_le_mul_left 2 hP) 1)
+  omega
+
+/-- **The sum of a row in time `(2 ^ |sel| + 1)` times a polynomial and polynomial space.** -/
+theorem rowSumCertificate_bounds :
+    PolyBounded (fun ctx => (encRowCtx ctx).length) rowSumCertificate.space ∧
+      ∃ T : RowCtx → ℕ, PolyBounded (fun ctx => (encRowCtx ctx).length) T ∧
+        ∀ (P ℓ : ℕ) (tests : List (List (List ℕ))) (sel : List (ℕ × ℕ)),
+          rowSumCertificate.time ⟨P, ℓ, tests, sel⟩ ≤
+            (2 ^ sel.length + 1) * T ⟨P, ℓ, tests, sel⟩ := by
+  have h := BooleanFold.certificate_bounds (encIn := encRowCtx) (encB := encRowState)
+    (dimension := fun (⟨_, _, _, sel⟩ : RowCtx) => sel.length)
+    (initial := fun (⟨P, ℓ, tests, sel⟩ : RowCtx) => (⟨P, ℓ, tests, sel⟩, zero (truncFl ℓ)))
+    (body := rowBody)
+    (cn := NativeCertificate.ofPolyTime rowDim_polyTime)
+    (ci := NativeCertificate.ofPolyTime rowInit_polyTime)
+    (cb := NativeCertificate.ofPolyTime rowBody_polyTime)
+    (NativeCertificate.ofPolyTime_isPolynomial _) (NativeCertificate.ofPolyTime_isPolynomial _)
+    (NativeCertificate.ofPolyTime_isPolynomial _)
+    (B := fun ctx => 2 * (encRowCtx ctx).length + 1 +
+      (encRowCtx ctx).length * (2 * (encRowCtx ctx).length + 1)) (by growth_poly)
+    (fun ⟨P, ℓ, tests, sel⟩ j _ => by
+      rw [BooleanFold.prefix_accumulator]
+      have hz' : ∀ x ∈ zero (truncFl ℓ), x < 2 ^ P := fun _ hx => by
+        obtain ⟨_, -, rfl⟩ := List.mem_map.mp hx
+        exact Nat.two_pow_pos _
+      obtain ⟨h1, h2, h3⟩ := foldl_rowBody P ℓ tests sel sel.length (lowBits sel.length)
+        (List.range j) _ (by simp) hz'
+      rw [← Prod.eta (List.foldl _ _ _), h1]
+      exact length_encRowState_le P ℓ tests sel _ h2 h3)
+  exact ⟨h.1, h.2.imp fun _ hT => ⟨hT.1, fun P ℓ tests sel => hT.2 ⟨P, ℓ, tests, sel⟩⟩⟩
+
+/-! ### Rows -/
+
+/-- **The native certificate of the entries of rows.** -/
+noncomputable def rowCertificate :
+    NativeCertificate (fun q : RowDesc × List Bool => rowEntry q.1 q.2)
+      (encProd encRowDesc encBits) (encList encNat) :=
+  (NativeCertificate.branch (NativeCertificate.ofPolyTime rowValid_polyTime)
+    (rowSumCertificate.comp (NativeCertificate.ofPolyTime rowContext_polyTime))
+    (NativeCertificate.const [])).congr fun ⟨⟨_, _, _, _⟩, _⟩ => rfl
+
+/-- The incidences of the blocks of a row descriptor. -/
+@[expose] def rowInc : RowDesc → ℕ
+  | ⟨_, _, _, blocks⟩ => (blocks.map fun b => b.incidences.length).sum
+
+/-- **The entries of rows in time `2 ^ N` times a polynomial and polynomial space**, for `N` the
+incidences of the blocks. -/
+theorem rowCertificate_bounds :
+    PolyBounded (fun q => (encProd encRowDesc encBits q).length) rowCertificate.space ∧
+      ∃ T : RowDesc × List Bool → ℕ,
+        PolyBounded (fun q => (encProd encRowDesc encBits q).length) T ∧
+        ∀ q, rowCertificate.time q ≤ 2 ^ rowInc q.1 * T q := by
+  obtain ⟨hS, Tl, hTl, hle⟩ := rowSumCertificate_bounds
+  refine branch_comp_ofPolyTime_bounds_of_two_pow rowValid_polyTime rowContext_polyTime
+    (NativeCertificate.const_isPolynomial []) hS ((PolyBounded.const 2).mul hTl)
+    fun ⟨⟨P, ℓ, tests, blocks⟩, bs⟩ _ => ?_
+  have h2 : 2 ^ (selected blocks (blockIndices blocks bs)).length ≤
+      2 ^ rowInc ⟨P, ℓ, tests, blocks⟩ :=
+    Nat.pow_le_pow_right (by norm_num) (length_selected_le _ _)
+  have h1 : 1 ≤ 2 ^ rowInc ⟨P, ℓ, tests, blocks⟩ := Nat.one_le_two_pow
+  have hl := hle P ℓ tests (selected blocks (blockIndices blocks bs))
+  dsimp only [rowContext]
+  nlinarith
+
+/-! ### All descriptors -/
+
+/-- The entries of columns and tables, from a descriptor that is not a row. -/
+@[expose] def restEntry (q : Desc × List Bool) : List ℕ :=
+  (((q.1.getRight?).getD (.inr [])).getLeft?).elim
+    (tableEntry ((((q.1.getRight?).getD (.inr [])).getRight?).getD []) q.2)
+    (fun col => colEntry col q.2)
+
+/-- The entries of columns and tables are polynomial-time. -/
+theorem restEntry_polyTime :
+    ComputableInPolyTime restEntry (encProd encDesc encBits) (encList encNat) := by
+  have htab := tableEntry_polyTime
+  have hcol := colEntry_polyTime
+  unfold restEntry
+  fun_prop
+
+/-- The row descriptor of a descriptor, the default for others, with the bits. -/
+theorem leftInput_polyTime :
+    ComputableInPolyTime (fun q : Desc × List Bool => ((q.1.getLeft?).getD default, q.2))
+      (encProd encDesc encBits) (encProd encRowDesc encBits) := by
+  fun_prop
+
+/-- Whether a descriptor is a row. -/
+theorem isRow_polyTime :
+    ComputableInPolyTime (fun q : Desc × List Bool => (q.1.getLeft?).isSome)
+      (encProd encDesc encBits) encBool := by
+  fun_prop
+
+/-- **The native certificate of the entry procedure of the incidence network.** -/
+noncomputable def incCertificate :
+    NativeCertificate (fun q : Desc × List Bool => incEntry q.1 q.2) (encProd encDesc encBits)
+      (encList encNat) :=
+  (NativeCertificate.branch (NativeCertificate.ofPolyTime isRow_polyTime)
+    (rowCertificate.comp (NativeCertificate.ofPolyTime leftInput_polyTime))
+    (NativeCertificate.ofPolyTime restEntry_polyTime)).congr fun q => by
+      rcases q with ⟨row | col | t, bs⟩ <;> rfl
+
+/-- **The incidences of a descriptor**: those of the blocks of a row, and none otherwise. -/
+@[expose] def descInc : Desc → ℕ
+  | .inl row => rowInc row
+  | .inr _ => 0
+
+/-- **The entry procedure in time `2 ^ N` times a polynomial and polynomial space**, for `N` the
+incidences of the descriptor. -/
+theorem incCertificate_bounds :
+    PolyBounded (fun q => (encProd encDesc encBits q).length) incCertificate.space ∧
+      ∃ T : Desc × List Bool → ℕ,
+        PolyBounded (fun q => (encProd encDesc encBits q).length) T ∧
+        ∀ q, incCertificate.time q ≤ 2 ^ descInc q.1 * T q := by
+  obtain ⟨hS, T, hT, hle⟩ := rowCertificate_bounds
+  refine branch_comp_ofPolyTime_bounds_of_two_pow isRow_polyTime leftInput_polyTime
+    (NativeCertificate.ofPolyTime_isPolynomial restEntry_polyTime) hS hT fun q hq => ?_
+  rcases q with ⟨row | _, bs⟩
+  · exact hle (row, bs)
+  · nomatch hq
+
+/-- **Time and space of the entry procedure.** On a descriptor and bits of encoded length `m`, the
+certificate takes time at most `c (m + 1) ^ c 2 ^ N`, for `N` the incidences of the descriptor,
+and space at most `c (m + 1) ^ c`. -/
+theorem exists_incCertificate_le : ∃ c : ℕ, ∀ q : Desc × List Bool,
+    incCertificate.time q ≤ c * ((encProd encDesc encBits q).length + 1) ^ c * 2 ^ descInc q.1 ∧
+      incCertificate.space q ≤ c * ((encProd encDesc encBits q).length + 1) ^ c := by
+  obtain ⟨hS, T, hT, hle⟩ := incCertificate_bounds
+  obtain ⟨c₁, d₁, h₁⟩ := hT.exists_le
+  obtain ⟨c₂, d₂, h₂⟩ := hS.exists_le
+  refine ⟨c₁ + c₂ + d₁ + d₂ + 1, fun q => ?_⟩
+  have hpow (c d : ℕ) (hc : c ≤ c₁ + c₂ + d₁ + d₂ + 1) (hd : d ≤ c₁ + c₂ + d₁ + d₂ + 1) :
+      c * ((encProd encDesc encBits q).length + 1) ^ d ≤ (c₁ + c₂ + d₁ + d₂ + 1) *
+        ((encProd encDesc encBits q).length + 1) ^ (c₁ + c₂ + d₁ + d₂ + 1) :=
+    Nat.mul_le_mul hc (Nat.pow_le_pow_right (by omega) hd)
+  refine ⟨(hle q).trans ?_, (h₂ q).trans (hpow c₂ d₂ (by omega) (by omega))⟩
+  rw [Nat.mul_comm (2 ^ descInc q.1)]
+  exact Nat.mul_le_mul_right _ ((h₁ q).trans (hpow c₁ d₁ (by omega) (by omega)))
+
+end Cslib.Circuits.Frontier.IncidenceNetwork
