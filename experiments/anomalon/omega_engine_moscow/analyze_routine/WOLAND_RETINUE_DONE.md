@@ -145,6 +145,8 @@ The live provider mode of `woland_live_suite.py` is a `blocked` row. It is not a
 
 The executable schedule is `src/omega_engine/woland`. That crate is not a version after v013. v013 remains the maintained v001–v012 implementation. Required offline tests are not certified from a clean checkout: the five historical contracts named by T-W-RUN-021 are not in the committed tree. `T-W-RUN-023` is blocked because live mode is unauthorized. That block is not an unresolved defect. A complete distillation run is not authorization to move files.
 
+The Rust run recorded in `src/omega_engine/woland/receipts/w-run-closure.json` has `dirty_worktree` true. That file is a reported local execution, not a committed-source W-RUN certificate.
+
 ```
 required_tests_complete = false
 offline_scope_complete = false

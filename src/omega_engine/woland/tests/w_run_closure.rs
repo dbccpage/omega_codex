@@ -8,13 +8,15 @@ use std::process::{Command, Stdio};
 
 use woland::{
     archive_admitted, check_correspondence, check_historical_contract, classify_presented,
-    cmd_archive, dispatch_mode, execution_receipt_json, fallback_rejected,
-    first_different_recorded_family, live_mode_authorized, manifest_matches, manifest_sha256,
-    model_family, otherwise_eligible, pick_different_family, prose_authorizes_archive,
-    recorded_model_family, run_offline, sha256_hex, status_from_execution, w_run_allowed_archive,
-    w_run_declared_status, wave0_feeds_extraction, ArchiveDecision, ArchiveRequest, ContractCheck,
-    ExtractionDisposition, HistoricalContract, ProviderReply, WaveReport, HELD_OUT,
-    HISTORICAL_CONTRACTS, LIVE_REFUSAL, MISSING_FUGU_BASE_ERROR, WAVE0_PATHS,
+    cmd_archive, content_manifest_defects, dispatch_mode, execution_receipt_json, fallback_rejected,
+    first_different_recorded_family, live_mode_authorized, model_family, otherwise_eligible,
+    parse_authority_record,
+    parse_test_registry, path_set_matches, path_set_sha256, pick_different_family,
+    prose_authorizes_archive, recorded_model_family, run_offline, sha256_hex, status_from_execution,
+    w_run_allowed_archive, w_run_declared_status, wave0_feeds_extraction, ArchiveDecision,
+    ArchiveRequest, ContentManifestEntry, ContractCheck, ExtractionDisposition, HistoricalContract,
+    ProviderReply, TestRegistry, WaveReport, WaveStatus, HELD_OUT, HISTORICAL_CONTRACTS, LIVE_REFUSAL,
+    MISSING_FUGU_BASE_ERROR, WAVE0_PATHS,
 };
 
 const INDEPENDENT_WAVE0: [&str; 5] = [
@@ -36,7 +38,25 @@ fn ok_reply(family: &str) -> ProviderReply {
         ok: true,
         family: family.into(),
         model: "m".into(),
+        http_calls: 0,
+        provider_dispatches: 0,
     }
+}
+
+fn registry_bytes() -> Vec<u8> {
+    let path = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join(
+        "../../../experiments/anomalon/omega_engine_moscow/analyze_routine/WOLAND_RETINUE_TEST_PLAN.json",
+    );
+    std::fs::read(&path).expect("read W-RUN registry")
+}
+
+fn registry() -> TestRegistry {
+    parse_test_registry(&registry_bytes()).expect("parse W-RUN registry")
+}
+
+fn status_for(report: &WaveReport) -> WaveStatus {
+    let reg = registry();
+    status_from_execution(report, &reg.required_offline, &reg.ids)
 }
 
 #[test]
@@ -87,7 +107,9 @@ fn whitespace_only_fallback_is_rejected_before_transport() {
     assert!(fallback_rejected(" "));
     assert!(receipt.fallback_rejected);
     assert!(!receipt.ok);
+    assert_eq!(receipt.mock_invocations, 0);
     assert_eq!(receipt.http_calls, 0);
+    assert_eq!(receipt.provider_dispatches, 0);
     assert_eq!(receipt.transport_calls, 0);
 }
 
@@ -159,7 +181,7 @@ fn offline_mode_is_authorized() {
 }
 
 #[test]
-fn positive_offline_bout_measures_http_calls() {
+fn positive_offline_bout_counts_mocks_not_http() {
     let receipt = run_offline(
         &base_env(),
         "",
@@ -168,8 +190,10 @@ fn positive_offline_bout_measures_http_calls() {
     );
     assert!(receipt.ok);
     assert_eq!(receipt.error, "");
-    assert_eq!(receipt.http_calls, 2);
-    assert_eq!(receipt.transport_calls, 2);
+    assert_eq!(receipt.mock_invocations, 2);
+    assert_eq!(receipt.http_calls, 0);
+    assert_eq!(receipt.provider_dispatches, 0);
+    assert_eq!(receipt.transport_calls, 0);
     assert!(!receipt.fallback_rejected);
 }
 
@@ -178,10 +202,12 @@ fn repeated_offline_invocations_do_not_accumulate() {
     let env = base_env();
     let first = run_offline(&env, "", || ok_reply("openrouter"), || ok_reply("fugu"));
     let second = run_offline(&env, "", || ok_reply("openrouter"), || ok_reply("fugu"));
-    assert_eq!(first.http_calls, 2);
-    assert_eq!(second.http_calls, 2);
-    assert_eq!(first.transport_calls, 2);
-    assert_eq!(second.transport_calls, 2);
+    assert_eq!(first.mock_invocations, 2);
+    assert_eq!(second.mock_invocations, 2);
+    assert_eq!(first.http_calls, 0);
+    assert_eq!(second.http_calls, 0);
+    assert_eq!(first.provider_dispatches, 0);
+    assert_eq!(second.provider_dispatches, 0);
 }
 
 #[test]
@@ -193,28 +219,49 @@ fn unsuccessful_provider_response_with_distinct_families_is_not_success() {
             ok: false,
             family: "alpha".into(),
             model: "m".into(),
+            http_calls: 0,
+            provider_dispatches: 0,
         },
         || ProviderReply {
             ok: true,
             family: "beta".into(),
             model: "m".into(),
+            http_calls: 0,
+            provider_dispatches: 0,
         },
     );
     assert!(!receipt.ok);
-    assert_eq!(receipt.http_calls, 2);
-    assert_eq!(receipt.transport_calls, 2);
+    assert_eq!(receipt.mock_invocations, 2);
+    assert_eq!(receipt.http_calls, 0);
+    assert_eq!(receipt.provider_dispatches, 0);
     assert!(receipt.error.contains("unsuccessful"));
 }
 
 #[test]
-fn injected_transport_is_counted_without_a_caller_log() {
+fn explicit_http_observation_is_not_inferred_from_the_closure() {
     let receipt = run_offline(
         &base_env(),
         "",
-        || ok_reply("openrouter"),
-        || ok_reply("fugu"),
+        || ProviderReply {
+            ok: true,
+            family: "openrouter".into(),
+            model: "m".into(),
+            http_calls: 1,
+            provider_dispatches: 0,
+        },
+        || ProviderReply {
+            ok: true,
+            family: "fugu".into(),
+            model: "m".into(),
+            http_calls: 0,
+            provider_dispatches: 4,
+        },
     );
-    assert_eq!(receipt.http_calls, 2);
+    assert!(receipt.ok);
+    assert_eq!(receipt.mock_invocations, 2);
+    assert_eq!(receipt.http_calls, 1);
+    assert_eq!(receipt.provider_dispatches, 4);
+    assert_eq!(receipt.transport_calls, 1);
 }
 
 #[test]
@@ -300,11 +347,42 @@ fn five_historical_contracts_are_named() {
 }
 
 #[test]
-fn incorrect_manifest_hash_is_refused() {
-    let digest = manifest_sha256(&INDEPENDENT_WAVE0);
-    assert!(manifest_matches(&INDEPENDENT_WAVE0, &digest));
-    assert!(!manifest_matches(&INDEPENDENT_WAVE0, "deadbeef"));
-    assert!(!manifest_matches(&INDEPENDENT_WAVE0, &format!("{digest} ")));
+fn path_set_hash_is_not_content_custody() {
+    let digest = path_set_sha256(&INDEPENDENT_WAVE0);
+    assert!(path_set_matches(&INDEPENDENT_WAVE0, &digest));
+    assert!(!path_set_matches(&INDEPENDENT_WAVE0, "deadbeef"));
+    assert!(!path_set_matches(&INDEPENDENT_WAVE0, &format!("{digest} ")));
+    let path = INDEPENDENT_WAVE0[0];
+    let original = b"alpha";
+    let changed = b"beta-bytes";
+    let hash = sha256_hex(original);
+    let entry = ContentManifestEntry {
+        path,
+        sha256: &hash,
+        size: original.len() as u64,
+    };
+    assert!(content_manifest_defects(&[entry.clone()], &[(path, original)]).is_empty());
+    let changed_defects = content_manifest_defects(&[entry.clone()], &[(path, changed)]);
+    assert!(
+        changed_defects.iter().any(|row| row.contains("content")),
+        "{changed_defects:?}"
+    );
+    assert_eq!(path_set_sha256(&[path]), path_set_sha256(&[path]));
+    let size_entry = ContentManifestEntry {
+        path,
+        sha256: &hash,
+        size: 99,
+    };
+    let size_defects = content_manifest_defects(&[size_entry], &[(path, original)]);
+    assert!(
+        size_defects.iter().any(|row| row.contains("size")),
+        "{size_defects:?}"
+    );
+    let duplicate = content_manifest_defects(&[entry.clone(), entry], &[(path, original)]);
+    assert!(
+        duplicate.iter().any(|row| row.contains("duplicate")),
+        "{duplicate:?}"
+    );
 }
 
 #[test]
@@ -327,15 +405,22 @@ fn complete_run_is_not_archive_authorization() {
 
 #[test]
 fn authorized_schedule_still_does_not_move_files() {
-    let mut schedule = status_from_execution(&WaveReport {
-        passing: vec!["T-W-RUN-001".into()],
-        failing: vec![],
-        excluded: vec![],
-        blocked: vec!["T-W-RUN-023".into()],
-        from_clean_checkout: true,
-    });
+    let reg = registry();
+    let mut schedule = status_from_execution(
+        &WaveReport {
+            passing: reg.required_offline.iter().cloned().collect(),
+            failing: vec![],
+            excluded: vec![],
+            blocked: vec!["T-W-RUN-023".into()],
+            from_clean_checkout: true,
+        },
+        &reg.required_offline,
+        &reg.ids,
+    );
     assert!(schedule.offline_scope_complete);
-    assert!(!schedule.fully_complete());
+    assert!(schedule.fully_complete());
+    assert!(!schedule.live_scope_authorized);
+    assert!(!schedule.archive_authorized);
     schedule.archive_authorized = true;
     let decision = cmd_archive(&ArchiveRequest {
         completeness: "FULL",
@@ -348,35 +433,118 @@ fn authorized_schedule_still_does_not_move_files() {
         decision,
         ArchiveDecision::refused("archive moves are forbidden")
     );
+    assert!(!decision.moved);
 }
 
 #[test]
-fn blocked_live_test_is_not_a_failing_defect() {
-    let status = status_from_execution(&WaveReport {
+fn one_passing_id_does_not_complete_the_required_set() {
+    let status = status_for(&WaveReport {
         passing: vec!["T-W-RUN-001".into()],
         failing: vec![],
-        excluded: vec!["T-W-RUN-023".into()],
-        blocked: vec!["T-W-RUN-023".into()],
+        excluded: vec![],
+        blocked: vec![],
         from_clean_checkout: true,
     });
+    assert!(!status.required_tests_complete);
+    assert!(!status.offline_scope_complete);
+    assert!(!status.fully_complete());
+}
+
+#[test]
+fn blocked_required_test_is_not_complete() {
+    let status = status_for(&WaveReport {
+        passing: vec!["T-W-RUN-001".into()],
+        failing: vec![],
+        excluded: vec![],
+        blocked: vec!["T-W-RUN-021".into()],
+        from_clean_checkout: true,
+    });
+    assert!(registry().required_offline.contains("T-W-RUN-021"));
+    assert!(!status.required_tests_complete);
+    assert!(!status.offline_scope_complete);
+    assert!(!status.fully_complete());
+}
+
+#[test]
+fn unknown_passing_id_is_not_complete() {
+    let reg = registry();
+    let mut passing: Vec<String> = reg.required_offline.iter().cloned().collect();
+    passing.push("T-W-RUN-999".into());
+    let status = status_from_execution(
+        &WaveReport {
+            passing,
+            failing: vec![],
+            excluded: vec![],
+            blocked: vec![],
+            from_clean_checkout: true,
+        },
+        &reg.required_offline,
+        &reg.ids,
+    );
+    assert!(!reg.ids.contains("T-W-RUN-999"));
+    assert!(!status.offline_scope_complete);
+    assert!(!status.fully_complete());
+}
+
+#[test]
+fn the_same_id_passing_and_blocked_is_not_complete() {
+    let reg = registry();
+    let passing: Vec<String> = reg.required_offline.iter().cloned().collect();
+    let status = status_from_execution(
+        &WaveReport {
+            passing,
+            failing: vec![],
+            excluded: vec![],
+            blocked: vec!["T-W-RUN-001".into()],
+            from_clean_checkout: true,
+        },
+        &reg.required_offline,
+        &reg.ids,
+    );
+    assert!(!status.required_tests_complete);
+    assert!(!status.offline_scope_complete);
+    assert!(!status.fully_complete());
+}
+
+#[test]
+fn complete_offline_scope_does_not_need_live_or_archive_authorization() {
+    let reg = registry();
+    assert!(!reg.required_offline.contains("T-W-RUN-023"));
+    assert!(reg.ids.contains("T-W-RUN-023"));
+    assert!(reg.required_offline.is_subset(&reg.ids));
+    let status = status_from_execution(
+        &WaveReport {
+            passing: reg.required_offline.iter().cloned().collect(),
+            failing: vec![],
+            excluded: vec![],
+            blocked: vec!["T-W-RUN-023".into()],
+            from_clean_checkout: true,
+        },
+        &reg.required_offline,
+        &reg.ids,
+    );
     assert!(status.required_tests_complete);
     assert!(status.offline_scope_complete);
     assert!(!status.live_scope_authorized);
     assert!(!status.live_scope_complete);
     assert!(!status.archive_authorized);
-    assert!(!status.fully_complete());
+    assert!(status.fully_complete());
 }
 
 #[test]
 fn dirty_checkout_does_not_certify_required_tests() {
-    let passing: Vec<String> = (0..26).map(|index| format!("T-W-RUN-{index:03}")).collect();
-    let status = status_from_execution(&WaveReport {
-        passing,
-        failing: vec![],
-        excluded: vec![],
-        blocked: vec!["T-W-RUN-023".into()],
-        from_clean_checkout: false,
-    });
+    let reg = registry();
+    let status = status_from_execution(
+        &WaveReport {
+            passing: reg.required_offline.iter().cloned().collect(),
+            failing: vec![],
+            excluded: vec![],
+            blocked: vec!["T-W-RUN-023".into()],
+            from_clean_checkout: false,
+        },
+        &reg.required_offline,
+        &reg.ids,
+    );
     assert!(!status.required_tests_complete);
     assert!(!status.offline_scope_complete);
     assert!(!status.fully_complete());
@@ -440,14 +608,19 @@ fn same_family_pool_names_m08() {
 }
 
 #[test]
-fn receipt_keeps_the_supplied_revision_fields() {
+fn receipt_binds_the_registry_bytes_not_the_rust_test_file() {
     let mut deps = BTreeMap::new();
     deps.insert("gate".into(), sha256_hex(b"gate"));
+    let registry = registry_bytes();
+    let test_file = std::fs::read(
+        std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/w_run_closure.rs"),
+    )
+    .expect("read rust test file");
     let value = execution_receipt_json(
         "W-RUN",
         "abc123",
         true,
-        "digest",
+        &registry,
         "T-W-RUN-RUST",
         "cargo test --manifest-path src/omega_engine/woland/Cargo.toml",
         0,
@@ -456,11 +629,13 @@ fn receipt_keeps_the_supplied_revision_fields() {
     assert_eq!(value["wave_id"], "W-RUN");
     assert_eq!(value["git_commit"], "abc123");
     assert_eq!(value["dirty_worktree"], true);
-    assert_eq!(value["test_registry_digest"], "digest");
+    assert_eq!(value["test_registry_digest"], sha256_hex(&registry));
+    assert_ne!(value["test_registry_digest"], sha256_hex(&test_file));
     assert_eq!(value["test_id"], "T-W-RUN-RUST");
     assert_eq!(value["exit_code"], 0);
     assert_eq!(value["dependency_digests"]["gate"], sha256_hex(b"gate"));
     assert_eq!(value["authority_effect"], "None");
+    assert_eq!(value["w_run_certificate"], false);
 }
 
 #[test]
@@ -471,6 +646,30 @@ fn correspondence_rejects_a_ledger_that_only_says_finished() {
         .failures
         .iter()
         .any(|row| row.contains("archive_authorized")));
+}
+
+#[test]
+fn contradictory_archive_authorization_is_rejected() {
+    let two_lines = "\
+required_tests_complete = true
+offline_scope_complete = true
+live_scope_authorized = true
+live_scope_complete = true
+archive_authorized = false
+archive_authorized = true
+w_run_allowed_archive = []
+";
+    let parsed = parse_authority_record(two_lines);
+    assert!(parsed.is_err(), "{parsed:?}");
+    let report = check_correspondence(two_lines, &INDEPENDENT_WAVE0);
+    assert!(!report.matches, "{:?}", report.failures);
+    assert!(report
+        .failures
+        .iter()
+        .any(|row| row.contains("duplicate")));
+    let one_line = "archive_authorized = false AND archive_authorized = true";
+    assert!(parse_authority_record(one_line).is_err());
+    assert!(!prose_authorizes_archive(one_line));
 }
 
 #[test]
@@ -517,5 +716,32 @@ fn cli_live_is_refused_before_transport() {
     assert!(stderr.contains(LIVE_REFUSAL), "{stderr}");
     let stdout = String::from_utf8(output.stdout).unwrap();
     assert!(stdout.contains("\"http_calls\":0"), "{stdout}");
+    assert!(stdout.contains("\"mock_invocations\":0"), "{stdout}");
+    assert!(stdout.contains("\"provider_dispatches\":0"), "{stdout}");
     assert!(stdout.contains("\"ok\":false"), "{stdout}");
+}
+
+#[test]
+fn cli_offline_mock_bout_reports_zero_http_calls() {
+    let mut child = Command::new(env!("CARGO_BIN_EXE_woland"))
+        .stdin(Stdio::piped())
+        .stdout(Stdio::piped())
+        .stderr(Stdio::piped())
+        .spawn()
+        .expect("spawn woland");
+    child
+        .stdin
+        .take()
+        .unwrap()
+        .write_all(
+            br#"{"cmd":"offline","body":{"env":{"FUGU_BASE_URL":"https://fugu.example/v1"},"fallback_url":"","openrouter":{"ok":true,"family":"openrouter","model":"m"},"fugu":{"ok":true,"family":"fugu","model":"m"}}}"#,
+        )
+        .unwrap();
+    let output = child.wait_with_output().unwrap();
+    assert_eq!(output.status.code(), Some(0));
+    let stdout = String::from_utf8(output.stdout).unwrap();
+    assert!(stdout.contains("\"mock_invocations\":2"), "{stdout}");
+    assert!(stdout.contains("\"http_calls\":0"), "{stdout}");
+    assert!(stdout.contains("\"provider_dispatches\":0"), "{stdout}");
+    assert!(stdout.contains("\"ok\":true"), "{stdout}");
 }

@@ -1485,7 +1485,7 @@
         "experiments/anomalon/omega_engine_moscow/analyze_routine/matryoshka_distill.py"
       ],
       "surviving_target": "n/a",
-      "asserts": "The shipped cmd_archive dry-run accepts run_completeness FULL with stop_after l4 and rejects the same inputs when FULL gains one trailing space, and when l4 gains one trailing space. The near-miss does not move the source file.",
+      "asserts": "The shipped cmd_archive admits exact run_completeness FULL with stop_after l4 and then refuses with Complete is not Authorized. The source file stays in place. A trailing space on FULL, and a trailing space on l4, fail the exact completeness check before that authorization refusal. The near-miss does not move the source file.",
       "negative_controls": [
         "Applying the near-miss as an archive move is a failure."
       ],
