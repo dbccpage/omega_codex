@@ -30,7 +30,7 @@ A single-run attempt to re-verify 3.29 GB of external 4D seed-tree tarballs or 8
    - **$F_6$ $7/40$ phase-ball quartet exclusion:** Certifies direct quartet exclusion over $\|Q - Q(F_6)\|_F \le 7/40$ (covering CWT's $0.1636$ Fourier chart without needing the 383,829-cell triple-classification shell).
 3. **Theorem Slice 3 — Adaptive 4D Strict-Seed Cover over $\{R(\theta) > 0\} \subset [0, 1]^4$ + Local `evidence/` Verifier:**
    - Evaluates CWT's four-phase reconstruction $H_+(\theta)$ (Eqs. (12)–(26)) in outward-rounded 256-bit intervals on $[0, 1]^4$ (cycles $\theta_i / (2\pi)$), excluding boxes with $R(\theta) < 0$ and certifying direct quartet exclusion on strict interior boxes ($R(\theta) > 0$, $g(\theta) > 0$, $P_j \neq 0$), logging exact covered 4D measure and the remaining $R \approx 0$ boundary frontier in `FRONTIER_LEDGER.md`.
-   - Provides a deterministic zero-float SHA-256 and invariant checker for the four local files under `experiments/product_paper_ripper/mub6_classification/evidence/`.
+   - Provides a deterministic zero-float SHA-256 and invariant checker for the four local files under `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/`.
 
 ### Standalone Rust Architecture & Windows Decoupling
 
@@ -89,7 +89,7 @@ The conclusion "$\{I_6, F^T(\alpha, \beta)/\sqrt{6}\}$ admits no 4-MUB quartet f
 
 ## 4. Local Evidence Schema Gap & Provenance Verification
 
-Direct inspection of `experiments/product_paper_ripper/mub6_classification/evidence/` and `8_checks.py` establishes an exact boundary on what can be verified from local repository files alone:
+Direct inspection of `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/` and `8_checks.py` establishes an exact boundary on what can be verified from local repository files alone:
 
 | Local File | Size (bytes) | Schema & Contents | What Is Verified Locally | Schema Gap (External Assets) |
 |---|---|---|---|---|

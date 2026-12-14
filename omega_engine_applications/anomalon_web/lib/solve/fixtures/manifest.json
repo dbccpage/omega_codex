@@ -1,0 +1,42 @@
+{
+  "schema": "anomalon_web.engine_fixtures.v1",
+  "authority_effect": "None",
+  "generator": "scripts/sync-engine-fixtures.mjs",
+  "files": [
+    {
+      "path": "refused_cap_exceeded.json",
+      "source": "omega_engine/crates_rs/tests/omega_types/fixtures/context_outcome/refused_cap_exceeded.json",
+      "sha256": "fe3e9e0fb865e5af76be50d9b4af144f5ce6ece794ab94ea287864c15059ff23"
+    },
+    {
+      "path": "residual_compute_unknown.json",
+      "source": "omega_engine/crates_rs/tests/omega_types/fixtures/context_outcome/residual_compute_unknown.json",
+      "sha256": "abb9f1ea7afce13e499556b1f939e14a6306f0a4f15ea4042c6b2a24ad05456a"
+    },
+    {
+      "path": "residual_no_known_answer_work_units.json",
+      "source": "omega_engine/crates_rs/tests/omega_types/fixtures/context_outcome/residual_no_known_answer_work_units.json",
+      "sha256": "106fca8cd842852e044f4178ac17cb17bcde44670d4f37aa066137e41c7a2001"
+    },
+    {
+      "path": "residual_time_microusd.json",
+      "source": "omega_engine/crates_rs/tests/omega_types/fixtures/context_outcome/residual_time_microusd.json",
+      "sha256": "da7410d3dad375b05d2d062e59848101e27f992985e0e827f3003737d89019f6"
+    },
+    {
+      "path": "resolved_feasible.json",
+      "source": "omega_engine/crates_rs/tests/omega_types/fixtures/context_outcome/resolved_feasible.json",
+      "sha256": "16d38d92501de57048f5b4e1c86e97f19471ff17ad0176446dda186246be9236"
+    },
+    {
+      "path": "resolved_infeasible.json",
+      "source": "omega_engine/crates_rs/tests/omega_types/fixtures/context_outcome/resolved_infeasible.json",
+      "sha256": "6d8de121e66fdb913abd7d9397a57a7648376e3aa53d178f7afb3ce77250ee11"
+    },
+    {
+      "path": "stopped_operator.json",
+      "source": "omega_engine/crates_rs/tests/omega_types/fixtures/context_outcome/stopped_operator.json",
+      "sha256": "e15b05db47479254da5ae805065c7824d7526342a6f493b716738336b17ac521"
+    }
+  ]
+}

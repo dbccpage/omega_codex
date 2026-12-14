@@ -1213,7 +1213,7 @@ below were verified by actually compiling each file standalone:
 `leanprover/lean4:v4.34.0-rc1`). The version stays v6.3: no theorem, proof,
 claim status, or claim ID changed.
 
-- **E8 receipt gap closed:** `L001ProjectionTransfer.lean` carried no
+- **E8 receipt gap closed:** `ProjectionTransfer.lean` carried no
   trailing `#print axioms` block; its only audit surface was the aggregator
   `AxiomAudit.lean`, which imports sibling modules by name and
   currently compiles in **no** context (the old lake home is retired), so
@@ -1284,7 +1284,7 @@ claim status, or claim ID changed.
 
 ## v6.3 (2026-08-31) — §7.4 mechanized; S13 settled negatively; S14 closed; reference honesty pass
 
-- **S15 closed:** `L004ObserverVisibility.lean` (new, 14 declarations)
+- **S15 closed:** `ObserverVisibility.lean` (new, 14 declarations)
   mechanizes Propositions 7.4.3--7.4.5 and Corollaries 7.4.6--7.4.7 — the
   abstract layer over arbitrary seminormed edge fibers with contractive
   observers, and both witnesses with their defect families realized from
@@ -1301,7 +1301,7 @@ claim status, or claim ID changed.
   scalar coupled gauge, `ω = (1, -1)` has exact quotient obstruction `Φ = 2`,
   lower bound by the triangle inequality, attained at the zero repair, `ω` not
   exact. Mechanized (`QuotientWitness.*`) with an inline replay.
-- **Theorem 4.2 items 2--3 mechanized:** `L005WeightedHierarchy.lean`
+- **Theorem 4.2 items 2--3 mechanized:** `WeightedHierarchy.lean`
   (new, 7 declarations) machine-checks the weighted singleton core
   (`singleton_aggregator_linear`, `singleton_weight_pos`), the RE4 orbit weight
   identification (`orbit_weights_equal`), and the §4.5 counterexample

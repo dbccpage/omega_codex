@@ -1,0 +1,72 @@
+{
+  "certificate_sha256": "51469cd5125493d5af8f73ff0205b4acf455ee1d1e471fdc056941a20bdcadbc",
+  "checker": {
+    "id": "60a83b6948fe1a2150e2defc421ba2f1da89d8608cb984a83537f6bede8970fa",
+    "pinned_manifest": "26eb5e2d6c4ea36a2da0a719e9e6817e37ac47bf04f67ee8b9d8de326cb8a661",
+    "version": "3.0.0"
+  },
+  "control": {
+    "ball": 2312,
+    "counts": {
+      "FAILED": 1,
+      "NORMAL FORM CLASSIFIED": 8,
+      "NORMAL FORM EMPTY": 7
+    },
+    "failed": [
+      [
+        1,
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        "FAILED: sub-ball does not cover the entire closed cell"
+      ]
+    ],
+    "nodes": 16,
+    "root": [
+      0,
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "scope": "all",
+    "verdict": "OPEN"
+  },
+  "mutation": {
+    "altered_radius": "0x1.47ae147ae148cp-5",
+    "altered_record_sha256": "a5adfb8be10fc12cc1be61e85f2abe81cd87d7bdac149f9f91795519150cbfea",
+    "leaf": "leaves/1_0_0_0_0.json.gz",
+    "original_radius": "0x1.47ae147ae148cp-4"
+  },
+  "original": {
+    "ball": 2312,
+    "counts": {
+      "NORMAL FORM CLASSIFIED": 8,
+      "NORMAL FORM EMPTY": 8
+    },
+    "failed": [],
+    "nodes": 16,
+    "root": [
+      0,
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "scope": "all",
+    "verdict": "CLOSED"
+  },
+  "packages": {
+    "numpy": "2.2.6",
+    "python-flint": "0.9.0",
+    "scipy": "1.17.0"
+  },
+  "upstream_revision": "ab10f340db18562797139a8e8cd2abc72aaf9fb4"
+}
