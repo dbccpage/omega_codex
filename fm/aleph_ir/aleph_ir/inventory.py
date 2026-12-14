@@ -45,7 +45,10 @@ contains ``.`` stays one component (``Aleph/0.8.1.0.0.FiniteReportIR.lean``
 is ``Aleph.«0.8.1.0.0.FiniteReportIR»``). ``package`` is resume-key
 metadata. It is not a module prefix. ``component_boundary.display`` still
 joins component text and drops quoting; closure lookup does not use that
-display.
+display. An import is resolved only when exactly one discovered ``.lean``
+file has that identity. A unique path suffix is not a match. Ambiguous,
+external, missing, and unsupported imports leave the closure incomplete.
+``closure_certificate`` is empty unless ``closure_status`` is ``complete``.
 
 Resume key: a stored record is skipped only if ALL of source sha256,
 repository revision, package, pinned toolchain, checked toolchain, parsed
@@ -84,7 +87,9 @@ class SourceRecord:
     pinned_toolchain: str = ""
     checked_toolchain: str = ""
     imports: list = field(default_factory=list)
-    import_closure_digest: str = ""
+    import_closure_digest: str = ""   # invalidation fingerprint, not a certificate
+    closure_certificate: str = ""     # fingerprint only when closure_status is complete
+    closure_status: str = ""          # complete | incomplete
     compile_status: str = "not_attempted"     # ok|failed|not_attempted
     extraction_status: str = "not_attempted"  # ok|failed|not_attempted
     classification: str = "unscanned"         # ok|missing|unsupported|unscanned
@@ -202,6 +207,8 @@ class Inventory:
     def __init__(self, db_path: str):
         self.db_path = os.path.abspath(db_path)
         self.conn = sqlite3.connect(db_path)
+        self._mod_real = ""
+        self._hit_cache = {}
         self.conn.execute("PRAGMA journal_mode=WAL")
         self.conn.execute("""CREATE TABLE IF NOT EXISTS inventory_state(
             path TEXT PRIMARY KEY, sha256 TEXT, classification TEXT,
@@ -282,38 +289,100 @@ class Inventory:
         return dict(self.conn.execute(
             "SELECT classification, COUNT(*) FROM inventory_state GROUP BY 1"))
 
-    def resolution_counts(self) -> dict:
-        """Import edges resolved against the latest discovery snapshot.
+    def _identity_paths(self, key: str) -> list:
+        cached = self._hit_cache.get(key)
+        if cached is not None:
+            return cached
+        hits = [row[0] for row in self.conn.execute(
+            "SELECT path FROM discovery WHERE module_canon=? ORDER BY path",
+            (key,))]
+        self._hit_cache[key] = hits
+        return hits
 
-        An edge is resolved when ``canon_module`` of the import equals
-        ``module_canon`` of some discovered Lean source file. ``package`` is not
-        consulted. Requires ``scan`` to have completed discovery on this
-        connection."""
-        resolved = unresolved = 0
+    def _import_status(self, raw: str) -> str:
+        """Classify one import against discovery.
+
+        ``resolved`` is exactly one ``.lean`` path with that identity.
+        ``ambiguous`` is more than one path. ``unsupported`` is a unique
+        non-``.lean`` path. Otherwise the name denotes one path under the
+        module root: a present file outside this scan is ``external``, a
+        hole in an owned first-component directory is ``missing``, and
+        every other miss is ``external``. No path suffix is consulted.
+        """
+        key = canon_module(raw)
+        hits = self._identity_paths(key)
+        if len(hits) > 1:
+            return "ambiguous"
+        if len(hits) == 1:
+            if hits[0].lower().endswith(".lean"):
+                return "resolved"
+            return "unsupported"
+        comps = module_components(key)
+        if not comps or not self._mod_real:
+            return "unsupported" if not comps else "external"
+        denoted = os.path.join(self._mod_real, *comps) + ".lean"
+        if os.path.isfile(denoted):
+            return "external"
+        owned = os.path.isdir(os.path.join(self._mod_real, comps[0]))
+        return "missing" if owned else "external"
+
+    def resolution_counts(self) -> dict:
+        """Import edges against the latest discovery snapshot.
+
+        ``package`` is not consulted. A unique path suffix is not a hit.
+        Requires ``scan`` to have completed discovery on this connection.
+        """
+        buckets = {
+            "resolved": 0, "ambiguous": 0, "external": 0,
+            "missing": 0, "unsupported": 0,
+        }
         unresolved_names = set()
-        for (imports_json,) in self.conn.execute(
-                "SELECT imports_json FROM discovery"):
-            for raw in json.loads(imports_json):
-                key = canon_module(raw)
-                hit = self.conn.execute(
-                    "SELECT 1 FROM discovery WHERE module_canon=? "
-                    "AND substr(path, -5)='.lean' LIMIT 1",
-                    (key,)).fetchone()
-                if hit:
-                    resolved += 1
-                else:
-                    unresolved += 1
-                    unresolved_names.add(key)
+        for path, imports_json in self.conn.execute(
+                "SELECT path, imports_json FROM discovery"):
+            imports = json.loads(imports_json)
+            if not str(path).lower().endswith(".lean"):
+                for raw in imports:
+                    buckets["unsupported"] += 1
+                    unresolved_names.add(canon_module(raw))
+                continue
+            for raw in imports:
+                status = self._import_status(raw)
+                buckets[status] += 1
+                if status != "resolved":
+                    unresolved_names.add(canon_module(raw))
         duplicates = self.conn.execute(
             "SELECT COUNT(*) FROM ("
-            "SELECT module_canon FROM discovery "
-            "WHERE substr(path, -5)='.lean' GROUP BY module_canon "
+            "SELECT module_canon FROM discovery GROUP BY module_canon "
             "HAVING COUNT(*) > 1)").fetchone()[0]
+        certificates = 0
+        for (blob,) in self.conn.execute(
+                "SELECT record_json FROM inventory_state"):
+            try:
+                rec = json.loads(blob)
+            except (ValueError, TypeError):
+                continue
+            if not isinstance(rec, dict):
+                continue
+            certified = bool(rec.get("closure_certificate"))
+            complete = rec.get("closure_status") == "complete"
+            if certified and not complete:
+                raise ValueError(
+                    "incomplete closure cannot receive a "
+                    "complete-closure certificate")
+            if complete and certified:
+                certificates += 1
+        unresolved = (buckets["ambiguous"] + buckets["external"]
+                      + buckets["missing"] + buckets["unsupported"])
         return {
-            "resolved_import_edges": resolved,
+            "resolved_import_edges": buckets["resolved"],
+            "ambiguous_import_edges": buckets["ambiguous"],
+            "external_import_edges": buckets["external"],
+            "missing_import_edges": buckets["missing"],
+            "unsupported_import_edges": buckets["unsupported"],
             "unresolved_import_edges": unresolved,
             "unresolved_module_names": len(unresolved_names),
             "duplicate_module_identities": duplicates,
+            "complete_closure_certificates": certificates,
         }
 
     def _discover(self, root: str, module_root: str = "") -> int:
@@ -331,6 +400,8 @@ class Inventory:
             module_canon TEXT, imports_json TEXT, size INTEGER)""")
         seen = 0
         scan_real, mod_real = module_root_pair(root, module_root)
+        self._mod_real = mod_real
+        self._hit_cache = {}
         db_real = os.path.realpath(self.db_path)
         own_state = {db_real, db_real + "-wal", db_real + "-shm"}
         for rel in self._walk(root):
@@ -344,8 +415,7 @@ class Inventory:
                 "INSERT INTO discovery VALUES(?,?,?,?,?,?,?)",
                 (rel, hashlib.sha256(data).hexdigest(), git_blob_digest(data),
                  module, canon_module(module),
-                 json.dumps(parse_imports(data.decode("utf-8", "replace"))
-                            if rel.endswith(".lean") else []),
+                 json.dumps(parse_imports(data.decode("utf-8", "replace"))),
                  len(data)))
             seen += 1
         self.conn.execute(
@@ -353,35 +423,66 @@ class Inventory:
         self.conn.commit()
         return seen
 
-    def _closure_digest(self, imports: list) -> str:
-        """Transitive import digest resolved against the complete pass-1
-        discovery set (bounded, cycle-safe). The lookup key is
-        ``canon_module``: structured components, not a flattened name.
-        Unknown/external imports contribute that key only (marked '?');
-        if such a dependency later appears in the tree, the digest
-        changes and the importer is invalidated."""
+    def _closure_report(self, imports: list) -> tuple:
+        """Return ``(fingerprint, certificate, status)``.
+
+        The fingerprint covers every reached name. A resolved name
+        contributes its source sha256 and its imports. An ambiguous name
+        contributes no source sha256. External, missing, and unsupported
+        names contribute ``?``. The certificate equals the fingerprint
+        only when every reached name is resolved and the walk is not
+        truncated. Otherwise the certificate is empty.
+        """
         seen, frontier, parts = set(), [canon_module(m) for m in imports], []
+        incomplete = False
         while frontier and len(seen) < 100000:
             mod = frontier.pop()
             if mod in seen:
                 continue
             seen.add(mod)
-            row = self.conn.execute(
+            status = self._import_status(mod)
+            if status != "resolved":
+                incomplete = True
+                mark = "ambiguous" if status == "ambiguous" else (
+                    "unsupported" if status == "unsupported" else "?")
+                parts.append(f"{mod}={mark}")
+                continue
+            rows = self.conn.execute(
                 "SELECT sha256, imports_json FROM discovery "
-                "WHERE module_canon=? AND substr(path, -5)='.lean' "
-                "ORDER BY path LIMIT 1", (mod,)).fetchone()
-            if row:
-                parts.append(f"{mod}={row[0]}")
-                frontier.extend(canon_module(m) for m in json.loads(row[1]))
-            else:
-                parts.append(f"{mod}=?")
-        return hashlib.sha256("\n".join(sorted(parts)).encode()).hexdigest()
+                "WHERE module_canon=? ORDER BY path", (mod,)).fetchall()
+            if len(rows) != 1:
+                incomplete = True
+                parts.append(f"{mod}=ambiguous")
+                continue
+            parts.append(f"{mod}={rows[0][0]}")
+            frontier.extend(
+                canon_module(m) for m in json.loads(rows[0][1]))
+        if any(mod not in seen for mod in frontier):
+            incomplete = True
+            parts.append("truncated")
+        fingerprint = hashlib.sha256(
+            "\n".join(sorted(parts)).encode()).hexdigest()
+        if incomplete:
+            return fingerprint, "", "incomplete"
+        return fingerprint, fingerprint, "complete"
+
+    def _stored_closure(self, rel: str, imports: list) -> tuple:
+        """Closure written on a record. Non-Lean files are not certified."""
+        fingerprint, certificate, status = self._closure_report(imports)
+        if not str(rel).lower().endswith(".lean"):
+            return fingerprint, "", "incomplete"
+        return fingerprint, certificate, status
+
+    def _closure_digest(self, imports: list) -> str:
+        """Invalidation fingerprint. Not a complete-closure certificate."""
+        return self._closure_report(imports)[0]
 
     @staticmethod
     def _mismatch_reasons(known: Optional[dict], *, sha256, repo_revision,
                           package, pinned_toolchain, checked_toolchain,
                           imports, closure_digest, module=None,
-                          root_id="") -> list:
+                          root_id="", closure_status=None,
+                          closure_certificate=None) -> list:
         """Resume-key components that differ from the current scan.
         Empty means the stored record may be skipped as current."""
         if not known:
@@ -394,6 +495,8 @@ class Inventory:
                 ("checked_toolchain", checked_toolchain),
                 ("imports", imports),
                 ("import_closure_digest", closure_digest),
+                ("closure_status", closure_status),
+                ("closure_certificate", closure_certificate),
                 ("module", module)):
             if current is not None and known.get(name, "" if name != "imports"
                                                 else []) != current:
@@ -410,13 +513,16 @@ class Inventory:
     def _resume_key_matches(known: Optional[dict], *, sha256, repo_revision,
                             package, pinned_toolchain, checked_toolchain,
                             imports, closure_digest, module=None,
-                            root_id="") -> bool:
+                            root_id="", closure_status=None,
+                            closure_certificate=None) -> bool:
         """Skip only when every input to classification is unchanged."""
         return bool(known) and not Inventory._mismatch_reasons(
             known, sha256=sha256, repo_revision=repo_revision,
             package=package, pinned_toolchain=pinned_toolchain,
             checked_toolchain=checked_toolchain, imports=imports,
-            closure_digest=closure_digest, module=module, root_id=root_id)
+            closure_digest=closure_digest, module=module, root_id=root_id,
+            closure_status=closure_status,
+            closure_certificate=closure_certificate)
 
     @staticmethod
     def _was_current(known: Optional[dict], classification_col) -> bool:
@@ -469,13 +575,22 @@ class Inventory:
         stats["seen"] = self._discover(root, module_root)
 
         def snapshot(rel, sha, blob, module, imports, closure, size,
-                     classification, stale, reason):
+                     classification, stale, reason, certificate, cstatus):
+            if cstatus != "complete" and certificate:
+                raise ValueError(
+                    "incomplete closure cannot receive a "
+                    "complete-closure certificate")
+            if cstatus == "complete" and certificate != closure:
+                raise ValueError(
+                    "complete-closure certificate must equal its fingerprint")
             return SourceRecord(
                 path=rel, repo_revision=repo_revision, git_blob=blob,
                 sha256=sha, package=package, module=module,
                 pinned_toolchain=pinned_toolchain,
                 checked_toolchain=checked_toolchain, imports=imports,
-                import_closure_digest=closure, classification=classification,
+                import_closure_digest=closure,
+                closure_certificate=certificate, closure_status=cstatus,
+                classification=classification,
                 size=size, root_id=rid, stale=stale, stale_reason=reason)
 
         # Pass 2a: immediate invalidation sweep over the complete
@@ -490,12 +605,12 @@ class Inventory:
             "FROM discovery ORDER BY path")
         for rel, sha, blob, module, imports_json, size in rows:
             imports = json.loads(imports_json)
-            closure = self._closure_digest(imports)
+            closure, certificate, cstatus = self._stored_closure(rel, imports)
             known, col_class, backfill = self._known(rel)
             if known is None:
                 self._store(snapshot(rel, sha, blob, module, imports,
                                      closure, size, "unscanned", True,
-                                     "unprocessed"))
+                                     "unprocessed", "", "incomplete"))
                 self.conn.execute("INSERT INTO pending VALUES(?,?)",
                                   (rel, closure))
                 writes += 1
@@ -504,7 +619,9 @@ class Inventory:
                     known, sha256=sha, repo_revision=repo_revision,
                     package=package, pinned_toolchain=pinned_toolchain,
                     checked_toolchain=checked_toolchain, imports=imports,
-                    closure_digest=closure, module=module, root_id=rid)
+                    closure_digest=closure, module=module, root_id=rid,
+                    closure_status=cstatus,
+                    closure_certificate=certificate)
                 if not reasons:
                     stats["skipped"] += 1
                     if backfill:  # legacy record: fill root_id/stale fields
@@ -520,7 +637,7 @@ class Inventory:
                 if not known:  # corrupt record: no identity to retain
                     self._store(snapshot(rel, sha, blob, module, imports,
                                          closure, size, "unscanned", True,
-                                         "corrupt_record"))
+                                         "corrupt_record", "", "incomplete"))
                 else:
                     # Demote, retaining last-known identity/environment
                     # for derived-evidence invalidation downstream.
@@ -539,6 +656,8 @@ class Inventory:
                     rec.stale = True
                     rec.compile_status = "not_attempted"
                     rec.extraction_status = "not_attempted"
+                    rec.closure_certificate = ""
+                    rec.closure_status = "incomplete"
                     if not rec.root_id:
                         rec.root_id = rid
                     self._store(rec)
@@ -619,9 +738,12 @@ class Inventory:
             "SELECT d.path, d.sha256, d.git_blob, d.module, "
             "d.imports_json, d.size, p.closure_digest FROM pending p "
             "JOIN discovery d ON d.path = p.path ORDER BY d.path" + limit)
-        for rel, sha, blob, module, imports_json, size, closure in rows:
+        for rel, sha, blob, module, imports_json, size, _pending in rows:
+            closure, certificate, cstatus = self._stored_closure(
+                rel, json.loads(imports_json))
             rec = snapshot(rel, sha, blob, module, json.loads(imports_json),
-                           closure, size, "ok", False, "")
+                           closure, size, "ok", False, "",
+                           certificate, cstatus)
             if not rel.endswith(".lean") or toolchain_mismatch:
                 rec.classification = "unsupported"
                 stats["unsupported"] += 1
