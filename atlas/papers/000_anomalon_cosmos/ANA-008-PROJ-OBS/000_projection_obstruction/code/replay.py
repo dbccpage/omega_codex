@@ -820,9 +820,9 @@ def _lean_only_second_derivative_dispositions() -> ClaimEvidence:
         statement_scope="the Appendix B product-rule assembly and commutator-norm layer",
         algorithm="explicit capability refusal",
         witness={
-            "E4-second": "L003SecondDerivBound.lean "
+            "E4-second": "SecondDerivBound.lean "
                          "(SecondDerivBound.product_rule_second_deriv_bound)",
-            "E4-commutator": "L003DoubleCommutatorEstimates.lean "
+            "E4-commutator": "DoubleCommutatorEstimates.lean "
                              "(double_factor_k1, double_factor_k2: the numerical "
                              "factors only; the inequalities are hypotheses)",
         },
@@ -850,9 +850,9 @@ def _lean_only_observer_dispositions() -> ClaimEvidence:
         statement_scope="Proposition 7.4.7-B and the §7.4.10 quotient witness",
         algorithm="explicit capability refusal",
         witness={
-            "H8": "L004ObserverVisibility.lean "
+            "H8": "ObserverVisibility.lean "
                   "(Coupled.full_coverage, joint_kernel_nontrivial, allGreen_forces_zero)",
-            "H9": "L004ObserverVisibility.lean "
+            "H9": "ObserverVisibility.lean "
                   "(QuotientWitness.repair_mass_ge_two, repair_mass_attained, omega_not_exact)",
             "paper_replays": "inline in §7.4.7-B and §7.4.10",
         },
