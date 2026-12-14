@@ -1017,14 +1017,10 @@ roots = [
 # Paper 000 finite memory bounds. Core only. Pinned toolchain stays v4.33.0.
 [[lean_lib]]
 name = "CognitiveWarfare"
+# Remaining historical roots; numbered bodies are in CognitiveWarfareAlephSources.
 srcDir = "lean4"
 roots = [
-  "CognitiveWarfare.Paper003Bell",
-  "CognitiveWarfare.DeficiencyLp",
-  "CognitiveWarfare.CochainBoundary",
   "CognitiveWarfare.SyntheticTrials",
-  "CognitiveWarfare.ObserverCompletion",
-  "CognitiveWarfare.BenchmarkWarrant",
 ]
 needs = ["CognitiveWarfareAlephSources"]
 
@@ -1032,25 +1028,12 @@ needs = ["CognitiveWarfareAlephSources"]
 # from Lean 4.35 to 4.33 (shims only). Core only; axioms within propext and Quot.sound.
 [[lean_lib]]
 name = "CognitiveWarfareSource"
+# Remaining historical roots; numbered bodies are in CognitiveWarfareAlephSources.
 srcDir = "lean4"
 roots = [
-  "CognitiveWarfare.Source.AdaptiveQueries",
   "CognitiveWarfare.Source.ArchiveOwedCensus",
-  "CognitiveWarfare.Source.BoundedLoss",
-  "CognitiveWarfare.Source.CapBoundedElimination",
-  "CognitiveWarfare.Source.CheckedArchive",
-  "CognitiveWarfare.Source.ContextGraphBoundary",
-  "CognitiveWarfare.Source.FiberMinimax",
-  "CognitiveWarfare.Source.FinitePrefixBudget",
-  "CognitiveWarfare.Source.FiniteSupportGluing",
-  "CognitiveWarfare.Source.JointReportStopping",
-  "CognitiveWarfare.Source.LatencyEndpoints",
-  "CognitiveWarfare.Source.PairwiseGlobalObstruction",
   "CognitiveWarfare.Source.ProgrammeProtocols",
-  "CognitiveWarfare.Source.ReportFibers",
-  "CognitiveWarfare.Source.SharedReportRanking",
   "CognitiveWarfare.Source.UnitCatalogue",
-  "CognitiveWarfare.Source.WholeFiberAcceptance",
 ]
 needs = ["CognitiveWarfareAlephSources"]
 
@@ -1936,6 +1919,25 @@ roots = ["Majorana.ReadoutObstructions"]
 name = "CognitiveWarfareAlephSources"
 srcDir = "fm/lean"
 roots = [
+  "Aleph.\u00ab0.2.4.10.0.AdaptiveQueries\u00bb",
+  "Aleph.\u00ab0.2.4.11.0.ObserverCompletion\u00bb",
+  "Aleph.\u00ab0.2.4.12.0.CheckedArchive\u00bb",
+  "Aleph.\u00ab0.2.4.13.0.FinitePrefixBudget\u00bb",
+  "Aleph.\u00ab0.2.4.14.0.JointReportStopping\u00bb",
+  "Aleph.\u00ab0.2.4.15.0.LatencyEndpoints\u00bb",
+  "Aleph.\u00ab0.2.4.16.0.ReportFibers\u00bb",
+  "Aleph.\u00ab0.2.4.17.0.SharedReportRanking\u00bb",
+  "Aleph.\u00ab0.2.4.18.0.WholeFiberAcceptance\u00bb",
+  "Aleph.\u00ab0.2.4.19.0.BoundedLoss\u00bb",
+  "Aleph.\u00ab0.4.1.13.10.CochainBoundary\u00bb",
+  "Aleph.\u00ab0.4.1.13.6.FiniteSupportGluing\u00bb",
+  "Aleph.\u00ab0.4.1.13.7.CapBoundedElimination\u00bb",
+  "Aleph.\u00ab0.4.1.13.8.ContextGraphBoundary\u00bb",
+  "Aleph.\u00ab0.4.1.13.9.PairwiseGlobalObstruction\u00bb",
+  "Aleph.\u00ab0.6.4.2.3.Paper003Bell\u00bb",
+  "Aleph.\u00ab0.6.4.2.4.DeficiencyLp\u00bb",
+  "Aleph.\u00ab0.6.4.2.5.FiberMinimax\u00bb",
+  "Aleph.\u00ab0.6.4.3.0.BenchmarkWarrant\u00bb",
   "Aleph.\u00ab0.2.4.9.0.InstitutionRecovery\u00bb",
   "Aleph.\u00ab0.1.6.0.0.Paper000Relational\u00bb",
   "Aleph.\u00ab0.1.6.1.0.SourceMinimumRSI\u00bb",

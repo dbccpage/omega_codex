@@ -1,4 +1,4 @@
-import CognitiveWarfare.Source.AdaptiveQueries
+import Aleph.«0.2.4.10.0.AdaptiveQueries»
 
 /-!
 Panel decoding on a list of cases, agreement of binary decision plans, and finite
