@@ -1,4 +1,4 @@
-import Aleph.ResearchYardstick
+import Aleph.«0.0.2.5.6.Yardstick»
 
 /-! False-statement certificates for the fifteen Yardstick theorems.
 These theorems are falsity certificates. Their own mutants drop the outer negation, giving the same M01-M15 statements.

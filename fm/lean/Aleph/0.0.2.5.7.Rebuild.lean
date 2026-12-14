@@ -1,4 +1,4 @@
-import Aleph.ResearchYardstick
+import Aleph.«0.0.2.5.6.Yardstick»
 
 /-! General reconstruction from a supplied pair, and a separate replay on
 the Boolean presentation that the existing Codex uses. -/

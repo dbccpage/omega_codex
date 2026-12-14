@@ -1,7 +1,7 @@
-import Aleph.ResearchApartnessFibres
+import Aleph.«0.0.2.5.2.ApartnessFibres»
 import Contextuality.ContextualModels
-import Aleph.ResearchHalfExchangeExtension
-import Aleph.ResearchOrientationPrice
+import Aleph.«1.1.0.0.200.HalfExchangeExtension»
+import Aleph.«0.0.2.5.8.OrientationPrice»
 
 namespace Unnamed.ReviewMutants
 

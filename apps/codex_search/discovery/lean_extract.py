@@ -39,7 +39,7 @@ REPO_ROOT = Path(__file__).resolve().parents[3]
 FM_LEAN = REPO_ROOT / "fm" / "lean"
 LEAN_EXTRACTOR = Path(__file__).resolve().with_name("extract_aleph_env.lean")
 INVENTORY_JSONL = REPO_ROOT / "apps" / "codex_search" / "state" / "lean_source_inventory.jsonl.gz"
-OWNERS_TSV = FM_LEAN / "Aleph" / "DeclarationOwners.tsv"
+OWNERS_TSV = FM_LEAN / "verification" / "aleph_declaration_owners_0a869c16.tsv"
 DEFAULT_OUT = REPO_ROOT / "apps" / "codex_search" / "state" / "aleph_declarations_pilot.jsonl"
 DEFAULT_RECEIPT = Path(__file__).resolve().parent / "receipts" / "aleph_extraction_receipt.json"
 

@@ -21,10 +21,10 @@
     "9": "R7"
   },
   "counts": {
-    "address_files": 733,
-    "address_nodes": 718,
+    "address_files": 747,
+    "address_nodes": 732,
     "shared_addresses": 15,
-    "named_root_modules": 15,
+    "named_root_modules": 1,
     "discovery_redirects": 29
   },
   "tree": {
@@ -347,6 +347,100 @@
                         {
                           "stem": "UnaryDescent",
                           "file": "fm/lean/Aleph/0.0.2.4.1.UnaryDescent.lean"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "5": {
+                  "children": {
+                    "0": {
+                      "address": "0.0.2.5.0",
+                      "rung": "R0",
+                      "files": [
+                        {
+                          "stem": "UnnamedStructure",
+                          "file": "fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean"
+                        }
+                      ]
+                    },
+                    "1": {
+                      "address": "0.0.2.5.1",
+                      "rung": "R0",
+                      "files": [
+                        {
+                          "stem": "ApartFirst",
+                          "file": "fm/lean/Aleph/0.0.2.5.1.ApartFirst.lean"
+                        }
+                      ]
+                    },
+                    "2": {
+                      "address": "0.0.2.5.2",
+                      "rung": "R0",
+                      "files": [
+                        {
+                          "stem": "ApartnessFibres",
+                          "file": "fm/lean/Aleph/0.0.2.5.2.ApartnessFibres.lean"
+                        }
+                      ]
+                    },
+                    "3": {
+                      "address": "0.0.2.5.3",
+                      "rung": "R0",
+                      "files": [
+                        {
+                          "stem": "Presentations",
+                          "file": "fm/lean/Aleph/0.0.2.5.3.Presentations.lean"
+                        }
+                      ]
+                    },
+                    "4": {
+                      "address": "0.0.2.5.4",
+                      "rung": "R0",
+                      "files": [
+                        {
+                          "stem": "Reflective",
+                          "file": "fm/lean/Aleph/0.0.2.5.4.Reflective.lean"
+                        }
+                      ]
+                    },
+                    "5": {
+                      "address": "0.0.2.5.5",
+                      "rung": "R0",
+                      "files": [
+                        {
+                          "stem": "ReflectionBridges",
+                          "file": "fm/lean/Aleph/0.0.2.5.5.ReflectionBridges.lean"
+                        }
+                      ]
+                    },
+                    "6": {
+                      "address": "0.0.2.5.6",
+                      "rung": "R0",
+                      "files": [
+                        {
+                          "stem": "Yardstick",
+                          "file": "fm/lean/Aleph/0.0.2.5.6.Yardstick.lean"
+                        }
+                      ]
+                    },
+                    "7": {
+                      "address": "0.0.2.5.7",
+                      "rung": "R0",
+                      "files": [
+                        {
+                          "stem": "Rebuild",
+                          "file": "fm/lean/Aleph/0.0.2.5.7.Rebuild.lean"
+                        }
+                      ]
+                    },
+                    "8": {
+                      "address": "0.0.2.5.8",
+                      "rung": "R0",
+                      "files": [
+                        {
+                          "stem": "OrientationPrice",
+                          "file": "fm/lean/Aleph/0.0.2.5.8.OrientationPrice.lean"
                         }
                       ]
                     }
@@ -7451,6 +7545,46 @@
                           "file": "fm/lean/Aleph/1.1.0.0.198.FiniteDistinction.lean"
                         }
                       ]
+                    },
+                    "199": {
+                      "address": "1.1.0.0.199",
+                      "rung": "R1",
+                      "files": [
+                        {
+                          "stem": "QuantumFork",
+                          "file": "fm/lean/Aleph/1.1.0.0.199.QuantumFork.lean"
+                        }
+                      ]
+                    },
+                    "200": {
+                      "address": "1.1.0.0.200",
+                      "rung": "R1",
+                      "files": [
+                        {
+                          "stem": "HalfExchangeExtension",
+                          "file": "fm/lean/Aleph/1.1.0.0.200.HalfExchangeExtension.lean"
+                        }
+                      ]
+                    },
+                    "201": {
+                      "address": "1.1.0.0.201",
+                      "rung": "R1",
+                      "files": [
+                        {
+                          "stem": "LggrVIII",
+                          "file": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean"
+                        }
+                      ]
+                    },
+                    "202": {
+                      "address": "1.1.0.0.202",
+                      "rung": "R1",
+                      "files": [
+                        {
+                          "stem": "WorldLGGRWitness",
+                          "file": "fm/lean/Aleph/1.1.0.0.202.WorldLGGRWitness.lean"
+                        }
+                      ]
                     }
                   }
                 }
@@ -8167,6 +8301,16 @@
                           "file": "fm/lean/Aleph/1.2.0.0.53.ProfilePreorderBridge.lean"
                         }
                       ]
+                    },
+                    "54": {
+                      "address": "1.2.0.0.54",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "LocalDifference",
+                          "file": "fm/lean/Aleph/1.2.0.0.54.LocalDifference.lean"
+                        }
+                      ]
                     }
                   }
                 },
@@ -8214,21 +8358,7 @@
     }
   },
   "named_root_modules": [
-    "fm/lean/Aleph/FiniteDistinctionAlephCheck.lean",
-    "fm/lean/Aleph/LggrVIII.lean",
-    "fm/lean/Aleph/ResearchApartFirst.lean",
-    "fm/lean/Aleph/ResearchApartnessFibres.lean",
-    "fm/lean/Aleph/ResearchHalfExchangeExtension.lean",
-    "fm/lean/Aleph/ResearchLocalDifference.lean",
-    "fm/lean/Aleph/ResearchOrientationPrice.lean",
-    "fm/lean/Aleph/ResearchPresentations.lean",
-    "fm/lean/Aleph/ResearchQuantumFork.lean",
-    "fm/lean/Aleph/ResearchRebuild.lean",
-    "fm/lean/Aleph/ResearchReflectionBridges.lean",
-    "fm/lean/Aleph/ResearchReflective.lean",
-    "fm/lean/Aleph/ResearchUnnamedStructure.lean",
-    "fm/lean/Aleph/ResearchYardstick.lean",
-    "fm/lean/Aleph/WorldLGGRWitness.lean"
+    "fm/lean/Aleph/FiniteDistinctionAlephCheck.lean"
   ],
   "discovery_redirects": [
     {

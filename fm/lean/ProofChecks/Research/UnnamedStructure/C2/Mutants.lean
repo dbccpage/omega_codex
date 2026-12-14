@@ -1,4 +1,4 @@
-import Aleph.ResearchUnnamedStructure
+import Aleph.«0.0.2.5.0.UnnamedStructure»
 
 namespace Unnamed.C2Mutants
 

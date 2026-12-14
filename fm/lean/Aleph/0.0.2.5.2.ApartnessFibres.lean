@@ -1,4 +1,4 @@
-import Aleph.ResearchApartFirst
+import Aleph.«0.0.2.5.1.ApartFirst»
 
 namespace Unnamed.ApartFirst
 
