@@ -564,11 +564,11 @@ def build_sample_woland_packets() -> dict[str, Any]:
     pkt2 = build_worker_packet(
         goal_id="GOAL-LLR-APPEND-002",
         frozen_statement=(
-            "Formalize the obstruction to appending or prepending partition-only words K(w): "
-            "prove K [7] = K [8] while K [7, 7] != K [7, 8] and K [7, 7] != K [8, 7], derive "
-            "the witnessed Obstruction.O witness blocking any partition-only append/prepend decoder, "
-            "and demonstrate that retaining the ordered literal dictionary (word, dict) as in LLR "
-            "(Aleph.FiniteReport.IR.combine) removes the obstruction and reconstructs u ++ v."
+            "For the last-literal partitionWord, establish the concrete append and prepend "
+            "obstructions on [7] and [8] and their no-decoder consequences for the literal 7. "
+            "Establish that any refinement retaining the base partition and adequate for all "
+            "one-literal appends is injective. For structural LLR certificates, establish "
+            "combine_normalizeColumn and combine_reconstructs with option-valued decoding."
         ),
         trusted_environment={
             "lean_toolchain": "leanprover/lean4:v4.33.0",
@@ -595,7 +595,7 @@ def build_sample_woland_packets() -> dict[str, Any]:
             },
             {
                 "fqn": "Aleph.FiniteReport.IR.combine_reconstructs",
-                "statement": "a.Structural -> b.Structural -> (combine a b).Structural /\\ decode (combine a b).word (combine a b).dict = pure (u ++ v)",
+                "statement": "a.Structural -> b.Structural -> (combine a b).Structural /\\ decode (combine a b).word (combine a b).dict = (do let u <- decode a.word a.dict; let v <- decode b.word b.dict; pure (u ++ v))",
                 "source": "PR #1254 fm/lean/Aleph/0.8.1.0.7.LastLiteralAppend.lean",
             },
             {
@@ -675,12 +675,13 @@ def build_sample_woland_packets() -> dict[str, Any]:
         target_rel_path="fm/lean/Aleph/0.8.1.0.8.PartitionAppendObstruction.lean",
         allowed_axioms=("propext", "Quot.sound"),
         expected_theorems=(
-            "partition_append_obstruction",
-            "partition_prepend_obstruction",
-            "no_partition_append_decoder",
-            "no_partition_prepend_decoder",
-            "combine_normalizeColumn",
-            "combine_reconstructs",
+            "Aleph.FiniteReport.IR.partition_append_obstruction",
+            "Aleph.FiniteReport.IR.partition_prepend_obstruction",
+            "Aleph.FiniteReport.IR.no_partition_append_decoder",
+            "Aleph.FiniteReport.IR.no_partition_prepend_decoder",
+            "Aleph.FiniteReport.IR.adequate_partition_refinement_injective",
+            "Aleph.FiniteReport.IR.combine_normalizeColumn",
+            "Aleph.FiniteReport.IR.combine_reconstructs",
         ),
     )
     receipt3 = execute_host_lean_verifier(
@@ -702,7 +703,7 @@ def build_sample_woland_packets() -> dict[str, Any]:
     outcome2 = record_verifier_outcome(
         receipt=receipt2,
         used_premises=["partition_append_obstruction", "partition_prepend_obstruction", "obstruction_blocks_descent", "combine_reconstructs"],
-        failed_attempts=["Initial rw [<- hf [7]] needed change K ([7] ++ [7]) = K ([8] ++ [7])"],
+        failed_attempts=[],
         expected_goal_id="GOAL-LLR-APPEND-002",
     )
     outcome3 = record_verifier_outcome(
