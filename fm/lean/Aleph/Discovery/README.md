@@ -2,7 +2,7 @@
 
 The migration from `c3e0477ac3a64f4fbc1470731a8cd021aca1bf06` covers all 78 files in the original directory. The 29 Lean implementations now live in flat, numbered files in [Aleph](../). [Aleph.lean](../../Aleph.lean) imports each directly. The previous 29 module paths are forwarding imports for existing consumers. Declaration namespaces are preserved. Keep controls, claim ledgers and historical evidence here.
 
-[OWNERS.tsv](OWNERS.tsv) records the original source blob, numbered filename, namespace, rung, public theorem count and subject for every module. The addresses below are new placement choices within the existing graph. Import edges determine dependencies. An address supplies a reading position.
+[OWNERS.tsv](OWNERS.tsv) records the original source blob, numbered filename, namespace, rung, public theorem count and subject for every module. The addresses below are new placement choices within the existing graph. Import edges determine dependencies. An address supplies a reading position. The filename prefix is that address, and [_aleph_tree.json](../_aleph_tree.json) lists the same prefixes as the tree.
 
 | Rung | Address range | Role | Files |
 | --- | --- | --- | ---: |
@@ -13,7 +13,7 @@ The migration from `c3e0477ac3a64f4fbc1470731a8cd021aca1bf06` covers all 78 file
 
 ## Review and limits
 
-The source comparison retained 1,506 public declaration names and kinds, including 1,145 public theorems. Three map definitions were added. A name match alone cannot establish equality of types or proofs. There is one implementation per migrated file. Consolidating mathematically equivalent statements across owners requires separate proof.
+The source comparison retained 1,506 public declaration names and kinds, including 1,145 public theorems. Three map definitions were added. A name match alone cannot establish equality of types or proofs. There is one implementation per migrated file. Consolidating mathematically equivalent statements across owners requires separate proof. The aggregate imports each owner beside the nearest smaller reading address already imported in `Aleph.lean`.
 
 - The split-complex example now names the differential and both components of epsilon. The commutation proof is definitional for this example. The zero-coordinate equality follows directly from separate additivity. The older nonnegativity parameter remains for callers.
 - The projection-obstruction audit has 352 public theorem references. The three ledgers contain 117 projection, 152 Cogops and 708 Pfp claims. The checker validates row counts and IDs, the projection audit links, and formalized Pfp references, including the two owners of the scope claim. A claim can remain partial, external or open.
@@ -22,7 +22,7 @@ The source comparison retained 1,506 public declaration names and kinds, includi
 
 ## Replay from the repository root
 
-Use an ordinary Python interpreter with assertions enabled. The owner check includes the graph addresses and aggregate imports. The graph check independently compares the generated file with the sources. With the baseline commit available in local Git history, `--check-history` also verifies each original blob at its original path and the retention of public declaration names and kinds; this is not a type or proof equivalence check.
+Use an ordinary Python interpreter with assertions enabled. The owner check includes the graph addresses, the address tree, and aggregate import placement. The graph check independently compares `aleph_dag.json` and `_aleph_tree.json` with the sources. With the baseline commit available in local Git history, `--check-history` also verifies each original blob at its original path and the retention of public declaration names and kinds; this is not a type or proof equivalence check.
 
 ```bash
 set -e

@@ -109,6 +109,16 @@ def check(check_baseline=False):
         by_owner[node["path"]] = (ns, decls)
         by_title[old.stem] = names
     require(len(theorem_names) == 1145, "public theorem census or namespace collision")
+    tree_path = ALEPH / "_aleph_tree.json"
+    require(tree_path.is_file(), "missing address tree")
+    saved_tree = json.loads(tree_path.read_text(encoding="utf-8"))
+    require(saved_tree == dag.address_tree_document(),
+            "address tree does not match filenames and OWNERS.tsv")
+    place_errors = dag.owner_import_place_errors(
+        dag.AGGREGATE.read_text(encoding="utf-8"),
+        [Path(row["owner"]).stem for row in owners],
+    )
+    require(not place_errors, place_errors[:3])
     if check_baseline:
         require((retained, added) == (1506, 3),
                 f"historical declaration census differs: retained={retained}, added={added}")

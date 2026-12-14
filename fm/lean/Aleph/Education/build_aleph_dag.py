@@ -17,6 +17,7 @@ modules. Declaration names are read from comment-stripped source.
 from __future__ import annotations
 
 import collections
+import csv
 import hashlib
 import json
 import re
@@ -32,6 +33,7 @@ FM_LEAN = REPO_ROOT / "fm" / "lean"
 ALEPH_DIR = FM_LEAN / "Aleph"
 AGGREGATE = FM_LEAN / "Aleph.lean"
 OUT_PATH = Path(__file__).resolve().parent / "aleph_dag.json"
+ADDRESS_TREE_PATH = ALEPH_DIR / "_aleph_tree.json"
 EXTERNAL_MATH = ALEPH_DIR / "AlephExternal"
 
 RUNGS = [
@@ -834,6 +836,7 @@ def build_dag() -> dict[str, Any]:
             "external_import edges are header imports that do not resolve to an Aleph module. A file path is recorded when the module name matches a tracked Lean file under a Lake srcDir.",
             "There is no crosswalk_bridge edge. Those cosmos_dag links pointed at atlas, U0, and U1 paths that are not Aleph imports.",
             "Rungs are the cosmos_dag display buckets. A numbered module uses the second component of its reading address. They are not a separate proof of dependence.",
+            "fm/lean/Aleph/_aleph_tree.json nests those flat filenames by address components. Each leaf rung uses this same second-component map.",
             "Declaration counts include private, protected, noncomputable, unsafe, partial, and meta. A lemma is counted as a theorem and marked syntax=lemma.",
             "uses_mathlib is true only when a header import is Mathlib or Mathlib.*. Comment mentions do not count.",
             "uses_classical is true when the comment-stripped source contains the identifier Classical.",
@@ -1012,6 +1015,161 @@ def validate(dag: dict[str, Any]) -> list[str]:
     return errors
 
 
+def reading_address_key(stem: str) -> tuple[int, ...] | None:
+    """Numeric components of a flat `<address>.<Stem>` module, or None."""
+    if "." not in stem:
+        return None
+    address, _title = stem.rsplit(".", 1)
+    components = address.split(".")
+    if len(components) < 2 or not all(component.isdigit() for component in components):
+        return None
+    return tuple(int(component) for component in components)
+
+
+def address_text(key: tuple[int, ...]) -> str:
+    return ".".join(str(part) for part in key)
+
+
+def discovery_owner_rows() -> list[dict[str, str]]:
+    path = ALEPH_DIR / "Discovery" / "OWNERS.tsv"
+    with path.open(encoding="utf-8", newline="") as handle:
+        rows = list(csv.DictReader(handle, delimiter="\t", strict=True))
+    if len(rows) != 29:
+        raise SystemExit(f"OWNERS.tsv: expected 29 rows, got {len(rows)}")
+    return rows
+
+
+def address_tree_document() -> dict[str, Any]:
+    """Nest flat Aleph filenames by the address written in the filename."""
+    entries: list[tuple[tuple[int, ...], str, str]] = []
+    named: list[str] = []
+    for path in ALEPH_DIR.glob("*.lean"):
+        posix = path.relative_to(REPO_ROOT).as_posix()
+        key = reading_address_key(path.stem)
+        if key is None:
+            named.append(posix)
+            continue
+        address, title = path.stem.rsplit(".", 1)
+        if address_text(key) != address or posix != f"fm/lean/Aleph/{address}.{title}.lean":
+            raise SystemExit(f"filename prefix is not its tree path: {posix}")
+        entries.append((key, title, posix))
+    entries.sort()
+    named.sort()
+    leaves: dict[tuple[int, ...], list[str]] = {}
+    tree: dict[str, Any] = {}
+    for key, title, posix in entries:
+        node = tree
+        components = [str(part) for part in key]
+        for component in components[:-1]:
+            slot = node.setdefault(component, {})
+            if "files" in slot:
+                raise SystemExit(f"{address_text(key)} extends a leaf address")
+            node = slot.setdefault("children", {})
+        last = components[-1]
+        slot = node.setdefault(
+            last,
+            {"address": address_text(key), "rung": ALEPH_BRANCH_RUNG[str(key[1])], "files": []},
+        )
+        if "files" not in slot:
+            raise SystemExit(f"{address_text(key)} collides with an internal address node")
+        slot["files"].append({"stem": title, "file": posix})
+        leaves.setdefault(key, []).append(posix)
+    redirects = []
+    for row in discovery_owner_rows():
+        owner_name = row["owner"].replace("\\", "/")
+        key = reading_address_key(Path(owner_name).stem)
+        owner_path = f"fm/lean/Aleph/{owner_name}"
+        if key is None or owner_path not in leaves.get(key, []):
+            raise SystemExit(f"owner file is not the address leaf: {owner_name}")
+        rung = ALEPH_BRANCH_RUNG[str(key[1])]
+        if row["rung"] != rung:
+            raise SystemExit(f"rung {row['rung']} != branch rung {rung} for {owner_name}")
+        legacy = row["legacy"].replace("\\", "/")
+        redirects.append(
+            {
+                "legacy": f"fm/lean/Aleph/Discovery/{legacy}",
+                "owner": f"fm/lean/Aleph/{owner_name}",
+                "address": address_text(key),
+                "rung": rung,
+            }
+        )
+    redirects.sort(key=lambda item: tuple(int(part) for part in item["address"].split(".")))
+    return {
+        "schema": "aleph_address_tree_v1",
+        "root": "fm/lean/Aleph",
+        "notes": [
+            "Flat files fm/lean/Aleph/<address>.<Stem>.lean are nested by the numeric components of <address>.",
+            "The filename prefix is the path of keys from this tree to that leaf. Files that share an address are listed together on that leaf.",
+            "The second address component selects the display rung recorded on each leaf.",
+            "Discovery forwarding imports are redirects. They are not a second address node.",
+            "Named root modules have no numeric address and are listed separately.",
+        ],
+        "rung_by_second_component": dict(ALEPH_BRANCH_RUNG),
+        "counts": {
+            "address_files": sum(len(paths) for paths in leaves.values()),
+            "address_nodes": len(leaves),
+            "shared_addresses": sum(1 for paths in leaves.values() if len(paths) > 1),
+            "named_root_modules": len(named),
+            "discovery_redirects": len(redirects),
+        },
+        "tree": tree,
+        "named_root_modules": named,
+        "discovery_redirects": redirects,
+    }
+
+
+def render_address_tree() -> str:
+    return json.dumps(address_tree_document(), indent=2, ensure_ascii=False) + "\n"
+
+
+_IMPORT_LINE = re.compile(r"^import Aleph\.«([^»]+)»$")
+
+
+def owner_import_place_errors(aggregate_text: str, owner_stems: list[str]) -> list[str]:
+    """Each Discovery owner import sits after the greatest smaller reading address."""
+    numbered: list[tuple[int, tuple[int, ...]]] = []
+    for index, line in enumerate(aggregate_text.splitlines()):
+        match = _IMPORT_LINE.fullmatch(line)
+        if not match:
+            continue
+        key = reading_address_key(match.group(1))
+        if key is not None:
+            numbered.append((index, key))
+    by_key = {key: index for index, key in numbered}
+    if len(by_key) != len(numbered):
+        return ["duplicate reading-address import in fm/lean/Aleph.lean"]
+    owners: list[tuple[int, ...]] = []
+    errors: list[str] = []
+    for stem in owner_stems:
+        key = reading_address_key(stem)
+        if key is None or key not in by_key:
+            errors.append(f"missing aggregate import for {stem}")
+            continue
+        owners.append(key)
+    if errors:
+        return errors
+    owner_set = set(owners)
+    for key in owners:
+        smaller = [item for _, item in numbered if item < key]
+        if not smaller:
+            errors.append(f"no smaller address than {address_text(key)}")
+            continue
+        predecessor = max(smaller)
+        if by_key[key] < by_key[predecessor]:
+            errors.append(
+                f"{address_text(key)} is imported before {address_text(predecessor)}"
+            )
+            continue
+        between = [item for index, item in numbered if by_key[predecessor] < index < by_key[key]]
+        expected = sorted(item for item in owner_set if predecessor < item < key)
+        if between != expected:
+            errors.append(
+                f"imports between {address_text(predecessor)} and {address_text(key)} "
+                f"are {[address_text(item) for item in between]}"
+            )
+    return errors
+
+
 def main() -> None:
     dag = build_dag()
     errors = validate(dag)
@@ -1020,17 +1178,24 @@ def main() -> None:
             print(error, file=sys.stderr)
         raise SystemExit(f"{len(errors)} validation errors")
     payload = json.dumps(dag, indent=2, ensure_ascii=False) + "\n"
+    tree_payload = render_address_tree()
     check_only = "--check" in sys.argv
     if check_only:
         current = OUT_PATH.read_text(encoding="utf-8")
         if current != payload:
             raise SystemExit("aleph_dag.json does not match a fresh scan")
+        if not ADDRESS_TREE_PATH.is_file() or ADDRESS_TREE_PATH.read_text(encoding="utf-8") != tree_payload:
+            raise SystemExit("_aleph_tree.json does not match the Aleph filenames")
         print("aleph_dag.json matches the Aleph sources")
+        print("_aleph_tree.json matches the Aleph filenames")
     else:
-        OUT_PATH.write_text(payload, encoding="utf-8")
+        OUT_PATH.write_text(payload, encoding="utf-8", newline="\n")
+        ADDRESS_TREE_PATH.write_text(tree_payload, encoding="utf-8", newline="\n")
         reloaded = json.loads(OUT_PATH.read_text(encoding="utf-8"))
         if reloaded["schema"] != "aleph_dag_v1":
             raise SystemExit("written JSON did not reload")
+        if json.loads(tree_payload)["schema"] != "aleph_address_tree_v1":
+            raise SystemExit("address tree did not reload")
     summary = dag["summary"]
     topo = summary["topological_checks"]
     print(
