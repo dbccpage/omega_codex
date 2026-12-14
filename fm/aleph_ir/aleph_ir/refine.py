@@ -346,11 +346,7 @@ def require_split(packet, left, right):
     Callers use this after deleting a generator. A missing split is a
     failed descent check, not a coarser success.
     """
-    index = {}
-    for block in packet["partition"]:
-        marker = id(block)
-        for element in block:
-            index[element] = marker
+    index = block_index(packet["partition"])
     if left not in index or right not in index:
         raise ValueError(f"{left!r} or {right!r} is outside the carrier")
     if index[left] == index[right]:
@@ -364,8 +360,8 @@ def refine_endomorphisms(carrier, report, generators):
     the order that enters each successor signature. ``refine_partition``
     groups by the old block id followed by those successor block ids.
     A partial table is refused. The returned projection evaluates the
-    original report. The certificate records a generator word for every
-    new distinction and marks that finite check ``CHECKED``. The check
+    original report. The certificate records generator words between representative
+    sub-blocks for every split and marks that finite check ``CHECKED``. The check
     quantifies only over the declared carrier.
     """
     if not isinstance(generators, list):
@@ -380,20 +376,16 @@ def refine_endomorphisms(carrier, report, generators):
             raise ValueError(f"generator name must be a new string: {name!r}")
         transitions[name] = fn
         ordered.append(name)
-    result = refine_partition(list(carrier), readouts={"report": report},
-                              transitions=transitions)
-    elements = [x for block in result.initial_partition for x in block]
-    if elements:
-        report_of = _readout_table(elements, report, "report")
-    elif hasattr(report, "items") and list(report):
-        raise ValueError(
-            f"report has keys outside the carrier: {list(report)!r}")
-    else:
-        report_of = {}
+    # Freeze the finite tables once. The partition, projection and replay
+    # must use the same observations, even for stateful callables.
+    elements = _carrier(carrier)
+    report_of = _readout_table(elements, report, "report")
     tables = {}
     for name in ordered:
         tables[name], _filled = _transition_table(
             elements, transitions[name], name, "reject")
+    result = refine_partition(elements, readouts={"report": report_of},
+                              transitions=tables)
     index = result.block_of
     quotient = {}
     for name in ordered:

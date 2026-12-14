@@ -472,6 +472,27 @@ class TestEndomorphismRefinement(unittest.TestCase):
         self.assertEqual(as_block_set(packet["partition"]),
                          {frozenset({0, 2}), frozenset({1})})
 
+    def test_callables_snapshotted_once_in_carrier_order(self):
+        carrier = [0, 1, 2]
+        seen_report, seen_step = [], []
+        def report(x):
+            if x in seen_report:
+                self.fail("report evaluated twice")
+            seen_report.append(x)
+            return x % 2
+        def step(x):
+            if x in seen_step:
+                self.fail("generator evaluated twice")
+            seen_step.append(x)
+            return (x + 1) % 3
+        packet = refine_endomorphisms(carrier, report, [("step", step)])
+        self.assertEqual(seen_report, carrier)
+        self.assertEqual(seen_step, carrier)
+        self.assertEqual(packet["projection"],
+                         [{"element": x, "report": x % 2} for x in carrier])
+        require_split(packet, 0, 2)
+        self.assertTrue(packet["certificate"]["stable"])
+
     def test_redundant_operation(self):
         carrier = [0, 1]
         report = lambda x: 0

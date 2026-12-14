@@ -666,8 +666,8 @@ private theorem applyWord_const {X : Type} {T : X → X} {w : List (X → X)}
   induction w generalizing x with
   | nil => rfl
   | cons S w ih =>
-    have hS : S = T := hw S List.Mem.head
-    subst hS
+    have hS : S = T := hw S (List.mem_cons.mpr (Or.inl rfl))
+    subst S
     simpa [applyWord, iter] using
       ih (fun U hU => hw U (List.Mem.tail _ hU)) (T x)
 
@@ -677,9 +677,9 @@ private theorem replicate_mem_eq {α : Type} {a b : α} {n : Nat}
   | zero =>
     simp [List.replicate] at h
   | succ n ih =>
-    simp [List.replicate, List.mem_cons] at h
-    rcases h with rfl | h
-    · rfl
+    change a ∈ b :: List.replicate n b at h
+    rcases List.mem_cons.mp h with hab | h
+    · exact hab
     · exact ih h
 
 private theorem generated_singleton_iff_iterFamily {X : Type} (T f : X → X) :
@@ -765,8 +765,7 @@ private theorem two_step_raw_family_not_closure :
         cases hS with
         | head => rfl
         | tail _ hS => cases hS)
-    simp [applyWord, Step6.step, Step6.obs] at hword
-    exact absurd hword (by decide)
+    exact (by decide : (1 : Nat) ≠ 2) hword
 
 #print axioms contEq_iff_behavioral_generated
 #print axioms generated_behavioral_preserved
