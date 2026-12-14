@@ -16,43 +16,46 @@
 //!
 //! The `CP` motif is rejected by rule 1 (`P` is not a letter).
 //! AuthorityEffect: None.
+//!
+//! Letter-list ownership fence: the single in-crate owner is
+//! `ddc_alphabet::DdcOp` (`ALPHABET`/`LETTERS`/`LIFT_ALIASES`). This file
+//! deliberately does **not** derive from it, because deriving would import
+//! `ddc_alphabet` (and its `engine_types`/`serde` dependencies) and break
+//! the stated std-only standalone check above — a behavior change to this
+//! artifact. Instead the two constants below are a pinned mirror: the
+//! census test `tape_rules_mirror_is_pinned_to_the_owner` in
+//! `ddc_alphabet.rs` fails if they drift from the owner. Everything else in
+//! this file derives from these constants, so the mirror is stated once.
 
-/// The eight canonical spine letters, in spine order.
+/// The eight canonical spine letters, in spine order. Pinned mirror of
+/// `DdcOp::LETTERS` (see module fence); do not edit independently.
 pub const CANONICAL_LETTERS: [&str; 8] = ["E", "R", "C", "I", "Λ", "D", "M", "T"];
+
+/// Declared non-canonical spellings of `Λ`. Pinned mirror of
+/// `DdcOp::LIFT_ALIASES` (see module fence); do not edit independently.
+/// `"L"` is not among them: that is the parser's recorded legacy drift,
+/// refused here exactly as `DdcOp::from_letter` refuses it.
+pub const LIFT_ALIASES: [&str; 3] = ["\\Lambda", "Lambda", "Meta"];
+
+/// The canonical `Λ` letter the aliases normalize to, taken from
+/// [`CANONICAL_LETTERS`] rather than re-stated.
+const LIFT_LETTER: &str = CANONICAL_LETTERS[4];
 
 /// Parse one raw letter with the declared-alias set. Returns the
 /// canonical spine letter, or `None`.
 pub fn canonical_letter(raw: &str) -> Option<&'static str> {
-    match raw {
-        "E" => Some("E"),
-        "R" => Some("R"),
-        "C" => Some("C"),
-        "I" => Some("I"),
-        "Λ" | "\\Lambda" | "Lambda" | "Meta" => Some("Λ"),
-        "D" => Some("D"),
-        "M" => Some("M"),
-        "T" => Some("T"),
-        _ => None,
+    if let Some(letter) = canonical_letter_strict(raw) {
+        return Some(letter);
     }
+    if LIFT_ALIASES.contains(&raw) {
+        return canonical_letter_strict(LIFT_LETTER);
+    }
+    None
 }
 
 /// Strict parse: canonical spine letters only, no aliases.
 pub fn canonical_letter_strict(raw: &str) -> Option<&'static str> {
-    if CANONICAL_LETTERS.contains(&raw) {
-        Some(match raw {
-            "E" => "E",
-            "R" => "R",
-            "C" => "C",
-            "I" => "I",
-            "Λ" => "Λ",
-            "D" => "D",
-            "M" => "M",
-            "T" => "T",
-            _ => unreachable!(),
-        })
-    } else {
-        None
-    }
+    CANONICAL_LETTERS.iter().copied().find(|letter| *letter == raw)
 }
 
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -107,6 +110,11 @@ mod tests {
 
     #[test]
     fn aliases_match_from_letter_not_l_or_p() {
+        assert_eq!(LIFT_ALIASES, ["\\Lambda", "Lambda", "Meta"]);
+        for alias in LIFT_ALIASES {
+            assert_eq!(canonical_letter(alias), Some("Λ"));
+            assert_eq!(canonical_letter_strict(alias), None);
+        }
         assert_eq!(canonical_letter("Lambda"), Some("Λ"));
         assert_eq!(canonical_letter("Meta"), Some("Λ"));
         assert_eq!(canonical_letter("\\Lambda"), Some("Λ"));

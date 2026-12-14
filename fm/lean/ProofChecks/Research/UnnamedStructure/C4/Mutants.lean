@@ -1,5 +1,5 @@
-import Aleph.ResearchQuantumFork
-import Aleph.ResearchLocalDifference
+import Aleph.«1.1.0.0.199.QuantumFork»
+import Aleph.«1.2.0.0.54.LocalDifference»
 
 namespace Unnamed.QuantumFork.C4Mutants
 

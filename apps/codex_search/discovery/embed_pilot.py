@@ -379,9 +379,9 @@ def assemble_pilot_corpus(
 
     # Discovery Lean modules stay source_parser unless bound to a real host VerificationReceipt.
     for rel, mod in (
-        ("fm/lean/Aleph/Discovery/ObservationalAdequacy.lean", "Aleph.Discovery.ObservationalAdequacy"),
-        ("fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean", "Aleph.Discovery.PartitionAppendObstruction"),
-        ("fm/lean/Aleph/Discovery/TransformationDescent.lean", "Aleph.Discovery.TransformationDescent"),
+        ("fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean", "Aleph.«0.2.3.1.2.ObservationalAdequacy»"),
+        ("fm/lean/Aleph/0.8.1.0.8.PartitionAppendObstruction.lean", "Aleph.«0.8.1.0.8.PartitionAppendObstruction»"),
+        ("fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean", "Aleph.«0.2.3.1.1.TransformationDescent»"),
     ):
         for r in _parse_file_declarations(rel, mod, "AlephDiscovery", "aleph_core_closure", limit=50):
             _add(r)

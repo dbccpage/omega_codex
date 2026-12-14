@@ -1,0 +1,29 @@
+{
+  "title": "Primitive Axiomatics of Finite Obstruction Calculus: Evaluation Preorders, Quotient Residuals, Closure Charge, and Observer-Selected Geometry",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-09-21",
+  "version": "v2.10.0",
+  "language": "eng",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Carroll, Jeremy H."
+    }
+  ],
+  "description": "<p><strong>Version:</strong> v2.10.0 (2026-09-21), superseding v2.6 under concept DOI 10.5281/zenodo.20172394.</p>\n<p><strong>Abstract.</strong> For a finite directed evaluation carrier with a chosen 2-truncated cochain complex and a scalar observer gauge, every observed edge inconsistency carries a quotient residual class, a closure charge, and a bounded obstruction signature (&Phi;<sub>1</sub>, &Gamma;<sub>2</sub>, R<sub>cl</sub>). This paper formalizes the primitive axiomatics of finite obstruction calculus and separates proven structure from observer-dependent assumptions. Sections 1.0&ndash;1.10 establish the finite degree-1 core (Evaluation Preorder, quotient residual space Q<sup>1</sup> = C<sup>1</sup> / im(d<sub>0</sub>), descended closure &kappa;<sup>1</sup>([h]) = d<sub>1</sub> h, short exact sequence 0 &rarr; H<sup>1</sup> &rarr; Q<sup>1</sup> &rarr; im(d<sub>1</sub>) &rarr; 0, Theorem E bounds, primal-dual Fenchel certificates, observer passivity, and grammar cardinality limits). Sections 2.0&ndash;2.4 provide explicit finite extensions (arbitrary-degree simplicial cohomology, discrete gauge conservation laws via d<sub>0</sub>1 = 0, and finite quantum trace-norm calculus with observer passivity).</p>\n<p><strong>Artifacts.</strong> The deposit contains the Markdown-derived TeX and publication PDF; a Python reference implementation and fault-injection suite (exact rational &Qopf; for cochain replay and primal-dual certificates, NumPy eigensolvers for quantum trace distance; 81 unit tests, statement coverage &ge;99%); an executable reviewer notebook; 9 Lean 4 modules compiling under v4.34.0-rc1 with zero sorries within standard foundational axioms; and complete deposit verification tooling.</p>\n<p><strong>Reproduction.</strong></p>\n<pre><code>python -m pip install &apos;.[dev]&apos;\npython verify_deposit.py --lean</code></pre>\n<p><strong>Scope.</strong> The calculus operates strictly on declared finite discrete structures. All non-claims remain intact (no continuum physics, no Born rule, no universal &ell;<sup>1</sup>).</p>",
+  "keywords": [
+    "finite obstruction calculus",
+    "evaluation preorders",
+    "quotient residuals",
+    "closure charge",
+    "exact sequences",
+    "Fenchel duality",
+    "discrete mathematical physics",
+    "quantum observer passivity",
+    "Lean 4",
+    "reproducible research"
+  ],
+  "notes": "Manuscript and prose: CC BY 4.0. Python code, Lean 4 proofs, and deposit tooling: Apache 2.0. To reproduce: run 'python -m pip install \".[dev]\"' followed by 'python verify_deposit.py --lean' to check manifest integrity, unit test suite, and the nested Lean 4 project axiom dependencies."
+}

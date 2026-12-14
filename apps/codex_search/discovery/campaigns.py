@@ -246,7 +246,7 @@ def build_llr_bqnf_report() -> dict[str, Any]:
                 "normal_forms/nf.change.bqnf.yaml",
                 "normal_forms/nf.mssn.bqnf.yaml",
             ],
-            "lean_obstruction_proof": "fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean",
+            "lean_obstruction_proof": "fm/lean/Aleph/0.8.1.0.8.PartitionAppendObstruction.lean",
         },
         "shared_interface": {
             "kernel_vs_witness": "Both classify inputs against a declared invariant before operating and require an explicit reconstruction theorem.",
@@ -259,17 +259,14 @@ def build_llr_bqnf_report() -> dict[str, Any]:
             "nf.mssn.bqnf operates on pinned simplicial boundary matrices d1, d2 (4 vertices, 5 edges, 1 face) over Z with integer homology exactness z = d2_ext c and requires solver replay beyond syntactic qed<exact>.",
         ],
         "partition_append_obstruction": {
-            "formalized_file": "fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean",
-            "verified_theorems": [
-                "K_singleton_eq: K [7] = K [8]",
-                "K_prepend_ne: K [7, 7] != K [7, 8]",
-                "K_append_ne: K [7, 7] != K [8, 7]",
-                "partition_prepend_obstruction: O K (fun w => K (7 :: w)) [7] [8]",
-                "partition_append_obstruction: O K (fun w => K (w ++ [7])) [7] [8]",
-                "no_partition_only_prepend_decoder",
-                "no_partition_only_append_decoder",
-                "llr_separates_singletons: normalizeLLR [7] != normalizeLLR [8]",
-                "llr_combine_concrete",
+            "formalized_file": "fm/lean/Aleph/0.8.1.0.8.PartitionAppendObstruction.lean",
+            "verified_theorems": [],  # Populated only by a separate host receipt.
+            "source_theorems": [
+                "Aleph.FiniteReport.IR.partition_prepend_obstruction",
+                "Aleph.FiniteReport.IR.partition_append_obstruction",
+                "Aleph.FiniteReport.IR.no_partition_prepend_decoder",
+                "Aleph.FiniteReport.IR.no_partition_append_decoder",
+                "Aleph.FiniteReport.IR.adequate_partition_refinement_injective",
             ],
             "removing_structure": (
                 "Retaining the ordered last-occurrence literal dictionary `dict : List Nat` alongside `word : List Nat` "
@@ -301,7 +298,7 @@ def build_ir_families_and_bridges() -> dict[str, Any]:
             "existing_lean_owners": [
                 "fm/lean/Aleph/0.0.0.0.3.Obstruction.lean",
                 "fm/lean/Aleph/0.2.3.1.0.QuotientDescent.lean",
-                "fm/lean/Aleph/Discovery/ObservationalAdequacy.lean",
+                "fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean",
             ],
             "literature_sources": [
                 "experiments/ana_000_to_chalmers/paper.md (§1.2 ReportDescent)",
@@ -326,7 +323,7 @@ def build_ir_families_and_bridges() -> dict[str, Any]:
                 "fm/lean/Aleph/0.8.1.0.5.LastLiteralCanonical.lean (PR #1254)",
                 "fm/lean/Aleph/0.8.1.0.6.OccurrenceSelection.lean (PR #1254)",
                 "fm/lean/Aleph/0.8.1.0.7.LastLiteralAppend.lean (PR #1254)",
-                "fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean",
+                "fm/lean/Aleph/0.8.1.0.8.PartitionAppendObstruction.lean",
             ],
             "literature_sources": ["fm/aleph_ir/llr/README.md (PR #1254)"],
             "potential_applications": ["Columnar compression with provable chunk concatenation", "Provenance-bound row selection"],
@@ -465,7 +462,7 @@ def build_sample_woland_packets() -> dict[str, Any]:
         trusted_environment={
             "lean_toolchain": "leanprover/lean4:v4.33.0",
             "lake_package": "fm/lean (Eschaton)",
-            "target_file": "fm/lean/Aleph/Discovery/ObservationalAdequacy.lean",
+            "target_file": "fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean",
             "allowed_axioms": ["propext"],
             "forbidden_axioms": ["sorryAx", "Classical.choice (avoided in decidable theorems)"],
         },
@@ -499,7 +496,7 @@ def build_sample_woland_packets() -> dict[str, Any]:
             {
                 "fqn": "Aleph.Discovery.ObservationalAdequacy.piN_succ_iff",
                 "statement": "piN pi T (n + 1) a = piN pi T (n + 1) b <-> pi a = pi b /\\ piN pi T n (T a) = piN pi T n (T b)",
-                "file": "fm/lean/Aleph/Discovery/ObservationalAdequacy.lean",
+                "file": "fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean",
             },
         ],
         candidate_donor_declarations=[
@@ -556,7 +553,7 @@ def build_sample_woland_packets() -> dict[str, Any]:
         ],
         available_certificates=[
             "#print axioms check (expected: [propext] or empty)",
-            "lake env lean Aleph/Discovery/ObservationalAdequacy.lean",
+            "lake env lean Aleph/0.2.3.1.2.ObservationalAdequacy.lean",
         ],
         remaining_obligations=[
             "Prove an explicit Fin m -> n < m pigeonhole stabilization bound constructively without Classical.choice.",
@@ -567,16 +564,16 @@ def build_sample_woland_packets() -> dict[str, Any]:
     pkt2 = build_worker_packet(
         goal_id="GOAL-LLR-APPEND-002",
         frozen_statement=(
-            "Formalize the obstruction to appending or prepending partition-only words K(w): "
-            "prove K [7] = K [8] while K [7, 7] != K [7, 8] and K [7, 7] != K [8, 7], derive "
-            "the witnessed Obstruction.O witness blocking any partition-only append/prepend decoder, "
-            "and demonstrate that retaining the ordered literal dictionary (word, dict) as in LLR "
-            "(Aleph.FiniteReport.IR.combine) removes the obstruction and reconstructs u ++ v."
+            "For the last-literal partitionWord, establish the concrete append and prepend "
+            "obstructions on [7] and [8] and their no-decoder consequences for the literal 7. "
+            "Establish that any refinement retaining the base partition and adequate for all "
+            "one-literal appends is injective. For structural LLR certificates, establish "
+            "combine_normalizeColumn and combine_reconstructs with option-valued decoding."
         ),
         trusted_environment={
             "lean_toolchain": "leanprover/lean4:v4.33.0",
             "lake_package": "fm/lean (Eschaton)",
-            "target_file": "fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean",
+            "target_file": "fm/lean/Aleph/0.8.1.0.8.PartitionAppendObstruction.lean",
             "allowed_axioms": ["propext", "Quot.sound"],
             "pr_1254_commit": "aa129acdffe5ef221a889f12daa186d6a3e129ab",
         },
@@ -598,7 +595,7 @@ def build_sample_woland_packets() -> dict[str, Any]:
             },
             {
                 "fqn": "Aleph.FiniteReport.IR.combine_reconstructs",
-                "statement": "a.Structural -> b.Structural -> (combine a b).Structural /\\ decode (combine a b).word (combine a b).dict = pure (u ++ v)",
+                "statement": "a.Structural -> b.Structural -> (combine a b).Structural /\\ decode (combine a b).word (combine a b).dict = (do let u <- decode a.word a.dict; let v <- decode b.word b.dict; pure (u ++ v))",
                 "source": "PR #1254 fm/lean/Aleph/0.8.1.0.7.LastLiteralAppend.lean",
             },
             {
@@ -648,11 +645,11 @@ def build_sample_woland_packets() -> dict[str, Any]:
             "Do not collapse LLR (ordered value columns) with BQNF (cochain repair omega = d0 alpha).",
         ],
         suggested_proof_strategies=[
-            "Prove K_singleton_eq, K_prepend_ne, and K_append_ne directly by `decide`.",
-            "In no_partition_only_append_decoder, use `change K ([7] ++ [7]) = K ([8] ++ [7])` before rewriting with `hf` and `K_singleton_eq`.",
+            "Use decide on each concrete partitionWord obstruction.",
+            "Apply obstruction_blocks_descent for each decoder and combine_reconstructs for structural columns.",
         ],
         available_certificates=[
-            "lake env lean fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean",
+            "lake env lean Aleph/0.8.1.0.8.PartitionAppendObstruction.lean",
             "python3 -B fm/aleph_ir/llr/compiler_audit.py --composition",
         ],
         remaining_obligations=[
@@ -664,7 +661,7 @@ def build_sample_woland_packets() -> dict[str, Any]:
     receipt1 = execute_host_lean_verifier(
         goal_id="GOAL-OBS-ADEQ-001",
         frozen_statement=pkt1["frozen_statement"],
-        target_rel_path="fm/lean/Aleph/Discovery/ObservationalAdequacy.lean",
+        target_rel_path="fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean",
         allowed_axioms=("propext", "Quot.sound"),
         expected_theorems=(
             "finite_stabilization_bound",
@@ -675,20 +672,24 @@ def build_sample_woland_packets() -> dict[str, Any]:
     receipt2 = execute_host_lean_verifier(
         goal_id="GOAL-LLR-APPEND-002",
         frozen_statement=pkt2["frozen_statement"],
-        target_rel_path="fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean",
+        target_rel_path="fm/lean/Aleph/0.8.1.0.8.PartitionAppendObstruction.lean",
         allowed_axioms=("propext", "Quot.sound"),
         expected_theorems=(
-            "partition_append_obstruction",
-            "combineLLROption_normalizeLLR",
-            "combineLLROption_rejects_oob",
+            "Aleph.FiniteReport.IR.partition_append_obstruction",
+            "Aleph.FiniteReport.IR.partition_prepend_obstruction",
+            "Aleph.FiniteReport.IR.no_partition_append_decoder",
+            "Aleph.FiniteReport.IR.no_partition_prepend_decoder",
+            "Aleph.FiniteReport.IR.adequate_partition_refinement_injective",
+            "Aleph.FiniteReport.IR.combine_normalizeColumn",
+            "Aleph.FiniteReport.IR.combine_reconstructs",
         ),
     )
     receipt3 = execute_host_lean_verifier(
         goal_id="GOAL-TRANS-DESC-003",
         frozen_statement=(
-            "Establish the common transformation-descent interface unifying IterFamily and WordEditFamily."
+            "Establish the common transformation-descent interface unifying IterFamily and WordContextFamily."
         ),
-        target_rel_path="fm/lean/Aleph/Discovery/TransformationDescent.lean",
+        target_rel_path="fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean",
         allowed_axioms=("propext", "Quot.sound"),
         expected_theorems=("behavioralEquiv_adequate", "behavioralEquiv_coarsest"),
     )
@@ -701,8 +702,8 @@ def build_sample_woland_packets() -> dict[str, Any]:
     )
     outcome2 = record_verifier_outcome(
         receipt=receipt2,
-        used_premises=["K_singleton_eq", "K_append_ne", "relabel_map_checked"],
-        failed_attempts=["Initial rw [<- hf [7]] needed change K ([7] ++ [7]) = K ([8] ++ [7])"],
+        used_premises=["partition_append_obstruction", "partition_prepend_obstruction", "obstruction_blocks_descent", "combine_reconstructs"],
+        failed_attempts=[],
         expected_goal_id="GOAL-LLR-APPEND-002",
     )
     outcome3 = record_verifier_outcome(

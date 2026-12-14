@@ -23,6 +23,9 @@ checks a real adapter, scheduler, checker, or grant.
 from fractions import Fraction
 from itertools import product
 
+if not __debug__:
+    raise SystemExit("Checks require assertions. Disable Python optimization.")
+
 COUNTS = {"exhaustive": 0, "witness": 0, "boundary": 0}
 
 

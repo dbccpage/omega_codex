@@ -1,5 +1,8 @@
 # Statement-to-claim fidelity audit — PR #1278 PO modules
 
+The original kernel classifications are historical. Two revised source statements or proofs are described below. Fresh Lean replay is pending.
+
+
 Per-theorem table: `fidelity_audit.tsv`
 (module, theorem, class, ledger_row, note), 352 rows.  This audit is
 the evidence for the ledger `formalization_scope` column.
@@ -150,13 +153,13 @@ kernel-checked. Arithmetic-fixture rows `Thm 5.10.A`, `B100-01`,
 
 ## Statement-vs-claim mismatches / doc overclaims (exact names)
 
-Tautological or near-tautological statements whose names/docs claim more:
+Changes in the numbered owners
 
-- `HigherCellOnset.epsilon_chain_map`: statement is `dS * y = dS * y`
-  (`x` unused); does not encode the chain-map claim.
-- `GaugeCountermodels.sepAdd_zero_coord`: `ν a 0 = ν a 0 + ν 0 0` does not
-  prove `ν 0 0 = 0`; doc "zero coordinate contributes nothing" overstates;
-  SepAdd hypothesis unused.
+- `HigherCellOnset.epsilon_chain_map` now compares the two composites of the named split-complex maps. Both reduce to the same value. This only covers the displayed integer fixture.
+- `GaugeCountermodels.sepAdd_zero_coord` now applies SepAdd directly. Integer cancellation in the displayed equality implies zero at the origin. NonnegZero remains for callers.
+
+Other scope cautions
+
 - `GaugeCountermodels.thm1_weight_nonneg`: Sym/SepAdd/Homog unused; only
   NonnegZero used; `w > 0` not proved (doc fences).
 - `MCompatibleGauge.trivial_admits_all`: `j x ≤ 1 * j x` only; no monoid

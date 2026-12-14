@@ -11,16 +11,16 @@ require mathlib from git
 lean_lib «PaperPO000» where
   srcDir := "."
   roots := #[
-    `po000_core,
-    `projection_transfer,
-    `replica_hierarchy,
-    `affine_obstruction,
-    `double_commutator_rate,
-    `schatten_orthogonal,
-    `su2_curvature,
-    `cptp_monotonicity,
-    `mixed_vector_duality,
-    `strong_vector_duality,
-    `quantum_trace_duality,
-    `po000_axiom_audit
+    `Core,
+    `ProjectionTransfer,
+    `ReplicaHierarchy,
+    `AffineObstruction,
+    `DoubleCommutatorRate,
+    `SchattenOrthogonal,
+    `Su2Curvature,
+    `CptpMonotonicity,
+    `MixedVectorDuality,
+    `StrongVectorDuality,
+    `QuantumTraceDuality,
+    `AxiomAudit
   ]

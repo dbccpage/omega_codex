@@ -2,13 +2,13 @@
 
 AuthorityEffect: None.
 
-This folder is the Anomalon Cosmos register for projection obstruction. The manuscripts stay in [`atlas/papers/003_projection_obstruction`](../../003_projection_obstruction/README.md). This register does not copy them.
+This folder is the Anomalon Cosmos home for projection obstruction. Paper 000, the projection obstruction anchor, lives here. The other manuscripts stay in [`atlas/papers/003_projection_obstruction`](../../003_projection_obstruction/README.md).
 
 A supplied report `p` and a supplied map `T` descend to the report exactly when `T` carries each report fiber into one report fiber. Writing a map on the report by means of a selected section does not establish that descent. Paper 110 records that criterion and the finite models that keep the leftover predicates apart.
 
 | Folder | Manuscript |
 | --- | --- |
-| [010](../../003_projection_obstruction/010_projection_obstruction/README.md) | Projection obstruction anchor (PO-000) |
+| [000](000_projection_obstruction/README.md) | Projection obstruction anchor (PO-000). Moved here from band 003; the folder prefix is `000_`. |
 | [020](../../003_projection_obstruction/020_coordinate_wise_additivity/README.md) | Coordinate-wise additivity (GS-000) |
 | [030](../../003_projection_obstruction/030_m_compatible_gauge_classification/README.md) | M-compatible gauge classification (GS-001) |
 | [040](../../003_projection_obstruction/040_so_k_invariant_gauge_classification/README.md) | SO(k)-invariant gauge rigidity (GS-002) |

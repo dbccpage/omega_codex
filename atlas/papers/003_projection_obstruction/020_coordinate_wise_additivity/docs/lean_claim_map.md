@@ -2,8 +2,8 @@
 
 | Theme | Lean module | Status |
 |---|---|---|
-| Core hub | [`gs003_core.lean`](../lean4/gs003_core.lean) | hub |
-| Coordinate L1 cores | [`gs003_coordinate_l1.lean`](../lean4/gs003_coordinate_l1.lean) | PARTIAL cores (CE / Thm bridges as manuscript states) |
+| Core hub | [`Core.lean`](../lean4/Core.lean) | hub |
+| Coordinate L1 cores | [`CoordinateL1.lean`](../lean4/CoordinateL1.lean) | PARTIAL cores (CE / Thm bridges as manuscript states) |
 | Full Thm 1–3 prose | — | PROSE / conditional; not fully derived in Lean |
 | CE1 / CE3 prose witnesses | `ce1_quadratic_not_l1_scalar` / `ce3_cross_edge_coupling_not_edge_local` | PARTIAL arithmetic analogues; quadratic / polynomial over naturals, rather than real L2 / real cancellation |
 | CE5 prose claim | `ce5_lp_not_homogeneous` | OPEN / NOT_VERIFIED; helper shows only an exact arithmetic witness |

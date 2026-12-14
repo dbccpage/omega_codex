@@ -1,5 +1,6 @@
 """Slice 3 tests: candidate detection + law patterns (synthetic IR)."""
 import json
+import os
 import sys
 import tempfile
 import unittest
@@ -16,6 +17,12 @@ EQ = lambda a, b, ty=None: APP(C("Eq"), ty or C("X"), a, b)  # noqa: E731
 IFF = lambda a, b: APP(C("Iff"), a, b)  # noqa: E731
 AND = lambda a, b: APP(C("And"), a, b)  # noqa: E731
 X = C("X")
+
+
+def _pilot_evidence(name: str) -> Path:
+    root = Path(os.environ["ALEPH_PILOT_DIR"]) if os.environ.get("ALEPH_PILOT_DIR") else (
+        Path(__file__).resolve().parent.parent / "pilot" / "evidence")
+    return root / name
 
 
 def thm(name, ty, universe=0, file="out/Aleph/F.lean"):
@@ -445,7 +452,7 @@ class TestPilotReference(unittest.TestCase):
     decl.jsonl is not in work/baseline/run/, so no replay comparison."""
 
     def test_supplied_laws_tsv_counts(self):
-        path = Path.home() / "workspace/user/files/laws.tsv"
+        path = _pilot_evidence("laws.tsv")
         if not path.exists():
             self.skipTest("supplied laws.tsv not present")
         rows = [line.split("\t") for line in
@@ -460,7 +467,7 @@ class TestPilotReference(unittest.TestCase):
         self.assertTrue(set(counts) <= set(D.PILOT_ROLE.values()))
 
     def test_supplied_results_tsv_pairs(self):
-        path = Path.home() / "workspace/user/files/results.tsv"
+        path = _pilot_evidence("results.tsv")
         if not path.exists():
             self.skipTest("supplied results.tsv not present")
         rows = [line for line in path.read_text().splitlines()[1:]

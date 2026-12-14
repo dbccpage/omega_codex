@@ -1,4 +1,4 @@
-import Aleph.ResearchUnnamedStructure
+import Aleph.«0.0.2.5.0.UnnamedStructure»
 
 /-!
 Absorbed from `fm/lean/AnomalonCosmos/WitnessedDifference/FirstThings.lean` at `4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4`.

@@ -38,6 +38,9 @@ rerun separately and reported in RECEIPT.md.
 from fractions import Fraction
 from itertools import product
 
+if not __debug__:
+    raise SystemExit("Checks require assertions. Disable Python optimization.")
+
 COUNTS = {"exhaustive": 0, "oracle": 0, "witness": 0, "boundary": 0}
 
 
@@ -245,8 +248,15 @@ check(chain_valid(99, 42, []), "boundary")              # any anchor
 
 # ------------------------------------------------- packet identity / gate
 # Subset verify blindness: payload-digest-only check.
+def payload_only(packet):
+    return packet[2] == 42
+
 for task in range(5):
-    check((42 == 42) == ((task, 7, 42)[2] == 42), "oracle")
+    original = (1, 7, 42)
+    changed = (task, 7, 42)
+    check(payload_only(original) and payload_only(changed) and
+          not payload_only((task, 7, 41)) and
+          ((original == changed) == (task == 1)), "oracle")
 check((1, 7, 42) != (9, 7, 42), "witness")
 
 for stages in product((False, True), repeat=7):

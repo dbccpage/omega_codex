@@ -97,9 +97,11 @@ python3 -m aleph_ir.index query --db ir.db --limit 10
 lean --run lean/ExportIR.lean module.olean > decl.jsonl   # trusted, same-version artifacts only
 ```
 
-Pilot reproduction (39 files) requires the omega_codex sources listed in
-the pilot `sources.json`; see IMPLEMENTATION_STATUS.md for measured
-results and the exact reproduction record.
+Pilot reproduction (39 files) uses `pilot/sources.json` and the design
+note `pilot/Aleph_IR_NF.md`. Frozen receipts are in `pilot/evidence/`.
+See IMPLEMENTATION_STATUS.md for measured results and the exact
+reproduction record. `pilot/CUSTODY.md` names the prototype runners
+that this package replaced.
 
 ## Last-literal report audit lane
 
@@ -133,3 +135,7 @@ From `fm/aleph_ir`, equivalent module invocations use `python3 -m llr.reference_
   concentrates on reports/compression and cannot estimate prevalence.
 - A direct equality licenses a claim about those expressions in the tested
   environment. It does not authorize deleting a source or changing owners.
+- `aleph_ir/component_boundary.py` is the five-path display/parent check.
+  Production Rust is `src/aleph/ir` (`aleph-ir`). The Lean statement is
+  `atlas/papers/000_anomalon_cosmos/ANA-667-ALEPH-IR/lean4/ComponentBoundary.lean`.
+  `canon_module` is unchanged.

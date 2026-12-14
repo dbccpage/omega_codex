@@ -1,14 +1,16 @@
 # Projection Obstruction → Discovery expansion
 
+See the [numbered owners](../OWNERS.tsv) and [current review and replay](../README.md). Earlier build results and placement plans below describe their original revisions.
+
 ## Follow-up after PR #1278
 
 Counts, scope, and what was re-run are in `CONTROL_COUNTS.md`.
 This file does not restate them.
 
 
-> **Current state (piece 8, 2026-12-13).** 080+090 manuscripts
+> **Historical snapshot (piece 8, 2026-12-13).** 080+090 manuscripts
 > fetched in full — every paper 010–130 now statement-level.
-> New `../CertifiedHolonomy.lean` (34 theorems, 3 axiom-free,
+> New `../CertifiedHolonomy.lean` (35 public theorems in the migration census, 3 axiom-free,
 > choice in 25 grind-tactic-induced classified, both Lean
 > 4.33.0/4.35.0, identical footprints): 080 C2 projector algebra
 > exact diagonal, C3 not-best 48/25<2, C4 sampled-estimate

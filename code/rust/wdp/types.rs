@@ -34,6 +34,24 @@ pub fn rint(n: i64) -> BigRational {
     BigRational::from_integer(BigInt::from(n))
 }
 
+/// Rational text: `p` when the denominator is 1, otherwise `p/q`.
+///
+/// Single owner for the copies formerly in `genesis_guarded_history`
+/// (`rational_text`) and `ddc::parser` (`format_fraction`), whose bodies were
+/// identical (`is_integer()` is `denom == 1` in num-rational). This does
+/// **not** reduce first: a value built with `BigRational::new_raw` that
+/// violates the normalized invariant (unreduced, or negative denominator)
+/// is printed as stored, exactly as those copies printed it.
+/// `observation_cost::rational_text` keeps its stronger canonical contract
+/// by reducing before delegating here.
+pub fn rational_text(value: &BigRational) -> String {
+    if value.denom() == &BigInt::from(1) {
+        value.numer().to_string()
+    } else {
+        format!("{}/{}", value.numer(), value.denom())
+    }
+}
+
 /// Shared internal invariant-check extension for finite infallible witnesses.
 #[doc(hidden)]
 pub trait CheckedInvariantExt<T> {

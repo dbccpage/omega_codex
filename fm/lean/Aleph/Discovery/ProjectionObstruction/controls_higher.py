@@ -7,6 +7,9 @@ from fractions import Fraction
 from itertools import product
 import math
 
+if not __debug__:
+    raise SystemExit("Checks require assertions. Disable Python optimization.")
+
 C = Counter()
 def chk(cls, cond):
     C[cls] += 1
@@ -72,6 +75,22 @@ for e in mats[::13]:
         if mm(e, e) == e and mm(f, f) == f and mm(e, f) == mm(f, e):
             r = mm(msub((1, 0, 0, 1), e), msub((1, 0, 0, 1), f))
             chk('E', mm(r, r) == r)
+
+# --- split complex: compare both composites and kill two wrong maps ---
+def differential(ds, v):
+    return ds * v[1]
+
+def epsilon_zero(v):
+    return (0, v[1])
+
+def epsilon_one(z):
+    return z
+
+for ds, x, y in product((0, 1), range(-3, 4), range(-3, 4)):
+    v = (x, y)
+    chk('E', differential(ds, epsilon_zero(v)) == epsilon_one(differential(ds, v)))
+chk('W', differential(1, (2, 0)) != epsilon_one(differential(1, (2, 3))))
+chk('W', differential(1, epsilon_zero((2, 3))) != 0 * differential(1, (2, 3)))
 
 # --- chain retraction defect ---
 def ret_defect(dS, a, b):

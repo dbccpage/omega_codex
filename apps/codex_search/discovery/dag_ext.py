@@ -380,15 +380,15 @@ def build_extended_dag(
             "fqn:Aleph.Discovery.ObservationalAdequacy.ex_depth0_not_induced",
             "OBSTRUCTS",
             provenance_class="generated_fact",
-            evidence="fm/lean/Aleph/Discovery/ObservationalAdequacy.lean",
+            evidence="fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean",
             revision=revision,
         ),
         _make_edge(
-            "fqn:Aleph.Discovery.PartitionAppendObstruction.partition_append_obstruction",
-            "fqn:Aleph.Discovery.PartitionAppendObstruction.no_partition_only_append_decoder",
+            "fqn:Aleph.FiniteReport.IR.partition_append_obstruction",
+            "fqn:Aleph.FiniteReport.IR.no_partition_append_decoder",
             "OBSTRUCTS",
             provenance_class="generated_fact",
-            evidence="fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean",
+            evidence="fm/lean/Aleph/0.8.1.0.8.PartitionAppendObstruction.lean",
             revision=revision,
         ),
         _make_edge(
@@ -464,11 +464,11 @@ def build_extended_dag(
             revision=revision,
         ),
         _make_edge(
-            "fqn:Aleph.Discovery.PartitionAppendObstruction.K_prepend_ne",
+            "fqn:Aleph.FiniteReport.IR.partition_append_obstruction",
             "hyp:partition_only_append_congruence",
             "REFUTES",
             provenance_class="generated_fact",
-            evidence="Concrete counterexample K([7])=K([8]) with K([7,7])!=K([7,8])",
+            evidence="Concrete counterexample K([7])=K([8]) with K([7,7])!=K([8,7])",
             revision=revision,
         ),
     ]

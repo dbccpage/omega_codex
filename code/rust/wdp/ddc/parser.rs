@@ -12,7 +12,11 @@ use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 use std::collections::BTreeMap;
 
-pub const DDC_CANONICAL_LETTERS: &[&str] = &["E", "R", "C", "I", "Λ", "D", "M", "T"];
+use crate::ddc::ddc_alphabet::DdcOp;
+
+/// The canonical spine letters, derived from the single letter-list owner
+/// [`DdcOp`] (`ddc/ddc_alphabet.rs`); not a second declaration.
+pub const DDC_CANONICAL_LETTERS: &[&str] = &DdcOp::LETTERS;
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct DdcParserRefusal {
@@ -229,20 +233,30 @@ fn parse_residual_field(
     }
 }
 
-pub fn format_fraction(val: &BigRational) -> String {
-    if val.denom() == &num_bigint::BigInt::from(1) {
-        val.numer().to_string()
-    } else {
-        format!("{}/{}", val.numer(), val.denom())
-    }
-}
+/// Rational text (`p` or `p/q`); single owner is
+/// [`crate::types::rational_text`], re-exported under this module's
+/// established name to preserve its public API and behaviour exactly.
+pub use crate::types::rational_text as format_fraction;
+
+/// Parser-only legacy aliases, on top of the canonical accept set
+/// ([`DdcOp::from_letter`]: canonical letters plus `DdcOp::LIFT_ALIASES`).
+///
+/// Recorded drift, preserved deliberately (see `ddc/DDC_HOME.md`): tapes
+/// already written with `"L"` for [`DdcOp::Lift`] may exist, so the parser
+/// still accepts it even though the canonical `from_letter` refuses it.
+/// Removing this table is the separate `L`-tape decision; until then the
+/// drift lives here, explicitly, referencing the owner — nowhere else.
+pub const PARSER_LEGACY_ALIASES: &[(&str, DdcOp)] = &[("L", DdcOp::Lift)];
 
 pub fn normalize_rune_letter(raw: &str) -> String {
     let t = raw.trim();
-    match t {
-        "L" | "Lambda" | "\\Lambda" | "Meta" => "Λ".to_string(),
-        other => other.to_string(),
+    if let Some(op) = DdcOp::from_letter(t) {
+        return op.letter().to_string();
     }
+    if let Some((_, op)) = PARSER_LEGACY_ALIASES.iter().find(|(alias, _)| *alias == t) {
+        return op.letter().to_string();
+    }
+    t.to_string()
 }
 
 pub struct DdcTapeParser;
@@ -486,6 +500,33 @@ impl DdcTapeParser {
 mod tests {
     use super::*;
     use crate::types::rat as q;
+
+    #[test]
+    fn canonical_letters_derive_from_the_owner() {
+        assert_eq!(DDC_CANONICAL_LETTERS, DdcOp::LETTERS.as_slice());
+        assert_eq!(DDC_CANONICAL_LETTERS, ["E", "R", "C", "I", "Λ", "D", "M", "T"]);
+    }
+
+    #[test]
+    fn normalize_rune_letter_preserves_recorded_drift() {
+        // Canonical letters and declared Lift aliases normalize via the owner.
+        for letter in DdcOp::LETTERS {
+            assert_eq!(normalize_rune_letter(letter), letter);
+        }
+        for alias in DdcOp::LIFT_ALIASES {
+            assert_eq!(normalize_rune_letter(alias), DdcOp::Lift.letter());
+        }
+        // Recorded drift: "L" still maps to Λ in the parser only, even
+        // though the canonical accept set refuses it.
+        assert_eq!(DdcOp::from_letter("L"), None);
+        assert_eq!(normalize_rune_letter("L"), "Λ");
+        assert_eq!(normalize_rune_letter(" L "), "Λ");
+        // Unknown runes pass through trimmed, unchanged (the alphabet law
+        // in `parse_records` is what flags them).
+        assert_eq!(normalize_rune_letter("P"), "P");
+        assert_eq!(normalize_rune_letter(" CP "), "CP");
+        assert_eq!(normalize_rune_letter(""), "");
+    }
 
     #[test]
     fn decimal_text_is_parsed_exactly() {

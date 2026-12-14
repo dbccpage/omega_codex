@@ -103,7 +103,7 @@ The historical [paired live-memory release receipt](180_research/2026_10_23_live
 
 The [native gateway repair verification](180_research/2026_10_23_native_gateway_release.json) records earlier editions 1.2.1 and 1.8.1: the offline Rust host build, both previously blocked gateway tests, all 24 gateway and memory tests, selected Rust regressions, refreshed Lean censuses and standalone archive extraction checks. The earlier release receipts remain historical.
 
-The [October 23 independent-review response](010_relational_reasoning_and_rsi_impossibility/docs/review_response_2026_10_23.md) maps all fourteen findings to current corrections or explicit scope. Its [verification receipt](180_research/2026_10_23_rsi_review/verification.md) separates source tests, cold extracted Lean, metadata-only native checks, wheel installation and archive identity. Paper 001 is unchanged by this review repair.
+The [October 23 independent-review response](010_relational_reasoning_and_rsi_impossibility/docs/review_response_2026_10_23.md) maps all fourteen findings to current corrections or explicit scope. The October 23 RSI review dossier that held the verification receipt is not in this tree. Paper 001 is unchanged by this review repair.
 
 The separate [Contextual Prediction review response](020_contextual_prediction_and_self_certification/docs/review_response_2026_10_23.md) and [release receipt](180_research/2026_10_23_contextual_review/verification.md) cover paper 001's three API and reproduction findings. The paper 000 package is unchanged by that repair.
 

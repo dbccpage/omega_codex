@@ -2057,13 +2057,11 @@ pub struct WordPair {
     pub second: Vec<usize>,
 }
 
-pub fn rational_text(value: &BigRational) -> String {
-    if value.is_integer() {
-        value.numer().to_string()
-    } else {
-        format!("{}/{}", value.numer(), value.denom())
-    }
-}
+/// Rational text (`p` or `p/q`); single owner is
+/// [`crate::types::rational_text`], re-exported here to preserve this
+/// module's public API. The former local body (`is_integer()` branch) was
+/// identical to the owner's (`denom == 1`) for every input.
+pub use crate::types::rational_text;
 
 // ============================================================================
 // Local replacements and constructive coherence

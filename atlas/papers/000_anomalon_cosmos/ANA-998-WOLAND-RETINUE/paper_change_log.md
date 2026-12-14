@@ -1,5 +1,11 @@
 # ANA-998-WOLAND-RETINUE Change Log
 
+**AuthorityEffect:** None.
+
+| Date | Change | Author / Source |
+| --- | --- | --- |
+| `2026-12-13` | Initialized `ANA-998-WOLAND-RETINUE` layout (`code/`, `code/tests/`, `docs/`, `lean4/`, `paper.md`, `paper_claim_ledger.md`, `paper_change_log.md`). | Antigravity |
+
 ## 2026-12-13
 
 Recorded the `W-RUN` gates in `fm/lean/Aleph/Woland/RetinueRun.lean` and in `code/check_retinue_run.py`. The runner now names `archive_gate_admitted` and `wave0_feeds_extraction`. The live suite names `live_mode_authorized`. The four repair kernels stay on disk and are not `W-RUN` results. Later waves stay closed.

@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "primitive-axiomatics"
+version = "2.10.0"
+description = "Primitive Axiomatics of Finite Obstruction Calculus"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [
+    { name = "Jeremy H. Carroll" }
+]
+keywords = [
+    "finite-obstruction-calculus",
+    "evaluation-preorder",
+    "quotient-residuals",
+    "closure-charge",
+    "primal-dual-duality",
+    "lean4",
+    "exact-rational-replay"
+]
+dependencies = [
+    "numpy>=1.24.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+    "jupyter>=1.0.0",
+    "ipywidgets>=8.0.0",
+    "matplotlib>=3.7.0",
+    "networkx>=3.0",
+    "nbclient>=0.7.0",
+    "nbformat>=5.7.0",
+    "pypdf>=3.0.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "code"}
+py-modules = ["l000_replay", "search_s6_countermodel"]
+
+[tool.pytest.ini_options]
+testpaths = ["code"]
+pythonpath = ["code", "."]
