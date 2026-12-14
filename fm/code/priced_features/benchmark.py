@@ -13,8 +13,9 @@ import subprocess
 import tempfile
 from collections import Counter
 
-HERE = pathlib.Path(__file__).resolve().parent
-PROJECT = HERE.parent.parent
+REPO = pathlib.Path(__file__).resolve().parents[3]
+PROJECT = REPO / "fm" / "lean"
+DATA = PROJECT / "verification" / "priced_features"
 MODULE = "Aleph.«0.3.0.5.0.PricedFeatureSearch»"
 POLICIES = ("greedy", "exhaustive", "witnessed")
 
@@ -31,13 +32,20 @@ def source_paths():
 
     imports, = query([f"+{MODULE}:transImports"])
     project_sources = query([f"+{name}:lean" for name in [*imports, MODULE]])
-    return [*(pathlib.Path(path) for path in project_sources), HERE / "Benchmark.lean",
-            HERE / "tasks.json", HERE / "protocol.json", pathlib.Path(__file__)]
+    return [*(pathlib.Path(path) for path in project_sources), DATA / "Benchmark.lean",
+            DATA / "tasks.json", DATA / "protocol.json", pathlib.Path(__file__)]
 
 
 def source_hashes(paths):
-    return {path.relative_to(PROJECT).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
-            for path in sorted(paths)}
+    keys = {}
+    for path in sorted(paths):
+        resolved = path.resolve()
+        try:
+            key = resolved.relative_to(PROJECT).as_posix()
+        except ValueError:
+            key = resolved.relative_to(REPO).as_posix()
+        keys[key] = hashlib.sha256(resolved.read_bytes()).hexdigest()
+    return keys
 
 
 def endpoint_pairs(task):
@@ -151,7 +159,7 @@ def run_process(lean, environment, fixture, policy, repeats, directory):
     output = directory / f"{policy}.jsonl"
     error = directory / f"{policy}.log"
     with output.open("w") as stream, error.open("w") as log:
-        proc = subprocess.Popen([str(lean), "--run", str(HERE / "Benchmark.lean"), policy, str(fixture), str(repeats)],
+        proc = subprocess.Popen([str(lean), "--run", str(DATA / "Benchmark.lean"), policy, str(fixture), str(repeats)],
                                 env=environment, cwd=PROJECT, stdout=stream, stderr=log)
         _, status, usage = os.wait4(proc.pid, 0)
         proc.returncode = os.waitstatus_to_exitcode(status)
@@ -161,8 +169,8 @@ def run_process(lean, environment, fixture, policy, repeats, directory):
 
 
 def run_suite(lean, environment, repeats, hashes):
-    inputs = json.loads((HERE / "tasks.json").read_text())
-    protocol = json.loads((HERE / "protocol.json").read_text())
+    inputs = json.loads((DATA / "tasks.json").read_text())
+    protocol = json.loads((DATA / "protocol.json").read_text())
     assert sha(inputs["controls"]) == protocol["controls"]["canonicalTaskSHA256"]
     assert sha(inputs["heldout"]) == protocol["holdout"]["canonicalTaskSHA256"]
     cases = inputs["controls"] + inputs["heldout"]

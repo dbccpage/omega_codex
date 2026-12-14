@@ -1,6 +1,6 @@
 # Priced feature search
 
-Run `python3 fm/lean/verification/priced_features/benchmark.py --repeat 7 --output /tmp/priced-features.json` from the repository root on Linux with the pinned Lean 4.33.0 toolchain. The command builds `Aleph.«0.3.0.5.0.PricedFeatureSearch»`, runs each policy in its own Lean process, and checks each output against the original case and label tables.
+Run `python3 fm/code/priced_features/benchmark.py --repeat 7 --output /tmp/priced-features.json` from the repository root on Linux with the pinned Lean 4.33.0 toolchain. The command builds `Aleph.«0.3.0.5.0.PricedFeatureSearch»`, runs each policy in its own Lean process, and checks each output against the original case and label tables.
 
 The evaluator holds the full need table. On a task within the limit of 12 cases and eight predeclared Boolean instruments, it announces every unordered pair on which the initial report agrees and the need differs. Each policy receives the same endpoint pairs, initial report, instrument data, strictly positive integer prices and budget. Selection uses no label values. The pair list supplies offline supervision and may disclose distinctions between labels.
 

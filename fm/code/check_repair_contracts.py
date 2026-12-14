@@ -1,7 +1,7 @@
 """Verify the compiled repair API against the Wave 2 source crosswalk.
 
 From fm/lean, run
-  lake env lean verification/RepairContracts.lean | python3 verification/check_repair_contracts.py
+  lake env lean verification/RepairContracts.lean | python3 ../code/check_repair_contracts.py
 """
 
 import hashlib
@@ -11,8 +11,8 @@ import sys
 from pathlib import Path
 
 
-VERIFICATION = Path(__file__).resolve().parent
-REPOSITORY = VERIFICATION.parents[2]
+REPOSITORY = Path(__file__).resolve().parents[2]
+VERIFICATION = REPOSITORY / "fm" / "lean" / "verification"
 
 
 def current_identifier(source, old):

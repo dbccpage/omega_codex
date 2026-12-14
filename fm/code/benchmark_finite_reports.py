@@ -15,9 +15,9 @@ from finite_report_codec import InvalidInput, METHODS, TASKS, Unsupported, decod
 from finite_report_ir import normalize, replay
 
 
-HERE = Path(__file__).resolve().parent
-PACKAGE = HERE.parent
-REPO = PACKAGE.parent.parent
+REPO = Path(__file__).resolve().parents[2]
+PACKAGE = REPO / "fm" / "lean"
+HERE = PACKAGE / "verification"
 READOUT_FORMAT = "aleph.finite-report.readouts.v1"
 FAMILIES = ("single-class", "sparse-unique", "long-runs", "alternating", "late-duplicate", "permuted")
 SPLITS = {"train": (371, 8, 23), "validation": (941, 24, 39), "held-out": (1879, 40, 63)}
@@ -280,8 +280,11 @@ def lean_sources(entry):
 def footprint():
     paths = {
         "lean_repository_proof_closure": lean_sources(PACKAGE / "Aleph/0.8.1.0.1.FiniteReportReadouts.lean"),
-        "export_checker_encoder_decoder": [HERE / name for name in
-            ("FiniteReportReplay.lean", "finite_report_ir.py", "finite_report_codec.py")],
+        "export_checker_encoder_decoder": [
+            HERE / "FiniteReportReplay.lean",
+            REPO / "fm" / "code" / "finite_report_ir.py",
+            REPO / "fm" / "code" / "finite_report_codec.py",
+        ],
         "experiment_and_reference_fixture": [Path(__file__), HERE / "finite_report_v1.json",
                                               HERE / "finite_report_benchmark.md"],
         "rust_adapter": [REPO / "code/rust/checks/normal_forms/examples/finite_report_readouts.rs"],

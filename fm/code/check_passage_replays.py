@@ -1,7 +1,7 @@
 """Check the version 1 Lean export against the repository's independent passage simulator.
 
 From fm/lean, run:
-  lake env lean --run verification/ExportPassageCases.lean | python3 verification/check_passage_replays.py
+  lake env lean --run verification/ExportPassageCases.lean | python3 ../code/check_passage_replays.py
 """
 
 import hashlib
@@ -9,8 +9,9 @@ import json
 import sys
 from pathlib import Path
 
-LEAN_ROOT = Path(__file__).resolve().parents[1]
-PRIMITIVES = LEAN_ROOT.parents[1] / (
+REPO = Path(__file__).resolve().parents[2]
+LEAN_ROOT = REPO / "fm" / "lean"
+PRIMITIVES = REPO / (
     "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives"
 )
 sys.path.insert(0, str(PRIMITIVES))

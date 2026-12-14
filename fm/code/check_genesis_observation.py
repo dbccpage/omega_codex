@@ -1,7 +1,7 @@
 """Reproduce the frozen Genesis observation contract in its own Lean package.
 
 Run from fm/lean with
-  python3 verification/check_genesis_observation.py /path/to/19L57G1
+  python3 ../code/check_genesis_observation.py /path/to/19L57G1
 The checkout or export must contain the three Lean packages and the four
 code/derivation Python modules listed by the original SEALED_PINS.json.
 """
@@ -78,7 +78,10 @@ def reproduce(checkout, lake):
     reported = set(re.findall(r"^'(ResearchNativeBridge\.[^']+)' ", report, re.MULTILINE))
     if reported != expected or "sorryAx" in report:
         raise ValueError(f"axiom report disagrees with the frozen tree contract ({expected ^ reported})")
-    examples = Path(__file__).resolve().with_name("GenesisObservation.lean")
+    examples = (
+        Path(__file__).resolve().parents[2]
+        / "fm" / "lean" / "verification" / "GenesisObservation.lean"
+    )
     subprocess.run([lake, "env", "lean", str(examples)], cwd=package, env=environment, check=True)
     print(f"Genesis {PIN} reproduced the weak budget replay, faithful-observation obstruction, "
           f"and identity simulation. Checked {inputs} pinned inputs and {len(expected)} declared axiom reports.")

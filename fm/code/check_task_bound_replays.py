@@ -2,9 +2,9 @@
 
 Run from fm/lean after building priced_feature_replay and the Aleph library:
     lake env lean --run verification/TaskBoundReplay.lean > /tmp/aleph-task.json
-    python3 verification/check_task_bound_replays.py --checker ../../code/rust/target/debug/priced_feature_replay --export /tmp/aleph-task.json --exhaustive
+    python3 ../code/check_task_bound_replays.py --checker ../../code/rust/target/debug/priced_feature_replay --export /tmp/aleph-task.json --exhaustive
     lake env lean --run verification/priced_features/Benchmark.lean witnessed /tmp/task-array.json 1 > /tmp/decisions.jsonl
-    python3 verification/check_task_bound_replays.py --checker /path/to/priced_feature_replay --decisions /tmp/decisions.jsonl --tasks verification/priced_features/tasks.json --exact-policy
+    python3 ../code/check_task_bound_replays.py --checker /path/to/priced_feature_replay --decisions /tmp/decisions.jsonl --tasks verification/priced_features/tasks.json --exact-policy
 """
 
 import argparse
@@ -19,7 +19,8 @@ from pathlib import Path
 import finite_report_ir
 
 
-FIXTURE = Path(__file__).with_name("task-bound-replay-v1.json")
+VERIFICATION = Path(__file__).resolve().parents[2] / "fm" / "lean" / "verification"
+FIXTURE = VERIFICATION / "task-bound-replay-v1.json"
 FORMAT = "aleph.priced-feature-replay.v1"
 
 
@@ -215,7 +216,7 @@ def exhaustive(checker):
 
 def compare_readout_prefixes(binary, prefixes):
     version = "aleph.finite-report.readouts.v1"
-    fixture = Path(finite_report_ir.__file__).with_name("finite_report_v1.json")
+    fixture = VERIFICATION / "finite_report_v1.json"
     fiber_source = json.loads(fixture.read_text())["provenance"]["sourceBlob"]
     requests, expected = [], []
     tasks = set()
@@ -279,7 +280,7 @@ def main():
     parser.add_argument("--export", type=Path, default=FIXTURE)
     parser.add_argument("--decisions", type=Path, action="append", default=[])
     parser.add_argument("--readout-checker", type=Path)
-    parser.add_argument("--tasks", type=Path, default=Path(__file__).parent / "priced_features/tasks.json")
+    parser.add_argument("--tasks", type=Path, default=VERIFICATION / "priced_features" / "tasks.json")
     parser.add_argument("--exact-policy", action="store_true")
     parser.add_argument("--exhaustive", action="store_true")
     args = parser.parse_args()

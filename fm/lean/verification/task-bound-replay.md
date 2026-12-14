@@ -33,7 +33,7 @@ From the repository root, build the checker with `cargo build --locked --manifes
 
 ```sh
 lake env lean --run verification/TaskBoundReplay.lean > /tmp/aleph-task-replay.json
-python3 verification/check_task_bound_replays.py \
+python3 ../code/check_task_bound_replays.py \
   --checker ../../code/rust/target/debug/priced_feature_replay \
   --export /tmp/aleph-task-replay.json --exhaustive
 ```

@@ -2,7 +2,7 @@
 
 Run from fm/lean after building the Aleph library:
 
-    lake env lean --run verification/FiniteReportReplay.lean | python3 verification/finite_report_ir.py
+    lake env lean --run verification/FiniteReportReplay.lean | python3 ../code/finite_report_ir.py
 
 Rows are ordered [source identifier, reported value] pairs of naturals.
 Certificates have one natural label per row. Each label counts the distinct
