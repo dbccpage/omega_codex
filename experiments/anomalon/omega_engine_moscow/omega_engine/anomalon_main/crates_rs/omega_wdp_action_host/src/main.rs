@@ -1,4 +1,4 @@
-#[path = "../../omega_wdp/src/action_observation.rs"]
+#[path = "../../../../../../../../code/rust/wdp/action_observation.rs"]
 mod action_observation;
 use serde::Deserialize;
 use sha2::{Digest, Sha256};
@@ -44,7 +44,7 @@ fn main() {
         result.unwrap_or_else(|e| serde_json::json!({"refusal":e,"authority_effect":"None"}));
     value["owner_source_sha256"] = format!(
         "{:x}",
-        Sha256::digest(include_bytes!("../../omega_wdp/src/action_observation.rs"))
+        Sha256::digest(include_bytes!("../../../../../../../../code/rust/wdp/action_observation.rs"))
     )
     .into();
     value["host_source_sha256"] = format!("{:x}", Sha256::digest(include_bytes!("main.rs"))).into();

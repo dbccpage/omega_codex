@@ -31,10 +31,7 @@ pub fn compiled_source_sha256() -> BTreeMap<&'static str, String> {
         ),
         (
             "code/rust/wdp/tests/test_question_preserving_encoding.rs",
-            include_bytes!(concat!(
-                env!("CARGO_MANIFEST_DIR"),
-                "/tests/test_question_preserving_encoding.rs"
-            )),
+            include_bytes!("tests/test_question_preserving_encoding.rs"),
         ),
         (
             "code/rust/math/category_theory/finite_report_query.rs",
