@@ -18,6 +18,9 @@ No floats.  Run: python3 test_proposal_fidelity_core.py
 """
 from itertools import product
 
+if not __debug__:
+    raise SystemExit("Checks require assertions. Disable Python optimization.")
+
 counts = {"exhaustive": 0, "oracle": 0, "witness": 0, "boundary": 0}
 
 

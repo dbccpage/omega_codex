@@ -25,6 +25,9 @@ from fractions import Fraction
 from itertools import combinations, product
 import random
 
+if not __debug__:
+    raise SystemExit("Checks require assertions. Disable Python optimization.")
+
 F = Fraction
 ZERO = F(0)
 ONE = F(1)

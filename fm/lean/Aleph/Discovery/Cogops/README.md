@@ -1,5 +1,7 @@
 # Discovery/Cogops — pieces 1–9 + promotion pass
 
+See the [numbered owners](../OWNERS.tsv) and [current review and replay](../README.md). Earlier build results and placement plans below describe their original revisions.
+
 ## Promotion pass (Jeremy-authorized, 2026-12-13)
 
 Merged current main into branch (clean merge commit, no
@@ -215,30 +217,9 @@ pending statement-level diff against owners and Jeremy's review.
 
 ## How to verify
 
-```sh
-elan run leanprover/lean4:v4.35.0 lean RefineOrCreate.lean
-# HandoffRetention imports PricedRefinement (shared counting owner):
-mkdir -p /tmp/cogops_build/Aleph/Discovery/Cogops
-elan run leanprover/lean4:v4.35.0 lean -o /tmp/cogops_build/Aleph/Discovery/Cogops/PricedRefinement.olean PricedRefinement.lean
-LEAN_PATH=/tmp/cogops_build elan run leanprover/lean4:v4.35.0 lean HandoffRetention.lean
-python3 controls_refine_or_create.py     # Python 3.12.3
-python3 controls_priced_refinement.py
-python3 controls_handoff_retention.py
-elan run leanprover/lean4:v4.35.0 lean WarrantMandate.lean
-python3 controls_warrant_mandate.py
-elan run leanprover/lean4:v4.35.0 lean StoppingDisclosure.lean
-elan run leanprover/lean4:v4.33.0 lean StoppingDisclosure.lean
-python3 controls_stopping_disclosure.py
-elan run leanprover/lean4:v4.35.0 lean Darkening.lean
-elan run leanprover/lean4:v4.33.0 lean Darkening.lean
-python3 controls_darkening.py
-elan run leanprover/lean4:v4.35.0 lean LpBell.lean
-elan run leanprover/lean4:v4.33.0 lean LpBell.lean
-python3 controls_lp_bell.py
-elan run leanprover/lean4:v4.35.0 lean CarrierTransport.lean
-elan run leanprover/lean4:v4.33.0 lean CarrierTransport.lean
-python3 controls_carrier_transport.py
-```
+From the repository root run `python3 -B fm/lean/Aleph/Discovery/check_owners.py`.
+Use the [replay procedure](../README.md) for the eight Python controls, the
+numbered Lean sources, and the compatibility imports.
 
 ## Fences (read before citing)
 

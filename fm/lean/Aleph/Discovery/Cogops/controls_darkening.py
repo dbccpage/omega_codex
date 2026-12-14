@@ -7,6 +7,9 @@ bills by dedup, marginals by weight sums."""
 from fractions import Fraction
 from itertools import product, combinations
 
+if not __debug__:
+    raise SystemExit("Checks require assertions. Disable Python optimization.")
+
 counts = {"finite-exhaustive": 0, "witness": 0, "sanity": 0}
 def check(cls, cond, label):
     counts[cls] += 1
@@ -179,20 +182,26 @@ for wa in product([0, 1], repeat=4):
     for wb in product([0, 1], repeat=4):
         if sum(wa) > sum(wb) and sum(wa[:2]) < sum(wb[:2]):
             flips += 1
-            check("finite-exhaustive", True, "ranking flip occurs")
+            check("finite-exhaustive",
+                  Fraction(sum(wa), 4) > Fraction(sum(wb), 4) and
+                  Fraction(sum(wa[:2]), 2) < Fraction(sum(wb[:2]), 2),
+                  "wrong-rate ranking reverses")
 check("witness", flips > 0, "family ranking flips exist")
 check("witness", Fraction(21, 27) > Fraction(3, 27) >
       Fraction(0, 27), "245 single-turn order on its family")
 check("witness", Fraction(5, 8) > Fraction(2, 8) > Fraction(0, 8),
       "245 three-turn order on its family")
 
-# 246: zero articles — empty sample, every prevalence consistent
-for p in [Fraction(k, 4) for k in range(5)]:
-    obs = []
-    check("finite-exhaustive", len(obs) == 0 and p == p,
-          "empty sample consistent with prevalence")
-check("witness", Fraction(0) != Fraction(1),
-      "distinct prevalences, same empty sample")
+# 246: enumerate five constant estimators on the only input, [].
+grid_p = [Fraction(k, 4) for k in range(5)]
+for guess in grid_p:
+    estimator = {(): guess}
+    check("finite-exhaustive",
+          all(not (estimator[()] == p and estimator[()] == q)
+              for p, q in combinations(grid_p, 2)),
+          "one empty-sample estimate cannot identify two prevalences")
+check("witness", len({p for p in grid_p if estimator[()] != p}) == 4,
+      "one estimate misses four of the five alternatives")
 
 total = sum(counts.values())
 print(f"controls_darkening: {total} checks "

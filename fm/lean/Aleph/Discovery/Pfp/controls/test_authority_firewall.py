@@ -10,6 +10,9 @@ extension in the Lean module (no source row).
 from fractions import Fraction
 from itertools import product
 
+if not __debug__:
+    raise SystemExit("Checks require assertions. Disable Python optimization.")
+
 counts = {"exhaustive": 0, "oracle": 0, "witness": 0, "boundary": 0}
 
 def ck(cond, cls="exhaustive"):
@@ -18,22 +21,35 @@ def ck(cond, cls="exhaustive"):
 
 # 1. Seven guards / eight gates: conjunction iff all true; any
 # single false blocks; asserted all-green compatible with false claim.
-for bits in product([False, True], repeat=7):
-    ck(all(bits) == (sum(bits) == 7))
-    if not all(bits):
-        ck(not all(bits))
-for bits in product([False, True], repeat=8):
-    ck(all(bits) == (sum(bits) == 8))
-ck(all([True]*7) and not (1 == 2), "witness")          # Kaggle shape
-ck(all([True]*8) and not (1 == 2), "witness")          # gates != authority
-ck(not all([False]+[True]*7) and (1 == 1), "witness")  # necessity = policy
-for i in range(8):                                      # each gate load-bearing
-    g = [True]*8; g[i] = False
-    ck(not all(g), "boundary")
+def guards(bits):
+    replay, matching, terminal, exhaustive, zero, descent, fresh = bits
+    return replay and matching and terminal and exhaustive and zero and descent and fresh
 
-# 2. Roles: bijection; refusal pipeline first-refusal wins.
-roles = list(range(6)); failures = list(range(6))
-ck(len(set(failures)) == 6 and sorted(failures) == roles, "oracle")
+def gates(bits):
+    return len(bits) == 8 and all(bits)
+
+for bits in product([False, True], repeat=7):
+    ck(guards(bits) == (sum(bits) == 7))
+    if not all(bits):
+        ck(not guards(bits))
+for bits in product([False, True], repeat=8):
+    ck(gates(bits) == (sum(bits) == 8))
+for decide, width in ((guards, 7), (gates, 8)):
+    reports = {(decide([True]*width), truth) for truth in (False, True)}
+    ck({truth for green, truth in reports if green} == {False, True}, "witness")
+ck(not gates([False]+[True]*7) and gates([True]*8), "witness")
+for i in range(8):
+    g = [True]*8; g[i] = False
+    ck(not gates(g), "boundary")
+
+# 2. Compare forward and reverse role tables independently.
+failure = dict(zip(("obstruction", "gating", "transport", "comparison", "shadow", "residual"),
+                   ("undetected", "action", "mutation", "laundering", "authority", "hidden")))
+role = {"authority": "shadow", "action": "gating", "hidden": "residual",
+        "undetected": "obstruction", "mutation": "transport", "laundering": "comparison"}
+ck(len(failure) == len(role) == 6 and all(role[f] == r for r, f in failure.items())
+   and all(failure[r] == f for f, r in role.items()), "oracle")
+
 def pipeline(stages, x):
     for f in stages:
         r = f(x)

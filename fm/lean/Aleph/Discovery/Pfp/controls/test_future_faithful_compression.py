@@ -33,6 +33,9 @@ from fractions import Fraction
 from itertools import product
 import heapq
 
+if not __debug__:
+    raise SystemExit("Checks require assertions. Disable Python optimization.")
+
 COUNTS = {"exhaustive": 0, "oracle": 0, "witness": 0, "boundary": 0}
 
 

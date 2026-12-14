@@ -4,6 +4,9 @@ Classes: exhaustive / oracle / witness / boundary. No floats."""
 import itertools
 from fractions import Fraction
 
+if not __debug__:
+    raise SystemExit("Checks require assertions. Disable Python optimization.")
+
 counts = {"exhaustive": 0, "oracle": 0, "witness": 0, "boundary": 0}
 def ck(cls, cond, msg=""):
     counts[cls] += 1
@@ -78,18 +81,31 @@ for mask in range(1 << 6):
     ck("oracle", all(a not in reach[a] for a in nodes), "acyclic oracle")
 for a in nodes:
     ck("witness", not (a < a), "self-loop unranked")
-declared = [1,2,3]
-for trace in itertools.permutations([1,2,3]):
-    ck("exhaustive", (list(trace) == declared) == (trace == (1,2,3)), "trace exact")
-ck("witness", [1,3] != declared, "skip refused")
-ck("witness", [2,1,3] != declared, "reorder refused")
-ck("boundary", [] == [], "empty workflow")
-# terminal absorption
-def step(s): return s if s in ("done","refused") else s+1
-s = "done"
-for _ in range(10): s = step(s)
-ck("boundary", s == "done", "done absorbing")
-ck("witness", True and True != False, "completion not authority shape")
+def trace_ok(declared, trace):
+    return list(trace) == declared
+
+declared = [1, 2, 3]
+for trace in itertools.permutations(declared):
+    ck("exhaustive", trace_ok(declared, trace) == all(
+        value == i for i, value in enumerate(trace, 1)), "trace exact")
+ck("witness", not trace_ok(declared, [1, 3]), "skip refused")
+ck("witness", not trace_ok(declared, [2, 1, 3]), "reorder refused")
+ck("boundary", trace_ok([], []) and not trace_ok([], [1]) and
+   not trace_ok(declared, [1, 2, 3, 4]), "empty and extra stages")
+
+def step(s):
+    return s if s in ("done", "refused") else s + 1
+
+def run(state, count):
+    for _ in range(count):
+        state = step(state)
+    return state
+
+ck("boundary", all(run(s, k) == s for s in ("done", "refused") for k in range(11))
+   and run(0, 10) == 10, "terminal absorption and running control")
+outcomes = {(run("done", 10), authority) for authority in (False, True)}
+ck("witness", len({flag for state, flag in outcomes if state == "done"}) == 2,
+   "completion permits both independently supplied flags")
 
 # Registry: declared != registered != executed (review R-03).
 # Channel = (tag, executed); admission = registered and

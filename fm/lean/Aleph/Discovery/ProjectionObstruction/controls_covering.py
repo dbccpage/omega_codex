@@ -3,6 +3,9 @@
 Classes: E exhaustive, W witness, S sanity."""
 from fractions import Fraction
 from itertools import product
+if not __debug__:
+    raise SystemExit("Checks require assertions. Disable Python optimization.")
+
 C={'E':0,'W':0,'S':0}
 def chk(cls,cond):
     C[cls]+=1; assert cond

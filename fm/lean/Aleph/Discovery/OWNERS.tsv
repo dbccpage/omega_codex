@@ -1,0 +1,30 @@
+legacy	source_blob	owner	namespace	rung	public_theorems	role
+TransformationDescent.lean	3e5d6a10fdfce7b7363ed9c66a113fc108acbb43	0.2.3.1.1.TransformationDescent.lean	Aleph.Discovery.TransformationDescent	R4	24	Transformation families and behavior profiles
+ObservationalAdequacy.lean	7be1bc900e90ef1300ea29b3bb6ca1cae0168ed4	0.2.3.1.2.ObservationalAdequacy.lean	Aleph.Discovery.ObservationalAdequacy	R4	30	Single-step iteration and finite stabilization
+FiberDescent.lean	2b87b9ab7bcd1404a0c9090b94113c984070b578	0.2.3.1.3.FiberDescent.lean	Aleph.Discovery.FiberDescent	R4	36	Report fibers and image decoders
+SixPredicates.lean	a99f53d40ba09658a31a32cbf70ff21b209aaf9f	0.2.3.1.4.SixPredicates.lean	Aleph.Discovery.SixPredicates	R4	54	Section-dependent escape and invariance tests
+FiberWidth.lean	275baafa3ebff7993c66c6a5bf60ef63401b8c0b	0.2.1.3.1.FiberWidth.lean	Aleph.Discovery.FiberWidth	R4	61	Finite side records and exact width
+PartitionAppendObstruction.lean	33dc215036692dbb2f44e78ed313e25cb366187c	0.8.1.0.8.PartitionAppendObstruction.lean	Aleph.FiniteReport.IR	R7	9	Last-literal partition and appended probes
+GaugeCountermodels.lean	6a324984888f2539ae5c58a2cbe9304a31bc26a1	0.4.1.11.3.GaugeCountermodels.lean	Aleph.Discovery.GaugeCountermodels	R5	58	Integer gauges and hypothesis failures
+MCompatibleGauge.lean	c069aad7b90b9c0ac8f1df11ed46290dbbc8c998	0.4.1.11.4.MCompatibleGauge.lean	Aleph.Discovery.MCompatibleGauge	R5	25	Action bounds and integer gauge comparisons
+CoveringDescent.lean	e97a19ab198862580ccb02bad250239aecd98d00	0.4.1.13.0.CoveringDescent.lean	Aleph.Discovery.CoveringDescent	R5	31	Scalar diamonds and covering curvature
+HigherCellOnset.lean	f0348e807ad161cdf75e24810b642e780026f032	0.4.1.13.1.HigherCellOnset.lean	Aleph.Discovery.HigherCellOnset	R5	52	Cochain defects and finite recurrence
+CertifiedHolonomy.lean	5a803391e8747766f432c9bbfdac224fb0163dd6	0.4.1.13.2.CertifiedHolonomy.lean	Aleph.Discovery.CertifiedHolonomy	R5	35	Diagonal examples and triangle circulation
+Cogops/RefineOrCreate.lean	aba98cff6ca7d88a023e8e8b091816725bd81111	0.6.4.0.0.RefineOrCreate.lean	Aleph.Discovery.Cogops	R6	27	Obstruction and response classification
+Cogops/PricedRefinement.lean	be2383ad170c3a307c70b7ec0800cf74124011a5	0.6.4.0.1.PricedRefinement.lean	Aleph.Discovery.Cogops.Priced	R6	20	Explicit cost and profile counting
+Cogops/HandoffRetention.lean	2c8344fd76ec2c2a2bc9a7d0ec6b209a649b9046	0.6.4.0.2.HandoffRetention.lean	Aleph.Discovery.Cogops.Handoff	R6	34	Recoverable histories and handoff bounds
+Cogops/WarrantMandate.lean	580bcf84dcd0be0a902d9903c1d0004c177d4c25	0.6.4.1.0.WarrantMandate.lean	Aleph.Discovery.Cogops.Warrant	R6	20	Admissibility and finite mandate
+Cogops/StoppingDisclosure.lean	0def5af009979b1353c2fbc3a8df4b685eede37b	0.6.4.1.1.StoppingDisclosure.lean	Aleph.Discovery.Cogops.Stopping	R6	31	Stopping and disclosure optima
+Cogops/Darkening.lean	c278dfa99231fc9fd6efb82ce9c12f13dd0afebc	0.6.4.2.0.Darkening.lean	Aleph.Discovery.Cogops.Darkening	R6	27	Observation loss and identification limits
+Cogops/LpBell.lean	23166d197fcdf086f99005f2f6ef20f6cdd5fe93	0.6.4.2.1.LpBell.lean	Aleph.Discovery.Cogops.LpBell	R6	42	Finite Bell and linear dual witnesses
+Cogops/CarrierTransport.lean	d9ade6e298ea86b7d9303ec05ea118bbfaa7ec47	0.6.4.2.2.CarrierTransport.lean	Aleph.Discovery.Cogops.CarrierTransport	R6	36	Carrier alignment and transport
+Pfp/ProposalFidelityCore.lean	4dd5f87b72d6d02055481602def35e2ffb358d07	0.8.6.0.0.ProposalFidelityCore.lean	Aleph.Discovery.Pfp	R7	20	Receipt scope and host acceptance
+Pfp/ReentryScopeFuel.lean	5e5dcd04d3726623d1c89f1835cfcd88d18c0ab4	0.8.6.0.1.ReentryScopeFuel.lean	Aleph.Discovery.Pfp	R7	27	Reentry and shared budgets
+Pfp/DetectorCustody.lean	5966f717351d88bbef31b83c933ba3987b235c9c	0.8.6.0.2.DetectorCustody.lean	Aleph.Discovery.Pfp	R7	47	Task binding and custody
+Pfp/AuthorityFirewall.lean	fb71b8a5aa79006b53f8f05524b148a9247b0518	0.8.6.0.3.AuthorityFirewall.lean	Aleph.Discovery.Pfp	R7	72	Evidence and authority separation
+Pfp/OperadicInterface.lean	af5a5502ca86776743e96bd48d1c99c8284069e3	0.8.6.1.0.OperadicInterface.lean	Aleph.Discovery.Pfp	R7	66	Typed interfaces and disposition checks
+Pfp/ChannelsFrontier.lean	5bc0b2ce1f1436c59dd07fdcc3e3c782b7f280f3	0.8.6.1.1.ChannelsFrontier.lean	Aleph.Discovery.Pfp	R7	49	Channel execution and workflow traces
+Pfp/FutureFaithfulCompression.lean	9c6c13141158cb9ab9f4045efc66e877454c10ce	0.2.3.1.5.FutureFaithfulCompression.lean	Aleph.Discovery.Pfp	R4	44	Partial actions, refusal and cost
+Pfp/Diagnostics.lean	bf98f0d3b3fa4e58784b3a104439ad0bca8e7eb5	0.2.3.1.6.Diagnostics.lean	Aleph.Discovery.Pfp	R4	60	Continuation stability and diagnostic loss
+Pfp/Gluing.lean	3ef937e7618fbf941a8a24dfb75868b1a47a2ecc	0.4.1.13.3.Gluing.lean	Aleph.Discovery.Pfp	R5	53	Local compatibility and finite gluing
+Pfp/FiniteObstruction.lean	ce34117978e639488486422929a25021a5666f36	0.4.1.13.4.FiniteObstruction.lean	Aleph.Discovery.Pfp	R5	55	Integer primal and dual certificates
