@@ -1,0 +1,38 @@
+{
+  "schema": "omega.challenge-historical-source-review.v1",
+  "authority_effect": "None",
+  "canonical_acceptance": false,
+  "user_authorization": "Allow reviewed hash-verified historical disposition",
+  "base_head": "a6b0e818941371482800b064de77bf40709080eb",
+  "protected_evaluator_pre_edit_blob": "b21b2d9d275f12b1dff75ca4f461e71546ace437",
+  "reviewed_evaluator_raw_sha256": "fd998b46619a39a1a5a426e9f6ceeb47b4d75b11cdab19f5db2df581bc4aed26",
+  "custody_audit": {
+    "retained_artifacts": 20,
+    "verified_raw_files": 426,
+    "distinct_retained_git_objects": 108,
+    "config_pins": "Embedded in the protected evaluator, not caller-provided",
+    "snapshot_mutations": 0,
+    "historical_code_executions": 0,
+    "scope": "Exact source byte identity only; no prior verdict or model-performance verification"
+  },
+  "independent_design_audit": {
+    "actionable_defects": 0,
+    "runtime_execution": "Unavailable in auditor sandbox; focused tests were run by the implementing agent",
+    "source_continuity": "Final source reread matched the reviewed raw SHA256",
+    "limits": "Two integrity passes do not prove immunity to arbitrary concurrent filesystem substitution"
+  },
+  "not_admitted": [
+    "c011_development_baseline_gemma4: failed HTTP 429 request; no retained snapshot; custody gap remains OPEN",
+    "Other frozen/recovered source shapes: require separate exact-byte review; no inherited exemption"
+  ],
+  "diagnostic_before_pending_C046_C047_merges": {
+    "elapsed_seconds": 67.55,
+    "exit_code": 1,
+    "import_boundary": {"raw": 345, "active_new": 18, "historical": 87},
+    "provider_path": {"raw": 97, "active_new": 44, "historical": 41},
+    "canonical_json_claim": {"raw": 1251, "active_new": 841, "historical": 56},
+    "prompt_leak": "PASS, zero findings",
+    "run_roots": "PASS, zero findings"
+  },
+  "unchanged": ["raw lint predicates", "baseline bytes", "introduction ceilings", "gate catalog", "timeouts", "snapshot bytes"]
+}

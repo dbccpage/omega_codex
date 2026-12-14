@@ -1,0 +1,240 @@
+{
+  "receipt_id": "receipt-asi-regime-full-crates-1792279183",
+  "authority_effect": "None",
+  "timestamp_utc": "2026-10-17T23:19:43.626783+00:00",
+  "swarm_council": {
+    "council_id": "COUNCIL_CRATES_RS_FULL_ASI_REGIME_SYNTHESIS_003",
+    "authority_effect": "None",
+    "timestamp_utc": "2026-10-17T23:18:38.377994+00:00",
+    "panel": {
+      "lawyer": "Reviews all 24 contract folders and 47 Python modules; confirms zero-authority boundaries and clean taxonomy.",
+      "lawyer_adversary": "Demands the total elimination of _archive and 9 legacy uncurated contract folders that duplicate the regime.",
+      "cicd_engineer": "Enforces preservation of contract_canonical_definitions and contract_projections so cargo build.rs never breaks.",
+      "cicd_adversary": "Validates path lengths and confirms all 3,098 .rs files can be compiled and mapped deterministically.",
+      "rust_expert": "Builds complete 1-to-1 bijection between crates_rs source AST and ASI_REGIME contract descriptors.",
+      "rust_adversary": "Extracts concrete public struct, enum, fn, and trait names for each file, rejecting empty symbol stubs.",
+      "python_expert": "Synthesizes Pydantic v2 twins with model_json_schema() draft 2020-12 and self-validation routines.",
+      "python_adversary": "Verifies RFC 8259 string literal safety and ensures zero control character or quote collision failures.",
+      "single_judge": "Decrees the deletion of _archive and legacy folders, retention of canonical projections, and 100% crates_rs synthesis."
+    }
+  },
+  "metrics": {
+    "total_crates_rs_files_contracted": 3098,
+    "total_asi_regime_yaml_contracts": 4216,
+    "total_asi_regime_pydantic_twins": 4216,
+    "legacy_contract_dirs_purged": [
+      "descriptors",
+      "traits",
+      "contracts_prompts",
+      "contracts_providers",
+      "contracts_system"
+    ],
+    "legacy_contracts_purged_count": 27,
+    "archive_deleted": true
+  },
+  "archive_directory_deleted": true,
+  "asi_regime_directory": "omega_engine_governance/_law",
+  "sample_synthesized_contracts": [
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\benches\\ptir_emission_benchmark.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_benches_ptir_emission_benchmark.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_benches_ptir_emission_benchmark_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:benches_ptir_emission_benchmark:v1.0.0",
+      "sha256": "2883006fc91808f185738d4dbc9e2ad80460560f69ca6b1fc4f0397e6725a5f0"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\bin\\autop_check.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_bin_autop_check.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_bin_autop_check_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:bin_autop_check:v1.0.0",
+      "sha256": "d9a9f4db95a63d995baf87b9300770bf96b9bb788d7fc274935666a5224e23cc"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\bin\\autop_sql_nf.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_bin_autop_sql_nf.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_bin_autop_sql_nf_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:bin_autop_sql_nf:v1.0.0",
+      "sha256": "a6e760152356c453cd9272f700f4bad341d3e8a89e87ba3638850f904a6f14b6"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\analysis\\mod.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler_analysis.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_analysis_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler_analysis:v1.0.0",
+      "sha256": "b44b8860c19628c3f0d150e3a2f2e5a8c4b96c50bc222f62aba51fc478d65abd"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\analysis\\module_dependency_graph.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler_analysis_module_dependency_graph.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_analysis_module_dependency_graph_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler_analysis_module_dependency_graph:v1.0.0",
+      "sha256": "a27592b003eb09da334f39ed236102c78c470157405eca51a99f4f3f8599c1d4"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\ast\\auto_p_ast.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler_ast_auto_p_ast.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_ast_auto_p_ast_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler_ast_auto_p_ast:v1.0.0",
+      "sha256": "8d9250bb9c6e5beb8f56d60b86f433fd8df24f7e61c6619acb3599dd7bcb8a46"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\ast\\mod.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler_ast.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_ast_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler_ast:v1.0.0",
+      "sha256": "01c1a894db1b4f752094403e3d707827e4d66913991bfcb2a80a4522c76499bb"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\boundary_check.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler_boundary_check.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_boundary_check_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler_boundary_check:v1.0.0",
+      "sha256": "b0f5fba995bfc4d0eccc08eaf7e4ed96a374bf2b7a05ca3d901b32349968de6a"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\braid_schedule.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler_braid_schedule.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_braid_schedule_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler_braid_schedule:v1.0.0",
+      "sha256": "0baa2c55cf0d69f9d2aa461ffbc95b199cb26d66237aff6094410696fdbd3cba"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\codegen.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler_codegen.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_codegen_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler_codegen:v1.0.0",
+      "sha256": "7aff52281105ac8fc0a4e02ec71fd408b197f7e163178b376fee79478798a999"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\cubical_trace.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler_cubical_trace.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_cubical_trace_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler_cubical_trace:v1.0.0",
+      "sha256": "2b857e38a2379f3634de3ee3c2d35e2cb20acacf30339e4dc6484f3a7a9f10ab"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\eager_validator.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler_eager_validator.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_eager_validator_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler_eager_validator:v1.0.0",
+      "sha256": "ad607768d9dde94b324d100fdbdf5cf5960be8b0f60914cbba22cd0f70a35a8b"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\emitter.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler_emitter.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_emitter_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler_emitter:v1.0.0",
+      "sha256": "9572b22e6cf83b726084e234618047259ec0c47184cf0254b7913b89a0ef5f2f"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\heyting_check.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler_heyting_check.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_heyting_check_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler_heyting_check:v1.0.0",
+      "sha256": "ab093ecf97ff083d820379e850806c3ca6913aaf24f93f17e51f2c9e7cc80b0a"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\lambda_emitter.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler_lambda_emitter.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_lambda_emitter_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler_lambda_emitter:v1.0.0",
+      "sha256": "23d89e7967e8edc8ea302a4d8a65974b76aafa20fe435741efde83e7cc6019b3"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\lexer.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler_lexer.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_lexer_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler_lexer:v1.0.0",
+      "sha256": "542faa6739638d6ebf591e5c72bc4f6a03248ea7f2e16b508986c615986e125d"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\lifetime_check.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler_lifetime_check.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_lifetime_check_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler_lifetime_check:v1.0.0",
+      "sha256": "f59f8bd97406d64ee45dfb37c3d4ce865be132e71d2a1da57420d605c686cc4e"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\light_cone.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler_light_cone.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_light_cone_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler_light_cone:v1.0.0",
+      "sha256": "f07b2dbf03709d8dd7d76e65b48fda6b5d90f95717e6c93faf1fee73bf0a520a"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\mod.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler:v1.0.0",
+      "sha256": "23151a7d0a28472188d5306695c9f91e2a8fd8b61b59fdd62ead78e342c6698a"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\multi_module.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler_multi_module.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_multi_module_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler_multi_module:v1.0.0",
+      "sha256": "5969ff9fb24a12b051a9199b495ad8f780ddc13a4f507d9369491da0f5813436"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\parser.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler_parser.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_parser_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler_parser:v1.0.0",
+      "sha256": "225efff593857154e91c8a8f28546cb9fe84e2ed058c6e50cb8d2dd596a946c8"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\phase_wiring.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler_phase_wiring.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_phase_wiring_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler_phase_wiring:v1.0.0",
+      "sha256": "ccb85f660b78541c50c9f21329b372f6b3d9fbe0216a31a672b9724e7331418b"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\planck_calibration.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler_planck_calibration.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_planck_calibration_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler_planck_calibration:v1.0.0",
+      "sha256": "2c964824c458bd14beb54529e4864cdc35292348d1667ffd9f763f5577dc2a4a"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\predual_norm.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler_predual_norm.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_predual_norm_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler_predual_norm:v1.0.0",
+      "sha256": "a4446dc48e4c8f3a0d1fab2b00a6a8ee3e995e67e856164b34810459f6326130"
+    },
+    {
+      "crate": "auto_p",
+      "file": "auto_p\\src\\compiler\\ptir.rs",
+      "target_yaml": "asi_regime\\20_execution\\auto_p_compiler_ptir.contract.yaml",
+      "target_pydantic_twin": "asi_regime\\20_execution\\auto_p_compiler_ptir_contract.py",
+      "contract_id": "urn:omega:rust:auto_p:compiler_ptir:v1.0.0",
+      "sha256": "518dd58f687af4d132f30dfcd02a157cedfe56b26ebbb580786bbd3a00799f47"
+    }
+  ],
+  "status": "PASS"
+}

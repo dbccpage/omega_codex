@@ -1,0 +1,44 @@
+{
+  "schema": "omega.review.scoped-repair-evidence.v1",
+  "authority_effect": "None",
+  "date": "2026-10-25",
+  "base_commit": "8ae7a2e969b91e5729df7da7bbf1936c5d58bf5a",
+  "human_authorization": "Allow narrowly tested false-positive corrections",
+  "scope": "Existing Python canonical-claim detector: non-prose token spans only",
+  "detector_sha256": "39a77469aa16fc6845ba1b9e33038646392f1ab97d92c2249c4bc16a5938a250",
+  "new_test_sha256": "34b2db941e120cdfd31d2e0ec1772043cd3de6818262a99317df132edec24047",
+  "focused_tests": {
+    "runtime": "Python 3.12",
+    "files": [
+      "omega_engine_operations/tests/cicd/test_canonical_claim_token_scope.py",
+      "omega_engine_operations/tests/cicd/test_challenge_harness_lints.py",
+      "omega_engine_operations/tests/cicd/test_historical_source_disposition.py"
+    ],
+    "result": "PASS",
+    "passed": 115,
+    "exit_code": 0,
+    "existing_fire_witnesses_unchanged": true
+  },
+  "independent_audits": [
+    {"scope": "source and direct projection probes", "probes": 18, "scoped_defects_remaining": 0},
+    {"scope": "source custody and direct projection probes", "probes": 10, "scoped_defects_remaining": 0}
+  ],
+  "diagnostic_only_required_route": {
+    "gate": "challenge_canonical_json_claim_ratchet_v1",
+    "result": "FAIL",
+    "exit_code": 1,
+    "seconds": 10.06,
+    "raw_findings": 1128,
+    "active_new_findings": 745,
+    "baseline_total_unchanged": 757,
+    "historical_findings_retained": 56,
+    "historical_source_files_verified": 426
+  },
+  "limits": [
+    "No canonical CI acceptance or grade is claimed",
+    "Independent auditors did not rerun the parent-executed 115-test capsule",
+    "Existing case sensitivity and line-wide negation behavior remain",
+    "Non-Python claim scanning is unchanged",
+    "No native build, provider call, baseline increase or new gate was introduced"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "omega.born-native-migration.v1",
+  "authority_effect": "None",
+  "source_commit_before_changes": "1e8f28b884032a99ff82fe6329a79577cdff1fd5",
+  "native_scope": "Finite exact rational weights and complex rational amplitudes; normalized squared-modulus representation, not a derivation of the Born rule.",
+  "mathematical_contract": {
+    "path": "omega_engine_governance/contracts/contracts_omega_engine_crates/mathematics/quantum_mechanics/born_probabilities.contract.yaml",
+    "contract_id": "urn:omega:math:born_probabilities:v1.0.0",
+    "sha256": "03721044c7ee5f92bf9dd540c5dd209ea1e3e474efda5503acd3550298d2cf80",
+    "change": "UNCHANGED_IDENTITY_AND_DECLARATION"
+  },
+  "legacy": {
+    "path": "omega_engine/crates/functional/born_probabilities.py",
+    "disposition": "RETAIN_PENDING_CALLER_MIGRATION_AND_INDEPENDENT_ORACLE_CUSTODY",
+    "literal_importer_files": [
+      "omega_engine/_tests_unit/test_omega_functional_audit.py"
+    ],
+    "inventory_scope": "Tracked Python, Rust and workflow literal imports at the before commit; reflective/dynamic consumers remain a separate campaign obligation."
+  },
+  "checked_native_constructors": [
+    "BornProbabilities::from_weights",
+    "BornProbabilities::from_amplitudes"
+  ],
+  "native_api_nonclaims": [
+    "floating_point_source_compatibility",
+    "unchecked_deserialization",
+    "provider_or_state_authentication",
+    "quantum_hardware",
+    "physical_correctness",
+    "actor_or_terminal_authority"
+  ],
+  "source_bindings": [
+    {
+      "document": "omega_engine_governance/contracts/contracts_omega_engine_crates/functional/exact_born_probabilities.contract.yaml",
+      "contract_id": "urn:omega:rust:omega_functional:exact_born_probabilities:file:v1.0.0",
+      "declared_file": "crates_rs/omega_functional/src/born_probabilities.rs",
+      "source": "omega_engine/crates_rs/omega_functional/src/born_probabilities.rs",
+      "owner": "omega_functional",
+      "document_sha256": "71a0e564ccb3f7ffb908809eca2edf4a7941edf3b4aa8619b1c023af23bd730d",
+      "source_sha256": "6506e1dc0b0fb1846cfa064b7206fa4a81916d8dd0d6a08646ef7923c786c6d5"
+    },
+    {
+      "document": "omega_engine_governance/contracts/contracts_omega_engine_crates/functional/functional_module_composition.contract.yaml",
+      "contract_id": "urn:omega:rust:omega_functional:functional_module_composition:file:v1.0.0",
+      "declared_file": "crates_rs/omega_functional/src/lib.rs",
+      "source": "omega_engine/crates_rs/omega_functional/src/lib.rs",
+      "owner": "omega_functional",
+      "document_sha256": "7993bcf9317da15e590349c5c5a4285e5d8e3f63d70d6b01b63a715efe4d4820",
+      "source_sha256": "d2ded82e8c39680c1817f7033ed606dac0121f93ed36afcf7cb999a67cca3f45"
+    },
+    {
+      "document": "omega_engine_governance/contracts/contracts_omega_engine_crates/functional/functional_registry.contract.yaml",
+      "contract_id": "urn:omega:rust:omega_functional:functional_registry:file:v1.0.0",
+      "declared_file": "crates_rs/omega_functional/src/contract_descriptors.rs",
+      "source": "omega_engine/crates_rs/omega_functional/src/contract_descriptors.rs",
+      "owner": "omega_functional",
+      "document_sha256": "8b1c4b36e3451182c757475c76c33ee05eb646749d262c4f284a9d9de2638fff",
+      "source_sha256": "abe7d26934402f67124d56bc94c75d786851f067f8d144916e25256ef4e7d1c7"
+    }
+  ],
+  "other_touched_bindings": [
+    "omega_engine/crates_rs/omega_functional/tests/functional_boundary.rs"
+  ],
+  "open_obligations": [
+    "Nine other declaration-only native registry entries remain.",
+    "The existing crate dependency tests only parse direct dependency assignment lines; table-form and transitive Cargo imports need separate enforcement.",
+    "No bulk retirement or native vertical-slice checkpoint is claimed."
+  ]
+}
