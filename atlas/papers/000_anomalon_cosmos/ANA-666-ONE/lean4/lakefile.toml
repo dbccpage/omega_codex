@@ -1,0 +1,7 @@
+name = "OneReading"
+version = "0.1.0"
+defaultTargets = ["One"]
+
+[[lean_lib]]
+name = "One"
+roots = ["One"]
