@@ -1,0 +1,47 @@
+{
+  "schema": "anomalon_web.engine_fixtures.v1",
+  "authority_effect": "None",
+  "generator": "scripts/sync-engine-fixtures.mjs",
+  "recorder": {
+    "test": "omega_engine/crates_rs/tests/omega_symbol_game/context_offline_verify.rs::record_anomalon_web_pilot_fixtures",
+    "command": "cd omega_engine/crates_rs && ANOMALON_WEB_FIXTURE_DIR=$PWD/../../omega_engine_applications/anomalon_web/lib/context/fixtures/recorded cargo test -p omega_symbol_game --test context_offline_verify record_anomalon_web_pilot_fixtures -- --ignored",
+    "note": "a debug build attested beside the pilot manifest by the test rig, signed with the test-only/host-records key; HISTORICAL replay of the same binary"
+  },
+  "files": [
+    {
+      "path": "evidence_manifest.json",
+      "source": "omega_engine/crates_rs/omega_contracts/evidence/observation_cost_pilot.evidence_manifest.json",
+      "sha256": "8582ae00bc727b681c39a144fd25aeb5f28a936033497cd33fa484529292b74d"
+    },
+    {
+      "path": "codex_pin.json",
+      "source": "omega_engine/crates_rs/omega_symbol_game/context/observation_cost.codex_pin.json",
+      "sha256": "273241609edfbfbf2d8383c04af7c560f0b7732d62562224bd0157b8eb6b8eef"
+    },
+    {
+      "path": "obl04_record.json",
+      "source": "omega_engine/evidence/observation_cost_pilot.obl04_record.json",
+      "sha256": "16979282d63afafc3a6cb8297029c2415be8e6959a0a81ecbaaebfb5854b4778"
+    },
+    {
+      "path": "recorded/seed.json",
+      "source": "recorder",
+      "sha256": "453691facc8d46a2863a94c1eda1c1817e6148da614288687d3fb438c9bf8a3a"
+    },
+    {
+      "path": "recorded/solve_response.json",
+      "source": "recorder",
+      "sha256": "02103a603124fffa1d8f4edf40a8619cf944322aad5fd7ec6b775aa13ecfc0b3"
+    },
+    {
+      "path": "recorded/verifier_report.json",
+      "source": "recorder",
+      "sha256": "fba5e00798185239a8b46a946c6fd31907d250d1b64185f75641c1df4f7de980"
+    },
+    {
+      "path": "recorded/verify_response.json",
+      "source": "recorder",
+      "sha256": "d8855f95fa7b8805a0103762c0d8ea00fac3532e7c61662b128f5ab93fde9e2f"
+    }
+  ]
+}

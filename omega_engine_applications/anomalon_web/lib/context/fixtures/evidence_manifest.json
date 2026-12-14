@@ -1,0 +1,1830 @@
+{
+  "authority_effect": "None",
+  "codex": {
+    "claims": [
+      "GEN-WDP-47"
+    ],
+    "commit": "23625844698e11754968b147eaed837790862152",
+    "files": [
+      {
+        "git_blob": "1812a5a44b1b69218dc9793308cfad368413d090",
+        "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+        "role": "section 14.6, theorem GEN-WDP-47 at line 4733",
+        "sha256": "753d1c99c799f84f9a71912b98082d590c89c531f980c112b62ee2a86ab2726b"
+      },
+      {
+        "git_blob": "12e7761af7e6b65203aa0661c24ead34246ed089",
+        "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/minimum_cost_sufficient_observation.md",
+        "role": "the full finite proof and certificates section 14.6 cites",
+        "sha256": "48d49793c5c88b8cd525f3d956b4f15085e80213c0f6772b901a83e6c46c5c87"
+      },
+      {
+        "git_blob": "d11a29f529b9449c3aad457ea9312b9b5db0756c",
+        "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+        "role": "bridge-register row 58: classification and declared scope",
+        "sha256": "e411f9eace9de18c2583922d16d85be03fcbe4c35976ca3d7a33a0c3cfdea143"
+      },
+      {
+        "git_blob": "c7959b9be710d3228d5e056c97da4c66e69ce0c4",
+        "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/finite_observation/source_provenance.json",
+        "role": "correction and source record for the supplied derivation",
+        "sha256": "618c6478157e1d9256f63f7dae33b4864a62d5fdf5153278041ac11af78d76e4"
+      }
+    ],
+    "pin": {
+      "path": "omega_engine/crates_rs/omega_symbol_game/context/observation_cost.codex_pin.json",
+      "sha256": "273241609edfbfbf2d8383c04af7c560f0b7732d62562224bd0157b8eb6b8eef"
+    }
+  },
+  "lean_export_script": {
+    "path": "omega_engine/crates_rs/omega_contracts/evidence/EvidenceExport.lean",
+    "sha256": "761948623f01d350a9d7a6d111442b27b9c445ac590a71be1f071d67a4b5e4a4"
+  },
+  "obligations": [
+    {
+      "contracts": [
+        {
+          "id": "urn:omega:rust:omega_wdp:observation_cost:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_wdp/observation_cost.contract.yaml",
+          "sha256": "bd7873d6c78f4460ce9ad78d38537e06b2971dafb17e7b958501515c54eb7339",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_symbol_game:wdp_observation:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/wdp_observation.contract.yaml",
+          "sha256": "29ae4bd341b8c257e16a83f9be95c77a1744859a97564def06669756161dec3a",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_symbol_game:context_observation_cost:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/context_observation_cost.contract.yaml",
+          "sha256": "2b2ed5afe5374c1e5530e0209c77fded1ec7bd3ebf429b83f0849d5afda2c20a",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_types:exact_domain:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/exact_domain.contract.yaml",
+          "sha256": "1312f7970667c8425dd0ff4fba92c399b475cdb124d04d4062a29c4381ccc333",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_types:context_outcome:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/context_outcome.contract.yaml",
+          "sha256": "645b08f4048a8537dc858d9c3c23b60455b03ca8519648f61c07cc96befddf57",
+          "version": "1.0.0"
+        }
+      ],
+      "correspondence": {
+        "command": [
+          "cargo",
+          "run",
+          "--release",
+          "--locked",
+          "--quiet",
+          "--manifest-path",
+          "omega_engine/crates_rs/Cargo.toml",
+          "-p",
+          "omega_wdp",
+          "--bin",
+          "obl04_correspondence",
+          "--",
+          "--lean-package",
+          "omega_engine/evidence/priced_observation_lean",
+          "--pin",
+          "omega_engine/evidence/priced_observation_lean/priced_observation.lean_pin.json",
+          "--record",
+          "omega_engine/evidence/observation_cost_pilot.obl04_record.json"
+        ],
+        "inputs": [
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/src/bin/obl04_correspondence.rs",
+            "sha256": "6c599e3f37abef6058917816824a0dc32acf62e91a0c00aed7b7f2ef81996ba0"
+          },
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/src/observation_cost.rs",
+            "sha256": "9e1a00b90807edbd7c22d5610d96785a1457d0b06382de4a94a1c22de2264ded"
+          },
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/Cargo.toml",
+            "sha256": "ee163a1e2f931c81d86de844a598fac254870aa886f6d15c8206eafeb699a88d"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/Obl04Eval.lean",
+            "sha256": "6ca0b530102786edfa3c8b62388b6fec34f480551cc09969752125264efc3a44"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/PricedObservation.lean",
+            "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/lakefile.toml",
+            "sha256": "aff9f67c26cdd8e9e92b6b67b7df80b435c3d9ee9c101f0fe6ebf5d6eca1d0ac"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/lean-toolchain",
+            "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/priced_observation.lean_pin.json",
+            "sha256": "4d7626a630fdc627172e14fbb462618d02af5302d815a4e8a7580f95371f6638"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/statement_digests.codex.json",
+            "sha256": "c23757ddf38c1d5584bea6cc7fed2a14b35d34be6e8b8e6335fc1229adbbaf3f"
+          }
+        ],
+        "record": {
+          "path": "omega_engine/evidence/observation_cost_pilot.obl04_record.json",
+          "sha256": "16979282d63afafc3a6cb8297029c2415be8e6959a0a81ecbaaebfb5854b4778"
+        },
+        "status": "PASSED"
+      },
+      "id": "T0",
+      "lean": {
+        "build_exit": 0,
+        "build_log_sha256": "3bb04c0f8de12ba239f4ca5295c43b7d4842804cabd5aac1f507ab78ad3c0af0",
+        "inputs": {
+          "import_closure": [
+            {
+              "path": "omega_engine/evidence/priced_observation_lean/PricedObservation.lean",
+              "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
+            }
+          ],
+          "lake_manifest": {
+            "path": "omega_engine/evidence/priced_observation_lean/lake-manifest.json",
+            "sha256": "bb44ce20bfdd4c38476e1d52f46a2da8aa07327793d149da9cfde7ba53dc764e"
+          },
+          "lakefile": {
+            "path": "omega_engine/evidence/priced_observation_lean/lakefile.toml",
+            "sha256": "aff9f67c26cdd8e9e92b6b67b7df80b435c3d9ee9c101f0fe6ebf5d6eca1d0ac"
+          },
+          "toolchain": {
+            "path": "omega_engine/evidence/priced_observation_lean/lean-toolchain",
+            "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          }
+        },
+        "module": "PricedObservation",
+        "status": "PASSED",
+        "theorems": [
+          {
+            "axioms": [
+              "propext"
+            ],
+            "statement_sha256": "d468041eb95ef80e2c0c7757edd66a11d9fc7b9221b4c7341c0bac017df4838b",
+            "theorem": "OmegaCodex.PricedObservation.cost_scale"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "7bb434001d45c06cd2e28dd2593e87c96f2bc6018cdb84e84c32e9806002854f",
+            "theorem": "OmegaCodex.PricedObservation.fixedOpt_scale"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "bad3295769d676cd0ce4fc7a68c4916c5f34cb40fcf737e7e5612e520f20fc62",
+            "theorem": "OmegaCodex.PricedObservation.V_scale"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "8f815c6bc45c7e723191f3ad26b54a307d13b928c344e419b68fc135e4752df1",
+            "theorem": "OmegaCodex.PricedObservation.wc_scale"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "1d8a696fe2a521ddceabcb5959352cf5f19900c33294f71bcb9bb18ce7f2d974",
+            "theorem": "OmegaCodex.PricedObservation.adaptiveOpt_scale"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "e0c41229202afd77fe1f8ba19352e969ef035001506963aacc3f8b36a2dd5f5e",
+            "theorem": "OmegaCodex.PricedObservation.strategyCost_scale"
+          },
+          {
+            "axioms": [
+              "propext"
+            ],
+            "statement_sha256": "5ffcbded5ec6e895edbd3a8eb7755ef1ac7085bffb00179467d5368c7ffe287e",
+            "theorem": "OmegaCodex.PricedObservation.cost_le_scale_iff"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "9e0b50b38ad11df8e440f84d01bad4ac99b72a914755737b6701ac8dd7ddf4bf",
+            "theorem": "OmegaCodex.PricedObservation.optimalSuite_scale"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "6c9c763f0891e83f1609da7114699b7dfbb8fa48068b56403e91fac0755b126c",
+            "theorem": "OmegaCodex.PricedObservation.optimalStrategy_scale"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "e1c140997030d23a77e62860668ec11b7c8285b14fe5cf2a85e7d530738279b0",
+            "theorem": "OmegaCodex.PricedObservation.pick_scale"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "c40b3b45144b17dfa16c6acd19deb7d9a1355d254c3e0cfc44f5abde33e87d2f",
+            "theorem": "OmegaCodex.PricedObservation.optimalTree_scale"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "2a0734c6cf7e0c8787a238d8904a81bfc86cbd46a526e70395f8e329bdd9b9f2",
+            "theorem": "OmegaCodex.PricedObservation.same_rational_prices"
+          }
+        ]
+      },
+      "owed": [],
+      "rust_sources": [
+        {
+          "path": "omega_engine/crates_rs/omega_wdp/src/observation_cost.rs",
+          "sha256": "9e1a00b90807edbd7c22d5610d96785a1457d0b06382de4a94a1c22de2264ded"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/wdp_observation.rs",
+          "sha256": "231f76c5f7dca890691f73b1eb4282bd8e03270932593e874234fbe956f50338"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/context/observation_cost.rs",
+          "sha256": "b33a85c64e24db96339080620ddd7d8b39be8951540442c7bd23e480156b5031"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/exact_domain.rs",
+          "sha256": "c5a823f381d40099a744043780125b713e622bb9568af4b30123513b7e956385"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/context_outcome.rs",
+          "sha256": "d927536fbaa6b26cbd97ee84816d85b4dc2f60aeb59fc8bcabd35ee1678ca5fa"
+        }
+      ],
+      "statuses": {
+        "correspondence": "PASSED",
+        "lean": "PASSED",
+        "replay": "NOT_IN_BUILD_MANIFEST",
+        "structural": "RESOLVED"
+      }
+    },
+    {
+      "contracts": [
+        {
+          "id": "urn:omega:rust:omega_wdp:observation_cost:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_wdp/observation_cost.contract.yaml",
+          "sha256": "bd7873d6c78f4460ce9ad78d38537e06b2971dafb17e7b958501515c54eb7339",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_symbol_game:wdp_observation:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/wdp_observation.contract.yaml",
+          "sha256": "29ae4bd341b8c257e16a83f9be95c77a1744859a97564def06669756161dec3a",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_symbol_game:context_observation_cost:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/context_observation_cost.contract.yaml",
+          "sha256": "2b2ed5afe5374c1e5530e0209c77fded1ec7bd3ebf429b83f0849d5afda2c20a",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_types:exact_domain:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/exact_domain.contract.yaml",
+          "sha256": "1312f7970667c8425dd0ff4fba92c399b475cdb124d04d4062a29c4381ccc333",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_types:context_outcome:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/context_outcome.contract.yaml",
+          "sha256": "645b08f4048a8537dc858d9c3c23b60455b03ca8519648f61c07cc96befddf57",
+          "version": "1.0.0"
+        }
+      ],
+      "correspondence": {
+        "command": [
+          "cargo",
+          "run",
+          "--release",
+          "--locked",
+          "--quiet",
+          "--manifest-path",
+          "omega_engine/crates_rs/Cargo.toml",
+          "-p",
+          "omega_wdp",
+          "--bin",
+          "obl04_correspondence",
+          "--",
+          "--lean-package",
+          "omega_engine/evidence/priced_observation_lean",
+          "--pin",
+          "omega_engine/evidence/priced_observation_lean/priced_observation.lean_pin.json",
+          "--record",
+          "omega_engine/evidence/observation_cost_pilot.obl04_record.json"
+        ],
+        "inputs": [
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/src/bin/obl04_correspondence.rs",
+            "sha256": "6c599e3f37abef6058917816824a0dc32acf62e91a0c00aed7b7f2ef81996ba0"
+          },
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/src/observation_cost.rs",
+            "sha256": "9e1a00b90807edbd7c22d5610d96785a1457d0b06382de4a94a1c22de2264ded"
+          },
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/Cargo.toml",
+            "sha256": "ee163a1e2f931c81d86de844a598fac254870aa886f6d15c8206eafeb699a88d"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/Obl04Eval.lean",
+            "sha256": "6ca0b530102786edfa3c8b62388b6fec34f480551cc09969752125264efc3a44"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/PricedObservation.lean",
+            "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/lakefile.toml",
+            "sha256": "aff9f67c26cdd8e9e92b6b67b7df80b435c3d9ee9c101f0fe6ebf5d6eca1d0ac"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/lean-toolchain",
+            "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/priced_observation.lean_pin.json",
+            "sha256": "4d7626a630fdc627172e14fbb462618d02af5302d815a4e8a7580f95371f6638"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/statement_digests.codex.json",
+            "sha256": "c23757ddf38c1d5584bea6cc7fed2a14b35d34be6e8b8e6335fc1229adbbaf3f"
+          }
+        ],
+        "record": {
+          "path": "omega_engine/evidence/observation_cost_pilot.obl04_record.json",
+          "sha256": "16979282d63afafc3a6cb8297029c2415be8e6959a0a81ecbaaebfb5854b4778"
+        },
+        "status": "PASSED"
+      },
+      "id": "T1",
+      "lean": {
+        "build_exit": 0,
+        "build_log_sha256": "31da234bfb532d5d412798fc13e5b1d95ac91fa58156c6feb697b60d6a371c19",
+        "inputs": {
+          "import_closure": [
+            {
+              "path": "omega_engine/evidence/priced_observation_lean/PricedObservation.lean",
+              "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
+            }
+          ],
+          "lake_manifest": {
+            "path": "omega_engine/evidence/priced_observation_lean/lake-manifest.json",
+            "sha256": "bb44ce20bfdd4c38476e1d52f46a2da8aa07327793d149da9cfde7ba53dc764e"
+          },
+          "lakefile": {
+            "path": "omega_engine/evidence/priced_observation_lean/lakefile.toml",
+            "sha256": "aff9f67c26cdd8e9e92b6b67b7df80b435c3d9ee9c101f0fe6ebf5d6eca1d0ac"
+          },
+          "toolchain": {
+            "path": "omega_engine/evidence/priced_observation_lean/lean-toolchain",
+            "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          }
+        },
+        "module": "PricedObservation",
+        "status": "PASSED",
+        "theorems": [
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "ec6640eb7fe43d4506db5007458e82df83ecefe96f7c0deb1aa76e5c5ccb70eb",
+            "theorem": "OmegaCodex.PricedObservation.sufficient_iff_hits"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "baca6aa26f3b1536a11ea5d48ce3bc1efdc45b45336b0d290b12cac480409550",
+            "theorem": "OmegaCodex.PricedObservation.sufficientB_iff"
+          }
+        ]
+      },
+      "owed": [],
+      "rust_sources": [
+        {
+          "path": "omega_engine/crates_rs/omega_wdp/src/observation_cost.rs",
+          "sha256": "9e1a00b90807edbd7c22d5610d96785a1457d0b06382de4a94a1c22de2264ded"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/wdp_observation.rs",
+          "sha256": "231f76c5f7dca890691f73b1eb4282bd8e03270932593e874234fbe956f50338"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/context/observation_cost.rs",
+          "sha256": "b33a85c64e24db96339080620ddd7d8b39be8951540442c7bd23e480156b5031"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/exact_domain.rs",
+          "sha256": "c5a823f381d40099a744043780125b713e622bb9568af4b30123513b7e956385"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/context_outcome.rs",
+          "sha256": "d927536fbaa6b26cbd97ee84816d85b4dc2f60aeb59fc8bcabd35ee1678ca5fa"
+        }
+      ],
+      "statuses": {
+        "correspondence": "PASSED",
+        "lean": "PASSED",
+        "replay": "NOT_IN_BUILD_MANIFEST",
+        "structural": "RESOLVED"
+      }
+    },
+    {
+      "contracts": [
+        {
+          "id": "urn:omega:rust:omega_wdp:observation_cost:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_wdp/observation_cost.contract.yaml",
+          "sha256": "bd7873d6c78f4460ce9ad78d38537e06b2971dafb17e7b958501515c54eb7339",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_symbol_game:wdp_observation:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/wdp_observation.contract.yaml",
+          "sha256": "29ae4bd341b8c257e16a83f9be95c77a1744859a97564def06669756161dec3a",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_symbol_game:context_observation_cost:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/context_observation_cost.contract.yaml",
+          "sha256": "2b2ed5afe5374c1e5530e0209c77fded1ec7bd3ebf429b83f0849d5afda2c20a",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_types:exact_domain:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/exact_domain.contract.yaml",
+          "sha256": "1312f7970667c8425dd0ff4fba92c399b475cdb124d04d4062a29c4381ccc333",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_types:context_outcome:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/context_outcome.contract.yaml",
+          "sha256": "645b08f4048a8537dc858d9c3c23b60455b03ca8519648f61c07cc96befddf57",
+          "version": "1.0.0"
+        }
+      ],
+      "correspondence": {
+        "command": [
+          "cargo",
+          "run",
+          "--release",
+          "--locked",
+          "--quiet",
+          "--manifest-path",
+          "omega_engine/crates_rs/Cargo.toml",
+          "-p",
+          "omega_wdp",
+          "--bin",
+          "obl04_correspondence",
+          "--",
+          "--lean-package",
+          "omega_engine/evidence/priced_observation_lean",
+          "--pin",
+          "omega_engine/evidence/priced_observation_lean/priced_observation.lean_pin.json",
+          "--record",
+          "omega_engine/evidence/observation_cost_pilot.obl04_record.json"
+        ],
+        "inputs": [
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/src/bin/obl04_correspondence.rs",
+            "sha256": "6c599e3f37abef6058917816824a0dc32acf62e91a0c00aed7b7f2ef81996ba0"
+          },
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/src/observation_cost.rs",
+            "sha256": "9e1a00b90807edbd7c22d5610d96785a1457d0b06382de4a94a1c22de2264ded"
+          },
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/Cargo.toml",
+            "sha256": "ee163a1e2f931c81d86de844a598fac254870aa886f6d15c8206eafeb699a88d"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/Obl04Eval.lean",
+            "sha256": "6ca0b530102786edfa3c8b62388b6fec34f480551cc09969752125264efc3a44"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/PricedObservation.lean",
+            "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/lakefile.toml",
+            "sha256": "aff9f67c26cdd8e9e92b6b67b7df80b435c3d9ee9c101f0fe6ebf5d6eca1d0ac"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/lean-toolchain",
+            "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/priced_observation.lean_pin.json",
+            "sha256": "4d7626a630fdc627172e14fbb462618d02af5302d815a4e8a7580f95371f6638"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/statement_digests.codex.json",
+            "sha256": "c23757ddf38c1d5584bea6cc7fed2a14b35d34be6e8b8e6335fc1229adbbaf3f"
+          }
+        ],
+        "record": {
+          "path": "omega_engine/evidence/observation_cost_pilot.obl04_record.json",
+          "sha256": "16979282d63afafc3a6cb8297029c2415be8e6959a0a81ecbaaebfb5854b4778"
+        },
+        "status": "PASSED"
+      },
+      "id": "T2",
+      "lean": {
+        "build_exit": 0,
+        "build_log_sha256": "31da234bfb532d5d412798fc13e5b1d95ac91fa58156c6feb697b60d6a371c19",
+        "inputs": {
+          "import_closure": [
+            {
+              "path": "omega_engine/evidence/priced_observation_lean/PricedObservation.lean",
+              "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
+            }
+          ],
+          "lake_manifest": {
+            "path": "omega_engine/evidence/priced_observation_lean/lake-manifest.json",
+            "sha256": "bb44ce20bfdd4c38476e1d52f46a2da8aa07327793d149da9cfde7ba53dc764e"
+          },
+          "lakefile": {
+            "path": "omega_engine/evidence/priced_observation_lean/lakefile.toml",
+            "sha256": "aff9f67c26cdd8e9e92b6b67b7df80b435c3d9ee9c101f0fe6ebf5d6eca1d0ac"
+          },
+          "toolchain": {
+            "path": "omega_engine/evidence/priced_observation_lean/lean-toolchain",
+            "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          }
+        },
+        "module": "PricedObservation",
+        "status": "PASSED",
+        "theorems": [
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "c49862388133f45bccbbfedfd96c134c99b4401c2a57fb3c9f49bf37d1a505d7",
+            "theorem": "OmegaCodex.PricedObservation.fixed_infeasible_iff"
+          },
+          {
+            "axioms": [
+              "propext"
+            ],
+            "statement_sha256": "0f4dec526a4aff6a5c9ebcf29f85df5cc53cc492add37469131529bfd8c98d38",
+            "theorem": "OmegaCodex.PricedObservation.badPair_iff_separators_nil"
+          }
+        ]
+      },
+      "owed": [],
+      "rust_sources": [
+        {
+          "path": "omega_engine/crates_rs/omega_wdp/src/observation_cost.rs",
+          "sha256": "9e1a00b90807edbd7c22d5610d96785a1457d0b06382de4a94a1c22de2264ded"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/wdp_observation.rs",
+          "sha256": "231f76c5f7dca890691f73b1eb4282bd8e03270932593e874234fbe956f50338"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/context/observation_cost.rs",
+          "sha256": "b33a85c64e24db96339080620ddd7d8b39be8951540442c7bd23e480156b5031"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/exact_domain.rs",
+          "sha256": "c5a823f381d40099a744043780125b713e622bb9568af4b30123513b7e956385"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/context_outcome.rs",
+          "sha256": "d927536fbaa6b26cbd97ee84816d85b4dc2f60aeb59fc8bcabd35ee1678ca5fa"
+        }
+      ],
+      "statuses": {
+        "correspondence": "PASSED",
+        "lean": "PASSED",
+        "replay": "NOT_IN_BUILD_MANIFEST",
+        "structural": "RESOLVED"
+      }
+    },
+    {
+      "contracts": [
+        {
+          "id": "urn:omega:rust:omega_wdp:observation_cost:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_wdp/observation_cost.contract.yaml",
+          "sha256": "bd7873d6c78f4460ce9ad78d38537e06b2971dafb17e7b958501515c54eb7339",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_symbol_game:wdp_observation:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/wdp_observation.contract.yaml",
+          "sha256": "29ae4bd341b8c257e16a83f9be95c77a1744859a97564def06669756161dec3a",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_symbol_game:context_observation_cost:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/context_observation_cost.contract.yaml",
+          "sha256": "2b2ed5afe5374c1e5530e0209c77fded1ec7bd3ebf429b83f0849d5afda2c20a",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_types:exact_domain:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/exact_domain.contract.yaml",
+          "sha256": "1312f7970667c8425dd0ff4fba92c399b475cdb124d04d4062a29c4381ccc333",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_types:context_outcome:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/context_outcome.contract.yaml",
+          "sha256": "645b08f4048a8537dc858d9c3c23b60455b03ca8519648f61c07cc96befddf57",
+          "version": "1.0.0"
+        }
+      ],
+      "correspondence": {
+        "command": [
+          "cargo",
+          "run",
+          "--release",
+          "--locked",
+          "--quiet",
+          "--manifest-path",
+          "omega_engine/crates_rs/Cargo.toml",
+          "-p",
+          "omega_wdp",
+          "--bin",
+          "obl04_correspondence",
+          "--",
+          "--lean-package",
+          "omega_engine/evidence/priced_observation_lean",
+          "--pin",
+          "omega_engine/evidence/priced_observation_lean/priced_observation.lean_pin.json",
+          "--record",
+          "omega_engine/evidence/observation_cost_pilot.obl04_record.json"
+        ],
+        "inputs": [
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/src/bin/obl04_correspondence.rs",
+            "sha256": "6c599e3f37abef6058917816824a0dc32acf62e91a0c00aed7b7f2ef81996ba0"
+          },
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/src/observation_cost.rs",
+            "sha256": "9e1a00b90807edbd7c22d5610d96785a1457d0b06382de4a94a1c22de2264ded"
+          },
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/Cargo.toml",
+            "sha256": "ee163a1e2f931c81d86de844a598fac254870aa886f6d15c8206eafeb699a88d"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/Obl04Eval.lean",
+            "sha256": "6ca0b530102786edfa3c8b62388b6fec34f480551cc09969752125264efc3a44"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/PricedObservation.lean",
+            "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/lakefile.toml",
+            "sha256": "aff9f67c26cdd8e9e92b6b67b7df80b435c3d9ee9c101f0fe6ebf5d6eca1d0ac"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/lean-toolchain",
+            "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/priced_observation.lean_pin.json",
+            "sha256": "4d7626a630fdc627172e14fbb462618d02af5302d815a4e8a7580f95371f6638"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/statement_digests.codex.json",
+            "sha256": "c23757ddf38c1d5584bea6cc7fed2a14b35d34be6e8b8e6335fc1229adbbaf3f"
+          }
+        ],
+        "record": {
+          "path": "omega_engine/evidence/observation_cost_pilot.obl04_record.json",
+          "sha256": "16979282d63afafc3a6cb8297029c2415be8e6959a0a81ecbaaebfb5854b4778"
+        },
+        "status": "PASSED"
+      },
+      "id": "T3",
+      "lean": {
+        "build_exit": 0,
+        "build_log_sha256": "31da234bfb532d5d412798fc13e5b1d95ac91fa58156c6feb697b60d6a371c19",
+        "inputs": {
+          "import_closure": [
+            {
+              "path": "omega_engine/evidence/priced_observation_lean/PricedObservation.lean",
+              "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
+            }
+          ],
+          "lake_manifest": {
+            "path": "omega_engine/evidence/priced_observation_lean/lake-manifest.json",
+            "sha256": "bb44ce20bfdd4c38476e1d52f46a2da8aa07327793d149da9cfde7ba53dc764e"
+          },
+          "lakefile": {
+            "path": "omega_engine/evidence/priced_observation_lean/lakefile.toml",
+            "sha256": "aff9f67c26cdd8e9e92b6b67b7df80b435c3d9ee9c101f0fe6ebf5d6eca1d0ac"
+          },
+          "toolchain": {
+            "path": "omega_engine/evidence/priced_observation_lean/lean-toolchain",
+            "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          }
+        },
+        "module": "PricedObservation",
+        "status": "PASSED",
+        "theorems": [
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "f2abb02276a9ec507e4c1f7b8859b047dddf559d42f65756a033552e8ad6ccee",
+            "theorem": "OmegaCodex.PricedObservation.branch_shorter"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "a9ea98b19292fa490b42d1f44a569ef6b2b932e88d0ba9334687dc3a79d89495",
+            "theorem": "OmegaCodex.PricedObservation.Vf_stable"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "225948e0dc668ba6106095e880e05e51ea630e1aa4f3fc721c013d059b57fff5",
+            "theorem": "OmegaCodex.PricedObservation.V_bellman"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "5e24339826c6d12f7d1ea6f8eddf02ee6fb2d9e7cf1324458b24ffdd69c18ee5",
+            "theorem": "OmegaCodex.PricedObservation.bellman_unique"
+          }
+        ]
+      },
+      "owed": [],
+      "rust_sources": [
+        {
+          "path": "omega_engine/crates_rs/omega_wdp/src/observation_cost.rs",
+          "sha256": "9e1a00b90807edbd7c22d5610d96785a1457d0b06382de4a94a1c22de2264ded"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/wdp_observation.rs",
+          "sha256": "231f76c5f7dca890691f73b1eb4282bd8e03270932593e874234fbe956f50338"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/context/observation_cost.rs",
+          "sha256": "b33a85c64e24db96339080620ddd7d8b39be8951540442c7bd23e480156b5031"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/exact_domain.rs",
+          "sha256": "c5a823f381d40099a744043780125b713e622bb9568af4b30123513b7e956385"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/context_outcome.rs",
+          "sha256": "d927536fbaa6b26cbd97ee84816d85b4dc2f60aeb59fc8bcabd35ee1678ca5fa"
+        }
+      ],
+      "statuses": {
+        "correspondence": "PASSED",
+        "lean": "PASSED",
+        "replay": "NOT_IN_BUILD_MANIFEST",
+        "structural": "RESOLVED"
+      }
+    },
+    {
+      "contracts": [
+        {
+          "id": "urn:omega:rust:omega_wdp:observation_cost:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_wdp/observation_cost.contract.yaml",
+          "sha256": "bd7873d6c78f4460ce9ad78d38537e06b2971dafb17e7b958501515c54eb7339",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_symbol_game:wdp_observation:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/wdp_observation.contract.yaml",
+          "sha256": "29ae4bd341b8c257e16a83f9be95c77a1744859a97564def06669756161dec3a",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_symbol_game:context_observation_cost:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/context_observation_cost.contract.yaml",
+          "sha256": "2b2ed5afe5374c1e5530e0209c77fded1ec7bd3ebf429b83f0849d5afda2c20a",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_types:exact_domain:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/exact_domain.contract.yaml",
+          "sha256": "1312f7970667c8425dd0ff4fba92c399b475cdb124d04d4062a29c4381ccc333",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_types:context_outcome:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/context_outcome.contract.yaml",
+          "sha256": "645b08f4048a8537dc858d9c3c23b60455b03ca8519648f61c07cc96befddf57",
+          "version": "1.0.0"
+        }
+      ],
+      "correspondence": {
+        "command": [
+          "cargo",
+          "run",
+          "--release",
+          "--locked",
+          "--quiet",
+          "--manifest-path",
+          "omega_engine/crates_rs/Cargo.toml",
+          "-p",
+          "omega_wdp",
+          "--bin",
+          "obl04_correspondence",
+          "--",
+          "--lean-package",
+          "omega_engine/evidence/priced_observation_lean",
+          "--pin",
+          "omega_engine/evidence/priced_observation_lean/priced_observation.lean_pin.json",
+          "--record",
+          "omega_engine/evidence/observation_cost_pilot.obl04_record.json"
+        ],
+        "inputs": [
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/src/bin/obl04_correspondence.rs",
+            "sha256": "6c599e3f37abef6058917816824a0dc32acf62e91a0c00aed7b7f2ef81996ba0"
+          },
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/src/observation_cost.rs",
+            "sha256": "9e1a00b90807edbd7c22d5610d96785a1457d0b06382de4a94a1c22de2264ded"
+          },
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/Cargo.toml",
+            "sha256": "ee163a1e2f931c81d86de844a598fac254870aa886f6d15c8206eafeb699a88d"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/Obl04Eval.lean",
+            "sha256": "6ca0b530102786edfa3c8b62388b6fec34f480551cc09969752125264efc3a44"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/PricedObservation.lean",
+            "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/lakefile.toml",
+            "sha256": "aff9f67c26cdd8e9e92b6b67b7df80b435c3d9ee9c101f0fe6ebf5d6eca1d0ac"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/lean-toolchain",
+            "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/priced_observation.lean_pin.json",
+            "sha256": "4d7626a630fdc627172e14fbb462618d02af5302d815a4e8a7580f95371f6638"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/statement_digests.codex.json",
+            "sha256": "c23757ddf38c1d5584bea6cc7fed2a14b35d34be6e8b8e6335fc1229adbbaf3f"
+          }
+        ],
+        "record": {
+          "path": "omega_engine/evidence/observation_cost_pilot.obl04_record.json",
+          "sha256": "16979282d63afafc3a6cb8297029c2415be8e6959a0a81ecbaaebfb5854b4778"
+        },
+        "status": "PASSED"
+      },
+      "id": "T4",
+      "lean": {
+        "build_exit": 0,
+        "build_log_sha256": "31da234bfb532d5d412798fc13e5b1d95ac91fa58156c6feb697b60d6a371c19",
+        "inputs": {
+          "import_closure": [
+            {
+              "path": "omega_engine/evidence/priced_observation_lean/PricedObservation.lean",
+              "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
+            }
+          ],
+          "lake_manifest": {
+            "path": "omega_engine/evidence/priced_observation_lean/lake-manifest.json",
+            "sha256": "bb44ce20bfdd4c38476e1d52f46a2da8aa07327793d149da9cfde7ba53dc764e"
+          },
+          "lakefile": {
+            "path": "omega_engine/evidence/priced_observation_lean/lakefile.toml",
+            "sha256": "aff9f67c26cdd8e9e92b6b67b7df80b435c3d9ee9c101f0fe6ebf5d6eca1d0ac"
+          },
+          "toolchain": {
+            "path": "omega_engine/evidence/priced_observation_lean/lean-toolchain",
+            "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          }
+        },
+        "module": "PricedObservation",
+        "status": "PASSED",
+        "theorems": [
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "bef45f2195695383aee65c5a53c37b199cb88889e3a5bcda4f2521541cfb97d6",
+            "theorem": "OmegaCodex.PricedObservation.V_le_wc"
+          }
+        ]
+      },
+      "owed": [],
+      "rust_sources": [
+        {
+          "path": "omega_engine/crates_rs/omega_wdp/src/observation_cost.rs",
+          "sha256": "9e1a00b90807edbd7c22d5610d96785a1457d0b06382de4a94a1c22de2264ded"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/wdp_observation.rs",
+          "sha256": "231f76c5f7dca890691f73b1eb4282bd8e03270932593e874234fbe956f50338"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/context/observation_cost.rs",
+          "sha256": "b33a85c64e24db96339080620ddd7d8b39be8951540442c7bd23e480156b5031"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/exact_domain.rs",
+          "sha256": "c5a823f381d40099a744043780125b713e622bb9568af4b30123513b7e956385"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/context_outcome.rs",
+          "sha256": "d927536fbaa6b26cbd97ee84816d85b4dc2f60aeb59fc8bcabd35ee1678ca5fa"
+        }
+      ],
+      "statuses": {
+        "correspondence": "PASSED",
+        "lean": "PASSED",
+        "replay": "NOT_IN_BUILD_MANIFEST",
+        "structural": "RESOLVED"
+      }
+    },
+    {
+      "contracts": [
+        {
+          "id": "urn:omega:rust:omega_wdp:observation_cost:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_wdp/observation_cost.contract.yaml",
+          "sha256": "bd7873d6c78f4460ce9ad78d38537e06b2971dafb17e7b958501515c54eb7339",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_symbol_game:wdp_observation:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/wdp_observation.contract.yaml",
+          "sha256": "29ae4bd341b8c257e16a83f9be95c77a1744859a97564def06669756161dec3a",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_symbol_game:context_observation_cost:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/context_observation_cost.contract.yaml",
+          "sha256": "2b2ed5afe5374c1e5530e0209c77fded1ec7bd3ebf429b83f0849d5afda2c20a",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_types:exact_domain:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/exact_domain.contract.yaml",
+          "sha256": "1312f7970667c8425dd0ff4fba92c399b475cdb124d04d4062a29c4381ccc333",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_types:context_outcome:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/context_outcome.contract.yaml",
+          "sha256": "645b08f4048a8537dc858d9c3c23b60455b03ca8519648f61c07cc96befddf57",
+          "version": "1.0.0"
+        }
+      ],
+      "correspondence": {
+        "command": [
+          "cargo",
+          "run",
+          "--release",
+          "--locked",
+          "--quiet",
+          "--manifest-path",
+          "omega_engine/crates_rs/Cargo.toml",
+          "-p",
+          "omega_wdp",
+          "--bin",
+          "obl04_correspondence",
+          "--",
+          "--lean-package",
+          "omega_engine/evidence/priced_observation_lean",
+          "--pin",
+          "omega_engine/evidence/priced_observation_lean/priced_observation.lean_pin.json",
+          "--record",
+          "omega_engine/evidence/observation_cost_pilot.obl04_record.json"
+        ],
+        "inputs": [
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/src/bin/obl04_correspondence.rs",
+            "sha256": "6c599e3f37abef6058917816824a0dc32acf62e91a0c00aed7b7f2ef81996ba0"
+          },
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/src/observation_cost.rs",
+            "sha256": "9e1a00b90807edbd7c22d5610d96785a1457d0b06382de4a94a1c22de2264ded"
+          },
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/Cargo.toml",
+            "sha256": "ee163a1e2f931c81d86de844a598fac254870aa886f6d15c8206eafeb699a88d"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/Obl04Eval.lean",
+            "sha256": "6ca0b530102786edfa3c8b62388b6fec34f480551cc09969752125264efc3a44"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/PricedObservation.lean",
+            "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/lakefile.toml",
+            "sha256": "aff9f67c26cdd8e9e92b6b67b7df80b435c3d9ee9c101f0fe6ebf5d6eca1d0ac"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/lean-toolchain",
+            "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/priced_observation.lean_pin.json",
+            "sha256": "4d7626a630fdc627172e14fbb462618d02af5302d815a4e8a7580f95371f6638"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/statement_digests.codex.json",
+            "sha256": "c23757ddf38c1d5584bea6cc7fed2a14b35d34be6e8b8e6335fc1229adbbaf3f"
+          }
+        ],
+        "record": {
+          "path": "omega_engine/evidence/observation_cost_pilot.obl04_record.json",
+          "sha256": "16979282d63afafc3a6cb8297029c2415be8e6959a0a81ecbaaebfb5854b4778"
+        },
+        "status": "PASSED"
+      },
+      "id": "T5",
+      "lean": {
+        "build_exit": 0,
+        "build_log_sha256": "31da234bfb532d5d412798fc13e5b1d95ac91fa58156c6feb697b60d6a371c19",
+        "inputs": {
+          "import_closure": [
+            {
+              "path": "omega_engine/evidence/priced_observation_lean/PricedObservation.lean",
+              "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
+            }
+          ],
+          "lake_manifest": {
+            "path": "omega_engine/evidence/priced_observation_lean/lake-manifest.json",
+            "sha256": "bb44ce20bfdd4c38476e1d52f46a2da8aa07327793d149da9cfde7ba53dc764e"
+          },
+          "lakefile": {
+            "path": "omega_engine/evidence/priced_observation_lean/lakefile.toml",
+            "sha256": "aff9f67c26cdd8e9e92b6b67b7df80b435c3d9ee9c101f0fe6ebf5d6eca1d0ac"
+          },
+          "toolchain": {
+            "path": "omega_engine/evidence/priced_observation_lean/lean-toolchain",
+            "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          }
+        },
+        "module": "PricedObservation",
+        "status": "PASSED",
+        "theorems": [
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "6caea1459041ddcb319105c7ec2ffb3d6cf281700fd204c387bf52193bac5adf",
+            "theorem": "OmegaCodex.PricedObservation.optimalTree_spec"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "683e4c5d56b19e88a28eb848499c5f1bc7217bdd92dcf1a45873b0ea4b7d3319",
+            "theorem": "OmegaCodex.PricedObservation.V_eq_fin_iff"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "7a27c87345ca86581422c3605829c263739941b5ab93526001f7f62b90efe4b2",
+            "theorem": "OmegaCodex.PricedObservation.V_eq_inf_iff"
+          },
+          {
+            "axioms": [
+              "propext"
+            ],
+            "statement_sha256": "eace9e02a90be8acebdc18326352d335cbe7860d060a14016b2149e50d456b68",
+            "theorem": "OmegaCodex.PricedObservation.pick_spec"
+          }
+        ]
+      },
+      "owed": [],
+      "rust_sources": [
+        {
+          "path": "omega_engine/crates_rs/omega_wdp/src/observation_cost.rs",
+          "sha256": "9e1a00b90807edbd7c22d5610d96785a1457d0b06382de4a94a1c22de2264ded"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/wdp_observation.rs",
+          "sha256": "231f76c5f7dca890691f73b1eb4282bd8e03270932593e874234fbe956f50338"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/context/observation_cost.rs",
+          "sha256": "b33a85c64e24db96339080620ddd7d8b39be8951540442c7bd23e480156b5031"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/exact_domain.rs",
+          "sha256": "c5a823f381d40099a744043780125b713e622bb9568af4b30123513b7e956385"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/context_outcome.rs",
+          "sha256": "d927536fbaa6b26cbd97ee84816d85b4dc2f60aeb59fc8bcabd35ee1678ca5fa"
+        }
+      ],
+      "statuses": {
+        "correspondence": "PASSED",
+        "lean": "PASSED",
+        "replay": "NOT_IN_BUILD_MANIFEST",
+        "structural": "RESOLVED"
+      }
+    },
+    {
+      "contracts": [
+        {
+          "id": "urn:omega:rust:omega_wdp:observation_cost:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_wdp/observation_cost.contract.yaml",
+          "sha256": "bd7873d6c78f4460ce9ad78d38537e06b2971dafb17e7b958501515c54eb7339",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_symbol_game:wdp_observation:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/wdp_observation.contract.yaml",
+          "sha256": "29ae4bd341b8c257e16a83f9be95c77a1744859a97564def06669756161dec3a",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_symbol_game:context_observation_cost:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/context_observation_cost.contract.yaml",
+          "sha256": "2b2ed5afe5374c1e5530e0209c77fded1ec7bd3ebf429b83f0849d5afda2c20a",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_types:exact_domain:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/exact_domain.contract.yaml",
+          "sha256": "1312f7970667c8425dd0ff4fba92c399b475cdb124d04d4062a29c4381ccc333",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_types:context_outcome:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/context_outcome.contract.yaml",
+          "sha256": "645b08f4048a8537dc858d9c3c23b60455b03ca8519648f61c07cc96befddf57",
+          "version": "1.0.0"
+        }
+      ],
+      "correspondence": {
+        "command": [
+          "cargo",
+          "run",
+          "--release",
+          "--locked",
+          "--quiet",
+          "--manifest-path",
+          "omega_engine/crates_rs/Cargo.toml",
+          "-p",
+          "omega_wdp",
+          "--bin",
+          "obl04_correspondence",
+          "--",
+          "--lean-package",
+          "omega_engine/evidence/priced_observation_lean",
+          "--pin",
+          "omega_engine/evidence/priced_observation_lean/priced_observation.lean_pin.json",
+          "--record",
+          "omega_engine/evidence/observation_cost_pilot.obl04_record.json"
+        ],
+        "inputs": [
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/src/bin/obl04_correspondence.rs",
+            "sha256": "6c599e3f37abef6058917816824a0dc32acf62e91a0c00aed7b7f2ef81996ba0"
+          },
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/src/observation_cost.rs",
+            "sha256": "9e1a00b90807edbd7c22d5610d96785a1457d0b06382de4a94a1c22de2264ded"
+          },
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/Cargo.toml",
+            "sha256": "ee163a1e2f931c81d86de844a598fac254870aa886f6d15c8206eafeb699a88d"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/Obl04Eval.lean",
+            "sha256": "6ca0b530102786edfa3c8b62388b6fec34f480551cc09969752125264efc3a44"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/PricedObservation.lean",
+            "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/lakefile.toml",
+            "sha256": "aff9f67c26cdd8e9e92b6b67b7df80b435c3d9ee9c101f0fe6ebf5d6eca1d0ac"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/lean-toolchain",
+            "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/priced_observation.lean_pin.json",
+            "sha256": "4d7626a630fdc627172e14fbb462618d02af5302d815a4e8a7580f95371f6638"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/statement_digests.codex.json",
+            "sha256": "c23757ddf38c1d5584bea6cc7fed2a14b35d34be6e8b8e6335fc1229adbbaf3f"
+          }
+        ],
+        "record": {
+          "path": "omega_engine/evidence/observation_cost_pilot.obl04_record.json",
+          "sha256": "16979282d63afafc3a6cb8297029c2415be8e6959a0a81ecbaaebfb5854b4778"
+        },
+        "status": "PASSED"
+      },
+      "id": "T6",
+      "lean": {
+        "build_exit": 0,
+        "build_log_sha256": "31da234bfb532d5d412798fc13e5b1d95ac91fa58156c6feb697b60d6a371c19",
+        "inputs": {
+          "import_closure": [
+            {
+              "path": "omega_engine/evidence/priced_observation_lean/PricedObservation.lean",
+              "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
+            }
+          ],
+          "lake_manifest": {
+            "path": "omega_engine/evidence/priced_observation_lean/lake-manifest.json",
+            "sha256": "bb44ce20bfdd4c38476e1d52f46a2da8aa07327793d149da9cfde7ba53dc764e"
+          },
+          "lakefile": {
+            "path": "omega_engine/evidence/priced_observation_lean/lakefile.toml",
+            "sha256": "aff9f67c26cdd8e9e92b6b67b7df80b435c3d9ee9c101f0fe6ebf5d6eca1d0ac"
+          },
+          "toolchain": {
+            "path": "omega_engine/evidence/priced_observation_lean/lean-toolchain",
+            "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          }
+        },
+        "module": "PricedObservation",
+        "status": "PASSED",
+        "theorems": [
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "658717cb16ff0073f9d96955444a8919aa86061b894c16acec26667be989fea4",
+            "theorem": "OmegaCodex.PricedObservation.adaptiveOpt_spec"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "19f5fd5f149e2311a5409c20432dc72272443080d26125db55f1ac672ed36b8d",
+            "theorem": "OmegaCodex.PricedObservation.adaptiveOpt_le"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "9352cf4d5d1f8271a743277d212ec3a21d6b89aabd8d0a64fd5b0572b239d5c0",
+            "theorem": "OmegaCodex.PricedObservation.optimalStrategy_spec"
+          },
+          {
+            "axioms": [
+              "propext"
+            ],
+            "statement_sha256": "19e288326b343e2f0708a4085fe13afc95b0c5e5526bde19ab211d6122a67383",
+            "theorem": "OmegaCodex.PricedObservation.adaptiveOpt_empty"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "cf736731685ae5ecbbf8ee299124482b39b09618c74a5d5448f402a31bddb6c2",
+            "theorem": "OmegaCodex.PricedObservation.adaptiveOpt_le_fixedOpt"
+          }
+        ]
+      },
+      "owed": [],
+      "rust_sources": [
+        {
+          "path": "omega_engine/crates_rs/omega_wdp/src/observation_cost.rs",
+          "sha256": "9e1a00b90807edbd7c22d5610d96785a1457d0b06382de4a94a1c22de2264ded"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/wdp_observation.rs",
+          "sha256": "231f76c5f7dca890691f73b1eb4282bd8e03270932593e874234fbe956f50338"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/context/observation_cost.rs",
+          "sha256": "b33a85c64e24db96339080620ddd7d8b39be8951540442c7bd23e480156b5031"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/exact_domain.rs",
+          "sha256": "c5a823f381d40099a744043780125b713e622bb9568af4b30123513b7e956385"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/context_outcome.rs",
+          "sha256": "d927536fbaa6b26cbd97ee84816d85b4dc2f60aeb59fc8bcabd35ee1678ca5fa"
+        }
+      ],
+      "statuses": {
+        "correspondence": "PASSED",
+        "lean": "PASSED",
+        "replay": "NOT_IN_BUILD_MANIFEST",
+        "structural": "RESOLVED"
+      }
+    },
+    {
+      "contracts": [
+        {
+          "id": "urn:omega:rust:omega_wdp:observation_cost:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_wdp/observation_cost.contract.yaml",
+          "sha256": "bd7873d6c78f4460ce9ad78d38537e06b2971dafb17e7b958501515c54eb7339",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_symbol_game:wdp_observation:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/wdp_observation.contract.yaml",
+          "sha256": "29ae4bd341b8c257e16a83f9be95c77a1744859a97564def06669756161dec3a",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_symbol_game:context_observation_cost:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/context_observation_cost.contract.yaml",
+          "sha256": "2b2ed5afe5374c1e5530e0209c77fded1ec7bd3ebf429b83f0849d5afda2c20a",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_types:exact_domain:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/exact_domain.contract.yaml",
+          "sha256": "1312f7970667c8425dd0ff4fba92c399b475cdb124d04d4062a29c4381ccc333",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_types:context_outcome:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/context_outcome.contract.yaml",
+          "sha256": "645b08f4048a8537dc858d9c3c23b60455b03ca8519648f61c07cc96befddf57",
+          "version": "1.0.0"
+        }
+      ],
+      "correspondence": {
+        "command": [
+          "cargo",
+          "run",
+          "--release",
+          "--locked",
+          "--quiet",
+          "--manifest-path",
+          "omega_engine/crates_rs/Cargo.toml",
+          "-p",
+          "omega_wdp",
+          "--bin",
+          "obl04_correspondence",
+          "--",
+          "--lean-package",
+          "omega_engine/evidence/priced_observation_lean",
+          "--pin",
+          "omega_engine/evidence/priced_observation_lean/priced_observation.lean_pin.json",
+          "--record",
+          "omega_engine/evidence/observation_cost_pilot.obl04_record.json"
+        ],
+        "inputs": [
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/src/bin/obl04_correspondence.rs",
+            "sha256": "6c599e3f37abef6058917816824a0dc32acf62e91a0c00aed7b7f2ef81996ba0"
+          },
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/src/observation_cost.rs",
+            "sha256": "9e1a00b90807edbd7c22d5610d96785a1457d0b06382de4a94a1c22de2264ded"
+          },
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/Cargo.toml",
+            "sha256": "ee163a1e2f931c81d86de844a598fac254870aa886f6d15c8206eafeb699a88d"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/Obl04Eval.lean",
+            "sha256": "6ca0b530102786edfa3c8b62388b6fec34f480551cc09969752125264efc3a44"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/PricedObservation.lean",
+            "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/lakefile.toml",
+            "sha256": "aff9f67c26cdd8e9e92b6b67b7df80b435c3d9ee9c101f0fe6ebf5d6eca1d0ac"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/lean-toolchain",
+            "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/priced_observation.lean_pin.json",
+            "sha256": "4d7626a630fdc627172e14fbb462618d02af5302d815a4e8a7580f95371f6638"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/statement_digests.codex.json",
+            "sha256": "c23757ddf38c1d5584bea6cc7fed2a14b35d34be6e8b8e6335fc1229adbbaf3f"
+          }
+        ],
+        "record": {
+          "path": "omega_engine/evidence/observation_cost_pilot.obl04_record.json",
+          "sha256": "16979282d63afafc3a6cb8297029c2415be8e6959a0a81ecbaaebfb5854b4778"
+        },
+        "status": "PASSED"
+      },
+      "id": "T7",
+      "lean": {
+        "build_exit": 0,
+        "build_log_sha256": "31da234bfb532d5d412798fc13e5b1d95ac91fa58156c6feb697b60d6a371c19",
+        "inputs": {
+          "import_closure": [
+            {
+              "path": "omega_engine/evidence/priced_observation_lean/PricedObservation.lean",
+              "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
+            }
+          ],
+          "lake_manifest": {
+            "path": "omega_engine/evidence/priced_observation_lean/lake-manifest.json",
+            "sha256": "bb44ce20bfdd4c38476e1d52f46a2da8aa07327793d149da9cfde7ba53dc764e"
+          },
+          "lakefile": {
+            "path": "omega_engine/evidence/priced_observation_lean/lakefile.toml",
+            "sha256": "aff9f67c26cdd8e9e92b6b67b7df80b435c3d9ee9c101f0fe6ebf5d6eca1d0ac"
+          },
+          "toolchain": {
+            "path": "omega_engine/evidence/priced_observation_lean/lean-toolchain",
+            "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          }
+        },
+        "module": "PricedObservation",
+        "status": "PASSED",
+        "theorems": [
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "5802ba1e8ec5c3ff081d354b015f1a0253ec649df2f0833384439129f85b58a2",
+            "theorem": "OmegaCodex.PricedObservation.feasibility_iff"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "d01e1dfffb72a62e0c26f945f673cd9342daf1b56fc3c5936013bfe485ad3ed1",
+            "theorem": "OmegaCodex.PricedObservation.strategy_exists_iff"
+          },
+          {
+            "axioms": [
+              "propext"
+            ],
+            "statement_sha256": "e60694587ebddd44a32883846f23a32cc26c08cde398b44a2283af6de58487f8",
+            "theorem": "OmegaCodex.PricedObservation.correct_confuses"
+          }
+        ]
+      },
+      "owed": [],
+      "rust_sources": [
+        {
+          "path": "omega_engine/crates_rs/omega_wdp/src/observation_cost.rs",
+          "sha256": "9e1a00b90807edbd7c22d5610d96785a1457d0b06382de4a94a1c22de2264ded"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/wdp_observation.rs",
+          "sha256": "231f76c5f7dca890691f73b1eb4282bd8e03270932593e874234fbe956f50338"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/context/observation_cost.rs",
+          "sha256": "b33a85c64e24db96339080620ddd7d8b39be8951540442c7bd23e480156b5031"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/exact_domain.rs",
+          "sha256": "c5a823f381d40099a744043780125b713e622bb9568af4b30123513b7e956385"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/context_outcome.rs",
+          "sha256": "d927536fbaa6b26cbd97ee84816d85b4dc2f60aeb59fc8bcabd35ee1678ca5fa"
+        }
+      ],
+      "statuses": {
+        "correspondence": "PASSED",
+        "lean": "PASSED",
+        "replay": "NOT_IN_BUILD_MANIFEST",
+        "structural": "RESOLVED"
+      }
+    },
+    {
+      "contracts": [
+        {
+          "id": "urn:omega:rust:omega_wdp:observation_cost:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_wdp/observation_cost.contract.yaml",
+          "sha256": "bd7873d6c78f4460ce9ad78d38537e06b2971dafb17e7b958501515c54eb7339",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_symbol_game:wdp_observation:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/wdp_observation.contract.yaml",
+          "sha256": "29ae4bd341b8c257e16a83f9be95c77a1744859a97564def06669756161dec3a",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_symbol_game:context_observation_cost:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/context_observation_cost.contract.yaml",
+          "sha256": "2b2ed5afe5374c1e5530e0209c77fded1ec7bd3ebf429b83f0849d5afda2c20a",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_types:exact_domain:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/exact_domain.contract.yaml",
+          "sha256": "1312f7970667c8425dd0ff4fba92c399b475cdb124d04d4062a29c4381ccc333",
+          "version": "1.0.0"
+        },
+        {
+          "id": "urn:omega:rust:omega_types:context_outcome:v1.0.0",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_types/context_outcome.contract.yaml",
+          "sha256": "645b08f4048a8537dc858d9c3c23b60455b03ca8519648f61c07cc96befddf57",
+          "version": "1.0.0"
+        }
+      ],
+      "correspondence": {
+        "command": [
+          "cargo",
+          "run",
+          "--release",
+          "--locked",
+          "--quiet",
+          "--manifest-path",
+          "omega_engine/crates_rs/Cargo.toml",
+          "-p",
+          "omega_wdp",
+          "--bin",
+          "obl04_correspondence",
+          "--",
+          "--lean-package",
+          "omega_engine/evidence/priced_observation_lean",
+          "--pin",
+          "omega_engine/evidence/priced_observation_lean/priced_observation.lean_pin.json",
+          "--record",
+          "omega_engine/evidence/observation_cost_pilot.obl04_record.json"
+        ],
+        "inputs": [
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/src/bin/obl04_correspondence.rs",
+            "sha256": "6c599e3f37abef6058917816824a0dc32acf62e91a0c00aed7b7f2ef81996ba0"
+          },
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/src/observation_cost.rs",
+            "sha256": "9e1a00b90807edbd7c22d5610d96785a1457d0b06382de4a94a1c22de2264ded"
+          },
+          {
+            "path": "omega_engine/crates_rs/omega_wdp/Cargo.toml",
+            "sha256": "ee163a1e2f931c81d86de844a598fac254870aa886f6d15c8206eafeb699a88d"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/Obl04Eval.lean",
+            "sha256": "6ca0b530102786edfa3c8b62388b6fec34f480551cc09969752125264efc3a44"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/PricedObservation.lean",
+            "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/lakefile.toml",
+            "sha256": "aff9f67c26cdd8e9e92b6b67b7df80b435c3d9ee9c101f0fe6ebf5d6eca1d0ac"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/lean-toolchain",
+            "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/priced_observation.lean_pin.json",
+            "sha256": "4d7626a630fdc627172e14fbb462618d02af5302d815a4e8a7580f95371f6638"
+          },
+          {
+            "path": "omega_engine/evidence/priced_observation_lean/statement_digests.codex.json",
+            "sha256": "c23757ddf38c1d5584bea6cc7fed2a14b35d34be6e8b8e6335fc1229adbbaf3f"
+          }
+        ],
+        "record": {
+          "path": "omega_engine/evidence/observation_cost_pilot.obl04_record.json",
+          "sha256": "16979282d63afafc3a6cb8297029c2415be8e6959a0a81ecbaaebfb5854b4778"
+        },
+        "status": "PASSED"
+      },
+      "id": "EXE",
+      "lean": {
+        "build_exit": 0,
+        "build_log_sha256": "31da234bfb532d5d412798fc13e5b1d95ac91fa58156c6feb697b60d6a371c19",
+        "inputs": {
+          "import_closure": [
+            {
+              "path": "omega_engine/evidence/priced_observation_lean/PricedObservation.lean",
+              "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
+            }
+          ],
+          "lake_manifest": {
+            "path": "omega_engine/evidence/priced_observation_lean/lake-manifest.json",
+            "sha256": "bb44ce20bfdd4c38476e1d52f46a2da8aa07327793d149da9cfde7ba53dc764e"
+          },
+          "lakefile": {
+            "path": "omega_engine/evidence/priced_observation_lean/lakefile.toml",
+            "sha256": "aff9f67c26cdd8e9e92b6b67b7df80b435c3d9ee9c101f0fe6ebf5d6eca1d0ac"
+          },
+          "toolchain": {
+            "path": "omega_engine/evidence/priced_observation_lean/lean-toolchain",
+            "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          }
+        },
+        "module": "PricedObservation",
+        "status": "PASSED",
+        "theorems": [
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "242ffd8fd91b298fb366fefb376ff1806ffc047ee6c88ca410cc8789d373cfdc",
+            "theorem": "OmegaCodex.PricedObservation.fixedOpt_spec"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "982e00ce43d8a168e7af235356158199f1b16590f44f98e0142418ae3a728772",
+            "theorem": "OmegaCodex.PricedObservation.fixedOpt_le"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "157c2cfa4f84ffd7cba6936b149c53462519eb84d8609a86f6a773b26ebe0c1e",
+            "theorem": "OmegaCodex.PricedObservation.fixedOpt_attained"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "284893067a762c8115ac95cda95213d31ec946be097b27dd7d112f4afaf3939c",
+            "theorem": "OmegaCodex.PricedObservation.fixedOpt_eq_inf_iff"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "feedad43d2d00859242a30c1a138106b16c4d5f3885475fd369a2322447125ea",
+            "theorem": "OmegaCodex.PricedObservation.fixedTable_complete"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "8394a249eed3ab663a0eaf389ae411d417dd7c345c0bc889022c624c4ff72e7c",
+            "theorem": "OmegaCodex.PricedObservation.bellmanTable_complete"
+          },
+          {
+            "axioms": [
+              "propext"
+            ],
+            "statement_sha256": "682f141add799df4e8546dbc62ed4b3e9a3ff87d956eb3738456e821e3f08539",
+            "theorem": "OmegaCodex.PricedObservation.Witness.fourState_fixed"
+          },
+          {
+            "axioms": [
+              "propext"
+            ],
+            "statement_sha256": "1d8a2fd8ab04883f2f3877d1324ccd4cfe7e63d8c4d66de38f8dbe0338a374fe",
+            "theorem": "OmegaCodex.PricedObservation.Witness.fourState_adaptive"
+          },
+          {
+            "axioms": [
+              "propext"
+            ],
+            "statement_sha256": "5078264a8e5217e8b85b2e47187078bfe92858fb69da5d8dd33ac3991b9576e5",
+            "theorem": "OmegaCodex.PricedObservation.Witness.fourState_first"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "a61b64cb37bb59b0c2b48523edf0fcedeab351b2ba18b5c89e091409979670e0",
+            "theorem": "OmegaCodex.PricedObservation.Witness.fano_fixed"
+          },
+          {
+            "axioms": [
+              "propext"
+            ],
+            "statement_sha256": "bc64731d3e305ca96fdb118aa08e76ce9de2eb1b2835a4a7b02b77b29b694a19",
+            "theorem": "OmegaCodex.PricedObservation.Witness.submitted_badPair"
+          },
+          {
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "statement_sha256": "5c6dfa44084626fba7e6a4e25788e92543850c9327e30d926db706d820a59847",
+            "theorem": "OmegaCodex.PricedObservation.Witness.submitted_infeasible"
+          }
+        ]
+      },
+      "owed": [
+        "EXE-01 (execution record)"
+      ],
+      "rust_sources": [
+        {
+          "path": "omega_engine/crates_rs/omega_wdp/src/observation_cost.rs",
+          "sha256": "9e1a00b90807edbd7c22d5610d96785a1457d0b06382de4a94a1c22de2264ded"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/wdp_observation.rs",
+          "sha256": "231f76c5f7dca890691f73b1eb4282bd8e03270932593e874234fbe956f50338"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/context/observation_cost.rs",
+          "sha256": "b33a85c64e24db96339080620ddd7d8b39be8951540442c7bd23e480156b5031"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/exact_domain.rs",
+          "sha256": "c5a823f381d40099a744043780125b713e622bb9568af4b30123513b7e956385"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/context_outcome.rs",
+          "sha256": "d927536fbaa6b26cbd97ee84816d85b4dc2f60aeb59fc8bcabd35ee1678ca5fa"
+        }
+      ],
+      "statuses": {
+        "correspondence": "PASSED",
+        "lean": "PASSED",
+        "replay": "NOT_IN_BUILD_MANIFEST",
+        "structural": "RESOLVED"
+      }
+    }
+  ],
+  "operation": "observation-cost/verify",
+  "rust": {
+    "cargo_lock": {
+      "path": "omega_engine/crates_rs/Cargo.lock",
+      "sha256": "fee54bb8adc4dcbb29563294dc34a02c0d052048c678b18bf2e81cd0ac6ffdab"
+    },
+    "package": "omega_symbol_game",
+    "package_closure": {
+      "features": [],
+      "packages": 213,
+      "sha256": "26877aeee39b12e67e8b277f5d34541d4f7eee056677a4011f1bc7ef54cce8ec"
+    },
+    "profile": "release",
+    "rustc_vv": "rustc 1.99.0 (b940084d7 2026-09-28)\nbinary: rustc\ncommit-hash: b940084d7eb6a299eb4bfeb8e34901bc051e7ac4\ncommit-date: 2026-09-28\nhost: x86_64-pc-windows-msvc\nrelease: 1.99.0\nLLVM version: 23.1.1\n"
+  },
+  "schema": "omega.evidence_manifest.v1",
+  "spec": {
+    "path": "omega_engine/crates_rs/omega_contracts/evidence/observation_cost_pilot.evidence_spec.json",
+    "sha256": "e2310c5596880e640079e6ba7ef4b767836fed151d196238b441fb68ebf4c154"
+  }
+}

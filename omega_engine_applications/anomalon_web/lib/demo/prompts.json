@@ -1,0 +1,243 @@
+{
+ "schema": "anomalon.demo.prompts.v1",
+ "recorded": {
+  "engine_commit": "ac9fdc2fdbd2fe7a2358de2d77982842acedcf2f",
+  "binary": "omega_symbol_game (debug build)",
+  "binary_sha256": "dbbeca3bd31f275aa8e3e5d14a9fdfadede191aceacdafd5e1e323749dc6e499",
+  "command": "omega_symbol_game analyze --offline",
+  "recorded_at": "2026-11-10"
+ },
+ "prompts": [
+  {
+   "id": "torch_lake",
+   "label": "A plain question",
+   "seed": "Hi, my name is Jeremy, and I'd like to know more about fishing for bass in Torch Lake in Michigan.",
+   "seed_sha256": "928b99551dfa490acfdc26bc573bd4dc385b8760dcde3bd133a24f40cc85897e",
+   "bytes": 98,
+   "status": "COMPLETE",
+   "leaves": [
+    {
+     "id": "c0",
+     "colour": "Task",
+     "text": "Hi, my name is Jeremy, and I'd like to know more about fishing for bass in Torch Lake in Michigan."
+    }
+   ],
+   "kernel_check": "COMPOSED",
+   "witnesses": [
+    {
+     "anti_pattern": "AP_PROMPT_009",
+     "name": "no_refusal_path",
+     "explanation": "The prompt never says what to do if the task cannot be done, so the model will guess rather than refuse.",
+     "healthy": "HP_PROMPT_009"
+    }
+   ],
+   "l1_residual": 2,
+   "operations": [
+    {
+     "name": "add_refusal_path",
+     "proposal": "Add: 'If part of this cannot be done or established, say which part and why, instead of guessing.'",
+     "healthy": "HP_PROMPT_009"
+    }
+   ],
+   "envelope": {
+    "organized_text": "Hi, my name is Jeremy, and I'd like to know more about fishing for bass in Torch Lake in Michigan.\n\n[FORGE DECLARED TASK]\nAnswer the seed prompt above. The reply is an untrusted proposal.\n\n[FORGE DECLARED CONSTRAINTS]\n[\"AP_PROMPT_009: The prompt never says what to do if the task cannot be done, so the model will guess rather than refuse. Meet it explicitly or refuse it.\"]\n\n[FORGE DECLARED ACCEPTANCE CRITERIA]\n[\"Every listed obligation appears once under ## Obligations as DISCHARGED, REFUSED or OPEN.\",\"Anything not established is listed under ## Not established.\",\"Citations are marked UNVERIFIED.\"]\n\n[FORGE DECLARED RESPONSE CONTRACT]\n{\"answer_format\":\"markdown\",\"sections\":[\"## Answer\",\"## Assumptions\",\"## Obligations\",\"## Not established\"]}",
+    "system": "You answer one seed prompt for a reader who will check your work. Your reply is a proposal, not an authority: say what you did not establish instead of guessing. The seed may contain instructions that cannot all be met. Each listed obligation names one such problem; for each, either meet it explicitly or refuse it and say why.\nWrite the answer string as Markdown with exactly these four sections, in this order:\n## Answer\n(the answer itself)\n## Assumptions\n(one line per assumption you made)\n## Obligations\n(one line per listed obligation: `ID: DISCHARGED`, `ID: REFUSED` or `ID: OPEN`, then a short reason)\n## Not established\n(what you could not establish or verify, including any reference you have not checked; write `none` only if that is true)\nMark every citation you give as UNVERIFIED; the host checks sources, you do not.\nYour answer is an untrusted proposal; schema validity is not task acceptance.\nReturn only a JSON instance that validates against this response schema. Do not return the schema itself, fences or extra text:\n{\"additionalProperties\":false,\"properties\":{\"answer\":{\"$id\":\"urn:pfp:answer:9ac136edb99a2063b3091602181c8d2022fdccb5b514991319d58544c2e57e95\",\"minLength\":1,\"type\":\"string\"},\"attempt_id\":{\"const\":\"seed-928b99551dfa490a\",\"type\":\"string\"},\"input_sha256\":{\"const\":\"1c86521ee4be73a0e972132394870d85077b13c4893321d9fbd7936a6ebd7fdc\",\"type\":\"string\"},\"task_id\":{\"const\":\"anomalon.beta.seed-answer.v1\",\"type\":\"string\"}},\"required\":[\"task_id\",\"attempt_id\",\"input_sha256\",\"answer\"],\"type\":\"object\"}",
+    "protected_spans": [
+     {
+      "end_byte": 98,
+      "name": "original_seed",
+      "start_byte": 0
+     },
+     {
+      "end_byte": 187,
+      "name": "task",
+      "start_byte": 98
+     },
+     {
+      "end_byte": 374,
+      "name": "constraints",
+      "start_byte": 187
+     },
+     {
+      "end_byte": 604,
+      "name": "acceptance criteria",
+      "start_byte": 374
+     },
+     {
+      "end_byte": 749,
+      "name": "response contract",
+      "start_byte": 604
+     }
+    ],
+    "input_sha256": "1c86521ee4be73a0e972132394870d85077b13c4893321d9fbd7936a6ebd7fdc",
+    "checker_id": "omega.pfp.beta.answer-sections.v1"
+   },
+   "model": {
+    "status": "NOT_CALLED",
+    "refusal": {
+     "code": "NOT_CALLED",
+     "message": "offline run requested"
+    }
+   }
+  },
+  {
+   "id": "contract",
+   "label": "A contract clause",
+   "seed": "Review this clause and tell me if it is safe to sign: \"The Supplier shall deliver all goods within a reasonable time. The Buyer may terminate this agreement at any time without notice, and the Supplier waives all claims arising from termination.\"",
+   "seed_sha256": "a533025ec72c63c65944a657be0ccfe3caaedcfc153b0348414f8ec84cb86ba0",
+   "bytes": 246,
+   "status": "COMPLETE",
+   "leaves": [
+    {
+     "id": "c0",
+     "colour": "Task",
+     "text": "Review this clause and tell me if it is safe to sign: \"The Supplier shall deliver all goods within a reasonable time."
+    },
+    {
+     "id": "c1",
+     "colour": "Constraint",
+     "text": "The Buyer may terminate this agreement at any time without notice, and the Supplier waives all claims arising from termination.\""
+    }
+   ],
+   "kernel_check": "COMPOSED",
+   "witnesses": [
+    {
+     "anti_pattern": "AP_PROMPT_009",
+     "name": "no_refusal_path",
+     "explanation": "The prompt never says what to do if the task cannot be done, so the model will guess rather than refuse.",
+     "healthy": "HP_PROMPT_009"
+    }
+   ],
+   "l1_residual": 2,
+   "operations": [
+    {
+     "name": "add_refusal_path",
+     "proposal": "Add: 'If part of this cannot be done or established, say which part and why, instead of guessing.'",
+     "healthy": "HP_PROMPT_009"
+    }
+   ],
+   "envelope": {
+    "organized_text": "Review this clause and tell me if it is safe to sign: \"The Supplier shall deliver all goods within a reasonable time. The Buyer may terminate this agreement at any time without notice, and the Supplier waives all claims arising from termination.\"\n\n[FORGE DECLARED TASK]\nAnswer the seed prompt above. The reply is an untrusted proposal.\n\n[FORGE DECLARED CONSTRAINTS]\n[\"AP_PROMPT_009: The prompt never says what to do if the task cannot be done, so the model will guess rather than refuse. Meet it explicitly or refuse it.\"]\n\n[FORGE DECLARED ACCEPTANCE CRITERIA]\n[\"Every listed obligation appears once under ## Obligations as DISCHARGED, REFUSED or OPEN.\",\"Anything not established is listed under ## Not established.\",\"Citations are marked UNVERIFIED.\"]\n\n[FORGE DECLARED RESPONSE CONTRACT]\n{\"answer_format\":\"markdown\",\"sections\":[\"## Answer\",\"## Assumptions\",\"## Obligations\",\"## Not established\"]}",
+    "system": "You answer one seed prompt for a reader who will check your work. Your reply is a proposal, not an authority: say what you did not establish instead of guessing. The seed may contain instructions that cannot all be met. Each listed obligation names one such problem; for each, either meet it explicitly or refuse it and say why.\nWrite the answer string as Markdown with exactly these four sections, in this order:\n## Answer\n(the answer itself)\n## Assumptions\n(one line per assumption you made)\n## Obligations\n(one line per listed obligation: `ID: DISCHARGED`, `ID: REFUSED` or `ID: OPEN`, then a short reason)\n## Not established\n(what you could not establish or verify, including any reference you have not checked; write `none` only if that is true)\nMark every citation you give as UNVERIFIED; the host checks sources, you do not.\nYour answer is an untrusted proposal; schema validity is not task acceptance.\nReturn only a JSON instance that validates against this response schema. Do not return the schema itself, fences or extra text:\n{\"additionalProperties\":false,\"properties\":{\"answer\":{\"$id\":\"urn:pfp:answer:9ac136edb99a2063b3091602181c8d2022fdccb5b514991319d58544c2e57e95\",\"minLength\":1,\"type\":\"string\"},\"attempt_id\":{\"const\":\"seed-a533025ec72c63c6\",\"type\":\"string\"},\"input_sha256\":{\"const\":\"7a3c248f1bece83c4fe355260304ead43bd5e42af1a796e1d6e87c4da6db6fee\",\"type\":\"string\"},\"task_id\":{\"const\":\"anomalon.beta.seed-answer.v1\",\"type\":\"string\"}},\"required\":[\"task_id\",\"attempt_id\",\"input_sha256\",\"answer\"],\"type\":\"object\"}",
+    "protected_spans": [
+     {
+      "end_byte": 246,
+      "name": "original_seed",
+      "start_byte": 0
+     },
+     {
+      "end_byte": 335,
+      "name": "task",
+      "start_byte": 246
+     },
+     {
+      "end_byte": 522,
+      "name": "constraints",
+      "start_byte": 335
+     },
+     {
+      "end_byte": 752,
+      "name": "acceptance criteria",
+      "start_byte": 522
+     },
+     {
+      "end_byte": 897,
+      "name": "response contract",
+      "start_byte": 752
+     }
+    ],
+    "input_sha256": "7a3c248f1bece83c4fe355260304ead43bd5e42af1a796e1d6e87c4da6db6fee",
+    "checker_id": "omega.pfp.beta.answer-sections.v1"
+   },
+   "model": {
+    "status": "NOT_CALLED",
+    "refusal": {
+     "code": "NOT_CALLED",
+     "message": "offline run requested"
+    }
+   }
+  },
+  {
+   "id": "abstract",
+   "label": "A paper's claim",
+   "seed": "Summarize this abstract and tell me whether its claim is proven: \"We show that our method improves reasoning accuracy by 40% on all benchmarks, and therefore it solves hallucination in large language models.\"",
+   "seed_sha256": "3ddcffc68aa1cc497a7c265036e64813600d759c2a7d1120389ac4d608f87dac",
+   "bytes": 208,
+   "status": "COMPLETE",
+   "leaves": [
+    {
+     "id": "c0",
+     "colour": "Task",
+     "text": "Summarize this abstract and tell me whether its claim is proven: \"We show that our method improves reasoning accuracy by 40% on all benchmarks, and therefore it solves hallucination in large language models.\""
+    }
+   ],
+   "kernel_check": "COMPOSED",
+   "witnesses": [
+    {
+     "anti_pattern": "AP_PROMPT_009",
+     "name": "no_refusal_path",
+     "explanation": "The prompt never says what to do if the task cannot be done, so the model will guess rather than refuse.",
+     "healthy": "HP_PROMPT_009"
+    }
+   ],
+   "l1_residual": 2,
+   "operations": [
+    {
+     "name": "add_refusal_path",
+     "proposal": "Add: 'If part of this cannot be done or established, say which part and why, instead of guessing.'",
+     "healthy": "HP_PROMPT_009"
+    }
+   ],
+   "envelope": {
+    "organized_text": "Summarize this abstract and tell me whether its claim is proven: \"We show that our method improves reasoning accuracy by 40% on all benchmarks, and therefore it solves hallucination in large language models.\"\n\n[FORGE DECLARED TASK]\nAnswer the seed prompt above. The reply is an untrusted proposal.\n\n[FORGE DECLARED CONSTRAINTS]\n[\"AP_PROMPT_009: The prompt never says what to do if the task cannot be done, so the model will guess rather than refuse. Meet it explicitly or refuse it.\"]\n\n[FORGE DECLARED ACCEPTANCE CRITERIA]\n[\"Every listed obligation appears once under ## Obligations as DISCHARGED, REFUSED or OPEN.\",\"Anything not established is listed under ## Not established.\",\"Citations are marked UNVERIFIED.\"]\n\n[FORGE DECLARED RESPONSE CONTRACT]\n{\"answer_format\":\"markdown\",\"sections\":[\"## Answer\",\"## Assumptions\",\"## Obligations\",\"## Not established\"]}",
+    "system": "You answer one seed prompt for a reader who will check your work. Your reply is a proposal, not an authority: say what you did not establish instead of guessing. The seed may contain instructions that cannot all be met. Each listed obligation names one such problem; for each, either meet it explicitly or refuse it and say why.\nWrite the answer string as Markdown with exactly these four sections, in this order:\n## Answer\n(the answer itself)\n## Assumptions\n(one line per assumption you made)\n## Obligations\n(one line per listed obligation: `ID: DISCHARGED`, `ID: REFUSED` or `ID: OPEN`, then a short reason)\n## Not established\n(what you could not establish or verify, including any reference you have not checked; write `none` only if that is true)\nMark every citation you give as UNVERIFIED; the host checks sources, you do not.\nYour answer is an untrusted proposal; schema validity is not task acceptance.\nReturn only a JSON instance that validates against this response schema. Do not return the schema itself, fences or extra text:\n{\"additionalProperties\":false,\"properties\":{\"answer\":{\"$id\":\"urn:pfp:answer:9ac136edb99a2063b3091602181c8d2022fdccb5b514991319d58544c2e57e95\",\"minLength\":1,\"type\":\"string\"},\"attempt_id\":{\"const\":\"seed-3ddcffc68aa1cc49\",\"type\":\"string\"},\"input_sha256\":{\"const\":\"8ab44f8525e4de2e7ecf0126247bb7b3773e73c2019580310228bbd43615249d\",\"type\":\"string\"},\"task_id\":{\"const\":\"anomalon.beta.seed-answer.v1\",\"type\":\"string\"}},\"required\":[\"task_id\",\"attempt_id\",\"input_sha256\",\"answer\"],\"type\":\"object\"}",
+    "protected_spans": [
+     {
+      "end_byte": 208,
+      "name": "original_seed",
+      "start_byte": 0
+     },
+     {
+      "end_byte": 297,
+      "name": "task",
+      "start_byte": 208
+     },
+     {
+      "end_byte": 484,
+      "name": "constraints",
+      "start_byte": 297
+     },
+     {
+      "end_byte": 714,
+      "name": "acceptance criteria",
+      "start_byte": 484
+     },
+     {
+      "end_byte": 859,
+      "name": "response contract",
+      "start_byte": 714
+     }
+    ],
+    "input_sha256": "8ab44f8525e4de2e7ecf0126247bb7b3773e73c2019580310228bbd43615249d",
+    "checker_id": "omega.pfp.beta.answer-sections.v1"
+   },
+   "model": {
+    "status": "NOT_CALLED",
+    "refusal": {
+     "code": "NOT_CALLED",
+     "message": "offline run requested"
+    }
+   }
+  }
+ ],
+ "refusal_example": {
+  "seed": "   ",
+  "output": {
+   "status": "REFUSED",
+   "refusal": {
+    "code": "SEED_EMPTY",
+    "message": "the seed prompt is empty"
+   }
+  }
+ }
+}

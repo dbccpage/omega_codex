@@ -1,0 +1,42 @@
+{
+  "package_counts": {
+    "volumes": 16,
+    "units": 69,
+    "lesson_headings": 1024,
+    "research_roots": 10,
+    "research_subcategories": 95,
+    "research_leaves": 388,
+    "research_nodes": 493,
+    "source_stages": 36
+  },
+  "serialized_payload_checks_pass": true,
+  "reference_generator_checks": {
+    "python_runtime": "3.14.7",
+    "python_310_grammar": true,
+    "pages": 5,
+    "export_files": 2,
+    "volumes": 16,
+    "units": 69,
+    "lesson_headings": 1024,
+    "research_programmes": 12,
+    "research_counts": {
+      "programmes": 10,
+      "headings": 493,
+      "subcategories": 95,
+      "leaf_headings": 388
+    },
+    "source_stages_mapped": 36,
+    "checked_internal_link_occurrences": 1860,
+    "unique_ids": true,
+    "matches_framework": true,
+    "javascript_syntax_pass": true,
+    "title_html_escaping_pass": true,
+    "rebuild_byte_identical": true,
+    "existing_design_system_assets_required": true,
+    "browser_render_review": false,
+    "website_deployed": false,
+    "python_file": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\10\\28\\01a1842b-a3df-7bb1-9fc9-a3a4046553c6\\apeiron-framework-2026-11-02\\site_generator\\build.py",
+    "python_file_bytes": 101325
+  },
+  "check_limit": "Reference-generator and content checks only; Claude must verify integration and browser behavior in the actual redesign"
+}
