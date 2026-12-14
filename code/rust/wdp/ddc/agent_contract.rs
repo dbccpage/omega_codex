@@ -14,7 +14,15 @@ use crate::ddc::ddc_alphabet::{DdaOp, DdaStep, TraceTerminal};
 use crate::ddc::degree_tower::{BinaryCochainSegment, BinaryLinearMap, DegreeTrichotomy};
 use crate::ddc::op_verification::{CochainState, VerifiedTrace};
 
-const ACTIVE_OPERATIONS: [&str; 5] = ["E", "R", "I", "M", "T"];
+/// Declared active subset of the alphabet, derived from the single
+/// letter-list owner `ddc_alphabet::DdcOp` rather than re-stated.
+const ACTIVE_OPERATIONS: [&str; 5] = [
+    DdaOp::ExactRepair.letter(),
+    DdaOp::ResidualProjection.letter(),
+    DdaOp::Integration.letter(),
+    DdaOp::Refusal.letter(),
+    DdaOp::Terminalize.letter(),
+];
 const REQUIRED_NONCLAIMS: [&str; 3] = [
     "GTOC-1..8 are not globally proved",
     "No CertifiedAuthority is minted",
@@ -369,31 +377,29 @@ pub fn parse_proposal(raw: &[u8]) -> Result<AgentProposal, String> {
     Ok(proposal)
 }
 
-fn op_from_code(code: &str) -> Result<DdaOp, String> {
-    match code {
-        "E" => Ok(DdaOp::ExactRepair),
-        "R" => Ok(DdaOp::ResidualProjection),
-        "C" => Ok(DdaOp::ContextExposure),
-        "I" => Ok(DdaOp::Integration),
-        "Lambda" => Ok(DdaOp::Lift),
-        "D" => Ok(DdaOp::Descent),
-        "M" => Ok(DdaOp::Refusal),
-        "T" => Ok(DdaOp::Terminalize),
-        other => Err(format!("unknown DDA operation {other:?}")),
+/// The agent-contract wire dialect: the canonical alphabet
+/// (`ddc_alphabet::DdcOp`, the single letter-list owner) with exactly one
+/// respelling — [`DdaOp::Lift`] travels as `"Lambda"`, never as the
+/// canonical `Λ`. Every other op uses its canonical letter. The accept set
+/// is therefore the image of [`operation_code`]: `"Lambda"` is accepted,
+/// while `Λ`, `\Lambda`, `Meta`, and `L` are refused here even though
+/// `DdcOp::from_letter` accepts the first three. Named once, here, so the
+/// dialect cannot drift from the owner unnoticed.
+const WIRE_LIFT_CODE: &str = "Lambda";
+
+fn operation_code(op: DdaOp) -> &'static str {
+    if op == DdaOp::Lift {
+        WIRE_LIFT_CODE
+    } else {
+        op.letter()
     }
 }
 
-fn operation_code(op: DdaOp) -> &'static str {
-    match op {
-        DdaOp::ExactRepair => "E",
-        DdaOp::ResidualProjection => "R",
-        DdaOp::ContextExposure => "C",
-        DdaOp::Integration => "I",
-        DdaOp::Lift => "Lambda",
-        DdaOp::Descent => "D",
-        DdaOp::Refusal => "M",
-        DdaOp::Terminalize => "T",
-    }
+fn op_from_code(code: &str) -> Result<DdaOp, String> {
+    DdaOp::ALPHABET
+        .into_iter()
+        .find(|op| operation_code(*op) == code)
+        .ok_or_else(|| format!("unknown DDA operation {code:?}"))
 }
 
 fn oracle_reason(proposal: &AgentProposal) -> Result<Option<String>, String> {
@@ -1017,6 +1023,30 @@ pub mod swarm_kernel {
 mod tests {
     use super::*;
     use serde_json::{json, Value};
+
+    #[test]
+    fn wire_dialect_is_canonical_alphabet_with_lambda_respelling() {
+        // Round-trip over the owner's alphabet; only Lift is respelled.
+        for op in DdaOp::ALPHABET {
+            let code = operation_code(op);
+            if op == DdaOp::Lift {
+                assert_eq!(code, "Lambda");
+            } else {
+                assert_eq!(code, op.letter());
+            }
+            assert_eq!(op_from_code(code), Ok(op));
+        }
+        // The dialect refuses every other Lift spelling, including ones
+        // the canonical accept set takes, and non-letters.
+        for refused in ["Λ", "\\Lambda", "Meta", "L", "P", "CP", "e", ""] {
+            assert_eq!(
+                op_from_code(refused),
+                Err(format!("unknown DDA operation {refused:?}")),
+                "{refused:?}"
+            );
+        }
+        assert_eq!(ACTIVE_OPERATIONS, ["E", "R", "I", "M", "T"]);
+    }
 
     fn work() -> Value {
         json!({
