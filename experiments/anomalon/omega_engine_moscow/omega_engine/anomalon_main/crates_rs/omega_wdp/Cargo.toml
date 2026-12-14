@@ -1,4 +1,5 @@
 [package]
+autobins = false
 autoexamples = false
 autotests = false
 name = "omega_wdp"
@@ -7,13 +8,21 @@ license.workspace = true
 edition = "2021"
 description = "Witnessed Difference Programme foundational mathematics: Finite Obstruction Calculus, exact rational dual-certified cochains, Moore behavioral quotients, presheaves, and connections to HoTT, Homology, Higher Categories, and Quantum Mechanics."
 
+# Library source is code/rust/wdp (package engine_wdp). This manifest only
+# republishes that crate for the Moscow workspace. Bins omega, po000, and
+# genesis_replay live on omega_ooutwire_primitives.
+[lib]
+path = "../../../../../../../code/rust/wdp/lib.rs"
+doctest = false
+
 [dependencies]
-omega_policy = { path = "../omega_policy" }
-omega_types = { path = "../omega_types" }
-omega_certifiers = { path = "../omega_certifiers" }
+engine_wire_primitives = { path = "../../../../../../../code/rust/core/wire_primitives" }
+engine_policy = { path = "../../../../../../../code/rust/core/policy" }
+engine_types = { path = "../../../../../../../code/rust/core/types" }
+engine_certifiers = { path = "../../../../../../../code/rust/core/certifiers" }
 nalgebra = "0.33"
-omega_epk = { path = "../omega_local_green_global_red_lggr" }
-omega_measurement = { path = "../omega_measurement" }
+engine_epk = { package = "lggr_evaluation", path = "../../../../../../../code/rust/lggr/evaluation" }
+engine_measurement = { path = "../../../../../../../code/rust/core/measurement" }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-rational = { version = "0.4", features = ["serde"] }
 num-traits = "0.2"
@@ -23,39 +32,24 @@ thiserror = "2"
 blake3 = "1.8"
 sha2 = "0.10"
 hex = "0.4"
-omega_homotopy_type_theory = { path = "../omega_homotopy_type_theory" }
-omega_functional = { path = "../omega_functional" }
-omega_homology = { path = "../omega_homology" }
-linear_algebra = { path = "../omega_linear_algebra" }
-omega_holonomy = { path = "../omega_holonomy" }
-omega_kernel = { path = "../omega_kernel" }
-omega_combinatorics = { path = "../omega_combinatorics" }
-omega_quantum_physics = { path = "../omega_quantum_physics" }
-omega_finite_probability = { path = "../omega_finite_probability" }
-omega_number_theory = { path = "../omega_number_theory" }
-omega_solvers = { path = "../omega_solvers" }
-
-omega_category_theory = { path = "../omega_category_theory" }
-omega_replay = { path = "../omega_replay" }
+engine_homotopy_type_theory = { path = "../../../../../../../code/rust/math/homotopy_type_theory" }
+engine_functional = { path = "../../../../../../../code/rust/functional" }
+engine_homology = { path = "../../../../../../../code/rust/math/homology" }
+linear_algebra = { path = "../../../../../../../code/rust/math/linear_algebra" }
+engine_holonomy = { path = "../../../../../../../code/rust/math/holonomy" }
+engine_kernel = { path = "../../../../../../../code/rust/core/kernel" }
+engine_combinatorics = { path = "../../../../../../../code/rust/math/combinatorics" }
+engine_quantum_physics = { path = "../../../../../../../code/rust/sciences/physics/quantum_physics" }
+engine_finite_probability = { path = "../../../../../../../code/rust/math/finite_probability" }
+engine_number_theory = { path = "../../../../../../../code/rust/math/number_theory" }
+engine_solvers = { path = "../../../../../../../code/rust/solvers" }
+engine_category_theory = { path = "../../../../../../../code/rust/math/category_theory" }
+engine_general_relativity = { package = "omega_general_relativity", path = "../../../../../../../code/rust/sciences/physics/relativity/general_relativity" }
+engine_replay = { path = "../../../../../../../code/rust/core/replay" }
+omega_ooutwire_primitives = { path = "../../../../../../../code/rust/core/ooutwire_primitives" }
 
 [dev-dependencies]
-omega_homology = { path = "../omega_homology" }
 serde_yaml = "0.9"
-
-# Genesis primitives (formerly the omega_ooutwire_primitives crate), now
-# `omega_wdp::primitives`. Their bins keep their names.
-[[bin]]
-name = "omega"
-path = "src/primitives/main.rs"
-
-# The PO-000 replication receipt: `cargo run --bin po000` prints it.
-[[bin]]
-name = "po000"
-path = "src/primitives/alpha_projection_obstruction/main.rs"
-
-[[bin]]
-name = "genesis_replay"
-path = "src/primitives/bin/genesis_replay.rs"
 
 # Shared integration-test targets. Sources and fixtures live in `../tests/omega_wdp`.
 
