@@ -2,9 +2,8 @@
 
 Node: QC-H1-03, "Disorder-ABS indistinguishability and correlated
 quasiparticle poisoning device Terms (M-R6)", branch H1_MS_MAJORANA,
-status in `../dag.json`: OPEN. This directory stages a finite formal
-core for that node. AuthorityEffect: None. Nothing here is pushed, and
-nothing here closes the node.
+status in `../../../qc_limits_and_classical_solvers_dag.json`: OPEN. This directory records a finite formal
+core for that node. AuthorityEffect: None. Nothing here closes the node.
 
 ## Files
 
@@ -68,7 +67,7 @@ Not used, each remaining a priced Term with status OPEN for this node:
   `Delta_0`, bath spectral density, quasiparticle rate `gamma_qp`,
   braid duration `tau_braid`. No value, bound, or threshold for
   `sigma_V / Delta_0` or `gamma_qp * tau_braid` is stated or derived;
-  the `next_check` in `../dag.json` is untouched by this core.
+  the `next_check` in `../../../qc_limits_and_classical_solvers_dag.json` is untouched by this core.
 - Hilbert space, complex amplitudes, Born rule, tensor structure,
   Stone-type generators, continuum limits. None enters any statement;
   probabilities appear as exact rational weights over a declared
@@ -98,4 +97,4 @@ Not used, each remaining a priced Term with status OPEN for this node:
 
 ## Checks
 
-Run `./run_checks.sh`. Recorded output: `RECEIPTS.md`.
+Run `bash run_checks.sh`. The standalone packet uses Lean 4.35.0; the repository `fm/lean/lean-toolchain` pins 4.33.0, so this receipt does not certify integration with that toolchain. Recorded original output: `RECEIPTS.md`.

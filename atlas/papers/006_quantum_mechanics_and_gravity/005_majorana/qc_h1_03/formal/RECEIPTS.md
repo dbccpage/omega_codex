@@ -1,7 +1,9 @@
 # QC-H1-03 receipts
 
 Command: `./run_checks.sh` (Lean 4.35.0 toolchain pinned in the script; Python 3.12.3).
-AuthorityEffect: None. Staged only; not pushed. QC-H1-03 stays OPEN.
+AuthorityEffect: None. QC-H1-03 stays OPEN.
+
+Historical receipt for original packet commit `25a5fd02ba1744b327e9196dbe48c6c6add367ea`. The output and hashes below refer to that snapshot, not subsequent review edits to the README and Python checker. No new Lean run is claimed.
 
 Summary: 29 Lean theorems; 13 depend on no axioms; 16 depend on
 `[propext, Quot.sound]`; none depends on `Classical.choice` or `sorryAx`.

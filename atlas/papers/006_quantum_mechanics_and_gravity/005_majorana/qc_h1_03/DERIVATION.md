@@ -1,6 +1,6 @@
 # QC-H1-03 — bounded advance (node remains OPEN)
 
-AuthorityEffect: None. Nothing pushed; parent pushes. No DAG status changed.
+AuthorityEffect: None. This packet records a bounded advance; no DAG status changed.
 
 ## Node and availability
 
@@ -84,5 +84,5 @@ InAs–Al bound with derived cease-point inequality.
 Atlas packet tooling unavailable in this workspace (gap recorded; owner
 recovery read DAGs/register/README/Lean directly, no 429). DAG status
 update not invoked (node not closed; committed-refresh rules not triggered).
-Proposed push layout: `atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/qc_h1_03/`
-with formal/ + owners/ + this file, or parent's choice.
+Packet layout: `atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/qc_h1_03/`
+with formal/ + owners/ + this file.

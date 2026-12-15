@@ -35,7 +35,8 @@ def main():
 
     def check(name, cond):
         checks.append(name)
-        assert cond, name
+        if not cond:
+            raise AssertionError(name)
 
     # --- Section 2 mirror: local bin collision, twist refinement ---
     states = ("topoABS", "disorderABS")
@@ -155,7 +156,7 @@ def main():
 
     receipt = {
         "node": "QC-H1-03",
-        "evidence_class": "finite exhaustive exact-Fraction mirror",
+        "evidence_class": "exact-Fraction mirror: exhaustive admissible band and finite boundary controls",
         "checks_run": len(checks),
         "admissible_t": admissible,
         "marginal_flip_probability": str(marginal_x(0)),
