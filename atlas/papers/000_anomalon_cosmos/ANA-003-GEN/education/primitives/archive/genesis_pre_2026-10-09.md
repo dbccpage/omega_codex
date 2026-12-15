@@ -24,7 +24,7 @@ or `artifacts/` is copied here.
 **Modular Level & Foundational Estate Architecture.** This directory provides a teaching and audit layer over Genesis / 19L57G1 (the 2026-10-01 audit withdrew the claim that it is a complete or faithful formalization; see `primitives/README.md`):
 - [`levels/`](levels/) & [`levels/README.md`](levels/README.md): Standalone level-by-level specifications from Level 00 to Level 21 (Sealed Blind Core) and extended research estate milestones up to Level 100.
 - [`primitives/`](primitives/) & [`primitives/README.md`](primitives/README.md): The 19 foundational primitive carrier families extracted from `19L57G1`, a selected educational implementation in Python (`code/`, 82 tests across three files on 2026-10-06) with a Lean 4 Lake package (`lean4/`, 22 build jobs, 9 theorems in 4 files, no custom axioms). Most family Lean modules hold definitions only, so the two are not dual implementations.
-- [`normal_forms/`](normal_forms/) & [`normal_forms/README.md`](normal_forms/README.md): Canonical normal form contracts (`APNF`, `IGNF`, `IRNF`, `LSNF`, `EFNF`, `MTNF`) standardizing passage routing, $S_n$ isomorphism quotients, regime minimal carriers, ladder filtration, and trace monoids.
+- [`omega_engine_normal_forms/`](omega_engine_normal_forms/) & [`omega_engine_normal_forms/README.md`](omega_engine_normal_forms/README.md): Canonical normal form contracts (`APNF`, `IGNF`, `IRNF`, `LSNF`, `EFNF`, `MTNF`) standardizing passage routing, $S_n$ isomorphism quotients, regime minimal carriers, ladder filtration, and trace monoids.
 - [`scripts/`](scripts/) & [`_images/`](_images/): Deterministic generator script ([`generate_genesis_svgs.py`](scripts/generate_genesis_svgs.py)) synthesizing the 22 formal architectural schematics across Levels 00–21.
 
 ## Executive summary
@@ -519,7 +519,7 @@ comparisons, repairs and gauges have been declared.
 
 #### The Nineteen Foundational Primitive Categories & Relational World Model
 
-To eliminate smuggled background manifolds, continuous topologies, and external scalar clocks, all 19 primitive families extracted from `19L57G1` are formally codified under [`primitives/`](primitives/) and [`normal_forms/`](normal_forms/):
+To eliminate smuggled background manifolds, continuous topologies, and external scalar clocks, all 19 primitive families extracted from `19L57G1` are formally codified under [`primitives/`](primitives/) and [`omega_engine_normal_forms/`](omega_engine_normal_forms/):
 
 | Cat. | Foundational Primitive | Primary Mathematical Carriers | Proved / Enforced Invariants | WDP Level Binding |
 | :---: | :--- | :--- | :--- | :---: |
@@ -546,7 +546,7 @@ To eliminate smuggled background manifolds, continuous topologies, and external 
 Every category is realized in dual formats:
 - **Executable Python (`primitives/code/`):** 19 standalone Python modules with 26 unit tests in [`test_genesis_primitives.py`](primitives/code/tests/test_genesis_primitives.py) validating constructive apartness, boundary cancellation $\partial^2 \equiv 0$, trace commutation, and integer ray equivalence.
 - **Formal Lean 4 Lake Package (`primitives/lean4/`):** Sealed Lake package with [`lakefile.lean`](primitives/lean4/lakefile.lean), [`lean-toolchain`](primitives/lean4/lean-toolchain), and [`AxiomAudit.lean`](primitives/lean4/AxiomAudit.lean) passing 22/22 Lake compilation targets with zero synthetic axioms (`[propext, Quot.sound]` only; zero `sorry` / `admit`).
-- **Normal Form Contracts (`normal_forms/`):** Six canonical YAML contracts (`nf.derivation.apnf.yaml`, `nf.derivation.ignf.yaml`, `nf.derivation.irnf.yaml`, `nf.derivation.lsnf.yaml`, `nf.epistemic.efnf.yaml`, `nf.runtime.mtnf.yaml`) formalizing the boundaries between presentation, admission, quotienting, and trace commutation.
+- **Normal Form Contracts (`omega_engine_normal_forms/`):** Six canonical YAML contracts (`nf.derivation.apnf.yaml`, `nf.derivation.ignf.yaml`, `nf.derivation.irnf.yaml`, `nf.derivation.lsnf.yaml`, `nf.epistemic.efnf.yaml`, `nf.runtime.mtnf.yaml`) formalizing the boundaries between presentation, admission, quotienting, and trace commutation.
 
 **Post-pin: the estate at `b368f28c`.** The generated research index
 (`research/README.md`) lists 117 research trees.
@@ -1099,17 +1099,17 @@ The deep review identifies 12 existing assets directly reusable by downstream ve
 1. A **shared exact rational arithmetic engine** (unifying local implementations via Rust crate `omega_exact_rational` and Cat. 17 integer cross-multiplication).
 2. **Typed requirement kinds** extending beyond pairwise separation (formalized in Cat. 4 `Desc` 64-toggle family and Cat. 14 `KindDesc` 1024-member grammar).
 3. **$k$-item delta grammars** with formal pruning lemmas (formalized in Cat. 1 `Delta` and Cat. 10 `UpFamily` attachment rules).
-4. A **capability stage counter** distinct from raw operational steps (formalized in [`nf.derivation.lsnf.yaml`](normal_forms/nf.derivation.lsnf.yaml)).
-5. A **candidate-extension generator** mapping unresolved residuals to legal proposal spaces (formalized in [`nf.derivation.apnf.yaml`](normal_forms/nf.derivation.apnf.yaml) and [`nf.epistemic.efnf.yaml`](normal_forms/nf.epistemic.efnf.yaml)).
+4. A **capability stage counter** distinct from raw operational steps (formalized in [`nf.derivation.lsnf.yaml`](omega_engine_normal_forms/nf.derivation.lsnf.yaml)).
+5. A **candidate-extension generator** mapping unresolved residuals to legal proposal spaces (formalized in [`nf.derivation.apnf.yaml`](omega_engine_normal_forms/nf.derivation.apnf.yaml) and [`nf.epistemic.efnf.yaml`](omega_engine_normal_forms/nf.epistemic.efnf.yaml)).
 
 | Normal Form Contract | Governed Boundary | Concrete Resolution |
 | :--- | :--- | :--- |
-| [`nf.derivation.apnf.yaml`](normal_forms/nf.derivation.apnf.yaml) | Passage Routing &amp; Active Obstruction | 4-gate active obstruction factorization ($\text{obst}_p = \text{ret} \land \text{prot} \land \text{dec} \land \text{zero}$). |
-| [`nf.derivation.ignf.yaml`](normal_forms/nf.derivation.ignf.yaml) | Structural Isomorphism Quotient | $S_n$ automorphism orbit representatives with canonical string hashing. |
-| [`nf.derivation.irnf.yaml`](normal_forms/nf.derivation.irnf.yaml) | Regime State Carrier | Metatheoretic 5-tuple $R=(D,F,I,U,Q)$ minimal carrier without surplus state. |
-| [`nf.derivation.lsnf.yaml`](normal_forms/nf.derivation.lsnf.yaml) | Ladder Ascending Filtration | Strict level-ascent filtration without boundary clamping. |
-| [`nf.epistemic.efnf.yaml`](normal_forms/nf.epistemic.efnf.yaml) | Endogenous Fidelity | Effectual-Outside Dichotomy: operational differences bounded by represented support. |
-| [`nf.runtime.mtnf.yaml`](normal_forms/nf.runtime.mtnf.yaml) | Trace Monoids &amp; Confluence | DDC 8-letter alphabet transitions with Mazurkiewicz independence commutation. |
+| [`nf.derivation.apnf.yaml`](omega_engine_normal_forms/nf.derivation.apnf.yaml) | Passage Routing &amp; Active Obstruction | 4-gate active obstruction factorization ($\text{obst}_p = \text{ret} \land \text{prot} \land \text{dec} \land \text{zero}$). |
+| [`nf.derivation.ignf.yaml`](omega_engine_normal_forms/nf.derivation.ignf.yaml) | Structural Isomorphism Quotient | $S_n$ automorphism orbit representatives with canonical string hashing. |
+| [`nf.derivation.irnf.yaml`](omega_engine_normal_forms/nf.derivation.irnf.yaml) | Regime State Carrier | Metatheoretic 5-tuple $R=(D,F,I,U,Q)$ minimal carrier without surplus state. |
+| [`nf.derivation.lsnf.yaml`](omega_engine_normal_forms/nf.derivation.lsnf.yaml) | Ladder Ascending Filtration | Strict level-ascent filtration without boundary clamping. |
+| [`nf.epistemic.efnf.yaml`](omega_engine_normal_forms/nf.epistemic.efnf.yaml) | Endogenous Fidelity | Effectual-Outside Dichotomy: operational differences bounded by represented support. |
+| [`nf.runtime.mtnf.yaml`](omega_engine_normal_forms/nf.runtime.mtnf.yaml) | Trace Monoids &amp; Confluence | DDC 8-letter alphabet transitions with Mazurkiewicz independence commutation. |
 
 ---
 
@@ -1959,7 +1959,7 @@ The repository entries are new in this edition and are cited at `f1d56c01`.
 | Priority | Source | Why it matters |
 |---|---|---|
 | **Essential** | [`primitives/`](primitives/) & [`primitives/README.md`](primitives/README.md) | Dual Python and Lean 4 Lake package formalizing the 19 foundational primitive categories with 0 custom axioms. |
-| **Essential** | [`normal_forms/`](normal_forms/) & [`normal_forms/README.md`](normal_forms/README.md) | Canonical YAML contracts (`APNF`, `IGNF`, `IRNF`, `LSNF`, `EFNF`, `MTNF`) defining standard boundaries. |
+| **Essential** | [`omega_engine_normal_forms/`](omega_engine_normal_forms/) & [`omega_engine_normal_forms/README.md`](omega_engine_normal_forms/README.md) | Canonical YAML contracts (`APNF`, `IGNF`, `IRNF`, `LSNF`, `EFNF`, `MTNF`) defining standard boundaries. |
 | **Essential** | [`levels/`](levels/) & [`levels/README.md`](levels/README.md) | Granular modular specifications for Levels 00–100 with four-label evidential stratification. |
 | **Essential** | [Genesis repository](https://github.com/dbccpage/19L57G1) and its claim ledgers | Source of truth for native claims and evidence |
 | **Essential** | `docs/foundations_program.md` and the four trees' `CLAIMS.md` (`research/native_bridge`, `native_structure`, `conservation_ladder`, `domain_adapters`) | The proved and refused bridging results |

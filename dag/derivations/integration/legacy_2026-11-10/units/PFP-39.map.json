@@ -181,7 +181,7 @@
    "verdict": "REFERENCE",
    "reason": "Fixtures for checker hygiene, with no mathematical content."},
   {"id": "PFP-39/database-normal-forms",
-   "statement": "normal_forms/: SQLite evaluators for 0NF-6NF/BCNF, BQNF incremental CDC repair, sales median/quantile cochains, S(n)/PDNF route dispatch, contract parsers and pydantic schemas.",
+   "statement": "omega_engine_normal_forms/: SQLite evaluators for 0NF-6NF/BCNF, BQNF incremental CDC repair, sales median/quantile cochains, S(n)/PDNF route dispatch, contract parsers and pydantic schemas.",
    "kind": "definition", "status": "python_checked",
    "source": "pfp/infrastructure/normal_forms/nf_evaluator.py; sn_forms.py; reconciliation_example.py",
    "admissions": ["relational database semantics"],

@@ -1,7 +1,7 @@
 let meta = #{
     name: "normal-form-review",
-    description: "Read-only three-seat tribunal over the 112 normal_forms contracts",
-    when_to_use: "Audit normal_forms contracts and write a recommendation memo. Does not edit the repo. /normal-form-review",
+    description: "Read-only three-seat tribunal over the 112 omega_engine_normal_forms contracts",
+    when_to_use: "Audit omega_engine_normal_forms contracts and write a recommendation memo. Does not edit the repo. /normal-form-review",
     phases: [
         #{ title: "Ground", detail: "Index drift, golden standard, Rust backing" },
         #{ title: "Doctrine", detail: "Relational doctrine, rewriting doctrine, six-gate rubric" },
@@ -162,7 +162,7 @@ fn confirmed_from(row, verdict, manifest) {
 }
 
 fn rules() {
-    let p = "You are a read-only member of an audit tribunal for the omega_codex normal_forms directory. ";
+    let p = "You are a read-only member of an audit tribunal for the omega_codex omega_engine_normal_forms directory. ";
     p += "AuthorityEffect is none. Do not edit files, stage, commit, push, or approve a merge. ";
     p += "Use read_file and grep on the workspace before you answer. A memory of these contracts is not evidence. ";
     p += "A result holds only on declared terms shared by the parties. Do not use presupposition, first principles, or transcendental for that idea. ";
@@ -203,14 +203,14 @@ fn ground_prompt(kind, root, baseline) {
     p += json_encode(root);
     p += ". Caller baseline JSON, historical context only, do not check out or edit: ";
     p += json_encode(baseline);
-    p += ". Read normal_forms/index.yaml, normal_forms/nf_domain_index.yaml, normal_forms/contract_catalog.md, and the files this kind names. ";
+    p += ". Read omega_engine_normal_forms/index.yaml, omega_engine_normal_forms/nf_domain_index.yaml, omega_engine_normal_forms/contract_catalog.md, and the files this kind names. ";
     if kind == "index" {
         p += "Count contract_status and verification_status from the YAML you open. Explain draft versus active versus deprecated, absent versus executable, and the two files that omit theory_status and verification_status if that is still true. ";
         p += "Check nf.classical.bcnf against nf.classical.0nf, nf.change.rational_quotient, nf.change.sign_switching, nf.experimental.qm_classical, and nf.cohomology.acnf against index.yaml and its own YAML. ";
         p += "Record each anomaly as kind plus detail. Summary states only counts and drifts you saw. ";
     } else if kind == "golden" {
-        p += "Read normal_forms/_golden_nfs/standard.yaml, normal_form_definitions.yaml, and normal_form_contract_schema.yaml. Quote the four pillar names and the distinction between relational qualification, mathematical classification, and runtime verifier availability. ";
-        p += "Resolve short_name collisions by opening the YAML: BQNF-FSIGN on nf.change.bqnf_fermion_sign and nf.physics.bqnf_fsign, plus nf.physics.cdt_fermion_sign and normal_forms/bqnf/bqnf_fsign_contract.yaml; EFNF on nf.epistemic.efnf and nf.security.efnf; LCNF on nf.physics.lorentzian_cdt and nf.relativistic.lightcone. ";
+        p += "Read omega_engine_normal_forms/_golden_nfs/standard.yaml, normal_form_definitions.yaml, and normal_form_contract_schema.yaml. Quote the four pillar names and the distinction between relational qualification, mathematical classification, and runtime verifier availability. ";
+        p += "Resolve short_name collisions by opening the YAML: BQNF-FSIGN on nf.change.bqnf_fermion_sign and nf.physics.bqnf_fsign, plus nf.physics.cdt_fermion_sign and omega_engine_normal_forms/bqnf/bqnf_fsign_contract.yaml; EFNF on nf.epistemic.efnf and nf.security.efnf; LCNF on nf.physics.lorentzian_cdt and nf.relativistic.lightcone. ";
         p += "Check RBGNF, IZQNF, and RBNF. RBNF may be nf.physics.bianchi_regge. Say which acronyms still have no definition file. ";
     } else {
         p += "Open code/rust/src/checks/normal_forms/src and tests. Separate executable evaluators from catalog registration. ";
@@ -228,7 +228,7 @@ fn doctrine_prompt(part, root, prior) {
     p += part;
     p += ". Read files under ";
     p += json_encode(root);
-    p += " and normal_forms/_golden_nfs before you write. ";
+    p += " and omega_engine_normal_forms/_golden_nfs before you write. ";
     if part == "relational" {
         p += "Write the classical ladder 0NF, 1NF, 2NF, 3NF, EKNF, BCNF, ETNF, RFNF, SKNF, 4NF, 5NF, 6NF, DKNF, and nested NF2. For each separation you discuss, give the dependency difference and a minimal separating shape. Include Heath, Fagin on MVDs and 5NF, and the DKNF decision boundary as a stated limit, not a slogan. ";
     } else if part == "rewriting" {
@@ -255,7 +255,7 @@ fn audit_prompt(label, ids, root, baseline) {
     p += json_encode(baseline);
     p += ". Ids, and no others: ";
     p += join_ids(ids);
-    p += ". For every id, open normal_forms/<id>.yaml and, if present, the sibling .md. Compare the id with normal_forms/index.yaml. Search the Rust tree and the frozen Python archive before you set executable_backing. ";
+    p += ". For every id, open omega_engine_normal_forms/<id>.yaml and, if present, the sibling .md. Compare the id with omega_engine_normal_forms/index.yaml. Search the Rust tree and the frozen Python archive before you set executable_backing. ";
     p += "Emit one record per id. A missing id is a failed shard. Each seat is one or two sentences. Woland names a path you opened. ";
     p += "falsifier is a concrete check that would turn this disposition over, or the check that is already failing. ";
     p += "gates_2_to_6, domain, contract_status, theory_status, verification_status, and index_drift must be nonempty after trimming. ";
@@ -489,7 +489,7 @@ fn fixture_row(id, gates) {
 fn uphold_verdict(id) {
     #{
         uphold: true,
-        evidence: "read normal_forms/" + id + ".yaml",
+        evidence: "read omega_engine_normal_forms/" + id + ".yaml",
         disposition_if_overturned: "UNCHANGED",
         consolidate_target: "",
         reason: "matches the file",
@@ -803,7 +803,7 @@ fn log_budget(where) {
     }
 }
 
-let root = "normal_forms";
+let root = "omega_engine_normal_forms";
 let baseline = "fa12cfefa81d5aaa00d358686b4e203f7fdab9dc";
 let self_check = false;
 if args != () {
@@ -813,8 +813,8 @@ if args != () {
 }
 root = trimmed(root);
 baseline = trimmed(baseline);
-if root != "normal_forms" {
-    complete(#{ status: "REFUSED", reason: "args.root must be normal_forms" });
+if root != "omega_engine_normal_forms" {
+    complete(#{ status: "REFUSED", reason: "args.root must be omega_engine_normal_forms" });
 }
 if baseline == "" {
     complete(#{ status: "REFUSED", reason: "args.baseline must be a non-empty string" });
@@ -1157,7 +1157,7 @@ for id in manifest {
 log("confirmed " + confirmed.len().to_string() + " of 112; unconfirmed " + missing.len().to_string());
 
 let clusters = [
-    #{ key: "A-bqnf", title: "Cluster A: BQNF and sign sprawl", focus: "Separate the L1 boundary-quotient certificate and signed involution from duplicated YAML. Also open normal_forms/bqnf/bqnf_fsign_contract.yaml. ", ids: ids_bqnf },
+    #{ key: "A-bqnf", title: "Cluster A: BQNF and sign sprawl", focus: "Separate the L1 boundary-quotient certificate and signed involution from duplicated YAML. Also open omega_engine_normal_forms/bqnf/bqnf_fsign_contract.yaml. ", ids: ids_bqnf },
     #{ key: "B-physics", title: "Cluster B: CDT and discrete gravity", focus: "Separate canonical gauges and identities from solver specs, Monte Carlo protocols, and speculative drafts across physics, motion, and relativistic contracts. ", ids: chain(ids_physics, chain(ids_motion, ids_relativistic)) },
     #{ key: "C-epistemic", title: "Cluster C: epistemic, evidence, DDC, derivation", focus: "Decide whether the eight DDC contracts are operational pipeline contracts or normal forms, and collapse duplicated ledger, provenance, observer, and witness ids. ", ids: chain(chain(ids_epistemic, ids_evidence), chain(ids_ddc, ids_derivation)) },
     #{ key: "D-experimental", title: "Cluster D: experimental quantum and observer", focus: "Judge 7NF against 6NF, and judge the active qm_classical contract, Bell, gauge, and quantum observer ontology. ", ids: ids_experimental },
@@ -1185,7 +1185,7 @@ try {
 if type_of(cluster_results) != "array" { cluster_results = []; }
 
 let debates = [
-    #{ key: "boundary", title: "Debate 1: The boundary question", question: "Should anything outside flat relational dependency theory (1NF through 6NF, BCNF, EKNF, ETNF, RFNF, SKNF) keep the title Normal Form inside normal_forms?", ids: manifest },
+    #{ key: "boundary", title: "Debate 1: The boundary question", question: "Should anything outside flat relational dependency theory (1NF through 6NF, BCNF, EKNF, ETNF, RFNF, SKNF) keep the title Normal Form inside omega_engine_normal_forms?", ids: manifest },
     #{ key: "bqnf", title: "Debate 2: Boundary quotient", question: "Is boundary-quotient normal form one algebraic canonicalization, or one optimization problem spread across overlapping YAML files?", ids: ids_bqnf },
     #{ key: "physics", title: "Debate 3: Physics contracts", question: "Which physics contracts contain an explicit quotient, and which are solver specs or speculative drafts?", ids: ids_physics },
     #{ key: "experimental", title: "Debate 4: 7NF and QCNF", question: "Why is 7NF numbered after 6NF, why is qm_classical marked active, and does either file qualify as a canonical form?", ids: ids_debate_4 },
@@ -1329,7 +1329,7 @@ let report = "# Normal forms tribunal\n\n";
 report += "Status: ";
 report += status;
 report += "\n\nThis memo is a recommendation for human review. It does not edit the repository and it grants no runtime authority.\n\n";
-report += "- Root: normal_forms\n- Baseline named by caller: ";
+report += "- Root: omega_engine_normal_forms\n- Baseline named by caller: ";
 report += baseline;
 report += "\n- Confirmed rows: ";
 report += confirmed.len().to_string();

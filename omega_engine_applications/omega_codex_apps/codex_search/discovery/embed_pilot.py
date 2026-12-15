@@ -244,7 +244,7 @@ def _parse_file_declarations(
 
 def _load_bqnf_records() -> list[dict[str, Any]]:
     records: list[dict[str, Any]] = []
-    for rel in ("normal_forms/nf.change.bqnf.yaml", "normal_forms/nf.mssn.bqnf.yaml"):
+    for rel in ("omega_engine_normal_forms/nf.change.bqnf.yaml", "omega_engine_normal_forms/nf.mssn.bqnf.yaml"):
         p = REPO_ROOT / rel
         if not p.is_file():
             continue

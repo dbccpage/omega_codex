@@ -243,8 +243,8 @@ def build_llr_bqnf_report() -> dict[str, Any]:
                 "fm/aleph_ir/llr/README.md",
             ],
             "bqnf_contracts": [
-                "normal_forms/nf.change.bqnf.yaml",
-                "normal_forms/nf.mssn.bqnf.yaml",
+                "omega_engine_normal_forms/nf.change.bqnf.yaml",
+                "omega_engine_normal_forms/nf.mssn.bqnf.yaml",
             ],
             "lean_obstruction_proof": "fm/lean/Aleph/0.8.1.0.8.PartitionAppendObstruction.lean",
         },
@@ -341,7 +341,7 @@ def build_ir_families_and_bridges() -> dict[str, Any]:
             "certificate_types": ["Exact coboundary potential alpha (omega = d0 alpha)", "Replay-checked qed<exact> receipt"],
             "composition_laws": ["Additive exactness composes for SUM/COUNT/AVG; MIN/MAX compose only via non-empty extremum cochain"],
             "unsupported_cases": ["Unbounded non-additive UDFs", "Dynamic boundary enlargement at runtime"],
-            "existing_lean_owners": ["normal_forms/nf.change.bqnf.yaml", "normal_forms/nf.mssn.bqnf.yaml"],
+            "existing_lean_owners": ["omega_engine_normal_forms/nf.change.bqnf.yaml", "omega_engine_normal_forms/nf.mssn.bqnf.yaml"],
             "literature_sources": ["coda_all_universe/mssn_sn_tower/definitions.md (cited in nf.change.bqnf.yaml)"],
             "potential_applications": ["Incremental view maintenance", "Simplicial cycle-repair verification"],
         },
@@ -631,7 +631,7 @@ def build_sample_woland_packets() -> dict[str, Any]:
                 ),
             },
             {
-                "paper": "normal_forms/nf.change.bqnf.yaml#L47-L61",
+                "paper": "omega_engine_normal_forms/nf.change.bqnf.yaml#L47-L61",
                 "passage": (
                     "A change stream is in boundary-quotient normal form when each write is classified against a "
                     "declared boundary before any cache is patched; qualifies_as_true_normal_form is false because "

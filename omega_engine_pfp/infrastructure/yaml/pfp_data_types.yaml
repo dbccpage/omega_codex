@@ -1360,7 +1360,7 @@ types:
         type: string
 
   # ---------------------------------------------------------------------------
-  # 9. NORMAL FORMS DOMAIN INDEX & CONTRACTS (normal_forms/)
+  # 9. NORMAL FORMS DOMAIN INDEX & CONTRACTS (omega_engine_normal_forms/)
   # ---------------------------------------------------------------------------
   PfpNfFamily:
     kind: enum

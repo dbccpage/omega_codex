@@ -12,8 +12,8 @@
       "experiments/anomalon/aleph_llr/README.md"
     ],
     "bqnf_contracts": [
-      "normal_forms/nf.change.bqnf.yaml",
-      "normal_forms/nf.mssn.bqnf.yaml"
+      "omega_engine_normal_forms/nf.change.bqnf.yaml",
+      "omega_engine_normal_forms/nf.mssn.bqnf.yaml"
     ],
     "lean_obstruction_proof": "fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean"
   },
