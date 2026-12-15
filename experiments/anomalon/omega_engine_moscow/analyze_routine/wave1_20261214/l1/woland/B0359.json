@@ -1,0 +1,753 @@
+{
+  "batch_id": "B0359",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0359-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "When no remaining zero row has right-hand side 1, exact elimination returns that the F2 system is consistent.",
+      "scope": "F2 consistency result",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            1617,
+            1619
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A parity solution is accepted only when every row satisfies A x = b over bits. Any bit above 1 or a shape mismatch fails.",
+      "scope": "parity solution check",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            1666,
+            1682
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A dual mask is accepted only when w transpose A is zero and w transpose b is 1 over F2.",
+      "scope": "parity dual mask",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            1685,
+            1710
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A checked lex-first solution admits ParitySolutionWitnessV1. A failed self-check is PARITY_SOLUTION_SELF_CHECK_FAILED.",
+      "scope": "parity positive certificate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            1713,
+            1751
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-05",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "An inconsistent system must yield a checked lex-first dual mask. Missing or unverified masks are refused.",
+      "scope": "parity obstruction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            1754,
+            1796
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Stage A failure refuses before Stage B. Report descent admits a factor or refuses with ReportResidue. Parity admits a solution or refuses with ParityDualMask.",
+      "scope": "gate decision branches",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            1828,
+            1882
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Conjunction admits only when both report descent and parity succeed. The first semantic obstruction is the refusal.",
+      "scope": "conjunction decision",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            1884,
+            1936
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A refined report is a length-delimited pair of the coarse report and the channel value, so distinct pairs cannot collide by separator ambiguity.",
+      "scope": "channel report pairing",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            1945,
+            1966
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The automatic channel ranks readout classes by decreasing multiplicity and assigns alternating bits 0 and 1.",
+      "scope": "alternating separating channel",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            1969,
+            2025
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-10",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "An empty channel id is CHANNEL_INVALID. A record missing from the channel is CHANNEL_INCOMPLETE.",
+      "scope": "channel application",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            2028,
+            2060
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Repair requires a Stage B report residue. An already admitted presentation is NO_OBSTRUCTION_TO_REPAIR. Parity-only repair is REPAIR_TASK_UNSUPPORTED.",
+      "scope": "repair prerequisites",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            2063,
+            2142
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The chosen channel must strictly lower the residue count. If none does, the cycle refuses NO_ALLOWED_SEPARATING_CHANNEL. Duplicate channel ids are refused.",
+      "scope": "repair channel selection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            2076,
+            2182
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-13",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "parse_descent_gate_request_json is the number-free parser shared by support, the bout, the host, and the check gate.",
+      "scope": "descent request parser",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            2556,
+            2570
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A wire claim receipt is rebuilt from check and sha256 strings. The digest must be lowercase 64-hex, and the bytes are not re-hashed.",
+      "scope": "wire claim receipt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            2573,
+            2582
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-15",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The wire evaluator returns the gate envelope. A receipt root reads from disk; otherwise the memory reader is used.",
+      "scope": "descent wire entry",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            2585,
+            2601
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-16",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "The synthetic fixture digest is not the production pinned DAG digest. The production book binds S0_lean_core_host to OWE-01.",
+      "scope": "pinned snapshot test",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            2644,
+            2653
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-17",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The dialectic kernel runs seven acts with depth capped at 5 and AuthorityEffect None. It is not the live bout runner.",
+      "scope": "dialectic kernel",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/dialectic.rs",
+          "sha256": "cb3ef4ebc39ee179c230a84c317b79440ebccb8a122e8e257c70c2e4635402fe",
+          "lines": [
+            1,
+            2
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/dialectic.rs",
+          "sha256": "cb3ef4ebc39ee179c230a84c317b79440ebccb8a122e8e257c70c2e4635402fe",
+          "lines": [
+            16,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Opening refuses depth above 5 and a budget that is not a positive rational. Nesting a terminal bout, or depth 5, is refused.",
+      "scope": "dialectic open and nest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/dialectic.rs",
+          "sha256": "cb3ef4ebc39ee179c230a84c317b79440ebccb8a122e8e257c70c2e4635402fe",
+          "lines": [
+            166,
+            194
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-19",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A turn must match the engine depth and the next act from I through VII. A terminal bout refuses further turns.",
+      "scope": "dialectic act order",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/dialectic.rs",
+          "sha256": "cb3ef4ebc39ee179c230a84c317b79440ebccb8a122e8e257c70c2e4635402fe",
+          "lines": [
+            236,
+            260
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-20",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A seat id must match the stated pattern. A seat that already spoke is rejected. Spend above the remaining rational is BUDGET_EXHAUSTED.",
+      "scope": "dialectic seat and budget",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/dialectic.rs",
+          "sha256": "cb3ef4ebc39ee179c230a84c317b79440ebccb8a122e8e257c70c2e4635402fe",
+          "lines": [
+            264,
+            313
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-21",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The seventh act sets the terminal status to pass and the receipt code BOUT_COMPLETE.",
+      "scope": "dialectic completion",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/dialectic.rs",
+          "sha256": "cb3ef4ebc39ee179c230a84c317b79440ebccb8a122e8e257c70c2e4635402fe",
+          "lines": [
+            228,
+            230
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-22",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Restored state must use the state schema, depth at most 5, and at most seven turns that form a prefix of acts I through VII.",
+      "scope": "dialectic restore",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/dialectic.rs",
+          "sha256": "cb3ef4ebc39ee179c230a84c317b79440ebccb8a122e8e257c70c2e4635402fe",
+          "lines": [
+            329,
+            362
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-23",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A subject digest must be sha256 and 64 lowercase hex digits. A budget rejects dots, exponents, sign tricks, and a non-positive denominator.",
+      "scope": "dialectic exact budget",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/dialectic.rs",
+          "sha256": "cb3ef4ebc39ee179c230a84c317b79440ebccb8a122e8e257c70c2e4635402fe",
+          "lines": [
+            746,
+            805
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-24",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A stored rational must already be in reduced form. Any other spelling is STATE_INCONSISTENT.",
+      "scope": "canonical rational text",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/dialectic.rs",
+          "sha256": "cb3ef4ebc39ee179c230a84c317b79440ebccb8a122e8e257c70c2e4635402fe",
+          "lines": [
+            808,
+            816
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-25",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The dialectic kernel does not claim authority promotion outside declared finite bounds.",
+      "scope": "dialectic scope fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/dialectic.rs",
+          "sha256": "cb3ef4ebc39ee179c230a84c317b79440ebccb8a122e8e257c70c2e4635402fe",
+          "lines": [
+            954,
+            955
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-26",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Exact wire integers and quoted rationals have no floating-point money path.",
+      "scope": "exact wire integers",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/exact.rs",
+          "sha256": "67a14581d72d06c14c7809b9e478bb994e1850f655aec7a8d73263f67f30c5b0",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-27",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An Integer serializes from its decimal text and deserializes only a JSON number that parses as a BigInt.",
+      "scope": "exact integer codec",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/exact.rs",
+          "sha256": "67a14581d72d06c14c7809b9e478bb994e1850f655aec7a8d73263f67f30c5b0",
+          "lines": [
+            8,
+            27
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0359-28",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. Exact integers do not claim authority promotion outside declared finite bounds.",
+      "scope": "exact scope fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/exact.rs",
+          "sha256": "67a14581d72d06c14c7809b9e478bb994e1850f655aec7a8d73263f67f30c5b0",
+          "lines": [
+            32,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/dialectic.rs",
+      "lines": [
+        952,
+        952
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/dialectic.rs",
+      "lines": [
+        957,
+        1074
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecordb4589f8a capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/exact.rs",
+      "lines": [
+        30,
+        30
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/exact.rs",
+      "lines": [
+        35,
+        146
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord3187a187 capacity scaffold."
+    }
+  ]
+}

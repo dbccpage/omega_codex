@@ -1,0 +1,121 @@
+{
+  "batch_id": "B0167",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0167-01",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "A candidate that declares zero Phi1 and Gamma2 is RejectedUnverified with HOST_REPLAY_REQUIRED. The dispatch succeeds and mints no new state.",
+      "scope": "turn_driver_step",
+      "assumptions": ["A typed rejection is a successful dispatch."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/tests.rs",
+          "sha256": "6c17b01da144397c2931a73cfb2746d1b8551e94d0d1850f8b6b04d9b0d6d820",
+          "lines": [7, 29]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0167-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A matching challenge score reports one correct case and zero wrong cases, with score status VERIFIED.",
+      "scope": "challenge_score",
+      "assumptions": ["The judge packet authority_effect in the fixture is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/tests.rs",
+          "sha256": "6c17b01da144397c2931a73cfb2746d1b8551e94d0d1850f8b6b04d9b0d6d820",
+          "lines": [704, 734]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0167-03",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "A danger gate with an authorization breach is QUARANTINED inside a successful outcome. An unknown immune operation is IMMUNE_INVALID_INPUT inside the result.",
+      "scope": "pfp_immune_turn_loop",
+      "assumptions": ["A non-object payload is a transport failure."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/tests.rs",
+          "sha256": "6c17b01da144397c2931a73cfb2746d1b8551e94d0d1850f8b6b04d9b0d6d820",
+          "lines": [990, 1010]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0167-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Wire actions perform no host I/O. JCS requires raw or value, and raw wins when both are present. An invalid unified diff stays inside a successful result.",
+      "scope": "wire",
+      "assumptions": ["A missing domain or value is a transport error."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/wire.rs",
+          "sha256": "1f6c044e87e7890c8f7dd8f4b19a839fa516fec97b7be6c0af36f5381310b687",
+          "lines": [1, 116]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0167-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An unknown woland_domain operation is WOLAND_DOMAIN_OPERATION_UNKNOWN inside a successful reply. A licensing or authorization answer creates no execution authority.",
+      "scope": "woland_domain",
+      "assumptions": ["AuthorityEffect is None. A missing operation string is a transport error."],
+      "dependencies": ["residual_licensing", "research_policy", "oears_job"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/woland_domain.rs",
+          "sha256": "1d972af0c0d098fbe546a5912e9f103179a3a8dece9a5ffc68ac6efc248b3762",
+          "lines": [1, 40]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/tests.rs",
+      "lines": [737, 859],
+      "kind": "boilerplate",
+      "note": "L4 origin banner, injected BoundaryRecord capacity helper, and its capacity test. Real host tests continue after it."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/wire.rs",
+      "lines": [118, 234],
+      "kind": "boilerplate",
+      "note": "L4 origin banner, injected BoundaryRecord capacity helper, and its capacity test."
+    }
+  ]
+}

@@ -1,0 +1,586 @@
+{
+  "batch_id": "B0249",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0249-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A WF29 checker is a tree of five named predicates, nested at most six deep. The host interprets it, and nothing a reply sends is executed.",
+      "scope": "WF29 checker data",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf29.rs",
+          "sha256": "9e3bc6321aa711b4251ca3b98f6952b2a6301e0e92b1fcdb3eadca039604c561",
+          "lines": [
+            7,
+            10
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf29.rs",
+          "sha256": "9e3bc6321aa711b4251ca3b98f6952b2a6301e0e92b1fcdb3eadca039604c561",
+          "lines": [
+            37,
+            40
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0249-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A predicate that cannot read its case rejects it. And and or stop at the first deciding part. CHECKER_ACCEPTED requires no rejected valid case and a kill share at least min_kill_rate.",
+      "scope": "WF29 mutation score",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf29.rs",
+          "sha256": "9e3bc6321aa711b4251ca3b98f6952b2a6301e0e92b1fcdb3eadca039604c561",
+          "lines": [
+            12,
+            25
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf29.rs",
+          "sha256": "9e3bc6321aa711b4251ca3b98f6952b2a6301e0e92b1fcdb3eadca039604c561",
+          "lines": [
+            249,
+            249
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0249-03",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "With no sealed mutants the kill share is 0, so a positive min_kill_rate cannot be met.",
+      "scope": "WF29 empty mutant panel",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf29.rs",
+          "sha256": "9e3bc6321aa711b4251ca3b98f6952b2a6301e0e92b1fcdb3eadca039604c561",
+          "lines": [
+            21,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0249-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "WF30 checks the forced prefix, the forbidden comparators, and the size bound, and sorts by the 0-1 principle over every binary input.",
+      "scope": "WF30 sorting network",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf30.rs",
+          "sha256": "344d9e309be45f2529a797ce4f5200f79d3271c0bdceff3f2a98937cb68539a6",
+          "lines": [
+            1,
+            13
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf30.rs",
+          "sha256": "344d9e309be45f2529a797ce4f5200f79d3271c0bdceff3f2a98937cb68539a6",
+          "lines": [
+            146,
+            182
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0249-05",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "WF30 allows 2 to 10 wires, and each comparator is a pair i, j with 0 <= i < j < n.",
+      "scope": "WF30 wire bounds",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf30.rs",
+          "sha256": "344d9e309be45f2529a797ce4f5200f79d3271c0bdceff3f2a98937cb68539a6",
+          "lines": [
+            12,
+            13
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf30.rs",
+          "sha256": "344d9e309be45f2529a797ce4f5200f79d3271c0bdceff3f2a98937cb68539a6",
+          "lines": [
+            21,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0249-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An unreadable proposer scores -1. The winner is the highest held-out hit count, earlier name on a tie, and is certified only when it strictly beats the baseline.",
+      "scope": "WF31 held-out tournament",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf31.rs",
+          "sha256": "c9d0970e5e178715dd2fde818c32338952c9880a0a24f80489d6022f9126e771",
+          "lines": [
+            7,
+            15
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf31.rs",
+          "sha256": "c9d0970e5e178715dd2fde818c32338952c9880a0a24f80489d6022f9126e771",
+          "lines": [
+            150,
+            183
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0249-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A training id that is also held out refuses SPLIT_OVERLAP before any proposer is asked. At most 64 proposers are allowed.",
+      "scope": "WF31 split fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf31.rs",
+          "sha256": "c9d0970e5e178715dd2fde818c32338952c9880a0a24f80489d6022f9126e771",
+          "lines": [
+            11,
+            14
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf31.rs",
+          "sha256": "c9d0970e5e178715dd2fde818c32338952c9880a0a24f80489d6022f9126e771",
+          "lines": [
+            26,
+            26
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf31.rs",
+          "sha256": "c9d0970e5e178715dd2fde818c32338952c9880a0a24f80489d6022f9126e771",
+          "lines": [
+            142,
+            142
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0249-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An exact claim is checked only with the task's declared input and checker. A quote holds when its nonempty byte span equals the quoted text.",
+      "scope": "WF32 claim scope",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf32.rs",
+          "sha256": "de63ab5d733d620a8f87280eecb95082a95ec551f8b8ed5fce772f770c440b48",
+          "lines": [
+            1,
+            15
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0249-09",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Any other claim, and free text on an exact claim, is never admitted and stays an open obligation. A checked failure, a false admission, a wrong digest, or an empty admission refuses the reply.",
+      "scope": "WF32 open obligations",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf32.rs",
+          "sha256": "de63ab5d733d620a8f87280eecb95082a95ec551f8b8ed5fce772f770c440b48",
+          "lines": [
+            14,
+            19
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf32.rs",
+          "sha256": "de63ab5d733d620a8f87280eecb95082a95ec551f8b8ed5fce772f770c440b48",
+          "lines": [
+            222,
+            242
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0249-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A WF33 plan must place every edge in exactly one child. Each child must echo the parent receipt, the task digest, and the fuel the host has left.",
+      "scope": "WF33 re-entry binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf33.rs",
+          "sha256": "492c4f3dfb8e313de867af35883927d878900115cc476ed55d639140dd0d231a",
+          "lines": [
+            1,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0249-11",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Every model question draws one unit from the shared fuel counter. Mapped child flips must pass the parent XOR check, and the host certifies REENTRY_CERTIFIED.",
+      "scope": "WF33 shared fuel",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf33.rs",
+          "sha256": "492c4f3dfb8e313de867af35883927d878900115cc476ed55d639140dd0d231a",
+          "lines": [
+            15,
+            24
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf33.rs",
+          "sha256": "492c4f3dfb8e313de867af35883927d878900115cc476ed55d639140dd0d231a",
+          "lines": [
+            288,
+            288
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0249-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A compressed state keeps at most two recent items, a root bound to the full spec, and evidence drawn only from the full evidence. Every continuation verdict must match.",
+      "scope": "WF34 future-faithful compression",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf34.rs",
+          "sha256": "1a4deda79af95ac10edfd48eee5836577e365e554d6070bd4f21fb02c0d0bf4c",
+          "lines": [
+            28,
+            28
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf34.rs",
+          "sha256": "1a4deda79af95ac10edfd48eee5836577e365e554d6070bd4f21fb02c0d0bf4c",
+          "lines": [
+            183,
+            239
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0249-13",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "A channel's own claim about its answers counts for nothing. Arms that do not share the grader pin and the same budget are refused ARMS_NOT_MATCHED before any question.",
+      "scope": "WF35 matched channels",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf35.rs",
+          "sha256": "85d99f1117cca4f73b4d194ad37227df91b28709a32cd56a062511da3ca8d709",
+          "lines": [
+            1,
+            15
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf35.rs",
+          "sha256": "85d99f1117cca4f73b4d194ad37227df91b28709a32cd56a062511da3ca8d709",
+          "lines": [
+            146,
+            146
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0249-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A reply stands only when the fixed grader returns HOST_CERTIFIED or TYPED_REFUSAL. All predicates held certifies CHANNELS_COMPARED, including items where the first two arms disagree.",
+      "scope": "WF35 channel comparison",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf35.rs",
+          "sha256": "85d99f1117cca4f73b4d194ad37227df91b28709a32cd56a062511da3ca8d709",
+          "lines": [
+            17,
+            27
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf35.rs",
+          "sha256": "85d99f1117cca4f73b4d194ad37227df91b28709a32cd56a062511da3ca8d709",
+          "lines": [
+            181,
+            181
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0249-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A guard must have the rank of the cycle matrix or the run is PARTIAL_GUARD. Abstention must match the slot rank test: false is FALSE_ABSTENTION and true is ABSTAIN_NOT_MATERIALISABLE.",
+      "scope": "WF36 guard and abstention",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf36.rs",
+          "sha256": "e13269504815ba49ae4d0c250c4aba5a89741c6dd4f6a7da98b1724dadce0731",
+          "lines": [
+            11,
+            20
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf36.rs",
+          "sha256": "e13269504815ba49ae4d0c250c4aba5a89741c6dd4f6a7da98b1724dadce0731",
+          "lines": [
+            257,
+            257
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0249-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The fill must make the syndrome zero within one retry, or the run is GUARD_RED_AFTER_RETRY. A explaining potential then certifies MATERIALISED or MATERIALISED_AFTER_RETRY.",
+      "scope": "WF36 materialisation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf36.rs",
+          "sha256": "e13269504815ba49ae4d0c250c4aba5a89741c6dd4f6a7da98b1724dadce0731",
+          "lines": [
+            21,
+            28
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf36.rs",
+          "sha256": "e13269504815ba49ae4d0c250c4aba5a89741c6dd4f6a7da98b1724dadce0731",
+          "lines": [
+            279,
+            279
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf36.rs",
+          "sha256": "e13269504815ba49ae4d0c250c4aba5a89741c6dd4f6a7da98b1724dadce0731",
+          "lines": [
+            357,
+            357
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0249-17",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "One candidate dominates another when its pass rate is no worse and its spend, tokens, and wall time are no higher, with at least one of those four strictly better.",
+      "scope": "WF37 Pareto dominance",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf37.rs",
+          "sha256": "bcb3d3316c544e133edb66c5381027d9ad695ac6aaa7ced8d356b739f4e5adbc",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf37.rs",
+          "sha256": "bcb3d3316c544e133edb66c5381027d9ad695ac6aaa7ced8d356b739f4e5adbc",
+          "lines": [
+            109,
+            120
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0249-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Replacement requires an untainted challenger on that front, disjoint public, private, and fresh ids, and paired sign tests on both sealed panels with more wins than losses and p at most alpha.",
+      "scope": "WF37 incumbent replacement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf37.rs",
+          "sha256": "bcb3d3316c544e133edb66c5381027d9ad695ac6aaa7ced8d356b739f4e5adbc",
+          "lines": [
+            302,
+            365
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

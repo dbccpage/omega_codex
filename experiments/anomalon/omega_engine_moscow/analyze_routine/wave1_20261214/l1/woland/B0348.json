@@ -1,0 +1,692 @@
+{
+  "batch_id": "B0348",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0348-01",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "meta-operad-verifier is the shared engine and catalog for meta-operad colour matching, placement law, and the residual-evidence bar.",
+      "scope": "agents skill meta-operad-verifier",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [2, 10]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-02",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "The skill is canonical, invoked as discipline, targets Audit, has arity zero, residual unknown, and families meta and operad.",
+      "scope": "meta-operad-verifier frontmatter",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [4, 10]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-03",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "AuthorityEffect is None for the meta-operad verifier.",
+      "scope": "meta-operad-verifier authority",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [15, 15]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-04",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "The twenty-four meta packages are functional morphisms from declared source colours to one target colour.",
+      "scope": "meta operad execution engine",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [17, 21]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-05",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Entrypoint presence is not execution coverage, because no evaluator holds Terms by default.",
+      "scope": "meta package CLI entrypoints",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-04"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [23, 23]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-06",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "An unimplemented meta operation returns NOT_EXECUTABLE.",
+      "scope": "meta operad evaluator",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-05"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [23, 23]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-07",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A successful bounded evaluator must be named in the Receipt, with holds_on, supplies_terms, and AuthorityEffect None.",
+      "scope": "meta operad receipts",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [23, 23]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-08",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Declared scope, finite execution, and TermsFacet Unheld, Held, and Retired stay separate; Unadmitted and Admitted are compatibility aliases.",
+      "scope": "meta operad terms facet",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-05"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [23, 23]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-09",
+      "kind": "primitive",
+      "modality": "design",
+      "statement": "The closed colour vocabulary is C_10 plus eight settled OP-18 subcolours.",
+      "scope": "meta operad colour vocabulary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [27, 27]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-10",
+      "kind": "law",
+      "modality": "design",
+      "statement": "DdcOp has eight canonical letters E, R, C, I, Lambda, D, M, and T; the token CP is rejected in favor of CM.",
+      "scope": "DdcOp alphabet",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [28, 28]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-11",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Woland bounds require five-seat blind handoff, seven stages, at most three injected operands and 1200 tokens, zero floats, and AuthorityEffect None.",
+      "scope": "Woland execution bounds",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [29, 29]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-12",
+      "kind": "law",
+      "modality": "design",
+      "statement": "An operation of target colour T may be placed only where the next open slot has input colour T; any other placement is an error.",
+      "scope": "meta operad placement law",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [33, 33]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-13",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Colour matching is necessary and not sufficient: it licenses the wiring, not the claim.",
+      "scope": "meta operad placement law",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-12"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [33, 33]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-14",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "An operation without residual evidence may not be cited as evidence or relied on where a residual decrease is promised.",
+      "scope": "residual-evidence bar",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-02"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [37, 37]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-15",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Finite residual observations remain diagnostics regardless of count; they are not a general contractivity claim.",
+      "scope": "residual-evidence bar",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-14"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [37, 37]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-16",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A general contractivity claim requires an independently checked statement with premises and scope; otherwise residual stays unknown and observations are not promoted.",
+      "scope": "residual-evidence bar",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-15"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [37, 37]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-17",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "The signature register names twenty-four metaskills, each with consumed colours, a produced colour, and a distinct responsibility.",
+      "scope": "meta signature register",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-04"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [39, 66]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-18",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Three colour-identical signature pairs differ in domain semantics and are not the same operation.",
+      "scope": "meta signature collisions",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-17"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [68, 80]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-19",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "State to State splits atlas layout checks from root UTF-8, git hygiene, and host-root mirror parity.",
+      "scope": "meta signature collision State to State",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-18"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [72, 74]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-20",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Contract and Code to Audit splits AST boundary compliance from Nomos authority ceilings and licensing boundaries.",
+      "scope": "meta signature collision Contract, Code to Audit",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-18"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [75, 77]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-21",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Code and Audit to Code splits architectural remediation from comment stripping that keeps docstrings, license notices, and tests.",
+      "scope": "meta signature collision Code, Audit to Code",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-18"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [78, 80]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-22",
+      "kind": "operation",
+      "modality": "design",
+      "statement": "A metaskill runs through its local execute.py or through meta_operad_cli.",
+      "scope": "meta operad invocation",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-05"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/meta-operad-verifier/SKILL.md",
+          "sha256": "04eb8ee561fce5e589ab5218975602f8d30230dc9da06b60ecd7be4293994f2c",
+          "lines": [82, 94]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-23",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "techne-operad-swarm-router searches minimal-residual composition paths and checks type matching at each handoff.",
+      "scope": "agents skill techne-operad-swarm-router",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/techne-operad-swarm-router/SKILL.md",
+          "sha256": "294a457156d0da045c9dff1251c3a0f00ae65a582b7792882a8a355b3a575561",
+          "lines": [2, 8]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-24",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "The router consumes State and Contract, produces Receipt, has arity two, residual unknown, and families oecog and orchestration.",
+      "scope": "techne-operad-swarm-router frontmatter",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-23"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/techne-operad-swarm-router/SKILL.md",
+          "sha256": "294a457156d0da045c9dff1251c3a0f00ae65a582b7792882a8a355b3a575561",
+          "lines": [4, 8]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-25",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "The router status is NOT_SUPPORTED, AuthorityEffect is None, and its council is L3_logos_techne.",
+      "scope": "techne-operad-swarm-router status",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-23"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/techne-operad-swarm-router/SKILL.md",
+          "sha256": "294a457156d0da045c9dff1251c3a0f00ae65a582b7792882a8a355b3a575561",
+          "lines": [13, 15]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-26",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Standalone swarm routers are retired under RULE_WOLAND_BASE_SWARM_SPECIALIZATION_001; deliberation and routing run through OmegaEngineWolandSwarm and /woland.",
+      "scope": "Woland swarm specialization",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-25"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/techne-operad-swarm-router/SKILL.md",
+          "sha256": "294a457156d0da045c9dff1251c3a0f00ae65a582b7792882a8a355b3a575561",
+          "lines": [16, 16]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-27",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "The skill is deprecated; callers must use /woland with a swarm-type or specialization profile.",
+      "scope": "techne-operad-swarm-router use",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-26"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/techne-operad-swarm-router/SKILL.md",
+          "sha256": "294a457156d0da045c9dff1251c3a0f00ae65a582b7792882a8a355b3a575561",
+          "lines": [18, 20]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-28",
+      "kind": "primitive",
+      "modality": "design",
+      "statement": "Router inputs are an initial colour, a goal colour, the operad catalog, TermsFacet, the DdcOp alphabet, signatures, and Woland bounds.",
+      "scope": "techne-operad-swarm-router inputs",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-09", "woland-B0348-11"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/techne-operad-swarm-router/SKILL.md",
+          "sha256": "294a457156d0da045c9dff1251c3a0f00ae65a582b7792882a8a355b3a575561",
+          "lines": [24, 28]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-29",
+      "kind": "operation",
+      "modality": "design",
+      "statement": "The protocol searches a composition that minimizes cumulative residual, then checks that each target colour equals the next source colour.",
+      "scope": "techne-operad-swarm-router protocol",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-28"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/techne-operad-swarm-router/SKILL.md",
+          "sha256": "294a457156d0da045c9dff1251c3a0f00ae65a582b7792882a8a355b3a575561",
+          "lines": [32, 35]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-30",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "The router rejects cyclic deadlock loops and ungrounded colour jumps.",
+      "scope": "techne-operad-swarm-router protocol",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-29"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/techne-operad-swarm-router/SKILL.md",
+          "sha256": "294a457156d0da045c9dff1251c3a0f00ae65a582b7792882a8a355b3a575561",
+          "lines": [36, 36]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-31",
+      "kind": "operation",
+      "modality": "design",
+      "statement": "A found path emits a Receipt with holds_on, supplies_terms, routing order, and typed handoffs, at AuthorityEffect None.",
+      "scope": "techne-operad-swarm-router receipt",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-25"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/techne-operad-swarm-router/SKILL.md",
+          "sha256": "294a457156d0da045c9dff1251c3a0f00ae65a582b7792882a8a355b3a575561",
+          "lines": [37, 37]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-32",
+      "kind": "primitive",
+      "modality": "design",
+      "statement": "Router terminals are PATH_FOUND, NO_HELD_TERMS_PATH, and TYPE_MISMATCH_OBSTRUCTION; NO_ADMISSIBLE_PATH is a retained alias.",
+      "scope": "techne-operad-swarm-router terminals",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-29"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/techne-operad-swarm-router/SKILL.md",
+          "sha256": "294a457156d0da045c9dff1251c3a0f00ae65a582b7792882a8a355b3a575561",
+          "lines": [41, 41]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0348-33",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "Operadic routing does not forecast runtime latency and does not ensure model convergence on open-ended creative tasks.",
+      "scope": "techne-operad-swarm-router nonclaims",
+      "assumptions": [],
+      "dependencies": ["woland-B0348-29"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/techne-operad-swarm-router/SKILL.md",
+          "sha256": "294a457156d0da045c9dff1251c3a0f00ae65a582b7792882a8a355b3a575561",
+          "lines": [43, 46]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "woland-B0348-x01",
+      "statement": "The swarm-router skill still specifies an executable residual-minimizing protocol and terminals, while the same file marks the skill NOT_SUPPORTED, deprecated, and retired.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/techne-operad-swarm-router/SKILL.md",
+          "sha256": "294a457156d0da045c9dff1251c3a0f00ae65a582b7792882a8a355b3a575561",
+          "lines": [13, 20]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/techne-operad-swarm-router/SKILL.md",
+          "sha256": "294a457156d0da045c9dff1251c3a0f00ae65a582b7792882a8a355b3a575561",
+          "lines": [30, 41]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/techne-operad-swarm-router/SKILL.md",
+      "lines": [21, 21],
+      "kind": "boilerplate",
+      "note": "Dangling sentence fragment after the deprecation notice, not a protocol step."
+    }
+  ]
+}

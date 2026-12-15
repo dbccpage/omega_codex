@@ -1,0 +1,514 @@
+{
+  "batch_id": "B0340",
+  "structure": "pciv",
+  "records": [
+    {
+      "id": "pciv-B0340-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Population tiers are WILD, CANDIDATE, REVIEWED, ADMITTED, and CEMETERY.",
+      "scope": "PopulationTier",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/domain/models.py",
+          "sha256": "4dde4cd5b102ba4fd70e64ec5420ada6a26ac914538efb1a337e259f6884b7f9",
+          "lines": [35, 49]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0340-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Custody tiers are Wild, Candidate, Reviewed, Admitted, Suspended, and Revoked.",
+      "scope": "CustodyTier",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/domain/models.py",
+          "sha256": "4dde4cd5b102ba4fd70e64ec5420ada6a26ac914538efb1a337e259f6884b7f9",
+          "lines": [233, 239]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0340-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A float pagerank score is refused, and promote_to_admitted always raises EXTERNAL_REVIEW_NOT_AUTHENTICATED.",
+      "scope": "CivilizationState admission",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/domain/models.py",
+          "sha256": "4dde4cd5b102ba4fd70e64ec5420ada6a26ac914538efb1a337e259f6884b7f9",
+          "lines": [71, 73]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/domain/models.py",
+          "sha256": "4dde4cd5b102ba4fd70e64ec5420ada6a26ac914538efb1a337e259f6884b7f9",
+          "lines": [185, 198]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0340-04",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Genome id is genome_ plus sha256 of the prefix core-prompt-genome-v1 and the sorted payload.",
+      "scope": "PromptGenomeV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/domain/models.py",
+          "sha256": "4dde4cd5b102ba4fd70e64ec5420ada6a26ac914538efb1a337e259f6884b7f9",
+          "lines": [283, 303]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0340-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Verified generation is 0 or one more than the max parent generation, and unknown span names are refused.",
+      "scope": "PromptGenomeV1.create_verified",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/domain/models.py",
+          "sha256": "4dde4cd5b102ba4fd70e64ec5420ada6a26ac914538efb1a337e259f6884b7f9",
+          "lines": [341, 355]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0340-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "scope_covers accepts exact, star, or stem-dot-star, and an exact label does not cover children.",
+      "scope": "models.scope_covers",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/domain/models.py",
+          "sha256": "4dde4cd5b102ba4fd70e64ec5420ada6a26ac914538efb1a337e259f6884b7f9",
+          "lines": [398, 408]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0340-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Hard domain eligibility requires disposition ADMITTED_LOCAL and a covering read scope; domain assignment grants no scope.",
+      "scope": "hard_domain_eligible",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/domain/models.py",
+          "sha256": "4dde4cd5b102ba4fd70e64ec5420ada6a26ac914538efb1a337e259f6884b7f9",
+          "lines": [411, 419]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0340-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Pareto replacement needs weak dominance on accuracy, cost, and robustness plus one strict coordinate.",
+      "scope": "AggregateFitnessVectorV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/domain/society.py",
+          "sha256": "b3cd3b3a383ea2eb819803add84799310242c4ac6d8b9cb4ac132bfb1d4efe0b",
+          "lines": [60, 92]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0340-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Migration requires a covering taxonomic label and stays within min of the epoch cap and ceil of population over 20.",
+      "scope": "MigrationPolicyV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/domain/society.py",
+          "sha256": "b3cd3b3a383ea2eb819803add84799310242c4ac6d8b9cb4ac132bfb1d4efe0b",
+          "lines": [108, 126]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0340-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A family root must be a member, and civilization authority effect must be the string None.",
+      "scope": "PromptFamilyRecordV1 and PromptCivilizationV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/domain/society.py",
+          "sha256": "b3cd3b3a383ea2eb819803add84799310242c4ac6d8b9cb4ac132bfb1d4efe0b",
+          "lines": [154, 158]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/domain/society.py",
+          "sha256": "b3cd3b3a383ea2eb819803add84799310242c4ac6d8b9cb4ac132bfb1d4efe0b",
+          "lines": [239, 246]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0340-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Budget solvency refuses a reservation above the pool with BUDGET_OVERDRAFT_REFUSED.",
+      "scope": "PromptCivilizationV1.check_budget_solvency",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/domain/society.py",
+          "sha256": "b3cd3b3a383ea2eb819803add84799310242c4ac6d8b9cb4ac132bfb1d4efe0b",
+          "lines": [242, 246]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0340-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Genealogy replay refuses a sequence gap, a broken parent hash, and a digest that does not match the canonical line.",
+      "scope": "FileGenealogyAdapter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/genealogy_adapter.py",
+          "sha256": "9162bec319df59672a2491f7b7754578b54c092782fa2f248ec87c0e9a05a77b",
+          "lines": [161, 173]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0340-13",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "An antibody sighting increments the count and leaves status PENDING unless the record was already judged.",
+      "scope": "FileAntibodyAdapter.record_failure",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/genealogy_adapter.py",
+          "sha256": "9162bec319df59672a2491f7b7754578b54c092782fa2f248ec87c0e9a05a77b",
+          "lines": [367, 373]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0340-14",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Mining records an unreadable or non-object payload as a failure and refuses a file that escapes the repository root.",
+      "scope": "IntelligenceMiner",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/intelligence_metabolism/miner.py",
+          "sha256": "1260f1c644bb585d7d513c6fa754ef3cf53542c3693e6114c6336a15cda010df",
+          "lines": [36, 60]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/intelligence_metabolism/miner.py",
+          "sha256": "1260f1c644bb585d7d513c6fa754ef3cf53542c3693e6114c6336a15cda010df",
+          "lines": [105, 117]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0340-15",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The native metabolism kernel calls host operation prompt_metabolism and returns METABOLISM_HOST_FAILED when success is false.",
+      "scope": "NativeMetabolismKernel",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/intelligence_metabolism/native.py",
+          "sha256": "45ca610d9454ce83608b15d9b54ee8102708a034d0a67f77f0077c3d041109a4",
+          "lines": [11, 28]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0340-16",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A data-source adapter resolves by joining the repository root to a fixed relative path.",
+      "scope": "SOURCE_REGISTRY",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/intelligence_metabolism/sources.py",
+          "sha256": "9b28dc20f78a5d681d850da43d3a1974b92de2cd93b4aea100a17c41f9890530",
+          "lines": [12, 23]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0340-17",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Evaporation weight is the sum of counts times one over two to the elapsed half-lives.",
+      "scope": "ReferenceTrailEvaporationCalculatorV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/matching.py",
+          "sha256": "721c82c24867287f3971bfce84b1d0fc8167628ffc09545dc41971af082c8fa3",
+          "lines": [19, 36]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0340-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Shelved, dormant, proposed, unread, and quarantined candidates are ineligible, and unmeasured rows take the exploration quota first.",
+      "scope": "PrecedentMatcherV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/matching.py",
+          "sha256": "721c82c24867287f3971bfce84b1d0fc8167628ffc09545dc41971af082c8fa3",
+          "lines": [39, 94]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0340-19",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Mature precedent sort converts ancestral_rank with float, against the stated zero-float law.",
+      "scope": "PrecedentMatcherV1.select_precedents",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/matching.py",
+          "sha256": "721c82c24867287f3971bfce84b1d0fc8167628ffc09545dc41971af082c8fa3",
+          "lines": [79, 84]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0340-20",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Crash recovery counts ExecutionPass events per prompt and always returns is_consistent true.",
+      "scope": "PromptCivProjectionEngineV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/persistence.py",
+          "sha256": "202961aff67c083c828c19dcfe7647191579fec9167aaa91975aa3c60ba555c2",
+          "lines": [27, 46]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "pciv-B0340-X01",
+      "statement": "PopulationTier uses CEMETERY and uppercase names, while CustodyTier uses Suspended and Revoked with title-case names.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/domain/models.py",
+          "sha256": "4dde4cd5b102ba4fd70e64ec5420ada6a26ac914538efb1a337e259f6884b7f9",
+          "lines": [45, 49]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/domain/models.py",
+          "sha256": "4dde4cd5b102ba4fd70e64ec5420ada6a26ac914538efb1a337e259f6884b7f9",
+          "lines": [233, 239]
+        }
+      ]
+    },
+    {
+      "id": "pciv-B0340-X02",
+      "statement": "Matching calls itself hard domain eligibility, but an empty read scope does not exclude a query domain.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/matching.py",
+          "sha256": "721c82c24867287f3971bfce84b1d0fc8167628ffc09545dc41971af082c8fa3",
+          "lines": [4, 4]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/matching.py",
+          "sha256": "721c82c24867287f3971bfce84b1d0fc8167628ffc09545dc41971af082c8fa3",
+          "lines": [52, 57]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/domain/models.py",
+          "sha256": "4dde4cd5b102ba4fd70e64ec5420ada6a26ac914538efb1a337e259f6884b7f9",
+          "lines": [411, 419]
+        }
+      ]
+    },
+    {
+      "id": "pciv-B0340-X03",
+      "statement": "The persistence engine always marks replay consistent, while lesson 420.09 requires an independent payload digest check.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/persistence.py",
+          "sha256": "202961aff67c083c828c19dcfe7647191579fec9167aaa91975aa3c60ba555c2",
+          "lines": [36, 46]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/documentation/curriculum/420_population_reserves_persistence/concepts/lesson_420_09_durable_event_log_and_persistence.md",
+          "sha256": "9915992a3c62cd46556126becd2b83d4c529d6bd72ac531fed728f9a15483250",
+          "lines": [25, 26]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/genealogy_adapter.py",
+      "lines": [49, 49],
+      "kind": "stale_path",
+      "note": "Default cemetery directory is _ic/darpa/adversary/cemetery."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/genealogy_adapter.py",
+      "lines": [85, 90],
+      "kind": "stale_path",
+      "note": "Default genealogy files sit under _ic/nara and _ic/darpa/adversary."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/genealogy_adapter.py",
+      "lines": [290, 290],
+      "kind": "stale_path",
+      "note": "Default antibody directory is _ic/darpa/adversary/antibodies."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/intelligence_metabolism/sources.py",
+      "lines": [26, 68],
+      "kind": "stale_path",
+      "note": "Registry relative paths are _ic and ops/dda_traces locations."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/intelligence_metabolism/native.py",
+      "lines": [7, 8],
+      "kind": "stale_path",
+      "note": "Imports operating_system.adapters.rust_host.ffi and operations.domain.rop.result."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/intelligence_metabolism/miner.py",
+      "lines": [10, 13],
+      "kind": "stale_path",
+      "note": "Imports pciv.domain.intelligence_metabolism.models, which is not in this batch."
+    }
+  ]
+}

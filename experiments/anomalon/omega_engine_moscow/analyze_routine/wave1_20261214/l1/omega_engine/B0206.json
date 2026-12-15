@@ -1,0 +1,427 @@
+{
+  "batch_id": "B0206",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0206-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Minimal Q-continuum data kernel.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/q_continuum.rs",
+          "sha256": "d50a6001141fb04892fb5dc81f4c31de0fe2cc11e64f235ed7fe4b09bca01fe7",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0206-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "This module is a proposal/probe boundary.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/q_continuum.rs",
+          "sha256": "d50a6001141fb04892fb5dc81f4c31de0fe2cc11e64f235ed7fe4b09bca01fe7",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0206-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "It records speculative Q-layer material and the finite descent evidence required before any scoped support is earned.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/q_continuum.rs",
+          "sha256": "d50a6001141fb04892fb5dc81f4c31de0fe2cc11e64f235ed7fe4b09bca01fe7",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0206-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "SORRY_AXIOM is \"sorryAx\".",
+      "scope": "SORRY_AXIOM",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/q_continuum.rs",
+          "sha256": "d50a6001141fb04892fb5dc81f4c31de0fe2cc11e64f235ed7fe4b09bca01fe7",
+          "lines": [
+            949,
+            949
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0206-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "LIMIT is 240.",
+      "scope": "LIMIT",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/q_continuum.rs",
+          "sha256": "d50a6001141fb04892fb5dc81f4c31de0fe2cc11e64f235ed7fe4b09bca01fe7",
+          "lines": [
+            1434,
+            1434
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0206-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "QInputKind: input shape accepted by the Q-continuum layer.",
+      "scope": "QInputKind",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/q_continuum.rs",
+          "sha256": "d50a6001141fb04892fb5dc81f4c31de0fe2cc11e64f235ed7fe4b09bca01fe7",
+          "lines": [
+            11,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0206-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "QInputKind is Idea, Claim, Analogy, Model, AuthorityCandidate, and ProbeRequest.",
+      "scope": "QInputKind",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/q_continuum.rs",
+          "sha256": "d50a6001141fb04892fb5dc81f4c31de0fe2cc11e64f235ed7fe4b09bca01fe7",
+          "lines": [
+            11,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0206-08",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ProbeKind: finite probe families generated from Q-layer material.",
+      "scope": "ProbeKind",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/q_continuum.rs",
+          "sha256": "d50a6001141fb04892fb5dc81f4c31de0fe2cc11e64f235ed7fe4b09bca01fe7",
+          "lines": [
+            28,
+            59
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0206-09",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ObstructionKind: why a descent remains blocked or failed.",
+      "scope": "ObstructionKind",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/q_continuum.rs",
+          "sha256": "d50a6001141fb04892fb5dc81f4c31de0fe2cc11e64f235ed7fe4b09bca01fe7",
+          "lines": [
+            63,
+            84
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0206-10",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "AuthorityStrength: bounded reliability earned by finite descents.",
+      "scope": "AuthorityStrength",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/q_continuum.rs",
+          "sha256": "d50a6001141fb04892fb5dc81f4c31de0fe2cc11e64f235ed7fe4b09bca01fe7",
+          "lines": [
+            88,
+            102
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0206-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "AuthorityStrength is Untrusted, Speculative, Probed, ConditionallySupported, AdversariallySurvived, and TerminalWithinScope.",
+      "scope": "AuthorityStrength",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/q_continuum.rs",
+          "sha256": "d50a6001141fb04892fb5dc81f4c31de0fe2cc11e64f235ed7fe4b09bca01fe7",
+          "lines": [
+            88,
+            102
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0206-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "TerminalStatus: q-layer terminal bookkeeping. This is intentionally local to the Q-continuum layer. The existing certified authority machinery remains the stronger authority surface.",
+      "scope": "TerminalStatus",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/q_continuum.rs",
+          "sha256": "d50a6001141fb04892fb5dc81f4c31de0fe2cc11e64f235ed7fe4b09bca01fe7",
+          "lines": [
+            130,
+            148
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0206-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "TerminalStatus is Supported, ConditionallySupported, Residual, Underdetermined, Refuted, Refused, Speculative, and Implemented.",
+      "scope": "TerminalStatus",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/q_continuum.rs",
+          "sha256": "d50a6001141fb04892fb5dc81f4c31de0fe2cc11e64f235ed7fe4b09bca01fe7",
+          "lines": [
+            130,
+            148
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0206-14",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "AuthorityScope: bounded domain in which a Q-layer authority statement may apply.",
+      "scope": "AuthorityScope",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/q_continuum.rs",
+          "sha256": "d50a6001141fb04892fb5dc81f4c31de0fe2cc11e64f235ed7fe4b09bca01fe7",
+          "lines": [
+            179,
+            186
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0206-15",
+      "kind": "open_question",
+      "modality": "implementation",
+      "statement": "QIdea: a non-terminal idea that has not yet descended into finite evidence.",
+      "scope": "QIdea",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/q_continuum.rs",
+          "sha256": "d50a6001141fb04892fb5dc81f4c31de0fe2cc11e64f235ed7fe4b09bca01fe7",
+          "lines": [
+            230,
+            241
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0206-16",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "QClaim: a structured claim extracted from a Q idea.",
+      "scope": "QClaim",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/q_continuum.rs",
+          "sha256": "d50a6001141fb04892fb5dc81f4c31de0fe2cc11e64f235ed7fe4b09bca01fe7",
+          "lines": [
+            268,
+            281
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/q_continuum.rs",
+      "lines": [
+        1599,
+        1602
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/q_continuum.rs",
+      "lines": [
+        1604,
+        2095
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    }
+  ]
+}

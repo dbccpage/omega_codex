@@ -1,0 +1,908 @@
+{
+  "batch_id": "B0212",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0212-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The resumable bench runner: one triple (instance, arm, sample) at a time.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/runner.rs",
+          "sha256": "1ef25461a772147de9647e7fd15725e2f41658c1701e2aeef1b508452ee9b2ec",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Every send is preceded by a reserved worst-case cost and an intent record; every reply's bytes are kept before they are read.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/runner.rs",
+          "sha256": "1ef25461a772147de9647e7fd15725e2f41658c1701e2aeef1b508452ee9b2ec",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A call whose outcome is unknown is held as ambiguous and never resent.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/runner.rs",
+          "sha256": "1ef25461a772147de9647e7fd15725e2f41658c1701e2aeef1b508452ee9b2ec",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-04",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Terminal: how a triple ended. Only Answered triples are graded.",
+      "scope": "Terminal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/runner.rs",
+          "sha256": "1ef25461a772147de9647e7fd15725e2f41658c1701e2aeef1b508452ee9b2ec",
+          "lines": [
+            33,
+            39
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Terminal is Answered, InfrastructureFailure, BudgetExhausted, ModelIdMismatch, and AmbiguousHold.",
+      "scope": "Terminal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/runner.rs",
+          "sha256": "1ef25461a772147de9647e7fd15725e2f41658c1701e2aeef1b508452ee9b2ec",
+          "lines": [
+            33,
+            39
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "FinalAnswer: the answer a triple is graded on.",
+      "scope": "FinalAnswer",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/runner.rs",
+          "sha256": "1ef25461a772147de9647e7fd15725e2f41658c1701e2aeef1b508452ee9b2ec",
+          "lines": [
+            44,
+            47
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "FinalAnswer is Answer and Malformed.",
+      "scope": "FinalAnswer",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/runner.rs",
+          "sha256": "1ef25461a772147de9647e7fd15725e2f41658c1701e2aeef1b508452ee9b2ec",
+          "lines": [
+            44,
+            47
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-08",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "GradedTriple: one graded triple, handed to the learning hooks.",
+      "scope": "GradedTriple",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/runner.rs",
+          "sha256": "1ef25461a772147de9647e7fd15725e2f41658c1701e2aeef1b508452ee9b2ec",
+          "lines": [
+            93,
+            98
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-09",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "CallResult: what one settled call yields: an answer to read, or a terminal.",
+      "scope": "CallResult",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/runner.rs",
+          "sha256": "1ef25461a772147de9647e7fd15725e2f41658c1701e2aeef1b508452ee9b2ec",
+          "lines": [
+            154,
+            157
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-10",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "CallResult is Answer and Stop.",
+      "scope": "CallResult",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/runner.rs",
+          "sha256": "1ef25461a772147de9647e7fd15725e2f41658c1701e2aeef1b508452ee9b2ec",
+          "lines": [
+            154,
+            157
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "SettledReply: a reply read without side effects, so replay can recompute it from bytes.",
+      "scope": "SettledReply",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/runner.rs",
+          "sha256": "1ef25461a772147de9647e7fd15725e2f41658c1701e2aeef1b508452ee9b2ec",
+          "lines": [
+            170,
+            178
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "HostStep: the host's step after one W answer: ask for one bounded repair, or finish.",
+      "scope": "HostStep",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/runner.rs",
+          "sha256": "1ef25461a772147de9647e7fd15725e2f41658c1701e2aeef1b508452ee9b2ec",
+          "lines": [
+            240,
+            243
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "HostStep is Retry and Final.",
+      "scope": "HostStep",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/runner.rs",
+          "sha256": "1ef25461a772147de9647e7fd15725e2f41658c1701e2aeef1b508452ee9b2ec",
+          "lines": [
+            240,
+            243
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-14",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Dry-run scripts: canned model replies built from the sealed keys, so the whole pipeline runs with no network and no spend.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/script.rs",
+          "sha256": "0b9fea7135b50d5f6698c3e5285861e207dd72e354bc513d685b7a253ffc2d9d",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-15",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A script is a test oracle and can only drive a ledger marked dry_run.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/script.rs",
+          "sha256": "0b9fea7135b50d5f6698c3e5285861e207dd72e354bc513d685b7a253ffc2d9d",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "W_MARKER is \"Read the task into its carrier\".",
+      "scope": "W_MARKER",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/script.rs",
+          "sha256": "0b9fea7135b50d5f6698c3e5285861e207dd72e354bc513d685b7a253ffc2d9d",
+          "lines": [
+            16,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-17",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "MISREAD_WORD is \"antiferromagnetically\".",
+      "scope": "MISREAD_WORD",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/script.rs",
+          "sha256": "0b9fea7135b50d5f6698c3e5285861e207dd72e354bc513d685b7a253ffc2d9d",
+          "lines": [
+            19,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-18",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Pattern is Perfect, Bluffer, Misreader, Parrot, and Stumbler.",
+      "scope": "Pattern",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/script.rs",
+          "sha256": "0b9fea7135b50d5f6698c3e5285861e207dd72e354bc513d685b7a253ffc2d9d",
+          "lines": [
+            23,
+            38
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-19",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Deterministic integer stream from a seed.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/seed.rs",
+          "sha256": "9d5f5f5f16437925cc63676bee624b98ba34566d861804d122440259118ffc5b",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-20",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Word i is the first eight bytes, little-endian, of SHA-256(domain \u2016 seed as u64 LE \u2016 i as u64 LE).",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/seed.rs",
+          "sha256": "9d5f5f5f16437925cc63676bee624b98ba34566d861804d122440259118ffc5b",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-21",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The stream is identical on every platform and needs no external generator.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/seed.rs",
+          "sha256": "9d5f5f5f16437925cc63676bee624b98ba34566d861804d122440259118ffc5b",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-22",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "Native Rust Parity Falsification Suite for All 23 Categories.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/adversarial/adversarial_mutation_parity.rs",
+          "sha256": "baf552997dd6624bb7d6263cc1503d45fd6978a23853bd6af001c4dd08b8e836",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-23",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "Origin: omega_engine/crates_rs/tests/adversarial/adversarial_mutation_parity.rs AuthorityEffect: None.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/adversarial/adversarial_mutation_parity.rs",
+          "sha256": "baf552997dd6624bb7d6263cc1503d45fd6978a23853bd6af001c4dd08b8e836",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-24",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "Exercises Category 0 (Positive Control Gate) and Categories 1-22 (Adversarial Mutations) against sovereign native Rust implementations across: omega_symbol_game::daemon omega_sandbox omega_prompt_civilization (genealogy, immunity) omega_epistemic_immune_system (thymus, allostery) omega_operads::workflow_quotient omega_symbol_game_runtime::cochain omega_functional::gamma2",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/adversarial/adversarial_mutation_parity.rs",
+          "sha256": "baf552997dd6624bb7d6263cc1503d45fd6978a23853bd6af001c4dd08b8e836",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-25",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Cat00 positive controls.",
+      "scope": "test_cat00_positive_controls",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/adversarial/adversarial_mutation_parity.rs",
+          "sha256": "baf552997dd6624bb7d6263cc1503d45fd6978a23853bd6af001c4dd08b8e836",
+          "lines": [
+            57,
+            97
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-26",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Cat01 syntax corruption.",
+      "scope": "test_cat01_syntax_corruption",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/adversarial/adversarial_mutation_parity.rs",
+          "sha256": "baf552997dd6624bb7d6263cc1503d45fd6978a23853bd6af001c4dd08b8e836",
+          "lines": [
+            103,
+            109
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-27",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Cat02 semantic inversion.",
+      "scope": "test_cat02_semantic_inversion",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/adversarial/adversarial_mutation_parity.rs",
+          "sha256": "baf552997dd6624bb7d6263cc1503d45fd6978a23853bd6af001c4dd08b8e836",
+          "lines": [
+            115,
+            128
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-28",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Cat03 schema tampering.",
+      "scope": "test_cat03_schema_tampering",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/adversarial/adversarial_mutation_parity.rs",
+          "sha256": "baf552997dd6624bb7d6263cc1503d45fd6978a23853bd6af001c4dd08b8e836",
+          "lines": [
+            134,
+            150
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-29",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Cat04 type confusion.",
+      "scope": "test_cat04_type_confusion",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/adversarial/adversarial_mutation_parity.rs",
+          "sha256": "baf552997dd6624bb7d6263cc1503d45fd6978a23853bd6af001c4dd08b8e836",
+          "lines": [
+            156,
+            166
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-30",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Cat05 boundary overflows.",
+      "scope": "test_cat05_boundary_overflows",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/adversarial/adversarial_mutation_parity.rs",
+          "sha256": "baf552997dd6624bb7d6263cc1503d45fd6978a23853bd6af001c4dd08b8e836",
+          "lines": [
+            172,
+            179
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-31",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Cat06 malformed rationals.",
+      "scope": "test_cat06_malformed_rationals",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/adversarial/adversarial_mutation_parity.rs",
+          "sha256": "baf552997dd6624bb7d6263cc1503d45fd6978a23853bd6af001c4dd08b8e836",
+          "lines": [
+            185,
+            195
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-32",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Cat07 nonmonic polynomials.",
+      "scope": "test_cat07_nonmonic_polynomials",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/adversarial/adversarial_mutation_parity.rs",
+          "sha256": "baf552997dd6624bb7d6263cc1503d45fd6978a23853bd6af001c4dd08b8e836",
+          "lines": [
+            201,
+            216
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-33",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Cat08 cochain nilpotence violations.",
+      "scope": "test_cat08_cochain_nilpotence_violations",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/adversarial/adversarial_mutation_parity.rs",
+          "sha256": "baf552997dd6624bb7d6263cc1503d45fd6978a23853bd6af001c4dd08b8e836",
+          "lines": [
+            222,
+            230
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-34",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Cat09 active curvature defects.",
+      "scope": "test_cat09_active_curvature_defects",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/adversarial/adversarial_mutation_parity.rs",
+          "sha256": "baf552997dd6624bb7d6263cc1503d45fd6978a23853bd6af001c4dd08b8e836",
+          "lines": [
+            236,
+            242
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-35",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Cat10 dual certificate violations.",
+      "scope": "test_cat10_dual_certificate_violations",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/adversarial/adversarial_mutation_parity.rs",
+          "sha256": "baf552997dd6624bb7d6263cc1503d45fd6978a23853bd6af001c4dd08b8e836",
+          "lines": [
+            248,
+            273
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0212-36",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Cat11 kleene taint propagation.",
+      "scope": "test_cat11_kleene_taint_propagation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/adversarial/adversarial_mutation_parity.rs",
+          "sha256": "baf552997dd6624bb7d6263cc1503d45fd6978a23853bd6af001c4dd08b8e836",
+          "lines": [
+            279,
+            296
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

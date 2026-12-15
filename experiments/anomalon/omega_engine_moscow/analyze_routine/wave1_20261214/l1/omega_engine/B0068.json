@@ -1,0 +1,58 @@
+{
+  "batch_id": "B0068",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0068-01",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A class is prunable only after one member has passed every admission predicate.",
+      "scope": "omega_engines/src/multipath_iterator.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/multipath_iterator.rs",
+          "sha256": "20f013086bea0e60069fd3548c430d08ed36932f24fdf28eddde508689fb7759",
+          "lines": [
+            2192,
+            2194
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0068-02",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "The registered contract additionally promises equal post-measures, so pruning cannot change the selected minimum.",
+      "scope": "omega_engines/src/multipath_iterator.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/multipath_iterator.rs",
+          "sha256": "20f013086bea0e60069fd3548c430d08ed36932f24fdf28eddde508689fb7759",
+          "lines": [
+            2192,
+            2194
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

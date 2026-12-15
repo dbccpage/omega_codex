@@ -1,0 +1,1926 @@
+{
+  "batch_id": "B0295",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0295-01",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "The rule-gate fixture registry is schema omega.oewas.rules_registry.v1, authority None, with a 12000-byte ceiling.",
+      "scope": "rule gate fixture",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            27,
+            58
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-02",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A clean two-rule fixture passes with one ENFORCED status and no findings.",
+      "scope": "rule gate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            104,
+            109
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-03",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "An extra rule file and a deleted registered file yield R1_UNREGISTERED and R1_MISSING_FILE.",
+      "scope": "rule gate registration",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            112,
+            117
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-04",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A rule body extended by 12001 bytes yields R2_OVERSIZE.",
+      "scope": "rule gate size",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            120,
+            123
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-05",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A missing authority header, a UTF-8 BOM, and an uppercase filename yield R3_HEADER, R3_BOM, and R3_FILENAME.",
+      "scope": "rule gate hygiene",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            126,
+            134
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-06",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A file URL is R4_HOST_ABSOLUTE_LINK, and the only broken-link message is the unfenced missing.md target.",
+      "scope": "rule gate links",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            137,
+            148
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-07",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A rules directory outside the alpha and beta taxonomy yields R5_TAXONOMY.",
+      "scope": "rule gate taxonomy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            151,
+            154
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-08",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "An enforced_by target with a missing symbol or a missing file yields R6_ENFORCED_BY.",
+      "scope": "rule gate enforcement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            157,
+            163
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-09",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Status PARTIAL yields R6_SCOPE, while CANDIDATE and MOSTLY yield R6_STATUS.",
+      "scope": "rule gate status",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            166,
+            174
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-10",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A repeated invariant id yields R6_UNOWNED and R6_DUPLICATE_OWNER; an id absent from its owner file yields R6_NOT_IN_OWNER.",
+      "scope": "rule gate ownership",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            177,
+            186
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-11",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Changed mirror bytes yield R7_HOST_DRIFT, and a deleted mirror yields R7_HOST_MISSING.",
+      "scope": "rule gate host parity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            189,
+            194
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-12",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A renamed register topic yields R8_REGISTER_TABLE until write_register rewrites the four register documents.",
+      "scope": "rule register",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            197,
+            207
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-13",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Authority effect Granted, or a duplicated rule entry, raises RegistryError.",
+      "scope": "rule registry",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            210,
+            219
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-14",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Rule-gate main returns 0 when clean, 1 when a host mirror is missing, and 2 with REFUSED for a non-mapping registry.",
+      "scope": "rule gate CLI",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            222,
+            230
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-15",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Running the gate on the repository root expects no rendered findings and at least 31 rules.",
+      "scope": "rule gate repository",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            233,
+            237
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [
+        "This test invokes the live repository register. The count is the test's expectation, not a separate measurement."
+      ],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-16",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "An extra register-table row yields R8_REGISTER_TABLE.",
+      "scope": "rule register",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            240,
+            249
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-17",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A non-UTF-8 byte in every register document yields R8_REGISTER_ENCODING.",
+      "scope": "rule register",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            252,
+            257
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-18",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A string invariant, or an external source without invariant fields, raises RegistryError and main returns 2.",
+      "scope": "rule registry",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            260,
+            271
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-19",
+      "kind": "law",
+      "modality": "test",
+      "statement": "write_register keeps trailing prose that follows a table with no blank line and inserts the renamed topic.",
+      "scope": "rule register",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            274,
+            290
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-20",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A link whose case differs from the rule filename yields R4_BROKEN_LINK.",
+      "scope": "rule gate links",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            293,
+            296
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-21",
+      "kind": "law",
+      "modality": "test",
+      "statement": "An external source may own an invariant; a second claim is R6_DUPLICATE_OWNER, and a bad id is R6_ID.",
+      "scope": "rule gate ownership",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            299,
+            327
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-22",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Links inside indented or quoted fences produce no findings.",
+      "scope": "rule gate links",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            330,
+            338
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-23",
+      "kind": "law",
+      "modality": "test",
+      "statement": "write_frontmatter adds a paths block on every host, and the always-loaded size is the alpha rule body.",
+      "scope": "rule scope",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            350,
+            359
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-24",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Frontmatter paths that differ from the registry yield R9_SCOPE_DRIFT.",
+      "scope": "rule scope",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            362,
+            365
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-25",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A glob that matches nothing yields R9_DEAD_GLOB.",
+      "scope": "rule scope",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            368,
+            372
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-26",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "An always-loaded ceiling of 10 bytes yields R9_ALWAYS_LOADED_BUDGET.",
+      "scope": "rule scope",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            375,
+            378
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-27",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A non-list paths value, a non-string path item, or a bare list yields R9_FRONTMATTER.",
+      "scope": "rule scope",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            381,
+            388
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-28",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The size ceiling ignores frontmatter: a body at the ceiling passes, and one extra byte is R2_OVERSIZE.",
+      "scope": "rule gate size",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            391,
+            400
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-29",
+      "kind": "law",
+      "modality": "test",
+      "statement": "write_scope preserves unrelated frontmatter keys and drops paths when the registry load list is empty.",
+      "scope": "rule scope",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            403,
+            413
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-30",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Always-loaded bytes count rule bodies, not their frontmatter.",
+      "scope": "rule scope",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            416,
+            421
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-31",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A comma-separated paths string is accepted as the same scope as the two registry globs.",
+      "scope": "rule scope",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            424,
+            428
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-32",
+      "kind": "law",
+      "modality": "test",
+      "statement": "glob_regex matches recursive ** and brace or class groups, and treats an escaped bracket as literal.",
+      "scope": "rule scope globs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            431,
+            449
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [
+        "Unbalanced braces match literally. An unescaped opening bracket in a glob does not match that path."
+      ],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-33",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A brace glob that matches the gate file is not reported as a dead glob.",
+      "scope": "rule scope",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            452,
+            455
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-34",
+      "kind": "law",
+      "modality": "test",
+      "statement": "tracked_files lists pkg/a.py and skips __pycache__ when the root is not its own repository.",
+      "scope": "rule scope files",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            458,
+            463
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-35",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A blank line inside a register table is a finding whose message says the rows follow a break.",
+      "scope": "rule register",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            466,
+            477
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-36",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A duplicated register row after a break yields R8_REGISTER_TABLE and R8_REGISTER_DUPLICATE.",
+      "scope": "rule register",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            480,
+            489
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-37",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "enforced_by without a symbol yields R6_ENFORCED_BY.",
+      "scope": "rule gate enforcement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            492,
+            497
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-38",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A commented Rust function is not a definition; a public fn enforce_alpha clears R6_ENFORCED_BY.",
+      "scope": "rule gate enforcement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            500,
+            508
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-39",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "The contractive-bout module says authority is none and that false exactness must be refused.",
+      "scope": "contractive bout",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/tests/test_contractive_bout_operad.py",
+          "sha256": "5836472f9a1e7ab1a72df0ecb4dc428673ca649865c942fd8c7c69060a10297b",
+          "lines": [
+            1,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-40",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The fixture tape hash-chains sorted payloads with parent digests and bare SHA-256 hex, starting from a null parent.",
+      "scope": "contractive DDC tape",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/tests/test_contractive_bout_operad.py",
+          "sha256": "5836472f9a1e7ab1a72df0ecb4dc428673ca649865c942fd8c7c69060a10297b",
+          "lines": [
+            34,
+            57
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-41",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The contractive fixture runs letters C, R, D, E, I, T, with phi from 4 to 1 and gamma staying 0.",
+      "scope": "contractive DDC tape",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/tests/test_contractive_bout_operad.py",
+          "sha256": "5836472f9a1e7ab1a72df0ecb4dc428673ca649865c942fd8c7c69060a10297b",
+          "lines": [
+            60,
+            144
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-42",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A valid contractive parse has an empty violation list, residual delta -3, and effect residual_contractive.",
+      "scope": "contractive bout classification",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/tests/test_contractive_bout_operad.py",
+          "sha256": "5836472f9a1e7ab1a72df0ecb4dc428673ca649865c942fd8c7c69060a10297b",
+          "lines": [
+            147,
+            170
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-43",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Claiming exact on that bout returns FALSE_EXACTNESS_CLAIM and says the terminal residual is 1, not 0.",
+      "scope": "contractive signature refusal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/tests/test_contractive_bout_operad.py",
+          "sha256": "5836472f9a1e7ab1a72df0ecb4dc428673ca649865c942fd8c7c69060a10297b",
+          "lines": [
+            199,
+            211
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-44",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Expecting exact or residual_non_contractive on that bout returns RESIDUAL_EFFECT_MISMATCH.",
+      "scope": "contractive signature refusal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/tests/test_contractive_bout_operad.py",
+          "sha256": "5836472f9a1e7ab1a72df0ecb4dc428673ca649865c942fd8c7c69060a10297b",
+          "lines": [
+            213,
+            233
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-45",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Updating an existing exact operation with allow_downgrade false returns FALSE_EXACTNESS_CLAIM.",
+      "scope": "contractive signature refusal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/tests/test_contractive_bout_operad.py",
+          "sha256": "5836472f9a1e7ab1a72df0ecb4dc428673ca649865c942fd8c7c69060a10297b",
+          "lines": [
+            235,
+            260
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-46",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Honest registration with apply_changes writes residual_contractive onto the signature and a trace from phi 4 to 1.",
+      "scope": "contractive signature registration",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/tests/test_contractive_bout_operad.py",
+          "sha256": "5836472f9a1e7ab1a72df0ecb4dc428673ca649865c942fd8c7c69060a10297b",
+          "lines": [
+            263,
+            331
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-47",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Composing with an operation named id_Code is not identity; the structural identity leaves the outer increment.",
+      "scope": "planar identity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/tests/test_operad_laws_on_values.py",
+          "sha256": "d4df98b5ba6852d2221342bd9a60cd8cb725a420764d4aa275747a10ec470f84",
+          "lines": [
+            5,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-48",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Composition keeps both outer and inner residual obligations and the nested tuple value.",
+      "scope": "planar residual",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/tests/test_operad_laws_on_values.py",
+          "sha256": "d4df98b5ba6852d2221342bd9a60cd8cb725a420764d4aa275747a10ec470f84",
+          "lines": [
+            12,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-49",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Nested same-slot substitution matches on values, and one crossed slot order does not.",
+      "scope": "planar interchange",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/tests/test_operad_laws_on_values.py",
+          "sha256": "d4df98b5ba6852d2221342bd9a60cd8cb725a420764d4aa275747a10ec470f84",
+          "lines": [
+            21,
+            38
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-50",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "WASLifecyclePlanDTO defaults to schema lifecycle-plan.v1 and six states from Draft through Retired.",
+      "scope": "WAS lifecycle plan",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/was_lifecycle_plan_dto.py",
+          "sha256": "78400ede809e2156cfc1ac502a6f6850bb4bcf5c0b732663a371fae4dee08436",
+          "lines": [
+            8,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-51",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Automatic discovery is Active plus allowlisted Canary, and the current allowlist default contains only Active.",
+      "scope": "WAS lifecycle plan",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/was_lifecycle_plan_dto.py",
+          "sha256": "78400ede809e2156cfc1ac502a6f6850bb4bcf5c0b732663a371fae4dee08436",
+          "lines": [
+            23,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-52",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "WASProviderObservationDTO fixes proposal_only false, admitted true, and four support-scale labels.",
+      "scope": "WAS provider observation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/was_provider_observation_dto.py",
+          "sha256": "c62460b4c8b4ba78bca1423c7da78bec8bba3b1b93b930ca424267081f433771",
+          "lines": [
+            9,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-53",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "WASProviderSpec defaults configuration_is_enforcement to false and mutation_projection to admitted-read-only.",
+      "scope": "WAS provider spec",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/was_provider_spec.py",
+          "sha256": "9fa2b407948cc692711242d520d8431d40335c9ff7b70286e04f6961e66c031f",
+          "lines": [
+            8,
+            15
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-54",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "WASRolePlanDTO ignores extra fields and refuses duplicate active profile ids.",
+      "scope": "WAS role plan",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/was_role_plan_dto.py",
+          "sha256": "df6e67cb1a3b6d3023640c5bf5d4b086fb148d9db981a1a91978c7c195861215",
+          "lines": [
+            9,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-55",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The role-plan residual default is the string Admitted: WAS V1 Role Plan DTO Schema.",
+      "scope": "WAS role plan",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/was_role_plan_dto.py",
+          "sha256": "df6e67cb1a3b6d3023640c5bf5d4b086fb148d9db981a1a91978c7c195861215",
+          "lines": [
+            16,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-56",
+      "kind": "law",
+      "modality": "design",
+      "statement": "The capability registry records canonical values and fails when a recorded source drifts.",
+      "scope": "operad type registry",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/yaml/operad_types/01_capabilities_and_lifecycle.yaml",
+          "sha256": "61d0257de4e3f64af1fb95e1df9a9c5d93c040e8a299b0da71281b155a264d17",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-57",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Settled capability kinds are skill, anti_skill, rule, helpful_pattern, anti_pattern, and antibody.",
+      "scope": "capability kind",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/yaml/operad_types/01_capabilities_and_lifecycle.yaml",
+          "sha256": "61d0257de4e3f64af1fb95e1df9a9c5d93c040e8a299b0da71281b155a264d17",
+          "lines": [
+            10,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-58",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Settled invocation modes are discipline, entry, and on-demand.",
+      "scope": "invocation mode",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/yaml/operad_types/01_capabilities_and_lifecycle.yaml",
+          "sha256": "61d0257de4e3f64af1fb95e1df9a9c5d93c040e8a299b0da71281b155a264d17",
+          "lines": [
+            18,
+            26
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-59",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Five settled lifecycle facets cover declaration, schema binding, executor binding, validation, and admission.",
+      "scope": "lifecycle facets",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/yaml/operad_types/01_capabilities_and_lifecycle.yaml",
+          "sha256": "61d0257de4e3f64af1fb95e1df9a9c5d93c040e8a299b0da71281b155a264d17",
+          "lines": [
+            27,
+            56
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-60",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "The legacy lifecycle stage is settled as six package stages and is superseded by the five facets.",
+      "scope": "legacy lifecycle",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/yaml/operad_types/01_capabilities_and_lifecycle.yaml",
+          "sha256": "61d0257de4e3f64af1fb95e1df9a9c5d93c040e8a299b0da71281b155a264d17",
+          "lines": [
+            57,
+            67
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [
+        "The lifecycle.yaml source lists only BOUND, TESTED, and TYPED as uses, a subset of the canonical six."
+      ],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-61",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Settled meta-skill statuses are provisional, promoted, certified, and retired.",
+      "scope": "meta-skill status",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/yaml/operad_types/01_capabilities_and_lifecycle.yaml",
+          "sha256": "61d0257de4e3f64af1fb95e1df9a9c5d93c040e8a299b0da71281b155a264d17",
+          "lines": [
+            68,
+            74
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-62",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "The operand family registry is schema omega.oeop.operad-types.v1 with authority none.",
+      "scope": "operand types",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/yaml/operad_types/05_operands.yaml",
+          "sha256": "7d75670f06a99a79358e8232514280cccbbdb24e5544d6755dffb5335ea5b199",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-63",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "registered_operand is settled and closed on seven operand ids copied from the operand registry.",
+      "scope": "registered operand",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/yaml/operad_types/05_operands.yaml",
+          "sha256": "7d75670f06a99a79358e8232514280cccbbdb24e5544d6755dffb5335ea5b199",
+          "lines": [
+            7,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-64",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "Obstruction class is proposed as three diagnostic values because three operands use failure classes instead.",
+      "scope": "obstruction class",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/yaml/operad_types/05_operands.yaml",
+          "sha256": "7d75670f06a99a79358e8232514280cccbbdb24e5544d6755dffb5335ea5b199",
+          "lines": [
+            21,
+            41
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [
+        "The decision names EvidenceLeakage, SchemaCoercion, and SmuggledAxiom as failure classes, not diagnostic classes."
+      ],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-65",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "operand_carrier_kind is settled and open, with seven carrier names and one value per operand family.",
+      "scope": "operand carrier",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/yaml/operad_types/05_operands.yaml",
+          "sha256": "7d75670f06a99a79358e8232514280cccbbdb24e5544d6755dffb5335ea5b199",
+          "lines": [
+            42,
+            54
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-66",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "Motif CP is proposed for replacement by CM because P is not a DDC letter.",
+      "scope": "operand DDC motif",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/yaml/operad_types/05_operands.yaml",
+          "sha256": "7d75670f06a99a79358e8232514280cccbbdb24e5544d6755dffb5335ea5b199",
+          "lines": [
+            55,
+            70
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-67",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Every constructive generator is paired with an adversarial canary, and declaring a pair does not certify either skill.",
+      "scope": "polarity pairs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/yaml/polarity_pairs.yaml",
+          "sha256": "d823fd171791bd15f7675b31abf3604da6a68f7cc6fdbd86125b8fa37160a790",
+          "lines": [
+            1,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-68",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A skill absent from the polarity file is UNCLASSIFIED, never compliant.",
+      "scope": "polarity pairs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/yaml/polarity_pairs.yaml",
+          "sha256": "d823fd171791bd15f7675b31abf3604da6a68f7cc6fdbd86125b8fa37160a790",
+          "lines": [
+            11,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-69",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "The declared pair is auto-skill with auto-anti-skill-search, schema omega.oewas.polarity_pairs.v1.",
+      "scope": "polarity pairs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/yaml/polarity_pairs.yaml",
+          "sha256": "d823fd171791bd15f7675b31abf3604da6a68f7cc6fdbd86125b8fa37160a790",
+          "lines": [
+            23,
+            32
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-70",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "The inferred pair is auto-suggest-new-skills with auto-review-skills, and neither skill names the other.",
+      "scope": "polarity pairs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/yaml/polarity_pairs.yaml",
+          "sha256": "d823fd171791bd15f7675b31abf3604da6a68f7cc6fdbd86125b8fa37160a790",
+          "lines": [
+            34,
+            42
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-71",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Resolve routes prefer contracts and gates over new skills, with authority none.",
+      "scope": "resolve routes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/yaml/routes.yaml",
+          "sha256": "327032602f1b9ce095370e37319a8f6f4c0151c42d0091549fdf153b59843c4b",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-72",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Shared-contract route ids cover historical PR immunity, OE-010, host parity, GTLA, test quality, logs, pipes, and Lean.",
+      "scope": "resolve routes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/yaml/routes.yaml",
+          "sha256": "327032602f1b9ce095370e37319a8f6f4c0151c42d0091549fdf153b59843c4b",
+          "lines": [
+            4,
+            111
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [
+        "Several targets are .agents/skills paths. knowledge_parity.py is a package path."
+      ],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-73",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Code-gate routes target the budget gate, knowledge parity, skill-name verification, and the rule gate.",
+      "scope": "resolve routes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/yaml/routes.yaml",
+          "sha256": "327032602f1b9ce095370e37319a8f6f4c0151c42d0091549fdf153b59843c4b",
+          "lines": [
+            113,
+            146
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-74",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Noise patterns match empty text, one-off, this session only, and ignore followed by next time.",
+      "scope": "resolve routes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/yaml/routes.yaml",
+          "sha256": "327032602f1b9ce095370e37319a8f6f4c0151c42d0091549fdf153b59843c4b",
+          "lines": [
+            148,
+            152
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0295-75",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A new skill requires all four buckets: activation, workflow, eval, and boundary.",
+      "scope": "resolve routes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/yaml/routes.yaml",
+          "sha256": "327032602f1b9ce095370e37319a8f6f4c0151c42d0091549fdf153b59843c4b",
+          "lines": [
+            154,
+            159
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "operads-B0295-X01",
+      "statement": "The rule-gate test calls its fixture four-host, but HOSTS contains only .agents, .claude, and .codex.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            1,
+            3
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/skill_compiler/tests/test_rule_gate.py",
+          "sha256": "d4a1030d2beefb13e7f09416f9185bf3177a7950af699de4238bb656652b629c",
+          "lines": [
+            16,
+            16
+          ]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/skill_operad/was_provider_spec.py",
+      "lines": [
+        3,
+        4
+      ],
+      "kind": "boilerplate",
+      "note": "Unused typing and pydantic imports; the class only subclasses WASDTO."
+    }
+  ]
+}

@@ -1,0 +1,1205 @@
+{
+  "batch_id": "B0240",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0240-01",
+      "kind": "primitive",
+      "modality": "design",
+      "statement": "The v0.0 operad is a closed finite ten-colour planar multicategory on Audit, Code, Contract, Diagram, Ledger, Paper, Post, Proof, Receipt, and State.",
+      "scope": "C_10 colour universe",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            11,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-02",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Colour is a closed ten-variant enum with decidable equality; unknown strings and open custom variants fail closed as INVALID_COLOUR.",
+      "scope": "canonical colour encoding",
+      "assumptions": [
+        "Wire strings use the exact PascalCase spellings of the ten colours."
+      ],
+      "dependencies": [
+        "operads-B0240-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            19,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-03",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Settled omega_operad_canon subcolours refine inventory base colours; the v0.0 kernel stays on C_10 and checks each subcolour against its owner.",
+      "scope": "subcolour compatibility",
+      "assumptions": [],
+      "dependencies": [
+        "operads-B0240-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            23,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-04",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "The prompt_colour and task_value_colour families remain separate namespaces and are not elements of C_10.",
+      "scope": "excluded colour families",
+      "assumptions": [],
+      "dependencies": [
+        "operads-B0240-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            24,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-05",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "An OperadOp is an ordered-input, single-output morphism carrying polarity, residual effect, swarm wing, terms, integer cost, and an explicit identity flag.",
+      "scope": "OperadOp field contract",
+      "assumptions": [
+        "Terms always carry authority_effect None."
+      ],
+      "dependencies": [
+        "operads-B0240-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            28,
+            44
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "CORRECTIVE and GATE polarities are reserved v1.0RC extensions, not v0.0 values."
+      ]
+    },
+    {
+      "id": "operads-B0240-06",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Arity is always derived as the length of inputs, so a nullary operation has an empty input list and arity zero.",
+      "scope": "OperadOp.inputs",
+      "assumptions": [],
+      "dependencies": [
+        "operads-B0240-05"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            37,
+            37
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-07",
+      "kind": "law",
+      "modality": "design",
+      "statement": "An identity flag is valid only when inputs equal the singleton output, polarity is PLUS, residual effect is neutral, and cost is zero.",
+      "scope": "identity operation validity",
+      "assumptions": [
+        "is_identity defaults to false."
+      ],
+      "dependencies": [
+        "operads-B0240-05"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            44,
+            44
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-08",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Identity is never inferred from an id_ name; a false is_identity flag keeps that named operation as an ordinary unary operation.",
+      "scope": "identity recognition",
+      "assumptions": [],
+      "dependencies": [
+        "operads-B0240-07"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            44,
+            44
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            67,
+            67
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-09",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "A PlanarTree is either a leaf labelled by one colour or a node of one OperadOp with an ordered list of child trees.",
+      "scope": "PlanarTree",
+      "assumptions": [],
+      "dependencies": [
+        "operads-B0240-05"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            71,
+            77
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-10",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A node is well-typed only if child count equals arity, each child output matches its slot colour, and every child is well-typed.",
+      "scope": "WellTyped",
+      "assumptions": [
+        "Every leaf whose colour is in C_10 is well-typed."
+      ],
+      "dependencies": [
+        "operads-B0240-09"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            80,
+            89
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "The same clause requires identity nodes to be unary and PLUS, but does not restate neutral residual effect or zero cost."
+      ]
+    },
+    {
+      "id": "operads-B0240-11",
+      "kind": "operation",
+      "modality": "design",
+      "statement": "compose_at replaces the i-th left-to-right leaf with a well-typed inner tree after bounds and colour checks, and otherwise fails closed.",
+      "scope": "partial composition",
+      "assumptions": [
+        "Both trees are well-typed before the graft."
+      ],
+      "dependencies": [
+        "operads-B0240-09"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            91,
+            97
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-12",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Successful composition preserves the outer output colour and splices the inner leaves into the outer leaf list at the grafted index.",
+      "scope": "compose_at boundary",
+      "assumptions": [],
+      "dependencies": [
+        "operads-B0240-11"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            99,
+            102
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-13",
+      "kind": "operation",
+      "modality": "design",
+      "statement": "normalise recursively collapses each structurally tagged identity node whose single child outputs that same colour down to the child.",
+      "scope": "structural normalisation",
+      "assumptions": [],
+      "dependencies": [
+        "operads-B0240-07",
+        "operads-B0240-09"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            106,
+            106
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-14",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Under compose_at and normalise, v0.0 states left unit, right unit, sequential associativity, and parallel independent-slot interchange.",
+      "scope": "planar operad laws",
+      "assumptions": [
+        "Slot indices are in range and grafted colours match."
+      ],
+      "dependencies": [
+        "operads-B0240-11",
+        "operads-B0240-13"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            104,
+            122
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "This file asserts Lean proofs and Python and Rust tests, but those sibling code roots are absent here."
+      ]
+    },
+    {
+      "id": "operads-B0240-15",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "v0.0 evaluation is strictly planar and non-symmetric; no permutation group action or equivariance law is claimed.",
+      "scope": "value evaluation discipline",
+      "assumptions": [
+        "Leaf values stay an ordered sequence and are not collapsed by colour."
+      ],
+      "dependencies": [
+        "operads-B0240-09"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            124,
+            129
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-16",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "O-minus anti-operations are not algebraic inverses; they inspect a target without mutating it and emit Cleared or a typed Refusal.",
+      "scope": "polarized operad",
+      "assumptions": [],
+      "dependencies": [
+        "operads-B0240-05"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            133,
+            139
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-17",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Anti-op graft sites are VERTEX on one operation slot, EDGE on a composition seam, and TREE on a complete planar tree.",
+      "scope": "antibody graft sites",
+      "assumptions": [],
+      "dependencies": [
+        "operads-B0240-16"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            141,
+            144
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-18",
+      "kind": "law",
+      "modality": "design",
+      "statement": "An unavailable or crashing detector is a typed refusal, never a clearance, and any firing blocking gate halts with no downstream effects.",
+      "scope": "fail-closed screening",
+      "assumptions": [],
+      "dependencies": [
+        "operads-B0240-16"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            145,
+            148
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-19",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Operation-local screening preserves refusals under grafting; whole-tree screening does so only if the detector is grafting-invariant or monotone.",
+      "scope": "refusal monotonicity",
+      "assumptions": [],
+      "dependencies": [
+        "operads-B0240-18"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            149,
+            149
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "A root-only tree predicate can clear a graft even when the inner tree fired."
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "Explicit global Rust guards keep target_op_id and slot unset."
+      ]
+    },
+    {
+      "id": "operads-B0240-20",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Antibody weights change only by exact rational decay whose numerator is positive and at most the denominator; floats are forbidden.",
+      "scope": "somatic decay",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            151,
+            151
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-21",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "The refusal table names closed codes for invalid colour, arity, slot, identity, polarity, slice, contractivity, authority, rationals, inventory, and receipt tamper.",
+      "scope": "canonical refusal codes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            153,
+            177
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "EMPTY_OP_ID is the Rust name; the same row says Python uses INVENTORY_DRIFT or RECEIPT_TAMPERED."
+      ]
+    },
+    {
+      "id": "operads-B0240-22",
+      "kind": "operation",
+      "modality": "design",
+      "statement": "OpResolver searches for a shortest well-typed planar tree from an ordered input colour list to one goal colour under max_ops.",
+      "scope": "deterministic planar resolver",
+      "assumptions": [
+        "Input length is at most 128.",
+        "O-minus anti-ops do not synthesize forward trees."
+      ],
+      "dependencies": [
+        "operads-B0240-09"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            181,
+            190
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "Default max_ops is at most 4 unless explicitly widened within the configured limit."
+      ]
+    },
+    {
+      "id": "operads-B0240-23",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "If the goal colour occurs in the inputs, the resolver returns the zero-cost identity tree instead of NO_ADMISSIBLE_PATH.",
+      "scope": "resolver identity handling",
+      "assumptions": [],
+      "dependencies": [
+        "operads-B0240-22",
+        "operads-B0240-07"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            195,
+            196
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-24",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Candidates are ranked by non-identity operation count, then canonical sorted JSON, and the unique minimum is returned or the search fails closed.",
+      "scope": "resolver selection",
+      "assumptions": [
+        "Leaves of a candidate are an ordered subsequence of the inputs."
+      ],
+      "dependencies": [
+        "operads-B0240-22"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            197,
+            204
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-25",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "An AgentSlice binds an agent id, one of four swarm wings, licensed operation ids, and the colours allowed as inputs and outputs.",
+      "scope": "AgentSlice",
+      "assumptions": [],
+      "dependencies": [
+        "operads-B0240-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            208,
+            229
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-26",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A valid identity on colour c is slice-permitted only when c is in both that slice's allowed inputs and its allowed outputs.",
+      "scope": "identity confinement",
+      "assumptions": [
+        "v0.0 enforces explicit colour sets rather than unrestricted sets."
+      ],
+      "dependencies": [
+        "operads-B0240-25",
+        "operads-B0240-07"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            233,
+            234
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-27",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A non-identity operation is permitted only if it is licensed, wing-matched when confinement is enabled, and its colours are allowed.",
+      "scope": "operation confinement",
+      "assumptions": [],
+      "dependencies": [
+        "operads-B0240-25"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            235,
+            239
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-28",
+      "kind": "law",
+      "modality": "design",
+      "statement": "If two trees are confined to one slice and partial composition succeeds, the composed tree remains confined to that slice.",
+      "scope": "slice composition closure",
+      "assumptions": [],
+      "dependencies": [
+        "operads-B0240-11",
+        "operads-B0240-26",
+        "operads-B0240-27"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            241,
+            243
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "Closure is asserted as proved in Lean and tested in Python and Rust; those roots are not beside this file."
+      ]
+    },
+    {
+      "id": "operads-B0240-29",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Residual tracking, somatic decay, and Treg supervision use exact integers or rationals; floating-point types and literals are banned.",
+      "scope": "zero-float arithmetic",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            247,
+            249
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-30",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Negative DeltaPhi is contractive, zero is neutral, and positive DeltaPhi is dilative and refused where contractivity is required.",
+      "scope": "single-step residual classification",
+      "assumptions": [
+        "phi_before and phi_after are non-negative exact rationals."
+      ],
+      "dependencies": [
+        "operads-B0240-29"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            251,
+            260
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-31",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Composing steps that each have non-positive DeltaPhi yields a non-positive total residual change.",
+      "scope": "additive tree residuals",
+      "assumptions": [],
+      "dependencies": [
+        "operads-B0240-30"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            261,
+            261
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "The file attributes the proof to Lean 4.33.0, which is not present at the cited sibling path."
+      ]
+    },
+    {
+      "id": "operads-B0240-32",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "CONTRACTIVE_OBSERVED records at least three non-positive DeltaPhi observations and does not establish contractivity on unseen inputs.",
+      "scope": "three-run residual window",
+      "assumptions": [
+        "Any positive DeltaPhi observation classifies the window NON_CONTRACTIVE."
+      ],
+      "dependencies": [
+        "operads-B0240-30"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            262,
+            266
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "Fewer than three non-positive observations remain PROVISIONAL."
+      ]
+    },
+    {
+      "id": "operads-B0240-33",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A learned blocking gate downgrades to diagnostic-only exactly when suppressed count N is at least 3 and 5U is strictly greater than 2N.",
+      "scope": "Treg downgrade criterion",
+      "assumptions": [
+        "Tolerance tau is the exact rational 2/5.",
+        "False-positive counts are deduplicated per operation and subject hash."
+      ],
+      "dependencies": [
+        "operads-B0240-29"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            272,
+            292
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "N=2 and U=2 does not downgrade.",
+        "N=3 and U=1 stays BLOCKING_GATE.",
+        "N=5 and U=2 stays BLOCKING_GATE because equality is not enough."
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-34",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Protected gates refuse Treg downgrade, and false-positive reports require an independent checker and two exact 64-character lowercase hex digests.",
+      "scope": "Treg intake checks",
+      "assumptions": [],
+      "dependencies": [
+        "operads-B0240-33"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            276,
+            282
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "A conflicting learned_detector transition refuses with INVALID_FALSE_POSITIVE and does not mutate state."
+      ]
+    },
+    {
+      "id": "operads-B0240-35",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Every deliberation receipt has authority_effect None; constructing any other authority effect fails closed as AUTHORITY_VIOLATION.",
+      "scope": "sovereign non-authority receipts",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            296,
+            302
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-36",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "A receipt digest is lowercase SHA-256 of UTF-8 sorted compact JSON excluding that field, with rationals written as reduced num/den strings.",
+      "scope": "canonical JSON digest profile",
+      "assumptions": [
+        "Floats are absent, so this is not a claim of full RFC 8785 float serialization."
+      ],
+      "dependencies": [
+        "operads-B0240-35"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            304,
+            314
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-37",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Python and standalone Rust must agree on shared parity vectors for composition, resolution, slices, rational Treg residuals, and receipt digests.",
+      "scope": "cross-language parity contract",
+      "assumptions": [],
+      "dependencies": [
+        "operads-B0240-14",
+        "operads-B0240-33",
+        "operads-B0240-36"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            338,
+            346
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "The named parity_vectors.json sibling path does not exist beside this file."
+      ]
+    },
+    {
+      "id": "operads-B0240-38",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "This document does not support symmetric equivariance, host-function behavioral equivalence, production authority, or DAG promotion.",
+      "scope": "claim boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            350,
+            354
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0240-39",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "Independent checks of Lean 4.33.0 elaboration, Python unit tests, offline Rust tests, and byte-for-byte parity agreement remain outstanding.",
+      "scope": "next verification",
+      "assumptions": [],
+      "dependencies": [
+        "operads-B0240-37"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            355,
+            355
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "The named Lean, Python, and Rust roots are not present beside this file."
+      ]
+    },
+    {
+      "id": "operads-B0240-40",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Prose has AuthorityEffect None and enforces nothing; each invariant applies only where Lean, Python, and Rust implement and check it.",
+      "scope": "document authority",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            3,
+            3
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            7,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "operads-B0240-X01",
+      "statement": "Identity field validity requires neutral residual effect and zero cost, while node well-typedness restates only unary colour match and PLUS polarity.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            44,
+            44
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            89,
+            89
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operads-B0240-X02",
+      "statement": "The shared refusal table names EMPTY_OP_ID for Rust, while the same row says Python rejects an empty op_id as INVENTORY_DRIFT or RECEIPT_TAMPERED.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            162,
+            162
+          ]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+      "lines": [
+        4,
+        5
+      ],
+      "kind": "stale_path",
+      "note": "Status home experiments/pfp/operads and sibling roots ../lean4, ../code/pfp_operads, ../code/rust, and ../code/tests/parity_vectors.json are absent beside this file."
+    }
+  ]
+}

@@ -1,0 +1,660 @@
+{
+  "batch_id": "B0025",
+  "structure": "eis",
+  "records": [
+    {
+      "id": "eis-B0025-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Learned-guard activation is receipt-bound and is not an admission or execution path. Its receipts are not the legacy AntiSkillSpecV2 contract.",
+      "scope": "activation module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation.rs",
+          "sha256": "c6fa84baf2b4fecfb0a7f4a2deca65d83eda3f22fcac2b1685a2b3e81b08d2b0",
+          "lines": [1, 4]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Registered danger kinds are MALFORMED_PAYLOAD, MANIFEST_CONTAMINATION, PROTECTED_FIELD_VIOLATION, and REPLAY_FAILURE.",
+      "scope": "DANGER_KINDS",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation.rs",
+          "sha256": "c6fa84baf2b4fecfb0a7f4a2deca65d83eda3f22fcac2b1685a2b3e81b08d2b0",
+          "lines": [11, 18]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-03",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Activation text is nonempty, unpadded, and at most 4096 bytes. Identifiers are ASCII. Digests are sha256: plus 64 lowercase hex characters.",
+      "scope": "activation field checks",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation.rs",
+          "sha256": "c6fa84baf2b4fecfb0a7f4a2deca65d83eda3f22fcac2b1685a2b3e81b08d2b0",
+          "lines": [37, 76]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-04",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Match and evidence spans are half-open, at most 256, and stored sorted. Overlap is any pair with start less than the other end.",
+      "scope": "activation spans",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation.rs",
+          "sha256": "c6fa84baf2b4fecfb0a7f4a2deca65d83eda3f22fcac2b1685a2b3e81b08d2b0",
+          "lines": [78, 125]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A danger receipt must use a registered kind, producer HOST, and authority None. MODEL, LLM, AGENT, and DETECTOR producers are refused.",
+      "scope": "DangerSignalReceiptV1",
+      "assumptions": [],
+      "dependencies": ["eis-B0025-02"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation.rs",
+          "sha256": "c6fa84baf2b4fecfb0a7f4a2deca65d83eda3f22fcac2b1685a2b3e81b08d2b0",
+          "lines": [234, 256]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-06",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Danger and activation receipt ids are sha256 of a canonical NFC JSON envelope. A supplied id that differs is refused.",
+      "scope": "canonical receipt ids",
+      "assumptions": [],
+      "dependencies": ["eis-B0025-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation.rs",
+          "sha256": "c6fa84baf2b4fecfb0a7f4a2deca65d83eda3f22fcac2b1685a2b3e81b08d2b0",
+          "lines": [127, 143]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation.rs",
+          "sha256": "c6fa84baf2b4fecfb0a7f4a2deca65d83eda3f22fcac2b1685a2b3e81b08d2b0",
+          "lines": [272, 280]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation.rs",
+          "sha256": "c6fa84baf2b4fecfb0a7f4a2deca65d83eda3f22fcac2b1685a2b3e81b08d2b0",
+          "lines": [356, 373]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Activation collapses when danger evidence is the hit id, the observer is the spec or failure code, the kind was already evaluated, spans are missing, or spans overlap.",
+      "scope": "verify_two_signal_independence",
+      "assumptions": [],
+      "dependencies": ["eis-B0025-04"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation.rs",
+          "sha256": "c6fa84baf2b4fecfb0a7f4a2deca65d83eda3f22fcac2b1685a2b3e81b08d2b0",
+          "lines": [410, 449]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A guard activates only if externally admitted, not suspended, and both the hit and danger observe the same subject. Otherwise it stays unactivated.",
+      "scope": "evaluate_activation",
+      "assumptions": [],
+      "dependencies": ["eis-B0025-07"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation.rs",
+          "sha256": "c6fa84baf2b4fecfb0a7f4a2deca65d83eda3f22fcac2b1685a2b3e81b08d2b0",
+          "lines": [452, 514]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-09",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An activation disposition may be only FINDING, HOLD, or REFUSE, and the receipt authority effect must be None.",
+      "scope": "GuardActivationReceiptV1",
+      "assumptions": [],
+      "dependencies": ["eis-B0025-08"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation.rs",
+          "sha256": "c6fa84baf2b4fecfb0a7f4a2deca65d83eda3f22fcac2b1685a2b3e81b08d2b0",
+          "lines": [341, 349]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation.rs",
+          "sha256": "c6fa84baf2b4fecfb0a7f4a2deca65d83eda3f22fcac2b1685a2b3e81b08d2b0",
+          "lines": [497, 503]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-10",
+      "kind": "primitive",
+      "modality": "implementation",
+      "statement": "DangerSensorPort observes payload text independently of the detector hit. GuardStatePort reports external admission and suspension for a spec and scope.",
+      "scope": "activation ports",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation_ports.rs",
+          "sha256": "198b4fb19f3750a42e28f64a48f5e036ed43671c8a6382bc033d412b51e0dcf1",
+          "lines": [1, 29]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A digest quorum admits only when exactly one distinct digest has at least k votes. Empty input, k of zero, a shortfall, a tie, or overflow is refused.",
+      "scope": "DigestQuorum::try_new",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation_ports.rs",
+          "sha256": "198b4fb19f3750a42e28f64a48f5e036ed43671c8a6382bc033d412b51e0dcf1",
+          "lines": [31, 44]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation_ports.rs",
+          "sha256": "198b4fb19f3750a42e28f64a48f5e036ed43671c8a6382bc033d412b51e0dcf1",
+          "lines": [59, 121]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-12",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Two copies of one digest meet k equals 2 beside a third value. One vote each for two digests at k equals 1 is a split brain.",
+      "scope": "quorum_tests",
+      "assumptions": [],
+      "dependencies": ["eis-B0025-11"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation_ports.rs",
+          "sha256": "198b4fb19f3750a42e28f64a48f5e036ed43671c8a6382bc033d412b51e0dcf1",
+          "lines": [126, 138]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-13",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The use case reads admission and suspension from ports, hashes the payload bytes as the subject id, and builds host danger before evaluate_activation.",
+      "scope": "activate_learned_guard",
+      "assumptions": [],
+      "dependencies": ["eis-B0025-08", "eis-B0025-10"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation_use_case.rs",
+          "sha256": "a5f391bf81652d009008764ce9988e6d53dc8ff6ed8f980d76881480191b0e4d",
+          "lines": [1, 69]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-14",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The use case refuses a hit whose spec id is not the guard being activated. It does not itself check host health.",
+      "scope": "activate_learned_guard hit binding",
+      "assumptions": [],
+      "dependencies": ["eis-B0025-13"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation_use_case.rs",
+          "sha256": "a5f391bf81652d009008764ce9988e6d53dc8ff6ed8f980d76881480191b0e4d",
+          "lines": [42, 69]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-15",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An admission request must enter as CANDIDATE with authority None. Any other status is SELF_ADMISSION. Undeclared fields are refused, not dropped.",
+      "scope": "ExternalAdmissionRequest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+          "sha256": "f4f420f7902983831575b3ea5d56d902b793c9b10fab3f2b895fbab1e6a3c100",
+          "lines": [1, 1]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+          "sha256": "f4f420f7902983831575b3ea5d56d902b793c9b10fab3f2b895fbab1e6a3c100",
+          "lines": [19, 21]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+          "sha256": "f4f420f7902983831575b3ea5d56d902b793c9b10fab3f2b895fbab1e6a3c100",
+          "lines": [63, 132]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-16",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Positive and negative fixture digests must differ. The same bytes are not a control.",
+      "scope": "ExternalAdmissionRequest fixtures",
+      "assumptions": [],
+      "dependencies": ["eis-B0025-15"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+          "sha256": "f4f420f7902983831575b3ea5d56d902b793c9b10fab3f2b895fbab1e6a3c100",
+          "lines": [136, 144]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-17",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "External review requires a distinct-observation threshold of at least 2. A lower threshold is refused because a first sighting is what a detector bug produces.",
+      "scope": "assess and require_valid_threshold",
+      "assumptions": [],
+      "dependencies": ["eis-B0025-15"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+          "sha256": "f4f420f7902983831575b3ea5d56d902b793c9b10fab3f2b895fbab1e6a3c100",
+          "lines": [246, 262]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+          "sha256": "f4f420f7902983831575b3ea5d56d902b793c9b10fab3f2b895fbab1e6a3c100",
+          "lines": [351, 361]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-18",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Assess keeps status CANDIDATE and AuthorityEffect None. Eligibility is whether distinct observation digests meet the required count.",
+      "scope": "assess result",
+      "assumptions": [],
+      "dependencies": ["eis-B0025-17"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+          "sha256": "f4f420f7902983831575b3ea5d56d902b793c9b10fab3f2b895fbab1e6a3c100",
+          "lines": [180, 203]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+          "sha256": "f4f420f7902983831575b3ea5d56d902b793c9b10fab3f2b895fbab1e6a3c100",
+          "lines": [260, 261]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Propagated references cannot support. Observations conflict when any nonempty model, scaffold, precedent, or inheritance root matches. Support is an exact independent set.",
+      "scope": "support conflict graph",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+          "sha256": "f4f420f7902983831575b3ea5d56d902b793c9b10fab3f2b895fbab1e6a3c100",
+          "lines": [267, 349]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-20",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Above 32 deduplicated observations, support returns SUPPORT_BUDGET_EXHAUSTED, eligible_for_provisional false, and authority effect None.",
+      "scope": "support budget",
+      "assumptions": [],
+      "dependencies": ["eis-B0025-19"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+          "sha256": "f4f420f7902983831575b3ea5d56d902b793c9b10fab3f2b895fbab1e6a3c100",
+          "lines": [324, 327]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-21",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Provisional eligibility from support is an independent-set size of at least 3. The returned authority effect is None.",
+      "scope": "support result",
+      "assumptions": [],
+      "dependencies": ["eis-B0025-19"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+          "sha256": "f4f420f7902983831575b3ea5d56d902b793c9b10fab3f2b895fbab1e6a3c100",
+          "lines": [349, 349]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-22",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Human admit refuses a blank issuer, blank scope, or receipt that does not start with sha256:. Rule-byte digest mismatch is DECISION_BINDING_MISMATCH.",
+      "scope": "execute_human_admit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+          "sha256": "f4f420f7902983831575b3ea5d56d902b793c9b10fab3f2b895fbab1e6a3c100",
+          "lines": [380, 424]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-23",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Binding validation suspends custody unless the must-match fixture fires and the must-not-match fixture does not.",
+      "scope": "execute_validate_binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+          "sha256": "f4f420f7902983831575b3ea5d56d902b793c9b10fab3f2b895fbab1e6a3c100",
+          "lines": [449, 463]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-24",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Custody becomes Provisional only when both witness_count and passes are at least 3. Otherwise it stays Candidate.",
+      "scope": "execute_custody",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+          "sha256": "f4f420f7902983831575b3ea5d56d902b793c9b10fab3f2b895fbab1e6a3c100",
+          "lines": [466, 493]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-25",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Promote refuses a doubled defect prefix or a placeholder name. Otherwise support_count at least 3 yields Provisional. Enforcement stays unauthorized.",
+      "scope": "execute_promote",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+          "sha256": "f4f420f7902983831575b3ea5d56d902b793c9b10fab3f2b895fbab1e6a3c100",
+          "lines": [496, 511]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-26",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Replay marks a legacy verifier RUNTIME_RETIRED. A registered existing candidate is ACTIVE. Anything else is NO_EVIDENCE_UNAVAILABLE.",
+      "scope": "execute_replay",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+          "sha256": "f4f420f7902983831575b3ea5d56d902b793c9b10fab3f2b895fbab1e6a3c100",
+          "lines": [364, 377]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0025-27",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Polarity resolution uses the last registry row with the same producer and schema. No such row is FIXTURE_POLARITY_UNDECLARED.",
+      "scope": "execute_resolve_polarity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+          "sha256": "f4f420f7902983831575b3ea5d56d902b793c9b10fab3f2b895fbab1e6a3c100",
+          "lines": [427, 446]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "eis-B0025-C01",
+      "statement": "support computes an independent-set count, but execute_promote trusts a caller-supplied support_count and does not rebuild that conflict graph.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+          "sha256": "f4f420f7902983831575b3ea5d56d902b793c9b10fab3f2b895fbab1e6a3c100",
+          "lines": [306, 349]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+          "sha256": "f4f420f7902983831575b3ea5d56d902b793c9b10fab3f2b895fbab1e6a3c100",
+          "lines": [496, 511]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation.rs",
+      "lines": [5, 9],
+      "kind": "boilerplate",
+      "note": "Import block."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation.rs",
+      "lines": [516, 520],
+      "kind": "stale_path",
+      "note": "Origin comment names omega_engine/crates_rs/... rather than the manifest path under experiments/anomalon/omega_engine_moscow/."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation.rs",
+      "lines": [522, 639],
+      "kind": "boilerplate",
+      "note": "Generated dead_code L4 capacity stamp and its unit test, not the guard-activation law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation_ports.rs",
+      "lines": [46, 49],
+      "kind": "stale_path",
+      "note": "Origin comment drops the experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation_ports.rs",
+      "lines": [124, 124],
+      "kind": "boilerplate",
+      "note": "Mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation_use_case.rs",
+      "lines": [72, 75],
+      "kind": "stale_path",
+      "note": "Origin comment names omega_engine/crates_rs/... rather than the manifest path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/activation_use_case.rs",
+      "lines": [77, 194],
+      "kind": "boilerplate",
+      "note": "Generated dead_code L4 capacity stamp and its unit test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+      "lines": [578, 579],
+      "kind": "stale_path",
+      "note": "Origin comment names omega_engine/crates_rs/... rather than the manifest path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+      "lines": [584, 735],
+      "kind": "boilerplate",
+      "note": "Generated dead_code L4 capacity stamp. Pharmacy admission laws are earlier in the file."
+    }
+  ]
+}

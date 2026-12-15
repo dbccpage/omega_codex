@@ -1,0 +1,279 @@
+{
+  "batch_id": "B0160",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0160-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A morphism refuses an empty carrier, an empty target, an image outside the target, and any adjacent pair that reverses orientation.",
+      "scope": "simplicial_morphism",
+      "assumptions": ["AuthorityEffect is None. A certificate records a map and does not license it."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/epics/transport.rs",
+          "sha256": "beb23ead3111722f7738215c24f0bc5e24790a152b3afc3529474f53afe7433a",
+          "lines": [54, 62]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/epics/transport.rs",
+          "sha256": "beb23ead3111722f7738215c24f0bc5e24790a152b3afc3529474f53afe7433a",
+          "lines": [132, 163]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0160-02",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Pushforward XORs chain bits over fibres. Pullback copies the cochain at each image. Compose refuses a carrier mismatch.",
+      "scope": "pushforward_pullback",
+      "assumptions": ["Chain length must match the source. Cochain length must match the target."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/epics/transport.rs",
+          "sha256": "beb23ead3111722f7738215c24f0bc5e24790a152b3afc3529474f53afe7433a",
+          "lines": [192, 240]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0160-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Loss is support size minus image size as an exact rational, measured on the presented support. A chain measures the second stage on the first image. Verify remeasures and refuses disagreement.",
+      "scope": "loss_ledger",
+      "assumptions": ["Duplicate support vertices are counted once."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/epics/transport.rs",
+          "sha256": "beb23ead3111722f7738215c24f0bc5e24790a152b3afc3529474f53afe7433a",
+          "lines": [19, 43]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/epics/transport.rs",
+          "sha256": "beb23ead3111722f7738215c24f0bc5e24790a152b3afc3529474f53afe7433a",
+          "lines": [271, 347]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0160-04",
+      "kind": "receipt",
+      "modality": "implementation",
+      "statement": "A transport certificate records signed dilation, boundary deformation, the ledger, and identity, with authority_effect None.",
+      "scope": "transport_certificate",
+      "assumptions": ["Schema is omega.symgam.transport-certificate.v1."],
+      "dependencies": ["LossLedgerV1::measure"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/epics/transport.rs",
+          "sha256": "beb23ead3111722f7738215c24f0bc5e24790a152b3afc3529474f53afe7433a",
+          "lines": [69, 69]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/epics/transport.rs",
+          "sha256": "beb23ead3111722f7738215c24f0bc5e24790a152b3afc3529474f53afe7433a",
+          "lines": [357, 390]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0160-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Foundation witnesses recompute finite claims and stay outside the OESOS host protocol. Names are exact nonempty strings. Digests are 64 lowercase hex characters. Negative rationals and non-exact JSON are refused.",
+      "scope": "foundation",
+      "assumptions": ["Canonical bytes come from omega_symbol_game_runtime::canonical."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/foundation.rs",
+          "sha256": "77d2694f1325cac7193f3a0041dc504bc0a3f4b73c712071535cba9d64649acb",
+          "lines": [1, 5]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/foundation.rs",
+          "sha256": "77d2694f1325cac7193f3a0041dc504bc0a3f4b73c712071535cba9d64649acb",
+          "lines": [80, 124]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0160-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A DDA event refuses a changed protected projection and a loss or removal of a protected name. Obstructions must be nonnegative. A structure identity cannot be both added and removed.",
+      "scope": "dda_event",
+      "assumptions": [],
+      "dependencies": ["canonical_json_bytes"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/foundation/dda.rs",
+          "sha256": "12d22d37157e0f7df8ef5aeadca69420ed52d560139011de0095f8b7c4422a8f",
+          "lines": [40, 70]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/foundation/dda.rs",
+          "sha256": "12d22d37157e0f7df8ef5aeadca69420ed52d560139011de0095f8b7c4422a8f",
+          "lines": [188, 316]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0160-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A DDA path requires unique event ids, matching before-states, one contract, task, and source boundary, and parent links to the preceding event.",
+      "scope": "dda_path",
+      "assumptions": ["An empty path is an identity on its start state."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/foundation/dda.rs",
+          "sha256": "12d22d37157e0f7df8ef5aeadca69420ed52d560139011de0095f8b7c4422a8f",
+          "lines": [378, 446]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/foundation/dda.rs",
+          "sha256": "12d22d37157e0f7df8ef5aeadca69420ed52d560139011de0095f8b7c4422a8f",
+          "lines": [460, 495]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0160-08",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Replay returns Accepted, OperatorUnavailable, or AfterStateMismatch. The receipt does not promote authority.",
+      "scope": "replay_dda_path",
+      "assumptions": ["None from the resolver means the named operation is unavailable."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/foundation/dda.rs",
+          "sha256": "12d22d37157e0f7df8ef5aeadca69420ed52d560139011de0095f8b7c4422a8f",
+          "lines": [498, 560]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0160-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Certify refuses a smaller new context, a lift outside that context, a failed forget round trip, or a changed nonnegative detector.",
+      "scope": "conservative_extension",
+      "assumptions": ["The witness records only points whose round trip and detector were recomputed."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/foundation/extension.rs",
+          "sha256": "9bdff62d60876360e4b68f8738039fe45eb666d9150193af7e4d45219557ddd3",
+          "lines": [32, 33]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/foundation/extension.rs",
+          "sha256": "9bdff62d60876360e4b68f8738039fe45eb666d9150193af7e4d45219557ddd3",
+          "lines": [64, 167]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0160-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "R2 is refused when the exhaustion certificate has zero obstruction. Assessment keeps zero-obstruction candidates of minimum extension size inside the declared family.",
+      "scope": "assess_extension_family",
+      "assumptions": ["An R2 candidate must add at least one finite point and bind the exhausted context."],
+      "dependencies": ["ExhaustionCertificate"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/foundation/extension.rs",
+          "sha256": "9bdff62d60876360e4b68f8738039fe45eb666d9150193af7e4d45219557ddd3",
+          "lines": [233, 244]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/foundation/extension.rs",
+          "sha256": "9bdff62d60876360e4b68f8738039fe45eb666d9150193af7e4d45219557ddd3",
+          "lines": [366, 417]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/epics/transport.rs",
+      "lines": [398, 402],
+      "kind": "hype",
+      "note": "L4 origin banner and mutation-accounting comment sit above the real transport tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/foundation.rs",
+      "lines": [137, 152],
+      "kind": "boilerplate",
+      "note": "L4 origin banner, mutation-accounting comment, and generated Ok-versus-Err mutant stub."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/foundation/dda.rs",
+      "lines": [2, 25],
+      "kind": "boilerplate",
+      "note": "Injected CheckedInvariantExt panics through unreachable and is not a DDA law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/foundation/dda.rs",
+      "lines": [563, 679],
+      "kind": "boilerplate",
+      "note": "L4 origin banner, injected BoundaryRecord capacity helper, and its capacity test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/foundation/extension.rs",
+      "lines": [420, 536],
+      "kind": "boilerplate",
+      "note": "L4 origin banner, injected BoundaryRecord capacity helper, and its capacity test."
+    }
+  ]
+}

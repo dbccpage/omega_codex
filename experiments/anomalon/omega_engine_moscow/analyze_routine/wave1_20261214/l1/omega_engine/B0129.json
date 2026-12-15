@@ -1,0 +1,1150 @@
+{
+  "batch_id": "B0129",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0129-01",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Checked integer microdollars per closed problem, refusing division by zero.",
+      "scope": "omega_solvers::router_swarm_learning_client::checked_microdollars_per_closed",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/router_swarm_learning_client.rs",
+          "sha256": "a3a1b6b264233e62fff34d4b7a4e587bed1d1fccfe59cb7675c14db758276f4a",
+          "lines": [
+            1538,
+            1539
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Complete Stage 9 batch evaluation report combining summary metrics, per-item routing & verified receipts, and optional Stage 8 bundle artifacts.",
+      "scope": "omega_solvers::router_swarm_learning_client::SwarmBatchEvaluationReport",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/router_swarm_learning_client.rs",
+          "sha256": "a3a1b6b264233e62fff34d4b7a4e587bed1d1fccfe59cb7675c14db758276f4a",
+          "lines": [
+            1549,
+            1552
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-03",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Recompute canonical SHA-256 digest over batch metadata, summary, and item receipts.",
+      "scope": "omega_solvers::router_swarm_learning_client::recompute_sha256",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/router_swarm_learning_client.rs",
+          "sha256": "a3a1b6b264233e62fff34d4b7a4e587bed1d1fccfe59cb7675c14db758276f4a",
+          "lines": [
+            1576,
+            1577
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-04",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Evaluate a complete Stage 9 obligation manifest end-to-end.",
+      "scope": "omega_solvers::router_swarm_learning_client::evaluate_swarm_batch",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/router_swarm_learning_client.rs",
+          "sha256": "a3a1b6b264233e62fff34d4b7a4e587bed1d1fccfe59cb7675c14db758276f4a",
+          "lines": [
+            1710,
+            1720
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-05",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Disjoint held-out vs adaptive pools and zero held-out ID leakage in adaptive_state.",
+      "scope": "omega_solvers::router_swarm_learning_client::evaluate_swarm_batch",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/router_swarm_learning_client.rs",
+          "sha256": "a3a1b6b264233e62fff34d4b7a4e587bed1d1fccfe59cb7675c14db758276f4a",
+          "lines": [
+            1710,
+            1720
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-06",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Cross-audit an evaluated SwarmBatchEvaluationReport under an independent woland_checker_id alongside Proposal Fidelity Protocol (PFP) records.",
+      "scope": "omega_solvers::router_swarm_learning_client::audit_with_woland",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/router_swarm_learning_client.rs",
+          "sha256": "a3a1b6b264233e62fff34d4b7a4e587bed1d1fccfe59cb7675c14db758276f4a",
+          "lines": [
+            1986,
+            1994
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Refuses any shared checker identity (omega_checker_id == woland_checker_id, receipt checker ID == woland_checker_id, or proposal checker ID == woland_checker_id).",
+      "scope": "omega_solvers::router_swarm_learning_client::audit_with_woland",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/router_swarm_learning_client.rs",
+          "sha256": "a3a1b6b264233e62fff34d4b7a4e587bed1d1fccfe59cb7675c14db758276f4a",
+          "lines": [
+            1986,
+            1994
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-08",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Helper to build a Stage 8 GateContext aligned with this client module.",
+      "scope": "omega_solvers::router_swarm_learning_client::client_gate_context",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/router_swarm_learning_client.rs",
+          "sha256": "a3a1b6b264233e62fff34d4b7a4e587bed1d1fccfe59cb7675c14db758276f4a",
+          "lines": [
+            2220,
+            2221
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-09",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Refactored to utilize purely functional reduction and mapping across restriction degrees.",
+      "scope": "omega_solvers::solver_cohomology_mayer_vietoris",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_mayer_vietoris.rs",
+          "sha256": "3da89d6eba572f2180508d676395140c1890357ce5ed417872cfb74d2b8da8eb",
+          "lines": [
+            1,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-10",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "This eliminates the procedural for loop in favor of a degree-wise transformation of the homological cochain data.",
+      "scope": "omega_solvers::solver_cohomology_mayer_vietoris",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_mayer_vietoris.rs",
+          "sha256": "3da89d6eba572f2180508d676395140c1890357ce5ed417872cfb74d2b8da8eb",
+          "lines": [
+            1,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Prevents cross-domain index collisions in the Mayer-Vietoris sequence.",
+      "scope": "omega_solvers::solver_cohomology_mayer_vietoris::VERTEX_DOMAIN_SEPARATOR",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_mayer_vietoris.rs",
+          "sha256": "3da89d6eba572f2180508d676395140c1890357ce5ed417872cfb74d2b8da8eb",
+          "lines": [
+            17,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Degree-wise restriction pair C^k(U), C^k(V) -> C^k(U \u2229 V).",
+      "scope": "omega_solvers::solver_cohomology_mayer_vietoris::MayerVietorisRestriction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_mayer_vietoris.rs",
+          "sha256": "3da89d6eba572f2180508d676395140c1890357ce5ed417872cfb74d2b8da8eb",
+          "lines": [
+            21,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-13",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Uses a simple FNV-1a style hash with a domain separator to ensure vertex indices from different complexes (U, V, U\u2229V) cannot alias even if they share the same raw integer index.",
+      "scope": "omega_solvers::solver_cohomology_mayer_vietoris::domain_hash_vertex",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_mayer_vietoris.rs",
+          "sha256": "3da89d6eba572f2180508d676395140c1890357ce5ed417872cfb74d2b8da8eb",
+          "lines": [
+            39,
+            44
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-14",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Computes the Mayer-Vietoris gluing witness via purely functional mapping.",
+      "scope": "omega_solvers::solver_cohomology_mayer_vietoris::compute_mayer_vietoris_gluing_witness",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_mayer_vietoris.rs",
+          "sha256": "3da89d6eba572f2180508d676395140c1890357ce5ed417872cfb74d2b8da8eb",
+          "lines": [
+            113,
+            114
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-15",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_solvers::solver_cohomology_mayer_vietoris::BoundaryRecord3d173e76",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_mayer_vietoris.rs",
+          "sha256": "3da89d6eba572f2180508d676395140c1890357ce5ed417872cfb74d2b8da8eb",
+          "lines": [
+            176,
+            179
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-16",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_solvers::solver_cohomology_mayer_vietoris::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_mayer_vietoris.rs",
+          "sha256": "3da89d6eba572f2180508d676395140c1890357ce5ed417872cfb74d2b8da8eb",
+          "lines": [
+            203,
+            204
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-17",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Shared exact quotient-L1 optimization and independent functional replay.",
+      "scope": "omega_solvers::solver_cohomology_quotient_phi1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_quotient_phi1.rs",
+          "sha256": "95fde13f7b11a5e60d17b85ce6c9bebef2696708a3d5ae56625502d1005940b4",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-18",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A pivot budget bounds search and exhaustion is a typed refusal.",
+      "scope": "omega_solvers::solver_cohomology_quotient_phi1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_quotient_phi1.rs",
+          "sha256": "95fde13f7b11a5e60d17b85ce6c9bebef2696708a3d5ae56625502d1005940b4",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-19",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Dense exact simplex and quotient replay are supported on these finite axes.",
+      "scope": "omega_solvers::solver_cohomology_quotient_phi1::MAX_COCHAIN_DIMENSION",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_quotient_phi1.rs",
+          "sha256": "95fde13f7b11a5e60d17b85ce6c9bebef2696708a3d5ae56625502d1005940b4",
+          "lines": [
+            14,
+            15
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-20",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Equal orientation-blind local masses with unequal independently verified classes.",
+      "scope": "omega_solvers::solver_cohomology_quotient_phi1::LocalGreenGlobalRed",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_quotient_phi1.rs",
+          "sha256": "95fde13f7b11a5e60d17b85ce6c9bebef2696708a3d5ae56625502d1005940b4",
+          "lines": [
+            122,
+            124
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-21",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Refuses cochain dimensions (, ) exceed the finite limit; a rational input has a zero denominator; map, cochain and weight shapes differ; weight is not positive; independent exact replay refused.",
+      "scope": "omega_solvers::solver_cohomology_quotient_phi1::CertifiedPhi1Error",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_quotient_phi1.rs",
+          "sha256": "95fde13f7b11a5e60d17b85ce6c9bebef2696708a3d5ae56625502d1005940b4",
+          "lines": [
+            18,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-22",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Computes H^k = ker(d_k) / im(d_{k-1}) directly from a cochain complex.",
+      "scope": "omega_solvers::solver_cohomology_sheaf::resolution_free_sheaf_cohomology",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_sheaf.rs",
+          "sha256": "1defd63570aac486e5253d78873b7a9fe95184fc583cf2654f16bc286cdc71d5",
+          "lines": [
+            20,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-23",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "This returns algebraic witnesses only: dimensions, cocycle bases, and raw coboundary image matrices.",
+      "scope": "omega_solvers::solver_cohomology_sheaf::resolution_free_sheaf_cohomology",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_sheaf.rs",
+          "sha256": "1defd63570aac486e5253d78873b7a9fe95184fc583cf2654f16bc286cdc71d5",
+          "lines": [
+            20,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-24",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_solvers::solver_cohomology_sheaf::BoundaryRecord89918e08",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_sheaf.rs",
+          "sha256": "1defd63570aac486e5253d78873b7a9fe95184fc583cf2654f16bc286cdc71d5",
+          "lines": [
+            146,
+            149
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-25",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_solvers::solver_cohomology_sheaf::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_sheaf.rs",
+          "sha256": "1defd63570aac486e5253d78873b7a9fe95184fc583cf2654f16bc286cdc71d5",
+          "lines": [
+            173,
+            174
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-26",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Validates and constructs a bounded admission record within capacity_bound.",
+      "scope": "omega_solvers::solver_cohomology_sheaf::try_admit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_sheaf.rs",
+          "sha256": "1defd63570aac486e5253d78873b7a9fe95184fc583cf2654f16bc286cdc71d5",
+          "lines": [
+            193,
+            194
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-27",
+      "kind": "operation",
+      "modality": "test",
+      "statement": "BLUE TEAM: test_sheaf_nilpotency Verify that the validator correctly enforces d_{k+1} \u2218 d_k =.",
+      "scope": "omega_solvers::solver_cohomology_sheaf::test_sheaf_nilpotency_valid",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_sheaf.rs",
+          "sha256": "1defd63570aac486e5253d78873b7a9fe95184fc583cf2654f16bc286cdc71d5",
+          "lines": [
+            250,
+            253
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-28",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "BLUE TEAM: Verify broken complex is rejected.",
+      "scope": "omega_solvers::solver_cohomology_sheaf::test_sheaf_nilpotency_broken",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_sheaf.rs",
+          "sha256": "1defd63570aac486e5253d78873b7a9fe95184fc583cf2654f16bc286cdc71d5",
+          "lines": [
+            264,
+            266
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-29",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "BLUE TEAM: Verify empty cochain complex is rejected.",
+      "scope": "omega_solvers::solver_cohomology_sheaf::test_sheaf_empty_complex_rejected",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_sheaf.rs",
+          "sha256": "1defd63570aac486e5253d78873b7a9fe95184fc583cf2654f16bc286cdc71d5",
+          "lines": [
+            281,
+            283
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-30",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Quotient certificate carrying primal repair, residual, and dual witness.",
+      "scope": "omega_solvers::solver_cohomology_simplicial_l1::QuotientCertificate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_simplicial_l1.rs",
+          "sha256": "3ab65bf694685b48ed17876a4ce7ddc3b072a684fb6a527b20da97f5dce68039",
+          "lines": [
+            4,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-31",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Replay and verify the exact rational certificate against original data.",
+      "scope": "omega_solvers::solver_cohomology_simplicial_l1::verify",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_simplicial_l1.rs",
+          "sha256": "3ab65bf694685b48ed17876a4ce7ddc3b072a684fb6a527b20da97f5dce68039",
+          "lines": [
+            16,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-32",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Propose primal and dual witnesses with the canonical exact solver, then return the independently evaluated certificate in the existing wire shape.",
+      "scope": "omega_solvers::solver_cohomology_simplicial_l1::solve_l1_quotient",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_simplicial_l1.rs",
+          "sha256": "3ab65bf694685b48ed17876a4ce7ddc3b072a684fb6a527b20da97f5dce68039",
+          "lines": [
+            38,
+            40
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-33",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Solve the unweighted closure-constrained curved repair linear program min_{f in C^0} ||x - d0 f||_1 s.t.",
+      "scope": "omega_solvers::solver_cohomology_simplicial_l1::solve_l1_curved_constrained",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_simplicial_l1.rs",
+          "sha256": "3ab65bf694685b48ed17876a4ce7ddc3b072a684fb6a527b20da97f5dce68039",
+          "lines": [
+            60,
+            63
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-34",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "||d1 x - K f||_1 <= ||d1 x||_1 + tau using omega_functional::gamma2::RawClosureDefectResult when K = d1 d0 !=.",
+      "scope": "omega_solvers::solver_cohomology_simplicial_l1::solve_l1_curved_constrained",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_simplicial_l1.rs",
+          "sha256": "3ab65bf694685b48ed17876a4ce7ddc3b072a684fb6a527b20da97f5dce68039",
+          "lines": [
+            60,
+            63
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-35",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_solvers::solver_cohomology_simplicial_l1::BoundaryRecord12530f83",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_simplicial_l1.rs",
+          "sha256": "3ab65bf694685b48ed17876a4ce7ddc3b072a684fb6a527b20da97f5dce68039",
+          "lines": [
+            82,
+            85
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-36",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_solvers::solver_cohomology_simplicial_l1::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_simplicial_l1.rs",
+          "sha256": "3ab65bf694685b48ed17876a4ce7ddc3b072a684fb6a527b20da97f5dce68039",
+          "lines": [
+            109,
+            110
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0129-37",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Validates and constructs a bounded admission record within capacity_bound.",
+      "scope": "omega_solvers::solver_cohomology_simplicial_l1::try_admit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_simplicial_l1.rs",
+          "sha256": "3ab65bf694685b48ed17876a4ce7ddc3b072a684fb6a527b20da97f5dce68039",
+          "lines": [
+            129,
+            130
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/router_swarm_learning_client.rs",
+      "lines": [
+        2229,
+        2229
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_mayer_vietoris.rs",
+      "lines": [
+        266,
+        267
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_mayer_vietoris.rs",
+      "lines": [
+        171,
+        171
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_mayer_vietoris.rs",
+      "lines": [
+        172,
+        172
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_mayer_vietoris.rs",
+      "lines": [
+        173,
+        173
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_mayer_vietoris.rs",
+      "lines": [
+        174,
+        174
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_mayer_vietoris.rs",
+      "lines": [
+        366,
+        366
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_quotient_phi1.rs",
+      "lines": [
+        7,
+        12
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_quotient_phi1.rs",
+      "lines": [
+        188,
+        188
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_quotient_phi1.rs",
+      "lines": [
+        189,
+        189
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_quotient_phi1.rs",
+      "lines": [
+        190,
+        190
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_quotient_phi1.rs",
+      "lines": [
+        191,
+        191
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_quotient_phi1.rs",
+      "lines": [
+        192,
+        192
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_sheaf.rs",
+      "lines": [
+        141,
+        141
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_sheaf.rs",
+      "lines": [
+        142,
+        142
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_sheaf.rs",
+      "lines": [
+        143,
+        143
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_sheaf.rs",
+      "lines": [
+        144,
+        144
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_sheaf.rs",
+      "lines": [
+        309,
+        309
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_simplicial_l1.rs",
+      "lines": [
+        1,
+        2
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_simplicial_l1.rs",
+      "lines": [
+        77,
+        77
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_simplicial_l1.rs",
+      "lines": [
+        78,
+        78
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_simplicial_l1.rs",
+      "lines": [
+        79,
+        79
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_simplicial_l1.rs",
+      "lines": [
+        80,
+        80
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_simplicial_l1.rs",
+      "lines": [
+        170,
+        170
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    }
+  ]
+}

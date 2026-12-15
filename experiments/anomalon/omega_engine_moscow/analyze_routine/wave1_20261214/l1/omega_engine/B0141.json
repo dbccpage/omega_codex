@@ -1,0 +1,314 @@
+{
+  "batch_id": "B0141",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0141-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "CODA-4 is bounded S06-002 typed DDA transition coverage over the eight lawful alphabet operation classes.",
+      "scope": "omega_state coda4_transition_coverage, frozen S06-002 packet",
+      "assumptions": ["The DDA alphabet names exactly eight lawful operation classes."],
+      "dependencies": ["dda_alphabet", "op_verification"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+          "sha256": "b5a95a43ad4f20ee8fe52d20762a26d6fe32a3618267fe1443062c0232daab26",
+          "lines": [1, 8]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0141-02",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "One frozen registry contains every alphabet member once; each row has a state-hash-bound execution log or an immutable refusal.",
+      "scope": "S06-002 registered transition coverage",
+      "assumptions": ["Registry membership is the DDA alphabet."],
+      "dependencies": ["DdaOp::alphabet"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+          "sha256": "b5a95a43ad4f20ee8fe52d20762a26d6fe32a3618267fe1443062c0232daab26",
+          "lines": [5, 8]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+          "sha256": "b5a95a43ad4f20ee8fe52d20762a26d6fe32a3618267fe1443062c0232daab26",
+          "lines": [736, 768]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0141-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An unregistered transition request is refused without mutation, and executing an unregistered class is a refused terminal.",
+      "scope": "unknown transition refusal and UnknownTransitionExecuted",
+      "assumptions": [],
+      "dependencies": ["CodaTerminal"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+          "sha256": "b5a95a43ad4f20ee8fe52d20762a26d6fe32a3618267fe1443062c0232daab26",
+          "lines": [7, 8]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+          "sha256": "b5a95a43ad4f20ee8fe52d20762a26d6fe32a3618267fe1443062c0232daab26",
+          "lines": [662, 670]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+          "sha256": "b5a95a43ad4f20ee8fe52d20762a26d6fe32a3618267fe1443062c0232daab26",
+          "lines": [524, 531]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0141-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The CODA-3 predecessor is a license candidate, not an issued license. Lift refuses without state change and stays a named residual.",
+      "scope": "canonical Lift row and residual residual:s06-002:lift-license-not-issued",
+      "assumptions": ["No path in this module is allowed to construct authority or activate a gate."],
+      "dependencies": ["coda3_lift_license"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+          "sha256": "b5a95a43ad4f20ee8fe52d20762a26d6fe32a3618267fe1443062c0232daab26",
+          "lines": [10, 14]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+          "sha256": "b5a95a43ad4f20ee8fe52d20762a26d6fe32a3618267fe1443062c0232daab26",
+          "lines": [632, 636]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["residual:s06-002:lift-license-not-issued"]
+    },
+    {
+      "id": "omega_engine-B0141-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Lift is registered as RefusedUntilLiftLicenseIssued. The other seven alphabet operations are registered as Executed.",
+      "scope": "canonical_registry_v1",
+      "assumptions": ["DdaOp::alphabet order is the registry sequence."],
+      "dependencies": ["DdaOp"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+          "sha256": "b5a95a43ad4f20ee8fe52d20762a26d6fe32a3618267fe1443062c0232daab26",
+          "lines": [1034, 1055]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0141-06",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Executing a row registered as refused until a lift license is issued is UnissuedLiftExecution and needs a lift license.",
+      "scope": "resolve_coda4_step_outcome_v1 and Coda4CoverageError::terminal_route",
+      "assumptions": [],
+      "dependencies": ["CodaTerminal::LiftLicenseNeeded"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+          "sha256": "b5a95a43ad4f20ee8fe52d20762a26d6fe32a3618267fe1443062c0232daab26",
+          "lines": [786, 804]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+          "sha256": "b5a95a43ad4f20ee8fe52d20762a26d6fe32a3618267fe1443062c0232daab26",
+          "lines": [524, 531]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0141-07",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A refused transition whose realized before and after cochain states differ is a refusal that mutated state.",
+      "scope": "verify_single_coda4_transition_v1",
+      "assumptions": ["States are realized inside the packet dimension budget."],
+      "dependencies": ["verify_step"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+          "sha256": "b5a95a43ad4f20ee8fe52d20762a26d6fe32a3618267fe1443062c0232daab26",
+          "lines": [833, 851]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0141-08",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Producer, evaluator, and authority witness must differ. Authority effect is None, and promotion constructors are unavailable.",
+      "scope": "coda4_packet_identities_distinct_v1 and coda4_packet_authority_clean_v1",
+      "assumptions": [],
+      "dependencies": ["AuthorityEffect"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+          "sha256": "b5a95a43ad4f20ee8fe52d20762a26d6fe32a3618267fe1443062c0232daab26",
+          "lines": [681, 708]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0141-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The residual ledger must be exactly the unissued-lift residual, and the claimed terminal must be StabilizedSurvivor.",
+      "scope": "validate_coda4_residuals_and_terminal_v1",
+      "assumptions": [],
+      "dependencies": ["CodaTerminal::StabilizedSurvivor"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+          "sha256": "b5a95a43ad4f20ee8fe52d20762a26d6fe32a3618267fe1443062c0232daab26",
+          "lines": [71, 71]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+          "sha256": "b5a95a43ad4f20ee8fe52d20762a26d6fe32a3618267fe1443062c0232daab26",
+          "lines": [918, 931]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0141-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The evidence ceiling is one frozen eight-class registry and evidence-only terminalization, with no dynamic operations, issued license, authority, gate, or general theorem.",
+      "scope": "S06_002_EVIDENCE_CEILING",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+          "sha256": "b5a95a43ad4f20ee8fe52d20762a26d6fe32a3618267fe1443062c0232daab26",
+          "lines": [69, 70]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0141-11",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "verify_coda4_transition_coverage_v1 checks packet boundary, receipt binding, predecessors, coverage, each transition law, unknown refusal, and residuals.",
+      "scope": "verify_coda4_transition_coverage_v1",
+      "assumptions": ["Artifact bytes for the two predecessor fixtures are supplied."],
+      "dependencies": ["verify_step", "parse_run_verification_canonical_v1"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+          "sha256": "b5a95a43ad4f20ee8fe52d20762a26d6fe32a3618267fe1443062c0232daab26",
+          "lines": [935, 977]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0141-12",
+      "kind": "primitive",
+      "modality": "implementation",
+      "statement": "The eight ranked DDA operations are ExactRepair, ResidualProjection, ContextExposure, Integration, Lift, Descent, Refusal, and Terminalize.",
+      "scope": "operation_rank_v1",
+      "assumptions": [],
+      "dependencies": ["DdaOp"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+          "sha256": "b5a95a43ad4f20ee8fe52d20762a26d6fe32a3618267fe1443062c0232daab26",
+          "lines": [1361, 1371]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "omega_engine-B0141-C1",
+      "statement": "Canonical registry construction panics through unreachable on serialization failure, while verification elsewhere returns Coda4CoverageError instead of panicking.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+          "sha256": "b5a95a43ad4f20ee8fe52d20762a26d6fe32a3618267fe1443062c0232daab26",
+          "lines": [17, 39]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+          "sha256": "b5a95a43ad4f20ee8fe52d20762a26d6fe32a3618267fe1443062c0232daab26",
+          "lines": [1049, 1052]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+      "lines": [17, 40],
+      "kind": "boilerplate",
+      "note": "Injected CheckedInvariantExt panics via unreachable and is not a stated CODA-4 law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+      "lines": [74, 203],
+      "kind": "stale_path",
+      "note": "Frozen predecessor, write-surface, source-manifest, and input-artifact paths name omega_engine/crates, not this crates_rs module."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda4_transition_coverage.rs",
+      "lines": [1400, 1418],
+      "kind": "boilerplate",
+      "note": "Generated L4 mutation stub asserts only Ok versus Err and does not replay transition coverage."
+    }
+  ]
+}

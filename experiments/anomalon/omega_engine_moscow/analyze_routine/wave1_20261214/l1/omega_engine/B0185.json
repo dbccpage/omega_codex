@@ -1,0 +1,108 @@
+{
+  "batch_id": "B0185",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0185-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Deposit rules check ledgers, open gaps, links, host paths, licenses, floor assertions, narration, manifest counts, and fail-open verifiers. A PASS shows only that the named pattern was not found.",
+      "scope": "paper deposit consistency",
+      "assumptions": ["AuthorityEffect on these rules is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/deposit.rs",
+          "sha256": "7ee5f88cd987a00f7e3daee0224c39bb3812dc152ff5c6a96e82fb91e892fdc6",
+          "lines": [1, 12]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/deposit.rs",
+          "sha256": "7ee5f88cd987a00f7e3daee0224c39bb3812dc152ff5c6a96e82fb91e892fdc6",
+          "lines": [292, 330]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0185-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Every citation key needs a matching bibitem. Comment lines are skipped. tableofcontents is removed in favor of the section hierarchy. AuthorityEffect is None.",
+      "scope": "paper LaTeX rules",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/latex.rs",
+          "sha256": "8d76ce4589f90a798b66c8c7c15b8dd9accc79e5edea6a86a1724ef2a2999033",
+          "lines": [1, 1]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/latex.rs",
+          "sha256": "8d76ce4589f90a798b66c8c7c15b8dd9accc79e5edea6a86a1724ef2a2999033",
+          "lines": [114, 173]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0185-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Lean package rules refuse sorry and admit outside comments. The axiom report must exist, be nonempty, and contain no host platform triple. AuthorityEffect is None.",
+      "scope": "paper Lean package rules",
+      "assumptions": ["Comment lines that start with two dashes are skipped."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/lean.rs",
+          "sha256": "e86ab789a91a3c02c01c32265697b965146a4c8c7c49cdab7a4e6929261cab04",
+          "lines": [1, 1]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/lean.rs",
+          "sha256": "e86ab789a91a3c02c01c32265697b965146a4c8c7c49cdab7a4e6929261cab04",
+          "lines": [144, 215]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0185-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Unfenced manuscript lines refuse proves, guarantees, mathematically verifies, flawless, weaponized, and true intelligence. Fenced, heading, and quote lines are skipped. AuthorityEffect is None.",
+      "scope": "manuscript claim hygiene",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/math_claims.rs",
+          "sha256": "57701a82646c3df5a1dcbf721297d790ac97f03f16b30c67036051ce0594e72a",
+          "lines": [1, 1]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/math_claims.rs",
+          "sha256": "57701a82646c3df5a1dcbf721297d790ac97f03f16b30c67036051ce0594e72a",
+          "lines": [281, 342]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

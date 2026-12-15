@@ -1,0 +1,447 @@
+{
+  "batch_id": "B0363",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0363-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Kernel observation is authenticated source-bound Lake execution. The existing native audit owns axiom parsing.",
+      "scope": "kernel observation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/kernel_observation.rs",
+          "sha256": "ca28d14f5ac34d4a7174ed3dbb17a49af3f2909168698c50bd9c267ef597350a",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0363-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A Lean candidate is one complete lean or lean4 fence on its own lines, or raw Lean when no fence is present. Empty and multi-fence text is invalid.",
+      "scope": "Lean extraction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/kernel_observation.rs",
+          "sha256": "ca28d14f5ac34d4a7174ed3dbb17a49af3f2909168698c50bd9c267ef597350a",
+          "lines": [
+            200,
+            245
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0363-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A failed completed build is KERNEL_EXECUTION_FAILED. That refusal is not a conclusion that the theorem is false.",
+      "scope": "failed Lake execution",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/kernel_observation.rs",
+          "sha256": "ca28d14f5ac34d4a7174ed3dbb17a49af3f2909168698c50bd9c267ef597350a",
+          "lines": [
+            462,
+            478
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0363-04",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The signed observation must match the host-selected kernel bindings. A profile other than the host Lean scope is unsupported.",
+      "scope": "kernel binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/kernel_observation.rs",
+          "sha256": "ca28d14f5ac34d4a7174ed3dbb17a49af3f2909168698c50bd9c267ef597350a",
+          "lines": [
+            643,
+            696
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0363-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A passing kernel audit still reports sandbox_verified false and general_theorem_verified false.",
+      "scope": "kernel non-authority",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/kernel_observation.rs",
+          "sha256": "ca28d14f5ac34d4a7174ed3dbb17a49af3f2909168698c50bd9c267ef597350a",
+          "lines": [
+            722,
+            726
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0363-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. Kernel observation does not claim authority promotion outside declared finite bounds.",
+      "scope": "kernel fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/kernel_observation.rs",
+          "sha256": "ca28d14f5ac34d4a7174ed3dbb17a49af3f2909168698c50bd9c267ef597350a",
+          "lines": [
+            731,
+            732
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0363-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The call ledger is an explicit append-only JSONL file. AuthorityEffect is None.",
+      "scope": "call ledger",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/ledger.rs",
+          "sha256": "6804d0f3172c8ab980f475c2580b3741a06f3079c51d29d459f2b0966c52b829",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0363-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A missing ledger reads as no records. An unreadable or invalid JSON line is LEDGER_INVALID.",
+      "scope": "ledger read",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/ledger.rs",
+          "sha256": "6804d0f3172c8ab980f475c2580b3741a06f3079c51d29d459f2b0966c52b829",
+          "lines": [
+            17,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0363-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Append encodes one JSON line and syncs it. A missing file, a failed write, or a failed sync is LEDGER_UNAVAILABLE.",
+      "scope": "ledger append",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/ledger.rs",
+          "sha256": "6804d0f3172c8ab980f475c2580b3741a06f3079c51d29d459f2b0966c52b829",
+          "lines": [
+            37,
+            54
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0363-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Day spend sums exact integer cost_microusd values for that day. A missing ledger spends zero.",
+      "scope": "ledger day spend",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/ledger.rs",
+          "sha256": "6804d0f3172c8ab980f475c2580b3741a06f3079c51d29d459f2b0966c52b829",
+          "lines": [
+            56,
+            77
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0363-11",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The call ledger does not claim authority promotion outside declared finite bounds.",
+      "scope": "ledger fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/ledger.rs",
+          "sha256": "6804d0f3172c8ab980f475c2580b3741a06f3079c51d29d459f2b0966c52b829",
+          "lines": [
+            83,
+            84
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0363-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The crate is the Woland specialization over generic Arena ports. AuthorityEffect is None.",
+      "scope": "woland crate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/lib.rs",
+          "sha256": "2f5867dd25c72042cf523cf140d0d932994b641505e44d43c4c0bf4fdae019d8",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0363-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "BoutGateWitness admits only a nonempty list of passing gates. Empty input, overflow, or any refusal fails closed.",
+      "scope": "bout gate witness",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/lib.rs",
+          "sha256": "2f5867dd25c72042cf523cf140d0d932994b641505e44d43c4c0bf4fdae019d8",
+          "lines": [
+            74,
+            116
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0363-14",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Three passing gates admit. One false among two gates is FailClosed with one refusal.",
+      "scope": "bout gate witness test",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/lib.rs",
+          "sha256": "2f5867dd25c72042cf523cf140d0d932994b641505e44d43c4c0bf4fdae019d8",
+          "lines": [
+            131,
+            138
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0363-15",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The crate root does not claim authority promotion outside declared finite bounds.",
+      "scope": "crate fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/lib.rs",
+          "sha256": "2f5867dd25c72042cf523cf140d0d932994b641505e44d43c4c0bf4fdae019d8",
+          "lines": [
+            90,
+            91
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/kernel_observation.rs",
+      "lines": [
+        3,
+        26
+      ],
+      "kind": "boilerplate",
+      "note": "Generated unreachable checked-invariant helper."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/kernel_observation.rs",
+      "lines": [
+        729,
+        729
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/kernel_observation.rs",
+      "lines": [
+        734,
+        1070
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord2bb251ad capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/ledger.rs",
+      "lines": [
+        81,
+        81
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/ledger.rs",
+      "lines": [
+        86,
+        197
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord7af1ddbb capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/lib.rs",
+      "lines": [
+        88,
+        88
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/lib.rs",
+      "lines": [
+        124,
+        124
+      ],
+      "kind": "hype",
+      "note": "Mutation-accounting stamp is not a bout-gate law."
+    }
+  ]
+}

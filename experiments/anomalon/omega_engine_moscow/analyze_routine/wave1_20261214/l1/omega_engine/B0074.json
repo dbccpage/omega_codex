@@ -1,0 +1,1201 @@
+{
+  "batch_id": "B0074",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0074-01",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Operational quantum-information tools that sit above density matrices.",
+      "scope": "omega_engines/src/quantum/quantum_information_engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+          "sha256": "f20046ba02bd115a8ff07261606b391fb6847838054fa66fbb406a13179ebf2d",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-02",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "This module is computational infrastructure only.",
+      "scope": "omega_engines/src/quantum/quantum_information_engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+          "sha256": "f20046ba02bd115a8ff07261606b391fb6847838054fa66fbb406a13179ebf2d",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "POVMs, Wigner grids, and quantum-jump trajectories expose measurement and simulation views of a quantum state, but they do not own structural accept/reject decisions.",
+      "scope": "omega_engines/src/quantum/quantum_information_engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+          "sha256": "f20046ba02bd115a8ff07261606b391fb6847838054fa66fbb406a13179ebf2d",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-04",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Computational-basis projective measurement: E_i = |i><i|.",
+      "scope": "omega_engines/src/quantum/quantum_information_engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+          "sha256": "f20046ba02bd115a8ff07261606b391fb6847838054fa66fbb406a13179ebf2d",
+          "lines": [
+            100,
+            100
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-05",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Two-outcome unsharp Z measurement for a qubit.",
+      "scope": "omega_engines/src/quantum/quantum_information_engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+          "sha256": "f20046ba02bd115a8ff07261606b391fb6847838054fa66fbb406a13179ebf2d",
+          "lines": [
+            118,
+            121
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-06",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Apply the POVM to a density matrix: p_i = Tr(E_i rho).",
+      "scope": "omega_engines/src/quantum/quantum_information_engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+          "sha256": "f20046ba02bd115a8ff07261606b391fb6847838054fa66fbb406a13179ebf2d",
+          "lines": [
+            149,
+            149
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-07",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Apply the POVM to a raw complex density matrix.",
+      "scope": "omega_engines/src/quantum/quantum_information_engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+          "sha256": "f20046ba02bd115a8ff07261606b391fb6847838054fa66fbb406a13179ebf2d",
+          "lines": [
+            158,
+            160
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-08",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A non-real, non-finite, or negative trace is refused.",
+      "scope": "omega_engines/src/quantum/quantum_information_engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+          "sha256": "f20046ba02bd115a8ff07261606b391fb6847838054fa66fbb406a13179ebf2d",
+          "lines": [
+            158,
+            160
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-09",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A small trace is not snapped to zero.",
+      "scope": "omega_engines/src/quantum/quantum_information_engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+          "sha256": "f20046ba02bd115a8ff07261606b391fb6847838054fa66fbb406a13179ebf2d",
+          "lines": [
+            158,
+            160
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-10",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Apply the POVM to a raw complex density matrix with strict physical validation.",
+      "scope": "omega_engines/src/quantum/quantum_information_engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+          "sha256": "f20046ba02bd115a8ff07261606b391fb6847838054fa66fbb406a13179ebf2d",
+          "lines": [
+            197,
+            199
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-11",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A non-finite trace is refused.",
+      "scope": "omega_engines/src/quantum/quantum_information_engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+          "sha256": "f20046ba02bd115a8ff07261606b391fb6847838054fa66fbb406a13179ebf2d",
+          "lines": [
+            197,
+            199
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-12",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A finite probability total other than one is refused.",
+      "scope": "omega_engines/src/quantum/quantum_information_engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+          "sha256": "f20046ba02bd115a8ff07261606b391fb6847838054fa66fbb406a13179ebf2d",
+          "lines": [
+            197,
+            199
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-13",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Matrix indexed as values[(q_index, p_index)].",
+      "scope": "omega_engines/src/quantum/quantum_information_engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+          "sha256": "f20046ba02bd115a8ff07261606b391fb6847838054fa66fbb406a13179ebf2d",
+          "lines": [
+            284,
+            284
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-14",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Approximate integrated negative volume on a rectangular uniform grid.",
+      "scope": "omega_engines/src/quantum/quantum_information_engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+          "sha256": "f20046ba02bd115a8ff07261606b391fb6847838054fa66fbb406a13179ebf2d",
+          "lines": [
+            289,
+            289
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-15",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Compute the q,p-normalized Wigner function in a truncated Fock basis.",
+      "scope": "omega_engines/src/quantum/quantum_information_engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+          "sha256": "f20046ba02bd115a8ff07261606b391fb6847838054fa66fbb406a13179ebf2d",
+          "lines": [
+            312,
+            314
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-16",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Quantum-jump Monte Carlo evolution for a pure state.",
+      "scope": "omega_engines/src/quantum/quantum_information_engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+          "sha256": "f20046ba02bd115a8ff07261606b391fb6847838054fa66fbb406a13179ebf2d",
+          "lines": [
+            490,
+            494
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-17",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Small deterministic RNG for reproducible simulations.",
+      "scope": "omega_engines/src/quantum/quantum_information_engine.rs DeterministicRng",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+          "sha256": "f20046ba02bd115a8ff07261606b391fb6847838054fa66fbb406a13179ebf2d",
+          "lines": [
+            669,
+            671
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-18",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Ordered comparisons do not reject NaN or +infinity.",
+      "scope": "omega_engines/src/quantum/quantum_information_engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+          "sha256": "f20046ba02bd115a8ff07261606b391fb6847838054fa66fbb406a13179ebf2d",
+          "lines": [
+            173,
+            173
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-19",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that lossy povm refuses nonreal or negative trace and keeps a small trace.",
+      "scope": "omega_engines/src/quantum/quantum_information_engine.rs lossy_povm_refuses_nonreal_or_negative_trace_and_keeps_a_small_trace",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+          "sha256": "f20046ba02bd115a8ff07261606b391fb6847838054fa66fbb406a13179ebf2d",
+          "lines": [
+            709,
+            709
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-20",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that povm apply refuses non finite one by one density.",
+      "scope": "omega_engines/src/quantum/quantum_information_engine.rs povm_apply_refuses_non_finite_one_by_one_density",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+          "sha256": "f20046ba02bd115a8ff07261606b391fb6847838054fa66fbb406a13179ebf2d",
+          "lines": [
+            727,
+            727
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-21",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_engines/src/quantum/quantum_information_engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+          "sha256": "f20046ba02bd115a8ff07261606b391fb6847838054fa66fbb406a13179ebf2d",
+          "lines": [
+            699,
+            700
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-22",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Experimental density diagnostics for information-system reasoning traces.",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-23",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "These constructors turn token or embedding rows into density matrices for structural diagnostics only.",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-24",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "They do not license physical quantum claims, candidate acceptance, ranking, reward, or search authority.",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-25",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Map raw feature values x onto complex phase unit vectors ( exp(i theta) ).",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            39,
+            46
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-26",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Honesty note: this is phase encoding of feature scalars, not histogram binning of a probability mass function.",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            39,
+            46
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-27",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Construct state feature matrix (F = [ phi(x_1), ldots, phi(x_N)] ) with shape (M_bins, N_samples) where M_bins = max(num_bins, 1).",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            74,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-28",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Construct density matrix rho = (F * F^ dagger) / Tr(F * F^ dagger).",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            98,
+            98
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-29",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Export density matrix observables as JSON receipt string.",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            138,
+            138
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-30",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Structured report summarizing step-by-step trajectory divergence and phase transition telemetry.",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            280,
+            280
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-31",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Analyze step-by-step trajectory divergence metrics (Uhlmann fidelity, Bures distance, QJSD, QFI velocity).",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            293,
+            293
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-32",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Emit trajectory divergence report as canonical JSON string.",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            379,
+            379
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-33",
+      "kind": "open_question",
+      "modality": "implementation",
+      "statement": "One placeholder column of ones so shape is M x 1 (not 1 x 1 when num_bins>1).",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            79,
+            79
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-34",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "INVARIANT: |φ_k| = 1; θ = 2π {x}.",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            637,
+            637
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-35",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that phi binning empty pads to num bins.",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs phi_binning_empty_pads_to_num_bins",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            659,
+            659
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-36",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that feature matrix empty samples is m by one ones.",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs feature_matrix_empty_samples_is_m_by_one_ones",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            696,
+            696
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-37",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that density from matrix rejects empty.",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs density_from_matrix_rejects_empty",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            730,
+            730
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-38",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that observables obey dimension bounds.",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs observables_obey_dimension_bounds",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            765,
+            765
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-39",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that top k changes effective support and rejects zero.",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs top_k_changes_effective_support_and_rejects_zero",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            816,
+            816
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-40",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that empty rows rejected.",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs empty_rows_rejected",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            860,
+            860
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-41",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that invalid rows and weights are rejected.",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs invalid_rows_and_weights_are_rejected",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            868,
+            868
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-42",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that window rejects zero window zero stride and too large.",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs window_rejects_zero_window_zero_stride_and_too_large",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            977,
+            977
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0074-43",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_engines/src/quantum/reasoning_density.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+          "sha256": "be02e97bf4764e8719c8f8f0dcab83669521251b4a2ba8dc847dc24a6e932962",
+          "lines": [
+            528,
+            529
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+      "lines": [
+        697,
+        697
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+      "lines": [
+        698,
+        698
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+      "lines": [
+        700,
+        700
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/quantum_information_engine.rs",
+      "lines": [
+        702,
+        702
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+      "lines": [
+        531,
+        615
+      ],
+      "kind": "boilerplate",
+      "note": "Repeated generated L4 boundary-admission stub, not a module law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+      "lines": [
+        526,
+        526
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+      "lines": [
+        527,
+        527
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+      "lines": [
+        529,
+        529
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+      "lines": [
+        631,
+        631
+      ],
+      "kind": "boilerplate",
+      "note": "Section banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+      "lines": [
+        633,
+        633
+      ],
+      "kind": "boilerplate",
+      "note": "Section banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+      "lines": [
+        777,
+        777
+      ],
+      "kind": "boilerplate",
+      "note": "Section banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+      "lines": [
+        779,
+        779
+      ],
+      "kind": "boilerplate",
+      "note": "Section banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/quantum/reasoning_density.rs",
+      "lines": [
+        1028,
+        1028
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    }
+  ]
+}

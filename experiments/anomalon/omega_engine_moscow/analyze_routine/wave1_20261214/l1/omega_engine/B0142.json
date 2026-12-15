@@ -1,0 +1,227 @@
+{
+  "batch_id": "B0142",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0142-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "CODA-6 is a frozen three-defect, six-subclaim terminalization packet over the bounded S06-002 verification.",
+      "scope": "omega_state coda6_defect_terminalization, packet omega.gtoc6.defect-terminalization.packet.v1",
+      "assumptions": ["The predecessor is the frozen S06-002 CODA-4 verification artifact."],
+      "dependencies": ["coda4_transition_coverage", "CodaTerminal"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda6_defect_terminalization.rs",
+          "sha256": "d5cef4ae7f0fa45f4c41bb5c1cd12a4e1e85935f790e7a04b2a6dbb1d988c51f",
+          "lines": [40, 53]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0142-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The absent S14-005 GTOC-5 construction receipt stays a named proof-obligation survivor. No unrestricted decomposition theorem, authority, promotion, gate, or successor is claimed.",
+      "scope": "S06_003_EVIDENCE_CEILING",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda6_defect_terminalization.rs",
+          "sha256": "d5cef4ae7f0fa45f4c41bb5c1cd12a4e1e85935f790e7a04b2a6dbb1d988c51f",
+          "lines": [51, 53]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["residual:s06-003:gtoc5-construction-receipt-absent"]
+    },
+    {
+      "id": "omega_engine-B0142-03",
+      "kind": "primitive",
+      "modality": "implementation",
+      "statement": "Diagnostic rules are PredecessorVerification, ResidualCarryForward, DependencyReceipt, InvariantCheck, and Unavailable.",
+      "scope": "DiagnosticRuleV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda6_defect_terminalization.rs",
+          "sha256": "d5cef4ae7f0fa45f4c41bb5c1cd12a4e1e85935f790e7a04b2a6dbb1d988c51f",
+          "lines": [231, 238]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0142-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A verified predecessor or passed invariant is ExactRepair; a preserved residual is a stabilized carry-forward; an unavailable rule is an open obstruction needing an operator.",
+      "scope": "classify_coda6_diagnostic_v1",
+      "assumptions": ["Rule and evidence variants must match, or the diagnostic is rejected."],
+      "dependencies": ["CodaTerminal", "SurvivorRouteV1"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda6_defect_terminalization.rs",
+          "sha256": "d5cef4ae7f0fa45f4c41bb5c1cd12a4e1e85935f790e7a04b2a6dbb1d988c51f",
+          "lines": [715, 771]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0142-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A dependency receipt that is present and verified is ExactRepair. One that is absent and unverified is an open obstruction with a proof obligation.",
+      "scope": "classify_dependency_receipt_v1",
+      "assumptions": ["Mixed present and verified flags are Invalid with no survivor route."],
+      "dependencies": ["CodaTerminal"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda6_defect_terminalization.rs",
+          "sha256": "d5cef4ae7f0fa45f4c41bb5c1cd12a4e1e85935f790e7a04b2a6dbb1d988c51f",
+          "lines": [698, 712]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0142-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Aggregation prefers infrastructure, then invalid, refused, oracle, and lift. Open plus exact yields a stabilized survivor; open alone stays open.",
+      "scope": "aggregate_coda6_terminals_v1",
+      "assumptions": ["The terminal set is non-empty."],
+      "dependencies": ["CodaTerminal"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda6_defect_terminalization.rs",
+          "sha256": "d5cef4ae7f0fa45f4c41bb5c1cd12a4e1e85935f790e7a04b2a6dbb1d988c51f",
+          "lines": [803, 837]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0142-07",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Producer, evaluator, and authority witness must differ. Authority effect is none, and promotion constructors are unavailable.",
+      "scope": "coda6 packet boundary validation",
+      "assumptions": ["The packet must equal the canonical S06-003 packet."],
+      "dependencies": ["AuthorityEffect"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda6_defect_terminalization.rs",
+          "sha256": "d5cef4ae7f0fa45f4c41bb5c1cd12a4e1e85935f790e7a04b2a6dbb1d988c51f",
+          "lines": [840, 869]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0142-08",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Verification replays packet, receipt, predecessor artifact, truth table, defects, and ledger, and records that the GTOC-5 dependency receipt is absent.",
+      "scope": "verify_coda6_defect_terminalization_v1",
+      "assumptions": ["Artifact bytes for the S06-002 verification are supplied."],
+      "dependencies": ["parse_coda4_verification_canonical_v1"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda6_defect_terminalization.rs",
+          "sha256": "d5cef4ae7f0fa45f4c41bb5c1cd12a4e1e85935f790e7a04b2a6dbb1d988c51f",
+          "lines": [1152, 1194]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["coda5_dependency_receipt_present is false"]
+    },
+    {
+      "id": "omega_engine-B0142-09",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "A missing artifact or JSON failure is infrastructure failure. Authority expansion is refused. Other CODA-6 errors are invalid.",
+      "scope": "Coda6Error::terminal_route",
+      "assumptions": [],
+      "dependencies": ["CodaTerminal"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda6_defect_terminalization.rs",
+          "sha256": "d5cef4ae7f0fa45f4c41bb5c1cd12a4e1e85935f790e7a04b2a6dbb1d988c51f",
+          "lines": [499, 506]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0142-10",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The canonical receipt carries the S06-002 lift residual as a stabilized survivor and the absent GTOC-5 receipt as an open proof obligation.",
+      "scope": "canonical_s06_003_receipt_v1 residual ledger",
+      "assumptions": ["Claimed packet terminal is StabilizedSurvivor despite the open GTOC-5 residual."],
+      "dependencies": ["S06_002_LIFT_RESIDUAL_ID"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda6_defect_terminalization.rs",
+          "sha256": "d5cef4ae7f0fa45f4c41bb5c1cd12a4e1e85935f790e7a04b2a6dbb1d988c51f",
+          "lines": [667, 694]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda6_defect_terminalization.rs",
+      "lines": [1, 25],
+      "kind": "boilerplate",
+      "note": "Injected CheckedInvariantExt panics via unreachable and states no defect-terminalization law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda6_defect_terminalization.rs",
+      "lines": [54, 177],
+      "kind": "stale_path",
+      "note": "Predecessor, write-surface, source-manifest, and input-artifact constants name omega_engine/crates paths rather than this crates_rs file."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda6_defect_terminalization.rs",
+      "lines": [1604, 1622],
+      "kind": "boilerplate",
+      "note": "Generated L4 mutation stub asserts only Ok versus Err and does not classify defects."
+    }
+  ]
+}

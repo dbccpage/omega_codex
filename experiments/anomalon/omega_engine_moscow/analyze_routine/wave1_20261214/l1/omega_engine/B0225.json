@@ -1,0 +1,1199 @@
+{
+  "batch_id": "B0225",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0225-01",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "25 Logical Tests for PackedHermitian BLAS Level-2 Contraction, Expectation Values, Operator Algebra, and Performance Profiling.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/packed_hermitian_contract_and_blas_suite.rs",
+          "sha256": "80226630efaa54749d5552a1e14a965c418527253ff909ba2c3f6d29c3f7667d",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-02",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "Grounded in mathematical foundational types from omega_linear_algebra (C64, CMatrix, CVector).",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/packed_hermitian_contract_and_blas_suite.rs",
+          "sha256": "80226630efaa54749d5552a1e14a965c418527253ff909ba2c3f6d29c3f7667d",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-03",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "Empirical and functional verification suite.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/packed_hermitian_contract_and_blas_suite.rs",
+          "sha256": "80226630efaa54749d5552a1e14a965c418527253ff909ba2c3f6d29c3f7667d",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-04",
+      "kind": "law",
+      "modality": "test",
+      "statement": "01 d2 qubit pauli basis contraction parity.",
+      "scope": "test_01_d2_qubit_pauli_basis_contraction_parity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/packed_hermitian_contract_and_blas_suite.rs",
+          "sha256": "80226630efaa54749d5552a1e14a965c418527253ff909ba2c3f6d29c3f7667d",
+          "lines": [
+            83,
+            114
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-05",
+      "kind": "law",
+      "modality": "test",
+      "statement": "02 d3 qutrit gell mann basis contraction parity.",
+      "scope": "test_02_d3_qutrit_gell_mann_basis_contraction_parity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/packed_hermitian_contract_and_blas_suite.rs",
+          "sha256": "80226630efaa54749d5552a1e14a965c418527253ff909ba2c3f6d29c3f7667d",
+          "lines": [
+            117,
+            142
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-06",
+      "kind": "law",
+      "modality": "test",
+      "statement": "03 d4 2qubit entangled hamiltonian contraction.",
+      "scope": "test_03_d4_2qubit_entangled_hamiltonian_contraction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/packed_hermitian_contract_and_blas_suite.rs",
+          "sha256": "80226630efaa54749d5552a1e14a965c418527253ff909ba2c3f6d29c3f7667d",
+          "lines": [
+            145,
+            174
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-07",
+      "kind": "law",
+      "modality": "test",
+      "statement": "04 d8 3qubit heisenberg chain contraction.",
+      "scope": "test_04_d8_3qubit_heisenberg_chain_contraction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/packed_hermitian_contract_and_blas_suite.rs",
+          "sha256": "80226630efaa54749d5552a1e14a965c418527253ff909ba2c3f6d29c3f7667d",
+          "lines": [
+            177,
+            187
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-08",
+      "kind": "law",
+      "modality": "test",
+      "statement": "05 d16 4qubit random hermitian contraction.",
+      "scope": "test_05_d16_4qubit_random_hermitian_contraction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/packed_hermitian_contract_and_blas_suite.rs",
+          "sha256": "80226630efaa54749d5552a1e14a965c418527253ff909ba2c3f6d29c3f7667d",
+          "lines": [
+            190,
+            200
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-09",
+      "kind": "law",
+      "modality": "test",
+      "statement": "06 zero vector annihilation.",
+      "scope": "test_06_zero_vector_annihilation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/packed_hermitian_contract_and_blas_suite.rs",
+          "sha256": "80226630efaa54749d5552a1e14a965c418527253ff909ba2c3f6d29c3f7667d",
+          "lines": [
+            203,
+            213
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-10",
+      "kind": "law",
+      "modality": "test",
+      "statement": "07 identity invariance.",
+      "scope": "test_07_identity_invariance",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/packed_hermitian_contract_and_blas_suite.rs",
+          "sha256": "80226630efaa54749d5552a1e14a965c418527253ff909ba2c3f6d29c3f7667d",
+          "lines": [
+            216,
+            223
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-11",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "08 dimension mismatch rejection.",
+      "scope": "test_08_dimension_mismatch_rejection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/packed_hermitian_contract_and_blas_suite.rs",
+          "sha256": "80226630efaa54749d5552a1e14a965c418527253ff909ba2c3f6d29c3f7667d",
+          "lines": [
+            226,
+            237
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-12",
+      "kind": "law",
+      "modality": "test",
+      "statement": "09 self adjointness symmetry preservation.",
+      "scope": "test_09_self_adjointness_symmetry_preservation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/packed_hermitian_contract_and_blas_suite.rs",
+          "sha256": "80226630efaa54749d5552a1e14a965c418527253ff909ba2c3f6d29c3f7667d",
+          "lines": [
+            240,
+            265
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-13",
+      "kind": "law",
+      "modality": "test",
+      "statement": "10 inplace vs outofplace contraction equivalence.",
+      "scope": "test_10_inplace_vs_outofplace_contraction_equivalence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/packed_hermitian_contract_and_blas_suite.rs",
+          "sha256": "80226630efaa54749d5552a1e14a965c418527253ff909ba2c3f6d29c3f7667d",
+          "lines": [
+            268,
+            279
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-14",
+      "kind": "law",
+      "modality": "test",
+      "statement": "11 d2 pauli expectation values vs observable.",
+      "scope": "test_11_d2_pauli_expectation_values_vs_observable",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/packed_hermitian_contract_and_blas_suite.rs",
+          "sha256": "80226630efaa54749d5552a1e14a965c418527253ff909ba2c3f6d29c3f7667d",
+          "lines": [
+            286,
+            301
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-15",
+      "kind": "law",
+      "modality": "test",
+      "statement": "12 d4 entanglement witness expectation value.",
+      "scope": "test_12_d4_entanglement_witness_expectation_value",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/packed_hermitian_contract_and_blas_suite.rs",
+          "sha256": "80226630efaa54749d5552a1e14a965c418527253ff909ba2c3f6d29c3f7667d",
+          "lines": [
+            304,
+            326
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-16",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "The phase-blind primitive-difference relation below is local to this test; it is not the omega_homotopy_type_theory::primitive_difference::PrimitiveDifference type.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/po000_projection_retraction_born_conformance.rs",
+          "sha256": "29736672bbbcaddf5f291b476d57c53db72e9b6c88ce6908227eb8658759971c",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-17",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Primitive difference phase blind quotient.",
+      "scope": "test_primitive_difference_phase_blind_quotient",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/po000_projection_retraction_born_conformance.rs",
+          "sha256": "29736672bbbcaddf5f291b476d57c53db72e9b6c88ce6908227eb8658759971c",
+          "lines": [
+            86,
+            97
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-18",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Retraction pi out pops born rule.",
+      "scope": "test_retraction_pi_out_pops_born_rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/po000_projection_retraction_born_conformance.rs",
+          "sha256": "29736672bbbcaddf5f291b476d57c53db72e9b6c88ce6908227eb8658759971c",
+          "lines": [
+            100,
+            143
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-19",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Tangent retraction projection po000.",
+      "scope": "test_tangent_retraction_projection_po000",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/po000_projection_retraction_born_conformance.rs",
+          "sha256": "29736672bbbcaddf5f291b476d57c53db72e9b6c88ce6908227eb8658759971c",
+          "lines": [
+            146,
+            163
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-20",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "Exact examples and counterexamples for the finite QDDC contract.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/qddc.rs",
+          "sha256": "edd955fc873f7a1beaa1fdbb7b7b259bd96211fb20c65ad37e5b4b9657417ed6",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-21",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Triangle components reconstruct and filling removes harmonic cycle.",
+      "scope": "triangle_components_reconstruct_and_filling_removes_harmonic_cycle",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/qddc.rs",
+          "sha256": "edd955fc873f7a1beaa1fdbb7b7b259bd96211fb20c65ad37e5b4b9657417ed6",
+          "lines": [
+            40,
+            61
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-22",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Complex coefficients and gauge rotation transport the harmonic part.",
+      "scope": "complex_coefficients_and_gauge_rotation_transport_the_harmonic_part",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/qddc.rs",
+          "sha256": "edd955fc873f7a1beaa1fdbb7b7b259bd96211fb20c65ad37e5b4b9657417ed6",
+          "lines": [
+            64,
+            88
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-23",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Retraction is idempotent and has exact outside weight law.",
+      "scope": "retraction_is_idempotent_and_has_exact_outside_weight_law",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/qddc.rs",
+          "sha256": "edd955fc873f7a1beaa1fdbb7b7b259bd96211fb20c65ad37e5b4b9657417ed6",
+          "lines": [
+            128,
+            155
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-24",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Selected probe order changes joint probability and handles zero branch.",
+      "scope": "selected_probe_order_changes_joint_probability_and_handles_zero_branch",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/qddc.rs",
+          "sha256": "edd955fc873f7a1beaa1fdbb7b7b259bd96211fb20c65ad37e5b4b9657417ed6",
+          "lines": [
+            158,
+            171
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-25",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Rational interferometer has a dark port and preserves total norm.",
+      "scope": "rational_interferometer_has_a_dark_port_and_preserves_total_norm",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/qddc.rs",
+          "sha256": "edd955fc873f7a1beaa1fdbb7b7b259bd96211fb20c65ad37e5b4b9657417ed6",
+          "lines": [
+            174,
+            196
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-26",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Bounds and cross carrier errors fail closed.",
+      "scope": "bounds_and_cross_carrier_errors_fail_closed",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/qddc.rs",
+          "sha256": "edd955fc873f7a1beaa1fdbb7b7b259bd96211fb20c65ad37e5b4b9657417ed6",
+          "lines": [
+            199,
+            213
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-27",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Empty carriers and invalid complexes are distinguished.",
+      "scope": "empty_carriers_and_invalid_complexes_are_distinguished",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/qddc.rs",
+          "sha256": "edd955fc873f7a1beaa1fdbb7b7b259bd96211fb20c65ad37e5b4b9657417ed6",
+          "lines": [
+            91,
+            105
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-28",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Lindblad derivative is trace zero but euler need not be positive.",
+      "scope": "lindblad_derivative_is_trace_zero_but_euler_need_not_be_positive",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/qddc.rs",
+          "sha256": "edd955fc873f7a1beaa1fdbb7b7b259bd96211fb20c65ad37e5b4b9657417ed6",
+          "lines": [
+            108,
+            125
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-29",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Derived repair space is exact not harmonic.",
+      "scope": "derived_repair_space_is_exact_not_harmonic",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/qddc.rs",
+          "sha256": "edd955fc873f7a1beaa1fdbb7b7b259bd96211fb20c65ad37e5b4b9657417ed6",
+          "lines": [
+            216,
+            240
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-30",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "qm_020_hilbert_lift_derivation_conformance.rs Conformance of the exact production code to the statements of the derivation \"Conditional Hilbert Lifts of L1 Sector Weights and Born Normalization Redundancy\".",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/qm_020_hilbert_lift_derivation_conformance.rs",
+          "sha256": "3c563001db53cf3d0dc01ed24046ac1ff31d4944761efe6ebe7665288b81dc39",
+          "lines": [
+            1,
+            21
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-31",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "Each test runs the production routine (omega_functional::born_probabilities, PopulationShadow, ExactDensityMatrix, RayVector) on exact rationals; none of them computes the expected value with the arithmetic it checks.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/qm_020_hilbert_lift_derivation_conformance.rs",
+          "sha256": "3c563001db53cf3d0dc01ed24046ac1ff31d4944761efe6ebe7665288b81dc39",
+          "lines": [
+            1,
+            21
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-32",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "Direct L1 normalization: nonnegative sector weights w give p = w / sum w, a distribution, and normalising again changes nothing.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/qm_020_hilbert_lift_derivation_conformance.rs",
+          "sha256": "3c563001db53cf3d0dc01ed24046ac1ff31d4944761efe6ebe7665288b81dc39",
+          "lines": [
+            1,
+            21
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-33",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Derivation qm020 theorem1 direct l1 normalization.",
+      "scope": "derivation_qm020_theorem1_direct_l1_normalization",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/qm_020_hilbert_lift_derivation_conformance.rs",
+          "sha256": "3c563001db53cf3d0dc01ed24046ac1ff31d4944761efe6ebe7665288b81dc39",
+          "lines": [
+            43,
+            67
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-34",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Derivation qm020 theorem2 l1 disjoint additivity vs l2 nonlinearity.",
+      "scope": "derivation_qm020_theorem2_l1_disjoint_additivity_vs_l2_nonlinearity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/qm_020_hilbert_lift_derivation_conformance.rs",
+          "sha256": "3c563001db53cf3d0dc01ed24046ac1ff31d4944761efe6ebe7665288b81dc39",
+          "lines": [
+            70,
+            113
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-35",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Derivation qm020 theorem4 hilbert lift redundancy.",
+      "scope": "derivation_qm020_theorem4_hilbert_lift_redundancy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/qm_020_hilbert_lift_derivation_conformance.rs",
+          "sha256": "3c563001db53cf3d0dc01ed24046ac1ff31d4944761efe6ebe7665288b81dc39",
+          "lines": [
+            116,
+            145
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-36",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Qm020 golden receipt vector verification.",
+      "scope": "test_qm020_golden_receipt_vector_verification",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/qm_020_hilbert_lift_derivation_conformance.rs",
+          "sha256": "3c563001db53cf3d0dc01ed24046ac1ff31d4944761efe6ebe7665288b81dc39",
+          "lines": [
+            157,
+            234
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-37",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "QM_210: power-law outcome rules |<b, psi>|^p / N_p are probability vectors context by context for every power, but only the square gives a ray one weight across contexts in dimension three.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/synthesis/born_power_rule_pairing.rs",
+          "sha256": "94e9c7194981cda62f05e70f92573d956e039e005b679388227a4416a2544a99",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-38",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "In dimension two every power rule is context free, and the first power is not of the form <b, rho b>.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/synthesis/born_power_rule_pairing.rs",
+          "sha256": "94e9c7194981cda62f05e70f92573d956e039e005b679388227a4416a2544a99",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-39",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Only the square has a context free normalizer.",
+      "scope": "only_the_square_has_a_context_free_normalizer",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/synthesis/born_power_rule_pairing.rs",
+          "sha256": "94e9c7194981cda62f05e70f92573d956e039e005b679388227a4416a2544a99",
+          "lines": [
+            84,
+            98
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-40",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Contexts and rules refuse malformed input.",
+      "scope": "contexts_and_rules_refuse_malformed_input",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/synthesis/born_power_rule_pairing.rs",
+          "sha256": "94e9c7194981cda62f05e70f92573d956e039e005b679388227a4416a2544a99",
+          "lines": [
+            246,
+            289
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-41",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Every power rule is a probability vector on every context.",
+      "scope": "every_power_rule_is_a_probability_vector_on_every_context",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/synthesis/born_power_rule_pairing.rs",
+          "sha256": "94e9c7194981cda62f05e70f92573d956e039e005b679388227a4416a2544a99",
+          "lines": [
+            57,
+            81
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-42",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Every power but the square is context dependent in dimension three.",
+      "scope": "every_power_but_the_square_is_context_dependent_in_dimension_three",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/synthesis/born_power_rule_pairing.rs",
+          "sha256": "94e9c7194981cda62f05e70f92573d956e039e005b679388227a4416a2544a99",
+          "lines": [
+            101,
+            144
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-43",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The born pairing is linear in the density and quadratic in the amplitude.",
+      "scope": "the_born_pairing_is_linear_in_the_density_and_quadratic_in_the_amplitude",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/synthesis/born_power_rule_pairing.rs",
+          "sha256": "94e9c7194981cda62f05e70f92573d956e039e005b679388227a4416a2544a99",
+          "lines": [
+            217,
+            243
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0225-44",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "In dimension two power rules are context free and the first power is not born.",
+      "scope": "in_dimension_two_power_rules_are_context_free_and_the_first_power_is_not_born",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/synthesis/born_power_rule_pairing.rs",
+          "sha256": "94e9c7194981cda62f05e70f92573d956e039e005b679388227a4416a2544a99",
+          "lines": [
+            162,
+            214
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/packed_hermitian_contract_and_blas_suite.rs",
+      "lines": [
+        709,
+        712
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/packed_hermitian_contract_and_blas_suite.rs",
+      "lines": [
+        714,
+        812
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/po000_projection_retraction_born_conformance.rs",
+      "lines": [
+        165,
+        168
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/po000_projection_retraction_born_conformance.rs",
+      "lines": [
+        170,
+        268
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/qddc.rs",
+      "lines": [
+        242,
+        245
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/qddc.rs",
+      "lines": [
+        247,
+        345
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/qm_020_hilbert_lift_derivation_conformance.rs",
+      "lines": [
+        236,
+        239
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/qm_020_hilbert_lift_derivation_conformance.rs",
+      "lines": [
+        241,
+        339
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/synthesis/born_power_rule_pairing.rs",
+      "lines": [
+        291,
+        294
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_quantum_physics/synthesis/born_power_rule_pairing.rs",
+      "lines": [
+        296,
+        394
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    }
+  ]
+}

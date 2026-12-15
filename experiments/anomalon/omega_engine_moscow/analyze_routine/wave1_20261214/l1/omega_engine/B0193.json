@@ -1,0 +1,639 @@
+{
+  "batch_id": "B0193",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0193-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The stabilizer module computes exact rational ground energy and degeneracy for commuting Pauli Hamiltonians, with GF(2) generators and phase-tracked decomposition.",
+      "scope": "omega_symbol_game_runtime stabilizer",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/stabilizer/mod.rs",
+          "sha256": "52765c42e5aaa4b2d140160f70d2a41f19651addbb62a6c1feeb34f122e021f0",
+          "lines": [1, 9]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "SOLVED certificates bind the deterministic input-order basis and decomposition. An alternate basis needs a different contract and is refused here.",
+      "scope": "stabilizer SOLVED certificates",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0193-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/stabilizer/mod.rs",
+          "sha256": "52765c42e5aaa4b2d140160f70d2a41f19651addbb62a6c1feeb34f122e021f0",
+          "lines": [10, 11]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-03",
+      "kind": "primitive",
+      "modality": "implementation",
+      "statement": "The Q40 benchmark admits at most 8 qubits and 24 terms.",
+      "scope": "stabilizer bounds",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/stabilizer/mod.rs",
+          "sha256": "52765c42e5aaa4b2d140160f70d2a41f19651addbb62a6c1feeb34f122e021f0",
+          "lines": [26, 29]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-04",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A term has a Pauli, a rational weight, and target +1 or -1. Outcomes are SOLVED, OUT_OF_SCOPE, or UNKNOWN.",
+      "scope": "Term and StabilizerOutcome",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0193-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/stabilizer/mod.rs",
+          "sha256": "52765c42e5aaa4b2d140160f70d2a41f19651addbb62a6c1feeb34f122e021f0",
+          "lines": [31, 74]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An empty term list is SOLVED with energy 0/1, degeneracy 2 to the n, an empty basis, and minimizer 0.",
+      "scope": "solve empty Hamiltonian",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0193-04"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/stabilizer/solver.rs",
+          "sha256": "f30c93af211c67a7804609dce9a6915f5fda248e8ef3316bd29b007ed4e14803",
+          "lines": [296, 304]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-06",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "An anticommuting pair makes the case OUT_OF_SCOPE and is returned as the witness.",
+      "scope": "solve",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0193-04"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/stabilizer/solver.rs",
+          "sha256": "f30c93af211c67a7804609dce9a6915f5fda248e8ef3316bd29b007ed4e14803",
+          "lines": [307, 311]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "If the independent generator count exceeds MAX_QUBITS, solve returns UNKNOWN with ENUMERATION_BOUND_EXCEEDED.",
+      "scope": "solve enumeration bound",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0193-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/stabilizer/solver.rs",
+          "sha256": "f30c93af211c67a7804609dce9a6915f5fda248e8ef3316bd29b007ed4e14803",
+          "lines": [325, 331]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-08",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Exact energy uses arbitrary-precision rationals. A minimum that does not fit i64 wire limbs is UNKNOWN with ENERGY_WIDTH_EXCEEDED.",
+      "scope": "solve output carrier",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/stabilizer/solver.rs",
+          "sha256": "f30c93af211c67a7804609dce9a6915f5fda248e8ef3316bd29b007ed4e14803",
+          "lines": [274, 276]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/stabilizer/solver.rs",
+          "sha256": "f30c93af211c67a7804609dce9a6915f5fda248e8ef3316bd29b007ed4e14803",
+          "lines": [347, 355]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Energy search enumerates every assignment of k generators. A term adds weight times a positive violation factor (1 minus target times lambda) over 2.",
+      "scope": "assignment_energy",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0193-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/stabilizer/solver.rs",
+          "sha256": "f30c93af211c67a7804609dce9a6915f5fda248e8ef3316bd29b007ed4e14803",
+          "lines": [213, 247]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Solved degeneracy is the number of minimizing assignments times 2 to the power n minus k.",
+      "scope": "solve",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0193-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/stabilizer/solver.rs",
+          "sha256": "f30c93af211c67a7804609dce9a6915f5fda248e8ef3316bd29b007ed4e14803",
+          "lines": [357, 363]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-11",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A parse failure becomes UNKNOWN and carries the parser refusal code. It is not solved.",
+      "scope": "solve admission",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0193-04"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/stabilizer/solver.rs",
+          "sha256": "f30c93af211c67a7804609dce9a6915f5fda248e8ef3316bd29b007ed4e14803",
+          "lines": [278, 292]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "strict_json parses bounded JSON, rejects duplicate keys, and keeps number lexemes rather than rounding them.",
+      "scope": "strict_json",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/strict_json.rs",
+          "sha256": "1ddf0048b1f09ba0c3d5502cb3a6a7838fcf80eb339e04be4ea649bcccfd1af1",
+          "lines": [1, 1]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/strict_json.rs",
+          "sha256": "1ddf0048b1f09ba0c3d5502cb3a6a7838fcf80eb339e04be4ea649bcccfd1af1",
+          "lines": [21, 24]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-13",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "parse refuses input above 4 MiB and a UTF-8 BOM. parse_with_limit does not raise that default ceiling.",
+      "scope": "strict_json parse",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0193-12"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/strict_json.rs",
+          "sha256": "1ddf0048b1f09ba0c3d5502cb3a6a7838fcf80eb339e04be4ea649bcccfd1af1",
+          "lines": [74, 91]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-14",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "A custom envelope bound still rejects duplicate keys and preserves the number lexeme 18446744073709551616.",
+      "scope": "strict_json tests",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0193-12"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/strict_json.rs",
+          "sha256": "1ddf0048b1f09ba0c3d5502cb3a6a7838fcf80eb339e04be4ea649bcccfd1af1",
+          "lines": [194, 221]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-15",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The symbol-game host is a trusted checker for an untrusted proposer. Its firewall states a region and mints no authority.",
+      "scope": "symbol_game_host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/symbol_game_host.rs",
+          "sha256": "21107be01e9facdaed755c13103f8912ef4977f163f17b76f20de96410130e7f",
+          "lines": [1, 16]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-16",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Problem construction refuses duplicate vertices or edges, a self-loop, a nonpositive weight, or an endpoint that is not a vertex.",
+      "scope": "SymbolGameProblem::new",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0193-15"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/symbol_game_host.rs",
+          "sha256": "21107be01e9facdaed755c13103f8912ef4977f163f17b76f20de96410130e7f",
+          "lines": [75, 94]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-17",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The problem digest is the SHA-256 of the canonical problem id, vertices, edges, and initial claims.",
+      "scope": "SymbolGameProblem digest",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0193-16"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/symbol_game_host.rs",
+          "sha256": "21107be01e9facdaed755c13103f8912ef4977f163f17b76f20de96410130e7f",
+          "lines": [107, 116]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-18",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A proposal is refused unless its problem digest matches the pinned problem and its parent digest matches the current tip.",
+      "scope": "process_proposal",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0193-17"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/symbol_game_host.rs",
+          "sha256": "21107be01e9facdaed755c13103f8912ef4977f163f17b76f20de96410130e7f",
+          "lines": [718, 734]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A cut is refused if the defect increases or the claimed post-state digest differs from the digest the host computed.",
+      "scope": "process_cut_move",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0193-18"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/symbol_game_host.rs",
+          "sha256": "21107be01e9facdaed755c13103f8912ef4977f163f17b76f20de96410130e7f",
+          "lines": [490, 509]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-20",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A dual witness must have zero divergence at every vertex, absolute value at most the edge weight, and pairing equal to the weighted L1 defect.",
+      "scope": "verify_dual_witness",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0193-15"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/symbol_game_host.rs",
+          "sha256": "21107be01e9facdaed755c13103f8912ef4977f163f17b76f20de96410130e7f",
+          "lines": [434, 465]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-21",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Assert is always refused as an unlicensed problem mutation. A rationale character outside the carrier is refused.",
+      "scope": "process_proposal",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0193-18"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/symbol_game_host.rs",
+          "sha256": "21107be01e9facdaed755c13103f8912ef4977f163f17b76f20de96410130e7f",
+          "lines": [470, 473]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/symbol_game_host.rs",
+          "sha256": "21107be01e9facdaed755c13103f8912ef4977f163f17b76f20de96410130e7f",
+          "lines": [736, 750]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-22",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "ZERO_OBSTRUCTION requires a zero defect. DUAL_WITNESS runs the dual checks. A missing target event cannot be retracted.",
+      "scope": "verify and retract moves",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0193-20"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/symbol_game_host.rs",
+          "sha256": "21107be01e9facdaed755c13103f8912ef4977f163f17b76f20de96410130e7f",
+          "lines": [562, 570]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/symbol_game_host.rs",
+          "sha256": "21107be01e9facdaed755c13103f8912ef4977f163f17b76f20de96410130e7f",
+          "lines": [659, 659]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["The retract miss path is cited from the refusal call; surrounding control flow sits just above line 659."]
+    },
+    {
+      "id": "omega_engine-B0193-23",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A pending module becomes ready only when every dependency is frozen. Authority effect defaults to None.",
+      "scope": "ModuleDagV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/synthesis_dag.rs",
+          "sha256": "3eb0a17fbea97fee0862fdd08b0946c77ea62afbae941f36ff43daf3bfc9b395",
+          "lines": [3, 7]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/synthesis_dag.rs",
+          "sha256": "3eb0a17fbea97fee0862fdd08b0946c77ea62afbae941f36ff43daf3bfc9b395",
+          "lines": [62, 82]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-24",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A repair prompt for attempt 2 or later must include previous code and the failing diff, or rendering is refused.",
+      "scope": "RetractionContextV1::render_prompt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/synthesis_dag.rs",
+          "sha256": "3eb0a17fbea97fee0862fdd08b0946c77ea62afbae941f36ff43daf3bfc9b395",
+          "lines": [136, 155]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-25",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "prepare wraps a seed through organize_prompt into a prepared PFP turn. The reply binding must echo task id, attempt id, and input digest.",
+      "scope": "turn::prepare",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/turn.rs",
+          "sha256": "d3003c88967c6b1917b23c7a91996c0dd53e13b554b57d492f1d22e221009938",
+          "lines": [1, 8]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-26",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The answer must use the four sections Answer, Assumptions, Obligations, and Not established, in that order. The reply is a proposal, not an authority.",
+      "scope": "turn OBJECTIVE and SECTIONS",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0193-25"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/turn.rs",
+          "sha256": "d3003c88967c6b1917b23c7a91996c0dd53e13b554b57d492f1d22e221009938",
+          "lines": [19, 31]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0193-27",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "The organized text starts with the seed bytes, and the protected span ends at the seed length.",
+      "scope": "turn::prepare",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0193-25"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/turn.rs",
+          "sha256": "d3003c88967c6b1917b23c7a91996c0dd53e13b554b57d492f1d22e221009938",
+          "lines": [88, 98]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "omega_engine-B0193-x01",
+      "statement": "The synthesis module says a module becomes Frozen only when an exact host oracle verifies it, but freeze_module sets Frozen from the supplied code with no oracle check.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/synthesis_dag.rs",
+          "sha256": "3eb0a17fbea97fee0862fdd08b0946c77ea62afbae941f36ff43daf3bfc9b395",
+          "lines": [5, 5]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/synthesis_dag.rs",
+          "sha256": "3eb0a17fbea97fee0862fdd08b0946c77ea62afbae941f36ff43daf3bfc9b395",
+          "lines": [89, 97]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/stabilizer/mod.rs",
+      "lines": [99, 215],
+      "kind": "boilerplate",
+      "note": "Injected hashed boundary-admission template and canned test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/stabilizer/solver.rs",
+      "lines": [3, 26],
+      "kind": "boilerplate",
+      "note": "Generated CheckedInvariantExt_1c973ba1 unwrap helper."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/stabilizer/solver.rs",
+      "lines": [370, 492],
+      "kind": "boilerplate",
+      "note": "Injected hashed boundary-admission template and canned test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/strict_json.rs",
+      "lines": [99, 189],
+      "kind": "boilerplate",
+      "note": "Injected hashed boundary-admission template before the real parser tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/strict_json.rs",
+      "lines": [225, 250],
+      "kind": "boilerplate",
+      "note": "Canned capacity test for the injected boundary record."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/symbol_game_host.rs",
+      "lines": [19, 42],
+      "kind": "boilerplate",
+      "note": "Generated CheckedInvariantExt_9326a952 unwrap helper."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/symbol_game_host.rs",
+      "lines": [813, 824],
+      "kind": "boilerplate",
+      "note": "Canned mutant Ok/Err check that does not exercise the host."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/synthesis_dag.rs",
+      "lines": [172, 288],
+      "kind": "boilerplate",
+      "note": "Injected hashed boundary-admission template and canned test."
+    }
+  ]
+}

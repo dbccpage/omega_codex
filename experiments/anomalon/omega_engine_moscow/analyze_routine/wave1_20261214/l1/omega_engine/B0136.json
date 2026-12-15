@@ -1,0 +1,1104 @@
+{
+  "batch_id": "B0136",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0136-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Missing bounds are refused; interpolation never supplies a zero bound by default.",
+      "scope": "omega_solvers::solver_neville_aitken_enclosure",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_neville_aitken_enclosure.rs",
+          "sha256": "19e8471a90cf06357d9cb799be50ddcb4b66be961bea0015090724b038d23dce",
+          "lines": [
+            1,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A known target adds exact finite membership checks; it does not validate the function premises.",
+      "scope": "omega_solvers::solver_neville_aitken_enclosure",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_neville_aitken_enclosure.rs",
+          "sha256": "19e8471a90cf06357d9cb799be50ddcb4b66be961bea0015090724b038d23dce",
+          "lines": [
+            1,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The declared premise f(node) in enclosure; absence is a typed refusal.",
+      "scope": "omega_solvers::solver_neville_aitken_enclosure::SampleBound",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_neville_aitken_enclosure.rs",
+          "sha256": "19e8471a90cf06357d9cb799be50ddcb4b66be961bea0015090724b038d23dce",
+          "lines": [
+            29,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-04",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Every bound is attached to its ordered sample prefix and this evaluation point.",
+      "scope": "omega_solvers::solver_neville_aitken_enclosure::NevilleEnclosureProblem",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_neville_aitken_enclosure.rs",
+          "sha256": "19e8471a90cf06357d9cb799be50ddcb4b66be961bea0015090724b038d23dce",
+          "lines": [
+            36,
+            38
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "An untrusted candidate, including the complete declared premise binding.",
+      "scope": "omega_solvers::solver_neville_aitken_enclosure::NevilleEnclosureCertificate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_neville_aitken_enclosure.rs",
+          "sha256": "19e8471a90cf06357d9cb799be50ddcb4b66be961bea0015090724b038d23dce",
+          "lines": [
+            57,
+            59
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Fields are private to preserve the checked scope.",
+      "scope": "omega_solvers::solver_neville_aitken_enclosure::NevilleEnclosureReceipt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_neville_aitken_enclosure.rs",
+          "sha256": "19e8471a90cf06357d9cb799be50ddcb4b66be961bea0015090724b038d23dce",
+          "lines": [
+            69,
+            71
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-07",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Some value means exact membership was checked for this finite history.",
+      "scope": "omega_solvers::solver_neville_aitken_enclosure::checked_rational_target",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_neville_aitken_enclosure.rs",
+          "sha256": "19e8471a90cf06357d9cb799be50ddcb4b66be961bea0015090724b038d23dce",
+          "lines": [
+            91,
+            92
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-08",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Produce a finite candidate; this does not create a checked receipt.",
+      "scope": "omega_solvers::solver_neville_aitken_enclosure::propose_neville_enclosures",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_neville_aitken_enclosure.rs",
+          "sha256": "19e8471a90cf06357d9cb799be50ddcb4b66be961bea0015090724b038d23dce",
+          "lines": [
+            364,
+            365
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-09",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Any output must be re-validated by an exact finite-carrier verifier before use on an authority path.",
+      "scope": "omega_solvers::solver_quantum_lefschetz_thimble",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_quantum_lefschetz_thimble.rs",
+          "sha256": "0e2f97bf243d2c343f7bbb1e8e43383fd9564190a8326edf1ddc29b703c88e1b",
+          "lines": [
+            1,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-10",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "It will not be \u201cmade whole\u201d until a lawful discrete lift exists.",
+      "scope": "omega_solvers::solver_quantum_lefschetz_thimble",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_quantum_lefschetz_thimble.rs",
+          "sha256": "0e2f97bf243d2c343f7bbb1e8e43383fd9564190a8326edf1ddc29b703c88e1b",
+          "lines": [
+            1,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Maximum allowed absolute drift of Im(S) before the flow is considered broken.",
+      "scope": "omega_solvers::solver_quantum_lefschetz_thimble::IM_S_DRIFT_ABORT",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_quantum_lefschetz_thimble.rs",
+          "sha256": "0e2f97bf243d2c343f7bbb1e8e43383fd9564190a8326edf1ddc29b703c88e1b",
+          "lines": [
+            21,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-12",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Run the flow and return an explicit proposal receipt.",
+      "scope": "omega_solvers::solver_quantum_lefschetz_thimble::run_proposal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_quantum_lefschetz_thimble.rs",
+          "sha256": "0e2f97bf243d2c343f7bbb1e8e43383fd9564190a8326edf1ddc29b703c88e1b",
+          "lines": [
+            95,
+            96
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-13",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Proposal only \u2014 not a certified Stokes multiplier.",
+      "scope": "omega_solvers::solver_quantum_lefschetz_thimble::compute_residual_phase",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_quantum_lefschetz_thimble.rs",
+          "sha256": "0e2f97bf243d2c343f7bbb1e8e43383fd9564190a8326edf1ddc29b703c88e1b",
+          "lines": [
+            173,
+            175
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-14",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_solvers::solver_quantum_lefschetz_thimble::BoundaryRecord73b394ec",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_quantum_lefschetz_thimble.rs",
+          "sha256": "0e2f97bf243d2c343f7bbb1e8e43383fd9564190a8326edf1ddc29b703c88e1b",
+          "lines": [
+            195,
+            198
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-15",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_solvers::solver_quantum_lefschetz_thimble::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_quantum_lefschetz_thimble.rs",
+          "sha256": "0e2f97bf243d2c343f7bbb1e8e43383fd9564190a8326edf1ddc29b703c88e1b",
+          "lines": [
+            222,
+            223
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-16",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Validates and constructs a bounded admission record within capacity_bound.",
+      "scope": "omega_solvers::solver_quantum_lefschetz_thimble::try_admit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_quantum_lefschetz_thimble.rs",
+          "sha256": "0e2f97bf243d2c343f7bbb1e8e43383fd9564190a8326edf1ddc29b703c88e1b",
+          "lines": [
+            242,
+            243
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-17",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Budgeted exact Boolean constraints for finite valuations and exact covers.",
+      "scope": "omega_solvers::solver_sat_dpll",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_dpll.rs",
+          "sha256": "2413dc699b1a5bb29a1b4a9161e5d2c6bcf85b54abce0ed018d793c9014d3f56",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-18",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Pair constraints forbid simultaneous truth; each declared context has exactly one true member.",
+      "scope": "omega_solvers::solver_sat_dpll",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_dpll.rs",
+          "sha256": "2413dc699b1a5bb29a1b4a9161e5d2c6bcf85b54abce0ed018d793c9014d3f56",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-19",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Refuses variable count is outside the supported nonempty finite carrier.",
+      "scope": "omega_solvers::solver_sat_dpll::BooleanError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_dpll.rs",
+          "sha256": "2413dc699b1a5bb29a1b4a9161e5d2c6bcf85b54abce0ed018d793c9014d3f56",
+          "lines": [
+            14,
+            29
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-20",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Refactored to implement the FixpointConverge trait, replacing the imperative nested loops with a convergent alternating projection model.",
+      "scope": "omega_solvers::solver_sat_multiscale_repair",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_multiscale_repair.rs",
+          "sha256": "24b74e0f973b03ac60e648121b08d93e705a7f02887212d4079cfc2d11a9053b",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-21",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "This ensures that structural repairs to the SAT core are performed within the engine's strictly bounded homological runtime.",
+      "scope": "omega_solvers::solver_sat_multiscale_repair",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_multiscale_repair.rs",
+          "sha256": "24b74e0f973b03ac60e648121b08d93e705a7f02887212d4079cfc2d11a9053b",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-22",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "A single step attempts to improve the SAT core using the next generator.",
+      "scope": "omega_solvers::solver_sat_multiscale_repair::step",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_multiscale_repair.rs",
+          "sha256": "24b74e0f973b03ac60e648121b08d93e705a7f02887212d4079cfc2d11a9053b",
+          "lines": [
+            64,
+            65
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-23",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_solvers::solver_sat_multiscale_repair::BoundaryRecord574ab607",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_multiscale_repair.rs",
+          "sha256": "24b74e0f973b03ac60e648121b08d93e705a7f02887212d4079cfc2d11a9053b",
+          "lines": [
+            154,
+            157
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-24",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_solvers::solver_sat_multiscale_repair::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_multiscale_repair.rs",
+          "sha256": "24b74e0f973b03ac60e648121b08d93e705a7f02887212d4079cfc2d11a9053b",
+          "lines": [
+            181,
+            182
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-25",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Validates and constructs a bounded admission record within capacity_bound.",
+      "scope": "omega_solvers::solver_sat_multiscale_repair::try_admit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_multiscale_repair.rs",
+          "sha256": "24b74e0f973b03ac60e648121b08d93e705a7f02887212d4079cfc2d11a9053b",
+          "lines": [
+            201,
+            202
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-26",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Was a specific axiom involved in the contradiction?",
+      "scope": "omega_solvers::solver_sat_unsat_core::blames",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_unsat_core.rs",
+          "sha256": "d5ac74009cd13fcf5bcad120f27afed310e597f71298c456973a7c7a3b5694bc",
+          "lines": [
+            25,
+            26
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-27",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "True if the core is empty (should not happen for valid UNSAT proofs).",
+      "scope": "omega_solvers::solver_sat_unsat_core::is_empty",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_unsat_core.rs",
+          "sha256": "d5ac74009cd13fcf5bcad120f27afed310e597f71298c456973a7c7a3b5694bc",
+          "lines": [
+            35,
+            36
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-28",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Create a new localizer for num_vars Boolean variables.",
+      "scope": "omega_solvers::solver_sat_unsat_core::new",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_unsat_core.rs",
+          "sha256": "d5ac74009cd13fcf5bcad120f27afed310e597f71298c456973a7c7a3b5694bc",
+          "lines": [
+            65,
+            66
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-29",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Add a clause (DIMACS-style: positive = true, negative = negated).",
+      "scope": "omega_solvers::solver_sat_unsat_core::add_clause",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_unsat_core.rs",
+          "sha256": "d5ac74009cd13fcf5bcad120f27afed310e597f71298c456973a7c7a3b5694bc",
+          "lines": [
+            75,
+            76
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-30",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Add a clause with a semantic label for axiom tracing.",
+      "scope": "omega_solvers::solver_sat_unsat_core::add_labeled_clause",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_unsat_core.rs",
+          "sha256": "d5ac74009cd13fcf5bcad120f27afed310e597f71298c456973a7c7a3b5694bc",
+          "lines": [
+            81,
+            82
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-31",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Run the solver and extract the unsat core if UNSAT.",
+      "scope": "omega_solvers::solver_sat_unsat_core::localize",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_unsat_core.rs",
+          "sha256": "d5ac74009cd13fcf5bcad120f27afed310e597f71298c456973a7c7a3b5694bc",
+          "lines": [
+            99,
+            106
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-32",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_solvers::solver_sat_unsat_core::BoundaryRecord101bb173",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_unsat_core.rs",
+          "sha256": "d5ac74009cd13fcf5bcad120f27afed310e597f71298c456973a7c7a3b5694bc",
+          "lines": [
+            150,
+            153
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0136-33",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_solvers::solver_sat_unsat_core::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_unsat_core.rs",
+          "sha256": "d5ac74009cd13fcf5bcad120f27afed310e597f71298c456973a7c7a3b5694bc",
+          "lines": [
+            177,
+            178
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_neville_aitken_enclosure.rs",
+      "lines": [
+        22,
+        27
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_neville_aitken_enclosure.rs",
+      "lines": [
+        553,
+        553
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_neville_aitken_enclosure.rs",
+      "lines": [
+        554,
+        554
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_neville_aitken_enclosure.rs",
+      "lines": [
+        555,
+        555
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_neville_aitken_enclosure.rs",
+      "lines": [
+        556,
+        556
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_neville_aitken_enclosure.rs",
+      "lines": [
+        557,
+        557
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_neville_aitken_enclosure.rs",
+      "lines": [
+        559,
+        568
+      ],
+      "kind": "boilerplate",
+      "note": "Detached L4 harness asserts a local Result and does not call this module."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_quantum_lefschetz_thimble.rs",
+      "lines": [
+        16,
+        17
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_quantum_lefschetz_thimble.rs",
+      "lines": [
+        190,
+        190
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_quantum_lefschetz_thimble.rs",
+      "lines": [
+        191,
+        191
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_quantum_lefschetz_thimble.rs",
+      "lines": [
+        192,
+        192
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_quantum_lefschetz_thimble.rs",
+      "lines": [
+        193,
+        193
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_quantum_lefschetz_thimble.rs",
+      "lines": [
+        364,
+        364
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_dpll.rs",
+      "lines": [
+        287,
+        287
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_dpll.rs",
+      "lines": [
+        288,
+        288
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_dpll.rs",
+      "lines": [
+        289,
+        289
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_dpll.rs",
+      "lines": [
+        290,
+        290
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_dpll.rs",
+      "lines": [
+        291,
+        291
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_multiscale_repair.rs",
+      "lines": [
+        13,
+        15
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_multiscale_repair.rs",
+      "lines": [
+        149,
+        149
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_multiscale_repair.rs",
+      "lines": [
+        150,
+        150
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_multiscale_repair.rs",
+      "lines": [
+        151,
+        151
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_multiscale_repair.rs",
+      "lines": [
+        152,
+        152
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_multiscale_repair.rs",
+      "lines": [
+        244,
+        244
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_unsat_core.rs",
+      "lines": [
+        1,
+        2
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_unsat_core.rs",
+      "lines": [
+        145,
+        145
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_unsat_core.rs",
+      "lines": [
+        146,
+        146
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_unsat_core.rs",
+      "lines": [
+        147,
+        147
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_unsat_core.rs",
+      "lines": [
+        148,
+        148
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_sat_unsat_core.rs",
+      "lines": [
+        243,
+        243
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    }
+  ]
+}

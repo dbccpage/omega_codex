@@ -1,0 +1,355 @@
+{
+  "batch_id": "B0315",
+  "structure": "pciv",
+  "records": [
+    {
+      "id": "pciv-B0315-01",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "omega-prompt reviews and types a consequential prompt before code changes, proof claims, merges, or publication.",
+      "scope": "agents skill omega-prompt; families prompt-civilization and prompt-typing",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/omega-prompt/SKILL.md",
+          "sha256": "cdc03312f7d91675f6641974ab8fecc783cb05439731c4c1a6d85586e9e0c4b9",
+          "lines": [2, 9]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0315-02",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "The skill is canonical. Its operad source colour is State, target is Contract, arity is 1, and residual is neutral.",
+      "scope": "omega-prompt frontmatter",
+      "assumptions": [],
+      "dependencies": ["pciv-B0315-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/omega-prompt/SKILL.md",
+          "sha256": "cdc03312f7d91675f6641974ab8fecc783cb05439731c4c1a6d85586e9e0c4b9",
+          "lines": [4, 8]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0315-03",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "AuthorityEffect is None: the skill reviews and packetizes, and never sends, executes, certifies, or promotes.",
+      "scope": "omega-prompt execution boundary",
+      "assumptions": [],
+      "dependencies": ["pciv-B0315-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/omega-prompt/SKILL.md",
+          "sha256": "cdc03312f7d91675f6641974ab8fecc783cb05439731c4c1a6d85586e9e0c4b9",
+          "lines": [13, 13]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0315-04",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "The operator's original prompt is preserved as exact UTF-8 bytes and is never overwritten.",
+      "scope": "omega-prompt review workflow step 1",
+      "assumptions": [],
+      "dependencies": ["pciv-B0315-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/omega-prompt/SKILL.md",
+          "sha256": "cdc03312f7d91675f6641974ab8fecc783cb05439731c4c1a6d85586e9e0c4b9",
+          "lines": [17, 17]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0315-05",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "A proposed rewrite follows prompt-proposal.md, and every model-filled field is treated as untrusted.",
+      "scope": "omega-prompt review workflow step 2",
+      "assumptions": [],
+      "dependencies": ["pciv-B0315-04"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/omega-prompt/SKILL.md",
+          "sha256": "cdc03312f7d91675f6641974ab8fecc783cb05439731c4c1a6d85586e9e0c4b9",
+          "lines": [19, 19]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0315-06",
+      "kind": "operation",
+      "modality": "design",
+      "statement": "Review runs scripts/omega_prompt.py with the original file, proposal JSON, and a v0 registry that stays empty until an external admission validator exists.",
+      "scope": "omega-prompt review command",
+      "assumptions": ["The v0 runtime registry is not an admission validator."],
+      "dependencies": ["pciv-B0315-05"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/omega-prompt/SKILL.md",
+          "sha256": "cdc03312f7d91675f6641974ab8fecc783cb05439731c4c1a6d85586e9e0c4b9",
+          "lines": [21, 21]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0315-07",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Review presents the original, typed rewrite, findings, nonclaims, unresolved questions, and requested effects, and does not hide an error finding.",
+      "scope": "omega-prompt review presentation",
+      "assumptions": [],
+      "dependencies": ["pciv-B0315-06"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/omega-prompt/SKILL.md",
+          "sha256": "cdc03312f7d91675f6641974ab8fecc783cb05439731c4c1a6d85586e9e0c4b9",
+          "lines": [23, 23]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0315-08",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "If clarification is required, the skill asks and repeats review. It does not approve a red bundle.",
+      "scope": "omega-prompt review loop",
+      "assumptions": [],
+      "dependencies": ["pciv-B0315-07"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/omega-prompt/SKILL.md",
+          "sha256": "cdc03312f7d91675f6641974ab8fecc783cb05439731c4c1a6d85586e9e0c4b9",
+          "lines": [25, 25]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0315-09",
+      "kind": "operation",
+      "modality": "design",
+      "statement": "Approve runs only after explicit operator approval. Packetize runs only when a Symbol Game turn packet is requested.",
+      "scope": "omega-prompt approve and packetize",
+      "assumptions": [],
+      "dependencies": ["pciv-B0315-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/omega-prompt/SKILL.md",
+          "sha256": "cdc03312f7d91675f6641974ab8fecc783cb05439731c4c1a6d85586e9e0c4b9",
+          "lines": [26, 26]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0315-10",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "The CLI has no send operation. v0 has no host-neutral pre-send enforcement hook even if a host suggests the skill.",
+      "scope": "omega-prompt CLI boundary",
+      "assumptions": [],
+      "dependencies": ["pciv-B0315-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/omega-prompt/SKILL.md",
+          "sha256": "cdc03312f7d91675f6641974ab8fecc783cb05439731c4c1a6d85586e9e0c4b9",
+          "lines": [27, 27]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0315-11",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "Wording does not establish truth, hallucination, intent, or authorship, and syntax alone does not flag confidence, citations, humor, force, or foreign language.",
+      "scope": "omega-prompt judgment boundaries",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/omega-prompt/SKILL.md",
+          "sha256": "cdc03312f7d91675f6641974ab8fecc783cb05439731c4c1a6d85586e9e0c4b9",
+          "lines": [29, 30]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0315-12",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "A rewrite must not erase the original prompt or structured fields. CAS integrity, a signature, a model verdict, or packetization is not semantic verification.",
+      "scope": "omega-prompt non-erasure and non-verification fence",
+      "assumptions": [],
+      "dependencies": ["pciv-B0315-04"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/omega-prompt/SKILL.md",
+          "sha256": "cdc03312f7d91675f6641974ab8fecc783cb05439731c4c1a6d85586e9e0c4b9",
+          "lines": [31, 32]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0315-13",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "This skill does not edit the admitted antiskill directory or its registry. Operator approval does not grant execution capability.",
+      "scope": "omega-prompt antiskill and authority fence",
+      "assumptions": [],
+      "dependencies": ["pciv-B0315-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/omega-prompt/SKILL.md",
+          "sha256": "cdc03312f7d91675f6641974ab8fecc783cb05439731c4c1a6d85586e9e0c4b9",
+          "lines": [33, 35]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0315-14",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "The deterministic runtime supplies structure and IDs. Judgment only proposes field contents, and uncertainty stays in unresolved_questions.",
+      "scope": "omega-prompt runtime versus judgment split",
+      "assumptions": [],
+      "dependencies": ["pciv-B0315-05"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/omega-prompt/SKILL.md",
+          "sha256": "cdc03312f7d91675f6641974ab8fecc783cb05439731c4c1a6d85586e9e0c4b9",
+          "lines": [37, 37]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0315-15",
+      "kind": "law",
+      "modality": "design",
+      "statement": "The skill requires EVIDENCE_BASED, NO_HARDCODED_SECRETS, and MAINTAIN_TESTS, and never self-certifies, bypasses a gate, or grants authority.",
+      "scope": "omega-prompt shared constraints",
+      "assumptions": [],
+      "dependencies": ["pciv-B0315-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/omega-prompt/SKILL.md",
+          "sha256": "cdc03312f7d91675f6641974ab8fecc783cb05439731c4c1a6d85586e9e0c4b9",
+          "lines": [39, 41]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0315-16",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Outputs are omega.prompt.review-bundle.v1, omega.prompt.approved.v1, and the existing Symbol Game packet-envelope.v2 wire.",
+      "scope": "omega-prompt declared outputs",
+      "assumptions": [],
+      "dependencies": ["pciv-B0315-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/omega-prompt/SKILL.md",
+          "sha256": "cdc03312f7d91675f6641974ab8fecc783cb05439731c4c1a6d85586e9e0c4b9",
+          "lines": [45, 45]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0315-17",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "auto-anti-skill proposes inert anti-skill candidates. human-promotion-firewall owns the separate human-promotion boundary.",
+      "scope": "omega-prompt related skills",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/omega-prompt/SKILL.md",
+          "sha256": "cdc03312f7d91675f6641974ab8fecc783cb05439731c4c1a6d85586e9e0c4b9",
+          "lines": [53, 54]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/omega-prompt/SKILL.md",
+      "lines": [47, 50],
+      "kind": "stale_path",
+      "note": "Verification command invokes omega_engine_operads/skills/omega-prompt/scripts/omega_prompt.py, which is not this skill path."
+    }
+  ]
+}

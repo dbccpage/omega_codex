@@ -1,0 +1,168 @@
+{
+  "batch_id": "B0306",
+  "structure": "os",
+  "records": [
+    {
+      "id": "os-B0306-01",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "This unit test qualifies the inert Rust capture antibody candidate and does not admit that candidate to runtime.",
+      "scope": "anti_rust_capture_completion_loss qualification",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/tests/unit/test_rust_capture_antibody_candidate.py",
+          "sha256": "e34ea5c17902266542ca07d137ab22c2d83467b194d44ea655e434d79bc8ebad",
+          "lines": [1, 2]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0306-02",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "AuthorityEffect is None; native regression execution belongs to omega_sandbox, not this test.",
+      "scope": "rust capture candidate admission boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/tests/unit/test_rust_capture_antibody_candidate.py",
+          "sha256": "e34ea5c17902266542ca07d137ab22c2d83467b194d44ea655e434d79bc8ebad",
+          "lines": [3, 4]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0306-03",
+      "kind": "operation",
+      "modality": "test",
+      "statement": "The spec loads from parents[3] at antibodies/specs/anti_rust_capture_completion_loss.yaml and must decode as a dict.",
+      "scope": "rust capture antibody spec loader",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/tests/unit/test_rust_capture_antibody_candidate.py",
+          "sha256": "e34ea5c17902266542ca07d137ab22c2d83467b194d44ea655e434d79bc8ebad",
+          "lines": [20, 27]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0306-04",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "The candidate spec is antibody-spec v1, id ab_rust_capture_completion_loss, constraint RESTRAIN, action REPAIR, severity P1, pharmacy CANDIDATE, and authority None.",
+      "scope": "inert rust capture antibody projection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/tests/unit/test_rust_capture_antibody_candidate.py",
+          "sha256": "e34ea5c17902266542ca07d137ab22c2d83467b194d44ea655e434d79bc8ebad",
+          "lines": [30, 38]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0306-05",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "Spec bytes must equal the same-named file under antibodies, and every governing_invariants path must exist as a file.",
+      "scope": "rust capture spec projection and invariant files",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/tests/unit/test_rust_capture_antibody_candidate.py",
+          "sha256": "e34ea5c17902266542ca07d137ab22c2d83467b194d44ea655e434d79bc8ebad",
+          "lines": [39, 41]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0306-06",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "The target regex matches the adversarial mutation fixture and matches neither the repaired-invariant nor the benign-control fixture.",
+      "scope": "rust capture signature discrimination",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/tests/unit/test_rust_capture_antibody_candidate.py",
+          "sha256": "e34ea5c17902266542ca07d137ab22c2d83467b194d44ea655e434d79bc8ebad",
+          "lines": [44, 49]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0306-07",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "detection_mechanisms.regex_triggers must equal a one-element list containing only target_pattern.",
+      "scope": "rust capture detection mechanism binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/tests/unit/test_rust_capture_antibody_candidate.py",
+          "sha256": "e34ea5c17902266542ca07d137ab22c2d83467b194d44ea655e434d79bc8ebad",
+          "lines": [50, 50]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0306-08",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "implementation_binding must be a file, and harmful, benign, and additional failure controls must be functions in the bound native sources.",
+      "scope": "rust capture native control binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/tests/unit/test_rust_capture_antibody_candidate.py",
+          "sha256": "e34ea5c17902266542ca07d137ab22c2d83467b194d44ea655e434d79bc8ebad",
+          "lines": [53, 61]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

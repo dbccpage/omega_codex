@@ -1,0 +1,918 @@
+{
+  "batch_id": "B0292",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0292-01",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "SqliteUnitOfWork is the SQLite WAL implementation of the unit-of-work and journal ports.",
+      "scope": "sqlite unit of work",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/sqlite_unit_of_work.py",
+          "sha256": "655f6f71ba1b372dd2b96bed66a3f94307b674fcf59319bcf1225e0cc07a91cc",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A file database uses WAL and synchronous FULL. Every connection sets a 30-second busy timeout and foreign keys.",
+      "scope": "sqlite unit of work",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/sqlite_unit_of_work.py",
+          "sha256": "655f6f71ba1b372dd2b96bed66a3f94307b674fcf59319bcf1225e0cc07a91cc",
+          "lines": [
+            79,
+            84
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The unit of work stores catalogs_v3, events_v3, idempotency_v3, and outbox_v3, adding lease columns when absent.",
+      "scope": "sqlite unit of work",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/sqlite_unit_of_work.py",
+          "sha256": "655f6f71ba1b372dd2b96bed66a3f94307b674fcf59319bcf1225e0cc07a91cc",
+          "lines": [
+            87,
+            141
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An outbox claim needs a nonempty worker, limit 1 to 10000, a finite clock through year 9999, and a lease of at most one day.",
+      "scope": "sqlite outbox lease",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/sqlite_unit_of_work.py",
+          "sha256": "655f6f71ba1b372dd2b96bed66a3f94307b674fcf59319bcf1225e0cc07a91cc",
+          "lines": [
+            157,
+            175
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-05",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "A claim takes undelivered rows whose attempt time and lease have elapsed, and stamps a fresh hex fencing token.",
+      "scope": "sqlite outbox lease",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/sqlite_unit_of_work.py",
+          "sha256": "655f6f71ba1b372dd2b96bed66a3f94307b674fcf59319bcf1225e0cc07a91cc",
+          "lines": [
+            188,
+            209
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The same idempotency key and request digest returns Ok. A different digest is IDEMPOTENCY_CONFLICT.",
+      "scope": "sqlite catalog save",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/sqlite_unit_of_work.py",
+          "sha256": "655f6f71ba1b372dd2b96bed66a3f94307b674fcf59319bcf1225e0cc07a91cc",
+          "lines": [
+            459,
+            473
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Without an expected version, an existing estate epoch is CONCURRENCY_CONFLICT. With one, the epoch must be current plus one.",
+      "scope": "sqlite catalog save",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/sqlite_unit_of_work.py",
+          "sha256": "655f6f71ba1b372dd2b96bed66a3f94307b674fcf59319bcf1225e0cc07a91cc",
+          "lines": [
+            475,
+            508
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-08",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Catalog read failures of sqlite, value, type, key, or overflow errors become CATALOG_READ_FAILED.",
+      "scope": "sqlite catalog read",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/sqlite_unit_of_work.py",
+          "sha256": "655f6f71ba1b372dd2b96bed66a3f94307b674fcf59319bcf1225e0cc07a91cc",
+          "lines": [
+            50,
+            58
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A tracked inventory requires nonempty, sorted, unique relative paths without a backslash, dot, or dot-dot.",
+      "scope": "tracked estate inventory",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/tracked_estate_inventory_v1.py",
+          "sha256": "00eed91a38753115dcdf813790431c957ad8eefa6ce482b12cb5db0bcb89d324",
+          "lines": [
+            62,
+            80
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-10",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Typed compilation does not let a declaration or generated file grant detector activation or execution authority.",
+      "scope": "typed contract compiler",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_contract_compiler.py",
+          "sha256": "3ccadf53fdba2211d0026848ffdb345afc5727adccbe6cead12f5504842bb27a",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "TypedContractCompileRefusal is a ValueError storing code and detail.",
+      "scope": "typed contract compiler",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_contract_compiler.py",
+          "sha256": "3ccadf53fdba2211d0026848ffdb345afc5727adccbe6cead12f5504842bb27a",
+          "lines": [
+            68,
+            71
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-12",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A compiled source refuses a link or reparse point, a path outside the root, or a file larger than 131072 bytes.",
+      "scope": "typed contract compiler",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_contract_compiler.py",
+          "sha256": "3ccadf53fdba2211d0026848ffdb345afc5727adccbe6cead12f5504842bb27a",
+          "lines": [
+            74,
+            89
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A resource binding must match both the declared SHA-256 and the declared byte length.",
+      "scope": "typed contract compiler",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_contract_compiler.py",
+          "sha256": "3ccadf53fdba2211d0026848ffdb345afc5727adccbe6cead12f5504842bb27a",
+          "lines": [
+            92,
+            96
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A missing lesson source is resolved only for named Woland witnesses or a 40-hex Nara historical revision.",
+      "scope": "typed contract compiler",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_contract_compiler.py",
+          "sha256": "3ccadf53fdba2211d0026848ffdb345afc5727adccbe6cead12f5504842bb27a",
+          "lines": [
+            99,
+            132
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_contract_compiler.py",
+          "sha256": "3ccadf53fdba2211d0026848ffdb345afc5727adccbe6cead12f5504842bb27a",
+          "lines": [
+            146,
+            148
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An instruction must be nonempty UTF-8, at most 2048 bytes, without CR or a leading BOM.",
+      "scope": "typed contract compiler",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_contract_compiler.py",
+          "sha256": "3ccadf53fdba2211d0026848ffdb345afc5727adccbe6cead12f5504842bb27a",
+          "lines": [
+            167,
+            179
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Generated markdown records residual unknown, source admission Unadmitted, and authority effect none.",
+      "scope": "typed contract compiler",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_contract_compiler.py",
+          "sha256": "3ccadf53fdba2211d0026848ffdb345afc5727adccbe6cead12f5504842bb27a",
+          "lines": [
+            197,
+            207
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_contract_compiler.py",
+          "sha256": "3ccadf53fdba2211d0026848ffdb345afc5727adccbe6cead12f5504842bb27a",
+          "lines": [
+            219,
+            240
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-17",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The registered pair is woland-claim-audit depending on woland-scope-falsifier, with the ordered wire interfaces fixed.",
+      "scope": "typed contract compiler",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_contract_compiler.py",
+          "sha256": "3ccadf53fdba2211d0026848ffdb345afc5727adccbe6cead12f5504842bb27a",
+          "lines": [
+            64,
+            65
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_contract_compiler.py",
+          "sha256": "3ccadf53fdba2211d0026848ffdb345afc5727adccbe6cead12f5504842bb27a",
+          "lines": [
+            387,
+            413
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Lessons allow at most 64 JSON files. The file stem must equal the skill id, and dependencies must be acyclic.",
+      "scope": "typed contract compiler",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_contract_compiler.py",
+          "sha256": "3ccadf53fdba2211d0026848ffdb345afc5727adccbe6cead12f5504842bb27a",
+          "lines": [
+            299,
+            316
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_contract_compiler.py",
+          "sha256": "3ccadf53fdba2211d0026848ffdb345afc5727adccbe6cead12f5504842bb27a",
+          "lines": [
+            352,
+            364
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A helpful pattern outputs code_text. Any other lesson outputs anti_skill_hits. Inputs are code_text.",
+      "scope": "typed contract compiler",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_contract_compiler.py",
+          "sha256": "3ccadf53fdba2211d0026848ffdb345afc5727adccbe6cead12f5504842bb27a",
+          "lines": [
+            318,
+            323
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-20",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "A description with a newline or above the listing byte cap is DESCRIPTION_REFUSED.",
+      "scope": "typed contract compiler",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_contract_compiler.py",
+          "sha256": "3ccadf53fdba2211d0026848ffdb345afc5727adccbe6cead12f5504842bb27a",
+          "lines": [
+            367,
+            376
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-21",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An antibody prompt must be nonempty, and its epitope must appear in the harmful example and not the benign one.",
+      "scope": "typed contract compiler",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_contract_compiler.py",
+          "sha256": "3ccadf53fdba2211d0026848ffdb345afc5727adccbe6cead12f5504842bb27a",
+          "lines": [
+            327,
+            337
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-22",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Compilation refuses unless the falsifier fixture replay outcome is COMPUTED_PASS.",
+      "scope": "typed contract compiler",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_contract_compiler.py",
+          "sha256": "3ccadf53fdba2211d0026848ffdb345afc5727adccbe6cead12f5504842bb27a",
+          "lines": [
+            448,
+            464
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-23",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The contracts digest covers schema, sources, implementation, validator, schemas, receipt, source policy, compiler, and wire digests.",
+      "scope": "typed contract compiler",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_contract_compiler.py",
+          "sha256": "3ccadf53fdba2211d0026848ffdb345afc5727adccbe6cead12f5504842bb27a",
+          "lines": [
+            482,
+            496
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-24",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The compiler CLI requires exactly one of write, check, audit-subject, or show-schema, and prints TYPED_CONTRACT_REFUSED on failure.",
+      "scope": "typed contract compiler",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_contract_compiler.py",
+          "sha256": "3ccadf53fdba2211d0026848ffdb345afc5727adccbe6cead12f5504842bb27a",
+          "lines": [
+            604,
+            646
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-25",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The example workflow is a new declaration. It does not repin an existing workflow.",
+      "scope": "typed workflow compiler",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_workflow_compiler.py",
+          "sha256": "a44423231f7d96c55fb17988ab67951e3d038b3da34338d2e6b098bf0482ef31",
+          "lines": [
+            28,
+            29
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-26",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The example workflow is woland-claim-audit-workflow, entering at audit and binding falsifier into audit.",
+      "scope": "typed workflow compiler",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_workflow_compiler.py",
+          "sha256": "a44423231f7d96c55fb17988ab67951e3d038b3da34338d2e6b098bf0482ef31",
+          "lines": [
+            33,
+            52
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-27",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A typed workflow check receipt uses schema oewas.typed-workflow-check.v1, authority none, and runtime activation HOLD.",
+      "scope": "typed workflow compiler",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/typed_workflow_compiler.py",
+          "sha256": "a44423231f7d96c55fb17988ab67951e3d038b3da34338d2e6b098bf0482ef31",
+          "lines": [
+            81,
+            95
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-28",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A vocabulary site needs a path and symbol. A declaration with no colours is EMPTY_DECLARATION.",
+      "scope": "vocabulary site",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/vocabulary_site.py",
+          "sha256": "b31f20fc0137f5dd35b2b9fd4b354415cd2fa5839f78f542cfea68cd9841b3bb",
+          "lines": [
+            31,
+            48
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [
+        "A consumer site is not required to carry colours."
+      ],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-29",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The workflow loader reads skill frontmatter and workflow JSON to check planar substitution and DAG validity.",
+      "scope": "workflow loader",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/workflow_loader.py",
+          "sha256": "041caa15beebfa2cf1ba30dd46663eba8be7b52c8fda532db9b3d8e01b62494e",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-30",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A skill without frontmatter is NO_FRONTMATTER. A missing operad triple is INCOMPLETE_OPERAD.",
+      "scope": "workflow garden loader",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/workflow_loader.py",
+          "sha256": "041caa15beebfa2cf1ba30dd46663eba8be7b52c8fda532db9b3d8e01b62494e",
+          "lines": [
+            32,
+            32
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/workflow_loader.py",
+          "sha256": "041caa15beebfa2cf1ba30dd46663eba8be7b52c8fda532db9b3d8e01b62494e",
+          "lines": [
+            43,
+            77
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-31",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Generated typed-capability metadata may supply source colours, target colour, and arity when the operad triple is absent.",
+      "scope": "workflow garden loader",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/workflow_loader.py",
+          "sha256": "041caa15beebfa2cf1ba30dd46663eba8be7b52c8fda532db9b3d8e01b62494e",
+          "lines": [
+            53,
+            72
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-32",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Source colours must be a list whose length equals the declared arity, else BAD_SOURCES or ARITY_DISAGREES.",
+      "scope": "workflow garden loader",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/workflow_loader.py",
+          "sha256": "041caa15beebfa2cf1ba30dd46663eba8be7b52c8fda532db9b3d8e01b62494e",
+          "lines": [
+            79,
+            88
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-33",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "An empty skill directory is GARDEN_EMPTY. An empty workflow directory is NO_WORKFLOWS, which is not a clean sweep.",
+      "scope": "workflow loader",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/workflow_loader.py",
+          "sha256": "041caa15beebfa2cf1ba30dd46663eba8be7b52c8fda532db9b3d8e01b62494e",
+          "lines": [
+            96,
+            97
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/workflow_loader.py",
+          "sha256": "041caa15beebfa2cf1ba30dd46663eba8be7b52c8fda532db9b3d8e01b62494e",
+          "lines": [
+            123,
+            128
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0292-34",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Workflow JSON must be an object. A missing file is MISSING and invalid JSON is MALFORMED_JSON.",
+      "scope": "workflow loader",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/workflow_loader.py",
+          "sha256": "041caa15beebfa2cf1ba30dd46663eba8be7b52c8fda532db9b3d8e01b62494e",
+          "lines": [
+            101,
+            110
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/vocabulary_site.py",
+      "lines": [
+        1,
+        27
+      ],
+      "kind": "boilerplate",
+      "note": "Unused ledger imports ahead of VocabularySite."
+    }
+  ]
+}

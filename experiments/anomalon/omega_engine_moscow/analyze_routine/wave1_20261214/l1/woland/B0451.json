@@ -1,0 +1,408 @@
+{
+  "batch_id": "B0451",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0451-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Teamwork observations are executor reports, not checker certificates, with AuthorityEffect None and no provider, tool, scheduler, or worker.",
+      "scope": "legacy teamwork trace",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/legacy.py",
+          "sha256": "7dd682dcf2f583048ff11a63d3adc1bbee4b4d79c3ebaa40e8455f0d929f9d49",
+          "lines": [1, 5]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0451-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Continuation positions must be unique and not past the observations, or replay raises CONTINUATION_POSITION_INVALID.",
+      "scope": "continuation positions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/legacy.py",
+          "sha256": "7dd682dcf2f583048ff11a63d3adc1bbee4b4d79c3ebaa40e8455f0d929f9d49",
+          "lines": [43, 52]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0451-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Only blocked or partial work can resume. Observations after completion raise TERMINAL_RUN.",
+      "scope": "legacy replay",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/legacy.py",
+          "sha256": "7dd682dcf2f583048ff11a63d3adc1bbee4b4d79c3ebaa40e8455f0d929f9d49",
+          "lines": [85, 90]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/legacy.py",
+          "sha256": "7dd682dcf2f583048ff11a63d3adc1bbee4b4d79c3ebaa40e8455f0d929f9d49",
+          "lines": [179, 186]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0451-04",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Legacy trace replays sequential observations and explicit resumption points and never resets.",
+      "scope": "legacy trace",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/legacy.py",
+          "sha256": "7dd682dcf2f583048ff11a63d3adc1bbee4b4d79c3ebaa40e8455f0d929f9d49",
+          "lines": [198, 199]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0451-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Retinue replay requires a plan. Observations after stopped or completed work raise TERMINAL_RUN.",
+      "scope": "retinue replay",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/legacy.py",
+          "sha256": "7dd682dcf2f583048ff11a63d3adc1bbee4b4d79c3ebaa40e8455f0d929f9d49",
+          "lines": [414, 422]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/legacy.py",
+          "sha256": "7dd682dcf2f583048ff11a63d3adc1bbee4b4d79c3ebaa40e8455f0d929f9d49",
+          "lines": [439, 443]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0451-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Teamwork observations are executor reports, not checker certificates, with AuthorityEffect None and no provider, tool, scheduler, or worker.",
+      "scope": "teamwork run",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/run.py",
+          "sha256": "dc774e1108fab42db3542ee7f7937e899056ae40175e27003fb45b920cbc84d9",
+          "lines": [1, 5]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0451-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Historical workflows keep their repair and step rules. A retinue or acceptance on a legacy schema is a forbidden backdate.",
+      "scope": "teamwork workflow validation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/run.py",
+          "sha256": "dc774e1108fab42db3542ee7f7937e899056ae40175e27003fb45b920cbc84d9",
+          "lines": [92, 100]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0451-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The host check alone decides the verdict record. Retinue coverage never claims independent agents or correctness.",
+      "scope": "teamwork verdict and coverage",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/run.py",
+          "sha256": "dc774e1108fab42db3542ee7f7937e899056ae40175e27003fb45b920cbc84d9",
+          "lines": [118, 119]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/run.py",
+          "sha256": "dc774e1108fab42db3542ee7f7937e899056ae40175e27003fb45b920cbc84d9",
+          "lines": [153, 154]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0451-09",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Native gate coverage and residuals on a non-v4 run stay LEGACY_UNMEASURED with authority_effect None.",
+      "scope": "native gate residuals",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/run.py",
+          "sha256": "dc774e1108fab42db3542ee7f7937e899056ae40175e27003fb45b920cbc84d9",
+          "lines": [126, 128]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/run.py",
+          "sha256": "dc774e1108fab42db3542ee7f7937e899056ae40175e27003fb45b920cbc84d9",
+          "lines": [135, 144]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0451-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Start requires a 22-member plan and an independent host check. Explicit checks need source-bound acceptance.",
+      "scope": "start teamwork",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/run.py",
+          "sha256": "dc774e1108fab42db3542ee7f7937e899056ae40175e27003fb45b920cbc84d9",
+          "lines": [174, 188]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0451-11",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "An explicit action cap wins. V4 is sized from its plan. V3 keeps recorded allowance 48.",
+      "scope": "default action cap",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/run.py",
+          "sha256": "dc774e1108fab42db3542ee7f7937e899056ae40175e27003fb45b920cbc84d9",
+          "lines": [226, 235]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0451-12",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Resume retries stopped work with retained history and only explicit additive grants.",
+      "scope": "resume teamwork",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/run.py",
+          "sha256": "dc774e1108fab42db3542ee7f7937e899056ae40175e27003fb45b920cbc84d9",
+          "lines": [271, 276]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0451-13",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Open intake or source gaps block resumption. Unstopped work cannot resume, and pending actions must finish first.",
+      "scope": "resume refusals",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/run.py",
+          "sha256": "dc774e1108fab42db3542ee7f7937e899056ae40175e27003fb45b920cbc84d9",
+          "lines": [246, 262]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0451-14",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Historical states cannot dispatch workers. The bound executor must match the selected run mode.",
+      "scope": "drive executor gate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/run.py",
+          "sha256": "dc774e1108fab42db3542ee7f7937e899056ae40175e27003fb45b920cbc84d9",
+          "lines": [303, 309]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0451-15",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "drive_teamwork runs a bound callback, or leaves a genuinely unbound IDE action pending.",
+      "scope": "drive teamwork",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/run.py",
+          "sha256": "dc774e1108fab42db3542ee7f7937e899056ae40175e27003fb45b920cbc84d9",
+          "lines": [328, 332]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0451-16",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "A blind cohort is dispatched concurrently and observed in deterministic roster order.",
+      "scope": "parallel blind cohort",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/run.py",
+          "sha256": "dc774e1108fab42db3542ee7f7937e899056ae40175e27003fb45b920cbc84d9",
+          "lines": [480, 483]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0451-17",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A run bundle is schema omega.woland.run-bundle.v1. Inspection accepts it only when config and payload digests match.",
+      "scope": "run bundle inspection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/run.py",
+          "sha256": "dc774e1108fab42db3542ee7f7937e899056ae40175e27003fb45b920cbc84d9",
+          "lines": [548, 582]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0451-18",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Bundle replay is deterministic and offline, with zero external provider calls.",
+      "scope": "run bundle replay",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/run.py",
+          "sha256": "dc774e1108fab42db3542ee7f7937e899056ae40175e27003fb45b920cbc84d9",
+          "lines": [590, 593]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0451-19",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Replay requires an empty matching initial run. Early termination, action mismatch, final mismatch, or a forbidden partial replay is refused.",
+      "scope": "run bundle replay",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/run.py",
+          "sha256": "dc774e1108fab42db3542ee7f7937e899056ae40175e27003fb45b920cbc84d9",
+          "lines": [599, 620]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

@@ -1,0 +1,440 @@
+{
+  "batch_id": "B0449",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0449-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Teamwork observations are executor reports, not checker certificates, with AuthorityEffect None and no provider, tool, scheduler, or worker.",
+      "scope": "teamwork actions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/actions.py",
+          "sha256": "312b04aefa90c97cf951678fb808e51a84fb91ad468b8aae9adc654e795ab68d",
+          "lines": [1, 5]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0449-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An observation must bind the pending action id and role, or it raises ACTION_MISMATCH or RETINUE_ROLE_MISMATCH.",
+      "scope": "retinue observation binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/actions.py",
+          "sha256": "312b04aefa90c97cf951678fb808e51a84fb91ad468b8aae9adc654e795ab68d",
+          "lines": [41, 45]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0449-03",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The retained-role cache memoizes only a pure exact-byte check, never host readback or execution.",
+      "scope": "retained role bytes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/actions.py",
+          "sha256": "312b04aefa90c97cf951678fb808e51a84fb91ad468b8aae9adc654e795ab68d",
+          "lines": [55, 60]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0449-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A v2 retinue step without an operation binding raises RETINUE_OPERATION_BINDING_REQUIRED.",
+      "scope": "retinue role assignment",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/actions.py",
+          "sha256": "312b04aefa90c97cf951678fb808e51a84fb91ad468b8aae9adc654e795ab68d",
+          "lines": [254, 257]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0449-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Historical schemas and runs without a feedback policy cannot start new role execution.",
+      "scope": "legacy teamwork observation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/actions.py",
+          "sha256": "312b04aefa90c97cf951678fb808e51a84fb91ad468b8aae9adc654e795ab68d",
+          "lines": [744, 748]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0449-06",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "tool_unavailable records an actual host tool failure and never substitutes a required contribution.",
+      "scope": "host tool failure",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/actions.py",
+          "sha256": "312b04aefa90c97cf951678fb808e51a84fb91ad468b8aae9adc654e795ab68d",
+          "lines": [729, 734]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0449-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Empty tool or reason text raises TOOL_FAILURE_REQUIRED. Required checks and finish operations cannot be skipped.",
+      "scope": "optional tool route",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/actions.py",
+          "sha256": "312b04aefa90c97cf951678fb808e51a84fb91ad468b8aae9adc654e795ab68d",
+          "lines": [699, 707]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0449-08",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Learning review cannot be skipped, and a tool failure cannot rebind retained evidence.",
+      "scope": "optional route context",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/actions.py",
+          "sha256": "312b04aefa90c97cf951678fb808e51a84fb91ad468b8aae9adc654e795ab68d",
+          "lines": [811, 814]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0449-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A review whose claimed candidate digest differs from the active candidate raises STALE_CANDIDATE_DIGEST.",
+      "scope": "review digest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/actions.py",
+          "sha256": "312b04aefa90c97cf951678fb808e51a84fb91ad468b8aae9adc654e795ab68d",
+          "lines": [781, 791]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0449-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An unblocked v4 native_gates observation requires a native gate receipt.",
+      "scope": "native gate action",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/actions.py",
+          "sha256": "312b04aefa90c97cf951678fb808e51a84fb91ad468b8aae9adc654e795ab68d",
+          "lines": [831, 839]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0449-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Incomplete native coverage, or require_pass without all_pass, must stop. A mismatch raises NATIVE_GATE_POLICY_MISMATCH.",
+      "scope": "native gate policy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/actions.py",
+          "sha256": "312b04aefa90c97cf951678fb808e51a84fb91ad468b8aae9adc654e795ab68d",
+          "lines": [817, 828]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0449-12",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "DDC storage must retain the sealed procedure. Findings on that readback cannot discharge the task.",
+      "scope": "DDC readback",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/actions.py",
+          "sha256": "312b04aefa90c97cf951678fb808e51a84fb91ad468b8aae9adc654e795ab68d",
+          "lines": [890, 897]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0449-13",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Learning must consume the stored procedure, bind the checked reply, and preserve original stopped artifacts.",
+      "scope": "learning consumption",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/actions.py",
+          "sha256": "312b04aefa90c97cf951678fb808e51a84fb91ad468b8aae9adc654e795ab68d",
+          "lines": [920, 928]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0449-14",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A nonzero acceptance or recheck without findings raises FAILED_CHECK and cannot close the task.",
+      "scope": "acceptance recheck",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/actions.py",
+          "sha256": "312b04aefa90c97cf951678fb808e51a84fb91ad468b8aae9adc654e795ab68d",
+          "lines": [998, 1005]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/actions.py",
+          "sha256": "312b04aefa90c97cf951678fb808e51a84fb91ad468b8aae9adc654e795ab68d",
+          "lines": [1104, 1111]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0449-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A non-IDE learn step must stay proposed_only. IDE learning reports changed paths or a justified no-change.",
+      "scope": "learning outcome",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/actions.py",
+          "sha256": "312b04aefa90c97cf951678fb808e51a84fb91ad468b8aae9adc654e795ab68d",
+          "lines": [1036, 1045]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0449-16",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Build, repair, or applied learning must retain original and descendant artifacts.",
+      "scope": "bound application",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/actions.py",
+          "sha256": "312b04aefa90c97cf951678fb808e51a84fb91ad468b8aae9adc654e795ab68d",
+          "lines": [1069, 1073]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0449-17",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Digest must keep the initial task and parent source, cannot close on coverage gaps, and must preserve extracted findings.",
+      "scope": "bound digest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/actions.py",
+          "sha256": "312b04aefa90c97cf951678fb808e51a84fb91ad468b8aae9adc654e795ab68d",
+          "lines": [1122, 1131]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0449-18",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Action-result validation applies the same source, check, and learning contracts during replay.",
+      "scope": "action result replay",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/actions.py",
+          "sha256": "312b04aefa90c97cf951678fb808e51a84fb91ad468b8aae9adc654e795ab68d",
+          "lines": [1143, 1145]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0449-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Planned action allowance is a cap against runaway loops, not a target. Explicit max-actions still wins. AuthorityEffect is None.",
+      "scope": "teamwork action allowance",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/allowance.py",
+          "sha256": "d6be6c3aca9b8d503b529ab6fcf24155259f58ef8abf6d80f172e8145271503c",
+          "lines": [1, 20]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0449-20",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Historical v3 runs keep recorded allowance 48 because action ids hash the allowance.",
+      "scope": "historical v3 allowance",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/allowance.py",
+          "sha256": "d6be6c3aca9b8d503b529ab6fcf24155259f58ef8abf6d80f172e8145271503c",
+          "lines": [19, 20]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0449-21",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "A negative max_repairs raises REPAIR_ALLOWANCE_INVALID. V4 uses three host steps per candidate and v3 uses one.",
+      "scope": "planned action allowance",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/allowance.py",
+          "sha256": "d6be6c3aca9b8d503b529ab6fcf24155259f58ef8abf6d80f172e8145271503c",
+          "lines": [35, 45]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork/actions.py",
+      "lines": [36, 39],
+      "kind": "boilerplate",
+      "note": "Re-export imports from brief, legacy, and trace_v3."
+    }
+  ]
+}

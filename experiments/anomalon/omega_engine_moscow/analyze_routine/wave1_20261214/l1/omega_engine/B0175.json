@@ -1,0 +1,132 @@
+{
+  "batch_id": "B0175",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0175-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Domain execution stays behind owned ports. Dispatch binds a success or a typed refusal to the input digest. A refusal carries a null outcome.",
+      "scope": "woland host dispatch",
+      "assumptions": ["The request domain is omega.woland.bout-input.v1."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/woland_host.rs",
+          "sha256": "77410e3c0680d0e34b515b3e9110b657b730909e10283d1d789404f69c4f4ba8",
+          "lines": [1, 1]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/woland_host.rs",
+          "sha256": "77410e3c0680d0e34b515b3e9110b657b730909e10283d1d789404f69c4f4ba8",
+          "lines": [81, 84]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/woland_host.rs",
+          "sha256": "77410e3c0680d0e34b515b3e9110b657b730909e10283d1d789404f69c4f4ba8",
+          "lines": [1964, 1975]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0175-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A live bout without an operator-signed instruction plan is NATIVE_INSTRUCTION_PLAN_UNBOUND before credentials. Objective above 16384 bytes or rounds outside 1 through 10 are refused.",
+      "scope": "woland live admission",
+      "assumptions": ["Output tokens must be 1 through 65536 and the compute budget must be positive."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/woland_host.rs",
+          "sha256": "77410e3c0680d0e34b515b3e9110b657b730909e10283d1d789404f69c4f4ba8",
+          "lines": [128, 150]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/woland_host.rs",
+          "sha256": "77410e3c0680d0e34b515b3e9110b657b730909e10283d1d789404f69c4f4ba8",
+          "lines": [1295, 1342]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/woland_host.rs",
+          "sha256": "77410e3c0680d0e34b515b3e9110b657b730909e10283d1d789404f69c4f4ba8",
+          "lines": [1951, 1962]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0175-03",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The signed live binding must match the executing host, routing, roles, checker, and a positive budget. A missing foreign governance root is GOVERNANCE_BUNDLE_UNREADABLE.",
+      "scope": "woland live binding",
+      "assumptions": ["An empty explicit root refuses even when the process directory has sources."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/woland_host.rs",
+          "sha256": "77410e3c0680d0e34b515b3e9110b657b730909e10283d1d789404f69c4f4ba8",
+          "lines": [101, 125]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/woland_host.rs",
+          "sha256": "77410e3c0680d0e34b515b3e9110b657b730909e10283d1d789404f69c4f4ba8",
+          "lines": [1999, 2041]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0175-04",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "A candidate stage binds task, request, and bytes. Foreign content, a foreign task, or an unknown stage is refused. Stage authority in the fixture is None.",
+      "scope": "woland candidate stages",
+      "assumptions": ["A live dispatch with missing paths still refuses the unbound plan first."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/woland_host.rs",
+          "sha256": "77410e3c0680d0e34b515b3e9110b657b730909e10283d1d789404f69c4f4ba8",
+          "lines": [2084, 2128]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/woland_host.rs",
+      "lines": [3, 26],
+      "kind": "boilerplate",
+      "note": "CheckedInvariantExt panics through unreachable."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/woland_host.rs",
+      "lines": [1977, 1980],
+      "kind": "boilerplate",
+      "note": "Origin banner with no boundary helper after it."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/woland_host.rs",
+      "lines": [1981, 1981],
+      "kind": "hype",
+      "note": "Mutation tally killed=6 with no source-bound campaign."
+    }
+  ]
+}

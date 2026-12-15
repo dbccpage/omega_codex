@@ -1,0 +1,2079 @@
+{
+  "batch_id": "B0346",
+  "structure": "root_notes",
+  "records": [
+    {
+      "id": "root_notes-B0346-01",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Markdown prose has zero enforcement authority; every operational boundary needs a machine-checked Receipt from Rust or a scoped test.",
+      "scope": "Woland integration specification",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            5,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-02",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "omega_woland and omega_symbol_game are absent from code/rust/Cargo.toml, so live Woland-to-PFP flow cannot use those crates.",
+      "scope": "omega_codex_1 Woland integration path",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            22,
+            27
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            68,
+            69
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-03",
+      "kind": "law",
+      "modality": "design",
+      "statement": "DiagnosticFunctor must separate NotInspected from Inspected so an unrun inspector cannot mimic a clean pass.",
+      "scope": "enforcement_governance_woland DiagnosticFunctor",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            36,
+            36
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-04",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "ObstructionFinding has eight classes, from HiddenContradiction and FakeCertainty through ArchitectureDrift and UnlicensedClaim.",
+      "scope": "Woland diagnostic findings",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            37,
+            37
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-05",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Woland recommendations are advisory, and Woland::enforce always returns an error because enforcement is not Woland's authority.",
+      "scope": "Woland versus Blackrod",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            38,
+            38
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-06",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Boundary admission accepts only a finite item count in the range from 1 through the capacity bound.",
+      "scope": "Woland BoundaryRecord capacity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            39,
+            39
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-07",
+      "kind": "law",
+      "modality": "design",
+      "statement": "SymbolHostProblem refuses self-loops, non-positive weights, duplicate edges, and dangling vertices.",
+      "scope": "symbol_host_runtime problem graphs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            41,
+            41
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-08",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Host moves are only Assert, Cut, Verify, and Retract, and the host always returns AuthorityEffect None.",
+      "scope": "SymbolHost turns",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            42,
+            42
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-09",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "DdcOp is the eight closed letters E, R, C, I, Lambda, D, M, and T, and OperadColour has ten closed colours.",
+      "scope": "operad_canon shared types",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            47,
+            47
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-10",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "The Kleisli pipeline short-circuits on refusal, and phi1 distance zero with only a caller license is refused rather than authorized.",
+      "scope": "CODA_GTLA-T9 and Kleisli pipeline",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            50,
+            50
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-11",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "CodaGtlaStage advances monotonically through twelve named stages and keeps AuthorityEffect None.",
+      "scope": "coda_gtla_protocol state machine",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            51,
+            51
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-12",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Failure at degree C^k does not by itself license a climb to C^{k+1} or a lift of the carrier.",
+      "scope": "DDC degree shift and LiftAdjunction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            52,
+            52
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-13",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Swarm specialization refuses any widening of ports, routing terminals, or budgets.",
+      "scope": "SwarmSpecializationV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            61,
+            61
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-14",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Anti-skill gate dispositions require authority_effect None and SHA-256 subject, registry, and receipt identifiers.",
+      "scope": "AdversarySpineV1 anti-skill gate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            64,
+            64
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-15",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "AdversarySwarm requires CLEAR at PRE_DISPATCH before it runs the seven-act bout.",
+      "scope": "experiments/pfp/ops/adversary bout",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            65,
+            65
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-16",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Injected operands are capped at 1600 bytes, 400 tokens, three operands, and 1200 total tokens, and only Promoted status injects.",
+      "scope": "symbol_host_runtime operand injection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            69,
+            69
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-17",
+      "kind": "law",
+      "modality": "design",
+      "statement": "TwoSignalDangerGate treats collapsed observer identity as TWO_SIGNAL_COLLAPSE, and Treg FDP is bounded by one tenth.",
+      "scope": "live EIS gates",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            77,
+            77
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            142,
+            142
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-18",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Prompt custody runs Wild, Candidate, Reviewed, Admitted, then Suspended or Revoked.",
+      "scope": "prompt_civilization CustodyTier",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            79,
+            79
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-19",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "POSIX and Windows sandbox runners both refuse to spawn commands and return IsolationUnavailable.",
+      "scope": "omega_sandbox",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            20,
+            20
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            81,
+            81
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            66,
+            66
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            84,
+            84
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-20",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Loop A may mine failures only as Candidate records and cannot cross the human promotion firewall.",
+      "scope": "LLM-assisted discovery loop",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            83,
+            83
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-21",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Loop B is host-only exact solving, and OperationalWorkflowQuotient is idempotent under composition.",
+      "scope": "LLM-free exact loop",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            84,
+            84
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-22",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "Operand selection still continues silently on unpromoted status or colour mismatch instead of returning OperandFilterRefusal.",
+      "scope": "OBS-05 operand.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            96,
+            96
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            67,
+            67
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-23",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "Prompt and driver code still parse f64, and RED, BLUE, and RED_BLUE fail the Open, Closed, and Exact colour check.",
+      "scope": "OBS-09 and CHAL-09 colour drift",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            97,
+            97
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            67,
+            67
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-24",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "Skill-garden archive gating still compares span and candidate fraction with f64.",
+      "scope": "OBS-10 skill_garden.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            98,
+            98
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-25",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "Signal 2 alone can still trigger defensive lockdown or hold-or-repair, and the Hill coefficient bounds disagree.",
+      "scope": "OBS-07 and OBS-11 EIS decide path",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            99,
+            99
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            76,
+            76
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-26",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "The Python adversary digest uses json.dumps with default=str instead of a float-refusing canonical JSON profile.",
+      "scope": "OBS-02 adversary_swarm digest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            100,
+            100
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-27",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "lean_verify lacks mandatory bans on run_elab, run_meta, and run_tac.",
+      "scope": "lean_verify issue 1778 gap",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            103,
+            103
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            67,
+            67
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-28",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "Live pfp_operads has forty-two workflow modules, while wf19, wf41, and wf51 still have no Rust module.",
+      "scope": "CHAL-07 workflow family split",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            104,
+            104
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            66,
+            66
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-29",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "WSC-11 has only a finite Rust check, disconnected contexts have a countermodel, and adequacy never returns Adequate.",
+      "scope": "D-04 and P5 theoretical ceilings",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            105,
+            105
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-30",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "W-01 remains open on how adversary Python and core_adversary bind to live code/rust without regressing forty-two workflow modules.",
+      "scope": "crate ownership integration",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            114,
+            114
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-31",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "W-02 remains open on whether new Python and host emissions leave the older JSON profiles for two canonical profiles.",
+      "scope": "canonical JSON seam",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            115,
+            115
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-32",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "W-03 remains open on whether the live OBS float, silent-continue, and two-signal defects are repaired before the ownership ruling.",
+      "scope": "in-place OBS repair",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            116,
+            116
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-33",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "W-04 remains open on whether lean_verify adopts mandatory run_elab, run_meta, and run_tac bans.",
+      "scope": "Lean kernel check config",
+      "assumptions": [],
+      "dependencies": [
+        "root_notes-B0346-27"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            117,
+            117
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-34",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "W-05 remains open, and the written default keeps IsolationUnavailable until full OS isolation, rejecting Job Objects alone.",
+      "scope": "sandbox isolation lift",
+      "assumptions": [],
+      "dependencies": [
+        "root_notes-B0346-19"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            118,
+            118
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-35",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "This integration note does not support test-pass status, omega_woland membership in Cargo.toml, real OS sandboxing, or a Lean proof of WSC-11.",
+      "scope": "08_woland claim boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            147,
+            147
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-36",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "The next stated test is an offline cargo baseline before the seam repairs in steps 2 through 5.",
+      "scope": "Woland integration step 1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            149,
+            149
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-37",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Moscow is the Phase 1 wrapper for woland, pfp, operads, pciv, eis, cog_ops, and the operating system.",
+      "scope": "experiments/anomalon Phase 1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            14,
+            14
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            5,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-38",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Phase 1 does not decompose experiments/pfp or experiments/woland and does not wire code/rust/anomalon into Cargo.toml.",
+      "scope": "Phase 1 non-modification boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            8,
+            8
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            20,
+            20
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            176,
+            176
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-39",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "The copied Rust snapshot under code/rust/anomalon is an unwired inventory, not a Cargo workspace member.",
+      "scope": "code/rust/anomalon copy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            54,
+            54
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            176,
+            180
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-40",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "World A is the deposited experiments/pfp and experiments/woland estate inside omega_codex_1.",
+      "scope": "Moscow three-world split",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            62,
+            64
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-41",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "World B is the live code/rust workspace, including the protocol crates, runtime, Woland contract, and checks_g08 and checks_g09.",
+      "scope": "Moscow three-world split",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            65,
+            66
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-42",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "World C is the external anomalon checkout at commit 5b766e18, whose Rust snapshot was copied but not compiled here.",
+      "scope": "Moscow three-world split",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            68,
+            69
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            6,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-43",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "The index says education/0_anomalon_repo and education/9_omega_engine_documentation now reside at education/anomalon.",
+      "scope": "Anomalon education hub rename",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            73,
+            83
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-44",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "The index marks experiments/pfp actors, institutions, several READMEs, and eis or pciv Lean trees absent, and rejects dag/derivations_dag.json as the live name.",
+      "scope": "retired Moscow path assumptions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            84,
+            84
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-45",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "This index does not support compilation or runtime status, empirical effectiveness, or automated promotion authority.",
+      "scope": "Moscow README claim boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            98,
+            98
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-46",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "The next stated check is link hygiene, SHA-256 parity for all 1,274 copied Rust files, then Phase 2 Wave 0.",
+      "scope": "Phase 1 exit check",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            100,
+            100
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-47",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Cognitive operations has no direct World B crate; related checks sit in cognitive_warfare and the Woland contract.",
+      "scope": "cog_ops World B mapping",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            46,
+            46
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-48",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "The design map has authority_effect None and holds only on the declared omega_codex_1 and anomalon commits.",
+      "scope": "design_file_map terms",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-49",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "The system map states a four-layer Moscow architecture around PFP, Woland, operads, PCIV, EIS, cogops, and OEOS.",
+      "scope": "MOSCOW_SYSTEM_MAP summary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            18,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-50",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "The retinue outline separates live World B gates from uncompiled, unverified World C crates.",
+      "scope": "WOLAND_RETINUE_V01_OUTLINE summary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            22,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-51",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Phase 2 starts behind a three-blocker Wave 0 spine-lock gate and a disjoint experiments/pfp ownership matrix.",
+      "scope": "PHASE2_RESEARCH_DESIGN summary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            26,
+            26
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-52",
+      "kind": "law",
+      "modality": "design",
+      "statement": "The reviewed woland.exe boundary is a thin zero-math crate with a three-state ledger and a float quarantine.",
+      "scope": "WOLAND_CRATE_BOUNDARY_REVIEW summary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            34,
+            34
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-53",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "The Wave 0 lock pins D-wo_005-1, W-02, and W-03, and defers Wave 1 and Wave 2 decisions.",
+      "scope": "wave0_spine_lock.json summary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            46,
+            46
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-54",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Woland v0.1 splits PRE_DISPATCH_REFUSED from POST_DISPATCH_UNKNOWN and narrows seats with SwarmSpecializationV1.",
+      "scope": "woland_v0001 design and contracts",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            60,
+            60
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            94,
+            94
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-55",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "The PFP design names live_openrouter_transport.py line 9 as a Wave 0 import blocker.",
+      "scope": "pfp symbol-game transport",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            64,
+            64
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-56",
+      "kind": "law",
+      "modality": "design",
+      "statement": "StimulusProjectionV1 is an allowlist filter, and CanonicalJsonProfileV1 must stay float-free.",
+      "scope": "PFP v0.1 contracts",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            64,
+            64
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            106,
+            106
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-57",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "The operads design reconciles three crate worlds, the C_10 kernel, and an inbound ImmuneScreenPort Rust trait.",
+      "scope": "operads DESIGN.md summary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            68,
+            68
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            118,
+            118
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-58",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "PCIV keeps workbench and AST-curvature work in Tier 2 empirical quarantine.",
+      "scope": "pciv DESIGN.md summary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            72,
+            72
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-59",
+      "kind": "law",
+      "modality": "design",
+      "statement": "PCIV PopulationPolicyV1 partitions reserves with exact integers.",
+      "scope": "pciv v0.1 contracts",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            130,
+            130
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-60",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "CogOps dispatch fails closed as EXECUTION_UNAVAILABLE when the Woland handoff is absent.",
+      "scope": "cogops v0.1 contracts",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            154,
+            154
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            158,
+            158
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-61",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "OEOS RuntimeRequestV2 uses a fail-closed SandboxPostureV1 and guarded Windows _ic paths.",
+      "scope": "operating system v0.1 contracts",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            166,
+            166
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            170,
+            170
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-62",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "The canonical operads spec has three strata: C_10 with a terms facet, a kernel quotient, and prompt colour with pfp_operads.",
+      "scope": "operads three-stratum document",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            244,
+            244
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-63",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Woland swarm wiring joins a five-seat protocol, a seven-stage perimeter, TypedWolandOperad, and TwoSignalDangerGate.",
+      "scope": "operads Woland wiring summary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            248,
+            248
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-64",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "The operads parity register tracks OP-01 through OP-24 and six mandatory negative controls.",
+      "scope": "operads cross-repo parity summary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            252,
+            252
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-65",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "The index names moscow/operads as the single canonical operads documentation folder for this package.",
+      "scope": "Moscow README operads consolidation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            3,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0346-66",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "Windows sandbox code already fails closed, which the note treats as a positive divergence from older Job Object descriptions.",
+      "scope": "already-hardened sandbox contrast",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            106,
+            106
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+          "sha256": "47020d7cd1a2faa69640f6374fd3ab5b6cdf5a7a41be8c1cb7899ee810d842ec",
+          "lines": [
+            20,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "root_notes-B0346-x01",
+      "statement": "The README places the seven DESIGN.md files in experiments/anomalon component folders, while the design map places them under omega_engine_moscow or omega_engine_os.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            18,
+            18
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            41,
+            47
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            57,
+            84
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root_notes-B0346-x02",
+      "statement": "The README says the Woland retinue outline spans six consolidation pillars, while the design map says four pillars.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            32,
+            32
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            22,
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root_notes-B0346-x03",
+      "statement": "The design map's Wave 0 test summary checks 1,232 inventory rows, while the same map and the README say the Rust copy contains 1,274 files.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            50,
+            50
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            176,
+            180
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            69,
+            69
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root_notes-B0346-x04",
+      "statement": "The README names moscow/operads as the canonical operads index, while the design map names omega_engine_moscow/operads/README.md.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/README.md",
+          "sha256": "531cd25aa119a4b32355dabd0e67a9ca42f0c07d7ea54eb81033d0aff02b8093",
+          "lines": [
+            3,
+            3
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+          "sha256": "38396c5c0956d5d5f9a0faf6a7b1496b5b656041b2612bf6503415d00038dcd2",
+          "lines": [
+            233,
+            236
+          ]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+      "lines": [
+        1,
+        4
+      ],
+      "kind": "boilerplate",
+      "note": "Title and AuthorityEffect or GenesisEffect header."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+      "lines": [
+        144,
+        146
+      ],
+      "kind": "boilerplate",
+      "note": "Claim-hygiene summary of what the integration note supports."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/08_woland_integration_architecture.md",
+      "lines": [
+        148,
+        148
+      ],
+      "kind": "boilerplate",
+      "note": "Narrowest-claim sentence restates the live Rust boundaries and OBS seams."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/README.md",
+      "lines": [
+        6,
+        7
+      ],
+      "kind": "boilerplate",
+      "note": "GenesisEffect header and observed-commit line with no extra rule."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/README.md",
+      "lines": [
+        8,
+        8
+      ],
+      "kind": "stale_path",
+      "note": "Inspection terms name machine-local omega_codex_1 and anomalon checkout paths."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/README.md",
+      "lines": [
+        14,
+        14
+      ],
+      "kind": "stale_path",
+      "note": "Purpose sentence repeats the machine-local anomalon checkout path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/README.md",
+      "lines": [
+        18,
+        18
+      ],
+      "kind": "stale_path",
+      "note": "Lists component DESIGN.md directories that section 2.2 and the design map do not use."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/README.md",
+      "lines": [
+        41,
+        47
+      ],
+      "kind": "stale_path",
+      "note": "World C column uses machine-local anomalon package paths."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/README.md",
+      "lines": [
+        68,
+        69
+      ],
+      "kind": "stale_path",
+      "note": "World C narrative repeats machine-local anomalon paths."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/README.md",
+      "lines": [
+        95,
+        97
+      ],
+      "kind": "boilerplate",
+      "note": "Claim-hygiene summary of what the index supports."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/README.md",
+      "lines": [
+        99,
+        99
+      ],
+      "kind": "boilerplate",
+      "note": "Narrowest-claim sentence restates the Phase 1 map."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+      "lines": [
+        12,
+        12
+      ],
+      "kind": "stale_path",
+      "note": "Catalog points the Phase 1 index at experiments/anomalon/README.md, not this omega_engine_moscow copy."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+      "lines": [
+        40,
+        40
+      ],
+      "kind": "stale_path",
+      "note": "Catalog points this map at experiments/anomalon/DESIGN_FILE_MAP.yaml, not the omega_engine_moscow path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+      "lines": [
+        182,
+        230
+      ],
+      "kind": "boilerplate",
+      "note": "Upstream document index; the structural claims live in the named files rather than these rows."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/design_file_map.yaml",
+      "lines": [
+        216,
+        218
+      ],
+      "kind": "stale_path",
+      "note": "Places 08_woland under omega_engine_moscow/docs, not beside this batch file."
+    }
+  ]
+}
