@@ -46,18 +46,18 @@ class TestLggrVIIICore(unittest.TestCase):
         # Step 0: state_0 with report 'A' and query True
         res0 = monitor.observe(state_id="s0", report={"tag": "A"}, query={"ok": True})
         self.assertEqual(res0["status"], "OK")
-        self.assertEqual(monitor.status, "COMPOSABLE_LGGG")
+        self.assertEqual(monitor.status, "NO_COLLISION_OBSERVED")
         self.assertIsNone(monitor.collision)
 
         # Step 1: state_1 with distinct report 'B'
         res1 = monitor.observe(state_id="s1", report={"tag": "B"}, query={"ok": True})
         self.assertEqual(res1["status"], "OK")
-        self.assertEqual(monitor.status, "COMPOSABLE_LGGG")
+        self.assertEqual(monitor.status, "NO_COLLISION_OBSERVED")
 
         # Step 2: state_2 shares report 'A' but query is False -> Collision!
         res2 = monitor.observe(state_id="s2", report={"tag": "A"}, query={"ok": False})
         self.assertEqual(res2["status"], "REPORT_INSUFFICIENT")
-        self.assertEqual(monitor.status, "OBSTRUCTED_LGGR")
+        self.assertEqual(monitor.status, "REPORT_INSUFFICIENT")
         self.assertIsNotNone(monitor.collision)
         self.assertEqual(monitor.collision["left"]["state_id"], "s0")
         self.assertEqual(monitor.collision["right"]["state_id"], "s2")
@@ -65,7 +65,7 @@ class TestLggrVIIICore(unittest.TestCase):
         # Trace extension: subsequent steps cannot remove the collision (monotonicity)
         res3 = monitor.observe(state_id="s3", report={"tag": "C"}, query={"ok": True})
         self.assertEqual(res3["status"], "REPORT_INSUFFICIENT")
-        self.assertEqual(monitor.status, "OBSTRUCTED_LGGR")
+        self.assertEqual(monitor.status, "REPORT_INSUFFICIENT")
         self.assertIsNotNone(monitor.collision)
 
     def test_postprocessing_preserves_streaming_collision(self) -> None:
@@ -73,7 +73,7 @@ class TestLggrVIIICore(unittest.TestCase):
         monitor = viii.StreamingFiberMonitor()
         monitor.observe(state_id="x", report={"key": "id", "meta": 1}, query=1)
         monitor.observe(state_id="y", report={"key": "id", "meta": 1}, query=0)
-        self.assertEqual(monitor.status, "OBSTRUCTED_LGGR")
+        self.assertEqual(monitor.status, "REPORT_INSUFFICIENT")
 
         # Postprocessing: strip metadata, keep only key
         postprocessor = lambda rep: {"key": rep["key"]}
@@ -190,7 +190,7 @@ class TestLggrVIIICore(unittest.TestCase):
         fiber_mon.observe(state_id="hist_good", report=mags_good, query=q_good)
         res_col = fiber_mon.observe(state_id="hist_bad", report=mags_bad, query=q_bad)
         self.assertEqual(res_col["status"], "REPORT_INSUFFICIENT")
-        self.assertEqual(fiber_mon.status, "OBSTRUCTED_LGGR")
+        self.assertEqual(fiber_mon.status, "REPORT_INSUFFICIENT")
 
     def test_open_chain_exactness(self) -> None:
         """Claim C-09: Acyclic tree handoffs have exact potential and zero L1 repair cost."""
@@ -269,7 +269,7 @@ class TestLggrVIIICore(unittest.TestCase):
         v1 = viii.BenchmarkReplayVerifier.verify_test1_replay(t1_receipt)
         self.assertTrue(v1["matches_receipt"])
         self.assertEqual(v1["collision_step_index"], 1)
-        self.assertEqual(v1["final_status"], "OBSTRUCTED_LGGR")
+        self.assertEqual(v1["final_status"], "REPORT_INSUFFICIENT")
 
         # Test 2 Replay
         t2_file = RECEIPTS_DIR / "test2_prefix_breach.json"
@@ -301,7 +301,74 @@ class TestLggrVIIICore(unittest.TestCase):
         v4 = viii.BenchmarkReplayVerifier.verify_test4_replay(t4_receipt)
         self.assertTrue(v4["matches_receipt"])
         self.assertFalse(v4["collision_detected"])
-        self.assertEqual(v4["final_status"], "COMPOSABLE_LGGG")
+        self.assertEqual(v4["final_status"], "NO_COLLISION_OBSERVED")
+
+    def test_weighted_triangle_and_unsupported_shape(self) -> None:
+        m = viii.StreamingCochainMonitor()
+        m.add_edge("A", "B", 1, 2)
+        m.add_edge("B", "C", 1, 3)
+        result = m.add_edge("C", "A", -1, 5)
+        self.assertEqual(result["repair_distance"], Fraction(2))
+        self.assertEqual(result["dual_witness"], {"A->B": 2, "B->C": 2, "C->A": 2})
+        with self.assertRaises(ValueError):
+            m.add_edge("C", "D", 1)
+        self.assertEqual(len(m.edges), 3)
+        m = viii.StreamingCochainMonitor()
+        m.add_edge("A", "B", 1)
+        with self.assertRaises(ValueError):
+            m.add_edge("B", "A", 1)
+        self.assertEqual(len(m.edges), 1)
+        with self.assertRaises(ValueError):
+            m.add_edge("B", "C", 1, 0)
+
+    def test_prefix_policy_and_step_breach(self) -> None:
+        with self.assertRaises(ValueError):
+            viii.StreamingAuditMonitor(max_total=1, query_scope="typo")
+        m = viii.StreamingAuditMonitor(max_total=10, max_step=1)
+        with self.assertRaises(TypeError):
+            m.step(0.5)
+        m.step(2)
+        self.assertEqual(m.alert_step_index, 0)
+        self.assertEqual(m.status, "OBSTRUCTED_LGGR")
+        m.step(-1)
+        self.assertEqual(m.status, "OBSTRUCTED_LGGR")
+
+    def test_first_collision_is_preserved_on_replay(self) -> None:
+        with (RECEIPTS_DIR / "test1_fiber_collision.json").open(encoding="utf-8") as f:
+            receipt = json.load(f)
+        receipt["steps"].append({"step_index": 2, "state_id": "later",
+                                 "report": "new", "query": True,
+                                 "status": "REPORT_INSUFFICIENT"})
+        self.assertTrue(viii.BenchmarkReplayVerifier.verify_test1_replay(receipt)["matches_receipt"])
+
+    def test_receipt_classification_is_not_trusted(self) -> None:
+        with (RECEIPTS_DIR / "empirical_ngd_benchmark.json").open(encoding="utf-8") as f:
+            receipt = json.load(f)
+        receipt["traces"][0]["classification"] = "NGD"
+        with self.assertRaises(ValueError):
+            viii.BenchmarkReplayVerifier.verify_empirical_benchmark_receipt(receipt)
+
+    def test_input_snapshot_and_unobserved_status(self) -> None:
+        monitor = viii.StreamingFiberMonitor()
+        report = {"r": [1]}
+        result = monitor.observe(state_id="x", report=report, query=True)
+        self.assertEqual(result["contract_status"], "NO_COLLISION_OBSERVED")
+        report["r"][0] = 2
+        result["report"]["r"][0] = 3
+        monitor.observe(state_id="y", report={"r": [1]}, query=False)
+        self.assertEqual(monitor.collision["left"]["report"], {"r": [1]})
+
+    def test_report_json_domain_and_duplicate_state(self) -> None:
+        m = viii.StreamingFiberMonitor()
+        with self.assertRaises(TypeError):
+            m.observe(state_id="x", report={1: "coerced"}, query=True)
+        with self.assertRaises(ValueError):
+            m.observe(state_id="x", report=float("nan"), query=True)
+        m.observe(state_id="x", report={"a": 1, "b": 2}, query=True)
+        with self.assertRaises(ValueError):
+            m.observe(state_id="x", report={"b": 2, "a": 1}, query=False)
+        m.observe(state_id="y", report={"b": 2, "a": 1}, query=False)
+        self.assertEqual(m.status, "REPORT_INSUFFICIENT")
 
 
 if __name__ == "__main__":

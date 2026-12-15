@@ -22,6 +22,7 @@ Zero external dependencies: strictly Python standard library.
 from __future__ import annotations
 
 from collections import deque
+from copy import deepcopy
 from dataclasses import dataclass, field
 from fractions import Fraction
 import hashlib
@@ -44,7 +45,25 @@ def canonical_json(obj: Any) -> str:
     """Compute deterministic canonical JSON representation with sorted keys."""
     if isinstance(obj, Fraction):
         return f"{obj.numerator}/{obj.denominator}" if obj.denominator != 1 else str(obj.numerator)
-    return json.dumps(obj, sort_keys=True, separators=(",", ":"))
+    return json.dumps(obj, sort_keys=True, separators=(",", ":"), allow_nan=False)
+
+
+def _json_snapshot(value: Any) -> Any:
+    """Normalize a declared JSON report, rejecting Python-only coercions."""
+    def validate(v):
+        if type(v) in (str, int, float, bool, type(None)):
+            return
+        if type(v) is list:
+            for item in v:
+                validate(item)
+            return
+        if type(v) is dict and all(type(key) is str for key in v):
+            for item in v.values():
+                validate(item)
+            return
+        raise TypeError("stream reports and queries must be JSON data with string object keys")
+    validate(value)
+    return json.loads(canonical_json(value))
 
 
 def sha256_digest(data: str | bytes) -> str:
@@ -74,7 +93,7 @@ class StreamingFiberMonitor:
     Maintains observation map r -> states.
     Detects when distinct states share a local boundary report but differ in query answer:
     p(x_1) = p(x_2) with q(x_1) != q(x_2).
-    Transitions contract status from COMPOSABLE_LGGG to OBSTRUCTED_LGGR
+    Transitions contract status from NO_COLLISION_OBSERVED to REPORT_INSUFFICIENT
     upon the first observed collision.
     """
 
@@ -82,8 +101,9 @@ class StreamingFiberMonitor:
         self.scope_id = scope_id
         self.fibers: Dict[str, List[ObservedState]] = {}
         self.observed_states: List[ObservedState] = []
+        self.state_ids: Set[str] = set()
         self.collision: Optional[Dict[str, Any]] = None
-        self.status: str = "COMPOSABLE_LGGG"
+        self.status: str = "NO_COLLISION_OBSERVED"
 
     def observe(
         self,
@@ -94,6 +114,10 @@ class StreamingFiberMonitor:
     ) -> Dict[str, Any]:
         """Observe a newly arrived state with its boundary report and protected query."""
         step_index = len(self.observed_states)
+        # Store snapshots rather than references to caller-owned mutable records.
+        if not isinstance(state_id, str) or not state_id or state_id in self.state_ids:
+            raise ValueError("state_id must be nonempty and unique within the stream")
+        report, query = _json_snapshot(report), _json_snapshot(query)
         report_key = canonical_json(report)
         query_key = canonical_json(query)
 
@@ -106,6 +130,7 @@ class StreamingFiberMonitor:
             query_key=query_key,
         )
         self.observed_states.append(new_state)
+        self.state_ids.add(state_id)
 
         # Check existing fiber for collisions
         fiber_states = self.fibers.setdefault(report_key, [])
@@ -115,7 +140,7 @@ class StreamingFiberMonitor:
             # Check against earlier states sharing this report
             for prior in fiber_states:
                 if prior.query_key != query_key:
-                    self.status = "OBSTRUCTED_LGGR"
+                    self.status = "REPORT_INSUFFICIENT"
                     self.collision = {
                         "left": {
                             "state_id": prior.state_id,
@@ -133,19 +158,19 @@ class StreamingFiberMonitor:
 
         fiber_states.append(new_state)
 
-        if collision_detected_here or (self.collision is not None and self.status == "OBSTRUCTED_LGGR"):
+        if collision_detected_here or (self.collision is not None and self.status == "REPORT_INSUFFICIENT"):
             return {
                 "schema": "lggr.online_collision.v1",
                 "authority_effect": "None",
                 "scope_id": self.scope_id,
                 "step_index": step_index,
                 "state_id": state_id,
-                "report": report,
-                "query": query,
+                "report": deepcopy(report),
+                "query": deepcopy(query),
                 "status": "REPORT_INSUFFICIENT",
-                "contract_status": "OBSTRUCTED_LGGR",
-                "colliding_pair": self.collision,
-                "meaning": "Boundary reports cannot determine this query; contract is obstructed LGGR.",
+                "contract_status": "REPORT_INSUFFICIENT",
+                "colliding_pair": deepcopy(self.collision),
+                "meaning": "Boundary reports cannot determine the query on the witnessed pair.",
             }
 
         return {
@@ -154,12 +179,12 @@ class StreamingFiberMonitor:
             "scope_id": self.scope_id,
             "step_index": step_index,
             "state_id": state_id,
-            "report": report,
-            "query": query,
+            "report": deepcopy(report),
+            "query": deepcopy(query),
             "status": "OK",
-            "contract_status": "COMPOSABLE_LGGG",
+            "contract_status": "NO_COLLISION_OBSERVED",
             "colliding_pair": None,
-            "meaning": "Report fiber is constant so far; contract is composable LGGG.",
+            "meaning": "No collision in the observed prefix; future or unobserved states remain unchecked.",
         }
 
     def verify_postprocessing_invariance(self, f: Callable[[Any], Any]) -> bool:
@@ -169,8 +194,8 @@ class StreamingFiberMonitor:
         left_rep = self.collision["left"]["report"]
         right_rep = self.collision["right"]["report"]
         # Invariance: f(p(x)) == f(p(y)) while q(x) != q(y)
-        f_left = canonical_json(f(left_rep))
-        f_right = canonical_json(f(right_rep))
+        f_left = canonical_json(_json_snapshot(f(deepcopy(left_rep))))
+        f_right = canonical_json(_json_snapshot(f(deepcopy(right_rep))))
         left_q = canonical_json(self.collision["left"]["query"])
         right_q = canonical_json(self.collision["right"]["query"])
         return (f_left == f_right) and (left_q != right_q)
@@ -181,13 +206,13 @@ class StreamingFiberMonitor:
             return {"has_collision": False, "disagreement_found": False}
         left_state = self.collision["left"]
         right_state = self.collision["right"]
-        ev_left = evaluator(left_state["report"])
-        ev_right = evaluator(right_state["report"])
+        ev_left = canonical_json(_json_snapshot(evaluator(deepcopy(left_state["report"]))))
+        ev_right = canonical_json(_json_snapshot(evaluator(deepcopy(right_state["report"]))))
         # Because reports match, ev_left must equal ev_right
-        ev_matches_report = (canonical_json(ev_left) == canonical_json(ev_right))
+        ev_matches_report = (ev_left == ev_right)
         # At least one must disagree with the ground truth query
-        left_disagrees = (canonical_json(ev_left) != canonical_json(left_state["query"]))
-        right_disagrees = (canonical_json(ev_right) != canonical_json(right_state["query"]))
+        left_disagrees = (ev_left != canonical_json(left_state["query"]))
+        right_disagrees = (ev_right != canonical_json(right_state["query"]))
         return {
             "has_collision": True,
             "evaluator_consistent_on_reports": ev_matches_report,
@@ -211,9 +236,15 @@ class StreamingAuditMonitor:
         query_scope: str = "every_prefix",
         max_step: Optional[int] = None,
     ) -> None:
-        self.max_total = int(max_total)
+        if type(max_total) is not int or max_total < 0:
+            raise ValueError("max_total must be a nonnegative integer")
+        if max_step is not None and (type(max_step) is not int or max_step < 0):
+            raise ValueError("max_step must be a nonnegative integer or None")
+        if query_scope not in ("every_prefix", "endpoint"):
+            raise ValueError("unknown query scope")
+        self.max_total = max_total
         self.query_scope = query_scope
-        self.max_step = int(max_step) if max_step is not None else None
+        self.max_step = max_step
         self.current_state: int = 0
         self.start_state: int = 0
         self.history: List[int] = []
@@ -225,8 +256,10 @@ class StreamingAuditMonitor:
 
     def initialize(self, start_state: int) -> None:
         """Set initial start state."""
-        self.start_state = int(start_state)
-        self.current_state = int(start_state)
+        if type(start_state) is not int:
+            raise TypeError("start_state must be an integer")
+        self.start_state = start_state
+        self.current_state = start_state
         self.history = [self.start_state]
         self.step_diffs = []
         self.step_count = 0
@@ -236,10 +269,12 @@ class StreamingAuditMonitor:
 
     def step(self, delta: int) -> Dict[str, Any]:
         """Apply a signed transition increment delta."""
+        if type(delta) is not int:
+            raise TypeError("delta must be an integer")
         if not self.history:
             self.initialize(0)
 
-        delta_int = int(delta)
+        delta_int = delta
         self.current_state += delta_int
         self.history.append(self.current_state)
         self.step_diffs.append(delta_int)
@@ -259,10 +294,10 @@ class StreamingAuditMonitor:
             if abs(cumulative_drift) > self.max_total:
                 step_alert = True
                 reasons.append("PREFIX_BUDGET_EXCEEDED")
-                if self.alert_step_index is None:
-                    self.alert_step_index = step_index
-                    self.alert_reasons = list(reasons)
-                    self.status = "OBSTRUCTED_LGGR"
+        if step_alert and self.alert_step_index is None:
+            self.alert_step_index = step_index
+            self.alert_reasons = list(reasons)
+            self.status = "OBSTRUCTED_LGGR"
 
         return {
             "step": self.step_count,
@@ -291,7 +326,11 @@ class StreamingAuditMonitor:
 # ---------------------------------------------------------------------------
 
 class StreamingCochainMonitor:
-    """Incremental 1-cochain cycle closure and exact rational L1 repair monitor."""
+    """Exact weighted repair on the supported simple chain / directed triangle.
+
+    Unsupported graph shapes are refused before modifying the observed graph.
+    This is not a general incremental cochain solver.
+    """
 
     def __init__(self) -> None:
         self.edges: List[Dict[str, Any]] = []
@@ -302,88 +341,63 @@ class StreamingCochainMonitor:
         self.dual_witness: Optional[Dict[str, Fraction]] = None
         self.potential: Optional[Dict[str, Fraction]] = None
 
-    def add_edge(
-        self,
-        source: str,
-        target: str,
-        value: int | str | Fraction,
-        weight: int | str | Fraction = 1,
-    ) -> Dict[str, Any]:
-        """Add a directed 1-cochain edge incrementally."""
-        val_frac = to_fraction(value)
-        wt_frac = to_fraction(weight)
-        edge_index = len(self.edges)
-
-        edge = {
-            "source": source,
-            "target": target,
-            "value": val_frac,
-            "weight": wt_frac,
-            "edge_index": edge_index,
-        }
+    def add_edge(self, source: str, target: str, value: int | str | Fraction,
+                 weight: int | str | Fraction = 1) -> Dict[str, Any]:
+        val, wt = to_fraction(value), to_fraction(weight)
+        if wt <= 0:
+            raise ValueError("edge weight must be positive")
+        if not isinstance(source, str) or not source or not isinstance(target, str) or not target:
+            raise ValueError("edge endpoints must be nonempty strings")
+        i = len(self.edges)
+        if (source == target or i >= 3
+                or (i == 1 and (source != self.edges[0]["target"] or target in self.nodes))
+                or (i == 2 and (source != self.edges[1]["target"]
+                                or target != self.edges[0]["source"]))):
+            raise ValueError("unsupported graph: expected a simple chain or its directed triangle closure")
+        edge = {"source": source, "target": target, "value": val,
+                "weight": wt, "edge_index": i}
         self.edges.append(edge)
-        self.nodes.add(source)
-        self.nodes.add(target)
+        self.nodes.update((source, target))
+        if i < 2:
+            if i == 0:
+                self.potential = {source: Fraction(0), target: val}
+            else:
+                self.potential = {**self.potential, target: self.potential[source] + val}
+            self.closure_defect = Fraction(0)
+            self.l1_repair_distance = Fraction(0)
+            return {"edge_index": i, "cycle_closed": False, "circulation": Fraction(0),
+                    "repair_distance": Fraction(0), "potential": dict(self.potential)}
 
-        # Detect 3-cycle closure (A->B, B->C, C->A)
-        if len(self.edges) == 2:
-            # Open 2-edge tree: exact coboundary potential
-            e0, e1 = self.edges[0], self.edges[1]
-            if e0["target"] == e1["source"]:
-                pot = {
-                    e0["source"]: Fraction(0),
-                    e0["target"]: e0["value"],
-                    e1["target"]: e0["value"] + e1["value"],
-                }
-                return {
-                    "edge_index": edge_index,
-                    "cycle_closed": False,
-                    "circulation": Fraction(0),
-                    "repair_distance": Fraction(0),
-                    "potential": pot,
-                }
-
-        if len(self.edges) == 3:
-            e0, e1, e2 = self.edges[0], self.edges[1], self.edges[2]
-            # Check cycle: e0: A->B, e1: B->C, e2: C->A
-            if (e0["target"] == e1["source"] and
-                e1["target"] == e2["source"] and
-                e2["target"] == e0["source"]):
-                self.cycle_closing_edge_index = edge_index
-                # Circulation around oriented cycle:
-                # D_1 h = h_AB + h_BC + h_CA
-                circulation = e0["value"] + e1["value"] + e2["value"]
-                self.closure_defect = circulation
-
-                # Dual witness z annihilates coboundaries: z_AB + z_BC + z_CA around cycle
-                # With ||z||_inf <= 1, sign matches circulation
-                sgn = Fraction(1) if circulation >= 0 else Fraction(-1)
-                self.dual_witness = {
-                    f"{e0['source']}->{e0['target']}": sgn,
-                    f"{e1['source']}->{e1['target']}": sgn,
-                    f"{e2['source']}->{e2['target']}": sgn,
-                }
-                self.l1_repair_distance = abs(circulation)
-                self.potential = {
-                    e0["source"]: Fraction(0),
-                    e0["target"]: e0["value"],
-                    e1["target"]: e0["value"] + e1["value"],
-                }
-                return {
-                    "edge_index": edge_index,
-                    "cycle_closed": True,
-                    "circulation": circulation,
-                    "repair_distance": self.l1_repair_distance,
-                    "dual_witness": self.dual_witness,
-                    "potential": self.potential,
-                }
-
-        return {
-            "edge_index": edge_index,
-            "cycle_closed": False,
-            "circulation": Fraction(0),
-            "repair_distance": Fraction(0),
-        }
+        circulation = sum(e["value"] for e in self.edges)
+        # All directed cycle residuals sum to circulation. Put the entire
+        # residual on a cheapest edge, choosing the last such edge on ties.
+        cheapest = min(e["weight"] for e in self.edges)
+        cut = max(j for j, e in enumerate(self.edges) if e["weight"] == cheapest)
+        sign = Fraction(1) if circulation >= 0 else Fraction(-1)
+        dual = {f"{e['source']}->{e['target']}": sign * cheapest for e in self.edges}
+        start = self.edges[0]["source"]
+        potential = {start: Fraction(0)}
+        for _ in range(2):
+            for j, e in enumerate(self.edges):
+                if j == cut:
+                    continue
+                u, v, h = e["source"], e["target"], e["value"]
+                if u in potential:
+                    potential[v] = potential[u] + h
+                elif v in potential:
+                    potential[u] = potential[v] - h
+        cost = sum(e["weight"] * abs(e["value"] - (potential[e["target"]] - potential[e["source"]]))
+                   for e in self.edges)
+        lower = cheapest * abs(circulation)
+        if cost != lower:
+            raise AssertionError("primal/dual triangle mismatch")
+        self.cycle_closing_edge_index = i
+        self.closure_defect = circulation
+        self.l1_repair_distance = cost
+        self.dual_witness = dual
+        self.potential = potential
+        return {"edge_index": i, "cycle_closed": True, "circulation": circulation,
+                "repair_distance": cost, "dual_witness": dict(dual), "potential": dict(potential)}
 
 
 # ---------------------------------------------------------------------------
@@ -399,7 +413,9 @@ class StreamingOnlineEvaluator:
 
     def evaluate_step(self, stage_pass: bool, global_pass: bool) -> Dict[str, Any]:
         """Record stage verdict and evaluate incremental defect Delta_E."""
-        self.stage_verdicts.append(bool(stage_pass))
+        if type(stage_pass) is not bool or type(global_pass) is not bool:
+            raise TypeError("evaluator verdicts must be Boolean")
+        self.stage_verdicts.append(stage_pass)
         local_prefix_pass = all(self.stage_verdicts)
         eg = bool(global_pass)
 
@@ -428,6 +444,9 @@ class StreamingOnlineEvaluator:
         boundary_sufficient: bool,
     ) -> Dict[str, Any]:
         """Verify boundary-sufficient gluing certification (Claim C-11)."""
+        if (not stage_passes or any(type(v) is not bool for v in stage_passes)
+                or type(global_pass) is not bool or type(boundary_sufficient) is not bool):
+            raise ValueError("nonempty Boolean stage verdicts and Boolean claims required")
         local_pass = all(stage_passes)
         if boundary_sufficient and local_pass:
             # Under conditional gluing, global integration matches local pass
@@ -478,7 +497,25 @@ class BenchmarkReplayVerifier:
         if n_traces == 0:
             raise ValueError("Receipt contains zero traces.")
 
-        # Compute empirical counts
+        # Derive every defect and class from strict Boolean verdicts.
+        # Stored classification/defect fields are evidence to compare, not inputs.
+        seen = set()
+        for t in traces:
+            local, global_ = t.get("local_pass"), t.get("global_pass")
+            stages = t.get("stage_evaluators")
+            sid = t.get("trace_id")
+            if (not isinstance(sid, str) or not sid or sid in seen
+                    or type(local) is not bool or type(global_) is not bool
+                    or not isinstance(stages, list) or not stages
+                    or any(type(v) is not int or v not in (0, 1) for v in stages)
+                    or local != all(stages)):
+                raise ValueError("malformed or inconsistent trace verdicts")
+            seen.add(sid)
+            defect = int(global_) - int(local)
+            label = {-1: "NGD", 0: "ZDR", 1: "PGD"}[defect]
+            if type(t.get("defect")) is not int or t["defect"] != defect or t.get("classification") != label:
+                raise ValueError("recorded defect/classification does not match verdicts")
+
         local_passes = sum(1 for t in traces if t.get("local_pass") is True)
         global_passes = sum(1 for t in traces if t.get("global_pass") is True)
         ngd_count = sum(1 for t in traces if t.get("classification") == "NGD")
@@ -510,7 +547,11 @@ class BenchmarkReplayVerifier:
                 str(gpr) == metrics.get("GPR") and
                 str(ngd_rate) == metrics.get("NGD_rate") and
                 str(zdr_rate) == metrics.get("ZDR_rate") and
-                str(pgd_rate) == metrics.get("PGD_rate")
+                str(pgd_rate) == metrics.get("PGD_rate") and
+                str(ngd_rate + pgd_rate) == metrics.get("EGD_rate") and
+                str(pgd_rate - ngd_rate) == metrics.get("mean_defect") and
+                str(lrgr_rate) == metrics.get("LRGR_rate") and
+                metrics.get("identity_verified") is partition_valid
             ),
         }
 
@@ -520,21 +561,24 @@ class BenchmarkReplayVerifier:
         monitor = StreamingFiberMonitor(scope_id="replay_test1")
         steps = receipt.get("steps", [])
         collision_step = None
+        steps_match = bool(steps)
         for s in steps:
             res = monitor.observe(
                 state_id=s["state_id"],
                 report=s["report"],
                 query=s["query"],
             )
-            if res["status"] == "REPORT_INSUFFICIENT":
-                collision_step = s["step_index"]
+            steps_match = steps_match and res["step_index"] == s["step_index"] and res["status"] == s["status"]
+            if res["status"] == "REPORT_INSUFFICIENT" and collision_step is None:
+                collision_step = res["step_index"]
 
         return {
             "collision_step_index": collision_step,
             "final_status": monitor.status,
             "matches_receipt": (
-                collision_step == receipt.get("collision_step_index") and
-                monitor.status == receipt.get("final_status")
+                steps_match and collision_step == receipt.get("collision_step_index") and
+                monitor.collision == receipt.get("colliding_pair") and
+                monitor.status == {"OBSTRUCTED_LGGR": "REPORT_INSUFFICIENT", "COMPOSABLE_LGGG": "NO_COLLISION_OBSERVED"}.get(receipt.get("final_status"), receipt.get("final_status"))
             ),
         }
 
@@ -549,8 +593,10 @@ class BenchmarkReplayVerifier:
         )
         witnesses = receipt.get("step_witnesses", [])
         alert_index = None
+        steps_match = bool(witnesses)
         for idx, w in enumerate(witnesses):
             res = monitor.step(w["delta"])
+            steps_match = steps_match and all(res[key] == w[key] for key in ("step", "delta", "cumulative", "status"))
             if res["status"] == "ALERT" and alert_index is None:
                 alert_index = idx
 
@@ -560,7 +606,7 @@ class BenchmarkReplayVerifier:
             "endpoint_would_pass": endpoint_pass,
             "final_status": monitor.status,
             "matches_receipt": (
-                alert_index == receipt.get("alert_step_index") and
+                steps_match and alert_index == receipt.get("alert_step_index") and
                 endpoint_pass == receipt.get("endpoint_would_pass") and
                 monitor.status == receipt.get("final_status")
             ),
@@ -581,7 +627,9 @@ class BenchmarkReplayVerifier:
             "matches_receipt": (
                 monitor.cycle_closing_edge_index == receipt.get("cycle_closing_edge_index") and
                 str(monitor.closure_defect) == receipt.get("closure_defect") and
-                str(monitor.l1_repair_distance) == receipt.get("l1_repair_distance")
+                str(monitor.l1_repair_distance) == receipt.get("l1_repair_distance") and
+                {k: str(v) for k, v in (monitor.dual_witness or {}).items()} == receipt.get("dual_witness") and
+                {k: str(v) for k, v in (monitor.potential or {}).items()} == receipt.get("potential")
             ),
         }
 
@@ -590,18 +638,16 @@ class BenchmarkReplayVerifier:
         """Verify Test 4 composable LGGG certification receipt."""
         monitor = StreamingFiberMonitor(scope_id="replay_test4")
         steps = receipt.get("steps", [])
+        steps_match = bool(steps)
         for s in steps:
-            monitor.observe(
-                state_id=s["state_id"],
-                report=s["report"],
-                query=s["query"],
-            )
+            res = monitor.observe(state_id=s["state_id"], report=s["report"], query=s["query"])
+            steps_match = steps_match and res["step_index"] == s["step_index"] and res["status"] == s["status"]
 
         return {
             "collision_detected": (monitor.collision is not None),
             "final_status": monitor.status,
             "matches_receipt": (
-                (monitor.collision is not None) == receipt.get("collision_detected") and
-                monitor.status == receipt.get("final_status")
+                steps_match and (monitor.collision is not None) == receipt.get("collision_detected") and
+                monitor.status == {"COMPOSABLE_LGGG": "NO_COLLISION_OBSERVED", "OBSTRUCTED_LGGR": "REPORT_INSUFFICIENT"}.get(receipt.get("final_status"), receipt.get("final_status"))
             ),
         }

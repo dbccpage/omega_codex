@@ -642,7 +642,7 @@ def check_archive_reproducibility(
     source = script.read_text(encoding="utf-8")
     if f'RELEASE_DATE = "{RELEASE_DATE}"' not in source:
         problems.append("archive producer does not bind the release date")
-    if 'ARCHIVE_NAME = f"{ROOT.name}_{RELEASE_DATE}.zip"' not in source:
+    if 'ARCHIVE_NAME = f"{PAPER_STEM}_{RELEASE_DATE}.zip"' not in source:
         problems.append("archive producer does not use the dated per-paper name")
 
     environment = dict(os.environ)
@@ -665,7 +665,7 @@ def check_archive_reproducibility(
         if archives[0].read_bytes() != archives[1].read_bytes():
             problems.append("two archive builds produced different bytes")
 
-        prefix = root_dir.name
+        prefix = PAPER_STEM
         expected = {f"{prefix}/{relative}" for relative in entries}
         expected.add(f"{prefix}/SHA256SUMS")
         with zipfile.ZipFile(archives[0]) as archive:

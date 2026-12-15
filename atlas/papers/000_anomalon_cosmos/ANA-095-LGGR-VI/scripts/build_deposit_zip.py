@@ -13,7 +13,8 @@ from pathlib import Path, PurePosixPath
 ROOT = Path(__file__).resolve().parent.parent
 SUMS = ROOT / "SHA256SUMS"
 RELEASE_DATE = "2026-10-15"
-ARCHIVE_NAME = f"{ROOT.name}_{RELEASE_DATE}.zip"
+PAPER_STEM = "lggr_vi_nonlinear_aggregation_and_adjoint_probing"
+ARCHIVE_NAME = f"{PAPER_STEM}_{RELEASE_DATE}.zip"
 ZIP_DATE = (2026, 10, 15, 0, 0, 0)
 PUBLIC_NOTEBOOKS = {
     "jupyter_notebooks/01_observation_blind_spots.ipynb",
@@ -119,7 +120,7 @@ def main(argv: list[str]) -> int:
     else:
         output = ROOT / ARCHIVE_NAME
     output.parent.mkdir(parents=True, exist_ok=True)
-    prefix = ROOT.name
+    prefix = PAPER_STEM
 
     with zipfile.ZipFile(
         output,
