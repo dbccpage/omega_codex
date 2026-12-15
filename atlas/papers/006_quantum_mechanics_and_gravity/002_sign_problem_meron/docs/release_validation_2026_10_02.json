@@ -85,7 +85,7 @@
         "failed": 0,
         "errors": 0
       },
-      "stdout_file": "docs/replay_2026_10_02/sealed_meron_cluster_solution.txt",
+      "stdout_file": "docs/sealed_meron_cluster_solution.txt",
       "packaged_stdout_sha256": "83d068e10674bcb8e83dd184203d7fbf7750ee23d9a8c40642941dabd3f154a4"
     },
     {
@@ -116,7 +116,7 @@
         "failed": 0,
         "errors": 0
       },
-      "stdout_file": "docs/replay_2026_10_02/sealed_pilot_evidence.txt",
+      "stdout_file": "docs/sealed_pilot_evidence.txt",
       "packaged_stdout_sha256": "a78752f7d340d2336b8fffb3b48851ce31a51d771351122b7a2b0b664ecd0079"
     },
     {
@@ -147,7 +147,7 @@
         "failed": 0,
         "errors": 0
       },
-      "stdout_file": "docs/replay_2026_10_02/sealed_space_bunny.txt",
+      "stdout_file": "docs/sealed_space_bunny.txt",
       "packaged_stdout_sha256": "3ff6a16a896957aa41dd859d03a0577e899d77706c9991c949f2cb6e68311f0e"
     },
     {
@@ -178,7 +178,7 @@
         "failed": 0,
         "errors": 0
       },
-      "stdout_file": "docs/replay_2026_10_02/sealed_witness_benchmark.txt",
+      "stdout_file": "docs/sealed_witness_benchmark.txt",
       "packaged_stdout_sha256": "8ddc6eebe5414d9b8469d98ef84bb2a5db6fa4c30083d92efd941f82c2d284f3"
     },
     {
@@ -206,7 +206,7 @@
         "failed": 0,
         "errors": 0
       },
-      "stdout_file": "docs/replay_2026_10_02/sealed_code_lint.txt",
+      "stdout_file": "docs/sealed_code_lint.txt",
       "packaged_stdout_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
     },
     {
@@ -233,7 +233,7 @@
         "failed": 0,
         "errors": 0
       },
-      "stdout_file": "docs/replay_2026_10_02/sealed_host_control.txt",
+      "stdout_file": "docs/sealed_host_control.txt",
       "packaged_stdout_sha256": "b8b677a575fbfa63b73c69bc096f1d3fa4a4e2ebf5ca730bb93f6fc05760eee2"
     },
     {
@@ -252,7 +252,7 @@
       "stdout_sha256": "89b9c539ef1d1bf3bb445a1fb3e45211e605bb66c50e56eb9b1ea5e859c316fd",
       "stdout_path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\10\\02\\01a0faf8-f202-7952-8288-6aec976dbdd0\\meron-audit\\pinned_lean_build.log",
       "name": "pinned_lean_build",
-      "stdout_file": "docs/replay_2026_10_02/pinned_lean_build.txt",
+      "stdout_file": "docs/pinned_lean_build.txt",
       "packaged_stdout_sha256": "89b9c539ef1d1bf3bb445a1fb3e45211e605bb66c50e56eb9b1ea5e859c316fd"
     },
     {
@@ -273,7 +273,7 @@
       "stdout_sha256": "c915384e01ff8703ac0a841efd494486582cfa28e6a951ae0e29b5223b44cb61",
       "stdout_path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\10\\02\\01a0faf8-f202-7952-8288-6aec976dbdd0\\meron-audit\\selected_named_census.log",
       "name": "selected_named_census",
-      "stdout_file": "docs/replay_2026_10_02/selected_named_census.txt",
+      "stdout_file": "docs/selected_named_census.txt",
       "packaged_stdout_sha256": "cc1c019b3cc1266b9176874eb73d10c3fe0ba7c6a1d728458f5f4157ce88d47d"
     },
     {
@@ -293,7 +293,7 @@
       "stdout_sha256": "04fb56fc755c3b84694e86a998369fff1093c930c2327db14b5dd6986aee1059",
       "stdout_path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\10\\02\\01a0faf8-f202-7952-8288-6aec976dbdd0\\meron-audit\\final_manuscript_build.log",
       "name": "final_manuscript_build",
-      "stdout_file": "docs/replay_2026_10_02/final_manuscript_build.txt",
+      "stdout_file": "docs/final_manuscript_build.txt",
       "packaged_stdout_sha256": "0116b876674bbb5496ecc94264941b8046a338f50f9bcd19b488b7b230c43172"
     },
     {
@@ -314,7 +314,7 @@
       "stdout_sha256": "3519361cc18029ff7cf8e743b3a163c79ac632c64ddfb173788e32afecb8b9a9",
       "stdout_path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\10\\02\\01a0faf8-f202-7952-8288-6aec976dbdd0\\meron-audit\\canonical_bound_full_census.log",
       "name": "canonical_bound_full_census",
-      "stdout_file": "docs/replay_2026_10_02/canonical_bound_full_census.txt",
+      "stdout_file": "docs/canonical_bound_full_census.txt",
       "packaged_stdout_sha256": "3519361cc18029ff7cf8e743b3a163c79ac632c64ddfb173788e32afecb8b9a9"
     }
   ],
@@ -327,7 +327,7 @@
   "expected_skip": "test_space_bunny.py retains its explicit paid live-probe skip",
   "witness_host_control": {
     "provider_calls": 0,
-    "result_file": "docs/witness_host_control_2026_10_02/results.json"
+    "result_file": "docs/results.json"
   },
   "new_live_trials": {
     "status": "NOT_RUN",
