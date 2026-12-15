@@ -1,5 +1,0 @@
-{
-  "republication_checklist": "PASS: 52/52 checks, 9/9 channels",
-  "legacy_release_checker": "REFUSED: expected omega_engine_atlas directory is absent in the base checkout; checker and inputs unchanged by benchmark PR",
-  "scope": "No release certification claimed"
-}
