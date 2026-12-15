@@ -1,0 +1,44 @@
+// L059: Quantum Field Theory
+// Domain: Physics — Path integrals, propagators, β-function, renormalization group
+// Dependency: L058 (Quantum Mechanics), L055 (Connections / Gauge Theory)
+//
+// Mapping:
+//   operator path_integral       -> Z = ∫ Dφ exp(iS[φ])
+//   operator propagator          -> G(x,y) = ⟨0|T φ(x)φ(y)|0⟩
+//   morphism beta_function       -> β(g) = μ dg/dμ, running coupling
+//   category QFTStructures       -> free/interacting, Feynman rules, LSZ
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Path Integral — Functional Integral
+// ////////////////////////////////////////////////////////////////////////////
+operator path_integral : FieldConfiguration -> FieldConfiguration where
+  path_integral(phi) = Z
+  proof stationary_phase : forall classical_limit, dominated_by_S_stationary
+  proof wick_rotation : forall Z_minkowski, rotate_to_euclidean_for_convergence
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Propagator — Two-Point Function
+// ////////////////////////////////////////////////////////////////////////////
+operator propagator : FieldConfiguration -> Real where
+  propagator(x, y) = G_x_y
+  proof feynman_propagator : forall free_field, G_eq_fourier_1_over_p_sq_minus_m_sq
+  proof spectral_representation : forall G, Kallen_Lehmann_with_positive_spectral_density
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Beta Function — Running Coupling
+// ////////////////////////////////////////////////////////////////////////////
+morphism beta_function : FieldConfiguration -> Real where
+  beta_function(g) = mu_dg_dmu
+  proof one_loop_phi4 : forall phi4, beta_eq_3g_sq_over_16pi_sq
+  proof asymptotic_freedom : forall nonabelian_gauge, beta_negative_at_weak_coupling
+  proof landau_pole : forall QED, coupling_diverges_at_finite_energy
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. QFT Structures
+// ////////////////////////////////////////////////////////////////////////////
+category QFTStructures where
+  object FreeField
+  object InteractingField
+  object FeynmanDiagram
+  proof lsz_reduction : forall S_matrix, relates_green_functions_to_scattering_amplitudes
+  proof ward_identity : forall gauge_symmetry, constrains_vertex_corrections

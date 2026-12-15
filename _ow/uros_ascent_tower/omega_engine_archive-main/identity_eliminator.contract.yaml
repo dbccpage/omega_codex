@@ -1,0 +1,93 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:identity_eliminator:v0.1.0
+title: Identity Eliminator Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: identity_eliminator
+  symbol: 'J(C, c, x, y, p) : C(x, y, p)'
+  ascii_symbol: identity_eliminator
+  notation: 'J(C, c, x, y, p) : C(x, y, p)'
+  domain:
+  - 'ambient_type: Type A over which identity is formed'
+  - 'motive: Type family C: Pi(a b: A). Id_A(a, b) -> Type'
+  - 'base_case: Term c: Pi(a: A). C(a, a, refl_a)'
+  - 'left_endpoint: Term x: A'
+  - 'right_endpoint: Term y: A'
+  - 'identity_proof: Term p: Id_A(x, y)'
+  - 'result_term: Term J(C, c, x, y, p): C(x, y, p)'
+  codomain:
+    description: 'An identity eliminator consists of: (1) a type A (the ambient type), (2) a motive C: (a: A) -> (b: A) -> Id_A(a, b) -> Type, (3) a base case c: (a: A) -> C(a, a, refl_a), (4) endpoints x, y: A, (5) an identity proof p: Id_A(x, y), and (6) the resulting term J(C, c, x, y, p): C(x, y, p).
+
+      '
+requirements:
+  required_structures:
+  - Motive C must be a well-typed dependent type family
+  - 'Base case c must have type Pi(a: A). C(a, a, refl_a)'
+  - J(C, c, x, x, refl_x) = c(x)
+  - 'J(C, c, x, y, p) : C(x, y, p)'
+  - Artifact hash must be correctly computed
+laws:
+- 'The motive C must be a well-typed dependent type family C: Pi(a b: A). Id_A(a, b) -> Type in the ambient type theory.
+
+  '
+- 'The base case c must be a term of type Pi(a: A). C(a, a, refl_a), i.e., it must produce a witness of the motive at reflexivity.
+
+  '
+- 'J(C, c, x, x, refl_x) = c(x) (definitional equality).  When the identity proof is refl, the eliminator reduces to the base case.
+
+  '
+- 'The result term J(C, c, x, y, p) must have type C(x, y, p).
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Terms in canonical normal form
+  - Type-checking is decidable and deterministic
+relationships:
+- urn:math:contract:IdentityType:v0.1.0 serves as Provides identity type Id_A(x, y) and reflexivity refl
+- urn:math:contract:Type:v0.1.0 serves as Provides the ambient type A and type universe
+negative_tests:
+- Motive is not a well-typed dependent type family
+- 'Base case does not have type Pi(a: A). C(a, a, refl_a)'
+- J(C, c, x, x, refl_x) != c(x)
+- Result term does not have type C(x, y, p)
+- Identity proof is not of type Id_A(x, y)
+doctrine:
+  summary: 'The identity eliminator (J-rule) is the elimination principle for the identity type Id_A(x, y) in dependent type theory.  Given a type family C: (a: A) -> (b: A) -> Id_A(a, b) -> Type (the motive) and a base case c: (a: A) -> C(a, a, refl_a), the eliminator produces a term J(C, c, x, y, p): C(x, y, p) for any proof p: Id_A(x, y).  The computation rule is J(C, c, x, x, refl_x) = c(x) (definitional equality). In homotopy type theory, J corresponds to path induction and is the basis for transport, apd, and all path algebra.  This contract manages the motive, base case, identity proof, and the resulting elimination term, with content-addressed hashing for replay determinism.'
+  non_role:
+  - Identity type formation is handled by the IdentityType contract
+  - Transport (substitution along paths) is a derived operation, not this contract
+  - Univalence axiom is separate from the J-rule
+  - Does not implement based path induction (a variant with one endpoint fixed)
+  - Higher inductive types and their eliminators are separate
+wip:
+- Should this contract support based path induction (with one endpoint fixed) as a variant?
+- Relationship to transport (subst) and congruence (ap) as derived operations
+- Whether to track definitional vs propositional equality in the computation rule
+- Connection to the encode-decode method for characterizing identity types
+- Higher-dimensional path induction (eliminating on higher paths) needs specification
+- This contract implements the J-rule (unbased path induction)
+- Based path induction is derivable from J but may warrant a separate contract for efficiency
+- The computation rule is stated as definitional equality; propositional equality is weaker
+- In HoTT, J is the main tool for deriving the groupoid structure of types

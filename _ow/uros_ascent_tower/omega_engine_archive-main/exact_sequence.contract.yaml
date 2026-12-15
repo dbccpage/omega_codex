@@ -1,0 +1,80 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:exact_sequence:v0.1.0
+title: Exact Sequence Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: exact_sequence
+  symbol: '... → A_{n-1} → A_n → A_{n+1} → ...'
+  ascii_symbol: exact_sequence
+  notation: '... → A_{n-1} → A_n → A_{n+1} → ...'
+  domain:
+  - 'object_sequence: ordered_object_list'
+  - 'map_sequence: ordered_map_list'
+  - 'index_set: index_set'
+  - 'coefficient_domain: field_or_ring'
+  - 'exactness_witness_table: index_to_witness_map'
+  - 'kernel_table: index_to_kernel_subobject_map'
+  - 'image_table: index_to_image_subobject_map'
+  codomain:
+    description: Ordered sequence of objects and maps with exactness at each internal object
+requirements:
+  required_structures:
+  - Adjacent maps are composable (codomain matches domain)
+  - Composition of adjacent maps is zero where exactness requires it
+  - At each internal object, image equals kernel
+  - Index set is well-formed and consistent with object/map sequences
+  - StructureArtifact hash is deterministic from inputs
+laws:
+- Adjacent maps are composable (target of map_i equals source of map_{i+1})
+- Composition of adjacent maps is zero (where exactness requires it)
+- At each internal object, image of incoming map equals kernel of outgoing map
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - All object and map data are fixed byte arrays
+  - Kernel and image computations are deterministic from canonical algorithms
+relationships:
+- urn:math:contract:LinearMap:v1.0.0 serves as map_sequence_structure
+- urn:math:contract:ImageKernel:v0.1.0 serves as image_and_kernel_computation
+- urn:math:contract:Field:v0.1.0 serves as coefficient_domain
+negative_tests:
+- Adjacent maps with mismatched domains/codomains must be rejected
+- Nonzero composition where exactness requires zero must be rejected
+- Image not contained in kernel must be rejected
+- Kernel not contained in image must be rejected
+- Artifact claiming authority or admissibility must be rejected
+doctrine:
+  summary: Sequence of objects and maps whose image equals kernel at each internal object. Exact sequences encode algebraic compatibility, kernel/image matching, long exact sequences, short exact sequences, and obstruction propagation. This contract defines the structure, validation, and witness requirements for exact sequences. The contract is purely structural and does not confer authority.
+  non_role:
+  - Specific long exact sequence or short exact sequence specializations (deferred)
+  - Snake lemma or diagram chasing (separate contracts)
+  - Spectral sequences (separate contracts)
+  - Non-algebraic exact sequences (deferred to future versions)
+wip:
+- Define short exact sequence and long exact sequence specializations
+- How to handle non-algebraic exact sequences?
+- Should we support diagram chasing or snake lemma as separate contracts?
+- Currently targets algebraic exact sequences only
+- Short exact sequence and long exact sequence specializations deferred
+- Snake lemma and diagram chasing are separate contracts
+- Spectral sequences are separate contracts

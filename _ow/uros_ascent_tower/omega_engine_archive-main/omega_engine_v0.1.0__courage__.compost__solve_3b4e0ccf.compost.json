@@ -1,0 +1,35 @@
+{
+  "original_file": "solve_3b4e0ccf.prompt",
+  "composted_at": "2026-03-07T04:23:56.676740+00:00",
+  "run_id": "3b4e0ccf-6208-46ad-805f-fb9393420f78",
+  "fingerprint": "f57f29ba4f4d1b90",
+  "failure_categories": [
+    "H^1 semantic detachment",
+    "H^2 formal bound violation",
+    "Proof by Trivialization"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.1,
+    "quality": 1.0,
+    "reason": "The proof is fundamentally unsound due to a fatally flawed physical model. It defines a weight function `W(C)` that is constant for all configurations of a given size, which trivializes the entire problem. In this model, any single-site flip preserves the weight, meaning every site is a 'meron'. This completely misrepresents the physics of meron clusters, which are specific, non-trivial, and often non-local degrees of freedom whose collective flip is a symmetry of the action.\n\nThe 'lemmas' are therefore proving trivial properties of a toy model that has no connection to the actual meron-cluster algorithm. The proof culminates in the absurd conclusion that the partition function is zero because its 'zero-meron sector' is empty. This fails to demonstrate the core result of the algorithm: the reduction of the partition function to a non-empty, positive-definite sum. The final lemma on positivity is an assertion based on a type label, not a mathematical derivation. The submission is a programmatic illustration of a conclusion, not a proof.",
+    "failure_modes": [
+      "H^1 semantic detachment",
+      "H^2 formal bound violation",
+      "Proof by Trivialization"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.7069606842356789,
+    "coherence": 0.8899129544290835,
+    "decidability": 0.2930393157643211,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 1.0,
+    "entropy_bits": 0.0,
+    "l1_coherence": 0.0
+  }
+}

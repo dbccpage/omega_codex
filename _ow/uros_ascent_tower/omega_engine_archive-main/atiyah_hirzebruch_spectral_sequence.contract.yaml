@@ -1,0 +1,72 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:atiyah_hirzebruch_spectral_sequence:v0.1.0
+title: Atiyah-Hirzebruch Spectral Sequence Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: spectral_sequence
+  symbol: E_r^{p,q} ⇒ E^{p+q}(X)
+  ascii_symbol: atiyah_hirzebruch_spectral_sequence
+  notation: E_r^{p,q} ⇒ E^{p+q}(X)
+  domain:
+  - 'space: space_X'
+  - 'spectrum: spectrum_E'
+  - 'e2_page: H^p(X; π_q(E))'
+  - 'target: E^{p+q}(X)'
+  codomain:
+    description: Spectral sequence computing generalized cohomology from ordinary cohomology
+requirements:
+  required_structures:
+  - X must be a valid space or CW complex
+  - E must be a valid spectrum
+  - E_2 page must equal H^*(X; π_*(E))
+  - Spectral sequence must converge to E^*(X)
+laws:
+- E_2^{p,q} = H^p(X; π_q(E))
+- Spectral sequence converges to E^{p+q}(X)
+- 'd_r: E_r^{p,q} → E_r^{p+r, q-r+1}'
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Validator and computation functions are content-addressed
+relationships:
+- urn:math:contract:SpectralSequence:v0.1.0 serves as base_spectral_sequence_structure
+- urn:math:contract:CohomologyTheory:v0.1.0 serves as defines_cohomology_groups
+- urn:math:contract:Spectrum:v0.1.0 serves as defines_spectrum_E
+negative_tests:
+- Invalid space must be rejected by space_validator
+- Invalid spectrum must be rejected by spectrum_validator
+- E_2 computation error must be rejected by e2_validator
+- Convergence failure must be rejected by convergence_validator
+doctrine:
+  summary: The Atiyah-Hirzebruch spectral sequence (AHSS) computes generalized cohomology E^*(X) from ordinary cohomology H^*(X; π_*(E)). It relates any cohomology theory to ordinary cohomology.
+  non_role:
+  - Twisted AHSS for twisted K-theory (deferred)
+  - Equivariant AHSS (deferred)
+  - Comparison with other spectral sequences (deferred)
+wip:
+- Twisted AHSS for twisted K-theory
+- Equivariant AHSS
+- Comparison with other spectral sequences
+- Basic AHSS structure defined
+- Twisted and equivariant versions deferred
+- Integration with other spectral sequence contracts pending

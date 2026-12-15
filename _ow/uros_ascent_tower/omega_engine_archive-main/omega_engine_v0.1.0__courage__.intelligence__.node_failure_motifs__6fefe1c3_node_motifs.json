@@ -1,0 +1,40 @@
+{
+  "run_id": "6fefe1c3-703b-410c-ba1f-e3a08ef16d40",
+  "timestamp": "2026-03-08T21:36:19.554940+00:00",
+  "fingerprint": "21a7ee4396685bd5",
+  "verdict": "COMPOSTED",
+  "node_failures": {
+    "1": {
+      "label": "//! l021: Point-Set Topology Formalism for UROS Ascent Tower\n//!\n//! This module",
+      "failure_modes": [
+        "Incorrectness",
+        "LogicalContradiction",
+        "MismatchedAbstraction",
+        "UnsoundFoundation"
+      ],
+      "begemot_origin": "//! l021"
+    },
+    "2": {
+      "label": "//! l021: Point-Set Topology for the UROS Ascent Tower.\n//!\n//! This module defi",
+      "failure_modes": [
+        "Incorrectness",
+        "LogicalContradiction",
+        "MismatchedAbstraction",
+        "UnsoundFoundation"
+      ],
+      "begemot_origin": "//! l021"
+    },
+    "3": {
+      "label": "//! l021.rs - Point-Set Topology for the UROS Ascent Tower\n//!\n//! This module p",
+      "failure_modes": [
+        "Incorrectness",
+        "LogicalContradiction",
+        "MismatchedAbstraction",
+        "UnsoundFoundation"
+      ],
+      "begemot_origin": "unknown"
+    }
+  },
+  "total_nodes": 4,
+  "total_failures": 12
+}

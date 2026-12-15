@@ -1,0 +1,34 @@
+{
+  "run_id": "b692fa6d-37e1-4511-a549-ab0852127d5b",
+  "timestamp": "2026-03-08T13:03:14.455106+00:00",
+  "fingerprint": "cbd8b906fe1df5d0",
+  "verdict": "COMPOSTED",
+  "node_failures": {
+    "1": {
+      "label": "//! A simple physics utility to compare kinetic energies.\n\n#![deny(unsafe_code)]",
+      "failure_modes": [
+        "floating-point precision",
+        "unspecified non-finite behavior"
+      ],
+      "begemot_origin": "unknown"
+    },
+    "2": {
+      "label": "//! A module for comparing the kinetic energy of objects.\n\n/// Compares the kine",
+      "failure_modes": [
+        "floating-point precision",
+        "unspecified non-finite behavior"
+      ],
+      "begemot_origin": "unknown"
+    },
+    "3": {
+      "label": "//! A utility for comparing the kinetic energy of physical objects.\n\n/// Compare",
+      "failure_modes": [
+        "floating-point precision",
+        "unspecified non-finite behavior"
+      ],
+      "begemot_origin": "unknown"
+    }
+  },
+  "total_nodes": 4,
+  "total_failures": 6
+}

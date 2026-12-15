@@ -1,0 +1,35 @@
+{
+  "original_file": "solve_b21b69a4.prompt",
+  "composted_at": "2026-03-05T07:29:55.080189+00:00",
+  "run_id": "b21b69a4-2c49-4b73-a151-87d741dc7d01",
+  "fingerprint": "ff1f4ef031d93cda",
+  "failure_categories": [
+    "type_mismatch",
+    "unprovable_lemma",
+    "invalid_proof_term"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.1,
+    "quality": 0.1,
+    "reason": "The formalization contains fatal type mismatches (applying a function of type V \u2192 \u211d to an element of W), mathematically false statements (missing positivity hypothesis in contractivity_forces_linear), and invalid proof terms (incorrect use of .symm).",
+    "failure_modes": [
+      "type_mismatch",
+      "unprovable_lemma",
+      "invalid_proof_term"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Definition",
+    "morphism_type": "MorphismType.Judge",
+    "entropy": 0.7545101571503182,
+    "coherence": 0.7225378787878788,
+    "decidability": 0.24548984284968178,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 0.80863209,
+    "entropy_bits": 0.72541032,
+    "l1_coherence": 2.74662215
+  }
+}

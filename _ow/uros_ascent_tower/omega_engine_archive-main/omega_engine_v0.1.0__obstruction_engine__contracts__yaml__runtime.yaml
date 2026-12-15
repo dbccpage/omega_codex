@@ -1,0 +1,229 @@
+# ─── Runtime Constraints (Non-Type) ──────────────────────────────────────────
+#
+# This file holds runtime constraints for traits, infrastructure, and
+# legacy subsystems. All BaseType entries have been moved to type.yaml.
+
+entries:
+
+# ── Contracts / Legacy ───────────────────────────────────────────────────────
+
+- id: RUN_CONTRACTS_CONTRACT_001
+  subject: ContractsContract
+  kind: RuntimeConstraint
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/contracts_contract.rs
+    descriptor_fn: contracts_contract_contract
+  validation:
+    rust_file: validation/missing/validation_contracts_contract.rs
+    property: contracts_contract_laws
+    witness: ContractsContractWitness
+    violation: ContractsContractViolation
+    violation_types:
+    - GENERIC_VIOLATION
+
+- id: RUN_CONTRACTS_002
+  subject: Contracts
+  kind: RuntimeConstraint
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/contract_contracts.rs
+    descriptor_fn: contracts_contract
+  validation:
+    rust_file: validation/missing/validation_contracts.rs
+    property: contracts_laws
+    witness: ContractsWitness
+    violation: ContractsViolation
+    violation_types:
+    - GENERIC_VIOLATION
+
+- id: RUN_NEMOTRON_004
+  subject: Nemotron
+  kind: RuntimeConstraint
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/contract_nemotron.rs
+    descriptor_fn: nemotron_contract
+  validation:
+    rust_file: validation/missing/validation_nemotron.rs
+    property: nemotron_laws
+    witness: NemotronWitness
+    violation: NemotronViolation
+    violation_types:
+    - GENERIC_VIOLATION
+
+- id: RUN_NEMOTRON_PROBLEM_CONTRACT_006
+  subject: NemotronProblemContract
+  kind: RuntimeConstraint
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/nemotron_problem_contract.rs
+    descriptor_fn: nemotron_problem_contract_contract
+  validation:
+    rust_file: validation/missing/validation_nemotron_problem_contract.rs
+    property: nemotron_problem_contract_laws
+    witness: NemotronProblemContractWitness
+    violation: NemotronProblemContractViolation
+    violation_types:
+    - GENERIC_VIOLATION
+
+# ── Traits ───────────────────────────────────────────────────────────────────
+
+- id: RUN_ANALYSIS_007
+  subject: Analysis
+  kind: RuntimeConstraint
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/traits/analysis.rs
+    descriptor_fn: analysis_contract
+  validation:
+    rust_file: validation/missing/validation_analysis.rs
+    property: analysis_laws
+    witness: AnalysisWitness
+    violation: AnalysisViolation
+    violation_types:
+    - GENERIC_VIOLATION
+
+- id: RUN_EXECUTION_008
+  subject: Execution
+  kind: RuntimeConstraint
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/traits/execution.rs
+    descriptor_fn: execution_contract
+  validation:
+    rust_file: validation/missing/validation_execution.rs
+    property: execution_laws
+    witness: ExecutionWitness
+    violation: ExecutionViolation
+    violation_types:
+    - GENERIC_VIOLATION
+
+- id: RUN_OPERATOR_009
+  subject: Operator
+  kind: RuntimeConstraint
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/traits/operator.rs
+    descriptor_fn: operator_contract
+  validation:
+    rust_file: validation/missing/validation_operator.rs
+    property: operator_laws
+    witness: OperatorWitness
+    violation: OperatorViolation
+    violation_types:
+    - EMPTY_PHI_PROFILE
+    - ZERO_ARITY
+    - ZERO_COMPLEXITY
+    - NON_FINITE_PHI
+    - INVALID_FEATURE_FLAGS
+
+# ── Validation Infrastructure ────────────────────────────────────────────────
+
+- id: RUN_ARTIFACT_029
+  subject: Artifact
+  kind: RuntimeConstraint
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/validation/artifact.rs
+    descriptor_fn: artifact_contract
+  validation:
+    rust_file: validation/missing/validation_artifact.rs
+    property: artifact_laws
+    witness: ArtifactWitness
+    violation: ArtifactViolation
+    violation_types:
+    - EMPTY_TEST_NAME
+    - INVALID_TIMESTAMP
+    - EMPTY_RUN_ID
+    - INVALID_VERDICT
+
+- id: RUN_DECISION_030
+  subject: Decision
+  kind: RuntimeConstraint
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/validation/decision.rs
+    descriptor_fn: decision_contract
+  validation:
+    rust_file: validation/missing/validation_decision.rs
+    property: decision_laws
+    witness: DecisionWitness
+    violation: DecisionViolation
+    violation_types:
+    - GENERIC_VIOLATION
+
+- id: RUN_REGISTRY_031
+  subject: Registry
+  kind: RuntimeConstraint
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/validation/registry.rs
+    descriptor_fn: registry_contract
+  validation:
+    rust_file: validation/missing/validation_registry.rs
+    property: registry_laws
+    witness: RegistryWitness
+    violation: RegistryViolation
+    violation_types:
+    - GENERIC_VIOLATION
+
+- id: RUN_TESTKIT_032
+  subject: Testkit
+  kind: RuntimeConstraint
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/validation/testkit.rs
+    descriptor_fn: testkit_contract
+  validation:
+    rust_file: validation/missing/validation_testkit.rs
+    property: testkit_laws
+    witness: TestkitWitness
+    violation: TestkitViolation
+    violation_types:
+    - GENERIC_VIOLATION
+
+- id: RUN_VALIDATOR_033
+  subject: Validator
+  kind: RuntimeConstraint
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/validation/validator.rs
+    descriptor_fn: validator_contract
+  validation:
+    rust_file: validation/missing/validation_validator.rs
+    property: validator_laws
+    witness: ValidatorWitness
+    violation: ValidatorViolation
+    violation_types:
+    - PHI_NON_DECREASING
+    - DIMENSION_MISMATCH
+    - NON_FINITE_PHI
+
+- id: RUN_VIOLATION_034
+  subject: Violation
+  kind: RuntimeConstraint
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/validation/violation.rs
+    descriptor_fn: violation_contract
+  validation:
+    rust_file: validation/missing/validation_violation.rs
+    property: violation_laws
+    witness: ViolationWitness
+    violation: ViolationViolation
+    violation_types:
+    - GENERIC_VIOLATION

@@ -1,0 +1,77 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:cofinal_shadow_authority:v0.1.0
+title: Cofinal Shadow Authority Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: isomorphism_witness
+  symbol: 'sigma: colim_J F ~-> colim_I F'
+  ascii_symbol: cofinal_shadow_authority
+  notation: 'sigma: colim_J F ~-> colim_I F'
+  domain:
+  - 'directed_system: directed poset (I, <=)'
+  - 'functor: diagram functor F: I -> C'
+  - 'cofinal_subset: subset J subseteq I satisfying the cofinality condition'
+  - 'shadow_map: canonical map sigma: colim_J F -> colim_I F'
+  codomain:
+    description: 'The carrier consists of a directed system (I, <=), a functor F: I -> C, a cofinal subset J subseteq I, and the shadow map sigma between the restricted and full colimits.
+
+      '
+requirements:
+  required_structures:
+  - The subset J must be cofinal in I
+  - The shadow map must be an isomorphism
+  - The indexing poset must be directed
+  - Same inputs always produce the same shadow map and verification
+laws:
+- For all i1, i2 in I, there exists i3 in I with i1 <= i3 and i2 <= i3
+- For all i in I, there exists j in J with i <= j
+- 'The canonical map sigma: colim_J F -> colim_I F is an isomorphism'
+- 'F preserves the directed structure: for i <= j, F(i <= j) is a valid morphism'
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Cofinal subset indices sorted canonically
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:CofinalShadowSystem:v0.1.0 serves as Provides the cofinal shadow system structure
+- urn:math:contract:Colimit:v0.1.0 serves as Provides colimit construction and universal property
+- urn:math:contract:Functor:v0.1.0 serves as Defines the diagram functor F
+negative_tests:
+- directed_system_id does not resolve
+- Subset fails the cofinality condition
+- Indexing poset is not directed
+- Shadow map is not invertible
+doctrine:
+  summary: 'A CofinalShadowAuthority formalizes the mathematical relationship between a cofinal subsystem and its finite shadow in a directed system. Given a directed system (I, <=) and a cofinal subset J subseteq I, the shadow map sigma: colim_{j in J} F(j) -> colim_{i in I} F(i) is an isomorphism whenever J is cofinal. This contract validates that the finite shadow (computed from J) faithfully captures the colimit information of the full system, ensuring no authority content is lost in the truncation to finite computation.'
+  non_role:
+  - This contract does not grant or verify operational authority
+  - This contract does not make admissibility decisions
+  - This contract does not handle non-directed systems
+  - This contract does not emit certificates or policy decisions
+wip:
+- How to handle pro-systems where the cofinality theorem requires additional conditions?
+- Should this contract track the 'loss ledger' of information lost in non-cofinal truncations?
+- What is the relationship to the continuum finite-shadow tower in CODA-CS?
+- The cofinality theorem is the core mathematical justification for finite shadow computation
+- Non-cofinal truncations produce a non-isomorphic shadow; the deficit should be tracked
+- This contract is mathematical only; operational authority is handled by separate governance layers

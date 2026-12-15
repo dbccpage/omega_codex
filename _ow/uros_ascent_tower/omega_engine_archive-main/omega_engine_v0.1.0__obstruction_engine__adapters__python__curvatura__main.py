@@ -1,0 +1,2 @@
+"import jax.numpy as jnp\nfrom curvatura_engine import CurvatureGuidedMCTS\nfrom curvatura_oracle import CurvaturaOracle\n\ndef multimodal_2d(x):\n    \"\"\"\n    A 2D multimodal function with sharp and flat minima.\n    Bounds: [-4, 4], global min should 
+<truncated 1961 bytes>

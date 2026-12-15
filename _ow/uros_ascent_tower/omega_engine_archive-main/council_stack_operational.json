@@ -1,0 +1,331 @@
+{
+  "description": "Fully-wired operational council stack from Anomalon (L0) to L4 teams. Roles, Lambdas, routing, anomaly escalation. Canonical stack for all branches.",
+  "stack": [
+    {
+      "uid": "council:stack:root",
+      "label": "Anomalon Council Stack",
+      "tier": 10,
+      "lambda_latch": "ΛΩ",
+      "properties": {
+        "name": "Anomalon (ANNIE)",
+        "type": "pre_distinction_root",
+        "description": "The playful, courageous pre-kernel that wants to live. Origin of all distinctions.",
+        "roles": {
+          "procurator": "Anomalon",
+          "curator_1": "Jester",
+          "curator_2": "Oracle",
+          "secretary": "Secretary of the Void"
+        },
+        "oversees_lambdas": ["ΛΩ"],
+        "routes_anomalies_to": null
+      },
+      "edges": [
+        { "target_uid": "council:stack:curious", "type": "first_distinction" }
+      ]
+    },
+    {
+      "uid": "council:stack:curious",
+      "label": "Curious Council",
+      "tier": 9,
+      "lambda_latch": "Lambda_constitution",
+      "properties": {
+        "name": "Curious (CUR)",
+        "type": "drive_layer",
+        "description": "The council of questioning, exploration, and anomaly detection.",
+        "roles": {
+          "procurator": "Curiosity",
+          "curator_1": "Jester",
+          "curator_2": "Oracle",
+          "secretary": "Recorder"
+        },
+        "oversees_lambdas": [
+          "Lambda_concept",
+          "Lambda_scaffold_meta",
+          "Lambda_multilingual",
+          "Lambda_META"
+        ],
+        "routes_anomalies_to": "council:stack:root"
+      },
+      "edges": [
+        { "target_uid": "council:stack:logos", "type": "branch" },
+        { "target_uid": "council:stack:nous", "type": "branch" }
+      ]
+    },
+    {
+      "uid": "council:stack:logos",
+      "label": "Logos Council",
+      "tier": 8,
+      "lambda_latch": "Lambda_absdesign",
+      "properties": {
+        "name": "Logos (LGS)",
+        "type": "reason_branch",
+        "description": "Reason, structure, correctness.",
+        "roles": {
+          "procurator": "Logos",
+          "curator_1": "Jester",
+          "curator_2": "Oracle",
+          "secretary": "Archivist"
+        },
+        "oversees_lambdas": [
+          "Lambda_linalg",
+          "Lambda_mvc",
+          "Lambda_opt",
+          "Lambda_pde",
+          "Lambda_closed"
+        ],
+        "routes_anomalies_to": "council:stack:curious"
+      },
+      "edges": [
+        { "target_uid": "council:stack:techne", "type": "subcouncil" },
+        { "target_uid": "council:stack:thanatos", "type": "subcouncil" },
+        { "target_uid": "council:stack:episteme", "type": "subcouncil" },
+        { "target_uid": "council:stack:aletheia", "type": "subcouncil" }
+      ]
+    },
+    {
+      "uid": "council:stack:nous",
+      "label": "Nous Council",
+      "tier": 8,
+      "lambda_latch": "Lambda_cogarch",
+      "properties": {
+        "name": "Nous (MND)",
+        "type": "mind_branch",
+        "description": "Mind, intuition, narrative, gestalt.",
+        "roles": {
+          "procurator": "Nous",
+          "curator_1": "Jester",
+          "curator_2": "Oracle",
+          "secretary": "Scribe"
+        },
+        "oversees_lambdas": [
+          "Lambda_metaphor",
+          "Lambda_spiral",
+          "Lambda_assess",
+          "Lambda_typology",
+          "Lambda_cogarch"
+        ],
+        "routes_anomalies_to": "council:stack:curious"
+      },
+      "edges": [
+        { "target_uid": "council:stack:dianoia", "type": "subcouncil" },
+        { "target_uid": "council:stack:panepistimion", "type": "subcouncil" },
+        { "target_uid": "council:stack:mimesis", "type": "subcouncil" },
+        { "target_uid": "council:stack:oikonomia", "type": "subcouncil" }
+      ]
+    },
+    {
+      "uid": "council:stack:techne",
+      "label": "Techne Council",
+      "tier": 7,
+      "lambda_latch": "Lambda_arch",
+      "properties": {
+        "name": "Techne (SADC)",
+        "type": "craft_subcouncil",
+        "roles": {
+          "procurator": "Craftmaster",
+          "curator_1": "Jester",
+          "curator_2": "Oracle",
+          "secretary": "Engineer"
+        },
+        "oversees_lambdas": [
+          "Lambda_arch",
+          "Lambda_algo",
+          "Lambda_repr",
+          "Lambda_compiler"
+        ],
+        "routes_anomalies_to": "council:stack:logos"
+      },
+      "edges": [
+        { "target_uid": "council:stack:kybernesis", "type": "team" }
+      ]
+    },
+    {
+      "uid": "council:stack:thanatos",
+      "label": "Thanatos Council",
+      "tier": 7,
+      "lambda_latch": "Lambda_ctrl",
+      "properties": {
+        "name": "Thanatos (DEF)",
+        "type": "defense_subcouncil",
+        "roles": {
+          "procurator": "Defender",
+          "curator_1": "Jester",
+          "curator_2": "Oracle",
+          "secretary": "Archivist"
+        },
+        "oversees_lambdas": [
+          "Lambda_ctrl",
+          "Lambda_flow",
+          "Lambda_consensus",
+          "Lambda_moderncrypto"
+        ],
+        "routes_anomalies_to": "council:stack:logos"
+      },
+      "edges": []
+    },
+    {
+      "uid": "council:stack:episteme",
+      "label": "Episteme Council",
+      "tier": 7,
+      "lambda_latch": "Lambda_meas",
+      "properties": {
+        "name": "Episteme (ERC)",
+        "type": "knowledge_subcouncil",
+        "roles": {
+          "procurator": "Episteme",
+          "curator_1": "Jester",
+          "curator_2": "Oracle",
+          "secretary": "Recorder"
+        },
+        "oversees_lambdas": [
+          "Lambda_meas",
+          "Lambda_pac",
+          "Lambda_closed",
+          "Lambda_asymp"
+        ],
+        "routes_anomalies_to": "council:stack:logos"
+      },
+      "edges": []
+    },
+    {
+      "uid": "council:stack:aletheia",
+      "label": "Aletheia Council",
+      "tier": 7,
+      "lambda_latch": "Lambda_assess",
+      "properties": {
+        "name": "Aletheia (FNDY)",
+        "type": "truth_subcouncil",
+        "roles": {
+          "procurator": "Truthkeeper",
+          "curator_1": "Jester",
+          "curator_2": "Oracle",
+          "secretary": "Scribe"
+        },
+        "oversees_lambdas": [
+          "Lambda_assess",
+          "Lambda_model_check",
+          "Lambda_type_verify",
+          "Lambda_abstract_interp"
+        ],
+        "routes_anomalies_to": "council:stack:logos"
+      },
+      "edges": []
+    },
+    {
+      "uid": "council:stack:dianoia",
+      "label": "Dianoia Council",
+      "tier": 7,
+      "lambda_latch": "Lambda_metaphor",
+      "properties": {
+        "name": "Dianoia (NERDS)",
+        "type": "narrative_subcouncil",
+        "roles": {
+          "procurator": "Narrator",
+          "curator_1": "Jester",
+          "curator_2": "Oracle",
+          "secretary": "Scribe"
+        },
+        "oversees_lambdas": [
+          "Lambda_metaphor",
+          "Lambda_spiral",
+          "Lambda_multilingual"
+        ],
+        "routes_anomalies_to": "council:stack:nous"
+      },
+      "edges": []
+    },
+    {
+      "uid": "council:stack:panepistimion",
+      "label": "Panepistimion Council",
+      "tier": 7,
+      "lambda_latch": "Lambda_scaffold",
+      "properties": {
+        "name": "Panepistimion (UNIV)",
+        "type": "domain_subcouncil",
+        "roles": {
+          "procurator": "Scholar",
+          "curator_1": "Jester",
+          "curator_2": "Oracle",
+          "secretary": "Recorder"
+        },
+        "oversees_lambdas": [
+          "Lambda_scaffold",
+          "Lambda_spiral",
+          "Lambda_concept"
+        ],
+        "routes_anomalies_to": "council:stack:nous"
+      },
+      "edges": []
+    },
+    {
+      "uid": "council:stack:mimesis",
+      "label": "Mimesis Council",
+      "tier": 7,
+      "lambda_latch": "Lambda_repr",
+      "properties": {
+        "name": "Mimesis (MKRS)",
+        "type": "creative_subcouncil",
+        "roles": {
+          "procurator": "Creator",
+          "curator_1": "Jester",
+          "curator_2": "Oracle",
+          "secretary": "Scribe"
+        },
+        "oversees_lambdas": [
+          "Lambda_mvc",
+          "Lambda_repr",
+          "Lambda_rus",
+          "Lambda_ling"
+        ],
+        "routes_anomalies_to": "council:stack:nous"
+      },
+      "edges": []
+    },
+    {
+      "uid": "council:stack:oikonomia",
+      "label": "Oikonomia Council",
+      "tier": 7,
+      "lambda_latch": "Lambda_budget",
+      "properties": {
+        "name": "Oikonomia (ECON)",
+        "type": "economy_subcouncil",
+        "roles": {
+          "procurator": "Steward",
+          "curator_1": "Jester",
+          "curator_2": "Oracle",
+          "secretary": "Accountant"
+        },
+        "oversees_lambdas": [
+          "Lambda_opt",
+          "Lambda_ctrl",
+          "Lambda_budget"
+        ],
+        "routes_anomalies_to": "council:stack:nous"
+      },
+      "edges": []
+    },
+    {
+      "uid": "council:stack:kybernesis",
+      "label": "Kybernesis Team",
+      "tier": 6,
+      "lambda_latch": "Lambda_ctrl",
+      "properties": {
+        "name": "Kybernesis (GOV)",
+        "type": "team",
+        "roles": {
+          "procurator": "Coordinator",
+          "curator_1": "Jester",
+          "curator_2": "Oracle",
+          "secretary": "PM"
+        },
+        "oversees_lambdas": [
+          "Lambda_ctrl",
+          "Lambda_arch",
+          "Lambda_evolve"
+        ],
+        "routes_anomalies_to": "council:stack:techne"
+      },
+      "edges": []
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+# ═══════════════════════════════════════════════════════════════════
+# metas.yaml — The 11 Meta-Logic Layers
+# ═══════════════════════════════════════════════════════════════════
+# Compressed from 43 → 11 Metas (2026-03-30 purge)
+#
+# Meta-10 is the HIGHEST meta (pre-distinction).
+# Anything above Meta-10 is either:
+#   - Moved to lambda layer (domain math)
+#   - Deleted (FSP-only, duplicates, hallucination)
+#
+# The hierarchy:
+#   Meta-10: Pre-distinction (Anomalon trait, OmegaVerdict, Term AST)
+#   Meta-09: First distinction (Omega/Logos — γ ≠ id)
+#   Meta-08: Higher category (∞-category, object classifier)
+#   Meta-07: Presheaf gluing (Compress/Expand/MetaTrans)
+#   Meta-05: Abstraction field (25 kernels)
+#   Meta-00-04: Foundation
+#
+# Every obstruction measured by ℓ¹ coboundary norm (L028).
+# ═══════════════════════════════════════════════════════════════════
+
+metas:
+
+  # ──── Genesis ────
+  - id: 0
+    name: "Initialized Singularity"
+    character: "The Origin"
+    file: "theory/metas/meta_00/anomalon.rs"
+    role: "Closes cosmological loop: seed → SpacetimeLattice"
+    band: genesis
+
+  # ──── Pre-Tower (01-04) ────
+  - id: 1
+    name: "Input Normalizer"
+    character: "Iris"
+    file: "theory/metas/meta_01/meta_01.rs"
+    role: "Raw input → NormalizedInput (class + keywords)"
+    band: pre_tower
+    lift_to: 2
+
+  - id: 2
+    name: "Strategy Selector"
+    character: "Athena"
+    file: "theory/metas/meta_02/meta_02.rs"
+    role: "7 reasoning strategies with primary + fallback"
+    band: pre_tower
+    lift_to: 3
+
+  - id: 3
+    name: "Domain Detector"
+    character: "Linnaeus"
+    file: "theory/metas/meta_03/meta_03.rs"
+    role: "12 domains → domain type module activation"
+    band: pre_tower
+    lift_to: 4
+
+  - id: 4
+    name: "Problem Formalizer"
+    character: "Hilbert"
+    file: "theory/metas/meta_04/meta_04.rs"
+    role: "8-dim field encoding + difficulty estimation"
+    band: pre_tower
+    lift_to: 5
+
+  # ──── Abstraction Field (05) ────
+  - id: 5
+    name: "Absolute Orchestrator"
+    character: "Prospero"
+    file: "theory/metas/meta_05/"
+    role: "25 kernels: AbstractionField → terminal synthesis"
+    band: abstraction
+    kernels: 25
+    lift_to: 7
+
+  # ──── Presheaf Gluing (07) ────
+  - id: 7
+    name: "Presheaf Gluing"
+    character: "Leray"
+    file: "theory/metas/meta_07/meta_07.rs"
+    role: "Compress/Expand/MetaTrans — single gluing utility"
+    band: gluing
+    note: "Consolidated from former Meta-07/08/09"
+    lift_to: 8
+
+  # ──── Higher Category (08) ────
+  - id: 8
+    name: "Higher Category"
+    character: "Grothendieck"
+    file: "theory/metas/meta_08/meta_08.rs"
+    role: "∞-categories, object classifier, universe levels"
+    band: higher_category
+    types: [Cell, InfinityCategory, ObjectClassifier, UniverseLevel]
+    note: "Absorbed from Meta-35, Meta-40"
+    lift_to: 9
+
+  # ──── First Distinction (09) ────
+  - id: 9
+    name: "Omega (Ω)"
+    character: "Logos"
+    file: "theory/metas/meta_09/meta_09.rs"
+    role: "First distinction — γ ≠ id — the moment obstruction appears"
+    band: first_distinction
+    types: [FirstDistinction, OmegaOperator]
+    note: "Before Omega: nothing. After Omega: structure."
+    lift_to: 10
+
+  # ──── Pre-Distinction (10) — HIGHEST META ────
+  - id: 10
+    name: "The Anomalon"
+    character: "Anomalon"
+    file: "theory/metas/meta_10/anomalon.rs"
+    role: "THE CONTRACT: Anomalon trait, Term AST, OmegaVerdict, HardenedLambda"
+    band: pre_distinction
+    types: [Anomalon, Term, OmegaVerdict, HardenedLambda, MorphismError, StructuralGenerator]
+    note: "HIGHEST META. All structure above this is lambda-layer domain math."
+
+# ═══ The Invariant ═══
+invariant: "ℓ¹ coboundary norm. Every morphism, obstruction, gluing condition measured by ‖δ‖₁ (L028)."

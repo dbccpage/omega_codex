@@ -1,0 +1,81 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:rewrite_trace:v0.1.0
+title: Rewrite Trace Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: rewrite_trace
+  symbol: t_0 ->_{l_1,p_1} t_1 -> ... -> t_n
+  ascii_symbol: rewrite_trace
+  notation: t_0 ->_{l_1,p_1} t_1 -> ... -> t_n
+  domain:
+  - 'initial_term: t_0 (starting term)'
+  - 'steps: [(l_i, p_i, sigma_i)] (ordered rewrite steps)'
+  - 'final_term: t_n (ending term)'
+  - 'length: n (number of rewrite steps)'
+  - 'signature: Sigma (term signature, shared with all laws)'
+  codomain:
+    description: 'A tuple (t_0, steps, t_n) where t_0 is the initial term, steps is an ordered sequence of (law, position, substitution) triples, and t_n is the final term.
+
+      '
+requirements:
+  required_structures:
+  - Initial term t_0 must be well-formed over signature Sigma
+  - Each rewrite step must be a valid application of the cited law
+  - Output of each step must equal input of the next step
+  - Final term must be the result of applying all steps to initial term
+  - Replaying the trace from t_0 must produce identical t_n
+laws:
+- Each step (l_i, p_i, sigma_i) is a valid application of law l_i -> r_i
+- Output of step i equals input of step i+1
+- t_0 is a well-formed term over Sigma
+- t_n is the result of applying all steps sequentially to t_0
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Term rewriting is deterministic given (law, position, substitution)
+  - Step sequencing is deterministic
+  - All terms use canonical serialization
+relationships:
+- urn:math:contract:RewriteLaw:v0.1.0 serves as defines_individual_rewrite_laws_applied_in_trace
+negative_tests:
+- Initial term not valid over Sigma must be rejected
+- Step where law does not match at position must be rejected
+- Chain where output of step i != input of step i+1 must be rejected
+- Claimed final term not matching computed result must be rejected
+- Trace artifact claiming authority must be rejected
+- Trace artifact claiming admissibility must be rejected
+doctrine:
+  summary: 'A RewriteTrace is a finite sequence of rewrite steps t_0 ->_{l_1,p_1} t_1 ->_{l_2,p_2} ... ->_{l_n,p_n} t_n recording the complete derivation path from initial term t_0 to final term t_n. Each step records which rewrite law l_i was applied, at which position p_i in the term, and with which substitution sigma_i. The trace provides full replayability: given the initial term and the trace, the final term can be deterministically reconstructed.'
+  non_role:
+  - Choosing which rewrite path to take (strategy selection)
+  - Optimality of the rewrite sequence
+  - Policy on acceptable derivation lengths
+  - Customer-facing claims about rewrite outcomes
+wip:
+- Should traces support compression for long derivations?
+- How to represent parallel rewrite steps (non-overlapping positions)?
+- Should traces be composable (concatenation of traces)?
+- Currently assumes sequential step application
+- Parallel rewrite steps deferred to future version
+- Trace compression deferred
+- Trace composition (concat) is straightforward but not yet formalized

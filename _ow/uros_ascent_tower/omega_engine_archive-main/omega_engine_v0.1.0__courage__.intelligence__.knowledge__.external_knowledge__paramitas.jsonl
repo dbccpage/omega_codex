@@ -1,0 +1,6 @@
+{"paramita_id": 1, "paramita_name": "Generosity", "sanskrit_term": "Dana", "ordinal": 1, "description": "Giving of material, dharma, fearlessness", "practice_methods": null, "h_weight": 0.5, "f_weight": 0.3, "s_weight": 0.8}
+{"paramita_id": 2, "paramita_name": "Ethics", "sanskrit_term": "Shila", "ordinal": 2, "description": "Moral discipline", "practice_methods": null, "h_weight": 0.5, "f_weight": 0.7, "s_weight": 0.6}
+{"paramita_id": 3, "paramita_name": "Patience", "sanskrit_term": "Kshanti", "ordinal": 3, "description": "Forbearance, tolerance", "practice_methods": null, "h_weight": 0.4, "f_weight": 0.6, "s_weight": 0.7}
+{"paramita_id": 4, "paramita_name": "Energy", "sanskrit_term": "Virya", "ordinal": 4, "description": "Diligence, effort", "practice_methods": null, "h_weight": 0.8, "f_weight": 0.5, "s_weight": 0.5}
+{"paramita_id": 5, "paramita_name": "Concentration", "sanskrit_term": "Dhyana", "ordinal": 5, "description": "Meditative absorption", "practice_methods": null, "h_weight": 0.7, "f_weight": 0.4, "s_weight": 0.7}
+{"paramita_id": 6, "paramita_name": "Wisdom", "sanskrit_term": "Prajna", "ordinal": 6, "description": "Insight into emptiness", "practice_methods": null, "h_weight": 0.9, "f_weight": 0.3, "s_weight": 0.7}

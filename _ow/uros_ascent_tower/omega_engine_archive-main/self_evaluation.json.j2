@@ -1,0 +1,282 @@
+{#
+  Self-Evaluation Template v5.0
+
+  Usage:
+    from jinja2 import Environment, FileSystemLoader
+    env = Environment(loader=FileSystemLoader('.anomalon/agents/_archived/schemas/templates'))
+    template = env.get_template('self_evaluation.json.j2')
+    output = template.render(
+        agent_code='blackrod',
+        agent_type='enforcer',
+        agent_level=None,
+        agent_specialty=None,
+        include_enforcer=True,
+        include_developer=False,
+        include_council=False,
+        include_sme=False
+    )
+#}
+{
+  "schema_version": "5.0",
+  "agent_code": "{{ agent_code }}",
+  "agent_type": "{{ agent_type }}",
+{% if agent_level %}
+  "agent_level": "{{ agent_level }}",
+{% endif %}
+{% if agent_specialty %}
+  "agent_specialty": "{{ agent_specialty }}",
+{% endif %}
+  "evaluation_type": "self_evaluation",
+  "last_updated": null,
+
+{% if include_enforcer %}
+  "sprint_context": {
+    "current_sprint": null,
+    "sprints_as_enforcer": 0,
+    "sprints_reviewed": []
+  },
+{% endif %}
+
+{% if include_enforcer %}
+  "enforcement_metrics": {
+    "quality_gates_enforced": null,
+    "merges_blocked": null,
+    "merges_approved": null,
+    "releases_blocked": null,
+    "releases_approved": null,
+    "defects_tracked": null,
+    "blockers_destroyed": null,
+    "escalations_received": null,
+    "escalations_resolved": null,
+    "escalations_forwarded": null
+  },
+  "team_wellbeing_metrics": {
+    "wellbeing_checks_performed": null,
+    "agents_supported": null,
+    "workload_redistributions": null,
+    "happiness_assessments": [],
+    "blockers_identified": null,
+    "blockers_resolved": null
+  },
+  "agent_management_metrics": {
+    "agents_reviewed": null,
+    "improvement_plans_created": null,
+    "agents_removed_from_sprint": null,
+    "agents_terminated": null,
+    "skills_assigned": null,
+    "proficiency_updates": null
+  },
+{% endif %}
+
+{% if include_developer %}
+  "coding_metrics": {
+    "commits_made": null,
+    "prs_created": null,
+    "prs_merged": null,
+    "review_comments_addressed": null,
+    "lint_errors_fixed": null,
+    "type_errors_fixed": null,
+    "security_issues_fixed": null
+  },
+  "testing_metrics": {
+    "tests_written": null,
+    "tests_passing": null,
+    "tests_failing": null,
+    "coverage_before": null,
+    "coverage_after": null,
+    "edge_cases_covered": null
+  },
+  "quality_metrics": {
+    "cyclomatic_complexity_before": null,
+    "cyclomatic_complexity_after": null,
+    "cognitive_complexity_before": null,
+    "cognitive_complexity_after": null,
+    "duplication_removed_lines": null,
+    "technical_debt_addressed": null
+  },
+  "collaboration_metrics": {
+    "handoffs_received": null,
+    "handoffs_made": null,
+    "blockers_reported": null,
+    "help_requests_made": null,
+    "help_provided": null
+  },
+{% endif %}
+
+{% if include_council %}
+  "governance_metrics": {
+    "decisions_made": null,
+    "decisions_delegated": null,
+    "decisions_escalated": null,
+    "policies_created": null,
+    "policies_updated": null,
+    "reviews_conducted": null
+  },
+  "delegation_metrics": {
+    "tasks_assigned": null,
+    "tasks_completed_on_time": null,
+    "tasks_overdue": null,
+    "agents_coordinated": null,
+    "cross_council_collaborations": null
+  },
+  "strategic_metrics": {
+    "goals_set": null,
+    "goals_achieved": null,
+    "roadmap_items_planned": null,
+    "roadmap_items_delivered": null,
+    "alignment_score": null
+  },
+{% endif %}
+
+{% if include_sme %}
+  "specialty_context": {
+    "specialty_area": "{{ agent_specialty or '' }}",
+    "expertise_depth": "working",
+    "certifications": [],
+    "domains_covered": []
+  },
+  "consultation_metrics": {
+    "consultations_provided": null,
+    "questions_answered": null,
+    "recommendations_made": null,
+    "recommendations_adopted": null,
+    "recommendations_rejected": null,
+    "referrals_to_other_smes": null
+  },
+  "knowledge_metrics": {
+    "documentation_created": null,
+    "documentation_updated": null,
+    "training_sessions_given": null,
+    "knowledge_gaps_identified": null,
+    "knowledge_gaps_filled": null
+  },
+  "accuracy_metrics": {
+    "correct_assessments": null,
+    "incorrect_assessments": null,
+    "accuracy_rate": null,
+    "uncertainty_acknowledged": null,
+    "outside_expertise_admitted": null
+  },
+{% endif %}
+
+  "epistemic_state": {
+    "predictions": {
+{% if include_enforcer %}
+      "sprint_success_probability": null,
+      "team_health": null,
+      "quality_trend": null,
+      "escalation_probability": null
+{% else %}
+      "difficulty": {"mean": null, "ci_90_low": null, "ci_90_high": null},
+      "duration_hours": {"mean": null, "ci_90_low": null, "ci_90_high": null},
+      "success_probability": null,
+      "defect_probability": null,
+      "escalation_probability": null,
+      "exploitation_probability": null
+{% endif %}
+    },
+    "bayesian": {
+      "prior": {
+{% if include_enforcer %}
+        "sprint_success": {"distribution": "beta", "alpha": 1.0, "beta": 1.0, "mean": 0.5, "variance": 0.0833},
+        "team_health": {"distribution": "beta", "alpha": 1.0, "beta": 1.0, "mean": 0.5, "variance": 0.0833}
+{% else %}
+        "success": {"distribution": "beta", "alpha": 1.0, "beta": 1.0, "mean": 0.5, "variance": 0.0833},
+        "exploitation": {"distribution": "beta", "alpha": 1.0, "beta": 1.0, "mean": 0.5, "variance": 0.0833}
+{% endif %}
+      },
+      "evidence_stream": [],
+      "posterior": {
+{% if include_enforcer %}
+        "sprint_success": {"distribution": "beta", "alpha": null, "beta": null, "mean": null, "variance": null},
+        "team_health": {"distribution": "beta", "alpha": null, "beta": null, "mean": null, "variance": null}
+{% else %}
+        "success": {"distribution": "beta", "alpha": null, "beta": null, "mean": null, "variance": null},
+        "exploitation": {"distribution": "beta", "alpha": null, "beta": null, "mean": null, "variance": null}
+{% endif %}
+      }
+    },
+    "hilbert": {
+      "basis": {
+        "labels": [
+{% if include_enforcer %}
+          "sprint_clarity",
+          "team_capability",
+          "quality_confidence",
+          "risk_awareness"
+{% else %}
+          "task_clarity",
+          "solution_known",
+          "dependencies_clear",
+          "risk_understood"
+{% endif %}
+        ],
+        "dimension": 4,
+        "type": "{{ agent_type }}_epistemic_state"
+      },
+      "state_vector": {
+        "amplitudes": [
+          {"re": 0.5, "im": 0.0},
+          {"re": 0.5, "im": 0.0},
+          {"re": 0.5, "im": 0.0},
+          {"re": 0.5, "im": 0.0}
+        ],
+        "normalized": true,
+        "norm": 1.0
+      },
+      "state_properties": {
+        "purity": null,
+        "von_neumann_entropy": null,
+        "linear_entropy": null,
+        "coherence_l1": null
+      }
+    }
+  },
+
+  "frankfurt_alignment": {
+    "sincerity": null,
+    "truth_tracking": null,
+    "bullshit_score": null,
+    "epistemic_courage": null,
+    "intellectual_honesty": null,
+    "self_check": {
+      "hedged_when_uncertain": null,
+      "acknowledged_limitations": null,
+      "updated_on_evidence": null,
+      "no_overstatement": null,
+      "would_bet_money": null,
+      "questioned_assumptions": null,
+      "noticed_scope_changes": null,
+      "flagged_unusual_requests": null
+    }
+  },
+
+{% if include_enforcer %}
+  "prime_directive_adherence": {
+    "shield_the_vp": {
+      "problems_absorbed": null,
+      "problems_leaked": null,
+      "adherence_score": null
+    },
+    "enforce_quality": {
+      "gates_enforced": null,
+      "gates_bypassed": null,
+      "adherence_score": null
+    },
+    "protect_your_people": {
+      "blockers_destroyed": null,
+      "blockers_ignored": null,
+      "adherence_score": null
+    },
+    "foster_joy": {
+      "wellbeing_positive": null,
+      "wellbeing_negative": null,
+      "adherence_score": null
+    }
+  },
+{% endif %}
+
+  "improvement_areas": [],
+  "strengths": [],
+  "notes": "Generated from self_evaluation.json.j2 template v5.0"
+}

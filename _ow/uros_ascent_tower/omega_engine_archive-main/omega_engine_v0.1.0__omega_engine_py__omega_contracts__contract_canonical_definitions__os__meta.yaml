@@ -1,0 +1,251 @@
+schema_version: "1.0.0"
+contract_id: "os:meta"
+name: "Meta Contract"
+version: "1.0.0"
+
+kind: "os_doctrine_contract"
+status: "active_doctrine"
+enforcement_status: "partially_enforced"
+
+description: >
+  A MetaRule is a total, deterministic structural classifier over typed
+  operator-level artifacts, traces, plans, candidates, or carrier descriptions.
+  It produces typed admissibility, composability, rewrite, rejection, or
+  MetaLift-plan judgments. Meta executes strictly read-only over state,
+  operators, traces, and candidates. It may propose explicit carrier extension
+  as a detached MetaLiftPlan, but it must not execute carrier mutation,
+  terminalize, authorize, certify, compute canonical functionals, or run an
+  Engine loop.
+
+layer: "OS"
+module_path: "meta"
+
+governs:
+  - "meta/**"
+  - "operators/meta/**"
+  - "omega_*/*meta*.rs"
+
+does_not_govern:
+  - "operators/lambdas/**"
+  - "operators/reducers/**"
+  - "operators/transforms/**"
+  - "generators/**"
+  - "constructors/**"
+  - "omega_functional/**"
+  - "omega_homological/**"
+  - "omega_lifts/**"
+  - "omega_certifiers/**"
+  - "omega_replay/**"
+  - "omega_id_run/**"
+  - "omega_pipeline/**"
+  - "omega_engines/**"
+
+claims:
+  - id: "OP-L0-META"
+    description: "Meta is a read-only orchestration rule-set layer evaluating existing operators, traces, plans, and candidates."
+    status: "active"
+    provenance: "Operator OS Doctrine"
+
+  - id: "META-NO-EXECUTION"
+    description: "Meta emits judgments or plans; it does not execute operators, engines, repairs, or lifts."
+    status: "active"
+    provenance: "Operator OS Doctrine"
+
+  - id: "META-LIFT-PLAN-ONLY"
+    description: "Meta may propose a detached MetaLiftPlan, but carrier extension is executed only by the lift/engine boundary."
+    status: "active"
+    provenance: "Operator OS Doctrine"
+
+  - id: "META-NO-AUTH"
+    description: "Meta judgments, rewrites, plans, and lift proposals cannot mint authority."
+    status: "active"
+    provenance: "Operator OS Doctrine"
+
+rules:
+  authority_effect: "none"
+  mutation: "forbidden"
+  canonical_functional_computation: "forbidden"
+  terminalize: "forbidden"
+  certify: "forbidden"
+  execute: "forbidden"
+  carrier_mutation: "forbidden"
+  lift_execution: "forbidden"
+  engine_loop: "forbidden"
+  runtime_orchestration: "forbidden"
+  search: "forbidden_except_declared_finite_structural_classification"
+  deterministic: true
+  total_over_admitted_domain: true
+  stateless: true
+  read_only: true
+  typed_failure_required: true
+  detached_plan_output_required: true
+
+allowed:
+  - "read admitted operator descriptors"
+  - "read immutable traces"
+  - "read detached generated candidates"
+  - "read declared carrier descriptions"
+  - "classify structural admissibility"
+  - "classify typed composability"
+  - "classify rewrite admissibility"
+  - "emit deterministic execution plan"
+  - "emit detached MetaLiftPlan"
+  - "emit typed refusal"
+  - "emit structural rejection reason"
+  - "attach non-authoritative provenance"
+
+forbidden:
+  - "compute Φ₁"
+  - "compute Γ₂"
+  - "compute R_cl"
+  - "compute Ξ"
+  - "call Phi1Functional"
+  - "call Gamma2Functional"
+  - "call XiFunctional"
+  - "classify trichotomy"
+  - "mint CertifiedAuthority"
+  - "call CertifiedAuthority::certify"
+  - "call authority_from_outcome_f13"
+  - "call terminalize"
+  - "emit AuthorityEffect::Authorize"
+  - "execute operator"
+  - "execute engine"
+  - "apply lift"
+  - "mutate carrier"
+  - "mutate state"
+  - "accept candidate as runtime state"
+  - "rank by canonical functionals"
+  - "run adaptive search"
+  - "iterate until convergence"
+  - "perform MCTS"
+  - "perform IO"
+  - "return opaque string-only failure"
+  - "return None as failure"
+
+judgment_shape:
+  preferred: "Result<MetaJudgment, MetaFailure>"
+  allowed_judgments:
+    - "Admissible"
+    - "Inadmissible"
+    - "Composable"
+    - "NotComposable"
+    - "RewriteAllowed"
+    - "RewriteRejected"
+    - "MetaLiftPlan"
+    - "TypedRefusal"
+  notes:
+    - "Admissible does not mean executed."
+    - "Composable does not mean composed."
+    - "MetaLiftPlan does not mean lift executed."
+    - "RewriteAllowed does not mean authority."
+
+meta_lift_plan:
+  detached: true
+  execution_owner: "omega_lifts_or_engine"
+  required_fields:
+    - "source_ref"
+    - "obstruction_ref"
+    - "carrier_before_ref"
+    - "proposed_carrier_after_descriptor"
+    - "declared_lift_rule"
+    - "rollback_requirements"
+    - "validation_requirements"
+    - "authority_effect_none"
+  must_not_include:
+    - "executed_state"
+    - "CertifiedAuthority"
+    - "terminal_status_authorized"
+
+failure_shape:
+  enum: "MetaFailure"
+  required_variants:
+    - "OutsideAdmittedDomain"
+    - "MalformedOperatorDescriptor"
+    - "MalformedTrace"
+    - "MalformedCandidate"
+    - "CompositionTypeMismatch"
+    - "CarrierChangeRequiresLiftPlan"
+    - "LiftPlanPreconditionsMissing"
+    - "RewriteRuleNotApplicable"
+    - "NonFiniteInput"
+
+composition_firewall:
+  closure_claim_status: "not_proven"
+  generativity_claim_status: "not_proven"
+  notes:
+    - "Meta may classify typed composition."
+    - "Meta does not prove operator closure."
+    - "Meta does not prove operators arise from obstruction management."
+    - "Meta does not execute generator tapes."
+    - "String-level composition is not executable composition."
+
+validator_requirements:
+  forbidden_substrings:
+    - "CertifiedAuthority"
+    - "authority_from_outcome_f13"
+    - "terminalize"
+    - "mint_authority"
+    - "Phi1Functional"
+    - "Gamma2Functional"
+    - "XiFunctional"
+    - "classify_exact"
+    - "ExactRepair"
+    - "AuthorityEffect::Authorize"
+    - "apply_lift"
+    - "execute_lift"
+    - "mutate_state"
+    - "mutate_carrier"
+    - "run_engine"
+    - "while "
+    - "loop "
+    - "thread_rng"
+    - "rand::"
+    - "std::fs"
+    - "File::"
+    - "unwrap()"
+    - "expect("
+  required_patterns:
+    - "Result<"
+    - "MetaFailure"
+  required_tests:
+    - "meta_is_deterministic"
+    - "meta_is_read_only"
+    - "meta_outputs_judgment_or_plan"
+    - "meta_does_not_execute_plan"
+    - "meta_lift_is_detached_plan_only"
+    - "meta_does_not_compute_functionals"
+    - "meta_does_not_mint_authority"
+    - "meta_rejects_type_mismatch"
+
+lean_obligations:
+  - id: "META-L0"
+    theorem: "Meta judgments are read-only classifications over admitted descriptors/traces/candidates."
+    status: "needed"
+
+  - id: "META-L1"
+    theorem: "MetaLiftPlan is detached and does not mutate carrier."
+    status: "needed"
+
+  - id: "META-L2"
+    theorem: "Meta composability judgment does not imply execution."
+    status: "needed"
+
+  - id: "META-L3"
+    theorem: "Meta rewrite admissibility does not imply authority."
+    status: "needed"
+
+  - id: "META-L4"
+    theorem: "Meta cannot mint authority."
+    status: "needed"
+
+  - id: "META-L5"
+    theorem: "Meta does not prove operator closure or generativity."
+    status: "needed"
+
+notes:
+  - "Meta is not an Engine."
+  - "Meta is not a Generator."
+  - "Meta is not a Certifier."
+  - "Meta is not a Functional."
+  - "Meta may propose lift plans, but it may not execute lifts."
+  - "Carrier extension requires explicit lift/engine validation and rollback."

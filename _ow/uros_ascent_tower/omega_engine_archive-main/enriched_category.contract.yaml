@@ -1,0 +1,83 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:enriched_category:v0.1.0
+title: Enriched Category Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: enriched_category
+  symbol: C enriched over V, with C(A,B) ∈ Ob(V)
+  ascii_symbol: enriched_category
+  notation: C enriched over V, with C(A,B) ∈ Ob(V)
+  domain:
+  - 'objects: collection of object identifiers'
+  - 'hom_objects: mapping (A,B) → C(A,B) ∈ Ob(V)'
+  - 'compositions: morphisms c_{A,B,C}: C(B,C) ⊗ C(A,B) → C(A,C) in V'
+  - 'identities: morphisms j_A: I → C(A,A) in V'
+  codomain:
+    description: 'A V-enriched category C consists of a collection of objects Ob(C), hom-objects C(A,B) ∈ Ob(V) for each pair of objects, composition morphisms in V, and identity morphisms in V.
+
+      '
+requirements:
+  required_structures:
+  - The base monoidal category V must exist and be valid
+  - All hom-objects C(A,B) must be objects in V
+  - All composition morphisms c_{A,B,C} must be morphisms in V with correct domain/codomain
+  - All identity morphisms j_A must be morphisms I → C(A,A) in V
+  - Enriched associativity diagram commutes for all quadruples of objects
+  - Enriched left and right unit laws hold for all pairs of objects
+laws:
+- 'For all objects A, B, C, D, the associativity diagram commutes: c ∘ (id ⊗ c) ∘ α = c ∘ (c ⊗ id) where α is the associator of V.
+
+  '
+- 'For all objects A, B, composition with identity satisfies: c ∘ (id ⊗ j) = ρ where ρ is the right unitor of V.
+
+  '
+- 'For all objects A, B, composition with identity satisfies: c ∘ (j ⊗ id) = λ where λ is the left unitor of V.
+
+  '
+replay:
+  requirements:
+  - Mappings serialized in canonical order
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Validators are content-addressed
+relationships:
+- urn:math:contract:MonoidalCategory:v0.1.0 serves as Base monoidal category V providing hom-objects and tensor structure
+negative_tests:
+- base_monoidal_id does not resolve
+- Pair (A,B) has no hom-object
+- Composition c_{A,B,C} has wrong domain/codomain
+- Enriched associativity diagram does not commute
+- Identity morphisms do not act as units
+doctrine:
+  summary: An EnrichedCategory over a monoidal category V is a category where hom-sets are replaced by objects of V. Composition and identities are morphisms in V satisfying associativity and unit axioms. The contract validates the V-enriched structure.
+  non_role:
+  - Enriched functors (separate contract)
+  - Enriched natural transformations (separate contract)
+  - Underlying ordinary category (derived structure via V(I, -))
+wip:
+- Set-enriched categories are ordinary categories - should this be explicit?
+- Enriched functors and enriched natural transformations are separate contracts - define separately or integrate?
+- The underlying ordinary category (applying V(I, -) to homs) is a derived structure - needs formal contract?
+- Contract version 0.1.0 reflects WIP status
+- Validators are content-addressed for replay compatibility
+- All mappings must be serialized in canonical order
+- Extension to enriched functors planned for separate contract

@@ -1,0 +1,75 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:packet_descent:v0.1.0
+title: PacketDescent Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: descent-datum
+  symbol: (p, pi, w)
+  ascii_symbol: packet_descent
+  notation: (p, pi, w)
+  domain:
+  - 'packet: A finite-descent packet p at level n with content hash h(p)'
+  - 'projection: A projection functor pi: L_n -> L_{n-1} between adjacent layers'
+  - 'descent_witness: A witness w proving hash(pi(p)) is derivable from h(p) and pi'
+  codomain:
+    description: A triple (packet, projection, descent_witness)
+requirements:
+  required_structures:
+  - packet_hash must resolve to a valid packet at level n
+  - 'projection_id must resolve to a valid projection pi: L_n -> L_{n-1}'
+  - The descended packet's hash equals descent_hash(h(p), pi)
+  - Composition of descent steps agrees with single-step descent through composed projection
+  - The descended packet is at level n-1
+laws:
+- hash(pi(p)) = descent_hash(h(p), pi) where descent_hash is a deterministic function
+- 'For composable projections pi: L_n -> L_{n-1} and rho: L_{n-1} -> L_{n-2}, descent(rho . pi) = descent(rho) . descent(pi)'
+- level(pi(p)) = level(p) - 1
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Data serialized in canonical order
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:DependentPacket:v0.1.0 serves as Packet structure being descended
+- urn:math:contract:DescentSquare:v0.1.0 serves as Square diagrams witnessing descent compatibility
+negative_tests:
+- packet_hash does not resolve
+- projection_id does not resolve to a valid projection
+- hash(pi(p)) != descent_hash(h(p), pi)
+- descended packet is not at level n-1
+- composed descent disagrees with single-step descent
+doctrine:
+  summary: 'A PacketDescent encodes the descent datum for a finite-descent packet across a tower of layers. Given a projection pi: L_n -> L_{n-1}, a packet p at level n descends to level n-1 by providing a witness that pi(p) preserves the content hash and structural invariants. The descent is valid iff the coherence condition holds: for composable projections pi and rho, the descent along rho . pi equals the composite of individual descents.'
+  non_role:
+  - Authority classification or admissibility decisions
+  - Effective descent verification (whether all lower-level packets lift)
+  - Policy emission or terminal status assignment
+wip:
+- Exact relationship between PacketDescent and classical descent data in fibered categories
+- Whether descent along non-adjacent levels (skipping layers) should be a separate contract
+- Interaction with the typed anomalon residual closure
+- FactEnvelope types for 'terminal descent' and 'identity descent'
+- Currently models single-step descent between adjacent layers
+- Multi-step descent verified via coherence condition
+- Does not classify admissibility or emit authority decisions
+- Integration with CheckedPacket pending

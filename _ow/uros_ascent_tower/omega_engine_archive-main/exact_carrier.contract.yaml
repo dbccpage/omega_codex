@@ -1,0 +1,94 @@
+contract_id: "urn:math:contract:ExactCarrier:v1.0.0"
+title: "Exact Carrier Contract"
+version: "1.0.0"
+status: "staged"
+authority_level: "implementation_contract"
+kind: "mathematical-structure"
+description: >
+  An exact carrier provides the structural guarantee that boundaries of cycles 
+  are strictly zero without approximation errors. This is crucial for precise 
+  homology and cohomology computations.
+
+owner:
+  crate: "omega_homological"
+  module: "exact_carrier.rs"
+  rust_symbols: ["ExactCarrier", "ExactCarrierValidator"]
+
+purpose:
+  summary: >
+    Certifies exact sequences and error-free boundary operations.
+  mathematical_role: >
+    Ensures that im(d_n) is exactly contained in ker(d_{n-1}).
+  non_goals: []
+
+mathematical_object:
+  kind: "category"
+  carrier:
+    description: "A sequence of morphisms where the image equals the kernel."
+  notation: "0 \to A \to B \to C \to 0"
+  axioms:
+    - id: "exactness"
+      statement: "im(f) = ker(g)"
+      enforcement: "structural"
+
+dependencies:
+  math_contracts: []
+  non_math_contracts: []
+
+required_properties: []
+
+operations:
+  constructors: []
+  methods:
+    - name: "verify_exactness"
+      inputs: ["Morphism", "Morphism"]
+      output: "bool"
+      preconditions: []
+      postconditions: []
+      deterministic: true
+
+refusal_conditions: []
+
+allowed_artifacts:
+  - "ValidationWitness"
+
+forbidden_artifacts:
+  - "DecisionEnvelope"
+  - "Action"
+
+forbidden_authority:
+  - "This contract is purely mathematical and confers no authority"
+  - "No signing, certification, or trust markers allowed"
+  - "No key material or identity information"
+  - "authority_effect fixed to 'none'"
+  - "No customer-facing claims"
+
+validation:
+  validators: []
+  replay_requirements:
+    deterministic: true
+    algorithm: "SHA-256"
+    restrictions:
+      - "No external state"
+      - "No randomness"
+      - "No time-dependent data"
+
+rust_descriptor:
+  struct_name: "ExactCarrierContractDescriptor"
+  derives:
+    - "Debug"
+    - "Clone"
+    - "PartialEq"
+    - "Eq"
+    - "Serialize"
+    - "Deserialize"
+  fields: []
+
+tests:
+  required: []
+  negative_tests: []
+
+products_using:
+  - "Omega Engine"
+
+last_audited: "2026-06-15"

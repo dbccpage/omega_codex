@@ -1,0 +1,80 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:adams_spectral_sequence:v0.1.0
+title: Adams Spectral Sequence Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: spectral_sequence
+  symbol: E_2^{s,t} = Ext_A^{s,t}(H^*(Y), H^*(X)) ⇒ [X, Y]_*^s
+  ascii_symbol: adams_spectral_sequence
+  notation: E_2^{s,t} = Ext_A^{s,t}(H^*(Y), H^*(X)) ⇒ [X, Y]_*^s
+  domain:
+  - 'e2_page: Ext modules over Steenrod algebra'
+  - 'differentials: d_r: E_r^{s,t} → E_r^{s+r,t+r-1}'
+  - 'convergence_target: stable homotopy groups'
+  - 'prime: prime p for mod p cohomology'
+  codomain:
+    description: 'A spectral sequence with E_2 page Ext_A^{s,t}(H^*(Y), H^*(X)) converging to [X, Y]_*^s completed at prime p.
+
+      '
+requirements:
+  required_structures:
+  - Source and target must be valid spectra
+  - Steenrod algebra correctly specified for prime p
+  - E_2 page equals Ext_A^{s,t}(H^*(Y), H^*(X))
+  - Spectral sequence satisfies convergence conditions
+  - Artifact hash uniquely identifies spectral sequence data
+laws:
+- d_r ∘ d_r = 0 and E_{r+1} = H(E_r, d_r)
+- E_2^{s,t} computed as Ext_A^{s,t}(H^*(Y), H^*(X))
+- Converges to [X, Y]_*^s completed at p under suitable conditions
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Given same data, any conforming implementation produces identical artifact hash
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:Spectrum:v1.0.0 serves as Source and target spectra X and Y
+- urn:math:contract:SteenrodAlgebra:v1.0.0 serves as Coefficient algebra for Ext computation
+- urn:math:contract:ExtGroup:v1.0.0 serves as E_2 page computation
+negative_tests:
+- Invalid spectra must be rejected
+- Steenrod algebra not matching prime must be rejected
+- Incorrect Ext computation must be rejected
+- Non-convergent cases must be rejected
+- Non-prime values for prime parameter must be rejected
+doctrine:
+  summary: The Adams spectral sequence computes stable homotopy groups from Ext groups over the Steenrod algebra.  It is the primary tool for computing π_*^s(S) and understanding chromatic phenomena.
+  non_role:
+  - Not a general spectral sequence framework
+  - Does not compute unstable homotopy groups directly
+  - Not responsible for Steenrod algebra operations (separate contract)
+wip:
+- Adams-Novikov spectral sequence integration
+- Chromatic spectral sequence relationship
+- Machine computation of Adams E_2 page at large primes
+- Efficient differential computation algorithms
+- Motivic Adams spectral sequence support
+- Current implementation focuses on classical Adams SS at prime 2
+- Steenrod algebra contract needs completion before full validation
+- ExtGroup contract dependency requires coordination
+- Convergence validator needs finite convergence conditions

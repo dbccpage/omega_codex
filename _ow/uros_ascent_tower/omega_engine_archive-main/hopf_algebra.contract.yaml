@@ -1,0 +1,84 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:hopf_algebra:v0.1.0
+title: Hopf Algebra Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: hopf_algebra
+  symbol: H with (m, η, Δ, ε, S)
+  ascii_symbol: hopf_algebra
+  notation: H with (m, η, Δ, ε, S)
+  domain:
+  - 'base_ring: field or commutative ring k'
+  - 'vector_space: k-module H'
+  - 'multiplication: m: H ⊗ H → H'
+  - 'unit: η: k → H'
+  - 'comultiplication: Δ: H → H ⊗ H'
+  - 'counit: ε: H → k'
+  - 'antipode: S: H → H'
+  codomain:
+    description: 'A Hopf algebra H is a vector space over a base field/ring k with: - Algebra structure: multiplication m and unit η - Coalgebra structure: comultiplication Δ and counit ε - Antipode: linear map S: H → H
+
+      '
+requirements:
+  required_structures:
+  - Multiplication and unit satisfy algebra axioms
+  - Comultiplication and counit satisfy coalgebra axioms
+  - Comultiplication and counit are algebra homomorphisms
+  - Antipode S satisfies the antipode axiom
+  - All structures are content-addressed with SHA-256
+laws:
+- 'Associativity: m ∘ (m ⊗ id) = m ∘ (id ⊗ m); Unit: m ∘ (η ⊗ id) = id = m ∘ (id ⊗ η)'
+- 'Coassociativity: (Δ ⊗ id) ∘ Δ = (id ⊗ Δ) ∘ Δ; Counit: (ε ⊗ id) ∘ Δ = id = (id ⊗ ε) ∘ Δ'
+- 'Δ and ε are algebra homomorphisms: Δ(xy) = Δ(x)Δ(y), ε(xy) = ε(x)ε(y)'
+- m ∘ (S ⊗ id) ∘ Δ = η ∘ ε = m ∘ (id ⊗ S) ∘ Δ
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - All validators are content-addressed
+  - Identical inputs produce identical artifact hash
+relationships:
+- urn:math:contract:Algebra:v0.1.0 serves as Provides algebra structure (multiplication and unit)
+- urn:math:contract:Coalgebra:v0.1.0 serves as Provides coalgebra structure (comultiplication and counit)
+- urn:math:contract:TensorProduct:v0.1.0 serves as Required for tensor operations in axioms
+- urn:math:contract:LinearMap:v0.1.0 serves as Antipode is a linear map
+negative_tests:
+- Multiplication does not satisfy associativity
+- Comultiplication does not satisfy coassociativity
+- Comultiplication is not an algebra homomorphism
+- Provided map does not satisfy antipode axiom
+doctrine:
+  summary: A Hopf algebra is a bialgebra with an antipode, combining algebra and coalgebra structures compatibly. Hopf algebras encode group-like structures algebraically and are fundamental to quantum groups and representation theory. This contract defines the structure, validation requirements, and artifact types for Hopf algebra objects in the Omega Engine.
+  non_role:
+  - Hopf algebras in braided categories (future work)
+  - Quantum group deformations (specialized contract)
+  - Nichols algebra computations (specialized contract)
+  - Infinite-dimensional Hopf algebras without finiteness conditions
+wip:
+- How to handle Hopf algebras in braided categories
+- Quantum group deformations as specialized Hopf algebras
+- Integration with Nichols algebra computations
+- Efficient representation for infinite-dimensional cases
+- Initial version focuses on finite-dimensional Hopf algebras
+- Group algebras and universal enveloping algebras are primary examples
+- Representation category monoidal structure requires tensor product contract
+- Future versions may add support for quasi-triangular Hopf algebras (R-matrices)

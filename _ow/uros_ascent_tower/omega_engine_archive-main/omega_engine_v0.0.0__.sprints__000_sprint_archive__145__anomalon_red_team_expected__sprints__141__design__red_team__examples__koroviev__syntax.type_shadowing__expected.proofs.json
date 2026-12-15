@@ -1,0 +1,6 @@
+{
+  "proofs": {
+    "SENTINEL_NO_GLOBAL_MUTABLE": "fail",
+    "SENTINEL_FLOAT_GRID": "fail"
+  }
+}

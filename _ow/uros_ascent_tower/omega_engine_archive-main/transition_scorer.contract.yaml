@@ -1,0 +1,98 @@
+contract_id: "urn:math:contract:TransitionScorer:v1.0.0"
+title: "Transition Scorer Contract"
+version: "1.0.0"
+status: "staged"
+authority_level: "implementation_contract"
+kind: "mathematical-structure"
+description: >
+  The Transition Scorer mathematically evaluates the cost or probability of 
+  state transitions between elements of a topological space, chain complex, 
+  or categorical structure. It acts as a functorial weight assignment.
+
+owner:
+  crate: "omega_homological"
+  module: "transition_scorer.rs"
+  rust_symbols: ["TransitionScorer", "TransitionScore"]
+
+purpose:
+  summary: >
+    Provides the metrics for path-finding, anomaly detection, and energy 
+    minimization across states in the Omega Engine.
+  mathematical_role: >
+    Functions as a weighted quiver or distance metric space superimposed 
+    over the canonical topological carrier.
+  non_goals:
+    - "Direct authority decisions"
+
+mathematical_object:
+  kind: "metric_space"
+  carrier:
+    description: "A set of transitions with assigned numerical weights."
+  notation: "S(t: a \to b)"
+  axioms:
+    - id: "non_negative"
+      statement: "S(t) >= 0"
+      enforcement: "structural"
+
+dependencies:
+  math_contracts: []
+  non_math_contracts: []
+
+required_properties: []
+
+operations:
+  constructors: []
+  methods:
+    - name: "score_transition"
+      inputs: ["State", "State"]
+      output: "Score"
+      preconditions: []
+      postconditions: []
+      deterministic: true
+
+refusal_conditions: []
+
+allowed_artifacts:
+  - "StructureArtifact"
+  - "ComputationWitness"
+
+forbidden_artifacts:
+  - "DecisionEnvelope"
+  - "Action"
+
+forbidden_authority:
+  - "This contract is purely mathematical and confers no authority"
+  - "No signing, certification, or trust markers allowed"
+  - "No key material or identity information"
+  - "authority_effect fixed to 'none'"
+  - "No customer-facing claims"
+
+validation:
+  validators: []
+  replay_requirements:
+    deterministic: true
+    algorithm: "SHA-256"
+    restrictions:
+      - "No external state"
+      - "No randomness"
+      - "No time-dependent data"
+
+rust_descriptor:
+  struct_name: "TransitionScorerContractDescriptor"
+  derives:
+    - "Debug"
+    - "Clone"
+    - "PartialEq"
+    - "Eq"
+    - "Serialize"
+    - "Deserialize"
+  fields: []
+
+tests:
+  required: []
+  negative_tests: []
+
+products_using:
+  - "Omega Engine"
+
+last_audited: "2026-06-15"

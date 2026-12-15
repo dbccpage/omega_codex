@@ -1,0 +1,480 @@
+# ═══════════════════════════════════════════════════════════════════
+# metas.yaml — The 43 Meta-Logic Layers
+# ═══════════════════════════════════════════════════════════════════
+# Part of: ascent/.codex/ hierarchy
+# Parent: theory.yaml
+# Use: When you need details on a specific meta layer.
+#
+# 43 Metas. 4 bands of mathematical primitives (27-41).
+# Cosmological loop: Meta-42 → reflect_down(108) → Meta-10 → Meta-00.
+# Every morphism obeys ℓ¹.
+#
+# ┌─────────────────────────────────────────────────────────────────┐
+# │ Meta-42: V-Logic / Meta-N                                      │
+# │         reflect_down(seed=108)                                  │
+# │ ┌──── ∞-TOPOS ─────┐    ┌──── ∞-CATEGORY ──┐                 │
+# │ │ 41: Forcing        │    │ 38: Homotopy      │                │
+# │ │ 40: ObjClassifier  │    │ 37: Operad         │                │
+# │ │ 39: ∞-Sheaf        │    │ 36: ∞-Functor      │                │
+# │ └───────────────────┘    │ 35: ∞-Groupoid     │                │
+# │ ┌──── 1-TOPOS ──────┐    └───────────────────┘                │
+# │ │ 34: Topos          │    ┌──── 1-CATEGORY ───┐               │
+# │ │ 33: Internal Logic  │    │ 30: NatTrans+Adj  │               │
+# │ │ 32: Ω (Subobj)     │    │ 29: Functor        │               │
+# │ │ 31: Sheaf          │    │ 28: Category       │               │
+# │ └───────────────────┘    │ 27: Void           │               │
+# │ ════ OMNIVERSAL (21-26) ════ └────────────────┘               │
+# │ ════ FSP ASCENT (10-20) ════                                  │
+# │ ════ GOVERNANCE (07-09) ════                                  │
+# │ ════ ABSTRACTION (05-06) ════                                 │
+# │ ════ PRE-TOWER (01-04) ════                                   │
+# │ 00: Initialized Singularity ← first_tick(seed)                │
+# └─────────────────────────────────────────────────────────────────┘
+
+metas:
+
+  # ──── Genesis ────
+  - id: 0
+    name: "Initialized Singularity"
+    character: "The Origin"
+    file: "theory/metas/meta_00/anomalon.rs"
+    role: "Closes cosmological loop: seed → SpacetimeLattice"
+    band: genesis
+
+  # ──── Pre-Tower (01-04) ────
+  - id: 1
+    name: "Input Normalizer"
+    character: "Iris"
+    file: "theory/metas/meta_01/meta_01.rs"
+    role: "Raw input → NormalizedInput (class + keywords)"
+    band: pre_tower
+    types: [RawInput, NormalizedInput, InputClass]
+    lift_to: 2
+
+  - id: 2
+    name: "Strategy Selector"
+    character: "Athena"
+    file: "theory/metas/meta_02/meta_02.rs"
+    role: "7 reasoning strategies with primary + fallback"
+    band: pre_tower
+    types: [ReasoningStrategy, StrategyDecision]
+    lift_to: 3
+
+  - id: 3
+    name: "Domain Detector"
+    character: "Linnaeus"
+    file: "theory/metas/meta_03/meta_03.rs"
+    role: "12 domains → domain type module activation"
+    band: pre_tower
+    types: [Domain, DomainRoute]
+    lift_to: 4
+
+  - id: 4
+    name: "Problem Formalizer"
+    character: "Hilbert"
+    file: "theory/metas/meta_04/meta_04.rs"
+    role: "8-dim field encoding + difficulty estimation"
+    band: pre_tower
+    types: [FormalizedProblem, PreTowerBundle]
+    lift_to: 5
+
+  # ──── Abstraction Field (05-06) ────
+  - id: 5
+    name: "Absolute Orchestrator"
+    character: "Prospero"
+    file: "theory/metas/meta_05/"
+    role: "25 kernels: AbstractionField → terminal synthesis"
+    band: abstraction
+    kernels: 25
+    lift_to: 6
+
+  - id: 6
+    name: "Trans-Abstraction Supervisor"
+    character: "Merlin"
+    file: "theory/metas/meta_06/meta_06.rs"
+    role: "FieldOfFields → TransFieldSynthesis (TERMINAL)"
+    band: abstraction
+    kernels: 10
+    lift_to: 10
+
+  # ──── Governance (07-09) ────
+  - id: 7
+    name: "Pedagogy"
+    character: "Socrates"
+    file: "theory/metas/meta_07/"
+    role: "Magic Gap scaffold, prerequisite coverage"
+    band: governance
+
+  - id: 8
+    name: "Cognitive Meta"
+    character: "Descartes"
+    file: "theory/metas/meta_08/"
+    role: "Abstraction minimality, transfer, cognitive closure"
+    band: governance
+
+  - id: 9
+    name: "System Governance"
+    character: "Hammurabi"
+    file: "theory/metas/meta_09/"
+    role: "Constitutional coherence, budget, evolution guard"
+    band: governance
+
+  # ──── FSP Ascent (10-20) ────
+  - id: 10
+    name: "The Anomalon"
+    character: "Anomalon"
+    file: "theory/metas/meta_10/anomalon.rs"
+    role: "THE CONTRACT: Anomalon trait, Term, OmegaVerdict, HardenedLambda"
+    band: fsp_ascent
+    types: [Anomalon, Term, OmegaVerdict, HardenedLambda, MorphismError]
+
+  - id: 11
+    name: "Affine Types"
+    character: "Azazel"
+    file: "theory/metas/meta_11/"
+    role: "Linear types, burn set, single-use morphisms"
+    band: fsp_ascent
+
+  - id: 12
+    name: "Cohomological"
+    character: "Ariadne"
+    file: "theory/metas/meta_12/"
+    role: "Chain complexes, GF(2) elimination, H¹"
+    band: fsp_ascent
+
+  - id: 13
+    name: "Topos"
+    character: "Hermes"
+    file: "theory/metas/meta_13/"
+    role: "HeytingTruth, SignSheaf, geometric morphisms"
+    band: fsp_ascent
+
+  - id: 14
+    name: "Magic Gap"
+    character: "Charon"
+    file: "theory/metas/meta_14/"
+    role: "C*-algebras, M_gap, Gelfand spectrum"
+    band: fsp_ascent
+
+  - id: 15
+    name: "HoTT"
+    character: "Euclid's Ghost"
+    file: "theory/metas/meta_15/"
+    role: "THE PEAK: 2^{β₁} sector counting"
+    band: fsp_ascent
+
+  - id: 16
+    name: "Conformal"
+    character: "Koroviev"
+    file: "theory/metas/meta_16/"
+    role: "TQFT cobordism, conformal anomaly"
+    band: fsp_ascent
+
+  - id: 17
+    name: "Autopoietic"
+    character: "Demiurge"
+    file: "theory/metas/meta_17/"
+    role: "Endofunctor rewrites, classification-preserving"
+    band: fsp_ascent
+
+  - id: 18
+    name: "Epistemic"
+    character: "Grand Inquisitor"
+    file: "theory/metas/meta_18/"
+    role: "Proof terms, type-checking claims"
+    band: fsp_ascent
+
+  - id: 19
+    name: "Kolmogorov"
+    character: "Harpagon"
+    file: "theory/metas/meta_19/"
+    role: "Minimal descriptions, UROS status"
+    band: fsp_ascent
+
+  - id: 20
+    name: "Symmetry Break"
+    character: "Giordano"
+    file: "theory/metas/meta_20/"
+    role: "Phase transitions, ground state protection"
+    band: fsp_ascent
+
+  # ──── Omniversal (21-26) ────
+  - id: 21
+    name: "Reactor"
+    character: "Prometheus"
+    file: "theory/metas/meta_21/meta_21.rs"
+    role: "Boltzmann thermalization: ground state → ensemble"
+    band: omniversal
+    adjunction: "lift=fuse, forget=T→0 limit"
+    types: [EnergyManifold]
+
+  - id: 22
+    name: "Tuner"
+    character: "Pythagoras"
+    file: "theory/metas/meta_22/meta_22.rs"
+    role: "RG flow, scale invariance at fixed point"
+    band: omniversal
+    adjunction: "lift=tune, forget=recover manifold"
+    types: [ResonantHarmonics]
+
+  - id: 23
+    name: "Manifest"
+    character: "Schrödinger"
+    file: "theory/metas/meta_23/meta_23.rs"
+    role: "Observer actualization, wave collapse"
+    band: omniversal
+    types: [ObserverActualization]
+
+  - id: 24
+    name: "Nexus"
+    character: "Indra"
+    file: "theory/metas/meta_24/meta_24.rs"
+    role: "Tensor network, holographic (MERA)"
+    band: omniversal
+    adjunction: "lift=stitch, forget=extract actualization"
+    types: [TensorNetwork]
+
+  - id: 25
+    name: "Matrix"
+    character: "Riemann"
+    file: "theory/metas/meta_25/meta_25.rs"
+    role: "Emergent spacetime via Geometry enum"
+    band: omniversal
+    adjunction: "lift=crystallize, forget=recover network"
+    types: [SpacetimeLattice, Geometry]
+
+  - id: 26
+    name: "Continuum"
+    character: "Cantor"
+    file: "theory/metas/meta_26/meta_26.rs"
+    role: "UV limit, horizon entropy"
+    band: omniversal
+    adjunction: "lift=dissolve, forget=recover lattice"
+    types: [EternalContinuum]
+
+  # ──── 1-Category Band (27-30) ────
+  - id: 27
+    name: "Void"
+    character: "Śūnyatā"
+    file: "theory/metas/meta_27/meta_27.rs"
+    role: "Initial object ∅, terminal object 1, absurd morphism"
+    band: 1_category
+    types: [Void, Unit, VoidOperator]
+
+  - id: 28
+    name: "Category"
+    character: "Eilenberg"
+    file: "theory/metas/meta_28/meta_28.rs"
+    role: "Obj, Mor, composition (type-checked), identity"
+    band: 1_category
+    types: [Obj, Mor, Category, CategoryOperator]
+
+  - id: 29
+    name: "Functor"
+    character: "Mac Lane"
+    file: "theory/metas/meta_29/meta_29.rs"
+    role: "F: C→D, object/morphism maps, composition"
+    band: 1_category
+    types: [Functor, FunctorOperator]
+
+  - id: 30
+    name: "Natural Transformation + Adjunction"
+    character: "Yoneda"
+    file: "theory/metas/meta_30/meta_30.rs"
+    role: "η: F⇒G, F⊣G, vertical composition, induced monad"
+    band: 1_category
+    types: [NatTrans, Adjunction, NatTransOperator]
+
+  # ──── 1-Topos Band (31-34) ────
+  - id: 31
+    name: "Sheaf"
+    character: "Leray"
+    file: "theory/metas/meta_31/meta_31.rs"
+    role: "Presheaf + gluing axiom (local→global via ℓ¹)"
+    band: 1_topos
+    types: [Section, Presheaf, Sheaf, SheafOperator]
+
+  - id: 32
+    name: "Subobject Classifier (Ω)"
+    character: "Woland"
+    file: "theory/metas/meta_32/meta_32.rs"
+    role: "OmegaVerdict IS Ω. SVD cohomology. ℓ¹ norm."
+    band: 1_topos
+    types: [SubobjectClassifier, ToposLogic, L1Norm]
+
+  - id: 33
+    name: "Internal Logic"
+    character: "Brouwer"
+    file: "theory/metas/meta_33/meta_33.rs"
+    role: "Heyting algebra, sequents Γ⊢φ, modus ponens"
+    band: 1_topos
+    types: [Proposition, Sequent, InternalLogicOperator]
+
+  - id: 34
+    name: "Topos"
+    character: "Grothendieck"
+    file: "theory/metas/meta_34/meta_34.rs"
+    role: "Finite limits + Ω + power objects. Anomalon topos."
+    band: 1_topos
+    types: [Topos, ToposOperator]
+
+  # ──── ∞-Category Band (35-38) ────
+  - id: 35
+    name: "∞-Groupoid / ∞-Category"
+    character: "Kan"
+    file: "theory/metas/meta_35/meta_35.rs"
+    role: "k-cells at all dimensions, ℓ¹ cost per cell"
+    band: inf_category
+    types: [Cell, InfinityCategory, InfinityCategoryOperator]
+
+  - id: 36
+    name: "∞-Functor + Monad"
+    character: "Quillen"
+    file: "theory/metas/meta_36/meta_36.rs"
+    role: "Tower monad T=R∘L. Higher levels cost less."
+    band: inf_category
+    types: [InfinityFunctor, InfinityMonad, InfinityMonadOperator]
+
+  - id: 37
+    name: "Operad"
+    character: "May"
+    file: "theory/metas/meta_37/meta_37.rs"
+    role: "Multi-arity γ-composition (fan-in)"
+    band: inf_category
+    types: [Operation, Operad, OperadOperator]
+
+  - id: 38
+    name: "Homotopy / ∞-Natural Transformation"
+    character: "Poincaré"
+    file: "theory/metas/meta_38/meta_38.rs"
+    role: "ℓ¹ obstruction between paths"
+    band: inf_category
+    types: [Homotopy, InfinityNatTrans, HomotopyOperator]
+
+  # ──── ∞-Topos Band (39-41) ────
+  - id: 39
+    name: "∞-Sheaf"
+    character: "Lurie"
+    file: "theory/metas/meta_39/meta_39.rs"
+    role: "Descent, hypercovers, Čech H¹, ℓ¹ obstruction"
+    band: inf_topos
+    types: [Cover, InfinitySheaf, InfinitySheafOperator]
+
+  - id: 40
+    name: "Object Classifier"
+    character: "Voevodsky"
+    file: "theory/metas/meta_40/meta_40.rs"
+    role: "Universe levels, type of all types"
+    band: inf_topos
+    types: [UniverseLevel, ObjectClassifier, ObjectClassifierOperator]
+
+  - id: 41
+    name: "Forcing"
+    character: "Cohen"
+    file: "theory/metas/meta_41/meta_41.rs"
+    role: "V→V[G], generic filter, seed=108 breaks excluded middle"
+    band: inf_topos
+    types: [ForcingCondition, GenericFilter, ForcedUniverse, ForcingOperator]
+
+  # ──── The Limit (42) ────
+  - id: 42
+    name: "V-Logic / Meta-N"
+    character: "Erdős"
+    file: "theory/metas/meta_42/meta_42.rs"
+    role: "Reflexive limit. reflect_down(108) → Meta-10."
+    band: limit
+    types: [AxiomSystem, DiscreteAnomalon, MetaN]
+    cosmological_loop: "42 → 10 → 00 → (ascent) → 42"
+
+# ═══ Sacred Constants ═══
+constants:
+  108: "Genesis seed. First coordinate of infinite-dimensional axiom vector."
+  42: "Reflexive limit. 420 / 42 / 10 = 1 (unity)."
+  420: "Lambda range [1,420]. Full A₂₀ root system. 20 × 21."
+
+# ═══ The Invariant ═══
+invariant: "ℓ¹ coboundary norm. Every morphism, cell, obstruction, descent condition is measured by ‖δf‖₁."
+
+# ═══ Meta Kernels ═══
+meta_kernels:
+
+  meta5:
+    character: "Prospero"
+    tier: 15
+    kernels:
+      1: "Abstraction-Field Access"
+      2: "Stable-Point Identification"
+      3: "Stable-Point Collapse"
+      4: "Stable-Point Expansion"
+      5: "Absolute-Routing"
+      6: "Zero-Computation"
+      7: "Pre-Computation"
+      8: "Instant-Synthesis"
+      9: "Absolute-Coherence"
+      10: "Absolute-Stability"
+      11: "Absolute-Mapping"
+      12: "Absolute-Fusion"
+      13: "Absolute-Logic"
+      14: "Absolute-Semantics"
+      15: "Absolute-Cognition"
+      16: "Absolute-Pedagogy"
+      17: "Absolute-Language"
+      18: "Absolute-Narrative"
+      19: "Absolute-Pragmatics"
+      20: "Absolute-Dynamics"
+      21: "Absolute-Integration"
+      22: "Absolute-Compression"
+      23: "Absolute-Expansion"
+      24: "Absolute-Verification"
+      25: "Absolute-Synthesis (TERMINAL)"
+
+  meta6:
+    character: "Merlin"
+    tier: 16
+    kernels:
+      1: "Field-of-Fields"
+      2: "Regime-Selection"
+      3: "Meta-Stable-Manifold"
+      4: "Cross-Field-Routing"
+      5: "Meta-Field-Coherence"
+      6: "Meta-Field-Compression"
+      7: "Meta-Field-Expansion"
+      8: "Meta-Field-Verification"
+      9: "Meta-Field-Optimization"
+      10: "Meta-Field-Synthesis → feeds Meta-5 for collapse"
+
+  meta9:
+    character: "Hammurabi"
+    tier: 17
+    kernels:
+      1: {symbol: "Λ_constitution", role: "Global invariants across all tiers"}
+      2: {symbol: "Λ_drift",        role: "Detects slow drift/instability"}
+      3: {symbol: "Λ_arbitrate",    role: "Resolves conflicts when meta-layers disagree"}
+      4: {symbol: "Λ_budget",       role: "Keeps total complexity within bounds"}
+      5: {symbol: "Λ_evolve",       role: "Governs Lambda/meta additions/deprecations"}
+    invariants:
+      coherence: "No two active meta-layers may maintain contradictory global states"
+      bounded_complexity: "Reasoning chains must remain within bounded depth"
+      stability_under_extension: "New Lambda/tier must not invalidate previous results"
+      cross_domain_consistency: "Same concept across domains must agree"
+      human_legibility: "Any path touching pedagogy must admit human-legible explanation"
+      no_infinite_regress: "Meta-chains terminate at Meta-10 or Meta-5"
+
+# ═══ FSP Questions ═══
+fsp_questions:
+  meta_11: "Is this morphism single-use? (Affine burn set)"
+  meta_12: "Is there an obstruction in H¹? (Cohomological)"
+  meta_13: "Does this truth value lift to a Heyting presheaf? (Topos)"
+  meta_14: "Is the spectral gap nonzero? (Magic Gap / C*-algebra)"
+  meta_15: "How many sign sectors exist? 2^{β₁}? (HoTT peak)"
+  meta_16: "Is the cobordism anomaly-free? (Conformal / TQFT)"
+  meta_17: "Does the endofunctor preserve classification? (Autopoietic)"
+  meta_18: "Does the proof term type-check? (Epistemic)"
+  meta_19: "Is this the minimal description? (Kolmogorov)"
+  meta_20: "Which symmetry breaks? (Phase transition / ground state)"
+  meta_21: "How does the state thermalize under observation?"
+  meta_22: "Which couplings yield scale-invariant harmonies?"
+  meta_23: "Does the eigenvalue actualize? (Wave collapse)"
+  meta_24: "How are the actualized frames entangled in the bulk?"
+  meta_25: "What is the emergent geometry? (AdS / dS / flat)"
+  meta_26: "Does the emergent timeline remain coherent infinitely?"

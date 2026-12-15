@@ -1,0 +1,16 @@
+{
+  "original_file": "solve_7b4d441e.prompt",
+  "composted_at": "2026-03-26T21:37:28.506355+00:00",
+  "run_id": "7b4d441e-d18d-44b2-af6d-d434e86c812c",
+  "fingerprint": "63df40cad7fabefa",
+  "failure_categories": [],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "No begemot output generated",
+    "failure_modes": []
+  },
+  "perception": {},
+  "sbe": {}
+}

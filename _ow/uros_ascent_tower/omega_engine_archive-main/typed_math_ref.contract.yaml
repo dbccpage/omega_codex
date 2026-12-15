@@ -1,0 +1,78 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:typed_math_ref:v0.1.0
+title: TypedMathRef Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: typed-reference
+  symbol: Ref(tau, h) where tau in TypeRegistry, h = SHA256(object)
+  ascii_symbol: typed_math_ref
+  notation: Ref(tau, h) where tau in TypeRegistry, h = SHA256(object)
+  domain:
+  - 'type_tag: tau (type from finite type registry)'
+  - 'object_hash: h (SHA-256 hash of referenced object)'
+  - 'contract_id: optional contract URN the referenced object conforms to'
+  - 'type_registry_version: version of the type registry used'
+  codomain:
+    description: 'A pair (tau, h) where tau is a type tag from the type registry and h is a SHA-256 hash of the referenced object.
+
+      '
+requirements:
+  required_structures:
+  - Type tag must be in the declared type registry
+  - Object hash must be a valid 32-byte SHA-256 digest
+  - Object hash must match hash of the actual referenced object
+  - If contract_id is present, it must be a valid contract URN
+laws:
+- Type tag tau must be in the type registry
+- Object hash h must be a valid SHA-256 digest
+- Type tag does not change after construction
+- Object hash must match the hash of the referenced object
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Type registry is versioned and deterministic
+  - Hash computation is deterministic
+relationships:
+- urn:math:contract:CanonicalBytes:v0.1.0 serves as canonical_serialization_for_hashing_referenced_objects
+negative_tests:
+- Type tag not in the registry must be rejected
+- Object hash with invalid format must be rejected
+- Object hash not matching actual object must be rejected
+- Malformed contract_id URN must be rejected
+- Typed ref artifact claiming authority must be rejected
+doctrine:
+  summary: A TypedMathRef is a typed, content-addressed reference to a mathematical object. It pairs a type tag (identifying the kind of mathematical object, e.g., "chain_complex", "boundary", "morphism") with a SHA-256 hash (uniquely identifying the specific instance). TypedMathRef enables type-safe cross-referencing between contracts and artifacts without embedding the full object. It is the foundational pointer type for the contract system's dependency graph.
+  non_role:
+  - Does not store the referenced object (only its type and hash)
+  - Does not validate the referenced object's internal structure
+  - Does not classify admissibility
+  - Does not emit policy decisions
+  - Does not emit certificates or trust markers
+  - Does not produce customer-facing claims
+wip:
+- What is the complete type registry and how is it versioned?
+- Should TypedMathRef support generic/parametric types?
+- How to handle references to objects not yet constructed?
+- Type registry is finite but not yet fully enumerated
+- Generic type support deferred to future version
+- TypedMathRef is the foundational pointer type for all contract cross-references

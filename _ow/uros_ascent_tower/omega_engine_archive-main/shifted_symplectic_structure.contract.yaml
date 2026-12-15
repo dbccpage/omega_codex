@@ -1,0 +1,74 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:shifted_symplectic_structure:v0.1.0
+title: Shifted Symplectic Structure Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: shifted_symplectic_manifold
+  symbol: (X, ω, n) with ω ∈ A^{2,cl}(X, n) and T_X ≃ L_X[n]
+  ascii_symbol: shifted_symplectic_structure
+  notation: (X, ω, n) with ω ∈ A^{2,cl}(X, n) and T_X ≃ L_X[n]
+  domain:
+  - 'derived_stack: X: derived stack'
+  - 'symplectic_form: ω: closed 2-form of degree n'
+  - 'shift: n: integer (shift degree)'
+  codomain:
+    description: 'A triple (X, ω, n) where X is a derived stack, ω is a closed 2-form of degree n, and the induced map T_X → L_X[n] is an equivalence.
+
+      '
+requirements:
+  required_structures:
+  - The symplectic form ω must be closed (dω = 0)
+  - The induced map T_X → L_X[n] must be an equivalence
+  - X must be a valid derived stack
+  - Structure artifacts must have deterministic SHA-256 hashes
+laws:
+- dω = 0 (ω is a closed 2-form)
+- The induced map T_X → L_X[n] is an equivalence
+- ω has degree n (n-shifted)
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Validators are content-addressed
+  - Given same inputs, must produce identical artifact hash
+relationships:
+- urn:math:contract:DerivedStack:v0.1.0 serves as Provides the base derived stack X
+- urn:math:contract:ClosedForm:v0.1.0 serves as Provides the closed 2-form ω
+- urn:math:contract:TangentComplex:v0.1.0 serves as Provides tangent complex T_X
+- urn:math:contract:CotangentComplex:v0.1.0 serves as Provides cotangent complex L_X
+negative_tests:
+- Invalid derived stack must be rejected
+- Non-closed form must be rejected
+- Degenerate form (T_X ≄ L_X[n]) must be rejected
+doctrine:
+  summary: A shifted symplectic structure (or n-shifted symplectic form) on a derived stack X is a closed 2-form ω of degree n on X, non- degenerate in the sense that it induces an equivalence T_X ≃ L_X[n]. This is foundational for derived symplectic geometry.
+  non_role:
+  - Quantization of shifted symplectic stacks
+  - Shifted Poisson structures (planned for future version)
+  - Lagrangian correspondences (planned for future version)
+wip:
+- Shifted Poisson structures
+- Quantization of shifted symplectic stacks
+- Lagrangian correspondences
+- PTVV theorem for derived Lagrangian intersections to be fully implemented
+- AKSZ construction integration pending
+- BV formalism connection to be formalized in separate contract

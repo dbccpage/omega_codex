@@ -1,0 +1,22 @@
+# --- yaml
+# title: pedagogy_improvement.manifest
+# file_name: pedagogy-improvement.manifest.yaml
+# file_location: ~/anomalon/anomalon_kernel/.skills/manifests/pedagogy-improvement.manifest.yaml
+# status: Goo
+# invariance_level: Tier 0
+# logic_system: Subobject Classifier (Omega)
+# substrate: YAML
+# ---
+
+name: pedagogy-improvement
+version: 1.0.0
+description: Improve lesson plans
+council: UNIV
+engine: education_engine
+inputs:
+  - name: lesson_id
+    type: string
+    description: Lesson ID
+    required: true
+outputs: []
+command: "python -m skills.pedagogy_improvement"

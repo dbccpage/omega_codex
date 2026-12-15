@@ -1,0 +1,74 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:derived_pullback:v0.1.0
+title: Derived Pullback Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: derived-functor
+  symbol: Lf^*
+  ascii_symbol: derived_pullback
+  notation: Lf^*
+  domain:
+  - 'morphism: f: X → Y (morphism of schemes or stacks)'
+  - 'source_sheaf: F ∈ D(QCoh(Y))'
+  - 'flat_resolution: P → F with P flat'
+  - 'result: Lf^*(F) = f^*(P) ∈ D(QCoh(X))'
+  codomain:
+    description: Left derived functor Lf^* of pullback f^* along morphism f
+requirements:
+  required_structures:
+  - 'f: X → Y is a valid morphism of schemes or stacks'
+  - F is a valid quasi-coherent sheaf or complex on Y
+  - Flat resolution P → F exists and is computed correctly
+  - Lf^*(F) = f^*(P) is correctly computed
+laws:
+- Lf^*(F) computed by flat resolution P → F
+- If f is flat, then Lf^* = f^* (underived)
+- Lf^* ∘ Rg_* ≃ Rg'_* ∘ Lf'^* (derived base change)
+- Rf_*(F ⊗^L Lf^* G) ≃ Rf_*(F) ⊗^L G
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Validators and computation functions are content-addressed
+relationships:
+- 'urn:math:contract:Morphism:v0.1.0 serves as Morphism f: X → Y'
+- urn:math:contract:Sheaf:v0.1.0 serves as Quasi-coherent sheaves and complexes
+- urn:math:contract:DerivedCategory:v0.1.0 serves as Derived categories D(QCoh(Y)) and D(QCoh(X))
+negative_tests:
+- 'Invalid morphism f: X → Y'
+- Invalid sheaf or complex F
+- Flat resolution computation fails
+- Pullback f^*(P) computation error
+doctrine:
+  summary: 'The derived pullback Lf^* is the left derived functor of pullback along a morphism f: X → Y of schemes or stacks. It captures the homotopically correct pullback of quasi-coherent sheaves or complexes.'
+  non_role:
+  - Derived pushforward (separate Rf_* contract)
+  - Underived pullback f^* (classical sheaf theory)
+  - Exceptional pullback or inverse image in D-module theory
+wip:
+- Derived pullback for derived schemes
+- Non-flat base change and correction terms
+- Ind-coherent pullback vs quasi-coherent
+- Currently models classical derived pullback for schemes
+- Derived geometry integration pending
+- Base change verification method specified but needs testing
+- Projection formula support not yet implemented

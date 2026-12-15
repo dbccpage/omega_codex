@@ -1,0 +1,80 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:proof_relevant_transport:v0.1.0
+title: ProofRelevantTransport Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: proof-relevant-transport-datum
+  symbol: (P, p, x, y, w)
+  ascii_symbol: proof_relevant_transport
+  notation: (P, p, x, y, w)
+  domain:
+  - 'type_family: A type family P: A -> Type'
+  - 'path: A path p: a =_A b in the base type A'
+  - 'source_element: An element x: P(a) in the source fiber'
+  - 'target_element: An element y: P(b) in the target fiber'
+  - 'witness: A proof term w: transport^P(p, x) =_{P(b)} y'
+  codomain:
+    description: A tuple (type_family, path, source_element, target_element, witness)
+requirements:
+  required_structures:
+  - 'type_family_hash must resolve to a valid type family P: A -> Type'
+  - 'path_hash must resolve to a valid path p: a =_A b'
+  - 'source_element_hash resolves to x: P(a)'
+  - 'target_element_hash resolves to y: P(b)'
+  - 'witness_hash resolves to w: transport^P(p, x) =_{P(b)} y'
+laws:
+- 'w : transport^P(p, x) =_{P(b)} y (the witness has the correct identity type)'
+- 'x : P(a) where a is the source of path p'
+- 'y : P(b) where b is the target of path p'
+- When p = refl_a and y = x, the canonical witness is refl_x
+- For composable paths p and q, the composed witness is coherent with individual witnesses
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Data serialized in canonical order
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:PathTransport:v0.1.0 serves as Underlying transport operation
+- 'urn:math:contract:PiType:v0.1.0 serves as Type family P: A -> Type as a dependent function type'
+- urn:math:contract:IdentityEliminator:v0.1.0 serves as Path induction for constructing transport witnesses
+negative_tests:
+- type_family_hash does not resolve to a valid type family
+- path_hash does not resolve to a valid path
+- source_element not in P(a)
+- target_element not in P(b)
+- witness does not have type transport^P(p, x) =_{P(b)} y
+doctrine:
+  summary: 'ProofRelevantTransport records transport along a path in a type family together with the full proof term witnessing the transport. Unlike proof-irrelevant transport (where only the transported value matters), here the witness w: transport^P(p, x) =_{P(b)} y is itself a first-class datum. Two transports with different witnesses are distinguishable. This contract validates the proof term against the type-theoretic judgmental rules.'
+  non_role:
+  - Proof-irrelevant transport (use PathTransport instead)
+  - Higher coherence (transport2, apd) beyond the witness level
+  - Authority classification or policy decisions
+wip:
+- Higher witnesses (2-transport, apd2) and their proof relevance
+- 'Truncation: when to quotient out witness identity (proof irrelevance)'
+- Cubical type theory variant where transport has computational content
+- FactEnvelope types for 'witness is refl', 'witness is non-trivial'
+- Currently models 1-level proof-relevant transport
+- Higher-dimensional proof relevance (witnesses of witnesses) not yet included
+- Integration with PathTransport contract for proof-irrelevant fallback
+- Does not classify admissibility or emit authority decisions

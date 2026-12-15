@@ -1,0 +1,71 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:counterexample_fixture:v0.1.0
+title: CounterexampleFixture Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: counterexample
+  symbol: 'CE(P) = (P, a, proof : not phi(a))'
+  ascii_symbol: counterexample_fixture
+  notation: 'CE(P) = (P, a, proof : not phi(a))'
+  domain:
+  - 'proposition: P = forall x:A. phi(x), the universally quantified claim being refuted'
+  - 'domain_type: A, the domain of quantification'
+  - 'witness: a : A, the counterexample element'
+  - 'refutation_proof: proof : not phi(a), a proof that phi fails at a'
+  codomain:
+    description: A triple (proposition, witness, refutation proof)
+requirements:
+  required_structures:
+  - Proposition P must be a well-formed universally quantified formula
+  - Witness a must have the correct domain type A
+  - Refutation proof must correctly witness not phi(a)
+  - Artifact hash must be SHA-256 over proposition, witness, and proof hashes
+laws:
+- P is a well-formed universally quantified proposition
+- Witness a has type A (the domain of quantification)
+- The refutation proof correctly witnesses not phi(a)
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - All validators content-addressed
+  - Given same inputs, must produce identical artifact hash
+negative_tests:
+- Proposition that is not well-formed must be rejected
+- Witness not of domain type A must be rejected
+- Refutation proof that does not witness not phi(a) must be rejected
+- Instance where phi(a) actually holds must be rejected as counterexample
+- Artifact claiming authority must be rejected
+doctrine:
+  summary: A CounterexampleFixture bundles a concrete counterexample with the proposition it refutes. Given a universally quantified proposition P = forall x:A. phi(x), a counterexample fixture provides a specific witness a:A such that not phi(a) holds, together with a proof that not phi(a). This structure enables deterministic falsification testing and serves as the negative-test analog of a validation witness.
+  non_role:
+  - Does not search for counterexamples (that is a solver's job)
+  - Does not classify admissibility
+  - Does not emit policy decisions
+  - Does not handle probabilistic counterexamples
+wip:
+- Whether to support existential counterexamples (not forall vs exists not)
+- How to handle counterexamples for non-decidable properties
+- Integration with property-based testing (proptest) framework
+- Currently in WIP status - full implementation pending
+- Refutation proof format needs formal specification
+- Integration with negative test infrastructure needs design

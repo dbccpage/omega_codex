@@ -1,0 +1,32 @@
+{
+  "catalog_version": "1.0.0",
+  "updated_at": "2026-04-07T00:00:00Z",
+  "domains": {
+    "policy": {
+      "anti_morphisms": [
+        {
+          "anti_morphism_id": "am_policy_tier3_violation_v1",
+          "display_name": "Tier 3 Violation",
+          "domain": "policy",
+          "subdomain": "architecture_standards",
+          "failure_class": "tier_violation",
+          "failure_code": "POL_TIER3_VIOLATION",
+          "description": "Code or topological structure generated violates established Tier 3 constraint boundaries from the registry.",
+          "times_seen": 6,
+          "distinct_runs": 5,
+          "distinct_traces": 6,
+          "severity_summary": {
+            "avg": 5.0,
+            "max": 5
+          },
+          "score": 42.0,
+          "minimum_recurrence_required": 3,
+          "operatorizability": "diagnostic_only",
+          "candidate_operator_ids": [],
+          "runtime_action": "compost",
+          "pharmacy_status": "not_operatorizable"
+        }
+      ]
+    }
+  }
+}

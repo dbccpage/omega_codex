@@ -1,0 +1,21 @@
+{"category_id": 1, "category_code": "age", "category_name": "Age", "parent_category_id": null, "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"category_id": 2, "category_code": "behavioral", "category_name": "Behavioral", "parent_category_id": null, "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"category_id": 3, "category_code": "community", "category_name": "Community", "parent_category_id": null, "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"category_id": 4, "category_code": "economic", "category_name": "Economic", "parent_category_id": null, "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"category_id": 5, "category_code": "family", "category_name": "Family", "parent_category_id": null, "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"category_id": 6, "category_code": "professional", "category_name": "Professional", "parent_category_id": null, "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"category_id": 7, "category_code": "psychological", "category_name": "Psychological", "parent_category_id": null, "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"category_id": 8, "category_code": "social", "category_name": "Social", "parent_category_id": null, "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"category_id": 9, "category_code": "technical", "category_name": "Technical", "parent_category_id": null, "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"category_id": 10, "category_code": "cultural", "category_name": "Cultural", "parent_category_id": null, "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"category_id": 11, "category_code": "occupational", "category_name": "Occupational", "parent_category_id": null, "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"category_id": 12, "category_code": "digital", "category_name": "Digital", "parent_category_id": null, "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"category_id": 13, "category_code": "security", "category_name": "Security", "parent_category_id": null, "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"category_id": 14, "category_code": "psychographic", "category_name": "Psychographic", "parent_category_id": null, "created_at": "2025-12-04T04:21:22.911030+00:00"}
+{"category_id": 15, "category_code": "career_stage", "category_name": "Career Stage", "parent_category_id": null, "created_at": "2025-12-04T04:21:22.911030+00:00"}
+{"category_id": 16, "category_code": "privacy_dependent", "category_name": "Privacy Dependent", "parent_category_id": null, "created_at": "2025-12-04T04:21:22.911030+00:00"}
+{"category_id": 17, "category_code": "socioeconomic", "category_name": "Socioeconomic", "parent_category_id": null, "created_at": "2025-12-04T04:21:22.911030+00:00"}
+{"category_id": 18, "category_code": "belief_orientation", "category_name": "Belief Orientation", "parent_category_id": null, "created_at": "2025-12-04T04:21:22.911030+00:00"}
+{"category_id": 19, "category_code": "abuse_context", "category_name": "Abuse Context", "parent_category_id": null, "created_at": "2025-12-04T04:21:22.911030+00:00"}
+{"category_id": 20, "category_code": "motivation_type", "category_name": "Motivation Type", "parent_category_id": null, "created_at": "2025-12-04T04:21:22.911030+00:00"}
+{"category_id": 21, "category_code": "life_stage", "category_name": "Life Stage", "parent_category_id": null, "created_at": "2025-12-04T04:21:22.911030+00:00"}

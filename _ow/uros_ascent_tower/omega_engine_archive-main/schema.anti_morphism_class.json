@@ -1,0 +1,277 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AntiMorphismClass",
+  "description": "------------------------------ anti_morphism_class Normalized defect class ------------------------------",
+  "type": "object",
+  "required": [
+    "anti_morphism_id",
+    "candidate_operator_ids",
+    "created_at",
+    "description",
+    "display_name",
+    "distinct_runs",
+    "distinct_traces",
+    "domain",
+    "dominant_failure_modes",
+    "evidence_observation_ids",
+    "evidence_strength",
+    "failure_class",
+    "failure_code",
+    "first_seen_at",
+    "last_seen_at",
+    "minimum_recurrence_required",
+    "operatorizability",
+    "pharmacy_status",
+    "recognition_rule",
+    "record_type",
+    "runtime_action",
+    "score",
+    "severity_summary",
+    "source_systems",
+    "subdomain",
+    "times_seen",
+    "topology_signatures",
+    "updated_at"
+  ],
+  "properties": {
+    "anti_morphism_id": {
+      "type": "string"
+    },
+    "candidate_operator_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "description": {
+      "type": "string"
+    },
+    "display_name": {
+      "type": "string"
+    },
+    "distinct_runs": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "distinct_traces": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "domain": {
+      "$ref": "#/definitions/Domain"
+    },
+    "dominant_failure_modes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_observation_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_strength": {
+      "$ref": "#/definitions/EvidenceStrength"
+    },
+    "failure_class": {
+      "type": "string"
+    },
+    "failure_code": {
+      "type": "string"
+    },
+    "first_seen_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "last_seen_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "minimum_recurrence_required": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "operatorizability": {
+      "$ref": "#/definitions/Operatorizability"
+    },
+    "pharmacy_status": {
+      "$ref": "#/definitions/PharmacyStatus"
+    },
+    "recognition_rule": {
+      "$ref": "#/definitions/RecognitionRule"
+    },
+    "record_type": {
+      "$ref": "#/definitions/RecordType"
+    },
+    "runtime_action": {
+      "$ref": "#/definitions/RuntimeAction"
+    },
+    "score": {
+      "type": "number",
+      "format": "double"
+    },
+    "severity_summary": {
+      "$ref": "#/definitions/SeveritySummary"
+    },
+    "source_systems": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/SourceSystem"
+      }
+    },
+    "subdomain": {
+      "type": "string"
+    },
+    "times_seen": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "topology_signatures": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "definitions": {
+    "Domain": {
+      "type": "string",
+      "enum": [
+        "semantic",
+        "structural",
+        "formal",
+        "computational",
+        "policy",
+        "topological"
+      ]
+    },
+    "EvidenceStrength": {
+      "type": "string",
+      "enum": [
+        "weak",
+        "threshold_met",
+        "strong",
+        "admitted_threshold_met"
+      ]
+    },
+    "Operatorizability": {
+      "type": "string",
+      "enum": [
+        "repairable",
+        "diagnostic_only",
+        "offline_synthesis_only"
+      ]
+    },
+    "PharmacyStatus": {
+      "type": "string",
+      "enum": [
+        "observe_only",
+        "candidate",
+        "admitted",
+        "rejected",
+        "deprecated"
+      ]
+    },
+    "RecognitionRule": {
+      "type": "object",
+      "required": [
+        "kind",
+        "requires",
+        "version"
+      ],
+      "properties": {
+        "kind": {
+          "$ref": "#/definitions/RecognitionRuleKind"
+        },
+        "requires": {
+          "description": "Exact requirements to recognize this class.",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "version": {
+          "type": "string"
+        }
+      }
+    },
+    "RecognitionRuleKind": {
+      "type": "string",
+      "enum": [
+        "deterministic_local_rule",
+        "deterministic_classifier",
+        "structural_matcher",
+        "topology_signature_matcher"
+      ]
+    },
+    "RecordType": {
+      "description": "------------------------------ Common enums ------------------------------",
+      "type": "string",
+      "enum": [
+        "failure_observation",
+        "motif_cluster",
+        "anti_morphism_class",
+        "operator_registry_entry"
+      ]
+    },
+    "RuntimeAction": {
+      "type": "string",
+      "enum": [
+        "repair",
+        "block",
+        "compost",
+        "observe_only"
+      ]
+    },
+    "SeveritySummary": {
+      "description": "------------------------------ Shared structs ------------------------------",
+      "type": "object",
+      "required": [
+        "avg",
+        "max"
+      ],
+      "properties": {
+        "avg": {
+          "type": "number",
+          "format": "double"
+        },
+        "max": {
+          "type": "integer",
+          "format": "uint8",
+          "minimum": 0.0
+        }
+      }
+    },
+    "SourceSystem": {
+      "type": "string",
+      "enum": [
+        "run_failure_analysis",
+        "motif_mining_auto_synthesis",
+        "motif_mining_structural_synthesis",
+        "manual_curation",
+        "runtime_telemetry",
+        "offline_evaluation"
+      ]
+    }
+  }
+}

@@ -1,0 +1,331 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:constitution:naming_and_migration:v1.0.0
+title: NamingAndMigration
+kind: constitution_contract
+status: mathematical_wip
+layer: 00_constitution
+role: Constitution
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: &id001
+    - ContractConstitution
+    - GlobalContractTaxonomy
+    - GlobalConventions
+    - FixedLayerOperatorAlgebra
+    - ComponentSharedBoundary
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+doctrine:
+  summary: 'The Omega Engine taxonomy has exactly two naming regimes: one for the five fixed-layer
+
+    operators (E/I/C/R/M), and one for all other components.
+
+    '
+  non_role: &id002
+  - Granting operator status to non-E/I/C/R/M entities
+  - Using Op suffix or Operator name for non-effect-class components
+  - Creating new effect-classes beyond E/I/C/R/M
+  - Bypassing naming discipline via aliases or re-exports
+  operator_naming:
+    effect_classes:
+      E:
+        name: exact repair
+        type_name: ExactRepair
+      I:
+        name: quotient isometry
+        type_name: QuotientIsometry
+      C:
+        name: context embedding
+        type_name: ContextEmbedding
+      R:
+        name: residual projection
+        type_name: ResidualProjection
+      M:
+        name: refused mutation
+        type_name: RefusedMutation
+    rule: No other entity may use these names or include Operator/Op as suffix.
+  component_families:
+    action_candidates:
+    - Lambda
+    - Reducer
+    - Normalizer
+    - Transform
+    - Projector
+    - Reflector
+    - Forgetful
+    representation_boundaries:
+    - Constructor
+    - Adapter
+    - Encoder
+    - Decoder
+    - RepresentationBoundary
+    proposal_systems:
+    - Generator
+    - Search
+    computation:
+    - Solver
+    - Functional
+    - Observable
+    checking_certification:
+    - Validator
+    - Certifier
+    - ReplayChecker
+    governance:
+    - Evaluator
+    - Policy
+    - MetaJudgment
+    - Terminalizer
+    execution:
+    - Engine
+    records:
+    - Trace
+    - ReplayReport
+    - Ledger
+    lift_machinery:
+    - MetaLiftRequest
+    - MetaLiftContract
+    - LiftLicense
+  forbidden_op_suffixes:
+  - LambdaOp
+  - ReducerOp
+  - TransformOp
+  - ForgetfulOp
+  - AdapterOp
+  - GaugeOp
+  - ReflectorOp
+  - NormalizerOp
+  - ProjectorOp
+  - ConstructorOp
+  - GeneratorOp
+  - EncoderOp
+  - DecoderOp
+  forbidden_operator_names:
+  - old: BasisOperator
+    new: BasisEffectUnit
+  - old: LambdaOperator
+    new: LambdaAction
+  - old: ReducerOperator
+    new: ReducerAction
+  - old: TransformOperator
+    new: TransformAction
+  - old: AdapterOperator
+    new: RepresentationBoundary
+  - old: ReflectorOperator
+    new: ReflectionBoundary
+  - old: ForgetfulOperator
+    new: ForgetfulAction
+  - old: GeneratorOperator
+    new: Generator
+  forbidden_envelope_names:
+  - old: OperatorFactEnvelope
+    new: ComponentEvidenceEnvelope or role-specific envelope
+  - old: OperatorId
+    new: ComponentId
+  - old: OperatorFamily
+    new: ComponentFamily
+  - old: OperatorVersion
+    new: ComponentVersion
+  canonical_rename_mapping:
+  - old: LambdaOp
+    new: LambdaAction
+    classification: Action candidate
+  - old: ReducerOp
+    new: ReducerAction
+    classification: Action candidate
+  - old: TransformOp
+    new: TransformAction
+    classification: Action candidate
+  - old: ForgetfulOp
+    new: ForgetfulAction
+    classification: Action candidate
+  - old: AdapterOp
+    new: RepresentationBoundary
+    classification: Boundary (representation)
+  - old: GaugeOp
+    new: GaugeEquivalence
+    classification: Equivalence evidence / representation boundary
+  - old: ReflectorOp
+    new: ReflectionBoundary
+    classification: Action candidate
+  - old: OperatorFactEnvelope
+    new: ComponentEvidenceEnvelope
+    classification: Envelope type
+  - old: OperatorId
+    new: ComponentId
+    classification: Identifier type
+  - old: BasisOperator
+    new: BasisEffectUnit
+    classification: Effect-class unit
+  - old: SearchOperator
+    new: SearchGenerator
+    classification: Proposal system
+  - old: SolverOperator
+    new: Solver
+    classification: Computation
+  - old: EvaluatorOp
+    new: Evaluator
+    classification: Governance
+  - old: TerminalOp
+    new: Terminalizer
+    classification: Governance
+  - old: EngineOp
+    new: Engine
+    classification: Execution
+  file_prefix_table:
+    Constructor:
+      dir: boundaries/
+      prefix: ctor_
+    Adapter:
+      dir: boundaries/
+      prefix: adapt_
+    Encoder:
+      dir: boundaries/
+      prefix: enc_
+    Decoder:
+      dir: boundaries/
+      prefix: dec_
+    Generator:
+      dir: candidates/
+      prefix: gen_
+    Lambda:
+      dir: actions/
+      prefix: lamb_
+    Normalizer:
+      dir: actions/
+      prefix: norm_
+    Projector:
+      dir: actions/
+      prefix: proj_
+    Reducer:
+      dir: actions/
+      prefix: red_
+    Reflector:
+      dir: actions/
+      prefix: refl_
+    Transform:
+      dir: actions/
+      prefix: trans_
+    Functional:
+      dir: omega_functional/src/
+      prefix: func_
+    Observable:
+      dir: omega_observation/src/
+      prefix: obs_
+    Solver:
+      dir: omega_solvers/src/
+      prefix: solve_
+    Search:
+      dir: omega_search/src/
+      prefix: search_
+    Certifier:
+      dir: omega_certifiers/src/
+      prefix: cert_
+    Evaluator:
+      dir: omega_evaluation/src/
+      prefix: eval_
+    Policy:
+      dir: omega_evaluation/src/policy/
+      prefix: policy_
+    Terminalizer:
+      dir: omega_terminal/src/
+      prefix: term_
+    Trace:
+      dir: omega_trace/src/
+      prefix: trace_
+    Replay:
+      dir: omega_replay/src/
+      prefix: replay_
+    Engine:
+      dir: omega_engine_core/src/
+      prefix: engine_
+    Lift:
+      dir: omega_lifts/src/
+      prefix: lift_
+  migration_ledger:
+  - old_path: src/operators/lambdas/lambda_compute_residual.rs
+    new_path: crates/.../lamb_residual_compute.rs
+    family: Lambda
+    status: pending
+  - old_path: src/operators/lambdas/lambda_basis_projection.rs
+    new_path: crates/.../lamb_basis_project.rs
+    family: Lambda
+    status: pending
+  - old_path: src/operators/lambdas/lambda_discrete_gradient.rs
+    new_path: crates/.../lamb_gradient_discrete.rs
+    family: Lambda
+    status: pending
+  - old_path: src/operators/reducers/reducer_h1.rs
+    new_path: crates/.../red_graph_h1.rs
+    family: Reducer
+    status: pending
+  - old_path: src/operators/reducers/reducer_l1_projector.rs
+    new_path: crates/.../red_trace_l1.rs
+    family: Reducer
+    status: pending
+  - old_path: src/operators/transforms/transform_rotate_right.rs
+    new_path: crates/.../trans_bits_rotate_right.rs
+    family: Transform
+    status: pending
+  - old_path: src/operators/transforms/transform_affine.rs
+    new_path: crates/.../trans_arithmetic_affine.rs
+    family: Transform
+    status: pending
+  required_tests:
+  - no_op_suffix_on_non_effect_class
+  - no_operator_name_on_non_effect_class
+  - no_operator_fact_envelope_token
+  - no_operator_id_token
+  - no_basis_operator_token
+  - component_files_use_correct_prefix
+  - component_files_match_regex_pattern
+  - support_files_contain_no_implementations
+  - no_legacy_public_aliases
+  - no_operator_reexports_for_components
+  - naming_does_not_grant_authority
+  - search_and_solver_not_classified_as_execution
+  - component_outputs_use_declared_artifact_family
+  - component_evidence_envelope_is_not_fact_by_name
+  - migration_ledger_entries_have_expiry
+  - crate_paths_match_component_family
+  - forbidden_tokens_are_scoped_by_boundary
+  canonical_invariant: 'Only E (exact repair), I (quotient isometry), C (context embedding), R (residual
+
+    projection), and M (refused mutation) are fixed-layer operator effect classes.
+
+    Everything else is a component. Operator and Op are reserved for the five effect-class
+
+    implementation boundary and must not survive in non-effect-class identifiers, filenames,
+
+    aliases, or public exports. Naming discipline preserves authority boundaries but does
+
+    not create authority by itself.
+
+    '
+  legacy_metadata:
+    name: NamingAndMigration
+    role: Canonical naming rules, forbidden tokens, rename mappings, file placement discipline, and migration
+      ledger
+    version: '2.0'
+    classification: constitution
+    doctrine_version: 2026-05
+    depends_on: *id001
+    forbidden_authority: *id002
+    primary_output_family: StructureArtifact
+    domain_output_kind: ConstitutionalLaw
+    referenced_output_families:
+    - StructureArtifact
+    referenced_domain_kinds:
+    - ConventionRule
+    - MigrationRule
+    llm_boundary: LLM is candidate generator only. LLM output carries no authority.

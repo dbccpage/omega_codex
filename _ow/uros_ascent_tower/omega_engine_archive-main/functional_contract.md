@@ -1,0 +1,2 @@
+"# Functional Contract\n\n## Core Definition\n\n> A Functional is a deterministic, stateless mathematical mapping from declared state types to typed scalar, vector, or certified measurement outputs. It may call declared Observables or Solver interfaces to 
+<truncated 4140 bytes>

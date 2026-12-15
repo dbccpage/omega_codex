@@ -1,0 +1,39 @@
+# ═══════════════════════════════════════════════════════════════════
+# algebra.yaml — Operators on Structures
+# ═══════════════════════════════════════════════════════════════════
+# Part of: ascent/.codex/ hierarchy
+# Parent: ascent.yaml
+# Drill-down: algebra_files.yaml, morphisms.yaml, tiers.yaml
+# Use: When you need to understand the mathematical machinery.
+
+purpose: >
+  The algebra layer defines foundational mathematical structures, operators,
+  carrier spaces, and domain-specific constructions used by the UROS architecture.
+  These are passive mathematical objects and transformations. Candidate expansion
+  occurs in generators/. Descent acceptance occurs only in evaluators/ via Φ₁ and Ξ.
+
+
+# ═══ FOUNDATIONAL STRUCTURES ═══
+files:
+  - {name: canonical_forms.rs, role: "Canonical simplifications"}
+  - {name: law_checker.rs, role: "Passive algebraic well-formedness checks only; no Φ₁/Ξ acceptance"}
+  - {name: mod.rs, role: "Module exporter"}
+
+# ═══ STRUCTURAL DOMAINS ═══
+domains:
+  category_theory: "Functorial mapping, natural transformations, and categorical bounds"
+  causal: "Causal admissibility, logical cone limits, and directed topological constraints"
+  diagnostics: "Raw mathematical definitions used by observables; no control flow or acceptance"
+  dsl: "Domain-specific language mapping for structural declarations"
+  homological: "Chain complexes, coboundary operators, and homological invariant structures"
+  lindblad: "Algebraic constructions for open quantum system Liouvillian evolution"
+  linear: "Tensor spaces, matrix bounds, and vector calculus structures"
+  physics: "Hamiltonian flows, gauge structures, and quantum constraints"
+  presheaf: "Presheaf axioms, cohomology splittings, and section tracking"
+  quip: "Generic quantum mathematical primitives and raw observable definitions; diagnostics must remain read-only"
+  research: "Experimental topologies and theoretical boundaries"
+  sbe: "Structural Bloch Equations and higher-order band dynamics"
+  scalars: "Continuous and discrete field elements, grading structures"
+  sheaf: "Gluing axioms, obstruction detections, and sheafification logic"
+  structures: "Core algebraic types (Groups, Rings, Modules, etc.)"
+  topology: "Point-set constraints, metric properties, and continuity mapping"

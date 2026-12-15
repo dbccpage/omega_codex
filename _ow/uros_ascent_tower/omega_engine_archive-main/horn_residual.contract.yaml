@@ -1,0 +1,92 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:horn_residual:v0.1.0
+title: Horn Residual Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: horn_residual
+  symbol: Res(Lambda^n_k, f)
+  ascii_symbol: horn_residual
+  notation: Res(Lambda^n_k, f)
+  domain:
+  - 'horn_dimension: Positive integer n >= 1'
+  - 'horn_index: Integer k with 0 <= k <= n'
+  - 'horn_map_hash: Artifact hash of the horn map f: Lambda^n_k -> X'
+  - 'filling_status: One of: obstructed | unique | indeterminate'
+  - 'obstruction_datum: Present when obstructed: data contributing to obstruction class'
+  - 'indeterminacy_datum: Present when indeterminate: filler equivalence class data'
+  - 'filler_hash: Present when unique: artifact hash of the unique filler'
+  codomain:
+    description: 'A horn residual consists of: (1) the horn data (dimension n, index k, and the horn map f: Lambda^n_k -> X), (2) the filling status (one of obstructed, unique, indeterminate), (3) if obstructed, the obstruction datum (the unfilled horn as an element contributing to obstruction classes), (4) if indeterminate, the indeterminacy datum (information about the filler equivalence classes), and (5) content-addressed hash.
+
+      '
+requirements:
+  required_structures:
+  - Filling status must be one of the three valid values
+  - Obstruction/indeterminacy/filler data must be consistent with status
+  - Horn map hash must reference a valid horn artifact
+  - Artifact hash must be correctly computed from all residual data
+laws:
+- 'The filling status must be exactly one of: obstructed (no filler exists), unique (exactly one filler), or indeterminate (multiple fillers exist).
+
+  '
+- 'When filling_status is obstructed, the obstruction_datum must be present and non-empty.  When not obstructed, it must be absent.
+
+  '
+- 'When filling_status is indeterminate, the indeterminacy_datum must be present and describe at least two distinct filler classes. When not indeterminate, it must be absent.
+
+  '
+- 'When filling_status is unique, the filler_hash must reference a valid HornFiller artifact.  When not unique, it must be absent.
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Status encoded canonically as integer (0=obstructed, 1=unique, 2=indeterminate)
+  - Datum fields canonically serialized
+relationships:
+- urn:math:contract:HornInclusion:v0.1.0 serves as Provides horn structure Lambda^n_k
+- urn:math:contract:HornFiller:v0.1.0 serves as Provides filler data when filling is possible
+- urn:math:contract:ObstructionClass:v0.1.0 serves as Receives obstruction data when filling fails
+negative_tests:
+- Filling status is not one of the valid values
+- Obstruction datum present when status is unique
+- No obstruction datum when status is obstructed
+- Horn map hash does not resolve to a valid artifact
+- Indeterminacy datum describes only one filler class
+doctrine:
+  summary: 'A horn residual captures the outcome of a horn-filling attempt in a simplicial set.  Given a horn f: Lambda^n_k -> X, three outcomes are possible: (1) no filler exists -- the residual records the unfilled horn as an obstruction datum; (2) exactly one filler exists -- the residual is trivial; (3) multiple fillers exist -- the residual records the indeterminacy, i.e., the set of fillers modulo an equivalence relation. Horn residuals are essential for the Omega Engine''s obstruction calculus, where they provide the simplicial-level data that feeds into cohomological obstruction classes.  This contract manages the horn, the filling status, the obstruction or indeterminacy data, and content-addressed hashing.'
+  non_role:
+  - Horn construction is handled by the HornInclusion contract
+  - Individual horn fillers are handled by the HornFiller contract
+  - Cohomological obstruction classes are handled by the ObstructionClass contract
+  - Does not determine whether the ambient set is Kan or quasi-category
+  - Does not compute the full obstruction tower
+wip:
+- 'How to represent indeterminacy data: as a list of filler hashes or as a group action?'
+- Relationship between horn residuals and the cochains in obstruction theory
+- Whether to track partial fillers (fillers defined on a subcomplex of Delta^n)
+- Connection to the typed residual closure (CODA-A anomalon) framework
+- Horn residuals are the simplicial-level input to the cohomological obstruction machine
+- The three-way status (obstructed/unique/indeterminate) mirrors the exact/survivor/open trichotomy
+- Indeterminacy datum representation is provisional pending implementation experience
+- This contract does not assert anything about the ambient simplicial set's Kan/quasi-category property

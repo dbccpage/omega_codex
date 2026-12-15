@@ -1,0 +1,350 @@
+(* ================================================================== *)
+(* AutoP (.atp) Formal Grammar — EBNF Specification                   *)
+(* Part 1 of 5: Lexical Grammar & Syntactic Skeleton (§1–§2)          *)
+(* ================================================================== *)
+(* Series:                                                             *)
+(*   01 — Lexical Grammar & Syntactic Skeleton     [this file]         *)
+(*   02 — Core Declarations (§3–§4)                                    *)
+(*   03 — Extensions: Higher Cat, HoTT, ∞-Topos, TQFT, Proofs (§5–§8)*)
+(*   04 — Body Productions, Types, Expressions (§9–§14)               *)
+(*   05 — Quarantine, Status Matrix, Roadmap (§15–§18)                *)
+(* ================================================================== *)
+(* Extracted from:                                                     *)
+(*   - omega_core/src/omega_engine_os/topological_compiler/autop/lexer.rs  (Phase 1: tokenization)       *)
+(*   - omega_core/src/omega_engine_os/topological_compiler/autop/parser.rs (Phase 2: recursive descent)  *)
+(* Sprint 326+                                                         *)
+(* ================================================================== *)
+
+(* ------------------------------------------------------------------ *)
+(* 1. Lexical Grammar (logos crate — lexer.rs)                         *)
+(* ------------------------------------------------------------------ *)
+
+(* 1.1 Whitespace and Comments — discarded at lex time *)
+(* Note: block comments do NOT nest. Use line comments inside block      *)
+(* comments to avoid premature termination.                              *)
+whitespace     = " " | "\t" | "\n" | "\r" | "\f" ;
+line_comment   = "//" , { any_char - "\n" } ;
+block_comment  = "/*" , { any_char - "*/" } , "*/" ;
+comment        = line_comment | block_comment ;
+
+(* ================================================================== *)
+(* 1.2 Keywords                                                        *)
+(* ================================================================== *)
+(* Priority = 3: strictly outrank identifiers. No shadowing allowed.   *)
+(* Grouped by semantic domain and development phase.                    *)
+(*   ✅ = Implemented    🟡 = EBNF-Only    🔴 = Reserved/Future         *)
+(* All keywords are immutable and non-overloadable.                     *)
+(*                                                                      *)
+(* Lexer token priority (enforced by logos crate):                      *)
+(*   1. Keywords (priority=3) — always outrank identifiers              *)
+(*   2. Multi-char operators (>>>, ==>, =>>)  — longest match           *)
+(*   3. Single-char operators (*, |, :, etc.)                           *)
+(*   4. Identifiers — only [a-zA-Z_][a-zA-Z0-9_]*                      *)
+(*   5. Integer literals — [0-9]{1,20}                                  *)
+(*                                                                      *)
+(* Reserved symbols (not yet tokens, reserved for future expansion):    *)
+(*   @  $  %  #  `  ~  \                                                *)
+
+(* ── Core Structural (✅ Phase 1) ──────────────────────────────────── *)
+core_keyword = "category"          (* ✅ Declares a category: objects + morphisms *)
+             | "object"            (* ✅ Object in a category; inert label *)
+             | "morphism"          (* ✅ Arrow between objects; no evaluation *)
+             | "functor"           (* ✅ Mapping between categories *)
+             | "natural"           (* ✅ Natural transformation (2-cell) *)
+             | "component"         (* ✅ Component of a natural transformation *)
+             | "adjunction"        (* ✅ Pair F ⊣ G with unit/counit structure *)
+             ;
+
+(* ── Logic & Type Framework (✅/🟡 Phase 1) ────────────────────────── *)
+logic_keyword = "forall"           (* ✅ Universal quantification *)
+              | "exists"           (* ✅ Existential quantification *)
+              | "assume"           (* 🟡 Premise in a proof context *)
+              | "conclude"         (* 🟡 Conclusion in a proof *)
+              | "proposition"      (* 🟡 Declarative mathematical statement *)
+              | "proof"            (* ✅ Opaque witness; no term reduction *)
+              | "predicate"        (* 🟡 Function into Prop *)
+              | "law"              (* 🟡 Structural equation or coherence condition *)
+              | "rule"             (* 🟡 Inference or rewrite schema *)
+              | "certify"          (* 🟡 Machine-checkable certificate *)
+              | "observe"          (* 🟡 Empirical/numerical observation *)
+              | "functional"       (* 🟡 Typed functional value *)
+              | "condition"        (* 🟡 Certificate sub-condition *)
+              | "require"          (* 🟡 Mandatory precondition *)
+              | "forbid"           (* 🟡 Forbidden construct *)
+              | "allow"            (* 🟡 Permitted construct *)
+              | "emits"            (* 🟡 Target backend annotation *)
+              | "requires"         (* 🟡 Backend dependency *)
+              | "maps"             (* 🟡 Backend theorem correspondence *)
+              | "countermodel"     (* 🟡 Existential witness refuting a property *)
+              | "witness"          (* 🟡 Named witness in countermodel *)
+              | "satisfies"        (* 🟡 Property satisfied by witness *)
+              | "violates"         (* 🟡 Property violated by witness *)
+              | "evaluator"        (* 🟡 Scoped acceptance/certification block *)
+              | "observable"       (* 🟡 Diagnostic-only typed value *)
+              | "variable"         (* 🟡 Explicit variable binding in propositions *)
+              ;
+
+(* ── Geometric & Topological (✅ Phase 1) ──────────────────────────── *)
+geo_keyword = "manifold"            (* ✅ Topological space with atlas *)
+            | "bundle"              (* ✅ Fiber bundle *)
+            | "section"             (* ✅ Section of a bundle *)
+            | "orbit"               (* ✅ Orbit under group action *)
+            | "invariant"           (* 🟡 Passive structural property *)
+            | "detect"              (* 🟡 Observation relation *)
+            | "dim"                (* ✅ Dimension — lexer emits Token::DimLower *)
+            | "Dim"                (* ✅ Dimension bound — lexer emits Token::Dim  *)
+            (* Note: "dim" and "Dim" are SEPARATE tokens in the lexer.              *)
+            (* "Dim" appears in Dim(N) bound syntax; "dim" in proof contexts.       *)
+            | "disjoint"            (* ✅ Structural disjointness *)
+            | "intersect"           (* ✅ Set intersection *)
+            | "empty"               (* ✅ Empty set / initial object *)
+            ;
+
+(* ── Sheaf Theory & Topos (✅/🟡 Phase 1 + Phase 4) ─────────────────── *)
+sheaf_keyword = "sheaf"             (* ✅ Sheaf on a site *)
+              | "presheaf"          (* ✅ Presheaf: contravariant functor to Set *)
+              | "topos"             (* ✅ Cartesian closed + Ω *)
+              | "cohomology"        (* ✅ Invariant boundaries *)
+              | "site"              (* 🟡 Grothendieck site *)
+              | "cover"             (* 🟡 Covering family in a site *)
+              | "stack"             (* 🟡 Higher sheaf / descent *)
+              | "descent"           (* 🟡 Mathematical gluing datum, NOT evaluator *)
+              ;
+
+(* ── Algebraic & Homological (✅/🟡 Phase 1) ──────────────────────── *)
+algebra_keyword = "algebra"          (* 🟡 Algebraic structure with axioms *)
+                | "operation"        (* 🟡 n-ary operation *)
+                | "axiom"            (* 🟡 Equational law *)
+                | "bound"            (* 🟡 Bound on degree/rank/dimension *)
+                | "complex"          (* 🟡 Chain/cochain complex *)
+                | "degree"           (* 🟡 Degree in a graded object *)
+                | "operator"         (* ✅ Morphism as operator: d, ∂, Δ *)
+                | "operad"           (* ✅ Multi-category n-ary composition *)
+                | "involution"       (* 🟡 Self-inverse operation *)
+                | "sector"           (* 🟡 Subdomain with local predicates *)
+                ;
+
+(* ── Tensor & Monoidal (✅ Phase 1) ────────────────────────────────── *)
+tensor_keyword = "tensor"            (* ✅ Monoidal product A ⊗ B *)
+               | "id"                (* ✅ Identity morphism *)
+               | "Id"                (* ✅ Identity / path type *)
+               | "equiv"             (* ✅ Type equivalence *)
+               | "swap"              (* ✅ Symmetry isomorphism *)
+               | "associator"        (* ✅ Associativity isomorphism *)
+               | "triangle_left"     (* ✅ Triangle identity (unit) *)
+               | "triangle_right"    (* ✅ Triangle identity (counit) *)
+               ;
+
+(* ── Coherence & Higher Structure (🟡 Phase 2) ────────────────────── *)
+coherence_keyword = "cell"           (* 🟡 n-cell for n ≥ 0 *)
+                  ;
+
+(* ── Diagram & Network (✅/🟡 Phase 1) ─────────────────────────────── *)
+diagram_keyword = "diagram"          (* 🟡 Commutative or coherent diagram *)
+                | "connect"          (* 🟡 Edge in a diagram *)
+                | "network"          (* ✅ Graph of objects and relations *)
+                | "node"             (* ✅ Vertex in a network *)
+                | "on"               (* ✅ Scope binder *)
+                | "deploy"           (* ✅ Structural placement; NOT runtime *)
+                ;
+
+(* ── HoTT (🟡 Phase 3) ───────────────────────────────────────────── *)
+hott_keyword = "universe"            (* 🟡 Type of types *)
+             | "inductive"           (* 🟡 Inductive type family *)
+             | "constructor"         (* 🟡 Constructor of inductive type *)
+             | "refl"                (* 🟡 Reflexivity: atom, not function *)
+             | "transport"           (* 🟡 Path lifting: atom, not reduction *)
+             | "ap"                  (* 🟡 Action on paths: declared symbol only *)
+             | "J"                   (* 🟡 Path induction: syntactic atom only *)
+             ;
+
+(* ── TQFT & Functorial Geometry (🟡 Phase 5) ──────────────────────── *)
+tqft_keyword = "tqft"               (* 🟡 Symmetric monoidal functor Cob → C *)
+             | "correspondence"      (* 🟡 Span of spaces: X ← Z → Y *)
+             | "defect"              (* 🟡 Domain wall / interface *)
+             | "boundary"            (* 🟡 Boundary condition / submanifold *)
+             | "sheaf_functor"       (* 🟡 Functor between sheaf categories *)
+             ;
+
+(* ── Module & Scope (✅/🟡 Phase 1) ─────────────────────────────────── *)
+meta_keyword = "where"              (* ✅ Local definitions / constraints *)
+             | "let"                (* ✅ Identifier binding *)
+             | "in"                 (* ✅ Scope delimiter *)
+             | "end"                (* ✅ Block terminator *)
+             | "module"             (* 🟡 Namespace module *)
+             | "type"               (* 🟡 Type alias / declaration *)
+             | "structure"           (* 🟡 Record-like bundle *)
+             | "include"             (* 🟡 Mixin composition *)
+             | "partner"             (* 🟡 Involution field *)
+             ;
+
+(* ── Theorem Compression & Contracts (🟡 Phase 7) ────────────────── *)
+compression_keyword = "theorem"      (* 🟡 Phase 7: Theorem-compression spine *)
+                    | "statement"    (* 🟡 Phase 7: Formal claim statement *)
+                    | "python_witness" (* 🟡 Phase 7: Empirical Python witness family *)
+                    | "failure_mode" (* 🟡 Phase 7: Known adversarial failure mode *)
+                    | "tolerance"    (* 🟡 Phase 7: Tolerance policy *)
+                    | "contract"     (* 🟡 Phase 7: Numerical realization contract *)
+                    | "obligation"   (* 🟡 Phase 7: Adversarial obligation *)
+                    | "invalid"      (* 🟡 Phase 7: Invalidity condition *)
+                    ;
+
+(* ── Execution Keywords (DESCRIPTIVE ONLY — zero computational        *)
+(*    semantics; these label structural roles, never trigger action) ── *)
+(* RATIONALE: "execute" labels the computational realization field in   *)
+(* tensor_decl. It is a structural annotation — NOT an imperative      *)
+(* command. The name is retained for consistency with existing .atp     *)
+(* files. It does not trigger any runtime behavior.                     *)
+exec_keyword = "execute"             (* Never triggers evaluation *)
+             ;
+
+(* Full keyword union *)
+keyword = core_keyword | logic_keyword | geo_keyword | sheaf_keyword
+        | algebra_keyword | tensor_keyword | coherence_keyword
+        | diagram_keyword | hott_keyword | tqft_keyword
+        | meta_keyword | exec_keyword | compression_keyword ;
+
+arrow         = "->" ;
+double_arrow  = "=>" ;       (* 2-cell arrow: natural transformations *)
+triple_arrow  = "==>" ;      (* 3-cell arrow: modifications *)
+functor_arrow = "=>>" ;      (* Symmetric monoidal TQFT functor arrow *)
+sheaf_arrow   = "-->" ;      (* Sheaf functor arrow *)
+compose_then  = ">>>" ;      (* Left-to-right composition: f then g *)
+compose_after = "∘" ;        (* Right-to-left composition: f after g *)
+biarrow       = "<->" ;      (* Bidirectional correspondence *)
+back_arrow    = "<-" ;       (* Span leg: Z <- X *)
+product     = "*" ;
+parallel    = "||" ;
+bar         = "|" ;
+colon       = ":" ;
+semi        = ";" ;
+equals      = "=" ;
+not_equals  = "!=" ;
+lparen      = "(" ;
+rparen      = ")" ;
+lbrace      = "{" ;
+rbrace      = "}" ;
+lbracket    = "[" ;
+rbracket    = "]" ;
+comma       = "," ;
+dot         = "." ;
+plus        = "+" ;
+minus       = "-" ;
+slash       = "/" ;
+caret       = "^" ;
+less_eq     = "<=" ;
+greater_eq  = ">=" ;
+less        = "<" ;
+greater     = ">" ;
+
+(* 1.3b Unicode Math Operators — lexer normalization rules *)
+(* All Unicode symbols map to ASCII token equivalents at lex time.      *)
+(* Normalization happens ONLY in the lexer, never in the parser.        *)
+arrow_uni         = "→" ;      (* normalized to -> *)
+double_arrow_uni  = "⇒" ;      (* normalized to => *)
+triple_arrow_uni  = "⇛" ;      (* normalized to ==> *)
+biarrow_uni       = "↔" ;      (* normalized to <-> *)
+tensor_uni        = "⊗" ;      (* normalized to || — see design note below *)
+not_equals_uni    = "≠" ;      (* alias for != *)
+less_eq_uni       = "≤" ;      (* alias for <= *)
+greater_eq_uni    = "≥" ;      (* alias for >= *)
+forall_uni        = "∀" ;      (* alias for forall keyword *)
+exists_uni        = "∃" ;      (* alias for exists keyword *)
+
+(* DESIGN NOTE: ⊗ → || mapping                                         *)
+(* In AutoP, "||" IS the monoidal tensor product (parallel composition).*)
+(* Both ⊗ and || emit Token::Parallel. This is deliberate — AutoP uses  *)
+(* a single token for the monoidal product, whether written as ⊗ or ||. *)
+(* The keyword "tensor" declares the monoidal structure; the operator    *)
+(* || / ⊗ applies it as an infix binary operation.                      *)
+(* Confirmed: lexer.rs line 146-148.                                    *)
+
+(* 1.4 Identifiers and Literals *)
+(* IMPLEMENTATION NOTE: The lexer regex is [a-zA-Z_][a-zA-Z0-9_]*.     *)
+(* Greek letters are NOT accepted in identifiers (homoglyph attack      *)
+(* prevention). The greek_letter production below is EBNF-ONLY —        *)
+(* reserved for future phases if a safe Unicode identifier policy is    *)
+(* adopted. See lexer.rs test_unicode_identifiers.                      *)
+ident       = letter , { letter | digit | "_" } ;
+int_lit     = digit , { digit } ;  (* max 20 digits; overflow rejected *)
+letter      = "a".."z" | "A".."Z" | greek_letter ;
+digit       = "0".."9" ;
+greek_letter = "α".."ω" | "Α".."Ω" ;  (* U+03B1-U+03C9, U+0391-U+03A9 — EBNF-ONLY *)
+
+(* 1.5 Virtual Tokens *)
+eof         = <end of input> ;
+
+(* ------------------------------------------------------------------ *)
+(* 2. Syntactic Grammar (recursive descent — parser.rs)                *)
+(* ------------------------------------------------------------------ *)
+
+(* 2.1 Module — root production *)
+module      = { declaration } ;
+
+(* 2.1b Namespace Module Declaration *)
+(* Delimiter consistency rule: "where" must close with "end";           *)
+(* "{" must close with "}". Mismatched delimiters are a parse error.     *)
+module_decl = "module" , ident , ( "where" | "{" ) ,
+              { import_decl | declaration } ,
+              [ "end" | "}" ] ;
+
+(* 2.1c Import Declaration *)
+(* "::" is reserved for qualified paths; cannot appear in identifiers.  *)
+import_decl = "import" , qualified_name ;
+qualified_name = ident , { "::" , ident } ;
+
+(* 2.2 Declarations — all top-level forms *)
+declaration = module_decl
+            | manifold_decl
+            | morphism_decl
+            | sheaf_decl
+            | adjunction_decl
+            | tensor_decl
+            | orbit_decl
+            | functor_decl
+            | natural_decl
+            | category_decl
+            | network_decl
+            | deploy_decl
+            | operad_decl
+            | bundle_decl
+            | topos_decl
+            | presheaf_decl
+            | cohomology_decl
+            | operator_decl
+            | type_decl
+            | structure_decl
+            | involution_decl
+            | sector_decl
+            | diagram_decl
+            | invariant_decl
+            | rule_decl
+            (* Phase 1 extensions *)
+            | algebra_decl
+            | complex_decl
+            | proposition_decl
+            (* Phase 2 *)
+            | cell_decl
+            (* Phase 3 *)
+            | universe_decl
+            | inductive_decl
+            (* Phase 4 *)
+            | site_decl
+            | stack_decl
+            | descent_decl
+            (* Phase 5 *)
+            | tqft_decl
+            | correspondence_decl
+            | sheaf_functor_decl
+            (* Phase 6: Three-Level Proof & Lawfulness *)
+            | certify_decl
+            | observe_decl
+            | functional_decl
+            | law_enforcement_decl
+            | countermodel_decl
+            | evaluator_decl
+            | observable_decl
+            (* Phase 7: Theorem Compression *)
+            | theorem_decl
+            | contract_decl ;
+

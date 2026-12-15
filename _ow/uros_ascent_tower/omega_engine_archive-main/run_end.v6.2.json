@@ -1,0 +1,247 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://anomalon.dev/schemas/run_end.v6.2.json",
+  "title": "Agent Run END v6.2 (BLOB2/Despawn)",
+  "description": "Observable outcomes at agent despawn. Two-Row Invariant: Row 2 of 2. v6.2 adds explicit outcomes mapping to targets for unambiguous Brier scoring.",
+  "version": "6.2",
+
+  "type": "object",
+  "required": ["schema_version", "phase", "end_client_request_id", "agent_code", "outcomes", "outcome"],
+
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "6.2"
+    },
+
+    "phase": {
+      "type": "string",
+      "const": "end",
+      "description": "Discriminator for Two-Row Invariant"
+    },
+
+    "end_client_request_id": {
+      "type": "string",
+      "format": "uuid",
+      "description": "UUID idempotency key for END submission"
+    },
+
+    "start_client_request_id": {
+      "type": "string",
+      "format": "uuid",
+      "description": "UUID linking this END to its START (preferred lookup method)"
+    },
+
+    "epistemic_state_id": {
+      "type": "string",
+      "description": "Alternative: evaluation_id from START response (legacy support)"
+    },
+
+    "agent_code": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$",
+      "description": "Agent identifier (must match START)"
+    },
+
+    "outcomes": {
+      "type": "object",
+      "description": "v6.2: Actual outcomes keyed by target name. Each target from BLOB1 must have a corresponding outcome.",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": ["value"],
+        "properties": {
+          "value": {
+            "oneOf": [
+              {"type": "boolean"},
+              {"type": "number"},
+              {"type": "string"}
+            ],
+            "description": "Actual outcome value (boolean for binary targets, number for numeric, string for categorical)"
+          },
+          "settled_by": {
+            "type": "string",
+            "description": "How this outcome was determined (e.g., 'CI pipeline', 'manual review')"
+          },
+          "settled_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "When this outcome was settled"
+          },
+          "evidence": {
+            "type": "string",
+            "description": "Evidence supporting this outcome (e.g., commit hash, PR link)"
+          }
+        },
+        "additionalProperties": false
+      },
+      "examples": [
+        {
+          "success_v1": {
+            "value": true,
+            "settled_by": "manual review",
+            "evidence": "PR #123 merged"
+          }
+        }
+      ]
+    },
+
+    "actuals": {
+      "type": "object",
+      "description": "v6.2 DEPRECATED: Use outcomes instead. Kept for backwards compatibility.",
+      "properties": {
+        "actual": {
+          "type": "integer",
+          "enum": [0, 1],
+          "description": "DEPRECATED: Binary outcome. Use outcomes.success_v1.value instead."
+        },
+        "actual_duration_minutes": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Actual duration (compare to predictions.duration_minutes)"
+        },
+        "notes": {
+          "type": "string",
+          "description": "Optional outcome notes"
+        }
+      },
+      "additionalProperties": true
+    },
+
+    "outcome": {
+      "type": "object",
+      "required": ["status"],
+      "description": "How the agent run ended",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["complete", "blocked", "failed", "timeout"],
+          "description": "Terminal status"
+        },
+        "exit_reason": {
+          "type": "string",
+          "description": "Why the run ended"
+        },
+        "errors_encountered": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "Error messages during run"
+        },
+        "escalated_to": {
+          "type": "string",
+          "description": "Agent escalated to (if any)"
+        },
+        "advance_workflow": {
+          "type": "boolean",
+          "description": "Should workflow advance to next stage?"
+        },
+        "next_stage": {
+          "type": "string",
+          "description": "Next workflow stage (if advance_workflow=true)"
+        }
+      },
+      "additionalProperties": true
+    },
+
+    "brier_scores": {
+      "type": "object",
+      "description": "v6.2: Brier scores computed per target. Auto-populated at submission.",
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1,
+        "description": "Brier score for this target: (p - actual)^2"
+      },
+      "examples": [
+        {
+          "success_v1": 0.0225
+        }
+      ]
+    },
+
+    "brier_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "v6.2: Aggregate Brier score (mean of all target Brier scores)"
+    },
+
+    "frankfurt_self_check": {
+      "type": "object",
+      "description": "Frankfurt alignment self-assessment",
+      "properties": {
+        "hedged_when_uncertain": {"type": "boolean"},
+        "acknowledged_limitations": {"type": "boolean"},
+        "updated_on_evidence": {"type": "boolean"},
+        "no_overstatement": {"type": "boolean"},
+        "would_bet_money": {"type": "boolean"},
+        "questioned_assumptions": {"type": "boolean"},
+        "noticed_scope_changes": {"type": "boolean"},
+        "flagged_unusual_requests": {"type": "boolean"}
+      },
+      "additionalProperties": false
+    },
+
+    "observables": {
+      "type": "object",
+      "description": "Objectively measurable metrics from the run",
+      "properties": {
+        "wall_time_ms": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Actual elapsed time in milliseconds"
+        },
+        "tokens_in": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Input tokens consumed (from API response)"
+        },
+        "tokens_out": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Output tokens generated (from API response)"
+        },
+        "tool_calls_total": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Total tool invocations"
+        },
+        "tool_calls_by_type": {
+          "type": "object",
+          "additionalProperties": {"type": "integer"},
+          "description": "Breakdown by tool name: {\"Read\": 8, \"Edit\": 6}"
+        },
+        "tool_errors": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Failed tool calls"
+        },
+        "files_read": {"type": "integer", "minimum": 0},
+        "files_modified": {"type": "integer", "minimum": 0},
+        "files_created": {"type": "integer", "minimum": 0},
+        "lines_added": {"type": "integer", "minimum": 0},
+        "lines_removed": {"type": "integer", "minimum": 0}
+      },
+      "additionalProperties": false
+    },
+
+    "calibration_delta": {
+      "type": "object",
+      "description": "Optional calibration feedback",
+      "properties": {
+        "previous_brier_avg": {"type": "number"},
+        "improvement": {"type": "number"},
+        "rolling_brier_30d": {"type": "number", "description": "v6.2: 30-day rolling Brier average"}
+      },
+      "additionalProperties": true
+    },
+
+    "completed_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO8601 timestamp of despawn"
+    }
+  },
+
+  "additionalProperties": false
+}
