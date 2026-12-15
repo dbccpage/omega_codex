@@ -415,12 +415,12 @@ $$
 \text{completion character}\longrightarrow\text{LCA bidual}.
 $$
 
-1. [CS-D1 and CS-T1](source_archive/coda_component_packages/cs/coda_cs.md)
+1. [CS-D1 and CS-T1](../03_deletion_and_archive/source_archive/coda_component_packages/cs/coda_cs.md)
    use a source X, a profile p, a query q, and a factorization
    p = forget composed with fine. This is an equality/fibre statement.
    CS-T2 identifies equality of a bundled profile with pointwise equality
    at its indices. These definitions do not supply a group law or metric.
-2. [CSQ-T1](source_archive/coda_component_packages/cs_q/coda_cs_q_bridge.md)
+2. [CSQ-T1](../../../ANA-103-CODA-CS-Q/coda_cs_q_bridge.md)
    supplies exactly g:p(X) -> Y when q is fibre-constant. Its
    `Coda.CSQ.ImagePoint` retains a source witness and its `ImageFactor`
    retains recovery and invariance under equal profile values. In LE-4,
@@ -428,7 +428,7 @@ $$
    ker p contained in ker chi. PC supplies it and the further metric
    modulus. CSQ-T2's collision bound 2 epsilon and CSQ-T3's Lipschitz
    control in a **source** metric do not supply that modulus in d_M.
-3. [Q-T3](source_archive/coda_component_packages/q/coda_q.md) extends a
+3. [Q-T3](../03_deletion_and_archive/source_archive/coda_component_packages/q/coda_q.md) extends a
    uniformly continuous map into a complete metric target. Apply it to
    the actual image factor g:S -> T, not to an unrelated source metric
    or an unused profile label. PC-1 already combines CSQ-T1 and Q-T3.
@@ -447,7 +447,7 @@ LE-1 show exactly when this extra condition holds. A separate positive
 continuity radius at each finite level is insufficient.
 
 The archived
-[`ProfileFactorizationSolver`](source_archive/coda_component_packages/cs_q/code/coda_cs_q_bridge_core.py)
+[`ProfileFactorizationSolver`](../../../ANA-103-CODA-CS-Q/code/coda_cs_q_bridge_core.py)
 accepts `CofinalShadowTower`, `QueryProbe`, and a supplied finite domain.
 Its `evaluate_profile` bundles callable projector values; its solve method
 builds a lookup only on observed profile values or returns a collision.

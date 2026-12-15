@@ -350,7 +350,7 @@ real repairs were available. The exact rational examples are:
 | \((2,3,0)\) | \(-2\) | \((0,3,0)\) | 3 | 0 | `CoherentResidual` |
 | \((2,3,5)\) | \(-2\) | \((0,3,5)\) | 8 | 5 | `NonclosedDefect` |
 
-![Two diagnostics distinguish three outcomes under the same declared repair maps. The numbers are finite example values, not measured physical quantities.](images/coda_foc_outcomes.png)
+![Two diagnostics distinguish three outcomes under the same declared repair maps. The numbers are finite example values, not measured physical quantities.](../../../../../../ANA-100-CODA/images/coda_foc_outcomes.png)
 
 “Coherent” describes the next quotient in this packet. It does not establish
 stability under every extension, a global mathematical object, or authority.
@@ -478,7 +478,7 @@ with an explicit reconstruction law.
 by \(1,\ldots,N\). The two arithmetic-sum formulas give the displayed
 values. Their average is 50; direct integration gives the same value. ∎
 
-![The trapezoid value is exact for the admitted affine function. The plotted finite panel counts and errors do not reconstruct arbitrary continuous functions or establish a new continuum theory.](images/coda_quadrature.png)
+![The trapezoid value is exact for the admitted affine function. The plotted finite panel counts and errors do not reconstruct arbitrary continuous functions or establish a new continuum theory.](../../../../../../ANA-100-CODA/images/coda_quadrature.png)
 
 At \(N=10\), the three values are 45, 55, and 50. Their relationship has
 a proof; it is not a vote for the middle answer. The scalar error \(50/N\)
@@ -691,14 +691,14 @@ other foundation is asserted.
 
 ### 10.1 Current local evidence
 
-The companion [Python core](code/coda_core.py) implements finite image
+The companion [Python core](../../../../../../ANA-100-CODA/code/coda_core.py) implements finite image
 factorization, bounded menu evaluation, the coordinate FOC packet and an
 independent certificate checker, binary constraint enumeration, and exact
 quadrature and polynomial examples. It rejects floating-point and Boolean
 values at its rational arithmetic boundary. Its calculations exercise the
 written statements; exhaustive Boolean tests concern the enumerated domains.
 
-The [Lean root](lean4/README.md) builds `Foundations.lean` and
+The [Lean root](../../../../../../ANA-100-CODA/lean4/README.md) builds `Foundations.lean` and
 `Boundaries.lean` with Lean 4.33.0 and `Std` only. The twenty audited
 declarations cover witnessed distinction, image descent, collision laws,
 repair-menu scope, ties, a transport identity, the triangle example, and
@@ -706,10 +706,10 @@ two elementary non-inference examples. General norm optimization,
 continuous integration, a faithful groupoid functor, the whole component
 architecture, and deployment authorization are not mechanized there.
 
-The [worked notebook](jupyter_notebooks/01_coda_walkthrough.ipynb) follows
+The [worked notebook](../../../../../../ANA-100-CODA/jupyter_notebooks/01_coda_walkthrough.ipynb) follows
 the paper's examples. Figures are generated from those exact example values;
 rendering converts them to floating-point display coordinates only. Current
-commands and results are recorded in [validation](docs/validation.md).
+commands and results are recorded in [validation](../../../../../../ANA-100-CODA/docs/validation.md).
 
 ### 10.2 What the older records establish
 
@@ -720,7 +720,7 @@ declarations, five as mentions, and seven as missing. The note also reports
 builds from scratch copies whose source copies and six ignored logs were not
 committed. Those logs are unavailable in the current package; their earlier
 reported outcomes are summarized with this limitation in
-[historical build records](docs/historical_build_logs.md). The source manifest
+[historical build records](../../../../../../ANA-100-CODA/docs/historical_build_logs.md). The source manifest
 pins the original recovery note, scanner and scan output externally. The scan
 locates declaration names; it does not establish semantic correspondence or a
 successful current build. No local custody or replay claim is made for the
