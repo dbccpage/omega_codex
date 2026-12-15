@@ -259,6 +259,8 @@ The executable schedule is `src/omega_engine/woland`. That crate is not a versio
 
 The Rust run recorded in `src/omega_engine/woland/receipts/w-run-closure.json` binds the clean checkout and keeps `w_run_certificate` false. That file is not a committed-source W-RUN certificate.
 
+The Rust run recorded in `src/omega_engine/woland/receipts/w-run-closure.json` has `dirty_worktree` true. That file is a reported local execution, not a committed-source W-RUN certificate.
+
 ```
 required_tests_complete = true
 offline_scope_complete = true

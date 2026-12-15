@@ -1,0 +1,111 @@
+{
+  "authority_effect": "None",
+  "commands": [
+    {
+      "argv": [
+        "rustc",
+        "-vV"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T04:28:06.068366+00:00",
+      "name": "rustc-version",
+      "started_utc": "2026-09-05T04:28:06.022201+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "1fb10dcd2dd67ff767f95bad0b2d205e34c03d0a346f60593f2cbc35abf4bf52"
+    },
+    {
+      "argv": [
+        "cargo",
+        "--version"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T04:28:06.212232+00:00",
+      "name": "cargo-version",
+      "started_utc": "2026-09-05T04:28:06.068415+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "fb3f25aefd6d5441842d285f5a9b125b3f0f0b0bf2013d9a32677f9e99c6c854"
+    },
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_contract_core",
+        "--test",
+        "contract_projections",
+        "unaccounted_yaml_cannot_silently_escape_the_manifest",
+        "--",
+        "--exact"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 101,
+      "failure": null,
+      "finished_utc": "2026-09-05T04:28:08.135048+00:00",
+      "name": "rust-witness",
+      "started_utc": "2026-09-05T04:28:06.212284+00:00",
+      "stderr_sha256": "a56bcb7ae80ee2a594417aaf7de519d44dbac9f94323eac6803f80d481c5ec76",
+      "stdin_sha256": null,
+      "stdout_sha256": "a121572293b525ff6cd8b040d2f8d2531927fd8a3014e28da76d4348ceba54ca"
+    }
+  ],
+  "finished_utc": "2026-09-05T04:28:08.137503+00:00",
+  "host": "Windows-11-10.0.26200-SP0",
+  "lockfiles": {
+    "omega_engine/crates_rs/Cargo.lock": "55a7405dfc5efda554e19b198f85e68fc025778c776b524d6538ce8a1a02f676"
+  },
+  "mutation": {
+    "anchor": "if actual.is_empty() || declared != actual {",
+    "applied": "if actual.is_empty() { // isolated population bypass",
+    "applied_sha256": "08f24a50e0b836b913d3b87d7403f057eada90481eaeecb09c0609a5cfc33b72",
+    "expected_failure": "unaccounted_yaml_cannot_silently_escape_the_manifest",
+    "original_sha256": "1aed18e0040e18b560eee62aee256808c7901967b0842cd322339966b20eb919",
+    "path": "omega_engine/crates_rs/omega_contract_core/src/registry/projections.rs"
+  },
+  "name": "population",
+  "nonclaims": [
+    "whole governance acceptance",
+    "M1-M5 completion",
+    "all operational gates mutated",
+    "Linux",
+    "live providers"
+  ],
+  "populations": [
+    {
+      "binary": {
+        "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\deps\\contract_projections-d0f84b0e32142016.exe",
+        "sha256": "d5b826efc1519c7b28090f0cd78186d07168f5efbfaaeea96aa521ba5b866723"
+      },
+      "collected": 1,
+      "executed": 1,
+      "failed": 1,
+      "failing_tests": [
+        "unaccounted_yaml_cannot_silently_escape_the_manifest"
+      ],
+      "filtered_out": 10,
+      "ignored": 0,
+      "name": "rust-witness",
+      "passed": 0
+    }
+  ],
+  "python": "3.14.2 (main, Jan 27 2026, 23:46:05) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\a343o\\source\\repos\\anomalonpy\\.codex_test_envs\\anomalonpy-pr248\\Scripts\\python.exe",
+  "restoration_sha256": null,
+  "runner_sha256": "2c39bd95a7c64faf83e20e7111e3c38627a2754cb5cdffab063ed50d808114c6",
+  "schema_version": "omega.projection-registry.isolated-mutation.v1",
+  "source_commit": "c89c985b2b32490f8d09ff1e6ba387b8c9f63f92",
+  "source_tree": "c6b33dd180b3329dd8c9c73482658274e1871765",
+  "started_utc": "2026-09-05T04:28:06.022062+00:00",
+  "status": "EXPECTED_BYPASS_REJECTED",
+  "tracked_dirty": true,
+  "untracked_paths": []
+}

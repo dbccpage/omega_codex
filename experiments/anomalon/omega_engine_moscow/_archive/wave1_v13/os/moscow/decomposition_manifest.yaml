@@ -1,0 +1,129 @@
+schema_version: moscow.wave1_decomposition_manifest.v1
+topic: operating_system
+tier: tier1
+authority_effect: None
+genesis_effect: None
+terms:
+  holds_on: "Direct read-only disk inspection of omega_codex_1@0f84e12180 (experiments/pfp/ops/operating_system, experiments/pfp/ops/operations, experiments/pfp/pfp/ffi.py, experiments/woland/, code/rust/protocol/sandbox, code/rust/protocol/intelligence, code/rust/runtime/symbol_host_runtime, code/rust/anomalon/crates_rs/, education/anomalon/008_oeos, education/anomalon/009_oeops) and Wave 0 lock wave0_spine_lock.json"
+  supplies_terms: "Disjoint Wave 1 Topic 7 (operating_system) file ownership inventory, World B/C Rust cross-references, OEOS FFI/custody/sandbox contract bindings, open decision checkpoints, and negative control retention"
+
+owned_pfp_paths:
+  - path: experiments/pfp/ops/operating_system
+    kind: directory
+    file_count: 56
+    file_count_basis: non_pycache_files
+    raw_disk_file_count_with_pycache: 69
+    disposition: consolidate_as_oeos_single_ffi_and_ic_custody_owner
+    notes: "Primary OEOS Python implementation: adapters/rust_host/ffi.py, adapters/intelligence_custody/ic_routing.py, adapters/oeos_host.py, adapters/security/key_protectors.py, infrastructure/encrypted_artifact_cas.py."
+  - path: experiments/pfp/ops/operations
+    kind: directory
+    file_count: 128
+    file_count_basis: non_pycache_files
+    raw_disk_file_count_with_pycache: 154
+    disposition: retain_rop_result_refusal_and_ops_primitives_under_os_ownership
+    notes: "Owns domain/rop/result.py (Ok/Err/Refusal) and operational runner primitives consumed across OEOS FFI boundaries."
+  - path: experiments/pfp/pfp/ffi.py
+    kind: file
+    file_count: 1
+    file_count_basis: non_pycache_files
+    raw_disk_file_count_with_pycache: 1
+    disposition: route_all_native_calls_through_single_oeos_ffi_seam
+    notes: "PFP-facing RustSymbolGameHost wrapper delegating binary resolution and runtime invocation to operating_system.adapters.rust_host.ffi (RQ-OS-01)."
+
+owned_woland_paths: []
+
+world_b_rust_owners:
+  - path: code/rust/protocol/sandbox
+    crate_name: omega_sandbox
+    file_count: 8
+    posture: IsolationUnavailable_fail_closed
+    notes: "Both run_posix and run_windows / run_windows_observed return SandboxOutcome::IsolationUnavailable before spawning any child process."
+  - path: code/rust/protocol/intelligence
+    crate_name: omega_intelligence
+    file_count: 7
+    posture: active_world_b_owner
+    notes: "DigestionState lifecycle, SealManifestRequest, LegalHold retention, and custody port contracts."
+  - path: code/rust/runtime/symbol_host_runtime
+    crate_name: engine_symbol_host_runtime
+    file_count: 81
+    posture: shared_ffi_seam_target
+    notes: "Shared Rust runtime target behind the OEOS single subprocess FFI seam; Wave 0 W-03 repairs completed."
+
+world_c_rust_references:
+  - path: code/rust/anomalon/crates_rs/omega_task_harness
+    crate_name: omega_task_harness
+    status: PRESENT_IN_LOCAL_COPY
+    file_count: 7
+    notes: "World C task harness snapshot copied read-only from anomalon@5b766e18; unwired from code/rust/Cargo.toml pending Wave 2 reconciliation."
+  - path: code/rust/anomalon/crates_rs/omega_mcp_client
+    crate_name: omega_mcp_client
+    status: PRESENT_IN_LOCAL_COPY
+    file_count: 5
+    notes: "World C MCP client snapshot copied read-only from anomalon@5b766e18."
+  - path: code/rust/anomalon/crates_rs/omega_id_run
+    crate_name: omega_id_run
+    status: PRESENT_IN_LOCAL_COPY
+    file_count: 6
+    notes: "World C deterministic run identifier snapshot copied read-only from anomalon@5b766e18."
+  - path: code/rust/anomalon/crates_rs/omega_context_verify
+    crate_name: omega_context_verify
+    status: PRESENT_IN_LOCAL_COPY
+    file_count: 4
+    notes: "World C context verification snapshot copied read-only from anomalon@5b766e18."
+  - path: code/rust/anomalon/crates_rs/omega_sandbox
+    crate_name: omega_sandbox
+    status: ABSENT_IN_LOCAL_COPY
+    file_count: 0
+    external_source_path: C:/Users/a343o/source/repos/anomalon/omega_engine/crates_rs/omega_sandbox
+    external_file_count: 5
+    notes: "Not included in code/rust/anomalon/inventory.tsv (1,274 files); external anomalon checkout holds windows.rs Job Object / CreateRestrictedToken WIP while posix.rs returns IsolationUnavailable."
+
+read_only_dependencies:
+  - path: experiments/anomalon/woland/05_RUST_CRATES_WOLAND_AND_SYMBOL_GAME.md
+    owner: woland
+    file_count: 1
+    notes: "Owned by Topic 1 (woland); cross-references omega_sandbox, omega_intelligence, omega_task_harness, omega_context_verify."
+  - path: experiments/anomalon/woland/90_DECOMPOSITION_AND_RECOMPOSITION_BLUEPRINT.md
+    owner: woland
+    file_count: 1
+    notes: "Owned by Topic 1 (woland); FFI seam diagram and runtime ownership matrix."
+  - path: experiments/anomalon/woland/design/P5_CROSS_PILLAR_SEAM_GLUING.md
+    owner: woland
+    file_count: 1
+    notes: "Owned by Topic 1 (woland); sandbox and custody seam checks."
+  - path: experiments/pfp/ops/engine
+    owner: operating_system_reference
+    file_count: 43
+    notes: "Remaining pfp/ops runtime engine directory referenced read-only during Wave 1."
+  - path: experiments/pfp/workflows/wf53_industry_replacement_benchmark
+    owner: pfp
+    file_count: 45
+    notes: "Preserves container (PFP_SANDBOX=container) and Vercel (PFP_SANDBOX=vercel) harnesses plus WF53 null-delta negative control."
+  - path: education/anomalon/008_oeos
+    owner: education
+    file_count: 30
+    notes: "OEOS subsystem education hub and design documentation."
+  - path: education/anomalon/009_oeops
+    owner: education
+    file_count: 23
+    notes: "OEOPS operations and ROP railway documentation."
+
+open_decisions:
+  - id: W-05
+    title: "omega_sandbox IsolationUnavailable retention vs Restricted Token / AppContainer / LPAC hardening"
+    status: DEFERRED_TO_TOPIC_GATE
+    default_posture: IsolationUnavailable
+  - id: OS-DEC-01
+    title: "Unifying experiments/pfp/ops/operating_system onto omega_engine_operating_system TaskEnvelopeV1 and DPAPI CAS custody"
+    status: OPEN
+  - id: OS-DEC-02
+    title: "Resolving omega_sandbox vs symbol_host_runtime binary discovery drift (NATIVE_BINARY_CHANGED)"
+    status: OPEN
+
+negative_controls_retained:
+  - id: omega_sandbox_isolation_unavailable
+    source_path: code/rust/protocol/sandbox
+    invariant: "Both run_posix and run_windows / run_windows_observed fail closed with SandboxOutcome::IsolationUnavailable before spawning any child process; Job Objects alone are not a security boundary."
+  - id: wf53_zero_offline_delta
+    source_path: experiments/pfp/workflows/wf53_industry_replacement_benchmark/README.md
+    invariant: "Zero offline delivery delta (pfp_eis_pciv_regulated == direct_with_public_checks on t1-t4); decide() holds only on host danger."

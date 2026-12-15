@@ -1,0 +1,44 @@
+{
+  "schema": "omega.quotient-l1.mutation-journal.v1",
+  "authority_effect": "None",
+  "source_commit": "59be9dc9d2ff0fe6227b07a81f3d6d717e9a5f4d",
+  "source_tree": "1ca311026162188a6e005553721361e445e99a0a",
+  "state": "BYTE_IDENTICAL_RESTORATION_PASSED",
+  "groups": {
+    "python": {
+      "cases": [
+        "law-preservation",
+        "old-edges",
+        "self-edge",
+        "duplicate-edge",
+        "urn-identity"
+      ],
+      "restored_population": 78,
+      "driver": "python_mutation_driver.py"
+    },
+    "native": {
+      "cases": [
+        "boundary-binding",
+        "weight-binding",
+        "shared-denominator"
+      ],
+      "restored_population": 213,
+      "driver": "native_mutation_driver.py"
+    },
+    "core": {
+      "cases": [
+        "review-vocabulary"
+      ],
+      "restored_population": 13,
+      "driver": "core_mutation_driver.py"
+    }
+  },
+  "applicable_attempts": 9,
+  "killed": 9,
+  "survived": [],
+  "nonclaims": [
+    "all operational gates",
+    "actor licensing",
+    "campaign completion"
+  ]
+}

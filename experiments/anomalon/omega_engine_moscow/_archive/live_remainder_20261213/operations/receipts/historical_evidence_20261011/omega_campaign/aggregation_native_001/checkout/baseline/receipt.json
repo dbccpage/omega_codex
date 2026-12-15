@@ -1,0 +1,187 @@
+{
+  "authority_effect": "None",
+  "case": "baseline",
+  "commands": [
+    {
+      "argv": [
+        "git",
+        "--version"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T12:23:54.369333+00:00",
+      "name": "git-version",
+      "started_utc": "2026-09-05T12:23:54.337707+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "a0bef3335cdbc9a4a7733503ecdb281e91319f5a15e22026bfbef750ce76aaba"
+    },
+    {
+      "argv": [
+        "git",
+        "check-attr",
+        "text",
+        "eol",
+        "--",
+        "omega_engine/crates_rs/omega_functional/src/aggregation.rs",
+        "omega_engine_governance/contracts/contracts_omega_engine_crates/functional/finite_graph_aggregation.contract.yaml",
+        "omega_engine_governance/contracts/contracts_omega_engine_crates/mathematics/meta_theory/aggregation_functional.contract.yaml",
+        "omega_engine/crates_rs/omega_functional/src/factory.rs",
+        "omega_engine/crates_rs/omega_functional/src/gamma2.rs",
+        "omega_engine_governance/contracts/contracts_omega_engine_crates/functional/checked_functional_factory.contract.yaml",
+        "omega_engine_governance/contracts/contracts_omega_engine_crates/functional/exact_gamma2_admission.contract.yaml",
+        "omega_engine_governance/contracts/contracts_omega_engine_crates/mathematics/meta_theory/functional_factory.contract.yaml",
+        "omega_engine_operations/use_cases/verification/functional_factory_vectors.py",
+        "omega_engine/crates_rs/omega_functional/tests/fixtures/functional_factory_vectors.json"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T12:23:54.419263+00:00",
+      "name": "attributes",
+      "started_utc": "2026-09-05T12:23:54.369379+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "2fc6d22bb40ca96891e540b0d583ae500180cfa9a600c58349f6f723a78727a3"
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "core.autocrlf=true",
+        "-c",
+        "core.eol=crlf",
+        "checkout-index",
+        "--prefix=C:/Users/a343o/.codex/visualizations/2026/09/01/01a05ec1-d080-7fc1-80cc-4ebdac839985/omega-campaign-evidence/checkout-48211c-001/baseline/export/",
+        "--",
+        "omega_engine/crates_rs/omega_functional/src/aggregation.rs",
+        "omega_engine_governance/contracts/contracts_omega_engine_crates/functional/finite_graph_aggregation.contract.yaml",
+        "omega_engine_governance/contracts/contracts_omega_engine_crates/mathematics/meta_theory/aggregation_functional.contract.yaml",
+        "omega_engine/crates_rs/omega_functional/src/factory.rs",
+        "omega_engine/crates_rs/omega_functional/src/gamma2.rs",
+        "omega_engine_governance/contracts/contracts_omega_engine_crates/functional/checked_functional_factory.contract.yaml",
+        "omega_engine_governance/contracts/contracts_omega_engine_crates/functional/exact_gamma2_admission.contract.yaml",
+        "omega_engine_governance/contracts/contracts_omega_engine_crates/mathematics/meta_theory/functional_factory.contract.yaml",
+        "omega_engine_operations/use_cases/verification/functional_factory_vectors.py",
+        "omega_engine/crates_rs/omega_functional/tests/fixtures/functional_factory_vectors.json"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T12:23:54.477456+00:00",
+      "name": "autocrlf-export",
+      "started_utc": "2026-09-05T12:23:54.419326+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "files": [
+    {
+      "equal": true,
+      "exported_bytes": 24722,
+      "exported_sha256": "30e9300c1145b0037e6f3731955eb1720554727ecfefe11d6a46ea4938b9a125",
+      "path": "omega_engine/crates_rs/omega_functional/src/aggregation.rs",
+      "source_bytes": 24722,
+      "source_sha256": "30e9300c1145b0037e6f3731955eb1720554727ecfefe11d6a46ea4938b9a125"
+    },
+    {
+      "equal": true,
+      "exported_bytes": 3243,
+      "exported_sha256": "3b5dad663dcaaa14e564b7f427e197eabc44bb31ff24b6a76f54216db4c09b6f",
+      "path": "omega_engine_governance/contracts/contracts_omega_engine_crates/functional/finite_graph_aggregation.contract.yaml",
+      "source_bytes": 3243,
+      "source_sha256": "3b5dad663dcaaa14e564b7f427e197eabc44bb31ff24b6a76f54216db4c09b6f"
+    },
+    {
+      "equal": true,
+      "exported_bytes": 718,
+      "exported_sha256": "526e16b74385fe5ad0841a8109b5a82d7cefe0a7429bb3f8cf40c7b28313dc49",
+      "path": "omega_engine_governance/contracts/contracts_omega_engine_crates/mathematics/meta_theory/aggregation_functional.contract.yaml",
+      "source_bytes": 718,
+      "source_sha256": "526e16b74385fe5ad0841a8109b5a82d7cefe0a7429bb3f8cf40c7b28313dc49"
+    },
+    {
+      "equal": true,
+      "exported_bytes": 29603,
+      "exported_sha256": "b80487081b8b392a5bb4635f76a28c23423790b4270051c960a5d27066f810f2",
+      "path": "omega_engine/crates_rs/omega_functional/src/factory.rs",
+      "source_bytes": 29603,
+      "source_sha256": "b80487081b8b392a5bb4635f76a28c23423790b4270051c960a5d27066f810f2"
+    },
+    {
+      "equal": true,
+      "exported_bytes": 39893,
+      "exported_sha256": "9b650dd6d13870b8bb2e3e84cc1068bc196c76354eb32bca194facfba0260a48",
+      "path": "omega_engine/crates_rs/omega_functional/src/gamma2.rs",
+      "source_bytes": 39893,
+      "source_sha256": "9b650dd6d13870b8bb2e3e84cc1068bc196c76354eb32bca194facfba0260a48"
+    },
+    {
+      "equal": true,
+      "exported_bytes": 3565,
+      "exported_sha256": "650a335d863ae8e8eb646ab9fa24ff8e0d3d407caa7e60aeb2db951e7d20b0ea",
+      "path": "omega_engine_governance/contracts/contracts_omega_engine_crates/functional/checked_functional_factory.contract.yaml",
+      "source_bytes": 3565,
+      "source_sha256": "650a335d863ae8e8eb646ab9fa24ff8e0d3d407caa7e60aeb2db951e7d20b0ea"
+    },
+    {
+      "equal": true,
+      "exported_bytes": 3760,
+      "exported_sha256": "6a410ab949a8a38f41c5fc62b5d0cf408ef8c490dfe53fa02d782441ad7a650a",
+      "path": "omega_engine_governance/contracts/contracts_omega_engine_crates/functional/exact_gamma2_admission.contract.yaml",
+      "source_bytes": 3760,
+      "source_sha256": "6a410ab949a8a38f41c5fc62b5d0cf408ef8c490dfe53fa02d782441ad7a650a"
+    },
+    {
+      "equal": true,
+      "exported_bytes": 886,
+      "exported_sha256": "2f186a757f2d9d387140cf881c73af1f0c3ca71eb09fc48431bfd46f982aa6fd",
+      "path": "omega_engine_governance/contracts/contracts_omega_engine_crates/mathematics/meta_theory/functional_factory.contract.yaml",
+      "source_bytes": 886,
+      "source_sha256": "2f186a757f2d9d387140cf881c73af1f0c3ca71eb09fc48431bfd46f982aa6fd"
+    },
+    {
+      "equal": true,
+      "exported_bytes": 5817,
+      "exported_sha256": "0ebe995859d403d3d7d06e0f5d5531670bd491c9ec90a6002d2ad0b3333bb25a",
+      "path": "omega_engine_operations/use_cases/verification/functional_factory_vectors.py",
+      "source_bytes": 5817,
+      "source_sha256": "0ebe995859d403d3d7d06e0f5d5531670bd491c9ec90a6002d2ad0b3333bb25a"
+    },
+    {
+      "equal": true,
+      "exported_bytes": 13944,
+      "exported_sha256": "2a21680372fe0cfb7cd3fa5bf232dd02e1ce6d9f137e38048e8aed0b7bded171",
+      "path": "omega_engine/crates_rs/omega_functional/tests/fixtures/functional_factory_vectors.json",
+      "source_bytes": 13944,
+      "source_sha256": "2a21680372fe0cfb7cd3fa5bf232dd02e1ce6d9f137e38048e8aed0b7bded171"
+    }
+  ],
+  "finished_utc": "2026-09-05T12:23:55.079057+00:00",
+  "host": "Windows-11-10.0.26200-SP0",
+  "lockfiles": {
+    "omega_engine/crates_rs/Cargo.lock": "55a7405dfc5efda554e19b198f85e68fc025778c776b524d6538ce8a1a02f676"
+  },
+  "mutation": null,
+  "nonclaims": [
+    "native compilation or behavioral acceptance",
+    "whole-repository byte policy",
+    "Linux",
+    "M1-M5 completion"
+  ],
+  "python": "3.14.2 (main, Jan 27 2026, 23:46:05) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\a343o\\source\\repos\\anomalonpy\\.codex_test_envs\\anomalonpy-pr248\\Scripts\\python.exe",
+  "refusal": null,
+  "restoration_sha256": "389ad8e02e5bb3243475a002fbd51c5eedbc21cd05b2a84d286a1458a604603c",
+  "runner_sha256": "be155edf300db0f46fbe626ec53e670fbb9f29eb92828283eb12b276f8c439cc",
+  "schema": "omega.windows-checkout-byte-policy.v1",
+  "source_commit": "48211c66f0006f268adada079db0af7133b7b89e",
+  "source_tree": "c1ec3fa0cb7f1529a78924bd1bbebf060e76de6a",
+  "started_utc": "2026-09-05T12:23:54.337549+00:00",
+  "status": "UNMODIFIED_BASELINE_PASSED",
+  "tracked_dirty": false,
+  "untracked_paths": [],
+  "verified_files": 10
+}

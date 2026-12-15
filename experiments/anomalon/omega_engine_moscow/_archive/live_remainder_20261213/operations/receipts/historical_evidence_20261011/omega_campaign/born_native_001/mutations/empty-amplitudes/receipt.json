@@ -1,0 +1,100 @@
+{
+  "authority_effect": "None",
+  "build_environment": {
+    "CARGO_PROFILE_DEV_DEBUG": "0",
+    "CARGO_PROFILE_TEST_DEBUG": "0",
+    "CARGO_TARGET_DIR": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build",
+    "RUSTUP_TOOLCHAIN": "stable-x86_64-pc-windows-msvc"
+  },
+  "commands": [
+    {
+      "argv": [
+        "rustc",
+        "-vV"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T07:20:24.105336+00:00",
+      "name": "rustc-version",
+      "started_utc": "2026-09-05T07:20:24.059581+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "1fb10dcd2dd67ff767f95bad0b2d205e34c03d0a346f60593f2cbc35abf4bf52"
+    },
+    {
+      "argv": [
+        "cargo",
+        "--version"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T07:20:24.173145+00:00",
+      "name": "cargo-version",
+      "started_utc": "2026-09-05T07:20:24.105387+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "fb3f25aefd6d5441842d285f5a9b125b3f0f0b0bf2013d9a32677f9e99c6c854"
+    },
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_functional",
+        "--lib",
+        "born_probabilities::tests::empty_and_all_zero_inputs_have_distinct_refusals",
+        "--",
+        "--exact"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T07:20:32.550179+00:00",
+      "name": "native-witness",
+      "started_utc": "2026-09-05T07:20:24.173196+00:00",
+      "stderr_sha256": "23159f17adeeaa6e7c724622476866a6a76127418547d56fd38b25d2090a7376",
+      "stdin_sha256": null,
+      "stdout_sha256": "4a06ad5d257b834bd054ce9997ff80e4874bc054988cd325ac60480bf5c8ebd6"
+    }
+  ],
+  "error": "EXPECTED_BYPASS_NOT_REJECTED",
+  "finished_utc": "2026-09-05T07:20:32.550718+00:00",
+  "host": "Windows-11-10.0.26200-SP0",
+  "lockfiles": {
+    "omega_engine/crates_rs/Cargo.lock": "55a7405dfc5efda554e19b198f85e68fc025778c776b524d6538ce8a1a02f676"
+  },
+  "mutation": {
+    "anchor": "if amplitudes.is_empty() {",
+    "applied": "if false { // isolated empty-amplitudes bypass",
+    "applied_sha256": "c8de040692ff6e163c96bea6030988cb5a7750ac24eb0e788ed95ef5915ae94f",
+    "original_sha256": "6506e1dc0b0fb1846cfa064b7206fa4a81916d8dd0d6a08646ef7923c786c6d5",
+    "path": "omega_engine/crates_rs/omega_functional/src/born_probabilities.rs",
+    "test": "born_probabilities::tests::empty_and_all_zero_inputs_have_distinct_refusals"
+  },
+  "name": "empty-amplitudes",
+  "nonclaims": [
+    "operational contract completeness",
+    "M1-M5 completion",
+    "native workloads",
+    "Linux",
+    "live providers"
+  ],
+  "populations": [],
+  "python": "3.14.2 (main, Jan 27 2026, 23:46:05) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\a343o\\source\\repos\\anomalonpy\\.codex_test_envs\\anomalonpy-pr248\\Scripts\\python.exe",
+  "restoration_sha256": null,
+  "runner_sha256": "e172f24e8d16f4e3441faa8e74efe272dc8eef4c619b20205c82d7deddbd0e91",
+  "schema_version": "omega.born-normalization.mutation.v1",
+  "source_commit": "a477befecafdd9b3588f3573342f9e651439420c",
+  "source_tree": "67ea76c5f72e001471ebaaaeedf4656cfdb391cf",
+  "started_utc": "2026-09-05T07:20:24.059456+00:00",
+  "status": "FAILED",
+  "tracked_dirty": true,
+  "untracked_paths": []
+}
