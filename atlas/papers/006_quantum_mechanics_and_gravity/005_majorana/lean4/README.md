@@ -27,3 +27,9 @@ Verify the Core library from `fm/lean` with:
 lake build MajoranaQuantum
 ```
 
+The upstream Gaussian library is a third package, [FermionicLean](FermionicLean/README.md). It is Lean `v4.35.0-rc3` with Mathlib `c55e6e786f49471c72fbddbec5415808896aec1e`. It is not a `MajoranaPaper` root, and `MajoranaPaper` does not import it. From `FermionicLean/`:
+
+```powershell
+lake build FermionicLean
+```
+

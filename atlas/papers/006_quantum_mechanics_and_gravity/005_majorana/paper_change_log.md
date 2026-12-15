@@ -2,6 +2,8 @@
 
 **AuthorityEffect** · None.
 
+On 15 December 2026 the FermionicLean library was copied, unmodified, from `_ow/FermionicLean-main` to [lean4/FermionicLean](lean4/FermionicLean). `MajoranaPaper` does not import it. The Apache-2.0 `LICENSE` and `NOTICE` travel with the copy. The 14 December build receipt remains the run from `_ow/FermionicLean-main`. The sealed comparator files stay in that snapshot.
+
 On 15 December 2026 the FermionicLean lecture notes moved from `_ow/FermionicLean-main/docs/lecture-notes` to [docs/lecture-notes](docs/lecture-notes). The Apache-2.0 `LICENSE` and `NOTICE` remain with the rest of that snapshot.
 
 On 15 December 2026 the separate claim ledgers were absorbed into [paper_claim_ledger.md](paper_claim_ledger.md) and removed. The manuscripts `the_majorana_problem.md` and `microsoft_majorana_problem.md` stay. The removed ledgers are `the_majorana_problem_claim_ledger.md`, `qm_212_microsoft_majorana_problem_claim_ledger.md`, the 5 August tetron ledger, and the 29 July terminalization ledger. Their identifiers remain in the claim ledger. A source `[VERIFIED]` label is not restated as the current disposition where the 21 October audit is lower.

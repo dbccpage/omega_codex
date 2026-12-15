@@ -2,6 +2,7 @@
 # The lean4 rows record the flat paper copies on disk.
 # EvaluatorControls, TetronHomology, and MajoranaCliffordParity are roots of lean4/mathlib, not of lean4/lakefile.toml.
 # Rows under fm/lean and code/rust remain the pre-consolidation scan and were not re-measured.
+# lean4/FermionicLean is Erickson Tjoa's upstream library. It is not one of these flat paper copies.
 # AuthorityEffect: None
 schema_version: '1.0'
 authority_effect: None
