@@ -9,7 +9,7 @@
     "repair_order": "Keep current LF derivative with its hash if needed, restore expected original bytes, record an explicit recovery amendment without modifying the original receipt or historical expected hash."
   },
   {
-    "target": "../../../../../ANA-100-CODA/images/genesis_boundary_bridge.svg",
+    "target": "docs/source_archive/coda_component_packages/coda/images/genesis_boundary_bridge.svg",
     "current_sha256": "186d6bb7111f83ec153ebc570084ca282c41241855b981a5775c8383e7905e53",
     "expected_original_sha256": "346300eefffce32ac1b688f8c1c7f01edcc8f2047f1a4400544e1b01f4851d88",
     "recovered_bytes": 10039,
