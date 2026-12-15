@@ -5,7 +5,7 @@
 
 Aleph should earn a new representation by showing what a consumer could do with it that the old report made impossible. The smallest convincing result would fit on one page: a declaration supplies a demand, two inputs agree under the old report, a permitted continuation separates them, a checked repair explains both the split and the merges that survive, and a second family uses the repair. An inventory, a small quotient, and a short encoding each answer a different question.
 
-The decisions below specify the design. Slice 0, the five-path component boundary, is commissioned in `lean4/ComponentBoundary.lean`, in `fm/aleph_ir/aleph_ir/component_boundary.py`, and in the production crate `src/aleph/ir`. Ablation, harvest, the MDL scorer, and a full Mathlib build still wait.
+The decisions below specify the design. Slice 0, the five-path component boundary, is commissioned in `lean4/ComponentBoundary.lean`, in `fm/aleph_ir/aleph_ir/component_boundary.py`, and in the production crate `src/aleph/ir`. A source inventory of `fm/lean/Aleph` and of `bignum-main`, measured with the repaired import parser, is recorded at the end, followed by elaboration of the two size-2 pairs on Lean 4.33.0. Ablation, harvest, the MDL scorer, and a full Mathlib build still wait.
 
 ## A distinction we can explain to a reader
 
@@ -141,4 +141,93 @@ The proposed **Mathlib ablation suites** are a separate future benchmark: A for 
 
 **Surviving rule.** Keep exactly the distinctions that a permitted continuation can expose to a protected observation. This rule takes a carrier, contrast, comparison, permitted contexts and a demand as inputs. A witness can force a split once those terms exist. Choosing the terms, choosing among lawful repairs, and discovering a reusable encoding each need their own evidence.
 
-**Present disposition: SLICE 0.** B1–B6 remain the design. The five-path boundary is the check under way. No ablation, harvest, benchmark score, MDL scorer, or full Mathlib build follows from this paper.
+**Present disposition: SLICE 0.** B1–B6 remain the design. The five-path boundary is the checked component witness. The source inventory and the four-file elaboration below are measurements on revision `079cb43ad88`. Ablation, harvest, the MDL scorer, `aleph_ir.detect`, `aleph_ir.verify`, and a full Mathlib build remain open.
+
+## Source inventory at 079cb43
+
+The Lean sources are revision `079cb43ad88cc92920406835325faca42f83d7eb`. `fm/lean/Aleph` and `fm/lean/External` were clean at that revision. The parser under test is the uncommitted worktree edit of `fm/aleph_ir/aleph_ir/inventory.py`. The pinned toolchain string is `leanprover/lean4:v4.33.0`. No checked toolchain was supplied, and `compile_status` stays `not_attempted`. `classification = ok` means the file was read as Lean source. `src/aleph/ir` was not changed. The scan databases were written outside the repository.
+
+### AIR-C07. Import lines and the Aleph source graph
+
+**Statement** `[AIR-C07]` (**Measured**). On this parser, `import all Foo` stores the target `Foo` and the modifier `all`. A plain import of the same target keeps that modifier. `public` and `private` are modifiers and are not inputs to `dep-fp/v1`. A line that begins as an import and does not finish as module names plus an optional `--` comment adds one anomaly and no target. Import lines whose file is not `.lean` are side records. They leave the Lean graph.
+
+**Holds On (Terms)** The module root for Aleph is `fm/lean`, so `Aleph/Foo.lean` is `Aleph.Foo`. `package` is not a name prefix. The fingerprint version string is `dep-fp/v1`. A complete certificate is empty unless `closure_status` is `complete`, and then it equals the fingerprint. Modifiers are stored on the record and compared by the resume key. They are not hashed into the fingerprint.
+
+**Discharges / Extends** The Aleph inventory command was `python -m aleph_ir.inventory` on `fm/lean/Aleph` with `--module-root fm/lean`, `--revision 079cb43ad88cc92920406835325faca42f83d7eb`, `--package aleph`, and `--pinned-toolchain leanprover/lean4:v4.33.0`. It saw 920 files in 17.5 seconds: 910 Lean files classified `ok` and 10 non-Lean files classified `unsupported`.
+
+| Aleph edge count | Pre-repair inventory | Repaired parser |
+|---|---:|---:|
+| Resolved | 1108 | 1108 |
+| External | 404 | 403 |
+| Unsupported, Lean-graph | 17 | 0 |
+| Non-Lean origin | counted in the 17 | 17 |
+| Unresolved edges | 421 | 403 |
+| Unresolved module names | 287 | 278 |
+| Complete certificates | 530 | 536 |
+| Ambiguous, missing, duplicate identities | 0 | 0 |
+
+The 17 non-Lean origin edges are the Python import lines in `0.8.3.5.1.CosmosLadderWitness.py`, `Education/build_aleph_dag.py`, `Education/validate_taxonomy.py`, and `check_import_boundary.py`. Their tokens are `collections`, `hashlib`, `json`, `os`, `re`, `subprocess`, `sys`, and `tomllib`. Those eight names, plus the prose token below, are the nine names that left the unresolved set.
+
+`fm/lean/Aleph` contains no line of the form `import all`. Under `fm/lean/External`, 28,084 files were read as text. 127 Lean files contain 218 such lines. Each line contributes one target. The target roots are `CslibFrontier` 176, `CslibFrontierTests` 25, `Mathlib` 5, `Batteries` 4, `Init` 4, `Complexitylib` 2, and `Physlib` 2. No target remains the bare name `all`, and the text parse reported no anomaly. One recorded line is `import all CslibFrontier.Computability.Circuit.Encoding.Combinators` in `cslib-frontier-main/CslibFrontier/Computability/Circuit/Boolean/BatcherPayload.lean`. This text parse does not rebuild the External union graph. The pre-repair union counts remain the baseline for those 28,059 Lean files.
+
+**Counterexamples / Excluded Scope**
+
+countermodel: In `0.8.6.0.0.ProposalFidelityCore.lean` the prose line `import wiring is not yet verified (see RECEIPT lake fence).` was stored by the unanchored parser as the module `wiring`. The repaired parser records one anomaly and no target. That file, and the five Lean files whose only obstruction was this edge (`0.2.3.1.5.FutureFaithfulCompression.lean`, `0.8.6.0.1.ReentryScopeFuel.lean`, `0.8.6.0.2.DetectorCustody.lean`, `0.8.6.0.3.AuthorityFirewall.lean`, and `0.8.6.1.0.OperadicInterface.lean`), change from incomplete to complete. That is the whole of the 530 to 536 certificate change.
+
+obstructs: A prose line that merely begins with the word `import` is still seen. `0.4.4.0.8.Breaking.lean` and `1.2.0.0.32.LocalStrategyCapacity.lean` each gain an anomaly from `import.` and `import,`. Their target lists and closure status stay as they were. Block comments are not skipped. The 218 `import all` lines are not yet edges in a rebuilt External inventory, so they do not change the pre-repair union totals. The 99 files under `Aleph/AlephExternal` were not edited, and this scan does not decide whether their module identity is `AlephExternal` or `Aleph.AlephExternal`.
+
+**Lean / Rust / Receipt Pointers** No `lake` build and no change to `src/aleph/ir`. From `fm/aleph_ir`, `py -3.12 -m unittest` on the inventory, fingerprint, contract, production, and remediation modules ran 145 tests. The inventory modules passed. Two failures are outside this parser: `test_remediation_slice_b` compares a `Path` string that uses a backslash on Windows, and a local Lean environment digest left `Init` unresolved.
+
+### AIR-C08. Smallest complete source closures
+
+**Statement** `[AIR-C08]` (**Measured**). Among complete certificates, rank by closure size, then by the number of direct edges, then by path. Drop a closure that contains `Aleph.AlephExternal` or an unresolved edge whose root is `Mathlib`, `Batteries`, `Init`, `Std`, or `Lean`. The minimum may be a file that imports nothing. The minimum among closures with at least one edge is the first pair that carries a dependency.
+
+**Holds On (Terms)** A closure is eligible only when `closure_status` is `complete` and the certificate equals the stored `dep-fp/v1` digest. The digest was recomputed from the stored source hashes and the resolved import names, with modifiers left out. Both selected pairs matched that recomputation. The bignum module root is the checkout directory `fm/lean/External/bignum-main`.
+
+**Discharges / Extends** The Aleph filter removed 0 of the 536 certificates. The bignum filter removed 0 of the 16. The bignum inventory saw 42 files in 0.8 seconds: 41 Lean files classified `ok`, one non-Lean file, 69 resolved edges, one external edge, and 16 complete certificates, the same certificate count as the pre-repair bignum inventory. The external edge is `Bignum/Memory/Lemmas.lean` importing `Batteries.Data.Nat`. That file stays incomplete.
+
+| Tree | Role | Path | Closure |
+|---|---|---|---|
+| Aleph | Minimum, no edge | `0.0.0.0.0.Mark.lean` | `Aleph.«0.0.0.0.0.Mark»`, digest `100736afae05a6db5e5a4e7af7c5f6f4da1ceb2d0373f0a2e2e358c3510856d3` |
+| Aleph | Minimum with an edge | `0.0.0.0.1.Relation.lean` | imports `Aleph.«0.0.0.0.0.Mark»`, digest `f9f7789b7be482164de282f67e73c2a70a58d732d9aede41206d982bd31d5957` |
+| bignum | Minimum, no edge | `Bignum/BitVec/Basic.lean` | `Bignum.BitVec.Basic`, digest `9d85d3a446171f42ccafdd3114860fcd8ebbb178a35fccdcb33901a1fe3b0c11` |
+| bignum | Minimum with an edge | `Bignum/BitVec/Lemmas.lean` | `public import Bignum.BitVec.Basic`, digest `c8284472db051b059e258c34790bf9905fda7123db2068c861b2a3edb1dd69cd` |
+
+The `public` modifier on `Bignum.BitVec.Lemmas` is stored. The matching recomputation does not hash it.
+
+**Counterexamples / Excluded Scope**
+
+countermodel: `0.0.0.0.0.Mark.lean` and `Bignum/BitVec/Basic.lean` are complete because they import nothing. A size-1 closure does not exhibit a dependency.
+
+obstructs: These four digests are source fingerprints. They obstruct a compression claim and a claim that the External union or the Math corpus has been rebuilt. Their elaboration is AIR-C09. `Aleph.AlephExternal` did not occur in any complete Aleph closure selected here; that absence does not name the package.
+
+**Lean / Rust / Receipt Pointers** Same inventory commands as AIR-C07, plus the bignum checkout scanned with its own directory as module root. Detect and verify were not run. Elaboration of these two pairs is AIR-C09.
+
+### AIR-C09. Elaboration of the two size-2 pairs
+
+**Statement** `[AIR-C09]` (**Finitely checked**). The four files of the two size-2 closures elaborate with Lean 4.33.0, commit `d8b18978322de05a8f3dba51ef03cf5461676c17`, `x86_64-w64-windows-gnu`. Each `lean -o` exit code was 0. A second run elaborated `0.0.0.0.1.Relation.lean` with `Mark.olean` on `LEAN_PATH` and no `Mark.lean` in the source tree, and elaborated `Bignum/BitVec/Lemmas.lean` with `Basic.olean` on `LEAN_PATH` and no `Basic.lean` in the source tree. Both second runs exited 0.
+
+**Holds On (Terms)** The sources are revision `079cb43ad88cc92920406835325faca42f83d7eb`. The binary was `leanprover/lean4:v4.33.0`. The command was the `lean` executable with `-o`. `lake` was not invoked, and the Eschaton package was not configured. `LEAN_PATH` for each pair was only that pair's output directory. Aleph's first working directory was `fm/lean`. bignum's first working directory was `fm/lean/External/bignum-main`. The `.olean` files were written under the temporary directory `aleph_ir_elab_079cb43`, outside the repository.
+
+**Discharges / Extends**
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `Aleph/0.0.0.0.0.Mark.olean` | 39936 | `be184e1e713dc41f4be2e8875c568bfca0e2941f2c386cdbfe030f6118ef03b5` |
+| `Aleph/0.0.0.0.1.Relation.olean` | 195808 | `89def8d21930a0262567121ebd9c72dec018f82180c122b9036d7645b4d9ff39` |
+| `Bignum/BitVec/Basic.olean` | 34232 | `c59159a0a6ce6714f967f6b83f74cedaaac569eefc22aa1475684619f3ed58de` |
+| `Bignum/BitVec/Lemmas.olean` | 86672 | `68a5591d95ca265d5114e9cd53a37ab36d199e7e7695190d839af61cad1575df` |
+
+`#print axioms` is in the two Aleph sources. The seven printed theorems in `0.0.0.0.0.Mark.lean`, covering `Aleph.Mark` and `Aleph.EmptyCarrier`, depend on no axioms. Twenty-three of the twenty-four printed theorems in `0.0.0.0.1.Relation.lean` depend on no axioms. `Aleph.Relation.finite_nested_attains_infCriterion` depends on `propext`, `Classical.choice`, and `Quot.sound`. Its proof uses `classical` and `Classical.byContradiction`.
+
+The bignum sources do not print axioms. A checker outside the repository imported both elaborated modules and printed these fourteen declarations. `propext` alone: `BitVec.toBitString`, `BitVec.extractLsb'Alt`, `BitVec.overwriteLsb'Alt`, `BitVec.ofNat_mod_cancel`, `BitVec.ofNat_mod_cancel_of_ge`. `propext` and `Quot.sound`: `BitVec.setLsb`, `BitVec.overwriteLsb'`, `BitVec.toNat_lt_twoPow_length`, `BitVec.add_ofNat_ne_self`, `BitVec.toNat_add_mod_shift`. `propext`, `Classical.choice`, and `Quot.sound`: `BitVec.setLsb_getLsb`, `BitVec.overwriteLsb'_extractLsb'_low`, `BitVec.overwriteLsb'_extractLsb'_mid`, `BitVec.overwriteLsb'_extractLsb'_high`.
+
+No printed declaration depends on an axiom outside `{propext, Classical.choice, Quot.sound}`. The four sources contain no `sorry`, no `admit`, and no `axiom`.
+
+**Counterexamples / Excluded Scope**
+
+countermodel: `finite_nested_attains_infCriterion` elaborates, and its axiom set is the standard three. The other twenty-three printed Relation theorems depend on no axioms.
+
+obstructs: These four `.olean` files obstruct a claim about the other Aleph Lean files, the other bignum files, External, or `fm/lean/Math`. `aleph_ir.detect` and `aleph_ir.verify` were not run. The inventory `compile_status` column was not rewritten. This is not a compression.
+
+**Lean / Rust / Receipt Pointers** Direct `lean -o` on the four paths named in AIR-C08. The bignum axiom checker was `axiom_check.lean` in the same temporary directory. `src/aleph/ir` was not changed. No repository Lean file was edited.

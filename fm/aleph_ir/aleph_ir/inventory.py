@@ -75,10 +75,8 @@ from typing import Iterator, Optional
 # A module-name component is either a plain identifier or a quoted
 # identifier «...» (Lean allows e.g. import Aleph.«foo-bar»).
 _COMPONENT = r"(?:«[^»\n]+»|[\w']+)"
-_IMPORT = re.compile(
-    r"^\s*(?:public\s+|private\s+)?import\s+("
-    + _COMPONENT + r"(?:\." + _COMPONENT + r")*)",
-    re.M)
+_MODULE_NAME = re.compile(_COMPONENT + r"(?:\." + _COMPONENT + r")*")
+_IMPORT_START = re.compile(r"^(?:(public|private)\s+)?import\b(.*)$")
 _TERMINAL = ("ok", "unsupported")
 
 @dataclass
@@ -91,7 +89,10 @@ class SourceRecord:
     module: str = ""
     pinned_toolchain: str = ""
     checked_toolchain: str = ""
-    imports: list = field(default_factory=list)
+    imports: list = field(default_factory=list)  # Lean-file targets only
+    import_modifiers: dict = field(default_factory=dict)
+    non_lean_imports: list = field(default_factory=list)
+    import_parse_anomalies: int = 0
     import_closure_digest: str = ""   # invalidation fingerprint, not a certificate
     closure_certificate: str = ""     # fingerprint only when closure_status is complete
     closure_status: str = ""          # complete | incomplete
@@ -168,10 +169,69 @@ def module_of(relpath: str) -> str:
     """Module display for a path relative to the Lean module root."""
     return display_module(components_from_relpath(relpath))
 
+def _scan_modules(rest: str) -> tuple:
+    """Module names in ``rest``, and whether the remainder is empty or a comment.
+
+    A comma or other trailing junk makes the line not ok. The caller
+    then keeps no target from that line.
+    """
+    i, n, modules = 0, len(rest), []
+    while i < n:
+        while i < n and rest[i] in " \t":
+            i += 1
+        if i >= n or rest.startswith("--", i):
+            return modules, True
+        match = _MODULE_NAME.match(rest, i)
+        if not match:
+            return modules, False
+        modules.append(match.group(0))
+        i = match.end()
+        if i < n and rest[i] not in " \t" and not rest.startswith("--", i):
+            return modules, False
+    return modules, True
+
+
+def parse_import_facts(text: str) -> tuple:
+    """``(targets, modifiers, anomaly_count)`` for one source text.
+
+    ``targets`` is the sorted unique module list. ``import all Foo``
+    records ``Foo`` and modifier ``all``. ``public`` and ``private``
+    are modifiers too. A plain import and ``import all`` of the same
+    target merge to ``["all"]``. Several modules on one import line are
+    each a target. A line that begins as an import and does not finish
+    as modules plus an optional ``--`` comment adds one anomaly and no
+    target. Modifiers are not an input to ``dep-fp/v1``.
+    """
+    found, modifiers, anomalies = set(), {}, 0
+    for line in text.splitlines():
+        match = _IMPORT_START.match(line.strip())
+        if not match:
+            continue
+        mods = set()
+        if match.group(1):
+            mods.add(match.group(1))
+        modules, ok = _scan_modules(match.group(2))
+        if modules and modules[0] == "all" and len(modules) > 1:
+            mods.add("all")
+            modules = modules[1:]
+        if not ok or not modules:
+            anomalies += 1
+            continue
+        for target in modules:
+            found.add(target)
+            if mods:
+                modifiers.setdefault(target, set()).update(mods)
+    stored = {name: sorted(mods) for name, mods in modifiers.items() if mods}
+    return sorted(found), stored, anomalies
+
+
 def parse_imports(text: str) -> list:
-    """Imported module names as written, quoted components preserved,
-    e.g. 'Aleph.«foo-bar»', '«my-mod».Foo'."""
-    return sorted(set(_IMPORT.findall(text)))
+    """Imported module names as written, quoted components preserved.
+
+    ``import all Foo`` contributes ``Foo``, not ``all``.
+    """
+    targets, _modifiers, _anomalies = parse_import_facts(text)
+    return targets
 
 def canon_module(name: str) -> str:
     """Identity key for closure lookup. This is the canonical display of
@@ -516,6 +576,12 @@ def _record_from_dict(data: dict, path: Optional[str] = None) -> SourceRecord:
     kw.setdefault("path", "")
     if not isinstance(kw.get("imports", []), list):
         kw["imports"] = []
+    if not isinstance(kw.get("import_modifiers", {}), dict):
+        kw["import_modifiers"] = {}
+    if not isinstance(kw.get("non_lean_imports", []), list):
+        kw["non_lean_imports"] = []
+    if not isinstance(kw.get("import_parse_anomalies", 0), int):
+        kw["import_parse_anomalies"] = 0
     if not isinstance(kw.get("closure_incomplete_reasons", []), list):
         kw["closure_incomplete_reasons"] = []
     kw["verified_provenance"] = bool(kw.get("verified_provenance", False))
@@ -663,15 +729,12 @@ class Inventory:
             "missing": 0, "unsupported": 0,
         }
         unresolved_names = set()
-        for path, imports_json in self.conn.execute(
-                "SELECT path, imports_json FROM discovery"):
-            imports = json.loads(imports_json)
-            if not str(path).lower().endswith(".lean"):
-                for raw in imports:
-                    buckets["unsupported"] += 1
-                    unresolved_names.add(canon_module(raw))
-                continue
-            for raw in imports:
+        non_lean = 0
+        for imports_json, side_json in self.conn.execute(
+                "SELECT imports_json, side_imports_json FROM discovery"):
+            for _raw in json.loads(side_json):
+                non_lean += 1
+            for raw in json.loads(imports_json):
                 status = self._import_status(raw)
                 buckets[status] += 1
                 if status != "resolved":
@@ -705,11 +768,34 @@ class Inventory:
             "external_import_edges": buckets["external"],
             "missing_import_edges": buckets["missing"],
             "unsupported_import_edges": buckets["unsupported"],
+            "non_lean_import_edges": non_lean,
             "unresolved_import_edges": unresolved,
             "unresolved_module_names": len(unresolved_names),
             "duplicate_module_identities": duplicates,
             "complete_closure_certificates": certificates,
         }
+
+    @staticmethod
+    def _import_columns(data: bytes, is_lean: bool) -> tuple:
+        """Graph JSON, side JSON, modifier JSON, and the anomaly count.
+
+        Import lines in a non-Lean file are a side record. They stay out
+        of the Lean graph and out of ``dep-fp/v1``. A Lean file keeps
+        every parsed target in the graph. Modifiers are stored beside
+        that graph and are not a fingerprint input.
+        """
+        targets, modifiers, anomalies = parse_import_facts(
+            data.decode("utf-8", "replace"))
+        if is_lean:
+            graph, side = targets, []
+        else:
+            graph, side = [], targets
+        return (
+            json.dumps(graph),
+            json.dumps(side),
+            json.dumps(modifiers, sort_keys=True),
+            anomalies,
+        )
 
     def _discover(self, root: str, module_root: str = "") -> int:
         """Pass 1: record every source's digest/module/imports in a temp
@@ -719,11 +805,15 @@ class Inventory:
         error: an incomplete snapshot must never reconcile deletions.
 
         ``module`` is the path from ``module_root`` (default: the scan
-        root), not a prefix taken from ``package``."""
+        root), not a prefix taken from ``package``. ``imports_json`` is
+        the Lean graph only.
+        """
         self.conn.execute("DROP TABLE IF EXISTS temp.discovery")
         self.conn.execute("""CREATE TEMP TABLE discovery(
             path TEXT PRIMARY KEY, sha256 TEXT, git_blob TEXT, module TEXT,
-            module_canon TEXT, imports_json TEXT, size INTEGER)""")
+            module_canon TEXT, imports_json TEXT, size INTEGER,
+            side_imports_json TEXT, modifiers_json TEXT,
+            anomaly_count INTEGER)""")
         seen = 0
         scan_real, mod_real = module_root_pair(root, module_root)
         self._mod_real = mod_real
@@ -741,13 +831,16 @@ class Inventory:
                 mod_rel = os.path.relpath(
                     os.path.join(scan_real, rel_os), mod_real)
                 module = module_of(mod_rel)
+                graph, side, modifiers, anomalies = self._import_columns(
+                    data, rel.lower().endswith(".lean"))
                 self.conn.execute(
-                    "INSERT INTO discovery VALUES(?,?,?,?,?,?,?)",
+                    "INSERT INTO discovery(path, sha256, git_blob, module, "
+                    "module_canon, imports_json, size, side_imports_json, "
+                    "modifiers_json, anomaly_count) "
+                    "VALUES(?,?,?,?,?,?,?,?,?,?)",
                     (rel, hashlib.sha256(data).hexdigest(),
                      git_blob_digest(data), module, canon_module(module),
-                     json.dumps(parse_imports(
-                         data.decode("utf-8", "replace"))),
-                     len(data)))
+                     graph, len(data), side, modifiers, anomalies))
                 seen += 1
             self.conn.execute(
                 "CREATE INDEX discovery_module ON discovery(module_canon)")
@@ -764,7 +857,11 @@ class Inventory:
         return seen
 
     def _refresh_fingerprints(self) -> FingerprintGraphResult:
-        """One memoized fingerprint pass over the discovery snapshot."""
+        """One memoized fingerprint pass over the discovery snapshot.
+
+        ``imports_json`` is the Lean graph. Side imports and modifiers
+        are not inputs to ``dep-fp/v1``.
+        """
         rows = self.conn.execute(
             "SELECT path, sha256, imports_json FROM discovery").fetchall()
         nodes = {}
@@ -815,9 +912,15 @@ class Inventory:
                           root_id="", closure_status=None,
                           closure_certificate=None,
                           closure_digest_version=None,
-                          closure_incomplete_reasons=None) -> list:
+                          closure_incomplete_reasons=None,
+                          import_modifiers=None,
+                          non_lean_imports=None,
+                          import_parse_anomalies=None) -> list:
         """Resume-key components that differ from the current scan.
-        Empty means the stored record may be skipped as current."""
+        Empty means the stored record may be skipped as current.
+        A ``None`` current value is not compared, so an old caller does
+        not invalidate every row. The scan passes the three import facts.
+        """
         if not known:
             return ["corrupt_record"] if known is not None else ["unprocessed"]
         reasons = []
@@ -827,14 +930,22 @@ class Inventory:
                 ("pinned_toolchain", pinned_toolchain),
                 ("checked_toolchain", checked_toolchain),
                 ("imports", imports),
+                ("import_modifiers", import_modifiers),
+                ("non_lean_imports", non_lean_imports),
+                ("import_parse_anomalies", import_parse_anomalies),
                 ("import_closure_digest", closure_digest),
                 ("closure_status", closure_status),
                 ("closure_certificate", closure_certificate),
                 ("closure_digest_version", closure_digest_version),
                 ("closure_incomplete_reasons", closure_incomplete_reasons),
                 ("module", module)):
-            if name in ("imports", "closure_incomplete_reasons"):
+            if name in ("imports", "closure_incomplete_reasons",
+                        "non_lean_imports"):
                 default = []
+            elif name == "import_modifiers":
+                default = {}
+            elif name == "import_parse_anomalies":
+                default = 0
             else:
                 default = ""
             if current is not None and known.get(name, default) != current:
@@ -854,7 +965,10 @@ class Inventory:
                             root_id="", closure_status=None,
                             closure_certificate=None,
                             closure_digest_version=None,
-                            closure_incomplete_reasons=None) -> bool:
+                            closure_incomplete_reasons=None,
+                            import_modifiers=None,
+                            non_lean_imports=None,
+                            import_parse_anomalies=None) -> bool:
         """Skip only when every input to classification is unchanged."""
         return bool(known) and not Inventory._mismatch_reasons(
             known, sha256=sha256, repo_revision=repo_revision,
@@ -864,7 +978,10 @@ class Inventory:
             closure_status=closure_status,
             closure_certificate=closure_certificate,
             closure_digest_version=closure_digest_version,
-            closure_incomplete_reasons=closure_incomplete_reasons)
+            closure_incomplete_reasons=closure_incomplete_reasons,
+            import_modifiers=import_modifiers,
+            non_lean_imports=non_lean_imports,
+            import_parse_anomalies=import_parse_anomalies)
 
     @staticmethod
     def _was_current(known: Optional[dict], classification_col) -> bool:
@@ -926,7 +1043,7 @@ class Inventory:
 
         def snapshot(rel, sha, blob, module, imports, closure, size,
                      classification, stale, reason, certificate, cstatus,
-                     creasons):
+                     creasons, modifiers=None, side=None, anomalies=0):
             if cstatus != "complete" and certificate:
                 raise ValueError(
                     "incomplete closure cannot receive a "
@@ -939,6 +1056,9 @@ class Inventory:
                 sha256=sha, package=package, module=module,
                 pinned_toolchain=pinned_toolchain,
                 checked_toolchain=checked_toolchain, imports=imports,
+                import_modifiers=dict(modifiers or {}),
+                non_lean_imports=list(side or []),
+                import_parse_anomalies=int(anomalies or 0),
                 import_closure_digest=closure,
                 closure_certificate=certificate, closure_status=cstatus,
                 closure_digest_version=DEPENDENCY_FINGERPRINT_VERSION,
@@ -954,17 +1074,22 @@ class Inventory:
             path TEXT PRIMARY KEY, closure_digest TEXT)""")
         writes = 0
         rows = self.conn.execute(
-            "SELECT path, sha256, git_blob, module, imports_json, size "
+            "SELECT path, sha256, git_blob, module, imports_json, size, "
+            "side_imports_json, modifiers_json, anomaly_count "
             "FROM discovery ORDER BY path")
-        for rel, sha, blob, module, imports_json, size in rows:
+        for (rel, sha, blob, module, imports_json, size, side_json,
+             modifiers_json, anomalies) in rows:
             imports = json.loads(imports_json)
+            side = json.loads(side_json)
+            modifiers = json.loads(modifiers_json)
             closure, certificate, cstatus, creasons = self._stored_closure(
                 rel, imports)
             known, col_class, backfill = self._known(rel)
             if known is None:
                 self._store(snapshot(rel, sha, blob, module, imports,
                                      closure, size, "unscanned", True,
-                                     "unprocessed", "", "incomplete", []))
+                                     "unprocessed", "", "incomplete", [],
+                                     modifiers, side, anomalies))
                 self.conn.execute("INSERT INTO pending VALUES(?,?)",
                                   (rel, closure))
                 writes += 1
@@ -977,7 +1102,10 @@ class Inventory:
                     closure_status=cstatus,
                     closure_certificate=certificate,
                     closure_digest_version=DEPENDENCY_FINGERPRINT_VERSION,
-                    closure_incomplete_reasons=creasons)
+                    closure_incomplete_reasons=creasons,
+                    import_modifiers=modifiers,
+                    non_lean_imports=side,
+                    import_parse_anomalies=anomalies)
                 if not reasons:
                     stats["skipped"] += 1
                     if backfill:  # legacy record: fill root_id/stale fields
@@ -994,7 +1122,7 @@ class Inventory:
                     self._store(snapshot(rel, sha, blob, module, imports,
                                          closure, size, "unscanned", True,
                                          "corrupt_record", "", "incomplete",
-                                         []))
+                                         [], modifiers, side, anomalies))
                 else:
                     # Demote, retaining last-known identity/environment
                     # for derived-evidence invalidation downstream.
@@ -1096,14 +1224,20 @@ class Inventory:
         limit = "" if batch is None else f" LIMIT {int(batch)}"
         rows = self.conn.execute(
             "SELECT d.path, d.sha256, d.git_blob, d.module, "
-            "d.imports_json, d.size, p.closure_digest FROM pending p "
-            "JOIN discovery d ON d.path = p.path ORDER BY d.path" + limit)
-        for rel, sha, blob, module, imports_json, size, _pending in rows:
+            "d.imports_json, d.size, d.side_imports_json, "
+            "d.modifiers_json, d.anomaly_count, p.closure_digest "
+            "FROM pending p JOIN discovery d ON d.path = p.path "
+            "ORDER BY d.path" + limit)
+        for (rel, sha, blob, module, imports_json, size, side_json,
+             modifiers_json, anomalies, _pending) in rows:
+            imports = json.loads(imports_json)
             closure, certificate, cstatus, creasons = self._stored_closure(
-                rel, json.loads(imports_json))
-            rec = snapshot(rel, sha, blob, module, json.loads(imports_json),
+                rel, imports)
+            rec = snapshot(rel, sha, blob, module, imports,
                            closure, size, "ok", False, "",
-                           certificate, cstatus, creasons)
+                           certificate, cstatus, creasons,
+                           json.loads(modifiers_json), json.loads(side_json),
+                           anomalies)
             if not rel.endswith(".lean") or toolchain_mismatch:
                 rec.classification = "unsupported"
                 stats["unsupported"] += 1

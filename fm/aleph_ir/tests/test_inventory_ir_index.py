@@ -3,7 +3,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from aleph_ir.ir import (DeclRecord, Interner, exact_key, type_key, skeleton_key,
                          read_jsonl, write_jsonl)
 from aleph_ir.inventory import (Inventory, canon_module, git_blob_digest,
-                               module_of, parse_imports)
+                               module_of, parse_import_facts, parse_imports)
 from aleph_ir import index as idx
 
 def _dep_fp(source_digest, children):
@@ -67,6 +67,35 @@ class TestInventory(unittest.TestCase):
         self.assertEqual(git_blob_digest(b"hello\n"),
                          "ce013625030ba8dba906f756967f9e9ca394464a")
         self.assertEqual(parse_imports("import A.B\nimport C\n"), ["A.B", "C"])
+
+    def test_import_all_modifiers_and_line_anomalies(self):
+        self.assertEqual(
+            parse_import_facts("import all Foo.Bar\n"),
+            (["Foo.Bar"], {"Foo.Bar": ["all"]}, 0))
+        self.assertEqual(
+            parse_import_facts("public import all Foo\n"),
+            (["Foo"], {"Foo": ["all", "public"]}, 0))
+        self.assertEqual(
+            parse_import_facts("import all Foo\nimport Foo\n"),
+            (["Foo"], {"Foo": ["all"]}, 0))
+        self.assertEqual(
+            parse_import_facts("public import Foo\nprivate import Foo\n"),
+            (["Foo"], {"Foo": ["private", "public"]}, 0))
+        self.assertEqual(
+            parse_import_facts("import Foo Bar\n"),
+            (["Bar", "Foo"], {}, 0))
+        self.assertEqual(
+            parse_import_facts("import all Aleph.«foo-bar»\n"),
+            (["Aleph.«foo-bar»"], {"Aleph.«foo-bar»": ["all"]}, 0))
+        self.assertEqual(parse_import_facts("import Foo, Bar\n"), ([], {}, 1))
+        self.assertEqual(
+            parse_import_facts("import Foo -- comment\n"),
+            (["Foo"], {}, 0))
+        self.assertEqual(parse_import_facts("import all\n"), (["all"], {}, 0))
+        self.assertEqual(
+            parse_import_facts("import all.Foo\n"),
+            (["all.Foo"], {}, 0))
+        self.assertEqual(parse_imports("public import Sub.B\n"), ["Sub.B"])
 
     def test_resume_idempotent_and_batch(self):
         inv = Inventory(self.db)
@@ -213,6 +242,47 @@ class TestInventoryResumeKey(unittest.TestCase):
         self.assertNotEqual(inv.get("Main.lean").import_closure_digest, before)
         inv.close()
 
+    def test_import_all_resolves_the_module_and_public_is_not_in_the_digest(self):
+        root = tempfile.mkdtemp()
+        foo = "def foo := 1\n"
+        use = "public import all Foo\nimport Foo\n"
+        with open(os.path.join(root, "Foo.lean"), "w", newline="\n") as fh:
+            fh.write(foo)
+        with open(os.path.join(root, "Use.lean"), "w", newline="\n") as fh:
+            fh.write(use)
+        inv = Inventory(os.path.join(tempfile.mkdtemp(), "inv.db"))
+        inv.scan(root)
+        rec = inv.get("Use.lean")
+        foo_sha = hashlib.sha256(foo.encode()).hexdigest()
+        use_sha = hashlib.sha256(use.encode()).hexdigest()
+        self.assertEqual(rec.imports, ["Foo"])
+        self.assertEqual(rec.import_modifiers, {"Foo": ["all", "public"]})
+        self.assertEqual(rec.non_lean_imports, [])
+        self.assertEqual(rec.import_parse_anomalies, 0)
+        self.assertEqual(
+            rec.import_closure_digest,
+            _dep_fp(use_sha, [("Foo", _dep_fp(foo_sha, []))]))
+        self.assertEqual(rec.closure_status, "complete")
+        self.assertEqual(rec.closure_certificate, rec.import_closure_digest)
+        again = inv.scan(root)
+        self.assertEqual((again["processed"], again["skipped"]), (0, 2))
+        row = inv.conn.execute(
+            "SELECT record_json FROM inventory_state WHERE path=?",
+            ("Use.lean",)).fetchone()
+        data = json.loads(row[0])
+        del data["import_modifiers"]
+        inv.conn.execute(
+            "UPDATE inventory_state SET record_json=? WHERE path=?",
+            (json.dumps(data), "Use.lean"))
+        inv.conn.commit()
+        repaired = inv.scan(root)
+        self.assertEqual((repaired["processed"], repaired["skipped"]), (1, 1))
+        self.assertEqual(
+            inv.get("Use.lean").import_modifiers, {"Foo": ["all", "public"]})
+        self.assertEqual(
+            inv.get("Use.lean").import_closure_digest, rec.import_closure_digest)
+        inv.close()
+
 class TestModuleIdentity(unittest.TestCase):
     """Scan root and Lean module root are different. A quoted component
     that contains a dot is one component, not a nested module."""
@@ -283,7 +353,9 @@ class TestModuleIdentity(unittest.TestCase):
             main = inv.get("Main.lean")
             before = main.import_closure_digest
             self.assertEqual(guide.classification, "unsupported")
-            self.assertEqual(guide.imports, ["Main"])
+            self.assertEqual(guide.imports, [])
+            self.assertEqual(guide.non_lean_imports, ["Main"])
+            self.assertEqual(guide.import_modifiers, {})
             self.assertEqual(guide.closure_status, "incomplete")
             self.assertEqual(guide.closure_certificate, "")
             self.assertEqual(main.closure_status, "incomplete")
@@ -296,9 +368,10 @@ class TestModuleIdentity(unittest.TestCase):
                 "ambiguous_import_edges": 0,
                 "external_import_edges": 0,
                 "missing_import_edges": 0,
-                "unsupported_import_edges": 2,
-                "unresolved_import_edges": 2,
-                "unresolved_module_names": 2,
+                "unsupported_import_edges": 1,
+                "non_lean_import_edges": 1,
+                "unresolved_import_edges": 1,
+                "unresolved_module_names": 1,
                 "duplicate_module_identities": 0,
                 "complete_closure_certificates": 0,
             })
@@ -308,15 +381,26 @@ class TestModuleIdentity(unittest.TestCase):
             counts = inv.resolution_counts()
             self.assertEqual(counts["resolved_import_edges"], 0)
             self.assertEqual(counts["ambiguous_import_edges"], 1)
-            self.assertEqual(counts["unsupported_import_edges"], 1)
+            self.assertEqual(counts["unsupported_import_edges"], 0)
+            self.assertEqual(counts["non_lean_import_edges"], 1)
             self.assertEqual(counts["duplicate_module_identities"], 1)
             self.assertEqual(counts["complete_closure_certificates"], 1)
+            self.assertEqual(inv.get("Guide.md").imports, [])
+            self.assertEqual(inv.get("Guide.md").non_lean_imports, ["Main"])
             lean = inv.get("Guide.md.lean")
             self.assertEqual(lean.closure_status, "complete")
             self.assertEqual(lean.closure_certificate, lean.import_closure_digest)
             self.assertEqual(inv.get("Guide.md").closure_certificate, "")
             self.assertEqual(inv.get("Main.lean").closure_certificate, "")
             self.assertNotEqual(inv.get("Main.lean").import_closure_digest, before)
+            (root / "Guide.md").write_text(
+                "public import all Main\n", encoding="utf-8", newline="\n")
+            inv.scan(str(root))
+            replaced = inv.get("Guide.md")
+            self.assertEqual(replaced.imports, [])
+            self.assertEqual(replaced.non_lean_imports, ["Main"])
+            self.assertEqual(replaced.import_modifiers, {"Main": ["all", "public"]})
+            self.assertEqual(inv.resolution_counts()["non_lean_import_edges"], 1)
             inv.close()
 
     def test_module_root_supplies_the_prefix_package_does_not(self):
