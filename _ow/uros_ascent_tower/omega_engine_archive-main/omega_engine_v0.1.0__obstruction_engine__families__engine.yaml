@@ -1,2 +1,0 @@
-"family: engines\ndescription: \"Execution engines and search controllers.\"\nfiles:\n  - path: engines/autop_composition_engine.rs\n  - path: engines/autop_operator_executor.rs\n  - path: engines/branch_rewind.rs\n  - path: engines/engine_curvature_mcts.r
-<truncated 380 bytes>
