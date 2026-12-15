@@ -10,6 +10,7 @@ from omega_engine_majorana.engines.gaussian_covariance import (
     SingularContraction,
     admissible_2x2,
     bell_phi_plus,
+    c,
     car_holds,
     contract,
     contraction_and_partial_trace,
@@ -18,6 +19,9 @@ from omega_engine_majorana.engines.gaussian_covariance import (
     direct_sum_r,
     eye_c,
     eye_r,
+    inv_r,
+    retained_blocks,
+    zeros_c,
     is_antisymmetric,
     ket0,
     kron,
@@ -151,3 +155,32 @@ def test_parameter_counts_are_not_a_noninjectivity_proof():
     assert refused.value.reason == "counts_1_3_are_not_a_noninjectivity_proof"
     with pytest.raises(TypeError):
         parameter_counts(True)
+
+
+def test_shape_guards_and_integer_inverse_stay_exact():
+    zero, ident = zeros_r(2), eye_r(2)
+    for bad in ([[0, 0], []], [[0, 0], [0, 0, 0]], []):
+        with pytest.raises(NotDerived):
+            symmetric_2x2_psd(bad)
+    with pytest.raises(ValueError):
+        contract(zero, [[1], [1]], ident, zero, ident)
+    with pytest.raises(TypeError):
+        contract(zero, ident, ident, zero, [[0.5, 0], [0, 0]])
+    with pytest.raises(ValueError):
+        retained_blocks(zero, 0)
+    with pytest.raises(ValueError):
+        covariance(zeros_c(4), majorana_ops(1))
+    inverse = inv_r([[2, 0], [0, 3]])
+    assert inverse == [[Fraction(1, 2), Fraction(0)], [Fraction(0), Fraction(1, 3)]]
+    assert all(isinstance(x, Fraction) for row in inverse for x in row)
+
+
+def test_parity_invariant_two_mode_covariance_collision():
+    # Both states commute with parity, but they occupy different parity sectors.
+    half = c(Fraction(1, 2))
+    even, odd = zeros_c(4), zeros_c(4)
+    even[0][0] = even[3][3] = half
+    odd[1][1] = odd[2][2] = half
+    assert even != odd
+    ops = majorana_ops(2)
+    assert covariance(even, ops) == covariance(odd, ops) == zeros_r(4)

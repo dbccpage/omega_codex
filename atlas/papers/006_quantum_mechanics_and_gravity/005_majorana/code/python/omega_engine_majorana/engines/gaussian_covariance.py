@@ -175,6 +175,12 @@ def trace(matrix: list[list[C]]) -> C:
 
 def covariance(rho: list[list[C]], ops: list[list[list[C]]]) -> list[list[Fraction]]:
     """Γ_ab = Re((i/2) Tr(ρ [c_a, c_b]))."""
+    dim = len(rho)
+    if dim == 0 or not ops:
+        raise ValueError("covariance requires a nonempty carrier and operator list")
+    _require_shape(rho, dim, dim, "rho")
+    for op in ops:
+        _require_shape(op, dim, dim, "operator")
     half_i = c(0, 1) * Fraction(1, 2)
     size = len(ops)
     out = zeros_r(size)
@@ -247,9 +253,18 @@ def squares_to_neg_id(matrix: list[list[Fraction]]) -> bool:
     return mul_r(matrix, matrix) == neg_r(eye_r(len(matrix)))
 
 
+def _require_shape(matrix: list[list], rows: int, cols: int, name: str) -> None:
+    if len(matrix) != rows or any(len(row) != cols for row in matrix):
+        raise ValueError(f"{name} requires shape {rows}x{cols}")
+
+
 def inv_r(matrix: list[list[Fraction]]) -> list[list[Fraction]]:
     size = len(matrix)
-    augmented = [list(row) + one for row, one in zip(matrix, eye_r(size))]
+    if size == 0:
+        raise ValueError("inverse requires nonempty square matrix")
+    _require_shape(matrix, size, size, "inverse")
+    augmented = [[Fraction(entry) for entry in row] + one
+                 for row, one in zip(matrix, eye_r(size))]
     for pivot in range(size):
         swap = next((i for i in range(pivot, size) if augmented[i][pivot] != 0), None)
         if swap is None:
@@ -274,14 +289,26 @@ def contract(
     beta: list[list[Fraction]],
 ) -> list[list[Fraction]]:
     """A + B β (I − D β)^{-1} C. Invertibility is required, not proved away."""
-    diff = sub_r(eye_r(len(block_d)), mul_r(block_d, beta))
+    m, n = len(block_a), len(block_d)
+    if m == 0 or n == 0:
+        raise ValueError("contraction requires nonempty blocks")
+    for matrix, rows, cols, name in (
+        (block_a, m, m, "A"), (block_b, m, n, "B"),
+        (block_c, n, m, "C"), (block_d, n, n, "D"),
+        (beta, n, n, "beta"),
+    ):
+        _require_shape(matrix, rows, cols, name)
+        if any(isinstance(entry, bool) or not isinstance(entry, (int, Fraction))
+               for row in matrix for entry in row):
+            raise TypeError(f"{name} requires exact rational entries")
+    diff = sub_r(eye_r(n), mul_r(block_d, beta))
     resolved = inv_r(diff)
     return add_r(block_a, mul_r(mul_r(mul_r(block_b, beta), resolved), block_c))
 
 
 def symmetric_2x2_psd(matrix: list[list[Fraction]]) -> bool:
     """Principal-minor test. Refuses every other size."""
-    if len(matrix) != 2 or len(matrix[0]) != 2:
+    if len(matrix) != 2 or any(len(row) != 2 for row in matrix):
         raise NotDerived("psd_check_only_for_2x2")
     if matrix != transpose_r(matrix):
         raise ValueError("not_symmetric")
@@ -356,6 +383,9 @@ def retained_blocks(
     gamma: list[list[Fraction]], retained: int
 ) -> tuple[list[list[Fraction]], list[list[Fraction]], list[list[Fraction]], list[list[Fraction]]]:
     size = len(gamma)
+    if isinstance(retained, bool) or not isinstance(retained, int) or not 0 < retained < size:
+        raise ValueError("retained must be a proper nonempty block size")
+    _require_shape(gamma, size, size, "gamma")
     eliminated = size - retained
     a = [row[:retained] for row in gamma[:retained]]
     b = [row[retained:] for row in gamma[:retained]]
