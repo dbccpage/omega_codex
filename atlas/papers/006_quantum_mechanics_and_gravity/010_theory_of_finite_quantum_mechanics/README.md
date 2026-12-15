@@ -7,6 +7,13 @@
 
 This package contains the consolidated **Theory of Finite Quantum Mechanics (TFQM)** monograph (`paper.md`), claim ledger (`paper_claim_ledger.md`), provenance log (`paper_change_log.md`), equation spine (`paper_math_spine.md`, `paper_math_spine.json`), companion expositions and integrated `docs/sources/` reading chains, standalone Lean 4.35.0 kernel (`lean4/finite_qm_core/FiniteQM.lean`), standalone Rust verification crate (`code/rust/finite_qm/`), standalone exact-integer Rust controls (`code/rust/review_controls.rs`, `code/rust/sign_controls.rs`), and relocated Python controls (`code/python/`).
 
+## Formalization
+The formalization of this paper is available in `formalization.lean`.
+
+## Status
+- [x] Formalization complete
+- [x] All theorems proved
+
 ## Scope and Limitations
 
 Passing package checks establishes byte integrity and exact finite algebraic consistency on the declared discrete cases and mechanized Lean declarations. It does not establish continuum Hilbert space, continuum QED/QCD, continuum quantum gravity, or unstated physical interpretations. Where results depend on external terms (such as Born uniqueness, Gleason continuity, CPTP lifting, or product-rule derivations), those terms and scope fences are named explicitly in `paper.md` and `paper_claim_ledger.md`.
