@@ -10776,7 +10776,7 @@
       "disposition": "history",
       "role": "append-only novella",
       "summary": "Appends dialogue scenes as markdown chapters with a YAML header and per-chapter JSONL blocks. Readable ancestor of the live Woland novella artifact, not its receipt.",
-      "useful_to_current": "anomalon/intelligence_community/woland",
+      "useful_to_current": "omega_intelligence_community/woland",
       "evidence": "NovellaWriter",
       "slice_id": "22"
     },
@@ -11148,7 +11148,7 @@
       "disposition": "history",
       "role": "genealogy graph store",
       "summary": "Neo4j driver that merges a morphism node, a parent BEGAT edge, and a trap node. The alternate SDK path is an empty stub. Ancestor of prompt genealogy, not the live JSONL ledger.",
-      "useful_to_current": "anomalon/intelligence_community/woland",
+      "useful_to_current": "omega_intelligence_community/woland",
       "evidence": "persist_genealogy",
       "slice_id": "22"
     },

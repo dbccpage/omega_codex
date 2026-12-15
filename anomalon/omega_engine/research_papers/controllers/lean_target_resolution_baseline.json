@@ -1,6 +1,0 @@
-{
-  "_comment": "target -> count of declared roots resolving to no file. Ratchet: new entries and increases BLOCK. See the module docstring for the lake validation.",
-  "_measured": "2026-08-14",
-  "targets": {},
-  "collisions": []
-}
