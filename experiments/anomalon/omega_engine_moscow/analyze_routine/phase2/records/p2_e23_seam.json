@@ -764,6 +764,7 @@
     "experiments/anomalon/omega_engine_moscow/woland_v0001/contracts.py"
   ],
   "authority_effect": "None",
+  "coverage_semantics": "historical inventory and reported probe associations only",
   "covered_by_passing_family_probe": [
     {
       "id": "T-W-017-001",
@@ -827,7 +828,7 @@
   ],
   "historical_directory": "absent",
   "marks_tests_passing": false,
-  "note": "Input for a later named wave. This file does not register that wave and it does not mark a registry test passing.",
+  "note": "Input for a later named wave. The v013 list is a source-tree inventory, not per-file behavior coverage. W-017 is a reported historical probe association, not fresh replay. ADMIT/PORT classifications are inherited from the listed earlier records; live_byte_match identifies matching bytes at source_commit, not semantic equivalence. This file registers no wave and marks no registry test passing.",
   "ported": [
     {
       "live_byte_match": [
@@ -862,5 +863,6 @@
     "P2-E21": 1035,
     "P2-E22": 4703
   },
+  "source_commit": "186d52096e3dfb5383019b4554cdafd9840278f9",
   "w_run_certificate": false
 }
