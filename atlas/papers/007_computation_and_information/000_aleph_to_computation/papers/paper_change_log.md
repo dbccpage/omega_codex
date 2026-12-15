@@ -83,3 +83,7 @@ No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion m
 Added `CMP-G22` to chapter 7 of [paper.md](paper.md) and to [paper_claim_ledger.md](paper_claim_ledger.md). One exact ensemble in dimension six, the identity basis, the Fourier basis, its quadratic chirp, and Tao's matrix, has order-2 frame potential 45. The ideal value for four mutually unbiased bases is 36, so the defect on this ensemble is 9. The total lies above the Welch lower bound 192/7. The defect does not establish that no quartet exists. A repeated Fourier basis, an altered identity entry, and a nonexistence reading are rejected.
 
 No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. `CMP-023`, `CMP-024`, and `CMP-025` stay open. The calculation does not answer what a quantum computation is. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None.
+
+## v0.13 - 2026-12-15
+
+Added [chapter 17](paper.md#17-from-report-collisions-to-universal-computation) and ledger row `CMP-G23`. The chapter connects exact recovery from a report to universal interpretation, zero-error tags, Shannon entropy and Life. The review against Wolfram's current formulations compares machines computing the same entire partial function, gives exact Rule 90 costs at neighboring generations, and tests an aggregate observable for a bounded, persistent reader. It states the terms that Wolfram's fixed-size comparisons and physical limit claims would require. The graph's 32 node obligations stay open. AuthorityEffect None.
