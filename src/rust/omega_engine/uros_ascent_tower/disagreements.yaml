@@ -1,0 +1,3303 @@
+# Prose versus JSON. Do not copy this file back onto the machine rows.
+must_not_be_copied_back_onto_machine_rows: true
+prose_attributed_to: registry.md
+json_tbd_missing_null_tier_attributed_to: registry.json
+status_strings_are_labels_not_checks: true
+ids_161_170_are_table_rows_not_a_range: true
+path_disagreements_for_the_17_resolved_ids:
+- id: 1
+  agree_on:
+  - name
+  - symbol
+  - status
+  disagree_on:
+  - path
+  status_is_label_not_a_check: true
+  prose:
+    source: registry.md
+    line: 24
+    name: Power Series
+    symbol: Lambda_power
+    status: ACTIVE
+    report: reports/analyst.md
+  json:
+    source: registry.json
+    name: Power Series
+    symbol: Lambda_power
+    status: ACTIVE
+    tier: 1
+    codex_file: tiers/t01_series/sevenfold_engine.md
+- id: 2
+  agree_on:
+  - name
+  - symbol
+  - status
+  disagree_on:
+  - path
+  status_is_label_not_a_check: true
+  prose:
+    source: registry.md
+    line: 25
+    name: Integral Test
+    symbol: Lambda_integral
+    status: ACTIVE
+    report: reports/analyst.md, reports/cartographer.md
+  json:
+    source: registry.json
+    name: Integral Test
+    symbol: Lambda_integral
+    status: ACTIVE
+    tier: 1
+    codex_file: tiers/t01_series/sevenfold_engine.md
+- id: 3
+  agree_on:
+  - name
+  - symbol
+  - status
+  disagree_on:
+  - path
+  status_is_label_not_a_check: true
+  prose:
+    source: registry.md
+    line: 26
+    name: Comparison
+    symbol: Lambda_cmp
+    status: ACTIVE
+    report: reports/analyst.md, reports/inspector.md
+  json:
+    source: registry.json
+    name: Comparison
+    symbol: Lambda_cmp
+    status: ACTIVE
+    tier: 1
+    codex_file: tiers/t01_series/sevenfold_engine.md
+- id: 4
+  agree_on:
+  - name
+  - symbol
+  - status
+  disagree_on:
+  - path
+  status_is_label_not_a_check: true
+  prose:
+    source: registry.md
+    line: 27
+    name: Alternating Series
+    symbol: Lambda_alt
+    status: ACTIVE
+    report: reports/inspector.md
+  json:
+    source: registry.json
+    name: Alternating Series
+    symbol: Lambda_alt
+    status: ACTIVE
+    tier: 1
+    codex_file: tiers/t01_series/sevenfold_engine.md
+- id: 5
+  agree_on:
+  - name
+  - symbol
+  - status
+  disagree_on:
+  - path
+  status_is_label_not_a_check: true
+  prose:
+    source: registry.md
+    line: 28
+    name: Differentiation
+    symbol: Lambda_diff
+    status: ACTIVE
+    report: reports/cartographer.md
+  json:
+    source: registry.json
+    name: Differentiation
+    symbol: Lambda_diff
+    status: ACTIVE
+    tier: 1
+    codex_file: tiers/t01_series/sevenfold_engine.md
+- id: 6
+  agree_on:
+  - name
+  - symbol
+  - status
+  disagree_on:
+  - path
+  status_is_label_not_a_check: true
+  prose:
+    source: registry.md
+    line: 29
+    name: Asymptotic Extraction
+    symbol: Lambda_asymp
+    status: ACTIVE
+    report: reports/cartographer.md, reports/inspector.md
+  json:
+    source: registry.json
+    name: Asymptotic Extraction
+    symbol: Lambda_asymp
+    status: ACTIVE
+    tier: 1
+    codex_file: tiers/t01_series/sevenfold_engine.md
+- id: 7
+  agree_on:
+  - name
+  - symbol
+  - status
+  disagree_on:
+  - path
+  status_is_label_not_a_check: true
+  prose:
+    source: registry.md
+    line: 30
+    name: Closed-Form Recognition
+    symbol: Lambda_closed
+    status: ACTIVE
+    report: reports/inspector.md
+  json:
+    source: registry.json
+    name: Closed-Form Recognition
+    symbol: Lambda_closed
+    status: ACTIVE
+    tier: 1
+    codex_file: tiers/t01_series/sevenfold_engine.md
+- id: 151
+  agree_on:
+  - name
+  - symbol
+  - status
+  disagree_on:
+  - path
+  status_is_label_not_a_check: true
+  prose:
+    source: registry.md
+    line: 1048
+    name: Master Structural Compression
+    symbol: Lambda_compress
+    status: ACTIVE
+    report: lambda_analyst_uros_structural_reference.md
+  json:
+    source: registry.json
+    name: Master Structural Compression
+    symbol: Lambda_compress
+    status: ACTIVE
+    tier: 14
+    codex_file: tiers/t14_uros/uros_structural_compress_expand_metatrans_repswitch.md
+- id: 152
+  agree_on:
+  - name
+  - symbol
+  - status
+  disagree_on:
+  - path
+  status_is_label_not_a_check: true
+  prose:
+    source: registry.md
+    line: 1049
+    name: Master Structural Expansion
+    symbol: Lambda_expand
+    status: ACTIVE
+    report: lambda_analyst_uros_structural_reference.md
+  json:
+    source: registry.json
+    name: Master Structural Expansion
+    symbol: Lambda_expand
+    status: ACTIVE
+    tier: 14
+    codex_file: tiers/t14_uros/uros_structural_compress_expand_metatrans_repswitch.md
+- id: 153
+  agree_on:
+  - name
+  - symbol
+  - status
+  disagree_on:
+  - path
+  status_is_label_not_a_check: true
+  prose:
+    source: registry.md
+    line: 1050
+    name: Master Meta-Translation
+    symbol: Lambda_metatrans
+    status: ACTIVE
+    report: lambda_analyst_uros_structural_reference.md
+  json:
+    source: registry.json
+    name: Master Meta-Translation
+    symbol: Lambda_metatrans
+    status: ACTIVE
+    tier: 14
+    codex_file: tiers/t14_uros/uros_structural_compress_expand_metatrans_repswitch.md
+- id: 154
+  agree_on:
+  - name
+  - symbol
+  - status
+  disagree_on:
+  - path
+  status_is_label_not_a_check: true
+  prose:
+    source: registry.md
+    line: 1051
+    name: Master Representation Switching
+    symbol: Lambda_repswitch
+    status: ACTIVE
+    report: lambda_analyst_uros_structural_reference.md
+  json:
+    source: registry.json
+    name: Master Representation Switching
+    symbol: Lambda_repswitch
+    status: ACTIVE
+    tier: 14
+    codex_file: tiers/t14_uros/uros_structural_compress_expand_metatrans_repswitch.md
+- id: 155
+  agree_on:
+  - name
+  - symbol
+  - status
+  disagree_on:
+  - path
+  status_is_label_not_a_check: true
+  prose:
+    source: registry.md
+    line: 1057
+    name: Master Structural Alignment
+    symbol: Lambda_align
+    status: ACTIVE
+    report: lambda_cartographer_uros_alignment_reference.md
+  json:
+    source: registry.json
+    name: Master Structural Alignment
+    symbol: Lambda_align
+    status: ACTIVE
+    tier: 14
+    codex_file: tiers/t14_uros/uros_alignment_concept_reason_explain.md
+- id: 156
+  agree_on:
+  - name
+  - symbol
+  - status
+  disagree_on:
+  - path
+  status_is_label_not_a_check: true
+  prose:
+    source: registry.md
+    line: 1058
+    name: Master Concept Generator
+    symbol: Lambda_concept_gen
+    status: ACTIVE
+    report: lambda_cartographer_uros_alignment_reference.md
+  json:
+    source: registry.json
+    name: Master Concept Generator
+    symbol: Lambda_concept_gen
+    status: ACTIVE
+    tier: 14
+    codex_file: tiers/t14_uros/uros_alignment_concept_reason_explain.md
+- id: 157
+  agree_on:
+  - name
+  - symbol
+  - status
+  disagree_on:
+  - path
+  status_is_label_not_a_check: true
+  prose:
+    source: registry.md
+    line: 1059
+    name: Master Reasoning Pattern
+    symbol: Lambda_reason_pattern
+    status: ACTIVE
+    report: lambda_cartographer_uros_alignment_reference.md
+  json:
+    source: registry.json
+    name: Master Reasoning Pattern
+    symbol: Lambda_reason_pattern
+    status: ACTIVE
+    tier: 14
+    codex_file: tiers/t14_uros/uros_alignment_concept_reason_explain.md
+- id: 158
+  agree_on:
+  - name
+  - symbol
+  - status
+  disagree_on:
+  - path
+  status_is_label_not_a_check: true
+  prose:
+    source: registry.md
+    line: 1060
+    name: Master Explanation Generator
+    symbol: Lambda_explain_gen
+    status: ACTIVE
+    report: lambda_cartographer_uros_alignment_reference.md
+  json:
+    source: registry.json
+    name: Master Explanation Generator
+    symbol: Lambda_explain_gen
+    status: ACTIVE
+    tier: 14
+    codex_file: tiers/t14_uros/uros_alignment_concept_reason_explain.md
+- id: 159
+  agree_on:
+  - name
+  - symbol
+  - status
+  disagree_on:
+  - path
+  status_is_label_not_a_check: true
+  prose:
+    source: registry.md
+    line: 1066
+    name: Master Verification
+    symbol: Lambda_UROS_verify
+    status: ACTIVE
+    report: lambda_inspector_uros_verification_reference.md
+  json:
+    source: registry.json
+    name: Master Verification
+    symbol: Lambda_UROS_verify
+    status: ACTIVE
+    tier: 14
+    codex_file: tiers/t14_uros/uros_verification_synthesis.md
+- id: 160
+  agree_on:
+  - name
+  - symbol
+  - status
+  disagree_on:
+  - path
+  status_is_label_not_a_check: true
+  prose:
+    source: registry.md
+    line: 1067
+    name: Master Synthesis
+    symbol: Lambda_UROS_synth
+    status: ACTIVE
+    report: lambda_inspector_uros_verification_reference.md
+  json:
+    source: registry.json
+    name: Master Synthesis
+    symbol: Lambda_UROS_synth
+    status: ACTIVE
+    tier: 14
+    codex_file: tiers/t14_uros/uros_verification_synthesis.md
+prose_table_ids_whose_json_lambda_row_is_tbd_missing:
+- id: 8
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 36
+    name: Fourier Analysis
+    symbol: Lambda_fourier
+    status: PLANNED
+    notes: Fourier coefficients, Parseval, Dirichlet kernel
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_8_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 9
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 37
+    name: Complex Analysis
+    symbol: Lambda_complex
+    status: PLANNED
+    notes: Analytic continuation, residues, contour integration
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_9_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 10
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 38
+    name: Summability & Transforms
+    symbol: Lambda_summ
+    status: PLANNED
+    notes: Abel/Cesaro/Borel summation, Laplace/Mellin/Z-transforms
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_10_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 11
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 50
+    name: Multivariable Calculus
+    symbol: Lambda_mvc
+    status: ACTIVE
+    report: reports/analyst_ext.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_11_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 12
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 51
+    name: Partial Differential Equations
+    symbol: Lambda_pde
+    status: ACTIVE
+    report: reports/cartographer_ext.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_12_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 13
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 52
+    name: Linear Algebra
+    symbol: Lambda_linalg
+    status: ACTIVE
+    report: reports/analyst_ext.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_13_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 14
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 53
+    name: Optimization
+    symbol: Lambda_opt
+    status: ACTIVE
+    report: reports/cartographer_ext.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_14_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 15
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 54
+    name: Measure-Theoretic Probability
+    symbol: Lambda_meas
+    status: ACTIVE
+    report: reports/inspector_ext.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_15_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 16
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 60
+    name: Special Functions
+    symbol: Lambda_special
+    status: PLANNED
+    notes: Gamma, Beta, hypergeometric, Bessel
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_16_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 17
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 61
+    name: Numerical Methods
+    symbol: Lambda_numer
+    status: PLANNED
+    notes: Richardson, Pade, sequence transforms
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_17_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 18
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 62
+    name: (reserved)
+    symbol: --
+    status: --
+    notes: ''
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_18_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 19
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 63
+    name: (reserved)
+    symbol: --
+    status: --
+    notes: ''
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_19_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 20
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 64
+    name: (reserved)
+    symbol: --
+    status: --
+    notes: ''
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_20_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 26
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 70
+    name: General Relativity
+    symbol: Lambda_gr
+    status: ACTIVE
+    report: lambda_analyst_gr_difftop_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_26_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 29
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 71
+    name: Differential Topology
+    symbol: Lambda_difftop
+    status: ACTIVE
+    report: lambda_analyst_gr_difftop_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_29_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 46
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 77
+    name: Statistical Learning Theory
+    symbol: Lambda_pac
+    status: ACTIVE
+    report: lambda_analyst_ml_dynamical_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_46_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 47
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 78
+    name: Optimization for ML
+    symbol: Lambda_sgd
+    status: ACTIVE
+    report: lambda_analyst_ml_dynamical_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_47_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 48
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 79
+    name: Neural Network Theory
+    symbol: Lambda_uap
+    status: ACTIVE
+    report: lambda_analyst_ml_dynamical_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_48_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 49
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 80
+    name: Dynamical Systems
+    symbol: Lambda_flow
+    status: ACTIVE
+    report: lambda_analyst_ml_dynamical_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_49_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 50
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 81
+    name: Control Theory
+    symbol: Lambda_ctrl
+    status: ACTIVE
+    report: lambda_analyst_ml_dynamical_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_50_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 51
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 82
+    name: Pedagogy
+    symbol: Lambda_scaffold
+    status: ACTIVE
+    report: lambda_cartographer_pedagogy_curriculum_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_51_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 52
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 83
+    name: Cognitive Load
+    symbol: Lambda_cogload
+    status: ACTIVE
+    report: lambda_cartographer_pedagogy_curriculum_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_52_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 53
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 84
+    name: Conceptual Metaphor
+    symbol: Lambda_metaphor
+    status: ACTIVE
+    report: lambda_cartographer_pedagogy_curriculum_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_53_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 54
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 85
+    name: Curriculum Design
+    symbol: Lambda_spiral
+    status: ACTIVE
+    report: lambda_cartographer_pedagogy_curriculum_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_54_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 55
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 86
+    name: Assessment
+    symbol: Lambda_assess
+    status: ACTIVE
+    report: lambda_cartographer_pedagogy_curriculum_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_55_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 56
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 87
+    name: Programming Language Theory
+    symbol: Lambda_plt
+    status: ACTIVE
+    report: lambda_inspector_plt_linguistics_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_56_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 57
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 88
+    name: Compilers
+    symbol: Lambda_compiler
+    status: ACTIVE
+    report: lambda_inspector_plt_linguistics_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_57_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 58
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 89
+    name: Automata & Formal Languages
+    symbol: Lambda_automata
+    status: ACTIVE
+    report: lambda_inspector_plt_linguistics_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_58_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 59
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 90
+    name: Linguistics
+    symbol: Lambda_ling
+    status: ACTIVE
+    report: lambda_inspector_plt_linguistics_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_59_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 60
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 91
+    name: Russian Language Abstraction
+    symbol: Lambda_rus
+    status: ACTIVE
+    report: lambda_inspector_plt_linguistics_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_60_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 61
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 257
+    name: Concept Formation
+    symbol: Lambda_concept
+    status: ACTIVE
+    report: lambda_analyst_pedagogy_linguistics_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_61_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 62
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 258
+    name: Cognitive Scaffolding
+    symbol: Lambda_scaffold_meta
+    status: ACTIVE
+    report: lambda_analyst_pedagogy_linguistics_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_62_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 63
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 259
+    name: Multilingual Pedagogy
+    symbol: Lambda_multilingual
+    status: ACTIVE
+    report: lambda_analyst_pedagogy_linguistics_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_63_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 64
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 260
+    name: Russian Pedagogy
+    symbol: Lambda_russian
+    status: ACTIVE
+    report: lambda_analyst_pedagogy_linguistics_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_64_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 65
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 261
+    name: Linguistic Abstraction
+    symbol: Lambda_typology
+    status: ACTIVE
+    report: lambda_analyst_pedagogy_linguistics_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_65_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 66
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 267
+    name: Programming Abstraction
+    symbol: Lambda_effects
+    status: ACTIVE
+    report: lambda_cartographer_computation_architecture_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_66_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 67
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 268
+    name: Software Architecture
+    symbol: Lambda_arch
+    status: ACTIVE
+    report: lambda_cartographer_computation_architecture_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_67_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 68
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 269
+    name: Algorithmic Thinking
+    symbol: Lambda_algo
+    status: ACTIVE
+    report: lambda_cartographer_computation_architecture_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_68_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 69
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 270
+    name: Data Representation
+    symbol: Lambda_repr
+    status: ACTIVE
+    report: lambda_cartographer_computation_architecture_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_69_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 70
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 271
+    name: Dynamical Abstraction
+    symbol: Lambda_dynamics
+    status: ACTIVE
+    report: lambda_cartographer_computation_architecture_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_70_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 71
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 279
+    name: Meta-Pedagogy
+    symbol: Lambda_metaped
+    status: ACTIVE
+    report: lambda_inspector_meta_abstraction_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_71_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 72
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 280
+    name: Abstraction Design
+    symbol: Lambda_absdesign
+    status: ACTIVE
+    report: lambda_inspector_meta_abstraction_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_72_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 73
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 281
+    name: Representation Learning
+    symbol: Lambda_reprlearn
+    status: ACTIVE
+    report: lambda_inspector_meta_abstraction_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_73_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 74
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 282
+    name: Cognitive Architecture
+    symbol: Lambda_cogarch
+    status: ACTIVE
+    report: lambda_inspector_meta_abstraction_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_74_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 75
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 283
+    name: Cross-Domain Transfer
+    symbol: Lambda_transfer
+    status: ACTIVE
+    report: lambda_inspector_meta_abstraction_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_75_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 76
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 393
+    name: Monads & Effects
+    symbol: Lambda_monad
+    status: ACTIVE
+    report: lambda_analyst_computation_verification_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_76_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 77
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 394
+    name: Comonads & Context
+    symbol: Lambda_comonad
+    status: ACTIVE
+    report: lambda_analyst_computation_verification_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_77_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 78
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 395
+    name: Cartesian Closed Categories
+    symbol: Lambda_ccc
+    status: ACTIVE
+    report: lambda_analyst_computation_verification_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_78_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 79
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 396
+    name: Functorial Semantics
+    symbol: Lambda_functor_sem
+    status: ACTIVE
+    report: lambda_analyst_computation_verification_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_79_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 80
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 397
+    name: Coalgebraic Dynamics
+    symbol: Lambda_coalgebra
+    status: ACTIVE
+    report: lambda_analyst_computation_verification_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_80_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 81
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 398
+    name: Hoare Logic
+    symbol: Lambda_hoare
+    status: ACTIVE
+    report: lambda_analyst_computation_verification_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_81_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 82
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 399
+    name: Temporal Logic
+    symbol: Lambda_temporal
+    status: ACTIVE
+    report: lambda_analyst_computation_verification_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_82_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 83
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 400
+    name: Model Checking
+    symbol: Lambda_model_check
+    status: ACTIVE
+    report: lambda_analyst_computation_verification_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_83_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 84
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 401
+    name: Type-Based Verification
+    symbol: Lambda_type_verify
+    status: ACTIVE
+    report: lambda_analyst_computation_verification_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_84_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 85
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 402
+    name: Abstract Interpretation
+    symbol: Lambda_abstract_interp
+    status: ACTIVE
+    report: lambda_analyst_computation_verification_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_85_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 86
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 408
+    name: Distributed Systems
+    symbol: Lambda_async
+    status: ACTIVE
+    report: lambda_cartographer_distributed_crypto_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_86_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 87
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 409
+    name: Consensus (Paxos/Raft)
+    symbol: Lambda_consensus
+    status: ACTIVE
+    report: lambda_cartographer_distributed_crypto_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_87_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 88
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 410
+    name: Distributed Complexity
+    symbol: Lambda_distcomp
+    status: ACTIVE
+    report: lambda_cartographer_distributed_crypto_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_88_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 89
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 411
+    name: Event Ordering & Clocks
+    symbol: Lambda_clocks
+    status: ACTIVE
+    report: lambda_cartographer_distributed_crypto_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_89_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 90
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 412
+    name: Replication & Consistency
+    symbol: Lambda_consistency
+    status: ACTIVE
+    report: lambda_cartographer_distributed_crypto_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_90_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 91
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 413
+    name: Classical Cryptography
+    symbol: Lambda_classicalcrypto
+    status: ACTIVE
+    report: lambda_cartographer_distributed_crypto_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_91_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 92
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 414
+    name: Modern Cryptography
+    symbol: Lambda_moderncrypto
+    status: ACTIVE
+    report: lambda_cartographer_distributed_crypto_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_92_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 93
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 415
+    name: Lattice Cryptography
+    symbol: Lambda_lattice
+    status: ACTIVE
+    report: lambda_cartographer_distributed_crypto_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_93_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 94
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 416
+    name: Zero-Knowledge Proofs
+    symbol: Lambda_zk
+    status: ACTIVE
+    report: lambda_cartographer_distributed_crypto_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_94_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 95
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 417
+    name: Multiparty Computation
+    symbol: Lambda_mpc
+    status: ACTIVE
+    report: lambda_cartographer_distributed_crypto_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_95_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 96
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 423
+    name: Dependent Type Theory
+    symbol: Lambda_deptypes
+    status: ACTIVE
+    report: lambda_inspector_advanced_pl_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_96_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 97
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 424
+    name: Linear Types & Quantum PL
+    symbol: Lambda_linear
+    status: ACTIVE
+    report: lambda_inspector_advanced_pl_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_97_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 98
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 425
+    name: Effect Systems
+    symbol: Lambda_effects_sys
+    status: ACTIVE
+    report: lambda_inspector_advanced_pl_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_98_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 99
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 426
+    name: Compiler Correctness
+    symbol: Lambda_compilerverif
+    status: ACTIVE
+    report: lambda_inspector_advanced_pl_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_99_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 100
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 427
+    name: PL Meta-Theory
+    symbol: Lambda_metatheory
+    status: ACTIVE
+    report: lambda_inspector_advanced_pl_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_100_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 101
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 642
+    name: Global Problem Decomposition
+    symbol: Lambda_MMO_decomp
+    status: ACTIVE
+    report: lambda_meta_meta_orchestrator_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_101_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 102
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 643
+    name: Lambda Selection
+    symbol: Lambda_MMO_select
+    status: ACTIVE
+    report: lambda_meta_meta_orchestrator_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_102_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 103
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 644
+    name: Lambda Ordering
+    symbol: Lambda_MMO_order
+    status: ACTIVE
+    report: lambda_meta_meta_orchestrator_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_103_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 104
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 645
+    name: Abstraction Level Control
+    symbol: Lambda_MMO_abstlevel
+    status: ACTIVE
+    report: lambda_meta_meta_orchestrator_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_104_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 105
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 646
+    name: Cross-Domain Fusion
+    symbol: Lambda_MMO_fusion
+    status: ACTIVE
+    report: lambda_meta_meta_orchestrator_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_105_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 106
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 647
+    name: Explanation Strategy
+    symbol: Lambda_MMO_explain
+    status: ACTIVE
+    report: lambda_meta_meta_orchestrator_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_106_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 107
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 648
+    name: Output Synthesis
+    symbol: Lambda_MMO_synth
+    status: ACTIVE
+    report: lambda_meta_meta_orchestrator_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_107_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 108
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 649
+    name: Self-Consistency Check
+    symbol: Lambda_MMO_consist
+    status: ACTIVE
+    report: lambda_meta_meta_orchestrator_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_108_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 109
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 650
+    name: Error Recovery
+    symbol: Lambda_MMO_recover
+    status: ACTIVE
+    report: lambda_meta_meta_orchestrator_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_109_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 110
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 651
+    name: Finalization
+    symbol: Lambda_MMO_final
+    status: ACTIVE
+    report: lambda_meta_meta_orchestrator_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_110_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 111
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 699
+    name: Russian Conceptual Framing
+    symbol: Lambda_RUSCI_frame
+    status: ACTIVE
+    report: lambda_russian_science_reasoning_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_111_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 112
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 700
+    name: Russian Mathematical Intuition
+    symbol: Lambda_RUSCI_math
+    status: ACTIVE
+    report: lambda_russian_science_reasoning_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_112_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 113
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 701
+    name: Russian Physical Intuition
+    symbol: Lambda_RUSCI_phys
+    status: ACTIVE
+    report: lambda_russian_science_reasoning_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_113_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 114
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 702
+    name: Russian Computational Reasoning
+    symbol: Lambda_RUSCI_comp
+    status: ACTIVE
+    report: lambda_russian_science_reasoning_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_114_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 115
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 703
+    name: Russian Linguistic Mapping
+    symbol: Lambda_RUSCI_lingmap
+    status: ACTIVE
+    report: lambda_russian_science_reasoning_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_115_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 116
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 704
+    name: Russian Explanatory Style
+    symbol: Lambda_RUSCI_style
+    status: ACTIVE
+    report: lambda_russian_science_reasoning_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_116_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 117
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 705
+    name: Russian Multimodal Teaching
+    symbol: Lambda_RUSCI_teach
+    status: ACTIVE
+    report: lambda_russian_science_reasoning_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_117_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 118
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 706
+    name: Russian Problem-Solving
+    symbol: Lambda_RUSCI_solve
+    status: ACTIVE
+    report: lambda_russian_science_reasoning_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_118_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 119
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 707
+    name: Russian Cross-Domain Reasoning
+    symbol: Lambda_RUSCI_cross
+    status: ACTIVE
+    report: lambda_russian_science_reasoning_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_119_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 120
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 708
+    name: Russian Output Assembly
+    symbol: Lambda_RUSCI_output
+    status: ACTIVE
+    report: lambda_russian_science_reasoning_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_120_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 121
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 810
+    name: Base Lambda Index
+    symbol: Lambda_UMI_base
+    status: ACTIVE
+    report: lambda_analyst_universal_metaarch_rupedagogy_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_121_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 122
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 811
+    name: Meta-Lambda Index
+    symbol: Lambda_UMI_meta
+    status: ACTIVE
+    report: lambda_analyst_universal_metaarch_rupedagogy_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_122_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 123
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 812
+    name: Cross-Domain Engine Index
+    symbol: Lambda_UMI_crossengine
+    status: ACTIVE
+    report: lambda_analyst_universal_metaarch_rupedagogy_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_123_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 124
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 813
+    name: Russian-Language Engine Index
+    symbol: Lambda_UMI_ruengine
+    status: ACTIVE
+    report: lambda_analyst_universal_metaarch_rupedagogy_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_124_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 125
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 814
+    name: Abstraction Ladder Index
+    symbol: Lambda_UMI_abstladder
+    status: ACTIVE
+    report: lambda_analyst_universal_metaarch_rupedagogy_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_125_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 126
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 820
+    name: Representation Index
+    symbol: Lambda_UMI_repr
+    status: ACTIVE
+    report: lambda_cartographer_universal_metaarch_rupedagogy_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_126_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 127
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 821
+    name: Reasoning Pathways Index
+    symbol: Lambda_UMI_pathways
+    status: ACTIVE
+    report: lambda_cartographer_universal_metaarch_rupedagogy_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_127_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 128
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 822
+    name: Error-Recovery Index
+    symbol: Lambda_UMI_recovery
+    status: ACTIVE
+    report: lambda_cartographer_universal_metaarch_rupedagogy_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_128_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 129
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 828
+    name: Output Modes Index
+    symbol: Lambda_UMI_output
+    status: ACTIVE
+    report: lambda_inspector_universal_metaarch_rupedagogy_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_129_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 130
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 829
+    name: Universal Navigation Kernel
+    symbol: Lambda_UMI_navigate
+    status: ACTIVE
+    report: lambda_inspector_universal_metaarch_rupedagogy_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_130_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 131
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 835
+    name: Russian Conceptual Mapping
+    symbol: Lambda_RUPED_conceptmap
+    status: ACTIVE
+    report: lambda_analyst_universal_metaarch_rupedagogy_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_131_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 132
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 836
+    name: Russian Mathematical Pedagogy
+    symbol: Lambda_RUPED_mathped
+    status: ACTIVE
+    report: lambda_analyst_universal_metaarch_rupedagogy_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_132_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 133
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 837
+    name: Russian Physics Pedagogy
+    symbol: Lambda_RUPED_physped
+    status: ACTIVE
+    report: lambda_analyst_universal_metaarch_rupedagogy_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_133_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 134
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 843
+    name: Russian Computational Pedagogy
+    symbol: Lambda_RUPED_compped
+    status: ACTIVE
+    report: lambda_cartographer_universal_metaarch_rupedagogy_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_134_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 135
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 844
+    name: Russian Linguistic Pedagogy
+    symbol: Lambda_RUPED_lingped
+    status: ACTIVE
+    report: lambda_cartographer_universal_metaarch_rupedagogy_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_135_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 136
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 845
+    name: Russian Multimodal Teaching
+    symbol: Lambda_RUPED_multimodal
+    status: ACTIVE
+    report: lambda_cartographer_universal_metaarch_rupedagogy_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_136_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 137
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 846
+    name: Russian Curriculum
+    symbol: Lambda_RUPED_curriculum
+    status: ACTIVE
+    report: lambda_cartographer_universal_metaarch_rupedagogy_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_137_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 138
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 852
+    name: Russian Misconception Repair
+    symbol: Lambda_RUPED_misconception
+    status: ACTIVE
+    report: lambda_inspector_universal_metaarch_rupedagogy_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_138_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 139
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 853
+    name: Russian Problem-Solving
+    symbol: Lambda_RUPED_problemsolve
+    status: ACTIVE
+    report: lambda_inspector_universal_metaarch_rupedagogy_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_139_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 140
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 854
+    name: Russian Output
+    symbol: Lambda_RUPED_output
+    status: ACTIVE
+    report: lambda_inspector_universal_metaarch_rupedagogy_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_140_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 141
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 965
+    name: Russian Conceptual Mapping
+    symbol: Lambda_RUTXT_conceptmap
+    status: ACTIVE
+    report: lambda_inspector_m5_superpage_rutextbook_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_141_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 142
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 966
+    name: Russian Explanatory Style
+    symbol: Lambda_RUTXT_style
+    status: ACTIVE
+    report: lambda_inspector_m5_superpage_rutextbook_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_142_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 143
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 967
+    name: Russian Mathematical Pedagogy
+    symbol: Lambda_RUTXT_math
+    status: ACTIVE
+    report: lambda_inspector_m5_superpage_rutextbook_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_143_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 144
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 968
+    name: Russian Physics Pedagogy
+    symbol: Lambda_RUTXT_physics
+    status: ACTIVE
+    report: lambda_inspector_m5_superpage_rutextbook_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_144_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 145
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 969
+    name: Russian Computational Pedagogy
+    symbol: Lambda_RUTXT_comp
+    status: ACTIVE
+    report: lambda_inspector_m5_superpage_rutextbook_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_145_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 146
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 970
+    name: Russian Linguistic Pedagogy
+    symbol: Lambda_RUTXT_ling
+    status: ACTIVE
+    report: lambda_inspector_m5_superpage_rutextbook_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_146_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 147
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 971
+    name: Russian Multimodal Teaching
+    symbol: Lambda_RUTXT_multimodal
+    status: ACTIVE
+    report: lambda_inspector_m5_superpage_rutextbook_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_147_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 148
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 972
+    name: Russian Curriculum
+    symbol: Lambda_RUTXT_curriculum
+    status: ACTIVE
+    report: lambda_inspector_m5_superpage_rutextbook_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_148_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 149
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 973
+    name: Russian Problem-Solving
+    symbol: Lambda_RUTXT_solve
+    status: ACTIVE
+    report: lambda_inspector_m5_superpage_rutextbook_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_149_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 150
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 974
+    name: Russian Textbook Output
+    symbol: Lambda_RUTXT_output
+    status: ACTIVE
+    report: lambda_inspector_m5_superpage_rutextbook_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_150_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 161
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 1218
+    name: Master Structural Category
+    symbol: Lambda_structcat
+    status: ACTIVE
+    report: lambda_analyst_structural_metareasoning_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_161_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 162
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 1219
+    name: Master Multi-Representation
+    symbol: Lambda_multirepr
+    status: ACTIVE
+    report: lambda_analyst_structural_metareasoning_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_162_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 163
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 1220
+    name: Master Structural Dynamics
+    symbol: Lambda_structdyn
+    status: ACTIVE
+    report: lambda_analyst_structural_metareasoning_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_163_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 164
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 1221
+    name: Master Constraint-Flow
+    symbol: Lambda_constflow
+    status: ACTIVE
+    report: lambda_analyst_structural_metareasoning_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_164_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 165
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 1227
+    name: Master Cross-Domain Embedding
+    symbol: Lambda_crossembed
+    status: ACTIVE
+    report: lambda_cartographer_structural_metareasoning_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_165_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 166
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 1228
+    name: Master Structural Grammar
+    symbol: Lambda_structgrammar
+    status: ACTIVE
+    report: lambda_cartographer_structural_metareasoning_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_166_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 167
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 1229
+    name: Master Meta-Abstraction
+    symbol: Lambda_metaabstract
+    status: ACTIVE
+    report: lambda_cartographer_structural_metareasoning_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_167_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 168
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 1230
+    name: Master Structural Prediction
+    symbol: Lambda_structpredict
+    status: ACTIVE
+    report: lambda_cartographer_structural_metareasoning_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_168_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 169
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 1236
+    name: Master Structural Equivalence
+    symbol: Lambda_structequiv
+    status: ACTIVE
+    report: lambda_inspector_structural_metareasoning_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_169_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+- id: 170
+  do_not_copy_prose_name_onto_the_json_row: true
+  prose:
+    source: registry.md
+    line: 1237
+    name: Master Universal Synthesis
+    symbol: Lambda_univsynth
+    status: ACTIVE
+    report: lambda_inspector_structural_metareasoning_reference.md
+  json:
+    source: registry.json
+    array: lambdas_all_resolved
+    also_in: lambdas_placeholders_auto
+    name: TBD
+    symbol: Lambda_170_TBD
+    status: MISSING
+    tier: null
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+prose_only:
+- id: 901
+  source: registry.md
+  line: 1411
+  name: Global Invariants
+  symbol: Lambda_constitution
+  role: Defines and enforces global invariants across all tiers (1–8, Meta10).
+  status_cell: absent
+  do_not_backfill_ACTIVE: true
+  json: absent
+- id: 902
+  source: registry.md
+  line: 1412
+  name: Meta-Drift Detection
+  symbol: Lambda_drift
+  role: Detects slow drift, instability, or contradiction between meta-layers (5–8).
+  status_cell: absent
+  do_not_backfill_ACTIVE: true
+  json: absent
+- id: 903
+  source: registry.md
+  line: 1413
+  name: Cross-Meta Arbitration
+  symbol: Lambda_arbitrate
+  role: Resolves conflicts when Meta5, Meta6, Meta7, Meta8 disagree.
+  status_cell: absent
+  do_not_backfill_ACTIVE: true
+  json: absent
+- id: 904
+  source: registry.md
+  line: 1414
+  name: Complexity Budgeting
+  symbol: Lambda_budget
+  role: Keeps total complexity, depth, and load within human-usable bounds.
+  status_cell: absent
+  do_not_backfill_ACTIVE: true
+  json: absent
+- id: 905
+  source: registry.md
+  line: 1415
+  name: Evolution Policy
+  symbol: Lambda_evolve
+  role: Governs how new Lambdas/meta-layers are added, deprecated, or fused.
+  status_cell: absent
+  do_not_backfill_ACTIVE: true
+  json: absent
+- id: Ω
+  source: registry.md
+  line: 1458
+  name: Anomalon
+  symbol: Lambda_Ω
+  status: PRIMITIVE
+  status_is_label_not_a_check: true
+  table_report: lambda_meta10_anomalon_reference.md
+  report_spellings:
+  - line: 1452
+    path: lambda-references/lambda_meta10_anomalon_reference.md
+  - line: 1458
+    path: lambda_meta10_anomalon_reference.md
+  not_an_integer_lambda: true
+  json: absent
+kernel_124_russian_language_count:
+  source: registry.md
+  line: 902
+  text: Lambda_UMI_ruengine (124) indexes all 26 Russian-language kernels (60, 63-65, 111-120, 131-133)
+  kernel_id: 124
+  symbol: Lambda_UMI_ruengine
+  stated_count: 26
+  parenthetical: (60, 63-65, 111-120, 131-133)
+  parenthetical_ids:
+  - 60
+  - 63
+  - 64
+  - 65
+  - 111
+  - 112
+  - 113
+  - 114
+  - 115
+  - 116
+  - 117
+  - 118
+  - 119
+  - 120
+  - 131
+  - 132
+  - 133
+  parenthetical_count: 17
+  mismatch_attributed_to_kernel: 124
+  do_not_pad_the_list: true
+  do_not_drop_the_26: true
+  kernel_122_is_not_this_sentence:
+    line: 900
+    text: 'Lambda_UMI_meta (122) indexes meta-layers: Lambda_META (M), Lambda_MMO (Tier 9), Lambda_UMI (Tier 11), MMMM (implicit)'
+other_prose_table_ids_with_no_json_lambda_row:
+  M:
+    source: registry.md
+    line: 284
+    name: Meta-Lambda (Auto-Selection)
+    symbol: Lambda_META
+    status: ACTIVE
+    report: lambda_inspector_meta_abstraction_reference.md
+    json_lambda_row: absent
+    not_a_tbd_lambda_id: true
+  K_1_through_K_20:
+    source: registry.md
+    json_lambda_row: absent
+    not_lambda_ids_1_through_20: true
+    rows:
+    - id: K-1
+      name: Invariant Extraction
+      symbol: KERNEL_invariant
+      line: 1193
+      block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+      source: registry.md
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      report: lambda_analyst_structural_metareasoning_reference.md
+    - id: K-2
+      name: Symmetry Detection
+      symbol: KERNEL_symmetry
+      line: 1194
+      block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+      source: registry.md
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      report: lambda_analyst_structural_metareasoning_reference.md
+    - id: K-3
+      name: Decomposition
+      symbol: KERNEL_decomp
+      line: 1195
+      block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+      source: registry.md
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      report: lambda_analyst_structural_metareasoning_reference.md
+    - id: K-4
+      name: Recurrence
+      symbol: KERNEL_recurrence
+      line: 1196
+      block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+      source: registry.md
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      report: lambda_analyst_structural_metareasoning_reference.md
+    - id: K-5
+      name: Analogy
+      symbol: KERNEL_analogy
+      line: 1197
+      block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+      source: registry.md
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      report: lambda_analyst_structural_metareasoning_reference.md
+    - id: K-6
+      name: Duality
+      symbol: KERNEL_duality
+      line: 1198
+      block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+      source: registry.md
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      report: lambda_analyst_structural_metareasoning_reference.md
+    - id: K-7
+      name: Representation
+      symbol: KERNEL_repr
+      line: 1199
+      block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+      source: registry.md
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      report: lambda_analyst_structural_metareasoning_reference.md
+    - id: K-8
+      name: Approximation
+      symbol: KERNEL_approx
+      line: 1200
+      block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+      source: registry.md
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      report: lambda_analyst_structural_metareasoning_reference.md
+    - id: K-9
+      name: Limit
+      symbol: KERNEL_limit
+      line: 1201
+      block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+      source: registry.md
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      report: lambda_analyst_structural_metareasoning_reference.md
+    - id: K-10
+      name: Optimization
+      symbol: KERNEL_optim
+      line: 1202
+      block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+      source: registry.md
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      report: lambda_analyst_structural_metareasoning_reference.md
+    - id: K-11
+      name: Constraint
+      symbol: KERNEL_constraint
+      line: 1203
+      block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+      source: registry.md
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      report: lambda_cartographer_structural_metareasoning_reference.md
+    - id: K-12
+      name: Error-Correction
+      symbol: KERNEL_errorcorr
+      line: 1204
+      block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+      source: registry.md
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      report: lambda_cartographer_structural_metareasoning_reference.md
+    - id: K-13
+      name: Abstraction
+      symbol: KERNEL_abstract
+      line: 1205
+      block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+      source: registry.md
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      report: lambda_cartographer_structural_metareasoning_reference.md
+    - id: K-14
+      name: Instantiation
+      symbol: KERNEL_instantiate
+      line: 1206
+      block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+      source: registry.md
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      report: lambda_cartographer_structural_metareasoning_reference.md
+    - id: K-15
+      name: Fusion
+      symbol: KERNEL_fusion
+      line: 1207
+      block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+      source: registry.md
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      report: lambda_cartographer_structural_metareasoning_reference.md
+    - id: K-16
+      name: Verification
+      symbol: KERNEL_verify
+      line: 1208
+      block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+      source: registry.md
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      report: lambda_cartographer_structural_metareasoning_reference.md
+    - id: K-17
+      name: Explanation
+      symbol: KERNEL_explain
+      line: 1209
+      block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+      source: registry.md
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      report: lambda_inspector_structural_metareasoning_reference.md
+    - id: K-18
+      name: Compression
+      symbol: KERNEL_compress
+      line: 1210
+      block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+      source: registry.md
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      report: lambda_inspector_structural_metareasoning_reference.md
+    - id: K-19
+      name: Expansion
+      symbol: KERNEL_expand
+      line: 1211
+      block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+      source: registry.md
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      report: lambda_inspector_structural_metareasoning_reference.md
+    - id: K-20
+      name: Meta-Routing
+      symbol: KERNEL_metaroute
+      line: 1212
+      block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+      source: registry.md
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      report: lambda_inspector_structural_metareasoning_reference.md
+  UROS_1_through_UROS_10:
+    id_space: uros_component
+    not_lambda_ids_1_through_10: true
+    prose_source: registry.md
+    json_source: registry.json uros_components, not lambdas_all_resolved
+    names_and_symbols_agree: true
+    prose_only_fields:
+    - status
+    - lambda_affinity
+    json_only_fields:
+    - tier
+    - codex_file
+    prose_rows:
+    - id: UROS-1
+      name: Global Input Manager
+      symbol: UROS_input
+      lambda_affinity: Analyst (151-154)
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      line: 1073
+      source: registry.md
+      id_space: uros_component
+    - id: UROS-2
+      name: Domain Signature Engine
+      symbol: UROS_sig
+      lambda_affinity: Analyst (151-154)
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      line: 1074
+      source: registry.md
+      id_space: uros_component
+    - id: UROS-3
+      name: Orchestration Layer Manager
+      symbol: UROS_orch
+      lambda_affinity: Analyst (151-154)
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      line: 1075
+      source: registry.md
+      id_space: uros_component
+    - id: UROS-4
+      name: Lambda Routing Engine
+      symbol: UROS_route
+      lambda_affinity: Cartographer (155-158)
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      line: 1076
+      source: registry.md
+      id_space: uros_component
+    - id: UROS-5
+      name: Representation Manager
+      symbol: UROS_repr
+      lambda_affinity: Cartographer (155-158)
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      line: 1077
+      source: registry.md
+      id_space: uros_component
+    - id: UROS-6
+      name: Abstraction Manager
+      symbol: UROS_abs
+      lambda_affinity: Cartographer (155-158)
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      line: 1078
+      source: registry.md
+      id_space: uros_component
+    - id: UROS-7
+      name: Reasoning Trace Engine
+      symbol: UROS_trace
+      lambda_affinity: Cartographer (155-158)
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      line: 1079
+      source: registry.md
+      id_space: uros_component
+    - id: UROS-8
+      name: Fusion Engine
+      symbol: UROS_fusion
+      lambda_affinity: Cartographer (155-158)
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      line: 1080
+      source: registry.md
+      id_space: uros_component
+    - id: UROS-9
+      name: Verification Engine
+      symbol: UROS_verify
+      lambda_affinity: Inspector (159-160)
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      line: 1081
+      source: registry.md
+      id_space: uros_component
+    - id: UROS-10
+      name: Output Engine
+      symbol: UROS_output
+      lambda_affinity: Inspector (159-160)
+      status: ACTIVE
+      status_is_label_not_a_check: true
+      line: 1082
+      source: registry.md
+      id_space: uros_component
+    json_rows:
+    - id: 1
+      symbol: UROS_input
+      name: Global Input Manager
+      tier: 14
+      codex_file: tiers/t14_uros/uros_structural_compress_expand_metatrans_repswitch.md
+    - id: 2
+      symbol: UROS_sig
+      name: Domain Signature Engine
+      tier: 14
+      codex_file: tiers/t14_uros/uros_structural_compress_expand_metatrans_repswitch.md
+    - id: 3
+      symbol: UROS_orch
+      name: Orchestration Layer Manager
+      tier: 14
+      codex_file: tiers/t14_uros/uros_structural_compress_expand_metatrans_repswitch.md
+    - id: 4
+      symbol: UROS_route
+      name: Lambda Routing Engine
+      tier: 14
+      codex_file: tiers/t14_uros/uros_alignment_concept_reason_explain.md
+    - id: 5
+      symbol: UROS_repr
+      name: Representation Manager
+      tier: 14
+      codex_file: tiers/t14_uros/uros_alignment_concept_reason_explain.md
+    - id: 6
+      symbol: UROS_abs
+      name: Abstraction Manager
+      tier: 14
+      codex_file: tiers/t14_uros/uros_alignment_concept_reason_explain.md
+    - id: 7
+      symbol: UROS_trace
+      name: Reasoning Trace Engine
+      tier: 14
+      codex_file: tiers/t14_uros/uros_alignment_concept_reason_explain.md
+    - id: 8
+      symbol: UROS_fusion
+      name: Fusion Engine
+      tier: 14
+      codex_file: tiers/t14_uros/uros_alignment_concept_reason_explain.md
+    - id: 9
+      symbol: UROS_verify
+      name: Verification Engine
+      tier: 14
+      codex_file: tiers/t14_uros/uros_verification_synthesis.md
+    - id: 10
+      symbol: UROS_output
+      name: Output Engine
+      tier: 14
+      codex_file: tiers/t14_uros/uros_verification_synthesis.md
+refuse_merge:
+- id: component_ids_are_not_lambda_ids
+  do_not_merge: true
+  component_8: UROS_fusion
+  prose_lambda_8: Fourier Analysis / Lambda_fourier / PLANNED in registry.md
+  json_lambda_8: TBD / Lambda_8_TBD / MISSING in registry.json
+- id: do_not_fill_json_tbd_with_prose_names
+  do_not_merge: true

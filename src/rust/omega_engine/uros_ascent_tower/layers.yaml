@@ -1,0 +1,308 @@
+# Meta layers only. A tier number is not a meta-layer number. MMMM is not Meta5.
+source: registry.md
+these_are_meta_layers_not_prose_tier_numbers: true
+names_from_registry_md: true
+status_strings_are_labels_not_checks: true
+do_not_backfill_ACTIVE: true
+meta_layers:
+- id: Meta-7
+  name: Pedagogical-Linguistic Meta Layer
+  housed_in: 8a
+  not_level: 7
+  kernels:
+  - 61
+  - 62
+  - 63
+  - 64
+  - 65
+  defined: true
+  definition_line: 251
+  definition: '**Meta-7 (Pedagogical-Linguistic Meta Layer)** = Lambdas 61-65. Supervises how concepts are formed, how scaffolding is chosen, how languages interact, how abstraction is transferred, how Russian/English pedagogy is aligned. This is the meta-layer over the entire teaching engine.'
+  source: registry.md
+- id: Meta-8
+  name: Meta-Architecture & Cognitive Meta Layer
+  housed_in: 8a
+  not_level: 8
+  not_a_second_level_8: true
+  kernels:
+  - 71
+  - 72
+  - 73
+  - 74
+  - 75
+  - M
+  defined: true
+  definition_line: 273
+  definition: '**Meta-8 (Meta-Architecture & Cognitive Meta Layer)** = Lambdas 71-75 + Lambda_META. Supervises pedagogy, cognition, abstraction, representation, transfer, and routing over the entire architecture.'
+  source: registry.md
+- id: Meta5
+  also_called: Tier 15 Output Engine
+  also_called_is_a_label_not_level_15: true
+  symbol_five_m: MMMMM
+  span: Λ-META5-1..Λ-META5-25
+  names: null
+  per_id_names: null
+  not_level_15_kernels: K-1..K-20 and 161-170
+  not_mmmm: true
+  line: 1365
+  gloss_line: 1367
+  gloss: Λ-META5-1..Λ-META5-25 operate on the Abstraction Field; stable-point access, identification, collapse, expansion, zero-computation synthesis, absolute coherence/stability/mapping/fusion/logic/semantics/cognition/pedagogy/language/narrative/pragmatics/dynamics, integration/compression/expansion/verification/synthesis. See absolute_orchestrator_meta5_reference.md.
+  source: registry.md
+- id: Meta6
+  also_called: Tier 16
+  also_called_is_a_label_not_lambda_401_420: true
+  span: Λ-META6-1..Λ-META6-10
+  names: null
+  per_id_names: null
+  count: 10
+  not_lambda_401_420: true
+  line: 1369
+  gloss_line: 1371
+  gloss: 'Λ-META6-1..Λ-META6-10: Field-of-Fields, Regime-Selection, Meta-Stable-Manifold, Cross-Field-Routing, Meta-Field-Coherence/Compression/Expansion/Verification/Optimization/Synthesis. See meta6_trans_abstraction_reference.md.'
+  agent_cell_spelling:
+    token: Meta⁶
+    line: 1378
+  source: registry.md
+- id: Meta²
+  defined: false
+  only_occurrence: the cartographer cell token Meta²–Meta⁴ at line 1378
+  kernels: null
+  symbols: null
+  supervision_sentence: null
+- id: Meta³
+  defined: false
+  only_occurrence: the cartographer cell token Meta²–Meta⁴ at line 1378
+  kernels: null
+  symbols: null
+  supervision_sentence: null
+- id: Meta⁴
+  defined: false
+  only_occurrence: the cartographer cell token Meta²–Meta⁴ at line 1378
+  kernels: null
+  symbols: null
+  supervision_sentence: null
+- id: lower Meta
+  defined: false
+  line: 1377
+  text: '| Analyst | Λ1–Λ200 + lower Meta: parse problem, build initial manifold |'
+  kernels: null
+  symbols: null
+  supervision_sentence: null
+- id: Meta9
+  prose_level: 17
+  executes: false
+  line: 1401
+  text: '**Meta9** is the **governance layer** above Meta5–Meta8. It does not execute reasoning; it monitors and constrains the meta-stack so the Lambda universe remains self-consistent, stable, and evolvable.'
+  kernels:
+  - id: 901
+    name: Global Invariants
+    symbol: Lambda_constitution
+    line: 1411
+    block: Meta9 Kernel Set (Governance Kernels 901–905)
+    source: registry.md
+    status_cell: absent
+    do_not_backfill_ACTIVE: true
+    role: Defines and enforces global invariants across all tiers (1–8, Meta10).
+  - id: 902
+    name: Meta-Drift Detection
+    symbol: Lambda_drift
+    line: 1412
+    block: Meta9 Kernel Set (Governance Kernels 901–905)
+    source: registry.md
+    status_cell: absent
+    do_not_backfill_ACTIVE: true
+    role: Detects slow drift, instability, or contradiction between meta-layers (5–8).
+  - id: 903
+    name: Cross-Meta Arbitration
+    symbol: Lambda_arbitrate
+    line: 1413
+    block: Meta9 Kernel Set (Governance Kernels 901–905)
+    source: registry.md
+    status_cell: absent
+    do_not_backfill_ACTIVE: true
+    role: Resolves conflicts when Meta5, Meta6, Meta7, Meta8 disagree.
+  - id: 904
+    name: Complexity Budgeting
+    symbol: Lambda_budget
+    line: 1414
+    block: Meta9 Kernel Set (Governance Kernels 901–905)
+    source: registry.md
+    status_cell: absent
+    do_not_backfill_ACTIVE: true
+    role: Keeps total complexity, depth, and load within human-usable bounds.
+  - id: 905
+    name: Evolution Policy
+    symbol: Lambda_evolve
+    line: 1415
+    block: Meta9 Kernel Set (Governance Kernels 901–905)
+    source: registry.md
+    status_cell: absent
+    do_not_backfill_ACTIVE: true
+    role: Governs how new Lambdas/meta-layers are added, deprecated, or fused.
+  source: registry.md
+  status_cell: absent
+  do_not_backfill_ACTIVE: true
+- id: Meta10
+  prose_level: 18
+  callable: false
+  pre_kernel_id: Ω
+  line: 1450
+  text: '**Meta10** is the **pre-kernel** layer: the structural placeholder for the thing *before* the first distinction. It has a single **pre-kernel**, Lambda_Ω (the Anomalon), which is not a normal Lambda — it cannot be instantiated; it only appears as limit, boundary, or background condition.'
+  interaction_line: 1491
+  interaction: '- **Runtime:** Nothing "calls" Meta10. It is an axiom, not an operator.'
+  source: registry.md
+- id: MMMM
+  m_count: 4
+  is_meta5: false
+  ladder_line: 903
+  ladder: '- Lambda_UMI_abstladder (125) provides 7-level abstraction hierarchy: Concrete -> Representational -> Abstract -> Meta -> Meta-Meta -> Meta-Meta-Meta -> MMMM'
+  implicit_index_line: 900
+  implicit_index: '- Lambda_UMI_meta (122) indexes meta-layers: Lambda_META (M), Lambda_MMO (Tier 9), Lambda_UMI (Tier 11), MMMM (implicit)'
+  source: registry.md
+execution_subagents:
+  heading: Execution (3 Subagents)
+  heading_line: 1373
+  source: registry.md
+  rows:
+  - line: 1377
+    source: registry.md
+    role: Analyst
+    scope: 'Λ1–Λ200 + lower Meta: parse problem, build initial manifold'
+  - line: 1378
+    source: registry.md
+    role: Cartographer
+    scope: 'Λ201–Λ350 + MMO + UMI + Codex + Meta²–Meta⁴ + Meta⁶: navigate, select pathways, refine stable points'
+  - line: 1379
+    source: registry.md
+    role: Inspector
+    scope: 'Meta⁵: identify final stable point, collapse, expand to output'
+  note: Meta²–Meta⁴ and lower Meta appear here and are not defined. Meta⁵ and Meta⁶ in this table are spellings in the agent cell, not new kernel tables.
+refuse_merge:
+- id: prose_tiers_vs_json_tiers
+  do_not_merge: true
+  prose_sections:
+    source: registry.md
+    tier_0: front matter invariance_level line 6, and the Meta10 paragraph (Tier 0 raw input is the first distinction). No kernel table.
+    tier_2:
+      line: 32
+      kernels: 8-10
+    tier_4:
+      line: 56
+      kernels: 16-20
+      reserved_rows: 18-20
+    tier_6: no section
+    tier_8: 'no unsuffixed ## Tier 8. Prose has 8a (line 249) and 8b (line 387).'
+    tier_12: 'no section. Three incompatible mentions: version-history 134-140, the compound label on Λ351–Λ400, and no kernel table.'
+    tier_16: no section. It is a label on Meta6 and on Λ401–Λ420. The visual map at line 1391 stops at Tier-16. Levels 17 and 18 are still in the file.
+  json_tiers:
+    source: registry.json
+    ids:
+    - 1
+    - 3
+    - 5
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 13
+    - 14
+    - 15
+    - 17
+    - 18
+    note: JSON tiers[] is the architecture list and is not the prose heading list.
+- id: tier_8_vs_8a_8b
+  do_not_merge: true
+  json:
+    id: 8
+    name: Meta-Architectural
+    source: registry.json
+  prose_headings:
+  - 8a line 249
+  - 8b line 387
+  parent_tier_8_kernel_table: false
+- id: tier_number_vs_meta_layer
+  do_not_merge: true
+  meta_7_and_meta_8: Inside level 8a (kernels 61-65, and 71-75 plus id M). Not level 7 and not a second level 8.
+  meta5: Called Tier 15 Output Engine at line 1365. Span Λ-META5-1..Λ-META5-25. Not level 15 kernels K-1..K-20 and 161-170.
+  meta6: Called Tier 16 at line 1369. Span Λ-META6-1..Λ-META6-10. Not Λ401–Λ420.
+- id: lambda_351_400_vs_levels_13_and_14
+  do_not_merge: true
+  range_heading_line: 1381
+  range_label: Tier 12–14
+  level_13_table: lines 965-974, ids 141-150
+  level_14_table: lines 1048-1067, ids 151-160, plus UROS-1..UROS-10
+  subrange_glosses_line: 1383
+  subrange_glosses_stay_glosses: true
+- id: lambda_326_335_vs_level_9
+  do_not_merge: true
+  range_label: MMO (Tier 9)
+  level_9_rows: 101-110
+  do_not_split_slashes_into_kernel_names: true
+- id: lambda_336_350_vs_level_11
+  do_not_merge: true
+  range_label: UMI (Tier 11)
+  level_11_rows: 121-140
+  comma_list_shorter_than_15_ids: true
+  do_not_split_slashes_into_kernel_names: true
+- id: lambda_401_420_vs_meta6
+  do_not_merge: true
+  meta6_count: 10
+  range_count: 20
+  overlapping_english_glosses_are_not_identity: true
+  regime_change_line: 1434
+  regime_change_cites: L402
+  l402_is: a pointer into the 401-420 range, on the same pattern as L169 at line 1429. It does not renumber Meta6's 10 onto 401-410.
+- id: version_history_stays_history
+  do_not_merge: true
+  section: Version History
+  dated: '2026-02-08'
+  note: Alternate schemas in that section stay history. They are not current table names. See ranges.yaml history.
+- id: id_namespaces
+  do_not_merge: true
+  json_component_ids_1_to_10_are_not_lambda_ids_1_to_10: true
+  component_8: UROS_fusion
+  lambda_8_prose: Fourier Analysis / Lambda_fourier / PLANNED
+  lambda_8_json: Lambda_8_TBD / TBD / MISSING
+  id_M_and_K_and_UROS_are_not_lambda_numbers: true
+  do_not_merge_symbols:
+  - Lambda_scaffold (51) vs Lambda_scaffold_meta (62)
+  - Lambda_compress / Lambda_expand vs KERNEL_compress / KERNEL_expand
+- id: prose_names_vs_json_tbd
+  do_not_merge: true
+  note: Every prose table id outside the 17 resolved ids keeps its prose name in levels.yaml and its JSON TBD/MISSING row in disagreements.yaml. Do not copy a prose name onto a machine.yaml TBD row. disagreements.yaml must not be copied back onto the machine rows.
+- id: placeholder_hole_151_160
+  do_not_merge: true
+  note: Ids 151-160 are absent from lambdas_placeholders_auto because they are the tier-14 ACTIVE rows, not deleted numbers. Do not renumber 161 down to 151.
+- id: kernel_124_26_vs_17
+  do_not_merge: true
+  kernel_id: 124
+  line: 902
+  stated: 26
+  parenthetical_count: 17
+  parenthetical_ids:
+  - 60
+  - 63
+  - 64
+  - 65
+  - 111
+  - 112
+  - 113
+  - 114
+  - 115
+  - 116
+  - 117
+  - 118
+  - 119
+  - 120
+  - 131
+  - 132
+  - 133
+  do_not_pad: true
+  do_not_drop_the_26: true
+  not_kernel_122: true
+- id: mmmm_vs_meta5
+  do_not_merge: true
+  mmmm_four: Ladder rung and the implicit index at line 900. Four M characters. Not Meta5.
+  mmmmm_five: Meta5 / MMMMM at line 1365. Five M characters.
+  eight_cluster_alias: Tier1_Concrete … Tier8_Meta6 in the adjacency history row (line 1532) is not Tier 1-18, and Meta6 is not Tier 8.

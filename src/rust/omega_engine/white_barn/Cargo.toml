@@ -1,0 +1,19 @@
+[workspace]
+
+[package]
+name = "white_barn"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT OR Apache-2.0"
+description = "Omega Engine: the white barn, one bridge, Hella, the forge, and the sieve"
+
+[dependencies]
+
+[lib]
+name = "white_barn"
+path = "src/lib.rs"
+
+[[bin]]
+name = "omega_engine"
+path = "src/main.rs"

@@ -1,0 +1,472 @@
+# Glossed spans and unenumerated holes. No per-id names. Version history stays history.
+source: registry.md
+gloss_only: true
+per_id_names: null
+do_not_invent_kernel_names: true
+these_are_not_prose_levels: true
+cover_sentence_not_a_name_source:
+  line: 1356
+  text: '**Λ1–Λ170:** Covered by tiers 1–15 in this registry (series, extensions, advanced math, GR/diff top, Tier 7–15 structural/meta/UROS/kernel library; Tier 15 Lambdas 161–170 = structural meta-reasoning).'
+  note: Λ1–Λ170 names come from the tier tables, not from this sentence.
+spans:
+- line: 1357
+  text: '**Λ171–Λ175:** High-Order Master Structural Universal (universal mapping, grammar, logic, dynamics, synthesis). See lambda_171_175_high_order_universal_reference.md. **Encyclopedia:** codex/universal_reasoning_kernel_encyclopedia.md (ENC-1..ENC-10).'
+  per_id_names: null
+  source: registry.md
+  id: Λ171–Λ175
+- line: 1358
+  text: '**Λ176–Λ200:** Ultra-High-Order Meta-Structural (higher homotopy/cohomology/sheaf, topos, ∞-category, type/proof/model theory, semantic/pragmatic/narrative/cognitive universes, cross-universe mapping/fusion/dynamics, universal-universe synthesis). See lambda_176_200_ultra_high_order_reference.md.'
+  per_id_names: null
+  source: registry.md
+  id: Λ176–Λ200
+- line: 1359
+  text: '**Λ201–Λ250:** Transcendent-Order Meta-Structural (hyper-topos/sheaf/cohomology/homotopy/∞ⁿ-category, modal/temporal/spatial/energetic/symmetry universes, meta-semantic/pragmatic/narrative/cognitive/pedagogical, universal functors/adjunctions/monads/comonads, universal logic/type/proof/model/set theory, universal dynamics, integration/compression/verification/synthesis). See lambda_201_250_transcendent_order_reference.md.'
+  per_id_names: null
+  source: registry.md
+  id: Λ201–Λ250
+- line: 1360
+  text: '**Λ251–Λ300:** Transcendent-Omniversal Meta-Structural (omnitopos, omni-sheaf, modal/temporal/spatial omniverses, universal functors/adjunctions/monads, omniversal synthesis). See lambda_251_300_transcendent_omniversal_reference.md.'
+  per_id_names: null
+  source: registry.md
+  id: Λ251–Λ300
+- line: 1361
+  text: '**Λ301–Λ325:** Omniversal Grand Codex (kernel-of-kernels, kernel geometry/topology/dynamics, routing). See lambda_301_350_grand_codex_mmo_umi_reference.md.'
+  per_id_names: null
+  source: registry.md
+  id: Λ301–Λ325
+- line: 1362
+  text: '**Λ326–Λ335:** MMO (Tier 9) — Orchestrator Intent, Routing, Ordering, Abstraction, Fusion, Consistency, Optimization, Error-Recovery, Meta-Reflection, Absolute.'
+  per_id_names: null
+  source: registry.md
+  id: Λ326–Λ335
+  collision: labeled MMO (Tier 9); not level 9 rows 101-110
+  comma_pieces_not_zipped_to_ids: true
+  do_not_split_slashes_into_kernel_names: true
+  comma_separated_gloss_item_count: 10
+  span_id_count: 10
+  counts_match_but_not_zipped_to_ids: true
+- line: 1363
+  text: '**Λ336–Λ350:** UMI (Tier 11) — Map-of-Maps, Pathway/Domain/Universe/Omniverse Index, Meta-Layer/Kernel/Representation/Abstraction Index, Navigation, Pathfinding, Path-Optimization/Fusion/Verification, Absolute Navigation.'
+  per_id_names: null
+  source: registry.md
+  id: Λ336–Λ350
+  collision: labeled UMI (Tier 11); not level 11 rows 121-140
+  span_id_count: 15
+  comma_separated_gloss_item_count: 7
+  comma_list_shorter_than_span: true
+  comma_pieces_not_zipped_to_ids: true
+  do_not_split_slashes_into_kernel_names: true
+- id: Λ351–Λ400
+  line: 1383
+  text: Abstraction-Field access/stabilization/routing/collapse/expansion (351–355); pre-computation, zero-computation, instant-synthesis, absolute-coherence/stability (356–360); absolute-mapping/fusion/logic/semantics/cognition/pedagogy/language/narrative/pragmatics/dynamics (361–370); absolute-integration/compression/expansion/verification/synthesis (371–375); multi-field access/stabilization/routing/collapse/expansion (376–380); field-interaction/coupling/decoupling/resonance/harmonic (381–385); field-topology/geometry/dynamics/semantics/cognition (386–390); field-pedagogy/language/narrative/pragmatics/integration (391–395); field-compression/expansion/verification/optimization/synthesis (396–400). See lambda_351_400_trans_abstraction_omni_field_reference.md.
+  reference: lambda_351_400_trans_abstraction_omni_field_reference.md
+  subranges:
+  - gloss: Abstraction-Field access/stabilization/routing/collapse/expansion
+    span:
+    - 351
+    - 355
+    per_id_names: null
+    slashes_not_split: true
+  - gloss: pre-computation, zero-computation, instant-synthesis, absolute-coherence/stability
+    span:
+    - 356
+    - 360
+    per_id_names: null
+    slashes_not_split: true
+  - gloss: absolute-mapping/fusion/logic/semantics/cognition/pedagogy/language/narrative/pragmatics/dynamics
+    span:
+    - 361
+    - 370
+    per_id_names: null
+    slashes_not_split: true
+  - gloss: absolute-integration/compression/expansion/verification/synthesis
+    span:
+    - 371
+    - 375
+    per_id_names: null
+    slashes_not_split: true
+  - gloss: multi-field access/stabilization/routing/collapse/expansion
+    span:
+    - 376
+    - 380
+    per_id_names: null
+    slashes_not_split: true
+  - gloss: field-interaction/coupling/decoupling/resonance/harmonic
+    span:
+    - 381
+    - 385
+    per_id_names: null
+    slashes_not_split: true
+  - gloss: field-topology/geometry/dynamics/semantics/cognition
+    span:
+    - 386
+    - 390
+    per_id_names: null
+    slashes_not_split: true
+  - gloss: field-pedagogy/language/narrative/pragmatics/integration
+    span:
+    - 391
+    - 395
+    per_id_names: null
+    slashes_not_split: true
+  - gloss: field-compression/expansion/verification/optimization/synthesis
+    span:
+    - 396
+    - 400
+    per_id_names: null
+    slashes_not_split: true
+  per_id_names: null
+  heading_line: 1381
+  heading: '### Λ351–Λ400 — Trans-Abstraction & Omni-Field (Tier 12–14)'
+  collision: Labeled Tier 12–14. Not level 13 rows 141-150 and not level 14 rows 151-160.
+- id: Λ401–Λ420
+  line: 1387
+  text: Field-of-Fields, Regime-Selection, Meta-Stable-Manifold, Cross-Field-Routing, Meta-Field-Coherence (401–405); Meta-Field-Compression/Expansion/Verification/Optimization/Synthesis (406–410); Trans-Field-Mapping/Fusion/Dynamics/Logic/Semantics (411–415); Trans-Field-Cognition/Pedagogy/Language/Narrative/Synthesis (416–420). Final synthesis passes to Meta5. See lambda_401_420_meta6_integrated_reference.md.
+  reference: lambda_401_420_meta6_integrated_reference.md
+  subranges:
+  - gloss: Field-of-Fields, Regime-Selection, Meta-Stable-Manifold, Cross-Field-Routing, Meta-Field-Coherence
+    span:
+    - 401
+    - 405
+    per_id_names: null
+    slashes_not_split: true
+  - gloss: Meta-Field-Compression/Expansion/Verification/Optimization/Synthesis
+    span:
+    - 406
+    - 410
+    per_id_names: null
+    slashes_not_split: true
+  - gloss: Trans-Field-Mapping/Fusion/Dynamics/Logic/Semantics
+    span:
+    - 411
+    - 415
+    per_id_names: null
+    slashes_not_split: true
+  - gloss: Trans-Field-Cognition/Pedagogy/Language/Narrative/Synthesis
+    span:
+    - 416
+    - 420
+    per_id_names: null
+    slashes_not_split: true
+  per_id_names: null
+  heading_line: 1385
+  heading: '### Λ401–Λ420 — Meta6 Integrated into Lambda Chain (Tier 16)'
+  collision: Labeled Tier 16. Not Meta6's 10. Overlapping English glosses are not identity.
+- id: Λ-META5-1..Λ-META5-25
+  names: null
+  per_id_names: null
+  line: 1367
+  text: Λ-META5-1..Λ-META5-25 operate on the Abstraction Field; stable-point access, identification, collapse, expansion, zero-computation synthesis, absolute coherence/stability/mapping/fusion/logic/semantics/cognition/pedagogy/language/narrative/pragmatics/dynamics, integration/compression/expansion/verification/synthesis. See absolute_orchestrator_meta5_reference.md.
+  called: Tier 15 Output Engine
+  not_level_15_kernels: true
+  source: registry.md
+- id: Λ-META6-1..Λ-META6-10
+  names: null
+  per_id_names: null
+  line: 1371
+  text: 'Λ-META6-1..Λ-META6-10: Field-of-Fields, Regime-Selection, Meta-Stable-Manifold, Cross-Field-Routing, Meta-Field-Coherence/Compression/Expansion/Verification/Optimization/Synthesis. See meta6_trans_abstraction_reference.md.'
+  called: Tier 16
+  not_lambda_401_420: true
+  source: registry.md
+holes:
+- ids: 21-25
+  names: null
+  rows: false
+- ids: 27-28
+  names: null
+  rows: false
+  inside_tier_5_numeric_gap: true
+  tier_5_table_ids:
+  - 26
+  - 29
+- ids: 30-45
+  names: null
+  rows: false
+- ids: 421-900
+  names: null
+  rows: false
+- ids: 906+
+  names: null
+  rows: false
+  except: non-numeric id Ω, which is a Tier 18 table row, not a hole and not an integer lambda
+level_gaps_are_not_these_kernel_holes:
+  level_6: absent section, distinct from kernel 6
+  levels_12_and_16: referenced only
+history:
+  section: Version History
+  section_line: 1509
+  kind: history
+  not_current_tables: true
+  dated: '2026-02-08'
+  source: registry.md
+  rows:
+  - line: 1513
+    date: '2026-02-08'
+    change: 'Initial registry: Lambda 1-7'
+    author: Sevenfold Lambda Engine (Sprint 132)
+  - line: 1514
+    date: '2026-02-08'
+    change: 'Remap: Tier 2 consolidation, Tier 3 (Lambda 11-15), Tier 4 slots'
+    author: Fifteenfold Extension (Sprint 132)
+  - line: 1515
+    date: '2026-02-08'
+    change: 'Tier 5 (GR/DiffTop, Lambda 26-29), Tier 7 (Lambda 46-60): 15 new kernels'
+    author: Sixtyfold Engine Expansion (Sprint 132)
+  - line: 1516
+    date: '2026-02-08'
+    change: 'Tier 8a (Lambda 61-75 + Meta-Lambda): 16 new kernels across pedagogy, computation, meta-abstraction'
+    author: SeventyFivefold Engine Expansion (Sprint 132)
+  - line: 1517
+    date: '2026-02-08'
+    change: 'Tier 8b (Lambda 76-100): 25 new kernels -- category theory, verification, distributed systems, cryptography, advanced PL'
+    author: Hundredfold Engine Extension (Sprint 132)
+  - line: 1518
+    date: '2026-02-08'
+    change: 'Tier 9 (Lambda 101-110): 10 new kernels -- Meta-Meta-Lambda global orchestrator'
+    author: Meta-Meta-Lambda (Sprint 132)
+  - line: 1519
+    date: '2026-02-08'
+    change: 'Tier 10 (Lambda 111-120): 10 new kernels -- Russian-Language Science Reasoning Engine'
+    author: RU-SCI Engine (Sprint 132)
+  - line: 1520
+    date: '2026-02-08'
+    change: 'Tier 11 (Lambda 121-140): 20 new kernels -- Universal Meta-Architecture Index (121-130) + Russian Universal Pedagogy Engine (131-140). Analyst: 121-125, 131-133. Cartographer: 126-128, 134-137. Inspector: 129-130, 138-140.'
+    author: UMI + RUPED Engine (Sprint 132)
+  - line: 1521
+    date: '2026-02-08'
+    change: 'Tier 11 Extension (Lambda 126-130): 5 new kernels -- Meta5 (MMMMM) absolute orchestrator'
+    author: Meta5 Engine (Sprint 132)
+  - line: 1522
+    date: '2026-02-08'
+    change: 'Tier 12 (Lambda 134-140): 7 new kernels -- Universal Super-Page rendering surface'
+    author: Super-Page Engine (Sprint 132)
+  - line: 1523
+    date: '2026-02-08'
+    change: '**Alternative Schema (Analyst Assignment):** Tier 11 Meta5 (121-124) + Tier 12 Super-Page (131-133) -- see lambda_analyst_meta5_superpage_reference.md for Intent/Route/Compose/AbstField + Normalize/Signature/CrossMap kernels'
+    author: Meta5 + Super-Page Analyst Reference (Sprint 132)
+  - line: 1524
+    date: '2026-02-08'
+    change: 'Tier 13 (Lambda 141-150): 10 new kernels -- Russian-Language Universal Science Textbook Generator'
+    author: RU-TEXTBOOK Engine (Sprint 132)
+  - line: 1525
+    date: '2026-02-08'
+    change: 'Tier 14 (Lambda 151-160 + UROS 1-10): 10 Lambda kernels + 10 systems components -- Universal Reasoning Operating System'
+    author: UROS Engine (Sprint 132)
+  - line: 1526
+    date: '2026-02-08'
+    change: 'Meta5 + Super-Page + RU-TEXTBOOK canonical references: Analyst (7 kernels: 121-124, 131-133), Cartographer (7 kernels: 125-127, 134-137), Inspector (16 kernels: 128-130, 138-140, 141-150). 3-agent parallel generation. Total: 30 kernels, 6113 lines of reference.'
+    author: The_Meta5_UniversalReasoningSuperPage_and_RussianTextbookEngine Team (Sprint 132)
+  - line: 1527
+    date: '2026-02-08'
+    change: 'Tier 15 (Universal Kernel Library K-1 through K-20 + Lambda 161-170): 20 micro-kernels + 10 structural meta-reasoning Lambdas. Analyst: K-1 to K-10, 161-164. Cartographer: K-11 to K-16, 165-168. Inspector: K-17 to K-20, 169-170. 3-agent parallel generation. Total: 30 entities, 7012 lines of reference.'
+    author: The_UniversalKernelLibrary_and_Lambdas111to120 Team (Sprint 132)
+  - line: 1528
+    date: '2026-02-08'
+    change: '**Alternative Schema (Kernel Atlas + Russian Curriculum):** Lambda 121-150 re-mapped as Kernel Atlas Engine (121-130 structural + multi-domain, 131-140 meta + cognitive-physical, 141-150 universal mapping/verification/synthesis) + ATLAS-1 through ATLAS-10 + RU-CURR-1 through RU-CURR-10. Analyst: 121-130 + ATLAS 1-4. Cartographer: 131-140 + ATLAS 5-8. Inspector: 141-150 + RU-CURR 1-10. 3-agent parallel generation. Total: 30 Lambdas + 10 ATLAS + 10 RU-CURR kernels, 8313 lines of reference.'
+    author: The_Lambda121to150_KernelAtlas_RussianCurriculum_Engine Team (Sprint 132)
+  - line: 1529
+    date: '2026-02-08'
+    change: '**Integrated Master Architecture:** 350-Lambda basis (Λ1–Λ350), Absolute Orchestrator (Meta5, Λ-META5-1..25, Tier 15), Meta6 Trans-Abstraction (Λ-META6-1..10, Tier 16), Lambda 251-300 (transcendent-omniversal), Lambda 301-350 (Grand Codex 301-325, MMO 326-335, UMI 336-350). Refs: integrated_master_architecture_reference.md, absolute_orchestrator_meta5_reference.md, meta6_trans_abstraction_reference.md, lambda_251_300_transcendent_omniversal_reference.md, lambda_301_350_grand_codex_mmo_umi_reference.md.'
+    author: Integrated Master Architecture Engine
+  - line: 1530
+    date: '2026-02-08'
+    change: '**Λ351–Λ400 (Trans-Abstraction & Omni-Field):** 50 kernels — Abstraction-Field access/stabilization/routing/collapse/expansion, pre/zero-computation, absolute-*, multi-field, field-interaction/topology/geometry/dynamics, field integration/compression/expansion/verification/optimization/synthesis. Tier 12–14. Ref: lambda_351_400_trans_abstraction_omni_field_reference.md.'
+    author: Trans-Abstraction & Omni-Field
+  - line: 1531
+    date: '2026-02-08'
+    change: '**Λ401–Λ420 (Meta6 integrated):** 20 kernels — Field-of-Fields, Regime-Selection, Meta-Stable-Manifold, Cross-Field-Routing, Meta-Field-*, Trans-Field-*. Tier 16. Ref: lambda_401_420_meta6_integrated_reference.md. Visual map: codex/architecture_visual_map.md (Tier-0 → Tier-16).'
+    author: Meta6 Lambda Chain + Visual Map
+  - line: 1532
+    date: '2026-02-08'
+    change: '**Adjacency graph:** lambda_adjacency_graph.json (cluster-level Λ1–Λ420). LambdaUniverse (Tier1_Concrete … Tier8_Meta6), MetaSystems (MMO, UMI), FieldSystems (AbstractionField, MultiField, Meta6). StablePointClusters (SP1–SP5). For UMI, MMO, Meta6, Meta5, ecosystem_hygiene, sbe_audit, press. Ref: codex/lambda_adjacency_map_reference.md.'
+    author: Graph-Theoretic Adjacency Map
+  - line: 1533
+    date: '2026-02-08'
+    change: '**Meta-7 / Meta-8 labels:** Tier 8a Pedagogy & Linguistics (61–65) = Meta-7 (Pedagogical-Linguistic Meta Layer). Tier 8a Meta-Abstraction (71–75+M) = Meta-8 (Meta-Architecture & Cognitive Meta Layer).'
+    author: Meta-7 / Meta-8 Formalization
+  - line: 1534
+    date: '2026-02-08'
+    change: '**Tier 17 / Meta9:** System-of-Systems Governance. Invariants, routing rules, stability criteria. Ref: lambda-references/meta9_governance_reference.md.'
+    author: Meta9 Governance Layer
+  - line: 1535
+    date: '2026-02-08'
+    change: '**Tier 18 / Meta10:** Pre-Distinction Layer (The Anomalon). Unmarked state; empty-state axioms; defines possibility of distinction/structure/fields/cognition/Lambda universes. Pre-kernel, no kernels. Ref: lambda-references/meta10_predistinction_reference.md.'
+    author: Meta10 Pre-Distinction
+  - line: 1536
+    date: '2026-02-08'
+    change: '**Master Spawn-Team Super-Prompt:** codex/master_spawn_team_super_prompt.md — 420-Lambda harness, ANALYST/CARTOGRAPHER/INSPECTOR roles, SBE + Entropy verification. **SBE skeleton:** backend/engines/verification/sbe_audit.py (SymmetryBreakingEngine, SymmetryReport). **Lambda Entropy Auditor:** lambda_entropy_audit.py. **Sprint 131 wiring:** sprint_131_verification.run_sprint_131_verification.'
+    author: Spawn Prompt + SBE + Entropy + Sprint 131
+  - line: 1537
+    date: '2026-02-08'
+    change: '**Universal Reasoning Kernel Encyclopedia (ENC-1..ENC-10):** codex/universal_reasoning_kernel_encyclopedia.md — structural foundations, representational/transformational/dynamical systems, information & complexity, cognitive & pedagogical, linguistic & semantic, verification, fusion, routing. Used by Λ161–Λ175.'
+    author: ENC Encyclopedia
+  - line: 1538
+    date: '2026-02-08'
+    change: '**Λ171–Λ175 (High-Order Universal):** lambda_171_175_high_order_universal_reference.md — universal mapping, grammar, logic, dynamics, synthesis. **Λ176–Λ200 (Ultra-High-Order):** lambda_176_200_ultra_high_order_reference.md — higher homotopy, topos, ∞-category, universes, cross-universe synthesis. **Λ201–Λ250 (Transcendent-Order):** lambda_201_250_transcendent_order_reference.md — hyper-structures, modal/temporal/spatial universes, universal functors/adjunctions/monads, integration/compression/synthesis.'
+    author: Lambda 171–250 reference docs
+  collisions_kept_visible:
+  - line: 1521
+    history_calls: Lambda 126-130 Meta5 (MMMMM)
+    body_table_names_them: UMI (126 Representation Index through 130 Universal Navigation Kernel)
+  - line: 1522
+    history_calls: Tier 12 Lambda 134-140 Super-Page
+    body_table_names_them: RUPED
+  - line: 1523
+    kind: pointer
+    not_current_row_names: true
+    text: Alternative schema for 121-124 and 131-133. See the history row. Do not replace the body names.
+  - line: 1528
+    atlas: ATLAS-1..ATLAS-10
+    ru_curr: RU-CURR-1..RU-CURR-10
+    item_names_in_this_file: null
+  - line: 1515
+    history_says: 'Tier 5 (GR/DiffTop, Lambda 26-29) and Tier 7 (Lambda 46-60): 15 new kernels'
+    tier_5_table_rows:
+    - 26
+    - 29
+    do_not_invent_27_or_28: true
+  - line: 1527
+    change_text_ids: 161-170
+    author_string_says: Lambdas 111-120
+    do_not_move_161_170_onto_111_120: true
+  - line: 1535
+    history_says: Pre-kernel, no kernels
+    body_has: one pre-kernel row, id Ω
+    keep_the_row: true
+    do_not_turn_omega_into_an_integer_lambda: true
+  - line: 1530
+    history_repeats: Tier 12–14 for Λ351–Λ400
+    not_levels_13_and_14_tables: true
+  - line: 1532
+    alias: Tier1_Concrete … Tier8_Meta6
+    is_not: Tier 1-18
+    meta6_is_not_tier_8: true
+refuse_merge:
+- id: prose_tiers_vs_json_tiers
+  do_not_merge: true
+  prose_sections:
+    source: registry.md
+    tier_0: front matter invariance_level line 6, and the Meta10 paragraph (Tier 0 raw input is the first distinction). No kernel table.
+    tier_2:
+      line: 32
+      kernels: 8-10
+    tier_4:
+      line: 56
+      kernels: 16-20
+      reserved_rows: 18-20
+    tier_6: no section
+    tier_8: 'no unsuffixed ## Tier 8. Prose has 8a (line 249) and 8b (line 387).'
+    tier_12: 'no section. Three incompatible mentions: version-history 134-140, the compound label on Λ351–Λ400, and no kernel table.'
+    tier_16: no section. It is a label on Meta6 and on Λ401–Λ420. The visual map at line 1391 stops at Tier-16. Levels 17 and 18 are still in the file.
+  json_tiers:
+    source: registry.json
+    ids:
+    - 1
+    - 3
+    - 5
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 13
+    - 14
+    - 15
+    - 17
+    - 18
+    note: JSON tiers[] is the architecture list and is not the prose heading list.
+- id: tier_8_vs_8a_8b
+  do_not_merge: true
+  json:
+    id: 8
+    name: Meta-Architectural
+    source: registry.json
+  prose_headings:
+  - 8a line 249
+  - 8b line 387
+  parent_tier_8_kernel_table: false
+- id: tier_number_vs_meta_layer
+  do_not_merge: true
+  meta_7_and_meta_8: Inside level 8a (kernels 61-65, and 71-75 plus id M). Not level 7 and not a second level 8.
+  meta5: Called Tier 15 Output Engine at line 1365. Span Λ-META5-1..Λ-META5-25. Not level 15 kernels K-1..K-20 and 161-170.
+  meta6: Called Tier 16 at line 1369. Span Λ-META6-1..Λ-META6-10. Not Λ401–Λ420.
+- id: lambda_351_400_vs_levels_13_and_14
+  do_not_merge: true
+  range_heading_line: 1381
+  range_label: Tier 12–14
+  level_13_table: lines 965-974, ids 141-150
+  level_14_table: lines 1048-1067, ids 151-160, plus UROS-1..UROS-10
+  subrange_glosses_line: 1383
+  subrange_glosses_stay_glosses: true
+- id: lambda_326_335_vs_level_9
+  do_not_merge: true
+  range_label: MMO (Tier 9)
+  level_9_rows: 101-110
+  do_not_split_slashes_into_kernel_names: true
+- id: lambda_336_350_vs_level_11
+  do_not_merge: true
+  range_label: UMI (Tier 11)
+  level_11_rows: 121-140
+  comma_list_shorter_than_15_ids: true
+  do_not_split_slashes_into_kernel_names: true
+- id: lambda_401_420_vs_meta6
+  do_not_merge: true
+  meta6_count: 10
+  range_count: 20
+  overlapping_english_glosses_are_not_identity: true
+  regime_change_line: 1434
+  regime_change_cites: L402
+  l402_is: a pointer into the 401-420 range, on the same pattern as L169 at line 1429. It does not renumber Meta6's 10 onto 401-410.
+- id: version_history_stays_history
+  do_not_merge: true
+  section: Version History
+  dated: '2026-02-08'
+  note: Alternate schemas in that section stay history. They are not current table names. See ranges.yaml history.
+- id: id_namespaces
+  do_not_merge: true
+  json_component_ids_1_to_10_are_not_lambda_ids_1_to_10: true
+  component_8: UROS_fusion
+  lambda_8_prose: Fourier Analysis / Lambda_fourier / PLANNED
+  lambda_8_json: Lambda_8_TBD / TBD / MISSING
+  id_M_and_K_and_UROS_are_not_lambda_numbers: true
+  do_not_merge_symbols:
+  - Lambda_scaffold (51) vs Lambda_scaffold_meta (62)
+  - Lambda_compress / Lambda_expand vs KERNEL_compress / KERNEL_expand
+- id: prose_names_vs_json_tbd
+  do_not_merge: true
+  note: Every prose table id outside the 17 resolved ids keeps its prose name in levels.yaml and its JSON TBD/MISSING row in disagreements.yaml. Do not copy a prose name onto a machine.yaml TBD row. disagreements.yaml must not be copied back onto the machine rows.
+- id: placeholder_hole_151_160
+  do_not_merge: true
+  note: Ids 151-160 are absent from lambdas_placeholders_auto because they are the tier-14 ACTIVE rows, not deleted numbers. Do not renumber 161 down to 151.
+- id: kernel_124_26_vs_17
+  do_not_merge: true
+  kernel_id: 124
+  line: 902
+  stated: 26
+  parenthetical_count: 17
+  parenthetical_ids:
+  - 60
+  - 63
+  - 64
+  - 65
+  - 111
+  - 112
+  - 113
+  - 114
+  - 115
+  - 116
+  - 117
+  - 118
+  - 119
+  - 120
+  - 131
+  - 132
+  - 133
+  do_not_pad: true
+  do_not_drop_the_26: true
+  not_kernel_122: true
+- id: mmmm_vs_meta5
+  do_not_merge: true
+  mmmm_four: Ladder rung and the implicit index at line 900. Four M characters. Not Meta5.
+  mmmmm_five: Meta5 / MMMMM at line 1365. Five M characters.
+  eight_cluster_alias: Tier1_Concrete … Tier8_Meta6 in the adjacency history row (line 1532) is not Tier 1-18, and Meta6 is not Tier 8.
