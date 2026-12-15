@@ -12,4 +12,4 @@ Population, confounders, and historical outcome observations are not supplied. T
 
 ## Joint program review
 
-The review records zero articles in AST-07. An estimate of prevalence needs the preregistered collection and independent annotations. A causal claim would also need a comparison design that addresses confounders. [Review and completion criteria](../institutional_program_review/REVIEW.md#6-additional-research-with-completion-criteria)
+The review records zero articles in AST-07. An estimate of prevalence needs the preregistered collection and independent annotations. A causal claim would also need a comparison design that addresses confounders. [Review and completion criteria](../TEMP/REVIEW.md#6-additional-research-with-completion-criteria)

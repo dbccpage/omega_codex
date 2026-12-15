@@ -69,7 +69,7 @@ All four survive. In the source carrot model, the four interpretations for A, B,
 
 </details>
 
-The first carrot model gives Alice and Bob separate experience types. The second lets us ask equality questions by giving both speakers a common type for qualities and another for manners. A reader may explore what follows from that choice. To use a comparison between people, Alice and Bob would still need grounds for the proposed matching rule (`Terms`). Even two matchings that preserve the word *orange* can give opposite verdicts. [Genesis study overview (`ANA-003-GEN/paper.md`)](../../ANA-003-GEN/paper.md) · [Pre-Genesis strand (`../education/README.md`)](../education/README.md)
+The first carrot model gives Alice and Bob separate experience types. The second lets us ask equality questions by giving both speakers a common type for qualities and another for manners. A reader may explore what follows from that choice. To use a comparison between people, Alice and Bob would still need grounds for the proposed matching rule (`Terms`). Even two matchings that preserve the word *orange* can give opposite verdicts. [Genesis study overview (`ANA-003-GEN/paper.md`)](../../ANA-003-GEN/paper.md) · [Pre-Genesis teaching record (`../docs/pre_genesis_teaching.md`)](../docs/pre_genesis_teaching.md)
 
 **Check yourself.** Bob adds, “I’m sure it looks exactly the same.” What new entry can Alice make?
 
@@ -121,7 +121,7 @@ His spoken colour word moved. His answer on the chosen appearance comparison sta
 
 </details>
 
-The first model of the room required agreement. The third lets Bob dissent. As noted in the source exercise (`03_what_did_hearing_change.md`), its original submission failed three Lean steps and the repaired study checked 87 statements, including the model separation named `reply_can_vary_while_appearance_is_fixed`, while `AppearanceFixesReply` names the reverse rule requiring equal appearances to give equal replies across the allowed hearings (which the Bob who repeats Alice violates). [Genesis overview (`ANA-003-GEN/paper.md`)](../../ANA-003-GEN/paper.md) · [Pre-Genesis strand (`../education/README.md`)](../education/README.md)
+The first model of the room required agreement. The third lets Bob dissent. As noted in the source exercise (`03_what_did_hearing_change.md`), its original submission failed three Lean steps and the repaired study checked 87 statements, including the model separation named `reply_can_vary_while_appearance_is_fixed`, while `AppearanceFixesReply` names the reverse rule requiring equal appearances to give equal replies across the allowed hearings (which the Bob who repeats Alice violates). [Genesis overview (`ANA-003-GEN/paper.md`)](../../ANA-003-GEN/paper.md) · [Pre-Genesis teaching record (`../docs/pre_genesis_teaching.md`)](../docs/pre_genesis_teaching.md)
 
 ---
 

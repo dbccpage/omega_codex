@@ -6,7 +6,7 @@ The working-tree `InstitutionalCorrectionModel.lean` is the submitted Lean text.
 
 ## 2026-11-26 · Claim/evidence review and edition clarification
 
-Added a manuscript/evidence crosswalk for all 57 current ledger entries and distinguished current Lean, promoted Lean, submitted ZIP sources, executable fixtures and open claims. Corrected the paper's ticket-repair wording to identify the submitted edition: the earlier checked-in `runReview` still returns `.agrees` without a delivered ticket. The submitted machine and 20-test Rust wrapper were replayed; the [joint review](../institutional_program_review/REVIEW.md) records exact checks, required implementation/reproduction work, further research and overlap with the cognitive warfare papers. No new result was registered in the DAG and no historical receipt was rewritten.
+Added a manuscript/evidence crosswalk for all 57 current ledger entries and distinguished current Lean, promoted Lean, submitted ZIP sources, executable fixtures and open claims. Corrected the paper's ticket-repair wording to identify the submitted edition: the earlier checked-in `runReview` still returns `.agrees` without a delivered ticket. The submitted machine and 20-test Rust wrapper were replayed; the [joint review](../TEMP/REVIEW.md) records exact checks, required implementation/reproduction work, further research and overlap with the cognitive warfare papers. No new result was registered in the DAG and no historical receipt was rewritten.
 
 ## 2026-11-20 · Observer completion and benchmark warrant
 

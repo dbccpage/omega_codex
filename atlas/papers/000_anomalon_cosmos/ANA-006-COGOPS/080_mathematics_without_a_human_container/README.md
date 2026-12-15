@@ -13,7 +13,7 @@ Paper 007 in the [papers index](../README.md). Companion to [Paper 008: Carrier-
 | [`lean/ObserverBridge.lean`](lean/ObserverBridge.lean) | 17 theorems on finite observers; core Lean 4, no Mathlib, no `sorry` |
 | [`code/obs_factor.py`](code/obs_factor.py) | exhaustive search over observation maps on carriers of size 2, 3, 4 |
 | [`code/architectures.py`](code/architectures.py) | six observer architectures on the eight graphs on three labelled nodes |
-| [`receipts/`](receipts/) | axiom census, script outputs, verification record with hashes and upstream pins |
+| [`receipts/`](receipts) | axiom census, script outputs, verification record with hashes and upstream pins |
 | [`../../tools/replay_papers_007_008.py`](../../../tools/replay_papers_007_008.py) | CI replay: compiles the three paper Lean modules, audits axioms, regenerates and compares both receipts |
 
 ## 0. The directive

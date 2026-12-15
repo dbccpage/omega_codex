@@ -66,4 +66,4 @@ python tools/verify_five_fixture.py
 
 ---
 
-[Paper 002 reading guide](../002_institutions_that_can_know/reading_guide.md) | [RSI and Bell reading overview](../rsi_and_bell_reading.md)
+[Paper 002 reading guide](../002_institutions_that_can_know/reading_guide.md) | [RSI and Bell reading overview](../TEMP/rsi_and_bell_reading.md)

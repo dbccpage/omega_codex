@@ -28,4 +28,4 @@ Publication volume can rise while recoverability falls or stays unchanged. Volum
 
 ## Supporting material
 
-[Survey of record limits](../limits_of_a_verified_record/README.md).
+[Survey of record limits](../TEMP/limits_of_a_verified_record_README.md).

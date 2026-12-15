@@ -30,7 +30,7 @@ The path `atlas/papers/000_genesis/` is a historical name for this package. The 
 
 ## Teaching strand (`education/`)
 
-`education/` is the U1 Genesis course. On 2026-12-07 it moved from `experiments/0_u0_u1_genesis_results/_archive/education_004_u1_genesis`. Its former path was `education/004_u1_genesis`. The entrance is [education/README.md](education/README.md). This tree is the teaching strand. It is outside the 34-file steady-state package counted below.
+`education/` is the U1 Genesis course. On 2026-12-07 it moved from `experiments/0_u0_u1_genesis_results/_archive/education_004_u1_genesis`. Its former path was `education/004_u1_genesis`. The entrance is [education/README.md](docs/README.md). This tree is the teaching strand. It is outside the 34-file steady-state package counted below.
 
 ## Documentation & Custody Registers (`docs/`)
 

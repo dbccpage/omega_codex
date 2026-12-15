@@ -13,7 +13,7 @@ Every source woven into this encyclopedia sits at a distinct evidential layer. R
 
 1. **Condensed external audio discussions (`AuthorityEffect: None`):** [§5 of the sources note](../docs/pre_genesis_sources_and_listed_history.md#5-condensed-record-of-the-four-external-audio-discussions) records the four external two-host discussions of `19L57G1` (`ream` / Greenfield derivations) as reported speech. The verbatim transcript files have been removed. That record carries no operational authority and does not supersede repository code, Lean 4 modules, or DAG records. Where a discussion mentions a label not found as a verified Lean theorem name (`unit_bare`, `bool_empty`, `absolute_no_outside_unformulable`), this encyclopedia explicitly marks it as a **transcript-reported label** rather than a verified Lean theorem name.
 2. **Paper-and-pencil teaching exercises (`01`–`12`):** Interactive comparison exercises designed to expose where a compressed record, an undeclared rule, an unanchored symmetry, or a missing citation drops a distinction needed by the next reader.
-3. **Host wire notation (`pre_genesis.ebnf`):** [`../grammar/pre_genesis.ebnf`](../grammar/pre_genesis.ebnf) and its 30 conformance cases in [`../grammar/pre_genesis_conformance_cases.json`](../grammar/pre_genesis_conformance_cases.json) provide later host notation for the inscriptions observed in the Pre-Genesis trials. Parsing a word establishes syntactic conformance only; it supplies no carrier, transition, or observation predicate.
+3. **Host wire notation (`pre_genesis.ebnf`):** [`../grammar/pre_genesis.ebnf`](../grammar/pre_genesis.ebnf) and its 40 conformance cases in [`../grammar/pre_genesis_conformance_cases.json`](../grammar/pre_genesis_conformance_cases.json) provide later host notation for the inscriptions observed in the Pre-Genesis trials. Parsing a word establishes syntactic conformance only; it supplies no carrier, transition, or observation predicate. The four syntactic states are absent input, `""`, `<>`, and `{}`. The ground carrier is not one of them.
 4. **Mechanized Lean 4 and Rust artifacts:** The active mathematics is `fm/lean/Aleph`. [`../lean4/PreGenesisOwe05Bridge.lean`](../lean4/PreGenesisOwe05Bridge.lean) and [`../lean4/ListedHistorySummary.lean`](../lean4/ListedHistorySummary.lean) are historical. The `AnomalonCosmos` index is [`../../../../../fm/lean/SourceTaxonomy.md`](../../../../../fm/lean/SourceTaxonomy.md).
 
 ---
@@ -22,7 +22,7 @@ Every source woven into this encyclopedia sits at a distinct evidential layer. R
 
 | Order | Chapter | Primary Focus | Integrated Sources |
 | --- | --- | --- | --- |
-| **01** | [01_containerless_ground_and_grammar.md](01_containerless_ground_and_grammar.md) | Containerless bare `<>`, Challenge 0 quiescence, Challenge 1 `supply_no_op`, side-free ordering residue, and the complete `pre_genesis.ebnf` specification (`6` productions, `3` starts, `30` conformance cases). | Audio Transcripts `01`, `03`, `04`; `../grammar/pre_genesis.ebnf`, `pre_genesis_conformance_cases.json`, `../grammar/README.md` |
+| **01** | [01_containerless_ground_and_grammar.md](01_containerless_ground_and_grammar.md) | Containerless bare `<>`, Challenge 0 quiescence, Challenge 1 `supply_no_op`, side-free ordering residue, and the complete `pre_genesis.ebnf` specification (`6` productions, `3` starts, `40` conformance cases). | Audio Transcripts `01`, `03`, `04`; `../grammar/pre_genesis.ebnf`, `pre_genesis_conformance_cases.json`, `../grammar/README.md` |
 | **02** | [02_experience_reports_and_hidden_contributions.md](02_experience_reports_and_hidden_contributions.md) | Collapsed experience words, adjectival vs. adverbial readings, response rules vs. private matching, swatch crossings, frame-score reversals, and saturated-grip hidden contributions. | Exercises `01`–`06`; `U0Beginning.lean`, `BypassContact.lean`, `U1/WORK_QUEUE.md` |
 | **03** | [03_primitive_difference_cut_and_non_transitivity.md](03_primitive_difference_cut_and_non_transitivity.md) | The 9-candidate / 72-cell Primitive Difference matrix (`W`/`A1`, `A3`, `PDA`), `D2` vs. `S2`, observer symmetry breaking, nested boundary addresses, folded-slip cuts, non-transitive width tolerance, and pocketed box searches. | Audio Transcripts `03`, `04`; Exercises `07`–`09`; `PrimDiff.lean`, `PrimitiveDifference.lean`, `PreGenesisOwe05Bridge.lean` |
 | **04** | [04_cost_metrics_scaling_and_metatheory.md](04_cost_metrics_scaling_and_metatheory.md) | Minimum two-item augmentation, $\mu_1$ vs. $\mu_2$, `2-rule` and finite pair-separation closure ($N(N-1)/2$), simplicial ladder scaling and its non-forcing countermodel, metatheoretic cost accounting, the effectual outside dichotomy, and Conjecture F1. | Audio Transcripts `01`, `02`, `03`; `PresentationRelativity.lean` |
@@ -71,7 +71,7 @@ The verbatim files are gone. The remaining record is [§5 of the sources note](.
 | `occupied_token` | Non-start production: `"<", payload, ">"` | [Ch. 01 — All Six Productions](01_containerless_ground_and_grammar.md#42-all-six-productions) |
 | `payload` | Non-start production: `payload_glyph, { payload_glyph }` | [Ch. 01 — All Six Productions](01_containerless_ground_and_grammar.md#42-all-six-productions) |
 | `payload_glyph` | Non-start production: `"a" \| "b"` | [Ch. 01 — All Six Productions](01_containerless_ground_and_grammar.md#42-all-six-productions) |
-| `PG_001`–`PG_030` | All 30 positive and negative conformance cases across the 3 public starts | [Ch. 01 — Conformance Cases `PG_001`–`PG_030`](01_containerless_ground_and_grammar.md#45-all-30-conformance-cases-pg_001pg_030) |
+| `PG_001`–`PG_040` | Forty positive and negative conformance cases across the 3 public starts, including the list-semantics controls | [Ch. 01 — Conformance Cases](01_containerless_ground_and_grammar.md#45-all-30-conformance-cases-pg_001pg_030) |
 
 ---
 
@@ -79,7 +79,8 @@ The verbatim files are gone. The remaining record is [§5 of the sources note](.
 
 - **Composed Primary Sources & Constructive Listed-History Note:** [`../docs/pre_genesis_sources_and_listed_history.md`](../docs/pre_genesis_sources_and_listed_history.md)
 - **Paper Overview & Claim Cards (`ANA000-GND-01..04`):** [`../paper.md`](../paper.md) and [`../paper_claim_ledger.md`](../paper_claim_ledger.md)
-- **Pre-Genesis LLM Trial Strand:** [`../education/README.md`](../education/README.md)
+- **Pre-Genesis teaching record:** [`../docs/pre_genesis_teaching.md`](../docs/pre_genesis_teaching.md)
+- **Pre-Genesis primary sources:** [`../docs/pre_genesis_primary_sources.md`](../docs/pre_genesis_primary_sources.md)
 - **Pre-Genesis Grammar & Conformance Cases:** [`../grammar/README.md`](../grammar/README.md)
 - **Pre-Genesis Wire Rewriting Strategies (`PG1`–`PG8`):** [`../rewriting/rewriting_strategies_pregen_wire.md`](../rewriting/rewriting_strategies_pregen_wire.md)
 - **Mechanized Pre-Genesis Bridge (`OWE-05` $\leftrightarrow$ `Beginning.lean`):** [`../lean4/PreGenesisOwe05Bridge.lean`](../lean4/PreGenesisOwe05Bridge.lean)
@@ -88,7 +89,7 @@ The verbatim files are gone. The remaining record is [§5 of the sources note](.
 
 ## 5. Claim-Hygiene Summary
 
-1. **What this encyclopedia supports:** A unified, source-indexed guide connecting the four external audio transcripts (`01`–`04`), the twelve interactive teaching exercises (`01`–`12`), the `pre_genesis.ebnf` wire notation (`6` productions, `3` public starts, `30` conformance cases), and the corresponding Lean 4 declarations under `fm/lean/AnomalonCosmos/` and `ANA-000-PREGEN/lean4/`.
+1. **What this encyclopedia supports:** A unified, source-indexed guide connecting the four external audio transcripts (`01`–`04`), the twelve interactive teaching exercises (`01`–`12`), the `pre_genesis.ebnf` wire notation (`6` productions, `3` public starts, `40` conformance cases), and the corresponding Lean 4 declarations under `fm/lean/AnomalonCosmos/` and `ANA-000-PREGEN/lean4/`.
 2. **What it does not support:** Independent formal verification of spoken transcript assertions, empirical generalization across unrecorded LLM runs, or closure of the open `OWE-05` external semantic license.
 3. **Narrowest defensible claim:** Under `AuthorityEffect: None`, these six files organize the Pre-Genesis teaching exercises, transcript concepts, and `pre_genesis.ebnf` syntax while separating spoken analogies from checked Lean 4 theorems and declared `Terms`.
 4. **Next test needed:** Replay `check_pre_genesis.py`, run `pytest` on `test_pre_genesis_grammar.py`, and run automated link, anchor, `Terms`, and Claim Hygiene checks across all files under `ANA-000-PREGEN/`.
