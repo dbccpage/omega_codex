@@ -2,7 +2,7 @@
 
 **AuthorityEffect:** None.
 
-The working manuscript is [paper.md](paper.md), version v0.0.0.5. On the terms stated there, nothing further follows from the saying "There is simply One." The host checks are [lean4/One.lean](lean4/One.lean) and [code/one](code/one). They classify twelve encodings and record that no consequence constructor is entered. They do not give the saying a denotation.
+The working manuscript is [paper.md](paper.md), version v0.0.0.8. On the terms stated there, nothing further follows from the saying "There is simply One." The host checks are [lean4/One.lean](lean4/One.lean) and [code/one](code/one). They classify twelve encodings and record that no consequence constructor is entered. They do not give the saying a denotation.
 
 ## Carried external statements
 
@@ -10,7 +10,7 @@ The Lift. Forget. notes were copied into `paper.md`, section Carried external st
 
 A later query, [docs/fugu_one_residue_prompt.md](docs/fugu_one_residue_prompt.md), asked what remains of those seven shapes after every refused clause is deleted. The reply, [docs/fugu_one_residue_reply.md](docs/fugu_one_residue_reply.md), is `EMPTY` for each shape and for the common remainder. Status `MODEL_REPLY`. It is not a host check.
 
-`paper.md` section ONE-EXT-RING keeps the prompt's obstruction list, the review's dispute among three formulations, and the open problems from `_ow/one_ring_to_rule_them_all.md`. That file was removed after the copy. The label Lift. Forget. Refuse. is not the saying.
+`paper.md` section ONE-EXT-RING keeps the prompt's obstruction list, the review's dispute among three formulations, and the open problems. The full [original research transcript](docs/one_ring_to_rule_them_all.md) (prompt, five model responses, and review) is preserved verbatim inside this package, relocated from the former `_ow/` path. Its mathematical claims and Lean sketches remain `UNCOMPILED_EXTERNAL`; the transcript is not a premise or a host receipt. The label Lift. Forget. Refuse. is not the saying.
 
 ## Checks
 
