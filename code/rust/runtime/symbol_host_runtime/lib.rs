@@ -215,6 +215,15 @@ pub fn evidence_ceiling() -> &'static str {
     "LocalReplay"
 }
 
+#[cfg(test)]
+mod p2_e19_ceiling {
+    #[test]
+    fn symbol_host_authority_effect_stays_none() {
+        assert_eq!(crate::authority_effect(), "None");
+        assert_eq!(crate::evidence_ceiling(), "LocalReplay");
+    }
+}
+
 /// One admitted local-replay round: both budget axes were positive, and exactly one round is spent.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub struct LocalReplayBudgetWitness {

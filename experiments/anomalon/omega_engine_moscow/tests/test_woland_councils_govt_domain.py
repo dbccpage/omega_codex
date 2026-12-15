@@ -16,39 +16,23 @@ import os
 import subprocess
 import sys
 import tempfile
-import types
 from fractions import Fraction
 from pathlib import Path
 
 import pytest
 
 MOSCOW = Path(__file__).resolve().parents[1]
-OPERATIONS = MOSCOW / "operations"
-ELENCHUS_PY = MOSCOW / "pciv" / "moscow" / "pciv" / "domain" / "elenchus.py"
+ROOT = Path(__file__).resolve().parents[4]
+OPERATIONS = ROOT / "omega_engine_operations"
+ELENCHUS_PY = ROOT / "omega_engine_pciv" / "domain" / "socratic_elenchus.py"
+COUNCILS = ROOT / "omega_engine_government" / "anomalon_councils"
 
 
-def _package(name: str, directory: Path) -> types.ModuleType:
-    module = types.ModuleType(name)
-    module.__path__ = [str(directory)]
-    module.__package__ = name
-    module.__file__ = str(directory / "__init__.py")
-    sys.modules[name] = module
-    return module
-
-
-def _mount_operations() -> None:
-    """Load operations domain modules without running relocated package initializers."""
-    _package("omega_engine_operations", OPERATIONS)
-    _package("omega_engine_operations.domain", OPERATIONS / "domain")
-    _package("omega_engine_operations.domain.rop", OPERATIONS / "domain" / "rop")
-    _package("omega_engine_operations.domain.ports", OPERATIONS / "domain" / "ports")
-
-
-def _load_elenchus():
+def _load_elenchus(monkeypatch: pytest.MonkeyPatch):
     spec = importlib.util.spec_from_file_location("w023_elenchus", ELENCHUS_PY)
     assert spec is not None and spec.loader is not None
     module = importlib.util.module_from_spec(spec)
-    sys.modules["w023_elenchus"] = module
+    monkeypatch.setitem(sys.modules, "w023_elenchus", module)
     spec.loader.exec_module(module)
     return module
 
@@ -103,9 +87,13 @@ def _gate(packet: dict) -> dict:
     return outcome
 
 
-def test_t_w023_001_prime_rules_and_missing_alliance_flag() -> None:
+def test_t_w023_001_prime_rules_and_missing_alliance_flag(monkeypatch: pytest.MonkeyPatch) -> None:
     """Each PRIME rule is on the elenchus result. IG-07 flags reused seeds. Authority stays None."""
-    elenchus = _load_elenchus()
+    assert COUNCILS.is_dir()
+    assert not (ROOT / "anacouncils").exists()
+    assert not (MOSCOW / "anacouncils").exists()
+    assert not (MOSCOW / "govt").exists()
+    elenchus = _load_elenchus(monkeypatch)
     bureau = elenchus.SocraticElenchusBureau()
     expected = tuple(f"PRIME_0{i}" for i in range(10))
     assert bureau.PRIME_RULES == expected
@@ -170,9 +158,11 @@ def test_t_w023_001_prime_rules_and_missing_alliance_flag() -> None:
     assert prompt_only.status != reused["status"]
 
 
-def test_t_w024_001_rop_keeps_err_and_refuses_float() -> None:
+def test_t_w024_001_rop_keeps_err_and_refuses_float(monkeypatch: pytest.MonkeyPatch) -> None:
     """Ok, Err, and Refusal stay distinct. sequence returns the Err. Float and bool are refused."""
-    _mount_operations()
+    # The live operations initializers are lazy. Do not replace canonical modules
+    # in sys.modules or bypass their public import contract.
+    monkeypatch.syspath_prepend(str(ROOT))
     from omega_engine_operations.domain.ports.witness_port import (  # noqa: E402
         ExactRational,
         FloatForbiddenError,
@@ -185,7 +175,7 @@ def test_t_w024_001_rop_keeps_err_and_refuses_float() -> None:
         sequence,
     )
 
-    elenchus = _load_elenchus()
+    elenchus = _load_elenchus(monkeypatch)
     clean = elenchus.SocraticElenchusBureau().interrogate("state the local lemma")
     assert type(clean.fitness_score) is Fraction
     assert clean.fitness_score == Fraction(1, 1)
@@ -218,3 +208,27 @@ def test_t_w024_001_rop_keeps_err_and_refuses_float() -> None:
     with pytest.warns(DeprecationWarning):
         with pytest.raises(FloatForbiddenError, match="exact integer"):
             ExactRational(True)
+
+    types_py = COUNCILS / "documentation" / "types.py"
+    spec = importlib.util.spec_from_file_location("w024_council_types", types_py)
+    assert spec is not None and spec.loader is not None
+    council_types = importlib.util.module_from_spec(spec)
+    monkeypatch.setitem(sys.modules, "w024_council_types", council_types)
+    spec.loader.exec_module(council_types)
+    roll = council_types.RollCallCompleted(
+        meeting_id="w024",
+        present_members=["margarita", "master"],
+        quorum_verified=True,
+    )
+    assert roll.quorum_verified is True
+    assert not hasattr(roll, "authority_effect")
+    assert council_types.AuthorityEffectEnum.NONE.value == "None"
+    assert not hasattr(roll, "can_authorize")
+    opening = council_types.MeetingSectionOpening(
+        the_scene="local",
+        present=["margarita", "master"],
+        opening_remarks="quorum",
+        agenda_adoption="adopted",
+    )
+    assert opening.quorum_verification is True
+    assert not hasattr(opening, "authority_effect")

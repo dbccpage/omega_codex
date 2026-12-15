@@ -232,6 +232,12 @@ Stage lists stay unmerged. The seven-act perimeter, OEARS, Teamwork, and the 22-
 
 Path counts for P2-E02, P2-E03, P2-E19, P2-E20, and P2-E22 are sums of the directory table above. P2-E00 recomputes them before any disposition is written. P2-E03's historical count of 52 excludes the new administrative plan and review outputs. P2-E00 records those separately and computes the current partition.
 
+## P2-E14 and P2-E15 children
+
+P2-E00 put `pfp/` under `anomalon_main`. The live owner is `omega_engine_pfp`. The census subdirectories are `controllers`, `convergence`, `documentation`, `documentation_integrity`, `domain`, `entrypoints`, `experiments`, `fixtures`, `infrastructure`, `packet_schemas`, `regimes`, `scripts`, `tests`, `type_register`, `use_cases`, and `workflows`. `research_engine.route()` is not executed. The 19L57G1 vendor is not cloned. W-027's Kleene logic and `decide_k` stay outside this family.
+
+P2-E00's `symbol_game/` children were `workflows`, `dag`, `pfp`, `operads`, `pfp_lab`, `_images`, `tests`, `pfp_core`, `pfp_data`, `lggr`, and `contracts`. Those Moscow paths are absent and are not restored. The live crate is `src/omega_engine/symbol_game`. W-028's `d_1(u_0(x)) == x` stays outside this family.
+
 ## Rules every later epic keeps
 
 - Read only the paths on that epic's list.
