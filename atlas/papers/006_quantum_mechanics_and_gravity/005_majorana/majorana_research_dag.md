@@ -5,7 +5,7 @@
 - **Machine-checked DAG:** [majorana_research_dag.json](majorana_research_dag.json)
 - **File inventory YAML:** [majorana_files_inventory.yaml](majorana_files_inventory.yaml)
 - **Consolidation & math audit:** [majorana_consolidation_and_math_audit.md](majorana_consolidation_and_math_audit.md)
-- **Parent QC/P=NP DAG:** [qc_limits_and_classical_solvers_dag.md](../qc_limits_and_classical_solvers_dag.md) · **Grok prompt:** [GROK_QC_LIMITS_MAJORANA_PNP_PROMPT.md](../GROK_QC_LIMITS_MAJORANA_PNP_PROMPT.md)
+- **Parent QC/P=NP DAG:** [qc_limits_and_classical_solvers_dag.md](../qc_limits_and_classical_solvers_dag.md) · **Hypothesis register:** [qc_limits_hypothesis_register.md](../qc_limits_hypothesis_register.md)
 
 ---
 
@@ -60,7 +60,7 @@ flowchart TD
 | `MAJ-11` | `ESTABLISHED_ON_DECLARED_TERMS` | Clamped-nuclei continuum QMA-hardness fence ($b - a \ge 1$) | [README.md](README.md) · [qm_212 ledger](qm_212_microsoft_majorana_problem_claim_ledger.md) |
 | `MAJ-12` | `OPEN` | Open Device Terms (`M-R6` #1): Hamiltonian, bath, disorder | [Open readout terms](README.md#open-readout-terms) · [TetronHomology.lean](../../../../fm/lean/Sciences/Physics/Quantum/Majorana/TetronHomology.lean) |
 | `MAJ-13` | `OPEN` | Open Readout & Carrier Terms (`M-R6` #2–#3): two-loop correlator | [Open readout terms](README.md#open-readout-terms) · [dual_observer.rs](../../../../code/rust/sciences/physics/quantum_physics/majorana/dual_observer.rs) |
-| `MAJ-14` | `OPEN` | MS Majorana engineering viability vs loss-of-route gate | [microsoft_majorana_problem.md](microsoft_majorana_problem.md) · [Grok prompt](../GROK_QC_LIMITS_MAJORANA_PNP_PROMPT.md) |
+| `MAJ-14` | `OPEN` | MS Majorana engineering viability vs loss-of-route gate | [microsoft_majorana_problem.md](microsoft_majorana_problem.md) · [Hypothesis register](../qc_limits_hypothesis_register.md) |
 
 ---
 
@@ -69,5 +69,5 @@ flowchart TD
 1. **What this DAG supports:** Exact mapping from every mechanized Majorana claim (`M-R1`–`M-R5`, `QM_212-C2`–`C17`) to canonical Core Lean 4 and `engine_majorana` Rust code, plus explicit isolation of open device Terms (`M-R6`).
 2. **What it does not support:** Hardware validation or engineering refutation of InAs–Al nanowires/tetrons before `MAJ-12`–`MAJ-14` empirical Terms are supplied.
 3. **Narrowest defensible claim:** Finite-carrier obstructions are checked inside their declared algebraic carriers, leaving `MAJ-12`–`MAJ-14` as open external bridge gates.
-4. **Next test needed:** Populate quantitative disorder/poisoning/SNR threshold bounds from the [Grok research prompt](../GROK_QC_LIMITS_MAJORANA_PNP_PROMPT.md) and encode them into `MAJ-12`/`MAJ-14`.
+4. **Next test needed:** No \(\sigma_V/\Delta_0\), \(\gamma_{\mathrm{qp}}\tau_{\mathrm{braid}}\), or loop-SNR cease-point was derived. `MAJ-12`, `MAJ-13`, and `MAJ-14` stay `OPEN`. The separation is [qc_limits_hypothesis_register.md](../qc_limits_hypothesis_register.md).
 
