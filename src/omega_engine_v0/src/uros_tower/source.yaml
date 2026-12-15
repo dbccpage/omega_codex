@@ -1,0 +1,83 @@
+# Provenance for the two originals. These YAML files do not replace them.
+# ACTIVE, PLANNED, PRIMITIVE, MISSING, and "--" are labels, not checks.
+these_yaml_files_do_not_replace_the_originals: true
+originals_remain_the_original_copies: true
+written_under: src/omega_engine_v0/src/uros_tower
+not_written_under: C:\Users\a343o\source\repos\omega_codex_1\_ow
+prose:
+  path: C:\Users\a343o\source\repos\omega_codex_1\_ow\uros_ascent_tower\ascent_tower\registry.md
+  lines: 1538
+  bytes: 102489
+  ends_with_newline: true
+  front_matter:
+    title: registry
+    file_name: registry.md
+    file_location: ~/anomalon/anomalon_kernel/.vault/.ooutwire/lambda-engine/registry.md
+    file_location_is_not_the_path_that_was_read: true
+    status: Goo
+    invariance_level: Tier 0
+    logic_system: Subobject Classifier (Omega)
+    substrate: Markdown
+  header_status_line: ACTIVE -- kernels added as they are formalized
+  header_status_line_source_line: 14
+  header_status_is_a_label_not_a_check: true
+json:
+  path: C:\Users\a343o\source\repos\omega_codex_1\_ow\uros_ascent_tower\ascent_tower\registry.json
+  bytes: 213330
+  splitlines: 7872
+  ends_with_newline: false
+  version_field: '1.0'
+  version_key_line: 2
+  version_key_line_is_not_the_field_value: true
+  codex_root: anomalon_kernel/.codex
+  description: 'Machine-readable lookup: match any symbol, token, or path to UROS/codex location.'
+  key_lines_1_indexed:
+    version: 2
+    tiers_meta: 5
+    tiers: 8
+    lambdas_t1: 88
+    lambdas_t14_uros: 146
+    uros_components: 228
+    files: 300
+    lookup: 365
+    skill_categories: 448
+    lambdas_placeholders_auto: 478
+    lambdas_all_resolved: 4107
+label_policy:
+  labels:
+  - ACTIVE
+  - PLANNED
+  - PRIMITIVE
+  - MISSING
+  - --
+  these_are_labels_not_checks: true
+  not_interchangeable: true
+  copied_from_the_file_that_contains_them: true
+  tier_17_rows_have_no_status_cell: true
+  do_not_backfill_ACTIVE: true
+external_pointers_not_opened:
+- line: 16
+  text: '**Governance / Councils:** Councils (L0–L4) map to Lambda tiers and Meta-9/Meta-10. See `.anomalon/canonical_documents/council_lambda_mapping.md`, `codex/council_lambda_mapping.json`, and **operational stack** `codex/council_stack_operational.json`. Row-level governance: `meta_state` field — `.anomalon/canonical_documents/meta_state_governance.md`.'
+- line: 1391
+  text: 'Full architecture Tier-0 → Tier-16: codex/architecture_visual_map.md.'
+- line: 1395
+  text: 'Canonical cluster-level adjacency: codex/lambda_adjacency_graph.json. Edges: dependency, routing, containment, field-flow, meta-layer invocation. Includes StablePointClusters (Diamond Points). For ecosystem_hygiene, sbe_audit, press. See codex/lambda_adjacency_map_reference.md.'
+review_versus_file: []
+machine_index_resolves_17_ids_not_a_level_height:
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 151
+- 152
+- 153
+- 154
+- 155
+- 156
+- 157
+- 158
+- 159
+- 160

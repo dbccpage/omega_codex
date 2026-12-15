@@ -1,7 +1,7 @@
 """Typed index of the ten PFP extended form contracts.
 
 Models the "Contracts in This Domain" table and the taxonomy statement in
-``normal_forms/README.md``: every contract in this domain is an extended form
+``omega_engine_normal_forms/README.md``: every contract in this domain is an extended form
 contract that does not qualify as a true normal form and confers no
 authorization.  The contract bodies stay in ``nf.*.yaml`` and are governed by
 ``normal_form_contract_schema.yaml``; this module checks only the index and

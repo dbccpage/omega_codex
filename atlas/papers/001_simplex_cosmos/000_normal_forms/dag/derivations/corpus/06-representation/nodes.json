@@ -16,19 +16,19 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.coda.tsnf.yaml"
+        "omega_engine_normal_forms/nf.coda.tsnf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.coda.tsnf.yaml",
+          "path": "omega_engine_normal_forms/nf.coda.tsnf.yaml",
           "sha256": "258198b224be21d9f13a4b5b1639161553441f11119ab474aeab0b795beccfa6"
         }
       ],
       "notes": "Does not discharge the obligation. Atlas status stays OPEN. verification_status executable does not discharge the obligation. Declared status machine_checked cites an external Lean file and is not a local proof. The named ref is not a source anchor and is not a proof in this intake.",
       "contract": {
         "id": "nf.coda.tsnf",
-        "path": "normal_forms/nf.coda.tsnf.yaml",
+        "path": "omega_engine_normal_forms/nf.coda.tsnf.yaml",
         "obligation_id": "tsnf.boundary_nilpotence_identity",
         "section": null,
         "declared_status": "machine_checked",
@@ -52,19 +52,19 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.coda.tsnf.yaml"
+        "omega_engine_normal_forms/nf.coda.tsnf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.coda.tsnf.yaml",
+          "path": "omega_engine_normal_forms/nf.coda.tsnf.yaml",
           "sha256": "258198b224be21d9f13a4b5b1639161553441f11119ab474aeab0b795beccfa6"
         }
       ],
       "notes": "Does not discharge the obligation. Atlas status stays OPEN. verification_status executable does not discharge the obligation. The named ref is not a source anchor and is not a proof in this intake.",
       "contract": {
         "id": "nf.coda.tsnf",
-        "path": "normal_forms/nf.coda.tsnf.yaml",
+        "path": "omega_engine_normal_forms/nf.coda.tsnf.yaml",
         "obligation_id": "tsnf.euler_poincare_invariance",
         "section": null,
         "declared_status": "open_proof_obligation",
@@ -88,19 +88,19 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.ai.ascnf.yaml"
+        "omega_engine_normal_forms/nf.ai.ascnf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.ai.ascnf.yaml",
+          "path": "omega_engine_normal_forms/nf.ai.ascnf.yaml",
           "sha256": "b6fe00287af80ca80ab706ff4c0d12df9d501a8f0646041e148d85435ecc6778"
         }
       ],
       "notes": "Does not discharge the obligation. The obligation entry has no statement, section, or ref.",
       "contract": {
         "id": "nf.ai.ascnf",
-        "path": "normal_forms/nf.ai.ascnf.yaml",
+        "path": "omega_engine_normal_forms/nf.ai.ascnf.yaml",
         "obligation_id": "ascnf.sheaf_gluing_exactness",
         "section": null,
         "declared_status": "theorem_shaped",
@@ -124,19 +124,19 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.fsp.bssnf.yaml"
+        "omega_engine_normal_forms/nf.fsp.bssnf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.fsp.bssnf.yaml",
+          "path": "omega_engine_normal_forms/nf.fsp.bssnf.yaml",
           "sha256": "c58d8d4c63f5cd584f14e8250cf9c8b8df896b1b9e3b7a0fcd35dc03249a4ebb"
         }
       ],
       "notes": "Does not discharge the obligation. The named ref is not a source anchor and is not a proof in this intake.",
       "contract": {
         "id": "nf.fsp.bssnf",
-        "path": "normal_forms/nf.fsp.bssnf.yaml",
+        "path": "omega_engine_normal_forms/nf.fsp.bssnf.yaml",
         "obligation_id": "bssnf.holonomy_soundness",
         "section": "4. Binary graph switching",
         "declared_status": "theorem_shaped",
@@ -160,19 +160,19 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.fsp.micnf.yaml"
+        "omega_engine_normal_forms/nf.fsp.micnf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.fsp.micnf.yaml",
+          "path": "omega_engine_normal_forms/nf.fsp.micnf.yaml",
           "sha256": "802d583eefe3c46327b60fee38241299223233bdc3c8a0c678ba53677df29cdf"
         }
       ],
       "notes": "Does not discharge the obligation. The named ref is not a source anchor and is not a proof in this intake.",
       "contract": {
         "id": "nf.fsp.micnf",
-        "path": "normal_forms/nf.fsp.micnf.yaml",
+        "path": "omega_engine_normal_forms/nf.fsp.micnf.yaml",
         "obligation_id": "micnf.involution_cancellation_soundness",
         "section": "Meron pairing gate",
         "declared_status": "theorem_shaped",
@@ -196,19 +196,19 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.mssn.mssnf.yaml"
+        "omega_engine_normal_forms/nf.mssn.mssnf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.mssn.mssnf.yaml",
+          "path": "omega_engine_normal_forms/nf.mssn.mssnf.yaml",
           "sha256": "416cd66069f1f129cb1da6775945fd2ace9374196bf5b276468ba19d4a78b37b"
         }
       ],
       "notes": "Does not discharge the obligation. Atlas status stays OPEN. verification_status executable does not discharge the obligation. The named ref is not a source anchor and is not a proof in this intake.",
       "contract": {
         "id": "nf.mssn.mssnf",
-        "path": "normal_forms/nf.mssn.mssnf.yaml",
+        "path": "omega_engine_normal_forms/nf.mssn.mssnf.yaml",
         "obligation_id": "mssn.split_extension_retraction",
         "section": "13.1 (chain-retraction obstruction)",
         "declared_status": "theorem_shaped",
@@ -232,19 +232,19 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.mssn.mssnf.yaml"
+        "omega_engine_normal_forms/nf.mssn.mssnf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.mssn.mssnf.yaml",
+          "path": "omega_engine_normal_forms/nf.mssn.mssnf.yaml",
           "sha256": "416cd66069f1f129cb1da6775945fd2ace9374196bf5b276468ba19d4a78b37b"
         }
       ],
       "notes": "Does not discharge the obligation. Atlas status stays OPEN. verification_status executable does not discharge the obligation. The named ref is not a source anchor and is not a proof in this intake. The section text says no general diagonal-avoidance theorem is claimed.",
       "contract": {
         "id": "nf.mssn.mssnf",
-        "path": "normal_forms/nf.mssn.mssnf.yaml",
+        "path": "omega_engine_normal_forms/nf.mssn.mssnf.yaml",
         "obligation_id": "mssn.rent_rule_diagonal_avoidance",
         "section": "15 (repair obligations; no general diagonal-avoidance theorem claimed)",
         "declared_status": "theorem_shaped",
@@ -268,19 +268,19 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.mssn.mssnf.yaml"
+        "omega_engine_normal_forms/nf.mssn.mssnf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.mssn.mssnf.yaml",
+          "path": "omega_engine_normal_forms/nf.mssn.mssnf.yaml",
           "sha256": "416cd66069f1f129cb1da6775945fd2ace9374196bf5b276468ba19d4a78b37b"
         }
       ],
       "notes": "Does not discharge the obligation. Atlas status stays OPEN. verification_status executable does not discharge the obligation. The named ref is not a source anchor and is not a proof in this intake.",
       "contract": {
         "id": "nf.mssn.mssnf",
-        "path": "normal_forms/nf.mssn.mssnf.yaml",
+        "path": "omega_engine_normal_forms/nf.mssn.mssnf.yaml",
         "obligation_id": "mssn.syntactic_firewall_soundness",
         "section": "14 (grammar recognition and its semantic limits)",
         "declared_status": "theorem_shaped",
@@ -304,19 +304,19 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.mssn.mssnf.yaml"
+        "omega_engine_normal_forms/nf.mssn.mssnf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.mssn.mssnf.yaml",
+          "path": "omega_engine_normal_forms/nf.mssn.mssnf.yaml",
           "sha256": "416cd66069f1f129cb1da6775945fd2ace9374196bf5b276468ba19d4a78b37b"
         }
       ],
       "notes": "Does not discharge the obligation. Atlas status stays OPEN. verification_status executable does not discharge the obligation. The named ref is not a source anchor and is not a proof in this intake.",
       "contract": {
         "id": "nf.mssn.mssnf",
-        "path": "normal_forms/nf.mssn.mssnf.yaml",
+        "path": "omega_engine_normal_forms/nf.mssn.mssnf.yaml",
         "obligation_id": "mssn.radical_void_container_refusal",
         "section": "1 (input distinctions; no object-level void-generation theorem)",
         "declared_status": "theorem_shaped",
@@ -344,8 +344,8 @@
         "docs/plans/plan_of_plans.md",
         "docs/plans/plan_03_operadic_wiring_compiler.md",
         "docs/plans/plan_04_multi_target_lowering.md",
-        "normal_forms/nf.compilation.cpnf.yaml",
-        "normal_forms/nf.coda.mur_transport.yaml"
+        "omega_engine_normal_forms/nf.compilation.cpnf.yaml",
+        "omega_engine_normal_forms/nf.coda.mur_transport.yaml"
       ],
       "source_anchors": [
         {
@@ -365,12 +365,12 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.compilation.cpnf.yaml",
+          "path": "omega_engine_normal_forms/nf.compilation.cpnf.yaml",
           "sha256": "9602446262a90cb5d9f1780ae07e9179e1b729772d4bbd6719eb513977defadc"
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.coda.mur_transport.yaml",
+          "path": "omega_engine_normal_forms/nf.coda.mur_transport.yaml",
           "sha256": "4022276284f3a7b2942757c5e3aa6615aec0d274f45410c934262ca7a22c1e17"
         }
       ],

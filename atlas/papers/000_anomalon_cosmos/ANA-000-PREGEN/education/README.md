@@ -52,7 +52,6 @@ the repository; see the pull request that made this change for the list.
 | Path | Role |
 | --- | --- |
 | [`sources/`](sources/README.md) | The primary record: design, two trial transcripts, the replay prompt pack and transcript, and the analysis. Every citation points here. |
-| [`audio_transcripts/`](audio_transcripts/README.md) | Verbatim audio-discussion transcripts (`19L57G1` and Greenfield sessions) retained in place. |
 | [`01_experiment_design.md`](01_experiment_design.md) | The question, the principle "constrain epistemology, not mathematics", the hidden comparison targets, the pre-registered branches. |
 | [`02_trial_record.md`](02_trial_record.md) | What was sent and what came back, prompt by prompt, with exact quotes. |
 | [`03_results_and_arguments.md`](03_results_and_arguments.md) | The seven statements drawn from the trials, each labelled by kind; proofs of forced separation and replay necessity. |
@@ -62,13 +61,13 @@ the repository; see the pull request that made this change for the list.
 | [`../docs/pre_genesis_sources_and_listed_history.md`](../docs/pre_genesis_sources_and_listed_history.md) | Composed reference covering `sources/` and the constructive listed-history summary note. |
 | [`../grammar/`](../grammar/README.md) | `pre_genesis.ebnf`: a notation for the inscriptions that occurred, with conformance cases. |
 | [`../rewriting/rewriting_strategies_pregen_wire.md`](../rewriting/rewriting_strategies_pregen_wire.md) | Pre-Genesis wire rewriting specification and strategies (`PG1`–`PG8`). |
-| [`code/`](code/) | `check_pre_genesis.py` and its tests. |
+| [`../code/check_pre_genesis.py`](../code/check_pre_genesis.py) | Grammar checker. Tests are in [`../code/test/`](../code/test/). |
 | [`../lean4/ListedHistorySummary.lean`](../lean4/ListedHistorySummary.lean) | Choice-free listed-history reconstruction in Lean 4, in the package beside `PreGenesisOwe05Bridge.lean`. |
 
 Naming convention shared with the sibling strands: a strand directory is
 `NNN_<snake_case_slug>`; its grammar is `grammar/<slug>.ebnf` beside
 `grammar/<slug>_conformance_cases.json`; its checker is `code/check_<slug>.py`
-with tests in `code/tests/`; prose chapters are `NN_<snake_case_title>.md` in
+with tests in `code/tests/` (this strand's tests are in [`../code/test/`](../code/test/)); prose chapters are `NN_<snake_case_title>.md` in
 reading order. Links are relative POSIX paths.
 
 ## The short version
@@ -99,6 +98,6 @@ reading order. Links are relative POSIX paths.
 ## Verification
 
 ```bash
-py -3.12 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/code/check_pre_genesis.py
-py -3.12 -m pytest atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/code/tests/test_pre_genesis_grammar.py
+py -3.12 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/code/check_pre_genesis.py
+py -3.12 -m pytest atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/code/test/test_pre_genesis_grammar.py
 ```

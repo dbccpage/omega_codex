@@ -3,7 +3,7 @@
 <!-- markdownlint-configure-file { "MD013": false } -->
 
 **AuthorityEffect:** None.  
-**Sources Integrated:** Audio Transcripts [`01`](../education/audio_transcripts/01_19l57g1_structure_from_obstruction.md), [`02`](../education/audio_transcripts/02_greenfield_derivation_emergence_vs_metatheory_cost.md), [`03`](../education/audio_transcripts/03_primitive_difference_irreflexivity_and_choice_cost.md), and [`04`](../education/audio_transcripts/04_containerless_greenfield_derivation_primitive_difference.md); [`../grammar/pre_genesis.ebnf`](../grammar/pre_genesis.ebnf); [`../grammar/pre_genesis_conformance_cases.json`](../grammar/pre_genesis_conformance_cases.json); [`../grammar/README.md`](../grammar/README.md); [`../lean4/PreGenesisOwe05Bridge.lean`](../lean4/PreGenesisOwe05Bridge.lean).
+**Sources Integrated:** Condensed audio discussions [`01`](../docs/pre_genesis_sources_and_listed_history.md#52-track-01--structure-from-an-external-obstruction), [`02`](../docs/pre_genesis_sources_and_listed_history.md#53-track-02--self-assembly-against-a-metatheoretic-cost-account), [`03`](../docs/pre_genesis_sources_and_listed_history.md#54-track-03--irreflexivity-the-effectual-outside-and-choice-cost), and [`04`](../docs/pre_genesis_sources_and_listed_history.md#55-track-04--containerless-difference-observation-and-boundary-address); [`../grammar/pre_genesis.ebnf`](../grammar/pre_genesis.ebnf); [`../grammar/pre_genesis_conformance_cases.json`](../grammar/pre_genesis_conformance_cases.json); [`../grammar/README.md`](../grammar/README.md); [`../lean4/PreGenesisOwe05Bridge.lean`](../lean4/PreGenesisOwe05Bridge.lean).
 
 ---
 
@@ -112,7 +112,7 @@ Both [`pre_genesis.ebnf`](../grammar/pre_genesis.ebnf) and [`../grammar/README.m
 
 ### 4.5 All 30 Conformance Cases (`PG_001`–`PG_030`)
 
-Every case in [`../grammar/pre_genesis_conformance_cases.json`](../grammar/pre_genesis_conformance_cases.json) is replayed by [`../education/code/check_pre_genesis.py`](../education/code/check_pre_genesis.py) and tested by [`../education/code/tests/test_pre_genesis_grammar.py`](../education/code/tests/test_pre_genesis_grammar.py):
+Every case in [`../grammar/pre_genesis_conformance_cases.json`](../grammar/pre_genesis_conformance_cases.json) is replayed by [`../code/check_pre_genesis.py`](../code/check_pre_genesis.py) and tested by [`../code/test/test_pre_genesis_grammar.py`](../code/test/test_pre_genesis_grammar.py):
 
 | Case IDs | Start | Inputs | Expected | Rule Demonstrated |
 | --- | --- | --- | --- | --- |
@@ -140,7 +140,7 @@ The Pre-Genesis grammar contains **no event productions**. The `Sigma36` alphabe
 1. **What this chapter supports:** Faithful documentation of the containerless starting regime (`<>`), Challenge 0 inertia (`genesis_underivable`, `underivable_of_empty`), Challenge 1 `supply_no_op` and observational collapse (`collapsed_of_no_insts`), the side-free entry-order residue from Transcript 04, and all 6 productions, 3 public starts, and 30 conformance cases of `pre_genesis.ebnf`.
 2. **What it does not support:** Any claim that `pre_genesis.ebnf` was executed inside the original LLM trials, that bare bytes `<>` force a carrier, or that entry order creates an internal temporal operator.
 3. **Narrowest defensible claim:** Under `AuthorityEffect: None`, `pre_genesis.ebnf` parses finite flat inscriptions and brace lists over $\{<, >, a, b\}$ while separating `""`, `<>`, `{}`, and the non-string ground carrier; in `Inertia.lean` and `PreGenesisOwe05Bridge.lean`, bare `<>` and bare `supply` produce zero internal state transitions or carrier separations without declared `Terms`.
-4. **Next test needed:** Execute `py -3.12 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/code/check_pre_genesis.py` and `pytest` on `test_pre_genesis_grammar.py` to confirm all 30 conformance cases and negative controls pass.
+4. **Next test needed:** Execute `py -3.12 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/code/check_pre_genesis.py` and `pytest` on `test_pre_genesis_grammar.py` to confirm all 30 conformance cases and negative controls pass.
 
 ---
 

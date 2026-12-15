@@ -17,13 +17,13 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.wdp.wdnf.yaml",
+        "omega_engine_normal_forms/nf.wdp.wdnf.yaml",
         "wiki/nf.wdp.wdnf.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.wdp.wdnf.yaml",
+          "path": "omega_engine_normal_forms/nf.wdp.wdnf.yaml",
           "sha256": "728b5f4bc3e4a512f963898352c075b6d0dabe6ca134785fec4ff736d6c9d029"
         },
         {
@@ -35,7 +35,7 @@
       "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 070_witnessed_difference_programme_wdp. That ref is a pointer, not a proof artifact in this DAG.",
       "contract": {
         "id": "nf.wdp.wdnf",
-        "path": "normal_forms/nf.wdp.wdnf.yaml",
+        "path": "omega_engine_normal_forms/nf.wdp.wdnf.yaml",
         "obligation_id": "wdnf.support_size_floor",
         "section": "levels/level_00_admitted_cut.md",
         "declared_status": "upstream_theorem",
@@ -60,13 +60,13 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.pfp.pfnf.yaml",
+        "omega_engine_normal_forms/nf.pfp.pfnf.yaml",
         "wiki/nf.pfp.pfnf.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.pfp.pfnf.yaml",
+          "path": "omega_engine_normal_forms/nf.pfp.pfnf.yaml",
           "sha256": "ccae38f7aaae7585002e9590763abc159dae67e694096f74252c148eb647b9cc"
         },
         {
@@ -78,7 +78,7 @@
       "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 030_the_symbol_game_proposal_fidelity_protocol_pfp. That ref is a pointer, not a proof artifact in this DAG.",
       "contract": {
         "id": "nf.pfp.pfnf",
-        "path": "normal_forms/nf.pfp.pfnf.yaml",
+        "path": "omega_engine_normal_forms/nf.pfp.pfnf.yaml",
         "obligation_id": "pfnf.base_retraction_invariance",
         "section": "0_how_to_play_the_symbol_game",
         "declared_status": "upstream_theorem",
@@ -103,13 +103,13 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.bridge.wir_relvar.yaml",
+        "omega_engine_normal_forms/nf.bridge.wir_relvar.yaml",
         "wiki/nf.bridge.wir_relvar.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.bridge.wir_relvar.yaml",
+          "path": "omega_engine_normal_forms/nf.bridge.wir_relvar.yaml",
           "sha256": "ec7d913216a6378b0ba3aa5d1e65c1928287a8df33617194df451862bd7bd6f3"
         },
         {
@@ -121,7 +121,7 @@
       "notes": "Contract identity status is draft. theory_status is proposed. contract_status is draft. verification_status is absent. verification_status absent does not change atlas status. Declared status theorem_shaped does not mean this DAG has a proof. Atlas status is OPEN. The YAML statement is copied with whitespace collapsed and is not treated as proved. The YAML item has no ref field. The matching wiki page repeats this obligation statement. One validation_criteria line differs: the wiki says the candidate key ensures under declared assumptions that there are no duplicate directed edges, while the YAML says guarantees. That difference is not a second obligation.",
       "contract": {
         "id": "nf.bridge.wir_relvar",
-        "path": "normal_forms/nf.bridge.wir_relvar.yaml",
+        "path": "omega_engine_normal_forms/nf.bridge.wir_relvar.yaml",
         "obligation_id": "bridge.lossless_relvar_encoding",
         "section": null,
         "declared_status": "theorem_shaped",

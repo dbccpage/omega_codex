@@ -3,7 +3,7 @@
   "nodes": [
     {
       "id": "src.physics.bqnf_fsign_wiki_formal_statement",
-      "statement": "The wiki page presents its canonical YAML as normal_forms/nf.physics.bqnf_fsign.yaml, and that dump says the BQNF-FSIGN formal statement supports exact pairwise cancellation under a verified 4-axiom involution. Both contract copies say the same sentence proves exact pairwise cancellation. The two contract files have one id and one hash, so this is a wiki-versus-contract wording disagreement, not a second obligation set.",
+      "statement": "The wiki page presents its canonical YAML as omega_engine_normal_forms/nf.physics.bqnf_fsign.yaml, and that dump says the BQNF-FSIGN formal statement supports exact pairwise cancellation under a verified 4-axiom involution. Both contract copies say the same sentence proves exact pairwise cancellation. The two contract files have one id and one hash, so this is a wiki-versus-contract wording disagreement, not a second obligation set.",
       "assumptions": [
         "the compared texts are the local contract files and the second YAML fence in the local wiki page",
         "folded YAML whitespace is collapsed only in this statement"
@@ -17,19 +17,19 @@
         "atlas/archive/06-simplicial-physical-and-motion-contracts.md"
       ],
       "sources": [
-        "normal_forms/nf.physics.bqnf_fsign.yaml",
-        "normal_forms/bqnf/bqnf_fsign_contract.yaml",
+        "omega_engine_normal_forms/nf.physics.bqnf_fsign.yaml",
+        "omega_engine_normal_forms/bqnf/bqnf_fsign_contract.yaml",
         "wiki/nf.physics.bqnf_fsign.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.physics.bqnf_fsign.yaml",
+          "path": "omega_engine_normal_forms/nf.physics.bqnf_fsign.yaml",
           "sha256": "d41ecc96978fb4c92fa9a3e831bd6819e7bb748ba6256839f16723701f9eb126"
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/bqnf/bqnf_fsign_contract.yaml",
+          "path": "omega_engine_normal_forms/bqnf/bqnf_fsign_contract.yaml",
           "sha256": "d41ecc96978fb4c92fa9a3e831bd6819e7bb748ba6256839f16723701f9eb126"
         },
         {
@@ -41,7 +41,7 @@
       "notes": "Does not discharge an obligation. No proof_obligations key is present. The contract verification_status executable is not a discharge. theory_status experimental stays in the contract object. Both contract paths share id nf.physics.bqnf_fsign and the hash above, so src.physics.bqnf_fsign_bytes is not used. Family is representation. wiki/nf.change.bqnf_fermion_sign.md is not a source. AuthorityEffect is None and certified_implies_authorized is false.",
       "contract": {
         "id": "nf.physics.bqnf_fsign",
-        "path": "normal_forms/nf.physics.bqnf_fsign.yaml",
+        "path": "omega_engine_normal_forms/nf.physics.bqnf_fsign.yaml",
         "obligation_id": null,
         "section": null,
         "declared_status": null,
@@ -52,7 +52,7 @@
     },
     {
       "id": "src.physics.bqnf_regge_wiki_nonclaim",
-      "statement": "The wiki page presents its canonical YAML as normal_forms/nf.physics.bqnf_regge.yaml, and that dump says the form does not ensure under declared assumptions O(1) repair for global topological changes or black hole horizon transitions. The contract says it does not guarantee O(1) repair for global topological changes or black hole horizon transitions. This is a wording disagreement, not a proof.",
+      "statement": "The wiki page presents its canonical YAML as omega_engine_normal_forms/nf.physics.bqnf_regge.yaml, and that dump says the form does not ensure under declared assumptions O(1) repair for global topological changes or black hole horizon transitions. The contract says it does not guarantee O(1) repair for global topological changes or black hole horizon transitions. This is a wording disagreement, not a proof.",
       "assumptions": [
         "the compared texts are the local contract file and the canonical YAML fence in the local wiki page"
       ],
@@ -65,13 +65,13 @@
         "atlas/archive/06-simplicial-physical-and-motion-contracts.md"
       ],
       "sources": [
-        "normal_forms/nf.physics.bqnf_regge.yaml",
+        "omega_engine_normal_forms/nf.physics.bqnf_regge.yaml",
         "wiki/nf.physics.bqnf_regge.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.physics.bqnf_regge.yaml",
+          "path": "omega_engine_normal_forms/nf.physics.bqnf_regge.yaml",
           "sha256": "00d85868cdb8d8a4582091b4ad6dbdd9fb171cae5a7665734f6acca47e4f2ad0"
         },
         {
@@ -83,7 +83,7 @@
       "notes": "Does not discharge an obligation. No proof_obligations key is present. theory_status admitted stays in the contract object. AuthorityEffect is None and certified_implies_authorized is false.",
       "contract": {
         "id": "nf.physics.bqnf_regge",
-        "path": "normal_forms/nf.physics.bqnf_regge.yaml",
+        "path": "omega_engine_normal_forms/nf.physics.bqnf_regge.yaml",
         "obligation_id": null,
         "section": null,
         "declared_status": null,
@@ -94,7 +94,7 @@
     },
     {
       "id": "src.physics.lorentzian_cdt_wiki_nonclaim",
-      "statement": "The wiki page presents its canonical YAML as normal_forms/nf.physics.lorentzian_cdt.yaml, and that dump says the form does not support that discrete CDT converges to continuous 4D de Sitter spacetime without quantum Monte Carlo infinite volume limits. The contract says it does not prove that discrete CDT converges to continuous 4D de Sitter spacetime without quantum Monte Carlo infinite volume limits. This is a wording disagreement, not a proof.",
+      "statement": "The wiki page presents its canonical YAML as omega_engine_normal_forms/nf.physics.lorentzian_cdt.yaml, and that dump says the form does not support that discrete CDT converges to continuous 4D de Sitter spacetime without quantum Monte Carlo infinite volume limits. The contract says it does not prove that discrete CDT converges to continuous 4D de Sitter spacetime without quantum Monte Carlo infinite volume limits. This is a wording disagreement, not a proof.",
       "assumptions": [
         "the compared texts are the local contract file and the canonical YAML fence in the local wiki page"
       ],
@@ -107,13 +107,13 @@
         "atlas/archive/06-simplicial-physical-and-motion-contracts.md"
       ],
       "sources": [
-        "normal_forms/nf.physics.lorentzian_cdt.yaml",
+        "omega_engine_normal_forms/nf.physics.lorentzian_cdt.yaml",
         "wiki/nf.physics.lorentzian_cdt.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.physics.lorentzian_cdt.yaml",
+          "path": "omega_engine_normal_forms/nf.physics.lorentzian_cdt.yaml",
           "sha256": "9ed67dc9881291d7b1a0903ab31ce5e04eee774f4b5b35a210ed88f135a623da"
         },
         {
@@ -125,7 +125,7 @@
       "notes": "Does not discharge an obligation. No proof_obligations key is present. theory_status established stays in the contract object. AuthorityEffect is None and certified_implies_authorized is false.",
       "contract": {
         "id": "nf.physics.lorentzian_cdt",
-        "path": "normal_forms/nf.physics.lorentzian_cdt.yaml",
+        "path": "omega_engine_normal_forms/nf.physics.lorentzian_cdt.yaml",
         "obligation_id": null,
         "section": null,
         "declared_status": null,

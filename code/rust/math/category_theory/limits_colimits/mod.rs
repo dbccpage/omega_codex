@@ -3,8 +3,8 @@
 //!
 //! Hierarchical catalog under `limits_colimits/`. Legacy flat modules
 //! `limits.rs`, `colimits.rs`, and `coend.rs` remain at crate root.
-//! Finite Kan algorithms from omega_engine v0.0.0 are byte copies in
-//! `code/rust/historical/omega_engine_v0/` and are not modules of this crate.
+//! The finite Kan size calculation lives in `src/omega_engine_v0/src/kan.rs`.
+//! It is not a universal-property check and it is not a module of this crate.
 
 pub mod coend;
 pub mod coequalizer;

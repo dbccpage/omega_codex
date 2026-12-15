@@ -16,19 +16,19 @@
         "atlas/archive/06-simplicial-physical-and-motion-contracts.md"
       ],
       "sources": [
-        "normal_forms/nf.motion.horizon_emission.yaml"
+        "omega_engine_normal_forms/nf.motion.horizon_emission.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.motion.horizon_emission.yaml",
+          "path": "omega_engine_normal_forms/nf.motion.horizon_emission.yaml",
           "sha256": "4b1d83698ea47087e290572e29a2cdde63a325b6c523f470e65107d46c1b03d1"
         }
       ],
       "notes": "The matching wiki page repeats this proof_obligations entry. Deferred is the contract declaration, not a discharge. No Hodge or Bianchi sentence is a premise.",
       "contract": {
         "id": "nf.motion.horizon_emission",
-        "path": "normal_forms/nf.motion.horizon_emission.yaml",
+        "path": "omega_engine_normal_forms/nf.motion.horizon_emission.yaml",
         "obligation_id": "henf.exterior_authority_soundness",
         "section": null,
         "declared_status": "deferred",
@@ -52,19 +52,19 @@
         "atlas/archive/06-simplicial-physical-and-motion-contracts.md"
       ],
       "sources": [
-        "normal_forms/nf.motion.locality_lrb.yaml"
+        "omega_engine_normal_forms/nf.motion.locality_lrb.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.motion.locality_lrb.yaml",
+          "path": "omega_engine_normal_forms/nf.motion.locality_lrb.yaml",
           "sha256": "1215fdb0347f013c01ccd7069e69f255ac989a4d3b8b2016203d0ad889e6c7ea"
         }
       ],
       "notes": "The matching wiki page repeats this proof_obligations entry. Deferred is the contract declaration, not a discharge. No Hodge or Bianchi sentence is a premise.",
       "contract": {
         "id": "nf.motion.locality_lrb",
-        "path": "normal_forms/nf.motion.locality_lrb.yaml",
+        "path": "omega_engine_normal_forms/nf.motion.locality_lrb.yaml",
         "obligation_id": "lrbnf.finite_locality_bound",
         "section": null,
         "declared_status": "deferred",
@@ -88,19 +88,19 @@
         "atlas/archive/06-simplicial-physical-and-motion-contracts.md"
       ],
       "sources": [
-        "normal_forms/nf.runtime.zfnf.yaml"
+        "omega_engine_normal_forms/nf.runtime.zfnf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.runtime.zfnf.yaml",
+          "path": "omega_engine_normal_forms/nf.runtime.zfnf.yaml",
           "sha256": "d229d013162f752699f446bbdcefe72a94d4e4d5192d97219043d7b96c2c7ed0"
         }
       ],
       "notes": "The YAML entry has id, status, ref, and section, and no statement field. The declared ref is ../math/18_math_zero_float_law_and_exact_rational_lp_solvers.md. That ref was not taken as a proof. proved_in_this_tree false. verification_status executable does not close this row.",
       "contract": {
         "id": "nf.runtime.zfnf",
-        "path": "normal_forms/nf.runtime.zfnf.yaml",
+        "path": "omega_engine_normal_forms/nf.runtime.zfnf.yaml",
         "obligation_id": "zfnf.zero_float_optimality",
         "section": "1. The Zero-Float Law and Exact Duality",
         "declared_status": "theorem_shaped",
@@ -125,19 +125,19 @@
         "atlas/archive/06-simplicial-physical-and-motion-contracts.md"
       ],
       "sources": [
-        "normal_forms/nf.experimental.7nf.yaml"
+        "omega_engine_normal_forms/nf.experimental.7nf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.experimental.7nf.yaml",
+          "path": "omega_engine_normal_forms/nf.experimental.7nf.yaml",
           "sha256": "ad5e043c67e4e008ca71bb4a2e61fb82073421477d59d754bddd3e9f862b9902"
         }
       ],
       "notes": "The proof_obligations entry has status and item and no id. The node id is obl. plus the contract id. Experimental conjecture is the declared status, not a discharge. The matching wiki page repeats the same entry.",
       "contract": {
         "id": "nf.experimental.7nf",
-        "path": "normal_forms/nf.experimental.7nf.yaml",
+        "path": "omega_engine_normal_forms/nf.experimental.7nf.yaml",
         "obligation_id": null,
         "section": null,
         "declared_status": "Experimental conjecture",

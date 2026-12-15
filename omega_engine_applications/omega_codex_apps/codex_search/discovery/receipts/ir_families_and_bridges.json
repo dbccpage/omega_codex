@@ -138,8 +138,8 @@
         "Dynamic boundary enlargement at runtime"
       ],
       "existing_lean_owners": [
-        "normal_forms/nf.change.bqnf.yaml",
-        "normal_forms/nf.mssn.bqnf.yaml"
+        "omega_engine_normal_forms/nf.change.bqnf.yaml",
+        "omega_engine_normal_forms/nf.mssn.bqnf.yaml"
       ],
       "literature_sources": [
         "coda_all_universe/mssn_sn_tower/definitions.md (cited in nf.change.bqnf.yaml)"

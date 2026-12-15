@@ -1,7 +1,7 @@
 {
   "rule_id": "smplx.nf.naming.v1",
   "authority_effect": "None",
-  "summary": "A normal form, its contract, and its diagram share one stem and sit in normal_forms/. The stem has three parts. The file extension is the fourth.\n",
+  "summary": "A normal form, its contract, and its diagram share one stem and sit in omega_engine_normal_forms/. The stem has three parts. The file extension is the fourth.\n",
   "pattern": "nf.<domain>.<form>.<ext>",
   "stem_part_count": 3,
   "parts": [

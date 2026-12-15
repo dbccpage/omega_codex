@@ -402,4 +402,4 @@ In accordance with the workspace Claim Hygiene Rule, the claims supported by thi
    - Under the declared assumptions of `pre_genesis.ebnf` and the Pre-Genesis trial records, the eight strategies PG1–PG8 provide a checkable specification for handling inscriptions over $\Sigma_{\text{pre}}$ without smuggling arithmetic semantics or unhedged continuation rules.
 
 4. **The next test needed:**
-   - Run the grammar conformance validator `py -3.12 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/code/check_pre_genesis.py` to confirm grammar consistency.
+   - Run the grammar conformance validator `py -3.12 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/code/check_pre_genesis.py` to confirm grammar consistency.

@@ -16,19 +16,19 @@
         "atlas/archive/04-observation-authority-and-refusal.md"
       ],
       "sources": [
-        "normal_forms/nf.coda.eqnf.yaml"
+        "omega_engine_normal_forms/nf.coda.eqnf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.coda.eqnf.yaml",
+          "path": "omega_engine_normal_forms/nf.coda.eqnf.yaml",
           "sha256": "11c595f44694d4fad182638f632132e261247d6e8c30adf1bc723f7de964175e"
         }
       ],
       "notes": "The declaration does not discharge the obligation. certified_implies_authorized remains false. verification_status executable does not change the atlas status. The ref and section chain fields are not depends_on edges.",
       "contract": {
         "id": "nf.coda.eqnf",
-        "path": "normal_forms/nf.coda.eqnf.yaml",
+        "path": "omega_engine_normal_forms/nf.coda.eqnf.yaml",
         "obligation_id": "eqnf.claim_hygiene_invariant",
         "section": "Claim Hygiene Rule",
         "declared_status": "declared_upstream",
@@ -52,19 +52,19 @@
         "atlas/archive/04-observation-authority-and-refusal.md"
       ],
       "sources": [
-        "normal_forms/nf.epistemic.nar_nf.yaml"
+        "omega_engine_normal_forms/nf.epistemic.nar_nf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.epistemic.nar_nf.yaml",
+          "path": "omega_engine_normal_forms/nf.epistemic.nar_nf.yaml",
           "sha256": "791b83b265df928cea444c1b9d5583065e1cd63a30855ae0be8cee8d50bc2d80"
         }
       ],
       "notes": "The declaration does not discharge the obligation. certified_implies_authorized remains false. verification_status executable does not change the atlas status. The ref and section chain fields are not depends_on edges.",
       "contract": {
         "id": "nf.epistemic.nar_nf",
-        "path": "normal_forms/nf.epistemic.nar_nf.yaml",
+        "path": "omega_engine_normal_forms/nf.epistemic.nar_nf.yaml",
         "obligation_id": "narnf.boxed_law_two",
         "section": "sn.md",
         "declared_status": "upstream_theorem",
@@ -75,7 +75,7 @@
     },
     {
       "id": "src.observation.certified_does_not_authorize",
-      "statement": "wiki/Observer-Relative-Ontology.md states AuthorityEffect: None (certified_implies_authorized: false) and states that Authority Normal Form together with the terminal partition enforce that every contract evaluation has AuthorityEffect: None and certified_implies_authorized: false. normal_forms/nf.epistemic.authority.yaml lists the non-claim certified does not imply authorized, and sets authorized_by null and certified_implies_authorized false. The other contracts in this slice set the same authorization pair. Certification does not authorize.",
+      "statement": "wiki/Observer-Relative-Ontology.md states AuthorityEffect: None (certified_implies_authorized: false) and states that Authority Normal Form together with the terminal partition enforce that every contract evaluation has AuthorityEffect: None and certified_implies_authorized: false. omega_engine_normal_forms/nf.epistemic.authority.yaml lists the non-claim certified does not imply authorized, and sets authorized_by null and certified_implies_authorized false. The other contracts in this slice set the same authorization pair. Certification does not authorize.",
       "assumptions": [
         "the wall is the text in the pinned local files"
       ],
@@ -89,7 +89,7 @@
       ],
       "sources": [
         "wiki/Observer-Relative-Ontology.md",
-        "normal_forms/nf.epistemic.authority.yaml"
+        "omega_engine_normal_forms/nf.epistemic.authority.yaml"
       ],
       "source_anchors": [
         {
@@ -99,7 +99,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.epistemic.authority.yaml",
+          "path": "omega_engine_normal_forms/nf.epistemic.authority.yaml",
           "sha256": "2b04e6f7068f1854510ddb287b7dea9b3f62dd03bc7e85581dc72a3890b182e2"
         }
       ],
@@ -107,7 +107,7 @@
     },
     {
       "id": "src.observation.eqnf_sources_disagree",
-      "statement": "wiki/Observer-Relative-Ontology.md says nf.coda.eqnf requires every observation map to respect an epistemic equivalence kernel and routes a sub-quotient leak to KernelViolationRefusal. wiki/nf.coda.eqnf.md section Epistemic Claim Quadrant says EQNF supports canonical factor uniqueness on declared kernels. normal_forms/nf.coda.eqnf.yaml excludes authority laundering, ungrounded hype verbs, promotion of implementation tests to universal mathematical theorems, and arbitrary breaking of tied minimal models, and its terminals are Accept, WeakenClaim, StripHypeVerbs, RetainTie, and Refuse. KernelViolationRefusal is not a declared terminal. atlas/archive/04-observation-authority-and-refusal.md calls the same contract the Symbol Game four-point hygiene quad. The treatise embed also rewrites universal mathematical theorems as canonical mathematical theorems and rewrites the contract hype-verb list. README.md likewise names epistemic quotient kernels for EQNF. These sources disagree. The contract file is the declaration.",
+      "statement": "wiki/Observer-Relative-Ontology.md says nf.coda.eqnf requires every observation map to respect an epistemic equivalence kernel and routes a sub-quotient leak to KernelViolationRefusal. wiki/nf.coda.eqnf.md section Epistemic Claim Quadrant says EQNF supports canonical factor uniqueness on declared kernels. omega_engine_normal_forms/nf.coda.eqnf.yaml excludes authority laundering, ungrounded hype verbs, promotion of implementation tests to universal mathematical theorems, and arbitrary breaking of tied minimal models, and its terminals are Accept, WeakenClaim, StripHypeVerbs, RetainTie, and Refuse. KernelViolationRefusal is not a declared terminal. atlas/archive/04-observation-authority-and-refusal.md calls the same contract the Symbol Game four-point hygiene quad. The treatise embed also rewrites universal mathematical theorems as canonical mathematical theorems and rewrites the contract hype-verb list. README.md likewise names epistemic quotient kernels for EQNF. These sources disagree. The contract file is the declaration.",
       "assumptions": [
         "both the guide and the contract are quoted from the pinned local files"
       ],
@@ -122,7 +122,7 @@
       "sources": [
         "wiki/Observer-Relative-Ontology.md",
         "wiki/nf.coda.eqnf.md",
-        "normal_forms/nf.coda.eqnf.yaml",
+        "omega_engine_normal_forms/nf.coda.eqnf.yaml",
         "atlas/archive/04-observation-authority-and-refusal.md",
         "README.md"
       ],
@@ -139,7 +139,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.coda.eqnf.yaml",
+          "path": "omega_engine_normal_forms/nf.coda.eqnf.yaml",
           "sha256": "11c595f44694d4fad182638f632132e261247d6e8c30adf1bc723f7de964175e"
         },
         {
@@ -157,7 +157,7 @@
     },
     {
       "id": "src.observation.freshness_poset_not_declared",
-      "statement": "wiki/Observer-Relative-Ontology.md states a monotonicity functor law for nf.epistemic.freshness: if a more stringent observer admits a packet as AuthorizedFresh (Preserve), every less stringent observer on the same chain also admits it. normal_forms/nf.epistemic.freshness.yaml declares terminals Fresh, Stale, LagExceeded, Invalidate, and Refuse, with proof_obligations empty, theory_status proposed, and verification_status absent. AuthorizedFresh is not a declared terminal. wiki/nf.epistemic.freshness.md lists the contract terminals. atlas/archive/04-observation-authority-and-refusal.md says the narrow claim does not cover a theorem that observer posets are monotone in every implementation. The guide's law is not a declared obligation. The label AuthorizedFresh is not an authorization.",
+      "statement": "wiki/Observer-Relative-Ontology.md states a monotonicity functor law for nf.epistemic.freshness: if a more stringent observer admits a packet as AuthorizedFresh (Preserve), every less stringent observer on the same chain also admits it. omega_engine_normal_forms/nf.epistemic.freshness.yaml declares terminals Fresh, Stale, LagExceeded, Invalidate, and Refuse, with proof_obligations empty, theory_status proposed, and verification_status absent. AuthorizedFresh is not a declared terminal. wiki/nf.epistemic.freshness.md lists the contract terminals. atlas/archive/04-observation-authority-and-refusal.md says the narrow claim does not cover a theorem that observer posets are monotone in every implementation. The guide's law is not a declared obligation. The label AuthorizedFresh is not an authorization.",
       "assumptions": [
         "the guide and the freshness contract are quoted from the pinned local files"
       ],
@@ -171,7 +171,7 @@
       ],
       "sources": [
         "wiki/Observer-Relative-Ontology.md",
-        "normal_forms/nf.epistemic.freshness.yaml",
+        "omega_engine_normal_forms/nf.epistemic.freshness.yaml",
         "wiki/nf.epistemic.freshness.md",
         "atlas/archive/04-observation-authority-and-refusal.md"
       ],
@@ -183,7 +183,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.epistemic.freshness.yaml",
+          "path": "omega_engine_normal_forms/nf.epistemic.freshness.yaml",
           "sha256": "bb6e4d6b29f3850cef40ebaff7827c63255cef3dfa3cad821814747c02e5e0fa"
         },
         {

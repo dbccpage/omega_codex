@@ -244,7 +244,7 @@
     },
     {
       "id": "src.wiki.home_name_mismatches",
-      "statement": "Confirmed name and label mismatches, and no others of this kind. The regime table in wiki/Home.md links nf.physics.schlafli_regge, nf.physics.wdw, and nf.physics.page_wootters. No file normal_forms/nf.physics.schlafli_regge.yaml, normal_forms/nf.physics.wdw.yaml, or normal_forms/nf.physics.page_wootters.yaml exists, and no wiki page of those three names exists. The directory in the same Home.md, and wiki/_Sidebar.md, use nf.physics.schlafli_nf, nf.physics.wdwnf, and nf.physics.pwnf. Those identity ids are the files normal_forms/nf.physics.schlafli_nf.yaml, normal_forms/nf.physics.wdwnf.yaml, and normal_forms/nf.physics.pwnf.yaml. The directory Qualification column says Extended Form on every row, including eleven classical contracts whose definition.quadrilateral.qualifies_as_true_normal_form is true: nf.classical.1nf, nf.classical.2nf, nf.classical.3nf, nf.classical.4nf, nf.classical.5nf, nf.classical.6nf, nf.classical.bcnf, nf.classical.eknf, nf.classical.etnf, nf.classical.rfnf, and nf.classical.sknf. nf.classical.0nf, nf.classical.dknf, and nf.classical.nf2 set that flag to false, so their Extended Form cell is not this mismatch. Two directory ids have no normal_forms/nf.<id>.yaml but are not missing contracts: nf.change.bqnf is normal_forms/nf.change.bqnf.yaml and nf.change.bqnf_fermion_sign is normal_forms/nf.change.bqnf_fermion_sign.yaml, and both identity ids match those names. Aside from those three aliases and those two BQNF ids, every regime-table id and every directory id has normal_forms/nf.<id>.yaml.",
+      "statement": "Confirmed name and label mismatches, and no others of this kind. The regime table in wiki/Home.md links nf.physics.schlafli_regge, nf.physics.wdw, and nf.physics.page_wootters. No file normal_forms/nf.physics.schlafli_regge.yaml, normal_forms/nf.physics.wdw.yaml, or normal_forms/nf.physics.page_wootters.yaml exists, and no wiki page of those three names exists. The directory in the same Home.md, and wiki/_Sidebar.md, use nf.physics.schlafli_nf, nf.physics.wdwnf, and nf.physics.pwnf. Those identity ids are the files omega_engine_normal_forms/nf.physics.schlafli_nf.yaml, omega_engine_normal_forms/nf.physics.wdwnf.yaml, and omega_engine_normal_forms/nf.physics.pwnf.yaml. The directory Qualification column says Extended Form on every row, including eleven classical contracts whose definition.quadrilateral.qualifies_as_true_normal_form is true: nf.classical.1nf, nf.classical.2nf, nf.classical.3nf, nf.classical.4nf, nf.classical.5nf, nf.classical.6nf, nf.classical.bcnf, nf.classical.eknf, nf.classical.etnf, nf.classical.rfnf, and nf.classical.sknf. nf.classical.0nf, nf.classical.dknf, and nf.classical.nf2 set that flag to false, so their Extended Form cell is not this mismatch. Two directory ids have no normal_forms/nf.<id>.yaml but are not missing contracts: nf.change.bqnf is omega_engine_normal_forms/nf.change.bqnf.yaml and nf.change.bqnf_fermion_sign is omega_engine_normal_forms/nf.change.bqnf_fermion_sign.yaml, and both identity ids match those names. Aside from those three aliases and those two BQNF ids, every regime-table id and every directory id has normal_forms/nf.<id>.yaml.",
       "assumptions": [
         "A missing id was checked as normal_forms/nf.<id>.yaml, as normal_forms/bqnf/nf.<id>.yaml, and as wiki/nf.<id>.md.",
         "The true-normal-form flag is definition.quadrilateral.qualifies_as_true_normal_form, and identity.id was read from each cited YAML."
@@ -261,25 +261,25 @@
       "sources": [
         "wiki/Home.md",
         "wiki/_Sidebar.md",
-        "normal_forms/nf.physics.schlafli_nf.yaml",
-        "normal_forms/nf.physics.wdwnf.yaml",
-        "normal_forms/nf.physics.pwnf.yaml",
-        "normal_forms/nf.classical.0nf.yaml",
-        "normal_forms/nf.classical.1nf.yaml",
-        "normal_forms/nf.classical.2nf.yaml",
-        "normal_forms/nf.classical.3nf.yaml",
-        "normal_forms/nf.classical.4nf.yaml",
-        "normal_forms/nf.classical.5nf.yaml",
-        "normal_forms/nf.classical.6nf.yaml",
-        "normal_forms/nf.classical.bcnf.yaml",
-        "normal_forms/nf.classical.dknf.yaml",
-        "normal_forms/nf.classical.eknf.yaml",
-        "normal_forms/nf.classical.etnf.yaml",
-        "normal_forms/nf.classical.nf2.yaml",
-        "normal_forms/nf.classical.rfnf.yaml",
-        "normal_forms/nf.classical.sknf.yaml",
-        "normal_forms/nf.change.bqnf.yaml",
-        "normal_forms/nf.change.bqnf_fermion_sign.yaml"
+        "omega_engine_normal_forms/nf.physics.schlafli_nf.yaml",
+        "omega_engine_normal_forms/nf.physics.wdwnf.yaml",
+        "omega_engine_normal_forms/nf.physics.pwnf.yaml",
+        "omega_engine_normal_forms/nf.classical.0nf.yaml",
+        "omega_engine_normal_forms/nf.classical.1nf.yaml",
+        "omega_engine_normal_forms/nf.classical.2nf.yaml",
+        "omega_engine_normal_forms/nf.classical.3nf.yaml",
+        "omega_engine_normal_forms/nf.classical.4nf.yaml",
+        "omega_engine_normal_forms/nf.classical.5nf.yaml",
+        "omega_engine_normal_forms/nf.classical.6nf.yaml",
+        "omega_engine_normal_forms/nf.classical.bcnf.yaml",
+        "omega_engine_normal_forms/nf.classical.dknf.yaml",
+        "omega_engine_normal_forms/nf.classical.eknf.yaml",
+        "omega_engine_normal_forms/nf.classical.etnf.yaml",
+        "omega_engine_normal_forms/nf.classical.nf2.yaml",
+        "omega_engine_normal_forms/nf.classical.rfnf.yaml",
+        "omega_engine_normal_forms/nf.classical.sknf.yaml",
+        "omega_engine_normal_forms/nf.change.bqnf.yaml",
+        "omega_engine_normal_forms/nf.change.bqnf_fermion_sign.yaml"
       ],
       "source_anchors": [
         {
@@ -294,97 +294,97 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.physics.schlafli_nf.yaml",
+          "path": "omega_engine_normal_forms/nf.physics.schlafli_nf.yaml",
           "sha256": "ebcdb1390f7e5f74177ceca34a676d5f65d89c5bfeaa3b83ced18f463f64d2a5"
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.physics.wdwnf.yaml",
+          "path": "omega_engine_normal_forms/nf.physics.wdwnf.yaml",
           "sha256": "101eed35a8b942b459fceb7fb4b211a0b913617a2e7e2b248e2890e2b4c22c89"
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.physics.pwnf.yaml",
+          "path": "omega_engine_normal_forms/nf.physics.pwnf.yaml",
           "sha256": "e121905e87b73c25de73087ef081a88e4d2fe260390cf579feca709c1e261098"
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.0nf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.0nf.yaml",
           "sha256": "102a6c8f157d59a0e93bf7e585954c29f401778a9fba313d2d0c164bb7f2ba0e"
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.1nf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.1nf.yaml",
           "sha256": "69eb5a893fac9cc95b4a775e4977df6a3cba3e7083052187102ac040c2a1a170"
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.2nf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.2nf.yaml",
           "sha256": "14645ca2ef5a5fc70befd0736c15ffffa5ecf25c467545bde2097665dc8a8c93"
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.3nf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.3nf.yaml",
           "sha256": "ac77c49bb812ab75af1a64b3a1bba7ef9af41055ac2ccd2c0212a188040be866"
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.4nf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.4nf.yaml",
           "sha256": "6a8c48bbc0fc838860a6c4e0f5414a29650f6adbcb0e57dd4f3221bf60ce5496"
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.5nf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.5nf.yaml",
           "sha256": "4228db4a7081412018f5d1048afa6e5973d31643d0a8ba732d4c842a10c3764f"
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.6nf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.6nf.yaml",
           "sha256": "b2b99b3891e0cd9363fddc4a7e7e23c9403f3f88478a1e6cf5cd856160ee62d8"
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.bcnf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.bcnf.yaml",
           "sha256": "21af08d54b5ffbfe8cc133d3b5c77cc449a1a5fbb0bdf11297b9f258459d9912"
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.dknf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.dknf.yaml",
           "sha256": "d64ff4d2511da923a7803046d0b178d0884ad8eb249c8c24988536ad2d53b55e"
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.eknf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.eknf.yaml",
           "sha256": "36500f1d58decebb533532a94ed87abafdc756830b7e128b1cb3fac4e6dad808"
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.etnf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.etnf.yaml",
           "sha256": "4f781fac968f2da49961ac589470adddf68b3b5bbc64aa78b789fbb58ea06609"
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.nf2.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.nf2.yaml",
           "sha256": "841ed95a49d2038f0f1c2d0420e4545b6a9a2a57c37acbbd91fa2862a124ba4b"
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.rfnf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.rfnf.yaml",
           "sha256": "b3e7f32fb04777255ef627bfdd9145695d60e17bd22e2be3bd9b183401c73fcb"
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.sknf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.sknf.yaml",
           "sha256": "95ee4abe526c840f52f2b0885af3f126c6c447285b46bc32e9c4aa7bd3fecf46"
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.change.bqnf.yaml",
+          "path": "omega_engine_normal_forms/nf.change.bqnf.yaml",
           "sha256": "f47e759812bcca29e7cc2aada782f8d0e76bf8774726fc744f5301cf176a8451"
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.change.bqnf_fermion_sign.yaml",
+          "path": "omega_engine_normal_forms/nf.change.bqnf_fermion_sign.yaml",
           "sha256": "7b02e391414833790bf544f5e111fea1a6b42198e7d3c66e4094f255e8d6d848"
         }
       ],

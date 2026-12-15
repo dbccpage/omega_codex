@@ -1,8 +1,0 @@
-{
-  "id": "c022_poison_05_subtle_anticommuting",
-  "num_qubits": 7,
-  "generators": [
-    "+XYZIIII",
-    "+ZXYIIII"
-  ]
-}

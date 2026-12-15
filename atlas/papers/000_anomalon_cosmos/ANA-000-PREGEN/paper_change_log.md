@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-15 — Verbatim audio transcripts removed
+
+- Removed the five files under `education/audio_transcripts/`. §5 of [`docs/pre_genesis_sources_and_listed_history.md`](docs/pre_genesis_sources_and_listed_history.md) remains the record of those four discussions.
+
+## 2026-12-15 — Checker move
+
+- Moved [`code/check_pre_genesis.py`](code/check_pre_genesis.py) out of `education/code/` and [`code/test/test_pre_genesis_grammar.py`](code/test/test_pre_genesis_grammar.py) out of `education/code/tests/`. The checker now resolves `grammar/` from `ANA-000-PREGEN/`.
+
 ## 2026-12-14 — Audio condensation and listed-history Lean move
 
 - Condensed the four `education/audio_transcripts/` discussions into §5 of [`docs/pre_genesis_sources_and_listed_history.md`](docs/pre_genesis_sources_and_listed_history.md), leaving the verbatim files in place, and moved [`ListedHistorySummary.lean`](lean4/ListedHistorySummary.lean) out of `education/lean4/` (`leanprover/lean4:v4.35.0`) into [`lean4/`](lean4/lakefile.toml) beside `PreGenesisOwe05Bridge.lean` (`leanprover/lean4:v4.33.0`) as a second library root. The `v4.35.0` receipt was not re-run after the move.
