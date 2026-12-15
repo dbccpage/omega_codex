@@ -1,0 +1,679 @@
+{
+  "schema": "aleph_baseline_census_receipt/v1",
+  "authority_effect": "None",
+  "generated_at_utc": "2026-12-11T20:19:03.077565+00:00",
+  "git_revision": "f37415b31739326d9a1617c5c2289d6a75284572",
+  "pinned_expected_model": "BAAI/bge-small-en-v1.5",
+  "postgres_target": {
+    "configured": true,
+    "scheme": "postgresql",
+    "host": "127.0.0.1",
+    "port": 5432,
+    "database": "omega_codex"
+  },
+  "windows_postgres_services": {
+    "platform": "win32",
+    "services": [
+      {
+        "name": "postgresql-x64-19",
+        "status": "Running",
+        "start_type": "Manual"
+      }
+    ]
+  },
+  "offline_sqlite_cache": {
+    "present": true,
+    "path": "omega_engine_applications/omega_codex_apps/codex_search/omega_memory.sqlite3",
+    "byte_size": 0,
+    "tables": [],
+    "counts": {},
+    "recent_snapshots": [],
+    "note": "Offline SQLite DAG cache only; not a substitute for live PostgreSQL omega_library/omega_memory."
+  },
+  "status": "PASS",
+  "database": "omega_codex",
+  "database_bytes": 10280704543,
+  "extensions": [
+    {
+      "name": "btree_gist",
+      "version": "1.9"
+    },
+    {
+      "name": "plpgsql",
+      "version": "1.0"
+    },
+    {
+      "name": "vector",
+      "version": "0.8.7"
+    }
+  ],
+  "omega_library": {
+    "present": true,
+    "works_total": 11493,
+    "works_by_kind": [
+      {
+        "kind": "paper",
+        "count": 11493
+      }
+    ],
+    "spans_total": 547378,
+    "distinct_text_hashes": 533751,
+    "embeddings_total": 533751,
+    "embeddings_by_model": [
+      {
+        "model_id": 1,
+        "count": 533751
+      }
+    ],
+    "pending_embed_jobs": 0,
+    "pending_embed_claims": 0,
+    "installed_models": [
+      {
+        "model_id": 1,
+        "model_name": "BAAI/bge-small-en-v1.5",
+        "dim": 384
+      }
+    ],
+    "model_matches_pinned": true,
+    "indexes": [
+      {
+        "table": "embed_claim",
+        "index": "embed_claim_pkey",
+        "definition": "CREATE UNIQUE INDEX embed_claim_pkey ON omega_library.embed_claim USING btree (text_sha)"
+      },
+      {
+        "table": "embed_job",
+        "index": "embed_job_pkey",
+        "definition": "CREATE UNIQUE INDEX embed_job_pkey ON omega_library.embed_job USING btree (text_sha)"
+      },
+      {
+        "table": "embedding",
+        "index": "embedding_hnsw",
+        "definition": "CREATE INDEX embedding_hnsw ON omega_library.embedding USING hnsw (vec halfvec_cosine_ops) WITH (m='12', ef_construction='64')"
+      },
+      {
+        "table": "embedding",
+        "index": "embedding_pkey",
+        "definition": "CREATE UNIQUE INDEX embedding_pkey ON omega_library.embedding USING btree (text_sha, model_id)"
+      },
+      {
+        "table": "model",
+        "index": "model_model_name_key",
+        "definition": "CREATE UNIQUE INDEX model_model_name_key ON omega_library.model USING btree (model_name)"
+      },
+      {
+        "table": "model",
+        "index": "model_pkey",
+        "definition": "CREATE UNIQUE INDEX model_pkey ON omega_library.model USING btree (model_id)"
+      },
+      {
+        "table": "neighbor",
+        "index": "neighbor_pkey",
+        "definition": "CREATE UNIQUE INDEX neighbor_pkey ON omega_library.neighbor USING btree (src_span, dst_span, model_id)"
+      },
+      {
+        "table": "span",
+        "index": "span_book",
+        "definition": "CREATE INDEX span_book ON omega_library.span USING btree (book, ordinal)"
+      },
+      {
+        "table": "span",
+        "index": "span_book_ordinal_key",
+        "definition": "CREATE UNIQUE INDEX span_book_ordinal_key ON omega_library.span USING btree (book, ordinal)"
+      },
+      {
+        "table": "span",
+        "index": "span_pkey",
+        "definition": "CREATE UNIQUE INDEX span_pkey ON omega_library.span USING btree (span_id)"
+      },
+      {
+        "table": "span",
+        "index": "span_text",
+        "definition": "CREATE INDEX span_text ON omega_library.span USING btree (text_sha)"
+      },
+      {
+        "table": "text_body",
+        "index": "text_body_fts",
+        "definition": "CREATE INDEX text_body_fts ON omega_library.text_body USING gin (to_tsvector('english'::regconfig, body))"
+      },
+      {
+        "table": "text_body",
+        "index": "text_body_pkey",
+        "definition": "CREATE UNIQUE INDEX text_body_pkey ON omega_library.text_body USING btree (text_sha)"
+      },
+      {
+        "table": "work",
+        "index": "work_byte_copy",
+        "definition": "CREATE UNIQUE INDEX work_byte_copy ON omega_library.work USING btree (byte_sha, copy_ord)"
+      },
+      {
+        "table": "work",
+        "index": "work_filename_key",
+        "definition": "CREATE UNIQUE INDEX work_filename_key ON omega_library.work USING btree (filename)"
+      },
+      {
+        "table": "work",
+        "index": "work_pkey",
+        "definition": "CREATE UNIQUE INDEX work_pkey ON omega_library.work USING btree (book)"
+      },
+      {
+        "table": "work_name",
+        "index": "work_name_pkey",
+        "definition": "CREATE UNIQUE INDEX work_name_pkey ON omega_library.work_name USING btree (book, name_kind)"
+      },
+      {
+        "table": "work_name",
+        "index": "work_name_value",
+        "definition": "CREATE UNIQUE INDEX work_name_value ON omega_library.work_name USING btree (name_kind, name)"
+      }
+    ],
+    "relation_sizes": [
+      {
+        "relation": "text_body",
+        "total_bytes": 1377992704,
+        "table_bytes": 1008869376,
+        "index_bytes": 350961664
+      },
+      {
+        "relation": "embedding",
+        "total_bytes": 1110794240,
+        "table_bytes": 485875712,
+        "index_bytes": 624754688
+      },
+      {
+        "relation": "span",
+        "total_bytes": 192593920,
+        "table_bytes": 72146944,
+        "index_bytes": 120389632
+      },
+      {
+        "relation": "embed_job",
+        "total_bytes": 40665088,
+        "table_bytes": 4726784,
+        "index_bytes": 35897344
+      },
+      {
+        "relation": "work",
+        "total_bytes": 6971392,
+        "table_bytes": 3653632,
+        "index_bytes": 3276800
+      },
+      {
+        "relation": "work_name",
+        "total_bytes": 4554752,
+        "table_bytes": 1712128,
+        "index_bytes": 2801664
+      },
+      {
+        "relation": "embed_claim",
+        "total_bytes": 1957888,
+        "table_bytes": 0,
+        "index_bytes": 1933312
+      },
+      {
+        "relation": "model",
+        "total_bytes": 49152,
+        "table_bytes": 8192,
+        "index_bytes": 32768
+      },
+      {
+        "relation": "neighbor",
+        "total_bytes": 16384,
+        "table_bytes": 0,
+        "index_bytes": 8192
+      }
+    ]
+  },
+  "omega_memory": {
+    "present": true,
+    "tables": [
+      "artifact_locators",
+      "claim_sections",
+      "claim_subjects",
+      "claim_version_terms",
+      "claim_versions",
+      "dag_receipt_blobs",
+      "dag_receipt_refs",
+      "edge_terms_docs",
+      "edge_transitions",
+      "evidence_links",
+      "gate_receipts",
+      "git_dag_sync_manifests",
+      "inference_steps",
+      "motivation_links",
+      "neighbor_edge",
+      "research_notes",
+      "retrieval_chunks",
+      "snapshots",
+      "step_premises",
+      "storage_objects",
+      "subject_systems",
+      "term_versions",
+      "verification_runs"
+    ],
+    "indexes": [
+      {
+        "table": "artifact_locators",
+        "index": "artifact_locators_pkey",
+        "definition": "CREATE UNIQUE INDEX artifact_locators_pkey ON omega_memory.artifact_locators USING btree (snapshot_revision, target_kind, target_id, locator_ordinal)"
+      },
+      {
+        "table": "artifact_locators",
+        "index": "idx_artifact_locators_kind_health",
+        "definition": "CREATE INDEX idx_artifact_locators_kind_health ON omega_memory.artifact_locators USING btree (snapshot_revision, kind, health_status)"
+      },
+      {
+        "table": "claim_sections",
+        "index": "claim_sections_pkey",
+        "definition": "CREATE UNIQUE INDEX claim_sections_pkey ON omega_memory.claim_sections USING btree (snapshot_revision, section_id)"
+      },
+      {
+        "table": "claim_sections",
+        "index": "idx_claim_sections_source",
+        "definition": "CREATE INDEX idx_claim_sections_source ON omega_memory.claim_sections USING btree (snapshot_revision, source_path)"
+      },
+      {
+        "table": "claim_subjects",
+        "index": "claim_subjects_pkey",
+        "definition": "CREATE UNIQUE INDEX claim_subjects_pkey ON omega_memory.claim_subjects USING btree (claim_id, claim_version, subject_role, subject_key)"
+      },
+      {
+        "table": "claim_subjects",
+        "index": "idx_claim_subjects_code",
+        "definition": "CREATE INDEX idx_claim_subjects_code ON omega_memory.claim_subjects USING btree (subject_code, claim_version)"
+      },
+      {
+        "table": "claim_subjects",
+        "index": "idx_claim_subjects_key",
+        "definition": "CREATE INDEX idx_claim_subjects_key ON omega_memory.claim_subjects USING btree (subject_key, claim_version)"
+      },
+      {
+        "table": "claim_version_terms",
+        "index": "claim_version_terms_pkey",
+        "definition": "CREATE UNIQUE INDEX claim_version_terms_pkey ON omega_memory.claim_version_terms USING btree (claim_id, claim_version, term_id, term_version, term_role)"
+      },
+      {
+        "table": "claim_version_terms",
+        "index": "idx_claim_version_terms_term",
+        "definition": "CREATE INDEX idx_claim_version_terms_term ON omega_memory.claim_version_terms USING btree (term_id, term_version)"
+      },
+      {
+        "table": "claim_versions",
+        "index": "claim_versions_pkey",
+        "definition": "CREATE UNIQUE INDEX claim_versions_pkey ON omega_memory.claim_versions USING btree (claim_id, claim_version)"
+      },
+      {
+        "table": "claim_versions",
+        "index": "idx_claim_versions_emb_cache",
+        "definition": "CREATE INDEX idx_claim_versions_emb_cache ON omega_memory.claim_versions USING btree (embedding_model, content_sha256) WHERE (embedding IS NOT NULL)"
+      },
+      {
+        "table": "claim_versions",
+        "index": "idx_claim_versions_emb_hnsw",
+        "definition": "CREATE INDEX idx_claim_versions_emb_hnsw ON omega_memory.claim_versions USING hnsw (embedding halfvec_cosine_ops) WITH (m='12', ef_construction='64')"
+      },
+      {
+        "table": "claim_versions",
+        "index": "idx_claim_versions_fts",
+        "definition": "CREATE INDEX idx_claim_versions_fts ON omega_memory.claim_versions USING gin (fts_doc)"
+      },
+      {
+        "table": "claim_versions",
+        "index": "idx_claim_versions_status",
+        "definition": "CREATE INDEX idx_claim_versions_status ON omega_memory.claim_versions USING btree (effective_status)"
+      },
+      {
+        "table": "claim_versions",
+        "index": "idx_claim_versions_subj_code",
+        "definition": "CREATE INDEX idx_claim_versions_subj_code ON omega_memory.claim_versions USING btree (primary_subject_code)"
+      },
+      {
+        "table": "claim_versions",
+        "index": "idx_claim_versions_ver_types",
+        "definition": "CREATE INDEX idx_claim_versions_ver_types ON omega_memory.claim_versions USING gin (verification_types)"
+      },
+      {
+        "table": "claim_versions",
+        "index": "idx_dag_claim_content",
+        "definition": "CREATE INDEX idx_dag_claim_content ON omega_memory.claim_versions USING btree (content_sha256) WHERE (embedding IS NOT NULL)"
+      },
+      {
+        "table": "dag_receipt_blobs",
+        "index": "dag_receipt_blobs_pkey",
+        "definition": "CREATE UNIQUE INDEX dag_receipt_blobs_pkey ON omega_memory.dag_receipt_blobs USING btree (content_sha256)"
+      },
+      {
+        "table": "dag_receipt_refs",
+        "index": "dag_receipt_refs_pkey",
+        "definition": "CREATE UNIQUE INDEX dag_receipt_refs_pkey ON omega_memory.dag_receipt_refs USING btree (snapshot_revision, source_path)"
+      },
+      {
+        "table": "edge_terms_docs",
+        "index": "edge_terms_docs_pkey",
+        "definition": "CREATE UNIQUE INDEX edge_terms_docs_pkey ON omega_memory.edge_terms_docs USING btree (doc_id, edge_id, snapshot_revision)"
+      },
+      {
+        "table": "edge_transitions",
+        "index": "edge_transitions_pkey",
+        "definition": "CREATE UNIQUE INDEX edge_transitions_pkey ON omega_memory.edge_transitions USING btree (edge_id, snapshot_revision)"
+      },
+      {
+        "table": "edge_transitions",
+        "index": "idx_dag_edges_revision",
+        "definition": "CREATE INDEX idx_dag_edges_revision ON omega_memory.edge_transitions USING btree (snapshot_revision, edge_id)"
+      },
+      {
+        "table": "edge_transitions",
+        "index": "idx_edge_transitions_from",
+        "definition": "CREATE INDEX idx_edge_transitions_from ON omega_memory.edge_transitions USING btree (from_id, snapshot_revision)"
+      },
+      {
+        "table": "edge_transitions",
+        "index": "idx_edge_transitions_to",
+        "definition": "CREATE INDEX idx_edge_transitions_to ON omega_memory.edge_transitions USING btree (to_id, snapshot_revision)"
+      },
+      {
+        "table": "evidence_links",
+        "index": "evidence_links_pkey",
+        "definition": "CREATE UNIQUE INDEX evidence_links_pkey ON omega_memory.evidence_links USING btree (evidence_id, claim_version)"
+      },
+      {
+        "table": "gate_receipts",
+        "index": "gate_receipts_pkey",
+        "definition": "CREATE UNIQUE INDEX gate_receipts_pkey ON omega_memory.gate_receipts USING btree (snapshot_revision, target_kind, target_id)"
+      },
+      {
+        "table": "git_dag_sync_manifests",
+        "index": "git_dag_sync_manifests_pkey",
+        "definition": "CREATE UNIQUE INDEX git_dag_sync_manifests_pkey ON omega_memory.git_dag_sync_manifests USING btree (snapshot_revision)"
+      },
+      {
+        "table": "inference_steps",
+        "index": "idx_inference_steps_conc",
+        "definition": "CREATE INDEX idx_inference_steps_conc ON omega_memory.inference_steps USING btree (conclusion_claim_id, conclusion_version)"
+      },
+      {
+        "table": "inference_steps",
+        "index": "inference_steps_pkey",
+        "definition": "CREATE UNIQUE INDEX inference_steps_pkey ON omega_memory.inference_steps USING btree (step_id, conclusion_version)"
+      },
+      {
+        "table": "motivation_links",
+        "index": "motivation_links_pkey",
+        "definition": "CREATE UNIQUE INDEX motivation_links_pkey ON omega_memory.motivation_links USING btree (from_claim_id, from_version, to_claim_id, to_version, link_kind)"
+      },
+      {
+        "table": "neighbor_edge",
+        "index": "neighbor_edge_pkey",
+        "definition": "CREATE UNIQUE INDEX neighbor_edge_pkey ON omega_memory.neighbor_edge USING btree (edge_id)"
+      },
+      {
+        "table": "neighbor_edge",
+        "index": "neighbor_edge_src_kind_src_id_dst_kind_dst_id_generation_key",
+        "definition": "CREATE UNIQUE INDEX neighbor_edge_src_kind_src_id_dst_kind_dst_id_generation_key ON omega_memory.neighbor_edge USING btree (src_kind, src_id, dst_kind, dst_id, generation)"
+      },
+      {
+        "table": "research_notes",
+        "index": "research_notes_pkey",
+        "definition": "CREATE UNIQUE INDEX research_notes_pkey ON omega_memory.research_notes USING btree (note_id, claim_version)"
+      },
+      {
+        "table": "retrieval_chunks",
+        "index": "idx_retrieval_chunks_asserted",
+        "definition": "CREATE INDEX idx_retrieval_chunks_asserted ON omega_memory.retrieval_chunks USING gin (asserted_claims)"
+      },
+      {
+        "table": "retrieval_chunks",
+        "index": "idx_retrieval_chunks_emb_sha",
+        "definition": "CREATE INDEX idx_retrieval_chunks_emb_sha ON omega_memory.retrieval_chunks USING btree (embedding_text_sha256)"
+      },
+      {
+        "table": "retrieval_chunks",
+        "index": "idx_retrieval_chunks_fts",
+        "definition": "CREATE INDEX idx_retrieval_chunks_fts ON omega_memory.retrieval_chunks USING gin (fts_doc)"
+      },
+      {
+        "table": "retrieval_chunks",
+        "index": "retrieval_chunks_pkey",
+        "definition": "CREATE UNIQUE INDEX retrieval_chunks_pkey ON omega_memory.retrieval_chunks USING btree (snapshot_revision, chunk_id)"
+      },
+      {
+        "table": "snapshots",
+        "index": "snapshots_pkey",
+        "definition": "CREATE UNIQUE INDEX snapshots_pkey ON omega_memory.snapshots USING btree (snapshot_revision)"
+      },
+      {
+        "table": "step_premises",
+        "index": "idx_step_premises_premise",
+        "definition": "CREATE INDEX idx_step_premises_premise ON omega_memory.step_premises USING btree (premise_claim_id, premise_version)"
+      },
+      {
+        "table": "step_premises",
+        "index": "step_premises_pkey",
+        "definition": "CREATE UNIQUE INDEX step_premises_pkey ON omega_memory.step_premises USING btree (step_id, conclusion_version, premise_claim_id, premise_version, edge_kind)"
+      },
+      {
+        "table": "storage_objects",
+        "index": "storage_objects_pkey",
+        "definition": "CREATE UNIQUE INDEX storage_objects_pkey ON omega_memory.storage_objects USING btree (object_sha256)"
+      },
+      {
+        "table": "storage_objects",
+        "index": "storage_objects_storage_key_key",
+        "definition": "CREATE UNIQUE INDEX storage_objects_storage_key_key ON omega_memory.storage_objects USING btree (storage_key)"
+      },
+      {
+        "table": "subject_systems",
+        "index": "subject_systems_pkey",
+        "definition": "CREATE UNIQUE INDEX subject_systems_pkey ON omega_memory.subject_systems USING btree (system)"
+      },
+      {
+        "table": "term_versions",
+        "index": "term_versions_pkey",
+        "definition": "CREATE UNIQUE INDEX term_versions_pkey ON omega_memory.term_versions USING btree (term_id, term_version)"
+      },
+      {
+        "table": "verification_runs",
+        "index": "verification_runs_pkey",
+        "definition": "CREATE UNIQUE INDEX verification_runs_pkey ON omega_memory.verification_runs USING btree (run_id, claim_version)"
+      }
+    ],
+    "relation_sizes": [
+      {
+        "relation": "claim_versions",
+        "total_bytes": 1606508544
+      },
+      {
+        "relation": "retrieval_chunks",
+        "total_bytes": 747823104
+      },
+      {
+        "relation": "artifact_locators",
+        "total_bytes": 282337280
+      },
+      {
+        "relation": "claim_sections",
+        "total_bytes": 240902144
+      },
+      {
+        "relation": "edge_transitions",
+        "total_bytes": 230219776
+      },
+      {
+        "relation": "step_premises",
+        "total_bytes": 129540096
+      },
+      {
+        "relation": "claim_subjects",
+        "total_bytes": 98361344
+      },
+      {
+        "relation": "inference_steps",
+        "total_bytes": 90980352
+      },
+      {
+        "relation": "claim_version_terms",
+        "total_bytes": 62038016
+      },
+      {
+        "relation": "evidence_links",
+        "total_bytes": 57409536
+      },
+      {
+        "relation": "motivation_links",
+        "total_bytes": 36372480
+      },
+      {
+        "relation": "verification_runs",
+        "total_bytes": 34095104
+      },
+      {
+        "relation": "dag_receipt_refs",
+        "total_bytes": 16629760
+      },
+      {
+        "relation": "term_versions",
+        "total_bytes": 5595136
+      },
+      {
+        "relation": "dag_receipt_blobs",
+        "total_bytes": 5234688
+      },
+      {
+        "relation": "git_dag_sync_manifests",
+        "total_bytes": 81920
+      },
+      {
+        "relation": "snapshots",
+        "total_bytes": 73728
+      },
+      {
+        "relation": "subject_systems",
+        "total_bytes": 32768
+      },
+      {
+        "relation": "neighbor_edge",
+        "total_bytes": 24576
+      },
+      {
+        "relation": "storage_objects",
+        "total_bytes": 24576
+      },
+      {
+        "relation": "research_notes",
+        "total_bytes": 16384
+      },
+      {
+        "relation": "edge_terms_docs",
+        "total_bytes": 16384
+      },
+      {
+        "relation": "gate_receipts",
+        "total_bytes": 16384
+      }
+    ],
+    "recent_dag_snapshots": [
+      {
+        "snapshot_revision": "f954cfdc72c9ccd90927f53108b546a25da3f9a2",
+        "declared_input_scope": "Committed DAG v1/v2, terms, taxonomy, referenced receipt bytes and canonical five-field claim sections; additional historical prose and paper ingestion excluded",
+        "total_cards": 4802,
+        "total_sections": 4881,
+        "total_chunks": 5136,
+        "is_published": true,
+        "created_at": "2026-12-03T02:46:12.806605-05:00",
+        "snapshot_seq": 29
+      },
+      {
+        "snapshot_revision": "f05fbdab90abc60ad084e56127495c532496cf93",
+        "declared_input_scope": "Committed DAG v1/v2, terms, taxonomy, referenced receipt bytes and canonical five-field claim sections; additional historical prose and paper ingestion excluded",
+        "total_cards": 4802,
+        "total_sections": 4880,
+        "total_chunks": 5135,
+        "is_published": true,
+        "created_at": "2026-11-30T22:09:56.674023-05:00",
+        "snapshot_seq": 7
+      },
+      {
+        "snapshot_revision": "eb92ef9fced7686cc51c666189052a9518f4ef22",
+        "declared_input_scope": "Committed DAG v1/v2, terms, taxonomy, referenced receipt bytes and canonical five-field claim sections; additional historical prose and paper ingestion excluded",
+        "total_cards": 4802,
+        "total_sections": 4881,
+        "total_chunks": 5136,
+        "is_published": true,
+        "created_at": "2026-12-04T04:24:42.754760-05:00",
+        "snapshot_seq": 33
+      },
+      {
+        "snapshot_revision": "e8330182365631e8a07b30cfba5463dbd46d8bcb",
+        "declared_input_scope": "Committed DAG v1/v2, terms, taxonomy, referenced receipt bytes and canonical five-field claim sections; additional historical prose and paper ingestion excluded",
+        "total_cards": 4802,
+        "total_sections": 4881,
+        "total_chunks": 5136,
+        "is_published": true,
+        "created_at": "2026-12-02T22:10:04.885326-05:00",
+        "snapshot_seq": 26
+      },
+      {
+        "snapshot_revision": "dc11d2a26d57100fb66b12c00536328bbddbc1c8",
+        "declared_input_scope": "Committed DAG v1/v2, terms, taxonomy, referenced receipt bytes and canonical five-field claim sections; additional historical prose and paper ingestion excluded",
+        "total_cards": 4802,
+        "total_sections": 4880,
+        "total_chunks": 5135,
+        "is_published": true,
+        "created_at": "2026-12-01T21:54:23.185049-05:00",
+        "snapshot_seq": 17
+      },
+      {
+        "snapshot_revision": "d7ac6d124ec04009bcb5f0a4aae033330011f829",
+        "declared_input_scope": "Committed DAG v1/v2, terms, taxonomy, referenced receipt bytes and canonical five-field claim sections; additional historical prose and paper ingestion excluded",
+        "total_cards": 4802,
+        "total_sections": 4881,
+        "total_chunks": 5136,
+        "is_published": true,
+        "created_at": "2026-12-02T16:37:28.294389-05:00",
+        "snapshot_seq": 22
+      },
+      {
+        "snapshot_revision": "d2b5b2e26e10fa23d8d8001fe7d25a8619eb8aee",
+        "declared_input_scope": "Committed DAG v1/v2, terms, taxonomy, referenced receipt bytes and canonical five-field claim sections; additional historical prose and paper ingestion excluded",
+        "total_cards": 4802,
+        "total_sections": 4880,
+        "total_chunks": 5135,
+        "is_published": true,
+        "created_at": "2026-11-29T21:44:00.561665-05:00",
+        "snapshot_seq": 4
+      },
+      {
+        "snapshot_revision": "c7fde27aecb91533969cd0a6a99b22c141946d09",
+        "declared_input_scope": "Committed DAG v1/v2, terms, taxonomy, referenced receipt bytes and canonical five-field claim sections; additional historical prose and paper ingestion excluded",
+        "total_cards": 4802,
+        "total_sections": 4930,
+        "total_chunks": 5191,
+        "is_published": true,
+        "created_at": "2026-12-07T21:43:08.052082-05:00",
+        "snapshot_seq": 39
+      },
+      {
+        "snapshot_revision": "c62e3187f3b8bef2f7cca2ba6aecf6829d1b5cf2",
+        "declared_input_scope": "Committed DAG v1/v2, terms, taxonomy, referenced receipt bytes and canonical five-field claim sections; additional historical prose and paper ingestion excluded",
+        "total_cards": 4802,
+        "total_sections": 4880,
+        "total_chunks": 5135,
+        "is_published": true,
+        "created_at": "2026-11-30T21:46:56.443054-05:00",
+        "snapshot_seq": 6
+      },
+      {
+        "snapshot_revision": "b4a7c10f4d6a2b42c558db5b9c998cf630f3fb26",
+        "declared_input_scope": "Committed DAG v1/v2, terms, taxonomy, referenced receipt bytes and canonical five-field claim sections; additional historical prose and paper ingestion excluded",
+        "total_cards": 4802,
+        "total_sections": 4881,
+        "total_chunks": 5136,
+        "is_published": true,
+        "created_at": "2026-12-04T01:15:21.122699-05:00",
+        "snapshot_seq": 30
+      }
+    ]
+  },
+  "active_db_processes": []
+}

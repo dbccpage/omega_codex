@@ -261,12 +261,12 @@ experiments/**/cache/
 code/python/generated_md/
 
 # Vector store operational build artifacts and transient cache
-apps/codex_search/generated_md/
-apps/codex_search/omega_memory.sqlite3*
-apps/codex_search/export_summary.json
-apps/codex_search/result_cards.jsonl
-apps/codex_search/vertex_ai_*.jsonl
-apps/codex_search/vertex_ai_*.tsv
+omega_engine_applications/omega_codex_apps/codex_search/generated_md/
+omega_engine_applications/omega_codex_apps/codex_search/omega_memory.sqlite3*
+omega_engine_applications/omega_codex_apps/codex_search/export_summary.json
+omega_engine_applications/omega_codex_apps/codex_search/result_cards.jsonl
+omega_engine_applications/omega_codex_apps/codex_search/vertex_ai_*.jsonl
+omega_engine_applications/omega_codex_apps/codex_search/vertex_ai_*.tsv
 code/python/
 
 

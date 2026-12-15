@@ -1,7 +1,7 @@
 # 02 — Derivations, Canonical Five-Field Claims & Evidence Custody
 
 - **AuthorityEffect:** None.
-- **Primary sources:** [`dag/derivations/CLAIM_LEDGER.md`](../../dag/derivations/CLAIM_LEDGER.md), [`dag/derivations/FILE_RECEIPTS.tsv`](../../dag/derivations/FILE_RECEIPTS.tsv), [`dag/evidence_relocation.md`](../../dag/evidence_relocation.md), [`dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md`](../../dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md), [`apps/codex_search/atlas/infrastructure/git_dag_projection.py`](../../apps/codex_search/atlas/infrastructure/git_dag_projection.py).
+- **Primary sources:** [`dag/derivations/CLAIM_LEDGER.md`](../../dag/derivations/CLAIM_LEDGER.md), [`dag/derivations/FILE_RECEIPTS.tsv`](../../dag/derivations/FILE_RECEIPTS.tsv), [`dag/evidence_relocation.md`](../../dag/evidence_relocation.md), [`dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md`](../../dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md), [`omega_engine_applications/omega_codex_apps/codex_search/atlas/infrastructure/git_dag_projection.py`](../../omega_engine_applications/omega_codex_apps/codex_search/atlas/infrastructure/git_dag_projection.py).
 
 ---
 
@@ -55,7 +55,7 @@ During `sync-dag`, `GitDagProjection`:
 Check any touched file before or after committing with:
 
 ```sh
-python apps/codex_search/atlas/omega_memory.py check-card DER-52 dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md
+python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py check-card DER-52 dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md
 ```
 
 ---

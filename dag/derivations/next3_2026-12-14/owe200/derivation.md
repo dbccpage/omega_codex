@@ -71,7 +71,7 @@ not read in the original run. During PR review its pinned shard was recovered
 (blob as above): it records pricing equivalences and explicitly leaves
 external host non-derivability transfer open in OWE-200. Its Lean source
 was not replayed by the reviewer. The atlas
-guide tooling (`apps/codex_search/atlas/`) is not present locally and could
+guide tooling (`omega_engine_applications/omega_codex_apps/codex_search/atlas/`) is not present locally and could
 not be fetched remotely under the 429 fence; atlas packet unobtained,
 recorded as a gap, nothing exploratory substituted.
 

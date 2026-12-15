@@ -274,7 +274,7 @@ def check_spine_and_preflight() -> list[str]:
             if str(repo_root) not in sys.path:
                 sys.path.insert(0, str(repo_root))
             try:
-                from apps.codex_papers.use_cases.paper_iteration.paper_preflight import (
+                from omega_engine_applications.omega_codex_apps.codex_papers.use_cases.paper_iteration.paper_preflight import (
                     BLOCK,
                     run_gates,
                 )

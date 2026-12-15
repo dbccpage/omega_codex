@@ -113,7 +113,7 @@ Note: the pre-edit SHA-256 above (`page_wootters_tsirelson_wigner_control.py`: `
 ### 6. Pending Package Milestones
 
 1. Export standalone package-local `code/tests/`, `lean4/finite_qm_core/` snapshot (`lakefile.toml`, `axiom_report.txt`), `docs/` companion sheets (`descriptions.md`, `references.md`, `keywords.md`), and interactive notebooks if packaging an external release deposit.
-2. Build publication LaTeX/PDF (`paper.tex`, `paper.pdf`) via `apps/codex_papers` once local verification is scheduled.
+2. Build publication LaTeX/PDF (`paper.tex`, `paper.pdf`) via `omega_engine_applications/omega_codex_apps/codex_papers` once local verification is scheduled.
 3. Generate `MANIFEST.sha256` and `SHA256SUMS` after author sign-off.
 
 ### 7. Docs Relocation (Historical `quantum_like_files` → Package `docs/`, 2026-12-03)

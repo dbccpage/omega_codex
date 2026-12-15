@@ -40,7 +40,7 @@ Derive conditions under which local two-ended charts give a global coloring and 
 
 [Checked result and remaining terms](../integration/grade5_directed_search/final_targets.md)
 
-The [OmegaOne checker and proof](../../../apps/codex_omega_one/README.md) examine what a two-party mark can establish about the endpoints and their declared carrier.
+The [OmegaOne checker and proof](../../../omega_engine_applications/omega_codex_apps/codex_omega_one/README.md) examine what a two-party mark can establish about the endpoints and their declared carrier.
 
 ## The 05-C pilot
 

@@ -10872,7 +10872,7 @@
       "disposition": "lift",
       "role": "embedding port",
       "summary": "Runtime protocol for a dimension, single embed, and batch embed, each returning a Result and rejecting empty text. Worth mining as a port; the live atlas embed path is a different client.",
-      "useful_to_current": "apps/codex_search pg_library embeddings",
+      "useful_to_current": "omega_engine_applications/omega_codex_apps/codex_search pg_library embeddings",
       "evidence": "EmbeddingProtocol",
       "slice_id": "22"
     },
@@ -10908,7 +10908,7 @@
       "disposition": "history",
       "role": "local embedder",
       "summary": "Posts text to a local embeddings endpoint, caches vector width, and fails a batch if any item fails. Ancestor of a local embed adapter, sequential and not the live library client.",
-      "useful_to_current": "apps/codex_search pg_library embeddings",
+      "useful_to_current": "omega_engine_applications/omega_codex_apps/codex_search pg_library embeddings",
       "evidence": "LocalOllamaEmbedder",
       "slice_id": "22"
     },
@@ -11004,7 +11004,7 @@
       "disposition": "history",
       "role": "multi-database registry",
       "summary": "Pydantic pool settings and a lazy async engine registry for the old app databases, including news and a cognitive-warfare name. Session helpers are FastAPI-shaped. Keep the registry idea, not the database list.",
-      "useful_to_current": "apps/codex_search postgres",
+      "useful_to_current": "omega_engine_applications/omega_codex_apps/codex_search postgres",
       "evidence": "DatabaseRegistry",
       "slice_id": "22"
     },

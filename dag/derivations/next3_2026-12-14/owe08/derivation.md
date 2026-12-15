@@ -31,7 +31,7 @@ stopped there (hard stop). Not fetched: that Lean file,
 `ProbeAndLiftSelection.lean`, `owe_08_original_terms.md`, node artifacts
 `research_map.md`, `3_regime_deletions.py`, and the Rust check
 `profile_preorder_and_generator_models.rs`. Atlas packet via
-`apps/codex_search/atlas` was not usable: no repo checkout in this
+`omega_engine_applications/omega_codex_apps/codex_search/atlas` was not usable: no repo checkout in this
 workspace, so no atlas tooling to run (3000-token budget unspent, gap
 recorded). Owner theorem names/statements below are from node JSON and
 fetched docs — **supplied**, not re-read from Lean source.

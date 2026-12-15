@@ -36,10 +36,10 @@ This audit records every repository file at pinned baseline `10f3346a48` matchin
 | 8 | `atlas/papers` *(outside `000_genesis/`)* | `4` | `008_proposal_fidelity_protocol/book/00_u0_u1.md` and `004_.../AST-0{1,2,8}_prompt.md` |
 | 9 | `fm/lean` | `4` | Includes `fm/lean/physics_file_summaries.json` and module headers |
 | 10 | `code/rust` | `3` | Rust check/test callers listed in §3 |
-| 11 | `apps/codex_search` | `2` | Search inventory and vector-store workflow tests listed in §3 |
+| 11 | `omega_engine_applications/omega_codex_apps/codex_search` | `2` | Search inventory and vector-store workflow tests listed in §3 |
 | 12 | `experiments/pfp` | `2` | PFP traceability Rust test and CLI listed in §3 |
 | 13 | `.gitattributes` | `1` | Root `.gitattributes` rules |
-| 14 | `apps/codex_papers` | `1` | `test_paper_header_schema.py` listed in §3 |
+| 14 | `omega_engine_applications/omega_codex_apps/codex_papers` | `1` | `test_paper_header_schema.py` listed in §3 |
 | 15 | `atlas/README.md` | `1` | Root Atlas index link |
 | 16 | `atlas/atlas.md` | `1` | Consolidated Atlas monograph reference |
 | 17 | `atlas/atlas_change_log.md` | `1` | Atlas change log entry |
@@ -68,9 +68,9 @@ All `20` `editable_active` code/config/JSON files in [caller_impact_audit.tsv](c
    - `code/rust/checks/checks_g07/check_cayley_menger_volume.rs`
    - `experiments/pfp/code/rust/tests/core_certifiers/paper_claim_traceability.rs`
 2. **Search, Paper Schema & Adversary Python scripts (`4` files):**
-   - `apps/codex_papers/kits/test_paper_header_schema.py`
-   - `apps/codex_search/atlas/genesis_source_inventory.py`
-   - `apps/codex_search/test_vector_store_workflow.py`
+   - `omega_engine_applications/omega_codex_apps/codex_papers/kits/test_paper_header_schema.py`
+   - `omega_engine_applications/omega_codex_apps/codex_search/atlas/genesis_source_inventory.py`
+   - `omega_engine_applications/omega_codex_apps/codex_search/test_vector_store_workflow.py`
    - `experiments/pfp/ops/adversary/entrypoints/report_operation_cli.py`
 3. **Lean Lake manifest & summary JSON (`2` files):**
    - `dag/derivations/integration/tfqm/mssn/lakefile.toml`

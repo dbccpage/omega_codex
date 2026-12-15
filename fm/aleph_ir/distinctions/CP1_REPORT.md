@@ -58,7 +58,7 @@ Staging README's "88 tests" and "removal of fm/aleph_llr/ is a separate
 deletion" are superseded on main.
 
 Atlas: guide located via `AGENTS.md` ("atlas guide" =
-`apps/codex_search/atlas/README.md`, fetched, 8,490 B) and
+`omega_engine_applications/omega_codex_apps/codex_search/atlas/README.md`, fetched, 8,490 B) and
 `atlas/documentation/README.md` fetched (atlas.md itself is 1.9 MB, not
 fetched). **Packet gap:** generating a packet needs a repo checkout plus
 PostgreSQL/SQLite DAG sync (`omega_memory.py sync-dag`/`build-packet`),
@@ -121,7 +121,7 @@ Lean (main, copies in `owners/`; line numbers in fetched copies). The `Discovery
   - L102-113 concrete rejects (duplicate dict, out-of-bounds,
     noncanonical numbering) + accept-overlap, by decide.
     `#print axioms` L115-116: combineChecked_spec, combineChecked_normalizeColumn.
-- `apps/codex_search/discovery/{campaigns,host_verifier}.py` fetched;
+- `omega_engine_applications/omega_codex_apps/codex_search/discovery/{campaigns,host_verifier}.py` fetched;
   see (d).
 
 **Marked-partition relevance:** no marked/protected-literal (`P`) version

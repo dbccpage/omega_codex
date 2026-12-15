@@ -1,6 +1,6 @@
 # Canonical Paper Directory Layout Specification
 
-**Canonical Source:** `apps/codex_papers/kits/paper_template/`  
+**Canonical Source:** `omega_engine_applications/omega_codex_apps/codex_papers/kits/paper_template/`  
 **Governing Standard:** Consolidated Paper Invariants & Clean Architecture Discipline  
 **AuthorityEffect:** None.  
 

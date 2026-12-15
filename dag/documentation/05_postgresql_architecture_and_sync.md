@@ -1,13 +1,13 @@
 # 05 — Local PostgreSQL Architecture, Dual-Schema Projection & Atomic Sync
 
 - **AuthorityEffect:** None.
-- **Primary sources:** [`apps/codex_search/atlas/infrastructure/local_postgres.py`](../../apps/codex_search/atlas/infrastructure/local_postgres.py), [`apps/codex_search/atlas/infrastructure/git_dag_projection.py`](../../apps/codex_search/atlas/infrastructure/git_dag_projection.py), [`apps/codex_search/atlas/infrastructure/postgres_git_dag_sync.py`](../../apps/codex_search/atlas/infrastructure/postgres_git_dag_sync.py), [`apps/codex_search/atlas/supabase_research_memory_schema.sql`](../../apps/codex_search/atlas/supabase_research_memory_schema.sql), [`apps/codex_search/atlas/postgres_dag_sync_schema.sql`](../../apps/codex_search/atlas/postgres_dag_sync_schema.sql), [`apps/codex_search/atlas/infrastructure/postgres_dag_queries.py`](../../apps/codex_search/atlas/infrastructure/postgres_dag_queries.py), [`apps/codex_search/atlas/infrastructure/postgres_memory_store.py`](../../apps/codex_search/atlas/infrastructure/postgres_memory_store.py), [`apps/codex_studio/backend/infrastructure/persistence/alembic/versions/0001_codex_studio_6nf_core.py`](../../apps/codex_studio/backend/infrastructure/persistence/alembic/versions/0001_codex_studio_6nf_core.py), [`apps/codex_studio/backend/infrastructure/persistence/alembic/versions/0002_codex_studio_corpus_and_atlas.py`](../../apps/codex_studio/backend/infrastructure/persistence/alembic/versions/0002_codex_studio_corpus_and_atlas.py).
+- **Primary sources:** [`omega_engine_applications/omega_codex_apps/codex_search/atlas/infrastructure/local_postgres.py`](../../omega_engine_applications/omega_codex_apps/codex_search/atlas/infrastructure/local_postgres.py), [`omega_engine_applications/omega_codex_apps/codex_search/atlas/infrastructure/git_dag_projection.py`](../../omega_engine_applications/omega_codex_apps/codex_search/atlas/infrastructure/git_dag_projection.py), [`omega_engine_applications/omega_codex_apps/codex_search/atlas/infrastructure/postgres_git_dag_sync.py`](../../omega_engine_applications/omega_codex_apps/codex_search/atlas/infrastructure/postgres_git_dag_sync.py), [`omega_engine_applications/omega_codex_apps/codex_search/atlas/supabase_research_memory_schema.sql`](../../omega_engine_applications/omega_codex_apps/codex_search/atlas/supabase_research_memory_schema.sql), [`omega_engine_applications/omega_codex_apps/codex_search/atlas/postgres_dag_sync_schema.sql`](../../omega_engine_applications/omega_codex_apps/codex_search/atlas/postgres_dag_sync_schema.sql), [`omega_engine_applications/omega_codex_apps/codex_search/atlas/infrastructure/postgres_dag_queries.py`](../../omega_engine_applications/omega_codex_apps/codex_search/atlas/infrastructure/postgres_dag_queries.py), [`omega_engine_applications/omega_codex_apps/codex_search/atlas/infrastructure/postgres_memory_store.py`](../../omega_engine_applications/omega_codex_apps/codex_search/atlas/infrastructure/postgres_memory_store.py), [`omega_engine_applications/omega_codex_apps/codex_studio/backend/infrastructure/persistence/alembic/versions/0001_codex_studio_6nf_core.py`](../../omega_engine_applications/omega_codex_apps/codex_studio/backend/infrastructure/persistence/alembic/versions/0001_codex_studio_6nf_core.py), [`omega_engine_applications/omega_codex_apps/codex_studio/backend/infrastructure/persistence/alembic/versions/0002_codex_studio_corpus_and_atlas.py`](../../omega_engine_applications/omega_codex_apps/codex_studio/backend/infrastructure/persistence/alembic/versions/0002_codex_studio_corpus_and_atlas.py).
 
 ---
 
 ## 1. Localhost Connection Contract (`local_postgres_dsn`)
 
-PostgreSQL is the default store for [`omega_memory.py`](../../apps/codex_search/atlas/omega_memory.py) and shares settings with Codex Studio (`apps/codex_studio`):
+PostgreSQL is the default store for [`omega_memory.py`](../../omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py) and shares settings with Codex Studio (`omega_engine_applications/omega_codex_apps/codex_studio`):
 
 1. **Settings discovery:** Reads `CODEX_STUDIO_ENV_FILE` if set; otherwise reads `<repo_root>/.env` (or `<git-common-dir>/../.env` for worktrees), overlaid with process environment variables.
 2. **DSN priority:** `explicit` `--postgres-uri` → `CODEX_STUDIO_DATABASE_URL` → `LOCAL_POSTGRES_URI` → `OMEGA_POSTGRES_URI` → fallback `postgresql://postgres@127.0.0.1:5432/omega_codex`.
@@ -40,11 +40,11 @@ Defined by Alembic migrations `0001_codex_studio_6nf_core` and `0002_corpus_and_
 - **Range-partitioned immutable receipt ledger:** `receipt` partitioned monthly by `verified_at` (`receipt_2026_10`–`receipt_2027_01`, `receipt_default`).
 - **Operational functions & views:** `artifact_receipt_freshness_at(TIMESTAMPTZ)`, `v_artifact_receipt_freshness`, `kwik_kwio_as_of(TIMESTAMPTZ)` (demotes `green` to `yellow` when any bound artifact is stale/missing), `v_kwik_node_knowledge`, `v_kwio_node_obligations`, `v_kwio_llm_gap_queue`, `v_long_rectangle_live`, `v_corpus_parity_summary`.
 
-In [`corpus_mapper.py`](../../apps/codex_studio/backend/domain/services/corpus_mapper.py), `build_corpus_snapshot()` normalizes every v1 node/edge/term/atlas record using the `provisional-v1` layer-to-stage map (`_LAYER_TO_STAGE`, including `0_HOST_AND_ADMISSIONS` → `s01_floor` and unmapped layers → `x04_intake`) and computes deterministic `closure_sha256` hashes via `compute_transitive_closures()` across `derives`, `supplies_terms`, and `proves` parents plus `holds_on` terms.
+In [`corpus_mapper.py`](../../omega_engine_applications/omega_codex_apps/codex_studio/backend/domain/services/corpus_mapper.py), `build_corpus_snapshot()` normalizes every v1 node/edge/term/atlas record using the `provisional-v1` layer-to-stage map (`_LAYER_TO_STAGE`, including `0_HOST_AND_ADMISSIONS` → `s01_floor` and unmapped layers → `x04_intake`) and computes deterministic `closure_sha256` hashes via `compute_transitive_closures()` across `derives`, `supplies_terms`, and `proves` parents plus `holds_on` terms.
 
 ### 2.2 `omega_memory` — Snapshot-Pinned Research Memory, Hypergraph & Hybrid Search
 
-Defined by [`supabase_research_memory_schema.sql`](../../apps/codex_search/atlas/supabase_research_memory_schema.sql) and extended additively by [`postgres_dag_sync_schema.sql`](../../apps/codex_search/atlas/postgres_dag_sync_schema.sql):
+Defined by [`supabase_research_memory_schema.sql`](../../omega_engine_applications/omega_codex_apps/codex_search/atlas/supabase_research_memory_schema.sql) and extended additively by [`postgres_dag_sync_schema.sql`](../../omega_engine_applications/omega_codex_apps/codex_search/atlas/postgres_dag_sync_schema.sql):
 
 | Group | Tables / Objects | Purpose |
 |---|---|---|
@@ -60,7 +60,7 @@ Defined by [`supabase_research_memory_schema.sql`](../../apps/codex_search/atlas
 
 ## 3. Transactional Direct Git-to-PostgreSQL Sync (`PostgresGitDagSync.sync`)
 
-Running `python apps/codex_search/atlas/omega_memory.py sync-dag --revision HEAD` streams a committed Git tree directly into both schemas with zero intermediate JSONL files and zero working-tree reliance:
+Running `python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py sync-dag --revision HEAD` streams a committed Git tree directly into both schemas with zero intermediate JSONL files and zero working-tree reliance:
 
 ```mermaid
 sequenceDiagram
@@ -84,7 +84,7 @@ sequenceDiagram
     PG-->>CLI: COMMIT shared transaction
 ```
 
-Key safeguards in [`postgres_git_dag_sync.py`](../../apps/codex_search/atlas/infrastructure/postgres_git_dag_sync.py):
+Key safeguards in [`postgres_git_dag_sync.py`](../../omega_engine_applications/omega_codex_apps/codex_search/atlas/infrastructure/postgres_git_dag_sync.py):
 
 1. **`projector_sha256` & `input_sha256`:** Binds the exact hashes of the domain/projection/Studio Python source closure, SQL schema, Git revision, `PROJECTION_VERSION` (`omega_codex.direct_git_dag/1`), `INPUT_SCOPE`, and every tracked `(path, blob_oid)` in the Git tree.
 2. **Idempotent sealed-edition reuse (`_existing()`):** If `snapshot_revision` already exists in `git_dag_sync_manifests`, verifies `input_sha256`, publication counts, `codex_studio.snapshot_rev` anchor digest, and live `database_seal()` checksum before returning `reused_existing: true`. If a concurrent writer published the edition while `corpus` was being prepared, the delayed writer rolls back its temporary Studio transaction cleanly.
@@ -97,13 +97,13 @@ Key safeguards in [`postgres_git_dag_sync.py`](../../apps/codex_search/atlas/inf
 
 - **Read side (`PostgresDagQueries` & `PostgresResearchMemoryStore`):** Every query (`get_result`, `get_dependencies`, `get_edge`, `verify_locators`, `search`, `work_queue`, `build_packet`, `embedding_delta`) pins to a `published` snapshot (`is_published = TRUE`). When `card_json` is populated on `claim_versions`, `_dag_cards_on_conn()` asserts exact field parity between `card_json` and indexed relational columns before returning the card; older snapshots without `card_json` hydrate legacy cards via `_hydrate_legacy_dag_cards()`.
 - **RRF ranking alias:** PostgreSQL search ranks via Reciprocal Rank Fusion (`hybrid_search_claims_filtered`). Returned hits expose `ranking_method: "RRF"` and populate `bm25_score` solely as a compatibility alias marked `bm25_score_is_compatibility_alias: True`.
-- **No `omega_library` / worker side effects:** `sync-dag` never modifies `omega_library` tables (managed separately by [`apps/codex_search/pg_library/`](../../apps/codex_search/pg_library/cli.py)), never invokes OpenAI or FastEmbed, and reports `paper_ingestion_started: False` and `embeddings_generated: 0` in its output receipt.
+- **No `omega_library` / worker side effects:** `sync-dag` never modifies `omega_library` tables (managed separately by [`omega_engine_applications/omega_codex_apps/codex_search/pg_library/`](../../omega_engine_applications/omega_codex_apps/codex_search/pg_library/cli.py)), never invokes OpenAI or FastEmbed, and reports `paper_ingestion_started: False` and `embeddings_generated: 0` in its output receipt.
 
 ---
 
 ## 5. `codex_derivations` — Zero-NULL Category-Theoretic Derivation Store (`pgvector` + `GIN`)
 
-Defined in [`codex_derivations_schema.sql`](../../apps/codex_search/atlas/codex_derivations_schema.sql) and populated from all `11,416` files under `dag/derivations/` plus `dag/derivation_dag.json` (`4,802` claims, `11,231` edges) and `dag/derivations/lean_receipt_relocations.json` by [`anomalon/omega_engine/operations/operations/dag/derivations_pg_prep.py`](../../anomalon/omega_engine/operations/operations/dag/derivations_pg_prep.py):
+Defined in [`codex_derivations_schema.sql`](../../omega_engine_applications/omega_codex_apps/codex_search/atlas/codex_derivations_schema.sql) and populated from all `11,416` files under `dag/derivations/` plus `dag/derivation_dag.json` (`4,802` claims, `11,231` edges) and `dag/derivations/lean_receipt_relocations.json` by [`anomalon/omega_engine/operations/operations/dag/derivations_pg_prep.py`](../../anomalon/omega_engine/operations/operations/dag/derivations_pg_prep.py):
 
 ### 5.1 Category-Theoretic Structure & Strict Zero-NULL Totality
 

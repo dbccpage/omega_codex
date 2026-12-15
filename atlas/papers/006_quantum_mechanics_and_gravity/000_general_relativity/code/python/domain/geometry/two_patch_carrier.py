@@ -23,7 +23,7 @@ FACE_ATTACHED: tuple[int, int, int] = (0, 1, 3)
 SOURCE_REVISION: str = "c216f621531ccee9e616b44c738758c76a24adf9"
 IMPLEMENTATION_BASE: str = "b22e001fd996014edbd541f32450516130f83bb3"
 ATLAS_PACKET: str = (
-    "No Atlas SQLite database was present under apps/codex_search or ops/atlas. "
+    "No Atlas SQLite database was present under omega_engine_applications/omega_codex_apps/codex_search or ops/atlas. "
     "The packet substitute is the git blob of the named review at "
     "c216f621531ccee9e616b44c738758c76a24adf9, which matches this worktree."
 )

@@ -749,7 +749,7 @@ def _stage_mock_pass_repo(
     wde_bundle_dst.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy2(wde_bundle_src, wde_bundle_dst)
 
-    # Copy apps/codex_search (.py files) and e2e_reframing_suite so mock_repo is 100% self-contained
+    # Copy omega_engine_applications/omega_codex_apps/codex_search (.py files) and e2e_reframing_suite so mock_repo is 100% self-contained
     apps_init = real_repo.joinpath("apps", "__init__.py")
     if apps_init.is_file():
         dst_ai = mock_repo.joinpath("apps", "__init__.py")

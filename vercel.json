@@ -2,6 +2,6 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "command -v python3.12 >/dev/null || dnf install -y python3.12",
-  "buildCommand": "python3.12 -m apps.codex_search.atlas.build_reader_site --revision HEAD --out dist/derivation-atlas --site-root",
+  "buildCommand": "python3.12 -m omega_engine_applications.omega_codex_apps.codex_search.atlas.build_reader_site --revision HEAD --out dist/derivation-atlas --site-root",
   "outputDirectory": "dist/derivation-atlas"
 }
