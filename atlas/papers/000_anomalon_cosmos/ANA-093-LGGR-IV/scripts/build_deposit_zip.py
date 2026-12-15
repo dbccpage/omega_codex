@@ -26,6 +26,8 @@ from pathlib import Path, PurePosixPath
 
 ROOT = Path(__file__).resolve().parent.parent
 MANIFEST = ROOT / "SHA256SUMS"
+# Stable publication id. The archive prefix does not follow a renamed checkout directory.
+PUBLICATION_ID = "ANA-093-LGGR-IV"
 # Fixed timestamp so the archive is byte-reproducible across builds.
 ZIP_DATE = (2026, 10, 15, 12, 0, 0)
 ARCHIVE_NAME = "lggr_iv_finite_presentations_completion_relative_2026-10-15.zip"
@@ -95,7 +97,7 @@ def parse_manifest(
 def build_archive(out: Path, entries: list[tuple[str, str]]) -> None:
     """Write the fixed-order, fixed-metadata public archive."""
     out.parent.mkdir(parents=True, exist_ok=True)
-    prefix = ROOT.name
+    prefix = PUBLICATION_ID
     members = sorted(entries) + [("SHA256SUMS", "")]
     with zipfile.ZipFile(
         out, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9

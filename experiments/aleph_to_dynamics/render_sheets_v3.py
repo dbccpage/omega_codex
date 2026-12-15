@@ -146,14 +146,16 @@ def make_math():
 
 def main():
     pictures=make_pictures();mathsheet=make_math()
+    out = ROOT / '_images' / VERSION
+    out.mkdir(parents=True, exist_ok=True)
     for name,fig in [('picture_sheet',pictures),('math_sheet',mathsheet)]:
-        fig.savefig(ROOT/f'{name}_{VERSION}.png',dpi=160)
-        fig.savefig(ROOT/f'{name}_{VERSION}.svg')
-        fig.savefig(ROOT/f'{name}_{VERSION}.pdf')
-    with PdfPages(ROOT/f'two_sheets_{VERSION}.pdf') as pdf:
+        fig.savefig(out/f'{name}_{VERSION}.png',dpi=160)
+        fig.savefig(out/f'{name}_{VERSION}.svg')
+        fig.savefig(out/f'{name}_{VERSION}.pdf')
+    with PdfPages(out/f'two_sheets_{VERSION}.pdf') as pdf:
         pdf.savefig(pictures);pdf.savefig(mathsheet)
-    (ROOT/f'math_sheet_{VERSION}.md').write_text('# The mathematics and assumptions\n\n'+'\n\n'.join('## '+title+'\n\n'+body for title,body in BLOCKS)+'\n',encoding='utf-8')
-    (ROOT/f'panel_captions_{VERSION}.md').write_text('# Picture-sheet captions\n\n| Strip | Left | Middle | Right |\n|---|---|---|---|\n'+'\n'.join('| '+str(i+1)+' | '+' | '.join(c.replace('\n',' ') for c in row)+' |' for i,row in enumerate(CAPS))+'\n',encoding='utf-8')
+    (out/f'math_sheet_{VERSION}.md').write_text('# The mathematics and assumptions\n\n'+'\n\n'.join('## '+title+'\n\n'+body for title,body in BLOCKS)+'\n',encoding='utf-8')
+    (out/f'panel_captions_{VERSION}.md').write_text('# Picture-sheet captions\n\n| Strip | Left | Middle | Right |\n|---|---|---|---|\n'+'\n'.join('| '+str(i+1)+' | '+' | '.join(c.replace('\n',' ') for c in row)+' |' for i,row in enumerate(CAPS))+'\n',encoding='utf-8')
     plt.close('all')
     print(f'Wrote two A3 sheets, PNG/SVG/PDF, version {VERSION}')
 

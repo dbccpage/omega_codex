@@ -1,5 +1,5 @@
 paper_id: lggr_iii_epk_gtla_overlay
-version: 1.5.2
+version: 1.5.3
 date: 2026-10-15
 historical_anchor: "dbccpage/19L57G1 tag sealed-derivation-v1, commit 3100c4e"
 claims:
@@ -51,7 +51,7 @@ claims:
     tests: [test_observer_score_and_fixed_observation]
   - id: LGGR3-C12
     lean: LGGR3.fixed_observation_preserves_defect
-    python: fixed_observation_preserves_defect
+    python: fixed_verdicts_preserve_defect; fixed_observation_preserves_defect
     tests: [test_mutation_12_changed_observation_then_fixed_recovery]
   - id: LGGR3-C13
     lean_status: PROSE_SCOPE_FENCE

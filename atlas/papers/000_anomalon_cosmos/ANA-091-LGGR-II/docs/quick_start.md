@@ -1,7 +1,7 @@
 # Reproduction guide
 
 **Date:** 2026-10-15\
-**Version:** 1.3.1
+**Version:** 1.3.2
 
 Run every command from the package root unless the command changes directory.
 

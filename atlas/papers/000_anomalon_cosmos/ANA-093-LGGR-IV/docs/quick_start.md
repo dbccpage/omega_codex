@@ -1,7 +1,7 @@
 # Quick Start and Reproduction Guide — LGGR IV
 
 **Date:** 2026-10-15  
-**Version:** 0.1.1  
+**Version:** 0.2.0  
 
 All commands should be executed from the package root.
 

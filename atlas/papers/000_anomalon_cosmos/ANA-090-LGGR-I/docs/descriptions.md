@@ -8,7 +8,7 @@ Local Green, Global Red I develops a finite, auditable calculus for a recurring 
 
 The analysis derives a residual-corrected composition identity, separates evaluator mismatch from weight mismatch, characterizes cancellation and information loss in aggregate dashboards, and gives conditional treatments of proposal-weighted paths and Product-of-Experts versus Mixture-of-Experts aggregation. A prospective falsification protocol explains how the framework could be tested on multi-step agent benchmarks.
 
-The contribution is deliberately scoped: the theorems are finite or conditional, the examples are finite synthetic fixtures, and no benchmark-performance or deployment-reliability result is claimed. Version 1.2.4 is a corrected and expanded republication in the existing Zenodo version lineage. Reproducibility materials and the authoritative file inventory are documented in the accompanying README and manifest.
+The contribution is deliberately scoped: the theorems are finite or conditional, the examples are finite synthetic fixtures, and no benchmark-performance or deployment-reliability result is claimed. Version 1.2.5 revises the manuscript and claim boundaries in the existing Zenodo version lineage and does not assign a new DOI. Version 1.2.4 remains the historical Zenodo record. Reproducibility materials and the authoritative file inventory are documented in the accompanying README and manifest.
 
 ## Why This Matters
 
@@ -59,4 +59,4 @@ Build Lean 4 formal proofs:
 - Zenodo DOI: 10.5281/zenodo.22881911
 - Zenodo Record: https://zenodo.org/records/22881911
 - Lineage DOI: 10.5281/zenodo.20675803 (previous version record v0.2)
-- Canonical Paper: Local Green, Global Red I: Evaluated Path Kernels for Composed Agent Reliability (Version 1.2.4, 2026-10-15)
+- Canonical Paper: Local Green, Global Red I: Evaluated Path Kernels for Composed Agent Reliability (Version 1.2.5, 2026-10-15; DOI records 1.2.4)

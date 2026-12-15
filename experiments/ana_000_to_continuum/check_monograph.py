@@ -13,7 +13,7 @@ from urllib.parse import unquote
 
 
 BOOK = Path(__file__).resolve().parent
-ROOT = BOOK.parents[2]
+ROOT = BOOK.parents[1]
 PAPER = BOOK / "paper.md"
 LEDGER = BOOK / "paper_claim_ledger.md"
 CHAPTERS = {"witness", "refinement", "threads", "owe-10", "pontryagin", "answer-gap", "applications"}
@@ -63,6 +63,9 @@ def local_file(base, relative):
 
 
 def read_inventory():
+    """Historical. derivation_review_inventory.md is not in this package.
+    main does not call this function.
+    """
     inventory = {}
     tier = None
     # The dated document records Windows links. Use only the path following its source checkout.
@@ -80,6 +83,9 @@ def read_inventory():
 
 
 def check_index(snapshot):
+    """Historical. source_review.tsv is not in this package.
+    main does not call this function.
+    """
     with (ROOT / "dag/derivation_layout.tsv").open(encoding="utf-8", newline="") as source:
         moves = {r["previous_path"]: r["current_path"] for r in csv.DictReader(source, delimiter="\t")}
     inventory = {}
@@ -227,7 +233,7 @@ def check_graph(ledger, graph, claims):
             artifact = nodes[second]["artifacts"]
             name = third.strip("`")
             rel = artifact["receipt_json"]
-            require(name in artifact["lean_theorems"] and cells[4] == f"[Receipt](../../../{rel})",
+            require(name in artifact["lean_theorems"] and cells[4] == f"[Receipt](../../{rel})",
                     f"Declaration or receipt differs: {second} {name}")
             if rel not in receipts:
                 receipt = json.loads(local_file(ROOT, rel).read_text(encoding="utf-8"))

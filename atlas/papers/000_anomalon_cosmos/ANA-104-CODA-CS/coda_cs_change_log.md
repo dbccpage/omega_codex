@@ -1,3 +1,11 @@
+## 2026-12-15 — Aleph alignment fence
+
+AuthorityEffect: None.
+
+Source prose was aligned with ANA-666 One and with `fm/lean/Aleph`. No `Aleph.CODA` module was added. The deposited PDF, TeX, and checksum manifests were not regenerated. Those historical checksums no longer match this source. Candidate crosswalk rows are not `EXACT`. Declarations cited here were opened and not recompiled.
+
+FiberDescent refinement owners and FutureEq are cited and not rebuilt. CS-T5 is labeled an operational boundary.
+
 ## 2026-09-28 — v1.2.0 Release Update & Harmonization
 
 - Bumped package software version to `1.2.0` and manuscript version to `v1.2` across `pyproject.toml`, `CITATION.cff`, `zenodo_metadata.json`, `lean4/lakefile.lean`, `docs/claim_code_map.yaml`, `docs/lean_claim_map.md`, and `coda_cs_claim_ledger.md`.

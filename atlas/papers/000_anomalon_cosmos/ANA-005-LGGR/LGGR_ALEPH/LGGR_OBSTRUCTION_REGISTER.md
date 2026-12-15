@@ -32,3 +32,13 @@
    Δ=±1, Classical.choice in 14/44 deposited axiom reports vs claimed
    {propext, Quot.sound}; root README stale (seven volumes, broken links);
    coupled tallies transposed manuscript vs replay (Vol V).
+
+## Open questions remain the obligation list
+
+The outstanding mathematical obligations are [LGGR_OPEN_QUESTIONS.md](LGGR_OPEN_QUESTIONS.md). This section points there. It does not close them.
+
+On 2026-12-15 the Volume VI–VIII manuscripts were present under `ANA-095-LGGR-VI`, `ANA-096-LGGR-VII`, and `ANA-097-LGGR-VIII`. [LGGR_VERIFICATION_RECEIPT.md](LGGR_VERIFICATION_RECEIPT.md) still says those claims were not verified. A located file is not a discharge. Items 2 and 3 above stay as the historical record of the fetch stop.
+
+The ANA-005 README no longer says there are seven volumes, and its manuscript links no longer point at missing local package directories. That corrects the navigation sentence in item 8. It does not fill the mathematical obstructions in items 1–7, and it does not re-audit the other source defects in item 8.
+
+`PairwiseGlobalObstruction` was located at `fm/lean/Aleph/0.4.1.13.9.PairwiseGlobalObstruction.lean`. The action-selection formulation was not added. The audit is in [paper_change_log.md](../paper_change_log.md).

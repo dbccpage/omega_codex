@@ -2,7 +2,7 @@
 
 **AuthorityEffect:** None.
 
-Indexes the mainline and byte-preserved Rust suites referenced by [`../../paper.md`](../../paper.md) and [`../../paper_claim_ledger.md`](../../paper_claim_ledger.md) (`GR-01`, `GR-05`, `GR-06`). Executable crates live under root `code/rust/` (no duplicate crate in `experiments/chalmers/`); Reunion test sources stay byte-preserved under [`../../sources/gerunds_reunion_astra/code/rust/tests/`](../../sources/gerunds_reunion_astra/code/rust/tests/README.md).
+Indexes the mainline and byte-preserved Rust suites referenced by [`../../paper.md`](../../paper.md) and [`../../paper_claim_ledger.md`](../../paper_claim_ledger.md) (`GR-01`, `GR-05`, `GR-06`). Executable crates live under root `code/rust/` (no duplicate crate in `experiments/ana_000_to_chalmers/`); Reunion test sources stay byte-preserved under [`../../sources/gerunds_reunion_astra/code/rust/tests/`](../../sources/gerunds_reunion_astra/code/rust/tests/README.md).
 
 ---
 

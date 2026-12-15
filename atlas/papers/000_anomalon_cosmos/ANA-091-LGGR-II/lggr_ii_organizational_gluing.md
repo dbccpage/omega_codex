@@ -1,12 +1,12 @@
 ---
 title: "Local Green, Global Red II: Organizational Evaluator Gluing"
 author: "Jeremy H. Carroll"
-version: "1.3.1"
+version: "1.3.2"
 paper-id: "LGGR II"
 doi: "10.5281/zenodo.22882042 (lineage: 10.5281/zenodo.20674787)"
 date: |
   **Date:** 2026-10-15\
-  **Version:** 1.3.1\
+  **Version:** 1.3.2\
 abstract: |
   Local checks need not compose into a global check. We study this gap in a
   finite Boolean model with local evaluators, a global evaluator, and their
@@ -14,8 +14,10 @@ abstract: |
   configuration. A weak representation that recovers the global verdict does
   not imply evaluator factorization, while product sufficiency—requiring the
   recovered global coordinate to equal the local-pass product—is equivalent to
-  factorization. We separate this arithmetic from three declared governance
-  prerequisites and formalize the carrier obstruction: a global evaluator
+  factorization. Agreement of the local product with the global verdict is
+  not, by itself, a passing outcome. We separate this arithmetic from three
+  declared governance prerequisites and formalize the carrier obstruction: a
+  global evaluator
   varying inside a local carrier class cannot factor through the corresponding
   quotient, formalizing the standard requirement that functions descending to
   equivalence classes respect their identifications. Lean 4 checks the finite
@@ -68,7 +70,11 @@ The four Boolean inputs have distinct readings:
 - \((E_G,L)=(1,1)\) gives \(\Delta_E=0\): agreement at success.
 
 - \((E_G,L)=(1,0)\) gives \(\Delta_E=1\): a global pass despite a
-  local failure.
+  local failure. This value means only \(E_G=1\) and \(L=0\).
+
+The implementation name for \(\Delta_E=1\) is positive gluing defect. A
+compatibility alias may still spell the same integer. That alias does not
+interpret the value.
 
 Thus zero defect means agreement, not success. This small distinction prevents
 the phrase “global green” from silently replacing the equation
@@ -129,10 +135,27 @@ R_3=E_1E_2 \quad\Longleftrightarrow\quad E_G=E_1E_2.
 The Python census evaluates this equivalence on every 8-bit Boolean boundary.
 Lean evidence: claim-ledger row **M4**.
 
+Four readings stay distinct. Weak recovery, used by Proposition 2 and by
+**M4**, says only that the third coordinate of \(R\) equals \(E_G\).
+Representational sufficiency is the stronger statement that some decoder
+exists. In `fm/lean/Aleph/0.0.0.0.3.Obstruction.lean`,
+`Aleph.Obstruction.Factors` is the existence of a map \(d\) such that
+\(d(\pi(a))\) equals the demand at every source element. Product sufficiency,
+already stated above, requires the recovered global coordinate to equal the
+local product; under weak recovery that is evaluator factorization (**M4**).
+Carrier obstruction is the statement that equal reports and unequal demands
+cannot have such a decoder. The same Lean file defines `O` by
+\(\pi(a)=\pi(b)\) and unequal demands, and `O_blocks_factors` concludes that
+`Factors` fails. This package does not import Aleph, so those names are
+citations of declarations that were read. They are not a reduction checked
+inside this Lean project. **M3** and **M4** remain the Boolean statements of
+this paper.
+
 ### 2.3 Zero defect can be uninformative
 
-On a finite sample of traces, call a detector *product-collapsing* when its
-complete local product copies the global evaluator:
+On a finite nonempty sample, call the observation *product agreement* when
+the complete local product equals the global evaluator on every sampled
+trace:
 
 \[
 L(x)=E_G(x)\ \text{for every sampled }x
@@ -140,14 +163,22 @@ L(x)=E_G(x)\ \text{for every sampled }x
 \Delta_E(x)=0\ \text{on the sample}.
 \]
 
-A detector can therefore report agreement by construction. Copying \(E_G\)
-into only one local validator is not enough: if another validator fails on a
-trace where \(E_G=1\), then the complete product is zero and the premise above
-fails. Conversely, a copied validator together with passing peer validators
-does make the product equal \(E_G\). The Lean theorem recorded in row **M7**
-checks the product identity and its all-other-pass specialization. The Python
-audit checks the complete product on the supplied nonempty sample, including
-the failing-peer counterexample.
+That observation does not reveal provenance. Model A sets \(E_1=E_G\) and
+\(E_2=1\). Model B, on \(\{0,1\}\times\{0,1\}\), sets \(E_1=a\), \(E_2=b\),
+and \(E_G=a\wedge b\). Both models agree on their samples. Identical verdicts
+do not show whether one evaluator was copied from another. Collapse would be
+a separate structural claim, and this observation does not make it.
+
+Copying \(E_G\) into only one local validator is not enough for the
+observation: if another validator fails on a trace where \(E_G=1\), then the
+complete product is zero and the premise above fails. Conversely, a copied
+validator together with passing peer validators does make the product equal
+\(E_G\). The Lean theorem recorded in row **M7** checks the product identity
+and its all-other-pass specialization. The Python method
+`observed_product_agreement` checks the complete product on the supplied
+nonempty sample, including the failing-peer counterexample. The older name
+`is_aligned_validator_collapsing` is a compatibility alias and does not
+establish collapse.
 
 Zero defect also occurs when \(E_G=L=0\), so it cannot by itself certify a
 passing outcome. Lean checks the counterexample recorded in row **M6**.
@@ -242,17 +273,58 @@ The package defines governance readiness as their conjunction:
 G=G_{\mathrm{rep}}\wedge G_{\mathrm{auth}}\wedge G_{\mathrm{time}}.
 \]
 
+These flags are supplied assertions. They are not, by themselves, witnesses
+that the owner, the representation, and the time interval belong to the same
+system. Teaching prose calls the conjunction
+`governancePrerequisitesSatisfied`. That name is already an abbreviation of
+`certifiedClosurePossible` in `lean4/01_certified_closure.lean`. The Lean
+definition was not renamed.
+
 The implication \(G\Rightarrow G_{\mathrm{auth}}\) is conjunction elimination,
 with Lean evidence recorded under definition row **D1**. Conversely, an owner
 flag alone does not imply \(G\); Lean supplies explicit assignments with
 \(G_{\mathrm{rep}}=0\) or \(G_{\mathrm{time}}=0\).
 
-For an observed trace, the Python reference implementation calls the boundary
-*checked-closure eligible* exactly when \(\Delta_E=0\) and \(G=1\).
+Three predicates stay separate. *Agreement* means the local product equals
+the global verdict, that is \(\Delta_E=0\). *Governance readiness* is \(G\).
+*Passing agreement* means agreement, governance readiness, and \(E_G=1\).
+Checked agreement, the older phrase for agreement together with \(G\), is not
+a passing outcome. Joint failure \(E_G=L=0\) with all three flags true is
+agreement without passing agreement.
 
-This is a definition. It does not follow from the weak representation of
-Section 2.2, and it does not turn the model into an empirical certification
-procedure.
+| \(L\) | \(E_G\) | \(G\) | agreement | passing agreement |
+| --- | --- | --- | --- | --- |
+| 0 | 0 | 1 | 1 | 0 |
+| 1 | 1 | 1 | 1 | 1 |
+| 1 | 0 | 1 | 0 | 0 |
+| 0 | 1 | 1 | 0 | 0 |
+| 1 | 1 | 0 | 1 | 0 |
+
+The package-local Boolean examples in `lean4/organizational_examples.lean`
+check the first two rows: joint failure is checked agreement and is not
+passing agreement, and the passing row is passing agreement. These definitions
+do not follow from the weak representation of Section 2.2, and they do not
+turn the model into an empirical certification procedure.
+
+### 4.1 Pairwise intersection is not a global repair
+
+The opened owner of pairwise-versus-global obstruction is
+`experiments/ana_000_to_cog_war_asi/lean4/PairwiseGlobalObstruction.lean`.
+Its theorems `pairs_satisfiable`, `singleton_projections_full`, and
+`no_global_assignment` concern Boolean constraints \(a=b\), \(b=c\), and
+\(c\neq a\): each pair has a satisfying assignment, and no assignment
+satisfies all three. ANA-006 claim-ledger row IK-CLM-0217 names those three
+theorems. The action sets below are not that theorem.
+
+As an organizational specialization inside this package, take the action sets
+\(\{a,b\}\), \(\{b,c\}\), and \(\{c,a\}\). Each set is nonempty, each pair
+intersects, and the triple intersection is empty.
+`organizational_joint_repair_example` reports that pattern, and
+`JointRepairExample` in `lean4/organizational_examples.lean` checks the same
+finite pattern on `Fin 3`. Neither is a new foundation, and neither
+authorizes an action. The ANA-004 README describes a related pairwise-overlap
+claim and names a Lean file that was not opened for this repair, so this
+section does not rely on that file.
 
 ![Governance conditions and finite audit matrix](public_export/figure_2_case_studies_defect_matrix.png)
 
@@ -263,8 +335,8 @@ procedure.
 ### 5.1 Python
 
 `code/organizational_gluing_core.py` implements the finite data model, the
-defect arithmetic, governance conjunction, collapse check, diagnostic
-records, and Shapley calculation. Evaluator callbacks accept only exact
+defect arithmetic, governance conjunction, observed product agreement,
+diagnostic records, and Shapley calculation. Evaluator callbacks accept only exact
 Python `bool` values: numeric stand-ins such as `0`, `1`, `0.0`, and `1.0` are
 rejected. Valid verdicts are encoded as integer (0/1) values in defect
 records. Constructors also reject inconsistent records.
@@ -274,7 +346,7 @@ The twelve break-and-recover tests cover nine fault families:
 1. non-Boolean local and global verdicts;
 2. missing ownership or one-sided ownership;
 3. malformed boundary tokens;
-4. a collapsing detector;
+4. an observed-product-agreement check, including a failing peer;
 5. a zero-defect claim without adequacy evidence;
 6. an additive range overflow;
 7. the weak-sufficiency counterexample;
@@ -296,11 +368,14 @@ The nested `lean4/` project builds five paper-facing modules:
 - `03_non_additivity.lean`: defect range, trichotomy, and non-additivity;
 - `04_carrier_boundary_obstruction.lean`: carrier transport and quotient
   obstruction; and
-- `05_detector_adequacy.lean`: collapsing and zero-defect counterexamples.
+- `05_detector_adequacy.lean`: product identity and zero-defect counterexamples.
 
-`check_axioms.lean` names every declaration cited in this paper. The package
-contains no `sorry` or `admit` token. The axiom report is expected to be empty
-except for `Quot.sound` where quotient equality is used.
+`organizational_examples.lean` is imported by the package root. It holds the
+Boolean agreement examples and the `Fin 3` joint-repair specialization. It
+is outside the stored 18-declaration census. `check_axioms.lean` names the
+declarations of rows **M1–M9** and **D1**. The package contains no `sorry`
+or `admit` token in those sources. The stored axiom report is expected to be
+empty except for `Quot.sound` where quotient equality is used.
 
 The compact labels **M1–M9** and **D1** used in the prose resolve to exact,
 fully qualified Lean declarations in the claim ledger and the canonical
@@ -320,7 +395,9 @@ the non-interactive Matplotlib backend.
 
 The paper establishes finite mathematical and implementation claims only. Its
 included scenarios are illustrative Boolean assignments; they are not audits,
-predictions, or findings about any organization.
+predictions, or findings about any organization. Version 1.3.2 does not mint
+a DOI and does not add an authority calculus. Governance flags remain
+supplied assertions.
 
 ## 7. Related work
 

@@ -1,7 +1,7 @@
 # Local Green, Global Red III
 
 This archive accompanies “A finite evaluator overlay across six system
-roles,” version 1.5.2 (2026-10-15).
+roles,” version 1.5.3 (2026-10-15).
 
 The package studies the signed discrepancy
 
@@ -41,10 +41,6 @@ The release verifier checks the manuscript companions, per-module branch
 coverage, notebooks, Lean handles, metadata, PDF identity, checksum manifests,
 deterministic figures, and public archive selection. It does not upload
 anything.
-
-The review files under `docs/rt/` bind an earlier archive hash. They remain
-historical review records; the archive rebuilt from this repair has not been
-separately re-reviewed under that historical snapshot.
 
 ## Teaching notebooks
 
@@ -91,10 +87,16 @@ particular, a zero observed defect is not a general reliability guarantee; a
 task-specific evaluator-adequacy result remains open. See PL-025-6 through
 PL-025-9 in the claim ledger.
 
-An earlier omnibus snapshot is retained outside the public deposit for
-provenance. Its eight notebooks and four figures are byte-preserved in
-`research/legacy_omnibus/`. It is excluded from release evidence and is not
-current claim evidence.
+`research/legacy_omnibus/` and `docs/rt/` are not in this package, and they
+are not local paths in this archive. A search of tracked package trees,
+including commit `bc514db18c3e89eb996f310830e5a048451e6eeb`, found neither
+directory. The version 1.5.0 change log (2026-09-18) is the prose that says
+the earlier omnibus was moved under `research/legacy_omnibus/` with relocation
+hashes, and that historical review records bind an earlier archive hash. That
+note records the DOI lineage `10.5281/zenodo.20675954` and says upload of the
+repaired archive was pending. `zenodo_metadata.json` in this package does not
+assert an upload. Those directories are excluded from release evidence and
+are not current claim evidence.
 
 ## License
 

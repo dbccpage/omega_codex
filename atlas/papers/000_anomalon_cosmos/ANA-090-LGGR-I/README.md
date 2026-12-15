@@ -4,8 +4,14 @@
 
 Jeremy H. Carroll
 
-Republication version 1.2.4 — 2026-10-15
-Zenodo DOI: [10.5281/zenodo.22881911](https://zenodo.org/records/22881911) (lineage / previous version: [10.5281/zenodo.20675803](https://doi.org/10.5281/zenodo.20675803)).
+Text version 1.2.5 — 2026-10-15.
+Zenodo DOI: [10.5281/zenodo.22881911](https://zenodo.org/records/22881911) records version 1.2.4 and is not a new DOI for 1.2.5. Lineage / previous version: [10.5281/zenodo.20675803](https://doi.org/10.5281/zenodo.20675803).
+
+The 1.2.4 pin list is preserved byte-for-byte at
+`docs/historical/SHA256SUMS-1.2.4`. That list pins `.gitignore` and
+`lean4/.gitignore`. Those files are absent from this tree, and their bytes
+were not recovered, so the 1.2.5 manifest drops those two entries instead of
+replacing them. The PDF and TeX were not regenerated.
 
 This package studies a finite and directly testable failure mode in composed
 systems: two local validators can pass while the end-to-end validator fails.
@@ -96,8 +102,8 @@ and release tooling are Apache 2.0 (LICENSE-CODE).
       title   = {Local Green, Global Red I: Evaluated Path Kernels for
                  Composed Agent Reliability},
       year    = {2026},
-      version = {1.2.4},
+      version = {1.2.5},
       doi     = {10.5281/zenodo.22881911},
       url     = {https://zenodo.org/records/22881911},
-      note    = {Zenodo version lineage 10.5281/zenodo.20675803}
+      note    = {DOI records version 1.2.4; this text does not assign a new DOI. Zenodo version lineage 10.5281/zenodo.20675803}
     }

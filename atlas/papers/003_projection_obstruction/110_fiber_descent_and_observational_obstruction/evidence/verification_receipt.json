@@ -1,0 +1,123 @@
+{
+  "source_commit": "bc514db18c3e89eb996f310830e5a048451e6eeb",
+  "authority_effect": "None",
+  "genesis_effect": "None",
+  "paper": "atlas/papers/003_projection_obstruction/110_fiber_descent_and_observational_obstruction/paper.md",
+  "toolchains": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr 8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "pytest": "8.3.5",
+    "lean": "4.33.0",
+    "lean_commit": "d8b18978322de05a8f3dba51ef03cf5461676c17",
+    "lean_binary": "C:\\Users\\a343o\\source\\repos\\.elan\\toolchains\\leanprover--lean4---v4.33.0\\bin\\lean.exe",
+    "repo_lean_toolchain": "leanprover/lean4:v4.33.0",
+    "lean_path": "C:\\Users\\a343o\\.grok\\worktrees\\repos-omega-codex-1\\grokone\\.lake\\build\\lib\\lean"
+  },
+  "commands": [
+    {
+      "command": "py -3.12 -m pytest atlas/papers/003_projection_obstruction/110_fiber_descent_and_observational_obstruction/code/test_fiber_descent.py atlas/papers/003_projection_obstruction/110_fiber_descent_and_observational_obstruction/code/test_indefinite_metric.py atlas/papers/003_projection_obstruction/110_fiber_descent_and_observational_obstruction/code/test_stop_bit_machines.py -q --tb=no",
+      "exit_code": 0,
+      "result": "16 passed in 0.83s",
+      "note": "Final run after the manuscript and simulator were in place. An earlier run of the same three modules also exited 0 with 16 passed. pytest printed an unrelated asyncio fixture-scope warning."
+    },
+    {
+      "command": "lean atlas/papers/003_projection_obstruction/110_fiber_descent_and_observational_obstruction/lean4/FiberDescentExamples.lean",
+      "exit_code": 0,
+      "environment": "LEAN_PATH set to the repo .lake/build/lib/lean oleans. fm/lean sources were not rebuilt and were not modified.",
+      "result": "Imports of Aleph.Obstruction, Aleph.Discovery.TransformationDescent, and Aleph.Discovery.FiberDescent resolved. No sorry, no warning, no new axiom."
+    }
+  ],
+  "enumeration": {
+    "self_maps": 256,
+    "sections": 4,
+    "boolean_self_maps": 4,
+    "descending_self_maps": 64,
+    "law_matches_descended_map": true,
+    "sections_agree_on_descent": true,
+    "selected_composition_for_every_inner_map_iff_fiber_law": true,
+    "executed_in": "code/test_fiber_descent.py::test_enumerate_256_maps_and_four_sections"
+  },
+  "machine_replay": {
+    "default_depth": 64,
+    "primary_machines": ["b_c", "b_r", "b_z", "b_p"],
+    "silent_cycle_retained": true,
+    "delayed_halt_horizons": {"h_2": 0, "h_4": 1},
+    "original_validation_and_mutation_tests_retained": true
+  },
+  "axiom_footprints": {
+    "hiddenToggle_adequate": [],
+    "hiddenToggle_descends_explicit": [],
+    "hiddenToggle_descent_iff": ["propext", "Classical.choice", "Quot.sound"],
+    "hiddenLeak_obstruction": [],
+    "hiddenLeak_no_descent": [],
+    "hiddenToggle_escapes": [],
+    "selected_independent_of_adequate": [],
+    "visibleToggle_adequate": [],
+    "visibleToggle_selected_composes": [],
+    "quarterTurn_selected_constant": [],
+    "quarterTurn_square_selected": [],
+    "quarterTurn_selected_not_compose": [],
+    "composition_all_inner_implies_adequate": [],
+    "hiddenLeak_square_agrees_on_standard_section": [],
+    "nullSection_recovers": ["propext"],
+    "null_form_eq_report": ["propext"],
+    "no_orthogonal_null_section": ["propext"],
+    "nonnullSection_horizontal": ["propext"],
+    "null_sum_misses_axis": ["propext"],
+    "axis_intersection": ["propext"],
+    "stopBit_blocked": [],
+    "encode_factors": [],
+    "four_values_need_more_than_three": ["propext"],
+    "overrefined_not_kernel": ["propext"],
+    "empty_source_singleton_unique": ["Quot.sound"],
+    "unrealized_mark_not_unique": [],
+    "productive_invariant": ["propext"],
+    "silent_invariant": ["propext"],
+    "silent_tape_differs": ["propext"],
+    "delayed_not_halted_at_two": ["propext"],
+    "delayed_halted_at_four": ["propext"]
+  },
+  "import_notes": {
+    "compiled_imports": [
+      "Aleph.«0.0.0.0.3.Obstruction»",
+      "Aleph.«0.2.3.1.1.TransformationDescent»",
+      "Aleph.«0.2.3.1.3.FiberDescent»"
+    ],
+    "blocker": null,
+    "not_imported": [
+      "WitnessedDifference.Descent was read from source. The example uses Aleph.Discovery.TransformationDescent.projected_comp instead of section_factorization_iff.",
+      "Aleph.«0.2.4.14.0.JointReportStopping» has no olean under .lake/build/lib/lean. Its statements are joint-report repetition, not the stop-bit obstruction, so it was not imported.",
+      "Aleph.«0.6.4.1.1.StoppingDisclosure» is a disclosure-regret development and was not imported.",
+      "No indefinite-form owner was found, so the integer identities are proved in the example file rather than applied from Aleph."
+    ]
+  },
+  "correspondence": {
+    "sections_1_to_4": "code/fiber_descent.py and the Bool examples in lean4/FiberDescentExamples.lean",
+    "section_5": "code/indefinite_metric.py and the Int bilinear examples",
+    "sections_6_to_8": "code/stop_bit_machines.py; Lean Disposition is an abstract report fixture and StageConfig is a separate induction",
+    "section_9": "paper.md synthesis only"
+  },
+  "source_blobs": {
+    "110_set_theoretic_fiber_descent/README.md": "9a1d30d020141fe2c71a2fbdb46a7d3890edd080",
+    "110_set_theoretic_fiber_descent/set_theoretic_fiber_descent.md": "0ae319faac9527736734d05b4f4717d926078ffd",
+    "120_indefinite_metric_split/README.md": "dd7d04b673a682d4f4c5965dab28c86f5b32b72e",
+    "120_indefinite_metric_split/indefinite_metric_split.md": "922bd7735adde3e7e2621bcea9157d24bef7cc2a",
+    "130_stop_bit_fiber_collisions/README.md": "a9b66b058d676049e291f668358afe18a8ddb31c",
+    "130_stop_bit_fiber_collisions/stop_bit_fiber_collisions.md": "a613961b261d36f610c860329ded787b0a0bca94",
+    "130_stop_bit_fiber_collisions/code/stop_bit_machines.py": "8172a78a543a6ee295dfa9007d73cc8892bd3d89",
+    "130_stop_bit_fiber_collisions/code/test_stop_bit_machines.py": "3ab244bf5654e275783a074ac9d1b850b0a1661e"
+  },
+  "deliverable_blobs": {
+    "README.md": "f4354a84a453c695bcb851fa6d4d8223c87c390f",
+    "paper.md": "42aa00c68e79ce10cf690441ac442038d946c19b",
+    "paper_claim_ledger.md": "7e753df4087d0044a346d7bc73ee7fe056572d20",
+    "paper_change_log.md": "c41ac09cea7078112152b3f950f86cf846a1663f",
+    "source_provenance.json": "409841d5ea6e483945652a5777c74e528aa07670",
+    "code/fiber_descent.py": "4aba3593d31b955771199a8b54e8e83c4901de23",
+    "code/indefinite_metric.py": "57bee13734afb4869d03bc697d6e9cb2591a9a9f",
+    "code/stop_bit_machines.py": "bba64d0ac7ded4dfe9f23a29dd30eb16f0a459b4",
+    "code/test_fiber_descent.py": "65d6387c5a8c7b75e926dd537e5724e3d65ceee7",
+    "code/test_indefinite_metric.py": "201b4d5ebe72215220d16ab831da7262e30a3e32",
+    "code/test_stop_bit_machines.py": "aa968f457c57e507055aa80e55cf48df22838aff",
+    "lean4/FiberDescentExamples.lean": "36b9aecb299eb1ea300f93cce14adeebe2333a66"
+  }
+}

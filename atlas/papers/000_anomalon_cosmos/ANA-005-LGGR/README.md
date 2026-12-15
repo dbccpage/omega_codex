@@ -1,78 +1,63 @@
-# Local Green, Global Red foundational series
+# ANA-005 — Local Green, Global Red
 
-AuthorityEffect: None.
+**AuthorityEffect:** None.
 
-The seven volumes study when local observations or verdicts fail to determine a
-specified global question. Start with the
-[manuscript and implementation index](local_green_global_red_monograph_index.md)
-for theorem names, assumptions, WDP connections, and formalization limits.
+ANA-005 is the foundational account of one failure: local sufficiency does not establish global sufficiency. A local pass, a finite-stage solution, a known repair cost, or a green pairwise check can all leave the global question red. The eight volumes in `ANA-090`–`ANA-097` extend that account. They are not prerequisites for it.
+
+The consolidated manuscript is [paper.md](paper.md). The question tower and the structure boundary are stated there. The longer spine is [LGGR_MATHEMATICAL_CORE.md](LGGR_ALEPH/LGGR_MATHEMATICAL_CORE.md). The ownership map is [LGGR_ALEPH_INTEGRATION.md](LGGR_ALEPH/LGGR_ALEPH_INTEGRATION.md). Claims and this pass are recorded in [paper_claim_ledger.md](paper_claim_ledger.md) and [paper_change_log.md](paper_change_log.md).
+
+Volume IX is the [consolidated distinction, composition, and repair manuscript](../ANA-098-LGGR-IX/paper.md), adapted from this foundational account. The original remains available as provenance.
+
+The reading index is [local_green_global_red_monograph_index.md](local_green_global_red_monograph_index.md). It points at the nine manuscripts below. It is not a certification of those deposits.
 
 ## Reading order
 
-| Volume | Main result and scope |
+The eight prior volumes were present in the source checkout; Volume IX is the editorial deposit from this account. Each link is the file that was checked. Replay commands live in each volume's own README. This page does not recertify them.
+
+| Volume | Manuscript | What the volume adds |
+| --- | --- | --- |
+| [I](../ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md) | Evaluated Path Kernels for Composed Agent Reliability | Boolean evaluator defects, conditional composition, and carrier collisions. |
+| [II](../ANA-091-LGGR-II/lggr_ii_organizational_gluing.md) | Organizational Evaluator Gluing | Boundary sufficiency, quotient obstructions, and separately declared closure conditions. |
+| [III](../ANA-092-LGGR-III/lggr_iii_epk_gtla_overlay.md) | A finite evaluator overlay across six system roles | The same finite evaluator calculus across six role profiles. |
+| [IV](../ANA-093-LGGR-IV/lggr_iv_finite_presentations_completion_relative.md) | Finite-Stage Solvability and Completion-Relative Obstruction | Finite-stage solutions, compatible threads, and the extra obligation of descent. |
+| [V](../ANA-094-LGGR-V/lggr_v_local_green_global_red.md) | Detection and Recovery in Finite Linear Evaluation Models | Hidden raw defects, soundness on realizable defects, and separate distance-to-repair examples. |
+| [VI](../ANA-095-LGGR-VI/lggr_vi_nonlinear_aggregation_and_adjoint_probing.md) | Blind Spots Under Nonlinear Aggregation and Adjoint Probing | Postprocessing preserves blind spots; rational Gram and full sign-cube identities. |
+| [VII](../ANA-096-LGGR-VII/lggr_vii_projection_residuals_and_witness_composition.md) | Positive-Extension Projection Residuals, Observer-Fiber Minimax Floors, and Witnessed Composition | Projection residuals, observer-fiber minimax floors, and witnessed transition composition. |
+| [VIII](../ANA-097-LGGR-VIII/lggr_viii_online_streaming_discovery_and_runtime_gluing.md) | Online Streaming Discovery, Prefix Admissibility, and Runtime Gluing | Streaming collision, prefix admissibility, and runtime cycle closure. |
+| [IX](../ANA-098-LGGR-IX/paper.md) | Distinction, Composition, and the Cost of Repair | The obstruction tower and the binary chord-square repair and observation calculus. |
+
+The titles in the table are the titles carried by those files: Volume II and Volume V from their YAML title or subtitle, and the others from the manuscript heading that names the subject. The index keeps the 2026-10-24 series titles beside the same links.
+
+In I–III, $\Delta_E = E_g - \prod_i E_i$ lies in $\{-1,0,1\}$. The value $-1$ means local green and global red. Zero means agreement, which can include joint rejection. In V–VI, all-green means zero observed defect scores. These conventions should not be interchanged.
+
+III's roles are finite obstruction, foundations, representation, observer, continuum shadow, and action alignment. Its proofs do not establish anti-collusion or truth-telling payoff dominance. IV separates classical completion theorems from its finite Lean results. V separates raw inconsistency from repair distance. VI's Gram operator remains blind on the original kernel.
+
+The previous reading-order table stopped at Volume VII and linked `lggr_i_evaluated_path_kernels/` and the other local package directories. Those directories are not in `ANA-005-LGGR`. The nine rows above replace that table.
+
+## Where ANA-005 sits
+
+This is a proposed conceptual reading order. It is not a Lean import DAG, and it is not a claim about what `fm/lean/Aleph` imports.
+
+| Level | Central concern |
 | --- | --- |
-| [I: Evaluated path kernels](lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md) | Boolean evaluator defects, conditional composition, and carrier collisions. |
-| [II: Organizational gluing](lggr_ii_organizational_gluing/lggr_ii_organizational_gluing.md) | Boundary sufficiency, quotient obstructions, and separately declared closure conditions. |
-| [III: Six-role overlay](lggr_iii_epk_gtla_overlay/lggr_iii_epk_gtla_overlay.md) | The same finite evaluator calculus across six mathematical role profiles. |
-| [IV: Completion-relative obstruction](lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative.md) | Finite-stage solutions, compatible threads, and the extra obligation of descent to the original carrier. |
-| [V: Finite no-recovery](lggr_v_local_green_global_red/lggr_v_local_green_global_red.md) | Hidden raw defects, soundness on realizable defects, and separate distance-to-repair examples. |
-| [VI: Aggregation and probing](lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing.md) | Postprocessing preserves blind spots; rational Gram and full sign-cube identities. |
-| [VII: Projection residuals and witness composition](lggr_vii_projection_residuals_and_witness_composition/lggr_vii_projection_residuals_and_witness_composition.md) | Positive-extension projection residuals, observer-fiber minimax error floors, $CF$ vs. $N_{\min}$ separation, and witnessed transition composition. |
+| [ANA-000 — Pre-Genesis](../ANA-000-PREGEN/paper.md) | Admission of a witnessed distinction |
+| [ANA-001 — S(n)](../ANA-001-SN/paper.md) | Capacity to express distinctions |
+| [ANA-002 — MSS-n](../ANA-002-MSSN/paper.md) | Minimal sufficient structures |
+| [ANA-003 — Genesis](../ANA-003-GEN/paper.md) | Construction of structure |
+| [ANA-004 — WDP](../ANA-004-WDP/witnessed_difference_programme.md) | Witnessed obstruction |
+| **ANA-005 — LGGR** | **Failure of local sufficiency to establish global sufficiency** |
+| [ANA-006 — COGOPS](../ANA-006-COGOPS/README.md) | Consequences for reasoning and institutions |
+| [ANA-007 — FIN-OBS-CALC](../ANA-007-FIN-OBS-CALC/README.md) | Quantitative diagnosis and repair |
+| [ANA-008 — PROJ-OBS](../ANA-008-PROJ-OBS/README.md) | Projection, descent, and residuals |
 
-In I–III, $\Delta_E=E_g-\prod_iE_i$ lies in $\{-1,0,1\}$.
-The value $-1$ means local green/global red; zero means agreement and can include
-joint rejection. In V–VI, all-green instead means zero observed defect scores.
-These conventions should not be interchanged.
+## Owners that were checked
 
-III's roles are finite obstruction, foundations, representation, observer,
-continuum shadow, and action alignment. Its proofs do not establish
-anti-collusion or truth-telling payoff dominance. IV separates classical
-completion theorems from its finite Lean results. V separates raw inconsistency
-from repair distance. VI's Gram operator remains blind on the original kernel.
+The [WDP manuscript](../ANA-004-WDP/witnessed_difference_programme.md) is the file in this checkout. Section 10.6, Appendix T, §§14.3–14.4, Chapter 11, §16.7, Appendix J, §17.1, §17.8, and §19.1 are headings in that file. The index states which LGGR connection each of those passages is being asked to carry. The old path `000_witnessed_difference_programme/witnessed_difference_programme.md` is unresolved.
 
-## WDP and native owners
+The historical Rust links `omega_engine/crates_rs/omega_local_green_global_red_lggr/Cargo.toml`, `omega_engine/crates_rs/omega_wdp/src/lib.rs`, and `omega_engine/crates_rs/omega_category_theory/src/lib.rs` are unresolved. The name `omega_epk` is not the package name in the confirmed manifest.
 
-[WDP](../000_witnessed_difference_programme/witnessed_difference_programme.md)
-§10.6 directly connects LGGR V to observer completion; Appendix T allows
-realization and repair images to differ. §§14.3–14.4 connect report sufficiency
-to the kernel results, and §17.1 connects finite path sums to conditional
-composition. The index states the premises of these connections.
+The confirmed crates are [local_green_global_red_lggr](../../../../src/omega_engine/local_green_global_red_lggr/Cargo.toml), [wdp](../../../../src/omega_engine/wdp/lib.rs), and [category_theory](../../../../src/omega_engine/category_theory/lib.rs). A crate on disk is not evidence that an application calls it.
 
-The Rust package is
-[`omega_epk`](../../../../../omega_engine/crates_rs/omega_local_green_global_red_lggr/Cargo.toml).
-Its source directory is `omega_engine/crates_rs/omega_local_green_global_red_lggr`.
-[`omega_wdp`](../../../../../omega_engine/crates_rs/omega_wdp/src/lib.rs)
-and [`omega_category_theory`](../../../../../omega_engine/crates_rs/omega_category_theory/src/lib.rs)
-are related owners. Application integration must be checked at the actual call
-site; the existence of a crate does not establish that connection.
+[lggr_controls.py](LGGR_ALEPH/lggr_controls.py) remains the compact regression suite. [LGGR_VERIFICATION_RECEIPT.md](LGGR_ALEPH/LGGR_VERIFICATION_RECEIPT.md) is historical evidence. Neither was re-run for this rewrite. `Muse001LggrCore.lean`, `Muse002Correspondence.lean`, and `Muse003Criterion.lean` stay historical reconstructions. They are not canonical owners.
 
-## Focused local reproduction
-
-Use Python 3.12 with each volume's declared dependencies. Run one row at a time,
-from that volume's directory. These are selected regressions, not a full release
-verification or a proof of all manuscript claims.
-
-| Volume | Command |
-| --- | --- |
-| I | `python -m pytest -o addopts='' code/tests/test_finite_theorem_witnesses.py code/tests/test_carrier_kernel_census.py` |
-| II | `python -m pytest -o addopts='' code/tests/test_organizational_gluing_core.py` |
-| III | `python -m pytest -o addopts='' code/tests/test_epk_gtla_overlay_core.py` |
-| IV | `python -m pytest -o addopts='' code/tests/test_finite_chain_and_overlap.py code/tests/test_lggr_iv_core.py` |
-| V | `python -m pytest -o addopts='' code/test_lgr_replay.py code/test_exact_obstruction.py` |
-| VI | `python -m pytest -o addopts='' code/tests/test_lggr_vi_core.py` |
-| VII | `python -m unittest discover -s code/tests -v` |
-
-Lean reproduction requires the toolchain in each `lean4/lean-toolchain`, its
-`lakefile.lean` targets, and any pinned dependencies. I–IV currently pin Lean
-4.33.1; V–VI pin 4.34.0-rc1. A run on another compiler must be reported separately.
-A declaration's presence is not a successful build receipt. General cofiltered
-compactness and Mittag-Leffler results in IV are not proved by its finite-chain
-Lean module.
-
-Each volume owns its package verification script and manifests. Check that
-script's actual options and execution scope before a release replay; this guide
-does not instruct simultaneous or unbounded test sweeps. The series index and
-this guide sit outside the six individual deposit directories. Updating these
-navigation files does not regenerate or recertify their historical archives.
-
-The [proposal fidelity archive](../../008_proposal_fidelity_protocol/README.md) cites local-green checks from the PFP deposit and does not revise these volumes.
+The [proposal fidelity archive](../../008_proposal_fidelity_protocol/README.md) cites local-green checks from the PFP deposit. It does not revise these volumes.

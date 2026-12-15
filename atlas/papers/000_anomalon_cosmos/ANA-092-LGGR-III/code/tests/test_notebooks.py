@@ -61,7 +61,7 @@ def test_each_notebook_is_valid_and_follows_hygiene(name: str) -> None:
     if name != "00_start_here.ipynb":
         assert "exercise" in lowered
 
-    assert "2026-10-15" in source and "1.5.2" in source
+    assert "2026-10-15" in source and "1.5.3" in source
 
     # Standalone vs package-verification import boundaries
     if name in (

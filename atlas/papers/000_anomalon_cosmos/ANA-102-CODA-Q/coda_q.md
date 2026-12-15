@@ -200,8 +200,11 @@ an algorithm that decides equality of arbitrary completed points.
 
 ## 3. Extending a uniformly continuous map
 
-Completion is a place to extend maps that already have a modulus of uniform
-continuity.
+Two tracks stay separate. The exact finite track uses rational intervals, bisection, certified enclosure, explicit finite computation, and a finite error certificate. The analytic track uses a supplied metric space, Cauchy sequences, completion, ordinary uniform continuity, and an analytic existence theorem. The passage $(X,d)\mapsto\widehat X$ belongs to the analytic track. It is not a consequence of a primitive witnessed distinction.
+
+The Lean names `Coda.Q.extension_*` and `Coda.Q.rational_completion_*` are package wrappers. `fm/lean/Aleph` contains a file named `Completion.lean` whose opened declarations concern represented states, distinctions, augmentations, and repairs. That file is not metric completion. Mathlib completion wrappers used by this paper stay external analytic mathematics until a separate ownership audit says otherwise. The name CODA-Q does not import a quantum interpretation.
+
+Theorem Q-T3 uses ordinary uniform continuity. That hypothesis is enough for the extension theorem. It does not by itself supply an executable modulus of continuity. An effective modulus is additional computational data.
 
 ### Theorem Q-T3 — unique uniformly continuous extension
 

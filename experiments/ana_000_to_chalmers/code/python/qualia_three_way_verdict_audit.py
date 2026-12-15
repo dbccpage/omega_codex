@@ -10,9 +10,9 @@ Standard library only; exact int, bool, and fractions.Fraction arithmetic.
 Zero non-exact numeric AST nodes.
 
 Run full suite (generation + receipt replay):
-    py -3.12 experiments/chalmers/code/python/qualia_three_way_verdict_audit.py -v
+    py -3.12 experiments/ana_000_to_chalmers/code/python/qualia_three_way_verdict_audit.py -v
 Emit receipt:
-    py -3.12 experiments/chalmers/code/python/qualia_three_way_verdict_audit.py --write-receipt experiments/chalmers/evidence/qualia_three_way_verdict_receipt.json
+    py -3.12 experiments/ana_000_to_chalmers/code/python/qualia_three_way_verdict_audit.py --write-receipt experiments/ana_000_to_chalmers/evidence/qualia_three_way_verdict_receipt.json
 """
 
 from __future__ import annotations
@@ -46,7 +46,7 @@ _DEFAULT_RECEIPT_PATH = (
 _DEFAULT_SWARM_RECEIPT_PATH = (
     _CHALMERS_ROOT / "evidence" / "m4_dark_copy_fork_swarm_receipt.json"
 )
-_M4_MANIFEST_RELPATH = "experiments/chalmers/manifests/m4_dark_copy_fork_manifest.json"
+_M4_MANIFEST_RELPATH = "experiments/ana_000_to_chalmers/manifests/m4_dark_copy_fork_manifest.json"
 _DEFAULT_M4_BUNDLE_PATH = (
     _CHALMERS_ROOT / "evidence" / "m4_swarm_runs_bundle.tar.gz"
 )

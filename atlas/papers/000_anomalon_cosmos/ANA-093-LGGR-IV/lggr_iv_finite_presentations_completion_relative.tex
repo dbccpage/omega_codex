@@ -336,7 +336,7 @@ Obstruction}\label{local-green-global-red-iv-finite-stage-solvability-and-comple
 
 \textbf{Date:} 2026-10-15
 
-\textbf{Version:} 0.1.1
+\textbf{Version:} 0.2.0
 
 \subsection{Abstract}\label{abstract}
 
@@ -352,14 +352,21 @@ solution \(x_n = -\sum_{k=0}^{n-1}(-2)^k\) at every stage \(n\) and
 forms a compatible thread, yet no integer satisfies all stages
 simultaneously because \(2^n \mid 3x+1\) for all \(n \ge 1\) forces
 \(x = -1/3 \notin \mathbb{Z}\). The unique solution lives in the
-completion \(\mathbb{Z}_2\). We formulate a general reflection image
-criterion: completed solutions descend to original-carrier solutions if
-and only if they belong to the image of the canonical reflection map
-\(\eta\). For a finite list of families, the overlap defect \(2(B-k^*)\)
-equals the dual value used by the rational certificate, and it vanishes
-when a common element exists. The general statement that the
-Mittag--Leffler condition implies \(R^1 \varprojlim A_n = 0\) is cited
-from Stacks Tag 07KV.
+completion \(\mathbb{Z}_2\). Image faithfulness gives a valid original
+preimage of a completed demand exactly when some preimage exists
+(\texttt{valid\_reflection\_iff}). The definitional unfolding
+\texttt{reflection\_descent\_criterion} does not show that a preimage
+meets the original demand, and neither statement is the pointwise
+equivalence of the two predicates. Injectivity of the reflection map is
+not required. For a finite list of families, Lean proves a
+maximum-overlap bound, that full overlap yields a common element, and
+that the defined primal and dual integer expressions agree. The identity
+of that integer with the \(L^1\) simplex minimum is a manuscript
+argument. It is not a Lean theorem and not a semidefinite program. The
+statement that the Mittag--Leffler condition implies
+\(R^1 \varprojlim A_n = 0\) is cited from Stacks Tag 07KV. It is not
+applied to the finite Heisenberg image history or to the nondirected
+branching diagram.
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
@@ -521,6 +528,36 @@ Thus, failure of finite descent in a separating system is necessarily
 driven by moving witnesses: as the stage \(i\) deepens, the colliding
 pair \((x_i, y_i)\) must shift.
 
+\subsubsection{Remark 2.2 (Three questions, and a moving
+witness)}\label{remark-2.2-three-questions}
+
+Finite observation descent, compatible-thread existence, and
+original-carrier realization are three different questions.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  Finite observation descent asks whether a demand \(D\) factors through
+  some single stage map \(\pi_i\).
+\item
+  Compatible-thread existence asks whether the inverse limit of the
+  stage sets contains a thread.
+\item
+  Original-carrier realization asks whether that thread, or a completed
+  witness, is the image of an element of the original carrier that meets
+  the original demand.
+\end{enumerate}
+
+Eventual pairwise separation is not uniform finite descent. Let \(D(x)\)
+be the predicate \(x = 0\) on \(\mathbb{Z}\), and let
+\(\pi_n(x) = x \bmod 2^n\). The family is jointly separating: if
+\(x \neq y\), then some \(\pi_n\) separates them. The moving pair
+\(x_n = 0\) and \(y_n = 2^n\) satisfies
+\(\pi_n(x_n) = \pi_n(y_n)\) while \(D(x_n) \neq D(y_n)\), so descent
+fails at every stage. The quantifiers do not commute. The statement
+\(\forall x \neq y\, \exists n\, (\pi_n(x) \neq \pi_n(y))\) does not
+yield \(\exists n\, \forall x \neq y\, (\pi_n(x) \neq \pi_n(y))\).
+
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
 \subsection{3. A Non-Obstruction Theorem for Finite Repair
@@ -592,6 +629,58 @@ solvability and global thread existence requires infinite fibers at the
 finite stages, whereas an obstruction between thread existence and
 original-carrier descent persists even when all finite repair sets are
 singletons.}\label{consequently-an-obstruction-between-finite-stage-solvability-and-global-thread-existence-requires-infinite-fibers-at-the-finite-stages-whereas-an-obstruction-between-thread-existence-and-original-carrier-descent-persists-even-when-all-finite-repair-sets-are-singletons.}
+
+\subsubsection{Remark 3.2 (Four
+regimes)}\label{remark-3.2-four-regimes}
+
+The following regimes are not the same statement.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Finite directed chain.} One top element pulls back along a
+  finite list of transitions to a nonempty thread
+  (\texttt{finite\_chain\_limit\_nonempty}). Finiteness of the fibers is
+  not used.
+\item
+  \textbf{Finite nondirected branching.} A root and two incomparable
+  leaves may impose incompatible demands. The diagram below is a finite
+  compatibility obstruction. The poset is not directed, so Stacks Tag
+  086J and Stacks Tag 07KV do not apply.
+\item
+  \textbf{Infinite countable abelian tower.} A derived-limit class may
+  obstruct a compatible lift. Stacks Tag 07KV is a citation. No nonzero
+  \(R^1 \varprojlim\) is claimed for the finite examples in this paper.
+\item
+  \textbf{Compatible thread versus original carrier.} A thread in the
+  completion need not come from the original carrier. Propositions
+  4.1--4.2 and Theorem 4.1 record that split for the arithmetic example.
+  The Aleph theorems named in Remark 4.4 are cited and are not
+  reimplemented here.
+\end{itemize}
+
+\textbf{Branching diagram.} Let \(K\) be a group with identity \(1_K\)
+and an element \(c \neq 1_K\). Index a root and two leaves, with the
+leaves incomparable. The left leaf forces the root fiber \(\{1_K\}\).
+The right leaf forces the root fiber \(\{c\}\). The intersection is
+empty. Each branch fiber is nonempty, and the obstruction is the empty
+intersection. This is a finite compatibility obstruction. It is not a
+Mittag--Leffler failure and not a derived-limit certificate.
+
+\textbf{Finite Heisenberg images.} On \(H_3(\mathbb{Z}/2^m\mathbb{Z})\)
+with \(m = 3\) and \(\kappa(x,y,z) = (2x, 2y, 4z)\), the image sizes at
+depths \(k = 0, \ldots, 6\) are
+\[
+\operatorname{image\_size}(m, k) = 2^{2\max(m-k, 0) + \max(m-2k, 0)},
+\]
+hence \([512, 32, 4, 1, 1, 1, 1]\). The list contracts and then the last
+two inspected sizes agree. That is an observation of initial contraction
+followed by stabilization on the inspected stages. It is not a proof of
+Mittag--Leffler failure, and it is not a proof of eventual stabilization
+beyond the inspected range. The stationary image is the identity, so the
+same tower continued as a directed system would meet the Mittag--Leffler
+condition. A caller-supplied flag is not accepted as a witness of either
+failure or eventual stabilization.
 
 \subsection{\texorpdfstring{4. The Explicit \(3x+1 \equiv 0 \pmod{2^n}\)
 Arithmetic
@@ -697,6 +786,32 @@ The first four terms of this sequence illustrate the progression:
 
 Every finite observation stage evaluates to zero defect (Local Green).
 
+\subsubsection{Proposition 4.3 (Original-carrier repair
+cost)}\label{proposition-4.3-original-carrier-repair-cost}
+
+For \(n \ge 1\) the executable stage solution is the integer
+\[
+x_n = \frac{(-2)^n - 1}{3},
+\]
+the same value as \(-\sum_{k=0}^{n-1}(-2)^k\). Define
+\[
+c_n = \frac{2^n - (-1)^n}{3}.
+\]
+\texttt{abs\_x\_formula} states \(3|x_n| = 2^n - (-1)^n\).
+\texttt{repairCost\_eq\_abs} states \(c_n = |x_n|\).
+\texttt{repair\_cost\_minimum} states
+\(|x_n| \le |x_n + k\, 2^n|\) for every integer \(k\). The identity
+\(3x_n + 1 = (-2)^n\) is the existing theorem
+\texttt{finite\_stage\_identity}. Every other integral solution of the
+stage congruence differs from \(x_n\) by a multiple of \(2^n\), so
+\(c_n\) is the least absolute value at stage \(n\).
+
+A Python loop for \(n = 1, \ldots, 19\) checks the stage congruence, the
+equality \(|x_n| = c_n\), the inequality \(2|x_n| \le 2^n\), and the
+comparison of \(|x_n|\) with \(|x_n + k\, 2^n|\) for each
+\(k \in \{-10, \ldots, 10\}\). That loop does not prove minimality for
+every \(n\). The Lean theorems do.
+
 \subsubsection{4.3 Original-Carrier Failure (Global
 Red)}\label{original-carrier-failure-global-red}
 
@@ -727,6 +842,56 @@ In the integers, the only element divisible by \(2^n\) for all
 
 However, \(-1/3 \notin \mathbb{Z}\). Thus no such integer exists.
 \(\square\)
+
+\subsubsection{Remark 4.4 (Sign relative to the cited third
+thread)}\label{remark-4.4-sign-relative-to-the-cited-third-thread}
+
+\texttt{fm/lean/Math/FiniteToContinuum/DyadicDualThreads.lean} defines
+\texttt{third} and \texttt{thirdThread}. \texttt{third\_spec} states
+that \((3 \cdot \mathrm{third}\, n) \bmod 2^n = 1 \bmod 2^n\), the
+congruence class of \(+1/3\). Proposition 4.1 gives
+\(3x_n + 1 = (-2)^n\), so \(3x_n \equiv -1 \pmod{2^n}\), the class of
+\(-1/3\). The two threads are not the same thread. Because \(3\) is a
+unit modulo \(2^n\), each congruence has a unique residue, and the
+canonical residue of \(x_n\) equals the canonical residue of
+\(-\mathrm{third}\, n\). Python checks that residue comparison for
+\(n = 1, \ldots, 12\) by searching residues. The check does not execute
+Lean and does not construct \(\mathbb{Z}_2\).
+
+\texttt{fm/lean/Aleph/1.2.0.0.17.DyadicThreadTopologyPrices.lean} does
+not name \(x_n\). This package cites, and does not reimplement,
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{intThread\_injective}: integer threads with the same dyadic
+  residues are equal;
+\item
+  \texttt{not\_isIntegerThread\_thirdThread}: \texttt{thirdThread} is
+  not an integer thread;
+\item
+  \texttt{dyadic\_nonattainment}: every finite prefix criterion of
+  \texttt{thirdThread} is attained by an integer thread, the infinite
+  conjunction is not, and no attainable common refinement meets all of
+  the finite criteria.
+\end{itemize}
+
+That last statement is the compatible-thread versus original-carrier
+distinction for the \(+1/3\) thread. The sign comparison above is a
+reading of \texttt{third\_spec} together with
+\texttt{finite\_stage\_identity}. It is not an identification proved in
+the Aleph file, and it is not an identification proved in this
+package's Lean file.
+
+\subsubsection{Remark 4.5 (One rational torsion
+witness)}\label{remark-4.5-one-rational-torsion-witness}
+
+Let \(\omega = [-1/3]\) in \(\mathbb{Q}/\mathbb{Z}\). Then
+\(3\omega = [-1] = 0\), while \(\omega \neq 0\) and
+\(2\omega = [-2/3] \neq 0\). Python checks these three comparisons on
+the representative \(-1/3\). This is a witness for this class. It is not
+a classification of \(\mathbb{Z}_2/\mathbb{Z}\). The Lean file of this
+deposit does not construct \(\mathbb{Z}_2\).
 
 \subsubsection{4.4 Completion Solvability (Completion
 Green)}\label{completion-solvability-completion-green}
@@ -784,37 +949,84 @@ solution in \(\mathbb{Z}\), the system remains red.
 Criterion}\label{the-reflection-image-criterion}
 
 Let \(X\) be an arbitrary carrier space, and let
-\(\eta: X \to \widehat{X}\) denote its completion or limit embedding
-with respect to an inverse family of projections.
+\(\eta: X \to \widehat{X}\) denote a map into a completion or limit.
+Let \(R_X\) be the predicate of valid states in the original carrier,
+and let \(R_{\widehat{X}}\) be the predicate in the completion.
 
-Let \(R_X \subseteq X\) denote the predicate of valid states in the
-original carrier, and let \(R_{\widehat{X}} \subseteq \widehat{X}\)
-denote the extended predicate in the completion. We require that the
-extension is faithful on the image of \(X\):
-
+Image faithfulness is the hypothesis that, for every \(y\) in the
+completion,
 \[
-\eta(R_X) = R_{\widehat{X}} \cap \operatorname{im}(\eta).
+\bigl(\exists x,\; R_X(x) \wedge \eta(x) = y\bigr)
+\;\Longleftrightarrow\;
+\bigl(R_{\widehat{X}}(y) \wedge \exists x,\; \eta(x) = y\bigr).
 \]
 
-\subsubsection{Criterion 5.1 (Reflection Descent
-Criterion)}\label{criterion-5.1-reflection-descent-criterion}
+\subsubsection{Criterion 5.1 (Image-faithful
+reflection)}\label{criterion-5.1-image-faithful-reflection}
 
-Let \(\hat{r} \in R_{\widehat{X}}\) be a valid solution in the
-completion. Then \(\hat{r}\) descends to a valid solution in the
-original carrier \(X\) if and only if
+Assume image faithfulness. If \(R_{\widehat{X}}(y)\) holds, then a valid
+original preimage of \(y\) exists if and only if some preimage exists.
+This is \texttt{LggrIV.valid\_reflection\_iff}. The hypothesis does not
+require \(\eta\) to be injective. The theorem is not the pointwise
+equivalence \(R_X(x) \leftrightarrow R_{\widehat{X}}(\eta(x))\) for each
+\(x\).
 
+The predicate \texttt{ReflectionDescent} is defined to be
+\(R_{\widehat{X}}(\hat{r}) \wedge \exists x,\; \eta(x) = \hat{r}\). The
+theorem \texttt{reflection\_descent\_criterion} is \texttt{rfl} applied
+to that definition. Unfolding the definition does not prove that an
+original-carrier preimage satisfies the original demand. That direction
+is the faithfulness hypothesis inside \texttt{valid\_reflection\_iff}.
+
+When no preimage exists, \(\hat{r}\) is a completion-only witness.
+
+\subsubsection{Proposition 5.4 (Elementary simplex
+minimum)}\label{proposition-5.4-elementary-simplex-minimum}
+
+Let \(U\) be a finite set and let \(T_1, \ldots, T_B\) be nonempty
+subsets of \(U\), with \(B \ge 1\). Write \(\Delta(U)\) for the set of
+functions \(\rho: U \to \mathbb{R}\) with \(\rho(u) \ge 0\) and
+\(\sum_u \rho(u) = 1\). For nonempty \(T \subseteq U\) and
+\(\rho(T) > 0\), write \(\rho_T\) for the conditional distribution of
+\(\rho\) on \(T\). Then
 \[
-\hat{r} \in \operatorname{im}(\eta).
+\|\rho - \rho_T\|_1 = 2\bigl(1 - \rho(T)\bigr).
 \]
-
-When \(\hat{r} \notin \operatorname{im}(\eta)\), the element \(\hat{r}\)
-constitutes a \textbf{completion-only witness}.
+If \(\rho(T) = 0\), the \(L^1\) distance from \(\rho\) to the
+probability measures supported on \(T\) is \(2\), which is the same
+number. Summing over the branches,
+\[
+\sum_{b=1}^{B} \|\rho - \rho_{T_b}\|_1 = 2\Bigl(B - \sum_{b=1}^{B} \rho(T_b)\Bigr).
+\]
+The primal value is therefore
+\[
+J^* = \min_{\rho \in \Delta(U)} 2\Bigl(B - \sum_b \rho(T_b)\Bigr)
+= 2\Bigl(B - \max_{\rho \in \Delta(U)} \sum_b \rho(T_b)\Bigr).
+\]
+For each \(u \in U\) let \(k(u) = \#\{b : u \in T_b\}\) and let
+\(k^* = \max_u k(u)\). Then
+\(\sum_b \rho(T_b) = \sum_u \rho(u)\, k(u)\). On the simplex a convex
+combination of the numbers \(k(u)\) is at most \(k^*\), and a Dirac mass
+at a maximizing point attains \(k^*\). Hence
+\[
+J^* = 2(B - k^*).
+\]
+No group law and no semidefinite constraint is used.
+\texttt{overlap\_dual\_residual} proves three integer facts: the maximum
+overlap is at most the length of the list, the defined primal and dual
+integer expressions agree, and a nonempty list with overlap equal to the
+length has a common element. It does not quantify over \(\Delta(U)\).
+The Python certificate checks explicit rational inequalities for one
+feasible dual point on a concrete instance. A general semidefinite
+program is not established, and a general non-abelian derived-limit
+correspondence is not established.
 
 \subsubsection{5.2 The Completion
 Residual}\label{the-completion-residual}
 
-For a general completion, the primitive residual witnessing
-original-carrier obstruction is given by the set membership failure:
+For a general completion, a completion-only witness is the membership
+failure below. Criterion 5.1, not this display, is what connects a
+preimage to the original demand.
 
 \[
 \operatorname{Res}_{\text{refl}}(\hat{r}) = \hat{r} \notin \operatorname{im}(\eta).
@@ -873,6 +1085,17 @@ of this paper:
   \textbf{No Continuum Extrapolation}: Passing a countable sequence of
   finite tests provides evidence only for those tests. It does not
   authorize unverified assertions about continuous limits.
+\item
+  \textbf{Finite examples are not derived-limit failures}: The Heisenberg
+  image list in Remark 3.2 and the nondirected branching diagram are not
+  certificates of Mittag--Leffler failure and are not claims of a
+  nonzero \(R^1 \varprojlim\). Tags 086J and 07KV require a directed
+  index, which the branching poset does not have.
+\item
+  \textbf{No general SDP and no classification of
+  \(\mathbb{Z}_2/\mathbb{Z}\)}: Proposition 5.4 is elementary simplex
+  arithmetic. Remark 4.5 is one rational class. Neither row classifies
+  \(\mathbb{Z}_2/\mathbb{Z}\) or certifies a moment matrix.
 \end{enumerate}
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
@@ -969,11 +1192,16 @@ R^1 \varprojlim A_n = 0.
 
 \emph{Proof.} See Stacks Project, Tag 07KV. \(\square\)
 
-The Lean companion formalizes only the finite overlap identity
-(\texttt{LggrIV.overlap\_dual\_residual}): for a finite list of families
-the primal defect \(2(B-k^*)\) equals the dual value
-\(\mu - \sum \alpha_i\), and a nonempty list with \(k^*=B\) has a common
-element. Tag 07KV remains a classical citation.
+The Lean companion does not formalize Tag 07KV.
+\texttt{overlap\_dual\_residual} is integer arithmetic on a finite list
+of families: the maximum overlap is at most the length, the defined
+primal and dual integer expressions agree, and full overlap of a
+nonempty list yields a common element. The identity \(J^* = 2(B-k^*)\)
+is Proposition 5.4. The Heisenberg sizes and the branching diagram of
+Remark 3.2 are not Mittag--Leffler failures, and this deposit does not
+claim a nonzero \(R^1 \varprojlim\) for either finite example. Tag 07KV
+remains a classical citation for countable directed towers of abelian
+groups.
 
 \subsubsection{Corollary A.1 (Vanishing of the Lifting
 Obstruction)}\label{corollary-a.1-vanishing-of-the-lifting-obstruction}
@@ -1043,9 +1271,15 @@ In our arithmetic system, the unique \(2\)-adic solution
 \delta(x_\infty) = [-1/3] \neq 0 \in R^1 \varprojlim (2^n \mathbb{Z}).
 \]
 
-Thus, the completion residual \(\hat{r} \notin \operatorname{im}(\eta)\)
-and the non-vanishing derived limit lifting obstruction
-\(\delta(x_\infty) \neq 0\) coincide on the paper's primary system.
+Thus, on the cited classical sequence, the completion residual
+\(\hat{r} \notin \operatorname{im}(\eta)\) and the class
+\(\delta(x_\infty) \neq 0\) are the same reading of
+\(-1/3 \notin \mathbb{Z}\). This deposit's Lean file does not construct
+\(\mathbb{Z}_2\). Remark 4.5 records the separate rational-arithmetic
+witness \(3\omega = 0\), \(\omega \neq 0\), and \(2\omega \neq 0\) for
+\(\omega = [-1/3]\) in \(\mathbb{Q}/\mathbb{Z}\). That witness is not a
+classification of \(\mathbb{Z}_2/\mathbb{Z}\), and it is not extended to
+the finite Heisenberg or branching examples.
 
 At the level of finite representatives, the chosen stage solutions
 \((x_n)_{n \ge 1}\) satisfy the step discrepancies: \[

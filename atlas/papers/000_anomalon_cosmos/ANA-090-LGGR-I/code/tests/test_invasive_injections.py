@@ -332,17 +332,18 @@ class TestCorruptedProbabilityAndVerdicts:
 
     def test_corrupt_proposal_probability_break_and_recovery(self):
         """
-        Break: Inject invalid proposal probability (p <= 0 or p > 1) into TrajectorySegment.
-        Recovery: Normalize/clamp probability to (0, 1].
+        Break: Inject a proposal weight outside [0, 1].
+        Recovery: zero is recorded mass on an admitted path, not an absent path.
         """
         s0 = State("S0")
         s1 = State("S1")
 
-        for bad_p in (0.0, -0.5, 1.0001, 10.0):
-            with pytest.raises(ValueError, match="Proposal probability must be in \\(0, 1\\]"):
+        for bad_p in (-0.5, 1.0001, 10.0):
+            with pytest.raises(ValueError, match=r"Proposal probability must be in \[0, 1\]"):
                 TrajectorySegment(s0, s1, ("act",), proposal_prob=bad_p)
 
-        # Recovery: Valid probability
+        zero_mass = TrajectorySegment(s0, s1, ("act",), proposal_prob=0.0)
+        assert zero_mass.proposal_prob == 0.0
         seg_rec = TrajectorySegment(s0, s1, ("act",), proposal_prob=0.95)
         assert seg_rec.proposal_prob == 0.95
 

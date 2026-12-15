@@ -8,15 +8,14 @@ Bridges the exact finite Meron cluster partition sums / transfer matrix traces:
     L=4: Z = 912
     L=6: Z = 33012
     L=8: Z = 973824
-to the infinite thermodynamic limit (L -> infty) using certified rational
-interval calculus and Wilsonian finite-size scaling extrapolation.
+The samples are Z(4)=912, Z(6)=33012, Z(8)=973824, with g(L)=log Z(L)/L
+and scaling variable z=L^{-2}. A Neville tableau on those samples is a polynomial
+extrapolant. The family P_c(z)=P(z)+c*product(z-z_i) agrees at the three samples
+and can move the value at 0. That extrapolant is not a certified thermodynamic limit.
 
-For each periodic fermion chain of size L with 2*repetitions time steps,
-computes the certified log partition density:
-    g(L) = (1 / L) * ln(Z(L)) in Q x Q,
-and eliminates (1/L)^2 and (1/L)^4 finite-size corrections via exact Neville
-rational tableau elimination to isolate the thermodynamic free energy density
-f_infty with certified rational bounds.
+interval_calculus, meron_exact_model, and WilsonianExtrapolator were imported from
+omega_engine_projects, which is not in this repository. This file does not invent
+a replacement owner. REPO_ROOT is parents[2], the repository root.
 """
 
 from __future__ import annotations
@@ -30,7 +29,7 @@ import sys
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
 # Ensure projects are on path
-REPO_ROOT = Path(__file__).resolve().parents[3]
+REPO_ROOT = Path(__file__).resolve().parents[2]
 FSP_CODE = str(REPO_ROOT / "omega_engine_projects" / "fsp" / "meron_sign_problem" / "code")
 if FSP_CODE not in sys.path:
     sys.path.insert(0, FSP_CODE)
@@ -52,7 +51,11 @@ class MeronThermodynamicReceipt:
     chain_lengths: Tuple[int, ...]
     partition_sums: Dict[int, int]
     log_partition_densities: Dict[int, Dict[str, str]]
-    thermodynamic_limit: Dict[str, str]
+    finite_sample_enclosures: Dict[int, Dict[str, str]]
+    polynomial_extrapolant_enclosure: Dict[str, str]
+    scaling_model: str
+    remainder_bound: str
+    certified_limit_enclosure: Optional[Dict[str, str]]
     finite_size_residuals: Dict[int, Dict[str, str]]
     receipt_sha256: str
     authority_effect: str = "None"
@@ -62,7 +65,11 @@ class MeronThermodynamicReceipt:
             "chain_lengths": list(self.chain_lengths),
             "partition_sums": {str(k): v for k, v in self.partition_sums.items()},
             "log_partition_densities": {str(k): v for k, v in self.log_partition_densities.items()},
-            "thermodynamic_limit": self.thermodynamic_limit,
+            "finite_sample_enclosures": {str(k): v for k, v in self.finite_sample_enclosures.items()},
+            "polynomial_extrapolant_enclosure": self.polynomial_extrapolant_enclosure,
+            "scaling_model": self.scaling_model,
+            "remainder_bound": self.remainder_bound,
+            "certified_limit_enclosure": self.certified_limit_enclosure,
             "finite_size_residuals": {str(k): v for k, v in self.finite_size_residuals.items()},
             "receipt_sha256": self.receipt_sha256,
             "authority_effect": self.authority_effect,
@@ -148,8 +155,11 @@ class MeronWilsonianBridge:
         payload = {
             "chain_lengths": list(chain_lengths),
             "traces": traces,
-            "thermodynamic_limit": thermo_dict,
-            "densities": density_dict,
+            "finite_sample_enclosures": density_dict,
+            "polynomial_extrapolant_enclosure": thermo_dict,
+            "scaling_model": "z=L^{-2}",
+            "remainder_bound": "absent",
+            "certified_limit_enclosure": None,
         }
         digest = sha256(json.dumps(payload, sort_keys=True).encode("utf-8")).hexdigest()
 
@@ -157,7 +167,11 @@ class MeronWilsonianBridge:
             chain_lengths=tuple(chain_lengths),
             partition_sums=traces,
             log_partition_densities=density_dict,
-            thermodynamic_limit=thermo_dict,
+            finite_sample_enclosures=density_dict,
+            polynomial_extrapolant_enclosure=thermo_dict,
+            scaling_model="z=L^{-2}",
+            remainder_bound="absent",
+            certified_limit_enclosure=None,
             finite_size_residuals=residuals_dict,
             receipt_sha256=digest,
             authority_effect="None",

@@ -218,17 +218,41 @@ def test_check_release_archive_passes_on_current_estate():
     assert verify_deposit.check_release_archive(entries) == []
 
 
+def test_archive_identity_does_not_use_directory_name():
+    archive = load_module(
+        ROOT / "scripts" / "build_deposit_zip.py",
+        "lggr2_archive_identity",
+    )
+    assert archive.PUBLICATION_ID == "lggr_ii_organizational_gluing"
+    assert verify_deposit.PUBLICATION_ID == archive.PUBLICATION_ID
+    assert verify_deposit.ARCHIVE_NAME == "lggr_ii_organizational_gluing_2026-10-15.zip"
+    builder = (ROOT / "scripts" / "build_deposit_zip.py").read_text(encoding="utf-8")
+    assert "ROOT.name" not in builder
+
+
+def test_historical_manifest_preserves_missing_gitignore_entry():
+    historical = (ROOT / "historical_manifests" / "SHA256SUMS_1.3.1").read_text(encoding="utf-8")
+    live = (ROOT / "SHA256SUMS").read_text(encoding="utf-8")
+    pinned = (
+        "9b2e9d87677967bdaed555d504784a1cdee37f910ddf35262b22a236df3640a8"
+        "  lean4/.gitignore"
+    )
+    assert pinned in historical.splitlines()
+    assert "lean4/.gitignore" not in live
+    assert not (ROOT / "lean4" / ".gitignore").is_file()
+
+
 def test_check_release_archive_detects_upload_pdf_drift(tmp_path: Path):
     entries = {"lggr_ii_organizational_gluing.pdf": "0" * 64}
     canonical_pdf = tmp_path / f"{tmp_path.name}.pdf"
     upload_pdf = tmp_path / f"0_{tmp_path.name}.pdf"
     canonical_pdf.write_bytes(b"canonical")
     upload_pdf.write_bytes(b"different")
-    archive_path = tmp_path / f"{tmp_path.name}_2026-10-15.zip"
+    archive_path = tmp_path / "lggr_ii_organizational_gluing_2026-10-15.zip"
     import zipfile
     with zipfile.ZipFile(archive_path, "w") as zf:
-        zf.writestr(f"{tmp_path.name}/lggr_ii_organizational_gluing.pdf", b"canonical")
-        zf.writestr(f"{tmp_path.name}/SHA256SUMS", b"sums")
+        zf.writestr("lggr_ii_organizational_gluing/lggr_ii_organizational_gluing.pdf", b"canonical")
+        zf.writestr("lggr_ii_organizational_gluing/SHA256SUMS", b"sums")
     problems = verify_deposit.check_release_archive(entries, root_dir=tmp_path)
     assert any("differs from canonical PDF" in p for p in problems)
 
@@ -237,13 +261,13 @@ def test_check_release_archive_detects_obsolete_archive(tmp_path: Path):
     entries = {"lggr_ii_organizational_gluing.pdf": "0" * 64}
     canonical_pdf = tmp_path / f"{tmp_path.name}.pdf"
     canonical_pdf.write_bytes(b"canonical")
-    obsolete_zip = tmp_path / f"1_{tmp_path.name}_2026-10-15.zip"
+    obsolete_zip = tmp_path / "1_lggr_ii_organizational_gluing_2026-10-15.zip"
     obsolete_zip.write_bytes(b"fake")
-    archive_path = tmp_path / f"{tmp_path.name}_2026-10-15.zip"
+    archive_path = tmp_path / "lggr_ii_organizational_gluing_2026-10-15.zip"
     import zipfile
     with zipfile.ZipFile(archive_path, "w") as zf:
-        zf.writestr(f"{tmp_path.name}/lggr_ii_organizational_gluing.pdf", b"canonical")
-        zf.writestr(f"{tmp_path.name}/SHA256SUMS", b"sums")
+        zf.writestr("lggr_ii_organizational_gluing/lggr_ii_organizational_gluing.pdf", b"canonical")
+        zf.writestr("lggr_ii_organizational_gluing/SHA256SUMS", b"sums")
     problems = verify_deposit.check_release_archive(entries, root_dir=tmp_path)
     assert any("obsolete archive" in p for p in problems)
 

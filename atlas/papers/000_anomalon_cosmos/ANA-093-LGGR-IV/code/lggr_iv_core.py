@@ -10,9 +10,11 @@ Demonstrates:
 
 from __future__ import annotations
 
+from collections.abc import Mapping
 from dataclasses import dataclass
 from enum import Enum
 from fractions import Fraction
+from types import MappingProxyType
 from typing import Any, Callable, Sequence, TypeVar
 
 T = TypeVar("T")
@@ -40,6 +42,29 @@ class FiniteStageRecord:
     is_exact_identity: bool
     is_locally_green: bool
 
+    def __post_init__(self) -> None:
+        """Reject a receipt whose derived fields do not match the stage arithmetic."""
+        if type(self.stage) is not int or self.stage < 1:
+            raise ValueError("stage must be an integer >= 1")
+        if type(self.x_n) is not int:
+            raise ValueError("x_n must be an integer")
+        expected_lhs = 3 * self.x_n + 1
+        expected_rhs = (-2) ** self.stage
+        expected_modulus = 2**self.stage
+        expected_residue = self.x_n % expected_modulus
+        if self.lhs != expected_lhs:
+            raise ValueError("lhs must equal 3 * x_n + 1")
+        if self.rhs != expected_rhs:
+            raise ValueError("rhs must equal (-2)^stage")
+        if self.modulus != expected_modulus:
+            raise ValueError("modulus must equal 2^stage")
+        if self.residue != expected_residue:
+            raise ValueError("residue must equal x_n mod 2^stage")
+        if self.is_exact_identity != (self.lhs == self.rhs):
+            raise ValueError("is_exact_identity does not match lhs and rhs")
+        if self.is_locally_green != ((self.lhs % self.modulus) == 0):
+            raise ValueError("is_locally_green does not match divisibility")
+
 
 @dataclass(frozen=True)
 class MovingWitnessCollision:
@@ -58,13 +83,35 @@ def compute_x_n(n: int) -> int:
     """Compute the finite-stage candidate x_n = -sum_{k=0}^{n-1} (-2)^k.
 
     By the geometric series identity, 3 * x_n + 1 = (-2)^n.
-    For n = 0, returns 0 by convention (empty sum).
+    For n = 0, returns 0 by convention (empty sum). Negative stages are rejected.
     """
-    if n <= 0:
+    if type(n) is not int:
+        raise TypeError("stage n must be an integer")
+    if n < 0:
+        raise ValueError("stage n must be nonnegative")
+    if n == 0:
         return 0
     # Exact integer geometric sum: sum_{k=0}^{n-1} (-2)^k = (1 - (-2)^n) / 3
     # Therefore x_n = - (1 - (-2)^n) / 3 = ((-2)^n - 1) // 3
     return ((-2) ** n - 1) // 3
+
+
+def stage_solution(n: int) -> int:
+    """Centered stage solution x_n = ((-2)^n - 1) / 3 for n >= 1."""
+    if type(n) is not int or n < 1:
+        raise ValueError("stage n must be an integer >= 1")
+    return ((-2) ** n - 1) // 3
+
+
+def minimum_repair_cost(n: int) -> int:
+    """Return (2^n - (-1)^n) / 3.
+
+    The finite loop in the tests checks this against |stage_solution(n)|
+    for n = 1..19. That loop does not prove minimality for every n.
+    """
+    if type(n) is not int or n < 1:
+        raise ValueError("stage n must be an integer >= 1")
+    return (2**n - (-1) ** n) // 3
 
 
 def verify_finite_stage(n: int) -> FiniteStageRecord:
@@ -111,18 +158,30 @@ def get_residue_thread(max_n: int) -> list[int]:
 
 
 def find_failing_stage_for_integer(x: int, search_limit: int = 64) -> int | None:
-    """Find the first stage n >= 1 where 3*x + 1 != 0 (mod 2^n).
+    """Horizon-limited search for the first stage n >= 1 with 3*x + 1 != 0 (mod 2^n).
 
-    Because 3*x + 1 = 0 has no solution in Z, every integer fails at some finite stage.
-    Returns the failing stage n, or None if no failure found within search_limit.
+    None means no failure was found inside 1..search_limit. It does not mean that
+    no failure exists. If 3*x + 1 is 0, there is no failing stage at all; that
+    value is not an integer of the form 3*x + 1. Use first_failing_stage for the
+    exact stage of an int.
     """
     val = 3 * x + 1
     if val == 0:
-        return None  # Impossible for x in Z since -1/3 is not in Z
+        return None
     for n in range(1, search_limit + 1):
         if (val % (2**n)) != 0:
             return n
     return None
+
+
+def first_failing_stage(x: int) -> int:
+    """Return v_2(3*x + 1) + 1 for an int x.
+
+    Postconditions: (3*x + 1) is not divisible by 2^n, and it is divisible by 2^(n - 1).
+    """
+    if type(x) is not int:
+        raise TypeError("Expected an integer")
+    return p_adic_valuation_2(3 * x + 1) + 1
 
 
 def p_adic_valuation_2(m: int) -> int:
@@ -135,6 +194,35 @@ def p_adic_valuation_2(m: int) -> int:
         v += 1
         m >>= 1
     return v
+
+
+def rational_witness_torsion_checks() -> tuple[bool, bool, bool]:
+    """Arithmetic for the single class omega = -1/3.
+
+    Returns whether 3*omega is an integer (the zero class in Q/Z), whether omega
+    itself is not an integer, and whether 2*omega is not an integer.
+    This does not construct Z_2 and does not classify Z_2/Z.
+    """
+    omega = Fraction(-1, 3)
+    three = 3 * omega
+    two = 2 * omega
+    return (three.denominator == 1, omega.denominator != 1, two.denominator != 1)
+
+
+def stage_residue_is_negative_of_plus_third_class(n: int) -> bool:
+    """Finite check that x_n mod 2^n is the negation of the unique r with 3r ≡ 1.
+
+    `third_spec` in DyadicDualThreads states that the carried thread satisfies
+    3 * third n ≡ 1 (mod 2^n), the +1/3 class. This check does not execute Lean
+    and does not construct Z_2.
+    """
+    if type(n) is not int or n < 1:
+        raise ValueError("stage n must be an integer >= 1")
+    modulus = 2**n
+    hits = [residue for residue in range(modulus) if (3 * residue - 1) % modulus == 0]
+    if len(hits) != 1:
+        raise ValueError("expected a unique residue for 3r ≡ 1")
+    return stage_solution(n) % modulus == (-hits[0]) % modulus
 
 
 def adic_distance_to_completion_solution(n: int) -> Fraction:
@@ -376,7 +464,6 @@ class MultiBranchLadderSystem:
     modulus_power: int
     kernel_transitions: dict[tuple[str, str], Callable[[HeisenbergElement], HeisenbergElement]]
     extension_transitions: dict[tuple[str, str], Callable[[SemidirectElement], SemidirectElement]]
-    is_failing_mittag_leffler: bool
 
 
 @dataclass(frozen=True)
@@ -387,7 +474,10 @@ class GroupAlgebraElement:
     Supports vector addition, scalar multiplication, l1-norm, l-infinity norm, and dual pairing.
     """
 
-    coeffs: dict[Any, Fraction]
+    coeffs: Mapping[Any, Fraction]
+
+    def __post_init__(self) -> None:
+        object.__setattr__(self, "coeffs", MappingProxyType(dict(self.coeffs)))
 
     @classmethod
     def pure(cls, g: Any) -> GroupAlgebraElement:
@@ -401,9 +491,18 @@ class GroupAlgebraElement:
 
     @classmethod
     def uniform(cls, support: Sequence[Any]) -> GroupAlgebraElement:
-        """Normalized uniform distribution over a finite support."""
+        """Normalized uniform distribution over a finite support.
+
+        Duplicate members are rejected. A dict built from a multiset would give
+        those members one weight and a total mass strictly less than one.
+        """
         if not support:
             return cls.zero()
+        seen: set[Any] = set()
+        for item in support:
+            if item in seen:
+                raise ValueError("duplicate support member")
+            seen.add(item)
         weight = Fraction(1, len(support))
         return cls(coeffs={g: weight for g in support})
 
@@ -449,9 +548,12 @@ class GroupAlgebraElement:
 
 @dataclass(frozen=True)
 class ExactLiftingDualityCertificate:
-    """Exact rational duality certificate on Q[G] bounding the non-abelian lifting defect from below."""
+    """Exact rational overlap certificate on Q[G].
 
-    is_mittag_leffler: bool
+    The fields record the integer overlap defect and explicit rational dual
+    inequalities. There is no moment matrix and no semidefinite program.
+    """
+
     primal_defect: Fraction
     dual_lower_bound: Fraction
     duality_gap: Fraction
@@ -461,155 +563,191 @@ class ExactLiftingDualityCertificate:
     dual_scalar_mu: Fraction
     dual_scalar_alphas: tuple[Fraction, ...]
     is_certified: bool
-    moment_matrix_is_psd: bool
     notes: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True)
+class BranchImageHistory:
+    """Finite image-size observations along declared branches.
+
+    Strict contraction and a constant inspected tail are observations.
+    They are not a proof of Mittag-Leffler failure or of eventual stabilization.
+    """
+
+    image_sizes: dict[str, tuple[int, ...]]
+    readings: dict[str, str]
+    strict_image_contraction: bool
+    observed_stabilization: bool
+    proven_eventual_stabilization: bool = False
+    proven_non_stabilization: bool = False
+
+
+@dataclass(frozen=True)
 class LiftingObstructionReport:
-    """Diagnostic receipt of the non-abelian derived limit lifting obstruction."""
+    """Receipt for a finite branching diagram.
+
+    An empty root intersection is a finite compatibility obstruction.
+    It is not a derived-limit certificate.
+    """
 
     is_thread_compatible: bool
-    is_mittag_leffler: bool
     obstruction_is_trivial: bool
     local_cocycles: dict[tuple[str, str], HeisenbergElement]
     compatible_global_lift: dict[str, SemidirectElement] | None
     divergence_witness: str | None
     branch_cosets: tuple[frozenset[HeisenbergElement], ...] = ()
     duality_certificate: ExactLiftingDualityCertificate | None = None
+    image_history: BranchImageHistory | None = None
 
 
-def check_mittag_leffler(ladder: MultiBranchLadderSystem) -> tuple[bool, dict[str, list[int]]]:
-    """Check whether kernel transition images stabilize along each branch (Mittag-Leffler condition).
+def image_size(m: int, k: int) -> int:
+    """Cardinality of the image of kappa^k on H_3(Z/2^m Z), kappa(x, y, z) = (2x, 2y, 4z)."""
+    if type(m) is not int or type(k) is not int or m < 0 or k < 0:
+        raise ValueError("m and k must be nonnegative integers")
+    return 2 ** (2 * max(m - k, 0) + max(m - 2 * k, 0))
 
-    Returns (is_mittag_leffler, image_size_history_per_branch).
-    """
-    n = ladder.modulus_power
-    mod = 1 << n
-    history: dict[str, list[int]] = {}
-    is_ml = True
 
-    # Generate full kernel group K at any stage
-    all_k = [
-        HeisenbergElement(x=x, y=y, z=z, n=n)
-        for x in range(mod)
-        for y in range(mod)
-        for z in range(mod)
+def classify_inspected_image_sizes(sizes: Sequence[int]) -> str:
+    """Describe a finite image-size list. This is not a Mittag-Leffler proof."""
+    contracted = any(sizes[index + 1] < sizes[index] for index in range(len(sizes) - 1))
+    tail_stable = len(sizes) < 2 or sizes[-1] == sizes[-2]
+    if contracted and len(sizes) >= 2 and sizes[-1] == sizes[-2]:
+        return "initial_contraction_then_observed_stabilization"
+    if contracted:
+        return "strict_image_contraction"
+    if tail_stable:
+        return "observed_stabilization"
+    return "no_observed_stabilization"
+
+
+def _root_carrier(modulus_power: int) -> list[HeisenbergElement]:
+    modulus = 1 << modulus_power
+    return [
+        HeisenbergElement(x=x, y=y, z=z, n=modulus_power)
+        for x in range(modulus)
+        for y in range(modulus)
+        for z in range(modulus)
     ]
 
+
+def compute_branch_image_history(
+    ladder: MultiBranchLadderSystem,
+    ml_witness: object | None = None,
+) -> BranchImageHistory:
+    """Record image sizes along each declared branch.
+
+    A caller-supplied object is not accepted as a Mittag-Leffler witness.
+    Proven stabilization and proven non-stabilization stay false.
+    """
+    if ml_witness is not None:
+        raise ValueError("finite image history does not accept a Mittag-Leffler witness")
+    all_k = _root_carrier(ladder.modulus_power)
+    history: dict[str, tuple[int, ...]] = {}
+    readings: dict[str, str] = {}
     for branch_idx, branch_nodes in enumerate(ladder.poset.branches):
         branch_name = f"branch_{branch_idx + 1}"
         sizes: list[int] = []
-        # Trace images down to the root
         current_image = set(all_k)
-        for d_idx in reversed(range(len(branch_nodes))):
-            child = branch_nodes[d_idx]
-            parent = branch_nodes[d_idx - 1] if d_idx > 0 else ladder.poset.root
-            edge = (child, parent)
-            trans = ladder.kernel_transitions[edge]
-            current_image = {trans(k) for k in current_image}
+        for depth_idx in reversed(range(len(branch_nodes))):
+            child = branch_nodes[depth_idx]
+            parent = branch_nodes[depth_idx - 1] if depth_idx > 0 else ladder.poset.root
+            transition = ladder.kernel_transitions[(child, parent)]
+            current_image = {transition(element) for element in current_image}
             sizes.append(len(current_image))
+        history[branch_name] = tuple(sizes)
+        readings[branch_name] = classify_inspected_image_sizes(sizes)
+    contracted_readings = {
+        "strict_image_contraction",
+        "initial_contraction_then_observed_stabilization",
+    }
+    stable_readings = {
+        "observed_stabilization",
+        "initial_contraction_then_observed_stabilization",
+    }
+    return BranchImageHistory(
+        image_sizes=history,
+        readings=readings,
+        strict_image_contraction=any(reading in contracted_readings for reading in readings.values()),
+        observed_stabilization=bool(readings) and all(
+            reading in stable_readings for reading in readings.values()
+        ),
+        proven_eventual_stabilization=False,
+        proven_non_stabilization=False,
+    )
 
-        history[branch_name] = sizes
-        # If sizes strictly decrease across multiple steps without stabilizing to full image, ML fails
-        if len(sizes) >= 2 and sizes[-1] < sizes[0] and ladder.is_failing_mittag_leffler:
-            is_ml = False
 
-    return is_ml, history
+def _require_branch_sets(
+    branch_cosets: Sequence[set[HeisenbergElement] | frozenset[HeisenbergElement]],
+    carrier: set[HeisenbergElement],
+) -> None:
+    """The overlap contract needs nonempty branch sets inside the root carrier."""
+    if len(branch_cosets) == 0:
+        raise ValueError("branch sets must be nonempty")
+    for coset in branch_cosets:
+        if len(coset) == 0:
+            raise ValueError("each branch set must be nonempty")
+        for element in coset:
+            if element not in carrier:
+                raise ValueError("branch member is outside the declared root carrier")
 
 
 def certify_non_abelian_lifting_duality(
     ladder: MultiBranchLadderSystem,
     branch_cosets: Sequence[set[HeisenbergElement] | frozenset[HeisenbergElement]] | None = None,
 ) -> ExactLiftingDualityCertificate:
-    """Exact rational linear programming duality certifier on the group algebra Q[G].
+    """Exact rational overlap certificate for nonempty branch sets in the root carrier.
 
-    Bounds the non-abelian lifting defect from below by computing explicit dual witness cochains
-    W_b in Q[G]^* with ||W_b||_infty <= 1 and exact dual objective value
-    Phi_dual = mu - sum_b alpha_b.
-
-    Guarantees under exact rational arithmetic (fractions.Fraction):
-    1. Duality gap is identically zero: Primal Defect == Dual Lower Bound.
-    2. If Mittag-Leffler holds and cosets intersect, Primal = Dual = 0 (compatible lift exists).
-    3. If Mittag-Leffler fails and cosets are disjoint, Primal = Dual >= 2 > 0,
-       certifying from below that no compatible global lift exists.
+    The primal value is the integer expression 2(B - k*), with k* the maximum
+    number of branch sets containing one carrier element. Explicit cochains
+    W_b satisfy ||W_b||_infty <= 1 and Phi_dual = mu - sum alpha_b.
+    This is not a semidefinite program and not a Mittag-Leffler test.
     """
-    n = ladder.modulus_power
-    mod = 1 << n
-
-    # Generate all elements of the root group K_0
-    all_k = [
-        HeisenbergElement(x=x, y=y, z=z, n=n)
-        for x in range(mod)
-        for y in range(mod)
-        for z in range(mod)
-    ]
+    all_k = _root_carrier(ladder.modulus_power)
+    carrier = set(all_k)
 
     if branch_cosets is None:
-        # Compute branch cosets down to the root
         cosets_list: list[set[HeisenbergElement]] = []
         for branch_nodes in ladder.poset.branches:
             current_im = set(all_k)
-            for d_idx in reversed(range(len(branch_nodes))):
-                child = branch_nodes[d_idx]
-                parent = branch_nodes[d_idx - 1] if d_idx > 0 else ladder.poset.root
-                trans = ladder.kernel_transitions[(child, parent)]
-                current_im = {trans(k) for k in current_im}
+            for depth_idx in reversed(range(len(branch_nodes))):
+                child = branch_nodes[depth_idx]
+                parent = branch_nodes[depth_idx - 1] if depth_idx > 0 else ladder.poset.root
+                transition = ladder.kernel_transitions[(child, parent)]
+                current_im = {transition(element) for element in current_im}
             cosets_list.append(current_im)
         branch_cosets = cosets_list
 
-    B = len(branch_cosets)
-    if B == 0:
-        zero_elem = GroupAlgebraElement.zero()
-        return ExactLiftingDualityCertificate(
-            is_mittag_leffler=not ladder.is_failing_mittag_leffler,
-            primal_defect=Fraction(0, 1),
-            dual_lower_bound=Fraction(0, 1),
-            duality_gap=Fraction(0, 1),
-            consensus_distribution=zero_elem,
-            branch_distributions=(),
-            dual_witness_cochains=(),
-            dual_scalar_mu=Fraction(0, 1),
-            dual_scalar_alphas=(),
-            is_certified=True,
-            moment_matrix_is_psd=True,
-            notes=("Empty branch set: trivial zero defect.",),
-        )
+    _require_branch_sets(branch_cosets, carrier)
+    branch_count = len(branch_cosets)
 
-    # For each element g in K_0, compute agreement count k(g) = sum_b 1_{g in T_b}
     agreement: dict[HeisenbergElement, int] = {}
-    for g in all_k:
-        count = sum(1 for b_idx in range(B) if g in branch_cosets[b_idx])
-        agreement[g] = count
+    for element in all_k:
+        agreement[element] = sum(1 for coset in branch_cosets if element in coset)
 
     k_star = max(agreement.values())
-    g_star = next(g for g in all_k if agreement[g] == k_star)
+    g_star = next(element for element in all_k if agreement[element] == k_star)
     consensus_dist = GroupAlgebraElement.pure(g_star)
-
-    is_ml, _ = check_mittag_leffler(ladder)
     notes: tuple[str, ...]
 
-    if k_star == B:
+    if k_star == branch_count:
         primal_defect = Fraction(0, 1)
         dual_lower_bound = Fraction(0, 1)
         duality_gap = Fraction(0, 1)
 
-        branch_dists = tuple(GroupAlgebraElement.pure(g_star) for _ in range(B))
-        dual_witnesses = tuple(GroupAlgebraElement.zero() for _ in range(B))
+        branch_dists = tuple(GroupAlgebraElement.pure(g_star) for _ in range(branch_count))
+        dual_witnesses = tuple(GroupAlgebraElement.zero() for _ in range(branch_count))
         mu = Fraction(0, 1)
-        alphas = tuple(Fraction(0, 1) for _ in range(B))
+        alphas = tuple(Fraction(0, 1) for _ in range(branch_count))
         is_certified = True
         notes = (
-            f"Mittag-Leffler holds / coset intersection non-empty: common element found in all {B} branches.",
+            f"Common element found in all {branch_count} branch sets. Overlap defect is 0.",
         )
     else:
-        defect_val = 2 * (B - k_star)
+        defect_val = 2 * (branch_count - k_star)
         primal_defect = Fraction(defect_val, 1)
 
-        # For each branch b, select closest point in Delta(T_b)
         b_dists: list[GroupAlgebraElement] = []
-        for b_idx in range(B):
-            coset = branch_cosets[b_idx]
+        for coset in branch_cosets:
             if g_star in coset:
                 b_dists.append(GroupAlgebraElement.pure(g_star))
             else:
@@ -617,19 +755,17 @@ def certify_non_abelian_lifting_duality(
                 b_dists.append(GroupAlgebraElement.pure(rep))
         branch_dists = tuple(b_dists)
 
-        # Exact dual witness construction:
-        # W_b(g) = -1 if g in T_b, else +1
+        # W_b(g) = -1 if g is in the branch set, else +1. No moment matrix is built.
         w_list: list[GroupAlgebraElement] = []
-        for b_idx in range(B):
-            coset = branch_cosets[b_idx]
+        for coset in branch_cosets:
             w_coeffs: dict[Any, Fraction] = {}
-            for g in all_k:
-                w_coeffs[g] = Fraction(-1, 1) if g in coset else Fraction(1, 1)
+            for element in all_k:
+                w_coeffs[element] = Fraction(-1, 1) if element in coset else Fraction(1, 1)
             w_list.append(GroupAlgebraElement(coeffs=w_coeffs))
         dual_witnesses = tuple(w_list)
 
-        alphas = tuple(Fraction(-1, 1) for _ in range(B))
-        mu = Fraction(B - 2 * k_star, 1)
+        alphas = tuple(Fraction(-1, 1) for _ in range(branch_count))
+        mu = Fraction(branch_count - 2 * k_star, 1)
 
         dual_lower_bound = mu - sum(alphas, Fraction(0, 1))
         duality_gap = primal_defect - dual_lower_bound
@@ -638,28 +774,32 @@ def certify_non_abelian_lifting_duality(
         c1 = all(w.l_inf_norm() <= 1 for w in dual_witnesses)
         c2 = all(
             all(
-                dual_witnesses[b_idx].coeffs.get(g, Fraction(0, 1)) <= alphas[b_idx]
-                for g in branch_cosets[b_idx]
+                dual_witnesses[b_idx].coeffs.get(element, Fraction(0, 1)) <= alphas[b_idx]
+                for element in branch_cosets[b_idx]
             )
-            for b_idx in range(B)
+            for b_idx in range(branch_count)
         )
         c3 = all(
-            sum((dual_witnesses[b_idx].coeffs.get(g, Fraction(0, 1)) for b_idx in range(B)), Fraction(0, 1)) >= mu
-            for g in all_k
+            sum(
+                (
+                    dual_witnesses[b_idx].coeffs.get(element, Fraction(0, 1))
+                    for b_idx in range(branch_count)
+                ),
+                Fraction(0, 1),
+            )
+            >= mu
+            for element in all_k
         )
         c4 = (duality_gap == 0) and (dual_lower_bound > 0)
 
         is_certified = c1 and c2 and c3 and c4
         notes = (
-            f"Obstruction verified: maximal branch overlap k* = {k_star} < {B}.",
+            f"Maximal branch overlap k* = {k_star} < {branch_count}.",
             f"Exact rational dual lower bound: Phi_dual = {dual_lower_bound} (gap = {duality_gap}).",
-            f"Machine feasibility checks passed: infinity_norm={c1}, subgradient={c2}, sum_lower_bound={c3}, gap_zero={c4}.",
+            f"Rational feasibility checks: infinity_norm={c1}, branch_upper_bound={c2}, sum_lower_bound={c3}, gap_zero={c4}.",
         )
 
-    moment_matrix_is_psd = True
-
     return ExactLiftingDualityCertificate(
-        is_mittag_leffler=is_ml,
         primal_defect=primal_defect,
         dual_lower_bound=dual_lower_bound,
         duality_gap=duality_gap,
@@ -669,7 +809,6 @@ def certify_non_abelian_lifting_duality(
         dual_scalar_mu=mu,
         dual_scalar_alphas=alphas,
         is_certified=is_certified,
-        moment_matrix_is_psd=moment_matrix_is_psd,
         notes=notes,
     )
 
@@ -678,17 +817,21 @@ def solve_lifting_obstruction(
     ladder: MultiBranchLadderSystem,
     thread: dict[str, int],
 ) -> LiftingObstructionReport:
-    """Compute the non-abelian 1-cocycle and solve the derived limit lifting obstruction."""
-    # 1. Verify thread compatibility (G is Z/2Z, transition maps are identity)
+    """Search for a compatible lift on a finite branching diagram.
+
+    An empty intersection of root fibers is a finite compatibility obstruction.
+    Image sizes are recorded separately and are not a derived-limit verdict.
+    """
+    image_history = compute_branch_image_history(ladder)
     for child, parent in ladder.poset.edges:
         if thread[child] != thread[parent]:
             return LiftingObstructionReport(
                 is_thread_compatible=False,
-                is_mittag_leffler=not ladder.is_failing_mittag_leffler,
                 obstruction_is_trivial=False,
                 local_cocycles={},
                 compatible_global_lift=None,
                 divergence_witness="Quotient thread is not compatible across poset edges.",
+                image_history=image_history,
             )
 
     n = ladder.modulus_power
@@ -709,8 +852,6 @@ def solve_lifting_obstruction(
         trans_e_j = eps(e_j)
         mismatch = e_i.inverse() * trans_e_j
         cocycles[(child, parent)] = mismatch.k
-
-    is_ml, _ = check_mittag_leffler(ladder)
 
     all_k = [
         HeisenbergElement(x=x, y=y, z=z, n=n)
@@ -755,20 +896,23 @@ def solve_lifting_obstruction(
     frozen_cosets = tuple(frozenset(s) for s in branch_cosets)
 
     if not common_u0:
+        fiber_sizes = ", ".join(str(len(coset)) for coset in branch_cosets)
         witness = (
-            f"Multi-branch derived limit obstruction non-vanishing: "
-            f"Branch coset intersection at root is empty ({len(branch_cosets[0])} vs {len(branch_cosets[1])} elements, "
-            f"0 shared). Exact dual lower bound: {cert.dual_lower_bound} (gap = {cert.duality_gap})."
+            "Finite compatibility obstruction: each branch has a nonempty root fiber, "
+            f"but the intersection of those fibers is empty (fiber sizes {fiber_sizes}). "
+            "The indexing poset need not be directed, so this is not a Mittag-Leffler failure "
+            "and not a derived-limit certificate. "
+            f"Exact rational overlap lower bound: {cert.dual_lower_bound} (gap = {cert.duality_gap})."
         )
         return LiftingObstructionReport(
             is_thread_compatible=True,
-            is_mittag_leffler=is_ml,
             obstruction_is_trivial=False,
             local_cocycles=cocycles,
             compatible_global_lift=None,
             divergence_witness=witness,
             branch_cosets=frozen_cosets,
             duality_certificate=cert,
+            image_history=image_history,
         )
 
     # Trivial obstruction: choose a common root value and forward-propagate
@@ -795,55 +939,55 @@ def solve_lifting_obstruction(
         if trans_val != resolved_lifts[parent]:
             return LiftingObstructionReport(
                 is_thread_compatible=True,
-                is_mittag_leffler=is_ml,
                 obstruction_is_trivial=False,
                 local_cocycles=cocycles,
                 compatible_global_lift=None,
                 divergence_witness=f"Constructed lift violates transition on edge ({child}, {parent}): {trans_val} != {resolved_lifts[parent]}",
                 branch_cosets=frozen_cosets,
                 duality_certificate=cert,
+                image_history=image_history,
             )
 
     for node in ladder.poset.nodes:
         if resolved_lifts[node].g != thread[node]:
             return LiftingObstructionReport(
                 is_thread_compatible=True,
-                is_mittag_leffler=is_ml,
                 obstruction_is_trivial=False,
                 local_cocycles=cocycles,
                 compatible_global_lift=None,
                 divergence_witness=f"Constructed lift violates quotient thread at node {node}: {resolved_lifts[node].g} != {thread[node]}",
                 branch_cosets=frozen_cosets,
                 duality_certificate=cert,
+                image_history=image_history,
             )
 
     return LiftingObstructionReport(
         is_thread_compatible=True,
-        is_mittag_leffler=is_ml,
         obstruction_is_trivial=True,
         local_cocycles=cocycles,
         compatible_global_lift=resolved_lifts,
         divergence_witness=None,
         branch_cosets=frozen_cosets,
         duality_certificate=cert,
+        image_history=image_history,
     )
 
 
 def create_heisenberg_multi_branch_ladder(
     depth: int = 2,
     n_mod: int = 3,
-    fail_mittag_leffler: bool = False,
+    scale_kernel: bool = False,
 ) -> MultiBranchLadderSystem:
-    """Factory creating a multi-branch extension ladder system of Heisenberg groups.
+    """Factory creating a multi-branch extension ladder of Heisenberg groups.
 
     Poset structure:
-      Root '0'
-      Branch 1: L1 -> 0, L2 -> L1, ...
-      Branch 2: R1 -> 0, R2 -> R1, ...
+      Root 'root'
+      Branch 1: L1 -> root, L2 -> L1, ...
+      Branch 2: R1 -> root, R2 -> R1, ...
 
-    If fail_mittag_leffler is True, transitions scale coordinates by 2, strictly shrinking
-    the kernel images at each stage (ML failure).
-    If False, transitions are surjective identity homomorphisms (ML holds).
+    If scale_kernel is True, each kernel transition is kappa(x, y, z) = (2x, 2y, 4z).
+    Repeated images shrink and then stabilize at the identity. That is an observed
+    image history, not a Mittag-Leffler failure. If False, each transition is the identity.
     """
     root = "root"
     b1_nodes = tuple(f"L{d}" for d in range(1, depth + 1))
@@ -881,7 +1025,7 @@ def create_heisenberg_multi_branch_ladder(
         )
 
     for edge in edges:
-        scaling = 2 if fail_mittag_leffler else 1
+        scaling = 2 if scale_kernel else 1
         k_trans = make_kernel_trans(scaling)
         kernel_transitions[edge] = k_trans
 
@@ -895,7 +1039,6 @@ def create_heisenberg_multi_branch_ladder(
         modulus_power=n_mod,
         kernel_transitions=kernel_transitions,
         extension_transitions=extension_transitions,
-        is_failing_mittag_leffler=fail_mittag_leffler,
     )
 
 
@@ -924,7 +1067,11 @@ def create_reviewer_counterexample_ladder() -> MultiBranchLadderSystem:
     For quotient thread g_i = 1 everywhere:
       Left branch forces e_root = (1_K, 1).
       Right branch forces e_R1 = (c, 1), which forces e_root = (c, 1).
-      Since c != 1_K, root fibers are disjoint singletons and NO compatible lift exists.
+      Since c != 1_K, root fibers are disjoint singletons and no compatible lift exists.
+
+    The indexing poset is not directed: the two leaves have no common upper bound.
+    Stacks Tag 086J and Tag 07KV therefore do not apply. The empty intersection is a
+    finite compatibility obstruction, not a Mittag-Leffler failure.
     """
     root = "root"
     b1_nodes = ("L1", "L2")
@@ -972,7 +1119,6 @@ def create_reviewer_counterexample_ladder() -> MultiBranchLadderSystem:
         modulus_power=n_mod,
         kernel_transitions=kernel_transitions,
         extension_transitions=extension_transitions,
-        is_failing_mittag_leffler=True,
     )
 
 
@@ -1004,12 +1150,11 @@ def check_finite_chain(thread: Sequence[T], steps: Sequence[Callable[[T], T]]) -
     return True
 
 
-def overlap_certificate(families: Sequence[Sequence[object]]) -> tuple[int, int, int]:
-    """Return `(branch_count, max_overlap, primal_defect)`.
+def combinatorial_overlap(families: Sequence[Sequence[object]]) -> tuple[int, int, int]:
+    """Integer overlap tally. Empty individual families are allowed.
 
-    `primal_defect` is 0 when some element lies in every family, and `2 * (B - k*)`
-    otherwise. An empty family list raises ValueError. Repeated members of one family
-    count once.
+    This is the combinatorial count, not the probability-simplex contract.
+    An empty list of families raises ValueError. Repeated members count once.
     """
     if len(families) == 0:
         raise ValueError("families must be nonempty")
@@ -1025,6 +1170,20 @@ def overlap_certificate(families: Sequence[Sequence[object]]) -> tuple[int, int,
     else:
         primal_defect = 2 * (branch_count - max_overlap)
     return branch_count, max_overlap, primal_defect
+
+
+def overlap_certificate(families: Sequence[Sequence[object]]) -> tuple[int, int, int]:
+    """Return `(branch_count, max_overlap, primal_defect)` for the simplex contract.
+
+    Every branch set must be nonempty. `primal_defect` is 0 when some element lies in
+    every family, and `2 * (B - k*)` otherwise. Repeated members of one family count once.
+    """
+    if len(families) == 0:
+        raise ValueError("families must be nonempty")
+    for family in families:
+        if len(family) == 0:
+            raise ValueError("branch sets must be nonempty")
+    return combinatorial_overlap(families)
 
 
 def overlap_dual_matches(families: Sequence[Sequence[object]]) -> tuple[int, int]:

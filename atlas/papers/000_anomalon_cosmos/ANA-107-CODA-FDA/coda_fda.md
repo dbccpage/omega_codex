@@ -404,6 +404,19 @@ $\mathsf{IsAuth}(t)$ of seven derived halt guards. In contrast, $\mathsf{Standin
 in this section models an epistemic and entitlement regime over abstract verification,
 grant, truth, and entitlement predicates.
 
+The words in this connection are not interchangeable.
+
+| Term | Meaning in this section |
+| --- | --- |
+| EvaluationReceipt | A declared computation produced an outcome. |
+| VerifiedReceipt | A supplied verification contract was satisfied. |
+| OperationalStanding | FDA-D2: a terminal and the required operational guards exist. |
+| Grant | Separately supplied permission. The terminal does not manufacture it. |
+| ScopedAuthority | Operational standing and the applicable grant conditions both hold. |
+| SemanticSoundness | A theorem under explicit soundness hypotheses, as in FDA-T7. |
+
+FDA's seven guards are `accepted`, `deterministic`, `zero_residual_mass`, `skeleton_preserving`, `exhaustive`, `no_pending_lift`, and `no_refusal`. Aleph's `SevenGuards` in `fm/lean/Aleph/0.8.6.0.3.AuthorityFirewall.lean` is `replayHash`, `matchingReplay`, `terminalizer`, `exhaustive`, `zeroDefect`, `descentWitness`, and `fresh`. Sharing the number seven does not identify the records. `asserted_guards_not_evidence` shows an all-green Aleph guard tuple beside the false claim `1 = 2`. `no_guard_truth_decoder` shows that no function of that tuple reproduces every Boolean claim. Neither countermodel is an adapter from FDA-D2 to Aleph.
+
 Theorem FDA-T7 proves soundness strictly for the regime predicate $\mathsf{Standing}_R(g,p)$
 under explicit verifier-soundness and grant-soundness hypotheses within $R$. The supplied
 Lean formalization does not connect the operational FDA-D2 record to $\mathsf{Standing}_R$.
@@ -430,10 +443,14 @@ $$
 
 By Theorem FDA-T5 (`terminal_has_history`), an operational execution that reaches $\mathsf{inl}(t)$
 with all guards satisfied supplies the intermediate evidence $e$ that inhabits
-$\mathsf{Standing}_{R_\Pi}(t,p)$. Under this canonical embedding, soundness of the resulting
-terminal $t$ for $p$ holds if and only if the stage verifier is semantically sound
+$\mathsf{Standing}_{R_\Pi}(t,p)$. Under this canonical embedding, semantic soundness of that
+reached terminal is a sufficient implication: if the stage verifier is semantically sound
 ($\mathrm{verify}(s,x)=\mathsf{ok}(e)\implies R_\Pi.\mathrm{truth}(p)$) and the terminal
-authorization grant is sound ($\Pi^\sharp=\mathsf{inl}(t)\wedge\mathsf{IsAuth}(t)\implies R_\Pi.\mathrm{entitled}(t,p)$).
+authorization grant is sound ($\Pi^\sharp=\mathsf{inl}(t)\wedge\mathsf{IsAuth}(t)\implies R_\Pi.\mathrm{entitled}(t,p)$),
+then the reached terminal is sound for $p$. The converse is not claimed. A verifier can fail
+on a proposal that never reaches an authorized terminal, so every authorized terminal can be
+sound while the stage verifier is not sound on the whole proposal space. A converse would
+need reachability and coverage hypotheses that this manuscript does not supply.
 Absent such a declared and validated regime embedding, FDA-D2 operational standing certifies
 deterministic host completion and guard satisfaction only; it does not establish semantic
 truth, verifier soundness, or institutional authority.

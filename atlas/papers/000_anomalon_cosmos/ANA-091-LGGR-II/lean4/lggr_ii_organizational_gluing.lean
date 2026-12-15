@@ -1,4 +1,5 @@
 import core
+import organizational_examples
 
 namespace LGGR2
 

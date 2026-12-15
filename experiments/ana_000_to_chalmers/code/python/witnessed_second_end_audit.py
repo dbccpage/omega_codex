@@ -6,9 +6,9 @@ Standard library only; exact integer, boolean, tuple, and SHA-256 arithmetic.
 Zero floating-point or complex AST nodes.
 
 Run full suite (generation + receipt replay):
-    py -3.12 experiments/chalmers/code/python/witnessed_second_end_audit.py -v
+    py -3.12 experiments/ana_000_to_chalmers/code/python/witnessed_second_end_audit.py -v
 Emit receipt:
-    py -3.12 experiments/chalmers/code/python/witnessed_second_end_audit.py --write-receipt experiments/chalmers/evidence/witnessed_second_end_audit_receipt.json
+    py -3.12 experiments/ana_000_to_chalmers/code/python/witnessed_second_end_audit.py --write-receipt experiments/ana_000_to_chalmers/evidence/witnessed_second_end_audit_receipt.json
 """
 
 from __future__ import annotations
@@ -528,7 +528,7 @@ def build_audit_summary() -> dict[str, object]:
     fano_summary = shared_first_end_fano_audit()
     return {
         "claim_id": "CS-01",
-        "lean_module": "experiments/chalmers/lean4/WitnessedSecondEndErasure.lean",
+        "lean_module": "experiments/ana_000_to_chalmers/lean4/WitnessedSecondEndErasure.lean",
         "shared_pairing": "tpair(x, y) = dbl(x) ++ [true, false] ++ y",
         "shared_run_charge_rule": "exact_output_length_on_every_run",
         "fnModel_PEqualsNP": True,

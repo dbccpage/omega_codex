@@ -44,7 +44,7 @@ Carbon’s transport code supplies two boost rates and selects one of two stored
 The source is Gemini Carbon’s supplied *Containerless 4E Enaction and Quantum Bystander Complementarity* (upload SHA-256 `38c90189ac18f0f699b3ba3b1e0c1c63927dc2ea876207a808760427e1c8d057`). Its submitted Lean proof failed at nonnegativity of the zero-dimensional distance. The review module gives the base case explicitly, uses the package’s existing phase type, and computes the gate actions on amplitudes. Run from the repository root with Lean 4.33.0 on the path.
 
 ```sh
-python experiments/chalmers/code/python/check_unified_package.py --lean-module experiments/chalmers/lean4/review/PhaseRecords.lean
+python experiments/ana_000_to_chalmers/code/python/check_unified_package.py --lean-module experiments/ana_000_to_chalmers/lean4/review/PhaseRecords.lean
 ```
 
 Five public theorems are checked in `Chalmers.PhaseRecords`: `undisturbed_pointer` (axioms: `propext`, `Quot.sound`), together with `mid_marginals`, `phase_and_path_records`, `fixed_axes_separate`, and `x_alone_collides` (each with empty axiom list). The receipt also records the `ChalmersCore.lean` digest, the negative control replacing the marking CNOT with the identity (rejected by Lean on `phase_and_path_records`), and the exact rational checks of the eight clock segments ($-8$ vs. $+7$) and static boost difference ($9/32 - 49/512 = 95/512$). The results describe the circuit model. No human or hardware measurements enter the result.

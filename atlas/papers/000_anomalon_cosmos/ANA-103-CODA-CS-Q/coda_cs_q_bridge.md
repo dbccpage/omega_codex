@@ -185,6 +185,14 @@ $\mathrm{dist}(g(p(x)),q(y))$ into $\mathrm{dist}(g(p(y)),q(y))$, which
 is at most $\varepsilon$ again. This is Lean
 `Coda.CSQ.approximate_collision_bound`. $\square$
 
+### Corollary CSQ-C1 — obstruction lower bound
+
+Under the hypotheses of CSQ-T2, if $p(a)=p(b)$, then
+
+$$\varepsilon\ge\frac12\mathrm{dist}\bigl(q(a),q(b)\bigr).$$
+
+**Proof.** CSQ-T2 gives $\mathrm{dist}(q(a),q(b))\le 2\varepsilon$. The displayed bound is that inequality rearranged. The distance is part of the supplied pseudometric. The corollary does not construct a metric from a witnessed difference. $\square$
+
 When $\varepsilon=0$, the collision distance bound yields $\mathrm{dist}(q(x), q(y)) \le 0$, hence $\mathrm{dist}(q(x), q(y)) = 0$ by nonnegativity of pseudometrics. In a general pseudometric space where distinct answers can sit at distance zero (for instance, an indiscrete pseudometric where $\mathrm{dist}(a,b)=0$ for all $a, b$), zero decoder error does not imply that $q(x)$ and $q(y)$ are equal as elements. Value equality $q(x) = q(y)$ strictly requires the target space to satisfy the metric separation axiom ($\mathrm{dist}(a, b) = 0 \implies a = b$). When metric separation holds and $\varepsilon=0$, zero error implies that $q$ is constant on every fibre, and Theorem CSQ-T1 supplies a well-defined image factor. Lean formalizes this separation in `Coda.CSQ.metric_zero_error_implies_equality` and exhibits the indiscrete separation failure in `Coda.CSQ.pseudometric_zero_error_does_not_imply_equality`. A positive $\varepsilon$ is not that factor. The two query values may still differ; they just cannot differ by more than twice the decoder error.
 
 A finite replay. Let $p$ be parity on the integers $\{2,4\}$, let
@@ -325,6 +333,12 @@ That is Lean `Coda.CSQ.total_factor_of_inhabited`. It is a total factor
 from a nonempty-target hypothesis and choice, not from fibre constancy
 alone. The image reverse remains the reverse that does not invent answers
 at unused labels.
+
+Aleph records the total-factor boundary as `Aleph.Discovery.FiberWidth.factors_iff_recoverable_and_nonempty_of_nonempty_report` in `fm/lean/Aleph/0.2.1.3.1.FiberWidth.lean`:
+
+$$\operatorname{Factors}(p,q)\iff\operatorname{Recoverable}(p,q)\land(\operatorname{Nonempty} R\implies\operatorname{Nonempty} Q).$$
+
+The statement was opened and not recompiled. It is not the same construction as this paper's witnessed image point, and it is not ANA-100's subtype image with classical selection. The empty-source counterexample of CSQ-T5 stays. It separates `Empty` from `Unit`: fibre constancy on an empty source does not produce a map from `Unit` to `Empty`.
 
 ## 6. Named maps, not a general terminal theorem
 

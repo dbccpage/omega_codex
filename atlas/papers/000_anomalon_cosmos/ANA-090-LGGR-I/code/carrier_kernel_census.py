@@ -120,6 +120,19 @@ def composed_local_product(
     return local_product(left, right)
 
 
+def outside_packet_product(trace: Composed) -> int:
+    """Product of stage bits read outside the declared collapsed packet.
+
+    ``collapse_carrier`` forgets the stage bit, so a packet-bounded evaluator
+    has the form ``e ∘ π``. This product reads ``g1`` and ``g2`` directly.
+    Two traces in one joint-carrier fiber can therefore disagree.
+    """
+    return local_product(
+        _exact_bool(trace.g1, "g1"),
+        _exact_bool(trace.g2, "g2"),
+    )
+
+
 def composed_delta(
     pi1: Callable[[Any], Any],
     pi2: Callable[[Any], Any],

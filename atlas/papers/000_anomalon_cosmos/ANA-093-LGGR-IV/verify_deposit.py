@@ -211,8 +211,8 @@ def check_lean_suite() -> list[str]:
             return errors
 
         reports = [l for l in census_res.stdout.splitlines() if "axioms" in l]
-        if len(reports) != 11:
-            errors.append(f"Expected 11 axiom reports, got {len(reports)}")
+        if len(reports) != 15:
+            errors.append(f"Expected 15 axiom reports, got {len(reports)}")
 
         for line in reports:
             if "does not depend on any axioms" in line:

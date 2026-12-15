@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="350" viewBox="0 0 920 350">
+<rect width="100%" height="100%" fill="#f7f4ef"/>
+<text x="48" y="44" font-size="15" font-family="Consolas, monospace" fill="#087f78">05_endpoint_collision.svg</text>
+<text x="48" y="86" font-size="22" font-family="Georgia, serif" fill="#243439">05  Endpoint collision</text>
+<text x="48" y="124" font-size="22" font-family="Georgia, serif" fill="#243439">m = 2, unit clocks.</text>
+<text x="48" y="162" font-size="22" font-family="Georgia, serif" fill="#243439">History A: steps 1 then 1, cost 2.</text>
+<text x="48" y="200" font-size="22" font-family="Georgia, serif" fill="#243439">History B: steps 0 then 2, cost 4.</text>
+<text x="48" y="238" font-size="22" font-family="Georgia, serif" fill="#243439">Both report displacement 2. The costs differ.</text>
+<text x="48" y="276" font-size="22" font-family="Georgia, serif" fill="#243439">Least cost between endpoints is not the history that occurred.</text>
+</svg>

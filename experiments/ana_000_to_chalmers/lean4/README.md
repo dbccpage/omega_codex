@@ -8,19 +8,19 @@ Compile directly from repository root (no `lake build`):
 
 ```powershell
 lean --version
-lean experiments/chalmers/lean4/ChalmersCore.lean
-lean experiments/chalmers/lean4/UnifiedPullbackObstruction.lean
-lean experiments/chalmers/lean4/GhzBellSeparation.lean
-lean experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean
-lean experiments/chalmers/lean4/EnactedProcessCalculus.lean
-lean experiments/chalmers/lean4/Prop2DarkCopyResolution.lean
-lean experiments/chalmers/lean4/ContinuingCorrectionJunction.lean
-lean experiments/chalmers/lean4/ClosedInterferometerRegge.lean
-lean experiments/chalmers/lean4/PreregisteredTabletopSeal.lean
-py -3.12 experiments/chalmers/code/python/check_unified_package.py --lean-module experiments/chalmers/lean4/WitnessedSecondEndErasure.lean
-py -3.12 experiments/chalmers/code/python/check_unified_package.py --lean-module experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean
-py -3.12 experiments/chalmers/code/python/check_unified_package.py --lean-module experiments/chalmers/lean4/QualiaThreeWayVerdict.lean
-lean experiments/chalmers/sources/qm_path_integral_projection/lean4/FiniteProjection.lean
+lean experiments/ana_000_to_chalmers/lean4/ChalmersCore.lean
+lean experiments/ana_000_to_chalmers/lean4/UnifiedPullbackObstruction.lean
+lean experiments/ana_000_to_chalmers/lean4/GhzBellSeparation.lean
+lean experiments/ana_000_to_chalmers/lean4/ReflectiveRevisionBoundary.lean
+lean experiments/ana_000_to_chalmers/lean4/EnactedProcessCalculus.lean
+lean experiments/ana_000_to_chalmers/lean4/Prop2DarkCopyResolution.lean
+lean experiments/ana_000_to_chalmers/lean4/ContinuingCorrectionJunction.lean
+lean experiments/ana_000_to_chalmers/lean4/ClosedInterferometerRegge.lean
+lean experiments/ana_000_to_chalmers/lean4/PreregisteredTabletopSeal.lean
+py -3.12 experiments/ana_000_to_chalmers/code/python/check_unified_package.py --lean-module experiments/ana_000_to_chalmers/lean4/WitnessedSecondEndErasure.lean
+py -3.12 experiments/ana_000_to_chalmers/code/python/check_unified_package.py --lean-module experiments/ana_000_to_chalmers/lean4/ManyShadowsUnifiedCarrier.lean
+py -3.12 experiments/ana_000_to_chalmers/code/python/check_unified_package.py --lean-module experiments/ana_000_to_chalmers/lean4/QualiaThreeWayVerdict.lean
+lean experiments/ana_000_to_chalmers/sources/qm_path_integral_projection/lean4/FiniteProjection.lean
 ```
 
 | Module | Namespace | Thms | Axioms | Focus on Declared Terms |
@@ -90,4 +90,4 @@ Relocated in [../sources/gerunds_reunion_astra/lean4/](../sources/gerunds_reunio
 1. **Supports:** Within declared finite models and algebraic rings, Lean `4.33.0` checks **`308` public theorems** across `13` modules (`302` across `12` `Init`/`ChalmersCore` modules + `6` in preserved `FiniteProjection.lean`; totals: `166 []`, `108 [propext]`, `34 [propext, Quot.sound]`/`[Quot.sound]`, `0 Classical.choice`, `0 sorryAx`), covering `M0`–`M4`, `M5-Harness`, `CS-01`, `UM-06A`, `CH-12`, `UM-09`, external-flag `UM-06` (`FirstPersonEncounterTerms`), and Wave-3A soundness hardenings (`F-01`, `F-02`, `F-18`, `F-03`, `F-14`, `F-17`).
 2. **Does not support:** Deriving quantum amplitudes, curved two-arm transport/phase (`SD-08D`), 3+1D continuum QFT/GR (`SD-08C`/`OWE-10706`), bare physical scales (`OWE-10704`), clocked Turing `P` vs `NP` (`OWE-51`), open-ended adaptation, live `Touch` generation, live schedule issuance or human/hardware trials (`0` executed), or metaphysical selection among Forks A/B/C (`CH-11`, `UM-07`, `SD-08A` stay `OPEN_BRIDGE`).
 3. **Narrowest claim:** Every theorem holds conditionally on its explicit Lean 4 fields and finite carriers using core foundations (`0 Classical.choice`, `0 sorryAx`, axioms in `{propext, Quot.sound}`), with `81` shared core declarations verified token-identical by `check_core_definitional_parity()`.
-4. **Next test needed:** Cross-check all constants, parity signs, and countermodels against all `19` Python suites via `py -3.12 experiments/chalmers/code/python/check_unified_package.py --verify-history`.
+4. **Next test needed:** Cross-check all constants, parity signs, and countermodels against all `19` Python suites via `py -3.12 experiments/ana_000_to_chalmers/code/python/check_unified_package.py --verify-history`.

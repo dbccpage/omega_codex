@@ -12,3 +12,5 @@ import Core
 #print axioms LGGR3.quotient_evaluator_obstruction
 #print axioms LGGR3.quotient_evaluator_constant
 #print axioms LGGR3.quotient_obstruction_has_a_witness
+#print axioms LGGR3.direct_agreement_iff
+#print axioms LGGR3.transport_repairs

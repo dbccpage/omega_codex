@@ -4,9 +4,9 @@ and N2 (FiniteCorrespondenceGate) non-collapse witnesses.
 
 Arithmetic discipline: ONLY Python ints, booleans, strings, tuples, and fractions.Fraction.
 Run tests:
-    py -3.12 experiments/chalmers/code/python/self_awareness_revision_audit.py -v
+    py -3.12 experiments/ana_000_to_chalmers/code/python/self_awareness_revision_audit.py -v
 Emit receipt:
-    py -3.12 experiments/chalmers/code/python/self_awareness_revision_audit.py --write-receipt experiments/chalmers/evidence/self_awareness_revision_audit_receipt.json
+    py -3.12 experiments/ana_000_to_chalmers/code/python/self_awareness_revision_audit.py --write-receipt experiments/ana_000_to_chalmers/evidence/self_awareness_revision_audit_receipt.json
 """
 
 from __future__ import annotations
@@ -1478,7 +1478,7 @@ class SelfAwarenessRevisionAuditTests(unittest.TestCase):
                     verify_receipt_file(tampered_path)
                 tampered_src_path = tmp_dir / "tampered_src.json"
                 tampered_src = dict(written)
-                tampered_src["source_path"] = "experiments/chalmers/code/python/wrong.py"
+                tampered_src["source_path"] = "experiments/ana_000_to_chalmers/code/python/wrong.py"
                 tampered_src_path.write_text(json.dumps(tampered_src), encoding="utf-8")
                 with self.assertRaises(ValueError):
                     verify_receipt_file(tampered_src_path)

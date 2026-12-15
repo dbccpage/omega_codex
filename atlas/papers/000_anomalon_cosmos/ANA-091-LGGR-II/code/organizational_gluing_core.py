@@ -32,10 +32,15 @@ def _exact_bool_to_bit(value: Any, source: str) -> int:
 
 
 class DefectSign(Enum):
-    """Trichotomy of evaluator gluing defect Δ_E."""
-    LOCAL_GREEN_GLOBAL_RED = -1   # E_G = 0, ∏ E_i = 1 (failure of composition)
-    EVALUATOR_AGREEMENT = 0       # E_G = ∏ E_i (evaluator agreement; does NOT imply closure)
-    UNEARNED_SUCCESS = 1          # E_G = 1, ∏ E_i = 0 (global pass despite local failure)
+    """Trichotomy of evaluator gluing defect Δ_E.
+
+    POSITIVE_GLUING_DEFECT means only Δ_E = 1, that is E_G = 1 and L = 0.
+    UNEARNED_SUCCESS is a compatibility alias and does not interpret that value.
+    """
+    LOCAL_GREEN_GLOBAL_RED = -1   # E_G = 0, L = 1
+    EVALUATOR_AGREEMENT = 0       # E_G = L; agreement, not a passing outcome
+    POSITIVE_GLUING_DEFECT = 1    # E_G = 1, L = 0
+    UNEARNED_SUCCESS = 1          # compatibility alias of POSITIVE_GLUING_DEFECT
 
 
 class EvidenceCeiling(Enum):
@@ -47,7 +52,10 @@ class EvidenceCeiling(Enum):
 
 @dataclass(frozen=True)
 class BoundaryCut:
-    """Declared composition cut b with incoming and outgoing pole tokens."""
+    """Declared composition cut b with incoming and outgoing pole tokens.
+
+    Nonempty tokens check syntax only. They are not representational sufficiency.
+    """
     name: str
     incoming_token: str
     outgoing_token: str
@@ -142,8 +150,14 @@ class EvaluatorGluingDefect:
         return self.delta_E == 0
 
     @property
-    def is_unearned_success(self) -> bool:
+    def is_positive_gluing_defect(self) -> bool:
+        """Δ_E = 1, which means only E_G = 1 and L = 0."""
         return self.delta_E == 1
+
+    @property
+    def is_unearned_success(self) -> bool:
+        """Compatibility alias of is_positive_gluing_defect. Not an interpretation."""
+        return self.is_positive_gluing_defect
 
     @property
     def defect_sign(self) -> DefectSign:
@@ -191,14 +205,15 @@ class OrganizationalEvaluatorSystem:
 @dataclass(frozen=True)
 class OrganizationalClosureConditions:
     """
-    The three declared organizational boundary governance prerequisites:
-    G_rep (Representational Sufficiency)
-    G_auth (Authority Closure)
-    G_time (Temporal Coherence)
+    Three supplied governance flags:
+    G_rep (representational sufficiency, as asserted)
+    G_auth (authority closure, as asserted)
+    G_time (temporal coherence, as asserted)
 
-    Note: As established by Lemma 4.4, these conditions do NOT force evaluator
-    factorization (E_G = ∏ E_i). Boundary closure requires both evaluator agreement
-    and governance prerequisites.
+    The flags are assertions. They are not, by themselves, witnesses that the
+    owner, the representation, and the time interval belong to the same system.
+    Their conjunction is governance readiness. It does not force E_G = ∏ E_i,
+    and agreement under that conjunction is not a passing outcome.
     """
     g_rep: bool
     g_auth: bool
@@ -211,29 +226,61 @@ class OrganizationalClosureConditions:
 
     @property
     def governance_prerequisites_satisfied(self) -> bool:
-        """Conjunction of declared governance prerequisites: G_rep ∧ G_auth ∧ G_time."""
+        """Supplied conjunction G_rep ∧ G_auth ∧ G_time.
+
+        Same predicate as the Lean alias governancePrerequisitesSatisfied.
+        """
         return self.g_rep and self.g_auth and self.g_time
 
+    @property
+    def governance_readiness(self) -> bool:
+        """Teaching name for the supplied governance conjunction."""
+        return self.governance_prerequisites_satisfied
+
+    def agreement(self, defect: EvaluatorGluingDefect) -> bool:
+        """Local product equals the global verdict. Not a passing outcome."""
+        return defect.delta_E == 0
+
+    def checked_agreement(self, defect: EvaluatorGluingDefect) -> bool:
+        """Agreement together with the supplied governance flags.
+
+        This is not a successful closure. Joint failure (E_G = L = 0) with
+        all three flags true is checked agreement and is not passing agreement.
+        """
+        return self.agreement(defect) and self.governance_readiness
+
     def is_checked_closure_eligible(self, defect: EvaluatorGluingDefect) -> bool:
+        """Compatibility name for checked_agreement. Not a successful outcome."""
+        return self.checked_agreement(defect)
+
+    def passing_agreement(self, defect: EvaluatorGluingDefect) -> bool:
+        """Agreement, supplied governance flags, and a passing global verdict.
+
+        Even this predicate is not an authorization certificate.
         """
-        Checked closure eligibility requires BOTH evaluator agreement (Δ_E = 0)
-        AND governance prerequisites (G_rep ∧ G_auth ∧ G_time).
-        Per Lemma 4.4, governance alone does NOT force evaluator factorization.
-        """
-        return defect.delta_E == 0 and self.governance_prerequisites_satisfied
+        return (
+            self.checked_agreement(defect)
+            and defect.global_evaluator_pass == 1
+        )
 
     def audit_boundary_governance(self, defect: EvaluatorGluingDefect) -> Dict[str, Any]:
         """
-        Audits evaluator defect and governance prerequisites separately.
-        Per Lemma 4.4, governance prerequisites do NOT force evaluator factorization.
+        Report agreement, supplied governance readiness, and passing agreement
+        separately. Governance flags do not force evaluator factorization.
+        closure_eligible is the compatibility name for checked agreement.
         """
-        evaluator_agrees = (defect.delta_E == 0)
-        gov_ok = self.governance_prerequisites_satisfied
+        evaluator_agrees = self.agreement(defect)
+        gov_ok = self.governance_readiness
+        checked = evaluator_agrees and gov_ok
         return {
             "evaluator_agrees": evaluator_agrees,
+            "agreement": evaluator_agrees,
             "delta_E": defect.delta_E,
             "governance_prerequisites_satisfied": gov_ok,
-            "closure_eligible": evaluator_agrees and gov_ok,
+            "governance_readiness": gov_ok,
+            "checked_agreement": checked,
+            "closure_eligible": checked,
+            "passing_agreement": checked and defect.global_evaluator_pass == 1,
             "failed_prerequisites": [
                 k for k, v in [("G_rep", self.g_rep), ("G_auth", self.g_auth), ("G_time", self.g_time)]
                 if not v
@@ -378,21 +425,25 @@ class DetectorAdequacyGuard:
     Distinguish a negative witness from a zero-defect observation:
     - RED (Δ_E = -1) is sound as a detection of non-factorization under the declared assignment.
     - GREEN (Δ_E = 0) is unsound as a certificate without an adequacy certificate.
+    Observed product agreement does not reveal how the evaluators were built.
     """
 
     @staticmethod
-    def is_aligned_validator_collapsing(
+    def observed_product_agreement(
         validators: List[LocalValidator],
         sample_traces: List[Any],
         global_evaluator: Callable[[Any], bool],
     ) -> bool:
         """
-        Evaluate the finite collapse proxy used by M7.
+        True when the product of the supplied local validators equals E_G
+        on every supplied nonempty sample.
 
-        The result is true exactly when the product of all supplied local
-        validators equals E_G on every supplied sample trace. A single local
-        validator copying E_G is therefore insufficient when a peer validator
-        makes the product disagree with E_G.
+        Identical verdicts do not reveal provenance. A tautological detector
+        (E_1 = E_G and E_2 = 1) and an independent product (E_1 = a, E_2 = b,
+        E_G = a and b) can produce the same observation. Collapse would be a
+        separate structural claim. This method does not make that claim.
+        A single local validator copying E_G is not enough when a peer makes
+        the product disagree with E_G.
         """
         if not validators:
             raise ValueError("validators must be non-empty to evaluate detector alignment.")
@@ -405,6 +456,20 @@ class DetectorAdequacyGuard:
             global_value = _exact_bool_to_bit(global_evaluator(trace), "Global evaluator")
             matches.append(local_product == global_value)
         return all(matches)
+
+    @staticmethod
+    def is_aligned_validator_collapsing(
+        validators: List[LocalValidator],
+        sample_traces: List[Any],
+        global_evaluator: Callable[[Any], bool],
+    ) -> bool:
+        """Compatibility name for observed_product_agreement.
+
+        The name does not establish detector collapse.
+        """
+        return DetectorAdequacyGuard.observed_product_agreement(
+            validators, sample_traces, global_evaluator
+        )
 
     @staticmethod
     def audit_verdict(
@@ -421,7 +486,7 @@ class DetectorAdequacyGuard:
               closure without verified boundary owner and governance audit.
             * If EG = 0, prod = 0: Joint failure agreement (EG=0, prod=0). Agreement at failure
               is NOT organizational success.
-        - UNEARNED_SUCCESS (Δ_E = +1): Diagnostic anomaly.
+        - POSITIVE_GLUING_DEFECT (Δ_E = +1): E_G = 1 and L = 0. Not an interpretation.
 
         Note: Certified closure is never emitted by this diagnostic helper (certified=False).
         """
@@ -456,10 +521,10 @@ class DetectorAdequacyGuard:
             }
         else:
             return {
-                "verdict": "UNEARNED_SUCCESS",
+                "verdict": "POSITIVE_GLUING_DEFECT",
                 "soundness": "DIAGNOSTIC_ANOMALY",
                 "certified": False,
-                "message": "Global pass despite local failure (Δ_E = +1).",
+                "message": "Δ_E = 1 means only E_G = 1 and L = 0.",
             }
 
 
@@ -566,6 +631,9 @@ class CompositionRecord:
     global_pass: bool
     delta_E: int
     evidence_ceiling: EvidenceCeiling = EvidenceCeiling.BoundaryChecked
+    contract_id: str = ""
+    requested_ceiling: EvidenceCeiling = EvidenceCeiling.BoundaryChecked
+    effective_ceiling: EvidenceCeiling = EvidenceCeiling.BoundaryChecked
 
     def __post_init__(self):
         for field_name in ("local_left_pass", "local_right_pass", "global_pass"):
@@ -588,6 +656,26 @@ class CompositionRecord:
             raise PermissionError(
                 f"Prospective composition record ceiling is restricted to BoundaryChecked, got {self.evidence_ceiling}"
             )
+        if type(self.contract_id) is not str:
+            raise TypeError(
+                "CompositionRecord contract_id must be a str, got "
+                f"{type(self.contract_id).__name__}"
+            )
+        if not isinstance(self.requested_ceiling, EvidenceCeiling):
+            raise TypeError(
+                "CompositionRecord requested_ceiling must be an EvidenceCeiling, got "
+                f"{type(self.requested_ceiling).__name__}"
+            )
+        if not isinstance(self.effective_ceiling, EvidenceCeiling):
+            raise TypeError(
+                "CompositionRecord effective_ceiling must be an EvidenceCeiling, got "
+                f"{type(self.effective_ceiling).__name__}"
+            )
+        if self.effective_ceiling != self.evidence_ceiling:
+            raise ValueError(
+                "CompositionRecord effective_ceiling must equal evidence_ceiling, "
+                f"got {self.effective_ceiling}"
+            )
 
     @classmethod
     def from_trace(
@@ -595,7 +683,12 @@ class CompositionRecord:
         trace: ObservedPerformanceTrace,
         claimed_ceiling: EvidenceCeiling = EvidenceCeiling.EmpiricalOracleRequired,
     ) -> "CompositionRecord":
-        """Maps observed trace to composition record, capping ceiling at BoundaryChecked."""
+        """Map a trace to a record, keeping the request and the capped ceiling.
+
+        The effective ceiling is BoundaryChecked. requested_ceiling retains the
+        caller's claim, including CertifiedTerminal, so the refusal to promote
+        stays visible. contract_id is copied from the trace.
+        """
         left_val = 1 if trace.local_left_pass else 0
         right_val = 1 if trace.local_right_pass else 0
         global_val = 1 if trace.global_pass else 0
@@ -612,6 +705,9 @@ class CompositionRecord:
             global_pass=trace.global_pass,
             delta_E=delta,
             evidence_ceiling=effective_ceiling,
+            contract_id=trace.contract_id,
+            requested_ceiling=claimed_ceiling,
+            effective_ceiling=effective_ceiling,
         )
 
 
@@ -736,7 +832,8 @@ class FiniteTheoremCensus:
         """Build a quotient factor when each joint-carrier class has one verdict.
 
         A class that carries two global verdicts is returned in `blocked_classes`
-        and is omitted from `factor`.
+        and is omitted from `factor`. A successful entry is a factor on that
+        realized carrier class only, not on carriers that were not supplied.
         """
         if not traces:
             raise ValueError("traces must be nonempty")
@@ -811,3 +908,35 @@ class FiniteTheoremCensus:
             "witness_is_first": witness_is_first,
             "witness_delta": witness_delta,
         }
+
+
+def pairwise_versus_global_intersection(
+    action_sets: Tuple[FrozenSet[str], ...],
+) -> Dict[str, bool]:
+    """Report nonempty units, pairwise intersections, and the global intersection.
+
+    Organizational specialization of pairwise-versus-global intersection.
+    Not a new foundation, and not an authorization of any action.
+    """
+    if not action_sets:
+        raise ValueError("action_sets must be nonempty")
+    sets = tuple(frozenset(item) for item in action_sets)
+    each_nonempty = all(bool(item) for item in sets)
+    pairs_intersect = all(
+        bool(left & right) for left, right in itertools.combinations(sets, 2)
+    )
+    global_intersection = frozenset.intersection(*sets)
+    return {
+        "each_nonempty": each_nonempty,
+        "pairs_intersect": pairs_intersect,
+        "global_nonempty": bool(global_intersection),
+    }
+
+
+def organizational_joint_repair_example() -> Dict[str, bool]:
+    """Three action sets: each nonempty, each pair intersects, the triple is empty."""
+    return pairwise_versus_global_intersection((
+        frozenset({"a", "b"}),
+        frozenset({"b", "c"}),
+        frozenset({"c", "a"}),
+    ))

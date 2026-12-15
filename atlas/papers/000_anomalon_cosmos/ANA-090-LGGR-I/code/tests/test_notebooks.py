@@ -90,7 +90,7 @@ def test_readme_and_quick_start_match_release_surface() -> None:
     readme = (PAPER_ROOT / "README.md").read_text(encoding="utf-8")
     quick = (PAPER_ROOT / "docs" / "quick_start.md").read_text(encoding="utf-8")
     for text in (readme, quick):
-        assert "1.2.4" in text
+        assert "1.2.5" in text
         assert "2026-10-15" in text
         assert "pytest -n 8" in text
         assert "7-part" not in text

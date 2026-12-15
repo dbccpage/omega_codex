@@ -18,12 +18,13 @@ Systems engineering, formal verification, and multi-stage evaluation pipelines f
 - Theorem LGGR4-M4 (Sequence Compatibility): The sequence satisfies x_{n+1} − x_n = −(−2)^n ≡ 0 (mod 2^n), forming a coherent thread in the projective limit.
 - Theorem LGGR4-M5 (Absence of Integral Global Lift): There exists no integer x ∈ ℤ satisfying 2^n | (3x + 1) for all n ≥ 1 (Global Red in original carrier).
 - LGGR4-M6 (Completion Solution and Metric Convergence) is cited from classical 2-adic analysis. In the 2-adic integers ℤ_2, 3 is a unit and 3x + 1 = 0 admits the unique solution x_∞ = −1/3; the compatible thread converges 2-adically with distance |x_n − (−1/3)|_2 = 2^{−n} (Completion Green).
-- Theorem LGGR4-M7 (Reflection Descent Criterion): A completed solution descends to the original carrier if and only if it belongs to the image of the canonical reflection embedding η (formalized in Lean via definition unfolding `rfl`).
-- Theorem LGGR4-M8 (Finite Overlap Identity): For a finite list of families, the primal defect is 0 when k* equals the family count and 2(B-k*) otherwise, and that value equals the dual μ − ∑α_i (`LggrIV.overlap_dual_residual`). A nonempty list with k*=B has a common element. Stacks Tag 07KV remains a citation.
+- Theorem LGGR4-M7a: `reflection_descent_criterion` unfolds `ReflectionDescent` by `rfl`. That unfolding does not prove that a preimage satisfies the original demand.
+- Theorem LGGR4-M7b: Under image faithfulness, a completed point that meets the completed demand has a valid original preimage exactly when some preimage exists (`LggrIV.valid_reflection_iff`). Injectivity is not assumed. This is not the pointwise equivalence of the two predicates.
+- Theorems LGGR4-M8a–M8c: `overlap_dual_residual` proves that the maximum overlap is at most the list length, that full overlap of a nonempty list yields a common element, and that the defined primal and dual integer expressions agree. The $L^1$ identity $J^*=2(B-k^*)$ is manuscript Proposition 5.4, not a Lean theorem. A general SDP is not established. Stacks Tag 07KV remains a citation and is not applied to the finite Heisenberg or branching examples.
 
 ## Formal Verification and Computational Artifacts
 
-- Lean 4 Mechanization: Formalization of core arithmetic claims M3, M4, M5, reflection descent definition D3/M7, the finite complete-list moving-witness equivalence M1, the finite-chain thread M2, and the finite overlap identity M8 in `lean4/core.lean` under Lake v4.33.1. All proofs pass the kernel axiom audit (`lean4/check_axioms.lean`) restricted strictly to standard kernel axioms (`propext`, `Quot.sound`), with zero `sorry` or `admit` tokens. Stacks Tag 086J and Stacks Tag 07KV are citations.
+- Lean 4 Mechanization: Formalization of M1 (finite complete list), M2, M3, M3b, M4, M5, M7a, M7b, and the integer overlap facts M8a–M8c in `lean4/core.lean`. The 2026-12-15 census used Lean 4.35.0 and records 15 reports, restricted to `propext` and `Quot.sound`, with zero `sorry` or `admit` tokens. Stacks Tag 086J and Stacks Tag 07KV are citations. The PDF was not regenerated.
 - Python Reference Engine: Exact rational and integer arithmetic reference implementation in `code/lggr_iv_core.py`, backed by comprehensive pytest test suites in `code/tests/` achieving 100% line and branch coverage.
 - Publication Figures: Vector figure generation in `code/generate_figures.py` rendering the refinement tower and 2-adic completion embedding in `public_export/figure_1_refinement_tower_and_completion.pdf`.
 - Jupyter Companion Notebook: Headless-verified interactive walkthrough in `jupyter_notebooks/001_finite_presentations.ipynb` demonstrating thread construction, 2-adic metric convergence, and reflection descent classification.
@@ -36,7 +37,7 @@ Systems engineering, formal verification, and multi-stage evaluation pipelines f
 
 ## Reproduction
 
-1. Environment Setup: Ensure Python 3.10+ and Lean 4 toolchain v4.33.1 are installed.
+1. Environment Setup: Ensure Python 3.10+ and Lean 4 toolchain v4.35.0 are installed.
 2. Run Test Suite: `python -m pytest -n 8 code/tests --cov=lggr_iv_core --cov=generate_figures --cov-branch`
 3. Verify Lean Proofs: `cd lean4 && lake build && lake env lean check_axioms.lean && cd ..`
 4. Compile Manuscript: `python scripts/build_paper_artifacts.py`

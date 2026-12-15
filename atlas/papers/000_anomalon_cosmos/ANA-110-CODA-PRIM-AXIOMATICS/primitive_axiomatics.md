@@ -103,6 +103,8 @@ A proposed application of this calculus fails if it cannot specify: a finite car
 | $W$ | dual witness certificate matrix in $\partial\|\cdot\|_1(Q)$ |
 | $\mathcal{E}$ | completely positive trace-preserving (CPTP) quantum channel |
 
+The deposited $\Gamma_2$ in this table is raw closure, $\lVert d_1 h\rVert_1$. ANA-108 uses the same printed symbol for repaired closure, $\min_u\lVert d_1 x+a_2 u\rVert_1$. Zero repaired closure means an admitted second-stage repair cancels the next defect. It does not mean $d_1 x=0$. The two quantities are not renamed to one symbol. On $C^0=0$, $C^1=C^2=\mathbb Q$, $d_0=0$, $d_1=I$, $a_2=I$, and $x=1$, the first-stage residual is $1$, raw closure is $1$, and repaired closure is $0$. This paper's label for raw closure $1$ is ActiveClosureFailure. ANA-108's label for the same terms is CoherentResidual. `Aleph.ResidualDistance.gammaRepair_le_gammaRaw` is an integer-list comparison under its hypotheses. It is not an identification of the two closure diagnostics. The deposited PDF and TeX are unchanged.
+
 ---
 
 §0.2 — Standing Assumptions and Scope (Reader's Map)

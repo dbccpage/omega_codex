@@ -118,6 +118,12 @@ recovering $(*,\mathsf{false})$ and $(\mathsf{true},*)$.
 
 **Proof.** Apply OR-T2. This is Lean `incompatible_countermodel`. □
 
+Three questions stay separate. Compatible overlap is the question OR-T1 and OR-T2 answer. Joint satisfiability of a family is a different question: each piece can be satisfiable while the family is not. Standing of a glued object is a third question. It asks for evidence and a separately supplied grant.
+
+The elementary joint failure is $x=y$, $y=z$, and $z\neq x$. Each relation is satisfiable on its own. The three together are not. `fm/lean/Aleph/0.4.1.13.9.PairwiseGlobalObstruction.lean` records the Boolean form as `pairs_satisfiable` and `no_global_assignment`. Related finite owners are `fm/lean/Aleph/0.4.1.13.3.Gluing.lean` and `fm/lean/Aleph/0.4.1.13.6.FiniteSupportGluing.lean`. This note cites those files as the existing owners. They were not recompiled, and this paper does not rebuild them.
+
+The same local-to-global split is the subject of the LGGR series, ANA-005 and ANA-090 through ANA-093. OR does not introduce a second local-to-global obstruction vocabulary.
+
 ## 2. Four labels for a square
 
 ### Definition OR-D2 — square status
@@ -198,14 +204,12 @@ standing.
 An invalid leg likewise blocks limit standing. This is Lean
 `limit_invalid_leg_lacks_authority`.
 
-### Theorem OR-T8 — a global omniversal object is not assumed
+### Scope statement OR-T8 — refusal to assume a global omniversal object
 
 The proposition “a global omniversal comparison object is assumed” is
 definitionally false.
 
-**Proof.** It is defined as `False`. This is Lean `omniversal_not_assumed`. □
-
-That is a refusal to assume, not a proof that no such object exists.
+**Record.** It is defined as `False`. This is Lean `omniversal_not_assumed`. The definition refuses an assumption. It is not an impossibility theorem, and it is not a proof that no such object exists.
 
 ## 4.1 Finite Authority & Non-Terminal Computation (Paper 028)
 
@@ -218,7 +222,7 @@ $$\boxed{ \text{Universal symbol manipulation is not universal authority.} }$$
 
 A proposal system $\mathcal{P}$ (e.g. an LLM, heuristic solver, or unconstrained hypothesis search) generating reasoning trajectories acquires no authority by virtue of generation depth, trace length, or heuristic confidence:
 $$\forall \tau \in \operatorname{Traces}(\mathcal{P}), \quad \tau \not\Rightarrow \mathsf{Auth}(\tau).$$
-Authority exists solely as an evaluated terminal outcome produced by an authorized terminalizer over a finite, declared boundary.
+An evaluation receipt records that a declared computation produced an outcome. A verified receipt records that a supplied verification contract was satisfied. Operational standing is a terminal together with the required operational guards. A grant is separately supplied permission. Scoped authority is operational standing together with the applicable grant conditions. A terminalizer that returns a result does not manufacture the grant. Semantic soundness remains a theorem under explicit hypotheses. The same vocabulary is used in FDA and GTLA.
 
 ### Policy OR-T10 — Non-Terminal Computation Halting Discipline
 
