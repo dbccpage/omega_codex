@@ -1,0 +1,404 @@
+# JSON index. Status strings are labels. TBD rows are not filled with prose names.
+# 420 is lambdas_all_resolved length, not a level height.
+source: registry.json
+does_not_replace_registry_json: true
+status_strings_are_labels_not_checks: true
+labels_not_interchangeable:
+- ACTIVE
+- PLANNED
+- PRIMITIVE
+- MISSING
+- --
+do_not_copy_prose_names_onto_tbd_rows: true
+do_not_copy_disagreements_back_onto_these_rows: true
+resolved_array_length_is_not_a_level_height: true
+version: '1.0'
+codex_root: anomalon_kernel/.codex
+description: 'Machine-readable lookup: match any symbol, token, or path to UROS/codex location.'
+tiers_meta:
+  id_sequence_note: Tier IDs intentionally follow the global architecture tier numbering; some IDs are reserved or unused, so gaps in the sequence are expected.
+tiers:
+  count: 13
+  ids:
+  - 1
+  - 3
+  - 5
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 13
+  - 14
+  - 15
+  - 17
+  - 18
+  objects:
+  - id: 1
+    name: Series Analysis
+    path: tiers/t01_series
+    label: t01_series
+  - id: 3
+    name: Advanced Mathematics
+    path: tiers/t03_advanced_math
+    label: t03_advanced_math
+  - id: 5
+    name: GR & Differential Topology
+    path: tiers/t05_gr_difftop
+    label: t05_gr_difftop
+  - id: 7
+    name: Computational-Pedagogical-Linguistic
+    path: tiers/t07_computational
+    label: t07_computational
+  - id: 8
+    name: Meta-Architectural
+    path: tiers/t08_meta_architectural
+    label: t08_meta_architectural
+  - id: 9
+    name: Meta-Meta-Orchestrator (MMO)
+    path: tiers/t09_meta_orchestrator
+    label: t09_meta_orchestrator
+  - id: 10
+    name: Russian Science (RU-SCI)
+    path: tiers/t10_russian_science
+    label: t10_russian_science
+  - id: 11
+    name: UMI & RUPED
+    path: tiers/t11_umi_ruped
+    label: t11_umi_ruped
+  - id: 13
+    name: RU-Textbook
+    path: tiers/t13_ru_textbook
+    label: t13_ru_textbook
+  - id: 14
+    name: Universal Reasoning OS (UROS)
+    path: tiers/t14_uros
+    label: t14_uros
+  - id: 15
+    name: Structural Meta-Reasoning
+    path: tiers/t15_structural_meta
+    label: t15_structural_meta
+  - id: 17
+    name: Meta9 Governance
+    path: tiers/t17_governance
+    label: t17_governance
+  - id: 18
+    name: Meta10 Anomalon
+    path: tiers/t18_anomalon
+    label: t18_anomalon
+absent_from_json_tiers_array:
+  meaning: Absent from JSON tiers[] only. Not a claim about prose sections, and not a list of kernel rows.
+  ids:
+  - 2
+  - 4
+  - 6
+  - 12
+  - 16
+  prose_sections_still_exist_for:
+  - 2
+  - 4
+  no_prose_section_for:
+  - 6
+  - 12
+  - 16
+  kernel_id_6_is_not_this_gap: Lambda id 6 is an ACTIVE resolved row (Asymptotic Extraction). Tier id 6 is absent from tiers[].
+  kernel_rows_19_and_20_are_not_missing_tiers: Reserved rows under prose Tier 4. There is no tier object 19 or 20. They are not listed in ids above.
+uros_components:
+  count: 10
+  id_space: component
+  not_lambda_ids: true
+  every_tier_is: 14
+  rows:
+  - id: 1
+    symbol: UROS_input
+    name: Global Input Manager
+    tier: 14
+    codex_file: tiers/t14_uros/uros_structural_compress_expand_metatrans_repswitch.md
+  - id: 2
+    symbol: UROS_sig
+    name: Domain Signature Engine
+    tier: 14
+    codex_file: tiers/t14_uros/uros_structural_compress_expand_metatrans_repswitch.md
+  - id: 3
+    symbol: UROS_orch
+    name: Orchestration Layer Manager
+    tier: 14
+    codex_file: tiers/t14_uros/uros_structural_compress_expand_metatrans_repswitch.md
+  - id: 4
+    symbol: UROS_route
+    name: Lambda Routing Engine
+    tier: 14
+    codex_file: tiers/t14_uros/uros_alignment_concept_reason_explain.md
+  - id: 5
+    symbol: UROS_repr
+    name: Representation Manager
+    tier: 14
+    codex_file: tiers/t14_uros/uros_alignment_concept_reason_explain.md
+  - id: 6
+    symbol: UROS_abs
+    name: Abstraction Manager
+    tier: 14
+    codex_file: tiers/t14_uros/uros_alignment_concept_reason_explain.md
+  - id: 7
+    symbol: UROS_trace
+    name: Reasoning Trace Engine
+    tier: 14
+    codex_file: tiers/t14_uros/uros_alignment_concept_reason_explain.md
+  - id: 8
+    symbol: UROS_fusion
+    name: Fusion Engine
+    tier: 14
+    codex_file: tiers/t14_uros/uros_alignment_concept_reason_explain.md
+  - id: 9
+    symbol: UROS_verify
+    name: Verification Engine
+    tier: 14
+    codex_file: tiers/t14_uros/uros_verification_synthesis.md
+  - id: 10
+    symbol: UROS_output
+    name: Output Engine
+    tier: 14
+    codex_file: tiers/t14_uros/uros_verification_synthesis.md
+files:
+  count: 4
+  tier_1_count: 1
+  tier_14_count: 3
+  keywords_not_copied: true
+  rows:
+  - path: tiers/t01_series/sevenfold_engine.md
+    tier: 1
+  - path: tiers/t14_uros/uros_structural_compress_expand_metatrans_repswitch.md
+    tier: 14
+  - path: tiers/t14_uros/uros_alignment_concept_reason_explain.md
+    tier: 14
+  - path: tiers/t14_uros/uros_verification_synthesis.md
+    tier: 14
+lookup:
+  key_count: 27
+  each_value_is_a_one_element_list: true
+  distinct_paths: 4
+  paths_equal_the_four_file_paths: true
+  keys_copied: false
+  keyword_bags_copied: false
+skill_categories:
+  count: 7
+  copied: false
+  not_kernel_coverage: true
+duplicate_arrays_not_stored:
+  lambdas_t1:
+    count: 7
+    ids:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    dict_equal_to_resolved_rows: true
+    stored: false
+  lambdas_t14_uros:
+    count: 10
+    ids:
+    - 151
+    - 152
+    - 153
+    - 154
+    - 155
+    - 156
+    - 157
+    - 158
+    - 159
+    - 160
+    dict_equal_to_resolved_rows: true
+    stored: false
+lambdas_placeholders_auto:
+  count: 403
+  distinct: 403
+  min_id: 8
+  max_id: 420
+  duplicates: 0
+  status_label: MISSING
+  status_label_count: 403
+  rows_copied: false
+  id_set_is_not_the_contiguous_span: true
+  id_ranges:
+  - from: 8
+    to: 150
+  - from: 161
+    to: 420
+  pattern_breaks: 0
+  pattern:
+    symbol: Lambda_{id}_TBD
+    name: TBD
+    tier: null
+    status: MISSING
+    codex_file: null
+    notes: Auto-inserted placeholder; assign tier, symbol, name, and codex_file.
+  dict_equal_to_resolved_rows_of_the_same_ids: true
+  ids_151_160_absent_because_active: true
+  do_not_renumber_161_down_to_151: true
+lambdas_all_resolved:
+  count: 420
+  distinct: 420
+  min_id: 1
+  max_id: 420
+  duplicates: 0
+  id_set: 1..420
+  this_count_is_the_array_length_not_a_count_of_levels: true
+  codex_file_non_null: 17
+  status_labels:
+    ACTIVE: 17
+    MISSING: 403
+  tier_counts:
+    '1': 7
+    '14': 10
+    'null': 403
+  active_rows_stored_once:
+  - id: 1
+    symbol: Lambda_power
+    name: Power Series
+    tier: 1
+    status: ACTIVE
+    codex_file: tiers/t01_series/sevenfold_engine.md
+  - id: 2
+    symbol: Lambda_integral
+    name: Integral Test
+    tier: 1
+    status: ACTIVE
+    codex_file: tiers/t01_series/sevenfold_engine.md
+  - id: 3
+    symbol: Lambda_cmp
+    name: Comparison
+    tier: 1
+    status: ACTIVE
+    codex_file: tiers/t01_series/sevenfold_engine.md
+  - id: 4
+    symbol: Lambda_alt
+    name: Alternating Series
+    tier: 1
+    status: ACTIVE
+    codex_file: tiers/t01_series/sevenfold_engine.md
+  - id: 5
+    symbol: Lambda_diff
+    name: Differentiation
+    tier: 1
+    status: ACTIVE
+    codex_file: tiers/t01_series/sevenfold_engine.md
+  - id: 6
+    symbol: Lambda_asymp
+    name: Asymptotic Extraction
+    tier: 1
+    status: ACTIVE
+    codex_file: tiers/t01_series/sevenfold_engine.md
+  - id: 7
+    symbol: Lambda_closed
+    name: Closed-Form Recognition
+    tier: 1
+    status: ACTIVE
+    codex_file: tiers/t01_series/sevenfold_engine.md
+  - id: 151
+    symbol: Lambda_compress
+    name: Master Structural Compression
+    tier: 14
+    status: ACTIVE
+    codex_file: tiers/t14_uros/uros_structural_compress_expand_metatrans_repswitch.md
+  - id: 152
+    symbol: Lambda_expand
+    name: Master Structural Expansion
+    tier: 14
+    status: ACTIVE
+    codex_file: tiers/t14_uros/uros_structural_compress_expand_metatrans_repswitch.md
+  - id: 153
+    symbol: Lambda_metatrans
+    name: Master Meta-Translation
+    tier: 14
+    status: ACTIVE
+    codex_file: tiers/t14_uros/uros_structural_compress_expand_metatrans_repswitch.md
+  - id: 154
+    symbol: Lambda_repswitch
+    name: Master Representation Switching
+    tier: 14
+    status: ACTIVE
+    codex_file: tiers/t14_uros/uros_structural_compress_expand_metatrans_repswitch.md
+  - id: 155
+    symbol: Lambda_align
+    name: Master Structural Alignment
+    tier: 14
+    status: ACTIVE
+    codex_file: tiers/t14_uros/uros_alignment_concept_reason_explain.md
+  - id: 156
+    symbol: Lambda_concept_gen
+    name: Master Concept Generator
+    tier: 14
+    status: ACTIVE
+    codex_file: tiers/t14_uros/uros_alignment_concept_reason_explain.md
+  - id: 157
+    symbol: Lambda_reason_pattern
+    name: Master Reasoning Pattern
+    tier: 14
+    status: ACTIVE
+    codex_file: tiers/t14_uros/uros_alignment_concept_reason_explain.md
+  - id: 158
+    symbol: Lambda_explain_gen
+    name: Master Explanation Generator
+    tier: 14
+    status: ACTIVE
+    codex_file: tiers/t14_uros/uros_alignment_concept_reason_explain.md
+  - id: 159
+    symbol: Lambda_UROS_verify
+    name: Master Verification
+    tier: 14
+    status: ACTIVE
+    codex_file: tiers/t14_uros/uros_verification_synthesis.md
+  - id: 160
+    symbol: Lambda_UROS_synth
+    name: Master Synthesis
+    tier: 14
+    status: ACTIVE
+    codex_file: tiers/t14_uros/uros_verification_synthesis.md
+intersection_of_placeholders_and_resolved:
+  count: 403
+  ids: 8-150 and 161-420
+  dict_equal: true
+only_in_placeholders: 0
+only_in_resolved:
+  count: 17
+  ids:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 151
+  - 152
+  - 153
+  - 154
+  - 155
+  - 156
+  - 157
+  - 158
+  - 159
+  - 160
+  these_are_exactly_the_active_rows: true
+ids_1_through_420_in_neither: 0
+absent_from_this_json:
+  Lambda_Ω: true
+  ids_901_905: true
+  digits_901_through_905: 0
+  PRIMITIVE: 0
+  PLANNED: 0
+json_key_lines:
+  version: 2
+  tiers_meta: 5
+  tiers: 8
+  lambdas_t1: 88
+  lambdas_t14_uros: 146
+  uros_components: 228
+  files: 300
+  lookup: 365
+  skill_categories: 448
+  lambdas_placeholders_auto: 478
+  lambdas_all_resolved: 4107

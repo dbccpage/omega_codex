@@ -1,0 +1,2852 @@
+# Prose levels from registry.md. Not meta-layers. Not Λ171–Λ420.
+# 161-170 are table rows, not a range. Tier 1-3 bridges are not on level 7.
+source: registry.md
+these_are_prose_levels_not_meta_layers: true
+not_the_ranges_lambda_171_through_420: true
+status_strings_are_labels_not_checks: true
+labels_not_interchangeable:
+- ACTIVE
+- PLANNED
+- PRIMITIVE
+- MISSING
+- --
+tier_17_rows_have_no_status_cell: true
+do_not_backfill_ACTIVE: true
+ids_161_170_are_table_rows_not_a_range: true
+does_not_replace_registry_md: true
+levels:
+- prose_tier: 0
+  section: referenced_only
+  kernel_table: false
+  source: registry.md
+  mentions:
+  - line: 6
+    text: 'invariance_level: Tier 0'
+  - line: 1481
+    text: '- **Defines the possibility of** distinction, structure, fields, cognition, Lambda universes, meaning. It does not compute or operate; it is the **origin** of the stack (Tier 0 raw input is the first distinction; Meta10 is "before" that).'
+- prose_tier: 1
+  heading: 'Tier 1: Series Analysis (Sprint 132 -- The Sevenfold Engine)'
+  heading_line: 20
+  source: registry.md
+  kernels:
+  - id: 1
+    name: Power Series
+    symbol: Lambda_power
+    line: 24
+    block: 'Tier 1: Series Analysis (Sprint 132 -- The Sevenfold Engine)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: reports/analyst.md
+  - id: 2
+    name: Integral Test
+    symbol: Lambda_integral
+    line: 25
+    block: 'Tier 1: Series Analysis (Sprint 132 -- The Sevenfold Engine)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: reports/analyst.md, reports/cartographer.md
+  - id: 3
+    name: Comparison
+    symbol: Lambda_cmp
+    line: 26
+    block: 'Tier 1: Series Analysis (Sprint 132 -- The Sevenfold Engine)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: reports/analyst.md, reports/inspector.md
+  - id: 4
+    name: Alternating Series
+    symbol: Lambda_alt
+    line: 27
+    block: 'Tier 1: Series Analysis (Sprint 132 -- The Sevenfold Engine)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: reports/inspector.md
+  - id: 5
+    name: Differentiation
+    symbol: Lambda_diff
+    line: 28
+    block: 'Tier 1: Series Analysis (Sprint 132 -- The Sevenfold Engine)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: reports/cartographer.md
+  - id: 6
+    name: Asymptotic Extraction
+    symbol: Lambda_asymp
+    line: 29
+    block: 'Tier 1: Series Analysis (Sprint 132 -- The Sevenfold Engine)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: reports/cartographer.md, reports/inspector.md
+  - id: 7
+    name: Closed-Form Recognition
+    symbol: Lambda_closed
+    line: 30
+    block: 'Tier 1: Series Analysis (Sprint 132 -- The Sevenfold Engine)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: reports/inspector.md
+  prose_feeds:
+  - line: 113
+    text: Lambda_power provides R to all downstream kernels
+  - line: 114
+    text: Lambda_integral feeds both Lambda_cmp (bounds) and Lambda_asymp (tail estimates)
+  - line: 115
+    text: Lambda_cmp supports Lambda_alt (absolute convergence check) and Lambda_closed (comparison matching)
+  - line: 116
+    text: Lambda_diff requires Lambda_power for radius, feeds Lambda_asymp for derivative asymptotics
+  - line: 117
+    text: Lambda_asymp provides tail analysis to Lambda_closed for rate classification
+  - line: 118
+    text: 'Lambda_closed is the terminal kernel: consumes all upstream results to produce identity'
+  agents:
+  - heading: Tier 1 Assignments
+    rows:
+    - line: 600
+      source: registry.md
+      agent: Analyst
+      kernels: Lambda_power, Lambda_integral, Lambda_cmp
+      role: Radius, interval, uniform convergence
+    - line: 601
+      source: registry.md
+      agent: Cartographer
+      kernels: Lambda_diff, Lambda_asymp, Lambda_integral
+      role: Derivatives, parameters, asymptotics, interchange
+    - line: 602
+      source: registry.md
+      agent: Inspector
+      kernels: Lambda_alt, Lambda_cmp, Lambda_closed, Lambda_asymp
+      role: Classification, closed forms, borderline tests
+    source: registry.md
+- prose_tier: 2
+  heading: 'Tier 2: Series Extensions (PLANNED)'
+  heading_line: 32
+  source: registry.md
+  kernels:
+  - id: 8
+    name: Fourier Analysis
+    symbol: Lambda_fourier
+    line: 36
+    block: 'Tier 2: Series Extensions (PLANNED)'
+    source: registry.md
+    status: PLANNED
+    status_is_label_not_a_check: true
+    notes: Fourier coefficients, Parseval, Dirichlet kernel
+  - id: 9
+    name: Complex Analysis
+    symbol: Lambda_complex
+    line: 37
+    block: 'Tier 2: Series Extensions (PLANNED)'
+    source: registry.md
+    status: PLANNED
+    status_is_label_not_a_check: true
+    notes: Analytic continuation, residues, contour integration
+  - id: 10
+    name: Summability & Transforms
+    symbol: Lambda_summ
+    line: 38
+    block: 'Tier 2: Series Extensions (PLANNED)'
+    source: registry.md
+    status: PLANNED
+    status_is_label_not_a_check: true
+    notes: Abel/Cesaro/Borel summation, Laplace/Mellin/Z-transforms
+  prose_feeds: []
+  consolidation_notes:
+    line: 40
+    label: '**Consolidation notes (Sprint 132 remap):**'
+    source: registry.md
+    bullets:
+    - line: 41
+      text: Old ID 10 (Summability) and old ID 12 (Transform) merged into ID 10 -- both concern resummation/transform machinery on series.
+    - line: 42
+      text: 'Old ID 11 (Multiplicative: Euler products, Dirichlet series) folded into ID 8 (Fourier) -- number-theoretic series are Fourier-dual via Dirichlet characters.'
+    - line: 43
+      text: Old ID 13 (Multivariable series) absorbed by new ID 11 (Multivariable Calculus is strictly broader; iterated sums are a special case).
+    - line: 44
+      text: Old ID 16 (Probabilistic series) absorbed by new ID 15 (Measure-Theoretic Probability is strictly broader; random series convergence is a special case via DCT/Fubini).
+    note: Old-id remap notes. Not additional current kernel rows.
+- prose_tier: 3
+  heading: 'Tier 3: Advanced Mathematics (Sprint 132 -- The Fifteenfold Extension)'
+  heading_line: 46
+  source: registry.md
+  kernels:
+  - id: 11
+    name: Multivariable Calculus
+    symbol: Lambda_mvc
+    line: 50
+    block: 'Tier 3: Advanced Mathematics (Sprint 132 -- The Fifteenfold Extension)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: reports/analyst_ext.md
+  - id: 12
+    name: Partial Differential Equations
+    symbol: Lambda_pde
+    line: 51
+    block: 'Tier 3: Advanced Mathematics (Sprint 132 -- The Fifteenfold Extension)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: reports/cartographer_ext.md
+  - id: 13
+    name: Linear Algebra
+    symbol: Lambda_linalg
+    line: 52
+    block: 'Tier 3: Advanced Mathematics (Sprint 132 -- The Fifteenfold Extension)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: reports/analyst_ext.md
+  - id: 14
+    name: Optimization
+    symbol: Lambda_opt
+    line: 53
+    block: 'Tier 3: Advanced Mathematics (Sprint 132 -- The Fifteenfold Extension)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: reports/cartographer_ext.md
+  - id: 15
+    name: Measure-Theoretic Probability
+    symbol: Lambda_meas
+    line: 54
+    block: 'Tier 3: Advanced Mathematics (Sprint 132 -- The Fifteenfold Extension)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: reports/inspector_ext.md
+  prose_feeds:
+  - line: 143
+    text: 'Lambda_linalg (13) is the root: spectral decomposition A=PDP^T feeds all other Tier 3 kernels'
+  - line: 144
+    text: Lambda_mvc (11) uses eigenvectors for principal-axis coordinates; Hessian classification uses eigenvalues
+  - line: 145
+    text: Lambda_opt (14) inherits critical-point classification from Lambda_mvc; convexity from Lambda_linalg
+  - line: 146
+    text: Lambda_pde (12) diagonalizes diffusion tensor via Lambda_linalg; uses Lambda_mvc for gradient/Laplacian operators
+  - line: 147
+    text: 'Lambda_meas (15) is the terminal kernel: Fubini/Tonelli factorization depends on Lambda_linalg eigendecomposition; normalizing constant uses Lambda_mvc change-of-variables'
+  agents:
+  - heading: Tier 3 Assignments
+    rows:
+    - line: 608
+      source: registry.md
+      agent: Analyst
+      kernels: Lambda_mvc (11), Lambda_linalg (13)
+      role: Gradients, Hessians, eigenvalues, SVD, critical points
+    - line: 609
+      source: registry.md
+      agent: Cartographer
+      kernels: Lambda_pde (12), Lambda_opt (14)
+      role: PDE classification/solutions, Lagrange/KKT, convexity
+    - line: 610
+      source: registry.md
+      agent: Inspector
+      kernels: Lambda_meas (15)
+      role: Sigma-algebras, Lebesgue integration, DCT/Fubini, convergence
+    source: registry.md
+- prose_tier: 4
+  heading: 'Tier 4: Future Domains (PLANNED)'
+  heading_line: 56
+  source: registry.md
+  kernels:
+  - id: 16
+    name: Special Functions
+    symbol: Lambda_special
+    line: 60
+    block: 'Tier 4: Future Domains (PLANNED)'
+    source: registry.md
+    status: PLANNED
+    status_is_label_not_a_check: true
+    notes: Gamma, Beta, hypergeometric, Bessel
+  - id: 17
+    name: Numerical Methods
+    symbol: Lambda_numer
+    line: 61
+    block: 'Tier 4: Future Domains (PLANNED)'
+    source: registry.md
+    status: PLANNED
+    status_is_label_not_a_check: true
+    notes: Richardson, Pade, sequence transforms
+  - id: 18
+    name: (reserved)
+    symbol: --
+    line: 62
+    block: 'Tier 4: Future Domains (PLANNED)'
+    source: registry.md
+    status: --
+    status_is_label_not_a_check: true
+    notes: ''
+  - id: 19
+    name: (reserved)
+    symbol: --
+    line: 63
+    block: 'Tier 4: Future Domains (PLANNED)'
+    source: registry.md
+    status: --
+    status_is_label_not_a_check: true
+    notes: ''
+  - id: 20
+    name: (reserved)
+    symbol: --
+    line: 64
+    block: 'Tier 4: Future Domains (PLANNED)'
+    source: registry.md
+    status: --
+    status_is_label_not_a_check: true
+    notes: ''
+  prose_feeds: []
+  reserved_rows:
+  - 18
+  - 19
+  - 20
+  reserved_name: (reserved)
+  reserved_symbol: --
+  reserved_status_cell: --
+  note: Kernel ids 19 and 20 are reserved rows in this prose table. They are not missing JSON tier objects.
+- prose_tier: 5
+  heading: 'Tier 5: GR & Differential Topology (Sprint 132 -- GR-QG-Functional Kernel Fusion)'
+  heading_line: 66
+  source: registry.md
+  kernels:
+  - id: 26
+    name: General Relativity
+    symbol: Lambda_gr
+    line: 70
+    block: 'Tier 5: GR & Differential Topology (Sprint 132 -- GR-QG-Functional Kernel Fusion)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_gr_difftop_reference.md
+  - id: 29
+    name: Differential Topology
+    symbol: Lambda_difftop
+    line: 71
+    block: 'Tier 5: GR & Differential Topology (Sprint 132 -- GR-QG-Functional Kernel Fusion)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_gr_difftop_reference.md
+  prose_feeds: []
+  table_ids:
+  - 26
+  - 29
+  holes_inside:
+  - ids:
+    - 27
+    - 28
+    names: null
+    note: No rows. Names not invented. History's 'Lambda 26-29' does not add 27 or 28.
+- prose_tier: 6
+  section: absent
+  kernel_table: false
+  source: registry.md
+  note: 'No ## Tier 6 heading. This is not kernel 6. Kernel 6 is a Tier 1 row.'
+  kernel_6_is_a_tier_1_row:
+    id: 6
+    name: Asymptotic Extraction
+    symbol: Lambda_asymp
+- prose_tier: 7
+  heading: 'Tier 7: Computational-Pedagogical-Linguistic (Sprint 132 -- The Sixtyfold Engine Expansion)'
+  heading_line: 73
+  source: registry.md
+  kernels:
+  - id: 46
+    name: Statistical Learning Theory
+    symbol: Lambda_pac
+    line: 77
+    block: 'Tier 7: Computational-Pedagogical-Linguistic (Sprint 132 -- The Sixtyfold Engine Expansion)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_ml_dynamical_reference.md
+  - id: 47
+    name: Optimization for ML
+    symbol: Lambda_sgd
+    line: 78
+    block: 'Tier 7: Computational-Pedagogical-Linguistic (Sprint 132 -- The Sixtyfold Engine Expansion)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_ml_dynamical_reference.md
+  - id: 48
+    name: Neural Network Theory
+    symbol: Lambda_uap
+    line: 79
+    block: 'Tier 7: Computational-Pedagogical-Linguistic (Sprint 132 -- The Sixtyfold Engine Expansion)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_ml_dynamical_reference.md
+  - id: 49
+    name: Dynamical Systems
+    symbol: Lambda_flow
+    line: 80
+    block: 'Tier 7: Computational-Pedagogical-Linguistic (Sprint 132 -- The Sixtyfold Engine Expansion)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_ml_dynamical_reference.md
+  - id: 50
+    name: Control Theory
+    symbol: Lambda_ctrl
+    line: 81
+    block: 'Tier 7: Computational-Pedagogical-Linguistic (Sprint 132 -- The Sixtyfold Engine Expansion)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_ml_dynamical_reference.md
+  - id: 51
+    name: Pedagogy
+    symbol: Lambda_scaffold
+    line: 82
+    block: 'Tier 7: Computational-Pedagogical-Linguistic (Sprint 132 -- The Sixtyfold Engine Expansion)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_pedagogy_curriculum_reference.md
+  - id: 52
+    name: Cognitive Load
+    symbol: Lambda_cogload
+    line: 83
+    block: 'Tier 7: Computational-Pedagogical-Linguistic (Sprint 132 -- The Sixtyfold Engine Expansion)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_pedagogy_curriculum_reference.md
+  - id: 53
+    name: Conceptual Metaphor
+    symbol: Lambda_metaphor
+    line: 84
+    block: 'Tier 7: Computational-Pedagogical-Linguistic (Sprint 132 -- The Sixtyfold Engine Expansion)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_pedagogy_curriculum_reference.md
+  - id: 54
+    name: Curriculum Design
+    symbol: Lambda_spiral
+    line: 85
+    block: 'Tier 7: Computational-Pedagogical-Linguistic (Sprint 132 -- The Sixtyfold Engine Expansion)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_pedagogy_curriculum_reference.md
+  - id: 55
+    name: Assessment
+    symbol: Lambda_assess
+    line: 86
+    block: 'Tier 7: Computational-Pedagogical-Linguistic (Sprint 132 -- The Sixtyfold Engine Expansion)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_pedagogy_curriculum_reference.md
+  - id: 56
+    name: Programming Language Theory
+    symbol: Lambda_plt
+    line: 87
+    block: 'Tier 7: Computational-Pedagogical-Linguistic (Sprint 132 -- The Sixtyfold Engine Expansion)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_plt_linguistics_reference.md
+  - id: 57
+    name: Compilers
+    symbol: Lambda_compiler
+    line: 88
+    block: 'Tier 7: Computational-Pedagogical-Linguistic (Sprint 132 -- The Sixtyfold Engine Expansion)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_plt_linguistics_reference.md
+  - id: 58
+    name: Automata & Formal Languages
+    symbol: Lambda_automata
+    line: 89
+    block: 'Tier 7: Computational-Pedagogical-Linguistic (Sprint 132 -- The Sixtyfold Engine Expansion)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_plt_linguistics_reference.md
+  - id: 59
+    name: Linguistics
+    symbol: Lambda_ling
+    line: 90
+    block: 'Tier 7: Computational-Pedagogical-Linguistic (Sprint 132 -- The Sixtyfold Engine Expansion)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_plt_linguistics_reference.md
+  - id: 60
+    name: Russian Language Abstraction
+    symbol: Lambda_rus
+    line: 91
+    block: 'Tier 7: Computational-Pedagogical-Linguistic (Sprint 132 -- The Sixtyfold Engine Expansion)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_plt_linguistics_reference.md
+  prose_feeds:
+  - line: 205
+    text: '**Computational block (46-50):** Lambda_pac provides learnability bounds to Lambda_sgd; Lambda_sgd feeds training dynamics to Lambda_uap; Lambda_flow models training as continuous dynamics; Lambda_ctrl views learning rate scheduling as feedback control'
+  - line: 206
+    text: '**Pedagogical block (51-55):** Lambda_scaffold determines teaching structure; Lambda_cogload constrains information throughput; Lambda_metaphor bridges abstraction gaps; Lambda_spiral sequences revisits; Lambda_assess closes the feedback loop back to scaffolding'
+  - line: 207
+    text: '**Linguistic block (56-60):** Lambda_plt provides type-theoretic foundations; Lambda_compiler implements language processing; Lambda_automata classifies language complexity; Lambda_ling applies formal methods to natural language; Lambda_rus is the terminal kernel: a concrete instantiation of linguistic abstraction'
+  agents:
+  - heading: Tier 7 Assignments
+    rows:
+    - line: 616
+      source: registry.md
+      agent: Analyst
+      kernels: Lambda_pac (46), Lambda_sgd (47), Lambda_uap (48), Lambda_flow (49), Lambda_ctrl (50)
+      role: PAC bounds, SGD convergence, universal approximation, stability, controllability
+    - line: 617
+      source: registry.md
+      agent: Cartographer
+      kernels: Lambda_scaffold (51), Lambda_cogload (52), Lambda_metaphor (53), Lambda_spiral (54), Lambda_assess (55)
+      role: Scaffolding, cognitive load, metaphor mapping, curriculum design, assessment
+    - line: 618
+      source: registry.md
+      agent: Inspector
+      kernels: Lambda_plt (56), Lambda_compiler (57), Lambda_automata (58), Lambda_ling (59), Lambda_rus (60)
+      role: Type systems, compilation, Chomsky hierarchy, phonology/morphology/syntax, Russian morphosyntax
+    source: registry.md
+- prose_tier: 8a
+  heading: 'Tier 8a: Meta-Architectural (Sprint 132 -- The SeventyFivefold Engine Expansion)'
+  heading_line: 249
+  source: registry.md
+  kernels:
+  - id: 61
+    name: Concept Formation
+    symbol: Lambda_concept
+    line: 257
+    block: 'Pedagogy & Linguistics Block — Meta-7 (Analyst: Lambdas 61-65)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_pedagogy_linguistics_reference.md
+  - id: 62
+    name: Cognitive Scaffolding
+    symbol: Lambda_scaffold_meta
+    line: 258
+    block: 'Pedagogy & Linguistics Block — Meta-7 (Analyst: Lambdas 61-65)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_pedagogy_linguistics_reference.md
+  - id: 63
+    name: Multilingual Pedagogy
+    symbol: Lambda_multilingual
+    line: 259
+    block: 'Pedagogy & Linguistics Block — Meta-7 (Analyst: Lambdas 61-65)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_pedagogy_linguistics_reference.md
+  - id: 64
+    name: Russian Pedagogy
+    symbol: Lambda_russian
+    line: 260
+    block: 'Pedagogy & Linguistics Block — Meta-7 (Analyst: Lambdas 61-65)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_pedagogy_linguistics_reference.md
+  - id: 65
+    name: Linguistic Abstraction
+    symbol: Lambda_typology
+    line: 261
+    block: 'Pedagogy & Linguistics Block — Meta-7 (Analyst: Lambdas 61-65)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_pedagogy_linguistics_reference.md
+  - id: 66
+    name: Programming Abstraction
+    symbol: Lambda_effects
+    line: 267
+    block: 'Computation & Architecture Block (Cartographer: Lambdas 66-70)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_computation_architecture_reference.md
+  - id: 67
+    name: Software Architecture
+    symbol: Lambda_arch
+    line: 268
+    block: 'Computation & Architecture Block (Cartographer: Lambdas 66-70)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_computation_architecture_reference.md
+  - id: 68
+    name: Algorithmic Thinking
+    symbol: Lambda_algo
+    line: 269
+    block: 'Computation & Architecture Block (Cartographer: Lambdas 66-70)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_computation_architecture_reference.md
+  - id: 69
+    name: Data Representation
+    symbol: Lambda_repr
+    line: 270
+    block: 'Computation & Architecture Block (Cartographer: Lambdas 66-70)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_computation_architecture_reference.md
+  - id: 70
+    name: Dynamical Abstraction
+    symbol: Lambda_dynamics
+    line: 271
+    block: 'Computation & Architecture Block (Cartographer: Lambdas 66-70)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_computation_architecture_reference.md
+  - id: 71
+    name: Meta-Pedagogy
+    symbol: Lambda_metaped
+    line: 279
+    block: 'Meta-Abstraction & Cognitive Architecture Block — Meta-8 (Inspector: Lambdas 71-75 + Meta)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_meta_abstraction_reference.md
+  - id: 72
+    name: Abstraction Design
+    symbol: Lambda_absdesign
+    line: 280
+    block: 'Meta-Abstraction & Cognitive Architecture Block — Meta-8 (Inspector: Lambdas 71-75 + Meta)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_meta_abstraction_reference.md
+  - id: 73
+    name: Representation Learning
+    symbol: Lambda_reprlearn
+    line: 281
+    block: 'Meta-Abstraction & Cognitive Architecture Block — Meta-8 (Inspector: Lambdas 71-75 + Meta)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_meta_abstraction_reference.md
+  - id: 74
+    name: Cognitive Architecture
+    symbol: Lambda_cogarch
+    line: 282
+    block: 'Meta-Abstraction & Cognitive Architecture Block — Meta-8 (Inspector: Lambdas 71-75 + Meta)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_meta_abstraction_reference.md
+  - id: 75
+    name: Cross-Domain Transfer
+    symbol: Lambda_transfer
+    line: 283
+    block: 'Meta-Abstraction & Cognitive Architecture Block — Meta-8 (Inspector: Lambdas 71-75 + Meta)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_meta_abstraction_reference.md
+  prose_feeds:
+  - line: 347
+    text: '**Pedagogy-Linguistics block (61-65):** Lambda_concept classifies concept type; Lambda_scaffold_meta selects scaffolding; Lambda_multilingual provides cross-linguistic transfer; Lambda_russian applies Russian-specific patterns; Lambda_typology provides structural classification. Flow is sequential: concept -> scaffold -> transfer -> target language -> typological verification.'
+  - line: 348
+    text: '**Computation-Architecture block (66-70):** Lambda_effects provides abstraction primitives (monads, algebraic effects); Lambda_arch places them in layered architecture; Lambda_algo provides decomposition and invariant methods; Lambda_repr supplies data structures; Lambda_dynamics models temporal behavior (flows, fixed points, stability).'
+  - line: 349
+    text: '**Meta-Abstraction block (71-75 + M):** Lambda_metaped designs teaching systems; Lambda_absdesign provides generators/closure/equivalence; Lambda_reprlearn handles latent spaces and embeddings; Lambda_cogarch constrains via working memory capacity; Lambda_transfer enables cross-domain reasoning via analogy/isomorphism. Lambda_META is the terminal kernel: routes any input to the correct Lambda composition.'
+  non_numeric_kernel_rows:
+  - id: M
+    name: Meta-Lambda (Auto-Selection)
+    symbol: Lambda_META
+    line: 284
+    block: 'Meta-Abstraction & Cognitive Architecture Block — Meta-8 (Inspector: Lambdas 71-75 + Meta)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_meta_abstraction_reference.md
+  agents:
+  - heading: Tier 8a Assignments
+    rows:
+    - line: 624
+      source: registry.md
+      agent: Analyst
+      kernels: Lambda_concept (61), Lambda_scaffold_meta (62), Lambda_multilingual (63), Lambda_russian (64), Lambda_typology (65)
+      role: Concept formation, scaffolding sequences, cross-linguistic transfer, Russian aspect/case/word order, typological universals
+    - line: 625
+      source: registry.md
+      agent: Cartographer
+      kernels: Lambda_effects (66), Lambda_arch (67), Lambda_algo (68), Lambda_repr (69), Lambda_dynamics (70)
+      role: Monads/effects, layered architecture, algorithmic decomposition, graphs/trees/tensors, flows/fixed points/stability
+    - line: 626
+      source: registry.md
+      agent: Inspector
+      kernels: Lambda_metaped (71), Lambda_absdesign (72), Lambda_reprlearn (73), Lambda_cogarch (74), Lambda_transfer (75), Lambda_META (M)
+      role: Meta-pedagogy, minimal generators/closure, latent spaces/embeddings, working memory/executive control, analogy/isomorphism, automatic Lambda routing
+    source: registry.md
+  houses_meta_layers:
+  - Meta-7
+  - Meta-8
+  meta_7_line: '**Meta-7 (Pedagogical-Linguistic Meta Layer)** = Lambdas 61-65. Supervises how concepts are formed, how scaffolding is chosen, how languages interact, how abstraction is transferred, how Russian/English pedagogy is aligned. This is the meta-layer over the entire teaching engine.'
+  meta_8_line: '**Meta-8 (Meta-Architecture & Cognitive Meta Layer)** = Lambdas 71-75 + Lambda_META. Supervises pedagogy, cognition, abstraction, representation, transfer, and routing over the entire architecture.'
+  not_level_7: true
+  not_a_second_level_8: true
+- prose_tier: 8b
+  heading: 'Tier 8b: Computation Logic & Meta-Architecture (Sprint 132 -- The Hundredfold Engine Extension)'
+  heading_line: 387
+  source: registry.md
+  kernels:
+  - id: 76
+    name: Monads & Effects
+    symbol: Lambda_monad
+    line: 393
+    block: 'Category-Theoretic Computation & Formal Verification (Analyst: Lambdas 76-85)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_computation_verification_reference.md
+  - id: 77
+    name: Comonads & Context
+    symbol: Lambda_comonad
+    line: 394
+    block: 'Category-Theoretic Computation & Formal Verification (Analyst: Lambdas 76-85)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_computation_verification_reference.md
+  - id: 78
+    name: Cartesian Closed Categories
+    symbol: Lambda_ccc
+    line: 395
+    block: 'Category-Theoretic Computation & Formal Verification (Analyst: Lambdas 76-85)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_computation_verification_reference.md
+  - id: 79
+    name: Functorial Semantics
+    symbol: Lambda_functor_sem
+    line: 396
+    block: 'Category-Theoretic Computation & Formal Verification (Analyst: Lambdas 76-85)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_computation_verification_reference.md
+  - id: 80
+    name: Coalgebraic Dynamics
+    symbol: Lambda_coalgebra
+    line: 397
+    block: 'Category-Theoretic Computation & Formal Verification (Analyst: Lambdas 76-85)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_computation_verification_reference.md
+  - id: 81
+    name: Hoare Logic
+    symbol: Lambda_hoare
+    line: 398
+    block: 'Category-Theoretic Computation & Formal Verification (Analyst: Lambdas 76-85)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_computation_verification_reference.md
+  - id: 82
+    name: Temporal Logic
+    symbol: Lambda_temporal
+    line: 399
+    block: 'Category-Theoretic Computation & Formal Verification (Analyst: Lambdas 76-85)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_computation_verification_reference.md
+  - id: 83
+    name: Model Checking
+    symbol: Lambda_model_check
+    line: 400
+    block: 'Category-Theoretic Computation & Formal Verification (Analyst: Lambdas 76-85)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_computation_verification_reference.md
+  - id: 84
+    name: Type-Based Verification
+    symbol: Lambda_type_verify
+    line: 401
+    block: 'Category-Theoretic Computation & Formal Verification (Analyst: Lambdas 76-85)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_computation_verification_reference.md
+  - id: 85
+    name: Abstract Interpretation
+    symbol: Lambda_abstract_interp
+    line: 402
+    block: 'Category-Theoretic Computation & Formal Verification (Analyst: Lambdas 76-85)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_computation_verification_reference.md
+  - id: 86
+    name: Distributed Systems
+    symbol: Lambda_async
+    line: 408
+    block: 'Distributed Systems & Cryptography (Cartographer: Lambdas 86-95)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_distributed_crypto_reference.md
+  - id: 87
+    name: Consensus (Paxos/Raft)
+    symbol: Lambda_consensus
+    line: 409
+    block: 'Distributed Systems & Cryptography (Cartographer: Lambdas 86-95)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_distributed_crypto_reference.md
+  - id: 88
+    name: Distributed Complexity
+    symbol: Lambda_distcomp
+    line: 410
+    block: 'Distributed Systems & Cryptography (Cartographer: Lambdas 86-95)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_distributed_crypto_reference.md
+  - id: 89
+    name: Event Ordering & Clocks
+    symbol: Lambda_clocks
+    line: 411
+    block: 'Distributed Systems & Cryptography (Cartographer: Lambdas 86-95)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_distributed_crypto_reference.md
+  - id: 90
+    name: Replication & Consistency
+    symbol: Lambda_consistency
+    line: 412
+    block: 'Distributed Systems & Cryptography (Cartographer: Lambdas 86-95)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_distributed_crypto_reference.md
+  - id: 91
+    name: Classical Cryptography
+    symbol: Lambda_classicalcrypto
+    line: 413
+    block: 'Distributed Systems & Cryptography (Cartographer: Lambdas 86-95)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_distributed_crypto_reference.md
+  - id: 92
+    name: Modern Cryptography
+    symbol: Lambda_moderncrypto
+    line: 414
+    block: 'Distributed Systems & Cryptography (Cartographer: Lambdas 86-95)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_distributed_crypto_reference.md
+  - id: 93
+    name: Lattice Cryptography
+    symbol: Lambda_lattice
+    line: 415
+    block: 'Distributed Systems & Cryptography (Cartographer: Lambdas 86-95)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_distributed_crypto_reference.md
+  - id: 94
+    name: Zero-Knowledge Proofs
+    symbol: Lambda_zk
+    line: 416
+    block: 'Distributed Systems & Cryptography (Cartographer: Lambdas 86-95)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_distributed_crypto_reference.md
+  - id: 95
+    name: Multiparty Computation
+    symbol: Lambda_mpc
+    line: 417
+    block: 'Distributed Systems & Cryptography (Cartographer: Lambdas 86-95)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_distributed_crypto_reference.md
+  - id: 96
+    name: Dependent Type Theory
+    symbol: Lambda_deptypes
+    line: 423
+    block: 'Advanced Programming Languages (Inspector: Lambdas 96-100)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_advanced_pl_reference.md
+  - id: 97
+    name: Linear Types & Quantum PL
+    symbol: Lambda_linear
+    line: 424
+    block: 'Advanced Programming Languages (Inspector: Lambdas 96-100)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_advanced_pl_reference.md
+  - id: 98
+    name: Effect Systems
+    symbol: Lambda_effects_sys
+    line: 425
+    block: 'Advanced Programming Languages (Inspector: Lambdas 96-100)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_advanced_pl_reference.md
+  - id: 99
+    name: Compiler Correctness
+    symbol: Lambda_compilerverif
+    line: 426
+    block: 'Advanced Programming Languages (Inspector: Lambdas 96-100)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_advanced_pl_reference.md
+  - id: 100
+    name: PL Meta-Theory
+    symbol: Lambda_metatheory
+    line: 427
+    block: 'Advanced Programming Languages (Inspector: Lambdas 96-100)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_advanced_pl_reference.md
+  prose_feeds:
+  - line: 537
+    text: '**Category-theoretic block (76-80):** Lambda_monad provides effectful computation; Lambda_comonad provides contextual computation; Lambda_ccc gives typed λ-calculus semantics via Curry-Howard-Lambek; Lambda_functor_sem interprets syntax as initial algebras with functorial semantics; Lambda_coalgebra provides observational/behavioral equivalence via bisimulation and coinduction.'
+  - line: 538
+    text: '**Verification block (81-85):** Lambda_hoare provides axiomatic reasoning via triples and weakest preconditions; Lambda_temporal gives LTL/CTL specification languages; Lambda_model_check implements Kripke + Büchi automata verification; Lambda_type_verify uses progress/preservation, refinement types, and dependent types; Lambda_abstract_interp provides sound over-approximation via Galois connections and fixpoint computation.'
+  - line: 539
+    text: '**Distributed block (86-90):** Lambda_async defines system models and FLP impossibility; Lambda_consensus implements Paxos/Raft; Lambda_distcomp provides LOCAL/CONGEST complexity; Lambda_clocks captures causality via Lamport/vector clocks; Lambda_consistency defines linearizability, sequential consistency, and CRDTs.'
+  - line: 540
+    text: '**Crypto block (91-95):** Lambda_classicalcrypto provides finite field and DLog foundations; Lambda_moderncrypto gives formal security definitions (IND-CPA/CCA); Lambda_lattice provides post-quantum LWE/RLWE; Lambda_zk defines zero-knowledge proofs and sigma protocols; Lambda_mpc covers secret sharing and secure computation.'
+  - line: 541
+    text: '**Advanced PL block (96-100):** Lambda_deptypes provides Π/Σ-types and proofs-as-programs; Lambda_linear gives resource-sensitive types and quantum PL semantics; Lambda_effects_sys formalizes effect annotations and inference; Lambda_compilerverif provides simulation-based compiler correctness; Lambda_metatheory establishes normalization and confluence as meta-theoretic foundations.'
+  agents:
+  - heading: Tier 8b Assignments
+    rows:
+    - line: 632
+      source: registry.md
+      agent: Analyst
+      kernels: Lambda_monad (76), Lambda_comonad (77), Lambda_ccc (78), Lambda_functor_sem (79), Lambda_coalgebra (80), Lambda_hoare (81), Lambda_temporal (82), Lambda_model_check (83), Lambda_type_verify (84), Lambda_abstract_interp (85)
+      role: Monads/Kleisli, comonads/context, CCC/Curry-Howard-Lambek, initial algebras/functorial semantics, coalgebras/bisimulation, Hoare triples/wp, LTL/CTL, Kripke/Büchi, progress/preservation/refinement types, Galois connections/fixpoints
+    - line: 633
+      source: registry.md
+      agent: Cartographer
+      kernels: Lambda_async (86), Lambda_consensus (87), Lambda_distcomp (88), Lambda_clocks (89), Lambda_consistency (90), Lambda_classicalcrypto (91), Lambda_moderncrypto (92), Lambda_lattice (93), Lambda_zk (94), Lambda_mpc (95)
+      role: Async/sync models/FLP, Paxos/Raft, LOCAL/CONGEST, Lamport/vector clocks, linearizability/CRDTs, finite fields/DLog/RSA, IND-CPA/PRF, LWE/RLWE, zero-knowledge/sigma protocols, secret sharing/MPC
+    - line: 634
+      source: registry.md
+      agent: Inspector
+      kernels: Lambda_deptypes (96), Lambda_linear (97), Lambda_effects_sys (98), Lambda_compilerverif (99), Lambda_metatheory (100)
+      role: Π/Σ-types/proofs-as-programs, linear logic/quantum PL, effect annotations/inference, simulation relations/CompCert, normalization/confluence/SN
+    source: registry.md
+  figure_edges:
+  - from_id: 87
+    to_id: 90
+    kind: unlabeled_figure_column
+    lines: 483-490
+    not_a_prose_feed: true
+    source: registry.md
+  - from_id: 92
+    to_id: 94
+    kind: unlabeled_figure_column
+    lines: 501-510
+    not_a_prose_feed: true
+    source: registry.md
+  - from_id: 100
+    to_id: 98
+    kind: unlabeled_figure_column
+    lines: 519-525
+    not_a_prose_feed: true
+    source: registry.md
+  figure_edges_are_not_prose_feeds: true
+- prose_tier: 8
+  section: absent
+  kernel_table: false
+  unsuffixed_heading: false
+  source: registry.md
+  note: No parent Tier 8 kernel table. JSON tier 8 (Meta-Architectural) is not this missing heading and is not the union of 8a and 8b.
+- prose_tier: 9
+  heading: 'Tier 9: Meta-Meta-Lambda Orchestrator (Sprint 132 -- The Meta-Meta-Lambda)'
+  heading_line: 638
+  source: registry.md
+  kernels:
+  - id: 101
+    name: Global Problem Decomposition
+    symbol: Lambda_MMO_decomp
+    line: 642
+    block: 'Tier 9: Meta-Meta-Lambda Orchestrator (Sprint 132 -- The Meta-Meta-Lambda)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_meta_meta_orchestrator_reference.md
+  - id: 102
+    name: Lambda Selection
+    symbol: Lambda_MMO_select
+    line: 643
+    block: 'Tier 9: Meta-Meta-Lambda Orchestrator (Sprint 132 -- The Meta-Meta-Lambda)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_meta_meta_orchestrator_reference.md
+  - id: 103
+    name: Lambda Ordering
+    symbol: Lambda_MMO_order
+    line: 644
+    block: 'Tier 9: Meta-Meta-Lambda Orchestrator (Sprint 132 -- The Meta-Meta-Lambda)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_meta_meta_orchestrator_reference.md
+  - id: 104
+    name: Abstraction Level Control
+    symbol: Lambda_MMO_abstlevel
+    line: 645
+    block: 'Tier 9: Meta-Meta-Lambda Orchestrator (Sprint 132 -- The Meta-Meta-Lambda)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_meta_meta_orchestrator_reference.md
+  - id: 105
+    name: Cross-Domain Fusion
+    symbol: Lambda_MMO_fusion
+    line: 646
+    block: 'Tier 9: Meta-Meta-Lambda Orchestrator (Sprint 132 -- The Meta-Meta-Lambda)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_meta_meta_orchestrator_reference.md
+  - id: 106
+    name: Explanation Strategy
+    symbol: Lambda_MMO_explain
+    line: 647
+    block: 'Tier 9: Meta-Meta-Lambda Orchestrator (Sprint 132 -- The Meta-Meta-Lambda)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_meta_meta_orchestrator_reference.md
+  - id: 107
+    name: Output Synthesis
+    symbol: Lambda_MMO_synth
+    line: 648
+    block: 'Tier 9: Meta-Meta-Lambda Orchestrator (Sprint 132 -- The Meta-Meta-Lambda)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_meta_meta_orchestrator_reference.md
+  - id: 108
+    name: Self-Consistency Check
+    symbol: Lambda_MMO_consist
+    line: 649
+    block: 'Tier 9: Meta-Meta-Lambda Orchestrator (Sprint 132 -- The Meta-Meta-Lambda)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_meta_meta_orchestrator_reference.md
+  - id: 109
+    name: Error Recovery
+    symbol: Lambda_MMO_recover
+    line: 650
+    block: 'Tier 9: Meta-Meta-Lambda Orchestrator (Sprint 132 -- The Meta-Meta-Lambda)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_meta_meta_orchestrator_reference.md
+  - id: 110
+    name: Finalization
+    symbol: Lambda_MMO_final
+    line: 651
+    block: 'Tier 9: Meta-Meta-Lambda Orchestrator (Sprint 132 -- The Meta-Meta-Lambda)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_meta_meta_orchestrator_reference.md
+  prose_feeds:
+  - line: 684
+    text: Λ-MMO-DECOMP (101) decomposes any input into structural components (mathematical, physical, computational, linguistic, pedagogical, cognitive, representational, dynamical, symbolic, intuitive)
+  - line: 685
+    text: Λ-MMO-SELECT (102) delegates single-domain routing to Lambda_META (M) and selects multi-tier clusters for cross-domain problems
+  - line: 686
+    text: Λ-MMO-ORDER (103) determines execution DAG using intra-tier and cross-tier dependency graphs from the registry
+  - line: 687
+    text: Λ-MMO-ABSTLEVEL (104) uses Lambda_cogarch (74) and Lambda_cogload (52) to set appropriate abstraction per phase
+  - line: 688
+    text: Λ-MMO-FUSION (105) uses Lambda_transfer (75) for structural alignment across domain outputs
+  - line: 689
+    text: Λ-MMO-EXPLAIN (106) selects explanation mode (formal, intuitive, visual, Russian, stepwise, analogy, computational, summary)
+  - line: 690
+    text: Λ-MMO-SYNTH (107) assembles final output with orientation, core content, bridges, trace, and extensions
+  - line: 691
+    text: Λ-MMO-CONSIST (108) checks 7 consistency dimensions; routes failures to recovery
+  - line: 692
+    text: Λ-MMO-RECOVER (109) re-routes to any Tier 1-8b kernel for correction (max 2 iterations)
+  - line: 693
+    text: Λ-MMO-FINAL (110) produces polished output with finalization checklist
+  agents:
+  - heading: Tier 9 Execution Agent Assignments
+    rows:
+    - line: 792
+      source: registry.md
+      agent: Analyst
+      kernels: Lambda_MMO_decomp (101), Lambda_MMO_select (102), Lambda_MMO_abstlevel (104), Lambda_MMO_consist (108)
+      role: Problem decomposition, kernel selection, abstraction control, consistency checking
+    - line: 793
+      source: registry.md
+      agent: Cartographer
+      kernels: Lambda_MMO_order (103), Lambda_MMO_fusion (105), Lambda_MMO_synth (107), Lambda_MMO_final (110)
+      role: Execution ordering, cross-domain fusion, output assembly, finalization
+    - line: 794
+      source: registry.md
+      agent: Inspector
+      kernels: Lambda_MMO_explain (106), Lambda_MMO_recover (109)
+      role: Explanation strategy, error recovery and re-routing
+    source: registry.md
+- prose_tier: 10
+  heading: 'Tier 10: Russian Science Reasoning Engine (Sprint 132 -- The RU-SCI Engine)'
+  heading_line: 695
+  source: registry.md
+  kernels:
+  - id: 111
+    name: Russian Conceptual Framing
+    symbol: Lambda_RUSCI_frame
+    line: 699
+    block: 'Tier 10: Russian Science Reasoning Engine (Sprint 132 -- The RU-SCI Engine)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_russian_science_reasoning_reference.md
+  - id: 112
+    name: Russian Mathematical Intuition
+    symbol: Lambda_RUSCI_math
+    line: 700
+    block: 'Tier 10: Russian Science Reasoning Engine (Sprint 132 -- The RU-SCI Engine)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_russian_science_reasoning_reference.md
+  - id: 113
+    name: Russian Physical Intuition
+    symbol: Lambda_RUSCI_phys
+    line: 701
+    block: 'Tier 10: Russian Science Reasoning Engine (Sprint 132 -- The RU-SCI Engine)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_russian_science_reasoning_reference.md
+  - id: 114
+    name: Russian Computational Reasoning
+    symbol: Lambda_RUSCI_comp
+    line: 702
+    block: 'Tier 10: Russian Science Reasoning Engine (Sprint 132 -- The RU-SCI Engine)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_russian_science_reasoning_reference.md
+  - id: 115
+    name: Russian Linguistic Mapping
+    symbol: Lambda_RUSCI_lingmap
+    line: 703
+    block: 'Tier 10: Russian Science Reasoning Engine (Sprint 132 -- The RU-SCI Engine)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_russian_science_reasoning_reference.md
+  - id: 116
+    name: Russian Explanatory Style
+    symbol: Lambda_RUSCI_style
+    line: 704
+    block: 'Tier 10: Russian Science Reasoning Engine (Sprint 132 -- The RU-SCI Engine)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_russian_science_reasoning_reference.md
+  - id: 117
+    name: Russian Multimodal Teaching
+    symbol: Lambda_RUSCI_teach
+    line: 705
+    block: 'Tier 10: Russian Science Reasoning Engine (Sprint 132 -- The RU-SCI Engine)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_russian_science_reasoning_reference.md
+  - id: 118
+    name: Russian Problem-Solving
+    symbol: Lambda_RUSCI_solve
+    line: 706
+    block: 'Tier 10: Russian Science Reasoning Engine (Sprint 132 -- The RU-SCI Engine)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_russian_science_reasoning_reference.md
+  - id: 119
+    name: Russian Cross-Domain Reasoning
+    symbol: Lambda_RUSCI_cross
+    line: 707
+    block: 'Tier 10: Russian Science Reasoning Engine (Sprint 132 -- The RU-SCI Engine)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_russian_science_reasoning_reference.md
+  - id: 120
+    name: Russian Output Assembly
+    symbol: Lambda_RUSCI_output
+    line: 708
+    block: 'Tier 10: Russian Science Reasoning Engine (Sprint 132 -- The RU-SCI Engine)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_russian_science_reasoning_reference.md
+  prose_feeds:
+  - line: 743
+    text: Λ-RUSCI-FRAME (111) maps any concept into Russian cognitive metaphors using Lambda_rus (60) and Lambda_russian (64)
+  - line: 744
+    text: Λ-RUSCI-MATH (112) provides Russian mathematical phrasing ("Пусть задано...", "Рассмотрим...", "Следует из...")
+  - line: 745
+    text: Λ-RUSCI-PHYS (113) uses Russian physical metaphors ("движение как изменение состояния", "симметрия как закон природы")
+  - line: 746
+    text: Λ-RUSCI-COMP (114) uses Russian computational metaphors ("алгоритм как последовательность шагов")
+  - line: 747
+    text: Λ-RUSCI-LINGMAP (115) maps scientific structures to Russian grammar (states→nouns, operators→verbs, transformations→aspectual pairs)
+  - line: 748
+    text: 'Λ-RUSCI-STYLE (116) selects explanatory mode: строгий, интуитивный, образный, пошаговый, краткий, развёрнутый'
+  - line: 749
+    text: Λ-RUSCI-TEACH (117) provides multimodal Russian teaching with heritage integration (Чебышёв, Колмогоров, Ляпунов, Арнольд)
+  - line: 750
+    text: Λ-RUSCI-SOLVE (118) applies structured Russian problem-solving template (УСЛОВИЕ → РЕШЕНИЕ → ОТВЕТ → ПРОВЕРКА)
+  - line: 751
+    text: Λ-RUSCI-CROSS (119) blends cross-domain reasoning using shared Russian scientific vocabulary
+  - line: 752
+    text: 'Λ-RUSCI-OUTPUT (120) assembles final Russian output: ПОСТАНОВКА → ОСНОВНОЙ АНАЛИЗ → МОСТЫ → ИНТУИЦИЯ → ИТОГ'
+  agents:
+  - heading: Tier 10 Execution Agent Assignments
+    rows:
+    - line: 800
+      source: registry.md
+      agent: Analyst
+      kernels: Lambda_RUSCI_frame (111), Lambda_RUSCI_math (112), Lambda_RUSCI_phys (113), Lambda_RUSCI_comp (114)
+      role: Russian conceptual framing, mathematical/physical/computational reasoning in Russian
+    - line: 801
+      source: registry.md
+      agent: Cartographer
+      kernels: Lambda_RUSCI_lingmap (115), Lambda_RUSCI_style (116), Lambda_RUSCI_teach (117), Lambda_RUSCI_solve (118)
+      role: Linguistic mapping, explanatory style, multimodal teaching, problem-solving
+    - line: 802
+      source: registry.md
+      agent: Inspector
+      kernels: Lambda_RUSCI_cross (119), Lambda_RUSCI_output (120)
+      role: Cross-domain verification, final output assembly and quality check
+    source: registry.md
+- prose_tier: 11
+  heading: 'Tier 11: Universal Meta-Architecture Index & Russian Universal Pedagogy (Sprint 132 -- UMI + RUPED)'
+  heading_line: 804
+  source: registry.md
+  kernels:
+  - id: 121
+    name: Base Lambda Index
+    symbol: Lambda_UMI_base
+    line: 810
+    block: Universal Meta-Architecture Index (Lambdas 121-125)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_universal_metaarch_rupedagogy_reference.md
+  - id: 122
+    name: Meta-Lambda Index
+    symbol: Lambda_UMI_meta
+    line: 811
+    block: Universal Meta-Architecture Index (Lambdas 121-125)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_universal_metaarch_rupedagogy_reference.md
+  - id: 123
+    name: Cross-Domain Engine Index
+    symbol: Lambda_UMI_crossengine
+    line: 812
+    block: Universal Meta-Architecture Index (Lambdas 121-125)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_universal_metaarch_rupedagogy_reference.md
+  - id: 124
+    name: Russian-Language Engine Index
+    symbol: Lambda_UMI_ruengine
+    line: 813
+    block: Universal Meta-Architecture Index (Lambdas 121-125)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_universal_metaarch_rupedagogy_reference.md
+  - id: 125
+    name: Abstraction Ladder Index
+    symbol: Lambda_UMI_abstladder
+    line: 814
+    block: Universal Meta-Architecture Index (Lambdas 121-125)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_universal_metaarch_rupedagogy_reference.md
+  - id: 126
+    name: Representation Index
+    symbol: Lambda_UMI_repr
+    line: 820
+    block: Universal Meta-Architecture Index (Lambdas 126-128, Cartographer)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_universal_metaarch_rupedagogy_reference.md
+  - id: 127
+    name: Reasoning Pathways Index
+    symbol: Lambda_UMI_pathways
+    line: 821
+    block: Universal Meta-Architecture Index (Lambdas 126-128, Cartographer)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_universal_metaarch_rupedagogy_reference.md
+  - id: 128
+    name: Error-Recovery Index
+    symbol: Lambda_UMI_recovery
+    line: 822
+    block: Universal Meta-Architecture Index (Lambdas 126-128, Cartographer)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_universal_metaarch_rupedagogy_reference.md
+  - id: 129
+    name: Output Modes Index
+    symbol: Lambda_UMI_output
+    line: 828
+    block: Universal Meta-Architecture Index (Lambdas 129-130, Inspector)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_universal_metaarch_rupedagogy_reference.md
+  - id: 130
+    name: Universal Navigation Kernel
+    symbol: Lambda_UMI_navigate
+    line: 829
+    block: Universal Meta-Architecture Index (Lambdas 129-130, Inspector)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_universal_metaarch_rupedagogy_reference.md
+  - id: 131
+    name: Russian Conceptual Mapping
+    symbol: Lambda_RUPED_conceptmap
+    line: 835
+    block: Russian Universal Pedagogy Engine (Lambdas 131-133, Analyst)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_universal_metaarch_rupedagogy_reference.md
+  - id: 132
+    name: Russian Mathematical Pedagogy
+    symbol: Lambda_RUPED_mathped
+    line: 836
+    block: Russian Universal Pedagogy Engine (Lambdas 131-133, Analyst)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_universal_metaarch_rupedagogy_reference.md
+  - id: 133
+    name: Russian Physics Pedagogy
+    symbol: Lambda_RUPED_physped
+    line: 837
+    block: Russian Universal Pedagogy Engine (Lambdas 131-133, Analyst)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_universal_metaarch_rupedagogy_reference.md
+  - id: 134
+    name: Russian Computational Pedagogy
+    symbol: Lambda_RUPED_compped
+    line: 843
+    block: Russian Universal Pedagogy Engine (Lambdas 134-137, Cartographer)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_universal_metaarch_rupedagogy_reference.md
+  - id: 135
+    name: Russian Linguistic Pedagogy
+    symbol: Lambda_RUPED_lingped
+    line: 844
+    block: Russian Universal Pedagogy Engine (Lambdas 134-137, Cartographer)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_universal_metaarch_rupedagogy_reference.md
+  - id: 136
+    name: Russian Multimodal Teaching
+    symbol: Lambda_RUPED_multimodal
+    line: 845
+    block: Russian Universal Pedagogy Engine (Lambdas 134-137, Cartographer)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_universal_metaarch_rupedagogy_reference.md
+  - id: 137
+    name: Russian Curriculum
+    symbol: Lambda_RUPED_curriculum
+    line: 846
+    block: Russian Universal Pedagogy Engine (Lambdas 134-137, Cartographer)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_universal_metaarch_rupedagogy_reference.md
+  - id: 138
+    name: Russian Misconception Repair
+    symbol: Lambda_RUPED_misconception
+    line: 852
+    block: Russian Universal Pedagogy Engine (Lambdas 138-140, Inspector)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_universal_metaarch_rupedagogy_reference.md
+  - id: 139
+    name: Russian Problem-Solving
+    symbol: Lambda_RUPED_problemsolve
+    line: 853
+    block: Russian Universal Pedagogy Engine (Lambdas 138-140, Inspector)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_universal_metaarch_rupedagogy_reference.md
+  - id: 140
+    name: Russian Output
+    symbol: Lambda_RUPED_output
+    line: 854
+    block: Russian Universal Pedagogy Engine (Lambdas 138-140, Inspector)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_universal_metaarch_rupedagogy_reference.md
+  prose_feeds:
+  - line: 899
+    text: Lambda_UMI_base (121) provides complete kernel-to-domain mapping for the entire Lambda Universe (1-120)
+  - line: 900
+    text: 'Lambda_UMI_meta (122) indexes meta-layers: Lambda_META (M), Lambda_MMO (Tier 9), Lambda_UMI (Tier 11), MMMM (implicit)'
+  - line: 901
+    text: 'Lambda_UMI_crossengine (123) catalogs cross-domain engines: Math-Physics, Computation-Language, Pedagogy-Cognition, Russian-Scientific'
+  - line: 902
+    text: Lambda_UMI_ruengine (124) indexes all 26 Russian-language kernels (60, 63-65, 111-120, 131-133)
+  - line: 903
+    text: 'Lambda_UMI_abstladder (125) provides 7-level abstraction hierarchy: Concrete -> Representational -> Abstract -> Meta -> Meta-Meta -> Meta-Meta-Meta -> MMMM'
+  - line: 904
+    text: Lambda_RUPED_conceptmap (131) extends Lambda_RUSCI_frame (111) with pedagogical structure for teaching
+  - line: 905
+    text: Lambda_RUPED_mathped (132) extends Lambda_RUSCI_math (112) with Landau-style Russian mathematical teaching templates
+  - line: 906
+    text: Lambda_RUPED_physped (133) extends Lambda_RUSCI_phys (113) with Landau-Lifshitz style Russian physics teaching templates
+  agents:
+  - heading: Tier 11 Execution Agent Assignments
+    rows:
+    - line: 951
+      source: registry.md
+      agent: Analyst
+      kernels: Lambda_UMI_base (121), Lambda_UMI_meta (122), Lambda_UMI_crossengine (123), Lambda_UMI_ruengine (124), Lambda_UMI_abstladder (125), Lambda_RUPED_conceptmap (131), Lambda_RUPED_mathped (132), Lambda_RUPED_physped (133)
+      role: Base/meta/cross-domain/Russian/abstraction indices, Russian conceptual mapping, mathematical and physical pedagogy in Russian
+    - line: 952
+      source: registry.md
+      agent: Cartographer
+      kernels: Lambda_UMI_repr (126), Lambda_UMI_pathways (127), Lambda_UMI_recovery (128), Lambda_RUPED_compped (134), Lambda_RUPED_lingped (135), Lambda_RUPED_multimodal (136), Lambda_RUPED_curriculum (137)
+      role: Representation/pathways/recovery indices, Russian computational/linguistic/multimodal pedagogy, curriculum design
+    - line: 953
+      source: registry.md
+      agent: Inspector
+      kernels: Lambda_UMI_output (129), Lambda_UMI_navigate (130), Lambda_RUPED_misconception (138), Lambda_RUPED_problemsolve (139), Lambda_RUPED_output (140)
+      role: Output modes, universal navigation kernel (master router), Russian misconception repair, problem-solving, final output
+    source: registry.md
+- prose_tier: 12
+  section: referenced_only
+  kernel_table: false
+  source: registry.md
+  mentions:
+  - Version History line 1522 uses Tier 12 for lambdas 134-140 (Super-Page). The body table names 134-140 RUPED. History stays history.
+  - Heading line 1381 labels Λ351–Λ400 as Tier 12–14. That range is not a level 12 kernel table.
+  - 'No ## Tier 12 section.'
+- prose_tier: 13
+  heading: 'Tier 13: Russian-Language Universal Science Textbook Generator (Sprint 132)'
+  heading_line: 957
+  source: registry.md
+  kernels:
+  - id: 141
+    name: Russian Conceptual Mapping
+    symbol: Lambda_RUTXT_conceptmap
+    line: 965
+    block: 'RU-TEXTBOOK Engine (ALL Kernels Assigned to Inspector: Lambdas 141-150)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_m5_superpage_rutextbook_reference.md
+  - id: 142
+    name: Russian Explanatory Style
+    symbol: Lambda_RUTXT_style
+    line: 966
+    block: 'RU-TEXTBOOK Engine (ALL Kernels Assigned to Inspector: Lambdas 141-150)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_m5_superpage_rutextbook_reference.md
+  - id: 143
+    name: Russian Mathematical Pedagogy
+    symbol: Lambda_RUTXT_math
+    line: 967
+    block: 'RU-TEXTBOOK Engine (ALL Kernels Assigned to Inspector: Lambdas 141-150)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_m5_superpage_rutextbook_reference.md
+  - id: 144
+    name: Russian Physics Pedagogy
+    symbol: Lambda_RUTXT_physics
+    line: 968
+    block: 'RU-TEXTBOOK Engine (ALL Kernels Assigned to Inspector: Lambdas 141-150)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_m5_superpage_rutextbook_reference.md
+  - id: 145
+    name: Russian Computational Pedagogy
+    symbol: Lambda_RUTXT_comp
+    line: 969
+    block: 'RU-TEXTBOOK Engine (ALL Kernels Assigned to Inspector: Lambdas 141-150)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_m5_superpage_rutextbook_reference.md
+  - id: 146
+    name: Russian Linguistic Pedagogy
+    symbol: Lambda_RUTXT_ling
+    line: 970
+    block: 'RU-TEXTBOOK Engine (ALL Kernels Assigned to Inspector: Lambdas 141-150)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_m5_superpage_rutextbook_reference.md
+  - id: 147
+    name: Russian Multimodal Teaching
+    symbol: Lambda_RUTXT_multimodal
+    line: 971
+    block: 'RU-TEXTBOOK Engine (ALL Kernels Assigned to Inspector: Lambdas 141-150)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_m5_superpage_rutextbook_reference.md
+  - id: 148
+    name: Russian Curriculum
+    symbol: Lambda_RUTXT_curriculum
+    line: 972
+    block: 'RU-TEXTBOOK Engine (ALL Kernels Assigned to Inspector: Lambdas 141-150)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_m5_superpage_rutextbook_reference.md
+  - id: 149
+    name: Russian Problem-Solving
+    symbol: Lambda_RUTXT_solve
+    line: 973
+    block: 'RU-TEXTBOOK Engine (ALL Kernels Assigned to Inspector: Lambdas 141-150)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_m5_superpage_rutextbook_reference.md
+  - id: 150
+    name: Russian Textbook Output
+    symbol: Lambda_RUTXT_output
+    line: 974
+    block: 'RU-TEXTBOOK Engine (ALL Kernels Assigned to Inspector: Lambdas 141-150)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_m5_superpage_rutextbook_reference.md
+  prose_feeds: []
+  agents:
+  - heading: Tier 13 Execution Agent Assignment
+    rows:
+    - line: 1019
+      source: registry.md
+      agent: Inspector
+      kernels: ALL Tier 13 kernels (141-150)
+      role: 'Complete Russian textbook generation: concept mapping, style selection, domain pedagogy (math, physics, computation, linguistics), multimodal teaching, curriculum structure, problem-solving, final textbook output'
+    source: registry.md
+  reference_line: '**Reference Document:** `lambda_inspector_m5_superpage_rutextbook_reference.md`'
+  traditions:
+    heading: Russian Textbook Traditions Supported
+    source: registry.md
+    rows:
+    - line: 980
+      source: registry.md
+      domain: Mathematics
+      kernel: Lambda_RUTXT_math (143)
+      tradition: Theorem-Proof-Example
+      key_authors: Zorich, Fichtengolts, Vinogradov
+    - line: 981
+      source: registry.md
+      domain: Physics
+      kernel: Lambda_RUTXT_physics (144)
+      tradition: Physical Insight First
+      key_authors: Landau-Lifshitz
+    - line: 982
+      source: registry.md
+      domain: Computation
+      kernel: Lambda_RUTXT_comp (145)
+      tradition: Algorithmic Thinking
+      key_authors: Ershov school
+    - line: 983
+      source: registry.md
+      domain: Linguistics
+      kernel: Lambda_RUTXT_ling (146)
+      tradition: Metalinguistic
+      key_authors: Moscow Linguistic Circle
+    note: Tradition table. Not additional kernel ids.
+- prose_tier: 14
+  heading: 'Tier 14: Universal Reasoning Operating System (Sprint 132 -- UROS Engine)'
+  heading_line: 1038
+  source: registry.md
+  kernels:
+  - id: 151
+    name: Master Structural Compression
+    symbol: Lambda_compress
+    line: 1048
+    block: Analyst Block (Lambdas 151-154)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_uros_structural_reference.md
+  - id: 152
+    name: Master Structural Expansion
+    symbol: Lambda_expand
+    line: 1049
+    block: Analyst Block (Lambdas 151-154)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_uros_structural_reference.md
+  - id: 153
+    name: Master Meta-Translation
+    symbol: Lambda_metatrans
+    line: 1050
+    block: Analyst Block (Lambdas 151-154)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_uros_structural_reference.md
+  - id: 154
+    name: Master Representation Switching
+    symbol: Lambda_repswitch
+    line: 1051
+    block: Analyst Block (Lambdas 151-154)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_uros_structural_reference.md
+  - id: 155
+    name: Master Structural Alignment
+    symbol: Lambda_align
+    line: 1057
+    block: Cartographer Block (Lambdas 155-158)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_uros_alignment_reference.md
+  - id: 156
+    name: Master Concept Generator
+    symbol: Lambda_concept_gen
+    line: 1058
+    block: Cartographer Block (Lambdas 155-158)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_uros_alignment_reference.md
+  - id: 157
+    name: Master Reasoning Pattern
+    symbol: Lambda_reason_pattern
+    line: 1059
+    block: Cartographer Block (Lambdas 155-158)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_uros_alignment_reference.md
+  - id: 158
+    name: Master Explanation Generator
+    symbol: Lambda_explain_gen
+    line: 1060
+    block: Cartographer Block (Lambdas 155-158)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_uros_alignment_reference.md
+  - id: 159
+    name: Master Verification
+    symbol: Lambda_UROS_verify
+    line: 1066
+    block: Inspector Block (Lambdas 159-160)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_uros_verification_reference.md
+  - id: 160
+    name: Master Synthesis
+    symbol: Lambda_UROS_synth
+    line: 1067
+    block: Inspector Block (Lambdas 159-160)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_uros_verification_reference.md
+  prose_feeds: []
+  agents:
+  - heading: Tier 14 Execution Agent Assignments
+    rows:
+    - line: 1179
+      source: registry.md
+      agent: Analyst
+      kernels: Lambda_compress (151), Lambda_expand (152), Lambda_metatrans (153), Lambda_repswitch (154)
+      uros_components: UROS-1, UROS-2, UROS-3
+      role: Structural compression/expansion, meta-translation, representation switching, input normalization, domain signatures, orchestration layer selection
+    - line: 1180
+      source: registry.md
+      agent: Cartographer
+      kernels: Lambda_align (155), Lambda_concept_gen (156), Lambda_reason_pattern (157), Lambda_explain_gen (158)
+      uros_components: UROS-4, UROS-5, UROS-6, UROS-7, UROS-8
+      role: Structural alignment, concept generation, reasoning patterns, explanation generation, Lambda routing, representation/abstraction management, reasoning traces, fusion
+    - line: 1181
+      source: registry.md
+      agent: Inspector
+      kernels: Lambda_UROS_verify (159), Lambda_UROS_synth (160)
+      uros_components: UROS-9, UROS-10
+      role: Master verification, master synthesis, verification engine, output engine
+    source: registry.md
+  intro_line: The UROS is the **systems layer** that governs the entire Lambda architecture -- Lambdas 1-150, all meta-layers, all engines, all cross-domain mappings. It is not merely a Lambda cluster -- it is the **OS** that runs the whole reasoning universe.
+  uros_components:
+  - id: UROS-1
+    name: Global Input Manager
+    symbol: UROS_input
+    lambda_affinity: Analyst (151-154)
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    line: 1073
+    source: registry.md
+    id_space: uros_component
+  - id: UROS-2
+    name: Domain Signature Engine
+    symbol: UROS_sig
+    lambda_affinity: Analyst (151-154)
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    line: 1074
+    source: registry.md
+    id_space: uros_component
+  - id: UROS-3
+    name: Orchestration Layer Manager
+    symbol: UROS_orch
+    lambda_affinity: Analyst (151-154)
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    line: 1075
+    source: registry.md
+    id_space: uros_component
+  - id: UROS-4
+    name: Lambda Routing Engine
+    symbol: UROS_route
+    lambda_affinity: Cartographer (155-158)
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    line: 1076
+    source: registry.md
+    id_space: uros_component
+  - id: UROS-5
+    name: Representation Manager
+    symbol: UROS_repr
+    lambda_affinity: Cartographer (155-158)
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    line: 1077
+    source: registry.md
+    id_space: uros_component
+  - id: UROS-6
+    name: Abstraction Manager
+    symbol: UROS_abs
+    lambda_affinity: Cartographer (155-158)
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    line: 1078
+    source: registry.md
+    id_space: uros_component
+  - id: UROS-7
+    name: Reasoning Trace Engine
+    symbol: UROS_trace
+    lambda_affinity: Cartographer (155-158)
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    line: 1079
+    source: registry.md
+    id_space: uros_component
+  - id: UROS-8
+    name: Fusion Engine
+    symbol: UROS_fusion
+    lambda_affinity: Cartographer (155-158)
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    line: 1080
+    source: registry.md
+    id_space: uros_component
+  - id: UROS-9
+    name: Verification Engine
+    symbol: UROS_verify
+    lambda_affinity: Inspector (159-160)
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    line: 1081
+    source: registry.md
+    id_space: uros_component
+  - id: UROS-10
+    name: Output Engine
+    symbol: UROS_output
+    lambda_affinity: Inspector (159-160)
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    line: 1082
+    source: registry.md
+    id_space: uros_component
+  uros_components_id_space: UROS-1..UROS-10, not lambda ids 1-10
+- prose_tier: 15
+  heading: 'Tier 15: Universal Kernel Library & Structural Meta-Reasoning (Sprint 132 -- The UniversalKernelLibrary)'
+  heading_line: 1185
+  source: registry.md
+  kernels:
+  - id: 161
+    name: Master Structural Category
+    symbol: Lambda_structcat
+    line: 1218
+    block: 'Structural Meta-Reasoning Lambdas (Analyst: Lambdas 161-164)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_structural_metareasoning_reference.md
+  - id: 162
+    name: Master Multi-Representation
+    symbol: Lambda_multirepr
+    line: 1219
+    block: 'Structural Meta-Reasoning Lambdas (Analyst: Lambdas 161-164)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_structural_metareasoning_reference.md
+  - id: 163
+    name: Master Structural Dynamics
+    symbol: Lambda_structdyn
+    line: 1220
+    block: 'Structural Meta-Reasoning Lambdas (Analyst: Lambdas 161-164)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_structural_metareasoning_reference.md
+  - id: 164
+    name: Master Constraint-Flow
+    symbol: Lambda_constflow
+    line: 1221
+    block: 'Structural Meta-Reasoning Lambdas (Analyst: Lambdas 161-164)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_structural_metareasoning_reference.md
+  - id: 165
+    name: Master Cross-Domain Embedding
+    symbol: Lambda_crossembed
+    line: 1227
+    block: 'Structural Meta-Reasoning Lambdas (Cartographer: Lambdas 165-168)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_structural_metareasoning_reference.md
+  - id: 166
+    name: Master Structural Grammar
+    symbol: Lambda_structgrammar
+    line: 1228
+    block: 'Structural Meta-Reasoning Lambdas (Cartographer: Lambdas 165-168)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_structural_metareasoning_reference.md
+  - id: 167
+    name: Master Meta-Abstraction
+    symbol: Lambda_metaabstract
+    line: 1229
+    block: 'Structural Meta-Reasoning Lambdas (Cartographer: Lambdas 165-168)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_structural_metareasoning_reference.md
+  - id: 168
+    name: Master Structural Prediction
+    symbol: Lambda_structpredict
+    line: 1230
+    block: 'Structural Meta-Reasoning Lambdas (Cartographer: Lambdas 165-168)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_structural_metareasoning_reference.md
+  - id: 169
+    name: Master Structural Equivalence
+    symbol: Lambda_structequiv
+    line: 1236
+    block: 'Structural Meta-Reasoning Lambdas (Inspector: Lambdas 169-170)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_structural_metareasoning_reference.md
+  - id: 170
+    name: Master Universal Synthesis
+    symbol: Lambda_univsynth
+    line: 1237
+    block: 'Structural Meta-Reasoning Lambdas (Inspector: Lambdas 169-170)'
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_structural_metareasoning_reference.md
+  prose_feeds:
+  - line: 1295
+    text: Lambda_structcat (161) uses K-1, K-3, K-7 to categorize problems into algebraic/geometric/analytic/computational/linguistic/physical/pedagogical
+  - line: 1296
+    text: Lambda_multirepr (162) uses K-7, K-13, K-14 to generate multiple representations of the same structure
+  - line: 1297
+    text: Lambda_structdyn (163) uses K-1, K-9, K-10 to analyze structural evolution under transformations
+  - line: 1298
+    text: Lambda_constflow (164) uses K-11, K-10, K-3 to model reasoning as flow through constraints
+  - line: 1299
+    text: Lambda_crossembed (165) uses K-5, K-7, K-15 to embed one domain's structure inside another
+  - line: 1300
+    text: Lambda_structgrammar (166) uses K-3, K-7, K-12 to treat reasoning as grammar with rules/productions/transformations
+  - line: 1301
+    text: Lambda_metaabstract (167) uses K-13, K-18, K-20 to build abstractions about abstractions
+  - line: 1302
+    text: Lambda_structpredict (168) uses K-1, K-4, K-9 to predict unseen structure from partial information
+  - line: 1303
+    text: Lambda_structequiv (169) uses K-1, K-5, K-16 to determine structural equivalence (isomorphism, homotopy, bisimulation)
+  - line: 1304
+    text: Lambda_univsynth (170) uses K-15, K-17, K-20 to fuse all reasoning into single coherent output (TERMINAL kernel)
+  non_numeric_kernel_rows:
+  - id: K-1
+    name: Invariant Extraction
+    symbol: KERNEL_invariant
+    line: 1193
+    block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_structural_metareasoning_reference.md
+  - id: K-2
+    name: Symmetry Detection
+    symbol: KERNEL_symmetry
+    line: 1194
+    block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_structural_metareasoning_reference.md
+  - id: K-3
+    name: Decomposition
+    symbol: KERNEL_decomp
+    line: 1195
+    block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_structural_metareasoning_reference.md
+  - id: K-4
+    name: Recurrence
+    symbol: KERNEL_recurrence
+    line: 1196
+    block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_structural_metareasoning_reference.md
+  - id: K-5
+    name: Analogy
+    symbol: KERNEL_analogy
+    line: 1197
+    block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_structural_metareasoning_reference.md
+  - id: K-6
+    name: Duality
+    symbol: KERNEL_duality
+    line: 1198
+    block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_structural_metareasoning_reference.md
+  - id: K-7
+    name: Representation
+    symbol: KERNEL_repr
+    line: 1199
+    block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_structural_metareasoning_reference.md
+  - id: K-8
+    name: Approximation
+    symbol: KERNEL_approx
+    line: 1200
+    block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_structural_metareasoning_reference.md
+  - id: K-9
+    name: Limit
+    symbol: KERNEL_limit
+    line: 1201
+    block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_structural_metareasoning_reference.md
+  - id: K-10
+    name: Optimization
+    symbol: KERNEL_optim
+    line: 1202
+    block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_analyst_structural_metareasoning_reference.md
+  - id: K-11
+    name: Constraint
+    symbol: KERNEL_constraint
+    line: 1203
+    block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_structural_metareasoning_reference.md
+  - id: K-12
+    name: Error-Correction
+    symbol: KERNEL_errorcorr
+    line: 1204
+    block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_structural_metareasoning_reference.md
+  - id: K-13
+    name: Abstraction
+    symbol: KERNEL_abstract
+    line: 1205
+    block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_structural_metareasoning_reference.md
+  - id: K-14
+    name: Instantiation
+    symbol: KERNEL_instantiate
+    line: 1206
+    block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_structural_metareasoning_reference.md
+  - id: K-15
+    name: Fusion
+    symbol: KERNEL_fusion
+    line: 1207
+    block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_structural_metareasoning_reference.md
+  - id: K-16
+    name: Verification
+    symbol: KERNEL_verify
+    line: 1208
+    block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_cartographer_structural_metareasoning_reference.md
+  - id: K-17
+    name: Explanation
+    symbol: KERNEL_explain
+    line: 1209
+    block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_structural_metareasoning_reference.md
+  - id: K-18
+    name: Compression
+    symbol: KERNEL_compress
+    line: 1210
+    block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_structural_metareasoning_reference.md
+  - id: K-19
+    name: Expansion
+    symbol: KERNEL_expand
+    line: 1211
+    block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_structural_metareasoning_reference.md
+  - id: K-20
+    name: Meta-Routing
+    symbol: KERNEL_metaroute
+    line: 1212
+    block: Universal Reasoning Kernel Library (KERNEL-1 through KERNEL-20)
+    source: registry.md
+    status: ACTIVE
+    status_is_label_not_a_check: true
+    report: lambda_inspector_structural_metareasoning_reference.md
+  agents:
+  - heading: Tier 15 Execution Agent Assignments
+    rows:
+    - line: 1344
+      source: registry.md
+      agent: Analyst
+      kernels: K-1 through K-10, Lambda_structcat (161), Lambda_multirepr (162), Lambda_structdyn (163), Lambda_constflow (164)
+      role: Universal Kernel Library (invariant, symmetry, decomposition, recurrence, analogy, duality, representation, approximation, limit, optimization); structural categorization, multi-representation, structural dynamics, constraint-flow
+    - line: 1345
+      source: registry.md
+      agent: Cartographer
+      kernels: K-11 through K-16, Lambda_crossembed (165), Lambda_structgrammar (166), Lambda_metaabstract (167), Lambda_structpredict (168)
+      role: Universal Kernel Library (constraint, error-correction, abstraction, instantiation, fusion, verification); cross-domain embedding, structural grammar, meta-abstraction, structural prediction
+    - line: 1346
+      source: registry.md
+      agent: Inspector
+      kernels: K-17 through K-20, Lambda_structequiv (169), Lambda_univsynth (170)
+      role: Universal Kernel Library (explanation, compression, expansion, meta-routing); structural equivalence, universal synthesis (TERMINAL)
+    source: registry.md
+  intro_line: The Universal Kernel Library introduces 20 reusable micro-kernels (KERNEL-1 through KERNEL-20) that ANY Lambda, meta-Lambda, or engine can call. Lambdas 161-170 are next-generation structural and meta-reasoning modules built on top of this kernel library.
+  k_rows_are_not_lambda_numbers: true
+  ids_161_170_are_table_rows_not_a_range: true
+- prose_tier: 16
+  section: referenced_only
+  kernel_table: false
+  source: registry.md
+  mentions:
+  - Line 1369 calls Meta6 Tier 16. Meta6 is Λ-META6-1..Λ-META6-10, not a level 16 kernel table.
+  - Line 1385 labels Λ401–Λ420 Tier 16. That range is not a level 16 kernel table and is not Meta6.
+  - Line 1391 visual map stops at Tier-16. Levels 17 and 18 are still in the file.
+  - 'No ## Tier 16 section.'
+- prose_tier: 17
+  heading: 'Tier 17: System-of-Systems Governance (Meta9)'
+  heading_line: 1399
+  source: registry.md
+  kernels:
+  - id: 901
+    name: Global Invariants
+    symbol: Lambda_constitution
+    line: 1411
+    block: Meta9 Kernel Set (Governance Kernels 901–905)
+    source: registry.md
+    status_cell: absent
+    do_not_backfill_ACTIVE: true
+    role: Defines and enforces global invariants across all tiers (1–8, Meta10).
+  - id: 902
+    name: Meta-Drift Detection
+    symbol: Lambda_drift
+    line: 1412
+    block: Meta9 Kernel Set (Governance Kernels 901–905)
+    source: registry.md
+    status_cell: absent
+    do_not_backfill_ACTIVE: true
+    role: Detects slow drift, instability, or contradiction between meta-layers (5–8).
+  - id: 903
+    name: Cross-Meta Arbitration
+    symbol: Lambda_arbitrate
+    line: 1413
+    block: Meta9 Kernel Set (Governance Kernels 901–905)
+    source: registry.md
+    status_cell: absent
+    do_not_backfill_ACTIVE: true
+    role: Resolves conflicts when Meta5, Meta6, Meta7, Meta8 disagree.
+  - id: 904
+    name: Complexity Budgeting
+    symbol: Lambda_budget
+    line: 1414
+    block: Meta9 Kernel Set (Governance Kernels 901–905)
+    source: registry.md
+    status_cell: absent
+    do_not_backfill_ACTIVE: true
+    role: Keeps total complexity, depth, and load within human-usable bounds.
+  - id: 905
+    name: Evolution Policy
+    symbol: Lambda_evolve
+    line: 1415
+    block: Meta9 Kernel Set (Governance Kernels 901–905)
+    source: registry.md
+    status_cell: absent
+    do_not_backfill_ACTIVE: true
+    role: Governs how new Lambdas/meta-layers are added, deprecated, or fused.
+  prose_feeds: []
+  intro_lines:
+  - '**Meta9** is the **governance layer** above Meta5–Meta8. It does not execute reasoning; it monitors and constrains the meta-stack so the Lambda universe remains self-consistent, stable, and evolvable.'
+  - '**Reference:** lambda-references/meta9_governance_reference.md'
+  - Governance kernels live in the 901–905 ID range so they do not clash with Lambda 101–110 (MMO).
+  executes_reasoning: false
+  status_cell: absent on every row
+  purpose:
+  - line: 1419
+    text: Monitor Meta5 (Absolute Orchestrator), Meta6 (Trans-Abstraction Supervisor), Meta7 (Pedagogical-Linguistic, L61–65), Meta8 (Meta-Architecture & Cognitive, L71–75+M).
+  - line: 1420
+    text: Detect conflicts between meta-layers (e.g. Meta5 collapse vs Meta6 verification; Meta7 scaffolding vs Meta8 routing).
+  - line: 1421
+    text: Enforce global invariants across the entire Lambda universe (e.g. Diamond threshold, SBE gate, no merge without is_stable).
+  - line: 1422
+    text: 'Handle **meta-meta-drift**: long-term evolution of the architecture without losing coherence.'
+  - line: 1423
+    text: 'Supervise long-term evolution: when to add tiers, when to compress kernels, when to trigger ecosystem_hygiene.'
+  invariants:
+    source: registry.md
+    rows:
+    - line: 1429
+      source: registry.md
+      invariant: '**Diamond threshold**'
+      description: No artifact is accepted as Diamond-Hardened unless Structural Equivalence (L169) between intent and artifact >= 0.95 resonance in the Abstraction Field.
+    - line: 1430
+      source: registry.md
+      invariant: '**SBE gate**'
+      description: No code merge, no publish, until sbe_audit produces SymmetryReport with is_stable=True.
+    - line: 1431
+      source: registry.md
+      invariant: '**Driver latching**'
+      description: Every CreateUOW includes primitive_id and tier for MMO/UMI; Worker resonates with a Lambda cluster, does not hallucinate role.
+    - line: 1432
+      source: registry.md
+      invariant: '**Ecosystem hygiene**'
+      description: LambdaEntropyAuditor runs at end of every sprint; 420-kernel basis is compressed/optimized, not only expanded.
+    - line: 1433
+      source: registry.md
+      invariant: '**Regime change**'
+      description: If Inspector fails Meta5 collapse three times, Meta6 forces Regime Change (L402); no infinite re-press in the same field.
+    hygiene_sentence_is_not_a_level_count: true
+    note: The ecosystem-hygiene cell is the invariant at line 1432. Quoting it does not set a level height.
+  routing_rules:
+  - line: 1437
+    text: '**Meta9 -> Meta6:** If cross-meta conflict is detected (e.g. Meta5 and Meta6 disagree on stability), Meta9 can request Meta6 to re-verify or force regime change.'
+  - line: 1438
+    text: '**Meta9 -> Meta5:** Meta9 does not override collapse; it can flag that a collapse violated an invariant and request a new press with different parameters.'
+  - line: 1439
+    text: '**Meta9 -> Meta7/Meta8:** If pedagogy or architecture drift (e.g. scaffolding no longer aligns with routing), Meta9 can trigger a consistency pass or curriculum update.'
+  - line: 1440
+    text: '**Meta9 -> MMO/UMI:** Meta9 can adjust navigation policy (e.g. prefer certain tiers for certain problem types) without changing kernel definitions.'
+  stability:
+    line: 1444
+    text: 'The system is **Meta9-stable** when: (1) no invariant is violated; (2) no unresolved conflict between Meta5 and Meta6; (3) Meta7 and Meta8 are consistent with the current codex; (4) ecosystem_hygiene has been run in the last sprint cycle. Meta9 is optional until scale demands it; the invariants above are already enforced operationally (see LAMBDA_ENGINE_OVERVIEW Section 8).'
+- prose_tier: 18
+  heading: 'Tier 18: Pre-Distinction Layer (Meta10 / The Anomalon)'
+  heading_line: 1448
+  source: registry.md
+  kernels: []
+  prose_feeds: []
+  non_numeric_kernel_rows:
+  - id: Ω
+    name: Anomalon
+    symbol: Lambda_Ω
+    line: 1458
+    block: 'Pre-Kernel: Lambda_Ω (Anomalon)'
+    source: registry.md
+    status: PRIMITIVE
+    status_is_label_not_a_check: true
+    report: lambda_meta10_anomalon_reference.md
+  heading_line_is_1448: true
+  paragraph_line_1450: '**Meta10** is the **pre-kernel** layer: the structural placeholder for the thing *before* the first distinction. It has a single **pre-kernel**, Lambda_Ω (the Anomalon), which is not a normal Lambda — it cannot be instantiated; it only appears as limit, boundary, or background condition.'
+  line_1450_is_a_paragraph_not_the_heading: true
+  callable: false
+  pre_kernel: true
+  constraints:
+  - line: 1466
+    text: Cannot be directly instantiated as a normal Lambda.
+  - line: 1467
+    text: Only appears as a limit, boundary, or background condition.
+  - line: 1468
+    text: Never carries content; only possibility.
+  role_lines:
+  - '**Role:** Represents the pre-distinction, pre-geometry, pre-semantic state from which all manifolds and Lambdas become possible.'
+  - '**Type:** pre-kernel.'
+  - '- **Holds the unmarked state** — no mark, no boundary.'
+  - '- **Defines the possibility of** distinction, structure, fields, cognition, Lambda universes, meaning. It does not compute or operate; it is the **origin** of the stack (Tier 0 raw input is the first distinction; Meta10 is "before" that).'
+  - '- **Named The Anomalon** — predicted, glimpsed, disappears, reappears; liminal; the punchline that creates the universe. Tone: structural and playful, not theological.'
+  empty_state_axioms_line: 'See meta10_predistinction_reference.md for full statements. Summary: unmarkedness; distinction admissibility; non-retroactivity; non-contentfulness; anomaly visibility (ΛΩ visible only as reset horizon when structures fail); playfulness (paradox, joke, koan at human level).'
+  interaction_lines:
+  - '- **Meta10 -> Tier 0:** Tier 0 is the first distinction; Meta10 is the placeholder for before that.'
+  - '- **Runtime:** Nothing "calls" Meta10. It is an axiom, not an operator.'
+  report_spellings:
+  - line: 1452
+    spelling: lambda-references/lambda_meta10_anomalon_reference.md
+  - line: 1458
+    spelling: lambda_meta10_anomalon_reference.md
+  distinct_tier_reference:
+    line: 1452
+    path: lambda-references/meta10_predistinction_reference.md
+  omega_is_not_an_integer_lambda: true
+bridges:
+- heading: Cross-Tier Bridges (Tier 7)
+  heading_line: 209
+  source: registry.md
+  kind: figure
+  edges:
+  - line: 212
+    figure_line: Lambda_pac (Tier 7, 46) ◄──► Lambda_meas (Tier 3, 15)
+    left: Lambda_pac (Tier 7, 46)
+    right: Lambda_meas (Tier 3, 15)
+    direction: bidirectional
+  - line: 218
+    figure_line: Lambda_sgd (Tier 7, 47) ◄──► Lambda_opt (Tier 3, 14)
+    left: Lambda_sgd (Tier 7, 47)
+    right: Lambda_opt (Tier 3, 14)
+    direction: bidirectional
+  - line: 223
+    figure_line: Lambda_flow (Tier 7, 49) ◄──► Lambda_pde (Tier 3, 12)
+    left: Lambda_flow (Tier 7, 49)
+    right: Lambda_pde (Tier 3, 12)
+    direction: bidirectional
+  - line: 229
+    figure_line: Lambda_automata (Tier 7, 58) ◄──► Lambda_closed (Tier 1, 7)
+    left: Lambda_automata (Tier 7, 58)
+    right: Lambda_closed (Tier 1, 7)
+    direction: bidirectional
+  figure_notes: []
+  vertical_arrows_drawn: true
+  edge_count: 4
+  filed_under: Cross-Tier Bridges (Tier 7)
+- heading: Cross-Tier Bridge (Tiers 1-3)
+  heading_line: 235
+  source: registry.md
+  kind: figure
+  edges:
+  - line: 238
+    figure_line: Lambda_closed (Tier 1, ID 7) ◄──► Lambda_meas (Tier 3, ID 15)
+    left: Lambda_closed (Tier 1, ID 7)
+    right: Lambda_meas (Tier 3, ID 15)
+    direction: bidirectional
+  - line: 243
+    figure_line: Lambda_integral (Tier 1, ID 2) ◄──► Lambda_pde (Tier 3, ID 12)
+    left: Lambda_integral (Tier 1, ID 2)
+    right: Lambda_pde (Tier 3, ID 12)
+    direction: bidirectional
+  figure_notes: []
+  vertical_arrows_drawn: true
+  edge_count: 2
+  filed_under: Cross-Tier Bridge (Tiers 1-3)
+  not_on_level: 7
+  note: These edges are under Cross-Tier Bridge (Tiers 1-3), not under Cross-Tier Bridges (Tier 7).
+- heading: Cross-Tier Bridges (Tier 8 <-> Earlier Tiers)
+  heading_line: 351
+  source: registry.md
+  kind: figure
+  edges:
+  - line: 354
+    figure_line: Lambda_scaffold_meta (T8, 62) ◄──► Lambda_scaffold (T7, 51)
+    left: Lambda_scaffold_meta (T8, 62)
+    right: Lambda_scaffold (T7, 51)
+    direction: bidirectional
+  - line: 359
+    figure_line: Lambda_typology (T8, 65) ◄──────► Lambda_ling (T7, 59)
+    left: Lambda_typology (T8, 65)
+    right: Lambda_ling (T7, 59)
+    direction: bidirectional
+  - line: 364
+    figure_line: Lambda_effects (T8, 66) ◄──────► Lambda_plt (T7, 56)
+    left: Lambda_effects (T8, 66)
+    right: Lambda_plt (T7, 56)
+    direction: bidirectional
+  - line: 369
+    figure_line: Lambda_dynamics (T8, 70) ◄─────► Lambda_flow (T7, 49)
+    left: Lambda_dynamics (T8, 70)
+    right: Lambda_flow (T7, 49)
+    direction: bidirectional
+  - line: 374
+    figure_line: Lambda_reprlearn (T8, 73) ◄───► Lambda_linalg (T3, 13)
+    left: Lambda_reprlearn (T8, 73)
+    right: Lambda_linalg (T3, 13)
+    direction: bidirectional
+  - line: 379
+    figure_line: Lambda_cogarch (T8, 74) ◄─────► Lambda_cogload (T7, 52)
+    left: Lambda_cogarch (T8, 74)
+    right: Lambda_cogload (T7, 52)
+    direction: bidirectional
+  figure_notes: []
+  vertical_arrows_drawn: true
+  edge_count: 6
+  filed_under: Cross-Tier Bridges (Tier 8 <-> Earlier Tiers)
+- heading: Cross-Tier Bridges (Tier 8b ↔ Earlier Tiers)
+  heading_line: 543
+  source: registry.md
+  kind: figure
+  edges:
+  - line: 546
+    figure_line: Lambda_monad (T8b, 76) ◄──────► Lambda_effects (T8a, 66)
+    left: Lambda_monad (T8b, 76)
+    right: Lambda_effects (T8a, 66)
+    direction: bidirectional
+  - line: 551
+    figure_line: Lambda_ccc (T8b, 78) ◄────────► Lambda_plt (T7, 56)
+    left: Lambda_ccc (T8b, 78)
+    right: Lambda_plt (T7, 56)
+    direction: bidirectional
+  - line: 556
+    figure_line: Lambda_coalgebra (T8b, 80) ◄──► Lambda_automata (T7, 58)
+    left: Lambda_coalgebra (T8b, 80)
+    right: Lambda_automata (T7, 58)
+    direction: bidirectional
+  - line: 561
+    figure_line: Lambda_hoare (T8b, 81) ◄──────► Lambda_opt (T3, 14)
+    left: Lambda_hoare (T8b, 81)
+    right: Lambda_opt (T3, 14)
+    direction: bidirectional
+  - line: 566
+    figure_line: Lambda_temporal (T8b, 82) ◄───► Lambda_flow (T7, 49)
+    left: Lambda_temporal (T8b, 82)
+    right: Lambda_flow (T7, 49)
+    direction: bidirectional
+  - line: 571
+    figure_line: Lambda_type_verify (T8b, 84) ◄─► Lambda_compiler (T7, 57)
+    left: Lambda_type_verify (T8b, 84)
+    right: Lambda_compiler (T7, 57)
+    direction: bidirectional
+  - line: 576
+    figure_line: Lambda_lattice (T8b, 93) ◄────► Lambda_linalg (T3, 13)
+    left: Lambda_lattice (T8b, 93)
+    right: Lambda_linalg (T3, 13)
+    direction: bidirectional
+  - line: 581
+    figure_line: Lambda_deptypes (T8b, 96) ◄───► Lambda_ccc (T8b, 78)
+    left: Lambda_deptypes (T8b, 96)
+    right: Lambda_ccc (T8b, 78)
+    direction: bidirectional
+  - line: 586
+    figure_line: Lambda_metatheory (T8b, 100) ◄─► Lambda_closed (T1, 7)
+    left: Lambda_metatheory (T8b, 100)
+    right: Lambda_closed (T1, 7)
+    direction: bidirectional
+  figure_notes: []
+  vertical_arrows_drawn: false
+  edge_count: 9
+  filed_under: Cross-Tier Bridges (Tier 8b ↔ Earlier Tiers)
+- heading: Cross-Tier Bridges (Tier 9 ↔ Tier 10 ↔ Earlier Tiers)
+  heading_line: 754
+  source: registry.md
+  kind: figure
+  edges:
+  - line: 757
+    figure_line: Λ-MMO-SELECT (T9, 102) ◄────► Lambda_META (T8a, M)
+    left: Λ-MMO-SELECT (T9, 102)
+    right: Lambda_META (T8a, M)
+    direction: bidirectional
+  - line: 762
+    figure_line: Λ-MMO-FUSION (T9, 105) ◄───► Lambda_transfer (T8a, 75)
+    left: Λ-MMO-FUSION (T9, 105)
+    right: Lambda_transfer (T8a, 75)
+    direction: bidirectional
+  - line: 767
+    figure_line: Λ-MMO-EXPLAIN (T9, 106) ◄──► Lambda_scaffold (T7, 51)
+    left: Λ-MMO-EXPLAIN (T9, 106)
+    right: Lambda_scaffold (T7, 51)
+    direction: bidirectional
+  - line: 772
+    figure_line: Λ-RUSCI-FRAME (T10, 111) ◄──► Lambda_rus (T7, 60)
+    left: Λ-RUSCI-FRAME (T10, 111)
+    right: Lambda_rus (T7, 60)
+    direction: bidirectional
+  - line: 777
+    figure_line: Λ-RUSCI-CROSS (T10, 119) ◄──► Λ-MMO-FUSION (T9, 105)
+    left: Λ-RUSCI-CROSS (T10, 119)
+    right: Λ-MMO-FUSION (T9, 105)
+    direction: bidirectional
+  - line: 782
+    figure_line: Λ-RUSCI-OUTPUT (T10, 120) ◄─► Λ-MMO-FINAL (T9, 110)
+    left: Λ-RUSCI-OUTPUT (T10, 120)
+    right: Λ-MMO-FINAL (T9, 110)
+    direction: bidirectional
+  figure_notes: []
+  vertical_arrows_drawn: false
+  edge_count: 6
+  filed_under: Cross-Tier Bridges (Tier 9 ↔ Tier 10 ↔ Earlier Tiers)
+  not_under_level_10_alone: true
+  note: One block under the joint Tier 9 / Tier 10 / earlier-tiers heading. Tier 9 endpoints stay in the block.
+- heading: Cross-Tier Bridges (Tier 11 ↔ Earlier Tiers)
+  heading_line: 908
+  source: registry.md
+  kind: figure
+  edges:
+  - line: 911
+    figure_line: Lambda_UMI_base (T11, 121) ◄────► Lambda_META (T8a, M)
+    left: Lambda_UMI_base (T11, 121)
+    right: Lambda_META (T8a, M)
+    direction: bidirectional
+  - line: 916
+    figure_line: Lambda_UMI_meta (T11, 122) ◄───► Lambda_MMO (T9, 101-110)
+    left: Lambda_UMI_meta (T11, 122)
+    right: Lambda_MMO (T9, 101-110)
+    direction: bidirectional
+  - line: 921
+    figure_line: Lambda_UMI_crossengine (T11, 123) ◄──► Lambda_transfer (T8a, 75)
+    left: Lambda_UMI_crossengine (T11, 123)
+    right: Lambda_transfer (T8a, 75)
+    direction: bidirectional
+  - line: 926
+    figure_line: Lambda_UMI_ruengine (T11, 124) ◄──► Lambda_RUSCI (T10, 111-120)
+    left: Lambda_UMI_ruengine (T11, 124)
+    right: Lambda_RUSCI (T10, 111-120)
+    direction: bidirectional
+  - line: 931
+    figure_line: Lambda_RUPED_conceptmap (T11, 131) ◄──► Lambda_RUSCI_frame (T10, 111)
+    left: Lambda_RUPED_conceptmap (T11, 131)
+    right: Lambda_RUSCI_frame (T10, 111)
+    direction: bidirectional
+  - line: 936
+    figure_line: Lambda_RUPED_mathped (T11, 132) ◄──► Lambda_RUSCI_math (T10, 112)
+    left: Lambda_RUPED_mathped (T11, 132)
+    right: Lambda_RUSCI_math (T10, 112)
+    direction: bidirectional
+  - line: 941
+    figure_line: Lambda_RUPED_physped (T11, 133) ◄──► Lambda_RUSCI_phys (T10, 113)
+    left: Lambda_RUPED_physped (T11, 133)
+    right: Lambda_RUSCI_phys (T10, 113)
+    direction: bidirectional
+  figure_notes: []
+  vertical_arrows_drawn: false
+  edge_count: 7
+  filed_under: Cross-Tier Bridges (Tier 11 ↔ Earlier Tiers)
+- heading: Cross-Tier Bridges (Tier 13 ↔ Earlier Tiers)
+  heading_line: 1021
+  source: registry.md
+  kind: table
+  filed_under: Cross-Tier Bridges (Tier 13 ↔ Earlier Tiers)
+  edges:
+  - line: 1025
+    left: Lambda_RUTXT_conceptmap (141)
+    right: Lambda_RUSCI_frame (111)
+    bridge_type: Extends framing for textbook-depth elaboration
+    direction: depends_on
+    source: registry.md
+  - line: 1026
+    left: Lambda_RUTXT_style (142)
+    right: Lambda_RUSCI_style (116)
+    bridge_type: Extends style for textbook audience calibration
+    direction: depends_on
+    source: registry.md
+  - line: 1027
+    left: Lambda_RUTXT_math (143)
+    right: Lambda_RUSCI_math (112)
+    bridge_type: Adds theorem-proof-example templates
+    direction: depends_on
+    source: registry.md
+  - line: 1028
+    left: Lambda_RUTXT_physics (144)
+    right: Lambda_RUSCI_phys (113)
+    bridge_type: Adds Landau-Lifshitz style templates
+    direction: depends_on
+    source: registry.md
+  - line: 1029
+    left: Lambda_RUTXT_comp (145)
+    right: Lambda_RUSCI_comp (114)
+    bridge_type: Adds Ershov school algorithmic templates
+    direction: depends_on
+    source: registry.md
+  - line: 1030
+    left: Lambda_RUTXT_ling (146)
+    right: Lambda_RUSCI_lingmap (115)
+    bridge_type: Adds linguistic textbook templates
+    direction: depends_on
+    source: registry.md
+  - line: 1031
+    left: Lambda_RUTXT_multimodal (147)
+    right: Lambda_RUSCI_teach (117)
+    bridge_type: Extends with Russian cultural examples
+    direction: depends_on
+    source: registry.md
+  - line: 1032
+    left: Lambda_RUTXT_curriculum (148)
+    right: Lambda_spiral (54)
+    bridge_type: Uses curriculum sequencing from Tier 7
+    direction: depends_on
+    source: registry.md
+  - line: 1033
+    left: Lambda_RUTXT_solve (149)
+    right: Lambda_RUSCI_solve (118)
+    bridge_type: Extends problem-solving for exercises
+    direction: depends_on
+    source: registry.md
+  - line: 1034
+    left: Lambda_RUTXT_output (150)
+    right: Lambda_RUSCI_output (120)
+    bridge_type: Coordinates with RU-SCI output assembly
+    direction: depends_on
+    source: registry.md
+  edge_count: 10
+- heading: Cross-Tier Bridges (Tier 14 ↔ Earlier Tiers)
+  heading_line: 1131
+  source: registry.md
+  kind: figure
+  edges:
+  - line: 1134
+    figure_line: Lambda_compress (T14, 151) ◄────► Lambda_MMO_decomp (T9, 101)
+    left: Lambda_compress (T14, 151)
+    right: Lambda_MMO_decomp (T9, 101)
+    direction: bidirectional
+  - line: 1139
+    figure_line: Lambda_metatrans (T14, 153) ◄──► Lambda_transfer (T8a, 75)
+    left: Lambda_metatrans (T14, 153)
+    right: Lambda_transfer (T8a, 75)
+    direction: bidirectional
+  - line: 1144
+    figure_line: Lambda_align (T14, 155) ◄──────► Lambda_MMO_fusion (T9, 105)
+    left: Lambda_align (T14, 155)
+    right: Lambda_MMO_fusion (T9, 105)
+    direction: bidirectional
+  - line: 1149
+    figure_line: Lambda_reason_pattern (T14, 157) ◄──► Lambda_META (T8a, M)
+    left: Lambda_reason_pattern (T14, 157)
+    right: Lambda_META (T8a, M)
+    direction: bidirectional
+  - line: 1154
+    figure_line: Lambda_explain_gen (T14, 158) ◄──► Lambda_scaffold (T7, 51)
+    left: Lambda_explain_gen (T14, 158)
+    right: Lambda_scaffold (T7, 51)
+    direction: bidirectional
+  - line: 1159
+    figure_line: UROS-4 (Routing) ◄──────────────► Λ-MMO-SELECT (T9, 102)
+    left: UROS-4 (Routing)
+    right: Λ-MMO-SELECT (T9, 102)
+    direction: bidirectional
+  - line: 1164
+    figure_line: UROS-9 (Verify) ◄───────────────► Λ-MMO-CONSIST (T9, 108)
+    left: UROS-9 (Verify)
+    right: Λ-MMO-CONSIST (T9, 108)
+    direction: bidirectional
+  - line: 1169
+    figure_line: UROS-10 (Output) ◄──────────────► Λ-RUSCI-OUTPUT (T10, 120)
+    left: UROS-10 (Output)
+    right: Λ-RUSCI-OUTPUT (T10, 120)
+    direction: bidirectional
+  figure_notes: []
+  vertical_arrows_drawn: false
+  edge_count: 8
+  filed_under: Cross-Tier Bridges (Tier 14 ↔ Earlier Tiers)
+- heading: Cross-Tier Bridges (Tier 15 ↔ Earlier Tiers)
+  heading_line: 1306
+  source: registry.md
+  kind: figure
+  edges:
+  - line: 1309
+    figure_line: Lambda_structcat (T15, 161) ◄────► Lambda_MMO_decomp (T9, 101)
+    left: Lambda_structcat (T15, 161)
+    right: Lambda_MMO_decomp (T9, 101)
+    direction: bidirectional
+  - line: 1314
+    figure_line: Lambda_multirepr (T15, 162) ◄───► Lambda_repswitch (T14, 154)
+    left: Lambda_multirepr (T15, 162)
+    right: Lambda_repswitch (T14, 154)
+    direction: bidirectional
+  - line: 1319
+    figure_line: Lambda_crossembed (T15, 165) ◄──► Lambda_transfer (T8a, 75)
+    left: Lambda_crossembed (T15, 165)
+    right: Lambda_transfer (T8a, 75)
+    direction: bidirectional
+  - line: 1324
+    figure_line: Lambda_structgrammar (T15, 166) ◄──► Lambda_plt (T7, 56)
+    left: Lambda_structgrammar (T15, 166)
+    right: Lambda_plt (T7, 56)
+    direction: bidirectional
+  - line: 1329
+    figure_line: Lambda_metaabstract (T15, 167) ◄──► Lambda_absdesign (T8a, 72)
+    left: Lambda_metaabstract (T15, 167)
+    right: Lambda_absdesign (T8a, 72)
+    direction: bidirectional
+  - line: 1334
+    figure_line: Lambda_univsynth (T15, 170) ◄────► Lambda_UROS_synth (T14, 160)
+    left: Lambda_univsynth (T15, 170)
+    right: Lambda_UROS_synth (T14, 160)
+    direction: bidirectional
+  figure_notes: []
+  vertical_arrows_drawn: false
+  edge_count: 6
+  filed_under: Cross-Tier Bridges (Tier 15 ↔ Earlier Tiers)
+- heading: Cross-Tier Bridges (Lambda_Ω)
+  heading_line: 1470
+  source: registry.md
+  kind: table
+  filed_under: Cross-Tier Bridges (Lambda_Ω)
+  edges:
+  - line: 1474
+    left: Lambda_Ω
+    right: Lambda_META
+    role: Defines the ultimate background against which auto-selection operates.
+    direction: from_to
+    source: registry.md
+  - line: 1475
+    left: Lambda_Ω
+    right: Lambda_concept (61)
+    role: Concept formation presupposes the possibility of distinction.
+    direction: from_to
+    source: registry.md
+  - line: 1476
+    left: Lambda_Ω
+    right: Lambda_dynamics (70)
+    role: Pre-geometry / pre-field as the zero-structure limit of dynamics.
+    direction: from_to
+    source: registry.md
+  edge_count: 3
+refuse_merge:
+- id: prose_tiers_vs_json_tiers
+  do_not_merge: true
+  prose_sections:
+    source: registry.md
+    tier_0: front matter invariance_level line 6, and the Meta10 paragraph (Tier 0 raw input is the first distinction). No kernel table.
+    tier_2:
+      line: 32
+      kernels: 8-10
+    tier_4:
+      line: 56
+      kernels: 16-20
+      reserved_rows: 18-20
+    tier_6: no section
+    tier_8: 'no unsuffixed ## Tier 8. Prose has 8a (line 249) and 8b (line 387).'
+    tier_12: 'no section. Three incompatible mentions: version-history 134-140, the compound label on Λ351–Λ400, and no kernel table.'
+    tier_16: no section. It is a label on Meta6 and on Λ401–Λ420. The visual map at line 1391 stops at Tier-16. Levels 17 and 18 are still in the file.
+  json_tiers:
+    source: registry.json
+    ids:
+    - 1
+    - 3
+    - 5
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 13
+    - 14
+    - 15
+    - 17
+    - 18
+    note: JSON tiers[] is the architecture list and is not the prose heading list.
+- id: tier_8_vs_8a_8b
+  do_not_merge: true
+  json:
+    id: 8
+    name: Meta-Architectural
+    source: registry.json
+  prose_headings:
+  - 8a line 249
+  - 8b line 387
+  parent_tier_8_kernel_table: false
+- id: tier_number_vs_meta_layer
+  do_not_merge: true
+  meta_7_and_meta_8: Inside level 8a (kernels 61-65, and 71-75 plus id M). Not level 7 and not a second level 8.
+  meta5: Called Tier 15 Output Engine at line 1365. Span Λ-META5-1..Λ-META5-25. Not level 15 kernels K-1..K-20 and 161-170.
+  meta6: Called Tier 16 at line 1369. Span Λ-META6-1..Λ-META6-10. Not Λ401–Λ420.
+- id: lambda_351_400_vs_levels_13_and_14
+  do_not_merge: true
+  range_heading_line: 1381
+  range_label: Tier 12–14
+  level_13_table: lines 965-974, ids 141-150
+  level_14_table: lines 1048-1067, ids 151-160, plus UROS-1..UROS-10
+  subrange_glosses_line: 1383
+  subrange_glosses_stay_glosses: true
+- id: lambda_326_335_vs_level_9
+  do_not_merge: true
+  range_label: MMO (Tier 9)
+  level_9_rows: 101-110
+  do_not_split_slashes_into_kernel_names: true
+- id: lambda_336_350_vs_level_11
+  do_not_merge: true
+  range_label: UMI (Tier 11)
+  level_11_rows: 121-140
+  comma_list_shorter_than_15_ids: true
+  do_not_split_slashes_into_kernel_names: true
+- id: lambda_401_420_vs_meta6
+  do_not_merge: true
+  meta6_count: 10
+  range_count: 20
+  overlapping_english_glosses_are_not_identity: true
+  regime_change_line: 1434
+  regime_change_cites: L402
+  l402_is: a pointer into the 401-420 range, on the same pattern as L169 at line 1429. It does not renumber Meta6's 10 onto 401-410.
+- id: version_history_stays_history
+  do_not_merge: true
+  section: Version History
+  dated: '2026-02-08'
+  note: Alternate schemas in that section stay history. They are not current table names. See ranges.yaml history.
+- id: id_namespaces
+  do_not_merge: true
+  json_component_ids_1_to_10_are_not_lambda_ids_1_to_10: true
+  component_8: UROS_fusion
+  lambda_8_prose: Fourier Analysis / Lambda_fourier / PLANNED
+  lambda_8_json: Lambda_8_TBD / TBD / MISSING
+  id_M_and_K_and_UROS_are_not_lambda_numbers: true
+  do_not_merge_symbols:
+  - Lambda_scaffold (51) vs Lambda_scaffold_meta (62)
+  - Lambda_compress / Lambda_expand vs KERNEL_compress / KERNEL_expand
+- id: prose_names_vs_json_tbd
+  do_not_merge: true
+  note: Every prose table id outside the 17 resolved ids keeps its prose name in levels.yaml and its JSON TBD/MISSING row in disagreements.yaml. Do not copy a prose name onto a machine.yaml TBD row. disagreements.yaml must not be copied back onto the machine rows.
+- id: placeholder_hole_151_160
+  do_not_merge: true
+  note: Ids 151-160 are absent from lambdas_placeholders_auto because they are the tier-14 ACTIVE rows, not deleted numbers. Do not renumber 161 down to 151.
+- id: kernel_124_26_vs_17
+  do_not_merge: true
+  kernel_id: 124
+  line: 902
+  stated: 26
+  parenthetical_count: 17
+  parenthetical_ids:
+  - 60
+  - 63
+  - 64
+  - 65
+  - 111
+  - 112
+  - 113
+  - 114
+  - 115
+  - 116
+  - 117
+  - 118
+  - 119
+  - 120
+  - 131
+  - 132
+  - 133
+  do_not_pad: true
+  do_not_drop_the_26: true
+  not_kernel_122: true
+- id: mmmm_vs_meta5
+  do_not_merge: true
+  mmmm_four: Ladder rung and the implicit index at line 900. Four M characters. Not Meta5.
+  mmmmm_five: Meta5 / MMMMM at line 1365. Five M characters.
+  eight_cluster_alias: Tier1_Concrete … Tier8_Meta6 in the adjacency history row (line 1532) is not Tier 1-18, and Meta6 is not Tier 8.
