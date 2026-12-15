@@ -17,9 +17,11 @@ This module isolates three terms on an `EndogenousRegime` (from `SnKernel`):
 2. `LengthSeparating E`: the summary tells repertoires of different sizes apart.
 3. `TowerExpressible E`: at every tower stage some report denotes the current summary.
 
-Results, all on the stated terms only:
+The three terms are a sufficient package, with omission countermodels. They are not
+claimed to be necessary. Results on the stated terms only:
 
-- `tower_novel`: terms 1 and 2 give `NovelSummary E L`.
+- `tower_novel`: terms 1 and 2 give `NovelSummary E L`. The proof compares a tower
+  with its proper prefixes; the hypothesis still quantifies over every pair of lists.
 - `renewal_package_forces_novel_and_renew`: terms 1, 2 and 3 give `NovelSummary` and
   `RenewAt` at every tower stage.
 - `renewal_unbounded`: the three terms give, for every `n`, a tower of `n` pairwise
@@ -28,11 +30,17 @@ Results, all on the stated terms only:
   one element (the mark presentation is `Unit`), terms 2 and 3 cannot both hold.
 - `mark_sustains_first_step_only`, `mark_const_renews_without_novelty`, `cm_drop_tower`:
   each term can fail while the other two hold.
+- `consecutive_prefix_renews_without_pairwise_length_separation`: `val = id`, consecutive
+  prefixes summarize to their length, and every other list summarizes to `0`. The
+  `List.range` tower renews at every stage, while `[]` and `[1]` share a summary.
+  Pairwise `LengthSeparating` is not necessary for this tower. It is not a weaker
+  hypothesis from which `tower_novel` is derived.
 - `package_supplies_first_admission`: terms 2 and 3 yield a `FirstAdmissionSystem` meeting
   all four first-admission terms of `SnArithmetic`.
 
 What this does not show: that the three terms follow from `<>`, that they are the only
-possible package, or anything about carriers other than the regimes defined here.
+possible package, that pairwise `LengthSeparating` is necessary for `tower_novel`,
+or anything about carriers other than the regimes defined here.
 -/
 
 namespace SnRenewal
@@ -244,6 +252,59 @@ theorem nat_regime_unbounded :
     ∀ n : Nat, ∃ L : List Nat, Tower natRegime L ∧ FreshChain L ∧ L.length = n :=
   renewal_unbounded nat_regime_satisfies_package.1 nat_regime_satisfies_package.2
 
+/-! ## 4b. Pairwise length separation is not necessary for one tower -/
+
+/-- Consecutive prefixes summarize to their length; every other list summarizes to `0`.
+`val` is `id`. `tower_novel` is not applied here: pairwise `LengthSeparating` fails. -/
+abbrev prefixSummaryRegime : EndogenousRegime where
+  R := Nat
+  M := Nat
+  val := id
+  summary := fun L => if L = List.range L.length then L.length else 0
+
+private theorem summary_range (n : Nat) :
+    prefixSummaryRegime.summary (List.range n) = n := by
+  simp [prefixSummaryRegime, List.length_range]
+
+private theorem range_is_tower : ∀ n : Nat, Tower prefixSummaryRegime (List.range n)
+  | 0 => Tower.nil
+  | n + 1 => by
+    have hv : prefixSummaryRegime.val n = prefixSummaryRegime.summary (List.range n) :=
+      (summary_range n).symm
+    rw [List.range_succ]
+    exact Tower.snoc (range_is_tower n) hv
+
+private theorem range_novel (n : Nat) : NovelSummary prefixSummaryRegime (List.range n) := by
+  intro r hr heq
+  have hrlt : r < n := List.mem_range.mp hr
+  have hrn : r = n := by
+    simpa [prefixSummaryRegime, summary_range n] using heq
+  exact absurd hrn (Nat.ne_of_lt hrlt)
+
+private theorem range_renew_at (n : Nat) : RenewAt prefixSummaryRegime (List.range n) :=
+  ⟨n, (summary_range n).symm⟩
+
+private theorem empty_singleton_summary :
+    prefixSummaryRegime.summary ([] : List Nat) = 0 ∧
+      prefixSummaryRegime.summary [1] = 0 := by
+  simp [prefixSummaryRegime]
+
+theorem consecutive_prefix_renews_without_pairwise_length_separation :
+    prefixSummaryRegime.val = id ∧
+      prefixSummaryRegime.summary ([] : List Nat) = prefixSummaryRegime.summary [1] ∧
+      ¬ LengthSeparating prefixSummaryRegime ∧
+      ∀ n : Nat,
+        Tower prefixSummaryRegime (List.range n) ∧
+          NovelSummary prefixSummaryRegime (List.range n) ∧
+          RenewAt prefixSummaryRegime (List.range n) := by
+  refine ⟨rfl, ?_, ?_, fun n => ⟨range_is_tower n, range_novel n, range_renew_at n⟩⟩
+  · have hs := empty_singleton_summary
+    exact hs.1.trans hs.2.symm
+  · intro hsep
+    have hs := empty_singleton_summary
+    have hlen := hsep [] [1] (hs.1.trans hs.2.symm)
+    simp at hlen
+
 /-! ## 5. Bridge to `SnArithmetic.FirstAdmission` -/
 
 /-- Terms 2 and 3 yield a `FirstAdmissionSystem` meeting all four first-admission terms.
@@ -285,6 +346,7 @@ theorem package_supplies_first_admission {E : EndogenousRegime}
 #print axioms nat_regime_satisfies_package
 #print axioms cm_drop_tower
 #print axioms nat_regime_unbounded
+#print axioms consecutive_prefix_renews_without_pairwise_length_separation
 #print axioms package_supplies_first_admission
 
 end SnRenewal
