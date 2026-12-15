@@ -6,7 +6,7 @@ version = "0.1.0"
 edition = "2021"
 publish = false
 license = "MIT OR Apache-2.0"
-description = "Finite signed-graph obstruction experiment, 2x2 repair grid, GF(2) stacked repair"
+description = "Omega Engine v0: the white barn, the compressed UROS tower, and the 2x2 signed-graph fixture"
 
 [dependencies]
 
@@ -17,3 +17,7 @@ path = "src/lib.rs"
 [[bin]]
 name = "_v0"
 path = "src/main.rs"
+
+[[bin]]
+name = "omega_engine"
+path = "src/white_barn/main.rs"

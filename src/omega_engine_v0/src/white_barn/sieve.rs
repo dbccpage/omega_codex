@@ -4,7 +4,7 @@
 //! The same archive also holds Python wrappers, a second copy of that file,
 //! and `sbe_state.rs`. `sbe_state.rs` is a search loop. It is not this room.
 
-use crate::sbe::{sbe_process, SBEProcessResult};
+use super::sbe::{sbe_process, SBEProcessResult};
 
 #[derive(Clone, Debug)]
 pub struct SieveReceipt {

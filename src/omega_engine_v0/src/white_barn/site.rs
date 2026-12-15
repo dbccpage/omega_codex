@@ -1,6 +1,6 @@
 //! The island, the water, and the one bridge.
 
-use crate::Refusal;
+use super::Refusal;
 
 pub const WAGON_WIDTH: f64 = 1.0;
 pub const BRIDGE_SPAN: f64 = 1.0;
@@ -113,7 +113,7 @@ mod tests {
     fn a_person_does_not_fit() {
         assert!(matches!(
             Bridge::cross(Load::person()),
-            Err(crate::Refusal::PersonNotAdmitted)
+            Err(super::Refusal::PersonNotAdmitted)
         ));
     }
 }

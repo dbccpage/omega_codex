@@ -2,7 +2,7 @@
 # ACTIVE, PLANNED, PRIMITIVE, MISSING, and "--" are labels, not checks.
 these_yaml_files_do_not_replace_the_originals: true
 originals_remain_the_original_copies: true
-written_under: C:\Users\a343o\.grok\worktrees\repos-omega-codex-1\grokomega-engine\src\rust\omega_engine\uros_ascent_tower
+written_under: src/omega_engine_v0/src/uros_tower
 not_written_under: C:\Users\a343o\source\repos\omega_codex_1\_ow
 prose:
   path: C:\Users\a343o\source\repos\omega_codex_1\_ow\uros_ascent_tower\ascent_tower\registry.md
