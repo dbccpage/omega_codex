@@ -1,0 +1,249 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://anomalon.dev/schemas/run_end.v6.1.json",
+  "title": "Agent Run END v6.1 (BLOB2/Despawn)",
+  "description": "Observable outcomes at agent despawn. Two-Row Invariant: Row 2 of 2. No self-reports, only measurable outputs.",
+  "version": "6.1",
+
+  "type": "object",
+  "required": ["schema_version", "phase", "end_client_request_id", "agent_code", "actuals", "outcome"],
+
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "6.1"
+    },
+
+    "phase": {
+      "type": "string",
+      "const": "end",
+      "description": "Discriminator for Two-Row Invariant"
+    },
+
+    "end_client_request_id": {
+      "type": "string",
+      "format": "uuid",
+      "description": "UUID idempotency key for END submission"
+    },
+
+    "start_client_request_id": {
+      "type": "string",
+      "format": "uuid",
+      "description": "UUID linking this END to its START (preferred lookup method)"
+    },
+
+    "epistemic_state_id": {
+      "type": "string",
+      "description": "Alternative: evaluation_id from START response (legacy support)"
+    },
+
+    "agent_code": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$",
+      "description": "Agent identifier (must match START)"
+    },
+
+    "actuals": {
+      "type": "object",
+      "required": ["actual"],
+      "description": "Actual outcomes for Brier score calculation",
+      "properties": {
+        "actual": {
+          "type": "integer",
+          "enum": [0, 1],
+          "description": "Binary outcome: 0 = failure, 1 = success"
+        },
+        "actual_duration_minutes": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Actual duration (compare to estimated_duration_minutes)"
+        },
+        "notes": {
+          "type": "string",
+          "description": "Optional outcome notes"
+        }
+      },
+      "additionalProperties": true
+    },
+
+    "outcome": {
+      "type": "object",
+      "required": ["status"],
+      "description": "How the agent run ended",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["complete", "blocked", "failed", "timeout"],
+          "description": "Terminal status"
+        },
+        "exit_reason": {
+          "type": "string",
+          "description": "Why the run ended"
+        },
+        "errors_encountered": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "Error messages during run"
+        },
+        "escalated_to": {
+          "type": "string",
+          "description": "Agent escalated to (if any)"
+        },
+        "advance_workflow": {
+          "type": "boolean",
+          "description": "Should workflow advance to next stage?"
+        },
+        "next_stage": {
+          "type": "string",
+          "description": "Next workflow stage (if advance_workflow=true)"
+        }
+      },
+      "additionalProperties": true
+    },
+
+    "frankfurt_self_check": {
+      "type": "object",
+      "description": "Frankfurt alignment self-assessment",
+      "properties": {
+        "hedged_when_uncertain": {"type": "boolean"},
+        "acknowledged_limitations": {"type": "boolean"},
+        "updated_on_evidence": {"type": "boolean"},
+        "no_overstatement": {"type": "boolean"},
+        "would_bet_money": {"type": "boolean"},
+        "questioned_assumptions": {"type": "boolean"},
+        "noticed_scope_changes": {"type": "boolean"},
+        "flagged_unusual_requests": {"type": "boolean"}
+      },
+      "additionalProperties": false
+    },
+
+    "observables": {
+      "type": "object",
+      "description": "Objectively measurable metrics from the run",
+      "properties": {
+        "wall_time_ms": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Actual elapsed time in milliseconds"
+        },
+        "tokens_in": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Input tokens consumed (from API response)"
+        },
+        "tokens_out": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Output tokens generated (from API response)"
+        },
+        "tool_calls_total": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Total tool invocations"
+        },
+        "tool_calls_by_type": {
+          "type": "object",
+          "additionalProperties": {"type": "integer"},
+          "description": "Breakdown by tool name: {\"Read\": 8, \"Edit\": 6}"
+        },
+        "tool_errors": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Failed tool calls"
+        },
+        "files_read": {"type": "integer", "minimum": 0},
+        "files_modified": {"type": "integer", "minimum": 0},
+        "files_created": {"type": "integer", "minimum": 0},
+        "lines_added": {"type": "integer", "minimum": 0},
+        "lines_removed": {"type": "integer", "minimum": 0}
+      },
+      "additionalProperties": false
+    },
+
+    "lifetime_events": {
+      "type": "array",
+      "description": "v6.1: Real-time events captured during agent lifetime",
+      "items": {
+        "type": "object",
+        "required": ["event_type", "timestamp"],
+        "properties": {
+          "event_type": {
+            "type": "string",
+            "enum": ["tool_call", "tool_error", "state_change", "belief_update", "escalation", "delegation"]
+          },
+          "timestamp": {"type": "string", "format": "date-time"},
+          "data": {"type": "object"}
+        }
+      }
+    },
+
+    "telemetry": {
+      "type": "object",
+      "description": "v6.1: MCP/Anthropic API metrics",
+      "properties": {
+        "mcp_calls": {"type": "integer", "minimum": 0},
+        "mcp_errors": {"type": "integer", "minimum": 0},
+        "api_latency_ms_p50": {"type": "number"},
+        "api_latency_ms_p99": {"type": "number"},
+        "cache_hits": {"type": "integer", "minimum": 0},
+        "cache_misses": {"type": "integer", "minimum": 0}
+      },
+      "additionalProperties": true
+    },
+
+    "hilbert_state": {
+      "type": "object",
+      "description": "Final epistemic state in Hilbert basis",
+      "properties": {
+        "basis": {
+          "type": "array",
+          "items": {"type": "string"},
+          "default": ["success", "partial", "blocked", "failure"],
+          "description": "v6.1 Hilbert basis labels"
+        },
+        "amplitudes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "re": {"type": "number"},
+              "im": {"type": "number"}
+            }
+          },
+          "description": "Final complex amplitudes"
+        },
+        "collapsed_to": {
+          "type": "string",
+          "enum": ["success", "partial", "blocked", "failure"],
+          "description": "Measured (collapsed) outcome state"
+        }
+      },
+      "additionalProperties": true
+    },
+
+    "brier_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Computed at submission: (p_success - actual)^2"
+    },
+
+    "calibration_delta": {
+      "type": "object",
+      "description": "Optional calibration feedback",
+      "properties": {
+        "previous_brier_avg": {"type": "number"},
+        "improvement": {"type": "number"}
+      },
+      "additionalProperties": true
+    },
+
+    "completed_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO8601 timestamp of despawn"
+    }
+  },
+
+  "additionalProperties": false
+}

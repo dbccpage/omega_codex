@@ -1,7 +1,7 @@
 import Aleph.«0.2.1.3.0.FiniteReportWidth»
 import Aleph.«0.2.4.9.0.InstitutionRecovery»
 import ReportFiberDescent
-import Aleph.Discovery.PartitionAppendObstruction
+import Aleph.«0.8.1.0.8.PartitionAppendObstruction»
 import Aleph.«0.8.1.0.4.LastLiteralReportReadout»
 
 namespace Probe

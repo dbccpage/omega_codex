@@ -1,6 +1,0 @@
-{
-  "encoding": "utf-8",
-  "raw_stdout_bytes": 720,
-  "raw_stdout_sha256": "8da7c011bcf72e18115273db3c4e400244b53c6d6896d87636ecceab64cd5140",
-  "stdout": "   Compiling num-bigint v0.4.8\n   Compiling engine_combinatorics v0.1.0 (C:\\Users\\a343o\\.codex\\worktrees\\rust-layout-math-phase1\\omega_codex\\code\\rust\\combinatorics)\n    Finished `test` profile [unoptimized] target(s) in 6.80s\n     Running unittests lib.rs (C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\engine_combinatorics-204b8cf7a601fbfd.exe)\n\nrunning 2 tests\ntest enumeration::math_ownership_binomial_tests::binomial_work_bound_and_count_narrowing_remain_explicit ... ok\ntest enumeration::math_ownership_binomial_tests::binomial_exact_values_include_full_width_arguments_and_large_outputs ... ok\n\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 16 filtered out; finished in 0.00s\n\n"
-}

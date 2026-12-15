@@ -1,0 +1,31 @@
+{
+  "original_file": "solve_31d2ddaa.prompt",
+  "composted_at": "2026-03-07T01:01:02.058094+00:00",
+  "run_id": "31d2ddaa-0542-4baf-aea0-a572832c7f0a",
+  "fingerprint": "4899522de5e59988",
+  "failure_categories": [
+    "parse_error"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "**VERDICT:**\n\n{\"verdict\": \"COMPOSTED\", \"epistemic_value\": 0.0, \"quality\": 2.0, \"reason\": \"The proof lacks mathematical justification, relies on incorrect assumptions, and has inconsistent units, which",
+    "failure_modes": [
+      "parse_error"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.7290181186359752,
+    "coherence": 0.8314176245210728,
+    "decidability": 0.2709818813640248,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 1.0,
+    "entropy_bits": 0.0,
+    "l1_coherence": 0.0
+  }
+}

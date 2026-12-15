@@ -1,0 +1,2 @@
+"# Search Contract\n\n## Core Role\nSearches (`src/searches/`) represent the orchestration and traversal algorithms (e.g., MCTS, Beam Search, Grammar Expansion). They navigate the massive combinatoric space of possible reasoning states.\n\n## Architectural
+<truncated 886 bytes>

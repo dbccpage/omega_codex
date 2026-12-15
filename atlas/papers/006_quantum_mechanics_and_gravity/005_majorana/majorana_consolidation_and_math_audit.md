@@ -4,7 +4,7 @@
 
 - **YAML Inventory:** [majorana_files_inventory.yaml](majorana_files_inventory.yaml)
 - **Majorana Research DAG:** [majorana_research_dag.md](majorana_research_dag.md)
-- **Parent QC/P=NP Prompt:** [GROK_QC_LIMITS_MAJORANA_PNP_PROMPT.md](../GROK_QC_LIMITS_MAJORANA_PNP_PROMPT.md)
+- **Hypothesis register:** [qc_limits_hypothesis_register.md](../qc_limits_hypothesis_register.md)
 
 ---
 

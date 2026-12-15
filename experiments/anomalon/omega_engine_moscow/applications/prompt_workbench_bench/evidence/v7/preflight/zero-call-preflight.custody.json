@@ -1,7 +1,0 @@
-{
-  "manifest_sha256": "43fd55e1e1fd6e3311e84c913a050256bb87d354692401fb78d0b1c26b426ba5",
-  "provider_calls": 0,
-  "reason": "Gateway refused before credential resolution: attempted 3200 output tokens / 100000 micro-USD allowance exceeds existing 3000 / 50000 caps. No intents, ledger or provider dispatch.",
-  "replacement": "v7-collected; 3000 tokens, 30 calls per 50000-microUSD scope, equal limits all arms; same total $2.10 allowance cap.",
-  "archive_sha256": "36cf6bf4158d589bd379776f1176c586d88381b21527a1bf3e323bc2024cd581"
-}

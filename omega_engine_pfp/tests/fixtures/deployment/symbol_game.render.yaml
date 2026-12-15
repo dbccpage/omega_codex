@@ -1,0 +1,51 @@
+# Render Blueprint for the beta engine. Point the Blueprint path at this file
+# (or create a Web Service by hand with the same commands). Nothing here holds a
+# secret: the marked sync:false are entered in the Render dashboard.
+# Mining lane: OPENROUTER_API_KEY is read only under PFP_SPONSOR_MODE=on
+# (host-funded calls to free OpenRouter models, capped by the two SPONSOR
+# counts); it ships on, at 20 calls per user and 500 calls per day.
+# Work lane: host-funded Anthropic calls for allowlisted users (PFP_WORK_USERS,
+# comma-separated Clerk ids), under a daily cap in whole cents. It ships off,
+# with nobody allowed and a zero cap; turning it on is a deliberate dashboard
+# act, and ANTHROPIC_API_KEY is entered there too. Paper review ships off.
+services:
+  - type: web
+    name: anomalon-pfp-engine
+    runtime: rust
+    plan: starter
+    rootDir: .
+    buildCommand: cargo build --release --locked --manifest-path omega_engine_pfp/engine_rs/Cargo.toml
+    startCommand: ./omega_engine_pfp/engine_rs/target/release/pfp-engine serve
+    healthCheckPath: /healthz
+    buildFilter:
+      paths:
+        - omega_engine_pfp/engine_rs/**
+        - omega_engine_applications/prompt_workbench/**
+        - omega_engine/crates_rs/**
+    envVars:
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: PFP_ENGINE_TOKEN
+        sync: false
+      - key: PFP_ENGINE_MODEL
+        value: openrouter/free
+      - key: PFP_SPONSOR_MODE
+        value: "on"
+      - key: PFP_SPONSOR_CALLS_PER_USER_DAY
+        value: "20"
+      - key: PFP_SPONSOR_CALLS_GLOBAL_DAY
+        value: "500"
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: PFP_WORK_MODE
+        value: "off"
+      - key: PFP_WORK_USERS
+        value: ""
+      - key: PFP_WORK_CENTS_PER_DAY
+        value: "0"
+      - key: PFP_WORK_MODEL
+        value: claude-sonnet-5-5
+      - key: PFP_BYOK_CALLS_PER_USER_DAY
+        value: "50"
+      - key: PFP_REVIEW_ENABLED
+        value: "off"

@@ -1,0 +1,88 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:lift_discipline:v0.1.0
+title: LiftDiscipline Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: discipline-specification
+  symbol: D_lift
+  ascii_symbol: lift_discipline
+  notation: D_lift
+  domain:
+  - 'admissible_left_class: description of maps against which lifts may be attempted'
+  - 'admissible_right_class: description of fibrations/maps that admit lifts'
+  - 'max_lift_depth: non-negative integer bounding iterated lift attempts'
+  - 'uniqueness_mode: enum: unique | existential | canonical_choice'
+  - 'selection_strategy_hash: SHA-256 hash of the canonical selection algorithm'
+  - 'schema_hash: SHA-256 hash of the discipline schema'
+  - 'discipline_hash: SHA-256 hash of the entire discipline specification'
+  codomain:
+    description: 'A structured specification constraining lifting operations. Contains the class of admissible lifting problems, depth bounds, uniqueness mode, selection strategy, and schema hash.
+
+      '
+requirements:
+  required_structures:
+  - max_lift_depth must be a non-negative integer
+  - Admissible left and right classes must be non-empty and well-defined
+  - 'uniqueness_mode must be one of: unique, existential, canonical_choice'
+  - When uniqueness_mode is canonical_choice, selection_strategy_hash must be present
+  - discipline_hash must match canonical hash of the discipline specification
+laws:
+- The number of iterated lift attempts must not exceed max_lift_depth
+- The admissible left and right classes must be well-defined
+- When uniqueness_mode is canonical_choice, the selection strategy must be deterministic
+- discipline_hash is deterministically computed from canonical serialization
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - No random numbers
+  - No wall-clock data
+  - No network calls
+  - No thread scheduling dependencies
+relationships:
+- urn:math:contract:Morphism:v1.0.0 serves as Maps in the lifting problem
+- urn:math:contract:LiftResolution:v0.1.0 serves as Records the outcome of a lift attempt governed by this discipline
+negative_tests:
+- Reject discipline with empty admissible_left_class
+- Reject discipline with empty admissible_right_class
+- Reject discipline with invalid uniqueness_mode
+- Reject canonical_choice mode without selection_strategy_hash
+- Reject discipline whose hash does not match canonical computation
+- Reject discipline that attempts to claim authority
+doctrine:
+  summary: 'A LiftDiscipline defines the constraints and rules governing lifting operations in fibrations, covering maps, or abstract lifting problems. Given a diagram with a map p: E -> B and a map f: X -> B, a lift is a map g: X -> E such that p . g = f. The discipline specifies which lifting problems are admissible for attempt, the maximum depth of iterated lifts, the strategy for selecting among multiple candidate lifts, and the conditions under which a lift attempt must be refused. The discipline itself does not perform lifts; it only constrains when lift attempts are well-formed.'
+  non_role:
+  - Does not classify admissibility
+  - Does not emit policy decisions
+  - Does not emit certificates
+  - Does not terminalize operations
+  - Does not produce customer-facing claims
+  - Does not perform the lift itself (see LiftResolution)
+  - Does not define fibrations (see Fibration contract)
+wip:
+- Should the admissible classes be specified as formal class descriptions or free-form strings?
+- How to handle weak lifting properties (lift exists up to homotopy)?
+- Integration with model category structure (cofibrations, fibrations, weak equivalences)
+- Discipline constrains but does not execute lifts; LiftResolution records outcomes
+- max_lift_depth prevents infinite descent in iterated lifting
+- canonical_choice requires a deterministic selection algorithm for reproducibility
+- Consider extending to accommodate lifting in higher categories

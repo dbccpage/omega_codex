@@ -1,0 +1,44 @@
+{
+  "$schema": "https://anomalon.io/schemas/workflow/v1.0",
+  "workflow_type": "ecosystem_hygiene",
+  "name": "Ecosystem Hygiene & Lambda Upgrade",
+  "version": "1.0",
+  "description": "Audit skills, agents, and lambda registry for consistency, CODEX alignment, and Tier 14 UROS upgrades. Uses review-skills, review-agents, and LAMBDA_REVIEW_171.",
+  "orchestrator": "inspector",
+  "oversight": "blackrod",
+  "steps": [
+    {
+      "step_id": 1,
+      "name": "skill_review",
+      "title": "Skill Review",
+      "agent": "inspector",
+      "description": "Run review-skills to audit .claude/skills/ and .anomalon/skills/ for consistency.",
+      "primitive_id": "REVIEW_SKILLS_V1"
+    },
+    {
+      "step_id": 2,
+      "name": "agent_review",
+      "title": "Agent Review",
+      "agent": "cartographer",
+      "description": "Run review-agents to verify CODEX-5..9 alignment in specialized agents.",
+      "primitive_id": "REVIEW_AGENTS_V1"
+    },
+    {
+      "step_id": 3,
+      "name": "lambda_upgrade",
+      "title": "Lambda Upgrade Audit",
+      "agent": "analyst",
+      "description": "Execute LAMBDA_REVIEW_171 to identify kernels requiring Tier 14 UROS upgrades.",
+      "primitive_id": "LAMBDA_REVIEW_171"
+    }
+  ],
+  "deliverable": {
+    "type": "ecosystem_hygiene_report",
+    "format": "markdown",
+    "storage": ".anomalon/sprints/{{sprint_number}}/2_artifacts/ecosystem_hygiene_report.md"
+  },
+  "meta": {
+    "tier": 15,
+    "role_mapping": "inspector=CODEX-10, cartographer=CODEX-5..9, analyst=CODEX-1..4"
+  }
+}

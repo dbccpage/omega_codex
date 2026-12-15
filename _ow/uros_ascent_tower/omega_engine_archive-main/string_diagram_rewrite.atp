@@ -1,0 +1,12 @@
+operator H : qubit -> qubit
+operator Z : qubit -> qubit
+operator X : qubit -> qubit
+
+rule hadamard_involution :
+  H >>> H = id
+
+rule spider_fusion :
+  Z(a) >>> Z(b) = Z(a + b)
+
+rule interchange :
+  (f || g) >>> (h || k) = (f >>> h) || (g >>> k)

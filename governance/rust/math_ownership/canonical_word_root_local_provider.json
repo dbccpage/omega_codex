@@ -1,6 +1,0 @@
-{
-  "encoding": "utf-8",
-  "raw_stdout_bytes": 988,
-  "raw_stdout_sha256": "ac529ae94c10f78b960424349bc92bc2b8aeb0bbf26a7c0f9a4764b38ad2df15",
-  "stdout": "   Compiling engine_combinatorics v0.1.0 (C:\\Users\\a343o\\.codex\\worktrees\\rust-layout-math-phase1\\omega_codex\\code\\rust\\combinatorics)\n   Compiling linear_algebra v0.1.0 (C:\\Users\\a343o\\.codex\\worktrees\\rust-layout-math-phase1\\omega_codex\\code\\rust\\linear_algebra)\n   Compiling engine_number_theory v0.1.0 (C:\\Users\\a343o\\.codex\\worktrees\\rust-layout-math-phase1\\omega_codex\\code\\rust\\number_theory)\n    Finished `test` profile [unoptimized] target(s) in 22.09s\n     Running unittests lib.rs (C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\engine_number_theory-e24c8a8a0896e874.exe)\n\nrunning 3 tests\ntest rational::tests::integer_sqrt_is_exact_on_huge_squares_and_their_neighbours ... ok\ntest rational::tests::integer_sqrt_of_a_negative_is_zero_and_the_checked_form_refuses ... ok\ntest rational::tests::integer_sqrt_is_the_floor_square_root_on_every_small_input ... ok\n\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 269 filtered out; finished in 0.03s\n\n"
-}

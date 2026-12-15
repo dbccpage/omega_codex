@@ -1,0 +1,73 @@
+{
+  "meta9": {
+    "tier": 17,
+    "label": "System-of-Systems Governance",
+    "kernels": [
+      {
+        "id": 901,
+        "kernel": "Global Invariants",
+        "symbol": "Lambda_constitution",
+        "role": "Defines and enforces global invariants across all tiers (1–8, Meta-10)."
+      },
+      {
+        "id": 902,
+        "kernel": "Meta-Drift Detection",
+        "symbol": "Lambda_drift",
+        "role": "Detects slow drift, instability, or contradiction between meta-layers (5–8)."
+      },
+      {
+        "id": 903,
+        "kernel": "Cross-Meta Arbitration",
+        "symbol": "Lambda_arbitrate",
+        "role": "Resolves conflicts when Meta-5, Meta-6, Meta-7, Meta-8 disagree."
+      },
+      {
+        "id": 904,
+        "kernel": "Complexity Budgeting",
+        "symbol": "Lambda_budget",
+        "role": "Keeps total complexity, depth, and load within human-usable bounds."
+      },
+      {
+        "id": 905,
+        "kernel": "Evolution Policy",
+        "symbol": "Lambda_evolve",
+        "role": "Governs how new Lambdas/meta-layers are added, deprecated, or fused."
+      }
+    ]
+  },
+  "meta10": {
+    "tier": 18,
+    "label": "Pre-Distinction Layer",
+    "pre_kernel": {
+      "id": "Ω",
+      "kernel": "Anomalon",
+      "symbol": "Lambda_Ω",
+      "role": "Represents the pre-distinction, pre-geometry, pre-semantic state from which all manifolds and Lambdas become possible.",
+      "type": "pre-kernel",
+      "status": "PRIMITIVE",
+      "report": "lambda_meta10_anomalon_reference.md",
+      "constraints": [
+        "Cannot be directly instantiated as a normal Lambda.",
+        "Only appears as a limit, boundary, or background condition.",
+        "Never carries content; only possibility."
+      ]
+    },
+    "bridges": [
+      {
+        "from": "Lambda_Ω",
+        "to": "Lambda_META",
+        "role": "Defines the ultimate background against which auto-selection operates."
+      },
+      {
+        "from": "Lambda_Ω",
+        "to": "Lambda_concept",
+        "role": "Concept formation presupposes the possibility of distinction."
+      },
+      {
+        "from": "Lambda_Ω",
+        "to": "Lambda_dynamics",
+        "role": "Pre-geometry / pre-field as the zero-structure limit of dynamics."
+      }
+    ]
+  }
+}

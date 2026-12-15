@@ -1,0 +1,94 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:operator_class:v0.1.0
+title: Operator Class Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: classification_record
+  symbol: T in B(X,Y), T in K(X,Y), T in S_p(H), etc.
+  ascii_symbol: operator_class
+  notation: T in B(X,Y), T in K(X,Y), T in S_p(H), etc.
+  domain:
+  - 'operator_hash: Hash of the operator being classified'
+  - 'domain_hash: Hash of the domain space X'
+  - 'codomain_hash: Hash of the codomain space Y'
+  - 'classes: Set of operator class labels to which the operator belongs'
+  - 'evidence: For each class, a reference to the verification evidence'
+  - 'spectral_data: Optional spectral data (eigenvalues, singular values) supporting classification'
+  codomain:
+    description: 'A classification record assigning an operator to its operator classes, with supporting evidence for each class membership.
+
+      '
+requirements:
+  required_structures:
+  - Class assignments respect the inclusion hierarchy
+  - Each class assignment has supporting evidence
+  - Domain and codomain are compatible with assigned classes
+  - Artifact hash correctly computed from classification data
+laws:
+- 'Class assignments must respect the inclusion hierarchy: trace-class implies Hilbert-Schmidt implies compact implies bounded.  If T is assigned to a subclass, it must also be assigned to all superclasses.
+
+  '
+- 'Each class assignment must be accompanied by evidence: either a norm bound, a singular value sequence, a spectral decomposition, or a finite-dimensionality proof.
+
+  '
+- 'The operator''s domain and codomain must be compatible with the class requirements (e.g., self-adjoint requires X = Y = H for a Hilbert space H).
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Class labels normalized to canonical string form
+  - Evidence hashes content-addressed
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:OperatorNormBound:v0.1.0 serves as Provides operator norm bound for boundedness classification
+- urn:math:contract:NormedModule:v0.1.0 serves as Provides normed space structure for domain and codomain
+rust_binding:
+  crate: omega_contracts
+  module: mod
+  symbols:
+  - OperatorClass
+negative_tests:
+- Assign trace-class without also assigning compact
+- Class assigned without evidence hash
+- Self-adjoint class assigned on non-Hilbert space
+- Unknown class label provided
+- Operator hash does not resolve
+doctrine:
+  summary: 'An Operator Class is a mathematical classification of an operator T: X -> Y between normed spaces (or within a single space) based on its structural, spectral, and analytic properties.  The classification assigns an operator to one or more of the standard operator classes (bounded, compact, trace-class, Hilbert-Schmidt, Fredholm, self-adjoint, unitary, normal, etc.) based on verifiable mathematical conditions. This contract defines the structure of such a classification record, not the operators themselves.'
+  non_role:
+  - Does not define the operators themselves (see OperatorNormBound, etc.)
+  - Does not classify admissibility for any purpose
+  - Does not handle nonlinear operator classifications
+  - Does not implement spectral theory computations
+  - Does not produce policy decisions
+wip:
+- Should the class label set be extensible or fixed to a canonical list?
+- Non-linear operator classifications (monotone, Lipschitz, etc.)
+- Whether Schatten p-class should be parameterized by p or treated as separate classes
+- Integration with spectral theory contracts for evidence generation
+- Semigroup generator classifications (infinitesimal generators of C_0 semigroups)
+- 'The inclusion hierarchy is central: all assignments must be consistent with it'
+- Evidence can be a norm bound, singular value computation, or spectral decomposition
+- This contract does not compute classifications -- it records and validates them
+- Consider a lattice structure on the set of operator classes for efficient reasoning

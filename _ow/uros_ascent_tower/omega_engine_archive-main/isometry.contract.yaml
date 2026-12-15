@@ -1,0 +1,79 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:isometry:v0.1.0
+title: Isometry
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: linear_operator
+  symbol: 'V: H → K with V*V = I_H'
+  ascii_symbol: isometry
+  notation: 'V: H → K with V*V = I_H'
+  domain:
+  - 'domain: Hilbert space H'
+  - 'codomain: Hilbert space K'
+  - 'map: Linear operator V'
+  - 'adjoint: Adjoint operator V*'
+  codomain:
+    description: 'Linear map V: H -> K between Hilbert spaces'
+requirements:
+  required_structures:
+  - Domain and codomain must be valid Hilbert spaces over the same field
+  - Adjoint operator V* must exist and be valid
+  - V*V must equal the identity operator I_H on the domain
+  - 'Inner products must be preserved: ⟨Vx, Vy⟩_K = ⟨x, y⟩_H'
+  - All artifact and witness hashes must be valid and consistent
+laws:
+- ⟨Vx, Vy⟩_K = ⟨x, y⟩_H for all x, y ∈ H
+- V*V = I_H (identity on domain)
+- ‖Vx‖_K = ‖x‖_H for all x ∈ H
+- V(αx + βy) = αV(x) + βV(y)
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Recomputing V*V with same canonical operator and inner-product data must reproduce isometry_witness_hash
+relationships:
+- urn:math:contract:HilbertSpace:v0.1.0 serves as Domain and codomain Hilbert spaces
+- urn:math:contract:LinearMap:v0.1.0 serves as Base linear map structure
+- urn:math:contract:InnerProduct:v0.1.0 serves as Inner product preservation validation
+- urn:math:contract:Adjoint:v0.1.0 serves as Adjoint operator V* for left identity check
+negative_tests:
+- Reject V*V != I_H
+- Reject missing inner product structure
+- Reject domain/codomain field mismatch
+- Reject invalid or malformed adjoint operator
+- Reject artifact claiming authority or admissibility
+- Reject non-deterministic computation with external state
+doctrine:
+  summary: 'Linear map V: H -> K preserving inner products, equivalently V*V = I_H in finite Hilbert spaces. Isometries preserve norm and inner products and support embeddings, Stinespring dilations, subspace encodings, and quantum channel constructions.'
+  non_role:
+  - Isometry does not classify admissibility or emit policy decisions
+  - No certificate emission or trust markers
+  - No customer-facing claims or terminalization
+  - No authority conferral
+wip:
+- Define metric-space isometries separately from Hilbert-space isometries
+- Clarify relationship between isometry contract and partial isometry contract
+- Determine if unitary operators should inherit from isometry contract
+- Current implementation focuses on finite-dimensional Hilbert space isometries
+- V*V = I_H is the defining property (left identity); VV* = I_K not required
+- Metric space isometries may need separate contract with distance preservation axiom
+- Consider adding support for infinite-dimensional cases with appropriate convergence conditions

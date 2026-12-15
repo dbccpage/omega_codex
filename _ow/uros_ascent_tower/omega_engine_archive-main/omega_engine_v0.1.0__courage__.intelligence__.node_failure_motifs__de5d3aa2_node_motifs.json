@@ -1,0 +1,40 @@
+{
+  "run_id": "de5d3aa2-94d0-48dd-8e7d-43ad194eecb9",
+  "timestamp": "2026-03-08T22:11:13.034242+00:00",
+  "fingerprint": "4603e86fae0e0bc7",
+  "verdict": "COMPOSTED",
+  "node_failures": {
+    "1": {
+      "label": "//! l023.rs - Differential Geometry Formal Object for the UROS Ascent Tower\n//!\n",
+      "failure_modes": [
+        "IncorrectModel",
+        "MathematicalError",
+        "MissingImplementation",
+        "ViolatesProblemConstraints"
+      ],
+      "begemot_origin": "unknown"
+    },
+    "2": {
+      "label": "#![allow(dead_code)]\n\nuse std::collections::HashMap;\nuse std::ops::{Add, Mul, Su",
+      "failure_modes": [
+        "IncorrectModel",
+        "MathematicalError",
+        "MissingImplementation",
+        "ViolatesProblemConstraints"
+      ],
+      "begemot_origin": "#![allow(dead_code)]\n\nuse std"
+    },
+    "3": {
+      "label": "//! l023.rs - Differential Geometry Formal Object\n//!\n//! This module provides a",
+      "failure_modes": [
+        "IncorrectModel",
+        "MathematicalError",
+        "MissingImplementation",
+        "ViolatesProblemConstraints"
+      ],
+      "begemot_origin": "unknown"
+    }
+  },
+  "total_nodes": 4,
+  "total_failures": 12
+}

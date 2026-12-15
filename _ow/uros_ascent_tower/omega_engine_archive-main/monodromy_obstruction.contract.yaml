@@ -1,0 +1,86 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:monodromy_obstruction:v0.1.0
+title: MonodromyObstruction Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: obstruction-record
+  symbol: Obs(gamma, Mon)
+  ascii_symbol: monodromy_obstruction
+  notation: Obs(gamma, Mon)
+  domain:
+  - 'monodromy_certificate_hash: SHA-256 hash of the non-trivial MonodromyCertificate'
+  - 'obstructed_construction: string identifier of what is obstructed (e.g., ''global_section'', ''trivialization'', ''lossless_transport'')'
+  - 'obstruction_class_hash: Option<SHA-256 hash of the cohomological obstruction class>'
+  - 'loop_hash: SHA-256 hash of the obstructing loop'
+  - 'monodromy_action_hash: SHA-256 hash of the non-trivial monodromy action'
+  - 'obstruction_hash: SHA-256 hash of the entire obstruction record'
+  codomain:
+    description: 'A structured record pairing a non-trivial MonodromyCertificate with the identification of the obstructed construction and an optional obstruction class in cohomology.
+
+      '
+requirements:
+  required_structures:
+  - monodromy_certificate_hash must reference a valid, non-trivial MonodromyCertificate
+  - The referenced MonodromyCertificate must have is_trivial = false
+  - obstructed_construction must be a non-empty string
+  - loop_hash must be present and valid SHA-256
+  - obstruction_hash must match canonical hash of the obstruction record
+laws:
+- The referenced MonodromyCertificate must have is_trivial = false
+- The obstructed construction must be non-empty and well-defined
+- obstruction_hash is deterministically computed from canonical serialization
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - No random numbers
+  - No wall-clock data
+  - No network calls
+  - No thread scheduling dependencies
+relationships:
+- urn:math:contract:MonodromyCertificate:v0.1.0 serves as Provides the non-trivial monodromy evidence
+- 'urn:math:contract:CohomologyClass:v0.1.0 serves as Optional: defines the cohomological obstruction class'
+negative_tests:
+- Reject obstruction built from trivial MonodromyCertificate
+- Reject obstruction with missing monodromy_certificate_hash
+- Reject obstruction with empty obstructed_construction
+- Reject obstruction with missing loop_hash
+- Reject obstruction whose hash does not match canonical computation
+- Reject obstruction that attempts to claim authority
+doctrine:
+  summary: A MonodromyObstruction records the mathematical evidence that a desired construction (global section, trivialization, lossless transport) is obstructed by non-trivial monodromy around one or more loops. Given a MonodromyCertificate showing non-trivial monodromy, the obstruction records the loop, the non-trivial monodromy action, and identifies the construction that is obstructed. This is used in comparison theory (CODA-OR) and representation transport (CODA-MUR) to detect and record irreducible obstructions to transport or comparison. The obstruction is a pure mathematical fact record.
+  non_role:
+  - Does not classify admissibility
+  - Does not emit policy decisions
+  - Does not emit certificates
+  - Does not terminalize operations
+  - Does not produce customer-facing claims
+  - Does not resolve the obstruction (it only records it)
+  - Does not compute the full monodromy group
+wip:
+- How to compose obstructions from multiple loops?
+- Should the obstruction class always be in H^1?
+- Integration with the general obstruction theory contracts
+- MonodromyObstruction is the counterpart to MonodromyCertificate for non-trivial cases
+- Records why a construction fails, not how to fix it
+- Used in CODA-OR comparison and CODA-MUR transport for anti-laundering
+- Cohomological obstruction class is optional but recommended

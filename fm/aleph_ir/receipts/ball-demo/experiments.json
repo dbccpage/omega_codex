@@ -1,0 +1,98 @@
+{
+  "A": {
+    "decoders": [
+      {
+        "decoder": "total",
+        "domain": "R \u2192 R",
+        "present": true,
+        "statement": "Descends"
+      },
+      {
+        "decoder": "realized-image",
+        "domain": "Image report \u2192 D",
+        "present": true,
+        "statement": "unique_decoder_iff"
+      },
+      {
+        "decoder": "quotient",
+        "domain": "source quotient by pi a = pi b",
+        "present": true,
+        "statement": "ReportKernel"
+      }
+    ],
+    "decoders_distinct": true,
+    "descends_erases_image_or_quotient": false,
+    "empty_source_no_factors": {
+      "lean_replay": "not-run",
+      "manufactured_proof": false,
+      "present": true,
+      "reason": "no function from the empty source supplies the demanded map",
+      "refuses": "Factors"
+    },
+    "lean_replay": "not-run",
+    "name": "A"
+  },
+  "B": {
+    "cocycle": {
+      "cycle_residual": 0,
+      "edges": [
+        1,
+        1,
+        -2
+      ],
+      "every_edge_has_a_local_lift": true,
+      "global_potential": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cocycle_has_global_potential": true,
+    "cocycle_residual_is_0": true,
+    "lean_replay": "not-run",
+    "lean_transport": "not-run",
+    "name": "B",
+    "negative_control": "a residual of 3 is not given a global potential",
+    "triangle": {
+      "cycle_residual": 3,
+      "edges": [
+        1,
+        1,
+        1
+      ],
+      "every_edge_has_a_local_lift": true,
+      "global_potential": null
+    },
+    "triangle_has_global_potential": false,
+    "triangle_residual_is_3": true
+  },
+  "C": {
+    "equation": "w p * total v = v p * total w",
+    "hypotheses_removed": false,
+    "index0_1_2_vs_2_2_is_false": true,
+    "lean_replay": "not-run",
+    "mixed_1_2_vs_2_2": [
+      false,
+      false
+    ],
+    "name": "C",
+    "profile_refl_substitution_v_eq_w_produces_profile_trans": false,
+    "profile_trans_keeps_positivity": true,
+    "proportional_1_2_vs_2_4": [
+      true,
+      true
+    ],
+    "zero_scale_0_0_vs_1_1": [
+      true,
+      true
+    ],
+    "zero_scale_called_inequivalent": false,
+    "zero_scale_preserves_magnitude": false,
+    "zero_scale_satisfies_equation": true
+  },
+  "order": [
+    "C",
+    "A",
+    "B"
+  ]
+}

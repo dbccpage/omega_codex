@@ -8,7 +8,7 @@ A filename inside a labeled section is the preserved wording of that source. It 
 
 ## Current contract
 
-Source of these overrides: `_ow/new 11.md`, the review of PR #1294 and of the ideas_v001 proposal. The overrides govern the checks in `fm/aleph_ir/aleph_ir/distinction_contract.py`. They do not rewrite the labeled sections.
+Source of these overrides: the review of PR #1294 and of the ideas_v001 proposal. `_ow/new 11.md` was removed. The overrides govern the checks in `fm/aleph_ir/aleph_ir/distinction_contract.py`. They do not rewrite the labeled sections.
 
 - A conflicting successor or a conflicting report is kept as an obstruction. It is not chosen by the smaller digest or the larger report id. Digest-order selection is rejected.
 - Syntax, occurrence, and judgment stay distinct. `bvar 0` under a `Nat` binder and `bvar 0` under a `Bool` binder share one syntax identity and are two judgments.
@@ -118,9 +118,9 @@ Each signature generates a search for existing implementations, proofs, counterm
 
 Your repository already contains much of the mathematical foundation.
 
-- [TransformationDescent.lean](https://github.com/dbccpage/omega_codex/blob/main/fm/lean/Aleph/Discovery/TransformationDescent.lean)
-- [ObservationalAdequacy.lean](https://github.com/dbccpage/omega_codex/blob/main/fm/lean/Aleph/Discovery/ObservationalAdequacy.lean)
-- [PartitionAppendObstruction.lean](https://github.com/dbccpage/omega_codex/blob/main/fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean)
+- `fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean`
+- `fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean`
+- `fm/lean/Aleph/0.8.1.0.8.PartitionAppendObstruction.lean`
 
 The detector itself can operate according to your two rules.
 

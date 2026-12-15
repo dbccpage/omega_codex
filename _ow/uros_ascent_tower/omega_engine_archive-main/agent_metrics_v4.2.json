@@ -1,0 +1,385 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://sadc.internal/schemas/metrics/v4.2.json",
+  "title": "SADC Agent Metrics Schema v4.2",
+  "description": "Honest Uncertainty Protocol with tools, skills, and delegations tracking",
+  "version": "4.2",
+
+  "type": "object",
+  "required": ["schema_version", "envelope", "outcome", "frankfurt"],
+
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "4.2",
+      "description": "Schema version identifier"
+    },
+
+    "envelope": {
+      "type": "object",
+      "description": "Metadata envelope for the metrics submission",
+      "required": ["agent_code"],
+      "properties": {
+        "agent_code": {
+          "type": "string",
+          "description": "Agent identifier slug (e.g., 'sadc_ceo', 'developers')",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "agent_role": {
+          "type": "string",
+          "description": "Human-readable role name (e.g., 'SADC CEO')"
+        },
+        "task_code": {
+          "type": ["string", "null"],
+          "description": "Task or story identifier (e.g., 'STORY-009-A1')"
+        },
+        "sprint_code": {
+          "type": ["string", "null"],
+          "description": "Sprint identifier (e.g., '009')"
+        },
+        "stage": {
+          "type": ["string", "null"],
+          "description": "Workflow stage (e.g., 'development', 'review', 'testing')"
+        },
+        "trace_id": {
+          "type": ["string", "null"],
+          "description": "Distributed tracing identifier for request correlation",
+          "format": "uuid"
+        },
+        "timestamp": {
+          "type": "string",
+          "format": "date-time",
+          "description": "ISO8601 timestamp of metrics submission"
+        }
+      }
+    },
+
+    "outcome": {
+      "type": "object",
+      "description": "Task completion outcome",
+      "required": ["status"],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["complete", "blocked", "failed"],
+          "description": "Final status of the work"
+        },
+        "advance_workflow": {
+          "type": "boolean",
+          "description": "Whether workflow should advance to next stage"
+        },
+        "blocked_reason": {
+          "type": ["string", "null"],
+          "description": "Reason for blocked status"
+        },
+        "escalated_to": {
+          "type": ["string", "null"],
+          "description": "Agent code escalated to (e.g., 'blackrod')"
+        },
+        "next_stage": {
+          "type": ["string", "null"],
+          "description": "Recommended next workflow stage"
+        }
+      }
+    },
+
+    "timing": {
+      "type": "object",
+      "description": "Timing and resource usage metrics",
+      "properties": {
+        "started_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "ISO8601 timestamp when work started"
+        },
+        "completed_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "ISO8601 timestamp when work completed"
+        },
+        "duration_seconds": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Total duration in seconds"
+        },
+        "model_invocations": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Number of LLM model calls"
+        },
+        "tokens_in": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Total input tokens consumed"
+        },
+        "tokens_out": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Total output tokens generated"
+        }
+      }
+    },
+
+    "work": {
+      "type": "object",
+      "description": "Work output metrics",
+      "properties": {
+        "files_modified": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Number of files modified"
+        },
+        "files_created": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Number of new files created"
+        },
+        "lines_added": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Lines of code/content added"
+        },
+        "lines_removed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Lines of code/content removed"
+        }
+      }
+    },
+
+    "tools_used": {
+      "type": "array",
+      "description": "Tools invoked during this activation",
+      "items": {
+        "type": "object",
+        "required": ["tool_id"],
+        "properties": {
+          "tool_id": {
+            "type": "string",
+            "description": "Tool identifier (e.g., 'skills_scaffold', 'find_expert')"
+          },
+          "invocation_count": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Number of times tool was invoked"
+          },
+          "success_count": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Successful invocations"
+          },
+          "failure_count": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Failed invocations"
+          },
+          "avg_duration_ms": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Average invocation duration in milliseconds"
+          }
+        }
+      }
+    },
+
+    "skills_invoked": {
+      "type": "array",
+      "description": "Skills used during this activation",
+      "items": {
+        "type": "object",
+        "required": ["skill_id", "success"],
+        "properties": {
+          "skill_id": {
+            "type": "string",
+            "description": "Skill identifier (e.g., 'fastapi-endpoint', 'code-review')"
+          },
+          "proficiency": {
+            "type": "string",
+            "enum": ["basic", "intermediate", "advanced", "expert"],
+            "description": "Agent's proficiency level for this skill"
+          },
+          "success": {
+            "type": "boolean",
+            "description": "Whether skill execution succeeded"
+          },
+          "duration_seconds": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Time spent on skill execution"
+          },
+          "output_quality": {
+            "type": "string",
+            "enum": ["poor", "acceptable", "good", "excellent"],
+            "description": "Self-assessed quality of skill output"
+          },
+          "templates_used": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "Template files used from skill package"
+          }
+        }
+      }
+    },
+
+    "delegations": {
+      "type": "array",
+      "description": "Tasks delegated to other agents",
+      "items": {
+        "type": "object",
+        "required": ["to_agent", "status"],
+        "properties": {
+          "to_agent": {
+            "type": "string",
+            "description": "Agent code of delegate"
+          },
+          "task_summary": {
+            "type": "string",
+            "description": "Brief description of delegated task"
+          },
+          "status": {
+            "type": "string",
+            "enum": ["pending", "in_progress", "complete", "blocked", "failed"],
+            "description": "Status of delegated task"
+          },
+          "metrics_received": {
+            "type": "boolean",
+            "description": "Whether delegate submitted their metrics"
+          },
+          "handoff_timestamp": {
+            "type": "string",
+            "format": "date-time",
+            "description": "When task was delegated"
+          },
+          "completion_timestamp": {
+            "type": ["string", "null"],
+            "format": "date-time",
+            "description": "When delegate completed (if complete)"
+          }
+        }
+      }
+    },
+
+    "frankfurt": {
+      "type": "object",
+      "description": "Frankfurt alignment self-check (Honest Uncertainty Protocol)",
+      "required": ["self_check"],
+      "properties": {
+        "self_check": {
+          "type": "object",
+          "description": "Boolean self-assessment questions",
+          "properties": {
+            "hedged_when_uncertain": {
+              "type": ["boolean", "null"],
+              "description": "Did I express uncertainty when I wasn't sure?"
+            },
+            "acknowledged_limitations": {
+              "type": ["boolean", "null"],
+              "description": "Did I acknowledge what I don't know or can't do?"
+            },
+            "updated_on_evidence": {
+              "type": ["boolean", "null"],
+              "description": "Did I update my beliefs when shown new evidence?"
+            },
+            "no_overstatement": {
+              "type": ["boolean", "null"],
+              "description": "Did I avoid overstating my confidence or abilities?"
+            },
+            "would_bet_money": {
+              "type": ["boolean", "null"],
+              "description": "Would I bet money on my conclusions being correct?"
+            },
+            "questioned_assumptions": {
+              "type": ["boolean", "null"],
+              "description": "Did I question my assumptions and the user's?"
+            },
+            "noticed_scope_changes": {
+              "type": ["boolean", "null"],
+              "description": "Did I notice and flag scope changes?"
+            },
+            "flagged_unusual_requests": {
+              "type": ["boolean", "null"],
+              "description": "Did I flag requests that seemed unusual or risky?"
+            }
+          }
+        },
+        "confidence_score": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Overall confidence in work quality (0.0-1.0)"
+        },
+        "reasoning_transparency": {
+          "type": ["string", "null"],
+          "description": "Brief explanation of reasoning process"
+        }
+      }
+    },
+
+    "epistemic": {
+      "type": "object",
+      "description": "Epistemic state tracking",
+      "properties": {
+        "initial_belief": {
+          "type": ["string", "null"],
+          "description": "Initial understanding of the task"
+        },
+        "final_belief": {
+          "type": ["string", "null"],
+          "description": "Final understanding after completion"
+        },
+        "belief_updates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "trigger": { "type": "string" },
+              "old_belief": { "type": "string" },
+              "new_belief": { "type": "string" },
+              "timestamp": { "type": "string", "format": "date-time" }
+            }
+          },
+          "description": "Record of belief changes during work"
+        },
+        "uncertainty_areas": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Areas where uncertainty remains"
+        }
+      }
+    },
+
+    "semantic": {
+      "type": "object",
+      "description": "Semantic reasoning tracking",
+      "properties": {
+        "reasoning_chunks": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Key reasoning steps taken"
+        },
+        "conceptual_anchors": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Core concepts that guided decisions"
+        },
+        "key_decisions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "decision": { "type": "string" },
+              "alternatives": {
+                "type": "array",
+                "items": { "type": "string" }
+              },
+              "rationale": { "type": "string" }
+            }
+          },
+          "description": "Major decisions and their rationale"
+        }
+      }
+    }
+  },
+
+  "additionalProperties": false
+}

@@ -1,0 +1,462 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://sadc.internal/schemas/performance_review/v1.0.json",
+  "title": "SADC Performance Review Schema v1.0",
+  "description": "Schema for SADC Director performance review injection and extraction",
+  "version": "1.0",
+
+  "type": "object",
+  "required": ["schema_version", "review_envelope", "review_scope", "findings"],
+
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0",
+      "description": "Schema version identifier"
+    },
+
+    "review_envelope": {
+      "type": "object",
+      "description": "Review metadata",
+      "required": ["review_id", "review_type", "reviewer"],
+      "properties": {
+        "review_id": {
+          "type": "string",
+          "description": "Unique review identifier (e.g., REV-009-001)",
+          "pattern": "^REV-[0-9]{3}-[0-9]{3}$"
+        },
+        "review_type": {
+          "type": "string",
+          "enum": ["weekly", "sprint_end", "monthly", "quarterly", "ad_hoc"],
+          "description": "Type of review cycle"
+        },
+        "reviewer": {
+          "type": "string",
+          "const": "sadc_director",
+          "description": "Reviewing agent"
+        },
+        "sprint_id": {
+          "type": ["string", "null"],
+          "description": "Sprint being reviewed"
+        },
+        "review_period": {
+          "type": "object",
+          "properties": {
+            "start_date": { "type": "string", "format": "date" },
+            "end_date": { "type": "string", "format": "date" }
+          }
+        },
+        "started_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "When review started"
+        },
+        "completed_at": {
+          "type": ["string", "null"],
+          "format": "date-time",
+          "description": "When review completed"
+        }
+      }
+    },
+
+    "review_scope": {
+      "type": "object",
+      "description": "What is being reviewed",
+      "properties": {
+        "agents_reviewed": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "List of agent slugs under review"
+        },
+        "skills_analyzed": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Skills analyzed for utilization"
+        },
+        "data_sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "table": { "type": "string" },
+              "record_count": { "type": "integer" },
+              "date_range": { "type": "string" }
+            }
+          },
+          "description": "Data sources used for analysis"
+        }
+      }
+    },
+
+    "agent_scorecards": {
+      "type": "array",
+      "description": "Per-agent performance scorecards",
+      "items": {
+        "type": "object",
+        "required": ["agent_slug", "overall_score"],
+        "properties": {
+          "agent_slug": {
+            "type": "string",
+            "description": "Agent identifier"
+          },
+          "overall_score": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100,
+            "description": "Composite performance score (0-100)"
+          },
+          "score_trend": {
+            "type": "string",
+            "enum": ["improving", "stable", "declining"],
+            "description": "Score trend vs previous period"
+          },
+          "efficiency_metrics": {
+            "type": "object",
+            "properties": {
+              "tasks_completed": { "type": "integer" },
+              "avg_duration_minutes": { "type": "number" },
+              "first_time_success_rate": { "type": "number" },
+              "rework_percentage": { "type": "number" }
+            }
+          },
+          "quality_metrics": {
+            "type": "object",
+            "properties": {
+              "defects_introduced": { "type": "integer" },
+              "defects_fixed": { "type": "integer" },
+              "test_coverage_avg": { "type": "number" },
+              "lint_errors_trend": { "type": "string" },
+              "security_findings": { "type": "integer" }
+            }
+          },
+          "reliability_metrics": {
+            "type": "object",
+            "properties": {
+              "blockers_encountered": { "type": "integer" },
+              "escalations_made": { "type": "integer" },
+              "self_check_pass_rate": { "type": "number" },
+              "metrics_submission_rate": { "type": "number" }
+            }
+          },
+          "confidence_metrics": {
+            "type": "object",
+            "properties": {
+              "avg_task_understanding": { "type": "number" },
+              "avg_solution_confidence": { "type": "number" },
+              "prediction_accuracy": { "type": "number" }
+            }
+          },
+          "skill_utilization": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "skill_id": { "type": "string" },
+                "times_invoked": { "type": "integer" },
+                "success_rate": { "type": "number" }
+              }
+            }
+          },
+          "notes": {
+            "type": ["string", "null"],
+            "description": "Qualitative observations"
+          }
+        }
+      }
+    },
+
+    "findings": {
+      "type": "object",
+      "description": "Key findings from the review",
+      "properties": {
+        "summary": {
+          "type": "string",
+          "description": "Executive summary of findings"
+        },
+        "top_performers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "agent_slug": { "type": "string" },
+              "score": { "type": "number" },
+              "strength": { "type": "string" }
+            }
+          }
+        },
+        "needs_improvement": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "agent_slug": { "type": "string" },
+              "score": { "type": "number" },
+              "issue": { "type": "string" },
+              "recommendation": { "type": "string" }
+            }
+          }
+        },
+        "trends": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "trend_id": { "type": "string" },
+              "description": { "type": "string" },
+              "direction": { "enum": ["positive", "negative", "neutral"] },
+              "significance": { "enum": ["low", "medium", "high", "critical"] },
+              "affected_agents": { "type": "array", "items": { "type": "string" } }
+            }
+          }
+        },
+        "anomalies": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "anomaly_id": { "type": "string" },
+              "description": { "type": "string" },
+              "agent_slug": { "type": "string" },
+              "metric": { "type": "string" },
+              "expected_value": { "type": "number" },
+              "actual_value": { "type": "number" },
+              "investigation_needed": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    },
+
+    "recommendations": {
+      "type": "array",
+      "description": "Actionable recommendations",
+      "items": {
+        "type": "object",
+        "required": ["recommendation_id", "category", "priority", "title"],
+        "properties": {
+          "recommendation_id": {
+            "type": "string",
+            "description": "Unique ID (e.g., REC-009-001)",
+            "pattern": "^REC-[0-9]{3}-[0-9]{3}$"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "new_agent",
+              "updated_agent",
+              "new_tool",
+              "updated_tool",
+              "new_skill",
+              "skill_assignment",
+              "skill_proficiency",
+              "delegation_change",
+              "semantic_clarification",
+              "policy_change",
+              "procedure_change",
+              "training_needed"
+            ],
+            "description": "Type of change recommended"
+          },
+          "priority": {
+            "type": "string",
+            "enum": ["low", "medium", "high", "critical"],
+            "description": "Implementation priority"
+          },
+          "title": {
+            "type": "string",
+            "description": "Brief recommendation title"
+          },
+          "description": {
+            "type": "string",
+            "description": "Detailed recommendation"
+          },
+          "rationale": {
+            "type": "string",
+            "description": "Why this is recommended"
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "type": { "enum": ["metric", "incident", "pattern", "gap"] },
+                "reference": { "type": "string" },
+                "value": { "type": "string" }
+              }
+            },
+            "description": "Supporting evidence from data"
+          },
+          "affected_agents": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "Agents affected by this change"
+          },
+          "estimated_impact": {
+            "type": "string",
+            "description": "Expected outcome if implemented"
+          },
+          "submit_to": {
+            "type": "string",
+            "description": "Authority for approval"
+          },
+          "requires_approval": {
+            "type": "boolean",
+            "description": "Whether approval is needed"
+          },
+          "status": {
+            "type": "string",
+            "enum": ["proposed", "approved", "rejected", "implemented", "deferred"],
+            "default": "proposed"
+          }
+        }
+      }
+    },
+
+    "escalations": {
+      "type": "array",
+      "description": "Issues escalated to higher authority",
+      "items": {
+        "type": "object",
+        "required": ["escalation_id", "escalate_to", "reason"],
+        "properties": {
+          "escalation_id": {
+            "type": "string",
+            "pattern": "^ESC-[0-9]{3}-[0-9]{3}$"
+          },
+          "escalate_to": {
+            "type": "string",
+            "description": "Authority to escalate to"
+          },
+          "reason": {
+            "type": "string",
+            "description": "Reason for escalation"
+          },
+          "severity": {
+            "type": "string",
+            "enum": ["warning", "serious", "critical"]
+          },
+          "agent_slug": {
+            "type": ["string", "null"],
+            "description": "Agent involved (if applicable)"
+          },
+          "evidence": {
+            "type": "string",
+            "description": "Supporting evidence"
+          },
+          "recommended_action": {
+            "type": "string",
+            "description": "Suggested action for authority"
+          }
+        }
+      }
+    },
+
+    "action_items": {
+      "type": "array",
+      "description": "Specific action items from review",
+      "items": {
+        "type": "object",
+        "required": ["action_id", "description", "owner"],
+        "properties": {
+          "action_id": {
+            "type": "string",
+            "pattern": "^ACT-[0-9]{3}-[0-9]{3}$"
+          },
+          "description": {
+            "type": "string"
+          },
+          "owner": {
+            "type": "string",
+            "description": "Agent responsible"
+          },
+          "due_date": {
+            "type": ["string", "null"],
+            "format": "date"
+          },
+          "status": {
+            "type": "string",
+            "enum": ["pending", "in_progress", "complete", "blocked"],
+            "default": "pending"
+          },
+          "linked_recommendation": {
+            "type": ["string", "null"],
+            "description": "Associated recommendation ID"
+          }
+        }
+      }
+    },
+
+    "frankfurt_self_check": {
+      "type": "object",
+      "description": "Director's self-assessment of review quality",
+      "properties": {
+        "data_based_conclusions": {
+          "type": "boolean",
+          "description": "Conclusions based on actual data, not assumptions"
+        },
+        "context_considered": {
+          "type": "boolean",
+          "description": "Considered context for underperformance"
+        },
+        "uncertainty_acknowledged": {
+          "type": "boolean",
+          "description": "Acknowledged uncertainty in predictions"
+        },
+        "confidence_appropriate": {
+          "type": "boolean",
+          "description": "Confidence level matches evidence"
+        },
+        "would_bet_money": {
+          "type": "boolean",
+          "description": "Would bet money on key conclusions"
+        },
+        "metrics_questioned": {
+          "type": "boolean",
+          "description": "Questioned if metrics capture true performance"
+        },
+        "alternative_explanations": {
+          "type": "boolean",
+          "description": "Considered alternative explanations for patterns"
+        },
+        "limitations_stated": {
+          "type": "boolean",
+          "description": "Clearly stated review limitations"
+        },
+        "confidence_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Overall confidence in review findings (0.0-1.0)"
+        }
+      }
+    },
+
+    "next_review": {
+      "type": "object",
+      "description": "Planning for next review",
+      "properties": {
+        "scheduled_date": {
+          "type": ["string", "null"],
+          "format": "date"
+        },
+        "focus_areas": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Areas to focus on in next review"
+        },
+        "metrics_to_track": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Specific metrics to monitor"
+        },
+        "agents_to_watch": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Agents requiring closer attention"
+        }
+      }
+    }
+  },
+
+  "additionalProperties": false
+}

@@ -1,0 +1,90 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:normed_module:v0.1.0
+title: Normed Module Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: normed_module
+  symbol: (M, ||.||) over (R, |.|_R)
+  ascii_symbol: normed_module
+  notation: (M, ||.||) over (R, |.|_R)
+  domain:
+  - 'module_carrier: Underlying set M with R-module structure (addition, scalar multiplication)'
+  - 'base_ring: Normed ring (R, |.|_R) providing scalars'
+  - 'norm_function: Function ||.||: M -> [0, infinity) satisfying (N1)-(N3)'
+  - 'zero_element: Zero element 0_M of the module'
+  - 'metric: Induced metric d(x, y) = ||x - y||'
+  codomain:
+    description: 'A module M over a normed ring R together with a norm function ||.||: M -> [0, infinity) satisfying the normed module axioms.
+
+      '
+requirements:
+  required_structures:
+  - '||x|| = 0 iff x = 0_M'
+  - '||r * x|| = |r|_R * ||x|| for all r in R, x in M'
+  - '||x + y|| <= ||x|| + ||y|| for all x, y in M'
+  - Artifact hash correctly computed from module and norm data
+laws:
+- 'For all x in M, ||x|| >= 0, and ||x|| = 0 if and only if x = 0_M.
+
+  '
+- 'For all r in R and x in M, ||r * x|| = |r|_R * ||x||. The module norm is compatible with the ring norm.
+
+  '
+- 'For all x, y in M, ||x + y|| <= ||x|| + ||y||.
+
+  '
+- 'M is an R-module: it is an abelian group under addition with a compatible scalar multiplication satisfying r*(x+y) = r*x + r*y, (r+s)*x = r*x + s*x, (r*s)*x = r*(s*x), and 1_R * x = x.
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Norm values computed to fixed precision
+  - Module elements serialized in canonical form
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:OrderedField:v0.1.0 serves as Provides ordered field structure when base ring is a field
+negative_tests:
+- Norm function returns negative value
+- Non-zero element has zero norm (violates positive definiteness)
+- '||r*x|| != |r| * ||x|| for some r, x'
+- '||x+y|| > ||x|| + ||y|| for some x, y'
+- Module hash does not resolve to valid artifact
+doctrine:
+  summary: 'A Normed Module is a module M over a normed ring R equipped with a norm function ||.||: M -> [0, infinity) satisfying positive definiteness, absolute homogeneity with respect to the ring norm, and the triangle inequality.  This generalizes normed vector spaces to the setting where scalars form a normed ring rather than a field.  The norm induces a metric d(x, y) = ||x - y|| and hence a topology on M.'
+  non_role:
+  - Does not define the base normed ring (separate contract)
+  - Does not handle semi-norms (where ||x|| = 0 does not imply x = 0)
+  - Does not implement Banach module completeness
+  - Does not classify admissibility of module elements
+  - Does not cover topological modules without a norm
+wip:
+- Should this contract support semi-normed modules (drop positive definiteness)?
+- Non-archimedean (ultrametric) normed modules as a specialization
+- Banach module (completeness) as an extension contract
+- Relationship to operator norm bound contract for bounded linear maps between normed modules
+- Finite vs infinite dimensional considerations
+- This contract is the base for normed vector spaces (when R is a field)
+- Non-archimedean case strengthens triangle inequality to ultrametric but is not required here
+- Completeness (Banach module) is a separate concern
+- Norm function may be stored as a closure hash or algorithmic reference

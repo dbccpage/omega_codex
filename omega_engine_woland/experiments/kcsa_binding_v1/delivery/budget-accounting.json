@@ -1,0 +1,12 @@
+{
+  "candidate_evaluations": 73475,
+  "dimer_and_force_check_evaluations": 296,
+  "analytic_platform_probes": 4,
+  "total": 73775,
+  "evaluations_reconciled": true,
+  "elapsed_seconds_charged": 29681.088537454605,
+  "elapsed_ceiling_seconds": 28800,
+  "elapsed_ceiling_met": false,
+  "deadline_overrun_seconds": 881.0885374546051,
+  "postmortem_new_backend_evaluations": 0
+}

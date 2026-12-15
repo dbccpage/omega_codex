@@ -1,0 +1,79 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:comparison_envelope:v0.1.0
+title: Comparison Envelope Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: envelope_structure
+  symbol: E(A, B, phi; delta, mu)
+  ascii_symbol: comparison_envelope
+  notation: E(A, B, phi; delta, mu)
+  domain:
+  - 'source_object: object A in category C'
+  - 'target_object: object B in category C'
+  - 'comparison_morphism: morphism phi: A -> B'
+  - 'diagram_defect: measure delta of non-commutativity (0 if perfectly commutative)'
+  - 'monodromy: holonomy data mu tracking path-dependence of phi'
+  codomain:
+    description: 'The carrier consists of two objects in a category, a comparison morphism, a defect measure, and monodromy data.
+
+      '
+requirements:
+  required_structures:
+  - The comparison morphism must have correct domain and codomain
+  - The diagram defect must be correctly computed from the comparison diagram
+  - The monodromy must be correctly computed from path data
+  - The envelope must not misrepresent defect or monodromy (no laundering of comparison quality)
+  - Same inputs always produce the same envelope
+laws:
+- 'phi: A -> B must be a valid morphism with dom(phi) = A and cod(phi) = B'
+- The diagram defect delta >= 0
+- delta = 0 iff the comparison diagram is exactly commutative
+- mu is trivial iff phi is path-independent
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - All component hashes computed canonically
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:ComparisonDiagram:v0.1.0 serves as Provides the comparison diagram structure for commutativity verification
+- urn:math:contract:Morphism:v0.1.0 serves as Defines the comparison morphism phi
+- urn:math:contract:Category:v0.1.0 serves as Provides the ambient category
+negative_tests:
+- Source or target object does not resolve
+- Comparison morphism has wrong domain or codomain
+- Computed defect is negative
+- Defect is misrepresented (anti-laundering violation)
+doctrine:
+  summary: 'A ComparisonEnvelope packages the comparison between two mathematical structures (authority systems, representations, or completions) into a single envelope containing: the source and target objects, the comparison morphism between them, the diagram defect measuring failure of exact commutativity, and the monodromy data tracking path-dependence. The envelope provides a complete record of how two structures relate, including any residual or defect that prevents perfect equivalence.'
+  non_role:
+  - This contract does not decide whether a comparison is 'good enough'
+  - This contract does not emit policy decisions about authority transfer
+  - This contract does not handle more than two objects at once
+  - This contract does not produce certificates
+wip:
+- Should the envelope track partial inverses for near-isomorphism comparisons?
+- How does the envelope interact with the CODA-OR comparison tower?
+- Should defect be a scalar or a more structured object (e.g., a cohomology class)?
+- This is the core data structure for CODA-OR comparison operations
+- 'Anti-laundering is critical: the envelope must not hide or minimize defects'
+- Monodromy data may need to be a groupoid-valued invariant for complex comparisons

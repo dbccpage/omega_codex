@@ -1,0 +1,31 @@
+{
+  "original_file": "solve_d573a4a4.prompt",
+  "composted_at": "2026-03-07T01:32:33.120301+00:00",
+  "run_id": "d573a4a4-43df-47ab-9087-d0554929fd43",
+  "fingerprint": "181e6efaec4e306f",
+  "failure_categories": [
+    "parse_error"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "**SYSTEM RESPONSE**\n\n{\"verdict\":\"COMPOSTED\",\"epistemic_value\":0.0,\"quality\":2.0,\"reason\":\"The proof lacks a clear mathematical justification for the Taylor series expansion of sin(x) about x=0. The im",
+    "failure_modes": [
+      "parse_error"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.690673868600039,
+    "coherence": 0.8644688644688645,
+    "decidability": 0.309326131399961,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 1.0,
+    "entropy_bits": 0.0,
+    "l1_coherence": 0.0
+  }
+}

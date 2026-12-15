@@ -1,0 +1,76 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:inclusion:v0.1.0
+title: Inclusion
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: linear_operator
+  symbol: 'i: W ↪ V'
+  ascii_symbol: inclusion
+  notation: 'i: W ↪ V'
+  domain:
+  - 'domain: finite_vector_space'
+  - 'codomain: finite_vector_space'
+  - 'matrix: finite_dimensional_matrix'
+  codomain:
+    description: 'A finite injective linear map i: W -> V where W is the domain (subspace or component) and V is the codomain (ambient space).
+
+      '
+requirements:
+  required_structures:
+  - Domain and codomain vector spaces must be valid and compatible
+  - Domain and codomain must be over the same field
+  - Matrix dimensions must match domain and codomain dimensions
+  - Matrix must be injective (kernel is trivial)
+  - If image subspace is declared, it must equal the actual image
+  - All structural hashes must be valid and consistent
+laws:
+- i(αu + βv) = αi(u) + βi(v) for all scalars α, β and vectors u, v ∈ W
+- i(u) = i(v) implies u = v (kernel is trivial)
+- Domain and codomain vector spaces are over the same field
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Same matrix and basis order must reproduce identical vector hash
+relationships:
+- urn:math:contract:VectorSpace:v1.0.0 serves as Domain and codomain are vector spaces
+- urn:math:contract:Field:v1.0.0 serves as Underlying field for vector spaces
+- urn:math:contract:Basis:v1.0.0 serves as Basis representation for domain and codomain
+- urn:math:contract:Matrix:v1.0.0 serves as Matrix representation of linear map
+negative_tests:
+- Matrix dimensions don't match domain/codomain dimensions
+- Matrix with non-trivial kernel
+- Domain and codomain over different fields
+- Image subspace claim without equality witness
+- Artifact claiming authority or admissibility
+doctrine:
+  summary: 'Inclusion is a finite injective linear map i: W -> V witnessing that a declared subspace or component carrier embeds in an ambient vector space. Inclusions provide the dual operation to projections and are used for subspace membership, direct-sum injections, kernels, images, chain subgroup embeddings, and local-to-global constructions.'
+  non_role:
+  - Classify admissibility or emit policy decisions
+  - Emit certificates or produce customer-facing claims
+  - Terminalize or confer authority
+wip:
+- Decide whether inclusion is a specialization of LinearMap or separate artifact
+- Define split inclusion with paired Projection in a separate contract
+- Current implementation treats inclusion as standalone operator
+- 'Future: consider relationship with LinearMap contract for code reuse'
+- Split inclusions (with paired projections) may need additional contract

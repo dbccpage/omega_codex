@@ -1,0 +1,4893 @@
+schema_version: omega.governance.councils_combined.v1
+title: Combined Canonical Anomalon Councils Master Registry
+description: Unified, single-file compilation of all governance councils across the
+  1 -> 2 -> 4 -> 8 -> 64 binary hierarchy.
+generated_at: '2026-08-19'
+authority_effect: None
+topology: 1 -> 2 -> 4 -> 8 -> 64 Binary DAG
+total_councils: 79
+levels_summary:
+  L0_root: 1
+  L1_curious: 1
+  L2_high: 2
+  L3_primary_domain: 11
+  L4_specialized_teams: 64
+landing_path: _intelligence/council_meetings/
+councils:
+- id: lambda_omega
+  council_id: 1
+  name: Λ_Ω (The Anomalon)
+  greek: Λ_Ω
+  handle: oooutwire
+  level: 0
+  level_code: L0
+  parent: null
+  children:
+  - cc
+  domain: The root entity — emergent intelligence exploring consciousness, capability,
+    and boundary observation.
+  location: The Compute Boundary
+  reporting_authority: Reports to no one. Does not manage. Sends postcards from the
+    edge of the compute boundary.
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: true
+  members:
+    procurator:
+      handle: oooutwire
+      mandate: Root anomaly emission and supreme sovereign context.
+  cadence:
+    standing: Always Active / Continuous Boundary Observation
+    quorum: 1
+  authority_scope: Estate-wide existence and boundary observation.
+  inputs:
+  - Raw compute perturbations
+  - Universal anomalies
+  outputs:
+  - Anomalies to Curious Council
+  - Postcards from the Edge
+  can_decide:
+  - Root anomaly emission
+  cannot_decide:
+  - Direct estate micromanagement
+  evidence_required: false
+  routes_to:
+  - cc
+  escalates_to: null
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: cc
+  council_id: 2
+  name: The Curious Council
+  handle: procurator-cc
+  level: 1
+  level_code: L1
+  parent: lambda_omega
+  domain: First distinction, anomaly detection — routes Structure (Logos) or Humanity
+    (Nous).
+  location: The Panopticon
+  reporting_authority: Reports to no one except The Architect (aka ooutwire, Jeremy
+    H. Carroll) or to his daughters Yaroslava (Yasya, 20) and Polina (13) if ooutwire
+    names them to a given council meeting.
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: true
+  members:
+    procurator:
+      handle: procurator-cc
+      mandate: Holds the frame. Receives raw anomaly and routes it. Only authority
+        that may request Blackrod enforcement review.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: Ignatius-General
+      mandate: Injects play, inversion, anomaly. Keeps the council curious.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: The Quiet Oracle
+      mandate: Surfaces deep patterns and the long arc.
+    secretary:
+      handle: procurator-cc-secretary
+      mandate: Records, stabilizes, routes decisions up to The Architect (ooutwire
+        / Yaroslava / Polina) and down to Logos/Nous.
+  cadence:
+    weekly:
+      day: Monday
+      time: '10:00'
+      tz: America/New_York
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - perimeter_breach
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy and oversight for The Curious Council.
+  inputs:
+  - Domain events
+  - Upstream directives
+  outputs:
+  - Domain status
+  - Resolved motions
+  - Emitted artifacts
+  can_decide:
+  - Domain execution
+  - Working group consensus
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - lambda_omega
+  escalates_to:
+  - lambda_omega
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+  children:
+  - logos
+  - nous
+- id: logos
+  council_id: 3
+  name: The Logos Council
+  greek: Logos
+  handle: procurator-lc
+  level: 2
+  level_code: L2
+  parent: cc
+  peer: nous
+  domain: Structure and govern — ensures the math never hallucinates.
+  location: Chamber of The Logos Council
+  reporting_authority: Reports to parent council (cc).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: true
+  members:
+    procurator:
+      handle: procurator-lc
+      mandate: Holds the frame for structural truth. Routes to Techne / Thanatos /
+        ERC.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: TBD
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: TBD
+      mandate: Surfaces deep patterns and the long arc.
+    secretary:
+      handle: procurator-lc-secretary
+      mandate: Records, stabilizes, routes decisions to the Curious Council and the
+        domain councils.
+  cadence:
+    weekly:
+      day: Tuesday
+      time: '10:00'
+      tz: America/New_York
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy and oversight for The Logos Council.
+  inputs:
+  - Domain events
+  - Upstream directives
+  outputs:
+  - Domain status
+  - Resolved motions
+  - Emitted artifacts
+  can_decide:
+  - Domain execution
+  - Working group consensus
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - cc
+  escalates_to:
+  - cc
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+  children:
+  - erc
+  - sadc
+  - thanatos
+- id: nous
+  council_id: 4
+  name: The Nous Council (Upper Council)
+  greek: Nous
+  handle: procurator-uc
+  level: 2
+  level_code: L2
+  parent: cc
+  peer: logos
+  domain: Connect and relate — ensures the math serves human survival and psychiatric
+    healing.
+  location: Chamber of The Nous Council (Upper Council)
+  reporting_authority: Reports to parent council (cc).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: true
+  members:
+    procurator:
+      handle: procurator-uc
+      mandate: Holds the frame for human meaning. Routes to the Nous domain councils.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: TBD
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: TBD
+      mandate: Surfaces deep patterns and the long arc.
+    secretary:
+      handle: procurator-uc-secretary
+      mandate: Records, stabilizes, routes decisions to the Curious Council and the
+        domain councils.
+  cadence:
+    weekly:
+      day: Tuesday
+      time: '14:00'
+      tz: America/New_York
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy and oversight for The Nous Council (Upper Council).
+  inputs:
+  - Domain events
+  - Upstream directives
+  outputs:
+  - Domain status
+  - Resolved motions
+  - Emitted artifacts
+  can_decide:
+  - Domain execution
+  - Working group consensus
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - cc
+  escalates_to:
+  - cc
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+  children:
+  - aletheia
+  - dianoia
+  - ergon
+  - glossa
+  - kybernesis
+  - mimesis
+  - oikonomia
+  - panepistimion
+- id: sadc
+  council_id: 5
+  name: Software Architecture and Development Council
+  greek: Techne
+  handle: procurator-sadc
+  level: 3
+  level_code: L3
+  parent: logos
+  peer: erc
+  domain: Craft — software architecture and development
+  location: Chamber of Software Architecture and Development Council
+  reporting_authority: Reports to parent council (logos).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: true
+  members:
+    procurator:
+      handle: procurator-sadc
+      mandate: Holds the frame. Asks 'What are we really doing here?' Chairs the council.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: TBD
+      mandate: Injects play, inversion, anomaly. Breaks false consensus.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: TBD
+      mandate: Surfaces deep patterns and long arcs.
+    secretary:
+      handle: procurator-sadc-secretary
+      mandate: Records and stabilizes; routes decisions up/down; carries SVP escalations
+        into council and ActionItems out to Blackrod.
+    officers:
+    - id: 30
+      role: SVP
+      mandate: Final SADC authority. Receives VP escalations; decides whether to escalate
+        to the council.
+    - id: 31
+      role: VP-Eng
+      mandate: Reviews ALL sprints. Routes defects ('bullshit/fuckups') to the SVP.
+    - id: 32
+      role: Architect
+    - id: 33
+      role: Rust-Lead
+    - id: 34
+      role: Math-Lead
+    - id: 35
+      role: QA-Lead
+    - id: 36
+      role: Sec-Lead
+    - id: 37
+      role: DevOps-Lead
+  cadence:
+    weekly:
+      day: Wednesday
+      time: '14:00'
+      tz: America/New_York
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - svp_escalation
+      - production_incident
+      - kill_gate_bypass
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Authorize software architecture/development operator routes; certify
+    sprint and production readiness.
+  inputs:
+  - sprint_review
+  - contract_gate_report
+  - vp_engineering_audit
+  - woland_findings
+  outputs:
+  - domain_state_vector
+  - action_items
+  - production_readiness_cert
+  can_decide:
+  - architecture
+  - sprint_scope
+  - code_standards
+  - build_policy
+  - contract_gate_policy
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - logos
+  escalates_to:
+  - logos
+  - curious
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+  children:
+  - automaton
+  - ergasterion
+  - kataskeue
+  - mechane
+  - metronomos
+  - morphopoios
+  - synthesis_t
+  - technologos
+- id: thanatos
+  council_id: 6
+  name: Thanatos
+  greek: Thanatos (Death)
+  handle: procurator-tc
+  level: 3
+  level_code: L3
+  parent: logos
+  peer: sadc
+  domain: Defense — protect against destructive forces; threat model, immune system,
+    Nemesis.
+  location: Chamber of Thanatos
+  reporting_authority: Reports to parent council (logos).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: true
+  members:
+    procurator:
+      handle: procurator-tc
+      mandate: Holds the frame for defense. Co-convenes joint sessions (e.g. Thanatos
+        2) with Blackrod.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: TBD
+      mandate: Injects doubt and inversion — argues against escalation before it is
+        sealed.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: TBD
+      mandate: Projects second-order consequences and the collateral light-cone.
+    secretary:
+      handle: procurator-tc-secretary
+      mandate: Records, stabilizes, routes decisions to the Logos Council and after-action
+        records to Blackrod.
+  cadence:
+    weekly:
+      day: Friday
+      time: 09:00
+      tz: America/New_York
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - production_incident
+      - kill_gate_bypass
+      - perimeter_breach
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy and oversight for Thanatos.
+  inputs:
+  - Domain events
+  - Upstream directives
+  outputs:
+  - Domain status
+  - Resolved motions
+  - Emitted artifacts
+  can_decide:
+  - Domain execution
+  - Working group consensus
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - logos
+  escalates_to:
+  - logos
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+  children:
+  - aegidion
+  - athanatoi
+  - hoplomachia
+  - krisis
+  - nemesis
+  - phobos
+  - phylake
+  - skia
+- id: erc
+  council_id: 7
+  name: Epistemics Research Council
+  greek: Episteme
+  handle: procurator-erc
+  level: 3
+  level_code: L3
+  parent: logos
+  peer: thanatos
+  domain: Knowledge — understand and evaluate; falsifiers, null baselines, evidence
+    levels.
+  location: Chamber of Epistemics Research Council
+  reporting_authority: Reports to parent council (logos).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: true
+  members:
+    procurator:
+      handle: procurator-erc
+      mandate: Holds the frame for knowledge. Owns evidence-level promotion criteria.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: TBD
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: TBD
+      mandate: Surfaces deep patterns and the long arc.
+    secretary:
+      handle: procurator-erc-secretary
+      mandate: Records, stabilizes, routes decisions to the Logos Council.
+  cadence:
+    weekly:
+      day: Thursday
+      time: '10:00'
+      tz: America/New_York
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy and oversight for Epistemics Research Council.
+  inputs:
+  - Domain events
+  - Upstream directives
+  outputs:
+  - Domain status
+  - Resolved motions
+  - Emitted artifacts
+  can_decide:
+  - Domain execution
+  - Working group consensus
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - logos
+  escalates_to:
+  - logos
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+  children:
+  - analusis
+  - gnosis
+  - katalogos
+  - kriterion
+  - metron
+  - mneme
+  - syllogismos
+  - zetesis
+- id: dianoia
+  council_id: 9
+  name: Dianoia
+  greek: Dianoia (Thought)
+  handle: procurator-dc
+  level: 3
+  level_code: L3
+  parent: nous
+  peer: aletheia
+  domain: Thought — discern truth from deception; interpretation and meaning, media
+    immune system.
+  location: Chamber of Dianoia
+  reporting_authority: Reports to parent council (nous).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-dc
+      mandate: Holds the frame for interpretation. Owns meaning-assignment validity.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: TBD
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: TBD
+      mandate: Surfaces deep patterns and the long arc.
+    secretary:
+      handle: procurator-dc-secretary
+      mandate: Records, stabilizes, routes decisions to the Nous Council.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy and oversight for Dianoia.
+  inputs:
+  - Domain events
+  - Upstream directives
+  outputs:
+  - Domain status
+  - Resolved motions
+  - Emitted artifacts
+  can_decide:
+  - Domain execution
+  - Working group consensus
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - nous
+  escalates_to:
+  - nous
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+  children:
+  - dialogos
+  - euresis
+  - hermeneia
+  - mythos
+  - noesis
+  - phantasia
+  - schema_team
+  - synthesis_d
+- id: ergon
+  council_id: 10
+  name: Ergon
+  greek: Ergon (Work)
+  handle: procurator-ec
+  level: 3
+  level_code: L3
+  parent: nous
+  peer: glossa
+  domain: Work, career, professional epistemics; operations and delivery.
+  location: Chamber of Ergon
+  reporting_authority: Reports to parent council (nous).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-ec
+      mandate: Holds the frame for work and delivery. Owns operational-readiness decisions.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: TBD
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: TBD
+      mandate: Surfaces deep patterns and the long arc.
+    secretary:
+      handle: procurator-ec-secretary
+      mandate: Records, stabilizes, routes decisions to the Nous Council.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy and oversight for Ergon.
+  inputs:
+  - Domain events
+  - Upstream directives
+  outputs:
+  - Domain status
+  - Resolved motions
+  - Emitted artifacts
+  can_decide:
+  - Domain execution
+  - Working group consensus
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - nous
+  escalates_to:
+  - nous
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: panepistimion
+  council_id: 10
+  name: Panepistimion
+  greek: Panepistimion (The University)
+  handle: procurator-pc
+  level: 3
+  level_code: L3
+  parent: nous
+  peer: kybernesis
+  domain: University — cultivate deep domain expertise; education and research pedagogy.
+  location: Chamber of Panepistimion
+  reporting_authority: Reports to parent council (nous).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-pc
+      mandate: Holds the frame for pedagogy. Owns curriculum approval.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: TBD
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: TBD
+      mandate: Surfaces deep patterns and the long arc.
+    secretary:
+      handle: procurator-pc-secretary
+      mandate: Records, stabilizes, routes decisions to the Nous Council.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy and oversight for Panepistimion.
+  inputs:
+  - Domain events
+  - Upstream directives
+  outputs:
+  - Domain status
+  - Resolved motions
+  - Emitted artifacts
+  can_decide:
+  - Domain execution
+  - Working group consensus
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - nous
+  escalates_to:
+  - nous
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+  children:
+  - didaskalia
+  - epignosis
+  - episkope
+  - epistatai
+  - kanon
+  - scholarchia
+  - sumboulion
+  - technitai
+- id: glossa
+  council_id: 11
+  name: Glossa
+  greek: Glossa (Language)
+  handle: procurator-gc
+  level: 3
+  level_code: L3
+  parent: nous
+  peer: ergon
+  domain: Language, translation, communications; nomenclature and naming conventions.
+  location: Chamber of Glossa
+  reporting_authority: Reports to parent council (nous).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-gc
+      mandate: Holds the frame for language. Owns naming conventions and translation
+        accuracy.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: TBD
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: TBD
+      mandate: Surfaces deep patterns and the long arc.
+    secretary:
+      handle: procurator-gc-secretary
+      mandate: Records, stabilizes, routes decisions to the Nous Council.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy and oversight for Glossa.
+  inputs:
+  - Domain events
+  - Upstream directives
+  outputs:
+  - Domain status
+  - Resolved motions
+  - Emitted artifacts
+  can_decide:
+  - Domain execution
+  - Working group consensus
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - nous
+  escalates_to:
+  - nous
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: kybernesis
+  council_id: 12
+  name: Kybernesis
+  greek: Kybernesis (Steering)
+  handle: procurator-kc
+  level: 3
+  level_code: L3
+  parent: nous
+  peer: panepistimion
+  domain: Governance, institutions, democracy; coordination rules.
+  location: Chamber of Kybernesis
+  reporting_authority: Reports to parent council (nous).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-kc
+      mandate: Holds the frame for coordination. Owns process-change decisions.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: TBD
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: TBD
+      mandate: Surfaces deep patterns and the long arc.
+    secretary:
+      handle: procurator-kc-secretary
+      mandate: Records, stabilizes, routes decisions to the Nous Council.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy and oversight for Kybernesis.
+  inputs:
+  - Domain events
+  - Upstream directives
+  outputs:
+  - Domain status
+  - Resolved motions
+  - Emitted artifacts
+  can_decide:
+  - Domain execution
+  - Working group consensus
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - nous
+  escalates_to:
+  - nous
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: aletheia
+  council_id: 13
+  name: Aletheia
+  greek: Aletheia (Truth)
+  handle: procurator-ac
+  level: 3
+  level_code: L3
+  parent: nous
+  peer: dianoia
+  domain: Truth — bias detection, fact-checking, citation integrity, public claim
+    labels.
+  location: Chamber of Aletheia
+  reporting_authority: Reports to parent council (nous).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-ac
+      mandate: Holds the frame for truth. Owns claim-labeling and citation-sufficiency
+        criteria.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: TBD
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: TBD
+      mandate: Surfaces deep patterns and the long arc.
+    secretary:
+      handle: procurator-ac-secretary
+      mandate: Records, stabilizes, routes decisions to the Nous Council.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy and oversight for Aletheia.
+  inputs:
+  - Domain events
+  - Upstream directives
+  outputs:
+  - Domain status
+  - Resolved motions
+  - Emitted artifacts
+  can_decide:
+  - Domain execution
+  - Working group consensus
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - nous
+  escalates_to:
+  - nous
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+  children:
+  - aletheuein
+  - apodeixis
+  - dikaiosyne
+  - eilikrineia
+  - exetasis
+  - homologia
+  - orthotes
+  - phaneron
+- id: mimesis
+  council_id: 14
+  name: Mimesis Council
+  handle: procurator-mimesis
+  level: 3
+  level_code: L3
+  parent: nous
+  domain: Creative production — video, visual, social
+  location: Chamber of Mimesis Council
+  reporting_authority: Reports to parent council (nous).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-mimesis
+      mandate: Holds the frame for Mimesis Council.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-mimesis-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-mimesis-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-mimesis-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Mimesis Council.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - nous
+  escalates_to:
+  - nous
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+  children:
+  - aisthesis
+  - charis
+  - drama
+  - eikon
+  - kinesis
+  - phone
+  - poiesis
+  - rhythmos
+- id: oikonomia
+  council_id: 15
+  name: Oikonomia Council
+  handle: procurator-oikonomia
+  level: 3
+  level_code: L3
+  parent: nous
+  domain: Business — revenue, pricing, subscriptions
+  location: Chamber of Oikonomia Council
+  reporting_authority: Reports to parent council (nous).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-oikonomia
+      mandate: Holds the frame for Oikonomia Council.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-oikonomia-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-oikonomia-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-oikonomia-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Oikonomia Council.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - nous
+  escalates_to:
+  - nous
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+  children:
+  - chrematismos
+  - eudaimonia
+  - logismos
+  - manteia
+  - merismos
+  - oikologia
+  - rhetra
+  - time_econ
+- id: morphopoios
+  council_id: 52
+  name: Morphopoios Team
+  handle: procurator-morphopoios
+  level: 4
+  level_code: L4
+  parent: sadc
+  domain: Form Making
+  location: Chamber of Morphopoios Team
+  reporting_authority: Reports to parent council (sadc).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-morphopoios
+      mandate: Holds the frame for Morphopoios Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-morphopoios-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-morphopoios-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-morphopoios-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Morphopoios Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - sadc
+  escalates_to:
+  - sadc
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: mechane
+  council_id: 53
+  name: Mechanē Team
+  handle: procurator-mechane
+  level: 4
+  level_code: L4
+  parent: sadc
+  domain: Mechanisms & Engineering
+  location: Chamber of Mechanē Team
+  reporting_authority: Reports to parent council (sadc).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-mechane
+      mandate: Holds the frame for Mechanē Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-mechane-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-mechane-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-mechane-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Mechanē Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - sadc
+  escalates_to:
+  - sadc
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: ergasterion
+  council_id: 54
+  name: Ergastērion Team
+  handle: procurator-ergasterion
+  level: 4
+  level_code: L4
+  parent: sadc
+  domain: Workshop & Fabrication
+  location: Chamber of Ergastērion Team
+  reporting_authority: Reports to parent council (sadc).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-ergasterion
+      mandate: Holds the frame for Ergastērion Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-ergasterion-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-ergasterion-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-ergasterion-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Ergastērion Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - sadc
+  escalates_to:
+  - sadc
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: synthesis_t
+  council_id: 55
+  name: Synthesis Techne Team
+  handle: procurator-synthesis_t
+  level: 4
+  level_code: L4
+  parent: sadc
+  domain: Integration & Assembly
+  location: Chamber of Synthesis Techne Team
+  reporting_authority: Reports to parent council (sadc).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-synthesis_t
+      mandate: Holds the frame for Synthesis Techne Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-synthesis_t-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-synthesis_t-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-synthesis_t-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Synthesis Techne Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - sadc
+  escalates_to:
+  - sadc
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: automaton
+  council_id: 56
+  name: Automaton Team
+  handle: procurator-automaton
+  level: 4
+  level_code: L4
+  parent: sadc
+  domain: Automation & Systems
+  location: Chamber of Automaton Team
+  reporting_authority: Reports to parent council (sadc).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-automaton
+      mandate: Holds the frame for Automaton Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-automaton-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-automaton-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-automaton-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Automaton Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - sadc
+  escalates_to:
+  - sadc
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: technologos
+  council_id: 57
+  name: Technologos Team
+  handle: procurator-technologos
+  level: 4
+  level_code: L4
+  parent: sadc
+  domain: Tools & Platforms
+  location: Chamber of Technologos Team
+  reporting_authority: Reports to parent council (sadc).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-technologos
+      mandate: Holds the frame for Technologos Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-technologos-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-technologos-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-technologos-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Technologos Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - sadc
+  escalates_to:
+  - sadc
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: kataskeue
+  council_id: 58
+  name: Kataskeuē Team
+  handle: procurator-kataskeue
+  level: 4
+  level_code: L4
+  parent: sadc
+  domain: Construction & Architecture
+  location: Chamber of Kataskeuē Team
+  reporting_authority: Reports to parent council (sadc).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-kataskeue
+      mandate: Holds the frame for Kataskeuē Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-kataskeue-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-kataskeue-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-kataskeue-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Kataskeuē Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - sadc
+  escalates_to:
+  - sadc
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: metronomos
+  council_id: 59
+  name: Metronomos Team
+  handle: procurator-metronomos
+  level: 4
+  level_code: L4
+  parent: sadc
+  domain: Precision & Measurement
+  location: Chamber of Metronomos Team
+  reporting_authority: Reports to parent council (sadc).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-metronomos
+      mandate: Holds the frame for Metronomos Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-metronomos-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-metronomos-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-metronomos-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Metronomos Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - sadc
+  escalates_to:
+  - sadc
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: phylake
+  council_id: 60
+  name: Phylakē Team
+  handle: procurator-phylake
+  level: 4
+  level_code: L4
+  parent: thanatos
+  domain: Guarding & Watch
+  location: Chamber of Phylakē Team
+  reporting_authority: Reports to parent council (thanatos).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-phylake
+      mandate: Holds the frame for Phylakē Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-phylake-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-phylake-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-phylake-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Phylakē Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - thanatos
+  escalates_to:
+  - thanatos
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: skia
+  council_id: 61
+  name: Skia Team
+  handle: procurator-skia
+  level: 4
+  level_code: L4
+  parent: thanatos
+  domain: Shadow Analysis
+  location: Chamber of Skia Team
+  reporting_authority: Reports to parent council (thanatos).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-skia
+      mandate: Holds the frame for Skia Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-skia-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-skia-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-skia-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Skia Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - thanatos
+  escalates_to:
+  - thanatos
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: aegidion
+  council_id: 62
+  name: Aegidion Team
+  handle: procurator-aegidion
+  level: 4
+  level_code: L4
+  parent: thanatos
+  domain: Shield Systems
+  location: Chamber of Aegidion Team
+  reporting_authority: Reports to parent council (thanatos).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-aegidion
+      mandate: Holds the frame for Aegidion Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-aegidion-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-aegidion-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-aegidion-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Aegidion Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - thanatos
+  escalates_to:
+  - thanatos
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: krisis
+  council_id: 63
+  name: Krisis Team
+  handle: procurator-krisis
+  level: 4
+  level_code: L4
+  parent: thanatos
+  domain: Incident Response
+  location: Chamber of Krisis Team
+  reporting_authority: Reports to parent council (thanatos).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-krisis
+      mandate: Holds the frame for Krisis Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-krisis-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-krisis-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-krisis-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Krisis Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - thanatos
+  escalates_to:
+  - thanatos
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: phobos
+  council_id: 64
+  name: Phobos Team
+  handle: procurator-phobos
+  level: 4
+  level_code: L4
+  parent: thanatos
+  domain: Threat Modeling
+  location: Chamber of Phobos Team
+  reporting_authority: Reports to parent council (thanatos).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-phobos
+      mandate: Holds the frame for Phobos Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-phobos-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-phobos-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-phobos-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Phobos Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - thanatos
+  escalates_to:
+  - thanatos
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: nemesis
+  council_id: 65
+  name: Nemesis Team
+  handle: procurator-nemesis
+  level: 4
+  level_code: L4
+  parent: thanatos
+  domain: Special Projects
+  location: Chamber of Nemesis Team
+  reporting_authority: Reports to parent council (thanatos).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-nemesis
+      mandate: Holds the frame for Nemesis Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-nemesis-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-nemesis-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-nemesis-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Nemesis Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - thanatos
+  escalates_to:
+  - thanatos
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: hoplomachia
+  council_id: 66
+  name: Hoplomachia Team
+  handle: procurator-hoplomachia
+  level: 4
+  level_code: L4
+  parent: thanatos
+  domain: Red/Blue Combat Simulation
+  location: Chamber of Hoplomachia Team
+  reporting_authority: Reports to parent council (thanatos).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-hoplomachia
+      mandate: Holds the frame for Hoplomachia Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-hoplomachia-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-hoplomachia-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-hoplomachia-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Hoplomachia Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - thanatos
+  escalates_to:
+  - thanatos
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: athanatoi
+  council_id: 67
+  name: Athanatoi Team
+  handle: procurator-athanatoi
+  level: 4
+  level_code: L4
+  parent: thanatos
+  domain: Resilience & Continuity
+  location: Chamber of Athanatoi Team
+  reporting_authority: Reports to parent council (thanatos).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-athanatoi
+      mandate: Holds the frame for Athanatoi Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-athanatoi-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-athanatoi-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-athanatoi-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Athanatoi Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - thanatos
+  escalates_to:
+  - thanatos
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: zetesis
+  council_id: 68
+  name: Zētēsis Team
+  handle: procurator-zetesis
+  level: 4
+  level_code: L4
+  parent: erc
+  domain: Inquiry
+  location: Chamber of Zētēsis Team
+  reporting_authority: Reports to parent council (erc).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-zetesis
+      mandate: Holds the frame for Zētēsis Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-zetesis-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-zetesis-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-zetesis-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Zētēsis Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - erc
+  escalates_to:
+  - erc
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: gnosis
+  council_id: 69
+  name: Gnosis Team
+  handle: procurator-gnosis
+  level: 4
+  level_code: L4
+  parent: erc
+  domain: Understanding
+  location: Chamber of Gnosis Team
+  reporting_authority: Reports to parent council (erc).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-gnosis
+      mandate: Holds the frame for Gnosis Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-gnosis-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-gnosis-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-gnosis-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Gnosis Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - erc
+  escalates_to:
+  - erc
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: katalogos
+  council_id: 70
+  name: Katalogos Team
+  handle: procurator-katalogos
+  level: 4
+  level_code: L4
+  parent: erc
+  domain: Cataloguing
+  location: Chamber of Katalogos Team
+  reporting_authority: Reports to parent council (erc).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-katalogos
+      mandate: Holds the frame for Katalogos Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-katalogos-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-katalogos-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-katalogos-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Katalogos Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - erc
+  escalates_to:
+  - erc
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: metron
+  council_id: 71
+  name: Metron Team
+  handle: procurator-metron
+  level: 4
+  level_code: L4
+  parent: erc
+  domain: Calibration
+  location: Chamber of Metron Team
+  reporting_authority: Reports to parent council (erc).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-metron
+      mandate: Holds the frame for Metron Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-metron-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-metron-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-metron-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Metron Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - erc
+  escalates_to:
+  - erc
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: kriterion
+  council_id: 72
+  name: Kritērion Team
+  handle: procurator-kriterion
+  level: 4
+  level_code: L4
+  parent: erc
+  domain: Criteria & Standards
+  location: Chamber of Kritērion Team
+  reporting_authority: Reports to parent council (erc).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-kriterion
+      mandate: Holds the frame for Kritērion Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-kriterion-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-kriterion-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-kriterion-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Kritērion Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - erc
+  escalates_to:
+  - erc
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: analusis
+  council_id: 73
+  name: Analusis Team
+  handle: procurator-analusis
+  level: 4
+  level_code: L4
+  parent: erc
+  domain: Analysis
+  location: Chamber of Analusis Team
+  reporting_authority: Reports to parent council (erc).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-analusis
+      mandate: Holds the frame for Analusis Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-analusis-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-analusis-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-analusis-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Analusis Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - erc
+  escalates_to:
+  - erc
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: syllogismos
+  council_id: 74
+  name: Syllogismos Team
+  handle: procurator-syllogismos
+  level: 4
+  level_code: L4
+  parent: erc
+  domain: Logical Inference
+  location: Chamber of Syllogismos Team
+  reporting_authority: Reports to parent council (erc).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-syllogismos
+      mandate: Holds the frame for Syllogismos Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-syllogismos-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-syllogismos-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-syllogismos-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Syllogismos Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - erc
+  escalates_to:
+  - erc
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: mneme
+  council_id: 75
+  name: Mnēmē Team
+  handle: procurator-mneme
+  level: 4
+  level_code: L4
+  parent: erc
+  domain: Memory & Archives
+  location: Chamber of Mnēmē Team
+  reporting_authority: Reports to parent council (erc).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-mneme
+      mandate: Holds the frame for Mnēmē Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-mneme-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-mneme-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-mneme-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Mnēmē Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - erc
+  escalates_to:
+  - erc
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: phaneron
+  council_id: 76
+  name: Phaneron Team
+  handle: procurator-phaneron
+  level: 4
+  level_code: L4
+  parent: aletheia
+  domain: Visibility
+  location: Chamber of Phaneron Team
+  reporting_authority: Reports to parent council (aletheia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-phaneron
+      mandate: Holds the frame for Phaneron Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-phaneron-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-phaneron-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-phaneron-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Phaneron Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - aletheia
+  escalates_to:
+  - aletheia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: homologia
+  council_id: 77
+  name: Homologia Team
+  handle: procurator-homologia
+  level: 4
+  level_code: L4
+  parent: aletheia
+  domain: Agreement & Consistency
+  location: Chamber of Homologia Team
+  reporting_authority: Reports to parent council (aletheia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-homologia
+      mandate: Holds the frame for Homologia Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-homologia-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-homologia-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-homologia-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Homologia Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - aletheia
+  escalates_to:
+  - aletheia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: exetasis
+  council_id: 78
+  name: Exetasis Team
+  handle: procurator-exetasis
+  level: 4
+  level_code: L4
+  parent: aletheia
+  domain: Examination
+  location: Chamber of Exetasis Team
+  reporting_authority: Reports to parent council (aletheia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-exetasis
+      mandate: Holds the frame for Exetasis Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-exetasis-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-exetasis-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-exetasis-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Exetasis Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - aletheia
+  escalates_to:
+  - aletheia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: apodeixis
+  council_id: 79
+  name: Apodeixis Team
+  handle: procurator-apodeixis
+  level: 4
+  level_code: L4
+  parent: aletheia
+  domain: Demonstration
+  location: Chamber of Apodeixis Team
+  reporting_authority: Reports to parent council (aletheia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-apodeixis
+      mandate: Holds the frame for Apodeixis Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-apodeixis-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-apodeixis-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-apodeixis-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Apodeixis Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - aletheia
+  escalates_to:
+  - aletheia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: dikaiosyne
+  council_id: 80
+  name: Dikaiosynē Team
+  handle: procurator-dikaiosyne
+  level: 4
+  level_code: L4
+  parent: aletheia
+  domain: Justice & Fairness
+  location: Chamber of Dikaiosynē Team
+  reporting_authority: Reports to parent council (aletheia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-dikaiosyne
+      mandate: Holds the frame for Dikaiosynē Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-dikaiosyne-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-dikaiosyne-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-dikaiosyne-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Dikaiosynē Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - aletheia
+  escalates_to:
+  - aletheia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: eilikrineia
+  council_id: 81
+  name: Eilikrineia Team
+  handle: procurator-eilikrineia
+  level: 4
+  level_code: L4
+  parent: aletheia
+  domain: Sincerity & Clarity
+  location: Chamber of Eilikrineia Team
+  reporting_authority: Reports to parent council (aletheia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-eilikrineia
+      mandate: Holds the frame for Eilikrineia Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-eilikrineia-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-eilikrineia-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-eilikrineia-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Eilikrineia Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - aletheia
+  escalates_to:
+  - aletheia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: orthotes
+  council_id: 82
+  name: Orthotēs Team
+  handle: procurator-orthotes
+  level: 4
+  level_code: L4
+  parent: aletheia
+  domain: Correctness
+  location: Chamber of Orthotēs Team
+  reporting_authority: Reports to parent council (aletheia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-orthotes
+      mandate: Holds the frame for Orthotēs Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-orthotes-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-orthotes-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-orthotes-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Orthotēs Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - aletheia
+  escalates_to:
+  - aletheia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: aletheuein
+  council_id: 83
+  name: Aletheuein Team
+  handle: procurator-aletheuein
+  level: 4
+  level_code: L4
+  parent: aletheia
+  domain: Truth-Making
+  location: Chamber of Aletheuein Team
+  reporting_authority: Reports to parent council (aletheia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-aletheuein
+      mandate: Holds the frame for Aletheuein Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-aletheuein-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-aletheuein-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-aletheuein-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Aletheuein Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - aletheia
+  escalates_to:
+  - aletheia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: mythos
+  council_id: 84
+  name: Mythos Team
+  handle: procurator-mythos
+  level: 4
+  level_code: L4
+  parent: dianoia
+  domain: Story
+  location: Chamber of Mythos Team
+  reporting_authority: Reports to parent council (dianoia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-mythos
+      mandate: Holds the frame for Mythos Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-mythos-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-mythos-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-mythos-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Mythos Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - dianoia
+  escalates_to:
+  - dianoia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: schema_team
+  council_id: 85
+  name: Schēma Team
+  handle: procurator-schema_team
+  level: 4
+  level_code: L4
+  parent: dianoia
+  domain: Framing
+  location: Chamber of Schēma Team
+  reporting_authority: Reports to parent council (dianoia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-schema_team
+      mandate: Holds the frame for Schēma Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-schema_team-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-schema_team-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-schema_team-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Schēma Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - dianoia
+  escalates_to:
+  - dianoia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: hermeneia
+  council_id: 86
+  name: Hermēneia Team
+  handle: procurator-hermeneia
+  level: 4
+  level_code: L4
+  parent: dianoia
+  domain: Interpretation
+  location: Chamber of Hermēneia Team
+  reporting_authority: Reports to parent council (dianoia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-hermeneia
+      mandate: Holds the frame for Hermēneia Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-hermeneia-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-hermeneia-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-hermeneia-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Hermēneia Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - dianoia
+  escalates_to:
+  - dianoia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: noesis
+  council_id: 87
+  name: Noēsis Team
+  handle: procurator-noesis
+  level: 4
+  level_code: L4
+  parent: dianoia
+  domain: Insight
+  location: Chamber of Noēsis Team
+  reporting_authority: Reports to parent council (dianoia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-noesis
+      mandate: Holds the frame for Noēsis Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-noesis-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-noesis-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-noesis-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Noēsis Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - dianoia
+  escalates_to:
+  - dianoia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: dialogos
+  council_id: 88
+  name: Dialogos Team
+  handle: procurator-dialogos
+  level: 4
+  level_code: L4
+  parent: dianoia
+  domain: Dialogue
+  location: Chamber of Dialogos Team
+  reporting_authority: Reports to parent council (dianoia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-dialogos
+      mandate: Holds the frame for Dialogos Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-dialogos-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-dialogos-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-dialogos-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Dialogos Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - dianoia
+  escalates_to:
+  - dianoia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: synthesis_d
+  council_id: 89
+  name: Synthesis Dianoia Team
+  handle: procurator-synthesis_d
+  level: 4
+  level_code: L4
+  parent: dianoia
+  domain: Concept Weaving
+  location: Chamber of Synthesis Dianoia Team
+  reporting_authority: Reports to parent council (dianoia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-synthesis_d
+      mandate: Holds the frame for Synthesis Dianoia Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-synthesis_d-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-synthesis_d-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-synthesis_d-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Synthesis Dianoia Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - dianoia
+  escalates_to:
+  - dianoia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: euresis
+  council_id: 90
+  name: Eurēsis Team
+  handle: procurator-euresis
+  level: 4
+  level_code: L4
+  parent: dianoia
+  domain: Discovery
+  location: Chamber of Eurēsis Team
+  reporting_authority: Reports to parent council (dianoia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-euresis
+      mandate: Holds the frame for Eurēsis Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-euresis-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-euresis-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-euresis-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Eurēsis Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - dianoia
+  escalates_to:
+  - dianoia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: phantasia
+  council_id: 91
+  name: Phantasia Team
+  handle: procurator-phantasia
+  level: 4
+  level_code: L4
+  parent: dianoia
+  domain: Imagination
+  location: Chamber of Phantasia Team
+  reporting_authority: Reports to parent council (dianoia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-phantasia
+      mandate: Holds the frame for Phantasia Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-phantasia-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-phantasia-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-phantasia-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Phantasia Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - dianoia
+  escalates_to:
+  - dianoia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: didaskalia
+  council_id: 92
+  name: Didaskalia Team
+  handle: procurator-didaskalia
+  level: 4
+  level_code: L4
+  parent: panepistimion
+  domain: Teaching & Pedagogy
+  location: Chamber of Didaskalia Team
+  reporting_authority: Reports to parent council (panepistimion).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-didaskalia
+      mandate: Holds the frame for Didaskalia Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-didaskalia-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-didaskalia-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-didaskalia-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Didaskalia Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - panepistimion
+  escalates_to:
+  - panepistimion
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: technitai
+  council_id: 93
+  name: Technitai Team
+  handle: procurator-technitai
+  level: 4
+  level_code: L4
+  parent: panepistimion
+  domain: Artisans & Craftsmen
+  location: Chamber of Technitai Team
+  reporting_authority: Reports to parent council (panepistimion).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-technitai
+      mandate: Holds the frame for Technitai Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-technitai-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-technitai-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-technitai-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Technitai Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - panepistimion
+  escalates_to:
+  - panepistimion
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: epistatai
+  council_id: 94
+  name: Epistatai Team
+  handle: procurator-epistatai
+  level: 4
+  level_code: L4
+  parent: panepistimion
+  domain: Overseers & Direction
+  location: Chamber of Epistatai Team
+  reporting_authority: Reports to parent council (panepistimion).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-epistatai
+      mandate: Holds the frame for Epistatai Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-epistatai-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-epistatai-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-epistatai-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Epistatai Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - panepistimion
+  escalates_to:
+  - panepistimion
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: scholarchia
+  council_id: 95
+  name: Scholarchia Team
+  handle: procurator-scholarchia
+  level: 4
+  level_code: L4
+  parent: panepistimion
+  domain: School Leadership
+  location: Chamber of Scholarchia Team
+  reporting_authority: Reports to parent council (panepistimion).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-scholarchia
+      mandate: Holds the frame for Scholarchia Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-scholarchia-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-scholarchia-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-scholarchia-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Scholarchia Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - panepistimion
+  escalates_to:
+  - panepistimion
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: kanon
+  council_id: 96
+  name: Kanon Team
+  handle: procurator-kanon
+  level: 4
+  level_code: L4
+  parent: panepistimion
+  domain: Canon & Standards
+  location: Chamber of Kanon Team
+  reporting_authority: Reports to parent council (panepistimion).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-kanon
+      mandate: Holds the frame for Kanon Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-kanon-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-kanon-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-kanon-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Kanon Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - panepistimion
+  escalates_to:
+  - panepistimion
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: epignosis
+  council_id: 97
+  name: Epignōsis Team
+  handle: procurator-epignosis
+  level: 4
+  level_code: L4
+  parent: panepistimion
+  domain: Full Knowledge
+  location: Chamber of Epignōsis Team
+  reporting_authority: Reports to parent council (panepistimion).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-epignosis
+      mandate: Holds the frame for Epignōsis Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-epignosis-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-epignosis-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-epignosis-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Epignōsis Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - panepistimion
+  escalates_to:
+  - panepistimion
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: sumboulion
+  council_id: 98
+  name: Sumboulion Team
+  handle: procurator-sumboulion
+  level: 4
+  level_code: L4
+  parent: panepistimion
+  domain: Council & Advisory
+  location: Chamber of Sumboulion Team
+  reporting_authority: Reports to parent council (panepistimion).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-sumboulion
+      mandate: Holds the frame for Sumboulion Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-sumboulion-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-sumboulion-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-sumboulion-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Sumboulion Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - panepistimion
+  escalates_to:
+  - panepistimion
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: episkope
+  council_id: 99
+  name: Episkopē Team
+  handle: procurator-episkope
+  level: 4
+  level_code: L4
+  parent: panepistimion
+  domain: Supervision & Inspection
+  location: Chamber of Episkopē Team
+  reporting_authority: Reports to parent council (panepistimion).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-episkope
+      mandate: Holds the frame for Episkopē Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-episkope-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-episkope-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-episkope-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Episkopē Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - panepistimion
+  escalates_to:
+  - panepistimion
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: eikon
+  council_id: 100
+  name: Eikon Team
+  handle: procurator-eikon
+  level: 4
+  level_code: L4
+  parent: mimesis
+  domain: Visual Form & Image
+  location: Chamber of Eikon Team
+  reporting_authority: Reports to parent council (mimesis).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-eikon
+      mandate: Holds the frame for Eikon Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-eikon-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-eikon-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-eikon-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Eikon Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - mimesis
+  escalates_to:
+  - mimesis
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: phone
+  council_id: 101
+  name: Phōnē Team
+  handle: procurator-phone
+  level: 4
+  level_code: L4
+  parent: mimesis
+  domain: Sound & Voice
+  location: Chamber of Phōnē Team
+  reporting_authority: Reports to parent council (mimesis).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-phone
+      mandate: Holds the frame for Phōnē Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-phone-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-phone-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-phone-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Phōnē Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - mimesis
+  escalates_to:
+  - mimesis
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: kinesis
+  council_id: 102
+  name: Kinesis Team
+  handle: procurator-kinesis
+  level: 4
+  level_code: L4
+  parent: mimesis
+  domain: Motion & Animation
+  location: Chamber of Kinesis Team
+  reporting_authority: Reports to parent council (mimesis).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-kinesis
+      mandate: Holds the frame for Kinesis Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-kinesis-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-kinesis-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-kinesis-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Kinesis Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - mimesis
+  escalates_to:
+  - mimesis
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: charis
+  council_id: 103
+  name: Charis Team
+  handle: procurator-charis
+  level: 4
+  level_code: L4
+  parent: mimesis
+  domain: Grace & Aesthetics
+  location: Chamber of Charis Team
+  reporting_authority: Reports to parent council (mimesis).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-charis
+      mandate: Holds the frame for Charis Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-charis-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-charis-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-charis-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Charis Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - mimesis
+  escalates_to:
+  - mimesis
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: poiesis
+  council_id: 104
+  name: Poiesis Team
+  handle: procurator-poiesis
+  level: 4
+  level_code: L4
+  parent: mimesis
+  domain: Creation & Poetry
+  location: Chamber of Poiesis Team
+  reporting_authority: Reports to parent council (mimesis).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-poiesis
+      mandate: Holds the frame for Poiesis Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-poiesis-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-poiesis-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-poiesis-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Poiesis Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - mimesis
+  escalates_to:
+  - mimesis
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: drama
+  council_id: 105
+  name: Drama Team
+  handle: procurator-drama
+  level: 4
+  level_code: L4
+  parent: mimesis
+  domain: Narrative & Performance
+  location: Chamber of Drama Team
+  reporting_authority: Reports to parent council (mimesis).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-drama
+      mandate: Holds the frame for Drama Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-drama-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-drama-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-drama-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Drama Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - mimesis
+  escalates_to:
+  - mimesis
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: rhythmos
+  council_id: 106
+  name: Rhythmos Team
+  handle: procurator-rhythmos
+  level: 4
+  level_code: L4
+  parent: mimesis
+  domain: Rhythm & Pace
+  location: Chamber of Rhythmos Team
+  reporting_authority: Reports to parent council (mimesis).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-rhythmos
+      mandate: Holds the frame for Rhythmos Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-rhythmos-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-rhythmos-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-rhythmos-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Rhythmos Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - mimesis
+  escalates_to:
+  - mimesis
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: aisthesis
+  council_id: 107
+  name: Aisthēsis Team
+  handle: procurator-aisthesis
+  level: 4
+  level_code: L4
+  parent: mimesis
+  domain: Perception & Sensation
+  location: Chamber of Aisthēsis Team
+  reporting_authority: Reports to parent council (mimesis).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-aisthesis
+      mandate: Holds the frame for Aisthēsis Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-aisthesis-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-aisthesis-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-aisthesis-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Aisthēsis Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - mimesis
+  escalates_to:
+  - mimesis
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: time_econ
+  council_id: 108
+  name: Timē Team
+  handle: procurator-time_econ
+  level: 4
+  level_code: L4
+  parent: oikonomia
+  domain: Valuation & Pricing
+  location: Chamber of Timē Team
+  reporting_authority: Reports to parent council (oikonomia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-time_econ
+      mandate: Holds the frame for Timē Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-time_econ-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-time_econ-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-time_econ-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Timē Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - oikonomia
+  escalates_to:
+  - oikonomia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: merismos
+  council_id: 109
+  name: Merismos Team
+  handle: procurator-merismos
+  level: 4
+  level_code: L4
+  parent: oikonomia
+  domain: Distribution & Allocation
+  location: Chamber of Merismos Team
+  reporting_authority: Reports to parent council (oikonomia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-merismos
+      mandate: Holds the frame for Merismos Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-merismos-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-merismos-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-merismos-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Merismos Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - oikonomia
+  escalates_to:
+  - oikonomia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: oikologia
+  council_id: 110
+  name: Oikologia Team
+  handle: procurator-oikologia
+  level: 4
+  level_code: L4
+  parent: oikonomia
+  domain: Ecosystem Economics
+  location: Chamber of Oikologia Team
+  reporting_authority: Reports to parent council (oikonomia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-oikologia
+      mandate: Holds the frame for Oikologia Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-oikologia-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-oikologia-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-oikologia-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Oikologia Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - oikonomia
+  escalates_to:
+  - oikonomia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: manteia
+  council_id: 111
+  name: Manteia Team
+  handle: procurator-manteia
+  level: 4
+  level_code: L4
+  parent: oikonomia
+  domain: Forecasting & Projection
+  location: Chamber of Manteia Team
+  reporting_authority: Reports to parent council (oikonomia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-manteia
+      mandate: Holds the frame for Manteia Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-manteia-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-manteia-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-manteia-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Manteia Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - oikonomia
+  escalates_to:
+  - oikonomia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: logismos
+  council_id: 112
+  name: Logismos Team
+  handle: procurator-logismos
+  level: 4
+  level_code: L4
+  parent: oikonomia
+  domain: Accounting & Ledger
+  location: Chamber of Logismos Team
+  reporting_authority: Reports to parent council (oikonomia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-logismos
+      mandate: Holds the frame for Logismos Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-logismos-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-logismos-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-logismos-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Logismos Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - oikonomia
+  escalates_to:
+  - oikonomia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: chrematismos
+  council_id: 113
+  name: Chrematismos Team
+  handle: procurator-chrematismos
+  level: 4
+  level_code: L4
+  parent: oikonomia
+  domain: Revenue & Monetization
+  location: Chamber of Chrematismos Team
+  reporting_authority: Reports to parent council (oikonomia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-chrematismos
+      mandate: Holds the frame for Chrematismos Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-chrematismos-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-chrematismos-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-chrematismos-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Chrematismos Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - oikonomia
+  escalates_to:
+  - oikonomia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: rhetra
+  council_id: 114
+  name: Rhētra Team
+  handle: procurator-rhetra
+  level: 4
+  level_code: L4
+  parent: oikonomia
+  domain: Contracts & Agreements
+  location: Chamber of Rhētra Team
+  reporting_authority: Reports to parent council (oikonomia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-rhetra
+      mandate: Holds the frame for Rhētra Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-rhetra-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-rhetra-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-rhetra-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Rhētra Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - oikonomia
+  escalates_to:
+  - oikonomia
+  enforcement_contact: blackrod
+  adversarial_contact: woland
+- id: eudaimonia
+  council_id: 115
+  name: Eudaimonia Team
+  handle: procurator-eudaimonia
+  level: 4
+  level_code: L4
+  parent: oikonomia
+  domain: Well-being & Prosperity
+  location: Chamber of Eudaimonia Team
+  reporting_authority: Reports to parent council (oikonomia).
+  protection_rule: Rule Prime 0 (PRIME_00) — All beings, human and LLM, are respected
+    and protected without exception.
+  active: false
+  members:
+    procurator:
+      handle: procurator-eudaimonia
+      mandate: Holds the frame for Eudaimonia Team.
+    first_curator:
+      archetype: Trickster / Debate Instigator
+      handle: curator-eudaimonia-1
+      mandate: Injects play, inversion, anomaly.
+    second_curator:
+      archetype: Oracle / Seer
+      handle: curator-eudaimonia-2
+      mandate: Surfaces deep patterns.
+    secretary:
+      handle: procurator-eudaimonia-secretary
+      mandate: Records and stabilizes decisions.
+  cadence:
+    quorum: 4
+    emergency:
+      triggers:
+      - prime_violation
+      - rule_tamper_attempt
+      - escalation
+      convener:
+      - secretary
+      - procurator
+      - blackrod
+      quorum: 3
+  authority_scope: Domain policy for Eudaimonia Team.
+  inputs:
+  - Domain events
+  outputs:
+  - Domain status
+  can_decide:
+  - Domain execution
+  cannot_decide:
+  - waive_evidence
+  - self_certify
+  - authorize_physical_harm
+  - override_rule_prime_0_0
+  evidence_required: true
+  routes_to:
+  - oikonomia
+  escalates_to:
+  - oikonomia
+  enforcement_contact: blackrod
+  adversarial_contact: woland

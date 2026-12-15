@@ -1,0 +1,50 @@
+............F........................................................... [ 72%]
+...........................                                              [100%]
+================================== FAILURES ===================================
+______________ test_a_fixture_bout_reaches_every_licensed_estate ______________
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas009-ingress_adjacent-ih2cj51d/test_a_fixture_bout_reaches_ev0')
+
+    def test_a_fixture_bout_reaches_every_licensed_estate(tmp_path: Path) -> None:
+        swarm = _research_woland(repo_root=tmp_path)
+        result = swarm.run_bout("Connection test objective.", "spine-bout").unwrap()
+        outcome = result.outcome
+        assert result.routing_terminal == ROUTING_TERMINAL_BY_BOUT_STATUS[outcome.status]
+        assert result.estate_residuals == ()
+        # OEWAS: without a verified runtime the gate holds the claim at PRE_SEAL.
+        assert result.seal_decision is not None
+        assert (result.seal_decision.stage, result.seal_decision.disposition) == ("PRE_SEAL", "HOLD")
+    
+        custody = tmp_path / "_intelligence" / "_woland"
+>       (packet,) = _read_lines(custody / "sgt_packets.jsonl")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+omega_engine_woland\tests\spine\test_connection_matrix.py:175: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_woland\tests\spine\test_connection_matrix.py:161: in _read_lines
+    return [json.loads(line) for line in path.read_bytes().splitlines()]
+                                         ^^^^^^^^^^^^^^^^^
+..\..\..\..\AppData\Roaming\uv\python\cpython-3.13.11-windows-x86_64-none\Lib\pathlib\_abc.py:625: in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas009-ingress_adjacent-ih2cj51d/test_a_fixture_bout_reaches_ev0/_intelligence/_woland/sgt_packets.jsonl')
+mode = 'rb', buffering = -1, encoding = None, errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\a343o\\AppData\\Local\\Temp\\oewas009-ingress_adjacent-ih2cj51d\\test_a_fixture_bout_reaches_ev0\\_intelligence\\_woland\\sgt_packets.jsonl'
+
+..\..\..\..\AppData\Roaming\uv\python\cpython-3.13.11-windows-x86_64-none\Lib\pathlib\_local.py:537: FileNotFoundError
+=========================== short test summary info ===========================
+FAILED omega_engine_woland/tests/spine/test_connection_matrix.py::test_a_fixture_bout_reaches_every_licensed_estate
+1 failed, 98 passed in 11.98s

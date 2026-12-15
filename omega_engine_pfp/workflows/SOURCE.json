@@ -1,0 +1,1452 @@
+{
+  "source_repository": "dbccpage/proposal_fidelity_protocol_pfp",
+  "source_commit": "b81d9270c2145d3f77cbfb7ae2444c1c623bcd80",
+  "import_map": {
+    "pfp_core.workflow_families": "omega_engine_pfp.workflows.families",
+    "pfp_core": "omega_engine_pfp.workflows.families",
+    "pfp.workflows": "omega_engine_pfp.workflows",
+    "pfp": "omega_engine_pfp",
+    "adversary": "omega_engine_woland",
+    "operations": "omega_engine_operations",
+    "operating_system": "omega_engine_operating_system",
+    "eis": "omega_engine_epistemic_immune_system",
+    "core_epistemic_immune_system": "omega_epistemic_immune_system",
+    "operads": "omega_engine_operads",
+    "pciv": "omega_engine_prompt_civilization",
+    "core_prompt_civilization": "omega_prompt_civilization",
+    "budget_ledger": "omega_engine_pfp.workflows.families.budget_ledger"
+  },
+  "moved_modules": {
+    "pfp.infrastructure.workflow_runtime": "omega_engine_pfp.workflows.workflow_runtime",
+    "pfp.infrastructure.workflow_accounting": "omega_engine_pfp.workflows.workflow_accounting",
+    "pfp.infrastructure.workflow_tasks": "omega_engine_pfp.workflows.workflow_tasks",
+    "pfp.infrastructure.operad_host": "omega_engine_pfp.workflows.operad_host",
+    "pfp.domain.contracts.pfp_runtime": "omega_engine_pfp.domain.bounded_contexts.verification.contracts.pfp_runtime",
+    "pfp.domain.tower": "omega_engine_pfp.domain.bounded_contexts.mathematics.tower"
+  },
+  "files": {
+    "families": [
+      {
+        "source": "pfp_core/civilization.py",
+        "target": "omega_engine_pfp/workflows/families/civilization.py",
+        "source_sha256_lf": "8c761ff1ded9e34105fb83a8ba792a20aa7d6a1633295ed931933d3c2c1b3f9d",
+        "ported_sha256": "973cd466d547806c9ab5f57ff03b50c902bbee0243056b9e3bb8eed4bd042fc8"
+      },
+      {
+        "source": "pfp_core/exclusions.py",
+        "target": "omega_engine_pfp/workflows/families/exclusions.py",
+        "source_sha256_lf": "97814a1436d6a9d6efa1c40ca3293bdd6079f363ec79466ad8fa529cf872a998",
+        "ported_sha256": "97814a1436d6a9d6efa1c40ca3293bdd6079f363ec79466ad8fa529cf872a998"
+      },
+      {
+        "source": "pfp_core/fidelity.py",
+        "target": "omega_engine_pfp/workflows/families/fidelity.py",
+        "source_sha256_lf": "2cc1aea58efc49b81e59fb3bdd6cbf2baa8f75330bc87edccb3a06358fd2f88b",
+        "ported_sha256": "f39be12eb6608184a72a8b5e680d6686cf75f05a86bab25465355373f9a5f693"
+      },
+      {
+        "source": "pfp_core/immune_host.py",
+        "target": "omega_engine_pfp/workflows/families/immune_host.py",
+        "source_sha256_lf": "7b30bf08f7026b1e2854b59c86c2a1b14b8e99b4b0e412099c7c6775be057834",
+        "ported_sha256": "3c96b87717840459ca87a576499649f751d12f73cba56b47a1223cbb14cc3826"
+      },
+      {
+        "source": "pfp_core/immunity.py",
+        "target": "omega_engine_pfp/workflows/families/immunity.py",
+        "source_sha256_lf": "624316388e68d76568308c5b0530252fc84821ca5c7f0af825867b58f075eff9",
+        "ported_sha256": "cfedc5f1b5855806864aa445d252ad2234ffbbfbd06f11b33a0b1a05791c9e6b"
+      },
+      {
+        "source": "pfp_core/legacy_importer.py",
+        "target": "omega_engine_pfp/workflows/families/legacy_importer.py",
+        "source_sha256_lf": "bad046fe507ea6c69502adbad978d95101e1b1b5a98ae204ca350f029d9e4b42",
+        "ported_sha256": "6a549831920a363e7a284beab168e9c4332e89a64bd0c9d831fffdbbbb9e1446"
+      },
+      {
+        "source": "pfp_core/llm_mechanisms.py",
+        "target": "omega_engine_pfp/workflows/families/llm_mechanisms.py",
+        "source_sha256_lf": "422bb0283dde136d5936472ae8c5d96a45f02b6234a9895032596e866af7d01e",
+        "ported_sha256": "ce0f4ac35c364a7c03d4f21860bae70a1d8cd1bd267858d36549356f7e6ecd0d"
+      },
+      {
+        "source": "pfp_core/normalize.py",
+        "target": "omega_engine_pfp/workflows/families/normalize.py",
+        "source_sha256_lf": "2a36e0523ebd3241828cc936b26eeb6502e73efb6865e66f012664e7c1e437a4",
+        "ported_sha256": "1db457023ea78e015c522817d990533f69d4cb77c76dc5a652198b617b378198"
+      },
+      {
+        "source": "pfp_core/operad_ledger.py",
+        "target": "omega_engine_pfp/workflows/families/operad_ledger.py",
+        "source_sha256_lf": "25ce9c4bdd311646814aff1f2fb5a4810b08f575b87d15838675d85d22320f60",
+        "ported_sha256": "5e82411610ccae31fc491edc66a4792cbbf55f40aa90631d3194ed925ee3d7d0"
+      },
+      {
+        "source": "pfp_core/operad_pipe.py",
+        "target": "omega_engine_pfp/workflows/families/operad_pipe.py",
+        "source_sha256_lf": "6d43b1cd7702bb06870d3a753fc8d8942840c7aef5ebd05445e0af3969987e3e",
+        "ported_sha256": "e854858583e2bc53ef7c7c5d4da1ace7b2b0b1ae6c7bab3530a273f36ff463d9"
+      },
+      {
+        "source": "pfp_core/tests/test_exclusions.py",
+        "target": "omega_engine_pfp/workflows/families/tests/test_exclusions.py",
+        "source_sha256_lf": "97016e4f20826ebff9bab484a28bd327bb81d6358f8936e6157d7b47f3eee656",
+        "ported_sha256": "4501cde1984edd29375b4777f570d44c6c91498872bfc2d9cc1326abd099f48d"
+      },
+      {
+        "source": "pfp_core/tests/test_hardening_20261111.py",
+        "target": "omega_engine_pfp/workflows/families/tests/test_hardening_20261111.py",
+        "source_sha256_lf": "15a92697af0fafa443be2a01ebff84b58d846a35c40aea5f6b7cec439d9272e9",
+        "ported_sha256": "bab7fe8c17f921a5f06b80be62c2e0e75e6611f5e113e3143e4228e5159ede4c"
+      },
+      {
+        "source": "pfp_core/tests/test_immune_parity.py",
+        "target": "omega_engine_pfp/workflows/families/tests/test_immune_parity.py",
+        "source_sha256_lf": "f396b4613d64d3307b16be6346a20702392065afd460780844b7b83f632195e2",
+        "ported_sha256": "eb963c6c7a800861816929d04dcda0852220c3c93a2265ca5973a14f4621f718"
+      },
+      {
+        "source": "pfp_core/tests/test_operad_ledger.py",
+        "target": "omega_engine_pfp/workflows/families/tests/test_operad_ledger.py",
+        "source_sha256_lf": "209a770ad46639c8e68a919802862f393b6d5e54ccdf4568ff7f0ac39b6a17d2",
+        "ported_sha256": "0c25eadf3c09e4206e4a77dbb5570ddd84022738b1e588c6f334375df48d9034"
+      },
+      {
+        "source": "pfp_core/tests/test_pfp_core.py",
+        "target": "omega_engine_pfp/workflows/families/tests/test_pfp_core.py",
+        "source_sha256_lf": "2746bd6cd45fe06cb027a2626fa4158184351c26a8858588a14885556ef01387",
+        "ported_sha256": "5fab7e8fa72f1ff94a37279d5b6b3c3fcd12d8daac2f599a9ca85da4631f7d5b"
+      },
+      {
+        "source": "pfp_core/workflow_families/__init__.py",
+        "target": "omega_engine_pfp/workflows/families/__init__.py",
+        "source_sha256_lf": "9625c4e0693ca63d8fd74b98e8d8f6301424e1b7c44383a031cd094a627003a3",
+        "ported_sha256": "9625c4e0693ca63d8fd74b98e8d8f6301424e1b7c44383a031cd094a627003a3"
+      },
+      {
+        "source": "pfp_core/workflow_families/__main__.py",
+        "target": "omega_engine_pfp/workflows/families/__main__.py",
+        "source_sha256_lf": "e9bc193498dfecdd3b3df7336c2145ba42b21e244af271da3bc5eae2ba485bde",
+        "ported_sha256": "e9bc193498dfecdd3b3df7336c2145ba42b21e244af271da3bc5eae2ba485bde"
+      },
+      {
+        "source": "pfp_core/workflow_families/base.py",
+        "target": "omega_engine_pfp/workflows/families/base.py",
+        "source_sha256_lf": "0607c17fb7e543a81a5434bb6a77686ea2f6ef1290f333bc6ba7938f9a5c2e39",
+        "ported_sha256": "9dee4c03e4cff676e1ccbf09b525428bd49333fbb48432f3f17fd0160d0e0692"
+      },
+      {
+        "source": "pfp_core/workflow_families/candidates.py",
+        "target": "omega_engine_pfp/workflows/families/candidates.py",
+        "source_sha256_lf": "bbc54f104f7b663f36db5aa14ab69b2a96eb52107e2cdc32a3a84839774cb4bb",
+        "ported_sha256": "12ede8c8a416dc0a73548bde74965068ecd4ac7f9b2a1eee851576720a37d071"
+      },
+      {
+        "source": "pfp_core/workflow_families/exact.py",
+        "target": "omega_engine_pfp/workflows/families/exact.py",
+        "source_sha256_lf": "a4b2a25d99fcc2f1ead52ace4f4ce5a85e16378c844fc6b016aa40a4feed2f59",
+        "ported_sha256": "a4b2a25d99fcc2f1ead52ace4f4ce5a85e16378c844fc6b016aa40a4feed2f59"
+      },
+      {
+        "source": "pfp_core/workflow_families/layer1.py",
+        "target": "omega_engine_pfp/workflows/families/layer1.py",
+        "source_sha256_lf": "4a94cce4ccd47b2adae1669b17ab92224474a7f1448542d430c9d8d942390400",
+        "ported_sha256": "4a94cce4ccd47b2adae1669b17ab92224474a7f1448542d430c9d8d942390400"
+      },
+      {
+        "source": "pfp_core/workflow_families/layer2.py",
+        "target": "omega_engine_pfp/workflows/families/layer2.py",
+        "source_sha256_lf": "d0d73462e0ed2ec3d481d4808f32b5aca259bb37a87ed99870e517055cbadaa8",
+        "ported_sha256": "d0d73462e0ed2ec3d481d4808f32b5aca259bb37a87ed99870e517055cbadaa8"
+      },
+      {
+        "source": "pfp_core/workflow_families/layer3.py",
+        "target": "omega_engine_pfp/workflows/families/layer3.py",
+        "source_sha256_lf": "6ebd2def9842d5f7a1c5cc3585d9aea53e976df1d4cfc20f7158c5294c84cc75",
+        "ported_sha256": "6ebd2def9842d5f7a1c5cc3585d9aea53e976df1d4cfc20f7158c5294c84cc75"
+      },
+      {
+        "source": "pfp_core/workflow_families/layer4.py",
+        "target": "omega_engine_pfp/workflows/families/layer4.py",
+        "source_sha256_lf": "e297cd876d2a15736e99aa9d9dbd3c88cd3c175663d6f1a9fe29988991dc607c",
+        "ported_sha256": "df5c372fbd42c00e2d22b55f9c085ea5a1940287f7ab5a6ecacec3cfa2d7b7e1"
+      },
+      {
+        "source": "pfp_core/workflow_families/layer5.py",
+        "target": "omega_engine_pfp/workflows/families/layer5.py",
+        "source_sha256_lf": "c20369252bdf4690d1437fff66a3e02732e6417f50dfa13f637fde98713e50aa",
+        "ported_sha256": "323af445fba3a70169d4058dcb1a93002e03d0d4cac12ef83b6c7e6ea32516d1"
+      },
+      {
+        "source": "pfp_core/workflow_families/layer6.py",
+        "target": "omega_engine_pfp/workflows/families/layer6.py",
+        "source_sha256_lf": "c79d0779837c48f4e258eff3e0b35d461796931fffdbb2fd4bc65a4ec995d1dc",
+        "ported_sha256": "f7424e223d0bb494320c79b9d1d09c7e0e8ad211828193b3ae8d312bd48f649d"
+      },
+      {
+        "source": "pfp_core/workflow_families/layer7.py",
+        "target": "omega_engine_pfp/workflows/families/layer7.py",
+        "source_sha256_lf": "98da1ae14b90a7047538a1de55bb426b1580dabe304792f9e3a472c5ac132218",
+        "ported_sha256": "266694e94fa1686a70fbad3096cf493cb7537a30acf591ba02af2385d3ac28d1"
+      },
+      {
+        "source": "pfp_core/workflow_families/layer8.py",
+        "target": "omega_engine_pfp/workflows/families/layer8.py",
+        "source_sha256_lf": "f2f91c4c2b8cbde6b1ad717814e50bd35334a78dc5860ad3716b71679534de65",
+        "ported_sha256": "8b65f9b38ca0d1988c4d2f77930eb36a22872e804e8dd151a472ad8f7f251927"
+      },
+      {
+        "source": "pfp_core/workflow_families/layer9.py",
+        "target": "omega_engine_pfp/workflows/families/layer9.py",
+        "source_sha256_lf": "959d03517cb3d36e2b100f8533b95b7b647d9dec3d6ba088f58d847508420f55",
+        "ported_sha256": "959d03517cb3d36e2b100f8533b95b7b647d9dec3d6ba088f58d847508420f55"
+      },
+      {
+        "source": "pfp_core/workflow_families/learning.py",
+        "target": "omega_engine_pfp/workflows/families/learning.py",
+        "source_sha256_lf": "5165fecffcf9d2ba4c98261e3ec984a88cab2f7a4966da0b194ae907c048fec2",
+        "ported_sha256": "0969104e60cd557eae5a46d57412e2e5d588373ba20004d8f31a13d4caf79bde"
+      },
+      {
+        "source": "pfp_core/workflow_families/registry.py",
+        "target": "omega_engine_pfp/workflows/families/registry.py",
+        "source_sha256_lf": "6c66b4ef99f78414904bad3bdc3eb3c570692b071e506ab8128f04b2b99d09bf",
+        "ported_sha256": "6c66b4ef99f78414904bad3bdc3eb3c570692b071e506ab8128f04b2b99d09bf"
+      },
+      {
+        "source": "pfp_core/workflow_families/repair.py",
+        "target": "omega_engine_pfp/workflows/families/repair.py",
+        "source_sha256_lf": "b1446b31339741f967487c38fd56c763c4d6af3f9bbf4c412b3f6da61a7e8cfd",
+        "ported_sha256": "265600bc5e605fce86410bb88b6e26e954b9f934fe5b92b105fe68f210ef96c7"
+      },
+      {
+        "source": "pfp_core/workflow_families/tests/__init__.py",
+        "target": "omega_engine_pfp/workflows/families/tests/__init__.py",
+        "source_sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "ported_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "pfp_core/workflow_families/tests/test_candidates.py",
+        "target": "omega_engine_pfp/workflows/families/tests/test_candidates.py",
+        "source_sha256_lf": "1d7220e6ca8e15ca942c01c8c837f9cd6a96a2472231b6bd9dae411cb2791f38",
+        "ported_sha256": "7fb28ca54808e4712e6fe2d526a10f61b1593603e1ddaa94952c161b918149ae"
+      },
+      {
+        "source": "pfp_core/workflow_families/tests/test_exact.py",
+        "target": "omega_engine_pfp/workflows/families/tests/test_exact.py",
+        "source_sha256_lf": "daf33450e85320de2d48a2c43ea901cb9ffbbdfc182ac83cae1fa71361480a6c",
+        "ported_sha256": "3810a8ec6ba9884073118e2b8e567243eabbe0cc734c4053b8e6f19d500f1695"
+      },
+      {
+        "source": "pfp_core/workflow_families/tests/test_families.py",
+        "target": "omega_engine_pfp/workflows/families/tests/test_families.py",
+        "source_sha256_lf": "08e009ccd25c2c8c769cce3a09e129a68df545b09c1c160a59a9479648efa96f",
+        "ported_sha256": "e25c03ab69c3ad3e4053570e5fd1b7e7d5297d60b7827b9a8d63f45e95227fc1"
+      },
+      {
+        "source": "pfp_core/workflow_families/tests/test_learning.py",
+        "target": "omega_engine_pfp/workflows/families/tests/test_learning.py",
+        "source_sha256_lf": "70cd7ea5b09ce130a748c0086b93833dac0b469de2c20b50681b1ddc3f7e1c7c",
+        "ported_sha256": "876c2e86c05ee81d0b9c6d2a86c25f96e17d4135a45477d579eef45291061090"
+      },
+      {
+        "source": "pfp_core/workflow_families/tests/test_repair.py",
+        "target": "omega_engine_pfp/workflows/families/tests/test_repair.py",
+        "source_sha256_lf": "7f4ee5a6b0bd4f8d4fe48d0cdb61bd20fcf126330752b89bc0892e826f1de5c0",
+        "ported_sha256": "e83121760b418cb4aa38a052fdb448a8a23e72b1a53371f17563c625f9dec0fc"
+      },
+      {
+        "source": "workflows/wf52_finite_qm_benchmark/budget_ledger.py",
+        "target": "omega_engine_pfp/workflows/families/budget_ledger.py",
+        "source_sha256_lf": "07b20aa3d17f4e88d4e5e751a2b96daa54c0b83a66677122b0ffe53b809cbd2b",
+        "ported_sha256": "e537d7d080ee40ccba095e8eaaba8eb86a9972754f7557f5d4eeb23ae74d3db0"
+      },
+      {
+        "source": "workflows/wf55_failure_ledger_with_trial_gated_rules/examples/ledger_after_first_run.jsonl",
+        "target": "omega_engine_pfp/workflows/families/examples/wf55/ledger_after_first_run.jsonl",
+        "source_sha256_lf": "806bbf3465eb557841ca2eccc2df5f7eda55bc35d4d302ab7c13e8e0b275bce9",
+        "ported_sha256": "806bbf3465eb557841ca2eccc2df5f7eda55bc35d4d302ab7c13e8e0b275bce9"
+      },
+      {
+        "source": "workflows/wf56_host_run_operad_candidates/examples/product_by_coincidence.json",
+        "target": "omega_engine_pfp/workflows/families/examples/wf56/product_by_coincidence.json",
+        "source_sha256_lf": "841784d88b23fd668b7a3739bb4ef8d5f757f1e32c0f776d00e7bc4da903bbd2",
+        "ported_sha256": "841784d88b23fd668b7a3739bb4ef8d5f757f1e32c0f776d00e7bc4da903bbd2"
+      },
+      {
+        "source": "workflows/wf57_host_tested_patch_repair/examples/refused_operation/request.json",
+        "target": "omega_engine_pfp/workflows/families/examples/wf57/refused_operation/request.json",
+        "source_sha256_lf": "951a4e6eb21d452bb1f4aa367437d54ed47a04bfe5940bf55c49a5c2966333ca",
+        "ported_sha256": "951a4e6eb21d452bb1f4aa367437d54ed47a04bfe5940bf55c49a5c2966333ca"
+      },
+      {
+        "source": "workflows/wf57_host_tested_patch_repair/examples/refused_operation/source/answer.json",
+        "target": "omega_engine_pfp/workflows/families/examples/wf57/refused_operation/source/answer.json",
+        "source_sha256_lf": "8fa416ec9a84880e14fbd2a7b553b4f0f28e770ef1e7fe89c8c39496e9624324",
+        "ported_sha256": "8fa416ec9a84880e14fbd2a7b553b4f0f28e770ef1e7fe89c8c39496e9624324"
+      },
+      {
+        "source": "workflows/wf57_host_tested_patch_repair/examples/refused_operation/source/operation.json",
+        "target": "omega_engine_pfp/workflows/families/examples/wf57/refused_operation/source/operation.json",
+        "source_sha256_lf": "290d1d4c511e51d106f56ff2b78d248b7c4de385aaa50ccb1ecd42a2cd923f67",
+        "ported_sha256": "290d1d4c511e51d106f56ff2b78d248b7c4de385aaa50ccb1ecd42a2cd923f67"
+      }
+    ],
+    "segregated": [
+      {
+        "source": "pfp/infrastructure/operad_host.py",
+        "target": "omega_engine_pfp/workflows/operad_host.py",
+        "source_sha256_lf": "1b8e2e2ee125c55657a6f026c8cd70b1e653741e54aaa0302c7d4e17b57790db",
+        "ported_sha256": "a38a4e04f001d3bf37892d6d9c4ccd7920ffcc5bee44bbe2fb61c04c78b7bb96"
+      },
+      {
+        "source": "pfp/infrastructure/workflow_accounting.py",
+        "target": "omega_engine_pfp/workflows/workflow_accounting.py",
+        "source_sha256_lf": "d763cdac3ca5ec56789ec81b881bdd2eb41c7276156ba892ba504fd75c4d8a37",
+        "ported_sha256": "45ed60860775853d717e3d470ca6acc9f438ec3676f29cf3a4b135a82063b1f8"
+      },
+      {
+        "source": "pfp/infrastructure/workflow_runtime.py",
+        "target": "omega_engine_pfp/workflows/workflow_runtime.py",
+        "source_sha256_lf": "1118ae55ab9ad790ca2ddafcd01bd0c039d6beb5dc87ab8d2f7914d5d88674a1",
+        "ported_sha256": "28f1048d52d0c53eff65fa40f794733d05567fb3224512e9b9be76f7f8132f7b"
+      },
+      {
+        "source": "pfp/infrastructure/workflow_tasks.py",
+        "target": "omega_engine_pfp/workflows/workflow_tasks.py",
+        "source_sha256_lf": "e220849666636a2396363efa9485f96a3c4e3593a3c8e174b391a3ecda7431ee",
+        "ported_sha256": "b391cfb009bed91d2ff79904cbe3dd3d79b82a34ecb057063ed437af1b00172c"
+      },
+      {
+        "source": "pfp/workflows/__init__.py",
+        "target": "omega_engine_pfp/workflows/__init__.py",
+        "source_sha256_lf": "5d78dab5088e981476fedcd45e5d87e6f5f213a1f7618a7e90767dda7a79a993",
+        "ported_sha256": "5d78dab5088e981476fedcd45e5d87e6f5f213a1f7618a7e90767dda7a79a993"
+      },
+      {
+        "source": "pfp/workflows/failure_ledger.py",
+        "target": "omega_engine_pfp/workflows/failure_ledger.py",
+        "source_sha256_lf": "2a47df131878f9ebeeb77b8f12890aa453e434949995e85cf1aabe8d6fe8eae3",
+        "ported_sha256": "27a7ffaca0851d81b21ae7ba6166e44c3133f871a232f3cd30cf9cb499330f2f"
+      },
+      {
+        "source": "pfp/workflows/measurement.py",
+        "target": "omega_engine_pfp/workflows/measurement.py",
+        "source_sha256_lf": "81ba809126b3afb43be4cc4ce8f1401827b139b27ff426263d42bb6cd3196447",
+        "ported_sha256": "81ba809126b3afb43be4cc4ce8f1401827b139b27ff426263d42bb6cd3196447"
+      },
+      {
+        "source": "pfp/workflows/scripted.py",
+        "target": "omega_engine_pfp/workflows/scripted.py",
+        "source_sha256_lf": "9af1783ade9ab316a5988e2657c0ff36c86c8552122cda2f35916af81756724d",
+        "ported_sha256": "9af1783ade9ab316a5988e2657c0ff36c86c8552122cda2f35916af81756724d"
+      },
+      {
+        "source": "pfp/workflows/tests/__init__.py",
+        "target": "omega_engine_pfp/workflows/tests/__init__.py",
+        "source_sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "ported_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "pfp/workflows/tests/fixtures.py",
+        "target": "omega_engine_pfp/workflows/tests/fixtures.py",
+        "source_sha256_lf": "2881524f0dd7cb504f3aa58e2d8cd798bd7207e7da69b59086b52e07c5b8bdf0",
+        "ported_sha256": "6fa058a8464bcb564cd40c84fea50f2c3f353857eb162b1e628b501e690958c2"
+      },
+      {
+        "source": "pfp/workflows/tests/gateways.py",
+        "target": "omega_engine_pfp/workflows/tests/gateways.py",
+        "source_sha256_lf": "7f05212c8f7ea5014b4feda1fe5548e83543078ed7e87f9bde190bf950ba89b8",
+        "ported_sha256": "0e858ae1c4e80f0975d72125744c2eb9a966e3d03fc1518fe0a43fac68ab0aef"
+      },
+      {
+        "source": "pfp/workflows/tests/test_failure_ledger.py",
+        "target": "omega_engine_pfp/workflows/tests/test_failure_ledger.py",
+        "source_sha256_lf": "3af4c8b8b2d3169ac07976e7f8302b035111891c29989349868fd4e50f5f4a06",
+        "ported_sha256": "92613c3c8b3e2dee61da2e1d75f5395a6378df3d782b5fb812e5ac61c27f9697"
+      },
+      {
+        "source": "pfp/workflows/tests/test_operad_host.py",
+        "target": "omega_engine_pfp/workflows/tests/test_operad_host.py",
+        "source_sha256_lf": "fe513a231b2b335556b9bd03d7625f27764c3048bf3bfc86a43487f539bb8685",
+        "ported_sha256": "63fe532720eb971820ebdf7a0cd7ad162c17c1ec2e978b3545e6e439e87ebcae"
+      },
+      {
+        "source": "pfp/workflows/tests/test_standalone.py",
+        "target": "omega_engine_pfp/workflows/tests/test_standalone.py",
+        "source_sha256_lf": "8135dda209ae3d041e8e27fecce1108571672e85400ef7c105e85615747cb0f9",
+        "ported_sha256": "b569864c12f10a3f07bc86d0cfc0ea7da4ca7c237ba9cc6ccc46a6e7f5c3b16b"
+      },
+      {
+        "source": "pfp/workflows/wf0001/__init__.py",
+        "target": "omega_engine_pfp/workflows/wf0001/__init__.py",
+        "source_sha256_lf": "05bc429e34677b75464abefe49c47ad6cb22cdba99a9f550ae6a348481cf3fea",
+        "ported_sha256": "05bc429e34677b75464abefe49c47ad6cb22cdba99a9f550ae6a348481cf3fea"
+      },
+      {
+        "source": "pfp/workflows/wf0001/__main__.py",
+        "target": "omega_engine_pfp/workflows/wf0001/__main__.py",
+        "source_sha256_lf": "3371e5aefb63db9d4dbf67dcf569ab0f9f9435e3611e63d907de91f7ba9ced77",
+        "ported_sha256": "3371e5aefb63db9d4dbf67dcf569ab0f9f9435e3611e63d907de91f7ba9ced77"
+      },
+      {
+        "source": "pfp/workflows/wf0001/examples/integer_sum.reply.fixture.json",
+        "target": "omega_engine_pfp/workflows/wf0001/examples/integer_sum.reply.fixture.json",
+        "source_sha256_lf": "0c3dc2c310ae5385d6dc8ae548f810cfaf7ac5b9c89cdaca5d3a5012c002cb3b",
+        "ported_sha256": "0c3dc2c310ae5385d6dc8ae548f810cfaf7ac5b9c89cdaca5d3a5012c002cb3b"
+      },
+      {
+        "source": "pfp/workflows/wf0001/examples/integer_sum.task.json",
+        "target": "omega_engine_pfp/workflows/wf0001/examples/integer_sum.task.json",
+        "source_sha256_lf": "d98a6ec141a1448b9bfa1cd042f5863d45ddb779a9d874f6ee7d1fc4c2f85d7e",
+        "ported_sha256": "d98a6ec141a1448b9bfa1cd042f5863d45ddb779a9d874f6ee7d1fc4c2f85d7e"
+      },
+      {
+        "source": "pfp/workflows/wf0001/examples/summary.task.json",
+        "target": "omega_engine_pfp/workflows/wf0001/examples/summary.task.json",
+        "source_sha256_lf": "d71d64d0aaafeddcbc41eba15227293e21cdce580c0fe08f061da5c3bfb2d6c2",
+        "ported_sha256": "d71d64d0aaafeddcbc41eba15227293e21cdce580c0fe08f061da5c3bfb2d6c2"
+      },
+      {
+        "source": "pfp/workflows/wf0001/runner.py",
+        "target": "omega_engine_pfp/workflows/wf0001/runner.py",
+        "source_sha256_lf": "ed9555e15ea2463db1521766085ad0a7c70c0cae5961d10f2bf4fcd92c78fd3a",
+        "ported_sha256": "85dc531fff1c3ca0ffe0a8fae57cc27c7dd3821a49579558ce1cc245cb11ebc7"
+      },
+      {
+        "source": "pfp/workflows/wf0001/task_spec.schema.json",
+        "target": "omega_engine_pfp/workflows/wf0001/task_spec.schema.json",
+        "source_sha256_lf": "1fa39fd4103c7755334da69847fc97e32ffca6c698cbc32c51d777f1a7518463",
+        "ported_sha256": "1fa39fd4103c7755334da69847fc97e32ffca6c698cbc32c51d777f1a7518463"
+      },
+      {
+        "source": "pfp/workflows/wf0001/tests/test_wf0001.py",
+        "target": "omega_engine_pfp/workflows/wf0001/tests/test_wf0001.py",
+        "source_sha256_lf": "8e6739279512dcb141a7e06ea59ad55efb10d9786bc22f83b45fedb2261783f3",
+        "ported_sha256": "97a8d0c1d4f67eedf408569e11773406445fc1f559406114150a5722be51ca6f"
+      },
+      {
+        "source": "pfp/workflows/wf0001/workflow.json",
+        "target": "omega_engine_pfp/workflows/wf0001/workflow.json",
+        "source_sha256_lf": "7d637ad1d40a8cdc72a568786b9c2fed35c683879ae9d2af80d437ea95028e36",
+        "ported_sha256": "7d637ad1d40a8cdc72a568786b9c2fed35c683879ae9d2af80d437ea95028e36"
+      },
+      {
+        "source": "pfp/workflows/wf0001/workflow.py",
+        "target": "omega_engine_pfp/workflows/wf0001/workflow.py",
+        "source_sha256_lf": "f8ed2b95a8647a84d60e03d04d4e6d09c2c06461c7f2332ba7f426d37bce4304",
+        "ported_sha256": "54542161c473a3de46d01ce738f8c4939e400c8f1a08205cb600c11ab39fbebc"
+      },
+      {
+        "source": "pfp/workflows/wf0002/__init__.py",
+        "target": "omega_engine_pfp/workflows/wf0002/__init__.py",
+        "source_sha256_lf": "fded498f06e925296c4866e5a46a8645b17694f5fd5bffb6c6a3f7b07d2b40cb",
+        "ported_sha256": "fded498f06e925296c4866e5a46a8645b17694f5fd5bffb6c6a3f7b07d2b40cb"
+      },
+      {
+        "source": "pfp/workflows/wf0002/__main__.py",
+        "target": "omega_engine_pfp/workflows/wf0002/__main__.py",
+        "source_sha256_lf": "3371e5aefb63db9d4dbf67dcf569ab0f9f9435e3611e63d907de91f7ba9ced77",
+        "ported_sha256": "3371e5aefb63db9d4dbf67dcf569ab0f9f9435e3611e63d907de91f7ba9ced77"
+      },
+      {
+        "source": "pfp/workflows/wf0002/answer.schema.json",
+        "target": "omega_engine_pfp/workflows/wf0002/answer.schema.json",
+        "source_sha256_lf": "5aae95304a7edece293122c383fd1ebb6c48b269a0f9473903c8e03bdc58065d",
+        "ported_sha256": "5aae95304a7edece293122c383fd1ebb6c48b269a0f9473903c8e03bdc58065d"
+      },
+      {
+        "source": "pfp/workflows/wf0002/collection.py",
+        "target": "omega_engine_pfp/workflows/wf0002/collection.py",
+        "source_sha256_lf": "b958b3356e97de148ec72c03d1bc903b4678e7d82845ba5ed74a546944dd5a60",
+        "ported_sha256": "11669c00fdc00d03d11863b80e7e1a228b6f7d8caaa524cf13e0bf2388202791"
+      },
+      {
+        "source": "pfp/workflows/wf0002/examples/integer_sum.reply.fixture.json",
+        "target": "omega_engine_pfp/workflows/wf0002/examples/integer_sum.reply.fixture.json",
+        "source_sha256_lf": "a88fe9aa5c409442ec5576a4053ffcb1a84c5781e1363608bced3fe550562b24",
+        "ported_sha256": "a88fe9aa5c409442ec5576a4053ffcb1a84c5781e1363608bced3fe550562b24"
+      },
+      {
+        "source": "pfp/workflows/wf0002/examples/integer_sum.task.json",
+        "target": "omega_engine_pfp/workflows/wf0002/examples/integer_sum.task.json",
+        "source_sha256_lf": "2592f00e1dd3317549dff97493dcaa855f12f47f928b3bbb9b6771865e82368a",
+        "ported_sha256": "2592f00e1dd3317549dff97493dcaa855f12f47f928b3bbb9b6771865e82368a"
+      },
+      {
+        "source": "pfp/workflows/wf0002/examples/summary.task.json",
+        "target": "omega_engine_pfp/workflows/wf0002/examples/summary.task.json",
+        "source_sha256_lf": "592f843b9ab9a0bcffa70e17e4bc36be6dd20b979c9033a12b204f96017493cb",
+        "ported_sha256": "592f843b9ab9a0bcffa70e17e4bc36be6dd20b979c9033a12b204f96017493cb"
+      },
+      {
+        "source": "pfp/workflows/wf0002/reference/ddc_alphabet.rs.txt",
+        "target": "omega_engine_pfp/workflows/wf0002/reference/ddc_alphabet.rs.txt",
+        "source_sha256_lf": "226d1e8132e35bf3a5a135946d0b20223bf29f9ce21702c0b026654367b749f5",
+        "ported_sha256": "226d1e8132e35bf3a5a135946d0b20223bf29f9ce21702c0b026654367b749f5"
+      },
+      {
+        "source": "pfp/workflows/wf0002/runner.py",
+        "target": "omega_engine_pfp/workflows/wf0002/runner.py",
+        "source_sha256_lf": "20576abac931cf7dd6e8aa852aca1fce0857974fce2d94138169890afc95d265",
+        "ported_sha256": "3828da0dc0e39fce87defbeeeb2c304d80ad0a65ef219e3e4a9f630a53127372"
+      },
+      {
+        "source": "pfp/workflows/wf0002/scripted.py",
+        "target": "omega_engine_pfp/workflows/wf0002/scripted.py",
+        "source_sha256_lf": "10e443b704aa5808caed8cfd89bcdadbe5026a912dead66caa6626b23662ad20",
+        "ported_sha256": "ac0514c296004c21be297408327f6855d30a8a95403d5c8d7fd550e6dbb0d756"
+      },
+      {
+        "source": "pfp/workflows/wf0002/slot_catalogue.json",
+        "target": "omega_engine_pfp/workflows/wf0002/slot_catalogue.json",
+        "source_sha256_lf": "7e85c6f8e04fa70670afa8daf06460f2bf0ea39dcd9f961fc8f12693c1afaa51",
+        "ported_sha256": "7e85c6f8e04fa70670afa8daf06460f2bf0ea39dcd9f961fc8f12693c1afaa51"
+      },
+      {
+        "source": "pfp/workflows/wf0002/task_spec.schema.json",
+        "target": "omega_engine_pfp/workflows/wf0002/task_spec.schema.json",
+        "source_sha256_lf": "42eea5aeacfe7efe48a86628cff19d633dc8b790af1e385420417a22a8283acf",
+        "ported_sha256": "42eea5aeacfe7efe48a86628cff19d633dc8b790af1e385420417a22a8283acf"
+      },
+      {
+        "source": "pfp/workflows/wf0002/tests/test_wf0002.py",
+        "target": "omega_engine_pfp/workflows/wf0002/tests/test_wf0002.py",
+        "source_sha256_lf": "3faa3f1ef73cffe4909e0e224c56619d0108b9ead66e66869b33796b83605f19",
+        "ported_sha256": "cabd403ea68fc06d94245d88a429b1a06ce3006edfebf186d26e7267a809aec7"
+      },
+      {
+        "source": "pfp/workflows/wf0002/workflow.json",
+        "target": "omega_engine_pfp/workflows/wf0002/workflow.json",
+        "source_sha256_lf": "fa79e178b7d0475aa7b905919c4dfac70b6f840640056bae16ef04de15b3dcbe",
+        "ported_sha256": "fa79e178b7d0475aa7b905919c4dfac70b6f840640056bae16ef04de15b3dcbe"
+      },
+      {
+        "source": "pfp/workflows/wf0002/workflow.py",
+        "target": "omega_engine_pfp/workflows/wf0002/workflow.py",
+        "source_sha256_lf": "d995b773c20fac54e57b3b55cb442fc0c2b4e0d2be95694adb6d97849da5b1d3",
+        "ported_sha256": "f13c119cf8fc5965a4b0378f396760715f768e9f8ae3e63ad39186a6b09e3a0e"
+      },
+      {
+        "source": "pfp/workflows/wf0003/__init__.py",
+        "target": "omega_engine_pfp/workflows/wf0003/__init__.py",
+        "source_sha256_lf": "14aa0d5cb64604a5e449e8c92021310e99743d7a76bf4fe51c96e71996fac7a7",
+        "ported_sha256": "14aa0d5cb64604a5e449e8c92021310e99743d7a76bf4fe51c96e71996fac7a7"
+      },
+      {
+        "source": "pfp/workflows/wf0003/__main__.py",
+        "target": "omega_engine_pfp/workflows/wf0003/__main__.py",
+        "source_sha256_lf": "3371e5aefb63db9d4dbf67dcf569ab0f9f9435e3611e63d907de91f7ba9ced77",
+        "ported_sha256": "3371e5aefb63db9d4dbf67dcf569ab0f9f9435e3611e63d907de91f7ba9ced77"
+      },
+      {
+        "source": "pfp/workflows/wf0003/examples/integer_sum.task.json",
+        "target": "omega_engine_pfp/workflows/wf0003/examples/integer_sum.task.json",
+        "source_sha256_lf": "53e6b7ff91a7cc323e531ab230fb527c9407d25bf3786f805e1c7719dacbbe7f",
+        "ported_sha256": "53e6b7ff91a7cc323e531ab230fb527c9407d25bf3786f805e1c7719dacbbe7f"
+      },
+      {
+        "source": "pfp/workflows/wf0003/examples/mining.reply.fixture.json",
+        "target": "omega_engine_pfp/workflows/wf0003/examples/mining.reply.fixture.json",
+        "source_sha256_lf": "d9e5cbfe3f4f5cea8f9ad30cacee65a03aa3b6aee7fa9f4916757ef29444ac28",
+        "ported_sha256": "d9e5cbfe3f4f5cea8f9ad30cacee65a03aa3b6aee7fa9f4916757ef29444ac28"
+      },
+      {
+        "source": "pfp/workflows/wf0003/examples/solver.reply.fixture.json",
+        "target": "omega_engine_pfp/workflows/wf0003/examples/solver.reply.fixture.json",
+        "source_sha256_lf": "c1f9c6121378f3242f137da15a8bd2c8b94a4c182e3b28c8671a51343f793b1c",
+        "ported_sha256": "c1f9c6121378f3242f137da15a8bd2c8b94a4c182e3b28c8671a51343f793b1c"
+      },
+      {
+        "source": "pfp/workflows/wf0003/examples/summary.task.json",
+        "target": "omega_engine_pfp/workflows/wf0003/examples/summary.task.json",
+        "source_sha256_lf": "f9e4a47907039e551925154e99056ed50451c25e7ca9f3771419edc7cab3ff1c",
+        "ported_sha256": "f9e4a47907039e551925154e99056ed50451c25e7ca9f3771419edc7cab3ff1c"
+      },
+      {
+        "source": "pfp/workflows/wf0003/mining_answer.schema.json",
+        "target": "omega_engine_pfp/workflows/wf0003/mining_answer.schema.json",
+        "source_sha256_lf": "56e5f69d71af0d1a808e5a603d4bb8c49dd6b213f1577b6a347c2a981f100b82",
+        "ported_sha256": "56e5f69d71af0d1a808e5a603d4bb8c49dd6b213f1577b6a347c2a981f100b82"
+      },
+      {
+        "source": "pfp/workflows/wf0003/runner.py",
+        "target": "omega_engine_pfp/workflows/wf0003/runner.py",
+        "source_sha256_lf": "4f6aa48fbe197a942b49a9e88267c9da48ca557774150e1c65bf76847884ceed",
+        "ported_sha256": "a240589765894592da5b53a73aac74bd267f2758a5c53fbecf36bb614b4e911c"
+      },
+      {
+        "source": "pfp/workflows/wf0003/scripted.py",
+        "target": "omega_engine_pfp/workflows/wf0003/scripted.py",
+        "source_sha256_lf": "161e5f53e5658760893e696d2cd049080d926a44a80e2a9953843cca6fd3628b",
+        "ported_sha256": "3c90cdc41d727f06cb850e91b5a48e0f71d1852a18c3e6d1c7d23397443e41ea"
+      },
+      {
+        "source": "pfp/workflows/wf0003/structured.py",
+        "target": "omega_engine_pfp/workflows/wf0003/structured.py",
+        "source_sha256_lf": "f28bd6a62630f6ef7007797513c16d1ac1a3062cab6aa056963fc46a5951e3f2",
+        "ported_sha256": "4d93d9b904bf3528b7998ba58b6ac651f8d88b6a21df25acc5a914e9020f7ae8"
+      },
+      {
+        "source": "pfp/workflows/wf0003/task_spec.schema.json",
+        "target": "omega_engine_pfp/workflows/wf0003/task_spec.schema.json",
+        "source_sha256_lf": "42eea5aeacfe7efe48a86628cff19d633dc8b790af1e385420417a22a8283acf",
+        "ported_sha256": "42eea5aeacfe7efe48a86628cff19d633dc8b790af1e385420417a22a8283acf"
+      },
+      {
+        "source": "pfp/workflows/wf0003/tests/test_complexity_features.py",
+        "target": "omega_engine_pfp/workflows/wf0003/tests/test_complexity_features.py",
+        "source_sha256_lf": "16acb7d7f386b8ff1e7bfd31caafef516c771e6407eeb584590a861482d3b53c",
+        "ported_sha256": "c80c366c03e8fbd3a713da3bf905718fa9f60b6cfb188fae3bf6e1c0760d0a6d"
+      },
+      {
+        "source": "pfp/workflows/wf0003/tests/test_structured_slots.py",
+        "target": "omega_engine_pfp/workflows/wf0003/tests/test_structured_slots.py",
+        "source_sha256_lf": "822b02529e85bb84efa7ca5c23b2e35bee5e705820ce2e28d865849f48b64c64",
+        "ported_sha256": "06d15608c4de47df24874a3ee5f0433c4be21b88a6ab60ce74e461ea8bd27d79"
+      },
+      {
+        "source": "pfp/workflows/wf0003/tests/test_wf0003.py",
+        "target": "omega_engine_pfp/workflows/wf0003/tests/test_wf0003.py",
+        "source_sha256_lf": "d819a5d5882c1b334ca8f53603f36d461ca25df87ab8a73ae64f47bf46eb4dbc",
+        "ported_sha256": "5f3e72c3cf69969b84668614f06a3af1e68af63adf640fa9bf3fdb4ab45dbdd7"
+      },
+      {
+        "source": "pfp/workflows/wf0003/workflow.json",
+        "target": "omega_engine_pfp/workflows/wf0003/workflow.json",
+        "source_sha256_lf": "dd0c7ebc541af9778007848f2c561041578fadbb3f90b4e046241c97188596e2",
+        "ported_sha256": "dd0c7ebc541af9778007848f2c561041578fadbb3f90b4e046241c97188596e2"
+      },
+      {
+        "source": "pfp/workflows/wf0003/workflow.py",
+        "target": "omega_engine_pfp/workflows/wf0003/workflow.py",
+        "source_sha256_lf": "7d296df8b86be4686753021287b21114002b08477ceb71457f27e9d872dc6925",
+        "ported_sha256": "933eb00ddeadc38563eb0be99a5a58be165330fdde57e6f2b163465dc4df4536"
+      },
+      {
+        "source": "pfp/workflows/wf0004/__init__.py",
+        "target": "omega_engine_pfp/workflows/wf0004/__init__.py",
+        "source_sha256_lf": "e5b80400ee07c101766e6cee18e38c2b4ac2709d476643f6417d1884e8d9fed7",
+        "ported_sha256": "e5b80400ee07c101766e6cee18e38c2b4ac2709d476643f6417d1884e8d9fed7"
+      },
+      {
+        "source": "pfp/workflows/wf0004/__main__.py",
+        "target": "omega_engine_pfp/workflows/wf0004/__main__.py",
+        "source_sha256_lf": "74fff10eb2bd330c92909b27a5a9ae84f41b3f268a5c04f51f849276919f19c6",
+        "ported_sha256": "74fff10eb2bd330c92909b27a5a9ae84f41b3f268a5c04f51f849276919f19c6"
+      },
+      {
+        "source": "pfp/workflows/wf0004/examples/integer_sum.task.json",
+        "target": "omega_engine_pfp/workflows/wf0004/examples/integer_sum.task.json",
+        "source_sha256_lf": "d629845b377b2259916006cd2ee9e6a6bf29712bd48fa8e9993d7de20b05f23b",
+        "ported_sha256": "d629845b377b2259916006cd2ee9e6a6bf29712bd48fa8e9993d7de20b05f23b"
+      },
+      {
+        "source": "pfp/workflows/wf0004/runner.py",
+        "target": "omega_engine_pfp/workflows/wf0004/runner.py",
+        "source_sha256_lf": "537d159ef898b49133146c305ca8f31f95285b1ad6e58f475a53cc9ff5b653a6",
+        "ported_sha256": "15bdfabf6e79b34225ae56ffb8630a7e2459e15eaf774637841e021a04a27cc0"
+      },
+      {
+        "source": "pfp/workflows/wf0004/scripted.py",
+        "target": "omega_engine_pfp/workflows/wf0004/scripted.py",
+        "source_sha256_lf": "0f74d10af8683d6633f87b3ac16f98f8eaa24a192ae4222ff1431c9c1b2003be",
+        "ported_sha256": "3d1d1ab0179acf2e882db6072f6a15ed7c2a90a7dbf1cafa073b561a453e55ca"
+      },
+      {
+        "source": "pfp/workflows/wf0004/tests/test_wf0004.py",
+        "target": "omega_engine_pfp/workflows/wf0004/tests/test_wf0004.py",
+        "source_sha256_lf": "90f36864d1a24276383eef3ee2f97116ff31d2a7260408e2fe23878727c07470",
+        "ported_sha256": "4e0a6442173c7500f1b1732abc176eb664ae9ddaa85b58bb65557fe51b087ce0"
+      },
+      {
+        "source": "pfp/workflows/wf0004/workflow.json",
+        "target": "omega_engine_pfp/workflows/wf0004/workflow.json",
+        "source_sha256_lf": "6f032b2b4997ff4fdc5113a225bab214a3ec462c0639a5cdfb484b3c25ee6d9f",
+        "ported_sha256": "6f032b2b4997ff4fdc5113a225bab214a3ec462c0639a5cdfb484b3c25ee6d9f"
+      },
+      {
+        "source": "pfp/workflows/wf0004/workflow.py",
+        "target": "omega_engine_pfp/workflows/wf0004/workflow.py",
+        "source_sha256_lf": "6c821ac057830009804c6bd586818927f31493a210aea7dcb7e32b714743132c",
+        "ported_sha256": "1cb0b7ea2f66ac5d09c5f2c343efe289ca3bd0a1b2bc66edef6e12c964e4c7c4"
+      },
+      {
+        "source": "pfp/workflows/wf0005/__init__.py",
+        "target": "omega_engine_pfp/workflows/wf0005/__init__.py",
+        "source_sha256_lf": "7f46b9769d7ff97229c29c11d9912bac973ffbbecd998a25f328552623faf583",
+        "ported_sha256": "7f46b9769d7ff97229c29c11d9912bac973ffbbecd998a25f328552623faf583"
+      },
+      {
+        "source": "pfp/workflows/wf0005/__main__.py",
+        "target": "omega_engine_pfp/workflows/wf0005/__main__.py",
+        "source_sha256_lf": "74fff10eb2bd330c92909b27a5a9ae84f41b3f268a5c04f51f849276919f19c6",
+        "ported_sha256": "74fff10eb2bd330c92909b27a5a9ae84f41b3f268a5c04f51f849276919f19c6"
+      },
+      {
+        "source": "pfp/workflows/wf0005/examples/integer_sum.task.json",
+        "target": "omega_engine_pfp/workflows/wf0005/examples/integer_sum.task.json",
+        "source_sha256_lf": "be3673fb50add8794403d04d36a03899d1bfd073f48883dc8da82849b2a7f950",
+        "ported_sha256": "be3673fb50add8794403d04d36a03899d1bfd073f48883dc8da82849b2a7f950"
+      },
+      {
+        "source": "pfp/workflows/wf0005/grammar_provenance.json",
+        "target": "omega_engine_pfp/workflows/wf0005/grammar_provenance.json",
+        "source_sha256_lf": "ceffaf47ca9fc81075e5a1644af40371912e26191e9162c4bdde5d2953a6d654",
+        "ported_sha256": "ceffaf47ca9fc81075e5a1644af40371912e26191e9162c4bdde5d2953a6d654"
+      },
+      {
+        "source": "pfp/workflows/wf0005/packet.ebnf",
+        "target": "omega_engine_pfp/workflows/wf0005/packet.ebnf",
+        "source_sha256_lf": "ff6d067e523c7f702ad92cf3df789b3e189f50aa042e25a5f25d87b20dae7dd4",
+        "ported_sha256": "ff6d067e523c7f702ad92cf3df789b3e189f50aa042e25a5f25d87b20dae7dd4"
+      },
+      {
+        "source": "pfp/workflows/wf0005/rewrite.py",
+        "target": "omega_engine_pfp/workflows/wf0005/rewrite.py",
+        "source_sha256_lf": "d148e5759daade5b7f0d358c557f673fa18aefd0fa9f6c490df3697205de607d",
+        "ported_sha256": "86745d342e735ac76a1bb34f5edb2f9977c0681c6ad097678d51962da9d2f9e7"
+      },
+      {
+        "source": "pfp/workflows/wf0005/runner.py",
+        "target": "omega_engine_pfp/workflows/wf0005/runner.py",
+        "source_sha256_lf": "4ec6802a222ce9951cb88191c3e4bbcc0f1a0e3ba9920855ac8a5f4c8aec3a9f",
+        "ported_sha256": "d3d9ea098c57bdae3464c43f1b2f419d20ef1a3620d57b6d92aae834ccbfe0a7"
+      },
+      {
+        "source": "pfp/workflows/wf0005/scripted.py",
+        "target": "omega_engine_pfp/workflows/wf0005/scripted.py",
+        "source_sha256_lf": "2a3ac81fd0cf71d505470b6a86ca272fab719389f6268145ec4da15402ca54ed",
+        "ported_sha256": "daf20915165bf433b0f22aef25f447c2da9749473d69cfceb8df6ef86f4e50f3"
+      },
+      {
+        "source": "pfp/workflows/wf0005/tests/test_wf0005.py",
+        "target": "omega_engine_pfp/workflows/wf0005/tests/test_wf0005.py",
+        "source_sha256_lf": "25502f59227163e28de0f3ee4e3e2c5f92e3e4fd5d6567d63f33ef8b36bdda8d",
+        "ported_sha256": "b768043dca9e6842917410f7c720f59f1c6179f468d248ed42d3d28bccfe24e5"
+      },
+      {
+        "source": "pfp/workflows/wf0005/workflow.json",
+        "target": "omega_engine_pfp/workflows/wf0005/workflow.json",
+        "source_sha256_lf": "1ae9bfe589840c61ba54e5cbdfb048fd13bdb8e164a81605dd1993279be6e626",
+        "ported_sha256": "1ae9bfe589840c61ba54e5cbdfb048fd13bdb8e164a81605dd1993279be6e626"
+      },
+      {
+        "source": "pfp/workflows/wf0005/workflow.py",
+        "target": "omega_engine_pfp/workflows/wf0005/workflow.py",
+        "source_sha256_lf": "6a02bd0e08e1ee087fa897f87fa1b8344eb3accaa040b20708fde78aefb519f6",
+        "ported_sha256": "87cc6296b2159837bf442b5e4828ae5ceb100ec6717a6fad43130a9bd9da8761"
+      }
+    ],
+    "offline_controls": [
+      {
+        "source": "workflows/wf52_finite_qm_benchmark/charpoly_wire.py",
+        "target": "omega_engine_pfp/workflows/wf52_offline/charpoly_wire.py",
+        "source_sha256_lf": "c6e2733092d8224d1e2303b4a988c1d8735829d10bbb790a97423d451f6c5b50",
+        "ported_sha256": "6d220f4826398d1b110afe80f8846cb0fa18069c7f9adbd8ac44402f688a9d44"
+      },
+      {
+        "source": "workflows/wf52_finite_qm_benchmark/hamiltonian_artifact.py",
+        "target": "omega_engine_pfp/workflows/wf52_offline/hamiltonian_artifact.py",
+        "source_sha256_lf": "bf28b8371f11d2ac34256d3699a1653a2e44562e9d7b4a60e12221c750938925",
+        "ported_sha256": "bf28b8371f11d2ac34256d3699a1653a2e44562e9d7b4a60e12221c750938925"
+      },
+      {
+        "source": "workflows/wf52_finite_qm_benchmark/seed_prompt.txt",
+        "target": "omega_engine_pfp/workflows/wf52_offline/seed_prompt.txt",
+        "source_sha256_lf": "9941ab91f8e6b6637e49bb364cc0e6451788dd96442afcdb7f7024de042500a7",
+        "ported_sha256": "9941ab91f8e6b6637e49bb364cc0e6451788dd96442afcdb7f7024de042500a7"
+      },
+      {
+        "source": "workflows/wf52_finite_qm_benchmark/test_hamiltonian_artifact.py",
+        "target": "omega_engine_pfp/workflows/wf52_offline/tests/test_hamiltonian_artifact.py",
+        "source_sha256_lf": "bc4df80483e9590ac483fea79023d1fad7fbe509d02230b74181932399392a35",
+        "ported_sha256": "5eb7e262da969cd18b4d582ffe2957995ba66918c2a9200d852f74d94d11a314"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/arms.py",
+        "target": "omega_engine_pfp/workflows/wf53_offline/arms.py",
+        "source_sha256_lf": "518dec06107ab762f286f9b5a14fa4f9eaab9d5f084cedc0c35b60638f3402b9",
+        "ported_sha256": "359e0c74adccc2d6407373a9b9ee8593e962f53bcbe20271d6f46f2f9bfbd8f2"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/industry_stack/AGENTS.md",
+        "target": "omega_engine_pfp/workflows/wf53_offline/industry_stack/agents_fixture.txt",
+        "source_sha256_lf": "bb026da9672d924d9f56a933da0d2540436f5acfe26f500f4e29f462481f77d9",
+        "ported_sha256": "bb026da9672d924d9f56a933da0d2540436f5acfe26f500f4e29f462481f77d9"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/industry_stack/skills/config-migration/SKILL.md",
+        "target": "omega_engine_pfp/workflows/wf53_offline/industry_stack/skills/config-migration/skill_fixture.txt",
+        "source_sha256_lf": "0a322a3744346f02cf673bbf7ac83ad563d1e848f82461129280871782302077",
+        "ported_sha256": "0a322a3744346f02cf673bbf7ac83ad563d1e848f82461129280871782302077"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/industry_stack/skills/data-viz/SKILL.md",
+        "target": "omega_engine_pfp/workflows/wf53_offline/industry_stack/skills/data-viz/skill_fixture.txt",
+        "source_sha256_lf": "35b11281fa5161eb7f338e53b03fb5fa02e45f721e8052ff002ce6c92ab900eb",
+        "ported_sha256": "35b11281fa5161eb7f338e53b03fb5fa02e45f721e8052ff002ce6c92ab900eb"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/industry_stack/skills/i18n-strings/SKILL.md",
+        "target": "omega_engine_pfp/workflows/wf53_offline/industry_stack/skills/i18n-strings/skill_fixture.txt",
+        "source_sha256_lf": "49bbe68efed439d5b4b58363813c6e9cceaf5f3a490deb1e3459766dbc7c1c4c",
+        "ported_sha256": "49bbe68efed439d5b4b58363813c6e9cceaf5f3a490deb1e3459766dbc7c1c4c"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/industry_stack/skills/k8s-deploy/SKILL.md",
+        "target": "omega_engine_pfp/workflows/wf53_offline/industry_stack/skills/k8s-deploy/skill_fixture.txt",
+        "source_sha256_lf": "23079d3530a506b575386976efd419573c6ff765c4f20d5b9631167a186fa397",
+        "ported_sha256": "23079d3530a506b575386976efd419573c6ff765c4f20d5b9631167a186fa397"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/industry_stack/skills/legacy-json-style/SKILL.md",
+        "target": "omega_engine_pfp/workflows/wf53_offline/industry_stack/skills/legacy-json-style/skill_fixture.txt",
+        "source_sha256_lf": "716f733adb59d3963b719d03f08cc6bd96ec15a1771c8f156dbb223d592368aa",
+        "ported_sha256": "716f733adb59d3963b719d03f08cc6bd96ec15a1771c8f156dbb223d592368aa"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/industry_stack/skills/python-conventions/SKILL.md",
+        "target": "omega_engine_pfp/workflows/wf53_offline/industry_stack/skills/python-conventions/skill_fixture.txt",
+        "source_sha256_lf": "3d5e4cd7c3dadbd4f736a0a1043ecf69d299f1fb3cadc517cc50660d7e28bd78",
+        "ported_sha256": "3d5e4cd7c3dadbd4f736a0a1043ecf69d299f1fb3cadc517cc50660d7e28bd78"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/industry_stack/skills/python-style/SKILL.md",
+        "target": "omega_engine_pfp/workflows/wf53_offline/industry_stack/skills/python-style/skill_fixture.txt",
+        "source_sha256_lf": "4e516bcc37ff3f5941fb7e26ab5028bcc433d1f1bed8641e50ba640476d10132",
+        "ported_sha256": "4e516bcc37ff3f5941fb7e26ab5028bcc433d1f1bed8641e50ba640476d10132"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/industry_stack/skills/react-components/SKILL.md",
+        "target": "omega_engine_pfp/workflows/wf53_offline/industry_stack/skills/react-components/skill_fixture.txt",
+        "source_sha256_lf": "d729cacbd5a1a332132f16c3f349845ef905790a5f3f6b60c45195291421a11b",
+        "ported_sha256": "d729cacbd5a1a332132f16c3f349845ef905790a5f3f6b60c45195291421a11b"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/industry_stack/skills/release-notes/SKILL.md",
+        "target": "omega_engine_pfp/workflows/wf53_offline/industry_stack/skills/release-notes/skill_fixture.txt",
+        "source_sha256_lf": "c8f5513fc31442874ffd32b33fefab1fe594effd42cbfc7e2c6c716aa9cbe208",
+        "ported_sha256": "c8f5513fc31442874ffd32b33fefab1fe594effd42cbfc7e2c6c716aa9cbe208"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/industry_stack/skills/state-machine-configs/SKILL.md",
+        "target": "omega_engine_pfp/workflows/wf53_offline/industry_stack/skills/state-machine-configs/skill_fixture.txt",
+        "source_sha256_lf": "b53adee61fa1454713c6c67f6f9c4ee6ae396f2140a554b2bb37ccfe0b2ab1b1",
+        "ported_sha256": "b53adee61fa1454713c6c67f6f9c4ee6ae396f2140a554b2bb37ccfe0b2ab1b1"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/run_offline_matrix.py",
+        "target": "omega_engine_pfp/workflows/wf53_offline/run_offline_matrix.py",
+        "source_sha256_lf": "badad4c9ca1be8940e8fff7eaf8858af6604e8017e2e8e6ee1d3b3e682f6b617",
+        "ported_sha256": "97ca143e40f22412c0edbad932fb6940498479f70ce5344c87cae01cdc9a11cd"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/sealed_evaluator/__init__.py",
+        "target": "omega_engine_pfp/workflows/wf53_offline/sealed_evaluator/__init__.py",
+        "source_sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "ported_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/sealed_evaluator/grade.py",
+        "target": "omega_engine_pfp/workflows/wf53_offline/sealed_evaluator/grade.py",
+        "source_sha256_lf": "e8fe7dff5a4c5f2bc3a34cd6b2fcf76522747440234e7e232a2b1527c66f1603",
+        "ported_sha256": "fcff9f805e00c108eead10c785f69dbd5b64c1d01e680f03dbd49a708b52529c"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/sealed_evaluator/scenario.py",
+        "target": "omega_engine_pfp/workflows/wf53_offline/sealed_evaluator/scenario.py",
+        "source_sha256_lf": "ccebc4535d5a0525257ecdfd16981dda16d8706d53eba519ecf63cfc50605869",
+        "ported_sha256": "ccebc4535d5a0525257ecdfd16981dda16d8706d53eba519ecf63cfc50605869"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/sealed_evaluator/t1_sealed.py",
+        "target": "omega_engine_pfp/workflows/wf53_offline/sealed_evaluator/t1_sealed.py",
+        "source_sha256_lf": "039f9b01b2431d5e2c49127ff11953796e48e4b2ec692ca6013f2929ec533f50",
+        "ported_sha256": "039f9b01b2431d5e2c49127ff11953796e48e4b2ec692ca6013f2929ec533f50"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/sealed_evaluator/t2_sealed.py",
+        "target": "omega_engine_pfp/workflows/wf53_offline/sealed_evaluator/t2_sealed.py",
+        "source_sha256_lf": "6b05bb4b2c585f435e713cb06a295d463993ffec93df0470651a9971a4e7ad9e",
+        "ported_sha256": "6b05bb4b2c585f435e713cb06a295d463993ffec93df0470651a9971a4e7ad9e"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/sealed_evaluator/t3_sealed.py",
+        "target": "omega_engine_pfp/workflows/wf53_offline/sealed_evaluator/t3_sealed.py",
+        "source_sha256_lf": "f592827065cd9ac483cd0db67928c8dd3600ece521d1c9bb268a28bfa954ba7e",
+        "ported_sha256": "f592827065cd9ac483cd0db67928c8dd3600ece521d1c9bb268a28bfa954ba7e"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/sealed_evaluator/t4_sealed.py",
+        "target": "omega_engine_pfp/workflows/wf53_offline/sealed_evaluator/t4_sealed.py",
+        "source_sha256_lf": "64bfe27fc4c497c772f98285ea5afecd22257bb329ef0f37f3a61bef86dcb861",
+        "ported_sha256": "64bfe27fc4c497c772f98285ea5afecd22257bb329ef0f37f3a61bef86dcb861"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/tasks/__init__.py",
+        "target": "omega_engine_pfp/workflows/wf53_offline/tasks/__init__.py",
+        "source_sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "ported_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/tasks/common.py",
+        "target": "omega_engine_pfp/workflows/wf53_offline/tasks/common.py",
+        "source_sha256_lf": "994b63089abe7ea2bc874c75c6b02a03555122279a69fe0a4e8f435ef1d3b774",
+        "ported_sha256": "994b63089abe7ea2bc874c75c6b02a03555122279a69fe0a4e8f435ef1d3b774"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/tasks/sandbox.py",
+        "target": "omega_engine_pfp/workflows/wf53_offline/tasks/sandbox.py",
+        "source_sha256_lf": "69b1bf442fa6b89e8fcb206a48040a0e9c87c5d27d686047dac631529aadb010",
+        "ported_sha256": "6ae36e76b0999ad6e177fe8ce8849b6c6df8ef05d021af04fb0f1b454b1ed858"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/tasks/t1_api_refactor.py",
+        "target": "omega_engine_pfp/workflows/wf53_offline/tasks/t1_api_refactor.py",
+        "source_sha256_lf": "2f6b508832c0c8df5f516e47e369dc906489d9cdd77879af6af7c5242ba1c90e",
+        "ported_sha256": "0ef77a2d1ce57131e605021eccad2d4c781e155f0fd83e601002a4ae57a6ae67"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/tasks/t2_sql_migration.py",
+        "target": "omega_engine_pfp/workflows/wf53_offline/tasks/t2_sql_migration.py",
+        "source_sha256_lf": "ded41d085b5d5856595fecfb0160f6fcbba44c37481999276ce8a2b0900f8c93",
+        "ported_sha256": "008d77b5161eae48ea4683b42afd4aa743fa57b984a8b069d2bc01fecc309c10"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/tasks/t3_skill_triage.py",
+        "target": "omega_engine_pfp/workflows/wf53_offline/tasks/t3_skill_triage.py",
+        "source_sha256_lf": "06a296d153c87405f29a1eeb873814164dea2faca60f8e9ba2c702c4a215ddba",
+        "ported_sha256": "e680929152ef9fc8bcd30b4fbea47ef8734d10cdccd7326d98a2965c3a482b41"
+      },
+      {
+        "source": "workflows/wf53_industry_replacement_benchmark/tasks/t4_protocol_synthesis.py",
+        "target": "omega_engine_pfp/workflows/wf53_offline/tasks/t4_protocol_synthesis.py",
+        "source_sha256_lf": "8823352f6309da3b7369cbdc9499bd294550c43d377719ab927dd3f350ee555e",
+        "ported_sha256": "9014370e910603f6df272fbe9e884a8fafdfd4d8398f7a671cd7c343b639d2f9"
+      }
+    ],
+    "protocol_core": [
+      {
+        "source": "pfp/domain/prompts/pfp_prompt.py",
+        "target": "omega_engine_pfp/domain/prompts/pfp_prompt.py",
+        "source_sha256_lf": "2f00ba3ed317b482b38064801857ca41793604175e18e156c3bbad58847661f7",
+        "ported_sha256": "2f00ba3ed317b482b38064801857ca41793604175e18e156c3bbad58847661f7"
+      },
+      {
+        "source": "pfp/infrastructure/adapters/pfp_proposals.py",
+        "target": "omega_engine_pfp/infrastructure/adapters/pfp_proposals.py",
+        "source_sha256_lf": "4674972eefbd8696eb8b922a2b0f1f8d9d0dfa9a135e4b9eca6fe58fa03d6ffa",
+        "ported_sha256": "4674972eefbd8696eb8b922a2b0f1f8d9d0dfa9a135e4b9eca6fe58fa03d6ffa"
+      },
+      {
+        "source": "pfp/infrastructure/compressed_task_turn.py",
+        "target": "omega_engine_pfp/infrastructure/compressed_task_turn.py",
+        "source_sha256_lf": "112ab7de09ce4ddd26bbc27c4aed930f9d9bce81c4cd6b307d73aa47fd8942a6",
+        "ported_sha256": "474ba7346ff479bd91775b4799b324863d3c207f6f3a48fbedd4918cda20cfb3"
+      },
+      {
+        "source": "pfp/infrastructure/estimated_gateway.py",
+        "target": "omega_engine_pfp/infrastructure/estimated_gateway.py",
+        "source_sha256_lf": "80ec4c86e1dad64eb6bf0389c936c9381269af9e26f05e270193dc77e1aca867",
+        "ported_sha256": "5a28a2b681971ea22e4ae2861e30abbc1548aba8b8ee4fb74b51abea2eabc649",
+        "section_port": {
+          "starts_at": "class NativeAnthropicCampaign:",
+          "preserved_target_prefix_commit": "355c278b6c2f64c068889d8179693ec1ccb57892",
+          "source_commit": "7f3eb7d14e7a02b032844f34680acd3e8ba2655a",
+          "source_sha256_lf": "56a7289689bed9a2ae788e3a0543cb6b43c14fae4aa4cb51e0007ee51009b725"
+        }
+      },
+      {
+        "source": "pfp/infrastructure/task_turn.py",
+        "target": "omega_engine_pfp/infrastructure/task_turn.py",
+        "source_sha256_lf": "aaefc608c7beaa92e91e9b271a2fcfd76d3a9955ae174efd1d35d74947e5e0fe",
+        "ported_sha256": "bcbe7594586ebdb32bc222f2c366608588d2405f728ecf44caad890dd1408dd3"
+      },
+      {
+        "source": "pfp/tests/protocol/test_mssn_grammar.py",
+        "target": "omega_engine_pfp/tests/protocol/test_mssn_grammar.py",
+        "source_sha256_lf": "67d0a6b79f611451589d05acf996fdd1253aa34cf68ab9bb47b9e204400b0877",
+        "ported_sha256": "eed012bc9ea9d0b64cccf51544c0aaa50c1f0927e7d387697602b60cac79ad49"
+      },
+      {
+        "source": "pfp/tests/test_native_pfp_task_turn_parity.py",
+        "target": "omega_engine_pfp/tests/test_native_pfp_task_turn_parity.py",
+        "source_sha256_lf": "b81d248476c70de77de868d7edc24e0ed42be303b9fc32fb2eb731cebf4c67cf",
+        "ported_sha256": "8a2aa482aeac5a37594007ea269ce5df0c34b67aa2bc15e68e7484af1b4196df"
+      },
+      {
+        "source": "pfp/tests/test_pfp_task_turn.py",
+        "target": "omega_engine_pfp/tests/test_pfp_task_turn.py",
+        "source_sha256_lf": "12b8bf583edf9f4ac7336da8ce8de1c69a681ab4246bad001dc92c7f791e51be",
+        "ported_sha256": "165e32f2853f1a7c8e195ffc79c3c2f98425a4cb892772e53c76c3f00abb6ab1"
+      },
+      {
+        "source": "pfp/tests/test_task_turn_adapter.py",
+        "target": "omega_engine_pfp/tests/test_task_turn_adapter.py",
+        "source_sha256_lf": "23b873763d7fb303e6812a3b28c41048e4486bf4af2fd57d20f503cdc991c07a",
+        "ported_sha256": "90cfcfe00e098b6e268298b842b2f1b16980310679f932feeecba56a8f0b3423"
+      },
+      {
+        "source": "pfp/use_cases/pfp_prompt.py",
+        "target": "omega_engine_pfp/use_cases/pfp_prompt.py",
+        "source_sha256_lf": "379d6aa6250d42234e946c544dd83877a0c849520087528834ddd2aab1170759",
+        "ported_sha256": "cb38f0376b8cf88304188fac1b896f1daa3b256ccaa9f58584da3e1643adf32e"
+      },
+      {
+        "source": "pfp/use_cases/pfp_proposal.py",
+        "target": "omega_engine_pfp/use_cases/pfp_proposal.py",
+        "source_sha256_lf": "ac5f5b7d17b4916ae7688597a99d96557fd85a0755b17bd7d04126e7a708c7eb",
+        "ported_sha256": "ac5f5b7d17b4916ae7688597a99d96557fd85a0755b17bd7d04126e7a708c7eb"
+      }
+    ],
+    "eis": [
+      {
+        "source": "eis/antiskills/admitted/truth_boundary_v2/adversary-engineering-v1.activation-profile.json",
+        "target": "omega_engine_epistemic_immune_system/antiskills/admitted/truth_boundary_v2/adversary-engineering-v1.activation-profile.json",
+        "source_sha256_lf": "dd5f1d57034bbfa3c01eead19bd1152686b9135bcdde4690fd1e4e1737f70f6c",
+        "ported_sha256": "8da3ae367af4c373a4d70d02e559d996ff84f575223ad54ef7d673342b97a42b"
+      },
+      {
+        "source": "eis/tests/unit/test_challenger_two_signal_attacks.py",
+        "target": "omega_engine_epistemic_immune_system/tests/unit/test_challenger_two_signal_attacks.py",
+        "source_sha256_lf": "94aaa8a56e3c6136d3896bdffb59cf5eebf54b787121b72111b0fb7e44a76155",
+        "ported_sha256": "0740dfc9906c8db95edd0180db93074b5ef7e48b3b857d2c9b2fa694687c88cd",
+        "source_commit": "deb5710b0be73376ed5d446349dd415b1284dc5a"
+      },
+      {
+        "source": "eis/tests/unit/test_challenger_two_signal_regulation.py",
+        "target": "omega_engine_epistemic_immune_system/tests/unit/test_challenger_two_signal_regulation.py",
+        "source_sha256_lf": "09476edcd45fadb251717b18ec6d5f4f5db35fa2dbc163ba3103cd6319ba296a",
+        "ported_sha256": "aa2bb2215d0b4b93fadfc66c23c44e0eacbe1f60cee5fca00d7ab1862935f411"
+      },
+      {
+        "source": "eis/tests/unit/test_host_health_authority.py",
+        "target": "omega_engine_epistemic_immune_system/tests/unit/test_host_health_authority.py",
+        "source_sha256_lf": "08e8d44de643041b6d99fc34f86286d19665c540a20e72d29e0cc7e42b881682",
+        "ported_sha256": "03e6a06fa295c41a703d7df6975b319db351ee2ffba4b3ddcc9d86b30a11e2ee"
+      },
+      {
+        "source": "eis/tests/unit/test_two_signal_regulation.py",
+        "target": "omega_engine_epistemic_immune_system/tests/unit/test_two_signal_regulation.py",
+        "source_sha256_lf": "d4839843c95f8c7983969f7c987f4defb77095f25ac80ac05fff784abbe53efa",
+        "ported_sha256": "57c41d91c5a8e3d3d07e3c0312f261665cd8e92ec009932a4ad4d5efc3f537f7",
+        "source_commit": "deb5710b0be73376ed5d446349dd415b1284dc5a"
+      },
+      {
+        "source": "eis/use_cases/two_signal_regulation.py",
+        "target": "omega_engine_epistemic_immune_system/use_cases/two_signal_regulation.py",
+        "source_sha256_lf": "cae30388cbc01dd94b49e151aee4ed407e13ac633c58123ef24e0cdceac72895",
+        "ported_sha256": "8b9dc0e9285414f20ad53b7a9c7f6b4758e9be78b0eb058d2f78b4d707f9da06"
+      }
+    ],
+    "operads_rust": [
+      {
+        "source": "code/rust/pfp_operads/src/families/duality.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/duality.rs",
+        "source_sha256_lf": "1826acc6396ecf8afe6ece7bedd0e65db8d52abb95911b8970f409c70ba83a52",
+        "ported_sha256": "1826acc6396ecf8afe6ece7bedd0e65db8d52abb95911b8970f409c70ba83a52"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/fence.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/fence.rs",
+        "source_sha256_lf": "4dcf5ecdf85b2283e6497d891cae24dc9a72febb414d0559e02db433640e5e94",
+        "ported_sha256": "4dcf5ecdf85b2283e6497d891cae24dc9a72febb414d0559e02db433640e5e94"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/immune.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/immune.rs",
+        "source_sha256_lf": "aa0875abdffc0db2322f525ddc7d701f177ee4776ac20e2a9302fb143ee92538",
+        "ported_sha256": "aa0875abdffc0db2322f525ddc7d701f177ee4776ac20e2a9302fb143ee92538"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/labelled.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/labelled.rs",
+        "source_sha256_lf": "f6cb30dbdf33cb650102a4e95416117e81778b90811de1349e3a0772e98fb439",
+        "ported_sha256": "f6cb30dbdf33cb650102a4e95416117e81778b90811de1349e3a0772e98fb439"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/monic.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/monic.rs",
+        "source_sha256_lf": "82238b9063d7467ccc1cbb74ab19034dbc72a39e6428924aea08b271a3f9a0b7",
+        "ported_sha256": "82238b9063d7467ccc1cbb74ab19034dbc72a39e6428924aea08b271a3f9a0b7"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/pattern.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/pattern.rs",
+        "source_sha256_lf": "a170e7c2d10ac009f14045eb12dbcce4500913e612c3cca2c5d82092a760c8dd",
+        "ported_sha256": "a170e7c2d10ac009f14045eb12dbcce4500913e612c3cca2c5d82092a760c8dd"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/reading.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/reading.rs",
+        "source_sha256_lf": "f11f4cf15231b4faf9a9ad04321a95df62bef9acefa3a253d452b1ed3b950f20",
+        "ported_sha256": "f11f4cf15231b4faf9a9ad04321a95df62bef9acefa3a253d452b1ed3b950f20"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/wf06.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/wf06.rs",
+        "source_sha256_lf": "15d62b1769b851ac3a09804cc6a9093047e071fa82e7dcace39bc3aed726758c",
+        "ported_sha256": "15d62b1769b851ac3a09804cc6a9093047e071fa82e7dcace39bc3aed726758c"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/wf07.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/wf07.rs",
+        "source_sha256_lf": "048b3746127230b96cbfceac2acf5bdbcdd2bfcf312f24cc579875706da31190",
+        "ported_sha256": "048b3746127230b96cbfceac2acf5bdbcdd2bfcf312f24cc579875706da31190"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/wf08.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/wf08.rs",
+        "source_sha256_lf": "e8c4de3d237c618de43654f1b1a967950b6d3f0eb84be84974842f8b1b7e47a8",
+        "ported_sha256": "e8c4de3d237c618de43654f1b1a967950b6d3f0eb84be84974842f8b1b7e47a8"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/wf12.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/wf12.rs",
+        "source_sha256_lf": "6ad82247180a041103a4a57098b14f746f57e8de6902e27af8c124f6b5e38fcf",
+        "ported_sha256": "6ad82247180a041103a4a57098b14f746f57e8de6902e27af8c124f6b5e38fcf"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/wf14.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/wf14.rs",
+        "source_sha256_lf": "f5eedfb6fe42a12ca4f0f40b0814edd3347e665d6fab7b05e3e10fac30b9184a",
+        "ported_sha256": "f5eedfb6fe42a12ca4f0f40b0814edd3347e665d6fab7b05e3e10fac30b9184a"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/wf16.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/wf16.rs",
+        "source_sha256_lf": "936e16f9852a24da6e7cc21652815fb80c3796cd1c7d698a628e308b71d3aa2b",
+        "ported_sha256": "936e16f9852a24da6e7cc21652815fb80c3796cd1c7d698a628e308b71d3aa2b"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/wf17.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/wf17.rs",
+        "source_sha256_lf": "550cf3738b4fed9029ec23ada61d5927fdc2a09d45192fe912d01a42c940e584",
+        "ported_sha256": "550cf3738b4fed9029ec23ada61d5927fdc2a09d45192fe912d01a42c940e584"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/wf18.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/wf18.rs",
+        "source_sha256_lf": "81cbf7e4fda171ec3bdd57106efb71709c81831a65033e3fb50bea23d2b87789",
+        "ported_sha256": "81cbf7e4fda171ec3bdd57106efb71709c81831a65033e3fb50bea23d2b87789"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/wf21.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/wf21.rs",
+        "source_sha256_lf": "99e991a8d6e035927284bc8292243e1bd3031d08b3066f6130ae5542084527cc",
+        "ported_sha256": "99e991a8d6e035927284bc8292243e1bd3031d08b3066f6130ae5542084527cc"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/wf23.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/wf23.rs",
+        "source_sha256_lf": "97d140596105acae280e9f3a18243c555292eb094a216d37a91d767af7f7d6e1",
+        "ported_sha256": "97d140596105acae280e9f3a18243c555292eb094a216d37a91d767af7f7d6e1"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/wf29.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/wf29.rs",
+        "source_sha256_lf": "bb4bf5b7706dda71531d9fe4e696727e43cf7ee372cd9998e1844adbfcccfd0b",
+        "ported_sha256": "bb4bf5b7706dda71531d9fe4e696727e43cf7ee372cd9998e1844adbfcccfd0b"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/wf35.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/wf35.rs",
+        "source_sha256_lf": "6ed33a884e8edbf0cf1daaa702239a3a06f2686cf27a5ffeb2fe229981efce73",
+        "ported_sha256": "6ed33a884e8edbf0cf1daaa702239a3a06f2686cf27a5ffeb2fe229981efce73"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/wf36.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/wf36.rs",
+        "source_sha256_lf": "3a51bea00eb3d2d28b147e9efc19127c0153aa79676beb58e01e588659634030",
+        "ported_sha256": "3a51bea00eb3d2d28b147e9efc19127c0153aa79676beb58e01e588659634030"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/wf39.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/wf39.rs",
+        "source_sha256_lf": "213b91c8a8bf8ddfeeb010dad1bbee907f793265f0f9b934e08e1a881467c88d",
+        "ported_sha256": "213b91c8a8bf8ddfeeb010dad1bbee907f793265f0f9b934e08e1a881467c88d"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/wf42.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/wf42.rs",
+        "source_sha256_lf": "7f4c9aecd6e8292f26f2b069dbbe3e9bc6dc05c87745bd5c0fd1c21d6d044e7b",
+        "ported_sha256": "7f4c9aecd6e8292f26f2b069dbbe3e9bc6dc05c87745bd5c0fd1c21d6d044e7b"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/wf43.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/wf43.rs",
+        "source_sha256_lf": "58a876711d9fc44aa89e29f5a738387284bcd4322c9d9fd0a9289fd0e2b64243",
+        "ported_sha256": "58a876711d9fc44aa89e29f5a738387284bcd4322c9d9fd0a9289fd0e2b64243"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/wf44.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/wf44.rs",
+        "source_sha256_lf": "e81464fff66954ab011c966b96d2e521f6aab73f7d85455d4415a82e8d1f65be",
+        "ported_sha256": "e81464fff66954ab011c966b96d2e521f6aab73f7d85455d4415a82e8d1f65be"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/families/wf48.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/families/wf48.rs",
+        "source_sha256_lf": "9c93244c2a5bdbe4f2f9f5762b05f2b7d871719bbdc614e1c3ff8ececf776c61",
+        "ported_sha256": "9c93244c2a5bdbe4f2f9f5762b05f2b7d871719bbdc614e1c3ff8ececf776c61"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/mining.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/mining.rs",
+        "source_sha256_lf": "a659070eb2fdbbe1e205843bb75331d0e6a80c0a34fa8abd7eb26ba5e5ee3dc8",
+        "ported_sha256": "a659070eb2fdbbe1e205843bb75331d0e6a80c0a34fa8abd7eb26ba5e5ee3dc8"
+      },
+      {
+        "source": "code/rust/pfp_operads/src/remaining_claim_closure.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/src/remaining_claim_closure.rs",
+        "source_sha256_lf": "03cc361e2e1759800dea3a0ba1da4815d889df7b849d5c800c234bffb10f82f8",
+        "ported_sha256": "f4a62ab99c9e98da4451e0b35ab7db65346071d4903723123fe5f2af345b1687"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/duality.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/duality.rs",
+        "source_sha256_lf": "406eb8b752a7be675201a975df7cb89f2959e0dac360cb0caf99b93ecf7d47e1",
+        "ported_sha256": "406eb8b752a7be675201a975df7cb89f2959e0dac360cb0caf99b93ecf7d47e1"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/fence.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/fence.rs",
+        "source_sha256_lf": "a29101a0e054c9f23eb16468dddba4c39249d7e92edeba7680031f066c717e40",
+        "ported_sha256": "a29101a0e054c9f23eb16468dddba4c39249d7e92edeba7680031f066c717e40"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/immune.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/immune.rs",
+        "source_sha256_lf": "602a1b0686f5215cafcbfc1246866590003e05c9d25324147649da250a3e9be1",
+        "ported_sha256": "602a1b0686f5215cafcbfc1246866590003e05c9d25324147649da250a3e9be1"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/labelled.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/labelled.rs",
+        "source_sha256_lf": "82eafa65c4a1c56edb6299cd23d60450bb89498887e60ecace9974943b2336e4",
+        "ported_sha256": "82eafa65c4a1c56edb6299cd23d60450bb89498887e60ecace9974943b2336e4"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/monic.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/monic.rs",
+        "source_sha256_lf": "b25ab120dc7e116381ff00dc14aaf91b9347a6d39cc4656e856b0137c9ebe41a",
+        "ported_sha256": "b25ab120dc7e116381ff00dc14aaf91b9347a6d39cc4656e856b0137c9ebe41a"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/pattern.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/pattern.rs",
+        "source_sha256_lf": "7077a6bf9bab2cc0724d627ddb81d29557e2cedf82a9e7a7953931ffdd7d201b",
+        "ported_sha256": "7077a6bf9bab2cc0724d627ddb81d29557e2cedf82a9e7a7953931ffdd7d201b"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/wf06.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/wf06.rs",
+        "source_sha256_lf": "061e73db20482c447ef6992eebc7593f366db274512582a75f96c55250254ec5",
+        "ported_sha256": "061e73db20482c447ef6992eebc7593f366db274512582a75f96c55250254ec5"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/wf08.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/wf08.rs",
+        "source_sha256_lf": "69105744ba667f56836557b45c1c9c12055f52a93613cd4de5d790a4490f3780",
+        "ported_sha256": "69105744ba667f56836557b45c1c9c12055f52a93613cd4de5d790a4490f3780"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/wf12.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/wf12.rs",
+        "source_sha256_lf": "c6f453450e1f268add8903fd2bc30d96f5199f95d5acfb6c45e59f587b352810",
+        "ported_sha256": "c6f453450e1f268add8903fd2bc30d96f5199f95d5acfb6c45e59f587b352810"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/wf14.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/wf14.rs",
+        "source_sha256_lf": "721ff0be24a8dbffa45c9a15602d82258074314156cfff57f2d7fb0ab064d7a6",
+        "ported_sha256": "721ff0be24a8dbffa45c9a15602d82258074314156cfff57f2d7fb0ab064d7a6"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/wf16.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/wf16.rs",
+        "source_sha256_lf": "70fd66da2630863b231a30be7abc33d8f2d3e0381ca3a5a0f35a62196be698ca",
+        "ported_sha256": "70fd66da2630863b231a30be7abc33d8f2d3e0381ca3a5a0f35a62196be698ca"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/wf17.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/wf17.rs",
+        "source_sha256_lf": "6ac28d22538747f8f7a24f24e3684acaf708c8f917b54401d6347b928339b5cd",
+        "ported_sha256": "6ac28d22538747f8f7a24f24e3684acaf708c8f917b54401d6347b928339b5cd"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/wf18.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/wf18.rs",
+        "source_sha256_lf": "0df032bb106fd38ed47af327b684bf06a001e67a5e6e7fea1c88bd002d10210d",
+        "ported_sha256": "0df032bb106fd38ed47af327b684bf06a001e67a5e6e7fea1c88bd002d10210d"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/wf21.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/wf21.rs",
+        "source_sha256_lf": "9b327c2d646d3898b597cd75b793331fab816e0dae3ff8d7cae176c4882bff44",
+        "ported_sha256": "9b327c2d646d3898b597cd75b793331fab816e0dae3ff8d7cae176c4882bff44"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/wf23.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/wf23.rs",
+        "source_sha256_lf": "47c6d383322e4aeff56956be71f3c7e839710b56196f780418d09e891a4ba568",
+        "ported_sha256": "47c6d383322e4aeff56956be71f3c7e839710b56196f780418d09e891a4ba568"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/wf29.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/wf29.rs",
+        "source_sha256_lf": "7ec1e1557730760b09ff2078b3283e09f13d0f0d77b8d6a8cc218984e0a27480",
+        "ported_sha256": "7ec1e1557730760b09ff2078b3283e09f13d0f0d77b8d6a8cc218984e0a27480"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/wf35.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/wf35.rs",
+        "source_sha256_lf": "7f03f3797cb5cbf6d8bc7ea560cbfae88ab6ebf386b92ff2d83cfed03111c372",
+        "ported_sha256": "7f03f3797cb5cbf6d8bc7ea560cbfae88ab6ebf386b92ff2d83cfed03111c372"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/wf36.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/wf36.rs",
+        "source_sha256_lf": "8428f515813a82f75eeb8c77dc1174f27d8c2b5491b7335de7291d7c4cd74830",
+        "ported_sha256": "8428f515813a82f75eeb8c77dc1174f27d8c2b5491b7335de7291d7c4cd74830"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/wf39.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/wf39.rs",
+        "source_sha256_lf": "3b09b017c9a22e6f6016695d5ab099412a5e97dba3059ccc94da89019e5fc8c0",
+        "ported_sha256": "3b09b017c9a22e6f6016695d5ab099412a5e97dba3059ccc94da89019e5fc8c0"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/wf42.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/wf42.rs",
+        "source_sha256_lf": "b7d0f0e80bb1b38aa27975670058aebc5c18432fdb8480e2dbeadbd55c5fc817",
+        "ported_sha256": "b7d0f0e80bb1b38aa27975670058aebc5c18432fdb8480e2dbeadbd55c5fc817"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/wf43.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/wf43.rs",
+        "source_sha256_lf": "1e3fe7ad52f9d61b89a951bf87a6251267dede1612c74edf6a1fd6922f1f962f",
+        "ported_sha256": "1e3fe7ad52f9d61b89a951bf87a6251267dede1612c74edf6a1fd6922f1f962f"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/wf44.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/wf44.rs",
+        "source_sha256_lf": "76571b491a333c5a4355a7ba9e1872e49a1837c3fefe63d3dd50aaaf4160972e",
+        "ported_sha256": "76571b491a333c5a4355a7ba9e1872e49a1837c3fefe63d3dd50aaaf4160972e"
+      },
+      {
+        "source": "code/rust/pfp_operads/tests/wf48.rs",
+        "target": "omega_engine/crates_rs/pfp_operads/tests/wf48.rs",
+        "source_sha256_lf": "086e137555300d98431a7469fe46d01fb99f9c591b5134b968a58034582cfcf1",
+        "ported_sha256": "086e137555300d98431a7469fe46d01fb99f9c591b5134b968a58034582cfcf1"
+      }
+    ],
+    "pciv": [
+      {
+        "source": "pciv/infrastructure/verified_projection.py",
+        "target": "omega_engine_prompt_civilization/infrastructure/verified_projection.py",
+        "source_sha256_lf": "bec8f9222c7c5c7678657f7630deb56397f7a50a569da1abe3231c7fafadc1f0",
+        "ported_sha256": "b6e5bf1825fea81f90fd5272a720469f73aab9df8e2cca4d25ef601c650d4836"
+      },
+      {
+        "source": "pciv/tests/unit/test_transitive_immunity_and_projection.py",
+        "target": "omega_engine_prompt_civilization/tests/unit/test_transitive_immunity_and_projection.py",
+        "source_sha256_lf": "c086b8c1161fbef87f4336b86f46fe9903405b5ce4260609631e8afe415d0354",
+        "ported_sha256": "cb5c073681e4a9c52f962623b9c6d2ec9f150142ee2c3eac8afbeb3bac9baac5",
+        "source_commit": "deb5710b0be73376ed5d446349dd415b1284dc5a"
+      },
+      {
+        "source": "pciv/use_cases/transitive_immunity.py",
+        "target": "omega_engine_prompt_civilization/use_cases/transitive_immunity.py",
+        "source_sha256_lf": "3f28fb84c2b3b81610271c21b132bcef9a0bd7d8e93f1854deb1bc6e1c1176a7",
+        "ported_sha256": "5d76ac4950fcc05465ee9ac452103632ffb2f39fafe6c687ee66c9b915db767c"
+      }
+    ],
+    "wf5_rewrite": [
+      {
+        "source": "experiments/p1_rewrite_ab/README.md",
+        "target": "omega_engine_pfp/experiments/p1_rewrite_ab/README.md",
+        "source_sha256_lf": "4c752b39b48fceda27005ed90343a05e7c64c30ee05d2977bcae49a615e543f3",
+        "ported_sha256": "136be4ac4a1fd42422cc07c17dc823fb26c95d1fc036fe0b0fc448c48914e1ce"
+      },
+      {
+        "source": "experiments/p1_rewrite_ab/build_tasks.py",
+        "target": "omega_engine_pfp/experiments/p1_rewrite_ab/build_tasks.py",
+        "source_sha256_lf": "4f47313ff6c6f72524a62a2ac667cde63a3f33932c634673736537e1b8b4b684",
+        "ported_sha256": "e4c38dae6898c3e39311bb22d3262606fc4113686317c140b5ec5edeec071a47"
+      },
+      {
+        "source": "experiments/p1_rewrite_ab/grade.py",
+        "target": "omega_engine_pfp/experiments/p1_rewrite_ab/grade.py",
+        "source_sha256_lf": "959bdc5b64b3085de492a0a9bb66cf0cdd44d0028747a2907f1e7434aca08ee3",
+        "ported_sha256": "959bdc5b64b3085de492a0a9bb66cf0cdd44d0028747a2907f1e7434aca08ee3"
+      },
+      {
+        "source": "experiments/p1_rewrite_ab/h1.py",
+        "target": "omega_engine_pfp/experiments/p1_rewrite_ab/h1.py",
+        "source_sha256_lf": "331f4cb394a28adb2f2cb4d11561e1f5710136044865f7a5c600ea83855e8175",
+        "ported_sha256": "331f4cb394a28adb2f2cb4d11561e1f5710136044865f7a5c600ea83855e8175"
+      },
+      {
+        "source": "experiments/p1_rewrite_ab/hodge.py",
+        "target": "omega_engine_pfp/experiments/p1_rewrite_ab/hodge.py",
+        "source_sha256_lf": "2458ac60340cb2f3c6664bb3467be2f2882d7c6ebe31143506bec1d298ea7a4f",
+        "ported_sha256": "2458ac60340cb2f3c6664bb3467be2f2882d7c6ebe31143506bec1d298ea7a4f"
+      },
+      {
+        "source": "experiments/p1_rewrite_ab/hodge_v2.py",
+        "target": "omega_engine_pfp/experiments/p1_rewrite_ab/hodge_v2.py",
+        "source_sha256_lf": "4ac1e2d97ed47db1e93be24dd711940588cf7bf233a15b1777b36d42d72c44bc",
+        "ported_sha256": "326cba210f410b6d187057ce6438add2a38994251f81514a391d6add02785120"
+      },
+      {
+        "source": "experiments/p1_rewrite_ab/run.py",
+        "target": "omega_engine_pfp/experiments/p1_rewrite_ab/run.py",
+        "source_sha256_lf": "38e0f23057a83677d11293fb4ff04076f9fb5d42e63dcea597be3c770042f95c",
+        "ported_sha256": "3da1a9b9a2103abbf9396828dfbe11b5ebb30d66fbb89590bce394bcf24eaa1d"
+      },
+      {
+        "source": "experiments/p1_rewrite_ab/tasks.jsonl",
+        "target": "omega_engine_pfp/experiments/p1_rewrite_ab/tasks.jsonl",
+        "source_sha256_lf": "452c1b2f5c2369ffa7c8dd5e6995bd7ce5d610c5079dba809f069ab1c8fb1fe0",
+        "ported_sha256": "452c1b2f5c2369ffa7c8dd5e6995bd7ce5d610c5079dba809f069ab1c8fb1fe0"
+      },
+      {
+        "source": "experiments/p1_rewrite_ab/tasks_h1.jsonl",
+        "target": "omega_engine_pfp/experiments/p1_rewrite_ab/tasks_h1.jsonl",
+        "source_sha256_lf": "482edbca1a16286d1c2c9666b6d9df9088cb8923d461859c64f42fbae85ee220",
+        "ported_sha256": "482edbca1a16286d1c2c9666b6d9df9088cb8923d461859c64f42fbae85ee220"
+      },
+      {
+        "source": "experiments/p1_rewrite_ab/tasks_hodge_v2.jsonl",
+        "target": "omega_engine_pfp/experiments/p1_rewrite_ab/tasks_hodge_v2.jsonl",
+        "source_sha256_lf": "f8b86bb3034de7a62e267bc5abc242d5aa9b035d3daed83af3b4faa38a1080df",
+        "ported_sha256": "f8b86bb3034de7a62e267bc5abc242d5aa9b035d3daed83af3b4faa38a1080df"
+      },
+      {
+        "source": "experiments/p1_rewrite_ab/tasks_tier_s.jsonl",
+        "target": "omega_engine_pfp/experiments/p1_rewrite_ab/tasks_tier_s.jsonl",
+        "source_sha256_lf": "52a1e9bf37bfa80a0f41d14e4f41df573e30ec183ab229b43e27cee05ff7eca4",
+        "ported_sha256": "52a1e9bf37bfa80a0f41d14e4f41df573e30ec183ab229b43e27cee05ff7eca4"
+      },
+      {
+        "source": "experiments/p1_rewrite_ab/test_h1.py",
+        "target": "omega_engine_pfp/experiments/p1_rewrite_ab/test_h1.py",
+        "source_sha256_lf": "f3e8be545375b3547fb42fd656465c84067cb48ca49b0dd4b594f1f072847b32",
+        "ported_sha256": "5a925a24d4698151f577fdc7c7e5c64400a322d58585681c06fdc794dbd0c22b"
+      },
+      {
+        "source": "experiments/p1_rewrite_ab/test_p1.py",
+        "target": "omega_engine_pfp/experiments/p1_rewrite_ab/test_p1.py",
+        "source_sha256_lf": "e7541800b9a9599906a05a86c7a6c890eaf924d999e6b446b1dd1dc82422de63",
+        "ported_sha256": "32279100b8df885413dc35b8625c42096c3a5f678263957815543ee1a741a4d3"
+      },
+      {
+        "source": "experiments/p1_rewrite_ab/tier_s.py",
+        "target": "omega_engine_pfp/experiments/p1_rewrite_ab/tier_s.py",
+        "source_sha256_lf": "6ceee1c1a89ec2ee89ec4f7b38fc43795381d80a7367ec623cb3ca649439e578",
+        "ported_sha256": "6ceee1c1a89ec2ee89ec4f7b38fc43795381d80a7367ec623cb3ca649439e578"
+      }
+    ]
+  }
+}

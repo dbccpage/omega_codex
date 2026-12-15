@@ -1,0 +1,30 @@
+# --- yaml
+# title: repository_manifest
+# file_name: repository_manifest.yaml
+# file_location: ~/anomalon/anomalon_kernel/application/adapters/llm_tools/repository_manifest.yaml
+# status: Goo
+# invariance_level: Tier 0
+# logic_system: Subobject Classifier (Omega)
+# substrate: YAML
+# ---
+
+
+version: 1
+allowed_operations:
+  - repo: SkillRepository
+    methods:
+      - name: get_by_id
+        params: [{name: id_, type: string}]  # UUID string
+        returns: Skill
+      - name: get_by_name
+        params: [{name: name, type: string}]
+        returns: Skill
+      - name: get_delinquent
+        params:
+          - {name: as_of, type: string, format: date}
+          - {name: take, type: int, default: 50}
+        returns: Skill[]
+  - query_service: list_skill_summaries
+    module: anomalon_kernel.infrastructure.read_models.skill_queries
+    params: [{name: limit, type: int, default: 100}]
+    returns: SkillSummary[]

@@ -1,0 +1,87 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:provenance_ref:v0.1.0
+title: ProvenanceRef Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: labeled-edge-in-derivation-DAG
+  symbol: Prov(op, [in_1, ..., in_k], alg, out)
+  ascii_symbol: provenance_ref
+  notation: Prov(op, [in_1, ..., in_k], alg, out)
+  domain:
+  - 'operation_name: String identifier of the producing operation'
+  - 'input_artifact_hashes: Vec<[u8; 32]> ordered list of input artifact SHA-256 hashes'
+  - 'algorithm_ref_hash: [u8; 32] SHA-256 hash of the DeterministicAlgorithmRef used'
+  - 'output_artifact_hash: [u8; 32] SHA-256 hash of the produced artifact'
+  - 'timestamp_epoch: u64 logical timestamp (epoch counter, not wall-clock)'
+  - 'provenance_hash: [u8; 32] SHA-256 hash of the entire provenance record'
+  codomain:
+    description: 'A provenance reference record binding operation identity, input artifact hashes, algorithm reference hash, and output artifact hash into a single content-addressed immutable structure.
+
+      '
+requirements:
+  required_structures:
+  - Operation name must be a non-empty string
+  - Each input artifact hash must be a valid 32-byte SHA-256 digest
+  - Algorithm reference hash must correspond to a valid DeterministicAlgorithmRef
+  - Output artifact hash must be a valid 32-byte SHA-256 digest
+  - Provenance hash must equal SHA-256 of canonical serialization of all fields
+  - Output artifact hash must not appear in input artifact hashes (no cycles)
+laws:
+- provenance_hash = SHA-256(canonical_bytes(operation_name, input_artifact_hashes, algorithm_ref_hash, output_artifact_hash, timestamp_epoch))
+- All referenced artifact hashes and algorithm_ref_hash must correspond to existing artifacts
+- Once created, a ProvenanceRef record cannot be modified; it is append-only
+- Same operation, inputs, and algorithm always produce the same output hash
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data (timestamp_epoch is logical, not wall-clock)
+  - Canonical serialization order is fixed
+  - Provenance hash computation is deterministic
+  - Input hash ordering is preserved exactly
+relationships:
+- urn:math:contract:DeterministicAlgorithmRef:v0.1.0 serves as identifies_producing_algorithm
+- urn:math:contract:CanonicalBytes:v0.1.0 serves as defines_canonical_serialization_for_hashing
+negative_tests:
+- ProvenanceRef with empty operation name must be rejected
+- ProvenanceRef with malformed input artifact hash must be rejected
+- ProvenanceRef where output hash appears in inputs must be rejected
+- ProvenanceRef whose provenance_hash does not match canonical bytes must be rejected
+- ProvenanceRef referencing non-existent algorithm must be rejected
+- ProvenanceRef artifact claiming authority must be rejected
+- ProvenanceRef artifact claiming admissibility must be rejected
+doctrine:
+  summary: 'Defines a provenance reference: an immutable, content-addressed pointer to the origin of a mathematical artifact. A ProvenanceRef binds together the producing operation name, the input artifact hashes, the algorithm reference hash, and the output artifact hash into a single content-addressed record. This enables deterministic lineage tracing: given any artifact, its ProvenanceRef identifies exactly how it was produced. The contract ensures referential integrity (all referenced hashes exist), immutability (provenance records are append-only), and deterministic hashing (the provenance hash is uniquely determined by its fields).'
+  non_role:
+  - Artifact storage or retrieval (separate ArtifactStore)
+  - Algorithm definition (see DeterministicAlgorithmRef contract)
+  - Authority or trust chain establishment
+  - Does not classify admissibility or emit policy decisions
+  - Does not produce customer-facing claims
+wip:
+- Should provenance chains be bounded in depth to prevent unbounded traversal?
+- How to handle provenance for artifacts produced by non-deterministic processes (e.g., sampling)?
+- Should provenance records carry optional human-readable annotations?
+- How to define provenance composition for multi-step derivation chains?
+- Currently assumes all referenced artifacts exist at validation time
+- Provenance DAG cycle detection is local (single-step); global acyclicity deferred
+- Interaction with ReplayRef and ReplayDeterminism not yet formalized
+- Canonical serialization format for provenance hashing not yet finalized

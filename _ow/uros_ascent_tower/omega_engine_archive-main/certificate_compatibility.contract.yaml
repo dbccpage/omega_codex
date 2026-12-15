@@ -1,0 +1,79 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:certificate_compatibility:v0.1.0
+title: CertificateCompatibility Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: predicate
+  symbol: P(C_1, ..., C_n; R) in {compatible, incompatible}
+  ascii_symbol: certificate_compatibility
+  notation: P(C_1, ..., C_n; R) in {compatible, incompatible}
+  domain:
+  - 'certificate_refs: finite set of certificate reference hashes'
+  - 'compatibility_relation_hash: SHA-256 hash of the compatibility relation definition'
+  - 'verdict: boolean (compatible / incompatible)'
+  - 'evidence_hashes: sequence of hashes supporting the verdict'
+  - 'check_hash: SHA-256 hash of entire compatibility check'
+  codomain:
+    description: 'A predicate P(C_1, ..., C_n, R) where C_i are certificate reference hashes and R is a compatibility relation, returning a boolean compatibility verdict with evidence.
+
+      '
+requirements:
+  required_structures:
+  - Certificate reference set must contain at least one reference
+  - Compatibility relation must be identified by hash
+  - Verdict must be deterministically derived from inputs and relation
+  - Evidence hashes must be present and support the verdict
+  - Check hash must match canonical hash of the entire check structure
+laws:
+- A single certificate is always compatible with itself
+- P(C_1, C_2; R) = P(C_2, C_1; R) for symmetric relations
+- Same inputs and relation produce identical verdict and evidence
+- Certificate reference set must be finite and non-empty
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Verdict must depend only on certificate refs and relation
+relationships:
+- urn:math:contract:CertificateRef:v0.1.0 serves as Certificate references being checked for compatibility
+- urn:math:contract:CanonicalBytes:v0.1.0 serves as Deterministic serialization for compatibility check replay
+negative_tests:
+- Reject compatibility check with empty certificate reference set
+- Reject check without compatibility relation hash
+- Reject check whose verdict differs across replays
+- Reject check with missing evidence hashes
+- Reject check whose hash does not match canonical computation
+doctrine:
+  summary: CertificateCompatibility is a mathematical predicate that checks whether two or more certificate references are compatible under a declared compatibility relation. Compatibility means that the certificates can be safely composed, pasted, or jointly referenced without contradiction. This contract records the compatibility check inputs, the compatibility relation hash, and the verification outcome, enabling deterministic replay of compatibility checks across shadow projections and transport operations.
+  non_role:
+  - Does not classify admissibility or emit policy decisions
+  - Does not emit certificates or terminalize
+  - Does not produce customer-facing claims
+  - Does not grant or revoke authority
+  - Does not compose certificates (only checks compatibility)
+wip:
+- Define the set of supported compatibility relations (same-authority, schema-compatible, pasting-compatible)
+- Decide whether transitivity of compatibility is always guaranteed or relation-dependent
+- Clarify interaction with transport pasting law and shadow compatibility
+- Contract is WIP pending compatibility relation registry
+- Integration with CertificateRef and TransportCertificate contracts pending
+- May need extension for graded or partial compatibility

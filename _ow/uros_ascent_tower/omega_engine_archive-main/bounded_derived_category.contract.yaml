@@ -1,0 +1,75 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:bounded_derived_category:v0.1.0
+title: Bounded Derived Category Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: bounded_derived_category
+  symbol: D^b(A), D^+(A), D^-(A)
+  ascii_symbol: bounded_derived_category
+  notation: D^b(A), D^+(A), D^-(A)
+  domain:
+  - 'abelian_category: abelian_category_A'
+  - 'boundedness_type: bounded | plus | minus'
+  - 'complexes: bounded_complexes'
+  - 'triangulated_structure: triangulated_category_structure'
+  codomain:
+    description: Bounded derived category D^b(A)
+requirements:
+  required_structures:
+  - A is a valid abelian category
+  - Complexes satisfy boundedness condition (bounded/plus/minus)
+  - D^b(A) is a triangulated subcategory of D(A)
+  - StructureArtifact hash is deterministic from inputs
+laws:
+- H^i(X) = 0 for |i| >> 0
+- D^b(A) is a full triangulated subcategory of D(A)
+- Contains compact/perfect objects
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - All abelian category and boundedness data are fixed byte arrays
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:AbelianCategory:v1.0.0 serves as underlying_abelian_category
+- urn:math:contract:TriangulatedCategory:v1.0.0 serves as triangulated_structure
+- urn:math:contract:DerivedCategory:v1.0.0 serves as parent_derived_category
+- urn:math:contract:CochainComplex:v0.1.0 serves as complex_structure
+negative_tests:
+- 'Not abelian: abelian_validator fails'
+- 'Boundedness violated: boundedness_validator fails'
+- 'Not a subcategory: subcategory_validator fails'
+doctrine:
+  summary: The bounded derived category D^b(A) consists of complexes with bounded cohomology. It is the most commonly used derived category in algebraic geometry, capturing perfect complexes and coherent sheaves. This contract defines complexes X with H^i(X) = 0 for |i| >> 0, forming a full triangulated subcategory of D(A). For Noetherian schemes, D^b(Coh(X)) = D^b_c(X). Contains compact/perfect objects and supports Serre duality. The contract is purely structural and does not confer authority.
+  non_role:
+  - Unbounded derived categories (separate contract)
+  - Reconstruction theorems (Bondal-Orlov)
+  - Bridgeland stability conditions
+  - Autoequivalences and Hochschild cohomology
+wip:
+- Reconstruction theorems (Bondal-Orlov)
+- Bridgeland stability conditions on D^b
+- Autoequivalences and Hochschild cohomology
+- Currently defines basic bounded derived category structure
+- Reconstruction theorems deferred to future versions
+- Stability conditions and autoequivalences are separate concerns
+- Serre duality verification is included as a method but not fully specified

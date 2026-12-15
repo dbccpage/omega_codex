@@ -1,0 +1,16 @@
+{
+  "original_file": "solve_c7701478.prompt",
+  "composted_at": "2026-03-26T21:40:16.897735+00:00",
+  "run_id": "c7701478-e5f9-4eee-b8ef-d539c7e0c843",
+  "fingerprint": "e4e69f666d1b0449",
+  "failure_categories": [],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "No begemot output generated",
+    "failure_modes": []
+  },
+  "perception": {},
+  "sbe": {}
+}

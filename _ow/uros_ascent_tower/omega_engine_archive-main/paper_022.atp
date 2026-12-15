@@ -1,0 +1,55 @@
+// Paper 022: Obstruction-Filtered Dataset Curation for LLM Reasoning
+// Domain: Applied Engineering / Dataset Curation
+// Dependency: Paper 008, Paper 012
+//
+// Target contract:
+//   proof      → Lean4 theorem
+//   certify    → Rust runtime verifier
+//   evaluator  → scoped acceptance block (owns accept/reject)
+//   observe    → Python experiment only
+
+// ── Lawfulness Boundary ─────────────────────────────────────────────
+law OfflineCurationConstraint where
+  forbid test_time_Phi1_scoring_of_branches
+  forbid test_time_early_stopping_via_witnesses
+  forbid injecting_constraints_mid_generation
+  forbid running_evaluator_loop_during_inference
+  
+  proof offline_role :
+    establishes_obstruction_guided_data_selection_not_obstruction_certified_reasoning_quality
+
+// ////////////////////////////////////////////////////////////////////////////
+// S2 -- Section 2: Strategy and Constraints
+// ////////////////////////////////////////////////////////////////////////////
+law UncertifiedPhiIsAFeature where
+  forbid treating_Phi_sim_as_exact_mathematical_Phi1_without_exact_LP_certification
+  
+  proof feature_status :
+    Phi_sim_is_only_a_feature_unless_exact_LP_and_dual_witness_certify_Phi1
+
+certify ParserDeterminism(pi) where
+  condition deterministic :
+    pi(text) == pi(text)
+  emits rust
+
+certify CanonicalEquivalence(pi) where
+  condition trace_equivalence :
+    traces_mapping_to_same_canonical_graph_produce_equivalent_obstructions
+  emits rust
+
+certify DSLWellFormedness(pi) where
+  condition valid_syntax :
+    pi_text_produces_syntactically_valid_AutoP
+  emits rust
+
+law OfflineFilteringConstraint where
+  proof allowed_dependencies :
+    filtering_may_depend_on_P_omega1_h_sim_Phi_sim_Gamma_sim_Xi_sim_parser_confidence_and_certification_status
+
+  forbid filtering_dependencies_on_final_answer_correctness
+  forbid filtering_dependencies_on_public_private_leaderboard_feedback
+  forbid filtering_dependencies_on_benchmark_labels
+
+  proof ranking_safety :
+    use_Phi_sim_only_for_large_margin_filtering
+    and do_not_trust_near_ties_unless_certified

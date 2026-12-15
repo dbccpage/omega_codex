@@ -1,0 +1,32 @@
+omega_engine_symbol_game\tests\level_engine\conftest.py:8: error: Function is missing a return type annotation  [no-untyped-def]
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:110: error: Unsupported left operand type for / ("None")  [operator]
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:110: note: Left operand is of type "Path | None"
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:201: error: Unsupported left operand type for / ("None")  [operator]
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:201: note: Left operand is of type "Path | None"
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:242: error: Unsupported left operand type for / ("None")  [operator]
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:242: note: Left operand is of type "Path | None"
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:247: error: Argument 1 to "relative_to" of "PurePath" has incompatible type "Path | None"; expected "str | PathLike[str]"  [arg-type]
+omega_engine_symbol_game\tests\level_engine\test_levels.py:504: error: Value of type "object" is not indexable  [index]
+omega_engine_symbol_game\tests\level_engine\test_levels.py:505: error: Value of type "object" is not indexable  [index]
+omega_engine_symbol_game\tests\level_engine\test_levels.py:508: error: Value of type "object" is not indexable  [index]
+omega_engine_symbol_game\tests\level_engine\test_levels.py:509: error: Value of type "object" is not indexable  [index]
+omega_engine_symbol_game\tests\level_engine\test_levels.py:513: error: Value of type "object" is not indexable  [index]
+omega_engine_symbol_game\tests\level_engine\test_levels.py:514: error: Value of type "object" is not indexable  [index]
+omega_engine_symbol_game\tests\level_engine\test_levels.py:515: error: Value of type "object" is not indexable  [index]
+omega_engine_symbol_game\tests\level_engine\test_levels.py:525: error: "object" has no attribute "items"  [attr-defined]
+omega_engine_symbol_game\tests\level_engine\test_levels.py:526: error: Value of type "object" is not indexable  [index]
+omega_engine_symbol_game\tests\level_engine\test_context.py:7: error: Function is missing a type annotation  [no-untyped-def]
+omega_engine_symbol_game\tests\level_engine\test_context.py:18: error: Function is missing a type annotation  [no-untyped-def]
+omega_engine_symbol_game\tests\level_engine\test_context.py:25: error: Function is missing a type annotation  [no-untyped-def]
+omega_engine_symbol_game\tests\level_engine\test_context.py:33: error: Function is missing a type annotation  [no-untyped-def]
+omega_engine_symbol_game\tests\level_engine\test_context.py:41: error: Function is missing a return type annotation  [no-untyped-def]
+omega_engine_symbol_game\tests\level_engine\test_context.py:41: note: Use "-> None" if function does not return a value
+omega_engine_symbol_game\tests\level_engine\test_context.py:50: error: Function is missing a type annotation  [no-untyped-def]
+omega_engine_symbol_game\tests\level_engine\test_context.py:63: error: Function is missing a type annotation  [no-untyped-def]
+omega_engine_symbol_game\tests\level_engine\test_context.py:74: error: Call to untyped function (unknown) in typed context  [no-untyped-call]
+omega_engine_symbol_game\tests\level_engine\test_context.py:78: error: Call to untyped function (unknown) in typed context  [no-untyped-call]
+omega_engine_symbol_game\tests\level_engine\test_context.py:83: error: Call to untyped function (unknown) in typed context  [no-untyped-call]
+omega_engine_symbol_game\tests\level_engine\test_context.py:86: error: Call to untyped function (unknown) in typed context  [no-untyped-call]
+omega_engine_symbol_game\tests\level_engine\test_context.py:87: error: Call to untyped function (unknown) in typed context  [no-untyped-call]
+omega_engine_symbol_game\tests\level_engine\test_context.py:93: error: "Collection[str]" has no attribute "__delitem__"  [attr-defined]
+Found 27 errors in 4 files (checked 13 source files)

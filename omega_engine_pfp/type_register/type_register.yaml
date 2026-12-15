@@ -1,0 +1,659 @@
+schema: pfp.type-register.v1
+authority_effect: None
+modules:
+- path: domain/bounded_contexts/governance/documentation_integrity/models.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/governance/immune/allostery.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/governance/immune/complement.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/governance/immune/danger_gate.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/governance/mssn_research/grammar/authority.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/governance/mssn_research/grammar/exact_structures.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/governance/mssn_research/grammar/quantification.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/governance/mssn_research/grammar/rewriting.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/governance/mssn_research/grammar/spectral_geometry.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/governance/mssn_research/packets/value_objects.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/governance/type_register.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/mathematics/ast_cochain/models.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/mathematics/finite_gauge.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/mathematics/homology/cycle_balance.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/mathematics/homology/ddc.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/mathematics/homology/qddc.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/mathematics/normal_forms/contracts.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/mathematics/rewriting/prompt_containment.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/mathematics/rewriting/rewrites.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/mathematics/rewriting/rewriting_types.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/mathematics/rewriting/wires.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/symbol_game/decoding/errors.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/symbol_game/prompt_representations/cochain_prompt_representation.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/symbol_game/prompt_representations/common.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/symbol_game/prompt_representations/diagram_prompt_representation.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/symbol_game/prompt_representations/egraph_prompt_representation.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/symbol_game/prompt_representations/operadic_prompt_representation.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/symbol_game/prompt_representations/raw_prompt_representation.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/symbol_game/prompt_representations/relational_prompt_representation.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/symbol_game/prompt_representations/structured_prompt_representation.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/symbol_game/prompt_representations/symbolic_prompt_representation.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/symbol_game/prompts/compression.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/symbol_game/prompts/packets.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/symbol_game/prompts/prompts.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/symbol_game/sandbox.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/symbol_game/stages/demos.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/symbol_game/stages/mode_catalog.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/symbol_game/stages/modes.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/symbol_game/stages/stages.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/symbol_game/task_families.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/bounded_contexts/verification/contracts/contracts.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/verification/contracts/gate_types.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/verification/contracts/gates.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/verification/contracts/schema_register.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/verification/contracts/schemas.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/bounded_contexts/verification/contracts/staged_operad.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/entities/obstruction.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/entities/projection_receipt.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/entities/research_packets.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/ports/decode_control_port.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/ports/process_sandbox.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/ports/run_recorder.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/services/carrier_decoding.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/services/evaluator.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/shared_kernel/authority_effect.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/shared_kernel/disposition.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/shared_kernel/domain_constants.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/shared_kernel/key_type.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/shared_kernel/kind.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/shared_kernel/obstruction.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/shared_kernel/regime.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/shared_kernel/residual_colour.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/shared_kernel/result.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/shared_kernel/severity.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/shared_kernel/turn.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/shared_kernel/turn_type.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/shared_kernel/types/base.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/shared_kernel/types/cycle_balance.py
+  world: runtime
+  source: both_unchecked
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+  yaml:
+  - path: infrastructure/yaml/cycle_balance/pfp_cycle_balance_quartet.yaml
+    role: json_schema
+- path: domain/shared_kernel/types/modes.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/shared_kernel/types/normal_forms.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/shared_kernel/types/pilot_comparison.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/shared_kernel/types/pilot_response.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/shared_kernel/types/pilot_spec.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/shared_kernel/types/prompt_templates.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/shared_kernel/types/rewrite_test_plan.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/shared_kernel/types/rewriting.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/shared_kernel/types/schemas.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/shared_kernel/types/seed_prompts.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/shared_kernel/types/stages.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/shared_kernel/types/task_packets.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/shared_kernel/types/type_register.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: domain/shared_kernel/value_parse.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/shared_kernel/wire_key.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/value_objects/calculus_receipt.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/value_objects/models.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: domain/value_objects/wire_keys.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: gate.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: infrastructure/adapters/retained_profile_cec_bridge.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: infrastructure/pilot_runners/mssn_models.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: infrastructure/release_gate.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+- path: infrastructure/taxonomy/arithmetic_domains.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: infrastructure/taxonomy/checkers.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: infrastructure/taxonomy/claimed_moves.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: infrastructure/taxonomy/evaluation_statuses.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: infrastructure/taxonomy/execution_modes.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: infrastructure/taxonomy/span_roles.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: infrastructure/taxonomy/task_families.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: infrastructure/taxonomy/trial_statuses.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: infrastructure/taxonomy/verification_rules.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: infrastructure/taxonomy/verification_statuses.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory. This row does not assert strict ingress, type unification,
+    or mathematical correctness.
+- path: infrastructure/trace/execution_trace.py
+  world: runtime
+  source: pydantic
+  status: review
+  note: Current owner inventory; this row does not assert schema equivalence, ingress
+    strictness, or mathematical correctness.
+name_collisions:
+- name: AuthorityEffect
+  modules:
+  - domain/bounded_contexts/symbol_game/stages/modes.py
+  - domain/bounded_contexts/symbol_game/stages/stages.py
+  - domain/shared_kernel/authority_effect.py
+  disposition: Existing independent definitions require semantic review before any
+    unification.
+- name: ModeCluster
+  modules:
+  - domain/bounded_contexts/symbol_game/stages/mode_catalog.py
+  - domain/bounded_contexts/symbol_game/stages/modes.py
+  disposition: Existing independent definitions require semantic review before any
+    unification.
+- name: PromptPacket
+  modules:
+  - domain/bounded_contexts/symbol_game/prompts/prompts.py
+  - infrastructure/pilot_runners/mssn_models.py
+  disposition: Existing independent definitions require semantic review before any
+    unification.
+- name: PromptTemplate
+  modules:
+  - domain/bounded_contexts/symbol_game/prompts/prompts.py
+  - domain/shared_kernel/types/prompt_templates.py
+  disposition: Existing independent definitions require semantic review before any
+    unification.
+- name: RefusalCode
+  modules:
+  - domain/bounded_contexts/governance/mssn_research/packets/value_objects.py
+  - domain/shared_kernel/result.py
+  - infrastructure/adapters/retained_profile_cec_bridge.py
+  disposition: Existing independent definitions require semantic review before any
+    unification.
+- name: TaskFamilyDefinition
+  modules:
+  - domain/bounded_contexts/symbol_game/task_families.py
+  - infrastructure/taxonomy/task_families.py
+  disposition: Existing independent definitions require semantic review before any
+    unification.
+- name: TerminalStatus
+  modules:
+  - domain/entities/projection_receipt.py
+  - domain/shared_kernel/result.py
+  disposition: Existing independent definitions require semantic review before any
+    unification.
+overlaps: []
+derived: []

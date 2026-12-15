@@ -1,0 +1,77 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:higher_chow_group:v0.1.0
+title: Higher Chow Group Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: graded_abelian_group
+  symbol: CH^p(X, n) = H_n(z^p(X, •))
+  ascii_symbol: higher_chow_group
+  notation: CH^p(X, n) = H_n(z^p(X, •))
+  domain:
+  - 'variety: algebraic variety X'
+  - 'codimension: integer p ≥ 0'
+  - 'simplicial_degree: integer n ≥ 0'
+  - 'cycle_complex: chain complex z^p(X, •) with face maps'
+  codomain:
+    description: 'CH^p(X, n) = H_n(z^p(X, •)) - homology of cycle complex where z^p(X, m) consists of codimension p cycles in X × Δ^m meeting all faces properly
+
+      '
+requirements:
+  required_structures:
+  - z^p(X, m) consists only of properly intersecting cycles
+  - Face maps commute according to simplicial identities
+  - CH^p(X, n) is finitely generated when X is smooth projective
+  - Artifact hash is deterministic SHA-256 over all data
+laws:
+- Cycles in z^p(X, m) meet all faces of X × Δ^m properly
+- Face maps satisfy simplicial identities ∂_i ∂_j = ∂_{j-1} ∂_i for i < j
+- Proper pushforward and flat pullback are well-defined functors
+- CH^p(X, 0) = CH^p(X) recovers classical Chow group
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - All validators are content-addressed
+  - Computation functions are content-addressed
+relationships:
+- urn:math:contract:Variety:v1.0.0 serves as Provides the algebraic variety X
+- urn:math:contract:ChainComplex:v1.0.0 serves as Provides cycle complex structure z^p(X, •)
+- urn:math:contract:Homology:v1.0.0 serves as Computes H_n(z^p(X, •))
+- urn:math:contract:ChowGroup:v1.0.0 serves as Classical Chow group for n=0 case
+negative_tests:
+- Invalid variety must be rejected
+- Cycles not meeting faces properly must be rejected
+- Face maps violating simplicial identities must be rejected
+doctrine:
+  summary: Higher Chow groups CH^p(X, n) generalize classical Chow groups to include a simplicial direction. They provide a concrete model for motivic cohomology and relate to algebraic K-theory. Defined as CH^p(X, n) = H_n(z^p(X, •)) where z^p(X, m) are codimension p cycles in X × Δ^m meeting faces properly.
+  non_role:
+  - Not a general homology theory framework
+  - Does not handle non-algebraic varieties
+  - Not optimized for singular varieties without moving lemmas
+wip:
+- Comparison with Suslin homology
+- Moving lemmas for singular varieties
+- Integral higher Chow groups beyond rational coefficients
+- Classical Chow group recovery (n=0) is structurally enforced
+- Motivic cohomology isomorphism is a runtime-verified fact
+- K-theory connection via gamma filtration needs further validation
+- Functoriality for proper pushforward and flat pullback is implemented

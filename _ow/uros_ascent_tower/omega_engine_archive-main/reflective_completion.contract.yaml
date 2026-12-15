@@ -1,0 +1,86 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:reflective_completion:v0.1.0
+title: Reflective Completion Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: left-adjoint-functor
+  symbol: 'R: C -> D, eta_X: X -> R(X)'
+  ascii_symbol: reflective_completion
+  notation: 'R: C -> D, eta_X: X -> R(X)'
+  domain:
+  - 'ambient_category: C (category containing incomplete objects)'
+  - 'reflective_subcategory: D (full subcategory of complete objects)'
+  - 'reflector_functor: R: C -> D (left adjoint to inclusion)'
+  - 'inclusion_functor: I: D -> C (full faithful inclusion)'
+  - 'unit: eta: Id_C -> I . R (unit of the adjunction)'
+  codomain:
+    description: 'Reflector functor R: C -> D left adjoint to inclusion I: D -> C, together with unit natural transformation eta: Id_C -> I . R satisfying the universal property of reflective subcategories.
+
+      '
+requirements:
+  required_structures:
+  - D must be a full reflective subcategory of C
+  - 'Unit eta_X: X -> R(X) must exist for every X in C'
+  - Universal factorization through eta_X must exist and be unique
+  - R(R(X)) ~ R(X) via canonical isomorphism
+  - R preserves identities and composition
+  - Completion artifact hash is content-addressed
+laws:
+- 'For every f: X -> I(Y) with Y in D, there exists unique f_bar: R(X) -> Y with I(f_bar) . eta_X = f'
+- R(I(Y)) is isomorphic to Y for Y in D; equivalently, eta_{I(Y)} is an isomorphism
+- 'R is functorial: R(id_X) = id_{R(X)} and R(g . f) = R(g) . R(f)'
+- 'eta is a natural transformation: for g: X -> X'', R(g) . eta_X = eta_{X''} . g'
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Completion construction is deterministic
+  - Universal morphism computation is canonical
+  - Object and morphism hashes computed from canonical serialization
+relationships:
+- urn:math:contract:Adjunction:v0.1.0 serves as defines_adjunction_R_dashv_I
+- urn:math:contract:Category:v0.1.0 serves as defines_ambient_category_C_and_subcategory_D
+negative_tests:
+- Subcategory that is not reflective must be rejected
+- Object with no unit morphism must be rejected
+- Factorization through eta_X that is not unique must be rejected
+- R(R(X)) not isomorphic to R(X) must be rejected
+- R not preserving composition must be rejected
+- Reflective completion artifact claiming authority must be rejected
+- Reflective completion artifact claiming admissibility must be rejected
+doctrine:
+  summary: 'Defines the reflective completion of an object in a category: given a full reflective subcategory D of C (the subcategory of "complete" objects), the reflective completion of an object X in C is the object R(X) in D together with a unit morphism eta_X: X -> R(X) such that for every morphism f: X -> Y with Y in D, there exists a unique morphism f_bar: R(X) -> Y with f = f_bar . eta_X. This universal property makes R: C -> D left adjoint to the inclusion I: D -> C. The contract ensures universality of the unit, idempotency (R(R(X)) ~ R(X)), and functoriality of R.'
+  non_role:
+  - Specific completion constructions (Cauchy, Dedekind, etc.)
+  - Adjunction formalism in full generality (separate Adjunction contract)
+  - Sheafification (separate Sheaf contract)
+  - Does not classify admissibility or emit policy decisions
+  - Does not produce customer-facing claims
+wip:
+- How to handle size issues for large categories (set-theoretic foundations)?
+- Should the contract support enriched reflective completions (V-enriched categories)?
+- How does reflective completion interact with monadicity (Beck's theorem)?
+- Should the contract track the counit of the adjunction as well?
+- Currently assumes small categories to avoid size issues
+- Enriched and higher-categorical generalizations deferred
+- Monadicity characterization not yet formalized
+- Specific completion instances (sheafification, localization) handled by separate contracts

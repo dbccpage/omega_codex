@@ -1,0 +1,78 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:authority_pipeline:v0.1.0
+title: AuthorityPipeline Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: authority_pipeline
+  symbol: 'P = f_n . ... . f_2 . f_1 : A_0 -> A_n'
+  ascii_symbol: authority_pipeline
+  notation: 'P = f_n . ... . f_2 . f_1 : A_0 -> A_n'
+  domain:
+  - 'stages: ordered_sequence_of_morphisms'
+  - 'types: sequence_of_domain_codomain_types'
+  - 'composite: composed_morphism A_0 -> A_n'
+  - 'category: ambient_typed_transformation_category'
+  codomain:
+    description: 'A finite sequence of composable typed stages (morphisms) in a category of typed transformations, together with their composite.
+
+      '
+requirements:
+  required_structures:
+  - codomain(f_i) = domain(f_{i+1}) for all i
+  - Pipeline has at least one stage
+  - Composite morphism domain = domain(f_1), codomain = codomain(f_n)
+  - Artifact hash is deterministically computed from stage sequence
+laws:
+- codomain(f_i) = domain(f_{i+1}) for all consecutive stages
+- Composition of stages is associative (categorical axiom)
+- Identity morphism id_{A_i} can be inserted at any position without changing the composite
+- Pipeline has at least one stage
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Stage ordering is canonical
+  - Rechecking must reproduce type_chain_witness_hash
+relationships:
+- urn:math:contract:Category:v1.0.0 serves as Pipeline stages are morphisms in a category
+- urn:math:contract:CompositionLaw:v1.0.0 serves as Sequential composition of stages
+- urn:math:contract:AuthorityType:v0.1.0 serves as Types at pipeline boundaries
+negative_tests:
+- Consecutive stages with mismatched types must be rejected
+- Pipeline with zero stages must be rejected
+- Composite with wrong endpoint types must be rejected
+- Artifact claiming authority or admissibility must be rejected
+doctrine:
+  summary: 'An authority pipeline is a composable sequence of typed stages forming a morphism in a category of typed transformations. Each stage S_i has a domain type and codomain type, and the pipeline is well-typed when consecutive stages match: codomain(S_i) = domain(S_{i+1}). The pipeline itself is the composite morphism from domain(S_1) to codomain(S_n). This contract validates the categorical composition structure only; it confers no authority and makes no policy decisions.'
+  non_role:
+  - Executing pipeline stages (this contract validates structure only)
+  - Authority granting or policy enforcement
+  - Runtime scheduling or resource allocation
+  - Error handling or fallback logic (separate concern)
+wip:
+- Should branching pipelines (coproduct types) be supported?
+- How to handle pipeline stages with side-effects (monadic composition)?
+- Should the contract support pipeline truncation and prefix extraction?
+- Currently models linear (non-branching) pipelines only
+- Monadic pipeline composition is a separate concern
+- Pipeline execution semantics are not in scope
+- The 'authority' in the name refers to the type system domain, not actual authority

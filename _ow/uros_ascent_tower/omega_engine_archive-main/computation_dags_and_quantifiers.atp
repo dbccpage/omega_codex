@@ -1,0 +1,8 @@
+operator compose_gate :
+  forall i j k :
+    Tensor[i,j] * Tensor[j,k] -> Tensor[i,k]
+
+rule circuit_optimize :
+  let a = H || I in
+  let b = a >>> CNOT in
+  (b >>> a) = (H >>> CNOT) || I

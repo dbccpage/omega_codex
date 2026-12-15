@@ -1,0 +1,178 @@
+FFFFFFFFF                                                                [100%]
+================================== FAILURES ===================================
+______ test_public_dictionary_loader_rejects_pair_list_as_agency_mapping ______
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007-koroviev-mutation-b8e1e47800174ecb82f0c206a72d3320/test_public_dictionary_loader_0')
+
+    def test_public_dictionary_loader_rejects_pair_list_as_agency_mapping(tmp_path):
+        path = write_canon(tmp_path, {"intelligence_community": list(map(list, canon().items()))})
+>       with pytest.raises(ValueError, match="Malformed intelligence community YAML"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+omega_engine_governance\tests\unit\test_ic_canon_loader_boundary.py:27: Failed
+__ test_public_dictionary_loader_refuses_malformed_inner_deliberately[None] ___
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007-koroviev-mutation-b8e1e47800174ecb82f0c206a72d3320/test_public_dictionary_loader_1')
+agencies = None
+
+    @pytest.mark.parametrize("agencies", [None, False, 7, "nsa", []])
+    def test_public_dictionary_loader_refuses_malformed_inner_deliberately(tmp_path, agencies):
+        path = write_canon(tmp_path, {"intelligence_community": agencies})
+        with pytest.raises(ValueError, match="Malformed intelligence community YAML"):
+>           load_intelligence_community(path)
+
+omega_engine_governance\tests\unit\test_ic_canon_loader_boundary.py:41: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007-koroviev-mutation-b8e1e47800174ecb82f0c206a72d3320/test_public_dictionary_loader_1/canon.yaml')
+
+    def load_intelligence_community(path: Optional[Path] = None) -> Dict[str, str]:
+        """Return a fresh dictionary through the canonical model's YAML boundary."""
+        target = path or (_TYPES_DIR / "intelligence_community.yaml")
+        raw = yaml.safe_load(target.read_text(encoding="utf-8"))
+>       return dict(raw["intelligence_community"])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: 'NoneType' object is not iterable
+
+omega_engine_governance\_types\types.py:596: TypeError
+__ test_public_dictionary_loader_refuses_malformed_inner_deliberately[False] __
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007-koroviev-mutation-b8e1e47800174ecb82f0c206a72d3320/test_public_dictionary_loader_2')
+agencies = False
+
+    @pytest.mark.parametrize("agencies", [None, False, 7, "nsa", []])
+    def test_public_dictionary_loader_refuses_malformed_inner_deliberately(tmp_path, agencies):
+        path = write_canon(tmp_path, {"intelligence_community": agencies})
+        with pytest.raises(ValueError, match="Malformed intelligence community YAML"):
+>           load_intelligence_community(path)
+
+omega_engine_governance\tests\unit\test_ic_canon_loader_boundary.py:41: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007-koroviev-mutation-b8e1e47800174ecb82f0c206a72d3320/test_public_dictionary_loader_2/canon.yaml')
+
+    def load_intelligence_community(path: Optional[Path] = None) -> Dict[str, str]:
+        """Return a fresh dictionary through the canonical model's YAML boundary."""
+        target = path or (_TYPES_DIR / "intelligence_community.yaml")
+        raw = yaml.safe_load(target.read_text(encoding="utf-8"))
+>       return dict(raw["intelligence_community"])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: 'bool' object is not iterable
+
+omega_engine_governance\_types\types.py:596: TypeError
+____ test_public_dictionary_loader_refuses_malformed_inner_deliberately[7] ____
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007-koroviev-mutation-b8e1e47800174ecb82f0c206a72d3320/test_public_dictionary_loader_3')
+agencies = 7
+
+    @pytest.mark.parametrize("agencies", [None, False, 7, "nsa", []])
+    def test_public_dictionary_loader_refuses_malformed_inner_deliberately(tmp_path, agencies):
+        path = write_canon(tmp_path, {"intelligence_community": agencies})
+        with pytest.raises(ValueError, match="Malformed intelligence community YAML"):
+>           load_intelligence_community(path)
+
+omega_engine_governance\tests\unit\test_ic_canon_loader_boundary.py:41: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007-koroviev-mutation-b8e1e47800174ecb82f0c206a72d3320/test_public_dictionary_loader_3/canon.yaml')
+
+    def load_intelligence_community(path: Optional[Path] = None) -> Dict[str, str]:
+        """Return a fresh dictionary through the canonical model's YAML boundary."""
+        target = path or (_TYPES_DIR / "intelligence_community.yaml")
+        raw = yaml.safe_load(target.read_text(encoding="utf-8"))
+>       return dict(raw["intelligence_community"])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: 'int' object is not iterable
+
+omega_engine_governance\_types\types.py:596: TypeError
+___ test_public_dictionary_loader_refuses_malformed_inner_deliberately[nsa] ___
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007-koroviev-mutation-b8e1e47800174ecb82f0c206a72d3320/test_public_dictionary_loader_4')
+agencies = 'nsa'
+
+    @pytest.mark.parametrize("agencies", [None, False, 7, "nsa", []])
+    def test_public_dictionary_loader_refuses_malformed_inner_deliberately(tmp_path, agencies):
+        path = write_canon(tmp_path, {"intelligence_community": agencies})
+>       with pytest.raises(ValueError, match="Malformed intelligence community YAML"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'Malformed intelligence community YAML'
+E         Actual message: 'dictionary update sequence element #0 has length 1; 2 is required'
+
+omega_engine_governance\tests\unit\test_ic_canon_loader_boundary.py:40: AssertionError
+_ test_public_dictionary_loader_refuses_malformed_inner_deliberately[agencies4] _
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007-koroviev-mutation-b8e1e47800174ecb82f0c206a72d3320/test_public_dictionary_loader_5')
+agencies = []
+
+    @pytest.mark.parametrize("agencies", [None, False, 7, "nsa", []])
+    def test_public_dictionary_loader_refuses_malformed_inner_deliberately(tmp_path, agencies):
+        path = write_canon(tmp_path, {"intelligence_community": agencies})
+>       with pytest.raises(ValueError, match="Malformed intelligence community YAML"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+omega_engine_governance\tests\unit\test_ic_canon_loader_boundary.py:40: Failed
+_ test_public_dictionary_loader_refuses_repeated_constructed_agency_keys[nsa] _
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007-koroviev-mutation-b8e1e47800174ecb82f0c206a72d3320/test_public_dictionary_loader_6')
+key = 'nsa'
+
+    @pytest.mark.parametrize("key", ["nsa", r'"n\x73a"', r'"\u006e\u0073\u0061"'])
+    def test_public_dictionary_loader_refuses_repeated_constructed_agency_keys(tmp_path, key):
+        body = yaml.safe_dump({"intelligence_community": canon()})
+        body += f"  {key}: Replacement mission\n"
+        path = tmp_path / "canon.yaml"
+        path.write_text(body, encoding="utf-8", newline="\n")
+        assert yaml.safe_load(body)["intelligence_community"]["nsa"] == "Replacement mission"
+>       with pytest.raises(ValueError, match="Duplicate canon key"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+omega_engine_governance\tests\unit\test_ic_canon_loader_boundary.py:51: Failed
+_ test_public_dictionary_loader_refuses_repeated_constructed_agency_keys["n\\x73a"] _
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007-koroviev-mutation-b8e1e47800174ecb82f0c206a72d3320/test_public_dictionary_loader_7')
+key = '"n\\x73a"'
+
+    @pytest.mark.parametrize("key", ["nsa", r'"n\x73a"', r'"\u006e\u0073\u0061"'])
+    def test_public_dictionary_loader_refuses_repeated_constructed_agency_keys(tmp_path, key):
+        body = yaml.safe_dump({"intelligence_community": canon()})
+        body += f"  {key}: Replacement mission\n"
+        path = tmp_path / "canon.yaml"
+        path.write_text(body, encoding="utf-8", newline="\n")
+        assert yaml.safe_load(body)["intelligence_community"]["nsa"] == "Replacement mission"
+>       with pytest.raises(ValueError, match="Duplicate canon key"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+omega_engine_governance\tests\unit\test_ic_canon_loader_boundary.py:51: Failed
+_ test_public_dictionary_loader_refuses_repeated_constructed_agency_keys["\\u006e\\u0073\\u0061"] _
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007-koroviev-mutation-b8e1e47800174ecb82f0c206a72d3320/test_public_dictionary_loader_8')
+key = '"\\u006e\\u0073\\u0061"'
+
+    @pytest.mark.parametrize("key", ["nsa", r'"n\x73a"', r'"\u006e\u0073\u0061"'])
+    def test_public_dictionary_loader_refuses_repeated_constructed_agency_keys(tmp_path, key):
+        body = yaml.safe_dump({"intelligence_community": canon()})
+        body += f"  {key}: Replacement mission\n"
+        path = tmp_path / "canon.yaml"
+        path.write_text(body, encoding="utf-8", newline="\n")
+        assert yaml.safe_load(body)["intelligence_community"]["nsa"] == "Replacement mission"
+>       with pytest.raises(ValueError, match="Duplicate canon key"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+omega_engine_governance\tests\unit\test_ic_canon_loader_boundary.py:51: Failed
+=========================== short test summary info ===========================
+FAILED omega_engine_governance/tests/unit/test_ic_canon_loader_boundary.py::test_public_dictionary_loader_rejects_pair_list_as_agency_mapping
+FAILED omega_engine_governance/tests/unit/test_ic_canon_loader_boundary.py::test_public_dictionary_loader_refuses_malformed_inner_deliberately[None]
+FAILED omega_engine_governance/tests/unit/test_ic_canon_loader_boundary.py::test_public_dictionary_loader_refuses_malformed_inner_deliberately[False]
+FAILED omega_engine_governance/tests/unit/test_ic_canon_loader_boundary.py::test_public_dictionary_loader_refuses_malformed_inner_deliberately[7]
+FAILED omega_engine_governance/tests/unit/test_ic_canon_loader_boundary.py::test_public_dictionary_loader_refuses_malformed_inner_deliberately[nsa]
+FAILED omega_engine_governance/tests/unit/test_ic_canon_loader_boundary.py::test_public_dictionary_loader_refuses_malformed_inner_deliberately[agencies4]
+FAILED omega_engine_governance/tests/unit/test_ic_canon_loader_boundary.py::test_public_dictionary_loader_refuses_repeated_constructed_agency_keys[nsa]
+FAILED omega_engine_governance/tests/unit/test_ic_canon_loader_boundary.py::test_public_dictionary_loader_refuses_repeated_constructed_agency_keys["n\\x73a"]
+FAILED omega_engine_governance/tests/unit/test_ic_canon_loader_boundary.py::test_public_dictionary_loader_refuses_repeated_constructed_agency_keys["\\u006e\\u0073\\u0061"]
+9 failed, 17 deselected in 1.02s

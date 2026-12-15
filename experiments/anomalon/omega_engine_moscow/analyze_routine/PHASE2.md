@@ -3,7 +3,7 @@
 **AuthorityEffect:** None.  
 **status:** Epic index only. No file in either tree has been reviewed by this document.  
 **Pinned commit:** `276b6705a345e82c8777e9afe91464195a54b075` on `origin/main`.  
-**Counts:** `git ls-tree -r` at that commit. A later commit invalidates the counts until `P2-E00` reruns them.
+**Counts:** `git ls-tree -r` at that commit. These are historical baseline counts, not current main counts. P2-E00 selects an immutable source snapshot S0, records review outputs separately, and measures a source-path/blob delta to current main. A review-only commit does not invalidate unchanged source evidence.
 
 This file is the review protocol and the epic index for two trees:
 
@@ -14,7 +14,7 @@ It is not `phase2_research_design.md`. That older note scopes `experiments/pfp/`
 
 Writing this file does not review a file, does not add a test, does not archive a path, and does not open a wave. `WOLAND_RETINUE_DONE.md` and `WOLAND_RETINUE_TEST_PLAN.json` stay as they are. W-000 through W-029 stay closed. Their probes are prior evidence. They are not coverage of these trees.
 
-A later sprint still starts only when Jeremy names one `wave_id`. The ledger and the JSON change together before anyone runs that wave. One epic is one later session. A parent epic is not one session.
+A later sprint still starts only when Jeremy names one `wave_id`. The ledger and the JSON change together before anyone runs that wave. One bounded family epic is one later session. P2-E00 partitions every oversized epic into disjoint manageable subfamilies; a parent epic is not one session.
 
 ## What this file supports
 
@@ -126,7 +126,7 @@ An earlier count at `0c84e97ee1` found 155 tracked paths there. Current `main` d
 
 ## What a review row is
 
-Every tracked path in the two trees gets one row. Generated files and math crates are not exempt.
+Every tracked source path in the two trees at S0 gets one custody row. Generated files and math crates are not exempt. Administrative outputs of this review (PHASE2, phase2 records, Wave 1 distillation outputs) have explicit inventory/exclusion entries, not recursive review obligations. The census retains exact path, Git object/mode, byte size, SHA-256, modality, family and lineage; unavailable objects and unsupported modes are explicit residuals.
 
 A later epic writes rows under `analyze_routine/phase2/records/`, one JSONL file per epic. This document does not create those files.
 
@@ -156,7 +156,7 @@ Dispositions:
 | `CUSTODY` | Bytes only. No behavior is claimed. |
 | `DROP` | The near miss that fails if someone relies on it is named. |
 
-`code/rust` defaults to `OUT` unless the census finds a caller from `woland_v013`, from `src/omega_engine/woland`, or from an `ADMIT` or `PORT` Moscow file. The row still records the caller search. A later import from the retinue into that crate fails the census until the row is rewritten.
+`code/rust` defaults to `OUT` unless the census finds a caller from `woland_v013`, from `src/omega_engine/woland`, or from an `ADMIT` or `PORT` Moscow file. The row still records the caller search, including transitive imports, Cargo features, registered ports, native dispatch, runtime configuration and tests. Unresolved dynamic edges and conditional/test-only callers remain explicit. No found caller is provisional evidence, not proof of irrelevance; later changed dependencies trigger affected-row revalidation.
 
 Generated copies, especially the `govt` contract families, are one template review plus a hash-membership row for every instance. The membership row is the review of that file. Unique files get their own what, why, disposition, and test.
 
@@ -185,8 +185,8 @@ The shape of a row, not a census result:
 This file does not claim that state. The epic program reaches it only when all of these are true:
 
 - One current row exists for every tracked path in the two trees.
-- Every `ADMIT` row and every `PORT` row has an executable positive example and a discriminating negative control, and that command has been run and recorded.
-- Every `OUT`, `CUSTODY`, and `DROP` row is checked by hash. A byte change fails until the row is rewritten.
+- Every `ADMIT` and `PORT` row points to a named mechanism and its behavioral contract. Each distinct admitted mechanism has an executed positive example and discriminating negative control, including relevant template parameter checks; shared behavior may reference the same receipt.
+- Every `OUT`, `CUSTODY`, `DROP`, and `DUPLICATE` row is checked by hash; duplicate rows also identify the survivor and verify the equivalence claimed. Changed source bytes invalidate the affected review, not every historical record.
 - Admitted behavior is attached to `woland_v013` or to the existing mechanism the row names.
 - AuthorityEffect stays None.
 - `w_run_certificate` stays false.
@@ -230,7 +230,7 @@ Stage lists stay unmerged. The seven-act perimeter, OEARS, Teamwork, and the 22-
 | P2-E22 | remaining `code/rust` | 4,718 | `math`, `checks`, `sciences`, `cognitive_warfare`, `autop`, `atpu`, `solvers`, `lggr`, `functional`, `presentation`, `tools`, `code_manipulation`, `divergence`, `variety_fisher`, `variety_graph`, `genesis_tm`, `spine`, `tests`, `_licenses`, `historical`, and the 12 root files. Caller-search rows. Default `OUT`. |
 | P2-E23 | seam | 0 | After the rows exist, list three sets: already covered by `woland_v013` or a passing family probe, admitted but untested, and ported. That list is the input a later named wave would register. This file does not mark those tests passing. |
 
-Path counts for P2-E02, P2-E03, P2-E19, P2-E20, and P2-E22 are sums of the directory table above. P2-E00 recomputes them before any disposition is written. P2-E03's count of 52 becomes 53 once this file is tracked.
+Path counts for P2-E02, P2-E03, P2-E19, P2-E20, and P2-E22 are sums of the directory table above. P2-E00 recomputes them before any disposition is written. P2-E03's historical count of 52 excludes the new administrative plan and review outputs. P2-E00 records those separately and computes the current partition.
 
 ## Rules every later epic keeps
 
@@ -251,3 +251,13 @@ Jeremy names one epic id. That session:
 1. Reads this file and the census rows `P2-E00` has already written, except when the named epic is `P2-E00` itself.
 2. Writes rows only for its paths.
 3. Stops. It does not open the next epic.
+
+## Stack integration and P2-E00 acceptance
+
+The Wave 1 L1/L2 records under `wave1_20261214/` are recovered evidence at `f3532311821e1df22418a8901ff9e5af37ba1e71`, not current executable verification or a replacement for the census. Reuse them; do not repeat extraction. Preserve contested status, contradictions, zero-byte custody and all exclusion references; check exact source and parent-ID lineage before relying on coverage. No final dispositions in E00.
+
+Use the existing Matryoshka custody conventions, not a second distillation framework. The census must produce an immutable source manifest, exact duplicate/template membership, source-delta and Wave 1 crosswalk, dependency edge provenance (including unresolved edges), candidate mechanism index with source and evidence references, bounded disjoint epic partitions, and a compact verification receipt. Retain the original historical counts; report actual measured counts and unresolved items separately. Attach tests to behavior rather than duplicating them for every generated file. Treat fictional or harmful material as non-operational archival material; do not promote it to executable instructions.
+
+Historical passing receipts are not current replay: the v013 historical compatibility test and W-018/W-025 textbook checks refer to deleted archive paths. Record missing current dependencies with historical commit/blob references where available; do not restore archives or rewrite previous PASS records. Distinguish current replayability from historical execution.
+
+E23 is the integration design handoff, not a completed engine. It maps the admitted mechanisms to intake, diagnosis, routing, construction, independent evaluation, immunity, governance, persistence and termination under existing ownership; actual construction and system verification are separately named work. No new wave or version is opened by this plan. P2-E00 stops after its census, crosswalk, partition and receipt; Jeremy names the next epic. W-RUN remains blocked and its certificate false.

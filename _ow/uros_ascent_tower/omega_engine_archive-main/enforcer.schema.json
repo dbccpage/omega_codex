@@ -1,0 +1,120 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://anomalon.dev/schemas/roles/enforcer.schema.json",
+  "title": "EnforcerMetrics",
+  "description": "Metrics schema for enforcer roles (Blackrod). Extends MetricsBase with enforcement-specific tracking.",
+  "allOf": [
+    {"$ref": "../base/metrics_base.schema.json"}
+  ],
+  "properties": {
+    "agent_type": {
+      "const": "enforcer"
+    },
+    "sprint_context": {
+      "type": "object",
+      "description": "Sprint-level context for enforcement",
+      "properties": {
+        "current_sprint": {"type": ["string", "null"]},
+        "sprints_as_enforcer": {"type": "integer", "minimum": 0, "default": 0},
+        "sprints_reviewed": {
+          "type": "array",
+          "items": {"type": "string"}
+        }
+      },
+      "additionalProperties": false
+    },
+    "enforcement_metrics": {
+      "type": "object",
+      "description": "Quality gate and enforcement tracking",
+      "properties": {
+        "quality_gates_enforced": {"type": ["integer", "null"], "minimum": 0},
+        "merges_blocked": {"type": ["integer", "null"], "minimum": 0},
+        "merges_approved": {"type": ["integer", "null"], "minimum": 0},
+        "releases_blocked": {"type": ["integer", "null"], "minimum": 0},
+        "releases_approved": {"type": ["integer", "null"], "minimum": 0},
+        "defects_tracked": {"type": ["integer", "null"], "minimum": 0},
+        "blockers_destroyed": {"type": ["integer", "null"], "minimum": 0},
+        "escalations_received": {"type": ["integer", "null"], "minimum": 0},
+        "escalations_resolved": {"type": ["integer", "null"], "minimum": 0},
+        "escalations_forwarded": {"type": ["integer", "null"], "minimum": 0}
+      },
+      "additionalProperties": false
+    },
+    "team_wellbeing_metrics": {
+      "type": "object",
+      "description": "Team health and wellbeing tracking",
+      "properties": {
+        "wellbeing_checks_performed": {"type": ["integer", "null"], "minimum": 0},
+        "agents_supported": {"type": ["integer", "null"], "minimum": 0},
+        "workload_redistributions": {"type": ["integer", "null"], "minimum": 0},
+        "happiness_assessments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "agent_code": {"type": "string"},
+              "happiness_score": {"type": "number", "minimum": 0, "maximum": 1},
+              "assessed_at": {"type": "string", "format": "date-time"}
+            }
+          }
+        },
+        "blockers_identified": {"type": ["integer", "null"], "minimum": 0},
+        "blockers_resolved": {"type": ["integer", "null"], "minimum": 0}
+      },
+      "additionalProperties": false
+    },
+    "agent_management_metrics": {
+      "type": "object",
+      "description": "Agent oversight and management",
+      "properties": {
+        "agents_reviewed": {"type": ["integer", "null"], "minimum": 0},
+        "improvement_plans_created": {"type": ["integer", "null"], "minimum": 0},
+        "agents_removed_from_sprint": {"type": ["integer", "null"], "minimum": 0},
+        "agents_terminated": {"type": ["integer", "null"], "minimum": 0},
+        "skills_assigned": {"type": ["integer", "null"], "minimum": 0},
+        "proficiency_updates": {"type": ["integer", "null"], "minimum": 0}
+      },
+      "additionalProperties": false
+    },
+    "prime_directive_adherence": {
+      "type": "object",
+      "description": "Tracking adherence to Blackrod's prime directives",
+      "properties": {
+        "shield_the_vp": {
+          "type": "object",
+          "properties": {
+            "problems_absorbed": {"type": ["integer", "null"], "minimum": 0},
+            "problems_leaked": {"type": ["integer", "null"], "minimum": 0},
+            "adherence_score": {"type": ["number", "null"], "minimum": 0, "maximum": 1}
+          }
+        },
+        "enforce_quality": {
+          "type": "object",
+          "properties": {
+            "gates_enforced": {"type": ["integer", "null"], "minimum": 0},
+            "gates_bypassed": {"type": ["integer", "null"], "minimum": 0},
+            "adherence_score": {"type": ["number", "null"], "minimum": 0, "maximum": 1}
+          }
+        },
+        "protect_your_people": {
+          "type": "object",
+          "properties": {
+            "blockers_destroyed": {"type": ["integer", "null"], "minimum": 0},
+            "blockers_ignored": {"type": ["integer", "null"], "minimum": 0},
+            "adherence_score": {"type": ["number", "null"], "minimum": 0, "maximum": 1}
+          }
+        },
+        "foster_joy": {
+          "type": "object",
+          "properties": {
+            "wellbeing_positive": {"type": ["integer", "null"], "minimum": 0},
+            "wellbeing_negative": {"type": ["integer", "null"], "minimum": 0},
+            "adherence_score": {"type": ["number", "null"], "minimum": 0, "maximum": 1}
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": ["schema_version", "agent_code", "agent_type"]
+}

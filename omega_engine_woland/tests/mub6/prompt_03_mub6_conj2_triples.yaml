@@ -1,0 +1,87 @@
+# PROMPT 03: MUB6 CONJECTURE 2 LAURENT CONDITIONS ON ACTUAL MU TRIPLES
+# Standard: Categorical Operad Prompt Packet (PFP / COPP-v2)
+# AuthorityEffect: None.
+
+schema_id: omega.coda.categorical-operad-prompt.v2
+operad_meta:
+  family_name: mub6_operadic_conj2_family
+  prompt_id: P_MUB6_CONJ2_TRIPLES
+  generation_id: 1
+  authority_effect: None
+  polarity_structure: polarized_triad
+  symmetry: planar
+  execution_contract: bounded_tree
+
+# ---------------------------------------------------------------------------
+# 1. COLOURS (Types)
+# ---------------------------------------------------------------------------
+colours:
+  - id: MutuallyUnbiasedTriple
+    carrier: "Triple(ExactVec, 18)"
+    description: "An exact 18-column system over Cyc24 satisfying orthonormal basis checks and |<e_i, e_j>|^2 = 1/6."
+  - id: TransitionMatrixCHM
+    carrier: "Matrix(Cyc24, 6, 6)"
+    description: "Complex Hadamard matrix H_ab = sqrt(6) * <(B_a)_j, (B_b)_k> over Cyc24."
+  - id: LaurentMonomialSum
+    carrier: "Cyc24"
+    description: "G_H(gamma) = |sum_{j=0}^5 prod_{k=0}^5 H_{k,j}^{gamma_k}|^2."
+  - id: Conj2VerificationReceipt
+    carrier: "Receipt"
+    description: "Verified vanishing of G_H(gamma1) = 0 and G_H(gamma2) * G_{H*}(gamma2) = 0 on all 20 permutations."
+
+# ---------------------------------------------------------------------------
+# 2. OPERATORS (Morphisms in O^+ : Forward Skills)
+# ---------------------------------------------------------------------------
+operators:
+  - id: certify_mutually_unbiased_triple
+    source_colours: [MutuallyUnbiasedTriple]
+    target_colour: Receipt
+    arity: 1
+    description: "Verifies is_mutually_unbiased_triple_exact over Cyc24 across all 324 coordinate inner products."
+
+  - id: evaluate_conjecture2_laurent_conditions
+    source_colours: [TransitionMatrixCHM]
+    target_colour: Conj2VerificationReceipt
+    arity: 1
+    description: "Evaluates G_H(gamma1) on all 20 permutations and G_H(gamma2) * G_{H*}(gamma2) on all 20 permutations."
+
+# ---------------------------------------------------------------------------
+# 3. CONGRUENCE IDEALS & ANNIHILATORS (Rules in I and Antibodies in O^-)
+# ---------------------------------------------------------------------------
+congruence_ideals:
+  - id: IDEAL_ACTUAL_TRIPLE_AUTHENTICATION
+    assertion: "Candidate triple must be certified as an actual mutually unbiased triple before testing Laurent identities."
+    on_violation: "null_tree (Reject unauthenticated candidate triples)"
+
+  - id: IDEAL_ZERO_FLOAT
+    assertion: "Strict zero-float discipline: only Cyc24 exact cyclotomic field arithmetic."
+    on_violation: "null_tree"
+
+annihilators:
+  - id: AB_UNCHECKED_CANDIDATE_INJECTION
+    description: "Evaluating Conjecture 2 on candidate matrices without verifying mutual unbiasedness of the underlying triple."
+    refutation_witness:
+      equation: "is_mutually_unbiased_triple_exact(triple) == true"
+      action: "annihilate_tree"
+
+  - id: AB_PARTIAL_PERMUTATION_EVALUATION
+    description: "Testing fewer than the full 20 distinct permutations of gamma1 or gamma2."
+    refutation_witness:
+      equation: "len(gamma1_permutations()) == 20 and len(gamma2_permutations()) == 20"
+      action: "annihilate_tree"
+
+# ---------------------------------------------------------------------------
+# 4. TARGET RESPONSE SCHEMA
+# ---------------------------------------------------------------------------
+response_schema: |
+  schema_version: "omega.mub6.conj2-triples-proposal.v1"
+  authority_effect: "None"
+  total_triples_verified: 7
+  total_transition_matrices_checked: 21
+  gamma1_permutations_tested: 20
+  gamma2_permutations_tested: 20
+  conjecture_2_clause_a_failures: 0
+  conjecture_2_clause_b_failures: 0
+  host_verification_receipt:
+    status: "PASS"
+    verified_sound: true

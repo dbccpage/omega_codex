@@ -89,7 +89,7 @@ from `lean4/`. Lean 4.33.0 is pinned in `lean4/lean-toolchain`; the project has
 no third-party Lake dependencies. The twenty audited declarations cover only
 the statements identified in the claim ledger.
 
-See [validation](docs/validation.md) for the actual local results and
+See [validation](../../../../../../ANA-100-CODA/docs/validation.md) for the actual local results and
 their limits. The package is a consolidated manuscript with a finite
 companion, not a completed foundation, sealed derivation, or authorization
 service. It does not create a release or deposit.

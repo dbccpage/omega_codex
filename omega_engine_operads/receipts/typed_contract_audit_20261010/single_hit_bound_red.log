@@ -1,0 +1,19 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_____________ test_single_detector_receipt_rejects_multiple_hits ______________
+
+    def test_single_detector_receipt_rejects_multiple_hits() -> None:
+        hostile = replace(_subject(), evidence_scope=("code",), subject_id="")
+        result = audit_typed_contracts(hostile, compile_current=lambda: compile_typed_contracts(ROOT))
+        assert isinstance(result, Ok), result
+        receipt = result.value
+        assert len(receipt.hits) == 1
+        assert TypeAdapter(TypedContractAuditReceiptV1).validate_json(_canonical(receipt.to_dict())) == receipt
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_contract_audit.py:258: Failed
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_contract_audit.py::test_single_detector_receipt_rejects_multiple_hits
+1 failed in 0.40s

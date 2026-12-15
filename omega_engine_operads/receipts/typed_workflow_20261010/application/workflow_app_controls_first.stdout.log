@@ -1,0 +1,16 @@
+.................................................F..............         [100%]
+================================== FAILURES ===================================
+______ test_capability_and_lifecycle_checks_remain_in_candidate_compiler ______
+
+    def test_capability_and_lifecycle_checks_remain_in_candidate_compiler():
+        docs, workflow = _example()
+        _refuses("EFFECT_NOT_LICENSED", docs, workflow, allowed_effects=frozenset())
+        op = docs[1].operations[0]
+>       lifecycle = replace(op.lifecycle, validation=ValidationFacet.UNVALIDATED)
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: type object 'ValidationFacet' has no attribute 'UNVALIDATED'. Did you mean: 'VALIDATED'?
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_workflow_compiler.py:312: AttributeError
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_workflow_compiler.py::test_capability_and_lifecycle_checks_remain_in_candidate_compiler
+1 failed, 63 passed in 2.88s

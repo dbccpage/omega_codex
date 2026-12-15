@@ -1,0 +1,77 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:bundle_gerbe:v0.1.0
+title: Bundle Gerbe Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: bundle_gerbe
+  symbol: (Y, L, μ) → M
+  ascii_symbol: bundle_gerbe
+  notation: (Y, L, μ) → M
+  domain:
+  - 'base_manifold: smooth manifold M'
+  - 'submersion: surjective submersion π: Y → M'
+  - 'line_bundle: line bundle L over Y^[2] = Y ×_M Y'
+  - 'product: isomorphism μ: L_{12} ⊗ L_{23} → L_{13} on Y^[3]'
+  - 'curving: 2-form B on Y with dB = π^* H (optional)'
+  - 'connection: compatible connection on L (optional)'
+  codomain:
+    description: 'A tuple (π: Y → M, L, μ) with optional curving and connection'
+requirements:
+  required_structures:
+  - base_manifold must be a valid smooth manifold
+  - 'π: Y → M must be a surjective submersion'
+  - L must be a line bundle over Y^[2]
+  - μ must satisfy associativity on Y^[4]
+  - If B is present, dB = π^* H for some H
+laws:
+- 'π: Y → M is a surjective submersion'
+- L is a line bundle over Y^[2] = Y ×_M Y
+- μ_{13} ∘ (μ_{12} ⊗ id) = μ_{23} ∘ (id ⊗ μ_{23}) on Y^[4]
+- dB = π^* H for some 3-form H on M (if curving present)
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:Manifold:v1.0.0 serves as Base manifold M and total space Y
+- urn:math:contract:LineBundle:v1.0.0 serves as Line bundle L over Y^[2]
+- urn:math:contract:DifferentialForm:v1.0.0 serves as Curving 2-form B and 3-form H
+negative_tests:
+- π is not a surjective submersion
+- L is not a line bundle over Y^[2]
+- μ does not satisfy associativity on Y^[4]
+- dB ≠ π^* H for provided curving B
+doctrine:
+  summary: A bundle gerbe is a geometric model for a gerbe using line bundles over a submersion.  Bundle gerbes provide explicit differential geometry for Dixmier-Douady classes and appear in string structures and twisted K-theory.
+  non_role:
+  - Bundle 2-gerbes and higher (separate contract)
+  - Equivariant bundle gerbes (separate contract)
+  - D-branes and twisted K-theory (separate contract)
+wip:
+- Bundle 2-gerbes and higher
+- Equivariant bundle gerbes
+- D-branes and twisted K-theory
+- Currently models basic bundle gerbes with curving and connection
+- Surface holonomy computation needs integration with differential forms
+- DD class computation needs cohomology infrastructure
+- String structures and twisted K-theory applications not yet modeled

@@ -1,0 +1,10 @@
+Diff in \\?\C:\Users\a343o\.codex\worktrees\oewas-007-intelligence-migration\the_symbol_game\omega_engine\crates_rs\omega_symbol_game\src\lib.rs:6:
+ //! `AuthorityEffect: None` and an unsigned laboratory attestation; promotion is
+ //! deliberately outside this crate.
+ 
+-mod anti_skill_host;
+ mod anthropic_host;
++mod anti_skill_host;
+ pub mod arms;
+ pub mod certifiers;
+ pub mod challenge;

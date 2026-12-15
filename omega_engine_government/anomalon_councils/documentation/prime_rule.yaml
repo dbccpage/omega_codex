@@ -1,0 +1,80 @@
+schema_version: omega.governance.types.prime_rule.v1
+implements: IType
+type: prime_rule
+name: PrimeRule
+category: Foundational Constitutional Law
+authority_effect: Sovereign
+description: One of the 10 immutable foundational Prime Directives (PRIME_00 through
+  PRIME_09) governing all councils, agents, swarms, and operations. Supreme over all
+  ordinary rules.
+properties:
+  id:
+    type: string
+    required: true
+    pattern: ^PRIME_0[0-9]$
+    enum:
+    - PRIME_00
+    - PRIME_01
+    - PRIME_02
+    - PRIME_03
+    - PRIME_04
+    - PRIME_05
+    - PRIME_06
+    - PRIME_07
+    - PRIME_08
+    - PRIME_09
+    description: Canonical prime directive identifier.
+  name:
+    type: string
+    required: true
+    description: 'Formal title of the Prime Directive (e.g., ''Prime Rule 0: Sovereign
+      Frame'', ''Prime Rule 1: Human Sacredness'').'
+  order:
+    type: integer
+    required: true
+    minimum: 0
+    maximum: 9
+    description: Ordinal position (0..9) in the immutable Prime Directive sequence.
+  family:
+    type: string
+    required: true
+    default: prime
+    description: Rule family classification.
+  loading:
+    type: string
+    required: true
+    default: always
+    description: 'Loading policy: always resident in memory and agent prompts.'
+  mutability:
+    type: string
+    required: true
+    default: immutable_except_by_ooutwire
+    description: 'Modification policy: strictly immutable except by human sovereign.'
+  text:
+    type: string
+    required: true
+    description: Normative, supreme statement of the Prime Directive.
+  binding_meaning:
+    type: string
+    required: true
+    description: Exhaustive legal and operational interpretation of the directive.
+  forbidden_actions:
+    type: array
+    items:
+      type: string
+    required: true
+    description: Actions and patterns strictly prohibited under this directive.
+  allowed_enforcement_actions:
+    type: array
+    items:
+      type: string
+    required: true
+    description: Sanctioned enforcement mechanisms (e.g., process termination, role
+      revocation, quarantine, rollback).
+invariants:
+- Prime Directives are strictly immutable and cannot be overridden by any ordinary
+  rule, council vote, or automated agent.
+- PRIME_01 (Human Sacredness) strictly forbids physical harm, coercion, or harassment
+  against human persons.
+- Execution semantics under Prime Rules apply strictly to digital processes, roles,
+  and software components, never humans.

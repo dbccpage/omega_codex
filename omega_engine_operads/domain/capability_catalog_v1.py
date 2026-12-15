@@ -1,0 +1,46 @@
+from __future__ import annotations
+
+"Closed, deterministic capability-catalog contracts.\n\nThe catalog is a compiled projection of Git-tracked agent and skill\nfrontmatter. It records declarations and integrity evidence only; it does not\nmake an executor reachable, healthy, or authorized and has AuthorityEffect\n``none``.\n"
+import hashlib
+import json
+import re
+from dataclasses import dataclass, replace
+from typing import Any, NoReturn
+from .operad.colours import ADMITTED_FINITE_COLOURS
+from .capability_catalog_v1_support import CATALOG_SCHEMA_V1
+from .capability_catalog_v1_support import CATALOG_DIGEST_DOMAIN_V1
+from .capability_catalog_v1_support import AGENT_LICENSE_DIGEST_DOMAIN_V1
+from .capability_catalog_v1_support import AUTHORITY_EFFECT_NONE
+from .capability_catalog_v1_support import TRACKED_INVENTORY_V1
+from .capability_catalog_v1_support import TRACKED_ENTRYPOINT_V1
+from .capability_catalog_v1_support import UNBOUND_EXECUTOR_V1
+from .capability_catalog_v1_support import BOUND_EXECUTOR_V1
+from .capability_catalog_v1_support import EXECUTOR_STATES_V1
+from .capability_catalog_v1_support import OPERAD_COLOURS_V1
+from .capability_catalog_v1_support import _ID_RE
+from .capability_catalog_v1_support import _SHA256_RE
+from .capability_catalog_refusal import CapabilityCatalogRefusal
+from .capability_catalog_v1_support import _refuse
+from .capability_catalog_v1_support import _text
+from .capability_catalog_v1_support import _digest
+from .capability_catalog_v1_support import _path
+from .capability_catalog_v1_support import _strings
+from .capability_catalog_v1_support import _exact_keys
+from .resource_ref_v1 import ResourceRefV1
+from .executor_binding_v1 import ExecutorBindingV1
+from .skill_capability_v1 import SkillCapabilityV1
+from .agent_capability_v1 import AgentCapabilityV1
+from .capability_catalog_v1_support import compute_agent_license_digest
+from .capability_catalog_v1_support import _validate_dependency_dag
+from .capability_catalog_v1_capability_catalog_v1 import CapabilityCatalogV1
+from .capability_catalog_v1_support import _canonical_json
+from .capability_catalog_v1_support import compute_catalog_digest
+from .capability_catalog_v1_support import seal_capability_catalog
+from .capability_catalog_v1_support import encode_capability_catalog
+from .capability_catalog_v1_support import _duplicate_refusing_object
+from .capability_catalog_v1_support import _resource_from_wire
+from .capability_catalog_v1_support import _executor_from_wire
+from .capability_catalog_v1_support import _skill_from_wire
+from .capability_catalog_v1_support import _agent_from_wire
+from .capability_catalog_v1_support import decode_capability_catalog
+from .capability_catalog_v1_support import _EXPORTS as __all__

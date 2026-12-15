@@ -1,0 +1,78 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:simplicial_abelian_group:v0.1.0
+title: Simplicial Abelian Group Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: simplicial_object
+  symbol: A = (A_n, d_i, s_i) with A_n abelian groups
+  ascii_symbol: simplicial_abelian_group
+  notation: A = (A_n, d_i, s_i) with A_n abelian groups
+  domain:
+  - 'abelian_groups: sequence of abelian groups indexed by n ≥ 0'
+  - 'face_maps: d_i: A_n → A_{n-1} for 0 ≤ i ≤ n'
+  - 'degeneracy_maps: s_i: A_n → A_{n+1} for 0 ≤ i ≤ n'
+  codomain:
+    description: 'A sequence of abelian groups (A_n)_{n≥0} with face maps d_i: A_n → A_{n-1} and degeneracy maps s_i: A_n → A_{n+1} satisfying simplicial identities.
+
+      '
+requirements:
+  required_structures:
+  - Each A_n is an abelian group
+  - All face maps are group homomorphisms
+  - All degeneracy maps are group homomorphisms
+  - All simplicial identities hold
+laws:
+- Each A_n is an abelian group
+- All face maps d_i are group homomorphisms
+- All degeneracy maps s_i are group homomorphisms
+- d_j ∘ d_i = d_i ∘ d_{j+1} for i ≤ j
+- s_j ∘ s_i = s_i ∘ s_{j-1} for i ≤ j
+- 'd_i ∘ s_j = s_{j-1} ∘ d_i for i < j, d_i ∘ s_j = id for i = j or i = j+1, d_i ∘ s_j = s_j ∘ d_{i-1} for i > j+1
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:AbelianGroup:v1.0.0 serves as Each degree must be an abelian group
+- urn:math:contract:GroupHomomorphism:v1.0.0 serves as Face and degeneracy maps are group homomorphisms
+- urn:math:contract:ChainComplex:v1.0.0 serves as Dold-Kan correspondence produces chain complexes
+negative_tests:
+- A_n not abelian group
+- Face maps not group homomorphisms
+- Degeneracy maps not group homomorphisms
+- Simplicial identities fail
+doctrine:
+  summary: A simplicial abelian group is a simplicial object in the category of abelian groups. By the Dold-Kan correspondence, simplicial abelian groups are equivalent to non-negatively graded chain complexes. This contract defines the structure, validation, and computation requirements for simplicial abelian groups in the Omega Engine.
+  non_role:
+  - Derived Dold-Kan for derived categories
+  - Stable Dold-Kan and spectra
+  - Simplicial R-modules for non-abelian rings
+wip:
+- Dold-Kan for derived categories
+- Stable Dold-Kan and spectra
+- Simplicial R-modules for rings R
+- Contract version 0.1.0 reflects work-in-progress status
+- Dold-Kan correspondence implementation pending
+- Eilenberg-MacLane space construction to be added

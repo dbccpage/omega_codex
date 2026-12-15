@@ -1,0 +1,12 @@
+== freeze
+  E0: predictions ea9b40a4 < specs 3b0ef970 < first records 2ce70843 in level_engine: True
+  predictions/FROZEN_E0_5.json: frozen at f0ecdca7, no record in that commit: True; records after it: True
+  predictions/FROZEN_P2.json: frozen at 571c21a6, no record in that commit: True; records after it: True
+  predictions/FROZEN_P3.json: frozen at d49befdd, no record in that commit: True; records after it: True
+  predictions/FROZEN_P4.json: frozen at 0e7e074e, no record in that commit: True; records after it: True
+  predictions/FROZEN_P5.json: frozen at 8622d039, no record in that commit: True; records after it: True
+  predictions/FROZEN_P6.json: frozen at 60ad8b96, no record in that commit: True; records after it: True
+  predictions/FROZEN_P7A.json: frozen at 9468890b, no record in that commit: True; records after it: True
+
+== summary
+  PASS  freeze

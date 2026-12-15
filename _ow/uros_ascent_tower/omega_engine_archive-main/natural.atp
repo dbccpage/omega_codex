@@ -1,0 +1,34 @@
+// AutoP source file (.atp)
+// Bounty X-006 through X-015: Physical language where programs are closed geometric surfaces.
+// Every declaration binds to a topological space. Logic errors manifest as H^1 tears.
+
+// Type declaration: manifold with dimensional bound
+manifold Natural : Dim(1) where
+  section zero : Natural
+  section succ : Natural -> Natural
+  proof bounded : forall n, dim(n) = 1
+
+// Function: morphism with source/target category objects
+morphism add : Natural * Natural -> Natural where
+  add(zero, n) = n
+  add(succ(m), n) = succ(add(m, n))
+  proof total : forall m n, exists k, add(m, n) = k
+
+// Module: sheaf with gluing axiom (H^1 = 0 guaranteed by inverse proof)
+sheaf Stack(T) where
+  section empty : Stack(T)
+  section push  : T * Stack(T) -> Stack(T)
+  section pop   : Stack(T) -> T * Stack(T)
+  proof inverse : forall t s, pop(push(t, s)) = (t, s)
+
+// I/O: adjunction to external category (F dashv G)
+adjunction FileIO where
+  left  open_file  : Path -> FileHandle
+  right close_file : FileHandle -> Path
+  unit   : forall p, close_file(open_file(p)) = p
+  counit : forall h, open_file(close_file(h)) = h
+
+// Concurrency: tensor product of disjoint sheaves
+tensor parallel(a, b) where
+  disjoint : a intersect b = empty
+  execute  : a || b

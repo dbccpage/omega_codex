@@ -1,0 +1,33 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_functional:trace_diagnostics:v1.0.0
+title: Legacy reasoning-trace diagnostics kept separate from the canonical finite
+  obstruction functionals in [`omega_functio...
+kind: rust_file_contract
+status: active
+crate: omega_functional
+file: crates_rs/omega_functional/src/trace_diagnostics.rs
+module: trace_diagnostics
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_functional
+  module: trace_diagnostics
+  file: crates_rs/omega_functional/src/trace_diagnostics.rs
+symbols:
+- shift_pairing_coherence
+- normalized_shift_pairing_coherence
+- mean_adjacent_variation
+- interior_delta_magnitude
+- coordinate_distortions
+- EntropyError
+owns:
+- shift_pairing_coherence
+- normalized_shift_pairing_coherence
+- mean_adjacent_variation
+- interior_delta_magnitude
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

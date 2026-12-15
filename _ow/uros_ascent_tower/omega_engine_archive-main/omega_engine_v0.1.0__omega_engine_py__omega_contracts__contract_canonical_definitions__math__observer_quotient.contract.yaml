@@ -1,0 +1,189 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:observer_quotient:v1.0.0
+title: Observer-visible quotient
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts:
+    - urn:omega:math:quotient_space:v1.0.0
+    - urn:omega:math:hashes:v1.0.0
+    - urn:omega:math:observer:v1.0.0
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+doctrine:
+  summary: Observer-visible quotient of Q¹.
+  symbol: Q¹_O
+  ascii_symbol: Q1_O
+  formula: Q¹_O = Q¹ / ~_O
+  1. Contract metadata:
+    title: Observer-visible quotient
+    version: 0.1.0
+    object_type: observer_quotient
+  2. Mathematical object / functional role:
+    role: Observer-visible quotient of Q¹.
+    purpose: Records distinctions visible through a declared observer map without making observer-independent
+      claims.
+    non_role:
+    - Does not equal Q¹.
+    - Does not recover hidden distinctions collapsed by the observer.
+    - Does not imply observer-independent truth.
+    - Does not classify policy admissibility.
+    - Does not issue certificates.
+    - Does not terminalize.
+    - Does not produce customer-facing claims.
+  3. Domain and codomain:
+    domain: source quotient Q¹ with observer map O
+    codomain: observer quotient Q¹_O
+    observer_mode:
+      allowed:
+      - linear_quotient
+      - nonlinear_feature_map
+      - probabilistic_observer
+      - context_induced
+  4. Required structures:
+    required:
+    - source quotient Q¹
+    - observer map O
+    - observer codomain
+    - observer codomain equality relation
+    - observer-induced equivalence relation ~_O
+    - carrier hash
+    - source Q¹ hash
+    - observer map hash
+    - visible quotient basis or representative policy if materialized
+  5. Definition:
+    observer_equivalence: '[x] ~_O [y] iff O([x]) = O([y]) under the declared observer codomain equality.'
+    quotient: Q¹_O = Q¹ / ~_O.
+    visible_dimension_linear_mode: In finite linear quotient mode, dim(Q¹_O) ≤ dim(Q¹).
+    nonlinear_mode_warning: For nonlinear, probabilistic, or feature-expansion observer modes, visible
+      dimension semantics require a declared convention.
+    distinction_rule: Observer quotient may collapse source distinctions; it does not create observer-independent
+      distinctions in Q¹.
+  6. Laws and invariants:
+    bound_to_observer: Q¹_O is undefined without O.
+    bound_to_codomain_equality: Q¹_O is undefined without observer codomain equality.
+    distinction_hiding: Observer quotient can hide distinctions.
+    no_observer_independent_claim: Properties of Q¹_O do not imply observer-independent properties of
+      Q¹.
+    replayable_equivalence: ~_O must be replayable from O and codomain equality.
+    source_dependency: Q¹_O depends on the source Q¹ and cannot be compared across different source quotients
+      without transport.
+  7. Equality / equivalence rules:
+    quotient_equality: Observer classes are equal iff related by ~_O.
+    observer_map_equality: Observer quotients compare only when observer map hashes match or are transported
+      by declared equivalence.
+    codomain_equality: Observer equality depends on the declared observer codomain equality relation.
+    source_transport: Comparison across source Q¹ objects requires declared quotient transport.
+  8. Replay / determinism requirements:
+    requirements:
+    - O replay.
+    - ~_O replay.
+    - observer codomain equality replay.
+    - visible basis/representative policy deterministic if materialized.
+    - source Q¹ hash fixed.
+    - carrier hash fixed.
+    - observer map hash fixed.
+    - observer mode declared.
+  9. Relationship to other Omega primitives:
+    relationships:
+      Q1: Observer quotient is not Q¹.
+      observer_boundary: Binds visible distinctions to observer map O.
+      C: Context embeddings may induce observer quotients.
+      M: Silent observer-boundary change is M.
+      Phi1: Φ₁ on Q¹_O requires a separately declared observer-level norm; it is not inherited automatically.
+      EvaluationHierarchy: Observer-level diagnostics cannot be compared to source-level diagnostics without
+        transport.
+  10. Rust descriptor shape:
+    sketch: "pub struct ObserverQuotientDescriptor {\n    pub source_q1_hash: String,\n    pub carrier_hash:\
+      \ String,\n    pub observer_mode: ObserverMode,\n    pub observer_map_hash: String,\n    pub observer_codomain_hash:\
+      \ String,\n    pub observer_codomain_equality_hash: String,\n    pub equivalence_relation_hash:\
+      \ String,\n    pub visible_basis_hash: Option<String>,\n    pub representative_policy_hash: Option<String>,\n\
+      \    pub source_transport_hash: Option<String>,\n}\n\npub enum ObserverMode {\n    LinearQuotient,\n\
+      \    NonlinearFeatureMap,\n    ProbabilisticObserver,\n    ContextInduced,\n}\n"
+  11. Negative definition tests:
+    tests:
+    - Observer quotient claimed without observer map.
+    - Observer quotient claimed without observer codomain equality.
+    - Visible dimension exceeds source quotient dimension in finite linear quotient mode.
+    - Observer-independent claim emitted.
+    - Equivalence relation not replayable.
+    - Same observer_id treated as same observer despite different observer_map_hash.
+    - Q¹_O treated as Q¹.
+    - Φ₁ inherited automatically from Q¹ without observer-level norm declaration.
+    - Observer boundary changed silently.
+  12. Open questions / WIP status:
+    wip:
+    - Observer map categories.
+    - Nonlinear observer quotient dimension conventions.
+    - Probabilistic observer equivalence semantics.
+    - Observer-level norm inheritance or transport rules.
+    - Visible basis policy.
+  compact_yaml:
+    OBSERVER_QUOTIENT_CONTRACT:
+      symbol: Q¹_O
+      ascii_symbol: Q1_O
+      formula: Q¹_O=Q¹/~_O
+      status: mathematical_definition_wip
+      authority_effect: none
+      customer_claim_allowed: false
+      domain: Q¹ plus observer map O
+      codomain: observer-visible quotient
+      required_structures:
+      - Q¹
+      - O
+      - observer codomain
+      - codomain equality
+      - ~_O
+      - carrier hash
+      - observer map hash
+      - visible basis/policy if materialized
+      definition: '[x]~_O[y] iff O[x]=O[y] under declared codomain equality'
+      laws:
+      - not Q¹
+      - can hide distinctions
+      - no observer-independent claim
+      - ~_O replayable from O
+      - linear quotient dimension bound only in linear mode
+      forbidden_interpretations:
+      - observer-independent truth
+      - unbound visible quotient
+      - Q¹_O equals Q¹
+      - same observer_id means same observer
+      - automatic Φ₁ inheritance
+      relationships:
+      - observer quotient of Q¹
+      - context/observer boundary
+      - silent observer-boundary change is M
+      - observer diagnostics need transport
+      negative_tests:
+      - missing observer
+      - missing codomain equality
+      - dimension too large in linear mode
+      - observer-independent claim
+      - unreplayable equivalence
+      - observer hash mismatch
+      open_questions:
+      - nonlinear observer dimensions
+      - probabilistic observer equivalence
+      - observer-level norm transport
+
+rust_binding:
+  crate: omega_functional
+  module: observer_quotient
+  symbols:
+  - ObserverQuotient
+  - ObserverQuotientError
+

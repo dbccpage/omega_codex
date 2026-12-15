@@ -1,0 +1,54 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+_ test_duplicate_key_in_otherwise_valid_workflow_is_refused[authority_effect-None] _
+
+key = 'authority_effect', value = 'None'
+
+    @pytest.mark.parametrize(
+        "key,value",
+        [
+            ("authority_effect", "None"),
+            ("node_id", "audit"),
+        ],
+    )
+    def test_duplicate_key_in_otherwise_valid_workflow_is_refused(key: str, value: str) -> None:
+        from omega_engine_workflows_agents_skills.contracts.typed_workflow_v1 import (
+            parse_typed_workflow,
+        )
+    
+        raw = json.dumps(_payload())
+        entry = json.dumps(key) + ": " + json.dumps(value)
+        raw = raw.replace(entry, entry + ", " + entry, 1)
+>       with pytest.raises(ValueError, match="duplicate JSON key"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_workflow_wire.py:140: Failed
+__ test_duplicate_key_in_otherwise_valid_workflow_is_refused[node_id-audit] ___
+
+key = 'node_id', value = 'audit'
+
+    @pytest.mark.parametrize(
+        "key,value",
+        [
+            ("authority_effect", "None"),
+            ("node_id", "audit"),
+        ],
+    )
+    def test_duplicate_key_in_otherwise_valid_workflow_is_refused(key: str, value: str) -> None:
+        from omega_engine_workflows_agents_skills.contracts.typed_workflow_v1 import (
+            parse_typed_workflow,
+        )
+    
+        raw = json.dumps(_payload())
+        entry = json.dumps(key) + ": " + json.dumps(value)
+        raw = raw.replace(entry, entry + ", " + entry, 1)
+>       with pytest.raises(ValueError, match="duplicate JSON key"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_workflow_wire.py:140: Failed
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_workflow_wire.py::test_duplicate_key_in_otherwise_valid_workflow_is_refused[authority_effect-None]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_workflow_wire.py::test_duplicate_key_in_otherwise_valid_workflow_is_refused[node_id-audit]
+2 failed in 1.19s

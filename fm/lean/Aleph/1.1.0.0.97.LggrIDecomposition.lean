@@ -9,7 +9,8 @@ Declarations keep their statements. Imports of retired modules name the current 
 /-! E7: exact source statements and constructive Omega count-proof reuse.
 Original classical count proofs remain in the archive and audit-only replay. -/
 namespace WitnessedDifference.LggrIDecomposition
-open LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrIZeroGate.Source PaperAE004
+open LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrIZeroGate.Source
+open PaperAE004 hiding EvalTriple isGlobalGreenTriple
 
 /-- Both current Omega identities give an additive partition without truncation. -/
 theorem omega_egd_zdr_partition (samples : List EvaluatorGluingDefect.EvalTriple) :

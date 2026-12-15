@@ -1,0 +1,89 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:implementation_obligation:v0.1.0
+title: Implementation Obligation Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: implementation_obligation
+  symbol: O(C, R) = (S, I)
+  ascii_symbol: implementation_obligation
+  notation: O(C, R) = (S, I)
+  domain:
+  - 'source_contract_id: URN of the contract imposing the obligation'
+  - 'requirement_id: Identifier of the specific requirement'
+  - 'requirement_type: One of: property | operation | refusal_condition | validation_rule'
+  - 'fulfillment_status: One of: unfulfilled | partially_fulfilled | fulfilled | blocked'
+  - 'implementation_ref: Optional: artifact hash or module path of implementing code'
+  - 'blocker_description: Optional: description of what blocks fulfillment'
+  codomain:
+    description: 'An implementation obligation consists of: (1) a source contract ID identifying the contract imposing the obligation, (2) a requirement identifier within that contract, (3) a requirement type (property, operation, refusal_condition, validation_rule), (4) a fulfillment status, (5) an optional implementation reference, (6) an optional blocker description, and (7) a content-addressed hash.
+
+      '
+requirements:
+  required_structures:
+  - Source contract ID must reference a registered contract
+  - Requirement ID must exist in the source contract
+  - Fulfillment status must be consistent with reference/blocker data
+  - Artifact hash must be correctly computed
+laws:
+- 'The source_contract_id must reference a valid, registered mathematical contract.
+
+  '
+- 'The requirement_id must identify an actual requirement (property, operation, refusal condition, or validation rule) in the source contract.
+
+  '
+- 'The fulfillment_status must be exactly one of: unfulfilled, partially_fulfilled, fulfilled, or blocked.
+
+  '
+- 'When fulfillment_status is fulfilled, the implementation_ref must be present and non-empty, pointing to the implementing code artifact.
+
+  '
+- 'When fulfillment_status is blocked, the blocker_description must be present and non-empty.
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Status encoded as canonical string
+negative_tests:
+- Source contract ID does not reference a valid contract
+- Requirement ID does not exist in source contract
+- Status is fulfilled but no implementation reference
+- Status is blocked but no blocker description
+- Requirement type is not one of the valid values
+doctrine:
+  summary: 'An implementation obligation is a structured record that pairs a requirement from a mathematical contract (a required property, an operation precondition/postcondition, a validation rule, or a refusal condition) with its implementation status.  Obligations form the bridge between contract specification and code: each obligation identifies what must be implemented, references the source contract and requirement, records the current fulfillment status, and optionally references the implementing code artifact.  The collection of obligations for a contract provides a compliance map showing which requirements are fulfilled, which are pending, and which are blocked. This contract does not make judgments about code quality or correctness; it purely records the obligation-to-implementation correspondence.'
+  non_role:
+  - Does not verify implementation correctness (that is the validator's job)
+  - Does not execute code or run tests
+  - Does not modify the source contract
+  - Does not make judgments about implementation quality
+  - Does not manage project timelines or sprint planning
+wip:
+- Should obligations be versioned to track status changes over time?
+- How to handle obligations for contracts that are themselves mathematical_wip?
+- Whether to support obligation dependencies (obligation B blocked until A fulfilled)
+- 'Coverage metrics: what percentage of obligations must be fulfilled for a contract to be canonical?'
+- Obligations are immutable records; status changes produce new obligation artifacts
+- This contract does not verify implementation correctness, only records correspondence
+- The obligation-to-requirement mapping is many-to-one (multiple obligations per requirement allowed)
+- Integration with sprint planning is out of scope for this contract

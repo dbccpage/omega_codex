@@ -1,0 +1,71 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:derived_tensor_product:v0.1.0
+title: Derived Tensor Product Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: derived_tensor_product
+  symbol: M ⊗^L_R N
+  ascii_symbol: derived_tensor_product
+  notation: M ⊗^L_R N
+  domain:
+  - 'base_ring_or_scheme: the ring R or scheme X'
+  - 'left_object: the object M (module, sheaf, complex)'
+  - 'right_object: the object N'
+  - 'resolution_data: flat/projective resolution used'
+  codomain:
+    description: A complex in the derived category D(R-Mod) or D(QCoh(X))
+requirements:
+  required_structures:
+  - base_ring_or_scheme is well-defined
+  - M and N are valid modules/sheaves/complexes
+  - flat/projective resolution exists
+  - Tor computation is correct
+laws:
+- H_i(M ⊗^L N) = Tor_i(M, N)
+- (L ⊗^L M) ⊗^L N ≃ L ⊗^L (M ⊗^L N)
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:BoundedDerivedCategory:v0.1.0 serves as The derived tensor product lives in a derived category
+- urn:math:contract:ChainComplex:v0.1.0 serves as Resolution data is a chain complex
+negative_tests:
+- base_validator fails
+- object_validator fails
+- resolution_validator fails
+- tor_validator fails
+doctrine:
+  summary: The derived tensor product ⊗^L is the left derived functor of the tensor product. For modules M and N over a ring R, M ⊗^L_R N is computed using flat/projective resolutions and lives in the derived category D(R).
+  non_role:
+  - Derived tensor in ∞-categorical setting
+  - Koszul duality and derived tensor
+  - Derived tensor for E_∞-ring spectra
+wip:
+- Derived tensor in ∞-categorical setting
+- Koszul duality and derived tensor
+- Derived tensor for E_∞-ring spectra
+- Currently targets modules over rings
+- Resolution data format needs standardization
+- Integration with BoundedDerivedCategory contract needed
+- FactEnvelope for 'is perfect', 'has finite Tor-dimension', 'is concentrated in degree 0' needs standardization

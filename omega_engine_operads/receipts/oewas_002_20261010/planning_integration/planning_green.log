@@ -1,0 +1,40 @@
+................................................................F....... [ 72%]
+...........................                                              [100%]
+================================== FAILURES ===================================
+________________ test_shipped_walk_covers_every_reviewed_epic _________________
+
+    def test_shipped_walk_covers_every_reviewed_epic():
+        from pathlib import Path
+    
+        root = Path(__file__).resolve().parents[2]
+>       report = audit(root)
+                 ^^^^^^^^^^^
+
+omega_engine_product_planning_office\tests\test_epic_tdd_plan_audit.py:76: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_product_planning_office\use_cases\epic_tdd_plan_audit.py:36: in audit
+    _check_plan(root, row)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+root = WindowsPath('C:/Users/a343o/.codex/worktrees/oewas-typed-contracts/the_symbol_game')
+row = {'path': 'omega_engine_product_planning_office/plans/epics/oewas/epic_oe_oewas_002_planar_tree_substitution_and_workfl...6dfd23a5cc9842bfdb6a7ce3ebe99d41bcd1f05ca8a394ede1', 'epic_id': 'EPIC-OE-OEWAS-002', 'lifecycle': 'RESEARCH_HOLD', ...}
+
+    def _check_plan(root: Path, row: dict) -> None:
+        path = _path(root, row["path"])
+        raw = path.read_bytes()
+        if raw.startswith(b"\xef\xbb\xbf") or hashlib.sha256(raw).hexdigest() != row["sha256"]:
+            raise ValueError(f"Epic digest or encoding mismatch: {path}")
+        text = raw.decode("utf-8")
+        if text.count(HEADING) != 1:
+            raise ValueError(f"Missing or duplicate TDD section: {path}")
+        plan = text.split(HEADING, 1)[1].casefold()
+        found = set(_PLAN_TOKEN.findall(plan))
+        for required in _PLAN_TOKENS:
+            if required not in found:
+>               raise ValueError(f"Missing TDD plan element {required}: {path}")
+E               ValueError: Missing TDD plan element refactor: C:\Users\a343o\.codex\worktrees\oewas-typed-contracts\the_symbol_game\omega_engine_product_planning_office\plans\epics\oewas\epic_oe_oewas_002_planar_tree_substitution_and_workflow_dag_plan.md
+
+omega_engine_product_planning_office\use_cases\epic_tdd_plan_audit.py:54: ValueError
+=========================== short test summary info ===========================
+FAILED omega_engine_product_planning_office/tests/test_epic_tdd_plan_audit.py::test_shipped_walk_covers_every_reviewed_epic
+1 failed, 98 passed in 40.54s

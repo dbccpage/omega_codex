@@ -1,0 +1,17 @@
+
+running 12 tests
+test ic_routing_required_output_field_refuses_before_any_writes ... ok
+test ic_routing_native_rejects_caller_selected_namespace_without_activation ... ok
+test ic_routing_native_refuses_stale_legacy_path_after_activation ... ok
+test ic_routing_missing_inventory_is_not_unactivated ... ok
+test ic_routing_corrupt_activation_never_falls_back_to_legacy ... ok
+test ic_routing_duplicate_json_key_and_noncanonical_inventory_refuse ... ok
+test ic_routing_windows_junction_in_output_parent_refuses ... ok
+test ic_routing_activation_identity_malformed_and_transplant_controls ... ok
+test ic_routing_inventory_raw_bytes_and_identity_are_bound ... ok
+test ic_routing_shared_unicode_casefold_and_size_agency_controls ... ok
+test ic_routing_inventory_shape_and_row_controls_refuse_with_matching_raw_digest ... ok
+test ic_routing_canonical_bouts_before_and_after_activation_keep_one_five_file_bundle ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.74s
+

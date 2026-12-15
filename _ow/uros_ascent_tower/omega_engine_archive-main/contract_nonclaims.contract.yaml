@@ -1,0 +1,73 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:contract_nonclaims:v0.1.0
+title: ContractNonclaims Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: nonclaim_set
+  symbol: N(C) = {n_1, ..., n_m}, C does not assert any n_i
+  ascii_symbol: contract_nonclaims
+  notation: N(C) = {n_1, ..., n_m}, C does not assert any n_i
+  domain:
+  - 'nonclaims: {n_1, ..., n_m}, a finite set of typed propositions'
+  - 'contract_ref: Reference to the contract C whose nonclaims these are'
+  - 'typing_context: The type environment in which nonclaims are well-formed'
+  codomain:
+    description: A finite set of typed propositions that a contract explicitly does not assert
+requirements:
+  required_structures:
+  - Each nonclaim must be a well-formed proposition
+  - Nonclaim set must be finite
+  - Nonclaims must be disjoint from contract postconditions
+  - Referenced contract must exist
+  - Artifact hash must be SHA-256 over all component hashes
+laws:
+- Each nonclaim n_i is a well-formed proposition in the typing context
+- The nonclaim set is finite
+- Nonclaims are disjoint from the contract's postconditions
+- The referenced contract C exists and is well-defined
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - All validators content-addressed
+  - Given same inputs, must produce identical artifact hash
+relationships:
+- urn:math:contract:ContractHypotheses:v0.1.0 serves as dual_structure_bounding_contract_scope
+negative_tests:
+- Nonclaim that is not a well-formed proposition must be rejected
+- Reference to non-existent contract must be rejected
+- Nonclaim that overlaps with a postcondition must be rejected
+- Artifact claiming authority must be rejected
+doctrine:
+  summary: ContractNonclaims is the formal collection of propositions that a given contract explicitly does NOT assert. Each nonclaim is a proposition that could plausibly be inferred from the contract but is explicitly excluded from its scope. This structure serves as an anti-overclaim mechanism, ensuring that contracts do not silently imply authority, admissibility, or guarantees beyond their stated scope. The nonclaims complement the contract's hypotheses and postconditions by bounding the contract's semantic footprint.
+  non_role:
+  - Does not enforce nonclaims at runtime
+  - Does not classify admissibility
+  - Does not emit policy decisions
+  - Does not compute whether a proposition should be a nonclaim
+wip:
+- What constitutes a 'plausible' nonclaim versus an irrelevant proposition
+- Whether nonclaims should be closed under logical implication
+- Relationship between contract nonclaims and forbidden authority declarations
+- Currently in WIP status - full implementation pending
+- Plausibility criteria for nonclaims need formal specification
+- Integration with contract hypotheses for complete scope boundary needs design

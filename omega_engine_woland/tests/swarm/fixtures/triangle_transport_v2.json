@@ -1,0 +1,145 @@
+{
+  "schema_version": "woland.swarm.witness-transport-vectors.v2",
+  "rule_id": "binary-whole-complement.v1",
+  "edge_order": [
+    "AB",
+    "BC",
+    "AC"
+  ],
+  "rows": [
+    [
+      "000",
+      "111",
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        false
+      ]
+    ],
+    [
+      "001",
+      "110",
+      [
+        true,
+        false,
+        false
+      ],
+      [
+        true,
+        false,
+        true
+      ]
+    ],
+    [
+      "010",
+      "101",
+      [
+        false,
+        false,
+        true
+      ],
+      [
+        false,
+        false,
+        false
+      ]
+    ],
+    [
+      "011",
+      "100",
+      [
+        false,
+        true,
+        false
+      ],
+      [
+        false,
+        true,
+        true
+      ]
+    ],
+    [
+      "100",
+      "011",
+      [
+        false,
+        true,
+        false
+      ],
+      [
+        false,
+        true,
+        true
+      ]
+    ],
+    [
+      "101",
+      "010",
+      [
+        false,
+        false,
+        true
+      ],
+      [
+        false,
+        false,
+        false
+      ]
+    ],
+    [
+      "110",
+      "001",
+      [
+        true,
+        false,
+        false
+      ],
+      [
+        true,
+        false,
+        true
+      ]
+    ],
+    [
+      "111",
+      "000",
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        false
+      ]
+    ]
+  ],
+  "vector_zero_controls": [
+    {
+      "source_predicate": "sum-zero",
+      "target_predicate": "zero-vector",
+      "vector": [
+        1,
+        -1
+      ],
+      "source_holds": true,
+      "target_holds": false
+    },
+    {
+      "source_predicate": "sum-zero",
+      "target_predicate": "zero-vector",
+      "vector": [
+        0,
+        0
+      ],
+      "source_holds": true,
+      "target_holds": true
+    }
+  ]
+}

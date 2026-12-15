@@ -1,0 +1,12 @@
+C901 `__post_init__` is too complex (12 > 10)
+  --> omega_engine_workflows_agents_skills\application\typed_contract_audit.py:68:9
+   |
+66 |     receipt_id: str = ""
+67 |
+68 |     def __post_init__(self) -> None:
+   |         ^^^^^^^^^^^^^
+69 |         for value in (
+70 |             self.contracts_digest,
+   |
+
+Found 1 error.

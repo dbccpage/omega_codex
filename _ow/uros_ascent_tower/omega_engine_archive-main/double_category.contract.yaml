@@ -1,0 +1,77 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:double_category:v0.1.0
+title: Double Category Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: double_category
+  symbol: D with D_h (horizontal) and D_v (vertical)
+  ascii_symbol: double_category
+  notation: D with D_h (horizontal) and D_v (vertical)
+  domain:
+  - 'objects: 0-cells'
+  - 'horizontal_morphisms: 1-cells forming horizontal category'
+  - 'vertical_morphisms: 1-cells forming vertical category'
+  - 'squares: 2-cells with boundary (f, g, u, v)'
+  codomain:
+    description: Double categorical structure with objects, horizontal/vertical morphisms, and 2-cells
+requirements:
+  required_structures:
+  - Horizontal morphisms satisfy category axioms
+  - Vertical morphisms satisfy category axioms
+  - All square boundaries have matching morphisms
+  - Horizontal composition of squares is associative and unital
+  - Vertical composition of squares is associative and unital
+  - Interchange law holds for mixed compositions
+  - Structure hash is deterministic and content-addressed
+laws:
+- Horizontal morphisms form a category with composition and identity
+- Vertical morphisms form a category with composition and identity
+- Each square has matching boundary morphisms (f, g, u, v)
+- Horizontal composition of squares is associative and unital
+- Vertical composition of squares is associative and unital
+- Mixed compositions satisfy (α ⊗_h β) ⊗_v (γ ⊗_h δ) = (α ⊗_v γ) ⊗_h (β ⊗_v δ)
+replay:
+  requirements:
+  - All data serialized in canonical order
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:Category:v1.0.0 serves as Both horizontal and vertical morphisms must form categories
+negative_tests:
+- 'Horizontal category failure: composition not associative'
+- 'Vertical category failure: composition not associative'
+- 'Invalid square boundary: boundary morphisms don''t match'
+- 'Interchange failure: interchange law violated'
+doctrine:
+  summary: A DoubleCategory has objects, horizontal 1-morphisms, vertical 1-morphisms, and 2-cells (squares) with compatible compositions. It generalizes both categories and 2-categories. The contract validates the double categorical structure.
+  non_role:
+  - Pseudo double categories with weak horizontal composition
+  - Virtual double categories
+  - Specific implementation of companions and conjoints
+wip:
+- Internal categories in a category E form a double category
+- Companions and conjoints relate horizontal and vertical morphisms
+- Pseudo double categories have weak horizontal composition
+- Structure currently covers strict double categories only
+- Future versions may add companions/conjoints as optional properties
+- Pseudo double categories require separate contract for weak composition

@@ -1,0 +1,43 @@
+// L037: Galois Theory (Number Theory foundations)
+// Domain: Algebra — Primes, sieve, Stirling numbers, elementary number theory
+// Dependency: L001 (Modular Exponentiation), L033 (Logic / Galois groups)
+//
+// Mapping:
+//   category NumberTheoreticStructures -> rings of integers, primes
+//   operator primality_test            -> determines if n is prime
+//   morphism sieve_eratosthenes        -> enumerates primes up to bound
+//   sheaf ArithmeticFunctions          -> multiplicative functions over divisors
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Primality — Fundamental Predicate
+// ////////////////////////////////////////////////////////////////////////////
+operator primality_test : Integers -> Integers where
+  primality_test(n) = is_prime_n
+  proof correctness : forall n, returns_true_iff_no_divisors_except_1_and_n
+  proof trial_division : forall n, sufficient_to_check_up_to_sqrt_n
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Sieve of Eratosthenes — Prime Enumeration
+// ////////////////////////////////////////////////////////////////////////////
+morphism sieve_eratosthenes : Integers -> Integers where
+  sieve_eratosthenes(N) = primes_up_to_N
+  proof completeness : forall p_leq_N, p_prime_iff_in_output
+  proof complexity : forall N, time_O_N_log_log_N
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Arithmetic Functions — Multiplicative Structure
+// ////////////////////////////////////////////////////////////////////////////
+sheaf ArithmeticFunctions(Divisors) where
+  section stirling_second : ArithmeticFunctions(Divisors)
+  section euler_totient : ArithmeticFunctions(Divisors)
+  proof stirling_recurrence : forall n k, S_n_k_eq_k_S_n_minus_1_k_plus_S_n_minus_1_k_minus_1
+  proof multiplicativity : forall f coprime_m_n, f_mn_eq_f_m_times_f_n
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Number Theoretic Structures
+// ////////////////////////////////////////////////////////////////////////////
+category NumberTheoreticStructures where
+  object PrimeNumbers
+  object ModularArithmetic
+  proof fundamental_theorem_arithmetic : forall n_gt_1, unique_prime_factorization
+  proof fermats_little : forall p prime a coprime_p, a_pow_p_minus_1_equiv_1_mod_p

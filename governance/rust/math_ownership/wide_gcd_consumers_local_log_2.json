@@ -1,6 +1,0 @@
-{
-  "encoding": "utf-8",
-  "raw_stdout_bytes": 611,
-  "raw_stdout_sha256": "8cdae5722344833cdfae5e76d85073dd64d8849f19c25d9d8d621adc19db9bb7",
-  "stdout": "    Finished `test` profile [unoptimized] target(s) in 0.23s\n     Running unittests lib.rs (C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\engine_number_theory-e24c8a8a0896e874.exe)\n\nrunning 3 tests\ntest rational::checked_gcd_tests::positive_gcd_preserves_signs_zeros_and_signed_range ... ok\ntest rational::checked_gcd_tests::positive_gcd_refuses_unrepresentable_magnitudes_and_both_zero ... ok\ntest rational::checked_gcd_tests::positive_gcd_matches_bounded_independent_divisor_search ... ok\n\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 274 filtered out; finished in 0.01s\n\n"
-}

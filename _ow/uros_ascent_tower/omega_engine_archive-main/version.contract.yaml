@@ -1,0 +1,27 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:version:v0.1.0
+title: Version
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+doctrine:
+  summary: Version is the canonical finite descriptor for a contract, artifact, or schema revision. It supports deterministic compatibility checks but does not decide policy or admissibility.
+wip:
+- Decide whether Omega contract versions use strict SemVer or a smaller tuple
+- Define compatibility predicates separately from ordering predicates

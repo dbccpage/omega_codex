@@ -1,0 +1,96 @@
+// Paper 008: Operator Dynamics on L1 Obstruction Fields
+// Domain: Engine Structure (STRICT)
+// Dependency: Paper 006, Paper 003
+//
+// Target contract:
+//   proof      → Lean4 theorem
+//   certify    → Rust runtime verifier
+//   evaluator  → scoped acceptance block (owns accept/reject)
+//   observe    → Python experiment only
+
+// ── Typed Functionals ───────────────────────────────────────────────
+functional Phi1 : CohomologicalNorm
+functional Gamma2 : ClosureDefect
+functional Rcl : ClosureRatio
+functional Xi : RepresentativeDistortion
+
+// ── Lawfulness Boundary ─────────────────────────────────────────────
+law OperatorDynamicsBoundary where
+  forbid acceptance in TransportOperator
+  forbid evaluate in TransportOperator
+  forbid l2_norm in Core
+  forbid density_matrix in Core
+  forbid hilbert_space in Core
+
+// ////////////////////////////////////////////////////////////////////////////
+// S1 -- Section 1: Obstruction System (Foundation)
+// ////////////////////////////////////////////////////////////////////////////
+operator Phi1Solver : (Graph, EdgeCochains) -> (C0, C1, Real) where
+  Phi1Solver(P, omega) = solve_l1(P, omega)
+  emits rust
+
+  proof irreducible_residual :
+    forall P omega,
+      let f_star = solve_l1(P, omega).f_star in
+      let h1 = omega - d0(f_star) in
+      Phi1(omega) = l1_norm(h1)
+
+  proof acyclic_triviality :
+    forall P omega, acyclic(P) implies every_closed_obstruction_class_is_trivial
+
+// ////////////////////////////////////////////////////////////////////////////
+// S2 -- Section 2: Diagnostic Hierarchy
+// ////////////////////////////////////////////////////////////////////////////
+certify CycleConsistency(C, omega) where
+  condition cycle_sum :
+    omega in im(d0) iff forall C in cycles(P), sum_over(e in C, omega(e)) = 0
+  emits rust
+
+certify ClosureRatioBounds(phi1, gamma2) where
+  condition finite : phi1 > epsilon implies Rcl = gamma2 / phi1
+  condition exact : phi1 <= epsilon and gamma2 <= epsilon implies Rcl = 0
+  condition divergent : phi1 <= epsilon and gamma2 > epsilon implies Rcl = infinity
+  emits rust
+
+// ////////////////////////////////////////////////////////////////////////////
+// S3 -- Section 3: Multi-Channel Obstruction Fields
+// ////////////////////////////////////////////////////////////////////////////
+proposition MultiChannelExtension where
+  assume gauge_positive_definite : forall x, g(x) = 0 iff x = 0
+  assume gauge_absolutely_homogeneous : forall lam x, g(lam * x) = abs(lam) * g(x)
+  assume gauge_subadditive : forall x y, g(x + y) <= g(x) + g(y)
+
+  conclude replica_extensivity_forces_outer_l1 :
+    forall omega, OuterEdgeAggregation(omega) = sum_over(e, g(omega(e)))
+
+  proof lie_algebra_closure_assumed :
+    forall Ta Tb, skew_hermitian(Ta) and skew_hermitian(Tb)
+    implies closes_to_lie_algebra(commutator(Ta, Tb))
+
+// ////////////////////////////////////////////////////////////////////////////
+// S4 -- Section 4: Transport Operators
+// ////////////////////////////////////////////////////////////////////////////
+operator TransportOperator : C1 -> C1 where
+  TransportOperator(omega) = T(omega)
+  emits rust
+  forbid acceptance
+  forbid evaluate
+
+  proof operator_compatibility :
+    forall T omega,
+      acceptance_decision(T(omega)) is_independent_of T
+
+  proof non_commutativity_produces_residuals :
+    forall T1 T2, commutator(T1, T2) != 0 may_produce distinct_obstruction_outcomes
+    and if projection_separates_action(T1, T2) then residuals_can_differ
+
+// ////////////////////////////////////////////////////////////////////////////
+// S5 -- Section 5: Evaluator Pipeline
+// ////////////////////////////////////////////////////////////////////////////
+evaluator DescentEvaluator where
+  certify GuardedDescentLaw(old, new) where
+    condition accept_iff :
+        (new.phi1 < old.phi1 and new.rcl <= rcl_max)
+     or (new.phi1 == old.phi1 and new.gamma2 < old.gamma2)
+     or (new.phi1 == old.phi1 and new.gamma2 == old.gamma2 and new.xi < old.xi)
+    emits rust

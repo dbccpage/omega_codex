@@ -1,0 +1,92 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:horn_filler:v0.1.0
+title: Horn Filler Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: horn_filler
+  symbol: 'sigma: Delta^n -> X extending f: Lambda^n_k -> X'
+  ascii_symbol: horn_filler
+  notation: 'sigma: Delta^n -> X extending f: Lambda^n_k -> X'
+  domain:
+  - 'dimension: Non-negative integer n >= 2 (the dimension of the filled simplex)'
+  - 'horn_index: Integer k with 0 <= k <= n identifying the missing face'
+  - 'horn_data: Map Lambda^n_k -> X specifying all faces except the k-th'
+  - 'filler_simplex: n-simplex sigma: Delta^n -> X extending the horn'
+  - 'produced_face: The k-th face d_k(sigma) produced by the filler'
+  - 'is_inner: Boolean: true iff 0 < k < n (inner horn)'
+  codomain:
+    description: 'A horn filler consists of: (1) the dimension n of the ambient simplex, (2) the horn index k (0 <= k <= n) identifying the missing face, (3) the horn data (all faces except the k-th), (4) the filling n-simplex sigma, and (5) the produced k-th face d_k(sigma).
+
+      '
+requirements:
+  required_structures:
+  - Filler simplex must restrict to the given horn on all faces except k-th
+  - Dimension n must be >= 2
+  - Horn index k must satisfy 0 <= k <= n
+  - The produced k-th face must satisfy simplicial identities
+  - Artifact hash must be correctly computed from all filler data
+laws:
+- 'The restriction of the filler simplex sigma to the horn Lambda^n_k must agree with the given horn data f.  That is, d_i(sigma) = f_i for all i != k.
+
+  '
+- 'Horn fillers require n >= 2 (a 1-horn is degenerate and handled separately).
+
+  '
+- 'The horn index k must satisfy 0 <= k <= n.
+
+  '
+- 'The produced face d_k(sigma) must be an (n-1)-simplex whose own faces are consistent with the simplicial identities: for i < k, d_i(d_k(sigma)) = d_{k-1}(d_i(sigma)) = d_{k-1}(f_i), and similarly for i > k.
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Face data canonically ordered by face index
+  - Simplex vertices in canonical order
+relationships:
+- urn:math:contract:HornInclusion:v0.1.0 serves as Provides the horn Lambda^n_k as a simplicial subset
+- urn:math:contract:SimplicialSet:v0.1.0 serves as Provides the ambient simplicial set structure
+- urn:math:contract:SimplicialComplex:v0.1.0 serves as Provides simplicial complex structure for face relations
+negative_tests:
+- Dimension < 2
+- Horn index k > n or k < 0
+- Filler simplex does not restrict to the given horn data
+- Produced face violates simplicial identities
+- Horn data is missing a required face
+doctrine:
+  summary: 'A horn filler is an n-simplex sigma in a simplicial set X that extends a given horn Lambda^n_k -> X to a full simplex Delta^n -> X.  The horn Lambda^n_k consists of all faces of the standard n-simplex except the k-th face.  A filler provides the missing k-th face and the interior, thereby completing the simplex.  Horn fillers are the key structure in the theory of Kan complexes and quasi-categories: inner horn fillers (0 < k < n) encode composition of morphisms, while outer horn fillers (k = 0 or k = n) encode invertibility.  This contract manages the data of a single horn filler: the horn it extends, the resulting simplex, the missing face that is produced, and content-addressed hashing.'
+  non_role:
+  - Horn construction is handled by the HornInclusion contract
+  - Simplicial set structure is handled by the SimplicialSet contract
+  - Kan condition (all horns fillable) is a property, not this contract
+  - Uniqueness of fillers is not asserted (fillers are not unique in general)
+  - Composition law derived from fillers is handled by CompositionLaw
+wip:
+- Should fillers carry a notion of 'thinness' (unique inner fillers for complicial sets)?
+- Relationship between horn fillers and composition operations needs formalization
+- Whether to track filler choice equivalence classes (fillers related by higher homotopy)
+- Extension to marked simplicial sets and their horn-filling conditions
+- This contract represents a single filler, not the Kan condition (which is a property of the ambient set)
+- Produced face is computed from the filler simplex using the face map d_k
+- Inner/outer distinction is important for quasi-category vs Kan complex distinction
+- HornInclusion contract provides the horn data; this contract provides the extension

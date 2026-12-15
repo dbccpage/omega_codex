@@ -65,7 +65,7 @@ MATH_SUBJECTS = (
     "GroupTheory",
 )
 
-CORE_ALEPH_PREFIXES = (
+_HANDWRITTEN_ALEPH_PREFIXES = (
     "fm/lean/Aleph/0.0.0.0.",
     "fm/lean/Aleph/0.2.3.1.0.",
     "fm/lean/Aleph/0.2.4.0.",
@@ -75,8 +75,36 @@ CORE_ALEPH_PREFIXES = (
     "fm/lean/Aleph/0.8.2.1.0.",
     "fm/lean/Aleph/1.1.0.0.",
     "fm/lean/Aleph/1.2.0.0.",
-    "fm/lean/Aleph/Discovery/",
-    "fm/lean/Aleph/Education/AlephWords.lean",
+)
+
+
+def _owner_paths_from_crosswalk() -> tuple[str, ...]:
+    """Owner paths the handwritten prefixes do not already match."""
+    crosswalk = (
+        Path(__file__).resolve().parents[3]
+        / "fm"
+        / "lean"
+        / "verification"
+        / "aleph_discovery_crosswalk.tsv"
+    )
+    lines = crosswalk.read_text(encoding="utf-8").splitlines()
+    header = lines[0].split("\t")
+    owner_at = header.index("owner")
+    owners: list[str] = []
+    for line in lines[1:]:
+        if not line.strip():
+            continue
+        full = f"fm/lean/Aleph/{line.split(chr(9))[owner_at]}"
+        if any(full.startswith(prefix) for prefix in _HANDWRITTEN_ALEPH_PREFIXES):
+            continue
+        owners.append(full)
+    return tuple(owners)
+
+
+CORE_ALEPH_PREFIXES = (
+    _HANDWRITTEN_ALEPH_PREFIXES
+    + _owner_paths_from_crosswalk()
+    + ("fm/lean/Aleph/Education/AlephWords.lean",)
 )
 
 

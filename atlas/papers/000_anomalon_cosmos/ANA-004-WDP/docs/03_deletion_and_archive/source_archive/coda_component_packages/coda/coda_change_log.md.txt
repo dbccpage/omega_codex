@@ -104,7 +104,7 @@ assertion that the research programme's open constructions are finished.
   bytes. Raw source copies use binary diff presentation, while current
   authored documentation remains ordinary LF text.
 
-The [validation record](docs/validation.md) gives current commands and
+The [validation record](../../../../../../ANA-100-CODA/docs/validation.md) gives current commands and
 results. Hash and structural checks are evidence of package consistency;
 they do not confer scientific or operational authority. This local assembly
 does not claim a PDF release, repository-wide proof audit, catalog admission,
