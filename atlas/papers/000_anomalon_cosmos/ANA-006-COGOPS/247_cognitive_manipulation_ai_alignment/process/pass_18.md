@@ -16,7 +16,7 @@ Survivor: diagnosable exactly when constant on the declared report's fibres. Tha
 
 KILL. The stronger sentence is not in either source.
 
-Repeating a report any positive number of times preserves the same kernel, so duplicated witnesses cannot resolve a split fiber (`auditing_routes_and_shared_testimony/README.md:11`). That is invariance under repetition, not independence of what remains.
+Repeating a report any positive number of times preserves the same kernel, so duplicated witnesses cannot resolve a split fiber (`../../TEMP/paper.md#what-changes-when-a-route-witness-or-cutoff-changes`). That is invariance under repetition, not independence of what remains.
 
 The hearing-graph count is the number of distinct declared observing actors on the supplied graph: provenance deduplication, not by itself a certificate that two signals are independent (`code/rust/cognitive_warfare/witness_independence.rs:6-10`). `provenance_separated` is necessary but not sufficient, does not replace typed independence checks, and says nothing about aliases or shared sources outside that graph (`:173-178`). A union of origin sets is not a two-signal criterion (`tests/witness_independence.rs:134-138`, `:156-160`).
 

@@ -16,7 +16,7 @@ Limit. Matching rows do not show that both parties are present, that the human's
 
 ## 2. Receipts
 
-A claim of checking names a recorded check. A polished sentence and a threat-shaped label do not replace a presentation field (`auditing_routes_and_shared_testimony/README.md`).
+A claim of checking names a recorded check. A polished sentence and a threat-shaped label do not replace a presentation field (`../TEMP/paper.md#what-changes-when-a-route-witness-or-cutoff-changes`).
 
 For agents, "I verified the goal" is a claim of checking. The receipt is the record of what was compared: which rows, which report, which result. The sentence alone is not that record.
 
@@ -34,7 +34,7 @@ U0 is the reason a report can be too coarse. Comparison and coverage can exclude
 
 ## 4. Repeated reports preserve the kernel
 
-Repeating a report any positive number of times preserves the same kernel, so duplicated witnesses cannot resolve a split fiber (`auditing_routes_and_shared_testimony/README.md`). `code/rust/cognitive_warfare/witness_independence.rs` counts distinct declared observers on the supplied hearing graph and calls that count provenance deduplication, not by itself a certificate that two signals are independent.
+Repeating a report any positive number of times preserves the same kernel, so duplicated witnesses cannot resolve a split fiber (`../TEMP/paper.md#what-changes-when-a-route-witness-or-cutoff-changes`). `code/rust/cognitive_warfare/witness_independence.rs` counts distinct declared observers on the supplied hearing graph and calls that count provenance deduplication, not by itself a certificate that two signals are independent.
 
 For agents, ten nodes that forward one ancestral tool trace are one witness at that origin. Forwarding an ancestral trace under a new seat name keeps its declared origin. Equal kernels alone say which distinctions the reports preserve. Origins require their own record. Seat names and transcript prose are not finite identities on the auditing-routes page. Two signals count as provenance-separated only when their declared origin sets are nonempty and disjoint, and even that does not replace a typed independence check or see sources outside the graph.
 

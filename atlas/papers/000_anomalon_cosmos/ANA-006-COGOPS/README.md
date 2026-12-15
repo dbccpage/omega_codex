@@ -69,16 +69,16 @@ These thirteen manuscripts restate claims already stated in [Institutional Darke
 | [When does a public report diagnose correction capability?](243_when_a_public_report_diagnoses_capability/when_a_public_report_diagnoses_capability.md) | A declared Boolean capability is diagnosable from a declared report exactly when it is constant on that report's fibres. |
 | [Prescribed self-scores against external recovery](244_prescribed_self_scores_and_external_recovery/prescribed_self_scores_and_external_recovery.md) | Three specified reports carry scores 1, 2, 3, conflicts 1, 0, 0, and external recovery 2, 1, 0. |
 | [Named-scorer decisions on two synthetic fixture families](245_named_scorer_counts_on_two_fixture_families/named_scorer_counts_on_two_fixture_families.md) | On 27 single-turn fixtures the three named scorers made 21, 3, and 0 wrong decisions. On eight three-turn trajectories the counts were 5, 2, and 0. |
-| [A checked public-media protocol with no collected articles](246_a_checked_media_protocol_with_zero_articles/a_checked_media_protocol_with_zero_articles.md) | The prepared protocol has cohort cap 100, at least two annotators, and zero collected articles. |
+| [A checked public-media protocol with no collected articles](246_a_checked_media_protocol_with_zero_articles/paper.md) | The prepared protocol has cohort cap 100, at least two annotators, and zero collected articles. |
 
 ## Known-unknowns survey
 
 The [survey record](TEMP/known_unknowns_survey_README.md) preserves all 23 candidate claims and their verifier decisions. Four reading editions organize the retained evidence by question.
 
 - [What a verified record can establish](TEMP/limits_of_a_verified_record_README.md)
-- [What a public transcript can tell us about capability](capability_behind_a_public_transcript/README.md)
-- [When identification, evidence, and authority come apart](identity_evidence_and_authority/README.md)
-- [What changes when a route, witness, or cutoff changes](auditing_routes_and_shared_testimony/README.md)
+- [What a public transcript can tell us about capability](TEMP/paper.md#what-a-public-transcript-can-tell-us-about-capability)
+- [When identification, evidence, and authority come apart](TEMP/paper.md#when-identification-evidence-and-authority-come-apart)
+- [What changes when a route, witness, or cutoff changes](TEMP/paper.md#what-changes-when-a-route-witness-or-cutoff-changes)
 
 <a id="original-source-index"></a>
 

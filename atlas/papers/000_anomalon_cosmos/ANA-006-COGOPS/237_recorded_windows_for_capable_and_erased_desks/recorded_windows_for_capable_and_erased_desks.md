@@ -12,4 +12,4 @@ This is a performed witness on the named window. It is not unrestricted blindnes
 
 ## Supporting material
 
-[Paired survey cases](../capability_behind_a_public_transcript/README.md).
+[Paired survey cases](../TEMP/paper.md#what-a-public-transcript-can-tell-us-about-capability).

@@ -54,8 +54,8 @@ establish ten manipulation methods.
 | Paper | Retained survey claims |
 | --- | --- |
 | [What a verified record can establish](limits_of_a_verified_record_README.md) | claim-0, claim-1, claim-3 |
-| [What a public transcript can tell us about capability](../capability_behind_a_public_transcript/README.md) | claim-6, claim-7, claim-8, claim-9, claim-10, claim-11 |
-| [When identification, evidence, and authority come apart](../identity_evidence_and_authority/README.md) | claim-12, claim-13, claim-14, claim-15 |
-| [What changes when a route, witness, or cutoff changes](../auditing_routes_and_shared_testimony/README.md) | claim-16, claim-17, claim-18, claim-19, claim-20, claim-21 |
+| [What a public transcript can tell us about capability](paper.md#what-a-public-transcript-can-tell-us-about-capability) | claim-6, claim-7, claim-8, claim-9, claim-10, claim-11 |
+| [When identification, evidence, and authority come apart](paper.md#when-identification-evidence-and-authority-come-apart) | claim-12, claim-13, claim-14, claim-15 |
+| [What changes when a route, witness, or cutoff changes](paper.md#what-changes-when-a-route-witness-or-cutoff-changes) | claim-16, claim-17, claim-18, claim-19, claim-20, claim-21 |
 
 [Claim 22](FINDINGS.md#claim-22-retained) records the review’s limits across all four papers. The three excluded candidates retain their individual verifier reasons in the [decision record](FINDINGS.md). The questions, uncertainty notes, and source locators belong to the [dated survey edition](REPORT.md).
