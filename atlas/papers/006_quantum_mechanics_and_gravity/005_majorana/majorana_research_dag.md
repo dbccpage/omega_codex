@@ -60,7 +60,7 @@ flowchart TD
 | `MAJ-11` | `ESTABLISHED_ON_DECLARED_TERMS` | Clamped-nuclei continuum QMA-hardness fence ($b - a \ge 1$) | [README.md](README.md) · [claim ledger](paper_claim_ledger.md) |
 | `MAJ-12` | `OPEN` | Open Device Terms (`M-R6` #1): Hamiltonian, bath, disorder | [Open readout terms](README.md#open-readout-terms) · [TetronHomology.lean](../../../../fm/lean/Sciences/Physics/Quantum/Majorana/TetronHomology.lean) |
 | `MAJ-13` | `OPEN` | Open Readout & Carrier Terms (`M-R6` #2–#3): two-loop correlator | [Open readout terms](README.md#open-readout-terms) · [dual_observer.rs](../../../../code/rust/sciences/physics/quantum_physics/majorana/dual_observer.rs) |
-| `MAJ-14` | `OPEN` | MS Majorana engineering viability vs loss-of-route gate | [microsoft_majorana_problem.md](microsoft_majorana_problem.md) · [Hypothesis register](../qc_limits_hypothesis_register.md) |
+| `MAJ-14` | `OPEN` | MS Majorana engineering viability vs loss-of-route gate | [paper.md](paper.md#7-transfer-to-a-device-remains-open) · [Hypothesis register](../qc_limits_hypothesis_register.md) |
 
 ---
 

@@ -2,13 +2,15 @@
 
 **AuthorityEffect** · None.
 
+On 15 December 2026 the manuscripts `the_majorana_problem.md` (19 September 2026, monograph v1.1.0) and `microsoft_majorana_problem.md` (5 August 2026, QM-212 v0.2.0) were absorbed into [paper.md](paper.md) and removed. The reading edition in that file is the current statement. Where the August note and the September monograph disagree, the September fence stands. Where either source marks a claim verified and the 21 October 2026 audit is lower, [paper_claim_ledger.md](paper_claim_ledger.md) is the disposition. The absorbed non-claims, the packet-gap definition MAJ-C1 / QM_212-C1, the named torus residuals, the imported Kitaev Hamiltonian, the three transfer envelopes, and the reported $6\times 6$ timing sit in the reading edition. The claim-ID indexes stay in the ledger. The separate files remain at the [10 December revision](https://github.com/dbccpage/omega_codex/commit/2b98078079fd336adcab74856a84841947f87361). The archive honesty audit that those manuscripts record is a scope failure of the March 2026 preprint: diagnostic labels read as FOC terminals, an audience note read as a vendor endorsement, a case split read as a device theorem, two GF(2) implementations, a Lean path without a build, and a sign-free subclass read as a solution of the fermion sign problem.
+
 On 15 December 2026 `_ow/FermionicLean-main` was removed. The library copy remains at [lean4/FermionicLean](lean4/FermionicLean). The lecture notes remain at [docs/lecture-notes](docs/lecture-notes), with the Apache-2.0 `LICENSE` and `NOTICE` beside them. The `verify/` and `checks/` files left with the snapshot. The sentences below that name `_ow/FermionicLean-main` record the 14 and 15 December runs and the copy.
 
 On 15 December 2026 the FermionicLean library was copied, unmodified, from `_ow/FermionicLean-main` to [lean4/FermionicLean](lean4/FermionicLean). `MajoranaPaper` does not import it. The Apache-2.0 `LICENSE` and `NOTICE` travel with the copy. The 14 December build receipt remains the run from `_ow/FermionicLean-main`. The sealed comparator files stay in that snapshot.
 
 On 15 December 2026 the FermionicLean lecture notes moved from `_ow/FermionicLean-main/docs/lecture-notes` to [docs/lecture-notes](docs/lecture-notes). The Apache-2.0 `LICENSE` and `NOTICE` remain with the rest of that snapshot.
 
-On 15 December 2026 the separate claim ledgers were absorbed into [paper_claim_ledger.md](paper_claim_ledger.md) and removed. The manuscripts `the_majorana_problem.md` and `microsoft_majorana_problem.md` stay. The removed ledgers are `the_majorana_problem_claim_ledger.md`, `qm_212_microsoft_majorana_problem_claim_ledger.md`, the 5 August tetron ledger, and the 29 July terminalization ledger. Their identifiers remain in the claim ledger. A source `[VERIFIED]` label is not restated as the current disposition where the 21 October audit is lower.
+On 15 December 2026 the separate claim ledgers were absorbed into [paper_claim_ledger.md](paper_claim_ledger.md) and removed. The manuscripts `the_majorana_problem.md` and `microsoft_majorana_problem.md` were still separate that morning and were absorbed later the same day. The removed ledgers are `the_majorana_problem_claim_ledger.md`, `qm_212_microsoft_majorana_problem_claim_ledger.md`, the 5 August tetron ledger, and the 29 July terminalization ledger. Their identifiers remain in the claim ledger. A source `[VERIFIED]` label is not restated as the current disposition where the 21 October audit is lower.
 
 On 14 December 2026 the manuscript gained §8. The new Python checks recompute one- and two-mode anticommutators, the vacuum covariance \(-\Omega_1\), a two-state covariance collision, one contraction identity, a singular refusal, the block/interleaved form of \(\Omega_2\), and a Bell-state split between contraction and partial trace. Erickson Tjoa's FermionicLean proofs were not replayed and he is not a coauthor. §7 does not carry the Lindblad derivation.
 
@@ -18,9 +20,7 @@ From `_ow/FermionicLean-main`, Lake read `lean-toolchain` (`leanprover/lean4:v4.
 
 A later pass the same day attributes Bravyi Section 4 and Kraus Section II only to `contraction.tex`, Bravyi Section 2 to the purity sentence in `majorana-covariance.tex`, and Bravyi and Kitaev to the CAR sentence in `FermionicLean.tex`. Holds On lists the one-mode pair and the two-mode Kronecker products, and checks three modes only through the CAR relation. FL-CHK-BOND and FL-CHK-NORM are `NUMERICAL_CHECK`. FL-CHK-THREE and FL-CHK-KITAEV stay `EXACT_FINITE_CHECK`, and \((304/125)^2\) stays on FL-CHK-THREE. FL-NOTE-01 is `CONJECTURE` for the unproved sentences in `rem:overlap` and `rem:kitaev-block`. The sealed row stays `UPSTREAM_FORMALIZED`.
 
-The 10 December 2026 [consolidated manuscript](paper.md) draws on the
-[Majorana monograph](the_majorana_problem.md) and the
-[Microsoft Majorana paper](microsoft_majorana_problem.md). The
+The 10 December 2026 consolidated manuscript drew on the Majorana monograph and the Microsoft Majorana paper, then filed those two texts separately. They are now part of [paper.md](paper.md). The
 [claim ledger](paper_claim_ledger.md) maps their claim IDs to the consolidated
 statements and evidence. [10 December source revision](https://github.com/dbccpage/omega_codex/commit/2b98078079fd336adcab74856a84841947f87361)
 
