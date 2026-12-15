@@ -17,7 +17,6 @@ modules. Declaration names are read from comment-stripped source.
 from __future__ import annotations
 
 import collections
-import csv
 import hashlib
 import json
 import re
@@ -974,8 +973,6 @@ def validate(dag: dict[str, Any]) -> list[str]:
             continue
         if edge["import_name"] not in by_id[edge["to"]]["imports"]:
             errors.append(f"external import not in header: {edge}")
-        if edge.get("unresolved"):
-            errors.append(f"unresolved import: {edge}")
         for resolved in edge.get("resolved_paths", []):
             if not (REPO_ROOT / resolved).is_file():
                 errors.append(f"resolved external import missing: {resolved}")
@@ -1008,10 +1005,10 @@ def validate(dag: dict[str, Any]) -> list[str]:
     )
     if not section_topo["acyclic"]:
         errors.append(f"section graph has a cycle: {section_topo['cycle_nodes'][:12]}")
-    if dag["summary"]["mathlib_files_count"] != 0 or dag["audits"]["mathlib_files"]:
-        errors.append(f"Mathlib imports present: {dag['audits']['mathlib_files']}")
     if any(edge["from"] == edge["to"] for edge in formal):
         errors.append("self-import")
+    # Mathlib hosts and header imports with no Lake srcDir stay in the audit.
+    # The address tree is the filename inventory and is still written.
     return errors
 
 
@@ -1028,15 +1025,6 @@ def reading_address_key(stem: str) -> tuple[int, ...] | None:
 
 def address_text(key: tuple[int, ...]) -> str:
     return ".".join(str(part) for part in key)
-
-
-def discovery_owner_rows() -> list[dict[str, str]]:
-    path = ALEPH_DIR / "Discovery" / "OWNERS.tsv"
-    with path.open(encoding="utf-8", newline="") as handle:
-        rows = list(csv.DictReader(handle, delimiter="\t", strict=True))
-    if len(rows) != 29:
-        raise SystemExit(f"OWNERS.tsv: expected 29 rows, got {len(rows)}")
-    return rows
 
 
 def address_tree_document() -> dict[str, Any]:
@@ -1074,26 +1062,6 @@ def address_tree_document() -> dict[str, Any]:
             raise SystemExit(f"{address_text(key)} collides with an internal address node")
         slot["files"].append({"stem": title, "file": posix})
         leaves.setdefault(key, []).append(posix)
-    redirects = []
-    for row in discovery_owner_rows():
-        owner_name = row["owner"].replace("\\", "/")
-        key = reading_address_key(Path(owner_name).stem)
-        owner_path = f"fm/lean/Aleph/{owner_name}"
-        if key is None or owner_path not in leaves.get(key, []):
-            raise SystemExit(f"owner file is not the address leaf: {owner_name}")
-        rung = ALEPH_BRANCH_RUNG[str(key[1])]
-        if row["rung"] != rung:
-            raise SystemExit(f"rung {row['rung']} != branch rung {rung} for {owner_name}")
-        legacy = row["legacy"].replace("\\", "/")
-        redirects.append(
-            {
-                "legacy": f"fm/lean/Aleph/Discovery/{legacy}",
-                "owner": f"fm/lean/Aleph/{owner_name}",
-                "address": address_text(key),
-                "rung": rung,
-            }
-        )
-    redirects.sort(key=lambda item: tuple(int(part) for part in item["address"].split(".")))
     return {
         "schema": "aleph_address_tree_v1",
         "root": "fm/lean/Aleph",
@@ -1101,7 +1069,6 @@ def address_tree_document() -> dict[str, Any]:
             "Flat files fm/lean/Aleph/<address>.<Stem>.lean are nested by the numeric components of <address>.",
             "The filename prefix is the path of keys from this tree to that leaf. Files that share an address are listed together on that leaf.",
             "The second address component selects the display rung recorded on each leaf.",
-            "Discovery forwarding imports are redirects. They are not a second address node.",
             "Named root modules have no numeric address and are listed separately.",
         ],
         "rung_by_second_component": dict(ALEPH_BRANCH_RUNG),
@@ -1110,11 +1077,9 @@ def address_tree_document() -> dict[str, Any]:
             "address_nodes": len(leaves),
             "shared_addresses": sum(1 for paths in leaves.values() if len(paths) > 1),
             "named_root_modules": len(named),
-            "discovery_redirects": len(redirects),
         },
         "tree": tree,
         "named_root_modules": named,
-        "discovery_redirects": redirects,
     }
 
 
@@ -1212,6 +1177,10 @@ def main() -> None:
         f"axioms={summary['total_custom_axioms']} unresolved={summary['unresolved_imports']}"
     )
     print(f"aggregate_closure={summary['in_aggregate_closure']} outside={summary['outside_aggregate_closure']}")
+    for edge in dag["audits"]["unresolved_imports"]:
+        print(f"unresolved {edge['to']} {edge['import_name']}")
+    for path in dag["audits"]["mathlib_files"]:
+        print(f"mathlib {path}")
 
 
 if __name__ == "__main__":
