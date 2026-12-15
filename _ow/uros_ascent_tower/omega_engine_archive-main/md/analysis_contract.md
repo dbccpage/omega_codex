@@ -1,2 +1,0 @@
-"# Analysis Contract\n\n## Core Definition\n\n> An AnalysisUnit is a deterministic, read-only computational unit that produces typed, verifiable measurements, decompositions, validations, or certificates over declared artifacts, without invoking operators,
-<truncated 6638 bytes>

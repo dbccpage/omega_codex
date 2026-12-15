@@ -1,1 +1,0 @@
-//! Homology laws bounds

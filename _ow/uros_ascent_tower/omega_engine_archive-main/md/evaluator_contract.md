@@ -1,2 +1,0 @@
-"# Evaluator Contract\n\n## Core Definition\n\n> An Evaluator is a deterministic, read-only decision layer that consumes candidates, functional measurements, certificates, and explicit evaluation policy, then returns a typed verdict. It does not compute st
-<truncated 4560 bytes>

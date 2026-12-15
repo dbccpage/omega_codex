@@ -1,2 +1,0 @@
-"//! Deterministic replay ledger with BLAKE3 hash chaining.\n//!\n//! The ledger turns serializable runtime steps into a tamper-evident sequence.\n//! It is intentionally independent of file IO so tests and distributed workers\n//! can validate the same ha
-<truncated 7800 bytes>
