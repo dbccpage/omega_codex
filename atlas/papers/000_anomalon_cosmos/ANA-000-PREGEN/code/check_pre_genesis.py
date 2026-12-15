@@ -4,8 +4,8 @@ A passing parse is not a decoder, an evaluation, or an Aleph theorem.
 
 AuthorityEffect: None. GenesisEffect: None.
 
-Replays ``../../grammar/pre_genesis_conformance_cases.json`` against
-``../../grammar/pre_genesis.ebnf`` with the shared EBNF-subset recognizer from the
+Replays ``../grammar/pre_genesis_conformance_cases.json`` against
+``../grammar/pre_genesis.ebnf`` with the shared EBNF-subset recognizer from the
 retained Eschaton source package. Exit code 0 on PASS, 1 on any divergence. Dual
 invocation: run the file directly or import it and call ``main()``.
 """
@@ -27,8 +27,7 @@ def _find_repo_root(start: Path) -> Path:
 
 
 HERE = Path(__file__).resolve().parent
-STRAND = HERE.parent
-PREGEN_ROOT = STRAND.parent
+PREGEN_ROOT = HERE.parent
 REPO = _find_repo_root(HERE)
 EBNF_PATH = PREGEN_ROOT / "grammar" / "pre_genesis.ebnf"
 CASES_PATH = PREGEN_ROOT / "grammar" / "pre_genesis_conformance_cases.json"

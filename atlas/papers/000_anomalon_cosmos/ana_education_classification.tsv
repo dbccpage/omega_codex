@@ -1,4 +1,6 @@
 path	class
+atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/code/check_pre_genesis.py	educational source
+atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/code/test/test_pre_genesis_grammar.py	educational source
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/01_experiment_design.md	educational source
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/02_trial_record.md	educational source
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/03_results_and_arguments.md	educational source
@@ -9,8 +11,6 @@ atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/audio_transcripts/02_g
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/audio_transcripts/03_primitive_difference_irreflexivity_and_choice_cost.md	historical implementation
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/audio_transcripts/04_containerless_greenfield_derivation_primitive_difference.md	historical implementation
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/audio_transcripts/README.md	historical implementation
-atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/code/check_pre_genesis.py	educational source
-atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/code/tests/test_pre_genesis_grammar.py	educational source
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/README.md	educational source
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/sources/analysis_derivation_v1.md	educational source
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/sources/design_derivation_v0.md	educational source
