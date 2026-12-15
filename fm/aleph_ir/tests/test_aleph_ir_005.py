@@ -1111,10 +1111,10 @@ class TestRepairs(unittest.TestCase):
 
 class TestBall(unittest.TestCase):
     def test_rehashed_forgery_and_missing_receipt(self):
-        from aleph_ir.ball import run_ball, verify_ball, digest_of
+        from aleph_ir.ball import demo_workload, run_ball, verify_ball, digest_of
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp)
-            run_ball(out)
+            run_ball(out, workload=demo_workload())
             path = out / "03-substitutions.json"
             row = json.loads(path.read_text(encoding="utf-8"))
             hole = next(iter(row["substitutions"][0]))
@@ -1130,11 +1130,11 @@ class TestBall(unittest.TestCase):
             self.assertIn("invalid-receipt", verify_ball(out)["reasons"])
 
     def test_run_verify_restart_and_tamper(self):
-        from aleph_ir.ball import run_ball, verify_ball
+        from aleph_ir.ball import demo_workload, run_ball, verify_ball
         root = Path(__file__).resolve().parents[3]
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp)
-            first = run_ball(out, repo_root=root)
+            first = run_ball(out, repo_root=root, workload=demo_workload())
             self.assertTrue(first["reconstructs"])
             candidates = json.loads((out / "01-candidates.json").read_text(encoding="utf-8"))
             self.assertEqual(candidates["emitted_pairs"], 1)
@@ -1162,7 +1162,7 @@ class TestBall(unittest.TestCase):
                 "00-workload.json", "01-candidates.json", "02-generator.json"]
             (out / "checkpoint.json").write_text(
                 json.dumps(checkpoint), encoding="utf-8", newline="\n")
-            run_ball(out, resume=True, repo_root=root)
+            run_ball(out, resume=True, repo_root=root, workload=demo_workload())
             reloaded = json.loads((out / "02-generator.json").read_text(encoding="utf-8"))
             self.assertEqual(reloaded["kept"], "restart-marker")
             self.assertTrue(verify_ball(out)["ok"])

@@ -181,8 +181,21 @@ def _cost(workload, generator):
     return account
 
 
-def run_ball(out_dir, *, resume=False, repo_root=None):
-    """Write the stage files. A resumed run keeps completed stage files."""
+class ProductionInputError(Exception):
+    """A production run refused its input before any archive was written."""
+
+    def __init__(self, code):
+        super().__init__(code)
+        self.code = code
+
+
+def run_ball(out_dir, *, resume=False, repo_root=None, workload=None):
+    """Write the stage files. A resumed run keeps completed stage files.
+
+    The fixture workload is passed by the unit test. A call with no
+    resumed workload and no supplied records refuses. It does not
+    invent a demo corpus.
+    """
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
     done = _completed(out, resume)
@@ -195,8 +208,9 @@ def run_ball(out_dir, *, resume=False, repo_root=None):
     if keep("00-workload.json"):
         workload = _read(out / "00-workload.json")
     else:
+        if workload is None:
+            raise ProductionInputError("missing-real-input")
         rebuild = True
-        workload = demo_workload()
         _write(out / "00-workload.json", workload)
     completed.append("00-workload.json")
 
@@ -375,6 +389,10 @@ def manuscript_inventory(repo_root):
     }
 
 
+def _print(payload):
+    print(json.dumps(payload, indent=2, sort_keys=True))
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(
         description="Ball normal form. AuthorityEffect: None.")
@@ -383,25 +401,52 @@ def main(argv=None):
     run_parser.add_argument("--out", required=True)
     run_parser.add_argument("--resume", action="store_true")
     run_parser.add_argument("--repo", default=None)
+    run_parser.add_argument("--jsonl", action="append", default=None)
+    run_parser.add_argument("--root", action="append", default=None)
+    run_parser.add_argument("--module-root", default=None)
+    run_parser.add_argument("--module", action="append", default=None,
+                            help="limit the build to these modules and their corpus imports")
+    run_parser.add_argument("--limit", type=int, default=None)
     verify_parser = sub.add_parser("verify")
-    verify_parser.add_argument("--out", required=True)
+    verify_parser.add_argument("--out", default=None)
+    verify_parser.add_argument("--archive", default=None)
+    verify_parser.add_argument("--reference", default=None)
+    verify_parser.add_argument("--digest-only", action="store_true")
+    unpack_parser = sub.add_parser("unpack")
+    unpack_parser.add_argument("--archive", required=True)
+    unpack_parser.add_argument("--out", required=True)
+    resume_parser = sub.add_parser("resume")
+    resume_parser.add_argument("--out", required=True)
+    resume_parser.add_argument("--repo", default=None)
+    resume_parser.add_argument("--root", action="append", default=None)
+    resume_parser.add_argument("--module-root", default=None)
+    resume_parser.add_argument("--module", action="append", default=None)
+    resume_parser.add_argument("--limit", type=int, default=None)
     inventory_parser = sub.add_parser("inventory")
     inventory_parser.add_argument("--repo", required=True)
     inventory_parser.add_argument("--out", required=True)
     args = parser.parse_args(argv)
-    if args.command == "run":
-        payload = run_ball(args.out, resume=args.resume, repo_root=args.repo)
-    elif args.command == "verify":
-        payload = verify_ball(args.out)
-    else:
-        payload = {
-            "denominators": inventory_denominators(args.repo),
-            "manuscripts": manuscript_inventory(args.repo),
-        }
-        _write(Path(args.out), payload)
-    print(json.dumps(payload, indent=2, sort_keys=True))
-    if args.command == "verify" and not payload["ok"]:
-        return 1
+    if args.command in ("run", "resume"):
+        from .production import run_command
+        code, payload = run_command(args)
+        _print(payload)
+        return code
+    if args.command == "verify":
+        from .production import verify_command
+        code, payload = verify_command(args)
+        _print(payload)
+        return code
+    if args.command == "unpack":
+        from .production import unpack_command
+        code, payload = unpack_command(args)
+        _print(payload)
+        return code
+    payload = {
+        "denominators": inventory_denominators(args.repo),
+        "manuscripts": manuscript_inventory(args.repo),
+    }
+    _write(Path(args.out), payload)
+    _print(payload)
     return 0
 
 
