@@ -273,6 +273,57 @@ theorem zero_glyph_growth_gains_distinction :
         zero_glyph_growth_step.move.target.report true :=
   ⟨rfl, Bool.noConfusion⟩
 
+/-
+`freeInternalPolicy` treats every zero-fresh response as internal, so it does not
+test whether that readout was already admitted. `EvolutionStep.minimalLift`
+requires `0 < k`, so that constructor cannot record the zero-glyph repair below.
+-/
+
+/-- The identity readout on the constant `Bool` collision, at zero fresh glyphs. -/
+def boolIdentityMove : Response constBoolStage where
+  fresh := 0
+  Rep' := Bool
+  report' := id
+
+/-- Identity readout already admitted: the zero-glyph repair is internal. -/
+def identityAdmittedPolicy : Policy constBoolStage where
+  admissible r := r = boolIdentityMove
+  internal r := r = boolIdentityMove
+  internal_zero_fresh _ h := congrArg (fun s : Response constBoolStage => s.fresh) h
+
+/-- Same readout admitted as a new operation: feasible at zero glyphs, not internal. -/
+def newOperationPolicy : Policy constBoolStage where
+  admissible r := r = boolIdentityMove
+  internal _ := False
+  internal_zero_fresh _ h := False.elim h
+
+def identity_admitted_step : Step constBoolStage constBoolDemand identityAdmittedPolicy where
+  a := false
+  b := true
+  obstruction := ⟨rfl, Bool.noConfusion⟩
+  move := boolIdentityMove
+  sufficient := ⟨rfl, fun _ _ _ => rfl, fun _ _ h => h⟩
+  necessary := fun _ _ => Nat.zero_le _
+  priority := fun _ => rfl
+
+def identity_new_operation_step : Step constBoolStage constBoolDemand newOperationPolicy where
+  a := false
+  b := true
+  obstruction := ⟨rfl, Bool.noConfusion⟩
+  move := boolIdentityMove
+  sufficient := ⟨rfl, fun _ _ _ => rfl, fun _ _ h => h⟩
+  necessary := fun _ _ => Nat.zero_le _
+  priority := by
+    rintro ⟨_, _, hInt⟩
+    exact False.elim hInt
+
+theorem same_repair_different_rule :
+    identity_admitted_step.move = identity_new_operation_step.move ∧
+      identity_admitted_step.move.fresh = 0 ∧
+      identityAdmittedPolicy.internal identity_admitted_step.move ∧
+      ¬ newOperationPolicy.internal identity_new_operation_step.move :=
+  ⟨rfl, rfl, rfl, fun h => h⟩
+
 /-! ## 5. Countermodel to Unconditional Continuation (`separated`) -/
 
 /-- Two-case identity presentation: possesses witnessed difference (`false ≠ true`),
@@ -290,6 +341,244 @@ theorem separated_no_obstruction (N : Demand separated) :
 theorem separated_no_step (N : Demand separated) (Pol : Policy separated) :
     Step separated N Pol → False :=
   fun s => separated_no_obstruction N ⟨s.a, s.b, s.obstruction⟩
+
+/-- `Preserves` blocks merges: distinct old report values stay distinct. -/
+theorem step_no_merge {g : Nat} {P : Stage g} (r : Response P) (h : Preserves r) :
+    ∀ a b : P.Case, P.report a ≠ P.report b → r.report' a ≠ r.report' b :=
+  fun a b hne heq => hne (h a b heq)
+
+/-- The obstructing pair is split: `Resolves` cannot keep `report'` together. -/
+theorem step_splits_witness
+    {g : Nat} {P : Stage g} {N : Demand P} {Pol : Policy P} (s : Step P N Pol) :
+    s.move.report' s.a ≠ s.move.report' s.b :=
+  fun h => s.obstruction.2 (s.sufficient.2.2 s.a s.b h)
+
+private theorem preserves_separated
+    {g : Nat} {P : Stage g} (r : Response P) (hP : Preserves r) {xs : List P.Case}
+    (h : List.Pairwise (fun a b => P.report a ≠ P.report b) xs) :
+    List.Pairwise (fun a b => r.report' a ≠ r.report' b) xs := by
+  induction h with
+  | nil => exact List.Pairwise.nil
+  | cons hnot htail ih =>
+    exact List.Pairwise.cons (fun y hy heq => hnot y hy (hP _ _ heq)) ih
+
+private theorem reportSeparated_nodup
+    {X R : Type} {report : X → R} {xs : List X}
+    (h : List.Pairwise (fun a b => report a ≠ report b) xs) : List.Nodup xs := by
+  induction h with
+  | nil => exact List.Pairwise.nil
+  | cons hnot htail ih =>
+    exact List.Pairwise.cons (fun y hy heq => hnot y hy (congrArg report heq)) ih
+
+private theorem separated_unique
+    {X R : Type} {report : X → R} {xs : List X}
+    (h : List.Pairwise (fun a b => report a ≠ report b) xs)
+    {y z : X} (hy : y ∈ xs) (hz : z ∈ xs) (heq : report y = report z) : y = z := by
+  induction xs generalizing y z with
+  | nil => cases hy
+  | cons _ _ ih =>
+    rw [List.pairwise_cons] at h
+    cases hy with
+    | head =>
+      cases hz with
+      | head => rfl
+      | tail _ hz => exact absurd heq (h.1 z hz)
+    | tail _ hy =>
+      cases hz with
+      | head => exact absurd heq.symm (h.1 y hy)
+      | tail _ hz => exact ih h.2 hy hz heq
+
+private def firstSame {X R : Type} [DecidableEq R] (report : X → R) (a : X) :
+    List X → Option X
+  | [] => none
+  | y :: ys => if report y = report a then some y else firstSame report a ys
+
+private theorem firstSame_none
+    {X R : Type} [DecidableEq R] (report : X → R) (a : X) :
+    ∀ {ys : List X}, firstSame report a ys = none → ∀ y ∈ ys, report y ≠ report a
+  | [], _, y, hy => nomatch hy
+  | z :: ys, h, y, hy => by
+    unfold firstSame at h
+    cases hz : decide (report z = report a) with
+    | true =>
+      rw [decide_eq_true_eq] at hz
+      simp [hz] at h
+    | false =>
+      rw [decide_eq_false_iff_not] at hz
+      simp [hz] at h
+      cases List.mem_cons.mp hy with
+      | inl hy =>
+        subst hy
+        exact hz
+      | inr hy =>
+        exact firstSame_none report a h y hy
+
+private theorem firstSame_some
+    {X R : Type} [DecidableEq R] (report : X → R) (a : X) :
+    ∀ {ys : List X} {y : X}, firstSame report a ys = some y → y ∈ ys ∧ report y = report a
+  | [], y, h => nomatch h
+  | z :: ys, y, h => by
+    unfold firstSame at h
+    cases hz : decide (report z = report a) with
+    | true =>
+      rw [decide_eq_true_eq] at hz
+      simp [hz] at h
+      cases h
+      exact ⟨List.Mem.head _, hz⟩
+    | false =>
+      rw [decide_eq_false_iff_not] at hz
+      simp [hz] at h
+      have ⟨hm, hr⟩ := firstSame_some report a h
+      exact ⟨List.Mem.tail _ hm, hr⟩
+
+/-- One certified step strictly lengthens any old-report-separated list.
+Report equality is searched, so both report carriers need `DecidableEq`.
+`Response.target` keeps `Case`, including when `fresh = 0`. -/
+theorem step_extends_separated
+    {g : Nat} {P : Stage g} {N : Demand P} {Pol : Policy P}
+    (s : Step P N Pol) [DecidableEq P.Rep] [DecidableEq s.move.Rep']
+    (reps : List P.Case)
+    (hsep : List.Pairwise (fun a b => P.report a ≠ P.report b) reps) :
+    ∃ x : P.Case, x ∉ reps ∧
+      List.Pairwise (fun a b => s.move.report' a ≠ s.move.report' b) (x :: reps) := by
+  have hPres := s.sufficient.2.1
+  have hSplit := step_splits_witness s
+  have hSame := s.obstruction.1
+  have hOld : List.Pairwise (fun a b => s.move.report' a ≠ s.move.report' b) reps :=
+    preserves_separated s.move hPres hsep
+  cases hfind : firstSame P.report s.a reps with
+  | none =>
+    refine ⟨s.a, ?_, List.Pairwise.cons ?_ hOld⟩
+    · intro ha
+      exact firstSame_none P.report s.a hfind s.a ha rfl
+    · intro y hy heq
+      exact firstSame_none P.report s.a hfind y hy (hPres s.a y heq).symm
+  | some y =>
+    have ⟨hy, hry⟩ := firstSame_some P.report s.a hfind
+    cases decEq (s.move.report' y) (s.move.report' s.a) with
+    | isTrue hya =>
+      refine ⟨s.b, ?_, List.Pairwise.cons ?_ hOld⟩
+      · intro hb
+        have hby : s.b = y :=
+          separated_unique hsep hb hy (hSame.symm.trans hry.symm)
+        exact hSplit (hya.symm.trans (congrArg s.move.report' hby.symm))
+      · intro z hz heq
+        have hrz : P.report s.b = P.report z := hPres s.b z heq
+        have hzy : z = y :=
+          separated_unique hsep hz hy ((hrz.symm.trans hSame.symm).trans hry.symm)
+        exact hSplit (hya.symm.trans (hzy ▸ heq).symm)
+    | isFalse hya =>
+      refine ⟨s.a, ?_, List.Pairwise.cons ?_ hOld⟩
+      · intro ha
+        have hay : s.a = y := separated_unique hsep ha hy hry.symm
+        exact hya (congrArg s.move.report' hay.symm)
+      · intro z hz heq
+        have hrz : P.report s.a = P.report z := hPres s.a z heq
+        have hzy : z = y :=
+          separated_unique hsep hz hy (hrz.symm.trans hry.symm)
+        exact hya (hzy ▸ heq).symm
+
+/-- A duplicate-free list of `Fin n` has length at most `n`. -/
+theorem nodup_fin_length_le {n : Nat} (xs : List (Fin n)) (h : List.Nodup xs) :
+    xs.length ≤ n := by
+  apply Nat.not_lt.mp
+  intro hlt
+  have hsucc : n + 1 ≤ xs.length := Nat.succ_le_of_lt hlt
+  let f : Fin (n + 1) → Fin n := fun i => xs[i.val]'(Nat.lt_of_lt_of_le i.isLt hsucc)
+  have hinj : ∀ a b : Fin (n + 1), f a = f b → a = b := by
+    intro a b heq
+    have hi : a.val < xs.length := Nat.lt_of_lt_of_le a.isLt hsucc
+    have hj : b.val < xs.length := Nat.lt_of_lt_of_le b.isLt hsucc
+    exact Fin.ext (List.Nodup.eq_of_getElem_eq h hi hj heq)
+  exact SnArithmetic.SnNat.pigeonhole_fin n ⟨f, hinj⟩
+
+/-- Number of `advance` constructors. Zero-glyph steps count. -/
+def History.advances {First : Prop} :
+    {g : Nat} → {P : Stage g} → History First P → Nat
+  | _, _, .start _ _ => 0
+  | _, _, .advance h _ _ _ => History.advances h + 1
+
+/-- `reps` is separated by the report at the stage where `h` starts.
+`History` does not store that report; this reads it off the `start` constructor. -/
+def History.initialSeparated {First : Prop} :
+    {g : Nat} → {P : Stage g} → History First P → List P.Case → Prop
+  | _, P, .start _ _, reps => List.Pairwise (fun a b => P.report a ≠ P.report b) reps
+  | _, _, .advance h _ _ _, reps => History.initialSeparated h reps
+
+/-- Decidable equality for each report carrier along `h`.
+`Stage.Rep` does not provide it, and extending a separated list compares those values. -/
+inductive ReportDec {First : Prop} :
+    {g : Nat} → {P : Stage g} → History First P → Type 1 where
+  | start {g : Nat} {P : Stage g} {hFirst : First} (_ : DecidableEq P.Rep) :
+      ReportDec (History.start P hFirst)
+  | advance {g : Nat} {P : Stage g} {h : History First P} {N : Demand P}
+      {Pol : Policy P} {s : Step P N Pol}
+      (prev : ReportDec h) (_ : DecidableEq P.Rep) (_ : DecidableEq s.move.Rep') :
+      ReportDec (History.advance h N Pol s)
+
+/-- Each advance adds one case to a list separated by the starting report.
+The renewal repertoire is not applied to the next stage's cases or obligations. -/
+theorem history_separated_growth
+    {First : Prop} {g : Nat} {P : Stage g} {h : History First P} (dec : ReportDec h) :
+    ∀ reps : List P.Case, History.initialSeparated h reps →
+      ∃ ext : List P.Case,
+        List.Pairwise (fun a b => P.report a ≠ P.report b) ext ∧
+        ext.length = reps.length + History.advances h := by
+  induction dec with
+  | start _ =>
+    intro reps hsep
+    exact ⟨reps, hsep, by simp [History.advances]⟩
+  | @advance _ P hPrev _ _ s _ dOld dNew ih =>
+    intro reps hsep
+    obtain ⟨ext, hext, hlen⟩ := ih reps hsep
+    have hgrow :=
+      @step_extends_separated _ P _ _ s dOld dNew ext hext
+    obtain ⟨x, _, hx⟩ := hgrow
+    refine ⟨x :: ext, hx, ?_⟩
+    show ext.length + 1 = reps.length + (History.advances hPrev + 1)
+    rw [hlen]
+    exact Nat.add_assoc reps.length (History.advances hPrev) 1
+
+/-- `advances h + reps.length ≤ card` when `reps` is separated by the starting report
+and every duplicate-free list of cases has length at most `card`.
+Zero-glyph advances count. If `reps` is shorter than the full image, the bound is looser. -/
+theorem history_advances_le_image_gap
+    {First : Prop} {g : Nat} {P : Stage g} {h : History First P} (dec : ReportDec h)
+    (reps : List P.Case) (hsep : History.initialSeparated h reps) (card : Nat)
+    (hcard : ∀ xs : List P.Case, List.Nodup xs → xs.length ≤ card) :
+    History.advances h + reps.length ≤ card := by
+  obtain ⟨ext, hext, hlen⟩ := history_separated_growth dec reps hsep
+  have hle : ext.length ≤ card := hcard ext (reportSeparated_nodup hext)
+  have : reps.length + History.advances h ≤ card := by
+    rw [← hlen]
+    exact hle
+  simpa [Nat.add_comm] using this
+
+/-- A starting separated list as long as every duplicate-free case list blocks every advance. -/
+theorem image_full_blocks_advance
+    {First : Prop} {g : Nat} {P : Stage g} {h : History First P} (dec : ReportDec h)
+    (reps : List P.Case) (hsep : History.initialSeparated h reps)
+    (hcard : ∀ xs : List P.Case, List.Nodup xs → xs.length ≤ reps.length) :
+    History.advances h = 0 := by
+  have hle := history_advances_le_image_gap dec reps hsep reps.length hcard
+  have : History.advances h + reps.length ≤ 0 + reps.length := by
+    simpa using hle
+  exact Nat.le_zero.mp ((Nat.add_le_add_iff_right).mp this)
+
+/-- One step is impossible once a separated list is already as long as every duplicate-free list.
+`separated_no_step` does not use this search. -/
+theorem no_step_of_full_separation
+    {g : Nat} {P : Stage g} {N : Demand P} {Pol : Policy P}
+    (s : Step P N Pol) [DecidableEq P.Rep] [DecidableEq s.move.Rep']
+    (reps : List P.Case)
+    (hsep : List.Pairwise (fun a b => P.report a ≠ P.report b) reps)
+    (hcard : ∀ xs : List P.Case, List.Nodup xs → xs.length ≤ reps.length) :
+    False := by
+  obtain ⟨x, _, hx⟩ := step_extends_separated s reps hsep
+  have hle := hcard (x :: reps) (reportSeparated_nodup hx)
+  have : reps.length + 1 ≤ reps.length := by
+    simpa [List.length_cons] using hle
+  exact Nat.not_succ_le_self _ this
 
 /-- Boundary witness against unrestricted self-counting growth: `{0, 1, 3}` already contains its length `3`. -/
 theorem self_containing_repertoire_halts :
@@ -407,6 +696,17 @@ theorem erasure_breaks_monotonicity :
 #print axioms zero_glyph_growth_gains_distinction
 #print axioms separated_no_obstruction
 #print axioms separated_no_step
+#print axioms same_repair_different_rule
+#print axioms identity_admitted_step
+#print axioms identity_new_operation_step
+#print axioms step_no_merge
+#print axioms step_splits_witness
+#print axioms step_extends_separated
+#print axioms nodup_fin_length_le
+#print axioms history_separated_growth
+#print axioms history_advances_le_image_gap
+#print axioms image_full_blocks_advance
+#print axioms no_step_of_full_separation
 #print axioms self_containing_repertoire_halts
 #print axioms first_admission_forces_eqO_on_constant_report
 #print axioms minimal_renewal_forces_fresh_report

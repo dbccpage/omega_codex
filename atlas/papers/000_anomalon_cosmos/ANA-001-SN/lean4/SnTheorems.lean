@@ -87,12 +87,35 @@ theorem irrefl_witness_distinct {α : Type} (r : α → α → Prop) (hirr : ∀
 /-- The declared index-zero carrier really has no elements. -/
 theorem ground_carrier_empty (x : Carrier 0) : False := Fin.elim0 x
 
-/-- Uniform old-image law on every base constructor, at every stage index. -/
+/-- `n == n` by `decide`, not by `Nat.instLawfulBEq`. -/
+private theorem nat_beq_self (n : Nat) : (n == n) = true := decide_eq_true rfl
+
+private theorem ite_true_of {α : Sort u} {c : Prop} [h : Decidable c] (hc : c) (t e : α) :
+    (if c then t else e) = t := by
+  cases h with
+  | isTrue _ => rfl
+  | isFalse hn => exact absurd hc hn
+
+/-- Uniform old-image law on every base constructor, at every stage index.
+`beq_self_eq_true` is not used: that lemma pulls `Classical.choice` through `Nat.instLawfulBEq`. -/
 theorem old_image_base (n : Nat) (p : BasePresentation) :
     retractionDownMap n (sectionLift n p) = .accepted p.toPresentation := by
   cases p with
-  | ground g => cases g with | mk u => cases u; simp only [sectionLift, retractionDownMap, BasePresentation.toPresentation, beq_self_eq_true, ↓reduceIte]
-  | supplied s => cases s; simp only [sectionLift, retractionDownMap, BasePresentation.toPresentation, beq_self_eq_true, ↓reduceIte]
-  | relation r => cases r <;> simp only [sectionLift, retractionDownMap, BasePresentation.toPresentation, beq_self_eq_true, ↓reduceIte]
+  | ground g =>
+    cases g with
+    | mk u =>
+      cases u
+      dsimp only [sectionLift, retractionDownMap, BasePresentation.toPresentation]
+      rw [ite_true_of (nat_beq_self n)]
+  | supplied s =>
+    cases s
+    dsimp only [sectionLift, retractionDownMap, BasePresentation.toPresentation]
+    rw [ite_true_of (nat_beq_self n)]
+  | relation r =>
+    cases r <;>
+      (dsimp only [sectionLift, retractionDownMap, BasePresentation.toPresentation];
+       rw [ite_true_of (nat_beq_self n)])
 
 end SnTheorems
+
+#print axioms SnTheorems.old_image_base

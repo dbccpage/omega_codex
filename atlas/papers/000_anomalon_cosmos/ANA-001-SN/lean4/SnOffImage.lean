@@ -25,10 +25,10 @@ Statements:
 4. `retraction_stage_strict`: a lift at stage `m ≠ n` is refused by `r_n`.
 5. `inImage_iff`: a `Bool` image test computed from the syntax alone.
 
-Axiom note. `SnTheorems.old_image_base` depends on `Classical.choice`
-through `Nat.instLawfulBEq` (reached by `beq_self_eq_true`). This file does
-not reuse it: `old_image_base'` below re-derives the same statement through
-`decide_eq_true`, and every theorem here stays within `{propext}`.
+Axiom note. `SnTheorems.old_image_base` is proved by `decide_eq_true`, not by
+`beq_self_eq_true` (`Nat.instLawfulBEq` was the `Classical.choice` dependency).
+`old_image_base'` below is that same argument, so these corollaries do not
+call the old proof.
 -/
 
 namespace SnOffImage
@@ -53,8 +53,8 @@ theorem ite_false_of {α : Sort u} {c : Prop} [h : Decidable c] (hc : ¬ c) (t e
   | isTrue hp => exact absurd hp hc
   | isFalse _ => rfl
 
-/-- The old-image law of `SnTheorems.old_image_base`, re-proved without
-    `Classical.choice`. Same statement, same model. -/
+/-- The old-image law of `SnTheorems.old_image_base`, proved by `decide_eq_true`
+    rather than `beq_self_eq_true`. Same statement, same model. -/
 theorem old_image_base' (n : Nat) (b : BasePresentation) :
     retractionDownMap n (sectionLift n b) = .accepted b.toPresentation := by
   cases b with

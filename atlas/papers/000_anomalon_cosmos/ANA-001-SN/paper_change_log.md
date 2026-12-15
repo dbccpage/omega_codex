@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-15 — One `S(n)`, Rule I admission, image-gap bound, renewal sufficiency, Heron docstring, `old_image_base` (`ANA-001-SN`)
+
+- **`S(n)`:** §1.4's meaning is used in §6.1. `P_n` is the presentation, `S^n = g(P_n)` is glyph stock, and `k_n` is the fresh-glyph increment when `F` is nonempty. Established infeasibility sets `m_{A,c} = +∞` and does not supply a `k_n`. §1.7 adds `g_readmitted`. `readmit_live` already states `live' = surviving (live) 1 0` and `fresh' = fresh`. `SnAntiAdmission.lean` was not edited.
+- **Rule I:** `same_repair_different_rule` in [`lean4/SnKernel.lean`](lean4/SnKernel.lean). One `Bool` identity readout at `fresh = 0` is internal under `identityAdmittedPolicy` and not under `newOperationPolicy`. `EvolutionStep.minimalLift` requires `0 < k`. `EvolutionStep.eliminate` remains the zero-cost constructor and does not test prior admission.
+- **Image gap:** `history_advances_le_image_gap` compiled (`[propext]`). With `ReportDec`, an initially separated list, and a nodup card, `History.advances h + reps.length ≤ card`, including zero-glyph advances. This is not a bare `|X| - |im r_0|` on every `History`. `History` was not extended. The bridge from repertoire growth to the next stage's cases or obligations is not proved. `Q-03` stays open.
+- **`Q-08`:** `(Tower, LengthSeparating, TowerExpressible)` stays a sufficient package with the existing omission countermodels. `consecutive_prefix_renews_without_pairwise_length_separation` (`[propext, Quot.sound]`) shows pairwise `LengthSeparating` is not necessary for the `List.range` tower in `prefixSummaryRegime`. `tower_novel`'s hypothesis was not changed.
+- **Heron:** the `heron_step_residual` docstring states the identity and the `x = 1/10` growth from `199/100` to `39601/400`. It does not claim contraction or convergence.
+- **Axioms:** `SnTheorems.old_image_base` is proved by `decide_eq_true` and `#print axioms` reports `[propext]`. `lake build SnKernel` exit `0` (`30` prints: `23` `[]`, `6` `[propext]`, `1` `[propext, Quot.sound]`; `0 sorryAx`; no `Classical.choice` in the log, which replays `SnArithmetic`). `lake build SnRenewal` exit `0` (`16` prints: `2` `[]`, `1` `[propext]`, `13` `[propext, Quot.sound]`; `0 sorryAx`; no `Classical.choice` in that log). The `SnOffImage` prints in the same toolchain show no `Classical.choice`. No package-wide zero is claimed. `SnAntiAdmission.lean` was not rebuilt.
+
 ## 2026-12-12 — Compile & Axiom-Audit `Q-08` Renewal Package (`SnRenewal.lean`) & `Q-09` Anti-Admission Calculus (`SnAntiAdmission.lean`) (`ANA-001-SN`)
 
 - **Added [`lean4/SnRenewal.lean`](lean4/SnRenewal.lean) (`Q-08`):**
@@ -90,7 +99,7 @@ Fugu’s final review enlarged the short-shift cutoff. The appendix now derives 
 
 - Moved all 8 files from `ANA-001-SN/education/lean4/` (`SnSyntax.lean`, `SnCarrier.lean`, `SnTheorems.lean`, `SnOffImage.lean`, `MirrorWitnessTransport.lean`, `lakefile.lean`, `lake-manifest.json`, `lean-toolchain`) into [`lean4/`](lean4/lakefile.lean) via `git mv`, removed `lean4/.gitkeep`, and deleted the now-empty `education/lean4/` directory.
 - Moved `experiments/anomalon_cosmos/sn_arithmetic/SnArithmetic.lean` into [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean), registered `` `SnArithmetic `` in [`lean4/lakefile.lean`](lean4/lakefile.lean), and deleted `experiments/anomalon_cosmos/sn_arithmetic/`.
-- Verified `lake build` inside `atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/` (`leanprover/lean4:v4.35.0`, all 6 roots built, exit 0, zero `sorryAx`, zero `Classical.choice`, zero custom axioms) and updated active links across `education/README.md`, `education/code/README.md`, `education/docs/mirror_witnesses_20261204/README.md`, `../README.md`, `paper.md`, `paper_claim_ledger.md`, and `experiments/0_u0_u1_genesis_results/0_jeremys_insanity/README.md`.
+- Verified `lake build` inside `atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/` (`leanprover/lean4:v4.35.0`, all 6 roots built, exit 0). The package-wide zero-`Classical.choice` reading of this sentence is withdrawn; see the 2026-12-15 entry. `SnTheorems.old_image_base` is now proved without `beq_self_eq_true`, and `#print axioms` reports `[propext]`. Active links were updated across `education/README.md`, `education/code/README.md`, `education/docs/mirror_witnesses_20261204/README.md`, `../README.md`, `paper.md`, `paper_claim_ledger.md`, and `experiments/0_u0_u1_genesis_results/0_jeremys_insanity/README.md`.
 
 ## 2026-12-11 — First-admission alignment with `Aleph.ANA001`
 

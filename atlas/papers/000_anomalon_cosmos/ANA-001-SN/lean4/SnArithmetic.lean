@@ -4913,8 +4913,9 @@ private theorem qMul_swap_mid (a b c d : SnGaussRat) :
 def heronStep (x : SnGaussRat) : SnGaussRat :=
   qMul qHalf (qAdd x (qDiv qTwo x))
 
-/-- Exact algebraic residual identity for the Heron iteration `x ↦ (1/2)(x + 2/x)` inside `Q[i]`:
-each iterate shrinks `(x^2 - 2)` quadratically while `√2` stays absent from `Q[i]`. -/
+/-- Residual identity for one Heron step `x ↦ (1/2)(x + 2/x)` in this `Q(i)`, `x ≠ 0`:
+`(H(x))² - 2 = (x² - 2)² / (4 x²)`. Not a contraction and not convergence.
+At `x = 1/10`, `H(x) = 201/20` and the absolute residual grows from `199/100` to `39601/400`. -/
 theorem heron_step_residual (x : SnGaussRat) (hx : x ≠ qZero) :
     qSub (qMul (heronStep x) (heronStep x)) qTwo =
     qDiv (qMul (qSub (qMul x x) qTwo) (qSub (qMul x x) qTwo))
