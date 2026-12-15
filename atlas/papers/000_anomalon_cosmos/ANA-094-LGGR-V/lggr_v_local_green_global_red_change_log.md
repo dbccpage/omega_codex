@@ -412,3 +412,12 @@ purging either:
 * Synchronized release date (`2026-10-15`) and version (`1.3.2`) across `lggr_v_local_green_global_red.md`, `manifest.json`, `README.md`, `pyproject.toml`, `zenodo_metadata.json`, `.zenodo.json`, `lggr_v_local_green_global_red_claim_ledger.md`, and `lggr_v_local_green_global_red_change_log.md`.
 * Replaced relative Markdown file links in the manuscript header with inline code identifiers and removed internal governance boilerplate.
 * Rebuilt `lggr_v_local_green_global_red.tex`, `lggr_v_local_green_global_red.pdf`, `MANIFEST.sha256`, `SHA256SUMS`, and `lggr_v_local_green_global_red_2026-10-15.zip`.
+
+
+## Repository maintenance — 2026-12-15 (not a new publication)
+
+* Reject invalid numerical rank tolerances, including unwatched and empty inputs.
+* Remove the misleading numerical `is_exact_certified` alias; preserve the exact obstruction machinery.
+* Protect validated matrix snapshots; distinguish numerical operator-norm diagnostics from sampled passivity and explicitly identify empty evaluator families.
+* Retain the edgewise recovery helper and add a coupled realizable-space numerical bound. For the existing coupled witness, I = 2(|x|+|y|) and max J = max(|x|,|y|), so the sharp constant is 4, attained at x=y=1.
+* Use the manifest publication date for the default archive name. Do not relabel or republish historical deposits. Source maintenance does not constitute a fresh Lean or PDF verification.

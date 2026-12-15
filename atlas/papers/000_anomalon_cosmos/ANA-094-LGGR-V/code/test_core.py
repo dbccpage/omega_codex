@@ -306,3 +306,29 @@ def test_assignment_shape_and_finiteness_validation():
 
 
 
+
+
+def test_validated_matrix_snapshots_and_site_replacement():
+    mat = np.eye(2)
+    iface = Interface("e", "a", "b", mat)
+    watched = ["e"]
+    ev = Evaluator("v", watched, {"e": mat})
+    mat[0, 0] = 9
+    watched.clear()
+    assert iface.translation_matrix[0, 0] == 1
+    assert ev.measurement_matrices["e"][0, 0] == 1
+    assert tuple(ev.watched_interfaces) == ("e",)
+    with pytest.raises(ValueError):
+        iface.translation_matrix.setflags(write=True)
+    with pytest.raises(ValueError):
+        ev.measurement_matrices["e"].setflags(write=True)
+    sys = System()
+    sys.add_site(Site("a", 2))
+    with pytest.raises(ValueError):
+        sys.add_site(Site("a", 3))
+    sys.add_site(Site("b", 2))
+    sys.add_interface(iface)
+    assert not sys.has_nonempty_evaluator_family()
+    sys.add_evaluator(ev)
+    assert sys.has_nonempty_evaluator_family()
+    assert sys.numerical_contractivity_bounds() == {"translation:e": 1., "measurement:v:e": 1.}

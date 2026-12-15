@@ -395,3 +395,29 @@ def test_item_8_floating_point_no_recovery_modulus_range():
         norm_conversion_factor_b(4, "UNKNOWN")
 
 
+
+
+def test_realizable_recovery_coupled():
+    from code_theorems import compute_realizable_recovery_bound
+
+    coupled = CoupledSystem()
+    assert compute_recovery_constant(coupled.system) == float("inf")
+    assert compute_realizable_recovery_bound(coupled.system) == pytest.approx(4.)
+    a = coupled.create_section_assignment([1., 1.])
+    assert coupled.system.global_inconsistency(a) == 4.
+    assert max(coupled.system.evaluator_scores(a).values()) == 1.
+    assert compute_realizable_recovery_bound(ThreePatchSystem().system) == float("inf")
+    assert compute_realizable_recovery_bound(System()) == float("inf")
+
+
+def test_contractivity_is_not_a_pointwise_passivity_replay():
+    sys = System()
+    sys.add_site(Site("a", 1))
+    sys.add_site(Site("b", 1))
+    sys.add_interface(Interface("e", "a", "b", np.eye(1)))
+    sys.add_evaluator(Evaluator("v", ["e"], {"e": np.array([[2.]])}))
+    zero = Assignment()
+    zero.set_state("a", [0.])
+    zero.set_state("b", [0.])
+    assert check_theorem_1_passivity(sys, zero)
+    assert sys.numerical_contractivity_bounds()["measurement:v:e"] == 2.

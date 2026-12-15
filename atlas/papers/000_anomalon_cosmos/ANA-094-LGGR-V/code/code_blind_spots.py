@@ -7,6 +7,12 @@ import numpy as np
 from code_core import EvaluatorFamily, Interface, System, scaled_euclidean_norm
 
 
+def validate_rank_tolerance(rank_tol: Optional[float]) -> None:
+    """Reject invalid numerical resolution policies before any early return."""
+    if rank_tol is not None and (not np.isfinite(rank_tol) or rank_tol < 0):
+        raise ValueError("rank tolerance must be finite and nonnegative")
+
+
 def numerical_rank_cutoff(
     singular_values: np.ndarray,
     shape: Tuple[int, int],
@@ -17,10 +23,14 @@ def numerical_rank_cutoff(
     Default policy: max(shape) * s[0] * eps.
     If singular values are all 0 or empty, returns 0.0.
     """
-    if len(singular_values) == 0 or singular_values[0] <= 0.0:
-        return 0.0
+    validate_rank_tolerance(rank_tol)
+    singular_values = np.asarray(singular_values, dtype=float)
+    if singular_values.ndim != 1 or not np.all(np.isfinite(singular_values)) or np.any(singular_values < 0):
+        raise ValueError("singular values must be a finite nonnegative vector")
     if rank_tol is not None:
         return float(rank_tol)
+    if len(singular_values) == 0 or singular_values[0] <= 0.0:
+        return 0.0
     eps = np.finfo(float).eps
     return float(max(shape) * singular_values[0] * eps)
 
@@ -36,13 +46,16 @@ def compute_nullspace_basis(
     Uses scale-aware rank determination separate from any score/residual tolerance.
     For a 0 x n matrix (empty / unwatched), the nullspace is R^n, so returns I_n.
     """
+    effective_rank_tol = rank_tol if rank_tol is not None else tol
+    validate_rank_tolerance(rank_tol)
+    validate_rank_tolerance(tol)
     mat = np.asarray(matrix, dtype=float)
-    if mat.size == 0 or mat.shape[0] == 0:
-        n_cols = mat.shape[1] if mat.ndim == 2 else 0
-        return np.eye(n_cols)
     if mat.ndim != 2:
         raise ValueError(f"Matrix must be 2D, got shape {mat.shape}")
-    effective_rank_tol = rank_tol if rank_tol is not None else tol
+    if not np.all(np.isfinite(mat)):
+        raise ValueError("matrix must be finite")
+    if mat.size == 0:
+        return np.eye(mat.shape[1])
     u, s, vh = np.linalg.svd(mat, full_matrices=True)
     n_cols = mat.shape[1]
     cutoff = numerical_rank_cutoff(s, mat.shape, rank_tol=effective_rank_tol)
@@ -60,6 +73,8 @@ def compute_interface_blind_spot_basis(
     tol: Optional[float] = None,
 ) -> np.ndarray:
     """Compute basis of the blind spot K_e = intersection of ker(q_e^alpha) for watchers of e."""
+    validate_rank_tolerance(rank_tol)
+    validate_rank_tolerance(tol)
     watcher_matrices: List[np.ndarray] = []
     for ev in evaluator_family.evaluators.values():
         if interface_name in ev.watched_interfaces:
@@ -114,8 +129,10 @@ def has_trivial_blind_spots(
     *,
     tol: Optional[float] = None,
 ) -> bool:
-    """Check if every interface has trivial blind spot K_e = {0}."""
+    """Numerical diagnostic of trivial blind spots at the declared rank cutoff; not an exact rank certificate."""
     effective_rank_tol = rank_tol if rank_tol is not None else tol
+    validate_rank_tolerance(rank_tol)
+    validate_rank_tolerance(tol)
     for iface_name, iface in system.interfaces.items():
         basis = compute_interface_blind_spot_basis(
             iface_name, iface, system.evaluator_family, rank_tol=effective_rank_tol

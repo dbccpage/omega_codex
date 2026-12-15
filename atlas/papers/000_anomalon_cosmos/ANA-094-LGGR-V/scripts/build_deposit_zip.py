@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import datetime
 import hashlib
+import json
 import re
 import sys
 import zipfile
@@ -22,8 +23,9 @@ MANIFEST = ROOT / "SHA256SUMS"
 
 
 def default_archive_name() -> str:
-    today_str = datetime.date.today().isoformat()
-    return f"{ROOT.name}_{today_str}.zip"
+    metadata = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+    release_day = datetime.date.fromisoformat(metadata["date"]).isoformat()
+    return f"{ROOT.name}_{release_day}.zip"
 
 
 def sha256_of(path: Path) -> str:

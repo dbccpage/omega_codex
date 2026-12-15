@@ -4,6 +4,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from enum import Enum
 from typing import Dict, List, Mapping, Sequence
+from types import MappingProxyType
 
 import numpy as np
 
@@ -12,6 +13,29 @@ class NormType(Enum):
     L1 = "L1"
     L2 = "L2"
     LINF = "LINF"
+
+
+def _immutable_matrix(matrix: np.ndarray) -> np.ndarray:
+    """Independent immutable binary64 snapshot (including its backing buffer)."""
+    return np.frombuffer(matrix.tobytes(order="C"), dtype=float).reshape(matrix.shape)
+
+
+def numerical_operator_norm_bound(matrix: np.ndarray, source: NormType, target: NormType) -> float:
+    """Numerical induced norm for matching norms, conservative bound for mixed norms.
+
+    Not an exact certificate. Mixed norms use conversion through the Euclidean norm.
+    """
+    mat = np.asarray(matrix, dtype=float)
+    if mat.ndim != 2 or not np.all(np.isfinite(mat)):
+        raise ValueError("operator must be a finite matrix")
+    if mat.size == 0:
+        return 0.0
+    if source == target:
+        order = {NormType.L1: 1, NormType.L2: 2, NormType.LINF: np.inf}[source]
+        return float(np.linalg.norm(mat, ord=order))
+    a = np.sqrt(mat.shape[0]) if target == NormType.L1 else 1.0
+    b = np.sqrt(mat.shape[1]) if source == NormType.LINF else 1.0
+    return float(a * np.linalg.norm(mat, ord=2) * b)
 
 
 def scaled_euclidean_norm(v: np.ndarray) -> float:
@@ -79,7 +103,7 @@ class Interface:
             raise ValueError(f"Interface '{self.name}' translation matrix must be 2D, got shape {mat.shape}")
         if not np.all(np.isfinite(mat)):
             raise ValueError(f"Interface '{self.name}' translation matrix contains non-finite values")
-        object.__setattr__(self, "translation_matrix", mat)
+        object.__setattr__(self, "translation_matrix", _immutable_matrix(mat))
 
     def translate(self, state_b: np.ndarray) -> np.ndarray:
         """Translate state_b into site a's terms: r_e(s(b))."""
@@ -159,14 +183,14 @@ def compute_global_inconsistency(
     return total
 
 
-@dataclass
+@dataclass(frozen=True)
 class Evaluator:
     """An evaluator alpha watching a subset of interfaces through lossy linear measurements."""
     name: str
-    watched_interfaces: List[str]
+    watched_interfaces: Sequence[str]
     # Mapping interface_name -> measurement matrix q_e^alpha
-    measurement_matrices: Dict[str, np.ndarray]
-    value_norms: Dict[str, NormType] = field(default_factory=dict)
+    measurement_matrices: Mapping[str, np.ndarray]
+    value_norms: Mapping[str, NormType] = field(default_factory=dict)
 
     def __post_init__(self) -> None:
         if len(self.watched_interfaces) != len(set(self.watched_interfaces)):
@@ -174,6 +198,7 @@ class Evaluator:
                 f"Evaluator '{self.name}' watched_interfaces contains duplicate entries: "
                 f"{self.watched_interfaces}. Watched interfaces must form a distinct set."
             )
+        matrices = {}
         for iface_name in self.watched_interfaces:
             if iface_name not in self.measurement_matrices:
                 raise ValueError(
@@ -191,6 +216,10 @@ class Evaluator:
                     f"Evaluator '{self.name}' measurement matrix for '{iface_name}' "
                     f"contains non-finite values."
                 )
+            matrices[iface_name] = _immutable_matrix(mat)
+        object.__setattr__(self, "watched_interfaces", tuple(self.watched_interfaces))
+        object.__setattr__(self, "measurement_matrices", MappingProxyType(matrices))
+        object.__setattr__(self, "value_norms", MappingProxyType(dict(self.value_norms)))
 
     def measure_defect(self, interface_name: str, defect: np.ndarray) -> np.ndarray:
         """Apply linear measurement q_e^alpha(Δ_e)."""
@@ -250,7 +279,7 @@ class EvaluatorFamily:
         assignment: Assignment,
         tol: float = 1e-9,
     ) -> bool:
-        """Check if every evaluator reports Local Green (J^alpha(s) <= tol)."""
+        """Universal green predicate; vacuously true for an empty family, outside the paper's nonempty-family hypothesis."""
         scores = self.compute_all_scores(interfaces, assignment)
         return all(s <= tol for s in scores.values())
 
@@ -263,6 +292,8 @@ class System:
     evaluator_family: EvaluatorFamily = field(default_factory=EvaluatorFamily)
 
     def add_site(self, site: Site) -> None:
+        if site.name in self.sites and self.sites[site.name] != site:
+            raise ValueError(f"Cannot replace existing site '{site.name}' with a different declaration")
         self.sites[site.name] = site
 
     def add_interface(self, interface: Interface) -> None:
@@ -283,6 +314,8 @@ class System:
                 f"Interface '{interface.name}' translation matrix shape {mat.shape} "
                 f"does not match site dimensions ({dim_a}, {dim_b})"
             )
+        if interface.name in self.interfaces:
+            raise ValueError(f"Cannot replace existing interface '{interface.name}'")
         self.interfaces[interface.name] = interface
 
     def add_evaluator(self, evaluator: Evaluator) -> None:
@@ -297,6 +330,24 @@ class System:
                     f"has column dimension {q.shape[1]}, expected {dim_a}"
                 )
         self.evaluator_family.add_evaluator(evaluator)
+
+    def numerical_contractivity_bounds(self) -> Dict[str, float]:
+        """Return separate translation and evaluator norm bounds; no exact authority."""
+        bounds = {}
+        for name, iface in self.interfaces.items():
+            bounds[f"translation:{name}"] = numerical_operator_norm_bound(
+                iface.translation_matrix, self.sites[iface.site_b].norm_type, iface.norm_type)
+        for ev in self.evaluator_family.evaluators.values():
+            for name in ev.watched_interfaces:
+                iface = self.interfaces[name]
+                bounds[f"measurement:{ev.name}:{name}"] = numerical_operator_norm_bound(
+                    ev.measurement_matrices[name], iface.norm_type,
+                    ev.value_norms.get(name, iface.norm_type))
+        return bounds
+
+    def has_nonempty_evaluator_family(self) -> bool:
+        """Explicit paper-domain predicate, independent of vacuous universal green."""
+        return bool(self.evaluator_family.evaluators)
 
     def global_inconsistency(self, assignment: Assignment) -> float:
         assignment.validate_against_sites(self.sites)

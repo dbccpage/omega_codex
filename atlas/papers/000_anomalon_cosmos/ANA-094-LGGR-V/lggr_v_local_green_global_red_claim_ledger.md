@@ -159,3 +159,24 @@ Lean compile receipts: the anchor snapshot — exit 0, fourteen
 (2026-08-31 verification compile) — exit 0, forty-three reports. All
 within `{propext, Classical.choice, Quot.sound}`; verbatim output for both
 in `lean4/PROVENANCE.md`.
+
+
+## Repository maintenance evidence boundary (2026-12-15)
+
+The sharp coupled constant 4 is a prose consequence of the existing witness:
+2(|x|+|y|) <= 4 max(|x|,|y|), with equality at (1,1). The numerical helper
+`compute_realizable_recovery_bound` estimates a sufficient bound via an SVD
+of Q restricted to the realizable space; it has no exact certification authority.
+The integer and rational canonical Lean witnesses are related specializations,
+not interchangeable with a real-valued graph construction; no new Lean binding
+or fresh axiom census is claimed here.
+
+For future statement-owner audit: writing Y=im D and H=Y intersect ker Q,
+rank-nullity gives dim H=rank D-rank(QD). An added linear map R restores
+soundness iff its restriction to H is injective, hence dim H arbitrary scalar
+probes are necessary and sufficient if all linear probes are available.
+The quotient class descends through the full linear Q iff ker Q is contained
+in Y (subtract equal observations); for closed Y this is also equivalent to
+recoverability of distance to Y. These are prose arguments, not newly
+mechanized declarations. Restricted probes and norm-score readouts require
+separate analysis. No authority promotion.
