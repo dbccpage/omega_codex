@@ -244,7 +244,7 @@ P2-E20 is the 40 tracked files under `code/rust/governance`, `code/rust/three_ro
 
 P2-E21 is `code/rust/core`, 1035 files. The only Woland-named file is `contracts/enforcement_governance_woland.rs`. `Woland::enforce` returns `AuthorityViolation`. `src/omega_engine/contracts` has a separate copy and does not call this file. The row stays OUT. The other files stay OUT.
 
-P2-E22 is the remaining `code/rust` files. The table's historical count is 4,718. These rows cover the 4703 paths the census rule assigns now. `historical/` is absent. No Rust caller was found. `src/omega_engine/woland/claim_terms.rs` cites `code/rust/checks/checks_g03/src/claim_terms.rs` in a port comment. That citation is not a caller.
+P2-E22 is the remaining `code/rust` files. The table's historical count is 4,718. These rows cover the 4703 paths the census rule assigns now. `historical/` is absent. No Rust caller was found. `src/omega_engine/woland/claim_terms.rs` cites `code/rust/checks/checks_g03/src/claim_terms.rs` in a port comment. That path is not in the tree. The live file is `code/rust/checks/checks_g03/claim_terms.rs`, and its row is OUT. The citation is not a caller.
 
 P2-E23 lists three sets: the `woland_v013` tree and the files a passing family probe already covers, the admitted files whose only check is a hash, and the four PORT rows. This file does not mark those tests passing. There is no P2-E24.
 

@@ -123,7 +123,7 @@ def test_p2_e20_authority_stays_none_and_rows_are_out() -> None:
         "code/rust/auth_incompleteness/replay_packet.rs"
     ]
     assert "AuthorityEffect: None." in source["code/rust/governance/lib.rs"]
-    assert '  "AuthorityEffect": "None"' in source["code/rust/governance/policy.rs"]
+    assert 'push_str("  \\"AuthorityEffect\\": \\"None\\"' in source["code/rust/governance/policy.rs"]
     assert "AuthorityEffect: None." in source["code/rust/po/mod.rs"]
     assert 'pub const AUTHORITY_EFFECT: &str = "None";' in source["code/rust/three_role_gate/lib.rs"]
     assert "if authority_effect != AUTHORITY_EFFECT" in source["code/rust/three_role_gate/lib.rs"]
@@ -241,8 +241,10 @@ def test_p2_e22_caller_search_defaults_out() -> None:
         text=True,
     )
     assert "//! `code/rust/checks/checks_g03/src/claim_terms.rs`" in comment
-    cited = "code/rust/checks/checks_g03/src/claim_terms.rs"
-    assert any(row["path"] == cited and row["disposition"] == "OUT" for row in rows)
+    stale = "code/rust/checks/checks_g03/src/claim_terms.rs"
+    live = "code/rust/checks/checks_g03/claim_terms.rs"
+    assert all(row["path"] != stale for row in rows)
+    assert next(row for row in rows if row["path"] == live)["disposition"] == "OUT"
 
 
 def test_p2_e23_seam_lists_three_sets_and_does_not_mark_passing() -> None:
