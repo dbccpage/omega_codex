@@ -91,7 +91,7 @@ history, cost, observable or future-transition equality.
 The existing source
 [CODA-CS-Q paper](../../../ANA-103-CODA-CS-Q/coda_cs_q_bridge.md)
 proves factorization on the actual profile image, and
-[CODA-CS](source_archive/coda_component_packages/cs/coda_cs.md)
+[CODA-CS](../03_deletion_and_archive/source_archive/coda_component_packages/cs/coda_cs.md)
 distinguishes refinement from a limit claim. These interfaces fit the WDP
 report/descent criterion without selecting its physical carrier or an
 institutional authority rule.

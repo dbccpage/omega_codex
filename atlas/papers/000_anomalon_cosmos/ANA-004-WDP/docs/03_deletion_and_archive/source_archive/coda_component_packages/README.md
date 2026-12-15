@@ -1,7 +1,7 @@
 # CODA source estate and the integrated WDP mathematics
 
 The shared mathematics of these component papers is now organized in
-[WDP Appendix P](../../../witnessed_difference_programme.md)
+[WDP Appendix P](../../../../witnessed_difference_programme.md)
 and its [mathematical decomposition](../../../01_substantiated/coda_mathematical_decomposition.md).
 That is the integrated reading route: six reusable constructions connect
 the component results, with explicit assumptions and implementation limits.
@@ -24,7 +24,7 @@ artifacts remain retained sources. Their publication records and older
 verification receipts keep their original scopes. This consolidation does
 not declare a new deposit or a fresh build of every component proof estate.
 
-The [finite Python application](../../../code/coda_application/README.md) and native
+The [finite Python application](../../../../code/coda_application/README.md) and native
 `omega_coda` implement selected finite contracts. Native `omega_q` is a
 compatibility re-export of `omega_coda::q`; `omega_wdp` retains source-specific
 adapters and observation assembly. The WDP decomposition records their
