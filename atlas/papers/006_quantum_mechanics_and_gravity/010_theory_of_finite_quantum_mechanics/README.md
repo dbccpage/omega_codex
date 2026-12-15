@@ -8,11 +8,8 @@
 This package contains the consolidated **Theory of Finite Quantum Mechanics (TFQM)** monograph (`paper.md`), claim ledger (`paper_claim_ledger.md`), provenance log (`paper_change_log.md`), equation spine (`paper_math_spine.md`, `paper_math_spine.json`), companion expositions and integrated `docs/sources/` reading chains, standalone Lean 4.35.0 kernel (`lean4/finite_qm_core/FiniteQM.lean`), standalone Rust verification crate (`code/rust/finite_qm/`), standalone exact-integer Rust controls (`code/rust/review_controls.rs`, `code/rust/sign_controls.rs`), and relocated Python controls (`code/python/`).
 
 ## Formalization
-The formalization of this paper is available in `formalization.lean`.
 
-## Status
-- [x] Formalization complete
-- [x] All theorems proved
+The [standalone FiniteQM package](lean4/finite_qm_core/FiniteQM.lean) includes [ExternalGates](lean4/finite_qm_core/FiniteQM/ExternalGates.lean), an integer-amplitude reconstruction of two preparation circuits. The recorded axiom census is contributor-reported evidence, not an independent replay on this review revision. Open obligations remain open.
 
 ## Scope and Limitations
 

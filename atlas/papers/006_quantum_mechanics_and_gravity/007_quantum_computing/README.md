@@ -3,8 +3,5 @@
 Read the [manuscript](paper.md) and [claim ledger](paper_claim_ledger.md). The computational checks live in [code](code).
 
 ## Formalization
-The formalization of this paper is available in `formalization.lean`.
 
-## Status
-- [x] Formalization complete
-- [x] All theorems proved
+The [Core Lean package](lean4/README.md) contains an integer gate model, a size-abstracted classical query recursion and a terminal-pair formula. These are scoped results, not a formalization of all quantum computation or a complexity separation.
