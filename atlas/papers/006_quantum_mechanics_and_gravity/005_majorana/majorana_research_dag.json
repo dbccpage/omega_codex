@@ -245,7 +245,7 @@
         "MAJ-13"
       ],
       "evidence_paths": [
-        "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/microsoft_majorana_problem.md",
+        "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/paper.md",
         "atlas/papers/006_quantum_mechanics_and_gravity/qc_limits_hypothesis_register.md"
       ]
     }

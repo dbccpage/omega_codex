@@ -190,7 +190,7 @@ The file `claim_ledger.yaml` was removed on 2026-12-11. These three notes are th
 
 ## Absorbed source ledgers
 
-On 15 December 2026 the other claim ledgers in this paper were removed. This file is the only claim ledger. The manuscripts [the_majorana_problem.md](the_majorana_problem.md) and [microsoft_majorana_problem.md](microsoft_majorana_problem.md) stay.
+On 15 December 2026 the other claim ledgers in this paper were removed. This file is the only claim ledger. Later the same day the manuscripts `the_majorana_problem.md` and `microsoft_majorana_problem.md` were absorbed into [paper.md](paper.md) and removed. Their definitions and formulas are in that reading edition. The section numbers below are the section numbers of the manuscripts as filed.
 
 The removed files were `the_majorana_problem_claim_ledger.md` (19 September 2026), `qm_212_microsoft_majorana_problem_claim_ledger.md` (1 August 2026), `code/python/omega_engine_majorana/docs/tetron_homology_claim_ledger_20260805.md` (5 August 2026), and `code/python/omega_engine_majorana/docs/polynomial_algebraic_terminalization_of_finite_majorana_parity_verification_obstructions_claim_ledger.md` (29 July 2026). Their identifiers are the rows above: MAJ-C1 through MAJ-C20 together with QM_212-C1 through QM_212-C17, CLM-MJ-001 through CLM-MJ-006, and tetron rows A1 through F5. A `[VERIFIED]` label in a removed file is the label that file carried. Where the 21 October audit is lower, the audited column is the disposition. The TFQ notes for that audit remain under `dag/derivations/28_majorana/`.
 

@@ -13,7 +13,7 @@ This package formalizes the **Microsoft Majorana Problem**: the realization pack
 The package provides:
 
 1. **Mathematical Monograph**:
-   - [`the_majorana_problem.md`](../the_majorana_problem.md): Core research monograph.
+   - [`paper.md`](../paper.md): The manuscript. The monograph and the QM-212 note were absorbed into it.
    - [`paper_claim_ledger.md`](../paper_claim_ledger.md): The only claim ledger (`MAJ-C1` through `MAJ-C20`).
    - [`the_majorana_problem_change_log.md`](../the_majorana_problem_change_log.md): Version history from v0.1.0 to v1.0.0.
 2. **Computational Engine (`code/`)**:
@@ -35,7 +35,7 @@ The package provides:
 
 ```
 026_microsoft_majorana_problem/
-├── the_majorana_problem.md
+├── paper.md
 ├── the_majorana_problem_change_log.md
 ├── paper_claim_ledger.md
 ├── README.md
