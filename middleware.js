@@ -1,4 +1,4 @@
-import { pinnedSourceLocation } from "./apps/codex_search/atlas/pinned_source_location.mjs";
+import { pinnedSourceLocation } from "./omega_engine_applications/omega_codex_apps/codex_search/atlas/pinned_source_location.mjs";
 
 export const config = {
   matcher: ["/dag/:path*", "/lean4/:path*", "/fm/:path*", "/code/:path*", "/lean-toolchain"],

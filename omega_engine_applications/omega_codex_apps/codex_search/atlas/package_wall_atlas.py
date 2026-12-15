@@ -1,0 +1,19 @@
+"""Package the wall editions and all indexed DAG files for offline browsing."""
+from __future__ import annotations
+
+from pathlib import Path
+import sys
+
+_REPO_ROOT = str(Path(__file__).resolve().parents[4])
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
+
+from omega_engine_applications.omega_codex_apps.codex_search.atlas.controllers import run_package_wall_atlas
+
+
+def main() -> None:
+    raise SystemExit(run_package_wall_atlas(sys.argv[1:]))
+
+
+if __name__ == "__main__":
+    main()

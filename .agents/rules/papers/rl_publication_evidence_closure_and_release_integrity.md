@@ -1,6 +1,6 @@
 ---
 paths:
-  - "apps/codex_papers/**"
+  - "omega_engine_applications/omega_codex_apps/codex_papers/**"
   - "operations/omega_codex_research_papers/**"
   - "**/papers/**"
   - "**/*.tex"

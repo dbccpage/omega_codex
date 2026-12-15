@@ -494,9 +494,9 @@
       "check": "pydantic_typing_and_staleness",
       "says": "Inventory generation without an execution receipt emits zero supported reviews (all unreviewed), receipt-bound evaluation validates all 24 TypedClaim and ClaimReview records with non-empty depends_on edges, and mutating an upstream assumption on an A -> B -> C chain with unrelated D flips A to STALE and withholds grounding from B and C while keeping D supported and grounded.",
       "assumptions": [
-        "Content-addressed SHA-256 claim hashing and topological grounding in apps.codex_papers.domain.models.paper_typing"
+        "Content-addressed SHA-256 claim hashing and topological grounding in omega_engine_applications.omega_codex_apps.codex_papers.domain.models.paper_typing"
       ],
-      "rests_on": "scripts/build_records.py, records/check_execution_receipt.json, records/typed_claim_reviews.json, apps/codex_papers/domain/models/paper_typing.py",
+      "rests_on": "scripts/build_records.py, records/check_execution_receipt.json, records/typed_claim_reviews.json, omega_engine_applications/omega_codex_apps/codex_papers/domain/models/paper_typing.py",
       "defeated_by": "Generator minting SUPPORTED status without a matching execution receipt, or failure of assumption-change invalidation along A -> B -> C."
     },
     {

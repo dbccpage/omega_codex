@@ -34,7 +34,7 @@ This reference documents the procedural packaging workflows, deposit envelope ma
 - **Exact Bijection with Manifest:** The release zip must contain strictly the files in `SHA256SUMS` plus `SHA256SUMS` itself (or `MANIFEST.sha256`).
 - **Required Metadata Documents:** `docs/descriptions.md` must be present in the zip whenever it exists on disk in the package.
 - **Zero Unmanaged Reader Artifacts:** Unmanaged root PDFs or stale compiled binaries not derived from canonical source digests must never be included.
-- **Member timestamps:** Follow `rl_paper_harmonization_and_provenance_discipline.md`. The template script is `apps/codex_papers/kits/paper_template/scripts/build_deposit_zip.py`.
+- **Member timestamps:** Follow `rl_paper_harmonization_and_provenance_discipline.md`. The template script is `omega_engine_applications/omega_codex_apps/codex_papers/kits/paper_template/scripts/build_deposit_zip.py`.
 
 ---
 

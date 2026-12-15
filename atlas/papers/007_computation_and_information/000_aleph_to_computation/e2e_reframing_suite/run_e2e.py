@@ -129,7 +129,7 @@ def _build_parser(common_mod: Any) -> argparse.ArgumentParser:
     parser.add_argument(
         "--codex-tools-root",
         default=None,
-        help="Optional explicit root containing apps/codex_search/atlas tools.",
+        help="Optional explicit root containing omega_engine_applications/omega_codex_apps/codex_search/atlas tools.",
     )
     return parser
 

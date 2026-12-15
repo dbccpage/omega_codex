@@ -2,7 +2,7 @@
 
 **AuthorityEffect** `None`
 
-Query run against local PostgreSQL database `omega_codex`, schema `omega_library`, through `apps.codex_search.pg_library.library_v2.search`. That function fuses lexical search with the pgvector semantic search on `embedding_hnsw` (BAAI/bge-small-en-v1.5 halfvec). The query asked whether the maximum number of mutually unbiased bases in complex dimension six is 3 and what remains of the quartet obstruction. Twelve fused hits returned. A card that states \(N(6)=3\) is cited here and does not become a local unconditional proof.
+Query run against local PostgreSQL database `omega_codex`, schema `omega_library`, through `omega_engine_applications.omega_codex_apps.codex_search.pg_library.library_v2.search`. That function fuses lexical search with the pgvector semantic search on `embedding_hnsw` (BAAI/bge-small-en-v1.5 halfvec). The query asked whether the maximum number of mutually unbiased bases in complex dimension six is 3 and what remains of the quartet obstruction. Twelve fused hits returned. A card that states \(N(6)=3\) is cited here and does not become a local unconditional proof.
 
 | Call number | Title | Span | Lines |
 | --- | --- | --- | --- |

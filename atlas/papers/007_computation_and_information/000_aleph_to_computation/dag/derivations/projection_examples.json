@@ -39,7 +39,7 @@
     },
     {
       "source_id": "SRC-e4b789cc74e6e575",
-      "path": "apps/codex_search/atlas/README.md",
+      "path": "omega_engine_applications/omega_codex_apps/codex_search/atlas/README.md",
       "sha256": "1f6246cd858d85bcdf9f07ff4159980702a4e1804cef32feb102002257b704b3",
       "line": 19,
       "anchor": "Choose a slice",

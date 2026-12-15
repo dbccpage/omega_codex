@@ -102,7 +102,7 @@
           417
         ],
         "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
-        "path": "apps/codex_omega_one/README.md",
+        "path": "omega_engine_applications/omega_codex_apps/codex_omega_one/README.md",
         "git_blob": "ae63dcb8d93276ca3cf6963df0a11abf252194a7",
         "line": 112,
         "checked_text": "two edges sharing a vertex"

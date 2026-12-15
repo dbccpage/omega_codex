@@ -21,7 +21,7 @@ SOURCE_REVISION = "c216f621531ccee9e616b44c738758c76a24adf9"
 SOURCE_SPAN = "142-155"
 IMPLEMENTATION_BASE = "b22e001fd996014edbd541f32450516130f83bb3"
 ATLAS_PACKET = (
-    "No Atlas SQLite database was present under apps/codex_search or ops/atlas. "
+    "No Atlas SQLite database was present under omega_engine_applications/omega_codex_apps/codex_search or ops/atlas. "
     "The packet substitute is SOURCE_TRIAGE_2026-11-28.md at "
     "c216f621531ccee9e616b44c738758c76a24adf9."
 )
