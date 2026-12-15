@@ -16,7 +16,7 @@ use super::PATH_PREFIX;
 use kernel::receipt_envelope::{self, DsseSigner, DsseVerifier, IdentityKind};
 use replay::record_log::{Ack, Completeness, LogConfig, RecordLog, RequestReadback, RequestRow, ServeError, Served};
 use replay::secret_scrubber::SecretScrubber;
-use type::execution_record::{
+use r#type::execution_record::{
     UnixSeconds,
     check_binary, check_retained, sha256_ref, BuildRef, ExecutionRecord, RecordMetadata, RecordRefusal,
     ReplayMaterialRef, ReplayMode, NOT_RETAINED, RECORD_SCHEMA, VIEW_LABEL,
@@ -117,7 +117,7 @@ pub fn declaration_digest(operation: OperationId) -> Result<String, RecordRefusa
         "codex_claims": d.codex_claims,
         "evidence_slots": d.evidence_slots,
     });
-    let bytes = type::execution_record::canonical_bytes(&value)?;
+    let bytes = r#type::execution_record::canonical_bytes(&value)?;
     Ok(sha256_ref(&bytes))
 }
 

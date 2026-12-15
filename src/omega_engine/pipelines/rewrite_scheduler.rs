@@ -12,7 +12,7 @@
 use num_rational::BigRational;
 use certifiers::checked_packet::{CheckedPacketCertificateError, CheckedPacketCertificateV1};
 use policy::trichotomy::ObstructionDiagnosticClass;
-use type::authority::{AuthorityEffect, DescentWitness, IsAuth};
+use r#type::authority::{AuthorityEffect, DescentWitness, IsAuth};
 
 use crate::loop_step::{manifest_hash, TerminalizedRow};
 use wdp::coda::coda_gtla::{

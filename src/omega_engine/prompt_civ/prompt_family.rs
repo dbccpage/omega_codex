@@ -472,7 +472,7 @@ fn validate_repair_step(
     if step
         .ddc_letter
         .as_ref()
-        .is_some_and(|letter| type::ddc_op::DdcOp::from_canonical_letter(letter).is_none())
+        .is_some_and(|letter| r#type::ddc_op::DdcOp::from_canonical_letter(letter).is_none())
     {
         return Err(refuse(
             "FAMILY_DDC_LETTER",

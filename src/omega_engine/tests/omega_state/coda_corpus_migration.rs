@@ -7,7 +7,7 @@ use state::{
     CODA_CORPUS_MIGRATION_PACKET_SCHEMA_V1, CODA_CORPUS_REFERENCE_FILE_COUNT_V1,
     CODA_CORPUS_SOURCE_FILE_COUNT_V1, CODA_CORPUS_SOURCE_ROOT_V1,
 };
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 #[path = "support/synthetic_program_boundary.rs"]
 mod synthetic_program_boundary;

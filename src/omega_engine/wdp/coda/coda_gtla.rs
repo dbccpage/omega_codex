@@ -40,8 +40,8 @@ use policy::trichotomy::{
     classify_exact, CertifiedExactTrichotomy, ObstructionDiagnosticClass, TrichotomyOutcome,
     TrichotomyRefusal,
 };
-use type::authority::{DescentWitness, IsAuth};
-use type::EvidenceCeiling;
+use r#type::authority::{DescentWitness, IsAuth};
+use r#type::EvidenceCeiling;
 
 /// Evidence that the finite primitive-difference laws and delta congruence were
 /// replayed on one declared carrier manifest.
@@ -362,8 +362,8 @@ mod tests {
         CheckerRef, DefectFieldHash, EvidenceRef, Hash256, ObserverBoundaryHash, ReplayHash,
         ToleranceProfileHash, WeightsAndGaugesHash,
     };
-    use type::authority::AuthorityTerminal;
-    use type::{EvidenceCeiling, GuardEvidence};
+    use r#type::authority::AuthorityTerminal;
+    use r#type::{EvidenceCeiling, GuardEvidence};
 
     use super::*;
 

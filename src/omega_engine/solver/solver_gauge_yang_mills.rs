@@ -14,7 +14,7 @@
 
 use std::fmt;
 
-use type::ir::OmegaTruthValue;
+use r#type::ir::OmegaTruthValue;
 
 #[derive(Debug, Clone)]
 pub enum GaugeGroup {

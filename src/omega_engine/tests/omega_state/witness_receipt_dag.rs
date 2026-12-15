@@ -6,7 +6,7 @@ use state::witness_receipt_dag::{
     WitnessRoleV1, WitnessTowerError, WitnessTowerPacketV1, WitnessTowerReceiptBundleV1,
     S04_001_HOST_ID, S04_001_HUMAN_ID,
 };
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::Serialize;
 use std::fs;
 use std::path::PathBuf;

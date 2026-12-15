@@ -26,7 +26,7 @@
 use num_bigint::BigInt;
 use num_rational::BigRational;
 use num_traits::{One, Zero};
-use type::authority_lattice::AuthorityEffectLevel;
+use r#type::authority_lattice::AuthorityEffectLevel;
 use serde::Serialize;
 use thiserror::Error;
 
@@ -687,7 +687,7 @@ mod sharp {
     use num_bigint::BigInt;
     use num_rational::BigRational;
     use num_traits::{One, Zero};
-    use type::authority_lattice::AuthorityEffectLevel;
+    use r#type::authority_lattice::AuthorityEffectLevel;
     use serde::Serialize;
     use thiserror::Error;
 

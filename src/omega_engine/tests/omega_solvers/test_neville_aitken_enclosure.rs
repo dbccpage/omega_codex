@@ -11,7 +11,7 @@ use solver::solver_neville_aitken_enclosure::{
     check_neville_enclosures, propose_neville_enclosures, solve_neville_enclosures, EnclosureScope,
     NevilleEnclosureError as Error, NevilleEnclosureProblem, SampleBound,
 };
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 fn q(n: i64, d: i64) -> BigRational {
     BigRational::new(n.into(), d.into())

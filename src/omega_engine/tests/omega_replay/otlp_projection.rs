@@ -8,8 +8,8 @@ use replay::otlp_projection::{
     UNPAIRED_OUTCOME,
 };
 use replay::record_log::{Completeness, EffectJournal, LogConfig, RecordLog};
-use type::execution_record::{idempotency_key, EffectIntent, EffectOutcome, Tier, UnixSeconds};
-use type::verdict_encoding::{encode_lggr, RowOrigin, Verdict, VerdictRow};
+use r#type::execution_record::{idempotency_key, EffectIntent, EffectOutcome, Tier, UnixSeconds};
+use r#type::verdict_encoding::{encode_lggr, RowOrigin, Verdict, VerdictRow};
 use serde_json::{json, Value};
 use std::fs;
 use std::path::PathBuf;

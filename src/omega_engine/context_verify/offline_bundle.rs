@@ -30,7 +30,7 @@ use crate::{axis, chain, sha256_ref, Axis, Bundle};
 use epistemic_immune_system::authenticated::TrustPolicy;
 use epistemic_immune_system::capability_registry::verify_registry;
 use kernel::receipt_envelope::{self, DsseVerifier};
-use type::execution_record::{ExecutionRecord, RECORD_PREDICATE};
+use r#type::execution_record::{ExecutionRecord, RECORD_PREDICATE};
 use serde::Serialize;
 use std::collections::BTreeMap;
 

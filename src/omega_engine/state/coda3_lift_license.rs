@@ -15,7 +15,7 @@ use lifts::{
     evaluate_lift_license_candidate_v1, LiftLicenseCandidateV1, LiftLicenseError,
     LiftLicenseEvaluationV1, LiftLicenseValidationStatusV1, LiftTerminalRouteV1, LiftTriggerV1,
 };
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 

@@ -28,7 +28,7 @@ use local_green_global_red_lggr::prime_seam::{
 use local_green_global_red_lggr::verdict::{
     classify, EvaluatorProvenance, GreenUnsoundReason, LggrVerdict, LggrVerdictError,
 };
-use type::{
+use r#type::{
     DetectorCapacityEvidence, DetectorCapacityResiduals, DetectorCapacityWitness,
     DetectorDeploymentDeclaration, DetectorEvaluatorDeclaration, DetectorEvaluatorRole,
     ProtectedDistinctionDeclaration, DETECTOR_CAPACITY_COMPARISON_TOLERANCE,

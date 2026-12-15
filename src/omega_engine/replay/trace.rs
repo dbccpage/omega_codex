@@ -2,7 +2,7 @@
 //!
 //! The trace-artifact **vocabulary** (`TraceArtifact` and its marker family,
 //! plus the `VoidTrace` sentinel) now lives in the foundation crate
-//! `type::trace_artifact`, so that governance law (`contracts`)
+//! `r#type::trace_artifact`, so that governance law (`contracts`)
 //! can depend on it without depending on this verification crate
 //! (SG-LAYER-001 / PO-LAYER). This module re-exports that vocabulary verbatim —
 //! so existing `replay::trace::TraceArtifact` / `…::VoidTrace` paths keep
@@ -13,7 +13,7 @@ use serde::{Deserialize, Serialize};
 
 // Vocabulary lives in the foundation; re-export so the replay public API is
 // unchanged.
-pub use type::trace_artifact::{
+pub use r#type::trace_artifact::{
     ActionResultArtifact, AnalysisArtifact, DecisionArtifact, ImmutableTrace, TraceArtifact,
     ValidationArtifact, VoidTrace,
 };

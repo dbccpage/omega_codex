@@ -19,11 +19,11 @@
 include!("../contract_shapes_build.rs");
 
 fn main() {
-    if let Err(error) = census_runtime_contracts("symbol_game_runtime") {
+    if let Err(error) = census_runtime_contracts("omega_symbol_game_runtime") {
         println!("cargo::error=contract shape census refused: {error}");
         std::process::exit(1);
     }
-    enforce_packet_contracts("symbol_game_runtime");
+    enforce_packet_contracts("omega_symbol_game_runtime");
 }
 
 // Exact invariant envelope.

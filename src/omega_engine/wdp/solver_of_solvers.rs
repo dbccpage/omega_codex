@@ -101,7 +101,7 @@ use functional::gamma2::ExactCochainComplexQ;
 use functional::phi1::{ExactPhi1Certificate, Phi1Functional, VerifiedExactPhi1};
 use homotopy_type_theory::primitive_difference::PrimitiveDifference;
 use policy::trichotomy::ObstructionDiagnosticClass;
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 use crate::phi1_coda_adapter::exact_certificate;
 use solver::solver_lp_exact_simplex::{solve_weighted_l1_projection, L1LpError};

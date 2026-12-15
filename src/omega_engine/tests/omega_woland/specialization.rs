@@ -2,7 +2,7 @@
 //!
 //! AuthorityEffect: None.
 
-use type::routing::RoutingTerminal;
+use r#type::routing::RoutingTerminal;
 use woland::specialization::{
     base, terminal_of_bout_status, PortName, SwarmSpecialization, BOUT_STATUSES,
 };

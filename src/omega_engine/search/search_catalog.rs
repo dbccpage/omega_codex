@@ -9,7 +9,7 @@ use crate::constraint_satisfaction::{
 };
 use crate::grammar::{GrammarGuidedGenerator, GrammarProduction};
 use crate::metamorphic::MetamorphicGenerator;
-use type::candidate::CandidateGenerator;
+use r#type::candidate::CandidateGenerator;
 
 #[derive(Clone, Debug)]
 pub enum SearchStrategy {

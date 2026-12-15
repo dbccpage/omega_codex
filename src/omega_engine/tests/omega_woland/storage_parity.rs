@@ -1,5 +1,5 @@
 use woland::stage::exact::rational;
-use type::python_unicode::repr_string;
+use r#type::python_unicode::repr_string;
 use woland::exact::integer;
 use woland::gateway::CallLedger;
 use woland::ledger::FileCallLedger;

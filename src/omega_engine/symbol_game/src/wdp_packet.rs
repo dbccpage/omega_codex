@@ -1,7 +1,7 @@
 //! Host wire boundary for source-bound finite WDP packets. No filesystem reads.
 //! AuthorityEffect: None.
 
-use type::AuthorityEffect;
+use r#type::AuthorityEffect;
 use wdp::wdp_source_packet::{
     evaluate_source_packet, replay_source_packet, WdpPacketRefusalCodeV1, WdpPacketRefusalV1,
     WdpSourcePacketReplayV1, WdpSourcePacketRequestV1, WdpSourcePacketResultV1,

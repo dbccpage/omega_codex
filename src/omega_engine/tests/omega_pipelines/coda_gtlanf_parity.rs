@@ -17,7 +17,7 @@
 //! AuthorityEffect: None — these tests normalize payloads and mint nothing.
 
 use pipelines::coda_gtlanf::{include_i, is_fixed, normalize_l, t, FinClaim, Normalize};
-use type::{AuthorityTerminal, Outcome, RefusalSource, ScopedNegativeTerminal};
+use r#type::{AuthorityTerminal, Outcome, RefusalSource, ScopedNegativeTerminal};
 use serde_json::Value;
 use std::path::PathBuf;
 

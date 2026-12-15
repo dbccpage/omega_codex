@@ -46,7 +46,7 @@
 //!   CODA-FDA descent packet and a CODA_GTLA seal. [`VerifiedTrace::authority_effect`]
 //!   is constant `None`, as on `DdaTrace`.
 
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 
 use crate::ddc::ddc_alphabet::{DdaOp, DdaStep, DdaTrace, StepOutcome};

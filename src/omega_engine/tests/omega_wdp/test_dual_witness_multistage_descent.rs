@@ -58,8 +58,8 @@ use functional::gamma2::ExactCochainComplexQ;
 use functional::phi1::ExactPhi1Certificate;
 use homotopy_type_theory::primitive_difference::PrimitiveDifference;
 use policy::trichotomy::ObstructionDiagnosticClass;
-use type::authority::{AuthorityTerminal, DescentWitness, IsAuth};
-use type::{EvidenceCeiling, GuardEvidence};
+use r#type::authority::{AuthorityTerminal, DescentWitness, IsAuth};
+use r#type::{EvidenceCeiling, GuardEvidence};
 use wdp::coda::coda_gtla::{
     evaluate_exact, validate_primitive_difference, CodaExactInput, CodaGtlaEvaluation,
     PrimitiveDifferenceReceipt,

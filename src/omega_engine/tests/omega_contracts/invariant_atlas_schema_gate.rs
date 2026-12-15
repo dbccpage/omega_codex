@@ -2,7 +2,7 @@ use contracts::validation::{
     InvariantAtlasEntry, InvariantAtlasStore, SchemaGate, SchemaGateViolationKind,
     ValidationResult, ValidationStatus, ValidationViolation, Validator,
 };
-use type::{InvariantLayer, InvariantPacket, Refusable, RefusalSource};
+use r#type::{InvariantLayer, InvariantPacket, Refusable, RefusalSource};
 
 fn atlas_store() -> InvariantAtlasStore {
     InvariantAtlasStore::from_entries([(

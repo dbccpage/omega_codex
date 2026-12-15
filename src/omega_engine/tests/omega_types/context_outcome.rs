@@ -10,11 +10,11 @@
 use std::collections::BTreeSet;
 use std::path::PathBuf;
 
-use type::context_outcome::{
+use r#type::context_outcome::{
     classify, ContextOutcome, OutcomeClass, Price, PriceError, PriceUnit, Residual, ResidualCause,
     OUTCOME_MAP, SOURCE_MULTIPATH, SOURCE_P1, SOURCE_P4, SOURCE_WOLAND,
 };
-use type::exact_domain::{
+use r#type::exact_domain::{
     DomainError, MaxDenominator, DOMAINS, FLOAT_SHAPED_MIN_DENOMINATOR,
 };
 use serde_json::{json, Value};

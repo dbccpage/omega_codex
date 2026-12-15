@@ -3,7 +3,7 @@ use state::{
     verify_t26_glue_v1, ClaimWitnessPlanV1, CodaTerminal, ResearchProgramBoundaryV1, T26GlueError,
     T26GlueObservationV1, T26GluePacketV1,
 };
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 fn packet() -> T26GluePacketV1 {
     T26GluePacketV1 {

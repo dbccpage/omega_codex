@@ -22,7 +22,7 @@
 //! > $(\Phi_1, \Gamma_2)$ produced by
 //! > `functional::phi1::VerifiedExactPhi1` and
 //! > `functional::gamma2::ExactGamma2Result` under a fixed
-//! > `type::observer::Observer`. The carrier deliberately discards
+//! > `r#type::observer::Observer`. The carrier deliberately discards
 //! > raw cochain payload bytes: the signature key is the only persisted shape
 //! > fingerprint.
 //!
@@ -33,7 +33,7 @@
 //! > `CochainPrimitiveDifference`, `QuotientSpace`,
 //! > `functional::phi1::VerifiedExactPhi1`,
 //! > `functional::gamma2::ExactGamma2Result`,
-//! > `type::observer::Observer`,
+//! > `r#type::observer::Observer`,
 //! > and (b) the empty crate skeleton `omega_engine/crates/omega_residual_families/`
 //! > to be added as a workspace member with a `ShapeSignature` newtype, a
 //! > `ResidualClassRecord { signature, q1_class_id, gamma2_class_id, hits: u64 }`
@@ -46,7 +46,7 @@
 //! > $\sigma : \text{CochainPrimitiveDifference} \to \text{blake3 digest}$
 //! > agrees. Equivalently: differences that vary only by
 //! > `homology::cochain::Cochain` coefficient values, internal field
-//! > ordering, or `type::observer::Observer`-local naming, but that
+//! > ordering, or `r#type::observer::Observer`-local naming, but that
 //! > share the same face-index pattern, arity, coefficient-domain tag, and
 //! > `QuotientSpace`-id, are gauge-equivalent for registry purposes. ZeroRel is
 //! > exactly the kernel of $\sigma$.

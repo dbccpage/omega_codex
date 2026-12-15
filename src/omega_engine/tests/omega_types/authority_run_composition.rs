@@ -1,7 +1,7 @@
 //! Run composition over the authority lattice: weakest step wins, `Refused`
 //! is absorbing, and composition never raises a run above any of its steps.
 
-use type::authority_lattice::AuthorityEffectLevel;
+use r#type::authority_lattice::AuthorityEffectLevel;
 
 const ALL: [AuthorityEffectLevel; 6] = [
     AuthorityEffectLevel::Refused,

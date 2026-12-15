@@ -39,7 +39,7 @@ pub mod offline_bundle;
 use contracts::build_attestation::BuildAttestation;
 use kernel::receipt_envelope::{self, DsseVerifier, EnvelopeRefusal, Predicate};
 use replay::record_log::{Completeness, LogConfig, RecordLog};
-use type::execution_record::{check_binary, ExecutionRecord, ReplayMode, NOT_RETAINED};
+use r#type::execution_record::{check_binary, ExecutionRecord, ReplayMode, NOT_RETAINED};
 use wdp::observation_cost::{
     parse_canonical_rational, verify_certificate_json, Instrument, ObservationInstance,
 };
@@ -765,7 +765,7 @@ fn replay_axis(request: &Request<'_>, record: &ExecutionRecord, executed: Option
             Some("a host decision from headers: recorded, not recomputed".to_owned()),
         );
     }
-    if let Err(r) = type::execution_record::check_retained(record) {
+    if let Err(r) = r#type::execution_record::check_retained(record) {
         return axis(r.code, scope, r.detail);
     }
     let Some(binary) = request.binary.as_deref() else {

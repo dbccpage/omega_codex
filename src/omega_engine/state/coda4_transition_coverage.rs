@@ -45,7 +45,7 @@ use wdp::ddc::degree_tower::{
     BinaryCochainSegment, BinaryLinearMap, DegreeTrichotomy,
 };
 use wdp::ddc::op_verification::{verify_step, CochainState};
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::de::DeserializeOwned;
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};

@@ -75,8 +75,8 @@ use engine::quantum::quantum_density_engine::QuantumDensityEngine;
 use engine::quantum::residual_density_bridge::{
     BranchResidualCandidate, BranchResidualSearchReport, ResidualDensityReport,
 };
-use type::authority::AuthorityEffect;
-use type::{InvariantLayer, InvariantPacket, Refusable};
+use r#type::authority::AuthorityEffect;
+use r#type::{InvariantLayer, InvariantPacket, Refusable};
 
 use crate::seed::Seed;
 
@@ -899,7 +899,7 @@ fn build_checked_packet(
         certificate_status: CertificateVerdict::Verified,
         checked_scope: CheckedClaimScope {
             claim_kind: CheckedClaimKind::ObstructionSummary,
-            authority_ceiling: type::EvidenceCeiling::BoundaryChecked,
+            authority_ceiling: r#type::EvidenceCeiling::BoundaryChecked,
             law_refs: vec![],
         },
     };

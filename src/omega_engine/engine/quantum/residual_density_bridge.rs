@@ -9,7 +9,7 @@ use crate::quantum::density_from_h1::{
     density_from_sectors_diagonal, incidence_sector_decomposition, l1_sector_decomposition,
     H1Density, H1Sector, H1SectorDecomposition, SectorMassDiagnostics,
 };
-use type::AuthorityEffect;
+use r#type::AuthorityEffect;
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum ResidualDensityConstruction {

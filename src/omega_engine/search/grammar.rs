@@ -4,7 +4,7 @@
 //! It does not score, rank, evaluate, or accept candidates.
 
 use crate::beam::{apply_omega_action, OmegaAction, OmegaRawCandidate};
-use type::candidate::CandidateGenerator;
+use r#type::candidate::CandidateGenerator;
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub enum GrammarPredicate {

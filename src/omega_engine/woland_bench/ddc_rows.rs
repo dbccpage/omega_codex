@@ -1,7 +1,7 @@
 //! DDC rows for one bench attempt: C (model reads the carrier), E or M (host
 //! solves or refuses), T (host terminalizes). AuthorityEffect: None.
 use crate::BenchError;
-use type::ddc_op::DdcOp;
+use r#type::ddc_op::DdcOp;
 use wdp::ddc::{compute_ddc_row_hash, DdcStepRowV1};
 
 #[derive(Debug, Clone, Default)]

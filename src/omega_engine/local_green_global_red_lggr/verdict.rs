@@ -32,8 +32,8 @@
 use serde::{Deserialize, Serialize};
 
 use crate::epk_engine::GluingDefect;
-use type::authority::AuthorityEffect;
-use type::ceiling::EvidenceCeiling;
+use r#type::authority::AuthorityEffect;
+use r#type::ceiling::EvidenceCeiling;
 
 use crate::adequacy::{
     DetectorAdequacyVerdict, DetectorAdequacyVerdictKind, DetectorStructuralFailure,

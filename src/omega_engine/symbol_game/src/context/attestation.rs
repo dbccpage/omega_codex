@@ -64,8 +64,8 @@ pub fn self_digest() -> Option<&'static str> {
 
 /// The record's view of the build (EXE-01): BOUND with all three digests, or
 /// UNBOUND with the reason and whatever executable digest is known.
-pub fn build_ref(evidence: &BuildEvidence) -> type::execution_record::BuildRef {
-    use type::execution_record::BuildRef;
+pub fn build_ref(evidence: &BuildEvidence) -> r#type::execution_record::BuildRef {
+    use r#type::execution_record::BuildRef;
     match evidence {
         BuildEvidence::Bound {
             attestation_sha256,

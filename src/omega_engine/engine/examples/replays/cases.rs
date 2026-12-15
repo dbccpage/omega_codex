@@ -157,7 +157,7 @@ impl DemoAdapter {
                     evidence_ref: "fixture://self/projection-loss".into(),
                     projection_loss: Some(ProjectionLossReceipt {
                         loss_id: "self-contract-surface-hidden".into(),
-                        source_refs: vec!["external:type::AuthorityEffect".into()],
+                        source_refs: vec!["external:r#type::AuthorityEffect".into()],
                         collided_projection_refs: vec![
                             "projection::source".into(),
                             "projection::target".into(),

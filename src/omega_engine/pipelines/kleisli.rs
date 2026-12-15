@@ -2,15 +2,15 @@
 //! (STORY-110-002, discharges the relocated AUTH-002 obligation).
 //!
 //! A **Kleisli arrow** is a function `X → Refusable<Y>`. Composition threads
-//! through [`type::Refusable::bind`], so a refusal `inr(φ)` in any stage
+//! through [`r#type::Refusable::bind`], so a refusal `inr(φ)` in any stage
 //! **short-circuits** the remainder (the downstream arrow is never run). The
-//! Kleisli **identity** is the monad unit `η` ([`type::Refusable::unit`]).
+//! Kleisli **identity** is the monad unit `η` ([`r#type::Refusable::unit`]).
 //!
 //! The spine writes `∘_K` right-to-left (`g ∘_K f` applies `f` first); both that
 //! form ([`compose_k`]) and the left-to-right [`then`] are provided. The
 //! five-stage `Π_S^#` (STORY-110-003) is built by chaining `then`.
 
-use type::Refusable;
+use r#type::Refusable;
 
 /// The Kleisli identity arrow `η : X → X + F` (monad unit). `(g ∘_K id) = g` and
 /// `(id ∘_K f) = f`.
@@ -133,7 +133,7 @@ impl BoundaryRecord1cfabd70 {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use type::RefusalSource;
+    use r#type::RefusalSource;
     use std::cell::Cell;
 
     // Representative Kleisli arrows on i32.
@@ -210,7 +210,7 @@ mod tests {
 #[cfg(test)]
 mod __kleisli_property_witnesses {
     use super::{compose_k, id_k, then};
-    use type::Refusable;
+    use r#type::Refusable;
 
     /// Satisfies the property-witness scanner for `id_k`, `compose_k`, `then` by
     /// referencing each (rather than importing-and-dropping, which `-D warnings`

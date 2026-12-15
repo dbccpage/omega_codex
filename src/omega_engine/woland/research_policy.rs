@@ -9,7 +9,7 @@
 //! refused, so no model output can authorize anything through this module.
 
 use crate::residual_licensing::DomainRefusal;
-use type::python_unicode::{lowercase, repr_string, uppercase};
+use r#type::python_unicode::{lowercase, repr_string, uppercase};
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Value};
 use std::collections::BTreeSet;

@@ -34,7 +34,7 @@ impl<T, E: std::fmt::Debug> CheckedInvariantExt_4e8b71e6<T> for std::result::Res
 }
 use crate::quantum::density_matrix::{CMatrix, CVector, C64};
 use nalgebra::DMatrix;
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 
 /// Canonical embedding dimension for semantic density matrices.

@@ -123,11 +123,11 @@ pub enum ComponentRole {
 /// `AuthorityEffect` in the workspace is the canonical runtime firewall type in
 /// `type`. Contract transitions describe what a contract permits; they
 /// are not authority-bearing artifacts and have no conversion into
-/// `type::AuthorityEffect` or `CertifiedAuthority`.
+/// `r#type::AuthorityEffect` or `CertifiedAuthority`.
 ///
 /// The wire vocabulary remains unchanged for contract compatibility. This enum
 /// also does **not** project onto
-/// `type::authority_lattice::AuthorityEffectLevel`: ranking
+/// `r#type::authority_lattice::AuthorityEffectLevel`: ranking
 /// `AuthorizesTransition`, `StateTransition`, `RequiresEvaluator`, and
 /// `RequestsDecision` on that strength chain would itself be an authority
 /// decision.

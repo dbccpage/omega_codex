@@ -1,7 +1,7 @@
 use crate::kinds::{
     ArtifactKind, CapabilityPolicy, ComponentRole, ContractCategory, ContractEffect, ContractStatus,
 };
-use type::EvidenceCeiling;
+use r#type::EvidenceCeiling;
 use serde::{Deserialize, Serialize};
 
 /// Canonical authority-bearing artifact families loaded from YAML descriptors.

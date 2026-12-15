@@ -13,9 +13,9 @@
 //!   to the frozen nine-cell `Tags` fixture exercised by the parity tests.
 //! - The terminal-class [`Outcome`] is carried through `L`/`I`/`T` unchanged
 //!   (PO-AUTH-NC). Re-normalization never turns a refusal
-//!   or scoped-negative into authority, and creates no [`type::CertifiedAuthority`].
+//!   or scoped-negative into authority, and creates no [`r#type::CertifiedAuthority`].
 
-use type::Outcome;
+use r#type::Outcome;
 
 /// A caller-supplied normalization interface. Implementers are responsible for
 /// determinism and idempotence; the trait and compiler do not enforce those laws.
@@ -182,7 +182,7 @@ impl BoundaryRecordcdbc26ca {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use type::{AuthorityTerminal, RefusalSource, ScopedNegativeTerminal};
+    use r#type::{AuthorityTerminal, RefusalSource, ScopedNegativeTerminal};
 
     // A concrete Normalize witness: canonical form = sorted + deduped.
     #[derive(Debug, Clone, PartialEq, Eq)]
@@ -273,7 +273,7 @@ mod tests {
 #[cfg(test)]
 mod __coda_gtlanf_property_witnesses {
     use super::{include_i, is_fixed, normalize_l, t, FinClaim, CodaGtlaNf, Normalize};
-    use type::{AuthorityTerminal, Outcome};
+    use r#type::{AuthorityTerminal, Outcome};
 
     #[derive(Debug, Clone, PartialEq, Eq)]
     struct Bounded(u8);

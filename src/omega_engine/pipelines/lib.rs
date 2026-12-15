@@ -4,7 +4,7 @@
 //!
 //! This crate is a **composer / orchestrator**: it composes the five named
 //! Kleisli stages over the refusal monad `M(Y) = Y + F` (whose *primitive* lives
-//! in [`type::Refusable`], Sprint 108), and provides the CODA_GTLANF idempotent
+//! in [`r#type::Refusable`], Sprint 108), and provides the CODA_GTLANF idempotent
 //! normalizer. Each stage delegates to the leaf crate that owns its substrate;
 //! **nothing depends on `pipelines`** except the top-level binary / PyO3
 //! surface (leaf-direction preserved, ADR-107-001 §1).
@@ -61,22 +61,22 @@ impl std::error::Error for KleisliPayloadError {}
 
 impl KleisliPayload {
     /// A refusing first arrow stays refused, and the downstream arrow does not run.
-    pub fn refused(seed: i64) -> Result<type::Refusable<i64>, KleisliPayloadError> {
+    pub fn refused(seed: i64) -> Result<r#type::Refusable<i64>, KleisliPayloadError> {
         let downstream_ran = std::cell::Cell::new(false);
         let composed = kleisli::compose_k(
             |_value: i64| {
                 downstream_ran.set(true);
-                type::Refusable::Value(0)
+                r#type::Refusable::Value(0)
             },
-            |_value: i64| type::Refusable::Refused(type::RefusalSource::Refusal),
+            |_value: i64| r#type::Refusable::Refused(r#type::RefusalSource::Refusal),
         );
         let outcome = composed(seed);
         if downstream_ran.get() {
             return Err(KleisliPayloadError::DownstreamRan);
         }
         match outcome {
-            type::Refusable::Refused(_) => Ok(outcome),
-            type::Refusable::Value(_) => Err(KleisliPayloadError::NotRefused),
+            r#type::Refusable::Refused(_) => Ok(outcome),
+            r#type::Refusable::Value(_) => Err(KleisliPayloadError::NotRefused),
         }
     }
 
@@ -84,12 +84,12 @@ impl KleisliPayload {
     pub fn admitted(start: i64) -> Result<Self, KleisliPayloadError> {
         let composed = kleisli::then(
             |value: i64| match value.checked_add(1) {
-                Some(next) => type::Refusable::Value(next),
-                None => type::Refusable::Refused(type::RefusalSource::Refusal),
+                Some(next) => r#type::Refusable::Value(next),
+                None => r#type::Refusable::Refused(r#type::RefusalSource::Refusal),
             },
             |value: i64| match value.checked_mul(2) {
-                Some(next) => type::Refusable::Value(next),
-                None => type::Refusable::Refused(type::RefusalSource::Refusal),
+                Some(next) => r#type::Refusable::Value(next),
+                None => r#type::Refusable::Refused(r#type::RefusalSource::Refusal),
             },
         );
         let expected = start
@@ -97,9 +97,9 @@ impl KleisliPayload {
             .and_then(|value| value.checked_mul(2))
             .ok_or(KleisliPayloadError::Overflow)?;
         match composed(start) {
-            type::Refusable::Value(payload) if payload == expected => Ok(Self { payload }),
-            type::Refusable::Value(actual) => Err(KleisliPayloadError::PayloadMismatch { expected, actual }),
-            type::Refusable::Refused(_) => Err(KleisliPayloadError::Refused),
+            r#type::Refusable::Value(payload) if payload == expected => Ok(Self { payload }),
+            r#type::Refusable::Value(actual) => Err(KleisliPayloadError::PayloadMismatch { expected, actual }),
+            r#type::Refusable::Refused(_) => Err(KleisliPayloadError::Refused),
         }
     }
 
@@ -120,7 +120,7 @@ mod kleisli_payload_checks {
         let refused = KleisliPayload::refused(7);
         assert!(matches!(
             refused,
-            Ok(type::Refusable::Refused(type::RefusalSource::Refusal))
+            Ok(r#type::Refusable::Refused(r#type::RefusalSource::Refusal))
         ));
         let admitted = KleisliPayload::admitted(7);
         assert_eq!(admitted.map(KleisliPayload::payload), Ok(16));

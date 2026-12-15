@@ -95,7 +95,7 @@ pub fn parse_actions(text: &str) -> Result<Value, Refusal> {
             if !letter
                 .as_str()
                 .is_some_and(|s| {
-                    s == "Lambda" || type::ddc_op::DdcOp::from_canonical_letter(s).is_some()
+                    s == "Lambda" || r#type::ddc_op::DdcOp::from_canonical_letter(s).is_some()
                 })
             {
                 return Err(refuse(

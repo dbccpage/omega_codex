@@ -13,8 +13,8 @@
 use super::admission::{admit_body, Envelope};
 use super::refusal::{ContextRefusal, RefusalCode};
 use super::registry::{OperationId, Registry};
-use type::context_outcome::ContextOutcome;
-use type::execution_record::VIEW_LABEL;
+use r#type::context_outcome::ContextOutcome;
+use r#type::execution_record::VIEW_LABEL;
 use serde_json::{json, Value};
 
 /// Schema of one replay answer.

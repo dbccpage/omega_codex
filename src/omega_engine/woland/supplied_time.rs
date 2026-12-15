@@ -2,7 +2,7 @@
 //!
 //! Empty means the caller supplied no time, and the composition root's clock
 //! text is used. Any other text must be the one canonical UTC form,
-//! `YYYY-MM-DDTHH:MM:SS.ffffffZ` (`type::utc_text`). Anything else is
+//! `YYYY-MM-DDTHH:MM:SS.ffffffZ` (`r#type::utc_text`). Anything else is
 //! refused by name. It is never parsed leniently, normalized or repaired.
 //!
 //! The composition root's two clocks, the DDA step clock and the event clock
@@ -23,7 +23,7 @@
 
 use crate::authorization::AuthorizationTime;
 use crate::stage::ports::Refusal;
-use type::utc_text;
+use r#type::utc_text;
 
 pub const TIME_NOT_CANONICAL: &str = "WOLAND_TIME_NOT_CANONICAL";
 pub const CLOCK_NOT_CANONICAL: &str = "WOLAND_CLOCK_NOT_CANONICAL";

@@ -226,7 +226,7 @@ struct RuntimeClock {
 }
 impl Clock for RuntimeClock {
     fn timestamp_utc(&self) -> String {
-        Utc::now().format(type::utc_text::CHRONO_FORMAT).to_string()
+        Utc::now().format(r#type::utc_text::CHRONO_FORMAT).to_string()
     }
 }
 impl woland::gateway::Clock for RuntimeClock {
@@ -688,7 +688,7 @@ const GOVERNANCE_SOURCE_BINDINGS_V1: [(&str, &str); 4] = [
 ];
 impl GovernancePort for Governance {
     fn resolve_and_verify(&mut self, request: &GovernanceRequest<'_>) -> Result<Value, Refusal> {
-        use type::python_unicode::lowercase;
+        use r#type::python_unicode::lowercase;
         let objective = lowercase(request.objective);
         let task = lowercase(request.task_key);
         let flags = [
@@ -1702,7 +1702,7 @@ fn execute<T: SeatTransport>(
     };
     // The host's own clock. It goes in as the DDA clock, never as now_utc,
     // so every DDC step records it as composition_clock time.
-    let now = Utc::now().format(type::utc_text::CHRONO_FORMAT).to_string();
+    let now = Utc::now().format(r#type::utc_text::CHRONO_FORMAT).to_string();
     let spec = BoutRunSpec {
         bout_id: format!("{}:{}", request.task_key, request.bout_id),
         task_key: request.task_key.clone(),

@@ -5,8 +5,8 @@ use functional::gamma2::{DegreeOneResidualQ, ExactCochainComplexQ, Gamma2Functio
 use functional::phi1::{ExactPhi1Certificate, Phi1Functional};
 use policy::trichotomy::{classify_exact, TrichotomyOutcome};
 use local_green_global_red_lggr::residual_families::{shape_signature_from_exact_complex, FamilyRegistry};
-use type::authority::{AuthorityEffect, Outcome, RefusalSource};
-use type::observer::{Observer, ObserverKind};
+use r#type::authority::{AuthorityEffect, Outcome, RefusalSource};
+use r#type::observer::{Observer, ObserverKind};
 
 fn rational(value: i64) -> BigRational {
     BigRational::from_integer(BigInt::from(value))

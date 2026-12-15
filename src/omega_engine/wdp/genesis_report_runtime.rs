@@ -18,7 +18,7 @@ use crate::primitives::{
     mark::{Mark, Pair},
     token::Token,
 };
-use type::AuthorityEffect;
+use r#type::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 use std::collections::BTreeSet;
@@ -29,11 +29,11 @@ pub const RESULT_SCHEMA: &str = "omega.genesis.report-result.v1";
 // The retained G01 copy is byte-identical to the retired Genesis paper source.
 const SOURCE: &[u8] = include_bytes!(concat!(
     env!("CARGO_MANIFEST_DIR"),
-    "/../tests/wdp/fixtures/genesis_derivation/model.py"
+    "/../tests/omega_wdp/fixtures/genesis_derivation/model.py"
 ));
 const OBSERVATION_SOURCE: &[u8] = include_bytes!(concat!(
     env!("CARGO_MANIFEST_DIR"),
-    "/../tests/wdp/fixtures/genesis_derivation/observe.py"
+    "/../tests/omega_wdp/fixtures/genesis_derivation/observe.py"
 ));
 
 pub fn source_sha256() -> String {

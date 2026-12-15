@@ -19,7 +19,7 @@ use solver::cert_phi1_distribution::{
 };
 use solver::compliance::{Solver, SolverError};
 use solver::solver_spectrum_laplacian::{QObstructionInput, QObstructionSolver};
-use type::authority_lattice::AuthorityEffectLevel;
+use r#type::authority_lattice::AuthorityEffectLevel;
 use sha2::{Digest, Sha256};
 
 fn r(numerator: i64, denominator: i64) -> BigRational {

@@ -1,4 +1,4 @@
-use type::q_continuum::{
+use r#type::q_continuum::{
     AuthorityScope, DescentResult, ObstructionKind, QContinuumLedger, Residual,
 };
 

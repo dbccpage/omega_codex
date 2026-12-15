@@ -1,7 +1,7 @@
 use crate::trace_config::TraceConfig;
 use crate::trace_paths::{TraceArtifactPair, TracePathsError};
 use crate::run_trace::RunTrace;
-use type::trace_artifact_id::{TraceArtifactId, TraceArtifactIdError};
+use r#type::trace_artifact_id::{TraceArtifactId, TraceArtifactIdError};
 
 pub fn sanitize_filename_component(input: &str) -> String {
     let mut out = String::with_capacity(input.len());

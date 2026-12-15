@@ -11,7 +11,7 @@ use state::{
     PublishedSeriesAgreementError, PublishedSeriesAgreementObservationV1,
     PublishedSeriesAgreementPacketV1,
 };
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 #[path = "support/synthetic_program_boundary.rs"]
 mod synthetic_program_boundary;

@@ -12,7 +12,7 @@
 //! This module mints **no** authority. A green gate is residual-reduction
 //! evidence under `AuthorityEffect::None`, not `IsAuth`.
 
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 use std::fmt;
 

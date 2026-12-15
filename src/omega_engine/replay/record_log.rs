@@ -21,7 +21,7 @@
 //! reported so. AuthorityEffect: None.
 
 use crate::append_log::{run_genesis_sha256, AppendLogError, AppendLogRecordV1, AppendLogV1};
-use type::execution_record::{EffectIntent, EffectOutcome, UnixSeconds};
+use r#type::execution_record::{EffectIntent, EffectOutcome, UnixSeconds};
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Value};
 use sha2::{Digest, Sha256};

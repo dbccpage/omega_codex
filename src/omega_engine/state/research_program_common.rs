@@ -1,6 +1,6 @@
 //! Shared evidence-only boundary for SAGA-07 research-program packets.
 
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 use thiserror::Error;

@@ -4,7 +4,7 @@
 //! Validation checks graph structure and artifact commitments. It does not run
 //! the named test or certify a mathematical theorem. AuthorityEffect: None.
 
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 use std::collections::{BTreeMap, BTreeSet, VecDeque};

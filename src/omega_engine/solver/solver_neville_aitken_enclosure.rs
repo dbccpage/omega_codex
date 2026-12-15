@@ -24,7 +24,7 @@ use linear_algebra::exact_field::rational_bareiss::{RationalBudget, RationalErro
 use num_rational::BigRational;
 use num_traits::{Signed, Zero};
 use kernel::interval::Interval;
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 /// The declared premise `f(node) in enclosure`; absence is a typed refusal.
 #[derive(Clone, Debug, PartialEq, Eq)]

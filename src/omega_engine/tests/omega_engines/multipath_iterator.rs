@@ -8,7 +8,7 @@ use wdp::ddc::agent_contract::sha256_bytes;
 use wdp::ddc::degree_tower::simplex_boundary_segment;
 use engine::multipath_iterator::*;
 use engine::obstruction_runtime::OperatorId;
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::Serialize;
 #[cfg(feature = "paper070-test-clock")]
 use std::sync::{

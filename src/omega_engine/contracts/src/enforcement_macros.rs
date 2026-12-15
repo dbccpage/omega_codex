@@ -277,7 +277,7 @@ macro_rules! impl_engine {
             type License = String;
             type RuntimeState = <$contract as $crate::binding::BoundContract>::RuntimeState;
             type Output = <$contract as $crate::binding::BoundContract>::Output;
-            type Trace = type::trace_artifact::VoidTrace;
+            type Trace = r#type::trace_artifact::VoidTrace;
             type Error = $crate::types::failure_operator::OperatorFailure;
             fn step(
                 &mut self,
@@ -322,7 +322,7 @@ macro_rules! impl_pipeline {
             type Engine = $ty;
             type PipelineState = <$contract as $crate::binding::BoundContract>::RuntimeState;
             type Output = <$contract as $crate::binding::BoundContract>::Output;
-            type Trace = type::trace_artifact::VoidTrace;
+            type Trace = r#type::trace_artifact::VoidTrace;
             type Error = $crate::types::failure_operator::OperatorFailure;
             fn run(
                 &mut self,
@@ -366,7 +366,7 @@ macro_rules! impl_runtime {
             type Input = <$contract as $crate::binding::BoundContract>::Input;
             type RuntimeState = <$contract as $crate::binding::BoundContract>::RuntimeState;
             type Output = <$contract as $crate::binding::BoundContract>::Output;
-            type Trace = type::trace_artifact::VoidTrace;
+            type Trace = r#type::trace_artifact::VoidTrace;
             type Error = $crate::types::failure_operator::OperatorFailure;
             fn start(
                 &mut self,

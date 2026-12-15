@@ -2,7 +2,7 @@
 //!
 //! Family-local adapter wiring an **Admitted** [`T3Verifier`] replay result into
 //! the SOLE authority constructor
-//! [`type::authority::DescentWitness::from_verified_replay`].
+//! [`r#type::authority::DescentWitness::from_verified_replay`].
 //!
 //! ## Scope (family-local — NOT general C4)
 //! [`T3Verifier`](crate::replay_harness::T3Verifier) is a **family-local** replay
@@ -22,7 +22,7 @@
 //! replay (`Rejected` / `Inconclusive`) yields no witness at all. The adapter is a
 //! thin gate + pass-through; the load-bearing trust remains the C4
 //! verifier-soundness assumption that `T3Verifier`'s recomputation is genuine
-//! (located, not eliminated — see `type::authority`).
+//! (located, not eliminated — see `r#type::authority`).
 
 
 #[allow(dead_code, non_camel_case_types, missing_docs)]
@@ -31,7 +31,7 @@ pub struct BoundaryError_8aa33b6b;
 #[allow(dead_code, non_camel_case_types, missing_docs)]
 pub type BoundaryResult_8aa33b6b<T> = std::result::Result<T, BoundaryError_8aa33b6b>;
 use crate::replay_harness::{ReplayPacket, T3Verifier, VerificationAudit, VerificationStatus};
-use type::authority::{AuthorityTerminal, DescentWitness};
+use r#type::authority::{AuthorityTerminal, DescentWitness};
 
 /// The authority terminal for an admitted T3 primal-dual identity replay.
 ///

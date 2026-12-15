@@ -31,7 +31,7 @@ use num_traits::{Signed, ToPrimitive, Zero};
 use kernel::evidence::Hash256;
 use policy::trichotomy::ObstructionDiagnosticClass;
 use symbol_game_runtime::canonical::framed_sha256;
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use wdp::prime_algos::prime_algorithm_0::{
     run_prime_algorithm_0, CochainWindow, DeclarationFill, DefectBranch, DomainAdapter,
     EvidenceProvenance, LiftProposal, PrimeDomain,

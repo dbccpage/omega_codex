@@ -1,4 +1,4 @@
-use type::q_continuum::{generate_probe_plan, ProbePlan, QIdea};
+use r#type::q_continuum::{generate_probe_plan, ProbePlan, QIdea};
 
 use super::packet::ValidatedQPacket;
 
@@ -144,7 +144,7 @@ fn try_admit_probe_plan(
 mod probe_admission_tests {
     use super::super::packet::{QPacket, QTerminal, ResidualSpec, TransportSpec, ValidatedQPacket};
     use super::{probe_plan_for_packet, try_admit_probe_plan, ProbeAdmission, ProbeAdmitError};
-    use type::q_continuum::ObstructionKind;
+    use r#type::q_continuum::ObstructionKind;
 
     fn admitted_packet() -> Option<ValidatedQPacket> {
         let packet = QPacket::new("slot")

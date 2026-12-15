@@ -1,6 +1,6 @@
 //! VRD-01 acceptance: no exporter rounds to green.
 
-use type::verdict_encoding::{
+use r#type::verdict_encoding::{
     check_verdict_carrier, encode_lggr, encode_row, pass_only_summary, RowOrigin, SpanStatus, Verdict,
     VerdictRow, LABELS, NOT_VERDICT_CARRIERS, REFUTED, REFUTED_PANEL_ILLUSION, VERDICT_PREDICATE,
 };

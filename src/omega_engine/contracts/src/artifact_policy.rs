@@ -3,7 +3,7 @@
 //! This module validates bounded fixture routes. It does not claim semantic
 //! secrecy and cannot publish an artifact.
 
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 use thiserror::Error;

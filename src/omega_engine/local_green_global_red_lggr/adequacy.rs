@@ -8,13 +8,13 @@
 use crate::epk_engine::{BoundarySlice, CompositionRecord, TraceLedger, TraceRecord};
 use num_rational::BigRational;
 use num_traits::{One, Signed, ToPrimitive, Zero};
-use type::{
+use r#type::{
     detector_magnitude_is_in_policy, AuthorityEffect, DetectorCapacityEvidence,
     DetectorDeploymentDeclaration, DetectorEvaluatorDeclaration, DetectorEvaluatorRole,
     DETECTOR_CAPACITY_EVIDENCE_SCHEMA, DETECTOR_CAPACITY_SCOPE,
 };
 
-pub use type::{
+pub use r#type::{
     detector_capacity_comparison_tolerance_rational, detector_capacity_rank_tolerance_rational,
     detector_capacity_residual_acceptance_tolerance_rational,
 };
@@ -1351,7 +1351,7 @@ mod tests {
 
     use super::*;
     use num_traits::{One, Zero};
-    use type::{
+    use r#type::{
         DetectorCapacityResiduals, DetectorCapacityWitness, DetectorEvaluatorDeclaration,
         ProtectedDistinctionDeclaration, DETECTOR_CAPACITY_COMPARISON_TOLERANCE,
         DETECTOR_CAPACITY_RANK_TOLERANCE, DETECTOR_CAPACITY_RESIDUAL_ACCEPTANCE_TOLERANCE,

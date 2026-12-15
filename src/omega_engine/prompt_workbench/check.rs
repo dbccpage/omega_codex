@@ -8,7 +8,7 @@ use crate::{refuse, MAX_REPLY_BYTES, RUN_SCHEMA};
 use symbol_game_runtime::pfp_task_turn::PreparedTaskTurn;
 use symbol_game_runtime::refusal::Refusal;
 use symbol_game_runtime::strict_json;
-use type::routing::PfpTerminal;
+use r#type::routing::PfpTerminal;
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Map, Value};
 

@@ -40,12 +40,12 @@ fn scan_crate_sources_for_authority(src_dir: &Path) -> bool {
             {
                 assert!(!trimmed.contains("CertifiedAuthority"), "authority reexport in {path:?}");
                 assert!(
-                    !trimmed.contains("type::authority::{self"),
+                    !trimmed.contains("r#type::authority::{self"),
                     "authority module reexport in {path:?}"
                 );
-                assert!(!trimmed.contains("type::*"), "authority root reexport in {path:?}");
+                assert!(!trimmed.contains("r#type::*"), "authority root reexport in {path:?}");
                 assert!(
-                    !trimmed.ends_with("type::authority"),
+                    !trimmed.ends_with("r#type::authority"),
                     "authority module reexport in {path:?}"
                 );
             }

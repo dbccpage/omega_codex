@@ -9,8 +9,8 @@
 //! admitted Functional emission and Measurement boundary checking.
 
 use crate::measurement_envelope::RawEvidenceLabel;
-use type::domain_types::{EvidenceRef, Hash256};
-use type::FactLabel;
+use r#type::domain_types::{EvidenceRef, Hash256};
+use r#type::FactLabel;
 use serde::{Deserialize, Serialize};
 
 /// Measurement access rule identifier
@@ -39,7 +39,7 @@ pub struct MeasurementAccessRuleId(pub String);
 ///
 /// ```compile_fail,E0308
 /// use measurement::measurement_access::MeasurementAccessRule;
-/// use type::FactLabel;
+/// use r#type::FactLabel;
 /// fn forged_fact(rule: &mut MeasurementAccessRule) {
 ///     rule.authority_effect = FactLabel::FactOnly;
 /// }
@@ -185,7 +185,7 @@ pub struct BoundaryViolationId(pub String);
 ///
 /// ```compile_fail,E0308
 /// use measurement::measurement_access::BoundaryViolation;
-/// use type::FactLabel;
+/// use r#type::FactLabel;
 /// fn forged_fact(violation: &mut BoundaryViolation) {
 ///     violation.authority_effect = FactLabel::FactOnly;
 /// }

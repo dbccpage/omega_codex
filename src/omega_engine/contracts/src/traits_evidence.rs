@@ -1,5 +1,5 @@
 use crate::kinds::ContractEffect;
-use type::trace_artifact::TraceArtifact;
+use r#type::trace_artifact::TraceArtifact;
 
 pub trait EvidenceRef {}
 pub trait EvidenceArtifact {}

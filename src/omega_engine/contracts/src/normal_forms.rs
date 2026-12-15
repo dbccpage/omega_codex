@@ -2,7 +2,7 @@
 //!
 //! AuthorityEffect: None.
 
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 
 use crate::no_authority::AuthorityTagged;

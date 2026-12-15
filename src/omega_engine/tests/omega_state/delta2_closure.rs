@@ -3,7 +3,7 @@ use state::{
     verify_delta2_closure_v1, ClaimWitnessPlanV1, Delta2ClosureError, Delta2ClosureObservationV1,
     Delta2ClosurePacketV1, CodaTerminal, ResearchProgramBoundaryV1,
 };
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 fn packet() -> Delta2ClosurePacketV1 {
     Delta2ClosurePacketV1 {

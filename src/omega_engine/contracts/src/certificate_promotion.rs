@@ -7,11 +7,11 @@
 //! capability. No public constructor exists for that capability, so conductor,
 //! model, gate, certifier, and product crates cannot call the promotion path.
 
-use type::authority::{
+use r#type::authority::{
     AuthorityEffect, AuthorityRefusal, AuthorityTerminal, CertifiedAuthority, DescentWitness,
     IsAuth,
 };
-use type::EvidenceCeiling;
+use r#type::EvidenceCeiling;
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 use thiserror::Error;
@@ -712,8 +712,8 @@ fn require_hash(field: &'static str, value: &str) -> Result<(), CertificatePromo
 #[cfg(test)]
 mod tests {
     use super::*;
-    use type::authority::AuthorityTerminal;
-    use type::GuardEvidence;
+    use r#type::authority::AuthorityTerminal;
+    use r#type::GuardEvidence;
 
     fn certificate() -> CheckedPacketCertificateV1 {
         let terminal = AuthorityTerminal::ExactRuleDerived;

@@ -22,7 +22,7 @@ pub struct BranchResidualSearchDiagnostic {
     pub purity: f64,
     pub dominant_branch: Option<usize>,
     pub candidates: Vec<BranchResidualCandidateDiagnostic>,
-    pub authority_effect: type::authority::AuthorityEffect,
+    pub authority_effect: r#type::authority::AuthorityEffect,
 }
 
 #[derive(Debug, Clone, serde::Serialize, serde::Deserialize)]

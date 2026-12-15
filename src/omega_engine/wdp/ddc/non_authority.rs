@@ -12,7 +12,7 @@
 
 use crate::ddc::ddc_alphabet::DdaTrace;
 use crate::ddc::op_verification::VerifiedTrace;
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 mod sealed {
     pub trait Sealed {}

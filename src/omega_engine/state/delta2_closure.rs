@@ -3,7 +3,7 @@
 //! The admitted attempt preserves PL-CODA-6/12/13 as OPEN. Route A/K10 is an
 //! implemented convention, not the route-B construction-language discharge.
 
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 

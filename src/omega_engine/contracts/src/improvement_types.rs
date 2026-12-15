@@ -3,7 +3,7 @@
 //! All fields that carry hashes are lowercase hex SHA-256 (64 chars).
 //! No floating-point fields are permitted on any type in this module.
 
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 
 // ── Schema tags ─────────────────────────────────────────────────────────────

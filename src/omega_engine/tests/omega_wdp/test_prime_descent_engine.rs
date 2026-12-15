@@ -2,7 +2,7 @@
 use num_rational::BigRational;
 use num_traits::Zero;
 use wdp::coda::types::ExternalAuthorityGrant;
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 use wdp::prime_algos::descent_engine::PrimeDescentCoordinator;
 use wdp::prime_algos::domain_adapters::GenericMss0Adapter;

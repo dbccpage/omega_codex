@@ -20,7 +20,7 @@ pub fn apply_omega_action(
 #[derive(Default)]
 pub struct StructuralCandidateGenerator;
 
-use type::candidate::CandidateGenerator;
+use r#type::candidate::CandidateGenerator;
 
 impl CandidateGenerator<OmegaRawCandidate, OmegaRawCandidate> for StructuralCandidateGenerator {
     fn generate(&self, _state: &OmegaRawCandidate) -> Vec<OmegaRawCandidate> {

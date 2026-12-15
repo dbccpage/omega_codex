@@ -1,5 +1,16 @@
 # PO-000 Lean 4 sources
 
+## Endpoint residual (2026-12-15)
+
+`EndpointVisibility.lean` and `IncidentNormBridge.lean` are checked with Lean 4.35.0 and do not import Mathlib or LocalityLean. Each file keeps two developments: the §5.10.4 declarations named in the claim ledger, and the `PO000` modules already on main.
+
+```sh
+lean lean4/EndpointVisibility.lean
+lean lean4/IncidentNormBridge.lean
+```
+
+`LocalityBridge.lean` is the compiled Std module from that earlier deposit. The uncompiled LocalityLean specialization is `LocalityLeanEdge.lean`. It is not a root of `Po000Bridge`. The vendored library remains at `fm/lean/External/LocalityLean-main` under Apache-2.0.
+
 ## v6.9.26 signed cut cycle
 
 Compile the new module with Lean 4.35.0 from the package root.

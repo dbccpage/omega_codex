@@ -7,12 +7,12 @@
 //! labeled one:
 //!
 //! ```compile_fail
-//! use type::labeled::Labeled;
+//! use r#type::labeled::Labeled;
 //! let labeled: Labeled<u8> = 5u8.into();
 //! ```
 //!
 //! ```compile_fail
-//! use type::labeled::{Label, Labeled};
+//! use r#type::labeled::{Label, Labeled};
 //! fn forge(label: Label) -> Labeled<u8> { Labeled { value: 5u8, label } }
 //! ```
 //!

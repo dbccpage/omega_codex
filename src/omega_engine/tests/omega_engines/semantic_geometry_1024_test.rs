@@ -19,7 +19,7 @@ use engine::quantum::semantic_geometry_engine::{
     compute_trajectory_qfi_velocities, hermitian_eigenvalues, uhlmann_fidelity,
     FactorizedDensity1024, DIM_1024,
 };
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 fn make_basis_state(index: usize) -> CVector {
     assert!(index < DIM_1024);

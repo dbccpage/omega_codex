@@ -14,11 +14,11 @@ use symbol_game::context::record::{
 use symbol_game::context::registry::OperationId;
 use symbol_game::policy::PolicyConfig;
 use symbol_game::server::App;
-use type::execution_record::{
+use r#type::execution_record::{
     check_binary, EffectIntent, ExecutionRecord, IntentInput, ReplayMode, Tier, BINARY_MISMATCH,
     UnixSeconds, NOT_RETAINED, VIEW_LABEL,
 };
-use type::labeled::{Capacity, Labeled};
+use r#type::labeled::{Capacity, Labeled};
 use serde_json::Value;
 use std::path::PathBuf;
 use std::sync::Arc;
@@ -114,7 +114,7 @@ fn the_record_verifies_as_an_env01_envelope() {
     let (_r, app, root) = app("envelope", true);
     let (_, v) = post(&app, BODY);
     let (bytes, record) = load(&root, &v);
-    assert_eq!(v["record_ref"]["record_custody"].as_str().unwrap(), type::execution_record::sha256_ref(&bytes));
+    assert_eq!(v["record_ref"]["record_custody"].as_str().unwrap(), r#type::execution_record::sha256_ref(&bytes));
     assert_eq!(record.outcome, v["outcome"]);
     let mut forged = bytes.clone();
     let at = forged.len() / 2;
@@ -141,7 +141,7 @@ fn a_different_binary_refuses_resume_and_historical_replay() {
     assert!(replay(records, &record, ReplayMode::Historical, ours.as_deref()).unwrap().agrees);
 }
 
-fn capability(tier: Tier) -> type::execution_record::CapabilityRef {
+fn capability(tier: Tier) -> r#type::execution_record::CapabilityRef {
     CapabilityEntry {
         capability_id: "files/read_file".into(),
         kind: CapabilityKind::Tool,
@@ -160,7 +160,7 @@ fn capability(tier: Tier) -> type::execution_record::CapabilityRef {
     .capability_ref()
 }
 
-fn intent<'a>(labels: &'a [type::labeled::Label], tier: Tier) -> IntentInput<'a> {
+fn intent<'a>(labels: &'a [r#type::labeled::Label], tier: Tier) -> IntentInput<'a> {
     IntentInput {
         run_id: "run-1",
         step_seq: 0,
@@ -180,7 +180,7 @@ fn intent_rows_need_labels_a_capability_digest_and_the_registry_tier() {
     let ok = EffectIntent::new(intent(&labels, Tier::ReadOnly), &capability(Tier::ReadOnly)).unwrap();
     assert_eq!(ok.tier, Tier::ReadOnly);
     assert_eq!(ok.arg_labels.len(), 1);
-    assert_eq!(ok.idempotency_key, type::execution_record::idempotency_key("run-1", 0, "tool_call").unwrap());
+    assert_eq!(ok.idempotency_key, r#type::execution_record::idempotency_key("run-1", 0, "tool_call").unwrap());
     let r = EffectIntent::new(intent(&[], Tier::ReadOnly), &capability(Tier::ReadOnly)).unwrap_err();
     assert_eq!(r.code, "RECORD_INTENT_ARG_LABELS");
     let mut no_digest = capability(Tier::ReadOnly);

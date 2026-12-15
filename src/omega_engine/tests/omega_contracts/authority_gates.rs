@@ -11,10 +11,10 @@ use contracts::three_role_authority::{
     compose_attempts, verify_three_role_authority, ProvenancePacket, RoleCoincidence, RolePolicy,
     ThreeRoleReceipt, ThreeRoleRefusal,
 };
-use type::authority::{
+use r#type::authority::{
     AuthorityEffect, AuthorityTerminal, CertifiedAuthority, DescentWitness, IsAuth,
 };
-use type::GuardEvidence;
+use r#type::GuardEvidence;
 use serde::Deserialize;
 use std::path::PathBuf;
 

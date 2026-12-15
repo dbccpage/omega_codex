@@ -12,8 +12,8 @@
 //! checker and, after M2, the proof and correspondence evidence.
 //! AuthorityEffect: None.
 
-use type::context_outcome::ContextOutcome;
-use type::exact_domain::{DomainError, INSTRUMENT_COST};
+use r#type::context_outcome::ContextOutcome;
+use r#type::exact_domain::{DomainError, INSTRUMENT_COST};
 use wdp::observation_cost::{
     certificate_json, parse_canonical_rational, solve, verify_certificate_json, Instrument,
     ObservationCostError, ObservationInstance, MAX_INSTRUMENTS, MAX_PRICE_BITS, MAX_STATES,

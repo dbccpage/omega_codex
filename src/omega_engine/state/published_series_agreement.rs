@@ -31,7 +31,7 @@ impl<T, E: std::fmt::Debug> CheckedInvariantExt_e5dcf325<T> for std::result::Res
 use contracts::published_corpus::{
     PUBLISHED_SERIES_COORDINATES, PUBLISHED_SERIES_REQUIRED_ROW_ACTION,
 };
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 

@@ -21,7 +21,7 @@ use crate::schema::{
     ConstitutionalBlock, ConstraintBlock, ContractDescriptor, LawBlock, OperatorClassPolicy,
     ProofObligationRef, RefusalPolicy, ReplayBlock, RustBinding, TerminalPolicy, WitnessesBlock,
 };
-use type::EvidenceCeiling;
+use r#type::EvidenceCeiling;
 
 /// Rich lifecycle status authored in v1 files. Projected onto the coarse 4-variant
 /// [`ContractStatus`] for the shared registry (the shared enum is NOT extended this sprint).

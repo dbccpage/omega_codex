@@ -60,8 +60,8 @@
 
 use crate::append_log::AppendLogRecordV1;
 use crate::record_log::{genesis, Completeness, RecordLog};
-use type::execution_record::{canonical_bytes, EffectIntent, EffectOutcome, UnixSeconds};
-use type::verdict_encoding::{EncodedVerdict, LggrExport, SpanStatus};
+use r#type::execution_record::{canonical_bytes, EffectIntent, EffectOutcome, UnixSeconds};
+use r#type::verdict_encoding::{EncodedVerdict, LggrExport, SpanStatus};
 use serde::{Deserialize, Serialize};
 use serde_json::Value;
 use sha2::{Digest, Sha256};
@@ -84,7 +84,7 @@ pub const CLAIM_LIMITS: &str = "projection for outside tools; never evidence, ne
 /// A selection string longer than this leaves only as a content reference.
 pub const MAX_INLINE_STRING: usize = 256;
 const SPAN_KIND_INTERNAL: u8 = 1;
-const SEMCONV_PIN: &str = include_str!("../data/semconv_genai_pin.json");
+const SEMCONV_PIN: &str = include_str!("data/semconv_genai_pin.json");
 const SEMCONV_PIN_SCHEMA: &str = "omega.semconv_pin.v1";
 
 /// A typed refusal from the projection.

@@ -1,11 +1,11 @@
-use type::q_continuum::{
+use r#type::q_continuum::{
     holonomy_ladder_descent_ledger, AuthorityScope, DescentGate, DescentObligation, DescentResult,
     FiniteProjection, LeanWitness, QContinuumLedger,
 };
 
 use super::packet::ValidatedQPacket;
 
-/// Adapter over `type::q_continuum::DescentGate`.
+/// Adapter over `r#type::q_continuum::DescentGate`.
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
 pub struct QDescentGate {
     inner: DescentGate,

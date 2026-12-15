@@ -7,7 +7,7 @@ use std::path::{Path, PathBuf};
 
 use state::task_admission::*;
 use state::CodaTerminal;
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::Serialize;
 use serde_json::json;
 

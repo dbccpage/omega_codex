@@ -17,7 +17,7 @@
 //! AuthorityEffect: None. Multi-agent diagnostic arbitration and heuristic modeling only.
 
 use nalgebra::{DMatrix, DVector};
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 
 /// Configuration parameters for the Extreme Quantum Cognition Machine.

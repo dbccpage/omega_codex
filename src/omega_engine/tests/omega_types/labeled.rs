@@ -1,7 +1,7 @@
 //! LBL-01 acceptance. The compile-fail half (a bare T cannot become a
 //! Labeled<T>) is in the `labeled` module's doc tests.
 
-use type::labeled::{
+use r#type::labeled::{
     Capacity, CapabilityId, EnumerationAdmission, Integrity, Label, Labeled, ModelTextParser,
     ReceiptId, SeatId, SourceId,
 };
@@ -16,7 +16,7 @@ fn seat(name: &str) -> SourceId {
     SourceId::FreeModel(SeatId::new(name).unwrap())
 }
 
-fn model<T: type::labeled::CapacityValue>(value: T, capacity: Capacity) -> Labeled<T> {
+fn model<T: r#type::labeled::CapacityValue>(value: T, capacity: Capacity) -> Labeled<T> {
     Labeled::mint_untrusted(value, seat("begemot"), capacity, ModelTextParser).unwrap()
 }
 

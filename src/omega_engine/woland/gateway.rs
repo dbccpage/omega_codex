@@ -8,7 +8,7 @@ use crate::{
 use num_bigint::BigInt;
 use num_integer::Integer as IntegerOps;
 use num_traits::Zero;
-use type::python_unicode::repr_string;
+use r#type::python_unicode::repr_string;
 use regex::Regex;
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Value};

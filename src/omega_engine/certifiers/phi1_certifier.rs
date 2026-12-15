@@ -37,7 +37,7 @@ impl<T, E: std::fmt::Debug> CheckedInvariantExt_6897bce4<T> for std::result::Res
 use num_rational::BigRational;
 use num_traits::Zero;
 use functional::phi1::{Phi1FormReplayError, Phi1Functional};
-use type::{
+use r#type::{
     EvidenceStatus, ImplementationState, NormativeEffect, OperationalEffect, ReleaseAuthority,
 };
 use serde::Serialize;
@@ -211,7 +211,7 @@ pub enum CertificateError {
 ///
 /// ```compile_fail
 /// use contracts::ContractEffect;
-/// use type::AuthorityEffect;
+/// use r#type::AuthorityEffect;
 ///
 /// let _: AuthorityEffect = ContractEffect::AuthorizesTransition.into();
 /// ```

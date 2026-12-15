@@ -17,7 +17,7 @@ use crate::BenchError;
 use epistemic_immune_system::anti_skill::AntiSkillStatus;
 use epistemic_immune_system::thymus::ThymusVerdict;
 use symbol_game_runtime::pfp_task_turn::{PreparedTaskTurn, REPAIR_GUIDANCE_PREFIX};
-use type::ddc_op::DdcOp;
+use r#type::ddc_op::DdcOp;
 use wdp::ddc::DdcStepRowV1;
 use woland::providers::transport::HttpReply;
 use woland::routing::RouteLeg;

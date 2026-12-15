@@ -7,7 +7,7 @@ use state::{
     G11FoundationsObservationV1, G11FoundationsPacketV1, G11MechanizationStatusV1, CodaTerminal,
     PlCodaRowIdV1,
 };
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 fn sha256(seed: usize) -> String {
     format!("{seed:064x}")

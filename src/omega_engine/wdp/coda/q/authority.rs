@@ -1,4 +1,4 @@
-use type::q_continuum::{AuthorityScope, AuthorityTrace, DescentResult};
+use r#type::q_continuum::{AuthorityScope, AuthorityTrace, DescentResult};
 
 /// Authority trace policy helpers.
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]

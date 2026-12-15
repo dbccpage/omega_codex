@@ -347,7 +347,7 @@ mod tests {
     use serde_json::Value;
 
     const CASES: &str = include_str!(
-        "../../../../../omega_engine_woland/config/teamwork_finding_scope_cases_v1.json"
+        "../../../../omega_engine_woland/config/teamwork_finding_scope_cases_v1.json"
     );
 
     fn cases() -> Value {
@@ -456,7 +456,7 @@ mod tests {
     #[test]
     fn finding_adjudication_replays_both_bound_digests() {
         let cases: Value = serde_json::from_str(include_str!(
-            "../../../../../omega_engine_woland/config/teamwork_finding_adjudication_cases_v1.json"
+            "../../../../omega_engine_woland/config/teamwork_finding_adjudication_cases_v1.json"
         )).unwrap();
         let binding: ProbeBinding = serde_json::from_value(cases["binding"].clone()).unwrap();
         let rows = cases["adjudicate"].as_array().unwrap();

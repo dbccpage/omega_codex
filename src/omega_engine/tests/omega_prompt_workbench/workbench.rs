@@ -13,7 +13,7 @@ use prompt_workbench::{
     check_schema_version, package, receipt, refusal_body, zip, FamilyChoice, GENERIC_FAMILY,
     PROCUREMENT_FAMILY,
 };
-use type::routing::PfpTerminal;
+use r#type::routing::PfpTerminal;
 use serde_json::{json, Value};
 
 const BANNED: [&str; 4] = ["verified", "proven", "all good", "guaranteed"];

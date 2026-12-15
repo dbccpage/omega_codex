@@ -12,7 +12,7 @@ use functional::operator_trace_closure::{
     OPERATOR_MATRIX_CALL_MAX_ELEMENTS, OPERATOR_MATRIX_CALL_MAX_SCALAR_OPS,
     OPERATOR_MAX_INPUT_MATRIX_ELEMENTS,
 };
-use type::AuthorityEffect;
+use r#type::AuthorityEffect;
 use serde::{Serialize, Serializer};
 use sha2::{Digest, Sha256};
 

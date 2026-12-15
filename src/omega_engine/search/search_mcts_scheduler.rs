@@ -5,8 +5,8 @@
 
 use crate::search_mcts_bisimulation::BisimulationTracker;
 use crate::topos_search::CertifiedSelectionFunctional;
-use type::architecture_loop::ArchitectureLoop;
-use type::mcts_scheduler::{NodeId, OperadicMarkovCoalgebra, TowerState};
+use r#type::architecture_loop::ArchitectureLoop;
+use r#type::mcts_scheduler::{NodeId, OperadicMarkovCoalgebra, TowerState};
 use serde::{Deserialize, Serialize};
 
 #[derive(Debug, Clone, Serialize, Deserialize)]

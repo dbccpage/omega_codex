@@ -16,8 +16,8 @@ use measurement::measurement_envelope::{
 use measurement::measurement_kernel::{
     MeasurementMethod, MeasurementValue, RangeBehavior, ToleranceSpec, UnitSpec,
 };
-use type::domain_types::Hash256;
-use type::FactLabel;
+use r#type::domain_types::Hash256;
+use r#type::FactLabel;
 use serde::de::DeserializeOwned;
 use serde::Serialize;
 use serde_json::{error::Category, json, Value};

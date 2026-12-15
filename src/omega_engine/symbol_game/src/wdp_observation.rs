@@ -7,7 +7,7 @@
 //! exponent, sign or JSON number is refused, so no float enters. Solving is a
 //! proposal and verification is a check; neither authorizes anything.
 //! AuthorityEffect: None.
-use type::exact_domain::{DomainError, INSTRUMENT_COST};
+use r#type::exact_domain::{DomainError, INSTRUMENT_COST};
 use wdp::observation_cost::{
     certificate_json, parse_canonical_rational, solve, verify_certificate_json, Instrument,
     ObservationInstance,

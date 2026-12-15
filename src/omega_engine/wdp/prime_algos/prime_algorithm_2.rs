@@ -66,7 +66,7 @@ use num_rational::BigRational;
 use num_traits::Zero;
 use functional::phi1::VerifiedExactPhi1;
 use kernel::evidence::Hash256;
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::Serialize;
 use std::collections::{BTreeMap, BTreeSet};
 use std::fmt;

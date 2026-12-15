@@ -2,7 +2,7 @@
 use crate::Refusal;
 use num_bigint::BigInt;
 use num_traits::Zero;
-use type::python_unicode::lowercase;
+use r#type::python_unicode::lowercase;
 use serde::{Deserialize, Serialize};
 use serde_json::Value;
 use std::str::FromStr;

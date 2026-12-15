@@ -150,9 +150,13 @@ impl std::fmt::Display for AuditError {
 impl std::error::Error for AuditError {}
 
 pub fn audit(repo_root: &Path) -> Result<AuditReport, AuditError> {
-    let crates_rs = repo_root.join(CRATES_RS_DIR);
+    let crates_rs = existing_dir(repo_root, CRATES_RS_DIR, "src/omega_engine");
     let engine = repo_root.join(ENGINE_DIR);
-    let contracts_dir = repo_root.join(CONTRACTS_DIR);
+    let contracts_dir = existing_dir(
+        repo_root,
+        CONTRACTS_DIR,
+        "omega_engine_government/contracts/contract_canonical_definitions",
+    );
 
     let members = workspace_members(&crates_rs)?;
     let mut sources: BTreeMap<String, CrateSources> = BTreeMap::new();
@@ -268,14 +272,15 @@ pub fn pilot_findings(
     let mut lines = Vec::new();
     let mut named: BTreeSet<&str> = BTreeSet::new();
     for contract in contracts {
-        if !repo_root.join(contract).is_file() {
+        if !physical_repo_path(repo_root, contract).is_file() {
             lines.push(format!("PILOT_CONTRACT_MISSING: {contract}"));
             continue;
         }
+        let wanted = contract_key(contract);
         let outcomes: Vec<&BindingOutcome> = report
             .outcomes
             .iter()
-            .filter(|o| &o.binding.contract == contract)
+            .filter(|o| contract_key(&o.binding.contract) == wanted)
             .collect();
         if outcomes.is_empty() {
             lines.push(format!("PILOT_CONTRACT_UNBOUND: {contract} declares no binding the audit read"));
@@ -298,11 +303,92 @@ pub fn pilot_findings(
         }
     }
     for source in sources {
-        if !named.contains(source.as_str()) {
+        let key = source_key(source);
+        if !named.iter().any(|found| source_key(found) == key) {
             lines.push(format!("PILOT_SOURCE_UNBOUND: {source} is named by no resolved pilot binding"));
         }
     }
     lines
+}
+
+/// A directory that exists at the historical path, or at the relocated path.
+fn existing_dir(repo_root: &Path, legacy: &str, relocated: &str) -> PathBuf {
+    let old = repo_root.join(legacy);
+    if old.exists() {
+        return old;
+    }
+    let relocated = repo_root.join(relocated);
+    if relocated.exists() {
+        return relocated;
+    }
+    old
+}
+
+/// Historical repository path opened at the live tree.
+///
+/// `omega_engine_governance` is `omega_engine_government`. `crates_rs` is
+/// `src/omega_engine`, and the crate directories there have no `omega_` prefix.
+/// `wdp` and `type` keep their sources at the crate root.
+pub fn physical_repo_path(repo_root: &Path, relative: &str) -> PathBuf {
+    repo_root.join(physical_relative(relative))
+}
+
+fn physical_relative(relative: &str) -> String {
+    let mut path = relative.replace('\\', "/");
+    if let Some(rest) = path.strip_prefix("omega_engine_governance/") {
+        path = format!("omega_engine_government/{rest}");
+    }
+    if let Some(rest) = path.strip_prefix("omega_engine/crates_rs/") {
+        path = format!("src/omega_engine/{rest}");
+    } else if let Some(rest) = path.strip_prefix("crates_rs/") {
+        path = format!("src/omega_engine/{rest}");
+    }
+    const RENAMES: &[(&str, &str)] = &[
+        (
+            "src/omega_engine/omega_symbol_game_runtime/",
+            "src/omega_engine/symbol_game_runtime/",
+        ),
+        (
+            "src/omega_engine/omega_symbol_game/",
+            "src/omega_engine/symbol_game/",
+        ),
+        (
+            "src/omega_engine/omega_contracts/",
+            "src/omega_engine/contracts/",
+        ),
+        ("src/omega_engine/omega_wdp/", "src/omega_engine/wdp/"),
+        ("src/omega_engine/omega_types/", "src/omega_engine/type/"),
+    ];
+    for (from, to) in RENAMES {
+        if let Some(rest) = path.strip_prefix(from) {
+            path = format!("{to}{rest}");
+            break;
+        }
+    }
+    if let Some(rest) = path.strip_prefix("src/omega_engine/wdp/src/") {
+        path = format!("src/omega_engine/wdp/{rest}");
+    }
+    if let Some(rest) = path.strip_prefix("src/omega_engine/type/src/") {
+        path = format!("src/omega_engine/type/{rest}");
+    }
+    path
+}
+
+fn contract_key(path: &str) -> String {
+    path.replace('\\', "/")
+        .replace("omega_engine_government/", "omega_engine_governance/")
+}
+
+fn source_key(relative: &str) -> String {
+    let physical = physical_relative(relative);
+    let rest = physical
+        .strip_prefix("src/omega_engine/")
+        .unwrap_or(physical.as_str());
+    let Some((krate, tail)) = rest.split_once('/') else {
+        return rest.to_string();
+    };
+    let tail = tail.strip_prefix("src/").unwrap_or(tail);
+    format!("{krate}/{tail}")
 }
 
 /// The contracts and Rust sources an evidence spec names, deduplicated.
@@ -416,7 +502,7 @@ fn resolve(
             module,
             symbols,
         } => {
-            let crate_dir = crates_rs.join(krate);
+            let crate_dir = crate_dir(crates_rs, krate);
             if !crate_dir.join("Cargo.toml").is_file() {
                 return (
                     Resolution::Unresolved(Unresolved::UnknownCrate {
@@ -427,9 +513,14 @@ fn resolve(
             }
             let rel = module.trim_start_matches("crate::").replace("::", "/");
             let src = crate_dir.join("src");
-            let Some(file) = [src.join(format!("{rel}.rs")), src.join(&rel).join("mod.rs")]
-                .into_iter()
-                .find(|p| p.is_file())
+            let Some(file) = [
+                src.join(format!("{rel}.rs")),
+                src.join(&rel).join("mod.rs"),
+                crate_dir.join(format!("{rel}.rs")),
+                crate_dir.join(&rel).join("mod.rs"),
+            ]
+            .into_iter()
+            .find(|p| p.is_file())
             else {
                 return (
                     Resolution::Unresolved(Unresolved::ModuleFileMissing {
@@ -465,10 +556,13 @@ fn resolve(
             )
         }
         BindingTarget::File { file } => {
-            let path = match file.strip_prefix("omega_engine/") {
+            let repo = engine.parent().unwrap_or(engine);
+            let mapped = physical_repo_path(repo, file);
+            let legacy = match file.strip_prefix("omega_engine/") {
                 Some(rest) => engine.join(rest),
                 None => engine.join(file),
             };
+            let path = if mapped.is_file() { mapped } else { legacy };
             let path = normalize(&path);
             if !path.is_file() {
                 return (
@@ -502,6 +596,20 @@ fn relativize(repo_root: &Path, resolution: Resolution) -> Resolution {
         }
         other => other,
     }
+}
+
+fn crate_dir(crates_rs: &Path, krate: &str) -> PathBuf {
+    let direct = crates_rs.join(krate);
+    if direct.join("Cargo.toml").is_file() {
+        return direct;
+    }
+    let stripped = krate.strip_prefix("omega_").unwrap_or(krate);
+    let renamed = if stripped == "types" { "type" } else { stripped };
+    let alt = crates_rs.join(renamed);
+    if alt.join("Cargo.toml").is_file() {
+        return alt;
+    }
+    direct
 }
 
 fn compiled_status(file: &Path, sources: &BTreeMap<String, CrateSources>) -> Option<bool> {
