@@ -62,10 +62,10 @@ four of them:
 
 | Monograph section | Theorem map row | Lesson | Native module |
 | :--- | :--- | :--- | :--- |
-| Appendix T, WDP-DIM-1 and WDP-DIM-R | R15 | [710.05 §1](../curriculum/710_wdp_finite_obstruction/concepts/lesson_710_05_observation_budgets_and_cost.md) | `omega_wdp::distinct_image_completion` |
-| §14.6 priced observation | (reused by X, Y) | [710.05 §2](../curriculum/710_wdp_finite_obstruction/concepts/lesson_710_05_observation_budgets_and_cost.md) | `omega_wdp::observation_cost` |
-| Appendix X, calibrated reports | (R2 application) | [710.05 §3](../curriculum/710_wdp_finite_obstruction/concepts/lesson_710_05_observation_budgets_and_cost.md) | `omega_wdp::calibrated_reports` |
-| Appendix Y, joint supports | (R2 application) | [710.05 §4](../curriculum/710_wdp_finite_obstruction/concepts/lesson_710_05_observation_budgets_and_cost.md) | `omega_wdp::joint_support_recovery` |
+| Appendix T, WDP-DIM-1 and WDP-DIM-R | R15 | [710.05 §1](../education/curriculum/710_wdp_finite_obstruction/concepts/lesson_710_05_observation_budgets_and_cost.md) | `omega_wdp::distinct_image_completion` |
+| §14.6 priced observation | (reused by X, Y) | [710.05 §2](../education/curriculum/710_wdp_finite_obstruction/concepts/lesson_710_05_observation_budgets_and_cost.md) | `omega_wdp::observation_cost` |
+| Appendix X, calibrated reports | (R2 application) | [710.05 §3](../education/curriculum/710_wdp_finite_obstruction/concepts/lesson_710_05_observation_budgets_and_cost.md) | `omega_wdp::calibrated_reports` |
+| Appendix Y, joint supports | (R2 application) | [710.05 §4](../education/curriculum/710_wdp_finite_obstruction/concepts/lesson_710_05_observation_budgets_and_cost.md) | `omega_wdp::joint_support_recovery` |
 
 Appendices P.22 (guard topology) and P.23 (sparse integral transport)
 extend R6. The [reading guide](../reading_guide.md) gives a route through

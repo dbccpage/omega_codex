@@ -132,4 +132,4 @@ The DDC test suite validates the runtime engine against five minimal finite benc
 
 ## Curriculum Tracks & Interactive Laboratories
 
-- [**Curriculum Master Index**](../../curriculum/ddc_reading_route.md): Interactive laboratory notebooks, concept lessons, narration scripts, and media assets.
+- [**Curriculum Master Index**](../../education/curriculum/ddc_reading_route.md): Interactive laboratory notebooks, concept lessons, narration scripts, and media assets.
