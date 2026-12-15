@@ -1,6 +1,6 @@
 # Omega Engine V0*
 
-V0* is the executable residue of the White Barn pipeline and of the UROS ascent grid. It is one crate, `src/rust/omega_engine/v0star`. AuthorityEffect is None. It does not restore the Meta-10–20 tower, the 420-slot lambda table, or the character retinue.
+V0* is the executable residue of the White Barn pipeline and of the UROS ascent grid. It is one crate, `src/omega_engine_v0`, package and binary `_v0`. AuthorityEffect is None. It does not restore the Meta-10–20 tower, the 420-slot lambda table, or the character retinue.
 
 ## What is computed
 
@@ -84,4 +84,4 @@ Not read, and not used as evidence: the AutoP grammar and the `.atp` corpus; the
 
 ## Languages
 
-Rust performs the checks. Python (`observe/observe_signed_graph.py`) XORs the bowtie triangles from its own edge list and compares that to the JSON of `v0star`. Lean (`lean/V0StarSign.lean`) proves, by cases on `Bool`, that a vertex gauge preserves the triangle sum, and that a zero signing is not the same statement as cycle rank 0. Relationships not passed through the Lean log are not counted as verified.
+Rust performs the checks. Python (`observe/observe_signed_graph.py`) XORs the bowtie triangles from its own edge list and compares that to the JSON of `_v0`. Lean (`lean/_V0Sign.lean`) proves, by cases on `Bool`, that a vertex gauge preserves the triangle sum, and that a zero signing is not the same statement as cycle rank 0. Relationships not passed through the Lean log are not counted as verified.

@@ -1,19 +1,19 @@
 [workspace]
 
 [package]
-name = "v0star"
+name = "_v0"
 version = "0.1.0"
 edition = "2021"
 publish = false
 license = "MIT OR Apache-2.0"
-description = "Omega Engine V0*: finite signed-graph obstruction, monotone lift grid, crystallized repair"
+description = "Omega Engine V0: finite signed-graph obstruction, monotone lift grid, crystallized repair"
 
 [dependencies]
 
 [lib]
-name = "v0star"
+name = "_v0"
 path = "src/lib.rs"
 
 [[bin]]
-name = "v0star"
+name = "_v0"
 path = "src/main.rs"

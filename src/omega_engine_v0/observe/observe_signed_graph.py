@@ -43,7 +43,7 @@ def cycle_parity(vertices):
 def main():
     package = Path(__file__).resolve().parents[1]
     completed = subprocess.run(
-        ["cargo", "run", "--quiet", "--bin", "v0star"],
+        ["cargo", "run", "--quiet", "--bin", "_v0"],
         cwd=package,
         check=True,
         capture_output=True,

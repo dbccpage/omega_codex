@@ -1,6 +1,6 @@
 //! V0* contract. Fixtures are built here and passed to the shipped functions.
 
-use v0star::*;
+use _v0::*;
 
 fn bowtie_case() -> (SignedGraph, Vec<usize>) {
     let graph = SignedGraph::try_new(

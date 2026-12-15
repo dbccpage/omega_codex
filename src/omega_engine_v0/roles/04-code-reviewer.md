@@ -1,6 +1,6 @@
 # code reviewer
 
-Spawned subagent `01a2778e-e789-7ca3-87c6-65977d034deb` (`pr-review-toolkit:code-reviewer`) on the current crate. Exit 0. It did not edit files. `cargo test --offline --test v0star_contract`: 11 passed, 0 failed.
+Spawned subagent `01a2778e-e789-7ca3-87c6-65977d034deb` (`pr-review-toolkit:code-reviewer`) on the current crate. Exit 0. It did not edit files. `cargo test --offline --test _v0_contract`: 11 passed, 0 failed.
 
 `heal_once` uses the same refusal classes as `admit_lambda`. A lowering flip on a protected edge, or a sign change when no unprotected flip raises Φ, is `ErasedDistinction`. An unprotected flip that raises Φ is `IncreasesPhi`. Otherwise the result is `BadGraph("no move lowers the floor")`. Test: `erased_distinction_and_vanished_class_fail_closed`.
 

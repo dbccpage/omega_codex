@@ -2,14 +2,14 @@ use std::env;
 use std::path::PathBuf;
 use std::process::ExitCode;
 
-use v0star::{experiment_receipts, measure_report, representative_json};
+use _v0::{experiment_receipts, measure_report, representative_json};
 
 fn main() -> ExitCode {
     let mut args = env::args().skip(1);
     match args.next().as_deref() {
         Some("measure") => {
             let mut historical = PathBuf::from("_ow/uros_ascent_tower");
-            let mut package = PathBuf::from("src/rust/omega_engine/v0star");
+            let mut package = PathBuf::from("src/omega_engine_v0");
             let mut lean_log = None;
             while let Some(flag) = args.next() {
                 match flag.as_str() {

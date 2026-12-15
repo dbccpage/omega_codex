@@ -35,7 +35,7 @@ Identical public function names are not counted as duplicates. \
 An executable operation is a line containing `pub fn `. \
 External mathematical dependencies are non-std use-roots in historical files, and [dependencies] keys in the successor Cargo.toml. \
 Adapter cost counts lines in successor sources other than main.rs and measure.rs whose text contains an external-crate or archive token. The measurement command's default historical path is not an adapter. \
-Verified mathematical relationships are theorem declarations in the Lean file, counted only when the supplied log names V0StarSign, contains EXIT:0, and contains no error line. Historical Lean was not checked, so that side stays 0. \
+Verified mathematical relationships are theorem declarations in the Lean file, counted only when the supplied log names _V0Sign, contains EXIT:0, and contains no error line. Historical Lean was not checked, so that side stays 0. \
 Computation costs are operation counts returned by the running functions on K4 and the held-out repair. \
 Exact Kolmogorov complexity is not claimed.";
 
@@ -184,7 +184,7 @@ fn verified_lean(lean_src: Option<&Path>, lean_log: Option<&str>) -> usize {
         return 0;
     };
     let failed = log.lines().any(|line| line.contains("error:"))
-        || !log.contains("V0StarSign")
+        || !log.contains("_V0Sign")
         || !log.contains("EXIT:0");
     if failed {
         return 0;
@@ -227,7 +227,7 @@ pub fn measure_report(
     };
     let lean_text = lean_log.and_then(|path| fs::read_to_string(path).ok());
     let lean = verified_lean(
-        Some(&package_root.join("lean").join("V0StarSign.lean")),
+        Some(&package_root.join("lean").join("_V0Sign.lean")),
         lean_text.as_deref(),
     );
     let cut = symmetry_cut(&complete_k4());

@@ -1,7 +1,7 @@
 /-!
-V0StarSign: a triangle gauge preserves the GF(2) cycle sum.
+_V0Sign: a triangle gauge preserves the GF(2) cycle sum.
 A vanished sign class is not the claim that the cycle rank is zero.
-Checked as the file `V0StarSign`. No Mathlib.
+Checked as the file `_V0Sign`. No Mathlib.
 -/
 
 def bxor (a b : Bool) : Bool := a != b

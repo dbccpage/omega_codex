@@ -1,6 +1,6 @@
 # opposer of the researcher
 
-Spawned subagent `01a2778e-e789-7ca3-87c6-65740c07f37c` (`math-proof-worker`) on the current crate. Exit 0. It read `src/signed.rs`, `src/experiments.rs`, `tests/v0star_contract.rs`, and `observe/observe_signed_graph.py`. No vote.
+Spawned subagent `01a2778e-e789-7ca3-87c6-65740c07f37c` (`math-proof-worker`) on the current crate. Exit 0. It read `src/signed.rs`, `src/experiments.rs`, `tests/_v0_contract.rs`, and `observe/observe_signed_graph.py`. No vote.
 
 1. **Keep.** `heal_once` returns `Ok` only when an unprotected flip drops the floor and leaves the protected sign and `h1_dimension` unchanged. `IncreasesPhi` is the unprotected-increase arm. The empty search is `BadGraph("no move lowers the floor")`. Test: `obstruction_changes_and_distinction_holds`.
 2. **Keep.** An isolated vertex is a counterexample to "every gauge is a separation." `gauge_vertex` flips nothing, `epsilon` is 0, and `Separation::label` refuses.
