@@ -16,7 +16,7 @@ direction as a staged review package — **not** integrated into
   carrier, IsApart three-field independence countermodels (ANA-110 residue).
   Intended eventual home: `fm/lean/Aleph/Discovery/CodaPrimitiveAxiomatics.lean`.
 - `checks/diagonal_flip_control.py` — exact exhaustive control
-  (19,683 families, positive detection).
+  (20,294 families across five sizes (19,683 in the largest case), positive detection).
 - `notes/` — slice evidence: A_inventory (Aleph/Math census, duplicate
   owners), B_lean_residue, C_coda_owners (ANA-110 owner map).
 
@@ -44,3 +44,6 @@ ledger-first and sequentially; atomize ANA-668/666 open claims and
 owner-diff each; update ANA-110 in place preserving provenance/credits;
 recompile the staged Lean on the exact tree; then land slices per the
 roadmap in `PullInReview20261215.md`.
+
+## Review clarification
+The staged files are not a Lake target here; direct Lean invocation may be possible with the exact dependency closure on `LEAN_PATH`. No exact-tree replay is asserted. The fixed-point-free endomap need not be bijective (the `Fin` example is not for c > 2). Sharpness concerns the general implication, not necessity for every particular family. The older local Math inventory is not a verified subset of main by blob identity. The revised Python controls exercise the shared diagonal function in the identity and empty cases; the historical compile claims are unchanged, and the revised script has not been replayed. No owner migration or paper status promotion follows.
