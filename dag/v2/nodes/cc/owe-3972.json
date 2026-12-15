@@ -3,7 +3,7 @@
     {
       "content_sha256": "de24d2ad24dc4e0c645aa4081a9f3926e923d9237b6c0e1dce34d39ac9dce348",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/foundation_notes/genesis_discussion.md",
+      "path": "dag/derivations/01_pregenesis/foundation_notes_genesis_discussion.md",
       "role": "document_reference"
     },
     {

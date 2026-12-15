@@ -3,7 +3,7 @@
     {
       "content_sha256": "930d3a0f4f24f8be93efa1be8f79fb23dc48f4b2076295bb7e8adb40c8a89875",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.answer.md",
+      "path": "dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-wave1-sol-design.answer.md",
       "role": "document_reference"
     }
   ],

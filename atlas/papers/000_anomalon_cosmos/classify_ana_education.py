@@ -57,7 +57,7 @@ def inventory(root: Path) -> list[tuple[str, str]]:
 
 def main() -> int:
     root = repo_root(Path(__file__).resolve())
-    if classify("education/lean4/ListedHistorySummary.lean", hinted="canonical adapter") != "historical implementation":
+    if classify("ANA-000-PREGEN/lean4/ListedHistorySummary.lean", hinted="canonical adapter") != "historical implementation":
         raise SystemExit("hint overrode the path class")
     rows = inventory(root)
     out = root / OUT

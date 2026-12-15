@@ -3,7 +3,7 @@
     {
       "content_sha256": "41448f9e54d748c1e127b4c343df612fb7fc28fb4bf309988c775b2791ff825a",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/prompt_development_chat.md",
+      "path": "dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_prompt_development_chat.md",
       "role": "document_reference"
     },
     {

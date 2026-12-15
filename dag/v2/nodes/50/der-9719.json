@@ -49,7 +49,7 @@
     {
       "content_sha256": "45517b044bb6ae845ecac3b2ef3c5484dc569d05fa1cb51cd22c97ee42cec3a2",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/involution_primitive/README.md",
+      "path": "dag/derivations/01_pregenesis/involution_primitive_README.md",
       "role": "document_reference"
     }
   ],

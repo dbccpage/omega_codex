@@ -79,7 +79,7 @@
     {
       "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "path": "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
       "role": "document_reference"
     }
   ],

@@ -2,6 +2,8 @@
 
 > **Custody & Authority (`AuthorityEffect: None`):** These four files are verbatim Markdown transcripts of generated two-host audio discussions (`uploaded_media_*.m4a`, omitted from Git as binary media blobs) uploaded during this session. Spoken phrasing inside `## Verbatim Transcript` is preserved faithfully as heard; the transcripts carry no operational authority and do not supersede repository code, Lean 4 formalizations, or DAG claims.
 
+The mathematical content of these four tracks is condensed, as reported speech and not as a proof, in [§5 of the composed sources note](../../docs/pre_genesis_sources_and_listed_history.md). These verbatim files remain the custody record.
+
 ---
 
 ## 1. Track Index

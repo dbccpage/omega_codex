@@ -3,7 +3,7 @@
     {
       "content_sha256": "857bac9b52cd655ff617823a7a6beb96a27bd3d22377b3741d80619fa523c218",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_fields.md",
       "role": "document_reference"
     }
   ],

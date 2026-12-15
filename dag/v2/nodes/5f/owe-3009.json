@@ -3,7 +3,7 @@
     {
       "content_sha256": "a85df05cee6f91e3a7dd9f17f1b8e892c735039141703eaa298b24a238094da5",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_unrecognised_forcing.md",
       "role": "document_reference"
     },
     {

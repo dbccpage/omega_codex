@@ -63,7 +63,7 @@ the repository; see the pull request that made this change for the list.
 | [`../grammar/`](../grammar/README.md) | `pre_genesis.ebnf`: a notation for the inscriptions that occurred, with conformance cases. |
 | [`../rewriting/rewriting_strategies_pregen_wire.md`](../rewriting/rewriting_strategies_pregen_wire.md) | Pre-Genesis wire rewriting specification and strategies (`PG1`–`PG8`). |
 | [`code/`](code/) | `check_pre_genesis.py` and its tests. |
-| [`lean4/`](lean4/ListedHistorySummary.lean) | Choice-free listed-history reconstruction in Lean 4. |
+| [`../lean4/ListedHistorySummary.lean`](../lean4/ListedHistorySummary.lean) | Choice-free listed-history reconstruction in Lean 4, in the package beside `PreGenesisOwe05Bridge.lean`. |
 
 Naming convention shared with the sibling strands: a strand directory is
 `NNN_<snake_case_slug>`; its grammar is `grammar/<slug>.ebnf` beside

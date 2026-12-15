@@ -6103,10 +6103,10 @@
     },
     {
       "artifact_index": 2,
-      "current_path": "dag/derivations/01_pregenesis/owe_05/der_9143_first_things.md",
+      "current_path": "dag/derivations/01_pregenesis/owe_05_der_9143_first_things.md",
       "current_sha256": "14d028169d28947797a4eaec4fa96053cd65d89745bd78c544f778a1d7a140a2",
       "hash_field": "content_sha256",
-      "hash_path": "dag/derivations/01_pregenesis/owe_05/der_9143_first_things.md",
+      "hash_path": "dag/derivations/01_pregenesis/owe_05_der_9143_first_things.md",
       "kind": "local_disk",
       "node_id": "DER-9143",
       "previous_path": "dag/derivations/01_pregenesis/owe_05/der_9143_first_things.md",

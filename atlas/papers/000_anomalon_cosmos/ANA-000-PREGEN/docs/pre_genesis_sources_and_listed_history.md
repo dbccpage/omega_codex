@@ -3,7 +3,7 @@
 <!-- markdownlint-configure-file { "MD013": false } -->
 
 **AuthorityEffect:** None.  
-**Scope:** Composed archival reference integrating [`../education/sources/README.md`](../education/sources/README.md), [`../education/sources/design_derivation_v0.md`](../education/sources/design_derivation_v0.md), [`../education/sources/analysis_derivation_v1.md`](../education/sources/analysis_derivation_v1.md), and the constructive listed-history note previously at `education/docs/listed_history_summary_note.md`, aligned with [`../paper.md`](../paper.md), [`../education/03_results_and_arguments.md`](../education/03_results_and_arguments.md), [`../grammar/README.md`](../grammar/README.md), and [`../rewriting/rewriting_strategies_pregen_wire.md`](../rewriting/rewriting_strategies_pregen_wire.md).
+**Scope:** Composed archival reference integrating [`../education/sources/README.md`](../education/sources/README.md), [`../education/sources/design_derivation_v0.md`](../education/sources/design_derivation_v0.md), [`../education/sources/analysis_derivation_v1.md`](../education/sources/analysis_derivation_v1.md), and the constructive listed-history note previously at `education/docs/listed_history_summary_note.md`, aligned with [`../paper.md`](../paper.md), [`../education/03_results_and_arguments.md`](../education/03_results_and_arguments.md), [`../grammar/README.md`](../grammar/README.md), and [`../rewriting/rewriting_strategies_pregen_wire.md`](../rewriting/rewriting_strategies_pregen_wire.md). Section 5 condenses the four external audio discussions indexed at [`../education/audio_transcripts/README.md`](../education/audio_transcripts/README.md); the verbatim transcripts stay the custody record.
 
 ---
 
@@ -250,7 +250,7 @@ This section integrates the technical note originally written at `education/docs
 
 In the `pregenesis_to_minimal_symbol_systems` deposit, `lean4/Paper.lean` (lines 7–24) mechanizes `history_report_criterion`: an answer $\sigma : H \to S$ factors through a report $\pi : H \to V$ on the report image exactly when $\sigma$ is constant on the fibers of $\pi$. That deposit's reverse direction opens `classical` and builds the factor using `Classical.choose`. `paper.md` (lines 186–188) notes that the finite listed-history reconstruction lived only in Python and Rust companions, while [`../education/03_results_and_arguments.md`](../education/03_results_and_arguments.md) (lines 115–122) states the listed version in prose.
 
-[`../education/lean4/ListedHistorySummary.lean`](../education/lean4/ListedHistorySummary.lean) mechanizes that listed-history construction in core Lean 4 (zero imports, zero Mathlib) inside namespace `PreMssnListed`. Given `hs : List H`, `report : H -> V`, `answer : H -> S`, and `[DecidableEq V]`:
+[`../lean4/ListedHistorySummary.lean`](../lean4/ListedHistorySummary.lean) mechanizes that listed-history construction in core Lean 4 (zero imports, zero Mathlib) inside namespace `PreMssnListed`. Given `hs : List H`, `report : H -> V`, `answer : H -> S`, and `[DecidableEq V]`:
 
 ```lean
 def recon [DecidableEq V] (hs : List H) (report : H → V) (answer : H → S)
@@ -285,21 +285,148 @@ def recon [DecidableEq V] (hs : List H) (report : H → V) (answer : H → S)
 
 ### 4.4 Lean Verification Receipts and Claim-Hygiene Compaction Envelope
 
-Verification originally ran in `pregenesis_empty_mark/lean4` covering [`ListedHistorySummary.lean`](../education/lean4/ListedHistorySummary.lean), all `example` checks, and all 8 kernel dependency declarations, and was re-executed inside `education/lean4/` under the pinned [`lean-toolchain`](../education/lean4/lean-toolchain) (`leanprover/lean4:v4.35.0`):
+Verification originally ran in `pregenesis_empty_mark/lean4` covering `ListedHistorySummary.lean`, all `example` checks, and all 8 kernel dependency declarations, and was re-executed inside `education/lean4/` while that package pinned `leanprover/lean4:v4.35.0`. The module now lives at [`../lean4/ListedHistorySummary.lean`](../lean4/ListedHistorySummary.lean), a second library root of the destination package, whose pin is `leanprover/lean4:v4.33.0` ([`../lean4/lean-toolchain`](../lean4/lean-toolchain)). The first 4.33.0 row below is the historical receipt already recorded for this file. The last row is a post-move elaboration on the destination pin. This note does not claim a fresh `v4.35.0` check after the move.
 
 | Command | Toolchain | Exit | Notes |
 | --- | --- | ---: | --- |
 | `lean ListedHistorySummary.lean` | Lean 4.33.0 (`d8b18978322de05a8f3dba51ef03cf5461676c17`) | 0 | Historical note receipt: single-file elaboration and checks. |
 | `lean ListedHistorySummary.lean` | Lean 4.34.0 (`293d5d0c0c3f3dded4688b3ccd6a33939ac5102b`) | 0 | Historical note receipt: identical empty dependency output. |
 | `lake build` (3-file scratch copy) | Lake of Lean 4.33.0 | 0 | Historical note receipt: `Build completed successfully (3 jobs)`. |
-| `lean ListedHistorySummary.lean` | `leanprover/lean4:v4.35.0` (pinned in `education/lean4/lean-toolchain`) | 0 | Local checkout verification: empty dependency sets across all 8 declarations. |
+| `lean ListedHistorySummary.lean` | `leanprover/lean4:v4.35.0` (then pinned in `education/lean4/lean-toolchain`) | 0 | Historical education-package receipt from before the move. Not re-run on the destination package. |
+| `lake env lean -DwarningAsError=true ListedHistorySummary.lean`; `lake build ListedHistorySummary` | `leanprover/lean4:v4.33.0` (`d8b18978322de05a8f3dba51ef03cf5461676c17`), destination package | 0 | Post-move. The same 8 declarations report an empty axiom set. `lake build` printed `Build completed successfully (3 jobs)`. |
 
-Lean's kernel dependency check reported an **empty dependency set** (zero extra Lean kernel assumptions and zero classical choice) on all three toolchains (`4.33.0`, `4.34.0`, and pinned `v4.35.0`) for all 8 declarations: `recon_of_fiberConstant`, `fiberConstant_of_recon`, `listed_history_report_criterion`, `recon_eq_none_iff`, `recon_eq_none_of_off_image`, `off_image_of_recon_eq_none`, `recon_unique`, and `listed_factor_exists`.
+Lean's kernel dependency check reported an **empty dependency set** (zero extra Lean kernel assumptions and zero classical choice) on all three toolchains (`4.33.0`, `4.34.0`, and the pre-move education-package pin `v4.35.0`) for all 8 declarations: `recon_of_fiberConstant`, `fiberConstant_of_recon`, `listed_history_report_criterion`, `recon_eq_none_iff`, `recon_eq_none_of_off_image`, `off_image_of_recon_eq_none`, `recon_unique`, and `listed_factor_exists`.
 
 **Compaction envelope:**
 
-1. **Supports:** The listed-history criterion as an `↔`, off-image refusal as `none` in both directions, uniqueness on the listed image, and a choice-free factor for complete listings, with an empty Lean kernel dependency set across all 8 declarations on Lean 4.33.0, 4.34.0, and pinned `v4.35.0`.
+1. **Supports:** The listed-history criterion as an `↔`, off-image refusal as `none` in both directions, uniqueness on the listed image, and a choice-free factor for complete listings, with an empty Lean kernel dependency set across all 8 declarations on Lean 4.33.0, 4.34.0, and the former education-package pin `v4.35.0`. The `v4.35.0` receipt predates the move into `lean4/`. The destination pin is `v4.33.0`.
 2. **Does not support:** Any claim about unlisted or infinite `H`, agreement with Python/Rust companions, any richer refusal policy, or any alteration to the sealed deposit (whose classical theorem stands unchanged).
 3. **Narrowest defensible claim:** On a listed population with decidable report equality, first-match reconstruction returns every listed answer if and only if the answer is constant on the listed fibers, without classical choice.
-4. **Next test needed:** Decide whether a sealed deposit repin is desired to cite `ListedHistorySummary.lean` (re-verifying `lean ListedHistorySummary.lean` inside `education/lean4/` whenever the pinned `lean-toolchain` changes).
+4. **Next test needed:** Decide whether a sealed deposit repin is desired to cite `ListedHistorySummary.lean`, and re-verify `lean ListedHistorySummary.lean` in `lean4/` when that package's `lean-toolchain` changes. The former education-package pin was `leanprover/lean4:v4.35.0`; the destination pin is `leanprover/lean4:v4.33.0`.
 5. **Provenance:** Originally committed on branch `claude/pregenesis-constructive-summary-bff2sh` from `8ac5da188` (`pregenesis_empty_mark/lean4/*`, `pregenesis_empty_mark/docs/listed_history_summary_note.md`, and the appended pointer in `03_results_and_arguments.md`), and integrated here into `ANA-000-PREGEN/docs/`.
+
+---
+
+## 5. Condensed Record of the Four External Audio Discussions
+
+**AuthorityEffect:** None. What follows is reported speech. It is not a proof, it does not re-check a spoken attribution to Lean or to Python, and it does not promote a spoken label to a repository declaration.
+
+The custody record is the four transcripts under [`../education/audio_transcripts/`](../education/audio_transcripts/README.md).
+
+### 5.1 Custody, Recount, and Reading Rule
+
+A whitespace recount of each `## Verbatim Transcript` matches the transcript README: `739` turns and `14,505` spoken words. The four header durations sum to `5035.271` s, which that README prints as `5,035.27` s. Nothing recounted here disagrees with the README.
+
+| Track | Transcript | Source file | Duration | SHA-256 (12 chars) | Turns | Spoken words |
+| --- | --- | --- | --- | --- | --- | --- |
+| **01** | [`01_19l57g1_structure_from_obstruction.md`](../education/audio_transcripts/01_19l57g1_structure_from_obstruction.md) | `uploaded_media_1796526838476.m4a` | `20:15` (`1215.286` s) | `b95aa690e1bf` | `181` | `3,663` |
+| **02** | [`02_greenfield_derivation_emergence_vs_metatheory_cost.md`](../education/audio_transcripts/02_greenfield_derivation_emergence_vs_metatheory_cost.md) | `uploaded_media_1796526884765.m4a` | `23:38` (`1417.532` s) | `f3cf88e618bd` | `155` | `3,770` |
+| **03** | [`03_primitive_difference_irreflexivity_and_choice_cost.md`](../education/audio_transcripts/03_primitive_difference_irreflexivity_and_choice_cost.md) | `uploaded_media_1796526924624.m4a` | `19:37` (`1176.927` s) | `8de14d9464c6` | `186` | `3,418` |
+| **04** | [`04_containerless_greenfield_derivation_primitive_difference.md`](../education/audio_transcripts/04_containerless_greenfield_derivation_primitive_difference.md) | `uploaded_media_1796526951031.m4a` | `20:26` (`1225.526` s) | `570ffee523c1` | `217` | `3,654` |
+
+Reading rule:
+
+- Each track is told separately. Comparison waits until §5.6.
+- Spoken names (`supply_no_op`, `self_diff_consistent`, `no_witness_on_subsingleton`, `absolute_no_outside_unformulable`, "spline arc theorem", "unit bare", "bool empty", "symmetric no-equivariant classifier", `W`, `A1`, `A3`, `PDA`) are transcript-reported labels. They are not looked up here.
+- On track 02 the host labels do not hold a stable side. The account follows the position.
+
+### 5.2 Track 01 — Structure from an External Obstruction
+
+Challenge Zero is one opaque `<>`, with no space, time, or grid. The hosts say the object language has that inscription and no inside, outside, pair, string, or boundary, and that the Lean text shows zero object-language transitions. They call the state inertia: there is no vocabulary in which a change could be stated.
+
+An external caller, also called the metatheory, then supplies `<A>` and `<AB>`. Outside, the glyphs differ. Inside, with no admitted instances or rules, the hosts call the pair observationally collapsed: no internal test returns different answers. They say there is no endogenous demand generator. The obstruction starts when the caller mandates internal separation.
+
+They set the minimum corrective augmentation at two items. One item either fails to attach, because no form exists yet, or applies equally to both inscriptions and leaves the collapse. The two items are a new property, and an assignment of that property to one inscription rather than the other.
+
+They separate two budgets, and they say the budget changes which response counts as minimal.
+
+- $\mu_1$ counts items. The minimum, they say, is not unique. They name an infinite family of ties, and three members that each cost two items: a unary mark, a binary link, and a self-loop.
+- $\mu_2$ adds the sum of the arities of the new forms. Arity is spoken as the number of slots a rule takes. They say the minimum is then unique up to isomorphism, and that the chosen object is one unary mark: yes on `A`, no on `AB`.
+
+The two-rule answers an active blind pair by new structure, spoken as a fresh observation column. Before any filling, the scaling they tell is a path. Round zero is one dot. Each later round adds one occurrence and one separating edge.
+
+The ladder invariant names one obstruction at every dimension, a complete unfilled boundary. The narration answers two endpoints with a one-cell, an empty triangle with a two-cell, and a hollow tetrahedron of four faces with a three-cell. They call the filled result a $K_4$ demonstration complex: four nodes, every connection and every filling. They then withdraw that necessity. Filling is admitted, not forced. The cell enters only by declaration. A witness binary relation is a directed-graph presentation, an identity rather than a force, and the boundary convention carries declared content. They say the Lean text includes a non-forcing countermodel: the boundary does not fill itself.
+
+Pair-separation closure reopens any collapsed pair inside what was just admitted. For finite $N$ they say the run stops within $N(N-1)/2$ rounds, which they identify with the number of unordered pairs. With no external prompt, a collapsed pair is not an obstruction, and the system is quiescent. They report guards at `1,200` and `3,000` nodes, and closed baselines, with no new supply, stopping in one to three rounds.
+
+Past that fixed point they speak only an external continuation policy: a fresh opaque token restarts the two-rule. They say the runs requested up to `15` transition steps and, under continued undefined tokens, built quotient trees. Behavior past the exported tests is, they say, unresolved.
+
+### 5.3 Track 02 — Self-Assembly against a Metatheoretic Cost Account
+
+Track 02 debates the Greenfield Derivation, said to have been exercised in Lean 4 and Python. One position: a challenged inert seed assembles structure. The other: every structure is supplied from outside and has a price. Host B opens on the first and Host A on the second. After the standard-metric exchange, just past eight minutes, the labels mix, including a turn near eighteen minutes that both describes automatic building and says nothing higher is forced. This account follows the positions.
+
+The cost position starts from inertia. Nothing follows from the inscription alone, and no endogenous demand generator was derived. One label calls this a theorem of inertia and adds the spoken name "spline arc theorem." That name is not matched here to a repository declaration. Even under a challenge, they say, an external continuation policy has to be declared. Without a demand to separate, the seed stays blind.
+
+Assembly grants that inertia, then states Challenge 3: two inscriptions must be separable. The two-rule is a choice at a wall: repair it with structure already on this level, or open a new dimension if that repair is not available. They say this yields observation columns, vertices, edges, a $K_4$ demonstration complex, and an alternating face count they call the Euler characteristic. The count they speak is four vertices minus two edges plus two faces equals one solid cell. This note does not repair that arithmetic or adopt it under that name. An unfilled parallel boundary, they say, recurs by dimension, the two-rule fills it, the run reaches `15` requested steps, and quiescence returns.
+
+On budgets, the cost side says the standard metric, a raw count of changes, leaves a countably infinite tie: a high-dimensional bridge and a line can each count as one move. $\mu_2$, which penalizes arity, is a further declaration, and only after it is imposed do they call the minimum corrective augmentation unique. That is spent currency, not a path the seed already held. Assembly calls the same budget a least-action constraint a physical setting would already carry. Cost answers that the budget was still written in from outside.
+
+Assembly separates a deterministic driver, which supplies the raw graph, from an internal obstruction, which supplies the observation structure. Cost says the obstruction exists only because pair-separation was declared from outside. On stopping, they are closer. Both give a bound of $n(n-1)/2$ rounds for a finite set, and both say that ending fresh supply halts the run. Assembly calls that a finished finite task. Cost calls it the lack of any next step in the seed, and says the halted system does not formulate an outside of its outermost boundary.
+
+Assembly also speaks a post-hoc table: the face count above, and a simplicial boundary of a boundary equal to zero, called the "$d_2$ zero" rule by one label. Cost calls the table a backward projection and cites a line to the effect that identity claims follow laws the text records, not resemblance. The checker, they say, refused phase-fiber interference, an LGGR holonomy curvature obstruction, and a CPTP trace-norm defect, because the described system has free integers and discrete graphs, not density operators, quantum channels, or continuous physics. Geometry gets the same answer. Either boundary orientation still yields a vanishing boundary, but both orientations and the integer coefficients were declared from outside.
+
+By the late stretch both labels say nothing higher is forced, the grown state has no two-cell data, and triangles and tetrahedra entered only by declaration. Assembly still treats the declared rule as one shape at every dimension, the shape of the two-rule. Cost says that shape lives in the metatheory: alone the seed yields nothing; without a budget it selects no path; with a budget and no new data it builds a finite graph and stops.
+
+No winner is named. The shared closing bill is short. A persistent carrier costs a declared state shape. A single-valued forward step costs an invariance principle. The seed-crystal question that ends the track is the question that opened it.
+
+### 5.4 Track 03 — Irreflexivity, the Effectual Outside, and Choice Cost
+
+Challenge Zero is inertia again. The hosts say nothing follows from `<>`, and that inside, outside, order, and string are not inherited. Challenge One supplies `<a>`. Ordinary habit reads a state change. They say the Lean text does not, and they name the finding `supply_no_op`. Supply is not difference. Bare supply does not change the admitted state. A symbol in hand is not yet an internal distinction.
+
+They report nine candidate readings of primitive difference, tested against a 72-cell matrix, in search of the weakest object that would place two endpoints on the carrier. Candidate `W` is a bare witnessed pair: an assertion that `A` differs from `B`, and no further law. They say the checker rejected it. The countermodel they name, `self_diff_consistent`, is a one-point carrier. The bare rule can apply to that same point, so `A` and `B` can be two names for one coordinate in a self-difference. Assertion alone does not put two points on the carrier.
+
+The law they say earns the hop is irreflexivity, packaged as `PDA`: a witnessed difference plus a ban on a point differing from itself. The one-point reading is then blocked. They name `no_witness_on_subsingleton`. A subsingleton, in their gloss, has at most one element and cannot hold the witness, so what remains is a two-element carrier. This is not track 01's unary column. Track 03 never mentions $\mu_1$, $\mu_2$, or a two-item property.
+
+They say the metatheory began strictly outside: Python, the checker, and the typist. They then report an effectual outside dichotomy. The sentence they keep is that whatever changes an operational result already differs inside the represented support, and that what changes no result has no authority in the kernel. A referee's whistle, in their image, enters the box score: outsideness "has entered the books." "Metatheoretic" here means foundational, not external. They name `absolute_no_outside_unformulable` for the further claim that the absolute form of "no outside exists" is not formulable. "Outside" is an inherited name, an internal face of an attempted closure. Reported, not adopted.
+
+The ladder on this track is not the triangle and tetrahedron of track 01, and the non-forcing caveat is not repeated. An unfilled parallel boundary does the work. Two points give an edge. Four edges, pictured as a square, are unfilled, and the hosts say the next step is a two-dimensional face. Faces of a hollow cube yield, on their telling, a solid cell. They present the climb as the step the obstruction leaves. Section 5.6 keeps the conflict with tracks 01 and 02.
+
+Time, they say, does not fall out of those steps. None of three requirements is derived: a persistent carrier, a single-valued next function, and an order of before and after. They title the gap "determinism against invariance." A successive direction has to be chosen where the static figure selects none. Conjecture F1, choice-cost conservation, asks for one external act, a choice, per broken symmetry generator on the way to an oriented difference. The closing minute speaks as if that conjecture had settled the cost. This note keeps the conjecture. The cosmological question after it is only a question.
+
+### 5.5 Track 04 — Containerless Difference, Observation, and Boundary Address
+
+Track 04 names project `19L57G1` (`ream`) and calls the exercise containerless. The metatheory has presentation tokens, event sequences, arithmetic, and order. The object language has only what a rule admits. The first inscription is one opaque datum. Host A calls the glyph an empty diamond. Host B says even "empty" is too much, because the object language cannot see an inside, an outside, a direction, emptiness, containment, or a boundary.
+
+Challenge 1 supplies a second glyph, the first mark plus a vertical line. The metatheory sees the new glyph and a count of two. The object language, they say, still has no glyph identity, order, or string equality. Instead of a spatial container they offer a side-free carrier: separation is paid by admission order, the sequence of supply, with no left and no right. They leave open whether that order is itself a container. The admitted primitive, they say, bought no separation that admission order could not already buy at the same price.
+
+Nine candidate readings are mentioned again. This track does not give the 72-cell count. Two candidates are developed.
+
+- `A1` is bare assertion: one pair and no axioms. The unit bare countermodel is a one-point carrier. They say the assertion stays consistent with what they call metatheoretic identity. With no ban on reflexivity, the endpoints coincide. Two labels on one point are not two points.
+- `A3` is metatheoretic inequality: a difference the outside already has. The bool empty countermodel has two points distinct outside, an empty internal relation, and an object language that still does not see the difference.
+
+They say a working separation needs the assertion and a protected law together. The law is irreflexivity. Past the one-point loop, they add a collapse collision. A pushforward is a mapping that tries to send both identities to one output. Under bare assertion the mapping succeeds, two histories become one state, and the separation is lost. Under irreflexivity the merge is refused. Separation, on this telling, is that refusal. It is not a distance.
+
+Only this track then separates orientation from that refusal. Points called false and true support `D2`, an edge from false to true, and `S2`, the symmetric two-way link. At a collapse, they say, the two fail alike, so orientation is invisible to the merge. At assertion, orientation is real: an automorphism can swap the ends of `S2` and leave it unchanged, while the same swap does not preserve `D2`. They say that symmetry admits no definable observer. Anchoring one end, so as to face the other, breaks the swap. They name "symmetric no-equivariant classifier" and call the observer an orientation-breaking choice. A quantum-measurement comparison follows; it is theirs. This track does not repeat track 02's list of refused physical readings.
+
+They also say the generating prompt forbade naming known theories, physics frameworks, or topological concepts, and that comparisons were fenced afterward in a file they call `bridge provenance.md`. From that story they say that symmetry breaking and an oriented arrow are what the weakest finite attempt to state difference comes to. The prompt is not in the transcript. The moral is speech, and §5.7 does not carry it.
+
+The last block is boundary vocabulary, not cell filling. A discarding policy does not see a nested hole. A recording policy, two further capabilities, is what they call the cost of treating the hole as a second boundary. "Within," at depth two, is not a smaller box. It is an address: sides crossed, outermost first. The outside of the outermost boundary, as they read the finding, requires the admitted boundary to be formulated, and therefore is not formulated. Inward counts are available. What lies past the first premise is not. The guess that space and time are one engine's admitted policy stays a guess.
+
+### 5.6 Cross-Track Agreements, Divergences, and Stops
+
+**Agreements.** Each track starts from an opaque inscription the metatheory can see and the object language cannot, until a rule admits it. Tracks 01–03 say nothing follows from the inscription alone; 01 and 02 add that no endogenous demand is derived. Supply is not separation: observational collapse (01), `supply_no_op` (03), an unseen second glyph (04). Tracks 03 and 04 block lawless difference on a one-point carrier and name irreflexivity as the block. Tracks 01 and 02 call an item count non-selective and $\mu_2$, which charges arity, selective. They share the bound $N(N-1)/2$, quiescence without new supply, external continuation as the restart, and the claim that a boundary is not the filling cell. Tracks 02 and 04 leave the outside of the outermost boundary unformulated. Track 03's neighbor label is `absolute_no_outside_unformulable`: a rule that changes a result has, as spoken, already entered the represented support. Succession is declared on 02 and 03. Track 03 lists carrier, single-valued next, and before/after. Track 02 prices the first two and does not name the third.
+
+**Divergences.** The minima differ. Track 01's two items are a property plus an assignment, and its selective $\mu_2$ object is a unary mark. Tracks 03 and 04 never tell that story. Their minimum is a non-reflexive witness, with `no_witness_on_subsingleton` named only on track 03. Track 02's assembly side says the seed adopts an irreflexive relation and also speaks a $K_4$ and observation columns. No track identifies the column, the edge, and the irreflexive pair.
+
+The non-unique ties differ too. Track 01's $\mu_1$ examples are three shapes at cost two: unary mark, binary link, self-loop. Track 02's standard metric is a countably infinite tie of changes, a high-dimensional bridge and a line each counting as one move.
+
+The ladder is not one claim. Track 01 fills an empty triangle and a hollow tetrahedron, calls that a $K_4$ demonstration complex, and then reports a non-forcing countermodel. Track 02 narrates the same climb, the `15` steps, and the face count, then says the grown state has no two-cell data. Track 03 uses a square and a hollow cube, omits the countermodel, and presents the next dimension as the remaining step.
+
+Challenge numbers stay as spoken. Challenge Zero on track 01 is the inert mark. Challenge One on track 03 supplies `a`. Challenge 3 on track 02 demands separability. Challenge 1 on track 04 supplies a second glyph.
+
+Orientation is three different topics. Track 04 contrasts `D2` with `S2` and treats an observer as the anchor that breaks a swap. Track 03's symmetry break is a direction of succession, under Conjecture F1. Track 02 prices a single-valued step and treats boundary orientation as declared integer coefficients. Track 01 mentions declared boundary content and no observer.
+
+Track 02 names no winner. Later labels share the non-forcing lines and the cost bill, and still split over whether those declarations are what a challenged seed shows or rules written around it. Track 04's quarantined-prompt story is not told on the other tracks. The nearest contrary speech is track 02's refused physical readings.
+
+**Stops.** No track gives a path, a commit, or a line for the text it describes, and spoken labels stay unchecked. Track 01 leaves unbounded continuation unresolved. Track 04 leaves open whether admission order is a container, and stops at an outside it says is unformulated. Track 03 does not calculate F1. Track 02 chooses no side. Closings about stars, seeds, referees, deserts, and biological containers remain questions.
+
+### 5.7 What This Condensation Does Not Support
+
+1. It does not support reading any track as a proof, a verification, a rate, or an operational authority. **AuthorityEffect** remains None. The verbatim files remain the custody record.
+2. It does not support using a spoken label as a repository declaration name: `supply_no_op`, `self_diff_consistent`, `no_witness_on_subsingleton`, `absolute_no_outside_unformulable`, "spline arc theorem", the unit-bare and bool-empty countermodels, "symmetric no-equivariant classifier", `W`, `A1`, `A3`, or `PDA`.
+3. It does not support re-running the spoken figures: $\mu_2$ selectivity, the bound $N(N-1)/2$, baselines of one to three rounds, `15` steps, or guards at `1,200` and `3,000` nodes.
+4. It does not support the claim that an unfilled boundary produces the next cell. Tracks 01 and 02 say the cell enters by declaration. Track 03 presents the next dimension as the remaining step. The conflict stays open.
+5. It does not support a winner of the track 02 debate, or a reading in which one host held one position from start to finish.
+6. It does not support track 04's story that a prompt under quarantine yielded physics, quantum measurement, topology, or cosmology. The prompt is not in the transcript. The comparisons are spoken.
+7. It does not support Conjecture F1 as an established conservation law. The track introduces it as a conjecture. The closing minute does not change that status.
+8. It does not support unbounded continuation, a result about physical time, or any change to the listed-history construction in §4.

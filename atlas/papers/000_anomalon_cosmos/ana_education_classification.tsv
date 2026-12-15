@@ -11,14 +11,11 @@ atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/audio_transcripts/04_c
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/audio_transcripts/README.md	historical implementation
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/code/check_pre_genesis.py	educational source
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/code/tests/test_pre_genesis_grammar.py	educational source
-atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/lean4/lake-manifest.json	historical implementation
-atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/lean4/lakefile.lean	historical implementation
-atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/lean4/lean-toolchain	historical implementation
-atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/lean4/ListedHistorySummary.lean	historical implementation
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/README.md	educational source
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/sources/analysis_derivation_v1.md	educational source
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/sources/design_derivation_v0.md	educational source
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/sources/README.md	educational source
+atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/lean4/ListedHistorySummary.lean	historical implementation
 atlas/papers/000_anomalon_cosmos/ANA-001-SN/education/_images/sn_00_ground.svg	educational source
 atlas/papers/000_anomalon_cosmos/ANA-001-SN/education/_images/sn_01_symbol_genesis.svg	educational source
 atlas/papers/000_anomalon_cosmos/ANA-001-SN/education/_images/sn_02_relational_pairings.svg	educational source

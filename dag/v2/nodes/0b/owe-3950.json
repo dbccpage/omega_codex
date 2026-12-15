@@ -3,7 +3,7 @@
     {
       "content_sha256": "f3ef18676c9dcf18f4138cef47398ecd9d1d8bf7727b7811d475384780e60861",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_2_mark_checks.py",
       "role": "document_reference"
     },
     {

@@ -3,7 +3,7 @@
     {
       "content_sha256": "dac9ca81e20ce1e21bd8d6274ab1b7db7e6f4a662009274c47264d8f7840ddac",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md",
+      "path": "dag/derivations/01_pregenesis/owe_05_evidence_codex_extension.md",
       "role": "document_reference"
     }
   ],

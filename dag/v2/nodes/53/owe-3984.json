@@ -3,7 +3,7 @@
     {
       "content_sha256": "28ea5159b5c52ed5bff2777bb109e53b689dce79ff70151d68d539f141966d35",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md",
+      "path": "dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-wave1-sol-adversary.answer.md",
       "role": "document_reference"
     }
   ],
