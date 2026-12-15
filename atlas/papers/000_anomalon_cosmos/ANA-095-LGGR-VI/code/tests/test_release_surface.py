@@ -257,7 +257,7 @@ def test_build_recipe_uses_the_release_epoch_and_all_figures() -> None:
 def test_archive_name_is_paper_specific_and_dated() -> None:
     archive = _load(PAPER_ROOT / "scripts" / "build_deposit_zip.py", "paper_vi_archive")
     assert archive.RELEASE_DATE == "2026-10-15"
-    assert archive.ARCHIVE_NAME == f"{PAPER_ROOT.name}_2026-10-15.zip"
+    assert archive.ARCHIVE_NAME == f"{PAPER_STEM}_2026-10-15.zip"
     assert archive.ZIP_DATE == (2026, 10, 15, 0, 0, 0)
 
 

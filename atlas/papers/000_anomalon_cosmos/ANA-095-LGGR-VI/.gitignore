@@ -1,0 +1,12 @@
+# Local build products (restored for the relocated deposit).
+.venv/
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+.lake/
+dist/
+build/
+*.zip
+*.pyc
+*.egg-info/

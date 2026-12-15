@@ -12,8 +12,8 @@
 
 This package studies a finite observation map `Q`. If two states have the same
 observation, no deterministic rule applied only to that observation can tell
-them apart. The Gram operator `Q.T @ Q` is nonzero exactly when the state has a
-component outside `ker(Q)`.
+them apart. The Gram **response** `(Q.T @ Q) @ x` is nonzero exactly when the state `x`
+is outside `ker(Q)`. The operator itself does not depend on the state.
 
 This package is the v0.1.1 preprint release. Earlier preliminary exploratory
 prototypes are excluded; they are not paper evidence. Future extensions are
@@ -71,3 +71,16 @@ descriptions; `zenodo_metadata.json.description` must equal its Primary block.
 The manuscript, documentation, notebooks, and figures are released under
 CC BY 4.0 (`LICENSE`). Python, Lean 4, and release tooling are released under
 Apache 2.0 (`LICENSE-CODE`). No DOI is claimed before a deposit is minted.
+
+## Anomalon integration note (2026-12-15)
+
+The relocated checkout restores a local ignore file and uses the stable paper
+identifier for archive names and member prefixes. Its manifests are updated
+for the repository repair; the original v0.1.1 receipt remains historical in
+Git. No new publication or Lean/PDF replay is asserted.
+
+The SVD rank and kernel helpers use a numerical cutoff, not exact rank. A
+small nonzero singular direction may be discarded; the finite-difference
+energy subtraction may also lose a nonzero response. Use the rational
+functions for exact claims. Probes at `x ± c d` with a fixed Q cannot resolve
+any original Q-fiber: equal Qx implies equal perturbed reports for the same d.
