@@ -87,3 +87,5 @@ No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. `CMP-023`, `CMP
 ## v0.13 - 2026-12-15
 
 Added [chapter 17](paper.md#17-from-report-collisions-to-universal-computation) and ledger row `CMP-G23`. The chapter connects exact recovery from a report to universal interpretation, zero-error tags, Shannon entropy and Life. The review against Wolfram's current formulations compares machines computing the same entire partial function, gives exact Rule 90 costs at neighboring generations, and tests an aggregate observable for a bounded, persistent reader. It states the terms that Wolfram's fixed-size comparisons and physical limit claims would require. The graph's 32 node obligations stay open. AuthorityEffect None.
+
+The review of PR #1425 priced the observer's forecast on a finite block as well as at the limit. Both continuations obey the same dynamics. The section now states the separate obligation for a shared physical law and checks what happens to a uniform route count when two routes are identified.
