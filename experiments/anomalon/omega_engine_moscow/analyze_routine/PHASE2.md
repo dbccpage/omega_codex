@@ -238,6 +238,18 @@ P2-E00 put `pfp/` under `anomalon_main`. The live owner is `omega_engine_pfp`. T
 
 P2-E00's `symbol_game/` children were `workflows`, `dag`, `pfp`, `operads`, `pfp_lab`, `_images`, `tests`, `pfp_core`, `pfp_data`, `lggr`, and `contracts`. Those Moscow paths are absent and are not restored. The live crate is `src/omega_engine/symbol_game`. W-028's `d_1(u_0(x)) == x` stays outside this family.
 
+## P2-E20 through P2-E23
+
+P2-E20 is the 40 tracked files under `code/rust/governance`, `code/rust/three_role_gate`, `code/rust/auth_incompleteness`, and `code/rust/po`. No caller in `woland_v013`, `src/omega_engine/woland`, or an ADMIT or PORT Moscow path was found, so there is no PORT row. The sources that speak authority say AuthorityEffect is None.
+
+P2-E21 is `code/rust/core`, 1035 files. The only Woland-named file is `contracts/enforcement_governance_woland.rs`. `Woland::enforce` returns `AuthorityViolation`. `src/omega_engine/contracts` has a separate copy and does not call this file. The row stays OUT. The other files stay OUT.
+
+P2-E22 is the remaining `code/rust` files. The table's historical count is 4,718. These rows cover the 4703 paths the census rule assigns now. `historical/` is absent. No Rust caller was found. `src/omega_engine/woland/claim_terms.rs` cites `code/rust/checks/checks_g03/src/claim_terms.rs` in a port comment. That path is not in the tree. The live file is `code/rust/checks/checks_g03/claim_terms.rs`, and its row is OUT. The citation is not a caller.
+
+P2-E23 lists three sets: the `woland_v013` source inventory and paths associated with the historically reported W-017 family probe, the admitted files without an associated behavior test in the selected records, and the four existing PORT rows. This file does not mark those tests passing. There is no P2-E24.
+
+The E20–E23 census and byte-match evidence are bound to source commit `186d52096e3dfb5383019b4554cdafd9840278f9` (recorded in `p2_e23_seam.json`); later changes to HEAD are not changes to this historical manifest. Replaying the hash checks requires that Git commit and its blobs locally available. The named source/caller spot checks in E20–E22 still examine HEAD. OUT is a conservative scope disposition, not a proof of absence of transitive callers: the executable checks inspect selected source strings and named grep targets, not an exhaustive call graph. The seam does not establish per-file behavior coverage or semantic equivalence of ports. No current system or republication certification follows.
+
 ## Rules every later epic keeps
 
 - Read only the paths on that epic's list.

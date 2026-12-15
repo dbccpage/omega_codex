@@ -283,3 +283,7 @@ w_run_allowed_archive = []
 ## P2-E16 archive absence
 
 `#1335` deleted `_archive/woland_versions`. `#1336` deleted `_archive/woland_v001_v012`. `#1337` deleted `_archive/wave0_v13`. `w-001-v012-archive.json` and `w-014-archive.json` name their respective archive destinations. `w-000-receipt.json` is a historical W-000 test/custody receipt, not a path receipt for `wave0_v13`; that deletion is identified by #1337. `experiments/anomalon/omega_engine_moscow/_archive` is absent. Nothing was restored. `w_run_certificate` stays false. This note is not a PASS.
+
+## P2-E20 through P2-E23
+
+P2-E20 through P2-E22 stay OUT: 40 authority-adjacent files, 1035 `code/rust/core` files, and 4703 remaining `code/rust` files. The only Woland-named core file is `enforcement_governance_woland.rs`. `Woland::enforce` returns `AuthorityViolation`. No PORT row was added. P2-E23 lists the `woland_v013` source inventory, historical W-017 associations, admitted files without an associated behavior test in the selected records, and the four existing PORT rows. The census and matching-byte claims are pinned to `186d52096e3dfb5383019b4554cdafd9840278f9`; the separate named source/caller checks examine HEAD. OUT is a scope decision, not a transitive dependency proof, and inventory membership is not behavior coverage. `w_run_certificate` stays false. This note is not a PASS.
