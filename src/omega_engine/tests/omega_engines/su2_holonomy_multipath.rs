@@ -10,7 +10,7 @@ type BigRationalRatioWitness_3f9e7ff7 = (i128, i128);
 use wdp::ddc::agent_contract::sha256_bytes;
 use wdp::ddc::degree_tower::simplex_boundary_segment;
 use engine::multipath_iterator::*;
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::Serialize;
 
 /// Quaternion representation of SU(2) elements: q = w + x*i + y*j + z*k

@@ -3,7 +3,7 @@ pub fn metamorphic_search() {}
 pub struct MetamorphicGenerator;
 
 use crate::beam::OmegaRawCandidate;
-use type::candidate::CandidateGenerator;
+use r#type::candidate::CandidateGenerator;
 
 impl CandidateGenerator<OmegaRawCandidate, OmegaRawCandidate> for MetamorphicGenerator {
     fn generate(&self, _state: &OmegaRawCandidate) -> Vec<OmegaRawCandidate> {

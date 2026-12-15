@@ -25,7 +25,7 @@
 //! No lower bound on cost is stated, and nothing is stated for `k` growing with the
 //! number of variables. AuthorityEffect: None.
 
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use std::collections::BTreeSet;
 
 /// Vectors and forms are `u64` masks, so the carrier has at most 64 variables.

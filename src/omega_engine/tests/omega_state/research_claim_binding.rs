@@ -6,7 +6,7 @@ use state::{
     ClaimSourceBindingV1, ClaimSourceKindV1, ClaimWitnessPlanV1, CodaTerminal, LeanClaimWitnessV1,
     ResearchClaimBindingError, ResearchClaimBindingPacketV1, RustClaimWitnessV1,
 };
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 fn sha256(seed: usize) -> String {
     format!("{seed:064x}")

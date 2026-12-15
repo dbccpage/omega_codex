@@ -24,7 +24,7 @@
 //!
 //! ```compile_fail
 //! use crate::coda::q::{QPacket, SpectralMembrane};
-//! use type::{
+//! use r#type::{
 //!     PositiveRational, RefinementLevel, RefinementRelation, RefinementTower, ShadowFamily,
 //!     ShadowKind,
 //! };
@@ -71,7 +71,7 @@
 //! requires_deserialize::<SpectralMembraneDecision>();
 //! ```
 
-use type::{
+use r#type::{
     AuthorityEffectLevel, ConvergenceCertificate, EvidenceCeiling, RefinementRelation,
     RefinementTower, ShadowKind, SpectralTopology, CONVERGENCE_CERTIFICATE_SCHEMA,
 };

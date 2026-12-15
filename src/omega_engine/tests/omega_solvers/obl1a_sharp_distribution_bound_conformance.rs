@@ -20,7 +20,7 @@ use solver::cert_phi1_distribution::{
     OBL1A_SHARP_LEAN_EXACT_FLOOR_THEOREM, OBL1A_SHARP_LEAN_SOURCE_SHA256,
     OBL1A_SHARP_LEAN_TRANSFER_THEOREM, OBL1A_SHARP_LEAN_ZERO_LOAD_THEOREM,
 };
-use type::authority_lattice::AuthorityEffectLevel;
+use r#type::authority_lattice::AuthorityEffectLevel;
 use sha2::{Digest, Sha256};
 
 fn r(numerator: i64, denominator: i64) -> BigRational {

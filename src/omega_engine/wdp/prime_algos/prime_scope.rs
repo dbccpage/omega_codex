@@ -111,14 +111,14 @@ impl fmt::Display for BoundCarrierManifest {
 #[derive(Debug, Clone, PartialEq, Eq, Serialize)]
 pub struct CallerAttested<T> {
     inner: T,
-    authority: type::authority::AuthorityEffect,
+    authority: r#type::authority::AuthorityEffect,
 }
 
 impl<T> CallerAttested<T> {
     pub fn new(inner: T) -> Self {
         Self {
             inner,
-            authority: type::authority::AuthorityEffect::None,
+            authority: r#type::authority::AuthorityEffect::None,
         }
     }
 
@@ -134,8 +134,8 @@ impl<T> CallerAttested<T> {
         self.inner
     }
 
-    pub fn authority(&self) -> type::authority::AuthorityEffect {
-        type::authority::AuthorityEffect::None
+    pub fn authority(&self) -> r#type::authority::AuthorityEffect {
+        r#type::authority::AuthorityEffect::None
     }
 }
 

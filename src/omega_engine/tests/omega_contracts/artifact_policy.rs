@@ -3,7 +3,7 @@ use contracts::artifact_policy::{
     ArtifactPolicyError, ArtifactPolicyV1, ArtifactRouteV1, PolicyArtifactV1, RedactionRuleV1,
     RetentionClassV1, VisibilityClassV1, ARTIFACT_POLICY_SCHEMA_V1,
 };
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 const HASH: &str = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa";
 

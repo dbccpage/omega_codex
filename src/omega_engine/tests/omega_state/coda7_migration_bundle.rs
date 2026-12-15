@@ -18,7 +18,7 @@ use state::coda7_migration_bundle::{
     S06_004_HISTORICAL_RECEIPT_PATH,
 };
 use state::coda_gtla_protocol::CodaTerminal;
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::Serialize;
 use sha2::{Digest, Sha256};
 

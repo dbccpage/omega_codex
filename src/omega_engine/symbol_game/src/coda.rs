@@ -41,7 +41,7 @@ use pipelines::coda_gtla::{evaluate_pipeline, PipelineInput};
 use policy::trichotomy::ObstructionDiagnosticClass;
 use solver::solver_cohomology_simplicial_l1::solve_l1_quotient;
 use symbol_game_runtime::framed_sha256;
-use type::{AuthorityTerminal, Outcome, RefusalSource, RoutingTerminal};
+use r#type::{AuthorityTerminal, Outcome, RefusalSource, RoutingTerminal};
 
 use crate::protocol::canonical_json;
 

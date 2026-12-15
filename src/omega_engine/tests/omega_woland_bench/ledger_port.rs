@@ -3,7 +3,7 @@ mod common;
 use common::temp_dir;
 use replay::append_log::{run_genesis_sha256, AppendLogV1};
 use symbol_game_runtime::pfp_task_turn::{PreparedTaskTurn, REPAIR_GUIDANCE_PREFIX};
-use type::ddc_op::DdcOp;
+use r#type::ddc_op::DdcOp;
 use woland_bench::ddc_rows::{verify_rows, DdcEmitter};
 use woland_bench::ledger::{BenchLedger, LedgerKind, LEDGER_DOMAIN, LEDGER_FILE};
 use woland_bench::model_port::{parse_envelope, ModelCall, ModelPort, ScriptReply, ScriptedPort};

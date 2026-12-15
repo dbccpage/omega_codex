@@ -14,7 +14,7 @@
 use engine::quantum::dda_orbit_state_solver::{
     DdaMpsState, DdaOrbitStateSolver, DdaRewriteRule,
 };
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 #[test]
 fn test_mps_product_state_and_superposition_norms() {

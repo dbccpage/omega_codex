@@ -20,7 +20,7 @@ use local_green_global_red_lggr::verified_continuation_context_v2::{
     RefusingVerifierSuite, TransportClaim, TransportVerifier, TypedRefusal, VerifierSuite,
     V2_CONTEXT_SCHEMA,
 };
-use type::{
+use r#type::{
     DetectorCapacityEvidence, DetectorCapacityResiduals, DetectorCapacityWitness,
     DetectorDeploymentDeclaration, DetectorEvaluatorDeclaration, DetectorEvaluatorRole,
     ProtectedDistinctionDeclaration, DETECTOR_CAPACITY_COMPARISON_TOLERANCE,

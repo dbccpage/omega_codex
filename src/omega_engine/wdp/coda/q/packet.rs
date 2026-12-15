@@ -1,7 +1,7 @@
 use serde::{Deserialize, Serialize};
 
 use super::errors::{QError, QPacketField};
-use type::q_continuum::{ObstructionKind, TerminalStatus};
+use r#type::q_continuum::{ObstructionKind, TerminalStatus};
 
 /// Local Q terminal request labels used for packet admission.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]

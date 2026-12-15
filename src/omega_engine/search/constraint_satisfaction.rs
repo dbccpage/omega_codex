@@ -4,7 +4,7 @@
 //! must not encode fitness, rewards, Phi, Xi, or acceptance policy.
 
 use crate::beam::OmegaRawCandidate;
-use type::candidate::CandidateGenerator;
+use r#type::candidate::CandidateGenerator;
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub enum StructuralConstraint {

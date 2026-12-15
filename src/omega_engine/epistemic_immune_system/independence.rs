@@ -2,7 +2,7 @@
 //! These immutable projections do not replace the complete Python value objects.
 use crate::{activation::DANGER_KINDS, Refusal};
 use num_bigint::{BigInt, BigUint};
-use type::python_unicode::{casefold, repr_string};
+use r#type::python_unicode::{casefold, repr_string};
 use serde::{ser::SerializeTuple, Deserialize, Deserializer, Serialize, Serializer};
 use serde_json::value::RawValue;
 use serde_json::{Number, Value};

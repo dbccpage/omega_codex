@@ -17,7 +17,7 @@ use crate::BenchError;
 use num_bigint::BigInt;
 use num_rational::BigRational;
 use symbol_game_runtime::pfp_task_turn::{PreparedTaskTurn, REPAIR_GUIDANCE_PREFIX};
-use type::ddc_op::DdcOp;
+use r#type::ddc_op::DdcOp;
 use woland::gateway::parse_reply;
 use woland::routing::RouteLeg;
 use woland::stage::exact::Rational;

@@ -11,7 +11,7 @@ use std::path::PathBuf;
 
 use num_bigint::BigInt;
 use num_rational::BigRational;
-use type::refinement_tower::{
+use r#type::refinement_tower::{
     ConvergenceCertificate, LeanAxiom, PositiveRational, RefinementLevel, RefinementRelation,
     RefinementTower, ShadowFamily, ShadowKind, TheoremReceipt, UniformD1ReceiptKind,
     D1_BOUNDS_AUDIT_SHA256, D1_BOUNDS_AUDIT_SOURCE, D1_BOUNDS_SOURCE, D1_BOUNDS_SOURCE_SHA256,
@@ -105,7 +105,7 @@ fn path_constructor_fixes_the_one_twelfth_rate_and_axiom_set() {
 /// missing files.
 #[test]
 fn current_sources_preserve_historical_d1_bodies_and_audits() {
-    use type::refinement_tower::{D1_BINDING_STATUS, D1_REPLAY_COMMAND};
+    use r#type::refinement_tower::{D1_BINDING_STATUS, D1_REPLAY_COMMAND};
 
     assert!(
         !legacy_snapshot_exists(),

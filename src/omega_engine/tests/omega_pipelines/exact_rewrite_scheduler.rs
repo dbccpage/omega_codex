@@ -16,8 +16,8 @@ use pipelines::bounded_rewrite::{
 use pipelines::loop_step::{manifest_hash, TerminalizedRow};
 use pipelines::rewrite_scheduler::{schedule_exact_rewrite, ExactRewriteError};
 use policy::trichotomy::ObstructionDiagnosticClass;
-use type::authority::{AuthorityEffect, AuthorityTerminal, DescentWitness, IsAuth};
-use type::{EvidenceCeiling, GuardEvidence};
+use r#type::authority::{AuthorityEffect, AuthorityTerminal, DescentWitness, IsAuth};
+use r#type::{EvidenceCeiling, GuardEvidence};
 use wdp::coda::coda_gtla::{evaluate_exact, validate_primitive_difference, CodaExactInput};
 
 struct ParityDifference;

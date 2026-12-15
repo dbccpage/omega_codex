@@ -32,7 +32,10 @@ fn main() {
         .nth(3)
         .expect("workspace repository root")
         .to_path_buf();
-    let corpus = repo_root.join("omega_engine_governance/contracts/contract_canonical_definitions");
+    let corpus = audit::physical_repo_path(
+        &repo_root,
+        "omega_engine_governance/contracts/contract_canonical_definitions",
+    );
 
     println!("cargo:rerun-if-changed=build.rs");
     println!("cargo:rerun-if-changed=src/audit.rs");
@@ -63,7 +66,7 @@ fn main() {
     }
 
     // EC-17: the pilot's files refuse the build; every other crate stays warning-only.
-    let pilot_spec = repo_root.join(audit::PILOT_SPEC);
+    let pilot_spec = audit::physical_repo_path(&repo_root, audit::PILOT_SPEC);
     println!("cargo:rerun-if-changed={}", pilot_spec.display());
     let spec: serde_json::Value = std::fs::read_to_string(&pilot_spec)
         .ok()
@@ -155,13 +158,15 @@ fn main() {
 }
 
 fn check_council_canon(repo_root: &Path, out_dir: &Path) {
-    let spec_path =
-        repo_root.join("omega_engine_governance/infrastructure/council/council_relations.v1.yaml");
+    let spec_path = audit::physical_repo_path(
+        repo_root,
+        "omega_engine_governance/infrastructure/council/council_relations.v1.yaml",
+    );
     let spec_text = std::fs::read_to_string(&spec_path)
         .unwrap_or_else(|e| panic!("COUNCIL_CANON_REFUSED: read {}: {e}", spec_path.display()));
     let spec: council_canon::Spec = serde_yaml::from_str(&spec_text)
         .unwrap_or_else(|e| panic!("COUNCIL_CANON_REFUSED: SPEC_INVALID: {e}"));
-    let canon_path = repo_root.join(&spec.canon);
+    let canon_path = audit::physical_repo_path(repo_root, &spec.canon);
     println!("cargo:rerun-if-changed={}", spec_path.display());
     println!("cargo:rerun-if-changed={}", canon_path.display());
     println!("cargo:rerun-if-changed=src/council_canon.rs");

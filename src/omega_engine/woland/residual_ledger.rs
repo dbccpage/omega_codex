@@ -10,7 +10,7 @@ use crate::stage::genealogy::CemeteryHeadstone;
 use crate::stage::packets::Challenge;
 use crate::stage::ports::Refusal;
 use crate::wire_json::python_ascii_json;
-use type::ddc_op::DdcOp;
+use r#type::ddc_op::DdcOp;
 use serde_json::{json, Map, Value};
 use std::collections::BTreeMap;
 

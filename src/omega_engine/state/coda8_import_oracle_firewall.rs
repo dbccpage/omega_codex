@@ -37,7 +37,7 @@ impl<T, E: std::fmt::Debug> CheckedInvariantExt_10b349f3<T> for std::result::Res
 use std::collections::{BTreeMap, BTreeSet};
 
 use wdp::ddc::dda_alphabet::{DdaOp, DdaStep, DdaTrace, TraceTerminal};
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::de::DeserializeOwned;
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};

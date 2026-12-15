@@ -6,8 +6,8 @@
 use crate::measurement_kernel::{
     MeasurementMethod, MeasurementValue, RangeBehavior, ToleranceSpec, UnitSpec,
 };
-use type::domain_types::Hash256;
-use type::FactLabel;
+use r#type::domain_types::Hash256;
+use r#type::FactLabel;
 use serde::{Deserialize, Serialize};
 
 /// Measurement identifier
@@ -68,7 +68,7 @@ impl RawEvidenceLabel {
 ///
 /// ```compile_fail,E0308
 /// use measurement::measurement_envelope::MeasurementEnvelope;
-/// use type::FactLabel;
+/// use r#type::FactLabel;
 /// fn forged_fact(envelope: &mut MeasurementEnvelope) {
 ///     envelope.authority_effect = FactLabel::FactOnly;
 /// }

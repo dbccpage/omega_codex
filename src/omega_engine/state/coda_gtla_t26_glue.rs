@@ -4,7 +4,7 @@
 //! six-part T26 surface remains intact and terminalizes H3-double-prime as the
 //! sole open glue obligation without changing ENC or downstream status.
 
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 

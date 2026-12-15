@@ -6,7 +6,7 @@ use functional::gamma2::{ExactCochainComplexQ, ExactGamma2Error};
 use functional::phi1::ExactPhi1Certificate;
 use homotopy_type_theory::primitive_difference::PrimitiveDifference;
 use policy::trichotomy::ObstructionDiagnosticClass;
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use wdp::ddc::{FiniteDiagnostic, FiniteLambdaLedger, LambdaAlgebraError};
 use serde::Serialize;
 

@@ -7,8 +7,8 @@ use solver::solver_spectrum_periodic::{
     HARD_MAX_ACCUMULATOR_BITS, HARD_MAX_CONDITION_RATIO, HARD_MAX_DIMENSION, HARD_MAX_ITERATIONS,
     HARD_MAX_RATIONAL_BITS, PERIODIC_SPECTRUM_EVIDENCE_SCHEMA,
 };
-use type::authority_lattice::AuthorityEffectLevel;
-use type::refinement_tower::PositiveRational;
+use r#type::authority_lattice::AuthorityEffectLevel;
+use r#type::refinement_tower::PositiveRational;
 
 fn gaps(parts: &[(u64, u64)]) -> Vec<PositiveRational> {
     parts

@@ -9,7 +9,7 @@ use crate::quantum::density_config::DensityMatrixConfig;
 use crate::quantum::density_error::DensityMatrixError;
 use crate::quantum::density_matrix::{DensityMatrix, C64};
 use crate::quantum::quantum_density_engine::DensityConstruction;
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 
 #[derive(Debug, Clone, Default, PartialEq)]

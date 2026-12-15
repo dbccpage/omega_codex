@@ -6,7 +6,7 @@
 
 use std::collections::{BTreeMap, BTreeSet};
 
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 

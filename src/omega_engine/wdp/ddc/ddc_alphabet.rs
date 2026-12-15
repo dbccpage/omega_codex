@@ -28,13 +28,13 @@
 //! What this module is NOT: a scheduler, a prover, or an authority source. It
 //! records which lawful op was emitted, with what log, in what order.
 
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 
 /// The eight lawful transitions of Discrete Deformation Calculus, defined once in
-/// [`type::ddc_op`] so that crates below `wdp` (the prompt family, the
+/// [`r#type::ddc_op`] so that crates below `wdp` (the prompt family, the
 /// runtime hosts) read the same alphabet instead of keeping a copy.
-pub use type::ddc_op::{DdaOp, DdcOp};
+pub use r#type::ddc_op::{DdaOp, DdcOp};
 
 /// DDC invariant: every emitted op carries **either** its local execution log
 /// Canonical closed refusal vocabulary (matching DDC paper M_REASONS).

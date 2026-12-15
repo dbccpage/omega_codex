@@ -44,7 +44,7 @@ use crate::trace_config::TraceConfig;
 use crate::trace_paths::{TraceArtifactPair, TracePathsError};
 use crate::trace_policy::build_trace_paths;
 
-pub use type::trace_artifact_id::{TraceArtifactId, TraceArtifactIdError};
+pub use r#type::trace_artifact_id::{TraceArtifactId, TraceArtifactIdError};
 
 /// Failure emitting a dual-trace artifact pair.
 #[derive(Debug, thiserror::Error)]

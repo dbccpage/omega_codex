@@ -6,12 +6,12 @@
 //! ---
 
 use nalgebra::{DMatrix, DVector};
-use type::{
+use r#type::{
     detector_magnitude_is_in_policy, DetectorAdequacyDtoError, DetectorCapacityEvidence,
     DetectorCapacityResiduals, DetectorCapacityWitness, DetectorDeploymentDeclaration,
     DETECTOR_CAPACITY_RANK_TOLERANCE, DETECTOR_CAPACITY_RESIDUAL_ACCEPTANCE_TOLERANCE,
 };
-pub use type::{
+pub use r#type::{
     DETECTOR_CAPACITY_COMPARISON_TOLERANCE, MAX_DETECTOR_SAFE_MAGNITUDE,
     MIN_DETECTOR_SAFE_NONZERO_MAGNITUDE,
 };
@@ -524,7 +524,7 @@ fn validate_capacity_resource_limits(
 }
 
 fn validate_single_distinction_direction<'a>(
-    distinction: &'a type::ProtectedDistinctionDeclaration,
+    distinction: &'a r#type::ProtectedDistinctionDeclaration,
     section_dimension: usize,
     seen: &mut std::collections::BTreeSet<&'a str>,
 ) -> Result<(&'a [f64], f64), DetectorCapacityError> {
@@ -556,7 +556,7 @@ fn validate_single_distinction_direction<'a>(
 }
 
 fn build_protected_directions(
-    distinctions: &[type::ProtectedDistinctionDeclaration],
+    distinctions: &[r#type::ProtectedDistinctionDeclaration],
     section_dimension: usize,
 ) -> Result<DMatrix<f64>, DetectorCapacityError> {
     let mut seen = std::collections::BTreeSet::new();
@@ -766,7 +766,7 @@ mod tests {
     //! ---
 
     use super::*;
-    use type::{DetectorEvaluatorRole, ProtectedDistinctionDeclaration};
+    use r#type::{DetectorEvaluatorRole, ProtectedDistinctionDeclaration};
 
     fn carrier() -> CoveringCarrier {
         CoveringCarrier {
@@ -825,7 +825,7 @@ mod tests {
         assert!(evidence.residuals_within_tolerance());
         assert_eq!(
             evidence.authority_effect(),
-            type::AuthorityEffect::None
+            r#type::AuthorityEffect::None
         );
         assert_eq!(
             evidence.capacity_model_digest(),

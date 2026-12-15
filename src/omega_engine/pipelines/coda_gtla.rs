@@ -9,7 +9,7 @@
 
 use serde::{Deserialize, Serialize};
 
-use type::{
+use r#type::{
     AuthorityTerminal, ObstructionDiagnosticClass, Outcome, RefusalSource, ResidualTerminal,
     RoutingTerminal,
 };

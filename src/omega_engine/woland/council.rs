@@ -5,7 +5,7 @@ use crate::stage::ports::Refusal;
 use crate::stage::run::StopCondition;
 use crate::stage::scheduler::DeterministicScheduler;
 use crate::stage::topology::{SceneGraph, SwarmDefinition, SwarmProfile};
-use type::python_unicode::lowercase;
+use r#type::python_unicode::lowercase;
 use serde::de::DeserializeOwned;
 use serde_json::{json, Value};
 use sha2::{Digest, Sha256};

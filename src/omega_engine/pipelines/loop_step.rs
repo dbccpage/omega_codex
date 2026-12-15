@@ -51,7 +51,7 @@
 //!   face mismatch are each refused (the gate discriminates).
 //!
 //! The arrow is diagnostic-only: the emitted `EpkResidualLedger`'s
-//! `authority_effect()` always returns `type::authority::AuthorityEffect::None`,
+//! `authority_effect()` always returns `r#type::authority::AuthorityEffect::None`,
 //! and `as_outcome()` always returns `Outcome::Refused(RefusalSource::Residual)`.
 //! Neither the product terminalizer nor the evidence certificate boundary is called
 //! from this module's production surface. The S8 integration test calls
@@ -67,8 +67,8 @@ use certifiers::checked_packet::CheckedPacket;
 use local_green_global_red_lggr::EpkResidualLedger;
 use functional::gamma2::ExactGamma2Result;
 use functional::phi1::VerifiedExactPhi1;
-use type::authority::{AuthorityEffect, RefusalSource};
-use type::Refusable;
+use r#type::authority::{AuthorityEffect, RefusalSource};
+use r#type::Refusable;
 use wdp::ddc::{
     FaceLambda, FiniteDiagnostic, FiniteLambdaStepCertificate, NonDestructiveExtensionCertificate,
 };
@@ -365,7 +365,7 @@ pub struct LoopStepDiagnostic {
 /// negligible cost). The `AuthorityEffect::EvidenceOnly` variant does **not**
 /// exist -- the four variants are
 /// `None / Certified(CertifiedAuthority) / Refused / Uncertified` per
-/// `type::authority::AuthorityEffect`.
+/// `r#type::authority::AuthorityEffect`.
 ///
 /// The Reject branch fires when:
 ///   (S4a) the candidate `MetaCandidate::proposed_phi1_delta()` would strictly
@@ -660,7 +660,7 @@ mod tests {
     use functional::gamma2::{DegreeOneResidualQ, ExactCochainComplexQ, Gamma2Functional};
     use functional::phi1::{ExactPhi1Certificate, Phi1Functional};
     use policy::trichotomy::{classify_exact, TrichotomyOutcome};
-    use type::EvidenceCeiling;
+    use r#type::EvidenceCeiling;
 
     fn r(value: i64) -> BigRational {
         BigRational::from_integer(BigInt::from(value))

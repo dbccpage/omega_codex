@@ -13,7 +13,7 @@
 use num_bigint::BigInt;
 use num_rational::BigRational;
 use wdp::ddc::dda_alphabet::{DdaOp, DdaStep, DdaTrace, TraceTerminal};
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 fn rat(n: i64, d: i64) -> BigRational {
     BigRational::new(BigInt::from(n), BigInt::from(d))

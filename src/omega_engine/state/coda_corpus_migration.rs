@@ -1,6 +1,6 @@
 //! S07-006 frozen plan for the CODA paper-corpus relocation.
 
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 

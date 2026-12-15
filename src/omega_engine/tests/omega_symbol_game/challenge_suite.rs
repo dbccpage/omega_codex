@@ -25,7 +25,7 @@ use symbol_game::context::handle_with_evidence;
 use symbol_game::context::record::{ContextRecords, RetentionPolicy};
 use symbol_game::policy::PolicyConfig;
 use symbol_game::server::App;
-use type::execution_record::ExecutionRecord;
+use r#type::execution_record::ExecutionRecord;
 use serde_json::{json, Value};
 use std::collections::BTreeMap;
 use std::path::{Path, PathBuf};

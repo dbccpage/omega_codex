@@ -26,8 +26,8 @@ use nalgebra::{DMatrix, DVector, SymmetricEigen};
 use num_bigint::BigInt;
 use num_rational::BigRational;
 use num_traits::ToPrimitive;
-use type::authority_lattice::AuthorityEffectLevel;
-use type::refinement_tower::PositiveRational;
+use r#type::authority_lattice::AuthorityEffectLevel;
+use r#type::refinement_tower::PositiveRational;
 use serde::Serialize;
 use sha2::{Digest, Sha256};
 use thiserror::Error;
@@ -1649,12 +1649,12 @@ mod uniform {
     //! - Failure: invalid modes, non-finite arithmetic, or an analytic error scale
     //!   below the declared f64 resolution are refused with [`RefinementSpectrumError`].
     //! - Numerical status: f64 diagnostic only. It never constructs the structured
-    //!   proof-bound `type::refinement_tower::ConvergenceCertificate`.
+    //!   proof-bound `r#type::refinement_tower::ConvergenceCertificate`.
     //! - Authority: every output has `AuthorityEffectLevel::None`.
 
     use std::f64::consts::PI;
 
-    use type::authority_lattice::AuthorityEffectLevel;
+    use r#type::authority_lattice::AuthorityEffectLevel;
     use serde::{Deserialize, Serialize};
     use thiserror::Error;
 

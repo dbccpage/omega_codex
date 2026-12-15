@@ -6,7 +6,7 @@
 //! host owns the clock, the operator identity and the build attestation.
 //! AuthorityEffect: None.
 
-use type::context_outcome::ContextOutcome;
+use r#type::context_outcome::ContextOutcome;
 use serde::Serialize;
 use serde_json::Value;
 

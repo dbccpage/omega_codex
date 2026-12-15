@@ -9,7 +9,7 @@ use crate::stage::emission::{
     build_intelligence_event, emit_event, EmitterSuite, EventDescriptor, Payload,
 };
 use crate::stage::ports::Refusal;
-use type::python_unicode::repr_string;
+use r#type::python_unicode::repr_string;
 use serde_json::{json, Map, Value};
 
 pub struct ObstructionIdentificationInput<'a> {

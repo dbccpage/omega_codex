@@ -5,7 +5,7 @@ use crate::stage::emission::EmitterSuite;
 use crate::stage::genealogy::{CemeteryHeadstone, GenealogyEntry, GenealogyInput};
 use crate::stage::packets::CandidateProposal;
 use crate::stage::ports::{Refusal, SeatPort, SeatTurnRequest};
-use type::python_unicode::uppercase;
+use r#type::python_unicode::uppercase;
 use serde_json::{json, Value};
 
 pub struct CandidateContent<'a> {

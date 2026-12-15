@@ -31,7 +31,7 @@ impl<T, E: std::fmt::Debug> CheckedInvariantExt_35311412<T> for std::result::Res
 }
 use std::collections::{BTreeMap, BTreeSet, VecDeque};
 
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 

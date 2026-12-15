@@ -544,7 +544,7 @@ mod l4_boundary_tests_f98abdce {
             defect_gamma2: "1".into(),
             dual_support_hint: vec!["e01".into()],
             failed_gate_ids: vec!["PFP-02-KOROVIEV".into()],
-            ddc_op: type::ddc_op::DdcOp::ExactRepair,
+            ddc_op: r#type::ddc_op::DdcOp::ExactRepair,
         };
         let mut seat = StubRepairSeat;
         let (proposal, record, ok) =

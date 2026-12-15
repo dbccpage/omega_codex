@@ -17,7 +17,7 @@ use contracts::{
 use state::coda1_classifier::{sha256_bytes_v1, Coda1BudgetsV1, SourceHashV1};
 use state::coda_gtla_protocol::{FrozenObserverContextV1, CodaTerminal};
 use state::operator_registry_runtime::*;
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 use serde_json::Value;
 

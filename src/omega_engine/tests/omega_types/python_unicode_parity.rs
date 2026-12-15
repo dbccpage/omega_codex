@@ -1,4 +1,4 @@
-use type::python_unicode::{casefold, data_shape, is_printable, unicode_version};
+use r#type::python_unicode::{casefold, data_shape, is_printable, unicode_version};
 use serde_json::Value;
 use sha2::{Digest, Sha256};
 

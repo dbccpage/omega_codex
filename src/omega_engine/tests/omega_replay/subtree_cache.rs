@@ -5,7 +5,7 @@
 use replay::subtree_cache::{
     plan_edit, NodeAction, NodeEdit, ReuseKind, RunNode, SubtreeCache, Uncacheable, CLAIM_LIMIT,
 };
-use type::execution_record::{
+use r#type::execution_record::{
     BuildRef, ExecutionRecord, RecordMetadata, ReplayMaterialRef, UnixSeconds, NOT_RETAINED, RECORD_SCHEMA,
 };
 use serde_json::json;

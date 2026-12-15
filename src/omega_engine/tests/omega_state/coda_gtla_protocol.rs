@@ -7,7 +7,7 @@ use state::coda_gtla_protocol::{
     LegacyPacketV1, ProtocolError, ProtocolMachineV1, ProtocolSourceV1, ProtocolTraceV1,
     TransitionProposalV1,
 };
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde_json::{self, Value};
 
 fn fixture(name: &str) -> String {

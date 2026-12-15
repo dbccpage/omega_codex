@@ -12,7 +12,7 @@ use wdp::coda::q::{
     CandidateKind, ContinuumDebt, QAdmissionGate, QAdmissionRequest, QError, QPacket, QTerminal,
     ResidualSpec, TransportSpec,
 };
-use type::q_continuum::{AuthorityScope, ObstructionKind, QContinuumLedger};
+use r#type::q_continuum::{AuthorityScope, ObstructionKind, QContinuumLedger};
 
 fn membrane_packet(terminal: QTerminal) -> QPacket {
     QPacket::new("q:qm-finl1:continuum-membrane")

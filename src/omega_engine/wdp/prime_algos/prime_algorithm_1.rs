@@ -34,7 +34,7 @@
 
 use crate::prime_algos::prime_scope::{digest, ScopeBinding};
 use kernel::evidence::Hash256;
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::Serialize;
 use std::collections::BTreeMap;
 use std::fmt;

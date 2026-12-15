@@ -11,7 +11,7 @@ use state::coda1_classifier::{
 };
 use state::coda2_degree_shift::*;
 use state::coda_gtla_protocol::{FrozenObserverContextV1, CodaTerminal};
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 use serde_json::Value;
 

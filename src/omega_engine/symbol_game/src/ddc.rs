@@ -176,8 +176,8 @@ impl DdcInternalState {
 /// (and not the other `DdcOp::from_letter` aliases, so no input widens).
 fn canonical_letter(letter: &str) -> Result<&'static str, String> {
     let op = match letter {
-        "Lambda" | "L" => Some(type::ddc_op::DdcOp::Lift),
-        other => type::ddc_op::DdcOp::from_canonical_letter(other),
+        "Lambda" | "L" => Some(r#type::ddc_op::DdcOp::Lift),
+        other => r#type::ddc_op::DdcOp::from_canonical_letter(other),
     };
     op.map(|op| op.letter())
         .ok_or_else(|| format!("UNKNOWN_LETTER: {letter:?}"))

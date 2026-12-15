@@ -27,7 +27,7 @@ impl<T, E: std::fmt::Debug> CheckedInvariantExt_bf5988c6<T> for std::result::Res
 }
 use std::collections::BTreeMap;
 
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 use thiserror::Error;

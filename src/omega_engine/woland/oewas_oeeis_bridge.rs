@@ -31,7 +31,7 @@ use epistemic_immune_system::{
     thymus::{ThymusGate, ThymusVerdict},
     Refusal as EisRefusal,
 };
-use type::python_unicode::casefold;
+use r#type::python_unicode::casefold;
 use operads::{
     immune_guards::{
         allosteric_consensus_substitute, immune_guarded_substitute, validate_workflow_immune_guard,

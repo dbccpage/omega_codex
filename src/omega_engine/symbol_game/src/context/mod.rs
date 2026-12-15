@@ -16,8 +16,8 @@ pub mod replay;
 pub mod refusal;
 pub mod registry;
 
-use type::context_outcome::ContextOutcome;
-use type::execution_record::UnixSeconds;
+use r#type::context_outcome::ContextOutcome;
+use r#type::execution_record::UnixSeconds;
 use serde_json::{json, Value};
 
 use crate::policy::MAX_IDEMPOTENCY_KEY_BYTES;

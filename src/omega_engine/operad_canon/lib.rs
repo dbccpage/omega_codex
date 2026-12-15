@@ -2,7 +2,7 @@
 //!
 //! Each closed vocabulary the operad host uses (colours, DDC letters, capability kinds, lifecycle
 //! facets, dispositions, ...) is registered once in [`types::OPERAD_TYPES`], while [`DdcOp`] is
-//! re-exported directly from [`type::ddc_op::DdcOp`] so only one DDC alphabet exists in the
+//! re-exported directly from [`r#type::ddc_op::DdcOp`] so only one DDC alphabet exists in the
 //! workspace.
 //!
 //! AuthorityEffect: None. This crate names values; it admits, executes and certifies nothing.
@@ -13,7 +13,7 @@ pub mod types;
 
 use serde::{Deserialize, Serialize};
 
-pub use type::ddc_op::DdcOp;
+pub use r#type::ddc_op::DdcOp;
 pub use subcolour::{schema_of, SUBCOLOUR_SCHEMAS};
 pub use types::{type_by_id, OPERAD_TYPES, PYTHON_ENUMS};
 

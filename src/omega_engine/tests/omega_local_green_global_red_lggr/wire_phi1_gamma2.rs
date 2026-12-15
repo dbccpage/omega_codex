@@ -16,7 +16,7 @@ use num_rational::{BigRational, Rational64};
 
 use functional::gamma2::{DegreeOneResidualQ, ExactCochainComplexQ, Gamma2Functional};
 use functional::phi1::{ExactPhi1Certificate, Phi1Functional};
-use type::observer::{Observer, ObserverKind};
+use r#type::observer::{Observer, ObserverKind};
 
 use homology::cochain_complex::{CochainComplex, TheoremProvenance};
 use homology::cochain_primitive_difference::CochainPrimitiveDifference;

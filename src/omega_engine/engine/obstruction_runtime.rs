@@ -207,8 +207,8 @@ impl<S> RuntimeStep<S> {
     /// Candidate selection is diagnostic-only, including on acceptance.
     /// Authorization requires the separate authenticated host promotion path;
     /// exact replay and certification remain evidence-only inputs to that path.
-    pub fn authority_effect(&self) -> type::authority::AuthorityEffect {
-        type::authority::AuthorityEffect::None
+    pub fn authority_effect(&self) -> r#type::authority::AuthorityEffect {
+        r#type::authority::AuthorityEffect::None
     }
 }
 /// Selector policy: chooses among accepted candidates.
@@ -594,7 +594,7 @@ mod tests {
         assert_eq!(step.evaluated.len(), 4);
         assert!(matches!(
             step.authority_effect(),
-            type::authority::AuthorityEffect::None
+            r#type::authority::AuthorityEffect::None
         ));
         assert_eq!(
             step.selected

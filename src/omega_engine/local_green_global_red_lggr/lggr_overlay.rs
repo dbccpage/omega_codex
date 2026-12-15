@@ -50,7 +50,7 @@
 
 use serde::{Deserialize, Serialize};
 
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 use crate::verdict::LggrVerdict;
 

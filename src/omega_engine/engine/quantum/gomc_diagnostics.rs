@@ -17,7 +17,7 @@
 use crate::quantum::residual_density_bridge::{
     self, BranchResidualCandidate, BranchResidualSearchReport, ResidualDensityReport,
 };
-use type::AuthorityEffect;
+use r#type::AuthorityEffect;
 
 #[derive(Debug, Clone, PartialEq)]
 pub struct GomcDiagnosticConfig {

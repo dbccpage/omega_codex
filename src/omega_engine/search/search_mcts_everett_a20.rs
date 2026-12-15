@@ -33,7 +33,7 @@ use crate::generators_vertex_flip_history::VertexFlipHistory;
 use crate::search_mcts_scheduler::{ToposSchedulerSearch, ToposSchedulerState};
 use crate::topos_search::CertifiedSelectionFunctional;
 use homology::finite_directed_graph::FiniteDirectedGraph;
-use type::mcts_scheduler::{CoinductiveSignature, OperadicMarkovCoalgebra, TowerState};
+use r#type::mcts_scheduler::{CoinductiveSignature, OperadicMarkovCoalgebra, TowerState};
 use std::collections::hash_map::DefaultHasher;
 use std::collections::HashMap;
 use std::hash::{Hash, Hasher};

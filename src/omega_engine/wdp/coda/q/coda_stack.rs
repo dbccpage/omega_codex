@@ -21,7 +21,7 @@ use serde::{Deserialize, Serialize};
 use std::ops::Sub;
 use thiserror::Error;
 
-use type::{
+use r#type::{
     AuthorityTerminal, ObstructionDiagnosticClass, Outcome, RefusalSource, ResidualTerminal,
 };
 

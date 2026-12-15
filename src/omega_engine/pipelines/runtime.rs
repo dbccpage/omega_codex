@@ -5,9 +5,9 @@
 //! distinct, makes every upper-role handoff typed, and cannot mint authority.
 //! CODA-FDA completion here is evidence for a later sealed-witness and human
 //! promotion process; this runtime therefore emits only the canonical
-//! [`type::authority::AuthorityEffect::None`] effect.
+//! [`r#type::authority::AuthorityEffect::None`] effect.
 
-pub use type::authority::AuthorityEffect;
+pub use r#type::authority::AuthorityEffect;
 use serde::de::Error as _;
 use serde::{Deserialize, Deserializer, Serialize};
 use std::collections::BTreeSet;

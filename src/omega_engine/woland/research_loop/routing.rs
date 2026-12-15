@@ -2,14 +2,14 @@
 //!
 //! The model's stage 8 output is an advisory evidence plan; nothing in it is read here.
 //! The disposition is computed from host facts only, then projected onto the canonical
-//! routing axis `type::routing::RoutingTerminal`. The projection is many-to-one, so
+//! routing axis `r#type::routing::RoutingTerminal`. The projection is many-to-one, so
 //! the full disposition is always kept beside it and the loss is recorded.
 //!
 //! AuthorityEffect: None.
 
 use super::{canonical, refuse};
 use crate::stage::ports::Refusal;
-use type::routing::RoutingTerminal;
+use r#type::routing::RoutingTerminal;
 use serde::{Deserialize, Serialize};
 use serde_json::json;
 use std::collections::BTreeSet;

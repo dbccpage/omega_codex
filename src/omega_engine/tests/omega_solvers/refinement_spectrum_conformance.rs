@@ -9,7 +9,7 @@ use solver::solver_spectrum_periodic::{
     cell_centered_neumann_path_mode, compare_uniform_resolutions, uniform_cycle_mode,
     RefinementSpectrumError, UniformSpectralFamily, UNIFORM_MODE_EVIDENCE_SCHEMA,
 };
-use type::authority_lattice::AuthorityEffectLevel;
+use r#type::authority_lattice::AuthorityEffectLevel;
 
 fn relative_error(actual: f64, expected: f64) -> f64 {
     (actual - expected).abs() / expected.abs().max(1.0)

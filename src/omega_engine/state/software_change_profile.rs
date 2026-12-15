@@ -4,7 +4,7 @@
 //! work into the canonical twelve CODA/CODA_GTLA stages. Evaluation emits evidence
 //! only: a passing receipt neither approves a change nor activates a gate.
 
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 

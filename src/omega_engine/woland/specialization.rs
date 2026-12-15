@@ -3,14 +3,14 @@
 //! A specialisation names its ancestry (Woland first), its required skills (`/woland`
 //! always), the estate ports it is licensed to use, a seven-act stage plan over those
 //! ports, the routing terminals it may end on (a subset of
-//! `type::routing::RoutingTerminal`) and a budget. A child may only narrow its
+//! `r#type::routing::RoutingTerminal`) and a budget. A child may only narrow its
 //! parent. Python (`omega_engine_woland.domain.specialization`) builds the same records;
 //! this module is the check the composition root runs before any swarm is built.
 //!
 //! AuthorityEffect: None.
 
 use crate::stage::ports::Refusal;
-use type::routing::RoutingTerminal;
+use r#type::routing::RoutingTerminal;
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeSet;
 

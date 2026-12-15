@@ -1,4 +1,4 @@
-use type::everett_dag_state::{EverettArena, EverettNode, EverettNodeId};
+use r#type::everett_dag_state::{EverettArena, EverettNode, EverettNodeId};
 
 #[derive(Debug, Clone)]
 pub struct ManyWorldsDAG {

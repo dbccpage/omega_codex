@@ -63,7 +63,7 @@ use pipelines::loop_step::{
 use policy::trichotomy::{classify_exact, TrichotomyOutcome};
 use wdp::ddc::FaceLambda;
 
-use type::{EvidenceCeiling, Refusable};
+use r#type::{EvidenceCeiling, Refusable};
 
 fn r(value: i64) -> BigRational {
     BigRational::from_integer(BigInt::from(value))
@@ -186,7 +186,7 @@ fn terminalize_row_seal_certificates_on_loop_output_derived_input() {
     // Sanity: the emitted ledger's authority_effect is None (Q1-A pin).
     assert!(matches!(
         diag.ledger.authority_effect(),
-        type::authority::AuthorityEffect::None
+        r#type::authority::AuthorityEffect::None
     ));
 
     // 3. DERIVE the terminalize input from the loop output. The guard output's

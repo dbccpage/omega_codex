@@ -28,7 +28,7 @@ use engine::quantum::reasoning_density::{
     analyze_trajectory_divergence, emit_trajectory_divergence_receipt_json,
     window_density_trajectory, ReasoningDensityConfig,
 };
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 fn make_pure_density_from_state(v: &[f64]) -> DensityMatrix {
     let norm: f64 = v.iter().map(|x| x * x).sum::<f64>().sqrt();

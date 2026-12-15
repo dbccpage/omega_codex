@@ -322,7 +322,7 @@ mod tests {
     use functional::gamma2::{DegreeOneResidualQ, ExactCochainComplexQ, Gamma2Functional};
     use functional::phi1::{ExactPhi1Certificate, Phi1Functional};
     use policy::trichotomy::{classify_exact, TrichotomyOutcome};
-    use type::EvidenceCeiling;
+    use r#type::EvidenceCeiling;
 
     use super::*;
     use crate::checked_packet::*;

@@ -12,7 +12,7 @@ use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 use std::collections::BTreeMap;
 
-pub const DDC_CANONICAL_LETTERS: &[&str] = &type::ddc_op::DdcOp::CANONICAL_LETTERS;
+pub const DDC_CANONICAL_LETTERS: &[&str] = &r#type::ddc_op::DdcOp::CANONICAL_LETTERS;
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct DdcParserRefusal {

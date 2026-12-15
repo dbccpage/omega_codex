@@ -13,7 +13,7 @@ use crate::prime_algos::prime_algorithm_0::{
     PrimeDomain, PrimeTerminal,
 };
 use crate::ddc::dda_alphabet::DdaOp;
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::Serialize;
 use std::collections::{BTreeMap, BTreeSet};
 

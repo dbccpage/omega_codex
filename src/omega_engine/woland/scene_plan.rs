@@ -32,7 +32,7 @@ pub const KNOW_OWE_SCHEMA: &str = "omega.woland.know-owe.v1";
 
 /// The teamwork v4 role order and its repair loop, as data shared with Python.
 pub const TEAMWORK_RETINUE_ORDER_V1: &str = include_str!(
-    "../../../../omega_engine_woland/the_master_and_margarita/scene_plans/teamwork_retinue_order_v1.json"
+    "../../../omega_engine_woland/the_master_and_margarita/scene_plans/teamwork_retinue_order_v1.json"
 );
 
 const LOCUS: &str = "woland.scene_plan";

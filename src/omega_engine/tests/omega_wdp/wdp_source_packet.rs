@@ -5,7 +5,7 @@ use linear_algebra::exact_field::rational_bareiss::{
 use num_rational::BigRational;
 use number_theory::cyclotomic::GaussianRat;
 use quantum_physics::exact_channel::{ExactChannelError, ExactKrausChannel};
-use type::AuthorityEffect;
+use r#type::AuthorityEffect;
 use wdp::wdp_source_packet::*;
 use serde_json::{json, Value};
 

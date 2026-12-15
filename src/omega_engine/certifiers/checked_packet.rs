@@ -3,8 +3,8 @@ use functional::phi1::VerifiedExactPhi1;
 use policy::trichotomy::{
     phi1_evidence_digest, CertifiedExactTrichotomy, ObstructionDiagnosticClass,
 };
-use type::authority::{AuthorityTerminal, DescentWitness, IsAuth};
-use type::{EvidenceCeiling, FactLabel};
+use r#type::authority::{AuthorityTerminal, DescentWitness, IsAuth};
+use r#type::{EvidenceCeiling, FactLabel};
 use serde::{Deserialize, Serialize};
 
 fn hash_hex(hash: &Hash256) -> String {
@@ -294,7 +294,7 @@ mod tests {
     use functional::gamma2::{DegreeOneResidualQ, ExactCochainComplexQ, Gamma2Functional};
     use functional::phi1::{ExactPhi1Certificate, Phi1Functional};
     use policy::trichotomy::{classify_exact, TrichotomyOutcome};
-    use type::GuardEvidence;
+    use r#type::GuardEvidence;
 
     use super::*;
 

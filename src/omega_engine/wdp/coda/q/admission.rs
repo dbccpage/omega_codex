@@ -28,7 +28,7 @@ use serde::{Deserialize, Serialize};
 use super::continuum::ContinuumDebt;
 use super::errors::QError;
 use super::packet::{QPacket, QTerminal};
-use type::q_continuum::{
+use r#type::q_continuum::{
     AuthorityScope, DescentResult, ObstructionKind, QContinuumLedger, Residual,
 };
 

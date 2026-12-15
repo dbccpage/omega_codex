@@ -84,7 +84,7 @@ fn the_ddc_alphabet_is_defined_once() {
     assert_eq!(
         defining,
         vec![DEFINITION.to_string()],
-        "a second DDC alphabet list; use type::ddc_op::DdcOp instead"
+        "a second DDC alphabet list; use r#type::ddc_op::DdcOp instead"
     );
 }
 

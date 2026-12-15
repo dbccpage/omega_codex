@@ -12,7 +12,7 @@ use epistemic_immune_system::authorization_envelope::TestKeySigner;
 use epistemic_immune_system::capability_registry::{seal_registry, Registry, REGISTRY_PREDICATE};
 use kernel::receipt_envelope::{seal, DsseSigner};
 use replay::record_log::{LogConfig, RecordLog};
-use type::execution_record::{
+use r#type::execution_record::{
     BuildRef, ExecutionRecord, RecordMetadata, ReplayMaterialRef, UnixSeconds, RECORD_SCHEMA,
 };
 use serde_json::json;

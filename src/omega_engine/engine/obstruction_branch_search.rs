@@ -9,7 +9,7 @@
 use crate::quantum::residual_density_bridge::{
     branch_residual_search_report, BranchResidualCandidate, BranchResidualSearchReport,
 };
-use type::AuthorityEffect;
+use r#type::AuthorityEffect;
 
 #[derive(Debug, Clone, Copy, PartialEq)]
 pub struct ObstructionSearchPoint {

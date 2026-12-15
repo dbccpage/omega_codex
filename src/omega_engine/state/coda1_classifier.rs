@@ -25,7 +25,7 @@ use num_traits::Zero;
 use homology::matrix::{in_column_space, is_zero_matrix, mat_mul, mat_vec_mul};
 use homology::scalar::Q;
 use homology::trichotomy_witness::{classify_residual, ResidualClass};
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 use thiserror::Error;

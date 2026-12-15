@@ -3,7 +3,7 @@ use crate::Refusal;
 use num_bigint::BigInt;
 use num_rational::BigRational;
 use num_traits::{One, Zero};
-use type::python_unicode::{casefold, repr_string};
+use r#type::python_unicode::{casefold, repr_string};
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Map, Value};
 use std::collections::BTreeSet;

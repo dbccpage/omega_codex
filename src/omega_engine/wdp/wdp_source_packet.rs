@@ -20,7 +20,7 @@ use solver::data_hodge_packet::{
     HodgePacketHeaderV1, HodgePositivityModelV1, HodgeQuestionV1, HodgeQuotientModelV1,
     HodgeRequestV1, HodgeResourceLimitsV1, HodgeResultV1, HodgeScalarModelV1, RationalMatrixV1,
 };
-use type::AuthorityEffect;
+use r#type::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 

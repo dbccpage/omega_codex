@@ -18,7 +18,7 @@ use crate::ddc::dda_alphabet::{DdaOp, DdaStep, DdaTrace, TraceTerminal};
 use crate::prime_algos::licensed_lift_gate::{
     step9_licensed_lift_gate, LicensedLiftAdmission, NineUpLiftBits, PaperEr003LiftCertificate,
 };
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
 use std::fmt;

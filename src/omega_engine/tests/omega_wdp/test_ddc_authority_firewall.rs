@@ -1,4 +1,4 @@
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use wdp::ddc::dda_alphabet::{DdaOp, DdaStep, DdaTrace, TraceTerminal};
 use wdp::ddc::degree_tower::{BinaryCochainSegment, BinaryLinearMap};
 use wdp::ddc::non_authority::{

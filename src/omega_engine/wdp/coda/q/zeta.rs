@@ -2,7 +2,7 @@ use serde::{Deserialize, Serialize};
 
 use super::admission::{AdmissionDecision, QAdmissionGate, QAdmissionRequest};
 use super::packet::{QPacket, QTerminal};
-use type::q_continuum::{ObstructionKind, Residual};
+use r#type::q_continuum::{ObstructionKind, Residual};
 
 /// Zeta/RH claim family under the Q firewall.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash, Serialize, Deserialize)]

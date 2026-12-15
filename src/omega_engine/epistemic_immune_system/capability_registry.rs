@@ -17,7 +17,7 @@ use kernel::receipt_envelope::{
     self, DigestSet, DsseSigner, DsseVerifier, Envelope, EnvelopeRefusal, Predicate,
     ResourceDescriptor, Statement, VerifiedReceipt, CANON_DIGEST_NAME, RAW_SHA256,
 };
-use type::execution_record::CapabilityRef;
+use r#type::execution_record::CapabilityRef;
 use serde::{Deserialize, Serialize};
 use serde_json::{Map, Value};
 use sha2::{Digest, Sha256};
@@ -43,7 +43,7 @@ pub enum CapabilityKind {
 
 /// Reversibility tier (C27), shared with the execution record (EXE-01).
 /// The tier comes only from this registry (N12).
-pub use type::execution_record::Tier;
+pub use r#type::execution_record::Tier;
 
 /// The four chained roles of the layout policy (C22).
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Serialize, Deserialize)]

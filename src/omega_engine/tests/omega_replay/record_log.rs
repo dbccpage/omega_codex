@@ -6,7 +6,7 @@ use replay::append_log::{run_genesis_sha256, AppendLogV1};
 use replay::record_log::{
     timestamp_request, Completeness, EffectJournal, EffectRecovery, LogConfig, RecordLog, RequestReadback, ServeError, Served, LOG_DOMAIN,
 };
-use type::execution_record::{idempotency_key, EffectIntent, Tier, UnixSeconds};
+use r#type::execution_record::{idempotency_key, EffectIntent, Tier, UnixSeconds};
 use serde_json::{json, Value};
 use std::fs;
 use std::path::{Path, PathBuf};

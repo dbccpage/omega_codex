@@ -23,8 +23,8 @@
 
 use std::collections::BTreeMap;
 
-use type::authority_lattice::AuthorityEffectLevel;
-use type::q_continuum::{ObstructionKind, Residual};
+use r#type::authority_lattice::AuthorityEffectLevel;
+use r#type::q_continuum::{ObstructionKind, Residual};
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 

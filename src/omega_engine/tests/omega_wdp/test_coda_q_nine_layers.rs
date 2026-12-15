@@ -9,7 +9,7 @@ use wdp::coda::q::coda_stack::{
     Enclosure, FdaPacket, FocSignature, CodaGtlaOutcome, LossLedger, MetricSeparation, OverlapGluing,
     SevenHaltGuards, TerminalRefusal, TransportCertificate,
 };
-use type::ObstructionDiagnosticClass;
+use r#type::ObstructionDiagnosticClass;
 use std::marker::PhantomData;
 
 #[test]
@@ -186,7 +186,7 @@ fn test_layer8_fda_seven_halt_guards_role_split() {
 
 #[test]
 fn test_layer9_coda_gtla_master_normal_form_outcomes() {
-    use type::{AuthorityTerminal, Outcome, RefusalSource, ResidualTerminal};
+    use r#type::{AuthorityTerminal, Outcome, RefusalSource, ResidualTerminal};
 
     let grant = CryptographicGrant {
         key_id: "secp256k1:master-coda-key".into(),

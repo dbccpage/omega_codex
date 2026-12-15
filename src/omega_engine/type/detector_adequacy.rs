@@ -281,7 +281,7 @@ impl DetectorEvaluatorDeclaration {
 /// Solver-neutral declaration for one EPK deployment.
 ///
 /// ```compile_fail
-/// use type::DetectorDeploymentDeclaration;
+/// use r#type::DetectorDeploymentDeclaration;
 /// let _: DetectorDeploymentDeclaration = serde_json::from_str("{}").unwrap();
 /// ```
 #[derive(Debug, Clone, PartialEq, Serialize)]
@@ -643,7 +643,7 @@ pub enum DetectorCapacityEvidenceKind {
 /// Residual-disclosed f64 estimate of `||Delta|_(S_AG ∩ span(D))||`.
 ///
 /// ```compile_fail
-/// use type::DetectorCapacityEvidence;
+/// use r#type::DetectorCapacityEvidence;
 /// let _: DetectorCapacityEvidence = serde_json::from_str("{}").unwrap();
 /// ```
 #[derive(Debug, Clone, PartialEq, Serialize)]

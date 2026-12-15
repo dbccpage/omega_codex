@@ -1,6 +1,6 @@
+//! Woland specialization over generic Arena ports. AuthorityEffect: None.
 mod w_run;
 pub use w_run::*;
-//! Woland specialization over generic Arena ports. AuthorityEffect: None.
 pub mod action_observation_checker;
 pub mod abstention_receipt;
 mod act_capture;

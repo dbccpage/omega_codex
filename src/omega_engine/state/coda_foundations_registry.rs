@@ -4,7 +4,7 @@
 //! PL-CODA-1 for new mechanization. Every other row remains a typed survivor;
 //! the module neither promotes basement ledger status nor absorbs G14 work.
 
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 use thiserror::Error;

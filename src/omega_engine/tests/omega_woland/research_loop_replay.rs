@@ -6,7 +6,7 @@
 //!
 //! AuthorityEffect: None.
 
-use type::routing::RoutingTerminal;
+use r#type::routing::RoutingTerminal;
 use woland::research_loop::budget::ReservationState;
 use woland::research_loop::canonical::digest;
 use woland::research_loop::invalidation::{

@@ -1,4 +1,4 @@
-use type::python_unicode::{lowercase, unicode_version, uppercase};
+use r#type::python_unicode::{lowercase, unicode_version, uppercase};
 use serde_json::Value;
 use sha2::{Digest, Sha256};
 

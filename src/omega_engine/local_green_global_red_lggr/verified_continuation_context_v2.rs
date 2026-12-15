@@ -54,9 +54,9 @@ use crate::epk_engine::{
     calculate_metrics, evaluator_gluing_defect, BoundarySlice, CompositionRecord, EpkError,
     EpkMetrics, GluingDefect, TraceLedger,
 };
-use type::authority::AuthorityEffect;
-use type::ceiling::EvidenceCeiling;
-use type::{DetectorCapacityEvidence, DetectorDeploymentDeclaration};
+use r#type::authority::AuthorityEffect;
+use r#type::ceiling::EvidenceCeiling;
+use r#type::{DetectorCapacityEvidence, DetectorDeploymentDeclaration};
 
 use crate::adequacy::{
     evaluate_detector_adequacy, DetectorAdequacyVerdict, DetectorAdequacyVerdictKind,
@@ -996,7 +996,7 @@ mod l4_mutation_checks_11b24dc4 {
 mod structural_failure_tags {
     use super::structural_failure_tag;
     use crate::adequacy::{DetectorLocalSide, DetectorStructuralFailure as F};
-    use type::DetectorEvaluatorRole;
+    use r#type::DetectorEvaluatorRole;
     use std::collections::BTreeSet;
 
     #[test]

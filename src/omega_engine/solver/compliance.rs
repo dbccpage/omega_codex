@@ -466,14 +466,14 @@ mod tests {
     }
 }
 
-impl type::ClassifyRefusal for SolverError {
+impl r#type::ClassifyRefusal for SolverError {
     /// Map this crate's solver errors onto the contract's governed vocabulary.
     ///
     /// Exhaustive with no wildcard arm: a new variant will not compile until it
-    /// is classified. See `type::refusal_class` for why the workspace
+    /// is classified. See `r#type::refusal_class` for why the workspace
     /// classifies rather than renames.
-    fn refusal_class(&self) -> type::RefusalClass {
-        use type::RefusalClass;
+    fn refusal_class(&self) -> r#type::RefusalClass {
+        use r#type::RefusalClass;
         match self {
             // Not well formed; the caller can send better input.
             Self::NonFiniteInput => RefusalClass::InvalidArguments,
@@ -487,7 +487,7 @@ impl type::ClassifyRefusal for SolverError {
 #[cfg(test)]
 mod refusal_classification_tests {
     use super::*;
-    use type::{ClassifyRefusal, RefusalClass};
+    use r#type::{ClassifyRefusal, RefusalClass};
 
     fn every_variant() -> Vec<SolverError> {
         vec![
@@ -530,7 +530,7 @@ mod refusal_classification_tests {
     fn this_enum_cannot_express_an_invariant_breach() {
         // A deliberate, recorded gap rather than an oversight. This crate's
         // three variants carry no way to say "the declared structure was not
-        // what it claimed to be" -- type::SolverError does, via
+        // what it claimed to be" -- r#type::SolverError does, via
         // NilpotencyViolation and GaugeInvarianceViolation. A solver that needs
         // to report a broken chain law must use that type; if this assertion
         // ever fails, someone added the capability here and the two enums have

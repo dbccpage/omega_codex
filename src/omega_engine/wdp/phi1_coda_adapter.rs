@@ -46,7 +46,7 @@ use functional::phi1::ExactPhi1Certificate;
 use homotopy_type_theory::primitive_difference::PrimitiveDifference;
 use policy::trichotomy::ObstructionDiagnosticClass;
 use solver::solver_flow_network_simplex::NetworkSimplexError;
-use type::observer::{Observer, ObserverKind};
+use r#type::observer::{Observer, ObserverKind};
 
 use solver::solver_lp_phi1_boundary::{solve_phi1, Boundary1, Phi1Solution};
 

@@ -4,9 +4,9 @@ use wdp::coda::q::{
     CandidateKind, ContinuumDebt, QAdmissionGate, QAdmissionRequest, QError, QPacket, QPacketField,
     QTerminal, ResidualSpec, SpectralMembrane, SpectralMembraneError, TransportSpec,
 };
-use type::q_continuum::ObstructionKind;
-use type::refinement_tower::{D1_BINDING_STATUS, D1_REPLAY_COMMAND};
-use type::{
+use r#type::q_continuum::ObstructionKind;
+use r#type::refinement_tower::{D1_BINDING_STATUS, D1_REPLAY_COMMAND};
+use r#type::{
     AuthorityEffectLevel, ConvergenceCertificate, EvidenceCeiling, PositiveRational,
     RefinementLevel, RefinementRelation, RefinementTower, ShadowFamily, ShadowKind,
     SpectralTopology, TheoremReceipt, UniformD1ReceiptKind, D1_BOUNDS_AUDIT_SHA256,

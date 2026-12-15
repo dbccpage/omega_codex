@@ -171,7 +171,7 @@ impl DDCTapeDFA {
         dialect: DdcDialect,
         require_complete: bool,
     ) -> Result<BTreeSet<&'static str>, Refusal> {
-        let mut alphabet: BTreeSet<&'static str> = type::ddc_op::DdcOp::CANONICAL_LETTERS
+        let mut alphabet: BTreeSet<&'static str> = r#type::ddc_op::DdcOp::CANONICAL_LETTERS
             .into_iter()
             .collect();
         if dialect == DdcDialect::ExperimentalZV1 {

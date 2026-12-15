@@ -18,7 +18,7 @@ use prompt_workbench::{
     Usage,
 };
 use symbol_game_runtime::pfp_task_turn::PreparedTaskTurn;
-use type::routing::PfpTerminal;
+use r#type::routing::PfpTerminal;
 use serde_json::{json, Map, Value};
 use std::collections::BTreeMap;
 

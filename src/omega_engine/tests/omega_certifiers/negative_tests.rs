@@ -10,9 +10,9 @@ use functional::gamma2::{DegreeOneResidualQ, ExactCochainComplexQ, Gamma2Functio
 use functional::phi1::{ExactPhi1Certificate, Phi1Functional};
 use kernel::evidence::{CarrierManifestHash, CheckerRef, Hash256};
 use policy::trichotomy::{classify_exact, ObstructionDiagnosticClass, TrichotomyOutcome};
-use type::authority::{AuthorityTerminal, CertifiedAuthority, DescentWitness, IsAuth};
-use type::EvidenceCeiling;
-use type::GuardEvidence;
+use r#type::authority::{AuthorityTerminal, CertifiedAuthority, DescentWitness, IsAuth};
+use r#type::EvidenceCeiling;
+use r#type::GuardEvidence;
 
 fn r(value: i64) -> BigRational {
     BigRational::from_integer(BigInt::from(value))

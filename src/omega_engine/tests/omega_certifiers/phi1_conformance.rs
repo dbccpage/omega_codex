@@ -2,7 +2,7 @@ use num_bigint::BigInt;
 use num_rational::BigRational;
 use certifiers::{CertificateError, Phi1Verifier};
 use contracts::ContractEffect;
-use type::{
+use r#type::{
     AuthorityEffect, EvidenceStatus, ImplementationState, NormativeEffect, OperationalEffect,
     ReleaseAuthority,
 };
@@ -107,7 +107,7 @@ fn test_authority_effect_no_implicit_promotion() {
     collect_rust_files(&workspace, &mut rust_files);
 
     let expected = [
-        ("crates_rs/type/src/authority.rs", "type::authority::AuthorityEffect"),
+        ("crates_rs/type/src/authority.rs", "r#type::authority::AuthorityEffect"),
         ("crates_rs/operad/src/kernel/model.rs", "operad::kernel::model::AuthorityEffect"),
         ("crates_rs/wdp/src/types.rs", "wdp::types::AuthorityEffect"),
         ("crates_rs/operads/src/estate.rs", "operads::estate::AuthorityEffect"),
@@ -189,7 +189,7 @@ impl<'ast> Visit<'ast> for AuthoritySyntaxAudit {
 #[test]
 fn authority_guard_catches_qualified_lifts_in_both_scoped_types() {
     for authority in [
-        "type::authority::AuthorityEffect",
+        "r#type::authority::AuthorityEffect",
         "operad::kernel::model::AuthorityEffect",
         "wdp::types::AuthorityEffect",
     ] {

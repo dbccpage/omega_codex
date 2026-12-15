@@ -16,7 +16,7 @@ use state::coda8_import_oracle_firewall::{
     S06_004_CODA7_RESIDUAL_ID,
 };
 use state::coda_gtla_protocol::CodaTerminal;
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 const PACKET_FIXTURE: &str = "s06_004_gtoc8_packet_v1.json";
 const RECEIPT_FIXTURE: &str = "s06_004_gtoc8_receipt_v1.json";

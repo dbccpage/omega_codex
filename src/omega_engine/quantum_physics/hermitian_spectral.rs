@@ -487,7 +487,7 @@ pub enum SpectralMethod {
 /// Authority tag for this diagnostic face. Structurally uninhabitable by
 /// authority: it has exactly one variant.
 ///
-/// Deliberately NOT `type::AuthorityEffect`, and deliberately not named
+/// Deliberately NOT `r#type::AuthorityEffect`, and deliberately not named
 /// that either. The canonical type can hold `Certified(CertifiedAuthority)`,
 /// so a field of that type on a spectral diagnostic could *represent* authority
 /// this face must never carry; a one-variant enum cannot. Renamed 2026-08-04

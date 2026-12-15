@@ -27,7 +27,7 @@
 //! A cache hit is reuse of a recorded output under equal keys. It is not a
 //! claim about what the edited run would have produced. AuthorityEffect: None.
 
-use type::execution_record::{ExecutionRecord, NOT_RETAINED};
+use r#type::execution_record::{ExecutionRecord, NOT_RETAINED};
 use serde::{Deserialize, Serialize};
 use std::collections::{BTreeMap, BTreeSet};
 

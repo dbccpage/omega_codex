@@ -20,7 +20,7 @@ use wdp::ddc::agent_contract::sha256_bytes;
 use wdp::ddc::degree_tower::{
     BinaryCochainSegment, DegreeDiagnostic, DegreeTrichotomy,
 };
-use type::{authority::AuthorityEffect, Hash256};
+use r#type::{authority::AuthorityEffect, Hash256};
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 

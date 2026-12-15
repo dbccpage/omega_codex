@@ -4,7 +4,7 @@ use crate::journal::{EntryKind, JournalEntry, JournalPort};
 use chrono::Utc;
 use indexmap::IndexMap;
 use crate::stage::ports::Refusal;
-use type::python_unicode::repr_string;
+use r#type::python_unicode::repr_string;
 use serde_json::{json, value::RawValue, Value};
 use sha2::{Digest, Sha256};
 use std::collections::BTreeMap;
@@ -20,7 +20,7 @@ pub trait TimestampPort {
 pub struct UtcTimestamp;
 impl TimestampPort for UtcTimestamp {
     fn now_utc(&self) -> String {
-        Utc::now().format(type::utc_text::CHRONO_FORMAT).to_string()
+        Utc::now().format(r#type::utc_text::CHRONO_FORMAT).to_string()
     }
 }
 
@@ -346,7 +346,7 @@ mod l4_mutation_checks_00e3a120 {
     #[test]
     fn the_journal_clock_writes_the_one_canonical_utc_form() {
         let text = UtcTimestamp.now_utc();
-        assert_eq!(text.len(), type::utc_text::UTC_TEXT_LEN, "{text}");
-        assert!(type::utc_text::check(&text).is_ok(), "{text}");
+        assert_eq!(text.len(), r#type::utc_text::UTC_TEXT_LEN, "{text}");
+        assert!(r#type::utc_text::check(&text).is_ok(), "{text}");
     }
 }

@@ -41,8 +41,8 @@
 
 use serde::{Deserialize, Serialize};
 
-use type::authority::AuthorityEffect;
-use type::ceiling::EvidenceCeiling;
+use r#type::authority::AuthorityEffect;
+use r#type::ceiling::EvidenceCeiling;
 
 use crate::epk_engine::GluingDefect;
 use policy::trichotomy::ObstructionDiagnosticClass;
@@ -883,7 +883,7 @@ impl PrimeContinuation {
     }
 }
 
-pub use type::prime::CanContinueResult;
+pub use r#type::prime::CanContinueResult;
 
 impl From<&PrimeContinuation> for CanContinueResult {
     fn from(c: &PrimeContinuation) -> Self {

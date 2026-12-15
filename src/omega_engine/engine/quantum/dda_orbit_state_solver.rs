@@ -17,7 +17,7 @@
 //! AuthorityEffect: None. Mathematical modeling & automated reasoning diagnostics only.
 
 use nalgebra::DMatrix;
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 
 /// Maximum default bond dimension for MPS simulation.

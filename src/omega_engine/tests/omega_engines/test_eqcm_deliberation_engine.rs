@@ -17,7 +17,7 @@ type BigRationalRatioWitness_008a8591 = (i128, i128);
 use engine::quantum::eqcm_deliberation_engine::{
     AgentDeliberationInput, EqcmConfig, EqcmEngine,
 };
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 #[test]
 fn test_max_ent_density_properties() {

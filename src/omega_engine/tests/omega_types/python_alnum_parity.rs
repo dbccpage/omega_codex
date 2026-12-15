@@ -1,4 +1,4 @@
-use type::python_unicode::{is_alphanumeric, unicode_version};
+use r#type::python_unicode::{is_alphanumeric, unicode_version};
 use serde_json::Value;
 use sha2::{Digest, Sha256};
 

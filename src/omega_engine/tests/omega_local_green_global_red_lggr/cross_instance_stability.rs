@@ -14,7 +14,7 @@ use num_bigint::BigInt;
 use num_rational::BigRational;
 
 use functional::phi1::{ExactPhi1Certificate, Phi1Functional};
-use type::observer::{Observer, ObserverKind};
+use r#type::observer::{Observer, ObserverKind};
 
 use local_green_global_red_lggr::residual_families::{derive_gamma2_class_id, derive_q1_class_id, record_from_verified};
 

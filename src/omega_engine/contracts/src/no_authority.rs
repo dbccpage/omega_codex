@@ -1,4 +1,4 @@
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 pub trait AuthorityTagged {
     fn authority_effect(&self) -> AuthorityEffect;
@@ -37,10 +37,10 @@ impl NoAuthorityGuard {
 #[cfg(test)]
 mod tests {
     use super::{AuthorityTagged, NoAuthorityGuard};
-    use type::authority::{
+    use r#type::authority::{
         AuthorityEffect, AuthorityTerminal, CertifiedAuthority, DescentWitness, IsAuth,
     };
-    use type::GuardEvidence;
+    use r#type::GuardEvidence;
 
     struct DiagnosticArtifact {
         id: String,

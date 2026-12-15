@@ -13,7 +13,7 @@ use sha2::{Digest, Sha256};
 
 pub const CHECKER_ID: &str = "wdp.action_observation.v2";
 
-const OWNER_SOURCE: &[u8] = include_bytes!("../../wdp/src/action_observation.rs");
+const OWNER_SOURCE: &[u8] = include_bytes!("../wdp/action_observation.rs");
 
 pub struct ActionObservationChecker {
     request: Request,
@@ -68,7 +68,7 @@ impl CandidateCheckerPort for ActionObservationChecker {
     /// verified + certified_actionable -> ACCEPTED; verified + impossible_witness_family -> REJECTED;
     /// verified + unresolved_budget -> NOT_MEASURED, reason "ACTION_OBSERVATION_UNRESOLVED_BUDGET".
     /// Receipt (canonical JSON): authority_effect, certificate_sha256, checker_id, owner_source_sha256,
-    /// request_sha256, status. owner_source_sha256 = sha256 of include_bytes!("../../wdp/src/action_observation.rs").
+    /// request_sha256, status. owner_source_sha256 = sha256 of include_bytes!("../wdp/action_observation.rs").
     fn check_candidate(
         &mut self,
         request: &CandidateCheckRequest<'_>,

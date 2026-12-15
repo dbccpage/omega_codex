@@ -28,7 +28,7 @@ use std::collections::HashSet;
 
 use num_traits::Zero;
 use policy::trichotomy::ObstructionDiagnosticClass;
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 use crate::loop_step::TerminalizedRow;
 use crate::rewrite_scheduler::{

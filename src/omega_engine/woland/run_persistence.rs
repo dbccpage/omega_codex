@@ -7,7 +7,7 @@ use crate::stage::ports::Refusal;
 use indexmap::IndexMap;
 use num_bigint::BigInt;
 use num_rational::BigRational;
-use type::python_unicode::is_alphanumeric;
+use r#type::python_unicode::is_alphanumeric;
 use sha2::{Digest, Sha256};
 
 const NULL: RenderRecord = RenderRecord::Null;

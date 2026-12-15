@@ -14,6 +14,7 @@
 //! - [`prompt_artifact`] -- Python-compatible prompt compilation, rendering, and strict content-addressed admission.
 //! - [`prompt_turn`] -- Legacy driver prompt artifacts and elimination receipts.
 //! - [`scoring_frontier`] -- Discrete coboundary scoring, L1 norms, and candidate frontier ranking.
+//! - [`game`] -- packet checker for the geometric lexicon, a split LP certificate, and a singular integral.
 //! - [`packets`] -- the candidate/host split, frontier state, terminal proposals.
 //! - [`f2`] -- exact finite 𝔽₂ linear algebra and the gauge trichotomy.
 //! - [`rational`] -- exact LP duality and L¹ quotient-distance certificates over ℚ.
@@ -70,6 +71,7 @@ pub mod density;
 pub mod diff_parser;
 pub mod driver;
 pub mod f2;
+pub mod game;
 pub mod homology_holonomy;
 pub mod interface;
 pub mod immune_fence;
@@ -132,6 +134,9 @@ pub use driver::{
     PromptPolicyV1, ReplayedTurn, StepOutcome, TurnReplay,
 };
 pub use f2::{F2Error, F2Matrix, GaugeBoard, GaugeVerdict};
+pub use game::{
+    couple, evaluate, generate, pop_face, present_cycle, Figure, GameError, GameVerdict, Inertia,
+};
 pub use homology_holonomy::{
     is_ordered_closure, ordered_loop_product, verify_boundary_closed,
     verify_simplicial_boundary_detailed, verify_simplicial_boundary_law, SimplicialBoundaryReport,

@@ -2,7 +2,7 @@
 //! None of these identity labels records an actual witness or author decision.
 
 use state::{ClaimWitnessPlanV1, ResearchProgramBoundaryV1};
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 pub fn boundary() -> ResearchProgramBoundaryV1 {
     ResearchProgramBoundaryV1 {

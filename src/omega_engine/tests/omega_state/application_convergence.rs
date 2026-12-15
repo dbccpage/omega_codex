@@ -7,7 +7,7 @@ use state::{
     ApplicationConvergencePacketV1, ApplicationLaneV1, ConvergenceWitnessPlanV1, CodaTerminal,
     HostileFaultV1, HumanDecisionStateV1, LaneConvergenceReceiptV1, ResidualUnionEntryV1,
 };
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 
 fn sha256(seed: usize) -> String {
     format!("{seed:064x}")

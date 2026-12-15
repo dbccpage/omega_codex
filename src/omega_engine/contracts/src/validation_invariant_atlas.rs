@@ -29,7 +29,7 @@ use super::validator::Validator;
 use super::violation::ValidationViolation;
 use crate::kinds::{ContractEffect, SchemaHash};
 use crate::witness::evidence::{ValidationWitness, WitnessCertainty, WitnessClass};
-use type::{InvariantLayer, InvariantPacket, Refusable, RefusalSource};
+use r#type::{InvariantLayer, InvariantPacket, Refusable, RefusalSource};
 use serde::de::{self, MapAccess, Visitor};
 use serde::{Deserialize, Serialize};
 use std::any::Any;
@@ -39,7 +39,7 @@ use std::path::Path;
 
 pub const SCHEMA_GATE_VALIDATOR_ID: &str = "contracts.validation.schema_gate";
 pub const SCHEMA_GATE_VERSION: &str = "0.1.0";
-pub const SCHEMA_GATE_SUBJECT: &str = "type::InvariantPacket";
+pub const SCHEMA_GATE_SUBJECT: &str = "r#type::InvariantPacket";
 pub const SCHEMA_GATE_PROPERTY: &str = "invariant_atlas_membership";
 pub const SCHEMA_GATE_SCHEMA_HASH: SchemaHash = SchemaHash([0x41; 32]);
 
@@ -443,7 +443,7 @@ impl SchemaGate {
             format!("schema-gate:transition:{}", transition_hash(before, after)),
             SCHEMA_GATE_VALIDATOR_ID,
             SCHEMA_GATE_VERSION,
-            "type::InvariantPacketTransition",
+            "r#type::InvariantPacketTransition",
             transition_hash(before, after),
             SCHEMA_GATE_PROPERTY,
             SCHEMA_GATE_SCHEMA_HASH,

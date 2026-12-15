@@ -212,7 +212,7 @@ impl StrictPolicyContract for CouncilMeetingMinutesContract {
 // requiring exact evidence, so binding it to StrictPacketizationContract (which
 // requires EffectEvidenceOnly) would assert a law the corpus contradicts.
 //
-// It is a different object from type::CheckedPacket, the transport
+// It is a different object from r#type::CheckedPacket, the transport
 // boundary, which is correctly Uncertified. laws.rs has no Strict*Contract for a
 // FactOnly artifact; that gap is real and is not filled by guessing here.
 

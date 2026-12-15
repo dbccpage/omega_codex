@@ -19,7 +19,7 @@ use prompt_civ::forge::organize_prompt;
 use prompt_civ::prompt_family::{canonical_digest, text_digest, PromptNode, Shape};
 use symbol_game_runtime::pfp_task_turn::PreparedTaskTurn;
 use symbol_game_runtime::refusal::Refusal;
-use type::routing::PfpTerminal;
+use r#type::routing::PfpTerminal;
 use regex::Regex;
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Value};

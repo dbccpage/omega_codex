@@ -8,7 +8,7 @@ use num_bigint::BigInt;
 use num_rational::BigRational;
 use num_traits::Zero;
 use crate::stage::ports::Refusal;
-use type::python_unicode::repr_string;
+use r#type::python_unicode::repr_string;
 use regex::Regex;
 use serde::{Serialize, Serializer};
 use serde_json::{json, value::RawValue, Value};
@@ -974,7 +974,7 @@ fn empty_carrier() -> Result<ParsedCarrier, Refusal> {
 // Computational-Profile: Numerical (floating-point convergence and error tolerance bound monitored)
 
 #[cfg(test)]
-#[path = "../../tests/woland/support/carrier_integer_cases.rs"]
+#[path = "../tests/omega_woland/support/carrier_integer_cases.rs"]
 mod integer_cases;
 
 // Origin: omega_engine/crates_rs/woland/src/carrier.rs

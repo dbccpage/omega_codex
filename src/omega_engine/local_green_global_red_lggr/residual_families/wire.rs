@@ -47,7 +47,7 @@ use functional::gamma2::ExactGamma2Result;
 use functional::phi1::VerifiedExactPhi1;
 use homology::cochain_primitive_difference::CochainPrimitiveDifference;
 use homology::quotient::QuotientSpace;
-use type::observer::Observer;
+use r#type::observer::Observer;
 use serde::Serialize;
 
 use crate::residual_families::record::{Gamma2ClassId, Q1ClassId};

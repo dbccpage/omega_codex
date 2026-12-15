@@ -1,7 +1,7 @@
 use crate::checked_packet::{
     CheckedPacket, CheckedPacketCertificateError, CheckedPacketCertificateV1,
 };
-use type::authority::{DescentWitness, IsAuth};
+use r#type::authority::{DescentWitness, IsAuth};
 use serde::{Deserialize, Serialize};
 
 /// Audit record for either packet-bound certificate evidence or a none-effect
@@ -173,9 +173,9 @@ mod tests {
     use policy::trichotomy::{
         classify_exact, CertifiedExactTrichotomy, ObstructionDiagnosticClass, TrichotomyOutcome,
     };
-    use type::authority::{AuthorityTerminal, IsAuth};
-    use type::EvidenceCeiling;
-    use type::GuardEvidence;
+    use r#type::authority::{AuthorityTerminal, IsAuth};
+    use r#type::EvidenceCeiling;
+    use r#type::GuardEvidence;
 
     fn r(value: i64) -> BigRational {
         BigRational::from_integer(BigInt::from(value))

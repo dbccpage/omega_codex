@@ -15,7 +15,7 @@
 use solver::solver_f2_cubic_fibre_peel::{
     branch_bound, CubicFibreError, CubicFibreOutcome, CubicFibreProblem, NoMapScope,
 };
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use std::collections::BTreeSet;
 
 type Mono = (usize, usize, usize);

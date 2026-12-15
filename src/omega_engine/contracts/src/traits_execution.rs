@@ -1,6 +1,6 @@
 use crate::kinds::{BaseType, ContractEffect};
 use crate::traits::identity::NamedComponent as OperatorIdentity;
-use type::trace_artifact::TraceArtifact;
+use r#type::trace_artifact::TraceArtifact;
 
 pub trait Runtime<S: BaseType> {
     type Pipeline: Pipeline<S>;

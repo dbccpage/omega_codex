@@ -2,7 +2,7 @@
 //!
 //! Provides a unified mapping registry for translating between:
 //! - `policy::trichotomy::ObstructionDiagnosticClass`
-//! - `type::q_continuum::TerminalStatus`
+//! - `r#type::q_continuum::TerminalStatus`
 //! - `ProductTerminalTarget` (replacing BPA `PacketTerminalTarget`)
 //! - `SweepDecision` (mirroring sweep kernel `Decision`)
 

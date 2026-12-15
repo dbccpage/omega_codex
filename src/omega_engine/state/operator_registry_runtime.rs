@@ -12,7 +12,7 @@ use contracts::{
     OperatorOutputV1, OperatorPermissionV1, OperatorRegistryContractError, OperatorRegistryV1,
     RuntimeGaugeV1,
 };
-use type::authority::AuthorityEffect;
+use r#type::authority::AuthorityEffect;
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 

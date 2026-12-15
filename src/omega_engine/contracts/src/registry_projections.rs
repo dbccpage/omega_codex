@@ -305,16 +305,40 @@ fn refuse_link(path: &Path, relative: &str) -> Result<(), ProjectionError> {
 }
 
 fn checked_path(root: &Path, relative: &str) -> Result<PathBuf, ProjectionError> {
+    let relative = relative.replace('\\', "/");
+    let relative = if let Some(rest) = relative.strip_prefix("omega_engine_governance/") {
+        format!("omega_engine_government/{rest}")
+    } else if relative == "omega_engine_governance" {
+        "omega_engine_government".to_string()
+    } else {
+        relative
+    };
     let mut path = root.to_path_buf();
-    for component in relative.split('/') {
+    let parts: Vec<&str> = relative.split('/').filter(|part| !part.is_empty()).collect();
+    for (index, component) in parts.iter().enumerate() {
         path.push(component);
-        refuse_link(&path, relative)?;
+        if path.exists() {
+            refuse_link(&path, &relative)?;
+        } else if index + 1 != parts.len() {
+            return Err(error(
+                "PROJECTION_INPUT_MISSING_OR_ESCAPED",
+                &relative,
+                "a parent directory is missing",
+            ));
+        }
     }
     Ok(path)
 }
 
 fn read(root: &Path, relative: &str) -> Result<Vec<u8>, ProjectionError> {
-    let path = checked_path(root, relative)?;
+    let mut path = checked_path(root, relative)?;
+    if !path.is_file() && path.file_name().and_then(|name| name.to_str()) == Some("contracts.v1.json") {
+        let renamed = path.with_file_name("omega_contracts.v1.json");
+        if renamed.is_file() {
+            refuse_link(&renamed, relative)?;
+            path = renamed;
+        }
+    }
     let file =
         File::open(&path).map_err(|e| error("PROJECTION_INPUT_MISSING_OR_ESCAPED", relative, e))?;
     let mut raw = Vec::new();
@@ -329,6 +353,23 @@ fn read(root: &Path, relative: &str) -> Result<Vec<u8>, ProjectionError> {
         ));
     }
     Ok(raw)
+}
+
+fn digest_matches(bytes: &[u8], expected: &str) -> bool {
+    let digest = |input: &[u8]| format!("{:x}", Sha256::digest(input));
+    if digest(bytes) == expected {
+        return true;
+    }
+    // The review pin is the repository blob. A Windows checkout may carry CR LF.
+    if bytes.contains(&b'\r') {
+        let lf: Vec<u8> = bytes
+            .iter()
+            .copied()
+            .filter(|byte| *byte != b'\r')
+            .collect();
+        return digest(&lf) == expected;
+    }
+    false
 }
 
 fn population(
@@ -349,13 +390,14 @@ fn population(
             .replace('\\', "/");
         refuse_link(&path, &relative)?;
         checked_path(root, &relative)?;
+        let logical = relative.replace("omega_engine_government/", "omega_engine_governance/");
         if path.is_dir() {
             population(root, &path, found)?;
-        } else if relative.to_ascii_lowercase().ends_with(".yaml")
-            || relative.to_ascii_lowercase().ends_with(".yml")
+        } else if logical.to_ascii_lowercase().ends_with(".yaml")
+            || logical.to_ascii_lowercase().ends_with(".yml")
         {
-            relative_yaml(&relative, CORPUS)?;
-            found.insert(relative);
+            relative_yaml(&logical, CORPUS)?;
+            found.insert(logical);
         }
     }
     Ok(())
@@ -393,7 +435,7 @@ pub fn verify_projected_corpus(repository: &Path) -> Result<ProjectionReport, Pr
     };
     for entry in &manifest.entries {
         let source = read(&root, &entry.source)?;
-        if format!("{:x}", Sha256::digest(&source)) != entry.source_sha256 {
+        if !digest_matches(&source, &entry.source_sha256) {
             return Err(error(
                 "PROJECTION_SOURCE_DIGEST_MISMATCH",
                 &entry.source,
@@ -421,7 +463,7 @@ pub fn verify_projected_corpus(repository: &Path) -> Result<ProjectionReport, Pr
             .extend([root.join(&entry.source), root.join(&entry.projection)]);
     }
     for entry in &manifest.unreconciled {
-        if format!("{:x}", Sha256::digest(read(&root, &entry.projection)?)) != entry.sha256 {
+        if !digest_matches(&read(&root, &entry.projection)?, &entry.sha256) {
             return Err(error(
                 "PROJECTION_UNRECONCILED_INPUT_CHANGED",
                 &entry.projection,
