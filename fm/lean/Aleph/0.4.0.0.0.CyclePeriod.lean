@@ -75,6 +75,10 @@ theorem nonzero_period_not_exact :
     exact period_comp_d0_zero f
   exact hne hzero
 
+theorem twisted_period_is_one :
+    period twistedOneCochain = 1 ∧ ¬ IsExact twistedOneCochain := by
+  exact ⟨by decide, nonzero_period_not_exact.2⟩
+
 inductive AuthorityEffect where
   | none
   | claimed

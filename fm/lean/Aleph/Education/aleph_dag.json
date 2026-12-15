@@ -76,8 +76,8 @@
     }
   ],
   "summary": {
-    "total_files": 813,
-    "total_lines": 279244,
+    "total_files": 812,
+    "total_lines": 279225,
     "total_theorems": 16615,
     "total_defs": 8812,
     "total_sorry": 0,
@@ -87,14 +87,14 @@
     "drifted_stem_forks": 0,
     "classical_files_count": 18,
     "mathlib_files_count": 2,
-    "formal_internal_import_edges": 1574,
+    "formal_internal_import_edges": 1572,
     "external_import_edges": 243,
-    "internal_section_edges": 1083,
+    "internal_section_edges": 1084,
     "unresolved_imports": 15,
     "toolchain_imports": 50,
     "outside_aleph_file_imports": 178,
     "ambiguous_external_imports": 1,
-    "in_aggregate_closure": 688,
+    "in_aggregate_closure": 687,
     "outside_aggregate_closure": [
       "fm/lean/Aleph/0.2.4.0.1.ClosureContinuation.lean",
       "fm/lean/Aleph/0.2.4.0.14.ReadingFClasses.lean",
@@ -225,7 +225,7 @@
     "subgroups": {
       "Aggregate": {
         "files": 1,
-        "lines": 566,
+        "lines": 565,
         "theorems": 0,
         "defs": 0,
         "sorry": 0,
@@ -246,20 +246,20 @@
         "in_aggregate_closure": 0
       },
       "Named modules": {
-        "files": 3,
-        "lines": 1128,
-        "theorems": 77,
+        "files": 2,
+        "lines": 1096,
+        "theorems": 75,
         "defs": 31,
         "sorry": 0,
         "custom_axioms": 0,
         "classical_files": 0,
         "mathlib_files": 0,
-        "in_aggregate_closure": 2
+        "in_aggregate_closure": 1
       },
       "Reading addresses": {
         "files": 796,
-        "lines": 272651,
-        "theorems": 16286,
+        "lines": 272665,
+        "theorems": 16288,
         "defs": 8608,
         "sorry": 0,
         "custom_axioms": 0,
@@ -282,8 +282,8 @@
     "topological_checks": {
       "file_import_dag": {
         "acyclic": true,
-        "node_count": 813,
-        "visited_count": 813,
+        "node_count": 812,
+        "visited_count": 812,
         "cycle_nodes": []
       },
       "aleph_section_dag": {
@@ -300,9 +300,9 @@
       "name": "No-Thing-Ness <> & Pre-Genesis",
       "focus": "Empty mark <>, ends, d2/oneOcc, UniqueFibers",
       "color": "#38bdf8",
-      "files": 76,
-      "theorems": 1412,
-      "lines": 20721,
+      "files": 75,
+      "theorems": 1410,
+      "lines": 20689,
       "sorry": 0,
       "aleph_sections": [
         "0.0.0.0.0",
@@ -375,7 +375,7 @@
       "color": "#818cf8",
       "files": 240,
       "theorems": 6330,
-      "lines": 107288,
+      "lines": 107295,
       "sorry": 0,
       "aleph_sections": [
         "0.1.0.0.0",
@@ -698,8 +698,8 @@
       "focus": "Co-boundary calculus, DDC, residual chains, 9-layer",
       "color": "#06b6d4",
       "files": 176,
-      "theorems": 2961,
-      "lines": 47236,
+      "theorems": 2962,
+      "lines": 47239,
       "sorry": 0,
       "aleph_sections": [
         "0.2.0.0.0",
@@ -879,7 +879,7 @@
         "1.2.0.0.9",
         "1.2.0.1.0"
       ],
-      "aleph_theorems": 2961
+      "aleph_theorems": 2962
     },
     {
       "rung": "R5",
@@ -887,8 +887,8 @@
       "focus": "zero periods, exact three-edge cochains, finite holonomy and LP duals",
       "color": "#a855f7",
       "files": 208,
-      "theorems": 3813,
-      "lines": 71708,
+      "theorems": 3814,
+      "lines": 71712,
       "sorry": 0,
       "aleph_sections": [
         "0.4.0.0.0",
@@ -1100,7 +1100,7 @@
         "0.4.5.0.81",
         "0.4.5.0.82"
       ],
-      "aleph_theorems": 3813
+      "aleph_theorems": 3814
     },
     {
       "rung": "R6",
@@ -2154,7 +2154,7 @@
     ]
   },
   "tree": {
-    "name": "Aleph (813 Lean modules)",
+    "name": "Aleph (812 Lean modules)",
     "children": [
       {
         "name": "R0: No-Thing-Ness <> & Pre-Genesis",
@@ -2174,16 +2174,8 @@
             ]
           },
           {
-            "name": "Named modules (3 files)",
+            "name": "Named modules (2 files)",
             "children": [
-              {
-                "name": "DescentRelation.lean",
-                "id": "Aleph.DescentRelation",
-                "lines": 32,
-                "theorems": 2,
-                "lifecycle": "active",
-                "path": "fm/lean/Aleph/DescentRelation.lean"
-              },
               {
                 "name": "FiniteDistinctionAlephCheck.lean",
                 "id": "Aleph.FiniteDistinctionAlephCheck",
@@ -3184,7 +3176,7 @@
               {
                 "name": "1.1.0.0.107.LggrINgdExposure.lean",
                 "id": "Aleph.«1.1.0.0.107.LggrINgdExposure»",
-                "lines": 81,
+                "lines": 82,
                 "theorems": 9,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/1.1.0.0.107.LggrINgdExposure.lean",
@@ -3229,7 +3221,7 @@
               {
                 "name": "1.1.0.0.111.LggrISignedBalance.lean",
                 "id": "Aleph.«1.1.0.0.111.LggrISignedBalance»",
-                "lines": 104,
+                "lines": 105,
                 "theorems": 13,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/1.1.0.0.111.LggrISignedBalance.lean",
@@ -3238,7 +3230,7 @@
               {
                 "name": "1.1.0.0.112.LggrIZeroGate.lean",
                 "id": "Aleph.«1.1.0.0.112.LggrIZeroGate»",
-                "lines": 112,
+                "lines": 113,
                 "theorems": 13,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/1.1.0.0.112.LggrIZeroGate.lean",
@@ -4921,7 +4913,7 @@
               {
                 "name": "1.1.0.0.97.LggrIDecomposition.lean",
                 "id": "Aleph.«1.1.0.0.97.LggrIDecomposition»",
-                "lines": 84,
+                "lines": 85,
                 "theorems": 11,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/1.1.0.0.97.LggrIDecomposition.lean",
@@ -4939,7 +4931,7 @@
               {
                 "name": "1.1.0.0.99.LggrIDefectMoments.lean",
                 "id": "Aleph.«1.1.0.0.99.LggrIDefectMoments»",
-                "lines": 106,
+                "lines": 109,
                 "theorems": 9,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/1.1.0.0.99.LggrIDefectMoments.lean",
@@ -5602,8 +5594,8 @@
               {
                 "name": "0.2.3.1.1.TransformationDescent.lean",
                 "id": "Aleph.«0.2.3.1.1.TransformationDescent»",
-                "lines": 253,
-                "theorems": 24,
+                "lines": 256,
+                "theorems": 25,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean",
                 "section_id": "aleph:sec_0.2.3.1.1"
@@ -7053,8 +7045,8 @@
               {
                 "name": "0.4.0.0.0.CyclePeriod.lean",
                 "id": "Aleph.«0.4.0.0.0.CyclePeriod»",
-                "lines": 109,
-                "theorems": 5,
+                "lines": 113,
+                "theorems": 6,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean",
                 "section_id": "aleph:sec_0.4.0.0.0"
@@ -9558,7 +9550,7 @@
           {
             "name": "Aleph.lean",
             "id": "Aleph",
-            "lines": 566,
+            "lines": 565,
             "theorems": 0,
             "path": "fm/lean/Aleph.lean"
           }
@@ -9577,9 +9569,9 @@
       "rung_rule": "fm/lean/Aleph.lean is the Lake root. It is not one rung.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "be9b1784676e2152",
+      "norm_sha16": "bec10c6bd6fab274",
       "path": "fm/lean/Aleph.lean",
-      "lines": 566,
+      "lines": 565,
       "theorem_count": 0,
       "def_count": 0,
       "abbrev_count": 0,
@@ -9663,7 +9655,6 @@
         "Aleph.«0.2.3.1.4.SixPredicates»",
         "Aleph.«0.2.3.1.5.FutureFaithfulCompression»",
         "Aleph.«0.2.3.1.6.Diagnostics»",
-        "Aleph.DescentRelation",
         "Aleph.«0.2.3.2.0.InstrumentReports»",
         "Aleph.«0.2.3.3.0.RestrictionTransport»",
         "Aleph.«0.3.0.0.0.SeparatingLessons»",
@@ -29030,10 +29021,10 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.2.3.1.1, branch 2.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "6921cf2f86ea1642",
+      "norm_sha16": "3b69104a30a0ab6e",
       "path": "fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean",
-      "lines": 253,
-      "theorem_count": 24,
+      "lines": 256,
+      "theorem_count": 25,
       "def_count": 7,
       "abbrev_count": 3,
       "opaque_count": 0,
@@ -29058,12 +29049,12 @@
         "Aleph.Discovery.TransformationDescent"
       ],
       "sample_theorems": [
+        "adequate_iff_fiberConstant",
         "obstruction_blocks_descent",
         "descends_implies_adequate",
         "behavioralEquiv_refines_base",
         "behavioralEquiv_adequate",
-        "behavioralEquiv_coarsest",
-        "profile_eq_iff"
+        "behavioralEquiv_coarsest"
       ],
       "declarations": [
         {
@@ -29085,190 +29076,196 @@
           "line": 29
         },
         {
-          "kind": "def",
-          "name": "FamilyAdequate",
+          "kind": "theorem",
+          "name": "adequate_iff_fiberConstant",
           "visibility": "public",
           "line": 32
         },
         {
           "kind": "def",
-          "name": "BehavioralEquiv",
+          "name": "FamilyAdequate",
           "visibility": "public",
           "line": 35
         },
         {
-          "kind": "theorem",
-          "name": "obstruction_blocks_descent",
+          "kind": "def",
+          "name": "BehavioralEquiv",
           "visibility": "public",
           "line": 38
         },
         {
           "kind": "theorem",
+          "name": "obstruction_blocks_descent",
+          "visibility": "public",
+          "line": 41
+        },
+        {
+          "kind": "theorem",
           "name": "descends_implies_adequate",
           "visibility": "public",
-          "line": 42
+          "line": 45
         },
         {
           "kind": "theorem",
           "name": "behavioralEquiv_refines_base",
           "visibility": "public",
-          "line": 48
+          "line": 51
         },
         {
           "kind": "theorem",
           "name": "behavioralEquiv_adequate",
           "visibility": "public",
-          "line": 53
+          "line": 56
         },
         {
           "kind": "theorem",
           "name": "behavioralEquiv_coarsest",
           "visibility": "public",
-          "line": 61
+          "line": 64
         },
         {
           "kind": "def",
           "name": "behavioralProfile",
           "visibility": "public",
-          "line": 70
+          "line": 73
         },
         {
           "kind": "theorem",
           "name": "profile_eq_iff",
           "visibility": "public",
-          "line": 73
+          "line": 76
         },
         {
           "kind": "theorem",
           "name": "profile_adequate",
           "visibility": "public",
-          "line": 78
+          "line": 81
         },
         {
           "kind": "theorem",
           "name": "profile_recoverable_from_adequate",
           "visibility": "public",
-          "line": 85
+          "line": 88
         },
         {
           "kind": "theorem",
           "name": "profile_recovers_base",
           "visibility": "public",
-          "line": 93
+          "line": 96
         },
         {
           "kind": "def",
           "name": "quotientStep",
           "visibility": "public",
-          "line": 98
+          "line": 101
         },
         {
           "kind": "theorem",
           "name": "quotientStep_unique",
           "visibility": "public",
-          "line": 102
+          "line": 105
         },
         {
           "kind": "theorem",
           "name": "adequate_iff_quotient",
           "visibility": "public",
-          "line": 111
+          "line": 114
         },
         {
           "kind": "def",
           "name": "iter",
           "visibility": "public",
-          "line": 120
+          "line": 123
         },
         {
           "kind": "def",
           "name": "IterFamily",
           "visibility": "public",
-          "line": 124
+          "line": 127
         },
         {
           "kind": "theorem",
           "name": "iterFamily_has_id",
           "visibility": "public",
-          "line": 126
+          "line": 129
         },
         {
           "kind": "theorem",
           "name": "iter_add",
           "visibility": "public",
-          "line": 128
+          "line": 131
         },
         {
           "kind": "theorem",
           "name": "iterFamily_comp",
           "visibility": "public",
-          "line": 134
+          "line": 137
         },
         {
           "kind": "def",
           "name": "WordContextFamily",
           "visibility": "public",
-          "line": 140
+          "line": 143
         },
         {
           "kind": "theorem",
           "name": "wordContext_id",
           "visibility": "public",
-          "line": 143
+          "line": 146
         },
         {
           "kind": "theorem",
           "name": "wordContext_comp",
           "visibility": "public",
-          "line": 145
+          "line": 148
         },
         {
           "kind": "theorem",
           "name": "word_behavior_iff",
           "visibility": "public",
-          "line": 152
+          "line": 155
         },
         {
           "kind": "theorem",
           "name": "projected_commutes",
           "visibility": "public",
-          "line": 158
+          "line": 161
         },
         {
           "kind": "theorem",
           "name": "projected_comp",
           "visibility": "public",
-          "line": 162
+          "line": 165
         },
         {
           "kind": "theorem",
           "name": "representative_counterexample",
           "visibility": "public",
-          "line": 169
+          "line": 172
         },
         {
           "kind": "theorem",
           "name": "bounded_rank_stabilizes",
           "visibility": "public",
-          "line": 182
+          "line": 185
         },
         {
           "kind": "theorem",
           "name": "stable_iterate_least",
           "visibility": "public",
-          "line": 210
+          "line": 213
         },
         {
           "kind": "theorem",
           "name": "successor_has_no_stable_stage",
           "visibility": "public",
-          "line": 227
+          "line": 230
         },
         {
           "kind": "theorem",
           "name": "nonmonotone_fixed_point_counterexample",
           "visibility": "public",
-          "line": 237
+          "line": 240
         }
       ],
       "in_aggregate_closure": true,
@@ -53674,10 +53671,10 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.4.0.0.0, branch 4.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "cc9fc5593eb22bef",
+      "norm_sha16": "c52d7d30690e9fc9",
       "path": "fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean",
-      "lines": 109,
-      "theorem_count": 5,
+      "lines": 113,
+      "theorem_count": 6,
       "def_count": 7,
       "abbrev_count": 2,
       "opaque_count": 0,
@@ -53701,6 +53698,7 @@
         "period_comp_d0_zero",
         "exact_iff_period_zero",
         "nonzero_period_not_exact",
+        "twisted_period_is_one",
         "certifyGluing_authority_none",
         "globallyGreen_iff_exact"
       ],
@@ -53772,34 +53770,40 @@
           "line": 67
         },
         {
+          "kind": "theorem",
+          "name": "twisted_period_is_one",
+          "visibility": "public",
+          "line": 78
+        },
+        {
           "kind": "inductive",
           "name": "AuthorityEffect",
           "visibility": "public",
-          "line": 78
+          "line": 82
         },
         {
           "kind": "structure",
           "name": "GluingReceipt",
           "visibility": "public",
-          "line": 83
+          "line": 87
         },
         {
           "kind": "def",
           "name": "certifyGluing",
           "visibility": "public",
-          "line": 90
+          "line": 94
         },
         {
           "kind": "theorem",
           "name": "certifyGluing_authority_none",
           "visibility": "public",
-          "line": 96
+          "line": 100
         },
         {
           "kind": "theorem",
           "name": "globallyGreen_iff_exact",
           "visibility": "public",
-          "line": 100
+          "line": 104
         }
       ],
       "in_aggregate_closure": true,
@@ -127343,9 +127347,9 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 1.1.0.0.107, branch 1.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "d680cc691a5b9090",
+      "norm_sha16": "6fa53e215b6db7ab",
       "path": "fm/lean/Aleph/1.1.0.0.107.LggrINgdExposure.lean",
-      "lines": 81,
+      "lines": 82,
       "theorem_count": 9,
       "def_count": 2,
       "abbrev_count": 0,
@@ -127382,67 +127386,67 @@
           "kind": "def",
           "name": "isLocalAndGlobalGreenTriple",
           "visibility": "public",
-          "line": 11
+          "line": 12
         },
         {
           "kind": "def",
           "name": "localAndGlobalGreenCount",
           "visibility": "public",
-          "line": 14
+          "line": 15
         },
         {
           "kind": "theorem",
           "name": "pointwise_local_green_iff_lgg_or_ngd",
           "visibility": "public",
-          "line": 17
+          "line": 18
         },
         {
           "kind": "theorem",
           "name": "local_pass_count_eq_lgg_count_plus_ngd_count",
           "visibility": "public",
-          "line": 23
+          "line": 24
         },
         {
           "kind": "theorem",
           "name": "ngd_count_le_local_pass_count",
           "visibility": "public",
-          "line": 40
+          "line": 41
         },
         {
           "kind": "theorem",
           "name": "local_pass_count_zero_implies_ngd_count_zero",
           "visibility": "public",
-          "line": 45
+          "line": 46
         },
         {
           "kind": "theorem",
           "name": "ngd_count_positive_implies_local_pass_count_positive",
           "visibility": "public",
-          "line": 52
+          "line": 53
         },
         {
           "kind": "theorem",
           "name": "E11_ngd_bounded_by_local_pass_count",
           "visibility": "public",
-          "line": 60
+          "line": 61
         },
         {
           "kind": "theorem",
           "name": "source_bound_from_omega",
           "visibility": "public",
-          "line": 64
+          "line": 65
         },
         {
           "kind": "theorem",
           "name": "source_lgg",
           "visibility": "public",
-          "line": 69
+          "line": 70
         },
         {
           "kind": "theorem",
           "name": "source_lgg_count",
           "visibility": "public",
-          "line": 75
+          "line": 76
         }
       ],
       "in_aggregate_closure": true,
@@ -128065,9 +128069,9 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 1.1.0.0.111, branch 1.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "ebb0be04ba439612",
+      "norm_sha16": "e4608c62bd17987d",
       "path": "fm/lean/Aleph/1.1.0.0.111.LggrISignedBalance.lean",
-      "lines": 104,
+      "lines": 105,
       "theorem_count": 13,
       "def_count": 0,
       "abbrev_count": 0,
@@ -128104,79 +128108,79 @@
           "kind": "theorem",
           "name": "source_signed_balance_from_omega",
           "visibility": "public",
-          "line": 11
+          "line": 12
         },
         {
           "kind": "theorem",
           "name": "source_zero_balance_from_omega",
           "visibility": "public",
-          "line": 16
+          "line": 17
         },
         {
           "kind": "theorem",
           "name": "deltaSum_cons",
           "visibility": "public",
-          "line": 22
+          "line": 23
         },
         {
           "kind": "theorem",
           "name": "localPassCount_cons",
           "visibility": "public",
-          "line": 26
+          "line": 27
         },
         {
           "kind": "theorem",
           "name": "globalPassCount_cons",
           "visibility": "public",
-          "line": 31
+          "line": 32
         },
         {
           "kind": "theorem",
           "name": "pointwise_delta_eq_pgd_minus_ngd_indicator",
           "visibility": "public",
-          "line": 36
+          "line": 37
         },
         {
           "kind": "theorem",
           "name": "pointwise_global_minus_local_indicator_eq_delta",
           "visibility": "public",
-          "line": 43
+          "line": 44
         },
         {
           "kind": "theorem",
           "name": "delta_sum_eq_pgd_count_minus_ngd_count",
           "visibility": "public",
-          "line": 50
+          "line": 51
         },
         {
           "kind": "theorem",
           "name": "global_minus_local_count_eq_delta_sum",
           "visibility": "public",
-          "line": 57
+          "line": 58
         },
         {
           "kind": "theorem",
           "name": "global_minus_local_count_eq_pgd_minus_ngd",
           "visibility": "public",
-          "line": 63
+          "line": 64
         },
         {
           "kind": "theorem",
           "name": "zero_signed_delta_iff_ngd_pgd_counts_balance",
           "visibility": "public",
-          "line": 73
+          "line": 74
         },
         {
           "kind": "theorem",
           "name": "global_count_eq_local_count_iff_ngd_pgd_counts_balance",
           "visibility": "public",
-          "line": 80
+          "line": 81
         },
         {
           "kind": "theorem",
           "name": "E8_signed_defect_balance",
           "visibility": "public",
-          "line": 101
+          "line": 102
         }
       ],
       "in_aggregate_closure": true,
@@ -128194,9 +128198,9 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 1.1.0.0.112, branch 1.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "e9f3b7ff9cdcab37",
+      "norm_sha16": "0e1b7755241e71ce",
       "path": "fm/lean/Aleph/1.1.0.0.112.LggrIZeroGate.lean",
-      "lines": 112,
+      "lines": 113,
       "theorem_count": 13,
       "def_count": 4,
       "abbrev_count": 0,
@@ -128233,103 +128237,103 @@
           "kind": "def",
           "name": "isEGDTriple",
           "visibility": "public",
-          "line": 15
+          "line": 16
         },
         {
           "kind": "def",
           "name": "egdCount",
           "visibility": "public",
-          "line": 18
+          "line": 19
         },
         {
           "kind": "def",
           "name": "allZDR",
           "visibility": "public",
-          "line": 21
+          "line": 22
         },
         {
           "kind": "def",
           "name": "cancellationSamples",
           "visibility": "public",
-          "line": 24
+          "line": 25
         },
         {
           "kind": "theorem",
           "name": "source_nonzero",
           "visibility": "public",
-          "line": 32
+          "line": 33
         },
         {
           "kind": "theorem",
           "name": "source_egd_count",
           "visibility": "public",
-          "line": 37
+          "line": 38
         },
         {
           "kind": "theorem",
           "name": "source_all_zdr",
           "visibility": "public",
-          "line": 43
+          "line": 44
         },
         {
           "kind": "theorem",
           "name": "source_zero_gate_from_omega",
           "visibility": "public",
-          "line": 55
+          "line": 56
         },
         {
           "kind": "theorem",
           "name": "egd_false_iff_zdr_true",
           "visibility": "public",
-          "line": 62
+          "line": 63
         },
         {
           "kind": "theorem",
           "name": "egd_true_iff_zdr_false",
           "visibility": "public",
-          "line": 67
+          "line": 68
         },
         {
           "kind": "theorem",
           "name": "egd_count_zero_iff_all_zdr",
           "visibility": "public",
-          "line": 73
+          "line": 74
         },
         {
           "kind": "theorem",
           "name": "cancellation_sample_zero_delta_but_positive_egd",
           "visibility": "public",
-          "line": 77
+          "line": 78
         },
         {
           "kind": "theorem",
           "name": "zero_mean_delta_does_not_force_zero_egd",
           "visibility": "public",
-          "line": 85
+          "line": 86
         },
         {
           "kind": "theorem",
           "name": "E6_egd_zero_iff_all_zdr",
           "visibility": "public",
-          "line": 92
+          "line": 93
         },
         {
           "kind": "theorem",
           "name": "all_zdr_bool_iff",
           "visibility": "public",
-          "line": 97
+          "line": 98
         },
         {
           "kind": "theorem",
           "name": "empty_list_gate",
           "visibility": "public",
-          "line": 101
+          "line": 102
         },
         {
           "kind": "theorem",
           "name": "cancellation_is_not_all_zdr",
           "visibility": "public",
-          "line": 106
+          "line": 107
         }
       ],
       "in_aggregate_closure": true,
@@ -189845,7 +189849,7 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 1.1.0.0.96, branch 1.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "4a6fdc5c6b372444",
+      "norm_sha16": "8153254d2836d997",
       "path": "fm/lean/Aleph/1.1.0.0.96.LggrICountGap.lean",
       "lines": 80,
       "theorem_count": 9,
@@ -189986,9 +189990,9 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 1.1.0.0.97, branch 1.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "b86a3ee585d04fdb",
+      "norm_sha16": "aded3ddda2e680fc",
       "path": "fm/lean/Aleph/1.1.0.0.97.LggrIDecomposition.lean",
-      "lines": 84,
+      "lines": 85,
       "theorem_count": 11,
       "def_count": 0,
       "abbrev_count": 0,
@@ -190025,67 +190029,67 @@
           "kind": "theorem",
           "name": "omega_egd_zdr_partition",
           "visibility": "public",
-          "line": 15
+          "line": 16
         },
         {
           "kind": "theorem",
           "name": "source_decomposition_from_omega",
           "visibility": "public",
-          "line": 22
+          "line": 23
         },
         {
           "kind": "theorem",
           "name": "source_subtraction_from_omega",
           "visibility": "public",
-          "line": 33
+          "line": 34
         },
         {
           "kind": "theorem",
           "name": "source_count_bounds",
           "visibility": "public",
-          "line": 40
+          "line": 41
         },
         {
           "kind": "theorem",
           "name": "empty_decomposition",
           "visibility": "public",
-          "line": 48
+          "line": 49
         },
         {
           "kind": "theorem",
           "name": "truncated_subtraction_is_insufficient",
           "visibility": "public",
-          "line": 53
+          "line": 54
         },
         {
           "kind": "theorem",
           "name": "pointwise_egd_iff_ngd_or_pgd",
           "visibility": "public",
-          "line": 57
+          "line": 58
         },
         {
           "kind": "theorem",
           "name": "egd_count_eq_ngd_plus_pgd",
           "visibility": "public",
-          "line": 62
+          "line": 63
         },
         {
           "kind": "theorem",
           "name": "egd_zdr_count_partition",
           "visibility": "public",
-          "line": 67
+          "line": 68
         },
         {
           "kind": "theorem",
           "name": "egd_count_eq_length_minus_zdr_count",
           "visibility": "public",
-          "line": 71
+          "line": 72
         },
         {
           "kind": "theorem",
           "name": "E7_egd_decomposition",
           "visibility": "public",
-          "line": 79
+          "line": 80
         }
       ],
       "in_aggregate_closure": true,
@@ -190412,9 +190416,9 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 1.1.0.0.99, branch 1.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "391cbcbf9700c640",
+      "norm_sha16": "4deadd78add6a3d4",
       "path": "fm/lean/Aleph/1.1.0.0.99.LggrIDefectMoments.lean",
-      "lines": 106,
+      "lines": 109,
       "theorem_count": 9,
       "def_count": 0,
       "abbrev_count": 0,
@@ -190431,7 +190435,9 @@
       "uses_classical": false,
       "uses_mathlib": false,
       "prelude": false,
-      "imports": [],
+      "imports": [
+        "Aleph.«1.1.0.0.111.LggrISignedBalance»"
+      ],
       "namespaces": [
         "Source",
         "WitnessedDifference.LggrIDefectMoments"
@@ -190449,55 +190455,55 @@
           "kind": "theorem",
           "name": "egd_plus_delta_eq_twice_pgd_count",
           "visibility": "public",
-          "line": 9
+          "line": 12
         },
         {
           "kind": "theorem",
           "name": "egd_minus_delta_eq_twice_ngd_count",
           "visibility": "public",
-          "line": 16
+          "line": 19
         },
         {
           "kind": "theorem",
           "name": "same_egd_and_delta_sum_imply_same_ngd_pgd_counts",
           "visibility": "public",
-          "line": 23
+          "line": 26
         },
         {
           "kind": "theorem",
           "name": "same_length_egd_and_delta_sum_imply_same_defect_partition",
           "visibility": "public",
-          "line": 35
+          "line": 38
         },
         {
           "kind": "theorem",
           "name": "E10_defect_moment_reconstruction",
           "visibility": "public",
-          "line": 53
+          "line": 56
         },
         {
           "kind": "theorem",
           "name": "source_moments_from_omega",
           "visibility": "public",
-          "line": 58
+          "line": 61
         },
         {
           "kind": "theorem",
           "name": "source_half_recovery",
           "visibility": "public",
-          "line": 67
+          "line": 70
         },
         {
           "kind": "theorem",
           "name": "source_moment_admissibility",
           "visibility": "public",
-          "line": 75
+          "line": 78
         },
         {
           "kind": "theorem",
           "name": "guarded_moment_reconstruction",
           "visibility": "public",
-          "line": 87
+          "line": 90
         }
       ],
       "in_aggregate_closure": true,
@@ -210840,62 +210846,6 @@
       "section_id": "aleph:sec_1.9.0.0.0"
     },
     {
-      "id": "Aleph.DescentRelation",
-      "label": "DescentRelation.lean",
-      "stem": "DescentRelation",
-      "pillar": "Aleph",
-      "subgroup": "Named modules",
-      "rung": "R0",
-      "rung_rule": "Named root module. LggrVIII and WorldLGGRWitness use R5; every other named root module uses R0. Same display buckets as cosmos_dag.",
-      "pkg_scope": "fm/lean",
-      "lifecycle": "active",
-      "norm_sha16": "5e84abd9e7e4be73",
-      "path": "fm/lean/Aleph/DescentRelation.lean",
-      "lines": 32,
-      "theorem_count": 2,
-      "def_count": 0,
-      "abbrev_count": 0,
-      "opaque_count": 0,
-      "structure_count": 0,
-      "class_count": 0,
-      "inductive_count": 0,
-      "instance_count": 0,
-      "example_count": 0,
-      "custom_axiom_count": 0,
-      "print_axioms_count": 0,
-      "sorry_count": 0,
-      "ctor_admit_count": 0,
-      "uses_classical": false,
-      "uses_mathlib": false,
-      "prelude": false,
-      "imports": [
-        "Aleph.«0.2.3.1.1.TransformationDescent»",
-        "Aleph.«0.4.0.0.0.CyclePeriod»"
-      ],
-      "namespaces": [
-        "Aleph.DescentRelation"
-      ],
-      "sample_theorems": [
-        "adequate_iff_fiberConstant",
-        "twisted_period_is_one"
-      ],
-      "declarations": [
-        {
-          "kind": "theorem",
-          "name": "adequate_iff_fiberConstant",
-          "visibility": "public",
-          "line": 22
-        },
-        {
-          "kind": "theorem",
-          "name": "twisted_period_is_one",
-          "visibility": "public",
-          "line": 27
-        }
-      ],
-      "in_aggregate_closure": true
-    },
-    {
       "id": "Aleph.Education.AlephWords",
       "label": "AlephWords.lean",
       "stem": "AlephWords",
@@ -216341,11 +216291,11 @@
       "title": "TransformationDescent",
       "file": "fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean",
       "line_start": 1,
-      "line_end": 253,
+      "line_end": 256,
       "rung": "R4",
       "address_branch": "2",
-      "theorem_count": 24,
-      "lines": 253,
+      "theorem_count": 25,
+      "lines": 256,
       "prose_section_id": null
     },
     {
@@ -217867,11 +217817,11 @@
       "title": "CyclePeriod",
       "file": "fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean",
       "line_start": 1,
-      "line_end": 109,
+      "line_end": 113,
       "rung": "R5",
       "address_branch": "4",
-      "theorem_count": 5,
-      "lines": 109,
+      "theorem_count": 6,
+      "lines": 113,
       "prose_section_id": "aleph:sec_18"
     },
     {
@@ -222277,11 +222227,11 @@
       "title": "LggrINgdExposure",
       "file": "fm/lean/Aleph/1.1.0.0.107.LggrINgdExposure.lean",
       "line_start": 1,
-      "line_end": 81,
+      "line_end": 82,
       "rung": "R1",
       "address_branch": "1",
       "theorem_count": 9,
-      "lines": 81,
+      "lines": 82,
       "prose_section_id": null
     },
     {
@@ -222347,11 +222297,11 @@
       "title": "LggrISignedBalance",
       "file": "fm/lean/Aleph/1.1.0.0.111.LggrISignedBalance.lean",
       "line_start": 1,
-      "line_end": 104,
+      "line_end": 105,
       "rung": "R1",
       "address_branch": "1",
       "theorem_count": 13,
-      "lines": 104,
+      "lines": 105,
       "prose_section_id": null
     },
     {
@@ -222361,11 +222311,11 @@
       "title": "LggrIZeroGate",
       "file": "fm/lean/Aleph/1.1.0.0.112.LggrIZeroGate.lean",
       "line_start": 1,
-      "line_end": 112,
+      "line_end": 113,
       "rung": "R1",
       "address_branch": "1",
       "theorem_count": 13,
-      "lines": 112,
+      "lines": 113,
       "prose_section_id": null
     },
     {
@@ -224979,11 +224929,11 @@
       "title": "LggrIDecomposition",
       "file": "fm/lean/Aleph/1.1.0.0.97.LggrIDecomposition.lean",
       "line_start": 1,
-      "line_end": 84,
+      "line_end": 85,
       "rung": "R1",
       "address_branch": "1",
       "theorem_count": 11,
-      "lines": 84,
+      "lines": 85,
       "prose_section_id": null
     },
     {
@@ -225007,11 +224957,11 @@
       "title": "LggrIDefectMoments",
       "file": "fm/lean/Aleph/1.1.0.0.99.LggrIDefectMoments.lean",
       "line_start": 1,
-      "line_end": 106,
+      "line_end": 109,
       "rung": "R1",
       "address_branch": "1",
       "theorem_count": 9,
-      "lines": 106,
+      "lines": 109,
       "prose_section_id": null
     },
     {
@@ -226389,12 +226339,6 @@
   ],
   "edges": {
     "formal_import": [
-      {
-        "from": "Aleph.DescentRelation",
-        "to": "Aleph",
-        "kind": "lean_import",
-        "import_name": "Aleph.DescentRelation"
-      },
       {
         "from": "Aleph.Woland.AdditiveRepair",
         "to": "Aleph",
@@ -229196,18 +229140,6 @@
         "to": "Aleph",
         "kind": "lean_import",
         "import_name": "Aleph.«1.9.0.0.0.AbsorbedInit»"
-      },
-      {
-        "from": "Aleph.«0.2.3.1.1.TransformationDescent»",
-        "to": "Aleph.DescentRelation",
-        "kind": "lean_import",
-        "import_name": "Aleph.«0.2.3.1.1.TransformationDescent»"
-      },
-      {
-        "from": "Aleph.«0.4.0.0.0.CyclePeriod»",
-        "to": "Aleph.DescentRelation",
-        "kind": "lean_import",
-        "import_name": "Aleph.«0.4.0.0.0.CyclePeriod»"
       },
       {
         "from": "Aleph.«1.1.0.0.198.FiniteDistinction»",
@@ -233756,6 +233688,12 @@
         "to": "Aleph.«1.1.0.0.98.LggrIDefectKindNormalForm»",
         "kind": "lean_import",
         "import_name": "Aleph.«1.1.0.0.109.LggrIOneBitReconstruction»"
+      },
+      {
+        "from": "Aleph.«1.1.0.0.111.LggrISignedBalance»",
+        "to": "Aleph.«1.1.0.0.99.LggrIDefectMoments»",
+        "kind": "lean_import",
+        "import_name": "Aleph.«1.1.0.0.111.LggrISignedBalance»"
       },
       {
         "from": "Aleph.«1.1.3.0.0.WitnessedReasoning»",
@@ -240256,6 +240194,12 @@
         "to": "aleph:sec_1.1.0.0.98",
         "kind": "lean_import",
         "import_name": "Aleph.«1.1.0.0.109.LggrIOneBitReconstruction»"
+      },
+      {
+        "from": "aleph:sec_1.1.0.0.111",
+        "to": "aleph:sec_1.1.0.0.99",
+        "kind": "lean_import",
+        "import_name": "Aleph.«1.1.0.0.111.LggrISignedBalance»"
       },
       {
         "from": "aleph:sec_1.1.3.0.0",

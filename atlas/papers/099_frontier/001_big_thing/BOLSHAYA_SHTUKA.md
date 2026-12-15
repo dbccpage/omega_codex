@@ -397,8 +397,9 @@ Terms. An upward **lift** `U : P → P'` (L in earlier receipts) adjoins structu
 **forget** `F : P' → P` discards structure (removal, §4). Both are
 relative to stated categories/packages; without them `L`, `F` are
 slogans. Owner citations: §2.1 (Obstruction core
-`0.0.0.0.3.Obstruction.lean`; ObservationalAdequacy and
-TransformationDescent in `fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean`; PO manuscript
+`0.0.0.0.3.Obstruction.lean`; ObservationalAdequacy in
+`fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean`; TransformationDescent in
+`fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean`; PO manuscript
 010, body unfetched). `KERNEL` formalisation of the section/retraction
 core: `LiftForget.IsSection`, `injective_of_section`,
 `surjective_of_retraction`, `bijective_of_mutual_inverse`.

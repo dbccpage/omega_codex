@@ -26,6 +26,7 @@ from apps.codex_search.discovery.dag_ext import (
     validate_edge,
 )
 from apps.codex_search.discovery.embed_pilot import (
+    CORE_ALEPH_PREFIXES,
     append_shard,
     compute_vector_id,
     load_shard_cache,
@@ -318,3 +319,19 @@ def test_woland_packet_budget_and_receipts_integrity() -> None:
     assert len(host_receipts) == 3
     for hr in host_receipts:
         assert verify_receipt_binding(hr) is True
+
+
+def test_core_aleph_prefixes_cover_crosswalk_owners() -> None:
+    repo = Path(__file__).resolve().parents[3]
+    for entry in CORE_ALEPH_PREFIXES:
+        assert "Discovery/" not in entry
+        if entry.endswith(".lean"):
+            assert (repo / entry).is_file(), entry
+    crosswalk = repo / "fm/lean/verification/aleph_discovery_crosswalk.tsv"
+    lines = crosswalk.read_text(encoding="utf-8").splitlines()
+    owner_at = lines[0].split("\t").index("owner")
+    for line in lines[1:]:
+        if not line.strip():
+            continue
+        full = f"fm/lean/Aleph/{line.split(chr(9))[owner_at]}"
+        assert any(full.startswith(prefix) for prefix in CORE_ALEPH_PREFIXES), full

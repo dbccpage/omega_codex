@@ -65,7 +65,7 @@ MATH_SUBJECTS = (
     "GroupTheory",
 )
 
-CORE_ALEPH_PREFIXES = (
+_HANDWRITTEN_ALEPH_PREFIXES = (
     "fm/lean/Aleph/0.0.0.0.",
     "fm/lean/Aleph/0.2.3.1.0.",
     "fm/lean/Aleph/0.2.4.0.",
@@ -75,36 +75,36 @@ CORE_ALEPH_PREFIXES = (
     "fm/lean/Aleph/0.8.2.1.0.",
     "fm/lean/Aleph/1.1.0.0.",
     "fm/lean/Aleph/1.2.0.0.",
-    "fm/lean/Aleph/0.2.1.3.1.FiberWidth.lean",
-    "fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean",
-    "fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean",
-    "fm/lean/Aleph/0.2.3.1.3.FiberDescent.lean",
-    "fm/lean/Aleph/0.2.3.1.4.SixPredicates.lean",
-    "fm/lean/Aleph/0.2.3.1.5.FutureFaithfulCompression.lean",
-    "fm/lean/Aleph/0.2.3.1.6.Diagnostics.lean",
-    "fm/lean/Aleph/0.4.1.11.3.GaugeCountermodels.lean",
-    "fm/lean/Aleph/0.4.1.11.4.MCompatibleGauge.lean",
-    "fm/lean/Aleph/0.4.1.13.0.CoveringDescent.lean",
-    "fm/lean/Aleph/0.4.1.13.1.HigherCellOnset.lean",
-    "fm/lean/Aleph/0.4.1.13.2.CertifiedHolonomy.lean",
-    "fm/lean/Aleph/0.4.1.13.3.Gluing.lean",
-    "fm/lean/Aleph/0.4.1.13.4.FiniteObstruction.lean",
-    "fm/lean/Aleph/0.6.4.0.0.RefineOrCreate.lean",
-    "fm/lean/Aleph/0.6.4.0.1.PricedRefinement.lean",
-    "fm/lean/Aleph/0.6.4.0.2.HandoffRetention.lean",
-    "fm/lean/Aleph/0.6.4.1.0.WarrantMandate.lean",
-    "fm/lean/Aleph/0.6.4.1.1.StoppingDisclosure.lean",
-    "fm/lean/Aleph/0.6.4.2.0.Darkening.lean",
-    "fm/lean/Aleph/0.6.4.2.1.LpBell.lean",
-    "fm/lean/Aleph/0.6.4.2.2.CarrierTransport.lean",
-    "fm/lean/Aleph/0.8.1.0.8.PartitionAppendObstruction.lean",
-    "fm/lean/Aleph/0.8.6.0.0.ProposalFidelityCore.lean",
-    "fm/lean/Aleph/0.8.6.0.1.ReentryScopeFuel.lean",
-    "fm/lean/Aleph/0.8.6.0.2.DetectorCustody.lean",
-    "fm/lean/Aleph/0.8.6.0.3.AuthorityFirewall.lean",
-    "fm/lean/Aleph/0.8.6.1.0.OperadicInterface.lean",
-    "fm/lean/Aleph/0.8.6.1.1.ChannelsFrontier.lean",
-    "fm/lean/Aleph/Education/AlephWords.lean",
+)
+
+
+def _owner_paths_from_crosswalk() -> tuple[str, ...]:
+    """Owner paths the handwritten prefixes do not already match."""
+    crosswalk = (
+        Path(__file__).resolve().parents[3]
+        / "fm"
+        / "lean"
+        / "verification"
+        / "aleph_discovery_crosswalk.tsv"
+    )
+    lines = crosswalk.read_text(encoding="utf-8").splitlines()
+    header = lines[0].split("\t")
+    owner_at = header.index("owner")
+    owners: list[str] = []
+    for line in lines[1:]:
+        if not line.strip():
+            continue
+        full = f"fm/lean/Aleph/{line.split(chr(9))[owner_at]}"
+        if any(full.startswith(prefix) for prefix in _HANDWRITTEN_ALEPH_PREFIXES):
+            continue
+        owners.append(full)
+    return tuple(owners)
+
+
+CORE_ALEPH_PREFIXES = (
+    _HANDWRITTEN_ALEPH_PREFIXES
+    + _owner_paths_from_crosswalk()
+    + ("fm/lean/Aleph/Education/AlephWords.lean",)
 )
 
 
