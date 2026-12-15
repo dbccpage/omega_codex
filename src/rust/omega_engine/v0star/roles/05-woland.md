@@ -2,7 +2,7 @@
 
 Spawned subagent `01a27782-4334-7031-b430-e2ae5d8c4e46` (`pr-review-toolkit:code-reviewer`), after the researcher, the opposer, the developer, and the code reviewer. Exit 0. This pass read the tree after the post-review edits. It did not vote. Each close cites the current source.
 
-The four earlier passes were separate spawned agents. This disposition is the last one.
+The four passes on the current crate were separate spawned agents. The second close below is the last disposition.
 
 ## Closes
 
@@ -22,5 +22,13 @@ The four earlier passes were separate spawned agents. This disposition is the la
 The opposer’s isolated-vertex objection is kept: epsilon 0 is not a separation. The opposer’s rejection of `compared_values` as proof is kept: only `discover` mints a generator. The opposer’s rejection of the full power-set denominator is kept: `brute_clear` stops at the first clearing mask, and the held-out comparison is `apply_generator` against that search (68 ops against 330 on the recorded run). The code reviewer’s empty-certificate cut and the `n ≥ 64` panic are closed by `symmetry_cut_and_burnside_refusal`.
 
 The White Barn compression is accepted. Perception is `identify`. Healing is `heal_once`. The verdict is a `Refuse` variant, and nothing is authorized. The trace is `Option<&VerifiedGenerator>`. Crystallization is `clear_unprotected_odd_cycles` after `discover`. One does not imply Lift, Forget, Refuse, or the Tower.
+
+## Second close
+
+Spawned subagent `01a27794-5c68-7e53-9c7e-31e3d6fcc324` after the four passes on the current crate. Exit 0. It closed the two objections those passes left open. The code stays.
+
+**Accept, retained.** The bowtie test checks one inverse edge. `square_grid` does not scan every edge. On a graph whose first lowering edge is not index 0, `admit_lambda(..., 0)` can return `ErasedDistinction`. That limit is the claim. Test: `square_grid_is_monotone_and_separated_by_lifts`.
+
+**Accept, retained.** A protected list shorter than 3 is `BadGraph("cycle shorter than 3")` from `identify`, before `vanished_class_as_h1_zero` looks at the class. That error is not a report of H¹ = 0. `VanishedClassIsNotH1Zero` is returned only after `identify` succeeds and only when the class is zero and the rank is positive. The odd triangle returns the identity. Test: `erased_distinction_and_vanished_class_fail_closed`.
 
 DISPOSITION: ACCEPT
