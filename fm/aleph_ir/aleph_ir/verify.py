@@ -10,7 +10,10 @@ Method (generalising the pilot ``check.py`` / ``Bridge.lean`` / ``Checked.lean``
    so compiler errors attribute to exactly one attempt by line number.
 2. Clean-recompile only the survivors in ``Checked.lean`` (to
    ``Checked.olean``) together with ``#print axioms`` for each.  Only this
-   second compile is positive evidence.
+   second compile is positive evidence.  A clean-recompile failure is
+   retried in independent work directories until one attempt is isolated
+   or the recovery budget is exhausted.  Successful sibling rows are kept.
+   The isolated compiler failure stays unresolved.
 3. Export each survivor's *elaborated* type (and the candidate
    declarations' types/telescopes) as typed IR trees via
    ``lean/ExportIR.lean --env-query`` and validate the claimed edge
@@ -98,7 +101,7 @@ import re
 import shutil
 import subprocess
 import sys
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 try:  # shared evidence schema (normal package import)
@@ -1246,6 +1249,21 @@ class LeanEnv:
         return env
 
 
+class CleanRecompileFailure(RuntimeError):
+    """The survivor batch failed its clean recompile.
+
+    This is a compiler failure. It is not a mathematical inequivalence.
+    """
+
+    def __init__(self, message, *, checked_log="", toolchain="",
+                 env_digest="", env_manifest=None):
+        super().__init__(message)
+        self.checked_log = checked_log
+        self.toolchain = toolchain
+        self.env_digest = env_digest
+        self.env_manifest = env_manifest or {}
+
+
 @dataclass
 class VerifyResult:
     rows: list
@@ -1255,6 +1273,8 @@ class VerifyResult:
     checked_log: str = ""
     workdir: str = ""
     env_manifest: dict = field(default_factory=dict)
+    # Per-batch receipts. ``to_json`` stays the row list.
+    batch_reports: list = field(default_factory=list)
 
     @property
     def env_partial_fingerprint(self):
@@ -1710,14 +1730,15 @@ def _export_elaborated(env, workdir, names):
     return records, "ok", ""
 
 
-def verify_pairs(pairs, env=None, out_path=None):
+def _verify_pairs_once(pairs, env=None, out_path=None):
     """Generate, batch-compile, clean-recompile, and classify candidate pairs.
 
     ``pairs``: iterable of ``CandidatePair`` or dicts.  Returns a
     ``VerifyResult`` whose rows match the ``checked_edge`` schema fields.
     Malformed candidates (unsafe names, missing statements) raise
-    ``ValueError``; a broken environment (header/import failure, survivor
-    failing the clean recompile) raises ``RuntimeError``.  A failed proof
+    ``ValueError``.  A broken header or an error outside the generated
+    lines raises ``RuntimeError``.  A clean-recompile failure raises
+    ``CleanRecompileFailure`` and records no positive evidence.  A failed proof
     attempt is data, not an exception: the pair is ``unresolved``.  A
     proved statement whose elaborated type does not validate its claimed
     edge contract (``classify_elaborated_contract``) is likewise data:
@@ -1798,8 +1819,11 @@ def verify_pairs(pairs, env=None, out_path=None):
         checked_log = proc.stdout
         (workdir / "checked.log").write_text(checked_log)
         if proc.returncode != 0:
-            raise RuntimeError("clean recompile of survivors failed; no "
-                               f"positive evidence recorded: {checked_log[:1000]}")
+            raise CleanRecompileFailure(
+                "clean recompile of survivors failed; no "
+                f"positive evidence recorded: {checked_log[:1000]}",
+                checked_log=checked_log, toolchain=toolchain,
+                env_digest=env_digest, env_manifest=env_payload)
         axiom_map = _parse_axioms(checked_log, [a["theorem"] for a in survivors])
         for attempt in survivors:
             attempt["axioms"] = axiom_map[attempt["theorem"]]
@@ -2034,6 +2058,215 @@ def verify_pairs(pairs, env=None, out_path=None):
     return result
 
 
+def _class_counts(rows):
+    counts = {}
+    for row in rows:
+        key = row["class"]
+        counts[key] = counts.get(key, 0) + 1
+    return counts
+
+
+def _persist_batch_receipt(workdir, rows):
+    """Write the batch receipt before another replay starts."""
+    payload = {"row_count": len(rows), "classes": _class_counts(rows)}
+    path = Path(workdir) / "batch_receipt.json"
+    path.write_text(json.dumps(payload, sort_keys=True) + "\n",
+                    encoding="utf-8", newline="\n")
+    return path
+
+
+def _unresolved_failure_rows(pairs, *, note, toolchain, env_digest):
+    rows = []
+    for pair in pairs:
+        rows.append({
+            "left": pair.left,
+            "right": pair.right,
+            "class": "unresolved",
+            "relation": "unresolved",
+            "edge_promoted": False,
+            "unconditional_edge_promoted": False,
+            "inequivalence": False,
+            "proof": None,
+            "owner": None,
+            "axioms": [],
+            "hypotheses": [],
+            "attempts": [],
+            "statement_evidence": None,
+            "note": note,
+            "toolchain": toolchain,
+            "env_digest": env_digest,
+            "env_partial_fingerprint": env_digest,
+            "env_fingerprint_kind": ENV_FINGERPRINT_KIND,
+            "env_provenance_binding_use": ENV_PROVENANCE_BINDING_USE,
+            "same_body": False,
+            "claimed_same_body": pair.same_body,
+        })
+    return rows
+
+
+def _failure_result(pairs, *, note, outcome, workdir, toolchain="",
+                    env_digest="", env_manifest=None):
+    rows = _unresolved_failure_rows(
+        pairs, note=note, toolchain=toolchain, env_digest=env_digest)
+    report = {
+        "workdir": str(workdir),
+        "pair_count": len(rows),
+        "classes": _class_counts(rows) if rows else {},
+        "outcome": outcome,
+        "inequivalence": False,
+        "persisted": False,
+    }
+    return VerifyResult(rows=rows, toolchain=toolchain, env_digest=env_digest,
+                        workdir=str(workdir),
+                        env_manifest=env_manifest or {},
+                        batch_reports=[report])
+
+
+def _merge_verify(parts, out_path):
+    rows = []
+    reports = []
+    toolchain = ""
+    env_digest = ""
+    manifest = {}
+    trial = []
+    checked = []
+    workdir = ""
+    for part in parts:
+        rows.extend(part.rows)
+        reports.extend(part.batch_reports)
+        if not toolchain and part.toolchain:
+            toolchain = part.toolchain
+        if not env_digest and part.env_digest:
+            env_digest = part.env_digest
+        if not manifest and part.env_manifest:
+            manifest = part.env_manifest
+        if not workdir and part.workdir:
+            workdir = part.workdir
+        if part.trial_log:
+            trial.append(part.trial_log)
+        if part.checked_log:
+            checked.append(part.checked_log)
+    result = VerifyResult(
+        rows=rows, toolchain=toolchain, env_digest=env_digest,
+        trial_log="\n".join(trial), checked_log="\n".join(checked),
+        workdir=workdir, env_manifest=manifest, batch_reports=reports)
+    if out_path is not None:
+        Path(out_path).write_text(result.to_json())
+    return result
+
+
+_ISOLATED_NOTE = (
+    "clean recompile failed; a compiler error is not mathematical "
+    "inequivalence")
+_BUDGET_NOTE = (
+    "recovery budget exhausted before the clean-recompile failure was "
+    "isolated; this is not mathematical inequivalence")
+
+
+def _recover_chunk(pairs, env, workdir, state):
+    """Replay one chunk. On clean-recompile failure, split.
+
+    ``state['used']`` counts replay calls. A chunk that is never replayed
+    stays unresolved and is not promoted.
+    """
+    workdir = Path(workdir)
+    if state["used"] >= state["budget"]:
+        return _failure_result(
+            pairs, note=_BUDGET_NOTE, outcome="budget-exhausted",
+            workdir=workdir)
+    workdir.mkdir(parents=True, exist_ok=True)
+    replay_env = replace(env, workdir=workdir)
+    state["used"] += 1
+    try:
+        result = _verify_pairs_once(pairs, env=replay_env, out_path=None)
+    except CleanRecompileFailure as exc:
+        if len(pairs) <= 1 or state["used"] >= state["budget"]:
+            outcome = ("clean-recompile-isolated" if len(pairs) <= 1
+                       else "budget-exhausted")
+            note = _ISOLATED_NOTE if len(pairs) <= 1 else _BUDGET_NOTE
+            return _failure_result(
+                pairs, note=note, outcome=outcome, workdir=workdir,
+                toolchain=exc.toolchain, env_digest=exc.env_digest,
+                env_manifest=exc.env_manifest)
+        mid = len(pairs) // 2
+        left_dir = workdir / f"split-{state['split']}"
+        state["split"] += 1
+        right_dir = workdir / f"split-{state['split']}"
+        state["split"] += 1
+        left = _recover_chunk(pairs[:mid], env, left_dir, state)
+        right = _recover_chunk(pairs[mid:], env, right_dir, state)
+        return _merge_verify([left, right], out_path=None)
+    _persist_batch_receipt(workdir, result.rows)
+    result.batch_reports = list(result.batch_reports) + [{
+        "workdir": str(workdir),
+        "pair_count": len(result.rows),
+        "classes": _class_counts(result.rows),
+        "outcome": "persisted",
+        "inequivalence": False,
+        "persisted": True,
+    }]
+    return result
+
+
+def verify_pairs(pairs, env=None, out_path=None, *, batch_size=None,
+                 recovery_budget=8):
+    """Replay pairs in bounded batches and keep successful siblings.
+
+    One successful chunk still writes ``Trial.lean`` and ``Checked.lean``
+    in ``env.workdir``. Splits and extra batches use their own directories.
+    ``recovery_budget`` is the number of replay calls. Budget exhaustion
+    leaves the remaining pairs unresolved.
+    """
+    env = env or LeanEnv()
+    pairs = [p if isinstance(p, CandidatePair) else CandidatePair.from_dict(p)
+             for p in pairs]
+    for pair in pairs:
+        _validate_pair(pair)
+    if isinstance(recovery_budget, bool) or not isinstance(recovery_budget, int) \
+            or recovery_budget < 0:
+        raise ValueError(
+            f"recovery_budget must be an int >= 0, got {recovery_budget!r}")
+    if batch_size is not None and (
+            isinstance(batch_size, bool) or not isinstance(batch_size, int)
+            or batch_size < 1):
+        raise ValueError(f"batch_size must be an int >= 1 or None, got {batch_size!r}")
+    if not pairs:
+        return _verify_pairs_once(pairs, env=env, out_path=out_path)
+    if batch_size is None:
+        chunks = [pairs]
+    else:
+        chunks = [pairs[i:i + batch_size]
+                  for i in range(0, len(pairs), batch_size)]
+    state = {"used": 0, "budget": recovery_budget, "split": 0}
+    root = Path(env.workdir)
+    multi = len(chunks) > 1
+    parts = []
+    for index, chunk in enumerate(chunks):
+        dest = root / f"batch-{index}" if multi else root
+        parts.append(_recover_chunk(chunk, env, dest, state))
+    return _merge_verify(parts, out_path)
+
+
+def historical_315_replay(search_root=None):
+    """Look for the historical 315-pair input. Do not invent it."""
+    package_root = Path(__file__).resolve().parents[1]
+    root = Path(search_root) if search_root is not None else package_root
+    relative = (
+        Path("receipts") / "candidates-315.json",
+        Path("pilot") / "evidence" / "candidates-315.json",
+        Path("receipts") / "cross_corpus_structural_compression.md",
+    )
+    searched = [str(root / name) for name in relative]
+    candidate_files = [root / relative[0], root / relative[1]]
+    available = any(path.is_file() for path in candidate_files)
+    return {
+        "available": available,
+        "replay": "not-run" if available else "unavailable",
+        "searched": searched,
+        "pairs": None,
+    }
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(
         description="Replay Lean checks for candidate pairs; emit "
@@ -2047,6 +2280,10 @@ def main(argv=None):
     parser.add_argument("--workdir", default=".",
                         help="scratch dir for Trial.lean/Checked.lean/logs")
     parser.add_argument("--out", default=None, help="write JSON rows here")
+    parser.add_argument("--batch-size", type=int, default=None,
+                        help="pairs per replay directory")
+    parser.add_argument("--recovery-budget", type=int, default=8,
+                        help="maximum replay calls before the remainder stays unresolved")
     parser.add_argument("--env-manifest-out", default=None,
                         help="write the partial environment fingerprint "
                              "manifest JSON here")
@@ -2054,7 +2291,9 @@ def main(argv=None):
     pairs = json.loads(Path(args.candidates).read_text())
     env = LeanEnv(lean_bin=args.lean, imports=tuple(args.imports),
                   lean_path=tuple(args.lean_path), workdir=args.workdir)
-    result = verify_pairs(pairs, env=env, out_path=args.out)
+    result = verify_pairs(pairs, env=env, out_path=args.out,
+                          batch_size=args.batch_size,
+                          recovery_budget=args.recovery_budget)
     if args.env_manifest_out:
         Path(args.env_manifest_out).write_text(
             json.dumps(result.env_manifest, indent=2, ensure_ascii=False)
@@ -2066,7 +2305,8 @@ def main(argv=None):
                       "env_provenance_binding_use":
                           ENV_PROVENANCE_BINDING_USE,
                       "env_unresolved_modules":
-                          result.env_manifest["unresolved_modules"],
+                          (result.env_manifest or {}).get(
+                              "unresolved_modules"),
                       "unresolved": result.counts["unresolved"]}, indent=2))
     return 0
 

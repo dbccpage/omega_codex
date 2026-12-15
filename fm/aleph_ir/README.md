@@ -14,9 +14,16 @@ loses, and whether any permitted use can expose the loss.
 1. **Inventory** (`aleph_ir/inventory.py`) — per-source revision, path,
    git-blob + sha256 digest, package/module, pinned vs checked toolchain
    (distinct fields; mismatch ⇒ unsupported), imports + import-closure
-   digest, compile/extraction status, missing/unsupported/unscanned.
-   Streaming walk, bounded batches, interrupt/resume idempotent,
-   changed digest invalidates. Designed for ~185k files; no full load.
+   digest. The digest meaning is `dep-fp/v1`:
+   h(v) = H(version, source digest, sorted child fingerprints) on an
+   acyclic resolved import graph. `closure_status` is the completeness
+   field. The certificate is empty unless that status is complete, and
+   a cycle does not use the acyclic formula. Compile/extraction status
+   stays missing/unsupported/unscanned as before. Streaming walk,
+   bounded batches, interrupt/resume idempotent. A changed dependency
+   digest invalidates affected descendants. A walk that yields a file
+   and then raises does not mark unvisited files deleted. Designed for
+   ~185k files; no full load.
 2. **Typed IR** (`lean/ExportIR.lean`, `aleph_ir/ir.py`) — elaborated
    declarations from trusted same-version `.olean` shards: kind, qualified
    identity, level params, full type/body trees, binder names+kinds in
@@ -32,7 +39,11 @@ loses, and whether any permitted use can expose the loss.
    hypotheses/substitutions/universe/direction/domain restrictions recorded,
    bounded alias expansion (whitelist, one level), typed subterm matching.
    Hashes are indexes only; structural agreement requires full comparison.
-   Hot buckets emit a ranked prefix with `incomplete=true` and counts.
+   When a pair budget is below the eligible binomial total, candidates
+   are selected through postings and scoring stops at that budget
+   (`incomplete=true`). The uncapped path remains the exhaustive
+   reference and still scores every eligible pair. An omitted count is
+   not inequivalence. `verified_pairs` at detection is 0.
    Incompatible laws are never joined on shape alone: join key is
    (operation, substitution signature); violations raise `IncompatibleJoin`.
 4. **Lean verification** (`aleph_ir/verify.py`) — generated checks replayed
@@ -55,6 +66,12 @@ loses, and whether any permitted use can expose the loss.
    *partial* replay fingerprint (compiler executable contents, transitive
    artifact closure, cwd, `LEAN_PATH`), prohibited as a provenance
    binding; gaps are listed in the environment manifest.
+   A clean-recompile failure is retried in independent work directories
+   until one attempt is isolated or the recovery budget is exhausted.
+   Successful sibling rows are kept. The isolated compiler failure stays
+   unresolved. The historical 315-pair file is not at
+   `receipts/candidates-315.json` or
+   `pilot/evidence/candidates-315.json`, so that replay is unavailable.
 5. **Obstruction + refinement** (`aleph_ir/obstruction.py`,
    `aleph_ir/refine.py`) — finite search for pairs merged by a report but
    separated by protected observation, reconstruction, transformation,
@@ -94,7 +111,7 @@ python3 -m aleph_ir.detect decl.jsonl --mode cross --out detect.json
 python3 -m aleph_ir.index init --db ir.db
 python3 -m aleph_ir.index ingest --db ir.db decl.jsonl
 python3 -m aleph_ir.index query --db ir.db --limit 10
-lean --run lean/ExportIR.lean module.olean > decl.jsonl   # trusted, same-version artifacts only
+lean --run lean/ExportIR.lean module.olean > decl.jsonl   # stdout stays JSONL; a receipt on stderr records truncation, the proof-body policy, and module identity. A basename is a complete module identity only when --module supplies it. An omitted theorem body is not an extracted proof. Same-version artifacts only. This Lean file was not compiled by the dependency-fingerprint change.
 ```
 
 Pilot reproduction (39 files) uses `pilot/sources.json` and the design
@@ -146,3 +163,4 @@ From `fm/aleph_ir`, equivalent module invocations use `python3 -m llr.reference_
   An import resolves only when one `.lean` file has that identity.
   A unique path suffix is not a match. Ambiguous, external, missing,
   and unsupported imports leave `closure_certificate` empty.
+  A cycle does too: its fingerprint is not the acyclic `dep-fp/v1` formula.
