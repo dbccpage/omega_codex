@@ -113,9 +113,38 @@ The shortest-cycle order is a structural visibility threshold, not a promise of 
 
 These results suggest using the shortest changed cycle and its weighted coefficient to select small, distinguishable test instances before allocating shots. They do not imply that larger qubit counts necessarily produce stronger evidence. The companion monograph treats a different observation limit: pair marginals can agree with a product state even when larger-support observables separate every site-product description.
 
+## VI. One preparation per chordless basis cycle
+
+Equal bond magnitudes can cancel several cycles of the same length, so the all-$|+\rangle$ purity need not separate every switching class. The Hamiltonian, the cut, the purity measurement, and the evolution time may stay fixed. The preparation need not.
+
+Prepare $|+\rangle$ on one chordless cycle $C$ of the cut graph and $|0\rangle$ on every other spin, with $Z|0\rangle=|0\rangle$. A bond with both ends frozen contributes a global phase. A bond with one end frozen acts as $Z$ on the active end, because the frozen spin is a $Z$ eigenstate. That factor is a one-site unitary. A bond with both ends inside one side of the cut is a unitary on that side, whether or not those spins are active. The remaining active bonds are the edges of $C$ precisely because $C$ is chordless in the cut graph. The measured cut purity is therefore the purity of the isolated cycle. Bonds lying inside either side do not change that purity, so this measurement does not read their signs.
+
+For an isolated alternating ring with positive magnitudes $a_e$ and cycle sign $\sigma$, condition on the vertices whose spin differences are nonzero and expand $\prod_e\bigl(\cos(4a_e\theta)+i s_e\varepsilon_u\varepsilon_v\sin(4a_e\theta)\bigr)$ as in §III. On a ring, the empty selection and the full cycle are the only even subgraphs. The empty selection is independent of the signs. The full cycle survives only when every vertex is active, an event of probability $2^{-\ell}$. Its contribution to the expectation is $2^{-\ell}(-1)^{\ell/2}\sigma\prod_{e\in C}\sin(4a_e\theta)$: each selected edge supplies its own sine, the product of the Rademacher signs around the ring is $1$, and $i^\ell=(-1)^{\ell/2}$ for even $\ell$. This is the §III expansion with one factor per magnitude. The two cycle signs therefore differ by
+$$
+P_+(\theta)-P_-(\theta)=(-1)^{\ell/2}2^{1-\ell}\prod_{e\in C}\sin(4a_e\theta).
+$$
+For unit magnitudes this is the formula already displayed in §III. If $a_e>0$ and $0<4a_e\theta<\pi$ for every edge of $C$, every sine is positive, so the two cycle signs have different purities at that common time. The inequality is sufficient for a nonzero gap. It is not necessary for every later time, and a time at which one sine vanishes can make the two purities agree even though the signs differ.
+
+A simple cycle that uses a chord is the symmetric difference of the two strictly shorter simple cycles formed by that chord. By induction on length, every simple cycle is a symmetric difference of chordless cycles. Taking the cycle space to be the $\mathrm{GF}(2)$-span of the simple cycles, the chordless cycles span it, so some basis consists of chordless cycles. One preparation per basis cycle, at one $\theta>0$ small enough for every edge that appears, returns that cycle's sign product. For signs $\pm1$, deleting a repeated edge does not change the sign product. The sign product of a cycle written as a symmetric difference of basis cycles is therefore the product of those basis signs.
+
+Section II records that conjugation by $X_v$ preserves every cycle product, and that agreeing cycle products make the purity functions agree at every time. It does not say that those signings are one switching class. That comparison is the following check on the cut graph. Write signs as exponents in $\{0,1\}$ and let $\delta$ be the difference of two signings whose cycle products agree, so $\delta$ sums to $0$ on every cycle. Choose a spanning forest and a root in each component, and let $\eta(v)$ be the sum of $\delta$ along the forest path from the root to $v$. On a forest edge this sum changes by the edge value, so that value equals $\eta(u)+\eta(v)$. Any other edge closes a cycle with those two paths; their shared prefix is counted twice and cancels, so the cycle sum equals the edge value plus $\eta(u)+\eta(v)$. That sum is $0$, and the edge value equals $\eta(u)+\eta(v)$. Switching the vertices where $\eta=1$ carries one signing onto the other. The measured basis signs therefore determine the switching class of the cut bonds. Internal signs remain outside the cut graph.
+
+This recovers the switching class of the cut bonds for a known cut graph and known positive magnitudes. It does not recover signs inside either side. The basis is not unique, and the argument does not say that a single all-$|+\rangle$ preparation separates classes that cancel.
+
+On $K_{2,3}$, label the parts $A=\{0,1\}$ and $B=\{2,3,4\}$ and take every bond magnitude equal to $1$. Vertex switching and the normalization that fixes every bond at vertex $0$, together with the bond $(1,2)$, leaves the two signs $s_{13}$ and $s_{14}$. The squares on $\{2,3\}$ and $\{2,4\}$ are a basis; their sign products are $s_{13}$ and $s_{14}$. Exact enumeration of the five-spin state at $\theta=\pi/8$ gives the cut purities below. The square columns equal the isolated four-spin values $1/2$ or $3/8$ according to that square's sign product, including the third square on $\{3,4\}$, whose sign is the product of the other two.
+
+| $(s_{13},s_{14})$ | All $|+\rangle$ | Square $\{2,3\}$ | Square $\{2,4\}$ |
+| --- | ---: | ---: | ---: |
+| $(+,+)$ | $7/16$ | $1/2$ | $1/2$ |
+| $(+,-)$ | $5/16$ | $1/2$ | $3/8$ |
+| $(-,+)$ | $5/16$ | $3/8$ | $1/2$ |
+| $(-,-)$ | $5/16$ | $3/8$ | $3/8$ |
+
+Three of the four classes share the all-$|+\rangle$ value $5/16$. The two basis preparations separate all four classes on this graph, at this angle, with these equal magnitudes. That is one checked table, not a survey of cut graphs. [Enumeration](../../code/optimal_observable.py) · [Tests](../../code/tests/test_optimal_observable.py)
+
 ## Data availability
 
-The accompanying *Projection Obstruction* v6.9.26 archive contains the Python source, exact receipts, raw Bell counts, noise parameters and confidence calculations used here. Its concept record is [Zenodo 10.5281/zenodo.18896776](https://doi.org/10.5281/zenodo.18896776); the exact version is identified by the archive checksum distributed with this manuscript. The version-specific DOI must be assigned by the repository at deposit. Replay commands and evidence boundaries are in the [package guide](../../README.md). All reported runs are simulations or exact finite calculations.
+The accompanying *Projection Obstruction* v6.9.26 archive contains the Python source, exact receipts, raw Bell counts, noise parameters and confidence calculations for the checks in §§I–V. Its concept record is [Zenodo 10.5281/zenodo.18896776](https://doi.org/10.5281/zenodo.18896776); the exact version is identified by the archive checksum distributed with this manuscript. The version-specific DOI must be assigned by the repository at deposit. Replay commands and evidence boundaries are in the [package guide](../../README.md). The §VI enumeration and the optimal-coefficient checks are in this working tree and are not in that deposit. All reported runs are simulations or exact finite calculations.
 
 ## Acknowledgments and AI-use disclosure
 

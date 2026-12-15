@@ -91,7 +91,7 @@ def test_archived_lean_census_binds_source_and_named_declarations():
     }
     assert source == ROOT / "lean4/SignedCutCycle.lean"
     assert sha256(source.read_bytes()).hexdigest() == recorded["source_sha256"]
-    assert len(report_names) == 3 and set(recorded["axioms"]) == report_names
+    assert len(report_names) == 4 and set(recorded["axioms"]) == report_names
     assert all(axioms == ["propext"] for axioms in recorded["axioms"].values())
 
 
