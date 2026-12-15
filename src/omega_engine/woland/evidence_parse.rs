@@ -3,7 +3,7 @@
 use crate::evidence::{is_sha256_ref, value_error, CheckerVerdict};
 use crate::model_json;
 use crate::stage::ports::Refusal;
-use type::python_unicode::repr_string;
+use r#type::python_unicode::repr_string;
 use regex::Regex;
 use serde::Serialize;
 use serde_json::{json, Value};

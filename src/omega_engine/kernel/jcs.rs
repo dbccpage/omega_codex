@@ -3,4 +3,4 @@
 //! Symbol Game context seam admits with, so both name the same bytes.
 //! AuthorityEffect: None.
 
-include!("../../jcs_subset.rs");
+include!("../jcs_subset.rs");

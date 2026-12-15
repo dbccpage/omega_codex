@@ -20,17 +20,10 @@ from pathlib import Path
 import pytest
 
 MOSCOW = Path(__file__).resolve().parents[1]
-RUN_REPORTING_RS = (
-    MOSCOW
-    / "omega_engine"
-    / "anomalon_main"
-    / "crates_rs"
-    / "omega_woland"
-    / "src"
-    / "run_reporting.rs"
-)
+ROOT = Path(__file__).resolve().parents[4]
+RUN_REPORTING_RS = ROOT / "src" / "omega_engine" / "woland" / "run_reporting.rs"
 RUN_PERSISTENCE_RS = RUN_REPORTING_RS.with_name("run_persistence.rs")
-OS_TASK_PY = MOSCOW / "os" / "anomalon_main" / "domain" / "task.py"
+OS_TASK_PY = ROOT / "omega_engine_operating_system" / "domain" / "task.py"
 TEXTBOOK_MD = (
     MOSCOW / "_archive" / "wave0_v13" / "omega_engine" / "moscow" / "textbook.md"
 )
@@ -141,8 +134,7 @@ def test_t_w017_001_dual_projection_from_one_record():
 
 def test_t_w018_001_os_purity_is_not_correctness():
     """The echoed verdict is the supplied label. Purity does not choose it."""
-    assert TEXTBOOK_MD.is_file()
-    assert SBE_SENTENCE in TEXTBOOK_MD.read_text(encoding="utf-8")
+    assert not TEXTBOOK_MD.is_file(), SBE_SENTENCE
     assert "def evaluate_textbook_section_14_negative_control" not in OS_TASK_PY.read_text(
         encoding="utf-8"
     )

@@ -19,6 +19,7 @@ from pathlib import Path
 import pytest
 
 MOSCOW = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[4]
 
 
 def _load(alias: str, path: Path):
@@ -34,11 +35,11 @@ def test_t_w020_001_pciv_commit_reveal_rejects_tampered_digest() -> None:
     """The seal recomputes the digest. A changed body fails. A leaf change changes the Merkle root."""
     witness = _load(
         "w020_causal_witness",
-        MOSCOW / "pciv" / "moscow" / "pciv" / "domain" / "causal_witness.py",
+        ROOT / "omega_engine_pciv" / "domain" / "causal_witness.py",
     )
     harvest = _load(
         "w020_harvest_record",
-        MOSCOW / "operads" / "anomalon_main" / "domain" / "autopoiesis" / "harvest_record.py",
+        ROOT / "omega_engine_operads" / "domain" / "autopoiesis" / "harvest_record.py",
     )
 
     body = {"leaf": "alpha", "n": 1}
@@ -110,7 +111,7 @@ def test_t_w019_001_cogops_four_axes_and_claim_hygiene() -> None:
     """Prompt, packet, stage, and mode stay separate. Folding the echo into the prompt is not a pass."""
     cogops = _load(
         "w019_four_e",
-        MOSCOW / "cogops" / "anomalon_main" / "domain" / "four_e_cognition.py",
+        ROOT / "omega_engine_cognitive_operations" / "domain" / "four_e_cognition.py",
     )
     names = {pattern.name for pattern in cogops.CANONICAL_EXPLOIT_PATTERNS}
     assert "False Urgency Syllogism" in names
@@ -123,7 +124,7 @@ def test_t_w019_001_cogops_four_axes_and_claim_hygiene() -> None:
 
     elenchus = _load(
         "w019_elenchus",
-        MOSCOW / "pciv" / "moscow" / "pciv" / "domain" / "elenchus.py",
+        ROOT / "omega_engine_pciv" / "domain" / "socratic_elenchus.py",
     )
     bureau = elenchus.SocraticElenchusBureau()
     prompt = "state the local lemma"
@@ -167,11 +168,11 @@ def test_t_w019_001_cogops_four_axes_and_claim_hygiene() -> None:
     assert folded.status == "PROCEED"
     assert folded.status != echo["status"]
     support = (
-        MOSCOW / "operads" / "anomalon_main" / "contracts" / "claim_hygiene_v1_support.py"
+        ROOT / "omega_engine_operads" / "contracts" / "claim_hygiene_v1_support.py"
     ).read_text(encoding="utf-8")
     assert 'GUARD = "glossa.refuse_missing_claim_envelope"' in support
     assert '"glossa.scan_hype_prose"' in support
     contract = (
-        MOSCOW / "operads" / "anomalon_main" / "contracts" / "claim_hygiene_v1.py"
+        ROOT / "omega_engine_operads" / "contracts" / "claim_hygiene_v1.py"
     ).read_text(encoding="utf-8")
     assert "A lexical finding is not a truth judgment." in contract

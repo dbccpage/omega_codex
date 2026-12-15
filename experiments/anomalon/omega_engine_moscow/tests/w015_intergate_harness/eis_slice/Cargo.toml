@@ -9,7 +9,7 @@ description = "Compile slice of the existing EIS admission and authenticated mod
 ed25519-dalek = "=3.0.0"
 hex = "0.4"
 num-bigint = "0.4"
-omega_types = { path = "../types_slice" }
+type = { package = "omega_types", path = "../types_slice" }
 serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1", features = ["arbitrary_precision", "raw_value"] }
 sha2 = "0.10"

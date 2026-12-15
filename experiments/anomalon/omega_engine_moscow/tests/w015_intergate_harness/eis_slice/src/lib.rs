@@ -1,9 +1,9 @@
 //! Compile slice of the existing EIS modules named by intergates_source_contract.rs.
 //! The real lib.rs also mounts every other EIS module. Refusal matches that file.
 
-#[path = "../../../../omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/admission.rs"]
+#[path = "../../../../../../../src/omega_engine/epistemic_immune_system/admission.rs"]
 pub mod admission;
-#[path = "../../../../omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authenticated.rs"]
+#[path = "../../../../../../../src/omega_engine/epistemic_immune_system/authenticated.rs"]
 pub mod authenticated;
 
 #[derive(Debug, Clone, PartialEq, Eq, serde::Serialize, serde::Deserialize)]

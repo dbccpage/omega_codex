@@ -12,8 +12,8 @@ indexmap = { version = "2", features = ["serde"] }
 num-bigint = "0.4"
 num-rational = "0.4"
 num-traits = "0.2"
-omega_epistemic_immune_system = { path = "../eis_slice" }
-omega_types = { path = "../types_slice" }
+epistemic_immune_system = { package = "omega_epistemic_immune_system", path = "../eis_slice" }
+type = { package = "omega_types", path = "../types_slice" }
 regex = "1.10"
 ryu = "1"
 serde = { version = "1", features = ["derive"] }

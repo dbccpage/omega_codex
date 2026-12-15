@@ -1,7 +1,7 @@
 //! External-review eligibility and independent observation support. AuthorityEffect: None.
 use crate::Refusal;
 use num_bigint::BigInt;
-use type::python_unicode::repr_string;
+use r#type::python_unicode::repr_string;
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Value};
 use sha2::{Digest, Sha256};
