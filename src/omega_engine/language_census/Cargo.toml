@@ -1,0 +1,18 @@
+[package]
+name = "language_census"
+version.workspace = true
+edition = "2021"
+description = "Rust:Python code-line census and the shrink-only Python budget gate. AuthorityEffect: None."
+authors = ["Anomalon Contributors"]
+license.workspace = true
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[[bin]]
+name = "omega_language_census"
+path = "main.rs"
+
+[lib]
+path = "lib.rs"

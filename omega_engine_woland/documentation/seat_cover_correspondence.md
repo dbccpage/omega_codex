@@ -65,21 +65,21 @@ These declarations exist in the pinned Anomalon sources. A reusable kernel is a 
 
 | Observable boundary | Source path | Declaration | Role at this revision |
 | --- | --- | --- | --- |
-| function_cover | omega_engine/crates_rs/omega_sheaf_theory/src/finite_report_gluing.rs | FunctionCover | kernel |
-| function_glue | omega_engine/crates_rs/omega_sheaf_theory/src/finite_report_gluing.rs | glue_on_union | kernel |
-| glue_decision | omega_engine/crates_rs/omega_sheaf_theory/src/finite_report_gluing.rs | FunctionGlueDecision | kernel |
-| glue_replay | omega_engine/crates_rs/omega_sheaf_theory/src/finite_report_gluing.rs | verify_function_glue | kernel |
-| presheaf_classification | omega_engine/crates_rs/omega_sheaf_theory/src/finite_report_gluing.rs | classify_presheaf_gluing | adjacent model |
-| presheaf_receipt | omega_engine/crates_rs/omega_sheaf_theory/src/finite_report_gluing.rs | PresheafGlueReceipt | adjacent model |
-| constant_claims | omega_engine/crates_rs/omega_woland/src/gluing_wal.rs | check_presheaf_gluing | local claim check |
-| nerve_solve | omega_engine/crates_rs/omega_homology/src/graph_f2.rs | solve_coboundary | kernel |
-| separator | omega_engine/crates_rs/omega_homology/src/graph_f2.rs | parity_certificate | kernel |
-| minimum_repair | omega_engine/crates_rs/omega_homology/src/graph_f2.rs | minimum_hamming_residual | kernel |
-| gauge_replay | omega_engine/crates_rs/omega_symbol_game_runtime/src/f2.rs | GaugeBoard | independent classifier |
+| function_cover | src/omega_engine/sheaf_theory/finite_report_gluing.rs | FunctionCover | kernel |
+| function_glue | src/omega_engine/sheaf_theory/finite_report_gluing.rs | glue_on_union | kernel |
+| glue_decision | src/omega_engine/sheaf_theory/finite_report_gluing.rs | FunctionGlueDecision | kernel |
+| glue_replay | src/omega_engine/sheaf_theory/finite_report_gluing.rs | verify_function_glue | kernel |
+| presheaf_classification | src/omega_engine/sheaf_theory/finite_report_gluing.rs | classify_presheaf_gluing | adjacent model |
+| presheaf_receipt | src/omega_engine/sheaf_theory/finite_report_gluing.rs | PresheafGlueReceipt | adjacent model |
+| constant_claims | src/omega_engine/woland/gluing_wal.rs | check_presheaf_gluing | local claim check |
+| nerve_solve | src/omega_engine/homology/graph_f2.rs | solve_coboundary | kernel |
+| separator | src/omega_engine/homology/graph_f2.rs | parity_certificate | kernel |
+| minimum_repair | src/omega_engine/homology/graph_f2.rs | minimum_hamming_residual | kernel |
+| gauge_replay | src/omega_engine/symbol_game_runtime/f2.rs | GaugeBoard | independent classifier |
 | woland_checker | omega_engine_woland/infrastructure/symbol_game_checker.py | SymbolGameCandidateChecker | host checker |
-| rational_cech | omega_engine/crates_rs/omega_sheaf_theory/src/cech.rs | compute_cech_h1_obstruction | adjacent model |
+| rational_cech | src/omega_engine/sheaf_theory/cech.rs | compute_cech_h1_obstruction | adjacent model |
 | quorum | omega_engine_woland/use_cases/teamwork_schedule.py | seat_decision | host policy |
-| seat_reply_parser | omega_engine/crates_rs/omega_woland/src/seat_cover.rs | SeatReply | seat parser |
+| seat_reply_parser | src/omega_engine/woland/seat_cover.rs | SeatReply | seat parser |
 
 ## Finite controls
 
@@ -109,19 +109,19 @@ Codex pin `447152ae177badf34cf890346231051eee4df7b0`. This section names the cod
 
 | Model object | WSC | Code path | Symbol | Status |
 | --- | --- | --- | --- | --- |
-| Seat cover, function sections | WSC-02 | omega_engine/crates_rs/omega_sheaf_theory/src/finite_report_gluing.rs | `FunctionCover` | implemented |
-| Function glue | WSC-04 | omega_engine/crates_rs/omega_sheaf_theory/src/finite_report_gluing.rs | `glue_on_union` | implemented |
-| Function replay | WSC-05 | omega_engine/crates_rs/omega_sheaf_theory/src/finite_report_gluing.rs | `verify_function_glue` | implemented |
-| Constant-claim log, second home | WSC-05 | omega_engine/crates_rs/omega_woland/src/gluing_wal.rs | `check_presheaf_gluing` | implemented |
-| Nerve solve | WSC-13 | omega_engine/crates_rs/omega_homology/src/graph_f2.rs | `solve_coboundary` | implemented |
-| Separator | WSC-09 | omega_engine/crates_rs/omega_homology/src/graph_f2.rs | `parity_certificate` | implemented |
-| Nearest repair, not an optimizer | WSC-15 | omega_engine/crates_rs/omega_homology/src/graph_f2.rs | `minimum_hamming_residual` | implemented |
-| Independent gauge classifier | WSC-13 | omega_engine/crates_rs/omega_symbol_game_runtime/src/f2.rs | `GaugeBoard` | implemented |
+| Seat cover, function sections | WSC-02 | src/omega_engine/sheaf_theory/finite_report_gluing.rs | `FunctionCover` | implemented |
+| Function glue | WSC-04 | src/omega_engine/sheaf_theory/finite_report_gluing.rs | `glue_on_union` | implemented |
+| Function replay | WSC-05 | src/omega_engine/sheaf_theory/finite_report_gluing.rs | `verify_function_glue` | implemented |
+| Constant-claim log, second home | WSC-05 | src/omega_engine/woland/gluing_wal.rs | `check_presheaf_gluing` | implemented |
+| Nerve solve | WSC-13 | src/omega_engine/homology/graph_f2.rs | `solve_coboundary` | implemented |
+| Separator | WSC-09 | src/omega_engine/homology/graph_f2.rs | `parity_certificate` | implemented |
+| Nearest repair, not an optimizer | WSC-15 | src/omega_engine/homology/graph_f2.rs | `minimum_hamming_residual` | implemented |
+| Independent gauge classifier | WSC-13 | src/omega_engine/symbol_game_runtime/f2.rs | `GaugeBoard` | implemented |
 | Woland symbol-game checker | WSC-13 | omega_engine_woland/infrastructure/symbol_game_checker.py | `SymbolGameCandidateChecker` | implemented |
-| Presheaf gluing, outside the seat model | WSC-03 | omega_engine/crates_rs/omega_sheaf_theory/src/finite_report_gluing.rs | `classify_presheaf_gluing` | implemented |
-| Rational Cech, not the F2 model | WSC-09 | omega_engine/crates_rs/omega_sheaf_theory/src/cech.rs | `compute_cech_h1_obstruction` | implemented |
+| Presheaf gluing, outside the seat model | WSC-03 | src/omega_engine/sheaf_theory/finite_report_gluing.rs | `classify_presheaf_gluing` | implemented |
+| Rational Cech, not the F2 model | WSC-09 | src/omega_engine/sheaf_theory/cech.rs | `compute_cech_h1_obstruction` | implemented |
 | Quorum host policy | WSC-16 | omega_engine_woland/use_cases/teamwork_schedule.py | `seat_decision` | host policy |
-| Seat reply parser | WSC-18 | omega_engine/crates_rs/omega_woland/src/seat_cover.rs | `SeatReply` | implemented |
-| Seat gluing replay | WSC-05 | omega_engine/crates_rs/omega_woland/src/seat_cover.rs | `replay_seat_gluing` | implemented |
-| Out-of-model guard | WSC-11 | omega_engine/crates_rs/omega_woland/src/out_of_model_guard.rs | `guard_seat_gluing` | implemented, checked |
-| Endpoint E2 falsifier | WSC-11 | omega_engine/crates_rs/omega_woland/src/sign_gauge_endpoints.rs | `tally` | implemented, checked |
+| Seat reply parser | WSC-18 | src/omega_engine/woland/seat_cover.rs | `SeatReply` | implemented |
+| Seat gluing replay | WSC-05 | src/omega_engine/woland/seat_cover.rs | `replay_seat_gluing` | implemented |
+| Out-of-model guard | WSC-11 | src/omega_engine/woland/out_of_model_guard.rs | `guard_seat_gluing` | implemented, checked |
+| Endpoint E2 falsifier | WSC-11 | src/omega_engine/woland/sign_gauge_endpoints.rs | `tally` | implemented, checked |

@@ -26,5 +26,5 @@ def assert_runtime_retired(result: object, module: str, *, mentions: str) -> Ref
     return refusal
 
 
-KERNEL_SUCCESSOR = "omega_engine/crates_rs/omega_operad_theory"
-SOLVER_SUCCESSOR = "omega_engine/crates_rs/omega_solvers"
+KERNEL_SUCCESSOR = "src/omega_engine/operad"
+SOLVER_SUCCESSOR = "src/omega_engine/solver"

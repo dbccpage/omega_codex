@@ -1,0 +1,46 @@
+[package]
+autotests = false
+name = "certifiers"
+version.workspace = true
+license.workspace = true
+edition = "2021"
+
+[dependencies]
+kernel = { path = "../kernel" }
+policy = { path = "../policy" }
+serde = { version = "1.0", features = ["derive"] }
+thiserror = "2"
+nalgebra = "0.33"
+contracts = { path = "../contracts" }
+functional = { path = "../functional" }
+type = { path = "../type" }
+num-bigint = { version = "0.4", features = ["serde"] }
+num-rational = { version = "0.4", features = ["serde"] }
+num-traits = "0.2"
+serde_json = "1.0"
+sha2 = "0.10"
+hex = "0.4"
+
+[dev-dependencies]
+syn = { version = "2", features = ["full", "visit"] }
+
+# Shared integration-test targets. Sources and fixtures live in `../tests/certifiers`.
+
+[[test]]
+name = "negative_tests"
+path = "../tests/omega_certifiers/negative_tests.rs"
+
+[[test]]
+name = "paper_claim_traceability"
+path = "../tests/omega_certifiers/paper_claim_traceability.rs"
+
+[[test]]
+name = "phi1_conformance"
+path = "../tests/omega_certifiers/phi1_conformance.rs"
+
+[[test]]
+name = "phi1_form_lean_parity"
+path = "../tests/omega_certifiers/phi1_form_lean_parity.rs"
+
+[lib]
+path = "lib.rs"

@@ -112,7 +112,7 @@ SYMGAM_DESCRIPTION_SCHEMA: Final[str] = "omega.symgam.host-description.v1"
 HOST_BINARY_ENVS: Final[Mapping[str, str]] = MappingProxyType(
     {CRATE_NAME: HOST_BINARY_ENV, SYMGAM_BINARY: SYMGAM_BINARY_ENV}
 )
-WORKSPACE_MARKER: Final[Path] = Path("omega_engine") / "crates_rs" / "Cargo.toml"
+WORKSPACE_MARKER: Final[Path] = Path("src") / "omega_engine" / "Cargo.toml"
 
 DEFAULT_TIMEOUT_SECONDS: Final[float] = 300.0
 
@@ -209,7 +209,7 @@ def locate_host_binary(
             pass
 
     for r in roots:
-        target = r / "omega_engine" / "crates_rs" / "target"
+        target = r / "src" / "omega_engine" / "target"
         suffixes = (".exe", "") if os.name == "nt" else ("", ".exe")
         for profile in ("release", "debug"):
             for suffix in suffixes:

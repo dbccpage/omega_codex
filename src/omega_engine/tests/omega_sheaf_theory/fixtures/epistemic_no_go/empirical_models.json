@@ -1,0 +1,1513 @@
+{
+  "schema": "omega.epistemic_no_go.empirical_models.v1",
+  "authority_effect": "None",
+  "note": "Exact rational empirical models over question covers. Probabilities are canonical coprime strings p/q. 'expected' records the verdict of omega_sheaf_theory::epistemic_observer::evaluate_epistemic_contextuality (GlobalSection, Strong, Logical or Probabilistic), the exact L1 defect of the companion LP (0 exactly when a global section exists), the parity cut, the nerve H1 dimension (a cover invariant, equal for every model on one cover) and the number of supported global assignments. chsh_classical_bound and chsh_model_value are an independent CHSH facet certificate re-derived by the Python harness. 'refusals' pins inputs on which the kernel returns a typed refusal instead of a verdict: a signalling family (no presheaf) and a model whose global assignment count exceeds the enumeration cap.",
+  "models": [
+    {
+      "name": "pr_box",
+      "note": "Popescu-Rohrlich box: a0b0, a0b1, a1b0 fully correlated, a1b1 fully anticorrelated. Strongly contextual; the four parity constraints sum to 0 = 1 over F2 (WDP 15.5 shape on a 4-cycle).",
+      "questions": [
+        "a0",
+        "a1",
+        "b0",
+        "b1"
+      ],
+      "outcomes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tables": [
+        {
+          "context": [
+            0,
+            2
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                0,
+                1
+              ],
+              "p": "0"
+            },
+            {
+              "outcome": [
+                1,
+                0
+              ],
+              "p": "0"
+            }
+          ]
+        },
+        {
+          "context": [
+            0,
+            3
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                0,
+                1
+              ],
+              "p": "0"
+            },
+            {
+              "outcome": [
+                1,
+                0
+              ],
+              "p": "0"
+            }
+          ]
+        },
+        {
+          "context": [
+            1,
+            2
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                0,
+                1
+              ],
+              "p": "0"
+            },
+            {
+              "outcome": [
+                1,
+                0
+              ],
+              "p": "0"
+            }
+          ]
+        },
+        {
+          "context": [
+            1,
+            3
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "0"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "0"
+            },
+            {
+              "outcome": [
+                0,
+                1
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1,
+                0
+              ],
+              "p": "1/2"
+            }
+          ]
+        }
+      ],
+      "expected": {
+        "verdict": "Strong",
+        "l1_defect": "2",
+        "parity_cut": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "nerve_h1_dim": 1,
+        "supported_global_assignments": 0
+      }
+    },
+    {
+      "name": "classical_mixture",
+      "note": "All four contexts fully correlated: the uniform mixture of the two deterministic assignments 0000 and 1111. A global section exists; the nerve H1 is the same as the PR box's, so it is not a contextuality witness.",
+      "questions": [
+        "a0",
+        "a1",
+        "b0",
+        "b1"
+      ],
+      "outcomes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tables": [
+        {
+          "context": [
+            0,
+            2
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                0,
+                1
+              ],
+              "p": "0"
+            },
+            {
+              "outcome": [
+                1,
+                0
+              ],
+              "p": "0"
+            }
+          ]
+        },
+        {
+          "context": [
+            0,
+            3
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                0,
+                1
+              ],
+              "p": "0"
+            },
+            {
+              "outcome": [
+                1,
+                0
+              ],
+              "p": "0"
+            }
+          ]
+        },
+        {
+          "context": [
+            1,
+            2
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                0,
+                1
+              ],
+              "p": "0"
+            },
+            {
+              "outcome": [
+                1,
+                0
+              ],
+              "p": "0"
+            }
+          ]
+        },
+        {
+          "context": [
+            1,
+            3
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                0,
+                1
+              ],
+              "p": "0"
+            },
+            {
+              "outcome": [
+                1,
+                0
+              ],
+              "p": "0"
+            }
+          ]
+        }
+      ],
+      "expected": {
+        "verdict": "GlobalSection",
+        "l1_defect": "0",
+        "parity_cut": null,
+        "nerve_h1_dim": 1,
+        "supported_global_assignments": 2
+      }
+    },
+    {
+      "name": "deterministic_zero",
+      "note": "Every context is the point mass on (0,0): a deterministic global assignment.",
+      "questions": [
+        "a0",
+        "a1",
+        "b0",
+        "b1"
+      ],
+      "outcomes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tables": [
+        {
+          "context": [
+            0,
+            2
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "1"
+            }
+          ]
+        },
+        {
+          "context": [
+            0,
+            3
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "1"
+            }
+          ]
+        },
+        {
+          "context": [
+            1,
+            2
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "1"
+            }
+          ]
+        },
+        {
+          "context": [
+            1,
+            3
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "1"
+            }
+          ]
+        }
+      ],
+      "expected": {
+        "verdict": "GlobalSection",
+        "l1_defect": "0",
+        "parity_cut": null,
+        "nerve_h1_dim": 1,
+        "supported_global_assignments": 1
+      }
+    },
+    {
+      "name": "near_tsirelson",
+      "note": "p(same) = 17/20 on three contexts and 3/20 on the fourth: CHSH value 14/5 > 2 with a rational table. Every support is full, so the support presheaf has global sections; the obstruction is probabilistic and needs a dual witness.",
+      "questions": [
+        "a0",
+        "a1",
+        "b0",
+        "b1"
+      ],
+      "outcomes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tables": [
+        {
+          "context": [
+            0,
+            2
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "17/40"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "17/40"
+            },
+            {
+              "outcome": [
+                0,
+                1
+              ],
+              "p": "3/40"
+            },
+            {
+              "outcome": [
+                1,
+                0
+              ],
+              "p": "3/40"
+            }
+          ]
+        },
+        {
+          "context": [
+            0,
+            3
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "17/40"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "17/40"
+            },
+            {
+              "outcome": [
+                0,
+                1
+              ],
+              "p": "3/40"
+            },
+            {
+              "outcome": [
+                1,
+                0
+              ],
+              "p": "3/40"
+            }
+          ]
+        },
+        {
+          "context": [
+            1,
+            2
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "17/40"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "17/40"
+            },
+            {
+              "outcome": [
+                0,
+                1
+              ],
+              "p": "3/40"
+            },
+            {
+              "outcome": [
+                1,
+                0
+              ],
+              "p": "3/40"
+            }
+          ]
+        },
+        {
+          "context": [
+            1,
+            3
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "3/40"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "3/40"
+            },
+            {
+              "outcome": [
+                0,
+                1
+              ],
+              "p": "17/40"
+            },
+            {
+              "outcome": [
+                1,
+                0
+              ],
+              "p": "17/40"
+            }
+          ]
+        }
+      ],
+      "expected": {
+        "verdict": "Probabilistic",
+        "l1_defect": "4/5",
+        "parity_cut": null,
+        "nerve_h1_dim": 1,
+        "supported_global_assignments": 16,
+        "chsh_classical_bound": "2",
+        "chsh_model_value": "14/5"
+      }
+    },
+    {
+      "name": "wdp_15_5_triangle",
+      "note": "Three binary questions on a triangle; x xor y = 0, y xor z = 0, x xor z = 1. The three parity constraints sum to 0 = 1 over F2: the canonical cut of WDP section 15.5.",
+      "questions": [
+        "x",
+        "y",
+        "z"
+      ],
+      "outcomes": [
+        2,
+        2,
+        2
+      ],
+      "tables": [
+        {
+          "context": [
+            0,
+            1
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            1,
+            2
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            0,
+            2
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                1
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1,
+                0
+              ],
+              "p": "1/2"
+            }
+          ]
+        }
+      ],
+      "expected": {
+        "verdict": "Strong",
+        "l1_defect": "2",
+        "parity_cut": [
+          0,
+          1,
+          2
+        ],
+        "nerve_h1_dim": 1,
+        "supported_global_assignments": 0
+      }
+    },
+    {
+      "name": "hardy_type",
+      "note": "Hardy-type possibilistic model: a0b0 has full support, a0b1 and a1b0 exclude (0,0), a1b1 excludes (1,1). The section (a0,b0) = (0,0) extends to no global assignment, while other global assignments exist: logically but not strongly contextual. The probabilities are an exact no-signalling table found by search.",
+      "questions": [
+        "a0",
+        "a1",
+        "b0",
+        "b1"
+      ],
+      "outcomes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tables": [
+        {
+          "context": [
+            0,
+            2
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "1/12"
+            },
+            {
+              "outcome": [
+                0,
+                1
+              ],
+              "p": "5/12"
+            },
+            {
+              "outcome": [
+                1,
+                0
+              ],
+              "p": "1/12"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "5/12"
+            }
+          ]
+        },
+        {
+          "context": [
+            0,
+            3
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "0"
+            },
+            {
+              "outcome": [
+                0,
+                1
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1,
+                0
+              ],
+              "p": "5/12"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "1/12"
+            }
+          ]
+        },
+        {
+          "context": [
+            1,
+            2
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "0"
+            },
+            {
+              "outcome": [
+                0,
+                1
+              ],
+              "p": "2/3"
+            },
+            {
+              "outcome": [
+                1,
+                0
+              ],
+              "p": "1/6"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "1/6"
+            }
+          ]
+        },
+        {
+          "context": [
+            1,
+            3
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "1/12"
+            },
+            {
+              "outcome": [
+                0,
+                1
+              ],
+              "p": "7/12"
+            },
+            {
+              "outcome": [
+                1,
+                0
+              ],
+              "p": "1/3"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "0"
+            }
+          ]
+        }
+      ],
+      "expected": {
+        "verdict": "Logical",
+        "l1_defect": "1/3",
+        "parity_cut": null,
+        "nerve_h1_dim": 1,
+        "supported_global_assignments": 5,
+        "unextendable": [
+          {
+            "table": 0,
+            "outcome": [
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "refusals": [
+    {
+      "name": "signalling_family",
+      "note": "The author's workstation case test_disturbing_family_rejected_at_h0: a0b0, a1b0, a1b1 fully correlated but the a0b1 table fixes a0 = 0. The a0 marginal differs between contexts 0 and 1, so the tables are not a presheaf (the obstruction sits at the 0-cochain level) and the kernel refuses before any verdict.",
+      "questions": [
+        "a0",
+        "a1",
+        "b0",
+        "b1"
+      ],
+      "outcomes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tables": [
+        {
+          "context": [
+            0,
+            2
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                0,
+                1
+              ],
+              "p": "0"
+            },
+            {
+              "outcome": [
+                1,
+                0
+              ],
+              "p": "0"
+            }
+          ]
+        },
+        {
+          "context": [
+            0,
+            3
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                0,
+                1
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1,
+                0
+              ],
+              "p": "0"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "0"
+            }
+          ]
+        },
+        {
+          "context": [
+            1,
+            2
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                0,
+                1
+              ],
+              "p": "0"
+            },
+            {
+              "outcome": [
+                1,
+                0
+              ],
+              "p": "0"
+            }
+          ]
+        },
+        {
+          "context": [
+            1,
+            3
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0,
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1,
+                1
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                0,
+                1
+              ],
+              "p": "0"
+            },
+            {
+              "outcome": [
+                1,
+                0
+              ],
+              "p": "0"
+            }
+          ]
+        }
+      ],
+      "expected": {
+        "refusal": "Signalling",
+        "left": 0,
+        "right": 1,
+        "overlap": [
+          0
+        ],
+        "left_marginal": [
+          "1/2",
+          "1/2"
+        ],
+        "right_marginal": [
+          "1",
+          "0"
+        ]
+      }
+    },
+    {
+      "name": "oversized_singletons",
+      "note": "The author's workstation case test_oversized_model_fails_closed, sized to this crate's cap: 21 binary questions in 21 singleton contexts, each uniform. The 2^21 global assignments exceed empirical_presheaf::MAX_GLOBAL_ASSIGNMENTS (2^20), so the kernel returns the typed enumeration refusal rather than a verdict. The harness checks the bound arithmetically and does not enumerate.",
+      "questions": [
+        "q0",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6",
+        "q7",
+        "q8",
+        "q9",
+        "q10",
+        "q11",
+        "q12",
+        "q13",
+        "q14",
+        "q15",
+        "q16",
+        "q17",
+        "q18",
+        "q19",
+        "q20"
+      ],
+      "outcomes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "tables": [
+        {
+          "context": [
+            0
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            1
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            2
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            3
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            4
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            5
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            6
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            7
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            8
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            9
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            10
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            11
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            12
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            13
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            14
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            15
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            16
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            17
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            18
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            19
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        },
+        {
+          "context": [
+            20
+          ],
+          "rows": [
+            {
+              "outcome": [
+                0
+              ],
+              "p": "1/2"
+            },
+            {
+              "outcome": [
+                1
+              ],
+              "p": "1/2"
+            }
+          ]
+        }
+      ],
+      "expected": {
+        "refusal": "EnumerationLimit",
+        "limit": 1048576,
+        "global_assignments": 2097152
+      }
+    }
+  ]
+}

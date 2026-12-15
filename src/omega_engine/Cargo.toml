@@ -1,0 +1,73 @@
+[workspace]
+resolver = "2"
+members = [
+    "alpha_engine",
+    "constants",
+    "category_theory",
+    "certifiers",
+    "combinatorics",
+    "context_verify",
+    "contracts",
+    "engine",
+    "epistemic_immune_system",
+    "finite_probability",
+    "functional",
+    "fusion_categories",
+    "higher_category_theory",
+    "holonomy",
+    "homology",
+    "homotopy_type_theory",
+    "id_run",
+    "intelligence",
+    "kernel",
+    "language_census",
+    "lie_theory",
+    "lifts",
+    "linear_algebra",
+    "local_green_global_red_lggr",
+    "mcp_client",
+    "measurement",
+    "number_theory",
+    "operad_canon",
+    "operad",
+    "operads",
+    "pipelines",
+    "policy",
+    "prompt_civ",
+    "prompt_workbench",
+    "quantum_physics",
+    "replay",
+    "sandbox",
+    "search",
+    "sheaf_theory",
+    "solver",
+    "state",
+    "symbol_game",
+    "symbol_game_runtime",
+    "task_harness",
+    "terminalizers",
+    "type",
+    "wdp",
+    "wdp_action_host",
+    "woland",
+    "woland_bench",
+    "pfp_immune",
+    "pfp_operads",
+    "tests",
+]
+
+# omega_economics and omega_mub are named in the anomalon workspace manifest
+# and have no directory there. They are not members here.
+
+[workspace.package]
+version = "0.1.0"
+license = "PolyForm-Noncommercial-1.0.0"
+
+[profile.dev]
+debug = 1
+
+[profile.test]
+debug = 1
+
+[profile.release]
+overflow-checks = true

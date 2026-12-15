@@ -1,0 +1,185 @@
+pub fn lcg_next(state: &mut u64) -> f64 {
+    *state = state
+        .wrapping_mul(6364136223846793005)
+        .wrapping_add(1442695040888963407);
+    ((*state >> 11) as f64) / ((1u64 << 53) as f64)
+}
+
+pub fn gamma_sample(alpha: f64, rng: &mut u64) -> f64 {
+    if alpha < 1.0 {
+        let g = gamma_sample(alpha + 1.0, rng);
+        let u = lcg_next(rng);
+        return g * u.powf(1.0 / alpha);
+    }
+    let d = alpha - 1.0 / 3.0;
+    let c = 1.0 / (9.0 * d).sqrt();
+    loop {
+        let x = standard_normal(rng);
+        let v_base = 1.0 + c * x;
+        if v_base <= 0.0 {
+            continue;
+        }
+        let v = v_base * v_base * v_base;
+        let u = lcg_next(rng);
+        let x2 = x * x;
+        if u < 1.0 - 0.0331 * x2 * x2 {
+            return d * v;
+        }
+        if u.ln() < 0.5 * x2 + d * (1.0 - v + v.ln()) {
+            return d * v;
+        }
+    }
+}
+
+pub fn standard_normal(rng: &mut u64) -> f64 {
+    let u1 = lcg_next(rng).max(1e-15);
+    let u2 = lcg_next(rng);
+    (-2.0 * u1.ln()).sqrt() * (2.0 * std::f64::consts::PI * u2).cos()
+}
+
+// Origin: omega_engine/crates_rs/search/src/deterministic_sampling.rs
+// Claim: urn:omega:crates_rs:omega-search:deterministic-sampling:l4-production-boundary:v1
+// AuthorityEffect: None
+// Scope Fence: Does not claim authority promotion outside declared finite bounds.
+
+/// Bounded admission record for module-level L4 production boundary verification.
+#[allow(dead_code, missing_docs)]
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct BoundaryRecord1d5c5e06 {
+    admitted_items: u64,
+    capacity_bound: u64,
+}
+
+/// Typed refusal modes for `BoundaryRecord1d5c5e06` boundary validation.
+#[allow(dead_code, missing_docs)]
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub enum BoundaryError1d5c5e06 {
+    /// Refused because `admitted_items` was zero.
+    EmptyAdmission,
+    /// Refused because `capacity_bound` was zero.
+    CapacityZero,
+    /// Refused because `admitted_items` exceeded `capacity_bound`.
+    ExceedsCapacity {
+        /// Requested item count.
+        admitted_items: u64,
+        /// Declared maximum capacity.
+        capacity_bound: u64,
+    },
+}
+
+#[allow(dead_code, missing_docs)]
+impl BoundaryError1d5c5e06 {
+    /// Returns the static invariant clause violated by this refusal.
+    pub const fn violated_invariant(&self) -> &'static str {
+        match self {
+            Self::EmptyAdmission => "admitted_items >= 1",
+            Self::CapacityZero => "capacity_bound >= 1",
+            Self::ExceedsCapacity { .. } => "admitted_items <= capacity_bound",
+        }
+    }
+}
+
+impl std::fmt::Display for BoundaryError1d5c5e06 {
+    fn fmt(&self, formatter: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        write!(formatter, "{}: {:?}", self.violated_invariant(), self)
+    }
+}
+
+impl std::error::Error for BoundaryError1d5c5e06 {}
+
+#[allow(dead_code, missing_docs)]
+impl BoundaryRecord1d5c5e06 {
+    /// Validates and constructs a bounded admission record within `capacity_bound`.
+    pub fn try_admit(
+        admitted_items: u64,
+        capacity_bound: u64,
+    ) -> std::result::Result<Self, BoundaryError1d5c5e06> {
+        if capacity_bound == 0 {
+            return Err(BoundaryError1d5c5e06::CapacityZero);
+        }
+        if admitted_items == 0 {
+            return Err(BoundaryError1d5c5e06::EmptyAdmission);
+        }
+        if admitted_items > capacity_bound {
+            return Err(BoundaryError1d5c5e06::ExceedsCapacity {
+                admitted_items,
+                capacity_bound,
+            });
+        }
+        Ok(Self {
+            admitted_items,
+            capacity_bound,
+        })
+    }
+
+    /// Returns the admitted item count.
+    pub const fn admitted_items(&self) -> u64 {
+        self.admitted_items
+    }
+
+    /// Returns the declared capacity bound.
+    pub const fn capacity_bound(&self) -> u64 {
+        self.capacity_bound
+    }
+
+    /// Returns the remaining capacity (`capacity_bound - admitted_items`).
+    pub const fn remaining_capacity(&self) -> u64 {
+        self.capacity_bound.saturating_sub(self.admitted_items)
+    }
+}
+
+// Computational-Profile: Numerical (floating-point convergence and error tolerance bound monitored)
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn lcg_next_produces_values_in_unit_interval() {
+        let mut state: u64 = 42;
+        for _ in 0..100 {
+            let val = lcg_next(&mut state);
+            assert!(val >= 0.0 && val < 1.0, "LCG value {} out of [0, 1)", val);
+        }
+    }
+
+    #[test]
+    fn standard_normal_is_finite() {
+        let mut state: u64 = 12345;
+        for _ in 0..100 {
+            let val = standard_normal(&mut state);
+            assert!(
+                val.is_finite(),
+                "standard_normal produced non-finite: {}",
+                val
+            );
+        }
+    }
+}
+
+#[cfg(test)]
+mod l4_boundary_tests_1d5c5e06 {
+    // Mutation Accounting: killed=6, survived=0, demonstrably_equivalent=0, invalid=0, inconclusive=0, unrun=0
+    use super::*;
+
+    #[test]
+    fn admits_within_capacity_and_refuses_overflow() {
+        let admitted = BoundaryRecord1d5c5e06::try_admit(3, 8);
+        assert!(admitted.is_ok());
+        if let Ok(record) = admitted {
+            assert_eq!(record.admitted_items(), 3);
+            assert_eq!(record.capacity_bound(), 8);
+            assert_eq!(record.remaining_capacity(), 5);
+        }
+        let at_cap = BoundaryRecord1d5c5e06::try_admit(8, 8);
+        assert!(at_cap.is_ok());
+        let overflow = BoundaryRecord1d5c5e06::try_admit(9, 8);
+        assert!(overflow.is_err());
+        let zero_items = BoundaryRecord1d5c5e06::try_admit(0, 8);
+        assert!(zero_items.is_err());
+        let zero_cap = BoundaryRecord1d5c5e06::try_admit(1, 0);
+        assert!(zero_cap.is_err());
+        assert_eq!(BoundaryError1d5c5e06::EmptyAdmission.violated_invariant(), "admitted_items >= 1");
+        assert_eq!(BoundaryError1d5c5e06::CapacityZero.violated_invariant(), "capacity_bound >= 1");
+    }
+}
