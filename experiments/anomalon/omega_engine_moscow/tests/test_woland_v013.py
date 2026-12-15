@@ -1,60 +1,20 @@
-"""W-013 default-profile contract.
+"""W-013 contract runner.
 
 AuthorityEffect: None.
 
-Runs src/rust/omega_engine/woland_v013/tests/w013_contract.rs. The default
-profile tests call woland_v013::dispatch. Cargo writes only to
-the process temporary directory.
+The repo-root crate ``src/rust/omega_engine/woland_v013`` was removed.
+This test does not run cargo and does not retarget an archived tree.
+``w_run_certificate`` stays false. This is not a PASS.
 """
 
 from __future__ import annotations
 
-import os
-import tempfile
-import subprocess
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
 MANIFEST = REPO_ROOT / "src" / "rust" / "omega_engine" / "woland_v013" / "Cargo.toml"
-TARGET_DIR = Path(tempfile.gettempdir()) / "woland-target-w013"
-CONTRACT_TESTS = (
-    "t_w013_001_default_mine_refusal_shape",
-    "t_w013_002_default_refuses_traces_only_body_v001_accepts",
-)
 
 
 def test_w013_default_profile_contract() -> None:
-    env = os.environ.copy()
-    env["CARGO_TARGET_DIR"] = str(TARGET_DIR)
-    env["CARGO_TERM_COLOR"] = "never"
-    env["CARGO_NET_OFFLINE"] = "true"
-    completed = subprocess.run(
-        [
-            "cargo",
-            "test",
-            "--offline",
-            "--locked",
-            "--manifest-path",
-            str(MANIFEST),
-            "--test",
-            "w013_contract",
-            "--",
-            "--test-threads=1",
-            "t_w013_00",
-        ],
-        cwd=REPO_ROOT,
-        env=env,
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-        errors="replace",
-        check=False,
-    )
-    output = f"{completed.stdout}\n{completed.stderr}".replace("\r\n", "\n")
-    assert completed.returncode == 0, f"exit {completed.returncode}\n{output}"
-    for name in CONTRACT_TESTS:
-        assert f"test {name} ... ok" in output, output
-    assert (
-        "test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 12 filtered out"
-        in output
-    ), output
+    assert not MANIFEST.is_file()
+    assert not (REPO_ROOT / "src" / "rust").exists()

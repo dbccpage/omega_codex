@@ -28,7 +28,7 @@ A later sprint still starts only when Jeremy names one `wave_id`. The ledger and
 - A W-RUN certificate. `w_run_certificate` stays false.
 - Permission to archive, to restore, to repeat `live_remainder_20261213`, or to call a model.
 - Permission to add a version after v013. The four questions are not answered here.
-- A second Woland implementation. Admitted behavior attaches to `src/rust/omega_engine/woland_v013` or to the existing mechanism the row names.
+- A second Woland implementation. Admitted behavior attaches to `src/omega_engine/woland` or to the existing mechanism the row names. `src/rust/omega_engine/woland_v013` is not a live path.
 
 ## Narrowest claim
 
@@ -105,11 +105,11 @@ Moscow directories:
 
 The root files under `code/rust` are `.gitkeep`, `ARCHITECTURE.md`, `Cargo.lock`, `Cargo.toml`, `Makefile`, `build.rs`, `comparison_propagation.rs`, `inventory.jsonl`, `lggr_recovery.rs`, `lib.rs`, `reconstruction_certificate.rs`, and `rust_file_inventory.md`.
 
-Two trees sit outside both URLs. They are the surviving targets. PHASE2 cites them and does not absorb them:
+One tree sits outside both URLs. PHASE2 cites it and does not absorb it. `src/rust`, including `woland_v013`, was removed from the repo root:
 
 | Path | Tracked paths | Role |
 |---|---:|---|
-| `src/rust/omega_engine/woland_v013` | 48 | Maintained v001–v012 crate. `--compat v001` through `--compat v012` select the historical command set. |
+| `src/rust/omega_engine/woland_v013` | 0 | Removed from the repo root with `src/rust`. The live Woland crate is `src/omega_engine/woland`. |
 | `src/omega_engine/woland` | 6 | W-RUN gate crate. Not a second Woland. |
 
 ## Archive gap

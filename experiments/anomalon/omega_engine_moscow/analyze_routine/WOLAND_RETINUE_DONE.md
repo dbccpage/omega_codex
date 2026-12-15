@@ -20,7 +20,7 @@ A sprint starts only when Jeremy names one `wave_id`. One wave per session. The 
 4. Archives a path only when the wave has at least one test, every test on that wave is `passing`, and the path is in that wave's allowed-archive list. A wave with no test rows authorizes no archive. `archive_unlocks` on a single test is not enough.
 5. Stops. The next `wave_id` stays closed.
 
-Surviving code is `src/rust/omega_engine/woland_v013` until a later wave says otherwise. `woland_v013` is the single maintained implementation of the v001–v012 contracts. `--compat v001` through `--compat v012` select the historical command set.
+The repo-root tree `src/rust/omega_engine/woland_v013` was removed. The live Woland crate is `src/omega_engine/woland`. It is not a version after v013. AuthorityEffect stays None.
 
 ## Binding rules carried forward
 
@@ -86,7 +86,7 @@ Family waves `W-016` through `W-029` do not unlock a new move. Their files are a
 | W-010 | v010 adjacent label collapse | contract tests passing; archived under `_archive/woland_v001_v012` | `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v010`, `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v010` | none; do not move again |
 | W-011 | v011 template-aware mine | contract tests passing; archived under `_archive/woland_v001_v012` | `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v011`, `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v011` | none; do not move again |
 | W-012 | v012 catalog registration | contract tests passing; archived under `_archive/woland_v001_v012` | `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/anomalon/omega_engine/woland_v012`, `experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012/src/rust/omega_engine/woland_v012` | none; do not move again |
-| W-013 | v013 surviving code and compat profiles | contract tests passing; not an archive candidate | `src/rust/omega_engine/woland_v013` | none |
+| W-013 | v013 surviving code and compat profiles | repo-root tree removed; historical contract record stands; not a PASS | removed from `src/rust/omega_engine/woland_v013`; live crate is `src/omega_engine/woland` | none |
 | W-014 | version roadmap and NEXT-W-1 notes | passing; archived | `experiments/anomalon/omega_engine_moscow/_archive/woland_versions` | none; do not move again |
 | W-015 | retinue gates | T-W-015-001 through T-W-015-008 passed | live retinue gates and `tests/w015_intergate_harness` | none |
 | W-016 | Moscow `woland` family | T-W-016-001 passed on `canonical_json_dumps`. `adversary_swarm._digest` stays outstanding | `woland/v0000/contracts.py` `canonical_json_dumps` | none until a split lists concrete paths |
@@ -142,7 +142,7 @@ Each registered command exited 0 on checkout `a0735f8e399ca995b2b9de9709a75aec45
 
 ## W-013 record
 
-`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v013.py` exited 0. `py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py` exited 0. The Rust test `w013_contract` passed the 2 default-profile tests and the 12 compat wire tests. The default profile refuses a traces-only mine body and emits `ok`, `error`, and `row` null. `--compat v009` refusals also emit `authorized_by` null, matching `woland_v009`. That is the only production change, in `src/rust/omega_engine/woland_v013/src/main.rs`. `woland_v013` stays live. `w_run_certificate` stays false. That record is not a committed-source W-RUN certificate.
+`py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v013.py` exited 0. `py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_v013_compat.py` exited 0. The Rust test `w013_contract` passed the 2 default-profile tests and the 12 compat wire tests. The default profile refuses a traces-only mine body and emits `ok`, `error`, and `row` null. `--compat v009` refusals also emit `authorized_by` null, matching `woland_v009`. That is the only production change, in `src/rust/omega_engine/woland_v013/src/main.rs`. The repo-root tree was later removed. `w_run_certificate` stays false. That record is not a committed-source W-RUN certificate.
 
 ## W-014 record
 
