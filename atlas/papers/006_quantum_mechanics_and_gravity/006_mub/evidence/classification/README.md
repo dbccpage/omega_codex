@@ -1,6 +1,6 @@
 # Classification records
 
-Manvir Jaswal's nine assembly lists retain the member names and bytes of the deposited small-data archive. The deposit uses CC BY 4.0. The review ZIP packages the nine lists together. [Source deposit](https://zenodo.org/records/23991125) · [CC BY 4.0](../../kits/LICENSE-CC-BY-4.0)
+Manvir Jaswal's nine assembly lists retain the member names and bytes of the deposited small-data archive. The deposit uses CC BY 4.0. The review ZIP packages the nine lists together. [Source deposit](https://zenodo.org/records/23991125) · [CC BY 4.0](../../verification/kits/LICENSE-CC-BY-4.0)
 
 Joseph Tindall and Mateo Cárdenes Wuttig supply the seed index, seed summary and Fourier shell account. The data match the copies in Omega's classification review at revision `8c92f7058c`. The upstream revision is `ab10f340db18562797139a8e8cd2abc72aaf9fb4`. [Source revision](https://github.com/JoeyT1994/NoFourMUBS/tree/ab10f340db18562797139a8e8cd2abc72aaf9fb4/TripleClassification/results) · [Authors' license](../ct/b2312/LICENSE)
 
